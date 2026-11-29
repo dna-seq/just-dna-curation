@@ -23,12 +23,14 @@ orientation: "minor allele in the anchor (frequency < 0.5), so the common homozy
 weight_scales:
   log_odds:
     formula: "-ln(OR) per copy of the effect allele"
+    compute: neg_log_or   # the machine key the export computes by (docs/FORMATS.md)
     model: additive
     cap: null
     rounding: 3
     groups: [anchor_lead, merged_novel]
   log_odds_capped:
     formula: "-ln(OR) per copy of the effect allele, OR the published carrier OR"
+    compute: neg_log_or
     model: additive
     cap: [-3, 3]
     rounding: 3

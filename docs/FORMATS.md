@@ -39,6 +39,11 @@ evidence. The shape:
   `formula` (`-ln(OR)`, `-beta`, `beta/6.9`, per copy of the effect allele), `model` (`additive` unless the
   requirements say otherwise), `cap` (a pair, or none), `sign` (`<= 0` where the requirements bound it); a `legacy`
   scale has no formula: its weights are written on the genotypes. Two scales are never mixed in one row.
+  `compute` is the formula as the export reads it, since the `formula` is prose: `neg_log_or` (w = −ln of an OR or
+  HR), `neg_beta` (w = −beta) or `beta_over: <K>` (w = beta / K), with `cap` [lo, hi] and `rounding` (decimal
+  places; none when absent). A genotype weighs 0 with no copy of the effect allele, w with one, 2w with two, then
+  capped, then rounded. A scale with a formula and no `compute` is refused by the export (exit 2, the scale named);
+  a legacy scale (formula null) has none.
 - `significance`: the p-value bounds the module labels with just-dna-format's `significant` and `suggestive`
   (`significant: 5e-8`, `suggestive: 0.05` where the requirements count a nominal replication as suggestive), so the
   check compares each study's label with its `p_value_num` by the module's own rule.
