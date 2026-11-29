@@ -1,0 +1,91 @@
+rsid: rs3798220
+gene: LPA
+group: legacy
+verdict: kept
+verdict_reason: >-
+  The legacy row's claim stands and its tier S holds: the C allele (LPA I4399M) raised coronary risk in its discovery
+  study (OR 1.92, 1.48 to 2.49, pmid-20032323#q1), in CARDIoGRAM's replication samples by direct genotyping (OR 1.54,
+  1.36 to 1.74, P 9.6e-12, pmid-21378990#q1) and in the independent Women's Health Study cohort (HR 2.21 for major
+  cardiovascular events, pmid-18775538#q3); all are past the module's 1.5 bound. Borysova's hand-set weights (-1 one
+  copy, -1.5 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's
+  sentence that low-dose aspirin "can reduce the negative impact" rested on one subgroup interaction at P = 0.048 in
+  a trial of women (pmid-18775538#q5) and read as advice; the seed's C/C text also called a homozygote "a carrier".
+tier:
+  value: S
+  cites: [pmid-20032323#q1, pmid-21378990#q1, pmid-18775538#q3]
+genotypes:
+  - genotype: T/T
+    state: neutral
+    phenotype: Typical Lp(a) at this spot
+    conclusion: >-
+      You carry two copies of the common version of this LPA spot, the result about 96 in 100 people of European
+      ancestry have. It does not raise your lipoprotein(a), a blood fat linked to heart disease, though other LPA
+      variants can. A one-time Lp(a) blood test shows your actual level.
+    weight: 0
+  - genotype: C/T
+    state: risk
+    phenotype: Higher Lp(a), higher heart risk
+    conclusion: >-
+      You carry one copy of the LPA I4399M version, carried by about 4 in 100 people of European ancestry. Carriers
+      have much higher lipoprotein(a), a blood fat linked to heart disease: in one large study of women their median
+      level was about eight times that of non-carriers. In several studies carriers had roughly 1.5 to 2 times the
+      chance of coronary artery disease or a heart attack. A one-time Lp(a) blood test shows your actual level, which
+      matters more than this DNA result; a doctor can tell you what it means for you.
+    weight: -1
+  - genotype: C/C
+    state: risk
+    phenotype: Two copies, much higher Lp(a)
+    conclusion: >-
+      You carry two copies of the LPA I4399M version; fewer than 1 in 1,000 people do. People with two copies had
+      the highest lipoprotein(a) levels in a large study, about fifteen times those of non-carriers, and one copy
+      alone was linked to roughly 1.5 to 2 times the chance of coronary artery disease. A one-time Lp(a) blood test
+      shows your actual level; please discuss this result with a doctor.
+    weight: -1.5
+flags: []
+studies:
+  - note: pmid-20032323
+    quote: q1
+    role: other
+    population: "3,145 coronary disease cases and 3,352 controls, replicated in 4,846 cases and 4,594 controls (PROCARDIS and three further populations)"
+    ancestry: [EUR]
+    stat_significance: unknown
+    effect_allele: C
+    effect_size: 1.92
+    effect_measure: OR
+    ci: "1.48 to 2.49"
+    study_design: candidate_gene_case_control
+    n_cases: 3145
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q1
+    role: replication
+    population: "CARDIoGRAM replication samples genotyped directly, 32,584 people of European ancestry"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "9.62·10−12"
+    p_value_num: 9.62e-12
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.54
+    effect_measure: OR
+    ci: "1.36; 1.74"
+    study_design: gwas_replication
+    sample_size: 32584
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-18775538
+    quote: q3
+    role: replication
+    population: "25,131 initially healthy white women, Women's Health Study (USA); 12,379 on placebo for the event analysis"
+    ancestry: [EUR]
+    independent_of_anchor: true
+    stat_significance: unknown
+    effect_allele: C
+    effect_size: 2.21
+    effect_measure: HR
+    ci: "1.39−3.52"
+    study_design: prospective_cohort_in_trial
+    statistical_test: "age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years"
+    sample_size: 25131
+    sample_unit: individuals
+    curator: claude-opus-5-5
