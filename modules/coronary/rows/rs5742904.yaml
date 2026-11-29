@@ -1,0 +1,68 @@
+rsid: rs5742904
+gene: APOB
+group: rare_functional
+verdict: kept
+verdict_reason: >-
+  The seed's effect stands as the one study it cites prints it (carrier OR 7.0 for ischaemic heart disease, q2).
+  Tier S kept on the size of the effect and the variant's settled mechanism (familial defective apoB-100, q4), but
+  its support is one 1998 study read at abstract depth, about seven carriers in the general population, interval
+  2.2 to 22, P = 0.003 (suggestive by this module's bounds). A replication is wanted before S counts as robust:
+  asked of the scout. The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
+  the abstract prints no allele letters. No homozygote was observed; the two-copy weight is the rebuild's extrapolation, capped.
+tier:
+  value: S
+  cites: [pmid-9603795#q2, pmid-9603795#q4]
+effect:
+  effect_allele: T
+  effect_size: 7.0
+  effect_measure: OR
+  effect_model: carrier
+  direction: risk
+  weight_scale: log_odds_capped
+  cites: [pmid-9603795#q2]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: Typical apoB, no FDB change
+    conclusion: >-
+      You do not carry the APOB R3527Q change that causes familial defective apolipoprotein B-100. This is the result
+      almost everyone has; it tells you nothing about your other inherited or lifestyle risks for heart disease.
+  - genotype: C/T
+    state: risk
+    phenotype: Familial defective apoB-100 carrier
+    conclusion: >-
+      You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
+      study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers and were several times
+      more common among people with heart disease than in the general population. The study was small, so the exact
+      size of the risk is uncertain, but the cholesterol effect is large. A standard blood cholesterol test shows
+      your actual LDL level, and a doctor can tell you what it means for you; about 1 in 1,000 people carry this
+      change.
+  - genotype: T/T
+    state: risk
+    phenotype: Two copies of the FDB change
+    conclusion: >-
+      You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. Two copies
+      are very rare, and the study behind this result saw none, so the risk for two copies is extrapolated from
+      carriers of one: one copy raises cholesterol strongly and was linked to a several-fold higher chance of heart
+      disease. A standard blood cholesterol test shows your actual LDL level; please discuss this result with a
+      doctor.
+flags: []
+studies:
+  - note: pmid-9603795
+    quote: q2
+    role: anchor
+    population: "Danish general population (9,255) and 948 patients with ischemic heart disease, Denmark"
+    ancestry: [EUR]
+    p_value: "0.003"
+    p_value_num: 0.003
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 7.0
+    effect_measure: OR
+    ci: "2.2 to 22"
+    study_design: case_control
+    statistical_test: "heterozygote odds ratio, ischemic heart disease patients against the general population"
+    sample_size: 10203
+    sample_unit: individuals
+    n_cases: 948
+    curator: claude-opus-5-5
