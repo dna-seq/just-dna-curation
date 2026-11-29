@@ -6,8 +6,8 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | curator | curating (requirements drafted db59942) |
-| 2 | big_five_personality_snps | | waits for `REQUIREMENTS.md`; pulled from the public registry 2.1.2 (antonkulaga); the 2026 Nature Big Five GWAS to read |
+| 1 | coronary | | paused: large-effect rows done (5 of 342), the rest after big_five_personality_snps |
+| 2 | big_five_personality_snps | curator | curating, REQUIREMENTS.md to draft from the paper; pulled from the public registry 2.1.2 (antonkulaga); the 2026 Nature Big Five GWAS to read |
 | 3 | sleep_rhythm_quirks | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 4 | skin_looks | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 5 | eyes_ears | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
