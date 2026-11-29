@@ -2,6 +2,14 @@
 
 Working state of the module seat.
 
+## Now
+
+- **Anton, 2026-11-29 (644519837)**: update the four 2.0.1 modules to the format longevitymap uses under the
+  current compiler. Answered with forks (644520135): A, port the 2.0.1 specs now (rows and weights unchanged, add
+  `quote_sources.csv`, current resolution, enrich, strict compile, rehearse 2.1.0 on the test instance) or B, wait
+  for re-curation; and keep or drop weights. **Default A, weights kept, coronary first**, test instance only.
+  State: unattended, started 2026-11-29.
+
 ## Modules
 
 No version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
