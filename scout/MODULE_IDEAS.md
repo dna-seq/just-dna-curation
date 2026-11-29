@@ -17,7 +17,39 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
-## The ranked list
+## v2: composition (the maintainer, 2026-11-29)
+
+The maintainer: "If something can extend existing modules just run curator to do it. Regarding new modules think
+about best composition as module with too little or too rare snps might confuse the user. Also think about
+curiousity based modules".
+
+**The rule taken from it**: a new module carries enough common variants that most people get a result in it. A topic
+of one or two genes, or of rare variants only, joins a bigger module instead of standing alone. v1's ideas regrouped:
+
+| Module | Folds in | Why it holds together |
+|---|---|---|
+| Drug response | CPIC level A genes; G6PD; HLA-B*58:01 (allopurinol) | most people carry at least one drug-relevant genotype |
+| Food and nutrition | lactose, FUT2 (B12), caffeine, alcohol flush, celiac HLA, vitamin D | common variants, one action each |
+| Brain and eye ageing | macular degeneration, Alzheimer's beyond APOE, Parkinson's | the poll's three top-interest topics; common loci plus rare LRRK2/GBA1 |
+| Metabolic | type 2 diabetes, weight, urate and gout | common GWAS loci, shared actions |
+| Curiosity: body and senses | below | common variants, no medical weight, fun to read |
+| Curiosity: sleep and rhythm | chronotype, sleep duration, napping | many common loci |
+
+Dropped as modules of their own: G6PD (into drug response), gout (into metabolic and drug response), alpha-1
+antitrypsin (two variants, Z and S: too thin; SERPINA1 already sits in three of our specs, so a curator looks at it there).
+
+**Extensions, to the curator rather than new modules**: tendon and injury variants into vo2max (weak, candidate-gene
+evidence, so only what replicates); statin response is already in lipidmetabolism (SLCO1B1). Ideas that extend
+modules outside this repository (lactose, apoe_epsilon, bodybuilding) need the module pulled in first
+(`curate pull`), which adds a row to `modules/QUEUE.md`.
+
+**Curiosity modules**: traits people like to read about themselves, with common variants and published GWAS. Leads
+to verify, not yet read: earwax type (ABCC11), eye colour (HERC2/OCA2), red hair and freckles (MC1R), photic sneeze,
+coriander taste (OR6A2), asparagus smell, motion sickness, chronotype. Ours already: taste and smell (test registry,
+`taste_predisposition`, `smell_predisposition`; public `smell`), so senses extend those, and appearance plus quirks
+make a new module. The registry's downloads (personality 184, aggression 143) say curiosity draws people.
+
+## v1: the ranked list (superseded by v2's grouping)
 
 | # | Module | Action | Interest | Coverage | Starting evidence |
 |---|---|---|---|---|---|
