@@ -22,4 +22,6 @@ states them) and a "server" read as another machine. Read what exists first, and
 
 ## Plan
 
-RM1 landed (4638629, critic-read against the four requirements first). RM2 landed (c63306e, 110 tests, a mutation spot-checked by the lead). RM3 building on build/RM3 by a subagent: a frozen seed per module (modules/<m>/seed/) so the export never reads what it writes, weights from a `compute:` key on each vocab scale. RM5 is the module seat's (coronary done, same content signature as 2.0.1).
+Empty after RM3 (8c87ac0): RM1, RM2, RM3 landed. Small follow-ups, not yet items: `curate check rows` does not
+validate a scale's `compute` (only the export does); a row named by position is lightly tested. Next work comes from
+the person, the scout's module ideas, or a seat's tool request.

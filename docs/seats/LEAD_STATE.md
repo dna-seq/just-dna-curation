@@ -6,5 +6,5 @@ Four seats are seated: lead, curator, scout and module. All four modules (corona
 
 1. Each module's `vocab.yaml`, then the first curated rows, coronary first. Owner: curator. The row format is
    written (RM1, `docs/FORMATS.md`).
-2. The export of curated rows into each module's tables (RM3). Owner: lead, building. The module seat's next
-   version waits on it. The row and quote checks and the article fetch landed (RM2).
+2. Coronary's next version from its curated rows: export, enrich, compile, rehearse on the test registry. Owner:
+   module. The checks (RM2) and the export (RM3) landed.
