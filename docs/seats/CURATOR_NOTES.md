@@ -15,6 +15,17 @@ Working state of the curator seat.
   strand of DNA, flat colours on a cream background". Set it with `avatar curator --from ID --says TEXT` once a
   picture comes back.
 
+## Since seating
+
+- Anton, 2026-11-29 (644520453): never push a requirements question back to him; each module's 2.0 rebuild
+  README already answers it. Questions that truly need him go to `#just-dna-curation > human decisions`, each with a
+  default, the work going on under it.
+- Drafted all four `REQUIREMENTS.md` from the rebuild READMEs: db59942, local (push is outside this seat's grant
+  for that path; it rides the next push of main). Each names what a row carries (input for RM1) and the order of
+  curation. Queue states not changed: `ready` is set once Anton has read them or the lead's RM1 lands, whichever
+  the queue's owner calls.
+- Next: wait for RM1 (`docs/FORMATS.md`), then take coronary.
+
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
 
 Every module's `variants.csv` is one row per rsid and genotype, carrying `state` (risk/neutral/protective),
