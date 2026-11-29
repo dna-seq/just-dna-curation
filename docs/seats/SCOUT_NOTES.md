@@ -31,8 +31,9 @@ Working state of the scout seat.
   itself (supplement or GWAS Catalog), dedupe across its studies, count what replicates. Default first: module 1
   (sleep, rhythm and quirks).
 - The extraction cost ~1.3M tokens of sub-agents at 85% of the weekly window; the next step is cheaper per module.
-- Sweeps are now due: all four modules left `waits for REQUIREMENTS.md` (db59942). Coronary had a targeted search
-  only (2ca48b3); the full sweeps start oldest first.
+- Sweeps: coronary (ecf42a9) and lipidmetabolism (b9042f1) had their first sweep on 2026-11-30; thrombophilia and
+  vo2max are next, in that order. The eleven new modules are swept when each reaches the queue; their source studies
+  come first (sleep_rhythm_quirks done, 2026-11-29). Big Five: Schwaba 2026 queued; the curator has it.
 
 ## How the overlap with our modules was checked (2026-11-29, for the joint table)
 
