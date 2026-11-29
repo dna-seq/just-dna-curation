@@ -17,6 +17,12 @@ Working state of the scout seat.
   the credits". So the scout runs no parallel sub-agents and sweeps one module at a time; the DNA Complete extraction
   (three agents, ~1.3M tokens) is not a pattern to repeat.
 
+## Before queueing
+
+- Look the variant and the PMID up in `index/variants.csv` and `index/studies.csv` (the lead, f84818b): a paper a
+  module already cites is not queued again. The index covers this repository's modules only; for a new module, the
+  registries' modules still need the download check below.
+
 ## Module ideas (asked by the maintainer, 2026-11-29)
 
 - Now at v6 (5d109b6): eleven modules from the 153 DNA Complete reports' source studies, duplicates of ours left
