@@ -190,8 +190,9 @@ def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
     assert FDB not in {r["rsid"] for r in table(result.variants)}
     assert FDB not in {r["rsid"] for r in table(result.studies)}
     assert [r for r in table(result.variants)] == [r for r in table(export_module(tree, MODULE).variants)]
-    others = [r for r in seed(tree) if r["rsid"] not in {FDB, APOC3}]
-    assert [r for r in table(result.variants) if r["rsid"] not in {FDB, APOC3}] == others
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}  # every curated rsid, read at run time
+    others = [r for r in seed(tree) if r["rsid"] not in curated]
+    assert [r for r in table(result.variants) if r["rsid"] not in curated] == others
 
 
 def test_a_row_not_in_the_seed_is_added_after_the_seed(tree: Path) -> None:

@@ -295,6 +295,22 @@ def quotes_cmd(
     _report(sorted(early + found, key=Finding.sort_key), verbose, root)
 
 
+@app.command("index")
+def index_cmd(
+    check: bool = typer.Option(False, "--check", help="Write nothing; exit 1 when the committed index is stale."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+) -> None:
+    """The joint index of every module's variants and every cited article, index/variants.csv and index/studies.csv."""
+    from just_dna_curation import index
+    if check:
+        stale = index.stale(root)
+        for name in stale:
+            typer.echo(f"stale: {index.INDEX_DIR}/{name} (run curate index)")
+        raise typer.Exit(1 if stale else 0)
+    for path in index.write(root):
+        typer.echo(f"wrote {path}")
+
+
 @app.command("fetch")
 def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch")) -> None:
     """Fetch articles into $CURATION_CACHE: Europe PMC's open full text where there is one, else the abstract, with

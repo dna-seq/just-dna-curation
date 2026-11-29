@@ -107,6 +107,7 @@ modules/<name>/REQUIREMENTS.md   what the module reports and what counts as evid
 modules/<name>/rows/             a curated row per variant or locus, the curator's (format: docs/FORMATS.md)
 modules/<name>/PROGRESS.md       the curator's order of work for that module
 corpus/<key>.md                  one note per article (pmid-<PMID>, doi-<DOI>), shared by every module
+index/                           the joint index of every module's variants and cited articles, generated (`curate index`)
 scout/                           SEARCHES.md (the searches, by module) and queue.md (papers waiting for a row)
 src/just_dna_curation/           the `curate` command
 tests/                           pytest
@@ -135,6 +136,8 @@ verdicts only.
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` frozen into `seed/`, once (exit 1
   when it exists); the input `curate export` writes from, never edited.
+- `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
+  seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
   (default the module's `spec/`), every line parsed by just-dna-format 0.9 (exit 1 refused, nothing written).
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
@@ -210,3 +213,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-11-29, on new modules: "If something can extend existing modules just run [the curator] to do it.
   Regarding new modules think about best composition as module with too little or too rare snps might confuse the
   user. Also think about curiousity based modules."
+- The person, 2026-11-29: "a joint table of already reviewed variants and studies in all modules to avoid
+  duplicates", "Each module should have its topic" (in `#just-dna-curation`), and "better not to go all modules
+  curation in parallel as it may suck all the credits": one module curated at a time.

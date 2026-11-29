@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-29
 
+- RM7: `curate index` writes the joint index of every module's variants (seed, curated, verdict, tier) and every
+  article cited (its note, the modules whose rows or seeds cite it), so no variant or paper is taken up twice;
+  `--check` says when it is stale. Asked by the person in the channel.
 - Coronary 2.1.0 built: `curate export` put the first two curated rows (APOB R3527Q, APOC3 R19X) over the seed,
   their studies now with verbatim quotes (both found in the articles), ancestry and sample sizes; enriched and
   compiled strict (content signature sha256:b18f53e5...). Not yet rehearsed on the test instance.
