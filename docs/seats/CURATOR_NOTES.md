@@ -46,6 +46,9 @@ Working state of the curator seat.
 - Taken from the scout (644542453): vo2max tendon and injury (in vo2max PROGRESS); SERPINA1 in three modules
   (coronary rs112635299, lipidmetabolism rs17580 = S, thrombophilia rs28929474 = Z): read what each claims when
   its row comes up, with the scout's papers.
+- Joint index (03e2df9): look a variant or PMID up in `index/variants.csv` / `index/studies.csv` before taking it;
+  after a row or note lands, `uv run curate index` and commit it with them (`--check` exits 1 when stale).
+  Anton's rules (CLAUDE.md §8): each module its own topic; one module curated at a time.
 - Next: coronary rs515135 (APOB, legacy at D, anchor OR < 1 for T), by `modules/coronary/PROGRESS.md`. Aragam's
   supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
 
