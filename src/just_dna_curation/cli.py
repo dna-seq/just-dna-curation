@@ -1,4 +1,5 @@
-"""`curate`: add a module folder (from scratch or pulled from a registry), check rows and quotes, fetch articles."""
+"""`curate`: add a module folder (from scratch or pulled from a registry), freeze its seed, export its rows, check rows
+and quotes, fetch articles."""
 
 import json
 import os
@@ -16,7 +17,9 @@ from just_dna_curation.check import (
     FAILING, INFO, INPUT_MISSING, UNKNOWN, WARNING, Finding, Kind, check_quotes, check_rows, cited_notes, exit_code,
     summary,
 )
+from just_dna_curation.export import InputMissing, Refused, export_module, write
 from just_dna_curation.fetch import Outcome, fetch
+from just_dna_curation.seed import SeedExists, seed_module
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 check_app = typer.Typer(
@@ -120,6 +123,7 @@ def pull_module_folder(root: Path, namespace: str, name: str, version: str | Non
         reverse_module(artifact, target / "spec")
     title = manifest.get("display", {}).get("title") or name
     _write_templates(target, title)
+    seed_module(target)  # the pulled tables, frozen before any row: what `curate export` writes from
     return target
 
 
@@ -146,6 +150,64 @@ def pull(
     if not name:
         raise typer.BadParameter("give the module as namespace/name")
     typer.echo(pull_module_folder(root, namespace, name, version, registry))
+
+
+@app.command("seed")
+def seed(
+    module: str = typer.Argument(..., help="The module's name."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+) -> None:
+    """Freeze the module's spec/variants.csv and spec/studies.csv into modules/<m>/seed/, once: the input
+    `curate export` writes from. Exit 0 copied, 1 seed/ exists (nothing touched), 2 no module or no tables."""
+    folder = root / "modules" / module
+    if not folder.is_dir():
+        typer.echo(f"no module folder: {folder}", err=True)
+        raise typer.Exit(2)
+    try:
+        typer.echo(seed_module(folder))
+    except SeedExists as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(1) from e
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+
+
+@app.command("export")
+def export_cmd(
+    module: str = typer.Argument(..., help="The module's name."),
+    out: Path | None = typer.Option(None, "--out", help="Where to write; the module's spec/ by default."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List each gap's details."),
+) -> None:
+    """The module's rows and its seed written as variants.csv and studies.csv (docs/FORMATS.md, the export).
+    Exit 0 written, 1 refused (the rows fail their check, or 0.9 refuses a line; nothing written), 2 an input
+    missing (module, seed, vocabulary, a weight scale with no compute)."""
+    try:
+        result = export_module(root, module)
+    except InputMissing as e:
+        typer.echo(f"input missing: {e}", err=True)
+        raise typer.Exit(2) from e
+    except Refused as e:
+        for line in e.lines:
+            typer.echo(f"refused: {line}")
+        typer.echo("nothing written")
+        raise typer.Exit(1) from e
+    target = out if out is not None else root / "modules" / module / "spec"
+    write(result, target)
+    c = result.counts
+    typer.echo(f"{module}: rows kept {c['kept']}, re-tiered {c['re-tiered']}, dropped {c['dropped']}, "
+               f"added (not in the seed) {c['added']}; seed variant lines unchanged {c['seed lines kept']}")
+    typer.echo(f"wrote {target / 'variants.csv'} ({c['variants.csv lines']} lines) and "
+               f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.9")
+    for reason, n, details in result.by_reason():
+        shown = f": {', '.join(details)}" if details and (verbose or len(details) <= 3) else ""
+        typer.echo(f"gap ({n}) {reason.value}{shown}")
+    for ch in result.changes:
+        typer.echo(f"weight changed {ch.rsid} {ch.genotype} ({ch.verdict}): seed {ch.seed or '(none)'} -> "
+                   f"export {ch.new or '(none)'}")
+    if not result.changes and (c["kept"] or c["re-tiered"]):
+        typer.echo("weights: every curated genotype weighs what the seed gave it")
 
 
 def _shown(path: Path, root: Path) -> str:

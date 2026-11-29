@@ -4,6 +4,16 @@ Newest first.
 
 ## 2026-11-29
 
+- RM3 landed: `curate export MODULE [--out DIR]` writes a module's `variants.csv` and `studies.csv` from its seed,
+  rows, vocabulary and the corpus, keeping the seed's header, order and dialect (no rows gives the seed back byte
+  for byte). It refuses a module whose rows fail `curate check rows`, parses every line with just-dna-format 0.9
+  before writing, reports what 0.9 has no column for by reason, and each weight curation changed. Weight scales
+  gain `compute` (`neg_log_or`, `neg_beta`, `beta_over: K`); coronary's two log-odds scales set it. A row's
+  `negatives` entry carries its `text`. Coronary's two curated rows export to the seed's weights, and a temporary
+  spec with the exported tables validates strict under compiler 0.9.
+- `curate seed MODULE` freezes a module's `spec/variants.csv` and `studies.csv` into `modules/<m>/seed/`, once; `curate
+  pull` does it right after the reverse. The four modules' seeds are their tables as pulled (polygon 2.0.1, e6f7d0a),
+  checked byte for byte; the export (RM3) writes from them, never from the tables it writes.
 - RM2 landed: `curate check rows`, `curate check quotes` and `curate fetch`, ported from longevity-loci's `loci` and
   made module-aware: every closed list is read from the module's `vocab.yaml`, nothing module-specific in the code.
   The rows check also computes each row's `eur_only_evidence` and `also_in`. The rules and exit codes are in

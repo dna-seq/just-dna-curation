@@ -4,11 +4,19 @@ The curator's files: a vocabulary per module, a row per variant, a note per arti
 formats, with one change: what longevity-loci fixed for its one module (the axes, the tier ladder, the tokens, the
 weight rules) each module declares in its own `vocab.yaml`, read from its `REQUIREMENTS.md`. The shared shape (the
 verdict, the effect, the studies, the citations, the notes) is the same for every module, so one check (`curate
-check`, below) and one export (RM3, not built yet) serve them all, with nothing module-specific in the code.
+check`, below) and one export (`curate export`, below) serve them all, with nothing module-specific in the code.
 
 The rows are the source the export writes the module's `spec/variants.csv` and `spec/studies.csv` from; everything
 those tables need that the enricher does not resolve (positions, frequencies, ClinVar's live calls) is in a row or in
 the vocabulary, never read back from the tables the export overwrites.
+
+## A module's seed: `modules/<name>/seed/`
+
+`variants.csv` and `studies.csv` exactly as the module's `spec/` held them before its first curated row, copied
+byte for byte by `curate seed MODULE` (and by `curate pull`, right after the reverse). It is copied once (the
+command refuses when `seed/` exists) and never edited after: the export writes `spec/` from the rows and the seed,
+never from the tables it writes, so every export reads the same input. The four seeded modules' seeds are their
+tables as pulled from polygon 2.0.1 (e6f7d0a), which RM5's re-enrichment left unchanged.
 
 ## A module's vocabulary: `modules/<name>/vocab.yaml`
 
@@ -31,6 +39,11 @@ evidence. The shape:
   `formula` (`-ln(OR)`, `-beta`, `beta/6.9`, per copy of the effect allele), `model` (`additive` unless the
   requirements say otherwise), `cap` (a pair, or none), `sign` (`<= 0` where the requirements bound it); a `legacy`
   scale has no formula: its weights are written on the genotypes. Two scales are never mixed in one row.
+  `compute` is the formula as the export reads it, since the `formula` is prose: `neg_log_or` (w = −ln of an OR or
+  HR), `neg_beta` (w = −beta) or `beta_over: <K>` (w = beta / K), with `cap` [lo, hi] and `rounding` (decimal
+  places; none when absent). A genotype weighs 0 with no copy of the effect allele, w with one, 2w with two, then
+  capped, then rounded. A scale with a formula and no `compute` is refused by the export (exit 2, the scale named);
+  a legacy scale (formula null) has none.
 - `significance`: the p-value bounds the module labels with just-dna-format's `significant` and `suggestive`
   (`significant: 5e-8`, `suggestive: 0.05` where the requirements count a nominal replication as suggestive), so the
   check compares each study's label with its `p_value_num` by the module's own rule.
@@ -65,7 +78,8 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   check computes both, the first from the other modules' rows, the second from the studies' `ancestry`.
 - `clinvar`, only where the requirements score a variant from ClinVar: `accession`, `classification`, `stars`,
   `snapshot` (the ClinVar release read), and its `cites` to that release's `db-` note.
-- `negatives`, optional: what the effect allele does against the reader's interest elsewhere, with `cites`.
+- `negatives`, optional: what the effect allele does against the reader's interest elsewhere, each entry a
+  `text` (the reader's words, which the export writes) with its `cites`.
 - `studies`: one per study and trait that the row rests on or that tested it, the null ones kept. Each:
   - `note`, the corpus key; `quote` (a quote id of that note), or `quote_absent`: `not_found` (read, nothing
     supports the row), `unchecked` (only the abstract could be read), `other_claim` (the article does not make the
@@ -163,3 +177,45 @@ fetched, from where, when in UTC, the text's sha256). A full text Europe PMC doe
 abstract; a busy or failing service does not, so a cached full text is never replaced by an abstract. Exit 0 all
 fetched; 1 one has no record (`not_found`), no text (`no_text`), was refused (`refused`, a 4xx) or answered
 something that is not Europe PMC's (`malformed`); 3 the service did not answer (`unreachable`): retry.
+
+## The export: `curate export MODULE [--out DIR]`
+
+Writes the module's `variants.csv` and `studies.csv` (into its `spec/` unless `--out` names another directory)
+from its `seed/`, `rows/`, `vocab.yaml` and the corpus, never from the tables it writes. Exit **0** written; **1**
+refused, nothing written: the module's `curate check rows` fails (run first, in the same process), a line
+just-dna-format 0.9 refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
+no module folder, no `seed/` (`curate seed` first), rows and no vocabulary, a scale with a `formula` and no usable
+`compute` (the scale named).
+
+- **The seed's shape is kept**: its header and column order, its line order and its dialect (minimal quoting,
+  CRLF). A seed rsid with no row keeps its lines unchanged; a `kept` or `re-tiered` row's genotypes replace the
+  rsid's lines where they stood, sorted by genotype; a `dropped` row's rsid loses its lines and its studies; a row
+  whose rsid the seed lacks is added after the seed's lines, sorted by rsid number. So an export with no rows is
+  the seed byte for byte, and two runs give the same bytes. A curated rsid's studies stand where its first seed
+  study stood (after the seed's studies when it had none), sorted by pmid, then every cell.
+- **variants.csv**, from the row: `genotype`, `state`, `conclusion` (whitespace folded), `phenotype`, `gene`,
+  `negatives` (the entries' `text`); `direction` the genotype's state, as every seed writes it (the effect's own
+  direction is carried by `effect_allele` and the weight's sign); `effect_allele`, `effect_size`,
+  `effect_measure` from `effect`; `stat_significance` the anchor study's (the row's trait's anchor), `unknown`
+  with none; `method` and `category` from the row's group in the vocabulary; `trait_efo_id` the vocabulary's (or
+  the row's trait's id); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, `|`-joined as the seed
+  writes them; `priority` the one priority the seed's lines of that tier carry, read from the seed at run time
+  (a tier the seed gives none or several is left empty and reported); `curator` `just-dna-curation curator seat`;
+  `chrom`, `start`, `ref`, `alts` the seed's for that rsid (blank where blank; a row with no rsid takes them from
+  its file name). `also_in` names this repository's other modules that hold the rsid now (in their seed and not
+  dropped by a row, or in a row not dropped), plus the seed's `also_in` for modules outside this repository, kept
+  as the seed has them and reported.
+- **weight**: by the row's scale's `compute` (above), 0 under a neutral tier; a legacy scale's genotypes keep
+  their written `weight`.
+- **studies.csv**, one line per row study: `pmid` from the note's front matter (or `NONE` and its `doi`),
+  `population`, `p_value`, `p_value_num`, `stat_significance`, `effect_allele`, `effect_size`, `effect_measure`,
+  `effect_unit`, `statistical_test`, `study_design`, `sample_size`, `sample_unit`, `n_cases`, `ancestry`
+  (`;`-joined), `proxy_rsid`, `curator`, `trait_efo_id` as on the variant (the study's trait's id), and
+  `provenance_quote` the quote's verbatim text from the note (empty under `quote_absent`).
+- **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into 0.9's `VariantRow` and
+  `StudyRow` before anything is written; a refusal is printed verbatim.
+- **Reported by reason, with a count, never dropped silently**: what 0.9 has no column for (a study's `ci`,
+  `role`, `independent_of_anchor`; the effect's `effect_unit` on a variant, `effect_model`, `oriented_from`,
+  `direction`; a `clinvar` entry), a `quote_absent`, a negative without text, a tier with no priority, an effect
+  allele in no genotype. And per genotype, each curated row whose weight differs from the seed's (seed against
+  export), so the curator sees what curation changed.
