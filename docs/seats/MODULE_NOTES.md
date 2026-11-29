@@ -23,6 +23,10 @@ Working state of the module seat.
 - One module at a time, never all in parallel (Anton, 2026-11-29, 644568792: "it may suck all the credits"). This
   seat rebuilds a module per curated batch the curator or lead closes, not per row.
 
+- **Each finalized module version** (Anton, 2026-11-29, 644580205): annotate Anton's and Livia's genomes with it,
+  have reviewers read the output report, and ask just-dna-lite's reviser whether the manuscript should mention it.
+  Finalized = a version past its test-instance rehearsal, at the point the person is asked about production.
+
 ## Modules
 
 **coronary 2.1.0, in progress** (rebuilt 2026-11-29 at the curator's pause): five rows over the seed (rs5742904,
