@@ -49,6 +49,11 @@ Working state of the curator seat.
 - Joint index (03e2df9): look a variant or PMID up in `index/variants.csv` / `index/studies.csv` before taking it;
   after a row or note lands, `uv run curate index` and commit it with them (`--check` exits 1 when stale).
   Anton's rules (CLAUDE.md §8): each module its own topic; one module curated at a time.
+- The lead (644572649): new v6 modules get folders, queued after coronary in the scout's order, sleep, rhythm and
+  quirks first. The curator finishes the coronary rows in hand (rs515135, the last large-effect one), then takes
+  sleep and quirks, unless Anton says coronary to the end first.
+- Anton (644572753): "you can use chatgpt 6.2 sol as reviwer for new entries": a second-model review of new rows,
+  through the kit's consensus engine (a preset naming that model), once a batch of rows lands.
 - Next: coronary rs515135 (APOB, legacy at D, anchor OR < 1 for T), by `modules/coronary/PROGRESS.md`. Aragam's
   supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
 
