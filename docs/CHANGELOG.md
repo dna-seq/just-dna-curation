@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- RM4 landed: the four modules' `REQUIREMENTS.md`, drafted by the curator from their 2.0 READMEs (db59942). The lead
+  keeps the repository's state in one post, `#just-dna-curation > state`, from `docs/seats/LEAD_STATE.md`.
 - D6 corrected on the person's word: every seat, the lead included, runs on the cluster's login node; no separate
   server. The lead hears the compiler's three packages' releases from the
   index. The roadmap rewritten in the kit's plan grammar: RM4 is the curator's, drafted from each module's 2.0 README,

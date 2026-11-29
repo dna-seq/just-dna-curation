@@ -4,14 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with its
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM4 — Requirements for the four seeded modules
-
-**State:** building (curator) · **Owner:** curator
-
-Each module's 2.0 README already states its inclusion rule, tiers and weights; the curator drafts the four
-`modules/<name>/REQUIREMENTS.md` from them (Anton, 2026-11-29, in `#just-dna-curation`), and a question only Anton
-settles goes to `#just-dna-curation > human decisions` with its default.
-
 ## RM5 — The four 2.0.1 modules carried to the current compiler's format
 
 **State:** building (module, coronary first) · **Owner:** module
