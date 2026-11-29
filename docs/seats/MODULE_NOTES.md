@@ -33,8 +33,12 @@ Working state of the module seat.
   `coronary_rc`, unregister after. Job script: the data volume's builds folder, `jobs/coronary_rc.sbatch` (source
   ~/.bashrc before `set -u`, or /etc/bashrc fails).
 - **coronary 2.1.0 on the two genomes** (2026-11-30, job 6677237, 3.5 min): Anton 331 variants annotated, Livia 334;
-  of the five curated rows only rs515135 is in either (Livia C/C, neutral). `coronary_rc` unregistered. Second-model
-  review of both reports running; just-dna-lite's reviser asked (644584694). Polygon publish waits on Anton
+  all five curated rows show in both reports and match their rows (rs515135 called common-neutral in both, the
+  other four inferred reference, neutral); an earlier line here said only rs515135 was in either, wrongly. `coronary_rc` unregistered. On-machine review
+  (claude:opus; outside models not used, as the reports derive from genomes, and this machine has no review presets):
+  all 665 report rows match the spec; 8 rendering findings sent to just-dna-lite/lead (net weight sums both scales
+  and inferred genotypes; legacy rows on top), 11 data findings: README and spec text fixed here, the rest to the
+  curator (rs7692387 aspirin advice, PCSK9 overclaim, legacy rows beside Tier A leads, two tier meanings, typos); just-dna-lite's reviser asked (644584694). Polygon publish waits on Anton
   (644583027: no polygon token here; A his token for `test-jds-rebuild`, default, or B a new account and namespace).
 
 ## Modules

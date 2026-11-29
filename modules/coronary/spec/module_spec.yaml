@@ -27,8 +27,8 @@ weighting:
   scale: 'Mixed, two scales. (1) Rows with method gwas-lead-tierA or functional-tierB
     (added 2026): weight = -ln(OR) per copy of the row''s effect_allele, additive
     (heterozygote = -ln OR, effect-allele homozygote = -2 ln OR, other homozygote
-    = 0.0 neutral), rounded to 3 dp; positive = protective, negative = risk. Typical
-    Tier A magnitudes are 0.02-0.3 per copy. Tier B rare-variant weights use the published
+    = 0.0 neutral), rounded to 3 dp; positive = protective, negative = risk. Tier A
+    magnitudes are 0.02-1.03 per copy (median 0.06). Tier B rare-variant weights use the published
     carrier OR and are capped to [-3, 3]. (2) Rows with method expert-curated (Olga
     Borysova, v1.x, 27 variants) keep the curator''s original hand-set scale (roughly
     -1.7 to +1.2), which is not log-odds and is not comparable with scale (1).'

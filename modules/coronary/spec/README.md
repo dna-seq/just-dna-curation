@@ -1,10 +1,17 @@
-# Coronary Artery Disease (coronary) — version 2.0.0
+# Coronary Artery Disease (coronary) — version 2.1.0
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
 linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.1.0 (re-curation from full text begins)
+
+Five variants were re-read from their papers, and each now cites a verbatim quote, the study's ancestry and its
+sample size: APOB R3527Q (rs5742904), APOC3 R19X (rs76353203) and PLG/LPA rs186696265, all at tier S; LPA I4399M
+(rs3798220), kept at S on three studies, with its aspirin advice removed; and APOB rs515135, whose direction was
+reversed and which was re-scored on the anchor GWAS, moving from tier D to tier B. Every other row is as in 2.0.1.
 
 ## What changed in 2.0.0 (2026 evidence rebuild)
 
@@ -52,7 +59,7 @@ The module now covers 342 variants near 283 genes. Every dropped candidate and i
    rs10455872, PCSK9 R46L, ANGPTL4 E40K, APOE ε2/ε4, the LDLR splice variant rs72658867 and the 9p21 signals are
    already Tier A anchor leads. LPA rs3798220 and PCSK9 R46L also stay as legacy rows.
 5. **Tier C.** All 27 legacy variants kept unchanged. Where a legacy rsID is itself an anchor lead (rs11591147,
-   rs515135, rs964184), the legacy rows are kept and only the anchor study was added to `studies.csv`.
+   rs964184; rs515135 until 2.1.0, now re-scored on the anchor), the legacy rows are kept and only the anchor study was added to `studies.csv`.
 
 ## Weights (two scales — read before summing)
 
@@ -113,9 +120,9 @@ also start their conclusion with the tier's label.
 |---|---|---|
 | S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 (1) |
 | A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 120 (13) |
-| B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 209 (4) |
+| B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 210 (4) |
 | C | Early evidence (research only): not genome-wide significant for this trait | 8 (8) |
-| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 1 (1) |
+| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 0 (0) |
 
 S is rare here on purpose: almost every CAD GWAS lead raises risk by a few percent per copy (median OR 1.04). Replication was read from the GWAS Catalog (REST v2, retrieved 2026-11-03; cohorts of different
 publications may overlap). `also_in:<module>` marks the 23 variants that also appear in another just-dna
