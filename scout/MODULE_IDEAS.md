@@ -17,6 +17,23 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
+## v4: six large modules (the maintainer, 2026-11-29: "So far the modules you suggest are two small you have to group them larger.")
+
+v3's fourteen groups merged into six, each spanning many GWAS so that every person gets dozens of results in it.
+Each sub-topic stays a section (a category) inside its module, so the report still reads by topic.
+
+| # | Module | Sections (from v2 and v3) | Ours today |
+|---|---|---|---|
+| 1 | Everyday body | eyes, skin and hair, digestion, pain and joints, teeth, ears and balance | partial: test skin and dermatology modules |
+| 2 | You, the curious | appearance (eye colour, pigmentation, red hair, freckles), senses (taste, smell, coriander, asparagus), sleep and rhythm, quirks (handedness, beat sync, reaction time, walking pace, photic sneeze, earwax, motion sickness) | partial: taste, smell modules (extend) |
+| 3 | Brain and mind | mood and anxiety, PTSD, ADHD and autism, addiction, neurodegeneration (Alzheimer's beyond APOE, Parkinson's, Lewy body), cognition | partial: public ADHD, personality, cognition; test Alzheimer's |
+| 4 | Immune and autoimmune | rheumatoid arthritis, lupus, thyroid, celiac, myasthenia, biliary cholangitis, IgA nephropathy, pernicious anaemia, atopy and asthma | new |
+| 5 | Drugs and diet | CPIC level A drug genes, G6PD, HLA-B*58:01; lactose, caffeine, alcohol flush, vitamin D, B12 | partial: pharmgkb, lactose, fut2 (extend) |
+| 6 | Heart, metabolism and ageing | atrial fibrillation, blood pressure, heart failure, stroke, varicose veins; diabetes, fatty liver, urate and gout, kidney stones; longevity, frailty | partial: our coronary and lipid stay as they are; this one holds what they do not |
+
+Suggested order: 2 and 1 first (people come for curiosity, and both are new ground with common variants), then 5
+(most actionable), 3, 6, 4.
+
 ## v3: what a commercial report covers (DNA Complete, 2026-11-29)
 
 The maintainer shared a set of DNA Complete reports (a commercial whole-genome service) to mine for ideas. Only the
