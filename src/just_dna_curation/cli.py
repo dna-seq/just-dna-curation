@@ -1,16 +1,30 @@
-"""`curate`: add a module folder, from scratch or pulled from a registry."""
+"""`curate`: add a module folder (from scratch or pulled from a registry), check rows and quotes, fetch articles."""
 
 import json
+import os
 import re
 import tempfile
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 import typer
 import yaml
 from just_dna_compiler.compiler import reverse_module
 
+from just_dna_curation.check import (
+    FAILING, INFO, INPUT_MISSING, UNKNOWN, WARNING, Finding, Kind, check_quotes, check_rows, cited_notes, exit_code,
+    summary,
+)
+from just_dna_curation.fetch import Outcome, fetch
+
 app = typer.Typer(no_args_is_help=True, add_completion=False)
+check_app = typer.Typer(
+    no_args_is_help=True,
+    help="The checks of docs/FORMATS.md. Exit 0 all passed, 1 a failure, 2 an input missing, 4 nothing failed but "
+    "something (or everything) could not be checked.",
+)
+app.add_typer(check_app, name="check")
 
 DEFAULT_REGISTRY = "https://module-polygon.just-dna.life"
 NAME_PATTERN = re.compile(r"^[a-z][a-z0-9_]*$")
@@ -132,3 +146,103 @@ def pull(
     if not name:
         raise typer.BadParameter("give the module as namespace/name")
     typer.echo(pull_module_folder(root, namespace, name, version, registry))
+
+
+def _shown(path: Path, root: Path) -> str:
+    try:
+        return str(path.resolve().relative_to(root.resolve()))
+    except ValueError:
+        return str(path)
+
+
+def _line(f: Finding, root: Path) -> str:
+    return f"{f.kind.value:13} {f.module or '-':16} {_shown(f.path, root)}  {f.where}  {f.detail}".rstrip()
+
+
+def _report(findings: list[Finding], verbose: bool, root: Path) -> None:
+    """A line per failure and per input missing, in (module, file, kind) order; the unknowns by file with a count;
+    warnings and computed values counted by kind, listed with -v; the passes only counted. Then the exit."""
+    for f in findings:
+        if f.kind in FAILING or f.kind in INPUT_MISSING or (verbose and f.kind in WARNING | INFO):
+            typer.echo(_line(f, root))
+    unknown = Counter((f.module, _shown(f.path, root), f.kind.value) for f in findings if f.kind in UNKNOWN)
+    for (module, path, kind), n in sorted(unknown.items()):
+        typer.echo(f"{kind:13} {module or '-':16} {path}  {n} quote(s) not checked")
+    if not verbose:
+        for kind, n in sorted(Counter(f.kind.value for f in findings if f.kind in WARNING).items()):
+            typer.echo(f"warning {kind}: {n} (-v lists them)")
+    computed = Counter((f.where, f.detail) for f in findings if f.kind is Kind.COMPUTED)
+    eur = {d: n for (w, d), n in computed.items() if w == "eur_only_evidence"}
+    if eur:
+        typer.echo("computed eur_only_evidence: " + ", ".join(f"{d} {n}" for d, n in sorted(eur.items())))
+    also = sum(n for (w, d), n in computed.items() if w == "also_in" and d != "none")
+    if eur:
+        typer.echo(f"computed also_in: {also} row(s) held by another module too" + ("" if verbose else " (-v lists them)"))
+    counts = summary(findings)
+    code = exit_code(findings)
+    if counts:
+        typer.echo("  ".join(f"{k.value}: {n}" for k, n in sorted(counts.items(), key=lambda kv: kv[0].value)))
+    if code == 4:
+        typer.echo("not all checked: what is above is neither a pass nor a failure" if counts
+                   else "nothing to check: no file was read, which is not a pass")
+    raise typer.Exit(code)
+
+
+def _run(fn, *args, **kwargs) -> list[Finding]:
+    try:
+        return fn(*args, **kwargs)
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
+
+
+def _cache() -> Path:
+    """$CURATION_CACHE, refused when unset or not a directory: never a silent fallback to another place."""
+    cache = os.environ.get("CURATION_CACHE", "")
+    if not cache or not Path(cache).is_dir():
+        typer.echo(f"CURATION_CACHE names no directory: {cache!r}", err=True)
+        raise typer.Exit(2)
+    return Path(cache)
+
+
+@check_app.command("rows")
+def rows_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a vocabulary or a row when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
+) -> None:
+    """Each row against docs/FORMATS.md, its module's vocab.yaml and the corpus; computes each row's
+    eur_only_evidence and also_in."""
+    _report(_run(check_rows, root, modules or None), verbose, root)
+
+
+@check_app.command("quotes")
+def quotes_cmd(
+    module: str | None = typer.Option(None, "--module", help="Only the notes this module's rows cite."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings too."),
+    quiet: bool = typer.Option(False, "--quiet", "-q", help="No progress line per note on stderr."),
+) -> None:
+    """Each note's quotes found verbatim in $CURATION_CACHE/<key>.txt (and <key>.supp-*.txt for a supplement)."""
+    cache = _cache()
+    keys, early = None, []
+    if module is not None:
+        keys, early = _run(cited_notes, root, module)
+    progress = None if quiet else (lambda done, total, k: typer.echo(f"[{done}/{total}] {k}", err=True))
+    found = _run(check_quotes, root / "corpus", cache, keys, module or "", progress)
+    _report(sorted(early + found, key=Finding.sort_key), verbose, root)
+
+
+@app.command("fetch")
+def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch")) -> None:
+    """Fetch articles into $CURATION_CACHE: Europe PMC's open full text where there is one, else the abstract, with
+    a <key>.source.json sidecar. Exit 0 all fetched, 1 one has no record, no text, was refused or answered
+    malformed, 3 the service did not answer (retry)."""
+    cache = _cache()
+    results = [fetch(int(p) if p.isdigit() else p, cache) for p in pmids]
+    for r in results:
+        typer.echo(f"{r.outcome.value:12} {r.key}  {r.source.value if r.source else ''}  {r.title or r.detail}".rstrip())
+    if any(r.outcome is Outcome.UNREACHABLE for r in results):
+        raise typer.Exit(3)
+    if not all(results):
+        raise typer.Exit(1)

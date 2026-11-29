@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-11-29
 
+- RM2 landed: `curate check rows`, `curate check quotes` and `curate fetch`, ported from longevity-loci's `loci` and
+  made module-aware: every closed list is read from the module's `vocab.yaml`, nothing module-specific in the code.
+  The rows check also computes each row's `eur_only_evidence` and `also_in`. The rules and exit codes are in
+  `docs/FORMATS.md`; tests run on coronary's real rows and notes, each rule checked by breaking the code it guards.
 - Every seat now wakes on a person's post in `#just-dna-curation`, not only the lead: a post to every seat had
   waited for the scout's next prompt.
 - RM5 done: the four seeded specs re-enriched under enricher 0.9 (refreshed `resolution.csv`, the `verification.json`

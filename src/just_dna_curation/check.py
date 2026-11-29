@@ -1,0 +1,972 @@
+"""The checks of docs/FORMATS.md: every row against its module's `vocab.yaml` and the shared shape, every cite
+against the corpus, every note's quote against its article's cached text.
+
+Each finding is a result with its kind, never a bare bool. A quote that could not be checked (no cached text) is
+unknown, never a pass and never a failure; a module whose vocabulary is missing is an input missing, never a pass.
+Ported from longevity-loci's `loci check` (the note grammar, the quote normalisation, `located`) and made
+module-aware: nothing about one module is written here, every closed list is read from the module's vocabulary."""
+
+from __future__ import annotations
+
+import glob
+import json
+import math
+import re
+import unicodedata
+from collections import Counter, defaultdict
+from collections.abc import Callable
+from dataclasses import dataclass, field
+from datetime import date
+from enum import StrEnum
+from pathlib import Path
+
+import yaml
+from just_dna_format.base import genotype_allele_ok
+
+
+class Kind(StrEnum):
+    OK = "ok"  # a cite resolves to a quote the corpus holds
+    ROW = "row"  # a row was read and checked (counted, so a row with nothing to cite is not "nothing checked")
+    MALFORMED = "malformed"  # a file does not parse, or is not the shape its format says
+    MISNAMED = "misnamed"  # a row's file name does not name what it holds
+    MISSING = "missing"  # a required field is absent or empty
+    RULE = "rule"  # a rule of docs/FORMATS.md is broken
+    VOCAB = "vocab"  # a value the module's vocabulary does not hold
+    NO_NOTE = "no_note"  # a cite names a note the corpus does not hold
+    NO_QUOTE = "no_quote"  # a cite names a quote id its note does not hold
+    NO_MODULE = "no_module"  # a module named on the command line has no folder: input missing
+    NO_VOCAB = "no_vocab"  # a module has rows and no vocab.yaml: input missing
+    UNKNOWN_FIELD = "unknown_field"  # a field the format does not name, perhaps a typo (a warning)
+    UNVERIFIED = "unverified"  # a label nothing in the row lets the check compare (a warning)
+    COMPUTED = "computed"  # information the check computes (eur_only_evidence, also_in), neither pass nor fail
+    LOCATED = "located"
+    NOT_FOUND = "not_found"  # the cached text is there and the quote is not in it
+    NO_TEXT = "no_text"  # no cached text for the note: unknown, not checked
+    SHALLOW_TEXT = "shallow_text"  # not in the cached text, which its sidecar says is only the abstract: unknown
+
+
+FAILING = frozenset({Kind.MALFORMED, Kind.MISNAMED, Kind.MISSING, Kind.RULE, Kind.VOCAB, Kind.NO_NOTE,
+                     Kind.NO_QUOTE, Kind.NOT_FOUND})
+INPUT_MISSING = frozenset({Kind.NO_MODULE, Kind.NO_VOCAB})
+UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT})
+WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED})
+INFO = frozenset({Kind.COMPUTED})
+PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED})
+
+
+@dataclass(frozen=True)
+class Finding:
+    kind: Kind
+    module: str  # "" for a note checked for no module
+    path: Path
+    where: str = ""
+    detail: str = ""
+
+    def sort_key(self) -> tuple[str, str, str, str, str]:
+        return (self.module, str(self.path), self.kind.value, self.where, self.detail)
+
+
+def ordered(findings: list[Finding]) -> list[Finding]:
+    """Sorted by module, file, kind, then place and detail: the order they are printed in."""
+    return sorted(findings, key=Finding.sort_key)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Notes
+
+DEPTHS = ["abstract", "full_text", "supplement", "record"]  # shallowest first
+READING = re.compile(
+    r"^## Reading (?P<date>\d{4}-\d{2}-\d{2}), (?P<depth>abstract|full_text|supplement|record)"
+    r"(?:, (?P<module>[a-z][a-z0-9_]*))?\s*$"
+)
+QUOTE_LINE = re.compile(r"^> \[(?P<qid>q\d+)\] (?P<text>.*)$")
+CITE = re.compile(r"^(?P<note>(?:pmid|doi|db)-[^#\s]+)#(?P<quote>q\d+)$")
+
+
+@dataclass(frozen=True)
+class Quote:
+    qid: str
+    text: str
+    reading: date
+    depth: str
+
+
+@dataclass
+class Note:
+    path: Path
+    key: str
+    title: str | None
+    depth: str
+    quotes: dict[str, Quote] = field(default_factory=dict)
+
+
+def _front_matter(text: str) -> tuple[dict, list[str]]:
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        raise ValueError("a note opens with a '---' front matter block")
+    try:
+        end = lines.index("---", 1)
+    except ValueError:
+        raise ValueError("the front matter block is not closed by '---'") from None
+    head = yaml.safe_load("\n".join(lines[1:end])) or {}
+    if not isinstance(head, dict):
+        raise ValueError("the front matter is not a mapping")
+    return head, lines[end + 1 :]
+
+
+def load_note(path: Path) -> Note:
+    """A note: front matter, then readings (`## Reading YYYY-MM-DD, <depth>[, <module>]`, oldest first), each
+    holding one-line `> [qN] text` quotes."""
+    head, body = _front_matter(path.read_text(encoding="utf-8"))
+    key = head.get("key")
+    if key != path.stem:
+        raise ValueError(f"key is {key!r}; the file is named {path.stem!r}")
+    depth = head.get("depth")
+    if depth not in DEPTHS:
+        raise ValueError(f"depth is {depth!r}, not one of {', '.join(DEPTHS)}")
+    if key.startswith("db-"):
+        absent = [k for k in ("database", "release", "url", "accessed") if not head.get(k)]
+    else:
+        absent = [k for k in ("title", "year", "title_checked") if not head.get(k)]
+        if not (head.get("pmid") or head.get("doi")):
+            absent.append("pmid or doi")
+    if absent:
+        raise ValueError(f"front matter lacks {', '.join(absent)}")
+    title = head.get("title")
+    note = Note(path=path, key=key, title=str(title) if title else None, depth=depth)
+    reading: date | None = None
+    reading_depth = ""
+    deepest: str | None = None
+    after_quote = False
+    for n, line in enumerate(body, start=1):
+        if line.startswith("## Reading"):
+            m = READING.match(line)
+            if m is None:
+                raise ValueError(f"body line {n}: a reading heading is '## Reading YYYY-MM-DD, <depth>, <module>': {line!r}")
+            day = date.fromisoformat(m["date"])
+            if reading is not None and day < reading:
+                raise ValueError(f"body line {n}: readings go oldest first; {day} follows {reading}")
+            reading, reading_depth = day, m["depth"]
+            if deepest is None or DEPTHS.index(reading_depth) > DEPTHS.index(deepest):
+                deepest = reading_depth
+            after_quote = False
+        elif m := QUOTE_LINE.match(line):
+            if reading is None:
+                raise ValueError(f"quote {m['qid']} stands before any reading heading")
+            if m["qid"] in note.quotes:
+                raise ValueError(f"quote id {m['qid']} is used twice")
+            text = normalise(m["text"]).strip('"').strip()
+            if not text:
+                raise ValueError(f"quote {m['qid']} is empty")
+            if note.title and text.casefold() == normalise(note.title).casefold():
+                raise ValueError(f"quote {m['qid']} is the article's title, which locates nothing")
+            note.quotes[m["qid"]] = Quote(m["qid"], m["text"].strip(), reading, reading_depth)
+            after_quote = True
+        elif line.startswith(">") and after_quote:
+            raise ValueError(f"body line {n}: a quote is one line; a quote's continuation is not checked")
+        else:
+            after_quote = False
+    if deepest is not None and depth != deepest:
+        raise ValueError(f"depth is {depth}; the deepest reading is {deepest}")
+    return note
+
+
+def load_corpus(corpus: Path) -> tuple[dict[str, Note], dict[str, str]]:
+    """The notes that parse, by key, and the reason each that does not parse was refused, by key."""
+    if not corpus.is_dir():
+        raise FileNotFoundError(f"no corpus directory: {corpus}")
+    notes: dict[str, Note] = {}
+    broken: dict[str, str] = {}
+    for path in sorted(corpus.glob("*.md")):
+        try:
+            notes[path.stem] = load_note(path)
+        except (ValueError, yaml.YAMLError, UnicodeDecodeError) as e:
+            broken[path.stem] = str(e).replace("\n", " ")[:240]
+    return notes, broken
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# A module's vocabulary
+
+@dataclass
+class Vocab:
+    tiers: list[str]
+    neutral_tiers: set[str]
+    groups: set[str]
+    directions: set[str]
+    scales: dict[str, dict]  # name -> its entry; a scale whose formula is null is legacy
+    traits: set[str] | None  # None: the module scores one trait (trait_efo_id)
+    significant: float | None
+    suggestive: float | None
+    flags_plain: set[str]
+    flags_valued: set[str]  # each without its trailing ':'
+
+    def legacy(self, scale: str) -> bool:
+        return scale in self.scales and self.scales[scale].get("formula") is None
+
+    def scale_of_group(self, group: str) -> str | None:
+        """The one scale whose `groups` lists the group, or None when none or several do."""
+        hits = sorted(n for n, s in self.scales.items() if group in (s.get("groups") or []))
+        return hits[0] if len(hits) == 1 else None
+
+
+def _names(value: object) -> list[str] | None:
+    """Names from a list of names, a list of {name: ...} maps, or a map keyed by name; None for any other shape."""
+    if isinstance(value, dict):
+        return [str(k) for k in value]
+    if isinstance(value, list):
+        out = []
+        for item in value:
+            if isinstance(item, str):
+                out.append(item)
+            elif isinstance(item, dict) and isinstance(item.get("name"), str):
+                out.append(item["name"])
+            else:
+                return None
+        return out
+    return None
+
+
+def _number(value: object) -> float | None:
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        if isinstance(value, str):
+            try:
+                return float(value)
+            except ValueError:
+                return None
+        return None
+    return float(value)
+
+
+def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
+    """The vocabulary, tolerant of the shapes the curator writes (tiers as names or {name, holds} maps, groups and
+    weight scales as maps). A shape it cannot read is a finding on vocab.yaml; None when it cannot be used at all."""
+    bad: list[Finding] = []
+
+    def rule(where: str, detail: str) -> None:
+        bad.append(Finding(Kind.RULE, module, path, where, detail))
+
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except (yaml.YAMLError, UnicodeDecodeError) as e:
+        return None, [Finding(Kind.MALFORMED, module, path, detail=str(e).replace("\n", " ")[:240])]
+    if not isinstance(raw, dict):
+        return None, [Finding(Kind.MALFORMED, module, path, detail="the vocabulary is not a mapping")]
+    tiers = _names(raw.get("tiers"))
+    if not tiers:
+        rule("tiers", "a list of tier names, or of {name, holds} maps, best first")
+        tiers = []
+    neutral = _names(raw.get("neutral_tiers") or []) or []
+    for t in neutral:
+        if t not in tiers:
+            rule("neutral_tiers", f"{t!r} is not a tier")
+    groups = _names(raw.get("groups"))
+    if not groups:
+        rule("groups", "a map from each group's name to its method and category")
+        groups = []
+    directions = _names(raw.get("directions"))
+    if not directions:
+        rule("directions", "a list of the values a row's direction takes")
+        directions = []
+    scales: dict[str, dict] = {}
+    raw_scales = raw.get("weight_scales")
+    if not isinstance(raw_scales, dict) or not raw_scales:
+        rule("weight_scales", "a map from each scale's name to its formula (null for a legacy scale)")
+    else:
+        for name, entry in raw_scales.items():
+            if not isinstance(entry, dict) or "formula" not in entry:
+                rule(f"weight_scales.{name}", "a map with a formula, null for a legacy scale")
+                continue
+            for g in entry.get("groups") or []:
+                if g not in groups:
+                    rule(f"weight_scales.{name}.groups", f"{g!r} is not a group")
+            scales[str(name)] = entry
+    has_traits, has_efo = "traits" in raw, "trait_efo_id" in raw
+    traits: set[str] | None = None
+    if has_traits == has_efo:
+        rule("traits", "exactly one of trait_efo_id (one trait) and traits (several)")
+    if has_traits:
+        if not isinstance(raw["traits"], dict) or not raw["traits"]:
+            rule("traits", "a map from each trait name to its EFO or MONDO id")
+            traits = set()
+        else:
+            traits = {str(k) for k in raw["traits"]}
+    significant = suggestive = None
+    sig = raw.get("significance")
+    if not isinstance(sig, dict):
+        rule("significance", "a map with the p-value bounds significant (and suggestive)")
+    else:
+        significant, suggestive = _number(sig.get("significant")), _number(sig.get("suggestive"))
+        if significant is None:
+            rule("significance.significant", f"not a number: {sig.get('significant')!r}")
+        if "suggestive" in sig and suggestive is None:
+            rule("significance.suggestive", f"not a number: {sig.get('suggestive')!r}")
+        if significant is not None and suggestive is not None and not significant < suggestive:
+            rule("significance", f"significant ({significant:g}) is not below suggestive ({suggestive:g})")
+    flags = raw.get("flags") or []
+    if not isinstance(flags, list) or not all(isinstance(f, str) and f.strip(":") for f in flags):
+        rule("flags", "a list of tokens; a token ending in ':' takes a value")
+        flags = []
+    vocab = Vocab(
+        tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
+        traits=traits, significant=significant, suggestive=suggestive,
+        flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")},
+    )
+    return vocab, bad
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Rows
+
+VERDICTS = ("kept", "re-tiered", "dropped")
+EFFECT_MEASURES = ("OR", "HR", "beta")
+EFFECT_MODELS = ("per_allele", "carrier")
+STATES = ("risk", "protective", "neutral")
+QUOTE_ABSENT = ("not_found", "unchecked", "other_claim", "licence_unclear")
+ROLES = ("anchor", "replication", "null", "other")
+ANCESTRIES = ("AFR", "AMR", "EAS", "EUR", "SAS")
+SIGNIFICANCE = ("significant", "suggestive", "not_significant", "unknown")
+INDEPENDENT = (True, False, "unknown")
+COMPUTED_FLAGS = ("also_in", "eur_only_evidence")
+RSID = re.compile(r"^rs\d+$")
+POSITION_NAME = re.compile(r"^(?:chr)?(?:[1-9]|1\d|2[0-2]|X|Y|MT?)-[1-9]\d*-[ACGTN]+-[ACGTN]+$")
+ALLELE = re.compile(r"^[ACGTN]+$")
+
+ROW_FIELDS = frozenset({"rsid", "gene", "group", "trait", "verdict", "verdict_reason", "tier", "previous_tier",
+                        "effect", "genotypes", "flags", "clinvar", "negatives", "studies"})
+STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "population", "ancestry",
+                          "independent_of_anchor", "p_value", "p_value_num", "stat_significance", "effect_allele",
+                          "effect_size", "effect_measure", "effect_unit", "ci", "study_design", "statistical_test",
+                          "proxy_rsid", "sample_size", "sample_unit", "n_cases", "curator"})
+EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
+                           "oriented_from", "direction", "weight_scale", "cites"})
+GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight"})
+
+
+def expected_significance(p: float, vocab: Vocab) -> str | None:
+    """The label the module's bounds give a p-value: significant below its bound, suggestive below its bound,
+    otherwise not_significant. None when the vocabulary has no usable significant bound."""
+    if vocab.significant is None:
+        return None
+    if p < vocab.significant:
+        return "significant"
+    if vocab.suggestive is not None and p < vocab.suggestive:
+        return "suggestive"
+    return "not_significant"
+
+
+def _present(value: object) -> bool:
+    return value is not None and not (isinstance(value, (str, list, dict)) and not value)
+
+
+class _RowCheck:
+    """One row's findings, its cites collected to resolve against the corpus afterwards."""
+
+    def __init__(self, module: str, path: Path, vocab: Vocab) -> None:
+        self.module, self.path, self.vocab = module, path, vocab
+        self.findings: list[Finding] = []
+        self.cites: list[tuple[str, str]] = []  # (where, cite)
+
+    def add(self, kind: Kind, where: str, detail: str) -> None:
+        self.findings.append(Finding(kind, self.module, self.path, where, detail))
+
+    def need(self, mapping: dict, key: str, where: str) -> object:
+        value = mapping.get(key)
+        if not _present(value):
+            self.add(Kind.MISSING, f"{where}{key}", "required")
+            return None
+        return value
+
+    def closed(self, value: object, allowed, where: str, kind: Kind = Kind.RULE) -> bool:
+        if value is None:
+            return False
+        if value not in allowed:
+            shown = ", ".join(sorted(str(a) for a in allowed)) or "(none)"
+            self.add(kind, where, f"{value!r} is not one of {shown}")
+            return False
+        return True
+
+    def unknown_fields(self, mapping: dict, known: frozenset[str], where: str) -> None:
+        for k in sorted(set(map(str, mapping)) - known):
+            self.add(Kind.UNKNOWN_FIELD, f"{where}{k}", "a field docs/FORMATS.md does not name")
+
+    def take_cites(self, mapping: dict, where: str, required: bool) -> None:
+        cites = mapping.get("cites")
+        if cites is None or cites == []:
+            if required:
+                self.add(Kind.MISSING, f"{where}cites", "required: the quotes this rests on")
+            return
+        if not isinstance(cites, list):
+            self.add(Kind.MALFORMED, f"{where}cites", "a list of <note key>#<quote id>")
+            return
+        for c in cites:
+            if not isinstance(c, str) or not CITE.match(c):
+                self.add(Kind.RULE, f"{where}cites", f"{c!r} is not <note key>#<quote id>")
+            else:
+                self.cites.append((f"{where}cites", c))
+
+
+def _row_scale(row: dict, vocab: Vocab) -> str | None:
+    effect = row.get("effect")
+    if isinstance(effect, dict) and isinstance(effect.get("weight_scale"), str):
+        return effect["weight_scale"]
+    group = row.get("group")
+    return vocab.scale_of_group(group) if isinstance(group, str) else None
+
+
+def check_row(path: Path, module: str, row: dict, vocab: Vocab) -> _RowCheck:
+    """Every rule of docs/FORMATS.md a row can break on its own; cites are resolved by the caller."""
+    c = _RowCheck(module, path, vocab)
+    c.unknown_fields(row, ROW_FIELDS, "")
+    rsid = row.get("rsid")
+    if _present(rsid):
+        if not isinstance(rsid, str) or not RSID.match(rsid):
+            c.add(Kind.RULE, "rsid", f"{rsid!r} is not rs<digits>")
+        elif path.stem != rsid:
+            c.add(Kind.MISNAMED, "", f"holds {rsid}; the file is named {path.name}")
+    elif not POSITION_NAME.match(path.stem):
+        c.add(Kind.MISNAMED, "rsid", "no rsid, and the file is not named <chrom>-<start>-<ref>-<alt>.yaml")
+    if not isinstance(row.get("gene"), str) or not row.get("gene", "").strip():
+        c.add(Kind.MISSING, "gene", "required")
+    group = c.need(row, "group", "")
+    c.closed(group, vocab.groups, "group", Kind.VOCAB)
+    trait = row.get("trait")
+    if vocab.traits is not None:
+        if c.need(row, "trait", "") is not None:
+            c.closed(trait, vocab.traits, "trait", Kind.VOCAB)
+    elif trait is not None:
+        c.add(Kind.RULE, "trait", "the module scores one trait (trait_efo_id): a row carries no trait")
+    verdict = c.need(row, "verdict", "")
+    c.closed(verdict, VERDICTS, "verdict")
+    if verdict in ("re-tiered", "dropped") and not _present(row.get("verdict_reason")):
+        c.add(Kind.MISSING, "verdict_reason", f"required on a {verdict} row")
+    dropped = verdict == "dropped"
+
+    # tier
+    tier = row.get("tier")
+    tier_value = None
+    if tier is None:
+        if not dropped:
+            c.add(Kind.MISSING, "tier", "required")
+    elif not isinstance(tier, dict):
+        c.add(Kind.MALFORMED, "tier", "a map with value and cites")
+    else:
+        tier_value = c.need(tier, "value", "tier.")
+        c.closed(tier_value, vocab.tiers, "tier.value", Kind.VOCAB)
+        c.take_cites(tier, "tier.", required=not dropped)
+    previous = row.get("previous_tier")
+    if previous is None and isinstance(tier, dict):
+        previous = tier.get("previous_tier")
+    if verdict == "re-tiered":
+        if previous is None:
+            c.add(Kind.MISSING, "previous_tier", "required on a re-tiered row: the seed's tier")
+        elif c.closed(previous, vocab.tiers, "previous_tier", Kind.VOCAB) and previous == tier_value:
+            c.add(Kind.RULE, "previous_tier", f"re-tiered, yet the tier is still {previous}")
+    elif previous is not None:
+        c.add(Kind.RULE, "previous_tier", "only on a re-tiered row")
+    neutral = tier_value in vocab.neutral_tiers
+
+    # the scale, and the effect
+    scale = _row_scale(row, vocab)
+    legacy = scale is not None and vocab.legacy(scale)
+    effect = row.get("effect")
+    if effect is None:
+        if not (dropped or legacy or neutral):
+            why = "no scale" if scale is None else f"scale {scale}"
+            c.add(Kind.MISSING, "effect", f"required unless the scale is legacy or the tier neutral ({why}, tier {tier_value})")
+    elif not isinstance(effect, dict):
+        c.add(Kind.MALFORMED, "effect", "a map")
+    else:
+        c.unknown_fields(effect, EFFECT_FIELDS, "effect.")
+        allele = c.need(effect, "effect_allele", "effect.")
+        if allele is not None and not (isinstance(allele, str) and ALLELE.match(allele)):
+            c.add(Kind.RULE, "effect.effect_allele", f"{allele!r} is not one allele as VCF writes it")
+        size = c.need(effect, "effect_size", "effect.")
+        if size is not None and _number(size) is None:
+            c.add(Kind.RULE, "effect.effect_size", f"{size!r} is not a number")
+        measure = c.need(effect, "effect_measure", "effect.")
+        c.closed(measure, EFFECT_MEASURES, "effect.effect_measure")
+        if measure == "beta" and not _present(effect.get("effect_unit")):
+            c.add(Kind.MISSING, "effect.effect_unit", "required with a beta: what one unit is")
+        if measure in ("OR", "HR") and _number(size) is not None and _number(size) <= 0:
+            c.add(Kind.RULE, "effect.effect_size", f"an {measure} is positive, not {size}")
+        c.closed(c.need(effect, "effect_model", "effect."), EFFECT_MODELS, "effect.effect_model")
+        c.closed(c.need(effect, "direction", "effect."), vocab.directions, "effect.direction", Kind.VOCAB)
+        ws = c.need(effect, "weight_scale", "effect.")
+        if c.closed(ws, vocab.scales, "effect.weight_scale", Kind.VOCAB) and isinstance(group, str):
+            listed = vocab.scales[ws].get("groups")
+            if listed and group not in listed:
+                c.add(Kind.VOCAB, "effect.weight_scale", f"{ws} serves {', '.join(listed)}, not group {group}")
+        oriented = effect.get("oriented_from")
+        if oriented is not None:
+            if not (isinstance(oriented, str) and ALLELE.match(oriented)):
+                c.add(Kind.RULE, "effect.oriented_from", f"{oriented!r} is not one allele as VCF writes it")
+            elif oriented == allele:
+                c.add(Kind.RULE, "effect.oriented_from", "the allele the study printed, so never the effect allele")
+        c.take_cites(effect, "effect.", required=True)
+
+    # genotypes
+    genotypes = row.get("genotypes")
+    if genotypes is None:
+        if not dropped:
+            c.add(Kind.MISSING, "genotypes", "required")
+    elif not isinstance(genotypes, list):
+        c.add(Kind.MALFORMED, "genotypes", "a list")
+    else:
+        seen: set[str] = set()
+        for i, g in enumerate(genotypes):
+            where = f"genotypes[{i}]."
+            if not isinstance(g, dict):
+                c.add(Kind.MALFORMED, f"genotypes[{i}]", "a map")
+                continue
+            c.unknown_fields(g, GENOTYPE_FIELDS, where)
+            gt = c.need(g, "genotype", where)
+            if isinstance(gt, str):
+                parts = gt.split("/")
+                if not 1 <= len(parts) <= 2 or not all(genotype_allele_ok(a) for a in parts):
+                    c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not one allele or two separated by '/'")
+                elif parts != sorted(parts, key=str.casefold):
+                    c.add(Kind.RULE, f"{where}genotype", f"{gt!r}: alleles sorted as just-dna-format requires, "
+                                                         f"{'/'.join(sorted(parts, key=str.casefold))}")
+                if gt in seen:
+                    c.add(Kind.RULE, f"{where}genotype", f"{gt} is written twice")
+                seen.add(gt)
+            elif gt is not None:
+                c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not a string")
+            state = c.need(g, "state", where)
+            c.closed(state, STATES, f"{where}state")
+            if neutral and state is not None and state != "neutral":
+                c.add(Kind.RULE, f"{where}state", f"tier {tier_value} is neutral: every genotype is neutral, not {state}")
+            phenotype = c.need(g, "phenotype", where)
+            if isinstance(phenotype, str) and len(phenotype.split()) > 6:
+                c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
+            c.need(g, "conclusion", where)
+            if "weight" in g:
+                if not legacy:
+                    c.add(Kind.RULE, f"{where}weight", f"a weight is written only on a legacy row (scale {scale})")
+                elif _number(g["weight"]) is None:
+                    c.add(Kind.RULE, f"{where}weight", f"{g['weight']!r} is not a number")
+            elif legacy:
+                c.add(Kind.MISSING, f"{where}weight", f"required on a legacy row (scale {scale})")
+
+    # flags
+    flags = row.get("flags") or []
+    if not isinstance(flags, list):
+        c.add(Kind.MALFORMED, "flags", "a list of {token, cites}")
+        flags = []
+    for i, f in enumerate(flags):
+        where = f"flags[{i}]"
+        entry = f if isinstance(f, dict) else {"token": f}
+        token = entry.get("token")
+        if not isinstance(token, str) or not token.strip():
+            c.add(Kind.MISSING, f"{where}.token", "required")
+            continue
+        name, colon, value = token.partition(":")
+        name = name.strip()
+        if name in COMPUTED_FLAGS:
+            c.add(Kind.RULE, where, f"{name} is computed by the check, never written")
+            continue
+        if colon:
+            if name not in vocab.flags_valued:
+                c.add(Kind.VOCAB, where, f"{name}: is not a value-taking token of the vocabulary")
+            elif not value.strip():
+                c.add(Kind.RULE, where, f"{name}: takes a value")
+        elif name in vocab.flags_valued:
+            c.add(Kind.RULE, where, f"{name}: takes a value, written {name}:<value>")
+        elif name not in vocab.flags_plain:
+            c.add(Kind.VOCAB, where, f"{name!r} is not a token of the vocabulary")
+        if isinstance(f, dict):
+            c.take_cites(f, f"{where}.", required=False)
+
+    # clinvar, negatives
+    clinvar = row.get("clinvar")
+    if clinvar is not None:
+        if not isinstance(clinvar, dict):
+            c.add(Kind.MALFORMED, "clinvar", "a map")
+        else:
+            for k in ("accession", "classification", "stars", "snapshot"):
+                c.need(clinvar, k, "clinvar.")
+            before = len(c.cites)
+            c.take_cites(clinvar, "clinvar.", required=True)
+            for where, cite in c.cites[before:]:
+                if not cite.startswith("db-"):
+                    c.add(Kind.RULE, where, f"{cite}: a clinvar entry cites its release's db- note")
+    negatives = row.get("negatives")
+    if negatives is not None:
+        items = negatives if isinstance(negatives, list) else [negatives]
+        for i, n in enumerate(items):
+            if isinstance(n, dict):
+                c.take_cites(n, f"negatives[{i}].", required=True)
+            else:
+                c.add(Kind.MALFORMED, f"negatives[{i}]", "a map with its cites")
+
+    # studies
+    studies = row.get("studies") or []
+    if not isinstance(studies, list):
+        c.add(Kind.MALFORMED, "studies", "a list")
+        studies = []
+    anchors: dict[object, int] = defaultdict(int)
+    for i, s in enumerate(studies):
+        where = f"studies[{i}]."
+        if not isinstance(s, dict):
+            c.add(Kind.MALFORMED, f"studies[{i}]", "a map")
+            continue
+        c.unknown_fields(s, STUDY_FIELDS, where)
+        note = c.need(s, "note", where)
+        if isinstance(note, str) and note.startswith("db-"):
+            c.add(Kind.RULE, f"{where}note", f"{note}: a study is an article's analysis, never a db- note")
+        quote, absent = s.get("quote"), s.get("quote_absent")
+        if (quote is None) == (absent is None):
+            c.add(Kind.RULE, f"{where}quote", "exactly one of quote and quote_absent")
+        elif absent is not None:
+            if c.closed(absent, QUOTE_ABSENT, f"{where}quote_absent") and absent == "unchecked":
+                c.add(Kind.UNVERIFIED, f"{where}quote_absent", f"{note}: only the abstract could be read")
+        elif isinstance(note, str) and not note.startswith("db-"):
+            cite = f"{note}#{quote}"
+            if CITE.match(cite):
+                c.cites.append((f"{where}quote", cite))
+            else:
+                c.add(Kind.RULE, f"{where}quote", f"{cite!r} is not <note key>#<quote id>")
+        role = c.need(s, "role", where)
+        c.closed(role, ROLES, f"{where}role")
+        s_trait = s.get("trait")
+        if vocab.traits is not None:
+            if c.need(s, "trait", where) is not None:
+                c.closed(s_trait, vocab.traits, f"{where}trait", Kind.VOCAB)
+        elif s_trait is not None:
+            c.add(Kind.RULE, f"{where}trait", "the module scores one trait: a study carries no trait")
+        if role == "anchor":
+            anchors[s_trait] += 1
+            if anchors[s_trait] == 2:
+                per = f" for trait {s_trait}" if s_trait is not None else ""
+                c.add(Kind.RULE, f"{where}role", f"a second anchor{per}; at most one per trait")
+        population = s.get("population")
+        if not isinstance(population, str) or not population.strip():
+            c.add(Kind.MISSING, f"{where}population", "never empty")
+        ancestry = s.get("ancestry")
+        if ancestry is not None:
+            if not isinstance(ancestry, list):
+                c.add(Kind.MALFORMED, f"{where}ancestry", "a list of codes")
+            else:
+                for a in ancestry:
+                    c.closed(a, ANCESTRIES, f"{where}ancestry")
+        if "independent_of_anchor" in s:
+            if role != "replication":
+                c.add(Kind.RULE, f"{where}independent_of_anchor", "only on a replication")
+            c.closed(s["independent_of_anchor"], INDEPENDENT, f"{where}independent_of_anchor")
+        if "effect_measure" in s:
+            c.closed(s["effect_measure"], EFFECT_MEASURES, f"{where}effect_measure")
+        label = s.get("stat_significance")
+        c.closed(label, SIGNIFICANCE, f"{where}stat_significance")
+        p = _number(s.get("p_value_num")) if "p_value_num" in s else None
+        if "p_value_num" in s and (p is None or not math.isfinite(p) or not 0 <= p <= 1):
+            c.add(Kind.RULE, f"{where}p_value_num", f"{s['p_value_num']!r} is not a p-value")
+            p = None
+        if p is not None and label in SIGNIFICANCE:
+            want = expected_significance(p, vocab)
+            if want is None:
+                c.add(Kind.UNVERIFIED, f"{where}stat_significance", "the vocabulary has no significance bound to compare with")
+            elif label != want:
+                c.add(Kind.RULE, f"{where}stat_significance", f"{label}, but p = {p:g} is {want} by the module's bounds")
+        elif p is None and label in ("significant", "suggestive", "not_significant"):
+            c.add(Kind.UNVERIFIED, f"{where}stat_significance", f"{label} with no p_value_num to compare it with")
+    return c
+
+
+def eur_only_evidence(row: dict) -> str:
+    """'true' when every supporting study (anchor, replication) has only EUR ancestry; 'unknown' when any lacks
+    its ancestry, or none supports; 'false' otherwise."""
+    supporting = [s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") in ("anchor", "replication")]
+    if not supporting:
+        return "unknown"
+    ancestries = [s.get("ancestry") for s in supporting]
+    if any(not isinstance(a, list) or not a for a in ancestries):
+        return "unknown"
+    return "true" if all(set(a) == {"EUR"} for a in ancestries) else "false"
+
+
+def _load_row(path: Path) -> dict | str:
+    """The row as a mapping, or why it is not one."""
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except (yaml.YAMLError, UnicodeDecodeError) as e:
+        return str(e).replace("\n", " ")[:240]
+    return raw if isinstance(raw, dict) else "the row is not a mapping"
+
+
+def _row_id(path: Path, row: dict | str) -> str:
+    return row["rsid"] if isinstance(row, dict) and isinstance(row.get("rsid"), str) else path.stem
+
+
+def module_names(root: Path) -> list[str]:
+    """Every module that has a vocabulary or a row."""
+    modules = root / "modules"
+    return sorted(d.name for d in modules.iterdir()
+                  if d.is_dir() and ((d / "vocab.yaml").is_file() or any((d / "rows").glob("*.yaml"))))
+
+
+def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
+    """Each named module's rows (every module with a vocabulary or a row when none is named) against the format,
+    the module's vocabulary and the corpus. Two values computed per row, reported as information: eur_only_evidence
+    and also_in (the other modules whose rows hold the same rsid)."""
+    modules_dir, corpus = root / "modules", root / "corpus"
+    if not modules_dir.is_dir():
+        raise FileNotFoundError(f"no modules directory: {modules_dir}")
+    notes, broken = load_corpus(corpus)
+    names = module_names(root) if not modules else sorted(set(modules))
+    holders: dict[str, set[str]] = defaultdict(set)  # rsid -> modules with a row for it
+    for d in sorted(p for p in modules_dir.iterdir() if p.is_dir()):
+        for path in sorted((d / "rows").glob("*.yaml")):
+            holders[_row_id(path, _load_row(path))].add(d.name)
+    findings: list[Finding] = []
+    for module in names:
+        folder = modules_dir / module
+        if not folder.is_dir():
+            findings.append(Finding(Kind.NO_MODULE, module, folder, detail="no such module folder"))
+            continue
+        rows = sorted((folder / "rows").glob("*.yaml"))
+        vocab_path = folder / "vocab.yaml"
+        if not vocab_path.is_file():
+            if rows:
+                findings.append(Finding(Kind.NO_VOCAB, module, vocab_path,
+                                        detail=f"{len(rows)} row(s) and no vocabulary to check them against"))
+            continue
+        vocab, vocab_findings = load_vocab(vocab_path, module)
+        findings += vocab_findings
+        if vocab is None:
+            continue
+        for path in rows:
+            row = _load_row(path)
+            if isinstance(row, str):
+                findings.append(Finding(Kind.MALFORMED, module, path, detail=row))
+                continue
+            c = check_row(path, module, row, vocab)
+            findings.append(Finding(Kind.ROW, module, path))
+            findings += c.findings
+            for where, cite in c.cites:
+                m = CITE.match(cite)
+                assert m is not None  # take_cites admits no other shape
+                key, qid = m["note"], m["quote"]
+                if key in broken:
+                    findings.append(Finding(Kind.MALFORMED, module, path, where, f"{cite}: its note does not parse: {broken[key]}"))
+                elif key not in notes:
+                    findings.append(Finding(Kind.NO_NOTE, module, path, where, cite))
+                elif qid not in notes[key].quotes:
+                    findings.append(Finding(Kind.NO_QUOTE, module, path, where, cite))
+                else:
+                    findings.append(Finding(Kind.OK, module, path, where, cite))
+            findings.append(Finding(Kind.COMPUTED, module, path, "eur_only_evidence", eur_only_evidence(row)))
+            others = sorted(holders[_row_id(path, row)] - {module})
+            findings.append(Finding(Kind.COMPUTED, module, path, "also_in", ", ".join(others) or "none"))
+    return ordered(findings)
+
+
+def cited_notes(root: Path, module: str) -> tuple[set[str], list[Finding]]:
+    """The note keys a module's rows cite (tiers, effects, flags, clinvar, negatives, studies); a row that does not
+    parse is a finding, since what it cites cannot be read."""
+    folder = root / "modules" / module
+    if not folder.is_dir():
+        raise FileNotFoundError(f"no module folder: {folder}")
+    keys: set[str] = set()
+    bad: list[Finding] = []
+
+    def walk(value: object) -> None:
+        if isinstance(value, dict):
+            for k, v in value.items():
+                if k == "cites" and isinstance(v, list):
+                    keys.update(m["note"] for c in v if isinstance(c, str) and (m := CITE.match(c)))
+                else:
+                    walk(v)
+        elif isinstance(value, list):
+            for v in value:
+                walk(v)
+
+    for path in sorted((folder / "rows").glob("*.yaml")):
+        row = _load_row(path)
+        if isinstance(row, str):
+            bad.append(Finding(Kind.MALFORMED, module, path, detail=row))
+            continue
+        walk(row)
+        for s in row.get("studies") or []:
+            if isinstance(s, dict) and isinstance(s.get("note"), str):
+                keys.add(s["note"])
+    return keys, bad
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Quotes against the cached text (ported from longevity-loci, unchanged in what "verbatim" means)
+
+_TRANSLATE = str.maketrans(
+    {"‘": "'", "’": "'", "“": '"', "”": '"', "‐": "-", "‑": "-", "‒": "-",
+     "–": "-", "—": "-", "−": "-", "­": None, " ": " "}
+)
+_BREAK = re.compile(r"[-­‐‑][ \t]*\n[ \t]*")
+
+
+def _nfkc_keeping_scripts(text: str) -> str:
+    """NFKC (ligatures, full-width forms, odd spaces), except super- and subscripts: 10⁸ is not 108."""
+    return "".join(
+        c if unicodedata.decomposition(c).startswith(("<super>", "<sub>")) else unicodedata.normalize("NFKC", c)
+        for c in text
+    )
+
+
+def normalise(text: str) -> str:
+    """What "verbatim" survives: compatibility forms (ligatures, full-width), typographic quotes and dashes,
+    soft hyphens, and any run of whitespace. Case, words, digits, super- and subscripts and punctuation are kept
+    as written; a minus sign (U+2212) reads as a hyphen, as PDFs and typed notes mix the two."""
+    text = _nfkc_keeping_scripts(text).translate(_TRANSLATE)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def text_forms(text: str) -> tuple[str, str]:
+    """The cached text with a hyphen at a line break kept (genome-wide) and joined (signif-icant)."""
+    return normalise(_BREAK.sub("-", text)), normalise(_BREAK.sub("", text))
+
+
+# A structured abstract's section heading as Europe PMC's abstractText runs it into the next sentence, no space.
+_HEADING = re.compile(
+    r"(?:Background|Backgrounds|Introduction|Context|Importance|Objectives?|Aims?|Purpose|Rationale|Design|Setting|"
+    r"Settings|Participants|Subjects|Exposures?|Interventions?|Measurements?|Methods?|Materials and methods|"
+    r"Main outcomes? and measures?|Outcomes?|Results?|Findings|Discussion|Interpretation|Conclusions?|"
+    r"Conclusions and relevance|Significance|Trial registration)$",
+    re.IGNORECASE,
+)
+
+
+def _starts_clean(text: str, at: int) -> bool:
+    """Nothing word-like runs into position `at`, or what does is a whole section heading glued on by the source."""
+    if at == 0 or not text[at - 1].isalnum() and text[at - 1] != "_":
+        return True
+    start = at
+    while start > 0 and text[start - 1].isalpha():
+        start -= 1
+    word = text[start:at]
+    before_ok = start == 0 or not text[start - 1].isalnum()
+    return before_ok and _HEADING.match(word) is not None and text[at].isupper()
+
+
+def _ends_clean(text: str, end: int) -> bool:
+    """Nothing word-like runs on from position `end`, or what follows is a section heading glued on by the source."""
+    if end == len(text) or not text[end].isalnum() and text[end] != "_":
+        return True
+    stop = end
+    while stop < len(text) and text[stop].isalpha():
+        stop += 1
+    return text[end].isupper() and any(
+        _HEADING.match(text[end:k]) and (k == len(text) or text[k].isupper() or not text[k].isalnum())
+        for k in range(stop, end, -1)
+    )
+
+
+def located(quote: str, forms: tuple[str, ...]) -> bool:
+    """The quote occurs in a form of the text, starting and ending at a word boundary where the quote has a word
+    character there; a structured abstract's heading glued to the sentence beside it counts as a boundary."""
+    wanted = normalise(quote).strip('"').strip()
+    if not wanted:
+        return False
+    head_is_word = wanted[0].isalnum() or wanted[0] == "_"
+    tail_is_word = wanted[-1].isalnum() or wanted[-1] == "_"
+    for form in forms:
+        for m in re.finditer(re.escape(wanted), form):
+            if (not head_is_word or _starts_clean(form, m.start())) and (not tail_is_word or _ends_clean(form, m.end())):
+                return True
+    return False
+
+
+_TOKEN = re.compile(r"[A-Za-z0-9]{4,}")
+
+
+class _Texts:
+    """One note's cached files, each read raw once and normalised only when a quote is searched in it."""
+
+    def __init__(self, paths: list[Path]) -> None:
+        self.raw = {p.name: p.read_text(encoding="utf-8", errors="strict") for p in paths if p.is_file()}
+        self._forms: dict[str, tuple[str, str]] = {}
+
+    def forms(self, name: str) -> tuple[str, str]:
+        if name not in self._forms:
+            self._forms[name] = text_forms(self.raw[name])
+        return self._forms[name]
+
+    def find(self, quote: str, where: list[str]) -> str | None:
+        """The first file of `where` that holds the quote; files holding the quote's longest word are tried first,
+        which changes the time, never the answer."""
+        tokens = _TOKEN.findall(quote)
+        if tokens:
+            probe = max(tokens, key=len)
+            where = sorted(where, key=lambda n: probe not in self.raw[n])
+        return next((n for n in where if located(quote, self.forms(n))), None)
+
+
+def _cached_source(cache: Path, key: str) -> str | None:
+    """What `curate fetch`'s sidecar says the cached text is (full_text, abstract); None without a readable one."""
+    try:
+        return json.loads((cache / f"{key}.source.json").read_text(encoding="utf-8")).get("source")
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
+def check_quotes(
+    corpus: Path, cache: Path, keys: set[str] | None = None, module: str = "",
+    progress: Callable[[int, int, str], None] | None = None,
+) -> list[Finding]:
+    """Every quote of every note (or of the notes `keys` names) found verbatim in `<cache>/<key>.txt`; a quote read
+    at supplement or record depth in `<key>.supp-*.txt` too. No cached text is NO_TEXT, unknown. A key no note
+    holds fails; a note that does not parse fails."""
+    notes, broken = load_corpus(corpus)
+    findings: list[Finding] = []
+    wanted_keys = set(notes) | set(broken) if keys is None else keys
+    for key in sorted(wanted_keys & set(broken)):
+        findings.append(Finding(Kind.MALFORMED, module, corpus / f"{key}.md", detail=broken[key]))
+    for key in sorted(wanted_keys - set(notes) - set(broken)):
+        findings.append(Finding(Kind.NO_NOTE, module, corpus / f"{key}.md", detail="no such note"))
+    todo = sorted(k for k in wanted_keys if k in notes)
+    for done, key in enumerate(todo, 1):
+        note = notes[key]
+        article = cache / f"{key}.txt"
+        supps = sorted(cache.glob(f"{glob.escape(key)}.supp-*.txt"))
+        texts = _Texts([article, *supps])
+        for qid, quote in note.quotes.items():
+            if quote.depth in ("supplement", "record"):
+                # the supplements first, then the article; a quote found in neither while no supplement is cached
+                # is unknown, since the file it was read in is not there to search
+                where = [n for n in sorted(texts.raw) if n != article.name] + ([article.name] if article.name in texts.raw else [])
+                found = texts.find(quote.text, where) if where else None
+                if found is None and not supps:
+                    findings.append(Finding(Kind.NO_TEXT, module, note.path, qid, f"{key}.supp-*.txt"))
+                    continue
+            else:
+                if article.name not in texts.raw:
+                    findings.append(Finding(Kind.NO_TEXT, module, note.path, qid, article.name))
+                    continue
+                found = texts.find(quote.text, [article.name])
+                if found is None and quote.depth != "abstract" and _cached_source(cache, key) == "abstract":
+                    findings.append(Finding(Kind.SHALLOW_TEXT, module, note.path, qid,
+                                            f"read at {quote.depth}; {article.name} holds only the abstract"))
+                    continue
+            if found is None:
+                findings.append(Finding(Kind.NOT_FOUND, module, note.path, qid, quote.text[:80]))
+            else:
+                detail = "" if found == article.name else f"in {found}"
+                findings.append(Finding(Kind.LOCATED, module, note.path, qid, detail))
+        if progress is not None:
+            progress(done, len(todo), key)
+    return ordered(findings)
+
+
+def summary(findings: list[Finding]) -> Counter[Kind]:
+    return Counter(f.kind for f in findings)
+
+
+def exit_code(findings: list[Finding]) -> int:
+    """2 an input missing (a module not checked at all), 1 a failure, 4 nothing failed but something could not be
+    checked, or nothing was checked; 0 all passed. Warnings and information change no exit."""
+    kinds = {f.kind for f in findings}
+    if kinds & INPUT_MISSING:
+        return 2
+    if kinds & FAILING:
+        return 1
+    if kinds & UNKNOWN or not kinds & (PASSING | FAILING):
+        return 4
+    return 0

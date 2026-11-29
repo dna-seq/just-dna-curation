@@ -1,0 +1,426 @@
+"""`curate check rows` on the repository's real data: coronary's vocabulary, rows and the corpus notes they cite,
+copied into a temporary tree and mutated per test, one rule broken at a time. Expected values are read from the
+copied fixture at run time, never typed in."""
+
+from __future__ import annotations
+
+import shutil
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from just_dna_curation.check import (
+    CITE, FAILING, Kind, check_rows, eur_only_evidence, expected_significance, load_vocab,
+)
+from just_dna_curation.cli import app
+
+REPO = Path(__file__).resolve().parent.parent
+MODULE = "coronary"
+ROW = "rs5742904"
+
+
+@pytest.fixture()
+def tree(tmp_path: Path) -> Path:
+    (tmp_path / "modules").mkdir()
+    shutil.copytree(REPO / "modules" / MODULE / "rows", tmp_path / "modules" / MODULE / "rows")
+    shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", tmp_path / "modules" / MODULE / "vocab.yaml")
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    return tmp_path
+
+
+def row_path(tree: Path, rsid: str = ROW, module: str = MODULE) -> Path:
+    return tree / "modules" / module / "rows" / f"{rsid}.yaml"
+
+
+def read(path: Path) -> dict:
+    return yaml.safe_load(path.read_text())
+
+
+def write(path: Path, data: dict) -> None:
+    path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+
+
+def mutate(tree: Path, change, rsid: str = ROW) -> None:
+    data = read(row_path(tree, rsid))
+    change(data)
+    write(row_path(tree, rsid), data)
+
+
+def mutate_vocab(tree: Path, change) -> None:
+    path = tree / "modules" / MODULE / "vocab.yaml"
+    data = read(path)
+    change(data)
+    write(path, data)
+
+
+def failing(findings, path: Path | None = None) -> set[tuple[Kind, str]]:
+    return {(f.kind, f.where) for f in findings if f.kind in FAILING and (path is None or f.path == path)}
+
+
+def cites_of(row: dict) -> set[str]:
+    out: set[str] = set()
+
+    def walk(v: object) -> None:
+        if isinstance(v, dict):
+            for k, x in v.items():
+                if k == "cites":
+                    out.update(x)
+                else:
+                    walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+
+    walk(row)
+    out.update(f"{s['note']}#{s['quote']}" for s in row.get("studies", []) if "quote" in s)
+    return out
+
+
+def vocab_of(tree: Path):
+    vocab, bad = load_vocab(tree / "modules" / MODULE / "vocab.yaml", MODULE)
+    assert vocab is not None and not bad
+    return vocab
+
+
+# ---- the real data passes, and what passes is exactly what the rows cite
+
+def test_the_real_rows_pass_and_every_cite_resolves(tree: Path) -> None:
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings)
+    rows = sorted((tree / "modules" / MODULE / "rows").glob("*.yaml"))
+    assert {f.path for f in findings if f.kind is Kind.ROW} == set(rows)
+    for path in rows:
+        ok = {f.detail for f in findings if f.kind is Kind.OK and f.path == path}
+        assert ok == cites_of(read(path))
+
+
+def test_findings_are_sorted_by_module_file_kind(tree: Path) -> None:
+    mutate(tree, lambda r: r.update(verdict="maybe", group="nope"))
+    findings = check_rows(tree)
+    keys = [(f.module, str(f.path), f.kind.value) for f in findings]
+    assert keys == sorted(keys)
+
+
+# ---- the file and its fields
+
+def test_a_file_not_named_by_its_rsid_is_misnamed(tree: Path) -> None:
+    row_path(tree).rename(row_path(tree, "rs1"))
+    assert (Kind.MISNAMED, "") in failing(check_rows(tree, [MODULE]), row_path(tree, "rs1"))
+
+
+def test_a_row_without_rsid_is_named_by_position(tree: Path) -> None:
+    data = read(row_path(tree))
+    del data["rsid"]
+    row_path(tree).unlink()
+    write(tree / "modules" / MODULE / "rows" / "2-21001429-C-T.yaml", data)
+    write(tree / "modules" / MODULE / "rows" / "not-a-position.yaml", data)
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, tree / "modules" / MODULE / "rows" / "2-21001429-C-T.yaml")
+    assert (Kind.MISNAMED, "rsid") in failing(findings, tree / "modules" / MODULE / "rows" / "not-a-position.yaml")
+
+
+def test_unparsable_row_is_malformed(tree: Path) -> None:
+    row_path(tree).write_text("rsid: [unclosed\n")
+    assert (Kind.MALFORMED, "") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize("field", ["gene", "group", "verdict", "tier", "effect", "genotypes"])
+def test_a_required_field_is_missing(tree: Path, field: str) -> None:
+    mutate(tree, lambda r: r.pop(field))
+    assert (Kind.MISSING, field) in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_an_unknown_field_is_a_warning_not_a_failure(tree: Path) -> None:
+    mutate(tree, lambda r: r.update(verdict_reasn="typo"))
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))
+    assert (Kind.UNKNOWN_FIELD, "verdict_reasn") in {(f.kind, f.where) for f in findings}
+
+
+# ---- verdict and tier
+
+def test_verdict_outside_the_three(tree: Path) -> None:
+    mutate(tree, lambda r: r.update(verdict="maybe"))
+    assert (Kind.RULE, "verdict") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize("verdict", ["re-tiered", "dropped"])
+def test_verdict_reason_required_unless_kept(tree: Path, verdict: str) -> None:
+    mutate(tree, lambda r: (r.pop("verdict_reason"), r.update(verdict=verdict)))
+    assert (Kind.MISSING, "verdict_reason") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(verdict="kept"))
+    assert (Kind.MISSING, "verdict_reason") not in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_previous_tier_on_a_re_tiered_row_only(tree: Path) -> None:
+    vocab = vocab_of(tree)
+    current = read(row_path(tree))["tier"]["value"]
+    other = next(t for t in vocab.tiers if t != current)
+    mutate(tree, lambda r: r.update(verdict="re-tiered"))
+    assert (Kind.MISSING, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(previous_tier=other))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(previous_tier=current))
+    assert (Kind.RULE, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(verdict="kept", previous_tier=other))
+    assert (Kind.RULE, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_a_dropped_row_needs_no_effect_or_genotypes(tree: Path) -> None:
+    mutate(tree, lambda r: (r.pop("effect"), r.pop("genotypes"), r.update(verdict="dropped")))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+# ---- values from the module's vocabulary
+
+@pytest.mark.parametrize(("where", "change"), [
+    ("tier.value", lambda r: r["tier"].update(value="Z")),
+    ("group", lambda r: r.update(group="no_such_group")),
+    ("effect.direction", lambda r: r["effect"].update(direction="sideways")),
+    ("effect.weight_scale", lambda r: r["effect"].update(weight_scale="no_such_scale")),
+    ("flags[0]", lambda r: r.update(flags=[{"token": "no_such_flag"}])),
+    ("flags[0]", lambda r: r.update(flags=[{"token": "no_such_valued: x"}])),
+])
+def test_a_value_the_vocabulary_lacks(tree: Path, where: str, change) -> None:
+    mutate(tree, change)
+    assert (Kind.VOCAB, where) in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_a_scale_serves_only_its_groups(tree: Path) -> None:
+    vocab = vocab_of(tree)
+    group = read(row_path(tree))["group"]
+    other = next(n for n, s in sorted(vocab.scales.items()) if s.get("formula") and group not in (s.get("groups") or [group]))
+    mutate(tree, lambda r: r["effect"].update(weight_scale=other))
+    assert (Kind.VOCAB, "effect.weight_scale") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_flag_tokens(tree: Path) -> None:
+    vocab = vocab_of(tree)
+    valued, plain = sorted(vocab.flags_valued)[0], sorted(vocab.flags_plain)[0]
+    mutate(tree, lambda r: r.update(flags=[{"token": plain}, {"token": f"{valued}: rs1"}]))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(flags=[{"token": f"{valued}:"}, {"token": valued}]))
+    assert {(Kind.RULE, "flags[0]"), (Kind.RULE, "flags[1]")} <= failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize("token", ["also_in: lipidmetabolism", "eur_only_evidence"])
+def test_computed_flags_are_refused_as_authored(tree: Path, token: str) -> None:
+    mutate_vocab(tree, lambda v: v["flags"].extend(["also_in:", "eur_only_evidence"]))
+    mutate(tree, lambda r: r.update(flags=[{"token": token}]))
+    assert (Kind.RULE, "flags[0]") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+# ---- traits
+
+def _several_traits(v: dict) -> None:
+    v["traits"] = {"cad": v.pop("trait_efo_id"), "mi": "EFO_0000612"}
+
+
+def test_trait_required_on_row_and_study_when_the_vocabulary_has_traits(tree: Path) -> None:
+    mutate_vocab(tree, _several_traits)
+    found = failing(check_rows(tree, [MODULE]), row_path(tree))
+    assert (Kind.MISSING, "trait") in found and (Kind.MISSING, "studies[0].trait") in found
+    mutate(tree, lambda r: (r.update(trait="cad"), [s.update(trait="cad") for s in r["studies"]]))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r.update(trait="hdl"))
+    assert (Kind.VOCAB, "trait") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_no_trait_when_the_vocabulary_scores_one(tree: Path) -> None:
+    mutate(tree, lambda r: (r.update(trait="cad"), r["studies"][0].update(trait="cad")))
+    found = failing(check_rows(tree, [MODULE]), row_path(tree))
+    assert (Kind.RULE, "trait") in found and (Kind.RULE, "studies[0].trait") in found
+
+
+def test_one_anchor_per_trait(tree: Path) -> None:
+    mutate(tree, lambda r: r["studies"].append(dict(r["studies"][0])))
+    assert (Kind.RULE, "studies[1].role") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate_vocab(tree, _several_traits)
+    mutate(tree, lambda r: (r.update(trait="cad"), r["studies"][0].update(trait="cad"), r["studies"][1].update(trait="mi")))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+# ---- the effect, the scale and the genotypes
+
+def test_effect_not_required_on_a_legacy_row(tree: Path) -> None:
+    vocab = vocab_of(tree)
+    legacy_scale = next(n for n, s in sorted(vocab.scales.items()) if s.get("formula") is None)
+    legacy_group = vocab.scales[legacy_scale]["groups"][0]
+    mutate(tree, lambda r: (r.pop("effect"), r.update(group=legacy_group)))
+    found = failing(check_rows(tree, [MODULE]), row_path(tree))
+    assert (Kind.MISSING, "effect") not in found
+    assert (Kind.MISSING, "genotypes[0].weight") in found  # a legacy row's weights are on its genotypes
+    mutate(tree, lambda r: [g.update(weight=0.5) for g in r["genotypes"]])
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_weight_only_on_a_legacy_row(tree: Path) -> None:
+    mutate(tree, lambda r: r["genotypes"][0].update(weight=0.0))
+    assert (Kind.RULE, "genotypes[0].weight") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_neutral_tier_needs_no_effect_and_every_genotype_neutral(tree: Path) -> None:
+    tier = read(row_path(tree))["tier"]["value"]
+    mutate_vocab(tree, lambda v: v.update(neutral_tiers=[tier]))
+    mutate(tree, lambda r: r.pop("effect"))
+    found = failing(check_rows(tree, [MODULE]), row_path(tree))
+    assert (Kind.MISSING, "effect") not in found
+    states = [g["state"] for g in read(row_path(tree))["genotypes"]]
+    assert {(Kind.RULE, f"genotypes[{i}].state") for i, s in enumerate(states) if s != "neutral"} <= found
+    assert any(s != "neutral" for s in states)
+    mutate(tree, lambda r: [g.update(state="neutral") for g in r["genotypes"]])
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize(("where", "change"), [
+    ("effect.effect_model", lambda r: r["effect"].update(effect_model="dominant")),
+    ("effect.effect_measure", lambda r: r["effect"].update(effect_measure="RR")),
+    ("effect.effect_allele", lambda r: r["effect"].update(effect_allele="R3527Q")),
+    ("effect.oriented_from", lambda r: r["effect"].update(oriented_from=r["effect"]["effect_allele"])),
+    ("genotypes[0].state", lambda r: r["genotypes"][0].update(state="harmful")),
+    ("genotypes[1].genotype", lambda r: r["genotypes"][1].update(genotype="/".join(reversed(r["genotypes"][1]["genotype"].split("/"))))),
+    ("genotypes[0].phenotype", lambda r: r["genotypes"][0].update(phenotype="one two three four five six seven")),
+])
+def test_effect_and_genotype_rules(tree: Path, where: str, change) -> None:
+    mutate(tree, change)
+    assert (Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_effect_missing_on_a_scored_row(tree: Path) -> None:
+    mutate(tree, lambda r: r.pop("effect"))
+    assert (Kind.MISSING, "effect") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+# ---- studies
+
+@pytest.mark.parametrize(("kind", "where", "change"), [
+    (Kind.RULE, "studies[0].quote", lambda s: s.update(quote_absent="not_found")),
+    (Kind.RULE, "studies[0].quote", lambda s: s.pop("quote")),
+    (Kind.RULE, "studies[0].quote_absent", lambda s: (s.pop("quote"), s.update(quote_absent="lost"))),
+    (Kind.RULE, "studies[0].role", lambda s: s.update(role="lead")),
+    (Kind.MISSING, "studies[0].population", lambda s: s.update(population="")),
+    (Kind.RULE, "studies[0].ancestry", lambda s: s.update(ancestry=["EUR", "Danish"])),
+    (Kind.RULE, "studies[0].note", lambda s: s.update(note="db-clinvar-2026-11-22")),
+    (Kind.RULE, "studies[0].stat_significance", lambda s: s.update(stat_significance="nominal")),
+    (Kind.RULE, "studies[0].p_value_num", lambda s: s.update(p_value_num=1.5)),
+    (Kind.RULE, "studies[0].independent_of_anchor", lambda s: s.update(independent_of_anchor=True)),
+])
+def test_study_rules(tree: Path, kind: Kind, where: str, change) -> None:
+    mutate(tree, lambda r: change(r["studies"][0]))
+    assert (kind, where) in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize("absent", ["not_found", "unchecked", "other_claim", "licence_unclear"])
+def test_quote_absent_values(tree: Path, absent: str) -> None:
+    mutate(tree, lambda r: (r["studies"][0].pop("quote"), r["studies"][0].update(quote_absent=absent)))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_significance_label_agrees_with_p_by_the_module_bounds(tree: Path) -> None:
+    vocab = vocab_of(tree)
+    study = read(row_path(tree))["studies"][0]
+    assert study["stat_significance"] == expected_significance(study["p_value_num"], vocab)
+    wrong = next(x for x in ("significant", "suggestive", "not_significant", "unknown") if x != study["stat_significance"])
+    mutate(tree, lambda r: r["studies"][0].update(stat_significance=wrong))
+    assert (Kind.RULE, "studies[0].stat_significance") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+@pytest.mark.parametrize(("bound", "label"), [("significant", "suggestive"), ("suggestive", "not_significant")])
+def test_a_p_value_at_a_bound_is_not_below_it(tree: Path, bound: str, label: str) -> None:
+    p = getattr(vocab_of(tree), bound)
+    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p, stat_significance=label))
+    assert not failing(check_rows(tree, [MODULE]), row_path(tree))
+    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p * 0.999, stat_significance=label))
+    assert (Kind.RULE, "studies[0].stat_significance") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_a_label_with_no_p_value_is_unverified_not_passed_or_failed(tree: Path) -> None:
+    mutate(tree, lambda r: r["studies"][0].pop("p_value_num"))
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))
+    assert (Kind.UNVERIFIED, "studies[0].stat_significance") in {(f.kind, f.where) for f in findings}
+
+
+# ---- cites against the corpus
+
+def test_cites_to_a_missing_note_and_a_missing_quote(tree: Path) -> None:
+    note = read(row_path(tree))["tier"]["cites"][0].split("#")[0]
+    mutate(tree, lambda r: r["tier"].update(cites=["pmid-1#q1", f"{note}#q999"]))
+    found = {(f.kind, f.detail) for f in check_rows(tree, [MODULE]) if f.path == row_path(tree)}
+    assert {(Kind.NO_NOTE, "pmid-1#q1"), (Kind.NO_QUOTE, f"{note}#q999")} <= found
+
+
+def test_a_malformed_cite(tree: Path) -> None:
+    mutate(tree, lambda r: r["tier"].update(cites=["pmid-9603795 q2"]))
+    assert (Kind.RULE, "tier.cites") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_a_cite_into_a_note_that_does_not_parse(tree: Path) -> None:
+    key = CITE.match(read(row_path(tree))["tier"]["cites"][0])["note"]
+    note = tree / "corpus" / f"{key}.md"
+    note.write_text(note.read_text().replace("## Reading 2026-11-29", "## Reading yesterday"))
+    assert (Kind.MALFORMED, "tier.cites") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+# ---- computed: eur_only_evidence, also_in
+
+def test_eur_only_evidence_follows_the_studies_ancestry(tree: Path) -> None:
+    rows = sorted((tree / "modules" / MODULE / "rows").glob("*.yaml"))
+    got = {f.path: f.detail for f in check_rows(tree, [MODULE]) if f.where == "eur_only_evidence"}
+    want = {}
+    for p in rows:
+        supporting = [s for s in read(p)["studies"] if s["role"] in ("anchor", "replication")]
+        want[p] = "true" if all(s["ancestry"] == ["EUR"] for s in supporting) else "false"
+    assert got == want
+    mutate(tree, lambda r: r["studies"][0].pop("ancestry"))
+    assert eur_only_evidence(read(row_path(tree))) == "unknown"
+    mutate(tree, lambda r: r["studies"][0].update(role="null", ancestry=["EUR"]))
+    assert eur_only_evidence(read(row_path(tree))) == "unknown"  # no supporting study
+
+
+def test_also_in_names_the_other_modules_holding_the_rsid(tree: Path) -> None:
+    for other in ("zeta", "alpha"):
+        (tree / "modules" / other / "rows").mkdir(parents=True)
+        shutil.copy(row_path(tree), row_path(tree, module=other))
+    got = {f.path.stem: f.detail for f in check_rows(tree, [MODULE]) if f.where == "also_in"}
+    assert got[ROW] == "alpha, zeta"
+    assert all(v == "none" for k, v in got.items() if k != ROW)
+
+
+# ---- the vocabulary
+
+def test_the_vocabulary_shapes_the_curator_writes_read_alike(tree: Path) -> None:
+    before = check_rows(tree, [MODULE])
+    mutate_vocab(tree, lambda v: v.update(tiers=[t["name"] for t in v["tiers"]]))
+    assert [(f.kind, f.path, f.where, f.detail) for f in check_rows(tree, [MODULE])] == \
+        [(f.kind, f.path, f.where, f.detail) for f in before]
+
+
+def test_a_vocabulary_with_both_or_neither_trait_form(tree: Path) -> None:
+    mutate_vocab(tree, lambda v: v.update(traits={"cad": "x"}))
+    vocab_file = tree / "modules" / MODULE / "vocab.yaml"
+    assert (Kind.RULE, "traits") in failing(check_rows(tree, [MODULE]), vocab_file)
+
+
+# ---- inputs missing, exit codes through the command line
+
+def test_rows_without_a_vocabulary_is_an_input_missing(tree: Path) -> None:
+    (tree / "modules" / MODULE / "vocab.yaml").unlink()
+    findings = check_rows(tree)
+    assert {f.kind for f in findings} == {Kind.NO_VOCAB}
+    result = CliRunner().invoke(app, ["check", "rows", "--root", str(tree)])
+    assert result.exit_code == 2, result.output
+
+
+def test_exit_codes(tree: Path) -> None:
+    run = lambda *a: CliRunner().invoke(app, ["check", "rows", "--root", str(tree), *a])  # noqa: E731
+    assert run(MODULE).exit_code == 0
+    assert run("no_such_module").exit_code == 2
+    (tree / "modules" / "empty" / "rows").mkdir(parents=True)
+    shutil.copy(tree / "modules" / MODULE / "vocab.yaml", tree / "modules" / "empty" / "vocab.yaml")
+    assert run("empty").exit_code == 4  # nothing to check is not a pass
+    mutate(tree, lambda r: r.update(verdict="maybe"))
+    result = run(MODULE)
+    assert result.exit_code == 1 and f"rows/{ROW}.yaml" in result.output
