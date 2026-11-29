@@ -56,7 +56,12 @@ Working state of the curator seat.
   through the kit's consensus engine (a preset naming that model), once a batch of rows lands.
 - Anton (644573457): rework the Big Five personality module from a new Nature study (s41586-026-10992-9). Taken as
   the next module, ahead of sleep (reply 2026-11-29); the lead asked to pull the published module and queue it.
-- Next: Big Five (once pulled), then sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
+- Big Five held (77dc486). Paper title-checked, full text and supplement cached
+  (`pmid-42686911.txt`, `pmid-42686911.supp-41586_2026_10992_MOESM3_ESM.txt`, lead SNPs in sheets 6-10).
+  REQUIREMENTS.md drafted (6eb0dfe); three decisions posted in human decisions (644583328), defaults in force.
+  The plugin client is copied to `jmc.py` in the account's data area (shared with the other seats).
+- Next: Big Five vocab.yaml (confirm the beta's unit from the paper's Methods), then its rows; then
+  sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
   remaining rows wait after it. Coronary's old pointer: by `modules/coronary/PROGRESS.md`. Aragam's
   supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
 
