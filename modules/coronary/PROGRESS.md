@@ -8,7 +8,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
    rs3798220 (LPA, legacy at S).
 2. rs515135 (APOB, legacy at D, carrying risk weights): the anchor (Aragam 2022) gives the T allele OR 0.9435, so the
    legacy rows that score T/T as risk may be reversed; read first among the legacy rows.
-3. The other 26 legacy rows, then the Tier A leads against their supplement tables.
+3. rs5742904 again: the scout queued five later studies (2ca48b3); Benn 2016 (PMID 26908947) and Beheshti 2018
+   (PMID 29593013) full texts are the best chance of a per-mutation replication; Shen 2010 replicates calcium only.
+4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
 
 ## Done
 
