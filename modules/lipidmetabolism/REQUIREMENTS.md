@@ -1,20 +1,83 @@
 # Lipid Metabolism: requirements
 
-The person's document. The curator reads it whole before the first row and never settles what it
-leaves open; that goes to the person.
+Draft 1, 2026-11-29, by the curator, from the module's 2.0 rebuild (`spec/README.md` and the `weighting:` block of
+`spec/module_spec.yaml`). Anton reads and corrects it; he is not asked to write it. Where this draft and the rebuild
+README disagree, the README is the source and this file is the bug.
+
+The curator reads it whole before the first row. What it lists under "Decisions" is the author's; each carries the
+default the work follows until he says otherwise.
 
 ## What the module reports
 
-<!-- The trait or condition, for whom, and what a reader learns from a result. -->
+Which versions of the reader's DNA shift blood LDL cholesterol, triglycerides and lipoprotein(a), the blood fats that
+drive narrowing of the arteries. Each result is one small piece of what a routine lipid test (and, once in life, an
+Lp(a) test) shows directly: the measured value matters more than the genotype. Nothing is a diagnosis. Monogenic
+familial hypercholesterolaemia (LDLR, LDLRAP1 P/LP variants) belongs to the `cardio` module and is not duplicated here.
 
 ## Seed list
 
-<!-- Where the variants come from: the module's current spec, an anchor GWAS, a panel. -->
+The 1,062 variants (3,186 genotype rows) of the 2.0 rebuild, by the README's selection rule:
+
+| Group (`method`) | Variants | Source |
+|---|---|---|
+| A, LDL-C / TG index variants (`gwas-index-beta`) | 1,016 | Graham 2021 (GLGC), PMID 34887591, Suppl. Table 5: every multi-ancestry independent index variant for LDL-C or log-TG; HDL-C index variants only where the same variant is p<5e-8 for LDL-C or TG |
+| A, Lp(a) conditional variants in LPA (`gwas-conditional-beta`) | 21 | Sinnott-Armstrong 2021, PMID 33462484 (GCST90019513) |
+| B, functional / high-impact (`published-OR`) | 10 | PCSK9 R46L, Y142X, C679X; APOC3 R19X and three more LoF; LPA rs10455872, rs3798220; CETP IVS14+1 (PMIDs 29020353, 16554528, 24941081, 20032323, 28506971) |
+| C, legacy expert-curated | 15 | Olga Borysova, v1.1.0, with the 2026 audit's correction |
 
 ## What counts as evidence
 
-<!-- Which study designs set which tier; what replication means here; what drops a row. -->
+The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
+
+| Tier | Holds when |
+|---|---|
+| S | moves a lipid by ≥ 0.5 SD, or changes coronary risk ≥ 1.5-fold (or ≤ 0.67), robustly supported (APOE ε2, PCSK9 and APOC3 LoF, the main LPA variants) |
+| A | genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same allele and direction |
+| B | genome-wide significant in the anchor GWAS only |
+| C | not genome-wide significant for a lipid trait |
+| D | contradicted, or null in a large GWAS or meta-analysis |
+
+- **Replication** is a further publication with an independent sample, same effect allele, same direction. GLGC
+  absorbed most earlier lipid cohorts, so an earlier GLGC paper or a UK Biobank analysis is not independent of
+  Graham 2021; the curator says which replication was independent.
+- **Effect numbers** come from the paper's own table or supplement, never from memory, with the table and row named.
+  A Tier A β is in SD units of the inverse-normal-transformed trait (LDL-C, log-TG) or of Lp(a).
+- **Lp(a) effects are conditional** on each other: never read as independent, and flagged `conditional`.
+- **A row is dropped** when its effect allele cannot be established (the 124 kept strand-ambiguous SNPs are
+  provisional until a reference frequency confirms the strand), the cited study does not support it, or it is an LD
+  proxy of a kept variant. A legacy row is re-tiered, not dropped, unless its studies contradict it.
+
+## What each row carries (for RM1, the row format)
+
+- `tier` (S to D) and the studies that set it, each with its reading depth;
+- `trait`: the lipid the weight is scored on (LDL-C, TG or Lp(a); for a variant significant on both LDL-C and TG,
+  the larger |β|, the other trait in the conclusion);
+- `effect_allele`, `effect_size`, `effect_measure` (β in SD; OR for Tier B, coronary heart disease), `direction`;
+- `weight_scale`: `sd` (A: −β per copy), `log-odds` (B: −ln OR per copy, capped to [−3, 3]) or `legacy`
+  (Borysova's [−3, 3] scale);
+- `pleiotropic` where LDL-C and TG move in opposite directions (46 now), `conditional` on the Lp(a) rows;
+- `ancestry` of the supporting studies and `eur_only_evidence`; `strand_provisional` on the 124 kept A/T or C/G SNPs
+  until confirmed;
+- `gene` as the README's gene rule (containing gene, else nearest within 100 kb as `gene:nearest`, else blank), never
+  a causal claim; `also_in:<module>` (29 now);
+- a verbatim quote for every claim the row's conclusion makes about its effect.
+
+## Order of curation
+
+1. The ten S rows and the Tier B rows: the large effects.
+2. The 15 legacy rows, checked against their cited studies.
+3. The 21 Lp(a) conditional rows, read together from one source.
+4. Tier A GLGC rows: the supplement read once into its corpus note; every row's effect allele, β and p checked
+   against it (by the RM2 check once it exists, not by hand); the 124 strand-provisional SNPs confirmed or dropped
+   against a reference frequency; replication re-read only where it sets A against B.
 
 ## Decisions left to the module's author
 
-<!-- Open questions, numbered, each answered here once the person decides. -->
+Each has a default the curator follows now; none blocks work.
+
+1. **Non-HDL-C and total-cholesterol-only index variants (445)**, which the rebuild left out and named "a decision for
+   a human". Default: still left out; the module scores LDL-C, TG and Lp(a), and these add no trait it reports.
+2. **Three weight scales in one module.** Default: kept as the rebuild defines them, the README's "not a polygenic
+   score" warning kept.
+3. **About a thousand tiny Tier A rows.** Default: all kept (the rebuild's "no subsampling"); the report orders by
+   tier, so S and B lead.
