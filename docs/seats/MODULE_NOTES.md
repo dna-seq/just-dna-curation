@@ -18,6 +18,11 @@ Working state of the module seat.
   the frequency pass, keeping 2.0.1's `frequencies.csv`. ClinVar snapshot is stale (local 2026-11-15, current
   2026-11-22); not refreshed, as the cache is shared with longevity-loci's plugin; not a strict matter.
 
+## Standing orders
+
+- One module at a time, never all in parallel (Anton, 2026-11-29, 644568792: "it may suck all the credits"). This
+  seat rebuilds a module per curated batch the curator or lead closes, not per row.
+
 ## Modules
 
 **coronary 2.1.0, in progress** (2026-11-29): rows rs5742904 and rs76353203 exported over the seed (1020 seed lines
