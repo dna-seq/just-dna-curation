@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 2026-11-30
+
+- A weight scale may be `compute: none`: no weight is computed or written, and a row needs no effect. The check and
+  the export accept it, for Big Five and the new modules (no per-variant weights). The seed-direction test is scoped
+  to weighted modules: Big Five's seed writes `unknown` for carriers.
+
 ## 2026-11-29
 
 - The published Big Five module (`antonkulaga/big_five_personality_snps` 2.1.2, the public registry) pulled in

@@ -202,7 +202,11 @@ class Vocab:
     flags_valued: set[str]  # each without its trailing ':'
 
     def legacy(self, scale: str) -> bool:
-        return scale in self.scales and self.scales[scale].get("formula") is None
+        return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
+
+    def unweighted(self, scale: str) -> bool:
+        """A scale that weighs nothing (`compute: none`): no weight is computed or written."""
+        return scale in self.scales and self.scales[scale].get("compute") == "none"
 
     def scale_of_group(self, group: str) -> str | None:
         """The one scale whose `groups` lists the group, or None when none or several do."""
@@ -247,7 +251,7 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
     """The problems of each scale's compute, cap and rounding, read by `check rows` and by the export alike."""
     bad = []
     for name, s in sorted(scales.items()):
-        if s.get("formula") is None:
+        if s.get("formula") is None or s.get("compute") == "none":
             continue
         c = s.get("compute")
         if c is None:
@@ -304,8 +308,8 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         rule("weight_scales", "a map from each scale's name to its formula (null for a legacy scale)")
     else:
         for name, entry in raw_scales.items():
-            if not isinstance(entry, dict) or "formula" not in entry:
-                rule(f"weight_scales.{name}", "a map with a formula, null for a legacy scale")
+            if not isinstance(entry, dict) or ("formula" not in entry and entry.get("compute") != "none"):
+                rule(f"weight_scales.{name}", "a map with a formula (null for a legacy scale), or compute: none")
                 continue
             for g in entry.get("groups") or []:
                 if g not in groups:
@@ -502,9 +506,10 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab) -> _RowCheck:
     # the scale, and the effect
     scale = _row_scale(row, vocab)
     legacy = scale is not None and vocab.legacy(scale)
+    unweighted = scale is not None and vocab.unweighted(scale)
     effect = row.get("effect")
     if effect is None:
-        if not (dropped or legacy or neutral):
+        if not (dropped or legacy or neutral or unweighted):
             why = "no scale" if scale is None else f"scale {scale}"
             c.add(Kind.MISSING, "effect", f"required unless the scale is legacy or the tier neutral ({why}, tier {tier_value})")
     elif not isinstance(effect, dict):

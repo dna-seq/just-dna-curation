@@ -260,9 +260,10 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
     effect = row.get("effect") or {}
     neutral = tier in vocab.neutral_tiers
     legacy = vocab.legacy(scale_name)
+    unweighted = vocab.unweighted(scale_name)
     w = None
     allele = effect.get("effect_allele")
-    if not (neutral or legacy):
+    if not (neutral or legacy or unweighted):
         try:
             w = per_copy(scale, float(effect["effect_size"]), effect["effect_measure"])
         except ValueError as e:
@@ -304,8 +305,10 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
     }
     lines = []
     for g in row["genotypes"]:
-        if neutral:
-            weight: float = 0.0
+        if unweighted:
+            weight: float | None = None
+        elif neutral:
+            weight = 0.0
         elif legacy:
             weight = float(_number(g["weight"]))
         else:

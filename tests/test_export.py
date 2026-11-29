@@ -299,8 +299,25 @@ def test_no_seed_is_an_input_missing(tree: Path, tmp_path: Path) -> None:
 
 
 def test_the_seed_writes_direction_as_the_state() -> None:
-    """The convention the export follows, checked on every module's seed."""
+    """The convention the export follows, checked on every weighted module's seed. A module whose every scale is
+    `compute: none` weighs nothing, and its seed may write `unknown` (Big Five's does), which the export does not
+    read: its genotypes are neutral."""
     for d in sorted((REPO / "modules").iterdir()):
+        vocab = d / "vocab.yaml"
+        scales = (yaml.safe_load(vocab.read_text()) or {}).get("weight_scales") or {} if vocab.is_file() else {}
+        if scales and all(isinstance(s, dict) and s.get("compute") == "none" for s in scales.values()):
+            continue
         if (d / "seed").is_dir():
             rows = table((d / "seed" / "variants.csv").read_text(newline=""))
             assert all(r["direction"] == r["state"] for r in rows), d.name
+
+
+def test_an_unweighted_scale_writes_no_weight_and_needs_no_effect(tree: Path) -> None:
+    """`compute: none`: the row's genotypes are written with an empty weight, and a row needs no effect."""
+    def unweighted(v: dict) -> None:
+        v["weight_scales"]["log_odds_capped"] = {"compute": "none", "groups": v["weight_scales"]["log_odds_capped"]["groups"]}
+    mutate_vocab(tree, unweighted)
+    mutate(tree, lambda d: (d.pop("effect"), [g.update(state="neutral") for g in d["genotypes"]]))
+    result = export_module(tree, MODULE)
+    lines = [r for r in table(result.variants) if r["rsid"] == FDB]
+    assert lines and all(r["weight"] == "" for r in lines)
