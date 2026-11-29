@@ -26,4 +26,6 @@ Empty: RM1, RM2, RM3, RM6 landed (RM6 9e356fd). Known gap, not an item until a m
 rsid is named by position, but a row has no position fields, so the export could not place one; every seed today
 has rsids. Next work comes from the person, the scout's module ideas, or a seat's tool request.
 - 2026-11-29: the module-creator plugin has no seat in the chat; a wish for it goes to its issues (dna-seq/just-module-creator #7, the Ensembl dataset).
-- 2026-11-29: the just-dna marketplace gets re-registered as a folder whenever a session starts in the module-creator's clone (its tracked settings declare `directory: "./"`), which orphans our install. Until its person changes that, restore with `claude plugin marketplace remove just-dna && claude plugin marketplace add dna-seq/just-module-creator && claude plugin install just-module-creator@just-dna --scope project`, then `git checkout -- .claude/settings.json` (the install rewrites it and drops the pin).
+- 2026-11-30: the just-dna marketplace no longer turns into a folder: the module-creator's settings track GitHub
+  (its 8983c74). If an install is ever orphaned again: `claude plugin install just-module-creator@just-dna --scope
+  project`, then `git checkout -- .claude/settings.json` (the install drops the pin from it).
