@@ -35,6 +35,9 @@ Working state of the curator seat.
 - RM2 landed (c63306e): before each row commit run `uv run curate check rows <module>` and `uv run curate check
   quotes --module <module>` (exit 4 = could not check, never a pass); `uv run curate fetch PMID` fills the cache
   (abstract where no open full text: keep the plugin's full texts). Both pass on the two coronary rows.
+- RM3 landed (8c87ac0): the seed is frozen at `modules/<m>/seed/` (the pulled 2.0.1); read the seed there, since
+  `spec/` is the export's output. Each vocab weight scale needs `compute:` (`neg_log_or`, `neg_beta`, `beta_over: K`);
+  negatives take a `text` key.
 - Next: coronary rs186696265 (LPA, anchor lead at S), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
