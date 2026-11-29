@@ -22,4 +22,4 @@ states them) and a "server" read as another machine. Read what exists first, and
 
 ## Plan
 
-RM1 building (lead), then RM2 and RM3. RM5 is the module seat's (coronary done, same content signature as 2.0.1).
+RM1 landed (4638629, critic-read against the four requirements first). RM2 and RM3 unattended: built while the person is away. RM5 is the module seat's (coronary done, same content signature as 2.0.1).
