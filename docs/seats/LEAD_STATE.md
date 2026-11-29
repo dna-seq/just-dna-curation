@@ -6,5 +6,6 @@ Four seats are seated: lead, curator, scout and module. All four modules (corona
 
 1. Each module's `vocab.yaml`, then the first curated rows, coronary first. Owner: curator. The row format is
    written (RM1, `docs/FORMATS.md`).
-2. Coronary's next version from its curated rows: export, enrich, compile, rehearse on the test registry. Owner:
-   module. The checks (RM2) and the export (RM3) landed.
+2. Coronary 2.1.0 is built from its first two curated rows (98fb917) and compiles strict. Rehearsing it on the
+   test registry waits for the module-creator plugin in the module seat's session (Anton types /reload-plugins there).
+   Owner: module.
