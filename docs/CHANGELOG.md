@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-29
 
+- `curate seed MODULE` freezes a module's `spec/variants.csv` and `studies.csv` into `modules/<m>/seed/`, once; `curate
+  pull` does it right after the reverse. The four modules' seeds are their tables as pulled (polygon 2.0.1, e6f7d0a),
+  checked byte for byte; the export (RM3) writes from them, never from the tables it writes.
 - RM2 landed: `curate check rows`, `curate check quotes` and `curate fetch`, ported from longevity-loci's `loci` and
   made module-aware: every closed list is read from the module's `vocab.yaml`, nothing module-specific in the code.
   The rows check also computes each row's `eur_only_evidence` and `also_in`. The rules and exit codes are in

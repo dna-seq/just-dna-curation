@@ -1,0 +1,66 @@
+"""`curate seed` on the repository's real coronary spec tables, copied into a temporary tree."""
+
+from __future__ import annotations
+
+import shutil
+from pathlib import Path
+
+import pytest
+from typer.testing import CliRunner
+
+from just_dna_curation.cli import app
+from just_dna_curation.seed import SEED_TABLES
+
+REPO = Path(__file__).resolve().parent.parent
+
+
+@pytest.fixture()
+def tree(tmp_path: Path) -> Path:
+    spec = tmp_path / "modules" / "coronary" / "spec"
+    spec.mkdir(parents=True)
+    for t in SEED_TABLES:
+        shutil.copy(REPO / "modules" / "coronary" / "spec" / t, spec / t)
+    return tmp_path
+
+
+def run(tree: Path, module: str = "coronary"):
+    return CliRunner().invoke(app, ["seed", module, "--root", str(tree)])
+
+
+def test_seed_copies_the_spec_tables_byte_for_byte(tree: Path) -> None:
+    result = run(tree)
+    assert result.exit_code == 0, result.output
+    folder = tree / "modules" / "coronary"
+    for t in SEED_TABLES:
+        assert (folder / "seed" / t).read_bytes() == (folder / "spec" / t).read_bytes()
+
+
+def test_seed_is_copied_once(tree: Path) -> None:
+    assert run(tree).exit_code == 0
+    seed = tree / "modules" / "coronary" / "seed" / "variants.csv"
+    seed.write_bytes(b"edited")
+    result = run(tree)
+    assert result.exit_code == 1 and isinstance(result.exception, SystemExit), result.exception
+    assert "copied once" in result.output
+    assert seed.read_bytes() == b"edited"  # nothing touched
+
+
+def test_seed_refuses_a_missing_table_and_writes_nothing(tree: Path) -> None:
+    (tree / "modules" / "coronary" / "spec" / "studies.csv").unlink()
+    assert run(tree).exit_code == 2
+    assert not (tree / "modules" / "coronary" / "seed").exists()
+
+
+def test_seed_refuses_a_missing_module(tree: Path) -> None:
+    assert run(tree, "nosuch").exit_code == 2
+
+
+def test_the_committed_seeds_are_the_pulled_tables() -> None:
+    """Every module's seed is its spec table as pulled (polygon 2.0.1, e6f7d0a), which RM5 left unchanged."""
+    import subprocess
+
+    for folder in sorted(p for p in (REPO / "modules").iterdir() if (p / "seed").is_dir()):
+        for t in SEED_TABLES:
+            pulled = subprocess.run(["git", "show", f"e6f7d0a:modules/{folder.name}/spec/{t}"], cwd=REPO,
+                                    capture_output=True, check=True).stdout
+            assert (folder / "seed" / t).read_bytes() == pulled, f"{folder.name}/seed/{t}"

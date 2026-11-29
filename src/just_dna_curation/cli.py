@@ -1,4 +1,5 @@
-"""`curate`: add a module folder (from scratch or pulled from a registry), check rows and quotes, fetch articles."""
+"""`curate`: add a module folder (from scratch or pulled from a registry), freeze its seed, check rows
+and quotes, fetch articles."""
 
 import json
 import os
@@ -17,6 +18,7 @@ from just_dna_curation.check import (
     summary,
 )
 from just_dna_curation.fetch import Outcome, fetch
+from just_dna_curation.seed import SeedExists, seed_module
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 check_app = typer.Typer(
@@ -120,6 +122,7 @@ def pull_module_folder(root: Path, namespace: str, name: str, version: str | Non
         reverse_module(artifact, target / "spec")
     title = manifest.get("display", {}).get("title") or name
     _write_templates(target, title)
+    seed_module(target)  # the pulled tables, frozen before any row: what `curate export` writes from
     return target
 
 
@@ -146,6 +149,27 @@ def pull(
     if not name:
         raise typer.BadParameter("give the module as namespace/name")
     typer.echo(pull_module_folder(root, namespace, name, version, registry))
+
+
+@app.command("seed")
+def seed(
+    module: str = typer.Argument(..., help="The module's name."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+) -> None:
+    """Freeze the module's spec/variants.csv and spec/studies.csv into modules/<m>/seed/, once: the input
+    `curate export` writes from. Exit 0 copied, 1 seed/ exists (nothing touched), 2 no module or no tables."""
+    folder = root / "modules" / module
+    if not folder.is_dir():
+        typer.echo(f"no module folder: {folder}", err=True)
+        raise typer.Exit(2)
+    try:
+        typer.echo(seed_module(folder))
+    except SeedExists as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(1) from e
+    except FileNotFoundError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(2) from e
 
 
 def _shown(path: Path, root: Path) -> str:

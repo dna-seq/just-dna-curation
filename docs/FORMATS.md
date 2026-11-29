@@ -4,11 +4,19 @@ The curator's files: a vocabulary per module, a row per variant, a note per arti
 formats, with one change: what longevity-loci fixed for its one module (the axes, the tier ladder, the tokens, the
 weight rules) each module declares in its own `vocab.yaml`, read from its `REQUIREMENTS.md`. The shared shape (the
 verdict, the effect, the studies, the citations, the notes) is the same for every module, so one check (`curate
-check`, below) and one export (RM3, not built yet) serve them all, with nothing module-specific in the code.
+check`, below) and one export (`curate export`, below) serve them all, with nothing module-specific in the code.
 
 The rows are the source the export writes the module's `spec/variants.csv` and `spec/studies.csv` from; everything
 those tables need that the enricher does not resolve (positions, frequencies, ClinVar's live calls) is in a row or in
 the vocabulary, never read back from the tables the export overwrites.
+
+## A module's seed: `modules/<name>/seed/`
+
+`variants.csv` and `studies.csv` exactly as the module's `spec/` held them before its first curated row, copied
+byte for byte by `curate seed MODULE` (and by `curate pull`, right after the reverse). It is copied once (the
+command refuses when `seed/` exists) and never edited after: the export writes `spec/` from the rows and the seed,
+never from the tables it writes, so every export reads the same input. The four seeded modules' seeds are their
+tables as pulled from polygon 2.0.1 (e6f7d0a), which RM5's re-enrichment left unchanged.
 
 ## A module's vocabulary: `modules/<name>/vocab.yaml`
 

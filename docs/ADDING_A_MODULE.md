@@ -26,6 +26,7 @@ Either way the folder gets:
 | Path | Written by | Holds |
 |---|---|---|
 | `spec/` | the command, then the module seat | `module_spec.yaml` and its tables |
+| `seed/` | `curate pull` (or `curate seed` on a module made from scratch, once its tables exist) | the spec tables before any row, never edited |
 | `REQUIREMENTS.md` | a template; **the person fills it** | scope, the seed list, what counts as evidence, the decisions left to the module's author |
 | `PROGRESS.md` | a template; the curator keeps it | the order of work and what is done |
 | `rows/` | the curator | one curated row per variant or locus |

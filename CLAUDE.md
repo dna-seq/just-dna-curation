@@ -131,7 +131,9 @@ verdicts only.
 - `uv run pytest`: the tests.
 - `uv run curate new-module NAME --title T`: a new module folder from scratch.
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
-  editable spec (the test registry by default).
+  editable spec (the test registry by default), its seed frozen at once.
+- `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` frozen into `seed/`, once (exit 1
+  when it exists); the input `curate export` writes from, never edited.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
