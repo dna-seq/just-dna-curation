@@ -6,6 +6,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with its
 
 ## RM3 — Export
 
-**State:** unattended · **Owner:** lead
+**State:** building (lead, branch build/RM3) · **Owner:** lead
 
 A module's rows into its `spec/` tables, with the module seat.
