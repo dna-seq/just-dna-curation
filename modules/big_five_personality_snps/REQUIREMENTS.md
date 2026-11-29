@@ -48,6 +48,8 @@ No tier S: no common variant here has an effect that matters on its own.
 - **Within-family evidence** (Supplementary Table 47) is the paper's check against family confounding; where it
   covers a trait, the row may cite it, but it does not change a tier.
 - **Effect numbers** come from the supplement's own tables, the table and row named.
+- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5 (the GWAS convention), else
+  `not_significant`.
 - **A row is dropped** when its effect allele cannot be resolved on GRCh38 or it is strand-ambiguous with a
   frequency between 0.4 and 0.6.
 
