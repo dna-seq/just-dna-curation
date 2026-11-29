@@ -1,0 +1,26 @@
+schema_version: '1.0'
+module:
+  name: big_five_personality_snps
+  title: Big Five Personality SNPs
+  description: Genome-wide-significant common variants associated with the Big Five
+    personality dimensions (neuroticism, extraversion, openness, agreeableness, conscientiousness)
+    and related affective traits (wellbeing, worry, loneliness, mood instability),
+    filtered to protein-coding gene loci with biological interpretability. Curated
+    from the GWAS Catalog (GRCh38).
+  report_title: Big Five Personality Traits — Genetic Associations
+  icon: brain
+  color: '#a333c8'
+  icon_set: fomantic
+  version: 2.1.2
+defaults:
+  curator: ai-module-creator
+  method: GWAS Catalog p<5e-8; GRCh38 forward-strand validated vs dbSNP/gnomAD
+genome_build: GRCh38
+authorship:
+- who: ai-module-creator
+  role: created
+  kind:
+  - ai
+  - agent
+  at: '2026-08-14'
+license: CC-BY-4.0

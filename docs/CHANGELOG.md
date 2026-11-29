@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- The published Big Five module (`antonkulaga/big_five_personality_snps` 2.1.2, the public registry) pulled in
+  with its seed, queued second, after coronary, for the 2026 Nature Big Five GWAS the person named.
 - `curate new-module` writes `module.report_title`, which format 0.9 requires; the eleven new modules' specs gain
   it. Reported by the module seat. A new module's spec now fails strict validation only for having no table yet.
 - Eleven new modules from the scout's v6 grouping of the DNA Complete sources (sleep, rhythm and quirks to cancer

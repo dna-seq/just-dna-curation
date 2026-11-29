@@ -1,0 +1,12 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
+PGS001996,EFO_0007660,Neuroticism score; PLR method; 54715 variants,neuroticism,EUR,,,research_only
+PGS002213,EFO_0007660,Neuroticism score; LDpred2 method; 950183 variants,neuroticism,EUR,,,research_only
+PGS002561,EFO_0007660,Neuroticism; P+T 1e-6 threshold; 469 variants,neuroticism,EUR,,,research_only
+PGS002610,EFO_0007660,Neuroticism; P+T 5e-8 threshold; 196 variants,neuroticism,EUR,,,research_only
+PGS004430,EFO_0007660,Neuroticism score; 1059939 variants,neuroticism,EUR,,,research_only
+PGS004608,EFO_0007660,Neuroticism; 1000537 variants,neuroticism,EUR,,,research_only
+PGS001091,EFO_0007865,Loneliness; 660 variants,loneliness,EUR,,,research_only
+PGS001936,EFO_0007869,General happiness; PLR method; 10628 variants,wellbeing,EUR,,,research_only
+PGS002154,EFO_0007869,General happiness; LDpred2 method; 806011 variants,wellbeing,EUR,,,research_only
+PGS001021,EFO_0009589,Feelings of worry or anxiety; 9747 variants,worry,EUR,,,research_only
+PGS001022,EFO_0009589,Worry too long after embarrassment; 7714 variants,worry,EUR,,,research_only
