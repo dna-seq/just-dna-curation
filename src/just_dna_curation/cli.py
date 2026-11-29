@@ -94,6 +94,8 @@ def new_module_folder(root: Path, name: str, title: str, description: str) -> Pa
     }
     (spec_dir / "module_spec.yaml").write_text(yaml.safe_dump(spec, sort_keys=False))
     _write_templates(target, title)
+    from just_dna_curation.seed import empty_seed
+    empty_seed(target)
     return target
 
 

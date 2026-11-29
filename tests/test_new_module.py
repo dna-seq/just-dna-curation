@@ -12,7 +12,7 @@ def test_new_module_writes_a_spec_that_names_the_module(tmp_path: Path) -> None:
     spec = yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())
     assert spec["module"]["name"] == target.name == "my_trait"
     assert spec["module"]["title"] == "My trait"
-    assert {p.name for p in target.iterdir()} == {"spec", "rows", "REQUIREMENTS.md", "PROGRESS.md"}
+    assert {p.name for p in target.iterdir()} == {"spec", "seed", "rows", "REQUIREMENTS.md", "PROGRESS.md"}
     assert "My trait" in (target / "REQUIREMENTS.md").read_text()
 
 

@@ -64,3 +64,11 @@ def test_the_committed_seeds_are_the_pulled_tables() -> None:
             pulled = subprocess.run(["git", "show", f"e6f7d0a:modules/{folder.name}/spec/{t}"], cwd=REPO,
                                     capture_output=True, check=True).stdout
             assert (folder / "seed" / t).read_bytes() == pulled, f"{folder.name}/seed/{t}"
+
+
+def test_a_new_module_gets_an_empty_seed_with_the_published_modules_headers(tmp_path: Path) -> None:
+    from just_dna_curation.cli import new_module_folder
+    target = new_module_folder(tmp_path, "sleep_test", "Sleep test", "")
+    for name in ("variants.csv", "studies.csv"):
+        published = (REPO / "modules" / "coronary" / "seed" / name).read_bytes().split(b"\r\n")[0]
+        assert (target / "seed" / name).read_bytes() == published + b"\r\n"

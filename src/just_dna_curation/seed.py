@@ -28,3 +28,26 @@ def seed_module(module_dir: Path) -> Path:
     for t in SEED_TABLES:
         shutil.copyfile(module_dir / "spec" / t, seed / t)
     return seed
+
+
+# Fields just-dna-format stamps when it loads a variant line, never authored, so never a column of variants.csv.
+STAMPED_VARIANT_FIELDS = frozenset({"variant_key", "authored_ident", "locus_index", "locus_count"})
+
+
+def authored_headers() -> dict[str, list[str]]:
+    """The authored columns of variants.csv and studies.csv, in just-dna-format 0.9's own field order."""
+    from just_dna_format.spec import StudyRow, VariantRow
+    return {"variants.csv": [f for f in VariantRow.model_fields if f not in STAMPED_VARIANT_FIELDS],
+            "studies.csv": list(StudyRow.model_fields)}
+
+
+def empty_seed(module_dir: Path) -> Path:
+    """A new module's seed: the two tables with their headers and no line, so its every row is curated. Raises
+    SeedExists when `seed/` exists."""
+    seed = module_dir / "seed"
+    if seed.exists():
+        raise SeedExists(f"{seed} exists; a module's seed is copied once and never edited")
+    seed.mkdir(parents=True)
+    for name, header in authored_headers().items():
+        (seed / name).write_text(",".join(header) + "\r\n", encoding="utf-8")
+    return seed

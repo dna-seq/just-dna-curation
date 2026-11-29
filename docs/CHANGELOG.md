@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- `curate new-module` gives a new module an empty seed (just-dna-format 0.9's authored headers, no line), so the
+  export works for a module with no published version: every row of it is curated.
 - RM7: `curate index` writes the joint index of every module's variants (seed, curated, verdict, tier) and every
   article cited (its note, the modules whose rows or seeds cite it), so no variant or paper is taken up twice;
   `--check` says when it is stale. Asked by the person in the channel.
