@@ -10,7 +10,10 @@ Working state of the module seat.
   REQUIREMENTS.md from those READMEs; this seat carries each spec to compiler 0.9 and rehearses it on the test
   instance, coronary first; the evidence columns (quotes, phenotype class, ancestry, sample size; 147 PMIDs) come
   later through curated rows. Questions that need him: `#just-dna-curation > human decisions`, with a default.
-  State: unattended, coronary building.
+  State: unattended; coronary done (d965b15), the other three next.
+- Coronary: re-enriched and compiled strict under 0.9, content signature equal to polygon 2.0.1 (sha256:25be1a25...),
+  so no 2.0.2 published (it would be empty). The plugin's MCP server is not loaded in this session and the pane
+  is a bare terminal (no `/reload-plugins` typer), so a publish waits for a session with the plugin.
 - Coronary build: `enrich-and-compile --strict --frequencies` refused 24 rare alleles gnomAD lacks; rebuilt without
   the frequency pass, keeping 2.0.1's `frequencies.csv`. ClinVar snapshot is stale (local 2026-11-15, current
   2026-11-22); not refreshed, as the cache is shared with longevity-loci's plugin; not a strict matter.
