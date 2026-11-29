@@ -39,7 +39,12 @@ First sweep, 2026-11-30, from mid-2022 (after the anchor Graham 2021):
 
 ## thrombophilia
 
-No sweep yet: waits for `REQUIREMENTS.md`.
+First sweep, 2026-11-30, from 2023 (the anchor Ghouse 2023 and later):
+
+| Date | Query | Sources | Hits | New | Note |
+|---|---|---|---|---|---|
+| 2026-11-30 | ("venous thromboembolism"[Title] OR "venous thrombosis"[Title] OR "pulmonary embolism"[Title]) AND (genome-wide OR GWAS OR "whole-genome" OR exome) AND (loci OR variants), 2023-2026 | PubMed | 69 | 3 | first 20 read; Hasser 2024, Zhang 2023, Seyerle 2023 queued; the rest MR or cancer |
+| 2026-11-30 | ("factor V Leiden" OR "prothrombin G20210A" OR "antithrombin deficiency" OR "protein C deficiency" OR "protein S deficiency") AND (risk OR penetrance) AND (cohort OR biobank OR "population-based"), 2023-2026 | PubMed | 87 | 3 | first 8 read; Ryu 2024, Caiano 2023, Shibeeb 2024 queued |
 
 ## vo2max
 
