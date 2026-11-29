@@ -26,6 +26,11 @@ Working state of the module seat.
 - **Each finalized module version** (Anton, 2026-11-29, 644580205): annotate Anton's and Livia's genomes with it,
   have reviewers read the output report, and ask just-dna-lite's reviser whether the manuscript should mention it.
   Finalized = a version past its test-instance rehearsal, at the point the person is asked about production.
+  How (the lead, 644580482): in just-dna-lite's clone, `uv run pipelines module register-compiled <compiled dir>`
+  (no recompile, the tested digest stays), then `uv run annotate anton -m <name>` and `... livia ...`; reports under
+  its data/output/. An sbatch job on `compute` (--nice=100, 4 CPUs, thread exports, seat comment), never the login
+  node. **Waits for just-dna-lite/lead's answer** (644580485): whether a local `coronary` shadows the catalogue's,
+  and what name it should carry or whether to unregister it after.
 
 ## Modules
 
