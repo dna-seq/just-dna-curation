@@ -43,6 +43,9 @@ Working state of the curator seat.
   extension (food and drink onto lactose_tolerance; Alzheimer's beyond APOE onto the Kunkle 2019 test module; type 2
   diabetes onto diabetes_genetics; injury and tendon onto vo2max), draft its REQUIREMENTS.md from its README, queue
   it after vo2max. The scout is asked to mark which module each idea extends. unattended.
+- Taken from the scout (644542453): vo2max tendon and injury (in vo2max PROGRESS); SERPINA1 in three modules
+  (coronary rs112635299, lipidmetabolism rs17580 = S, thrombophilia rs28929474 = Z): read what each claims when
+  its row comes up, with the scout's papers.
 - Next: coronary rs186696265 (LPA, anchor lead at S), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
