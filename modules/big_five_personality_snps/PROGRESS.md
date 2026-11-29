@@ -9,6 +9,7 @@ The curator's order of work for this module, and why that order.
    GWAS. Title-check the PMID first.
 2. Done (6eb0dfe): draft REQUIREMENTS.md from it: what the module reports, the inclusion rule (its lead-variant table), tiers, what
    becomes of the 330 seed variants (kept where the new GWAS supports them, re-tiered or dropped otherwise).
-3. vocab.yaml, then the rows.
+3. Done (49af91a): vocab.yaml. Next: the rows, the 39 legacy variants that are anchor leads or in a lead's
+   independent set first.
 
 ## Done
