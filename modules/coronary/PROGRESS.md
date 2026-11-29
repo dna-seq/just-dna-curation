@@ -11,6 +11,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
    (PMID 29593013) full texts are the best chance of a per-mutation replication; Shen 2010 replicates calcium only.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
 
+- Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),
+  unreadable in Drive. Look at it as a possible East Asian extension once the seed's rows are read; its coronary
+  calcification report (Kavousi 2023) shares 3 rsIDs with ours.
+
 ## Done
 
 - rs5742904 (APOB R3527Q): kept at S; one study at abstract depth, replication asked of the scout.
