@@ -216,3 +216,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-11-29: "a joint table of already reviewed variants and studies in all modules to avoid
   duplicates", "Each module should have its topic" (in `#just-dna-curation`), and "better not to go all modules
   curation in parallel as it may suck all the credits": one module curated at a time.
+- The person, 2026-11-29, a step after each module version: "As soon as you finalize the model annotate Anton and
+  livia genomes with it, apply reviewers at output report and ask reviser if we need to mention in the manuscript"
+  (the reviser: just-dna-lite/reviser; the genomes: the two whose owners open-sourced them).
