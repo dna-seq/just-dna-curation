@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-29
 
+- RM1 landed: `docs/FORMATS.md`, the row, vocabulary and note formats. Each module declares its tiers, groups,
+  traits, weight scales and significance bounds in `modules/<name>/vocab.yaml`; the row holds what the export needs,
+  legacy weights on the genotypes, nothing read back from the spec tables it overwrites. Nothing enforces it until RM2.
 - RM4 landed: the four modules' `REQUIREMENTS.md`, drafted by the curator from their 2.0 READMEs (db59942). The lead
   keeps the repository's state in one post, `#just-dna-curation > state`, from `docs/seats/LEAD_STATE.md`.
 - D6 corrected on the person's word: every seat, the lead included, runs on the cluster's login node; no separate

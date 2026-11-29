@@ -4,7 +4,7 @@ Four seats are seated: lead, curator, scout and module. All four modules (corona
 
 **Next**
 
-1. Row and note formats (RM1). Owner: lead. It blocks the curator's first row.
+1. Each module's `vocab.yaml`, then the first curated rows, coronary first. Owner: curator. The row format is
+   written (RM1, `docs/FORMATS.md`).
 2. The other three modules carried to compiler 0.9 (RM5). Owner: module.
-3. Checks, fetch and export (RM2, RM3). Owner: lead, after RM1.
-4. The first curated rows, coronary first. Owner: curator, after RM1.
+3. Checks, fetch and export (RM2, RM3). Owner: lead.

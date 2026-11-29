@@ -11,22 +11,15 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with its
 Each spec carried to compiler 0.9, enriched again (CLAUDE.md §8), compiled strict and rehearsed on the test
 instance. The evidence columns (quotes, phenotype class, ancestry, sample size) come later, through curated rows.
 
-## RM1 — Row and note formats
-
-**State:** building (lead) · **Owner:** lead
-
-`docs/FORMATS.md`, generalised from longevity-loci's: the axes a row carries come from its module's
-`REQUIREMENTS.md`, the citation and verdict structure is shared. Blocks the curator's first row.
-
 ## RM2 — Checks and fetch
 
-**State:** after RM1 · **Owner:** lead
+**State:** unattended · **Owner:** lead
 
 `curate check rows|quotes`, `curate fetch PMID` into `$CURATION_CACHE`, brought over from longevity-loci's `loci`
-and made module-aware.
+and made module-aware: every rule read from the module's `vocab.yaml` (`docs/FORMATS.md`).
 
 ## RM3 — Export
 
-**State:** after RM1 · **Owner:** lead
+**State:** unattended · **Owner:** lead
 
 A module's rows into its `spec/` tables, with the module seat.
