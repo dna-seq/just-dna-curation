@@ -1,0 +1,511 @@
+"""RM3: a module's curated rows and its frozen seed projected onto its `spec/variants.csv` and `spec/studies.csv`.
+docs/FORMATS.md ("The export") is its prose. Ported in spirit from longevity-loci's `loci export` (read, never
+imported), with one change of shape: here the rows replace part of a seed that keeps the rest, so the seed's header,
+column order, line order and CSV dialect are kept, and an export with no rows gives the seed back byte for byte.
+
+The export reads `seed/`, `rows/`, `vocab.yaml` and `corpus/`, never the tables it writes. It refuses a module whose
+`curate check rows` fails; every line it writes is parsed by just-dna-format 0.9's own `VariantRow` / `StudyRow`
+through the compiler's own CSV loader before anything is written. What the format has no place for is reported by
+reason with a count (`Gap`), never dropped silently; what curation changed in a weight is reported per genotype."""
+
+from __future__ import annotations
+
+import csv
+import io
+import math
+import re
+import tempfile
+from collections import Counter, defaultdict
+from dataclasses import dataclass, field
+from enum import StrEnum
+from pathlib import Path
+
+import yaml
+from just_dna_compiler.compiler.load import load_csv_rows
+from just_dna_format.spec import StudyRow, VariantRow
+
+from just_dna_curation.check import (
+    FAILING, INPUT_MISSING, Note, Vocab, _front_matter, _load_row, _number, _row_scale, check_rows, load_corpus,
+    load_vocab,
+)
+from just_dna_curation.seed import SEED_TABLES
+
+# The variants' curator cell on a curated line: this repository's curator seat, which wrote the row. A study's own
+# `curator` (who located its quote) goes on its studies.csv line.
+CURATOR = "just-dna-curation curator seat"
+COMPUTES = ("neg_log_or", "neg_beta", "beta_over")
+FLAG_SEP = "|"  # the seed's: tier:A|also_in:lipidmetabolism
+MULTI_SEP = ";"  # a list cell (ancestry), which 0.9 splits on , ; or |
+LINE_END = "\r\n"  # the seed's dialect: csv's minimal quoting, CRLF
+POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
+
+
+class Gap(StrEnum):
+    """What the export could not write as the row holds it, by reason; counted, never a failure."""
+
+    STUDY_CI = "study ci: no 0.9 column (the interval stays in the row)"
+    STUDY_ROLE = "study role: no 0.9 column (anchor, replication, null, other stay in the row)"
+    STUDY_INDEPENDENT = "study independent_of_anchor: no 0.9 column"
+    QUOTE_ABSENT = "study quote_absent: provenance_quote left empty"
+    EFFECT_UNIT = "effect.effect_unit: no variants.csv column (each study's own effect_unit is written)"
+    EFFECT_MODEL = "effect.effect_model: no 0.9 column"
+    ORIENTED_FROM = "effect.oriented_from: no 0.9 column"
+    EFFECT_DIRECTION = "effect.direction: carried by effect_allele; direction per genotype is its state (the seed's convention)"
+    CLINVAR = "clinvar entry: no 0.9 column for accession, classification, stars, snapshot"
+    NEGATIVE_TEXT = "negatives entry without text: not written"
+    NO_PRIORITY = "priority empty: the seed has no single priority for this tier"
+    NO_ALLELE = "effect allele in no genotype of the row: every computed weight is 0"
+    SEED_DIRECTION = "seed lines whose direction is not their state (the export writes the state)"
+    ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
+
+
+@dataclass
+class WeightChange:
+    rsid: str
+    verdict: str
+    genotype: str
+    seed: str  # "" where the seed has no line for the genotype
+    new: str  # "" where the row has no genotype the seed has
+
+
+@dataclass
+class Export:
+    module: str
+    variants: str = ""
+    studies: str = ""
+    counts: Counter[str] = field(default_factory=Counter)
+    gaps: Counter[tuple[Gap, str]] = field(default_factory=Counter)
+    changes: list[WeightChange] = field(default_factory=list)
+
+    def gap(self, reason: Gap, detail: str = "") -> None:
+        self.gaps[(reason, detail)] += 1
+
+    def by_reason(self) -> list[tuple[Gap, int, list[str]]]:
+        """Each reason once, with its count and its details sorted."""
+        totals: Counter[Gap] = Counter()
+        details: dict[Gap, set[str]] = defaultdict(set)
+        for (reason, detail), n in self.gaps.items():
+            totals[reason] += n
+            if detail:
+                details[reason].add(detail)
+        order = list(Gap)
+        return [(r, totals[r], sorted(details[r])) for r in sorted(totals, key=order.index)]
+
+
+class InputMissing(Exception):
+    """Exit 2: the module, its seed, or a vocabulary its rows need is not there, or a scale cannot be computed."""
+
+
+class Refused(Exception):
+    """Exit 1: the rows fail their check, or a line the format refuses; nothing written."""
+
+    def __init__(self, lines: list[str]) -> None:
+        super().__init__("; ".join(lines))
+        self.lines = lines
+
+
+def cell(v: object) -> str:
+    """One CSV cell as the seed writes it: empty for None, an integral float without `.0`, -0 as 0."""
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, float):
+        if v == 0:
+            return "0"
+        return str(int(v)) if v.is_integer() and abs(v) < 1e15 else repr(v)
+    if isinstance(v, (list, tuple)):
+        return MULTI_SEP.join(cell(x) for x in v)
+    return str(v)
+
+
+def rsid_key(rsid: str) -> tuple[int, str]:
+    return (int(rsid[2:]) if rsid.startswith("rs") and rsid[2:].isdigit() else -1, rsid)
+
+
+def read_table(path: Path) -> tuple[list[str], list[list[str]]]:
+    with open(path, encoding="utf-8", newline="") as f:
+        lines = list(csv.reader(f))
+    if not lines:
+        raise InputMissing(f"{path} is empty: no header")
+    return lines[0], lines[1:]
+
+
+def render(header: list[str], lines: list[list[str]]) -> str:
+    buf = io.StringIO(newline="")
+    w = csv.writer(buf, lineterminator=LINE_END)
+    w.writerow(header)
+    w.writerows(lines)
+    return buf.getvalue()
+
+
+def _tokens(flags: str) -> list[str]:
+    return [t for t in flags.split(FLAG_SEP) if t]
+
+
+def _tier(flags: str) -> str | None:
+    return next((t[5:] for t in _tokens(flags) if t.startswith("tier:")), None)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Weights
+
+def check_scales(vocab: Vocab) -> list[str]:
+    """Each scale with a formula and no usable `compute`, named; a legacy scale (formula null) needs none."""
+    bad = []
+    for name, s in sorted(vocab.scales.items()):
+        if s.get("formula") is None:
+            continue
+        c = s.get("compute")
+        if c is None:
+            bad.append(f"weight scale {name}: a formula and no compute (one of neg_log_or, neg_beta, beta_over: K)")
+        elif isinstance(c, dict) and set(c) == {"beta_over"}:
+            k = _number(c["beta_over"])
+            if k is None or k == 0:
+                bad.append(f"weight scale {name}: beta_over takes a non-zero number, not {c['beta_over']!r}")
+        elif c not in ("neg_log_or", "neg_beta"):
+            bad.append(f"weight scale {name}: compute {c!r} is not one of neg_log_or, neg_beta, beta_over: K")
+        cap = s.get("cap")
+        if cap is not None and not (isinstance(cap, list) and len(cap) == 2 and all(_number(x) is not None for x in cap)
+                                    and _number(cap[0]) <= _number(cap[1])):
+            bad.append(f"weight scale {name}: cap {cap!r} is not [lo, hi]")
+        r = s.get("rounding")
+        if r is not None and (isinstance(r, bool) or not isinstance(r, int) or r < 0):
+            bad.append(f"weight scale {name}: rounding {r!r} is not a number of decimal places")
+    return bad
+
+
+def per_copy(scale: dict, size: float, measure: str) -> float:
+    """The weight of one copy of the effect allele by the scale's `compute`; ValueError when the effect's measure is
+    not the one the compute reads."""
+    c = scale["compute"]
+    if c == "neg_log_or":
+        if measure not in ("OR", "HR"):
+            raise ValueError(f"neg_log_or reads an OR or HR, not a {measure}")
+        return -math.log(size)
+    if measure != "beta":
+        raise ValueError(f"{c if isinstance(c, str) else 'beta_over'} reads a beta, not an {measure}")
+    if c == "neg_beta":
+        return -size
+    return size / _number(c["beta_over"])
+
+
+def genotype_weight(scale: dict, w: float, copies: int) -> float:
+    value = copies * w
+    cap = scale.get("cap")
+    if cap is not None:
+        value = min(max(value, _number(cap[0])), _number(cap[1]))
+    if scale.get("rounding") is not None:
+        value = round(value, scale["rounding"])
+    return value
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The seed's conventions
+
+def priority_convention(seed_lines: list[dict[str, str]]) -> dict[str, set[str]]:
+    """Each tier the seed writes, with the priorities its lines carry: one is a convention, several are not."""
+    seen: dict[str, set[str]] = defaultdict(set)
+    for line in seed_lines:
+        tier = _tier(line.get("flags", ""))
+        if tier is not None:
+            seen[tier].add(line.get("priority", ""))
+    return seen
+
+
+def holders(root: Path, module: str) -> tuple[dict[str, set[str]], set[str]]:
+    """For each rsid, the other modules of this repository that hold it (in their seed and not dropped by a row, or
+    in a row not dropped); and the names of this repository's modules."""
+    held: dict[str, set[str]] = defaultdict(set)
+    names = set()
+    for d in sorted(p for p in (root / "modules").iterdir() if p.is_dir()):
+        names.add(d.name)
+        if d.name == module:
+            continue
+        rsids: set[str] = set()
+        if (d / "seed" / "variants.csv").is_file():
+            header, lines = read_table(d / "seed" / "variants.csv")
+            if "rsid" in header:
+                i = header.index("rsid")
+                rsids = {x[i] for x in lines if len(x) > i and x[i]}
+        for path in sorted((d / "rows").glob("*.yaml")):
+            row = _load_row(path)
+            if isinstance(row, dict) and isinstance(row.get("rsid"), str):
+                (rsids.discard if row.get("verdict") == "dropped" else rsids.add)(row["rsid"])
+        for r in rsids:
+            held[r].add(d.name)
+    return held, names
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# A row's lines
+
+@dataclass
+class _Context:
+    module: str
+    vocab: Vocab
+    groups: dict[str, dict]  # group name -> its method and category, from vocab.yaml
+    trait_ids: dict[str | None, str]  # trait name (None for a one-trait module) -> its id
+    notes: dict[str, Note]
+    heads: dict[str, dict]
+    priorities: dict[str, set[str]]
+    held: dict[str, set[str]]
+    names: set[str]
+    out: Export
+
+
+def _also_in(rsid: str, seed_flags: list[str], ctx: _Context) -> list[str]:
+    """This repository's modules that hold the rsid now, and the seed's also_in tokens for modules outside it (their
+    rows are not here to ask), sorted."""
+    mods = set(ctx.held.get(rsid, set()))
+    for flags in seed_flags:
+        for t in _tokens(flags):
+            if t.startswith("also_in:") and (m := t[8:]) not in ctx.names and m not in mods:
+                mods.add(m)
+                ctx.out.gap(Gap.ALSO_IN_SEED, m)
+    return [f"also_in:{m}" for m in sorted(mods)]
+
+
+def _anchor(row: dict, trait: str | None) -> dict | None:
+    return next((s for s in row.get("studies") or [] if s.get("role") == "anchor" and s.get("trait") == trait), None)
+
+
+def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _Context) -> list[dict[str, str]]:
+    """The row's genotypes as variants.csv lines (column -> cell), sorted by genotype."""
+    out, vocab = ctx.out, ctx.vocab
+    rsid = row.get("rsid") or ""
+    locus = {k: (seed_for[0].get(k, "") if seed_for else "") for k in ("chrom", "start", "ref", "alts")}
+    if not rsid and (m := POSITION.match(path.stem)):
+        locus = {"chrom": m["chrom"], "start": m["start"], "ref": m["ref"], "alts": m["alt"]}
+    tier = row["tier"]["value"]
+    group = ctx.groups[row["group"]]
+    trait = row.get("trait")
+    scale_name = _row_scale(row, vocab)
+    scale = vocab.scales[scale_name]
+    effect = row.get("effect") or {}
+    neutral = tier in vocab.neutral_tiers
+    legacy = vocab.legacy(scale_name)
+    w = None
+    allele = effect.get("effect_allele")
+    if not (neutral or legacy):
+        try:
+            w = per_copy(scale, float(effect["effect_size"]), effect["effect_measure"])
+        except ValueError as e:
+            raise Refused([f"{ctx.module} {rsid or path.stem}: weight scale {scale_name}: {e}"]) from e
+        if not any(allele in g["genotype"].split("/") for g in row["genotypes"]):
+            out.gap(Gap.NO_ALLELE, rsid)
+    for key, reason in (("effect_unit", Gap.EFFECT_UNIT), ("effect_model", Gap.EFFECT_MODEL),
+                        ("oriented_from", Gap.ORIENTED_FROM), ("direction", Gap.EFFECT_DIRECTION)):
+        if effect.get(key) is not None:
+            out.gap(reason, "" if key in ("effect_unit", "oriented_from") else str(effect[key]))
+    if row.get("clinvar") is not None:
+        out.gap(Gap.CLINVAR)
+    negatives = []
+    raw_neg = row.get("negatives")
+    for n in raw_neg if isinstance(raw_neg, list) else [raw_neg] if raw_neg else []:
+        text = n.get("text") if isinstance(n, dict) else None
+        if isinstance(text, str) and text.strip():
+            negatives.append(" ".join(text.split()))
+        else:
+            out.gap(Gap.NEGATIVE_TEXT, rsid)
+    priorities = ctx.priorities.get(tier, set())
+    priority = next(iter(priorities)) if len(priorities) == 1 else ""
+    if not priority:
+        out.gap(Gap.NO_PRIORITY, f"tier {tier}: " + (", ".join(sorted(priorities)) if priorities else "none in the seed"))
+    flags = [f"tier:{tier}"]
+    for f in row.get("flags") or []:
+        token = (f.get("token") if isinstance(f, dict) else f).strip()
+        if token not in flags:
+            flags.append(token)
+    flags += [t for t in _also_in(rsid, [s.get("flags", "") for s in seed_for], ctx) if t not in flags]
+    anchor = _anchor(row, trait)
+    shared = {
+        "rsid": rsid, **locus, "negatives": " ".join(negatives) or None, "priority": priority,
+        "gene": row["gene"], "category": group.get("category") or None, "curator": CURATOR,
+        "method": group.get("method") or None,
+        "stat_significance": (anchor or {}).get("stat_significance") or "unknown",
+        "effect_size": _number(effect.get("effect_size")), "effect_measure": effect.get("effect_measure"),
+        "effect_allele": allele, "flags": FLAG_SEP.join(flags), "trait_efo_id": ctx.trait_ids[trait],
+    }
+    lines = []
+    for g in row["genotypes"]:
+        if neutral:
+            weight: float = 0.0
+        elif legacy:
+            weight = float(_number(g["weight"]))
+        else:
+            weight = genotype_weight(scale, w, g["genotype"].split("/").count(allele))
+        values = {**shared, "genotype": g["genotype"], "weight": weight, "state": g["state"],
+                  "direction": g["state"], "phenotype": g["phenotype"], "conclusion": " ".join(str(g["conclusion"]).split())}
+        lines.append({k: cell(v) for k, v in values.items()})
+    return sorted(lines, key=lambda x: x["genotype"])
+
+
+def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, str]]:
+    """The row's studies as studies.csv lines, sorted by pmid, then every cell in the header's order."""
+    out = ctx.out
+    lines = []
+    for s in row.get("studies") or []:
+        head = ctx.heads[s["note"]]
+        pmid = head.get("pmid")
+        quote = None
+        if s.get("quote") is not None:
+            quote = ctx.notes[s["note"]].quotes[s["quote"]].text
+        else:
+            out.gap(Gap.QUOTE_ABSENT, str(s.get("quote_absent")))
+        for key, reason in (("ci", Gap.STUDY_CI), ("role", Gap.STUDY_ROLE),
+                            ("independent_of_anchor", Gap.STUDY_INDEPENDENT)):
+            if s.get(key) is not None:
+                out.gap(reason, str(s[key]) if key != "ci" else "")
+        values = {
+            "rsid": row.get("rsid") or "", "pmid": str(pmid) if pmid else "NONE",
+            "doi": None if pmid else head.get("doi"), "population": s.get("population"),
+            "p_value": s.get("p_value"), "study_design": s.get("study_design"),
+            "stat_significance": s.get("stat_significance"), "effect_size": _number(s.get("effect_size")),
+            "effect_measure": s.get("effect_measure"), "effect_allele": s.get("effect_allele"),
+            "trait_efo_id": ctx.trait_ids[s.get("trait")], "statistical_test": s.get("statistical_test"),
+            "provenance_quote": quote, "curator": s.get("curator"), "p_value_num": _number(s.get("p_value_num")),
+            "sample_size": s.get("sample_size"), "sample_unit": s.get("sample_unit"), "n_cases": s.get("n_cases"),
+            "ancestry": s.get("ancestry"), "proxy_rsid": s.get("proxy_rsid"), "effect_unit": s.get("effect_unit"),
+        }
+        lines.append({k: cell(v) for k, v in values.items()})
+    return sorted(lines, key=lambda x: (x["pmid"], tuple(x.get(c, "") for c in header)))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# The module
+
+def _as_line(values: dict[str, str], header: list[str], table: str) -> list[str]:
+    missing = sorted(k for k, v in values.items() if v and k not in header)
+    if missing:
+        raise Refused([f"{table}: the seed's header has no column {', '.join(missing)}"])
+    return [values.get(c, "") for c in header]
+
+
+def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
+    """Every line through the compiler's own CSV loader and 0.9's VariantRow / StudyRow; the refusals verbatim."""
+    with tempfile.TemporaryDirectory() as tmp:
+        errors = []
+        for name, text, model in (("variants.csv", variants, VariantRow), ("studies.csv", studies, StudyRow)):
+            p = Path(tmp) / name
+            p.write_text(text, encoding="utf-8", newline="")
+            _, errs, _ = load_csv_rows(p, model, name, genome_build)
+            errors += errs
+    return errors
+
+
+def export_module(root: Path, module: str) -> Export:
+    """The projection, in memory and validated. InputMissing (exit 2), Refused (exit 1)."""
+    folder = root / "modules" / module
+    if not folder.is_dir():
+        raise InputMissing(f"no module folder: {folder}")
+    missing = [t for t in SEED_TABLES if not (folder / "seed" / t).is_file()]
+    if missing:
+        raise InputMissing(f"{folder / 'seed'} lacks {', '.join(missing)}: run `curate seed {module}` first")
+    out = Export(module)
+    v_header, v_seed = read_table(folder / "seed" / "variants.csv")
+    s_header, s_seed = read_table(folder / "seed" / "studies.csv")
+    for h, t in ((v_header, "variants.csv"), (s_header, "studies.csv")):
+        if "rsid" not in h:
+            raise InputMissing(f"seed/{t} has no rsid column")
+    v_dicts = [dict(zip(v_header, x)) for x in v_seed]
+    for d in v_dicts:
+        if d.get("direction", "") != d.get("state", ""):
+            out.gap(Gap.SEED_DIRECTION)
+
+    row_paths = sorted((folder / "rows").glob("*.yaml"))
+    rows: dict[str, tuple[Path, dict]] = {}
+    ctx = None
+    if row_paths:
+        findings = [f for f in check_rows(root, [module]) if f.module == module]
+        if any(f.kind in INPUT_MISSING for f in findings):
+            raise InputMissing("; ".join(f"{f.kind.value} {f.path}: {f.detail}" for f in findings if f.kind in INPUT_MISSING))
+        failing = [f for f in findings if f.kind in FAILING]
+        if failing:
+            raise Refused([f"`curate check rows {module}` fails: {f.kind.value} {f.path.name} {f.where} {f.detail}".rstrip()
+                           for f in failing])
+        vocab, _ = load_vocab(folder / "vocab.yaml", module)
+        assert vocab is not None  # the check above refuses a vocabulary that cannot be used
+        bad = check_scales(vocab)
+        if bad:
+            raise InputMissing("; ".join(bad))
+        raw = yaml.safe_load((folder / "vocab.yaml").read_text(encoding="utf-8"))
+        trait_ids = ({t: str(i) for t, i in raw["traits"].items()} if "traits" in raw
+                     else {None: str(raw["trait_efo_id"])})
+        notes, _ = load_corpus(root / "corpus")
+        heads = {k: _front_matter(n.path.read_text(encoding="utf-8"))[0] for k, n in notes.items()}
+        held, names = holders(root, module)
+        groups = raw["groups"] if isinstance(raw.get("groups"), dict) else {
+            (g if isinstance(g, str) else g["name"]): ({} if isinstance(g, str) else g) for g in raw.get("groups") or []}
+        ctx = _Context(module, vocab, {k: v or {} for k, v in groups.items()}, trait_ids, notes, heads, priority_convention(v_dicts), held, names, out)
+        for path in row_paths:
+            row = _load_row(path)
+            assert isinstance(row, dict)  # the check refuses a row that does not parse
+            rows[row.get("rsid") or path.stem] = (path, row)
+
+    seed_by_rsid: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for d in v_dicts:
+        seed_by_rsid[d["rsid"]].append(d)
+    built_v: dict[str, list[list[str]]] = {}
+    built_s: dict[str, list[list[str]]] = {}
+    for key, (path, row) in rows.items():
+        if row["verdict"] == "dropped":
+            out.counts["dropped"] += 1
+            continue
+        out.counts["re-tiered" if row["verdict"] == "re-tiered" else "kept"] += 1
+        new = variant_lines(row, path, seed_by_rsid.get(key, []), ctx)
+        built_v[key] = [_as_line(x, v_header, "variants.csv") for x in new]
+        built_s[key] = [_as_line(x, s_header, "studies.csv") for x in study_lines(row, ctx, s_header)]
+        seed_w = {d["genotype"]: d.get("weight", "") for d in seed_by_rsid.get(key, [])}
+        new_w = {x["genotype"]: x["weight"] for x in new}
+        if seed_w:
+            for g in sorted(set(seed_w) | set(new_w)):
+                a, b = seed_w.get(g, ""), new_w.get(g, "")
+                if (a == "" or b == "") and a != b or a and b and float(a) != float(b):
+                    out.changes.append(WeightChange(key, row["verdict"], g, a, b))
+
+    # variants: the seed's order, a curated rsid's lines in place of its seed lines, new rsids after, sorted
+    v_lines: list[list[str]] = []
+    placed: set[str] = set()
+    ri = v_header.index("rsid")
+    for line in v_seed:
+        r = line[ri]
+        if r not in rows:
+            v_lines.append(line)
+            out.counts["seed lines kept"] += 1
+        elif r not in placed:
+            placed.add(r)
+            v_lines += built_v.get(r, [])
+    for r in sorted(set(built_v) - placed, key=rsid_key):
+        v_lines += built_v[r]
+        out.counts["added"] += 1
+    # studies: the same, a curated rsid's studies at the place of its first seed study
+    s_lines: list[list[str]] = []
+    placed_s: set[str] = set()
+    si = s_header.index("rsid")
+    for line in s_seed:
+        r = line[si]
+        if r not in rows:
+            s_lines.append(line)
+        elif r not in placed_s:
+            placed_s.add(r)
+            s_lines += built_s.get(r, [])
+    for r in sorted(set(built_s) - placed_s, key=rsid_key):
+        s_lines += built_s[r]
+
+    out.variants, out.studies = render(v_header, v_lines), render(s_header, s_lines)
+    out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
+    spec_yaml = folder / "spec" / "module_spec.yaml"
+    build = "GRCh38"
+    if spec_yaml.is_file():
+        build = (yaml.safe_load(spec_yaml.read_text(encoding="utf-8")) or {}).get("genome_build") or build
+    errors = _validate(out.variants, out.studies, build)
+    if errors:
+        raise Refused([f"just-dna-format 0.9 refuses {e}" for e in errors])
+    return out
+
+
+def write(result: Export, out_dir: Path) -> None:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "variants.csv").write_text(result.variants, encoding="utf-8", newline="")
+    (out_dir / "studies.csv").write_text(result.studies, encoding="utf-8", newline="")

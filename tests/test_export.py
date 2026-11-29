@@ -1,0 +1,304 @@
+"""`curate export` on the repository's real data: coronary's rows, vocabulary, seed and the corpus notes they cite
+(and the other modules' seeds, which also_in reads), copied into a temporary tree and mutated per test. Expected
+values are computed from the copied fixture at run time, never typed in."""
+
+from __future__ import annotations
+
+import csv
+import io
+import math
+import shutil
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from just_dna_curation.cli import app
+from just_dna_curation.export import CURATOR, Gap, InputMissing, Refused, export_module, rsid_key
+
+REPO = Path(__file__).resolve().parent.parent
+MODULE = "coronary"
+FDB = "rs5742904"  # APOB R3527Q: carrier OR 7.0, capped scale
+APOC3 = "rs76353203"  # APOC3 R19X: carrier OR 0.6, also in lipidmetabolism's seed
+
+
+@pytest.fixture()
+def tree(tmp_path: Path) -> Path:
+    for d in sorted((REPO / "modules").iterdir()):
+        if (d / "seed").is_dir():
+            shutil.copytree(d / "seed", tmp_path / "modules" / d.name / "seed")
+    m = tmp_path / "modules" / MODULE
+    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
+    shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", m / "vocab.yaml")
+    (m / "spec").mkdir()
+    shutil.copy(REPO / "modules" / MODULE / "spec" / "module_spec.yaml", m / "spec" / "module_spec.yaml")
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    return tmp_path
+
+
+def folder(tree: Path) -> Path:
+    return tree / "modules" / MODULE
+
+
+def read_yaml(path: Path) -> dict:
+    return yaml.safe_load(path.read_text())
+
+
+def write_yaml(path: Path, data: dict) -> None:
+    path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+
+
+def mutate(tree: Path, change, rsid: str = FDB) -> None:
+    path = folder(tree) / "rows" / f"{rsid}.yaml"
+    data = read_yaml(path)
+    change(data)
+    write_yaml(path, data)
+
+
+def mutate_vocab(tree: Path, change) -> None:
+    path = folder(tree) / "vocab.yaml"
+    data = read_yaml(path)
+    change(data)
+    write_yaml(path, data)
+
+
+def table(text: str) -> list[dict[str, str]]:
+    return list(csv.DictReader(io.StringIO(text, newline="")))
+
+
+def seed(tree: Path, name: str = "variants.csv") -> list[dict[str, str]]:
+    return table((folder(tree) / "seed" / name).read_text(newline=""))
+
+
+def lines_of(rows: list[dict[str, str]], rsid: str) -> dict[str, dict[str, str]]:
+    return {r["genotype"]: r for r in rows if r["rsid"] == rsid}
+
+
+def run(tree: Path, out: Path):
+    return CliRunner().invoke(app, ["export", MODULE, "--root", str(tree), "--out", str(out)])
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Round trips and order
+
+def test_no_rows_gives_the_seed_back_byte_for_byte(tree: Path) -> None:
+    shutil.rmtree(folder(tree) / "rows")
+    result = export_module(tree, MODULE)
+    assert result.variants.encode() == (folder(tree) / "seed" / "variants.csv").read_bytes()
+    assert result.studies.encode() == (folder(tree) / "seed" / "studies.csv").read_bytes()
+
+
+def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
+    a, b = tmp_path / "a", tmp_path / "b"
+    assert run(tree, a).exit_code == 0 and run(tree, b).exit_code == 0
+    for name in ("variants.csv", "studies.csv"):
+        assert (a / name).read_bytes() == (b / name).read_bytes()
+
+
+def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
+    result = export_module(tree, MODULE)
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    out, before = table(result.variants), seed(tree)
+    assert [r for r in out if r["rsid"] not in curated] == [r for r in before if r["rsid"] not in curated]
+    # each curated rsid's block stands where its seed block stood
+    first = lambda rows, r: next(i for i, x in enumerate(rows) if x["rsid"] == r)  # noqa: E731
+    for r in curated:
+        assert first(out, r) == first(before, r)
+    for r in curated:
+        genotypes = [x["genotype"] for x in out if x["rsid"] == r]
+        assert genotypes == sorted(genotypes)
+    s_out, s_before = table(result.studies), seed(tree, "studies.csv")
+    assert [r for r in s_out if r["rsid"] not in curated] == [r for r in s_before if r["rsid"] not in curated]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Weights
+
+def test_computed_weights_follow_the_vocabulary_and_match_the_seed(tree: Path) -> None:
+    row = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
+    scale = read_yaml(folder(tree) / "vocab.yaml")["weight_scales"][row["effect"]["weight_scale"]]
+    lo, hi = scale["cap"]
+    w = -math.log(row["effect"]["effect_size"])
+    allele = row["effect"]["effect_allele"]
+    out = lines_of(table(export_module(tree, MODULE).variants), FDB)
+    for g in row["genotypes"]:
+        want = round(min(max(g["genotype"].split("/").count(allele) * w, lo), hi), scale["rounding"])
+        assert float(out[g["genotype"]]["weight"]) == want
+    assert float(out["C/T"]["weight"]) == round(-math.log(7.0), 3) == -1.946
+    assert float(out["T/T"]["weight"]) == lo == -3  # 2 * -1.946 capped
+    seeded = lines_of(seed(tree), FDB)
+    assert {g: float(r["weight"]) for g, r in out.items()} == {g: float(r["weight"]) for g, r in seeded.items()}
+
+
+def test_a_changed_effect_is_reported_against_the_seed(tree: Path) -> None:
+    mutate(tree, lambda d: d["effect"].update(effect_size=1.5))
+    result = export_module(tree, MODULE)
+    seeded = lines_of(seed(tree), FDB)
+    want = {("C/T", seeded["C/T"]["weight"], "-0.405"), ("T/T", seeded["T/T"]["weight"], "-0.811")}
+    assert {(c.genotype, c.seed, c.new) for c in result.changes if c.rsid == FDB} == want
+    assert all(c.rsid == FDB for c in result.changes)
+
+
+def test_neg_beta_and_beta_over(tree: Path) -> None:
+    def to_beta(d: dict) -> None:
+        d["effect"].update(effect_size=0.2, effect_measure="beta", effect_unit="SD per allele", weight_scale="beta_scale")
+    mutate(tree, to_beta)
+    for compute, per in (("neg_beta", -0.2), ({"beta_over": 6.9}, 0.2 / 6.9)):
+        mutate_vocab(tree, lambda v: v["weight_scales"].update(beta_scale={
+            "formula": "test", "compute": compute, "rounding": 3, "groups": ["rare_functional"]}))
+        out = lines_of(table(export_module(tree, MODULE).variants), FDB)
+        assert [float(out[g]["weight"]) for g in ("C/C", "C/T", "T/T")] == [0, round(per, 3), round(2 * per, 3)]
+
+
+def test_a_measure_the_compute_does_not_read_is_refused(tree: Path) -> None:
+    mutate(tree, lambda d: d["effect"].update(effect_measure="beta", effect_unit="SD per allele"))
+    with pytest.raises(Refused, match="neg_log_or reads an OR or HR"):
+        export_module(tree, MODULE)
+
+
+def test_legacy_rows_keep_their_written_weights(tree: Path) -> None:
+    weights = [-0.7, 0.0, 0.35]
+
+    def to_legacy(d: dict) -> None:
+        d["group"] = "legacy"
+        del d["effect"]
+        for g, w in zip(d["genotypes"], weights):
+            g["weight"] = w
+    mutate(tree, to_legacy)
+    out = lines_of(table(export_module(tree, MODULE).variants), FDB)
+    row = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
+    assert {g["genotype"]: float(g["weight"]) for g in row["genotypes"]} == {g: float(r["weight"]) for g, r in out.items()}
+    groups = read_yaml(folder(tree) / "vocab.yaml")["groups"]
+    assert {r["method"] for r in out.values()} == {groups["legacy"]["method"]}
+    assert {r["effect_size"] for r in out.values()} == {""}
+
+
+def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tmp_path: Path) -> None:
+    mutate_vocab(tree, lambda v: v["weight_scales"]["log_odds"].pop("compute"))
+    result = run(tree, tmp_path / "out")
+    assert result.exit_code == 2 and "log_odds" in result.output
+    assert not (tmp_path / "out").exists()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Verdicts and new rows
+
+def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
+    mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
+    result = export_module(tree, MODULE)
+    assert FDB not in {r["rsid"] for r in table(result.variants)}
+    assert FDB not in {r["rsid"] for r in table(result.studies)}
+    assert [r for r in table(result.variants)] == [r for r in table(export_module(tree, MODULE).variants)]
+    others = [r for r in seed(tree) if r["rsid"] not in {FDB, APOC3}]
+    assert [r for r in table(result.variants) if r["rsid"] not in {FDB, APOC3}] == others
+
+
+def test_a_row_not_in_the_seed_is_added_after_the_seed(tree: Path) -> None:
+    seeded = {r["rsid"] for r in seed(tree)}
+    new = next(f"rs{n}" for n in range(1, 10**6) if f"rs{n}" not in seeded)
+    data = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
+    data["rsid"] = new
+    write_yaml(folder(tree) / "rows" / f"{new}.yaml", data)
+    out = table(export_module(tree, MODULE).variants)
+    tail = out[len(out) - len(data["genotypes"]):]
+    assert {r["rsid"] for r in tail} == {new}
+    assert all(r["chrom"] == r["start"] == "" for r in tail)
+    assert new in {r["rsid"] for r in table(export_module(tree, MODULE).studies)}
+    assert rsid_key(new)[0] == int(new[2:])
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Cells
+
+def test_variant_cells_come_from_the_row_vocab_and_the_seed_conventions(tree: Path) -> None:
+    row = read_yaml(folder(tree) / "rows" / f"{APOC3}.yaml")
+    vocab = read_yaml(folder(tree) / "vocab.yaml")
+    before = seed(tree)
+    priority = {r["priority"] for r in before if r["flags"].split("|")[0] == f"tier:{row['tier']['value']}"}
+    anchor = next(s for s in row["studies"] if s["role"] == "anchor")
+    out = lines_of(table(export_module(tree, MODULE).variants), APOC3)
+    assert set(out) == {g["genotype"] for g in row["genotypes"]}
+    for g in row["genotypes"]:
+        r = out[g["genotype"]]
+        assert r["state"] == r["direction"] == g["state"]
+        assert r["conclusion"] == " ".join(g["conclusion"].split()) and r["phenotype"] == g["phenotype"]
+        assert (r["priority"],) == tuple(priority)
+        assert r["method"] == vocab["groups"][row["group"]]["method"]
+        assert r["trait_efo_id"] == vocab["trait_efo_id"] and r["curator"] == CURATOR
+        assert r["stat_significance"] == anchor["stat_significance"]
+        assert r["effect_allele"] == row["effect"]["effect_allele"]
+        assert float(r["effect_size"]) == row["effect"]["effect_size"]
+        # lipidmetabolism's seed holds the rsid, so the flag says so
+        assert r["flags"].split("|") == [f"tier:{row['tier']['value']}", "also_in:lipidmetabolism"]
+
+
+def test_also_in_follows_the_other_module_dropping_the_rsid(tree: Path) -> None:
+    lipid = tree / "modules" / "lipidmetabolism" / "rows"
+    lipid.mkdir(parents=True)
+    data = read_yaml(folder(tree) / "rows" / f"{APOC3}.yaml")
+    data.update(verdict="dropped", verdict_reason="test")
+    write_yaml(lipid / f"{APOC3}.yaml", data)
+    out = lines_of(table(export_module(tree, MODULE).variants), APOC3)
+    assert all("also_in" not in r["flags"] for r in out.values())
+
+
+def test_study_cells_carry_the_note_and_its_quote(tree: Path) -> None:
+    from just_dna_curation.check import load_note
+
+    row = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
+    result = export_module(tree, MODULE)
+    studies = [r for r in table(result.studies) if r["rsid"] == FDB]
+    assert len(studies) == len(row["studies"])
+    for s, r in zip(row["studies"], studies):
+        note = load_note(tree / "corpus" / f"{s['note']}.md")
+        assert r["provenance_quote"] == note.quotes[s["quote"]].text
+        assert r["pmid"] == s["note"].removeprefix("pmid-")
+        assert r["ancestry"].split(";") == s["ancestry"]
+        assert int(r["sample_size"]) == s["sample_size"] and r["curator"] == s["curator"]
+    assert result.by_reason()[0][0] is Gap.STUDY_CI  # the interval has no column: reported, not dropped silently
+
+
+def test_a_tier_the_seed_never_prioritised_is_reported_and_left_empty(tree: Path) -> None:
+    mutate_vocab(tree, lambda v: v["tiers"].append({"name": "E", "holds": "test"}))
+    mutate(tree, lambda d: d.update(verdict="re-tiered", verdict_reason="test", previous_tier="S",
+                                    tier={"value": "E", "cites": d["tier"]["cites"]}))
+    result = export_module(tree, MODULE)
+    assert {r["priority"] for r in lines_of(table(result.variants), FDB).values()} == {""}
+    assert any(reason is Gap.NO_PRIORITY and "tier E" in " ".join(d) for reason, _, d in result.by_reason())
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Refusals
+
+def test_a_row_failing_its_check_refuses_the_export(tree: Path, tmp_path: Path) -> None:
+    mutate(tree, lambda d: d.update(verdict="maybe"))
+    result = run(tree, tmp_path / "out")
+    assert result.exit_code == 1 and "check rows" in result.output
+    assert not (tmp_path / "out").exists()
+
+
+def test_a_line_the_format_refuses_writes_nothing(tree: Path, tmp_path: Path) -> None:
+    # the check has no rule for it; 0.9's StudyRow refuses a sample_size with no sample_unit
+    mutate(tree, lambda d: d["studies"][0].pop("sample_unit"))
+    out = tmp_path / "out"
+    out.mkdir()
+    (out / "variants.csv").write_text("before")
+    result = run(tree, out)
+    assert result.exit_code == 1 and "sample_unit" in result.output
+    assert (out / "variants.csv").read_text() == "before" and not (out / "studies.csv").exists()
+
+
+def test_no_seed_is_an_input_missing(tree: Path, tmp_path: Path) -> None:
+    shutil.rmtree(folder(tree) / "seed")
+    assert run(tree, tmp_path / "out").exit_code == 2
+    with pytest.raises(InputMissing):
+        export_module(tree, "nosuch")
+
+
+def test_the_seed_writes_direction_as_the_state() -> None:
+    """The convention the export follows, checked on every module's seed."""
+    for d in sorted((REPO / "modules").iterdir()):
+        if (d / "seed").is_dir():
+            rows = table((d / "seed" / "variants.csv").read_text(newline=""))
+            assert all(r["direction"] == r["state"] for r in rows), d.name

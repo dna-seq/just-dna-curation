@@ -102,6 +102,7 @@ reason gets argued away at 2 a.m.
 ```
 modules/QUEUE.md                 the order modules are curated in, and which curator holds which
 modules/<name>/spec/             the module's spec directory (module_spec.yaml and its tables), the module seat's
+modules/<name>/seed/             its variants.csv and studies.csv before any row, frozen: what the export writes from
 modules/<name>/REQUIREMENTS.md   what the module reports and what counts as evidence for it, the person's
 modules/<name>/rows/             a curated row per variant or locus, the curator's (format: docs/FORMATS.md)
 modules/<name>/PROGRESS.md       the curator's order of work for that module
@@ -134,6 +135,8 @@ verdicts only.
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` frozen into `seed/`, once (exit 1
   when it exists); the input `curate export` writes from, never edited.
+- `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
+  (default the module's `spec/`), every line parsed by just-dna-format 0.9 (exit 1 refused, nothing written).
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
