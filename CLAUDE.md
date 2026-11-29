@@ -207,3 +207,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-11-29: "lead is run on server, it should also be availible via zulip" (D6).
 - The person, 2026-11-29, correcting D6: "It must be at this ... server, I do not know why you invited some imaginary
   extra server": "server" in this repository means the cluster's login node where every seat runs.
+- The person, 2026-11-29, on new modules: "If something can extend existing modules just run [the curator] to do it.
+  Regarding new modules think about best composition as module with too little or too rare snps might confuse the
+  user. Also think about curiousity based modules."
