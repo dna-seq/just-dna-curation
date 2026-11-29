@@ -22,6 +22,6 @@ states them) and a "server" read as another machine. Read what exists first, and
 
 ## Plan
 
-RM1, RM2, RM3 landed (RM3 8c87ac0). RM6 unattended, the follow-ups: `curate check rows` does not
-validate a scale's `compute` (only the export does); a row named by position is lightly tested. Next work comes from
-the person, the scout's module ideas, or a seat's tool request.
+Empty: RM1, RM2, RM3, RM6 landed (RM6 9e356fd). Known gap, not an item until a module needs it: a variant with no
+rsid is named by position, but a row has no position fields, so the export could not place one; every seed today
+has rsids. Next work comes from the person, the scout's module ideas, or a seat's tool request.
