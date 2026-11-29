@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-29
 
+- Eleven new modules from the scout's v6 grouping of the DNA Complete sources (sleep, rhythm and quirks to cancer
+  risk), each an empty folder with an empty seed, queued after coronary in the scout's order, each with its own topic
+  in `#just-dna-curation`. Approved by the person in the channel.
 - `curate new-module` gives a new module an empty seed (just-dna-format 0.9's authored headers, no line), so the
   export works for a module with no published version: every row of it is curated.
 - RM7: `curate index` writes the joint index of every module's variants (seed, curated, verdict, tier) and every

@@ -1,0 +1,7 @@
+schema_version: '1.0'
+module:
+  name: brain_ageing
+  title: Brain ageing
+  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  version: 0.1.0
+genome_build: GRCh38
