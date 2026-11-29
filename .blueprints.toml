@@ -35,6 +35,7 @@ pool = "~/.config/agent-seat-blueprints/zulip/pool"
 # Re-curates one module at a time from modules/QUEUE.md (docs/seats/CURATOR.md). The scout hands it papers; the
 # module seat asks it about a row. A second curator is a second seat, curator-2 (docs/DECISIONS.md D7).
 wake_from = "just-dna-curation/lead just-dna-curation/scout just-dna-curation/module */secretary"
+wake_people = "just-dna-curation"
 
 [seat.curator.watch.desk]
 cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation curator"
@@ -49,6 +50,7 @@ pool = "~/.config/agent-seat-blueprints/zulip/pool"
 [seat.scout]
 # Sweeps the literature module by module (docs/seats/SCOUT.md); a quiet seat: its sweeps are unattended by design.
 wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/module */secretary"
+wake_people = "just-dna-curation"
 presence = false
 
 [seat.scout.watch.desk]
@@ -61,6 +63,7 @@ pool = "~/.config/agent-seat-blueprints/zulip/pool"
 # Turns curated rows into each module's spec, compiles and rehearses on the registry's test instance
 # (docs/seats/MODULE.md).
 wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/scout */secretary"
+wake_people = "just-dna-curation"
 
 [seat.module.watch.desk]
 cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation module"

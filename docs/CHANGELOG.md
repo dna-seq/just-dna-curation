@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- Every seat now wakes on a person's post in `#just-dna-curation`, not only the lead: a post to every seat had
+  waited for the scout's next prompt.
 - RM5 done: the four seeded specs re-enriched under enricher 0.9 (refreshed `resolution.csv`, the `verification.json`
   the reverse had dropped) and compiled strict; each gives the same content signature as its polygon 2.0.1, so no
   new version is published. The format's evidence columns come through curated rows.
