@@ -25,3 +25,4 @@ states them) and a "server" read as another machine. Read what exists first, and
 Empty: RM1, RM2, RM3, RM6 landed (RM6 9e356fd). Known gap, not an item until a module needs it: a variant with no
 rsid is named by position, but a row has no position fields, so the export could not place one; every seed today
 has rsids. Next work comes from the person, the scout's module ideas, or a seat's tool request.
+- 2026-11-29: the module-creator plugin has no seat in the chat; a wish for it goes to its issues (dna-seq/just-module-creator #7, the Ensembl dataset).
