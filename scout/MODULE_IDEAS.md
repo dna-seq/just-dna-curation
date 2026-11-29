@@ -17,6 +17,57 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
+## v6: grouping from the DNA Complete sources, without what we have (2026-11-29)
+
+The maintainer: "you have to scout what we can get from dna complete in terms of source and interesting positions and
+then update your new grouping suggestion also do not duplicate what we already have". The genome behind the reports
+is open-sourced by its owner (the maintainer, same day).
+
+**What was taken**: all 153 reports read (9 returned no text from Drive: corneal hysteresis and resistance, coronary
+artery disease, depression, prostate cancer, resting heart rate, TSH (Williams), type 2 diabetes (Vujkovic),
+waist-to-hip ratio). Per report: the source GWAS, the report's own category, the variant count the study states, and
+every rsID in the text. Table: `scout/dna-complete/sources.csv`. The PDF text is scrambled and often cut short, so
+rsIDs found run below the stated count in many reports, and gene, effect and p-value per variant are mostly not
+recoverable from it. **The source study is the reliable output**: a module takes its lead variants from the GWAS
+itself (its supplement or the GWAS Catalog), not from the report text.
+
+**Against what we have**: 4,044 distinct rsIDs, of which 280 are already in a module of ours (this repository's four,
+or a module on the public or test registry, the three ClinVar-sized ones aside). Nearly all of the overlap sits in
+reports we should not duplicate:
+
+| Report | Already ours in |
+|---|---|
+| Longevity, healthspan, parental lifespan (Timmers 2020), healthy aging (Rosoff 2023) | longevitymap 2.0 (46 of 50) |
+| ADHD (Demontis 2023) | `winternewt/adhd_gwas_loci` (26 of 26) |
+| Cardiorespiratory fitness (Cai 2023) | vo2max (12 of 13) |
+| Fish, licorice, cinnamon smell (Gisladottir 2020) | `smell_predisposition` (3 of 3) |
+| Skin aging (Low 2021) | `skin_quality` (5 of 5) |
+| Coronary artery disease (Koyama 2020) | coronary (unread report; our module covers the trait) |
+
+Everything else is new to us: 140-odd studies, about 3,700 positions.
+
+**The grouping, v5 refined by the sources** (stated variants are the studies' own counts):
+
+| # | Module | Studies | Variants stated | Sources (first author, year) |
+|---|---|---|---|---|
+| 1 | Sleep, rhythm and quirks | 13 | ~480 | napping Dashti 2021, insomnia Lane 2019, restless legs Didriksen 2020, REM sleep Krohn 2022, sleep quality Khoury 2020, left-handedness and ambidexterity Cuellar-Partida 2020, beat synchronization Niarchou 2022, walking pace Timmins 2020, reaction time Wootton 2023, Ebbinghaus illusion Zhu 2020, bitter taste Gervis 2023, systemizing Warrier 2019 |
+| 2 | Skin and looks | 9 | ~350 | eye colour Simcoe 2021, pigmentation Kim 2024, melanoma Liyanage 2021, wrinkles Hamer 2018 and Kim 2021, acne Teder-Laving 2023, atopic dermatitis Budu-Aggrey 2023, hand eczema Rosenberg 2020, wound microbiome Tipton 2020 |
+| 3 | Eyes and ears | 10 | ~380 | glaucoma Gharahkhani 2021 and Lo Faro 2024, corneal thickness Choquet 2020, keratoconus Hardcastle 2021, Fuchs dystrophy Gorman 2024, corneal hysteresis Simcoe 2020, otosclerosis Ramo 2023, tinnitus Bhatt 2022, vertigo Skuladottir 2021 |
+| 4 | Gut, liver and teeth | 16 | ~680 | hemorrhoids Zheng 2021, diverticular disease Wu 2023, IBS Eijsbouts 2021 and Alemany 2023, stool frequency Bonfiglio 2021, hernias Fadista 2022, Barrett's Schroder 2022, eosinophilic esophagitis Chang 2021, gallstones Fairfield 2021, fatty liver Miao 2021, alcohol cirrhosis Schwantes-An 2020, biliary cholangitis Cordell 2021, bilirubin Coltell 2019, liver iron Wilman 2019, caries Shungin 2019, dental development Grgic 2022 |
+| 5 | Bones, joints and pain | 12 | ~270 | migraine Choquet 2021, multisite pain Johnston 2019, back pain Suri 2018, osteoarthritis Boer 2021, fractures Morris 2018 and Nethander 2023, carpal tunnel Wiberg 2019, trigger finger Patel 2022, Dupuytren's Ng 2017, muscle weakness Jones 2021, frailty Atkins 2021, falling Trajanoska 2020 |
+| 6 | Mood, mind and habits | 20 | ~440 | bipolar Mullins 2021, anxiety Meier 2019 and Li 2023, PTSD Maihofer 2021 and Stein 2021 (3), depression Meng 2024, Tourette's Yu 2019, dyslexia Doust 2022, autism Matoba 2020, problematic alcohol use Zhou 2023, addiction Hatoum 2023, nicotine Quach 2020, cannabis Johnson 2020, gambling Lind 2012, binge eating Burstein 2023, sensation seeking Sanchez-Roige 2023, physical activity Klimentidis 2018, age at first birth Mills 2021, childlessness Mathieson 2023 |
+| 7 | Brain ageing | 14 | ~220 | Alzheimer's Wightman 2021 and Dalmasso 2024, resilience to Alzheimer's Dumitrescu 2020, AD proteins Oatman 2023, Lewy body Chia 2021, Creutzfeldt-Jakob Jones 2020, small vessel disease Sargurupremraj 2020, lacunar stroke Traylor 2021, ischemic stroke Surakka 2023, white matter lesions Armstrong 2020, brain volume Jansen 2020, intracranial volume Nawaz 2022, connectivity Wainberg 2024, epilepsy Song 2021 |
+| 8 | Immune and inflammation | 16 | ~570 | lupus Wang 2021, rheumatoid arthritis Ishigaki 2022, autoimmune thyroid Saevarsdottir 2020, type 1 diabetes Chiou 2021, IgA nephropathy Kiryluk 2023, Addison's Eriksson 2021, myasthenia Chia 2022, pernicious anaemia Laisk 2021, critical COVID-19 Pairo-Castineira 2020 and 2023, upper respiratory Saarentaus 2023, asthma-COPD John 2021, pulmonary fibrosis Partanen 2022, inflammatory proteins Hillary 2020, IL18 and S100B Wang 2020 |
+| 9 | Heart and vessels | 15 | ~590 | atrial fibrillation Miyazawa 2023, blood pressure Keaton 2024 (2), heart failure Rasooly 2023, LV wall thickness Ning 2023, aortic stenosis Small 2023, hypertrophic cardiomyopathy Harper 2021, long QT Lahrouchi 2020, syncope Aegisdottir 2023, heart rate variability Tegegne 2023, resting heart rate van de Vegte 2023, varicose veins Levin 2023, fibromuscular dysplasia Georges 2021, homocysteine (MTHFR) Liu 2021; coronary calcium Kavousi 2023 goes to our coronary |
+| 10 | Metabolism and kidneys | 11 | ~225 | type 2 diabetes Vujkovic 2020, Walters 2023, youth Srinivasan 2021; waist-to-hip Lotta 2018, kidney stones Hao 2023, TSH Zhou 2020 and Williams 2023, eicosanoids Rhee 2023, metabolome Feofanova 2020, mtDNA copy number Guyatt 2019, heteroplasmy Nandakumar 2021 |
+| 11 | Cancer risk (low action) | 5 | ~115 | testicular Pluta 2021, lung Gorman 2024, aerodigestive Lesseur 2021, male breast Maguire 2020, prostate Conti 2021 |
+
+Drugs and diet (v5's 9) has no DNA Complete source; it stays from v2.
+
+Order: 1, 2, 3 (curiosity and new ground, many common variants each), 4 and 5 (everyday complaints, the largest new
+sets), then 9, 7, 6, 8, 10; 11 last. Before a module is built, its studies are checked for overlap with each other
+(one locus reported by two studies of one trait is one row) and each study's lead variants are taken from the study.
+
 ## How a DNA Complete report is built (one report read, 2026-11-29)
 
 Read at the maintainer's request ("Please read content of repirts"); one report read whole (primary open-angle
