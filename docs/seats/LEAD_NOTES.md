@@ -22,6 +22,6 @@ states them) and a "server" read as another machine. Read what exists first, and
 
 ## Plan
 
-Empty after RM3 (8c87ac0): RM1, RM2, RM3 landed. Small follow-ups, not yet items: `curate check rows` does not
+RM1, RM2, RM3 landed (RM3 8c87ac0). RM6 unattended, the follow-ups: `curate check rows` does not
 validate a scale's `compute` (only the export does); a row named by position is lightly tested. Next work comes from
 the person, the scout's module ideas, or a seat's tool request.
