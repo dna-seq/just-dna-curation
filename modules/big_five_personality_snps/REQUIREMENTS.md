@@ -76,6 +76,7 @@ No tier S: no common variant here has an effect that matters on its own.
 2. **Size: every anchor lead (about 1,260 variants, 3,800 genotype rows) or a subset?** Default: every lead, as the
    lipid module keeps every GLGC index variant; the report orders by tier. Against it: a large module of tiny
    effects, which Anton has warned can confuse users.
-3. **Weights.** Default: `-beta`/`beta` per allele on the anchor's scale, oriented so positive means higher on the
-   trait (not "better": higher neuroticism is not a risk in a medical sense), and the README says not to sum them.
-   Against it: a sign that reads as good or bad for traits that are neither.
+3. **Weights.** Default now: no per-variant weights (`scale: none`): each row shows direction and tier; any aggregate
+   comes only from a published, validated personality PGS. This follows the module seat's recommendation for new
+   modules (644586245; Codex reached the same answer), which applies unless Anton says otherwise. Against it: the
+   app shows no number for a trait, only direction and certainty.
