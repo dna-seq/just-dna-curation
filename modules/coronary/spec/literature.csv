@@ -1,5 +1,5 @@
 pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
-9603795,10.1056/NEJM199805283382203,,true,false,,,,,0,,,,true,10.1056/NEJM199805283382203,pubmed,resolved,2026-11-04T08:22:21Z
+9603795,10.1056/NEJM199805283382203,,true,false,,,,,1,1,abstract,absent,true,10.1056/NEJM199805283382203,pubmed,resolved,2026-11-29T16:39:11Z
 17478681,10.1126/science.1142447,PMC2711874,true,false,,,,,0,,,,true,10.1126/science.1142447,pubmed,resolved,2026-11-04T08:22:21Z
 17554300,10.1038/nature05911,PMC2719288,true,false,,,,,0,,,,true,10.1038/nature05911,pubmed,resolved,2026-11-04T08:22:21Z
 17634449,10.1056/NEJMoa072366,PMC2719290,true,false,,,,,0,,,,true,10.1056/NEJMoa072366,pubmed,resolved,2026-11-04T08:22:21Z
@@ -41,7 +41,7 @@ pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistri
 24262325,10.1161/STROKEAHA.113.002707,PMC4112102,true,false,,,,,0,,,,true,10.1161/STROKEAHA.113.002707,pubmed,resolved,2026-11-04T08:22:21Z
 24573017,10.5551/jat.22640,,true,false,,,,,0,,,,true,10.5551/jat.22640,pubmed,resolved,2026-11-04T08:22:21Z
 24916648,10.1038/ejhg.2014.110,PMC4326706,true,false,,,,,0,,,,true,10.1038/ejhg.2014.110,pubmed,resolved,2026-11-04T08:22:21Z
-24941081,10.1056/NEJMoa1307095,PMC4180269,true,false,,,,,0,,,,true,10.1056/NEJMoa1307095,pubmed,resolved,2026-11-04T08:22:21Z
+24941081,10.1056/NEJMoa1307095,PMC4180269,true,false,,,,,1,1,fulltext,retrieved,true,10.1056/NEJMoa1307095,pubmed,resolved,2026-11-29T16:39:11Z
 26343387,10.1038/ng.3396,PMC4589895,true,true,,,,,0,,,,true,10.1038/ng.3396,pubmed,resolved,2026-11-04T08:22:21Z
 26436499,10.4238/2015.October.2.8,,true,false,,,,,0,,,,true,10.4238/2015.October.2.8,pubmed,resolved,2026-11-04T08:22:21Z
 26629484,,PMC4644527,true,true,cc by,false,true,true,0,,,,,,pubmed,resolved,2026-11-04T08:22:21Z

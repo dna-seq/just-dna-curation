@@ -20,6 +20,13 @@ Working state of the module seat.
 
 ## Modules
 
+**coronary 2.1.0, in progress** (2026-11-29): rows rs5742904 and rs76353203 exported over the seed (1020 seed lines
+unchanged); weights equal the seed's. Literature pass run **best-effort**: strict refuses one seed DOI Crossref does
+not know (10.22074/cellj.2019.5692, PMID 30507093, Cell J; already `doi_exists=false` in 2.0.1); the two curated
+quotes found 2/2. Strict compile passes: content signature sha256:b18f53e5f9e70fde62a0112d3357beb216f59745881c3a22fe4fc4a168347840,
+build in the data volume's builds folder, outside the repo. **Rehearsal waits**: the plugin's MCP server is not
+loaded in this session (bare terminal, no reload typer); the next session with it publishes to the test instance.
+
 No version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
 Seed check, 2026-11-29: each spec as pulled (polygon `test-jds-modules-2026` 2.0.1, `reverse_module` output) run

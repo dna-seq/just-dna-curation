@@ -7,7 +7,7 @@ module:
   icon: heart
   color: '#db2828'
   icon_set: fomantic
-  version: 2.0.1
+  version: 2.1.0
 defaults:
   curator: just-dna-seq
   method: expert-curated

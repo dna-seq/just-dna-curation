@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-29
 
+- Coronary 2.1.0 built: `curate export` put the first two curated rows (APOB R3527Q, APOC3 R19X) over the seed,
+  their studies now with verbatim quotes (both found in the articles), ancestry and sample sizes; enriched and
+  compiled strict (content signature sha256:b18f53e5...). Not yet rehearsed on the test instance.
 - RM6: `curate check rows` refuses a weight scale the export cannot compute (no or unknown `compute`, a bad cap
   or rounding), so a curator learns it at the check, not at the export.
 - RM3 landed: `curate export MODULE [--out DIR]` writes a module's `variants.csv` and `studies.csv` from its seed,
