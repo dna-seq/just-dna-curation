@@ -21,6 +21,13 @@ No full sweep yet (requirements drafted db59942). Targeted search for the curato
 | 2026-11-29 | Benn M[Author] familial hypercholesterolemia Copenhagen ischemic heart disease mutations | PubMed | 4 | 1 | Benn 2016 queued |
 | 2026-11-29 | familial hypercholesterolemia mutation carriers coronary risk sequencing LDLR APOB PCSK9 cohort (from 2015) | PubMed | 3 | 1 | Khera 2016 queued |
 
+First sweep, 2026-11-30, from 2023 (after the anchors Aragam 2022 and Tcheandjieu 2022):
+
+| Date | Query | Sources | Hits | New | Note |
+|---|---|---|---|---|---|
+| 2026-11-30 | coronary artery disease[Title] AND (genome-wide[Title] OR GWAS[Title]), 2023-2026 | PubMed | 21 | 2 | de Vries 2025 (preprint), Jain 2024 queued; the rest MR, reviews, cross-trait |
+| 2026-11-30 | (coronary OR "myocardial infarction") AND (multi-ancestry OR trans-ancestry OR "Million Veteran") AND genome-wide AND loci, 2023-2026 | PubMed | 85 | 1 | first 20 read; Kavousi 2023 queued; no new CAD GWAS that would replace the anchor |
+
 ## lipidmetabolism
 
 No sweep yet: waits for `REQUIREMENTS.md`.
