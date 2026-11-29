@@ -1,0 +1,48 @@
+# Coronary's vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-11-29) and the 2.0 rebuild's
+# README. A value a row uses that is not here is refused once RM2 checks rows; a new one is added here first.
+
+trait_efo_id: MONDO_0005010   # coronary artery disease, as spec/variants.csv labels it
+
+tiers:
+  - {name: S, holds: "an effect that matters on its own (OR/HR >= 1.5 or <= 0.67, or >= 0.5 SD), robustly supported"}
+  - {name: A, holds: "genome-wide significant in the anchor GWAS and in >= 1 further independent publication, same allele and direction"}
+  - {name: B, holds: "genome-wide significant in the anchor GWAS only"}
+  - {name: C, holds: "not genome-wide significant for CAD"}
+  - {name: D, holds: "contradicted, or null in a large GWAS or meta-analysis"}
+neutral_tiers: []   # D is not neutral here: legacy D rows keep their weights until read (REQUIREMENTS, evidence)
+
+groups:
+  anchor_lead:      {method: gwas-lead-tierA,  category: "", source: "Aragam 2022, PMID 36474045, Suppl. Tables 3 and 17"}
+  merged_novel:     {method: gwas-lead-tierA,  category: "", source: "Tcheandjieu 2022, PMID 35915156, Suppl. Tables 2 and 3"}
+  rare_functional:  {method: functional-tierB, category: "", source: "PMIDs 9603795, 24941081"}
+  legacy:           {method: expert-curated,   category: "", source: "Olga Borysova, v1.1.0"}
+
+directions: [risk, protective, unknown]
+orientation: "minor allele in the anchor (frequency < 0.5), so the common homozygote is the neutral baseline"
+
+weight_scales:
+  log_odds:
+    formula: "-ln(OR) per copy of the effect allele"
+    model: additive
+    cap: null
+    rounding: 3
+    groups: [anchor_lead, merged_novel]
+  log_odds_capped:
+    formula: "-ln(OR) per copy of the effect allele, OR the published carrier OR"
+    model: additive
+    cap: [-3, 3]
+    rounding: 3
+    groups: [rare_functional]
+  legacy:
+    formula: null   # Borysova's hand-set scale (about -1.7 to +1.2), written on the genotypes
+    groups: [legacy]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 0.05   # nominal, below genome-wide: REQUIREMENTS "What counts as evidence"
+
+flags:
+  - "locus_overlap:"      # the Tier A lead (rsid) a legacy row shares a region with; cites the lead's anchor note
+  - x_linked              # the Tcheandjieu X-chromosome leads, written as two-copy calls
+  - "ancestry_specific:"  # AFR, AMR, EAS, SAS: a signal found only in that ancestry
+  - legacy_corrected      # a legacy cell the 2026 audit corrected (README corrections table)

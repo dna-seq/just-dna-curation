@@ -48,6 +48,12 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
 - **A deficiency variant** stands on its ClinVar record (classification, stars, the snapshot date) and the gene-level
   carrier OR; the row says the variant's own risk may be lower (antithrombin type II heparin-binding-site variants).
   A ClinVar record that has since lost its P/LP classification or its stars is re-tiered.
+- **A tier D row carries no effect its evidence denies.** Tier D is not a neutral tier here: legacy rows at D keep
+  their hand-set risk weights until read (rs1801133 MTHFR, rs1799889 SERPINE1, rs5918 ITGB3). The rebuild's own precedent decides what reading does: where a
+  cited estimate is not significant, a risk weight asserted an effect the study did not find, and the weight went
+  to 0 (its corrections table). So a D row whose studies are null or contradict it is re-tiered with its weights
+  set to 0 and `state: neutral`, the seed's weight named in the verdict; one whose studies support the weight is
+  re-tiered upward instead.
 - **A row is dropped** when its effect allele cannot be established, the cited study does not support it, its
   direction did not replicate, or it is an LD proxy of a kept functional variant. A legacy row is re-tiered, not
   dropped, unless its studies contradict it.

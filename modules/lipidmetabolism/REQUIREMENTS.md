@@ -50,8 +50,10 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
 ## What each row carries (for RM1, the row format)
 
 - `tier` (S to D) and the studies that set it, each with its reading depth;
-- `trait`: the lipid the weight is scored on (LDL-C, TG or Lp(a); for a variant significant on both LDL-C and TG,
-  the larger |β|, the other trait in the conclusion);
+- `trait`: what the weight is scored on: LDL-C (EFO_0004611), TG (EFO_0004530) or Lp(a) (EFO_0006925) for Tier A,
+  coronary heart disease (MONDO_0005010, as the spec labels it) for the Tier B published ORs; for a variant
+  significant on both LDL-C and TG, the larger |β|, the other trait in the conclusion. The legacy rows carry the
+  trait their cited studies measured;
 - `effect_allele`, `effect_size`, `effect_measure` (β in SD; OR for Tier B, coronary heart disease), `direction`;
 - `weight_scale`: `sd` (A: −β per copy), `log-odds` (B: −ln OR per copy, capped to [−3, 3]) or `legacy`
   (Borysova's [−3, 3] scale);

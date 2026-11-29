@@ -45,6 +45,14 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
   rebuild read it from the GWAS Catalog, where cohorts of different papers overlap (CARDIoGRAMplusC4D, UK Biobank,
   MVP): a replication whose sample is a subset of the anchor's is not independent, and the curator says so in the row.
 - **Effect numbers** come from the paper's own table or supplement, never from memory, with the table and row named.
+- **Significance labels**: `significant` at p < 5e-8, `suggestive` at p < 0.05 above that (a nominal result),
+  `not_significant` otherwise; the label a study row carries follows its own printed p.
+- **A tier D row carries no effect its evidence denies.** Tier D is not a neutral tier here: legacy rows at D keep
+  their hand-set risk weights until read (rs515135, APOB, −0.5 and −0.7). The rebuild's own precedent decides what reading does: where a
+  cited estimate is not significant, a risk weight asserted an effect the study did not find, and the weight went
+  to 0 (its corrections table). So a D row whose studies are null or contradict it is re-tiered with its weights
+  set to 0 and `state: neutral`, the seed's weight named in the verdict; one whose studies support the weight is
+  re-tiered upward instead.
 - **A row is dropped** when its effect allele cannot be established, the cited study does not support it, or it is
   an LD proxy of a kept lead in the same signal. A legacy row is re-tiered, not dropped, unless the cited studies
   contradict it; its hand-set weight stays (see Decisions).
