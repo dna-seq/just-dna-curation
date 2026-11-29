@@ -17,6 +17,32 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
+## How a DNA Complete report is built (one report read, 2026-11-29)
+
+Read at the maintainer's request ("Please read content of repirts"); one report read whole (primary open-angle
+glaucoma, Lo Faro 2024). Only its structure is kept here; no person's result, genotype or kit id.
+
+- **One study, all its lead variants.** The report takes every genome-wide significant lead variant the GWAS
+  published (62 here, common and rare, several under 1% frequency such as MYOC and F5), with the gene, the effect size,
+  the variant frequency and the p-value of each.
+- **A score and a percentile.** It sums the effect sizes over the person's alleles (twice for a homozygote) and ranks
+  the sum against the service's own customers, as a percentile ("above average" from the 80th). It warns that about
+  10% of anyone's reports fall above the 90th percentile by chance, and that lifestyle is not in the score.
+- **Plain-language frame.** A description of the condition, the study's design and size, a "did you know", and one
+  general action line where there is one (here: regular eye exams).
+- **Grouped by body system.** The report carries a category label ("Eyes"), so the service sorts its ~150 reports
+  by system, as v5 does.
+
+What it means for us:
+
+- A module built this way is large by nature: one GWAS gives tens of rows. So v5's modules can each hold several
+  GWAS without running thin, which answers "group them larger" without overgrouping.
+- What we would do better: our rows carry the tier, the quote and the replication, which the report does not; we can
+  say which variant is a large-effect rare one (MYOC, F5) apart from the many small ones, where the report folds them
+  into one sum; and we can name the action per section.
+- What we cannot copy: the percentile against a customer database. A score against a public reference panel
+  (1000 Genomes, gnomAD) is the honest equivalent, and `just-prs` in this organisation already computes scores.
+
 ## v5: in between (the maintainer, 2026-11-29: "Maybe now you overdid grouping, maybe smth in-between")
 
 Eleven modules: v3's fourteen were too small, v4's six too broad. A module here is one thing a person would look up
