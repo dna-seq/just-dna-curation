@@ -29,8 +29,13 @@ Working state of the module seat.
   How (the lead, 644580482): in just-dna-lite's clone, `uv run pipelines module register-compiled <compiled dir>`
   (no recompile, the tested digest stays), then `uv run annotate anton -m <name>` and `... livia ...`; reports under
   its data/output/. An sbatch job on `compute` (--nice=100, 4 CPUs, thread exports, seat comment), never the login
-  node. **Waits for just-dna-lite/lead's answer** (644580485): whether a local `coronary` shadows the catalogue's,
-  and what name it should carry or whether to unregister it after.
+  node. A local `coronary` is shadowed by the published one (just-dna-lite/lead, 644583354): register as
+  `coronary_rc`, unregister after. Job script: the data volume's builds folder, `jobs/coronary_rc.sbatch` (source
+  ~/.bashrc before `set -u`, or /etc/bashrc fails).
+- **coronary 2.1.0 on the two genomes** (2026-11-30, job 6677237, 3.5 min): Anton 331 variants annotated, Livia 334;
+  of the five curated rows only rs515135 is in either (Livia C/C, neutral). `coronary_rc` unregistered. Second-model
+  review of both reports running; just-dna-lite's reviser asked (644584694). Polygon publish waits on Anton
+  (644583027: no polygon token here; A his token for `test-jds-rebuild`, default, or B a new account and namespace).
 
 ## Modules
 
