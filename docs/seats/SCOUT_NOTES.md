@@ -21,3 +21,38 @@ Working state of the scout seat.
 - The extraction cost ~1.3M tokens of sub-agents at 85% of the weekly window; the next step is cheaper per module.
 - Sweeps are now due: all four modules left `waits for REQUIREMENTS.md` (db59942). Coronary had a targeted search
   only (2ca48b3); the full sweeps start oldest first.
+
+## How the overlap with our modules was checked (2026-11-29, for the joint table)
+
+Our rsIDs: column 1 of each `modules/*/spec/variants.csv`, plus every module on both registries (latest version,
+variant count under 5000), downloaded through `/api/v1/modules/<ns>/<name>/versions/<v>/download` and every `rs` id
+in its files collected. The script, run as `uv run --no-project --with polars python -I regrs.py OUTDIR`:
+
+```python
+import json, urllib.request, io, re, sys, pathlib
+import polars as pl
+out = pathlib.Path(sys.argv[1]); out.mkdir(exist_ok=True)
+def get(u):
+    with urllib.request.urlopen(u, timeout=120) as r: return r.read()
+for reg in ["https://module-registry.just-dna.life","https://module-polygon.just-dna.life"]:
+    items = json.loads(get(reg+"/api/v1/modules?per_page=100"))["items"]
+    for m in items:
+        key=f'{m["namespace"]}__{m["name"]}'
+        if m["stats"]["variant_count"]>5000: print("skip big",key); continue
+        base=f'{reg}/api/v1/modules/{m["namespace"]}/{m["name"]}'
+        try:
+            listing=json.loads(get(f'{base}/versions/{m["latest_version"]}/download'))
+            rs=set()
+            for e in listing["files"]:
+                b=get(reg+e["url"])
+                if e["name"].endswith(".parquet"):
+                    df=pl.read_parquet(io.BytesIO(b))
+                    for c in df.columns:
+                        if df[c].dtype==pl.Utf8:
+                            rs |= {x for x in df[c].drop_nulls().to_list() if re.fullmatch(r"rs\d+",x)}
+                else:
+                    rs |= set(re.findall(rb"\brs\d+\b",b).__iter__().__class__ and [x.decode() for x in re.findall(rb"\brs\d+\b",b)])
+            (out/f"{key}.txt").write_text("\n".join(sorted(rs)))
+            print(key,len(rs))
+        except Exception as ex: print("fail",key,ex)
+```
