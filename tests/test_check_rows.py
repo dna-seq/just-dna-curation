@@ -404,6 +404,20 @@ def test_a_vocabulary_with_both_or_neither_trait_form(tree: Path) -> None:
     assert (Kind.RULE, "traits") in failing(check_rows(tree, [MODULE]), vocab_file)
 
 
+
+@pytest.mark.parametrize("change", [
+    lambda v: v["weight_scales"]["log_odds"].pop("compute"),
+    lambda v: v["weight_scales"]["log_odds"].update(compute="ln_or"),
+    lambda v: v["weight_scales"]["log_odds"].update(compute={"beta_over": 0}),
+    lambda v: v["weight_scales"]["log_odds_capped"].update(cap=[3, -3]),
+])
+def test_a_scale_the_export_cannot_compute_fails_the_row_check(tree: Path, change) -> None:
+    mutate_vocab(tree, change)
+    vocab_file = tree / "modules" / MODULE / "vocab.yaml"
+    assert any(f[0] is Kind.RULE and f[1].startswith("weight_scales.")
+               for f in failing(check_rows(tree, [MODULE]), vocab_file))
+
+
 # ---- inputs missing, exit codes through the command line
 
 def test_rows_without_a_vocabulary_is_an_input_missing(tree: Path) -> None:

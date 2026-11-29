@@ -25,7 +25,7 @@ from just_dna_compiler.compiler.load import load_csv_rows
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
-    FAILING, INPUT_MISSING, Note, Vocab, _front_matter, _load_row, _number, _row_scale, check_rows, load_corpus,
+    FAILING, INPUT_MISSING, Note, Vocab, _front_matter, check_scales, _load_row, _number, _row_scale, check_rows, load_corpus,
     load_vocab,
 )
 from just_dna_curation.seed import SEED_TABLES
@@ -149,31 +149,6 @@ def _tier(flags: str) -> str | None:
 
 # ---------------------------------------------------------------------------------------------------------------
 # Weights
-
-def check_scales(vocab: Vocab) -> list[str]:
-    """Each scale with a formula and no usable `compute`, named; a legacy scale (formula null) needs none."""
-    bad = []
-    for name, s in sorted(vocab.scales.items()):
-        if s.get("formula") is None:
-            continue
-        c = s.get("compute")
-        if c is None:
-            bad.append(f"weight scale {name}: a formula and no compute (one of neg_log_or, neg_beta, beta_over: K)")
-        elif isinstance(c, dict) and set(c) == {"beta_over"}:
-            k = _number(c["beta_over"])
-            if k is None or k == 0:
-                bad.append(f"weight scale {name}: beta_over takes a non-zero number, not {c['beta_over']!r}")
-        elif c not in ("neg_log_or", "neg_beta"):
-            bad.append(f"weight scale {name}: compute {c!r} is not one of neg_log_or, neg_beta, beta_over: K")
-        cap = s.get("cap")
-        if cap is not None and not (isinstance(cap, list) and len(cap) == 2 and all(_number(x) is not None for x in cap)
-                                    and _number(cap[0]) <= _number(cap[1])):
-            bad.append(f"weight scale {name}: cap {cap!r} is not [lo, hi]")
-        r = s.get("rounding")
-        if r is not None and (isinstance(r, bool) or not isinstance(r, int) or r < 0):
-            bad.append(f"weight scale {name}: rounding {r!r} is not a number of decimal places")
-    return bad
-
 
 def per_copy(scale: dict, size: float, measure: str) -> float:
     """The weight of one copy of the effect allele by the scale's `compute`; ValueError when the effect's measure is

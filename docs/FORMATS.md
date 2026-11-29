@@ -42,7 +42,8 @@ evidence. The shape:
   `compute` is the formula as the export reads it, since the `formula` is prose: `neg_log_or` (w = −ln of an OR or
   HR), `neg_beta` (w = −beta) or `beta_over: <K>` (w = beta / K), with `cap` [lo, hi] and `rounding` (decimal
   places; none when absent). A genotype weighs 0 with no copy of the effect allele, w with one, 2w with two, then
-  capped, then rounded. A scale with a formula and no `compute` is refused by the export (exit 2, the scale named);
+  capped, then rounded. A scale with a formula and no usable `compute` (or a malformed cap or rounding) is a rule failure of
+  `curate check rows`, the scale named, so the export, which runs that check first, refuses it too;
   a legacy scale (formula null) has none.
 - `significance`: the p-value bounds the module labels with just-dna-format's `significant` and `suggestive`
   (`significant: 5e-8`, `suggestive: 0.05` where the requirements count a nominal replication as suggestive), so the
@@ -184,8 +185,7 @@ Writes the module's `variants.csv` and `studies.csv` (into its `spec/` unless `-
 from its `seed/`, `rows/`, `vocab.yaml` and the corpus, never from the tables it writes. Exit **0** written; **1**
 refused, nothing written: the module's `curate check rows` fails (run first, in the same process), a line
 just-dna-format 0.9 refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
-no module folder, no `seed/` (`curate seed` first), rows and no vocabulary, a scale with a `formula` and no usable
-`compute` (the scale named).
+no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
 
 - **The seed's shape is kept**: its header and column order, its line order and its dialect (minimal quoting,
   CRLF). A seed rsid with no row keeps its lines unchanged; a `kept` or `re-tiered` row's genotypes replace the
