@@ -38,6 +38,11 @@ Working state of the curator seat.
 - RM3 landed (8c87ac0): the seed is frozen at `modules/<m>/seed/` (the pulled 2.0.1); read the seed there, since
   `spec/` is the export's output. Each vocab weight scale needs `compute:` (`neg_log_or`, `neg_beta`, `beta_over: K`);
   negatives take a `text` key.
+- Anton, 2026-11-29 (644542218): "If something can extend existing modules just run curator to do it." Plan
+  given (644542325), on the default unless he objects: after coronary's large-effect rows, `curate pull` each
+  extension (food and drink onto lactose_tolerance; Alzheimer's beyond APOE onto the Kunkle 2019 test module; type 2
+  diabetes onto diabetes_genetics; injury and tendon onto vo2max), draft its REQUIREMENTS.md from its README, queue
+  it after vo2max. The scout is asked to mark which module each idea extends. unattended.
 - Next: coronary rs186696265 (LPA, anchor lead at S), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
