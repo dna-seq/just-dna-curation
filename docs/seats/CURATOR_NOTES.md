@@ -54,7 +54,9 @@ Working state of the curator seat.
   sleep and quirks, unless Anton says coronary to the end first.
 - Anton (644572753): "you can use chatgpt 6.2 sol as reviwer for new entries": a second-model review of new rows,
   through the kit's consensus engine (a preset naming that model), once a batch of rows lands.
-- Next: sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
+- Anton (644573457): rework the Big Five personality module from a new Nature study (s41586-026-10992-9). Taken as
+  the next module, ahead of sleep (reply 2026-11-29); the lead asked to pull the published module and queue it.
+- Next: Big Five (once pulled), then sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
   remaining rows wait after it. Coronary's old pointer: by `modules/coronary/PROGRESS.md`. Aragam's
   supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
 
