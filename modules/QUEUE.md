@@ -6,9 +6,9 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | | waits for `REQUIREMENTS.md`; spec valid strict (2026-11-29) |
-| 2 | lipidmetabolism | | waits for `REQUIREMENTS.md`; spec valid strict (2026-11-29) |
-| 3 | thrombophilia | | waits for `REQUIREMENTS.md`; spec valid strict (2026-11-29) |
-| 4 | vo2max | | waits for `REQUIREMENTS.md`; spec valid strict (2026-11-29) |
+| 1 | coronary | curator | curating (requirements drafted db59942) |
+| 2 | lipidmetabolism | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
+| 3 | thrombophilia | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
+| 4 | vo2max | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
