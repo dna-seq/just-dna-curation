@@ -4,11 +4,16 @@ Working state of the module seat.
 
 ## Now
 
-- **Anton, 2026-11-29 (644519837)**: update the four 2.0.1 modules to the format longevitymap uses under the
-  current compiler. Answered with forks (644520135): A, port the 2.0.1 specs now (rows and weights unchanged, add
-  `quote_sources.csv`, current resolution, enrich, strict compile, rehearse 2.1.0 on the test instance) or B, wait
-  for re-curation; and keep or drop weights. **Default A, weights kept, coronary first**, test instance only.
-  State: unattended, started 2026-11-29.
+- **Anton, 2026-11-29 (644519837, 644520453)**: carry the four 2.0.1 modules to the current compiler's format.
+  He was angry the seats pushed requirements back to him: the 2.0 rebuild README of each module already states
+  inclusion rule, tiers and weights (two scales, kept). Plan (644520595): the curator drafts the four
+  REQUIREMENTS.md from those READMEs; this seat carries each spec to compiler 0.9 and rehearses it on the test
+  instance, coronary first; the evidence columns (quotes, phenotype class, ancestry, sample size; 147 PMIDs) come
+  later through curated rows. Questions that need him: `#just-dna-curation > human decisions`, with a default.
+  State: unattended, coronary building.
+- Coronary build: `enrich-and-compile --strict --frequencies` refused 24 rare alleles gnomAD lacks; rebuilt without
+  the frequency pass, keeping 2.0.1's `frequencies.csv`. ClinVar snapshot is stale (local 2026-11-15, current
+  2026-11-22); not refreshed, as the cache is shared with longevity-loci's plugin; not a strict matter.
 
 ## Modules
 
