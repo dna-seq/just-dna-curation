@@ -29,7 +29,7 @@ Working state of the curator seat.
   session started before it exports it by hand. The module-creator plugin's tools run from the shell through a
   fastmcp stdio client (`StdioTransport` with `env=dict(os.environ)`, else the proxy is lost and every call says
   "Network is unreachable"), run from the plugin's folder with `uv run --no-dev python`.
-- Coronary: rs5742904 (1689cae) and rs76353203 (d60622f), rs186696265 (ff5767c), rs3798220 done; replication of APOB R3527Q asked of the scout
+- Coronary: rs5742904 (1689cae) and rs76353203 (d60622f), rs186696265 (ff5767c), rs3798220, rs515135 done; replication of APOB R3527Q asked of the scout
   (644522043). This session has no multiplexer pane, so it cannot compact itself between rows: the person types
   `/compact`.
 - RM2 landed (c63306e): before each row commit run `uv run curate check rows <module>` and `uv run curate check
@@ -54,7 +54,8 @@ Working state of the curator seat.
   sleep and quirks, unless Anton says coronary to the end first.
 - Anton (644572753): "you can use chatgpt 6.2 sol as reviwer for new entries": a second-model review of new rows,
   through the kit's consensus engine (a preset naming that model), once a batch of rows lands.
-- Next: coronary rs515135 (APOB, legacy at D, anchor OR < 1 for T), by `modules/coronary/PROGRESS.md`. Aragam's
+- Next: sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
+  remaining rows wait after it. Coronary's old pointer: by `modules/coronary/PROGRESS.md`. Aragam's
   supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)

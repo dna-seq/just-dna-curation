@@ -104,7 +104,7 @@ rs494207,coronary,yes,A,no,,
 rs501120,coronary,yes,C,no,,
 rs507666,lipidmetabolism,yes,A,no,,
 rs508293,lipidmetabolism,yes,B,no,,
-rs515135,coronary,yes,D,no,,
+rs515135,coronary,yes,D,yes,re-tiered,B
 rs525767,lipidmetabolism,yes,B,no,,
 rs527052,coronary,yes,B,no,,
 rs531328,lipidmetabolism,yes,B,no,,

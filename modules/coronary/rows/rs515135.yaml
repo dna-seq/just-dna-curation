@@ -1,0 +1,93 @@
+rsid: rs515135
+gene: APOB
+group: anchor_lead
+verdict: re-tiered
+verdict_reason: >-
+  The legacy row had the direction reversed: it scored the minor T allele as risk (C/T -0.5, T/T -0.7), while the
+  anchor gives T an OR of 0.944 per copy, P 3.6e-19, lower in 10 of 11 studies (pmid-36474045#q5, #q6), and
+  CARDIoGRAMplusC4D 2013 reports the common allele as the risk allele (pmid-23202125#q1). Its sentence on familial
+  hypercholesterolaemia is not what the cited study found (pmid-30507093#q2). The row is therefore re-scored as the
+  module scores every anchor lead (the rebuild kept the legacy rows only because they existed, README rule 5): T the
+  effect allele, -ln(OR) per copy, the common C/C neutral; the seed's hand-set weights and text are replaced. Tier B,
+  not A: the one further publication's significant stages are cohorts inside the anchor, and its independent
+  stage 3 did not replicate (OR 1.03, P 0.40).
+tier:
+  value: B
+  cites: [pmid-36474045#q5, pmid-23202125#q1]
+previous_tier: D
+effect:
+  effect_allele: T
+  effect_size: 0.9435463403607025
+  effect_measure: OR
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites: [pmid-36474045#q6]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: Typical coronary risk at APOB
+    conclusion: >-
+      You carry two copies of the common version at this spot near the APOB gene, the result about 2 in 3 people
+      have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on blood
+      pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+  - genotype: C/T
+    state: protective
+    phenotype: Slightly lower coronary risk
+    conclusion: >-
+      You carry one copy of a less common version at this spot near the APOB gene, as about 3 in 10 people do. In a
+      study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
+      small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+  - genotype: T/T
+    state: protective
+    phenotype: Slightly lower coronary risk
+    conclusion: >-
+      You carry two copies of a less common version at this spot near the APOB gene, as about 3 in 100 people do. In
+      a study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
+      small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q6
+    role: anchor
+    population: "Meta-analysis of 11 studies, 1,122,820 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "3.58018e-19"
+    p_value_num: 3.58018e-19
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.9435463403607025
+    effect_measure: OR
+    ci: "0.9316140786057685 to 0.9556314324279492"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 1122820
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-23202125
+    quote: q1
+    role: replication
+    population: "CARDIoGRAMplusC4D stages 1-2 (European and South Asian) and an independent stage 3 (5,055 cases, 5,617 controls)"
+    ancestry: [EUR, SAS]
+    independent_of_anchor: false
+    p_value: "2.56 × 10−10"
+    p_value_num: 2.56e-10
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.07
+    effect_measure: OR
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 2, stages 1-3 combined; the paper's effect allele G is the forward-strand C; stage 3 alone OR 1.03, P 0.40"
+    curator: claude-opus-5-5
+  - note: pmid-30507093
+    quote: q2
+    role: "null"
+    population: "120 familial hypercholesterolaemia cases and 120 controls, Iran"
+    ancestry: [SAS]
+    stat_significance: not_significant
+    study_design: candidate_gene_case_control
+    statistical_test: "association with familial hypercholesterolaemia, not coronary disease"
+    sample_size: 240
+    sample_unit: individuals
+    n_cases: 120
+    curator: claude-opus-5-5

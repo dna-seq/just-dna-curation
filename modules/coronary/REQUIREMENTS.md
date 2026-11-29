@@ -53,6 +53,9 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
   to 0 (its corrections table). So a D row whose studies are null or contradict it is re-tiered with its weights
   set to 0 and `state: neutral`, the seed's weight named in the verdict; one whose studies support the weight is
   re-tiered upward instead.
+- **A legacy row whose own variant is an anchor lead, with the direction reversed** (it scores as risk the allele the
+  anchor finds lower-risk), is re-scored as the module scores every anchor lead: group `anchor_lead`, `log_odds`, the
+  common homozygote neutral; the seed's hand-set weights and text are replaced and named in the verdict.
 - **A row is dropped** when its effect allele cannot be established, the cited study does not support it, or it is
   an LD proxy of a kept lead in the same signal. A legacy row is re-tiered, not dropped, unless the cited studies
   contradict it; its hand-set weight stays (see Decisions).
