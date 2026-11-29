@@ -32,6 +32,9 @@ Working state of the curator seat.
 - Coronary: rs5742904 (1689cae) and rs76353203 (d60622f) done; replication of APOB R3527Q asked of the scout
   (644522043). This session has no multiplexer pane, so it cannot compact itself between rows: the person types
   `/compact`.
+- RM2 landed (c63306e): before each row commit run `uv run curate check rows <module>` and `uv run curate check
+  quotes --module <module>` (exit 4 = could not check, never a pass); `uv run curate fetch PMID` fills the cache
+  (abstract where no open full text: keep the plugin's full texts). Both pass on the two coronary rows.
 - Next: coronary rs186696265 (LPA, anchor lead at S), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
