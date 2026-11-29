@@ -25,10 +25,12 @@ Working state of the curator seat.
   curation. Queue states not changed: `ready` is set once Anton has read them or the lead's RM1 lands, whichever
   the queue's owner calls.
 - RM1 landed (4638629). Took coronary (4e95dc2); its `vocab.yaml` and the lead's two requirement fixes in 99c3e16.
-- **Blocked before the first row:** `CURATION_CACHE` unset on this machine (asked the lead, 644521392, default a
-  directory under the account's data area); the module-creator plugin's tools are not loaded in this session, and the session
-  has no multiplexer pane, so the person types `/reload-plugins`.
-- Next: coronary's S rows (4 variants) and Tier B (APOB R3527Q, APOC3 R19X), then the 27 legacy rows.
+- Cache: `CURATION_CACHE` is set in the clone's untracked `.claude/settings.local.json` (the lead, 644521667); a
+  session started before it exports it by hand. The module-creator plugin's tools run from the shell through a
+  fastmcp stdio client (`StdioTransport` with `env=dict(os.environ)`, else the proxy is lost and every call says
+  "Network is unreachable"), run from the plugin's folder with `uv run --no-dev python`.
+- Coronary: rs5742904 done (1689cae); replication of APOB R3527Q asked of the scout (644522043).
+- Next: coronary rs76353203 (APOC3 R19X), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
 
