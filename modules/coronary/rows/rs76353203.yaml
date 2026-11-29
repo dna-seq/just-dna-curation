@@ -1,0 +1,66 @@
+rsid: rs76353203
+gene: APOC3
+group: rare_functional
+verdict: kept
+verdict_reason: >-
+  The seed's effect stands as the study prints it: carriers of any of four rare APOC3 loss-of-function variants had a
+  40 % lower risk of coronary heart disease (OR 0.60, 0.47 to 0.75, P = 4e-6, 110,970 people, q4). Tier S kept: the
+  effect is past the module's 0.67 bound and was consistent across 15 studies. Two limits, both carried into the
+  conclusions: the OR is pooled over the four variants (q3), not measured for R19X alone; and no homozygote was seen
+  (q5), so the two-copy weight is the rebuild's extrapolation. The effect allele T is the rebuild's resolution of
+  R19X on GRCh38 (spec/resolution.csv); the paper names the variant, not its forward-strand allele.
+tier:
+  value: S
+  cites: [pmid-24941081#q4, pmid-24941081#q3]
+effect:
+  effect_allele: T
+  effect_size: 0.60
+  effect_measure: OR
+  effect_model: carrier
+  direction: protective
+  weight_scale: log_odds_capped
+  cites: [pmid-24941081#q1, pmid-24941081#q3]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: Typical APOC3, no R19X change
+    conclusion: >-
+      You do not carry the APOC3 R19X change. This is the result almost everyone has; it says nothing about your other
+      inherited or lifestyle risks for heart disease.
+  - genotype: C/T
+    state: protective
+    phenotype: Rare APOC3 change, lower triglycerides
+    conclusion: >-
+      You carry one copy of the APOC3 R19X change, which switches off one copy of a gene that slows the clearing of
+      blood fats. In a study of about 111,000 people, carriers of this or one of three similar rare changes had about
+      40 % lower triglycerides and about 40 % lower risk of coronary heart disease than non-carriers. The estimate was
+      made for the four changes together, not for this one alone. About 1 in 150 people in that study carried one of
+      them. Your measured blood fats and other risk factors still matter more than this result.
+  - genotype: T/T
+    state: protective
+    phenotype: Two copies of the APOC3 change
+    conclusion: >-
+      You carry two copies of the APOC3 R19X change, which switches off a gene that slows the clearing of blood fats.
+      Two copies are very rare: the study behind this result saw nobody with two, so the effect of two copies is
+      extrapolated from carriers of one, who had about 40 % lower triglycerides and about 40 % lower risk of coronary
+      heart disease. Your measured blood fats and other risk factors still matter more than this result.
+flags: []
+studies:
+  - note: pmid-24941081
+    quote: q4
+    role: anchor
+    population: "110,970 participants of European or African ancestry from 14 studies (34,002 with coronary heart disease, 76,968 controls); 498 carriers"
+    ancestry: [EUR, AFR]
+    p_value: "4×10−6"
+    p_value_num: 4.0e-6
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 0.60
+    effect_measure: OR
+    ci: "0.47 to 0.75"
+    study_design: case_control_meta_analysis
+    statistical_test: "Cochran-Mantel-Haenszel meta-analysis of carrier status (heterozygous for any of R19X, IVS2+1G>A, IVS3+1G>T, A43T) against non-carriers, 15 studies"
+    sample_size: 110970
+    sample_unit: individuals
+    n_cases: 34002
+    curator: claude-opus-5-5
