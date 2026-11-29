@@ -1,0 +1,46 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+16554528,10.1056/NEJMoa054013,,true,false,,,,,0,,,,true,10.1056/NEJMoa054013,pubmed,resolved,2026-11-04T08:23:09Z
+16651467,10.1161/CIRCULATIONAHA.106.615401,,true,false,,,,,0,,,,true,10.1161/CIRCULATIONAHA.106.615401,pubmed,resolved,2026-11-04T08:23:09Z
+16741292,10.1194/jlr.M600108-JLR200,,true,false,cc by,false,true,true,0,,,,true,10.1194/jlr.M600108-JLR200,pubmed,resolved,2026-11-04T08:23:09Z
+17357073,10.1086/513286,PMC1852704,true,false,,,,,0,,,,true,10.1086/513286,pubmed,resolved,2026-11-04T08:23:09Z
+18193044,10.1038/ng.75,PMC2682493,true,false,,,,,0,,,,true,10.1038/ng.75,pubmed,resolved,2026-11-04T08:23:09Z
+18560005,10.1001/jama.299.23.2777,,true,false,,,,,0,,,,true,10.1001/jama.299.23.2777,pubmed,resolved,2026-11-04T08:23:09Z
+18660489,10.1194/jlr.M800232-JLR200,,true,false,cc by,false,true,true,0,,,,true,10.1194/jlr.M800232-JLR200,pubmed,resolved,2026-11-04T08:23:09Z
+19057464,10.1097/FPC.0b013e32831e030e,PMC2733171,true,false,,,,,0,,,,true,10.1097/FPC.0b013e32831e030e,pubmed,resolved,2026-11-04T08:23:09Z
+19060906,10.1038/ng.291,PMC2881676,true,false,,,,,0,,,,true,10.1038/ng.291,pubmed,resolved,2026-11-04T08:23:09Z
+19060911,10.1038/ng.269,PMC2687074,true,false,,,,,0,,,,true,10.1038/ng.269,pubmed,resolved,2026-11-04T08:23:09Z
+19148283,10.1371/journal.pgen.1000342,PMC2613537,true,true,cc0,false,true,true,0,,,,true,10.1371/journal.pgen.1000342,pubmed,resolved,2026-11-04T08:23:09Z
+19424489,10.1371/journal.pone.0005465,PMC2674932,true,true,cc0,false,true,true,0,,,,true,10.1371/journal.pone.0005465,pubmed,resolved,2026-11-04T08:23:09Z
+19951432,10.1186/1476-511X-8-52,PMC2794863,true,true,cc by,false,true,true,0,,,,true,10.1186/1476-511X-8-52,pubmed,resolved,2026-11-04T08:23:09Z
+19965587,10.1194/jlr.M000125,PMC2853466,true,false,cc by,false,true,true,0,,,,true,10.1194/jlr.M000125,pubmed,resolved,2026-11-04T08:23:09Z
+20031564,10.1161/CIRCGENETICS.108.817304,PMC2729193,true,false,,,,,0,,,,true,10.1161/CIRCGENETICS.108.817304,pubmed,resolved,2026-11-04T08:23:09Z
+20032323,10.1056/NEJMoa0902604,,true,false,,,,,0,,,,true,10.1056/NEJMoa0902604,pubmed,resolved,2026-11-04T08:23:09Z
+20406466,10.1186/1471-2350-11-62,PMC2876148,true,true,cc by,false,true,true,0,,,,true,10.1186/1471-2350-11-62,pubmed,resolved,2026-11-04T08:23:09Z
+20429872,10.1186/1471-2350-11-66,PMC2877669,true,true,cc by,false,true,true,0,,,,true,10.1186/1471-2350-11-66,pubmed,resolved,2026-11-04T08:23:09Z
+20832063,10.1016/j.atherosclerosis.2010.08.053,,true,false,,,,,0,,,,true,10.1016/j.atherosclerosis.2010.08.053,pubmed,resolved,2026-11-04T08:23:09Z
+21738485,10.1371/journal.pgen.1002138,PMC3128106,true,true,cc0,false,true,true,0,,,,true,10.1371/journal.pgen.1002138,pubmed,resolved,2026-11-04T08:23:09Z
+22174202,10.3899/jrheum.110683,,true,false,,,,,0,,,,true,10.3899/jrheum.110683,pubmed,resolved,2026-11-04T08:23:09Z
+22399527,10.1161/CIRCGENETICS.111.961482,PMC3378651,true,false,,,,,0,,,,true,10.1161/CIRCGENETICS.111.961482,pubmed,resolved,2026-11-04T08:23:09Z
+23247145,10.1161/CIRCGENETICS.112.964965,,true,false,,,,,0,,,,true,10.1161/CIRCGENETICS.112.964965,pubmed,resolved,2026-11-04T08:23:09Z
+24097068,10.1038/ng.2797,PMC3838666,true,true,,,,,0,,,,true,10.1038/ng.2797,pubmed,resolved,2026-11-04T08:23:09Z
+24941081,10.1056/NEJMoa1307095,PMC4180269,true,false,,,,,0,,,,true,10.1056/NEJMoa1307095,pubmed,resolved,2026-11-04T08:23:09Z
+25350695,10.1038/ncomms6068,PMC4220464,true,true,cc by,false,true,true,0,,,,true,10.1038/ncomms6068,pubmed,resolved,2026-11-04T08:23:09Z
+26629186,,PMC4659074,true,false,,,,,0,,,,,,pubmed,resolved,2026-11-04T08:23:09Z
+27608031,10.3390/ijerph13090882,PMC5036715,true,true,cc by,false,true,true,0,,,,true,10.3390/ijerph13090882,pubmed,resolved,2026-11-04T08:23:09Z
+28035729,10.1002/jgm.2941,PMC6681139,true,true,cc by-nc-nd,false,false,true,0,,,,true,10.1002/jgm.2941,pubmed,resolved,2026-11-04T08:23:09Z
+28270201,10.1186/s13073-017-0414-4,PMC5339960,true,true,cc by,false,true,true,0,,,,true,10.1186/s13073-017-0414-4,pubmed,resolved,2026-11-04T08:23:09Z
+28506971,10.1161/CIRCRESAHA.117.311145,PMC5523940,true,false,,,,,0,,,,true,10.1161/CIRCRESAHA.117.311145,pubmed,resolved,2026-11-04T08:23:09Z
+28577571,10.1186/s12944-017-0488-4,PMC5457620,true,true,cc by,false,true,true,0,,,,true,10.1186/s12944-017-0488-4,pubmed,resolved,2026-11-04T08:23:09Z
+29020353,10.1093/eurheartj/ehx373,PMC5837489,true,true,cc by,false,true,true,0,,,,true,10.1093/eurheartj/ehx373,pubmed,resolved,2026-11-04T08:23:09Z
+29507422,10.1038/s41588-018-0064-5,PMC5942247,true,true,,,,,0,,,,true,10.1038/s41588-018-0064-5,pubmed,resolved,2026-11-04T08:23:09Z
+30926973,10.1038/s41588-019-0378-y,PMC6467258,true,true,,,,,0,,,,true,10.1038/s41588-019-0378-y,pubmed,resolved,2026-11-04T08:23:09Z
+30944368,10.1038/s41598-019-42021-3,PMC6447523,true,true,cc by,false,true,true,0,,,,true,10.1038/s41598-019-42021-3,pubmed,resolved,2026-11-04T08:23:09Z
+31675503,10.1016/j.cell.2019.10.004,PMC7202134,true,false,,,,,0,,,,true,10.1016/j.cell.2019.10.004,pubmed,resolved,2026-11-04T08:23:09Z
+31739638,10.3390/biom9110739,PMC6921014,true,true,cc by,false,true,true,0,,,,true,10.3390/biom9110739,pubmed,resolved,2026-11-04T08:23:09Z
+32203549,10.1371/journal.pmed.1003062,PMC7089422,true,true,cc by,false,true,true,0,,,,true,10.1371/journal.pmed.1003062,pubmed,resolved,2026-11-04T08:23:09Z
+33115273,10.1161/ATVBAHA.120.314965,PMC7769958,true,false,,,,,0,,,,true,10.1161/ATVBAHA.120.314965,pubmed,resolved,2026-11-04T08:23:09Z
+33462484,10.1038/s41588-020-00757-z,PMC7867639,true,true,,,,,0,,,,true,10.1038/s41588-020-00757-z,pubmed,resolved,2026-11-04T08:23:09Z
+34156559,10.1186/s43141-021-00193-4,PMC8218108,true,true,cc by,false,true,true,0,,,,true,10.1186/s43141-021-00193-4,pubmed,resolved,2026-11-04T08:23:09Z
+34503513,10.1186/s12916-021-02087-1,PMC8431908,true,true,cc by,false,true,true,0,,,,true,10.1186/s12916-021-02087-1,pubmed,resolved,2026-11-04T08:23:09Z
+34548093,10.1186/s12944-021-01531-8,PMC8456544,true,true,cc by,false,true,true,0,,,,true,10.1186/s12944-021-01531-8,pubmed,resolved,2026-11-04T08:23:09Z
+34887591,10.1038/s41586-021-04064-3,PMC8730582,true,false,,,,,0,,,,true,10.1038/s41586-021-04064-3,pubmed,resolved,2026-11-04T08:23:09Z

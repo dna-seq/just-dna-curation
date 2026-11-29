@@ -1,0 +1,55 @@
+schema_version: '1.0'
+module:
+  name: lipidmetabolism
+  title: Lipid Metabolism
+  description: Lipid metabolism and cardiovascular risk variants
+  report_title: Lipid Metabolism
+  icon: droplets
+  color: '#fbbd08'
+  icon_set: fomantic
+  version: 2.0.1
+defaults:
+  curator: just-dna-seq
+  method: expert-curated
+genome_build: GRCh38
+authorship:
+- who: Olga Borysova
+  role: created
+  kind:
+  - human_expert
+- who: just-dna-seq rebuild agent (AI-assisted, 2026)
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-11-03'
+weighting:
+  scale: 'Mixed, by row group (see the method column). (1) Legacy rows (method expert-curated,
+    curator just-dna-seq; Olga Borysova): curator-set values in [-3, 3], unchanged
+    from v1.1.0. (2) Tier A GWAS rows (method ''gwas-index-beta'' / ''gwas-conditional-beta''):
+    weight = -beta x copies of the effect allele, beta in standard-deviation units
+    of the trait per allele (LDL-C or triglycerides from Graham et al. 2021, PMID
+    34887591; Lp(a) from Sinnott-Armstrong et al. 2021, PMID 33462484); homozygous
+    for the other allele = 0.0 (neutral). Typical magnitude 0.005-0.5 per row. (3)
+    Tier B functional rows (method ''published-OR''): weight = -ln(OR) per copy of
+    the effect allele for coronary heart disease from the cited study (het = -ln OR,
+    hom = -2 ln OR, other = 0.0), capped to [-3, 3]. Positive = favourable (lower
+    LDL-C / triglycerides / Lp(a) or lower CHD risk); negative = risk.'
+  method: 'Tier A: every conditionally independent multi-ancestry index variant (p
+    < 5e-8, MR-MEGA) for LDL-C or triglycerides in GLGC 2021 Supplementary Table 5
+    (independent = yes), plus HDL-C index variants only where the same variant reaches
+    p < 5e-8 for LDL-C or triglycerides in the GLGC multi-ancestry summary statistics
+    (GWAS Catalog GCST90239655 / GCST90239661) or for ApoB in any GWAS Catalog association;
+    the weight uses the LDL-C or triglyceride beta with the larger absolute value
+    (both reported in studies.csv). Lp(a): the 21 conditionally independent genome-wide
+    significant variants mapped to LPA in GWAS Catalog GCST90019513 (rs3798220 moved
+    to Tier B). Tier B: PCSK9 (R46L, Y142X, C679X), APOC3 (R19X, IVS2+1G>A, IVS3+1G>T,
+    A43T), LPA (rs10455872, rs3798220) and CETP (IVS14+1G>A) with published coronary
+    odds/hazard ratios. Where a GWAS lead equals a legacy rsID, Olga Borysova''s rows
+    are kept and the GWAS evidence is added to studies.csv only.'
+  note: 'Not comparable with any other module''s weights, and the three row groups
+    are on different scales inside this module: a Tier A row is a per-allele shift
+    of a blood lipid in SD units, a Tier B row is a log odds ratio for heart disease,
+    and legacy rows are curator-set. A summed net weight is dominated by the ~1,000
+    small Tier A rows and is not a validated polygenic score; use a published PGS
+    (e.g. the GLGC LDL-C scores in the PGS Catalog) for that purpose.'

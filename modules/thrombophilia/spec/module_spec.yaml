@@ -1,0 +1,58 @@
+schema_version: '1.0'
+module:
+  name: thrombophilia
+  title: Thrombophilia
+  description: Inherited blood-clotting risk, from Factor V Leiden to deficiency genes
+  report_title: Thrombophilia Risk
+  icon: droplets
+  color: '#9f3a38'
+  icon_set: fomantic
+  version: 2.0.1
+defaults:
+  curator: just-dna-seq
+  method: expert-curated
+genome_build: GRCh38
+authorship:
+- who: Olga Borysova
+  role: created
+  kind:
+  - human
+  - human_expert
+- who: ai-agent:module-rebuild-2026
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-11-03'
+weighting:
+  scale: 'Mixed, by row origin. Rows with curator=just-dna-seq / method=expert-curated
+    (Tier C, 24 rows, 8 rsIDs) keep Olga Borysova''s original curator-set scale (roughly
+    -2..0, not derived from a formula). All rows with curator=ai-agent:module-rebuild-2026
+    use weight = -ln(OR_genotype) for venous thromboembolism, additive per allele,
+    oriented on the risk-increasing allele (the study''s per-allele OR is inverted
+    where its effect allele lowered risk, so every OR used is >1): one copy of the
+    risk allele = -ln(OR_allele), two copies = -2*ln(OR_allele), homozygous for the
+    lower-risk allele = 0.0 (state neutral); rounded to 3 dp. Negative = higher VTE
+    risk, positive = lower risk (protective). Tier-B rare deficiency variants use
+    a published gene-level carrier OR and are capped to [-3, 3].'
+  method: 'Tier A (method=gwas-lead-2026): every independent genome-wide-significant
+    (p<5e-8) lead variant from Ghouse et al. 2023 Nat Genet (PMID 36658437; 81,190
+    cases / 1,419,671 controls; 93 loci; per-allele log-OR from Supplementary Table
+    2), plus every locus genome-wide significant in Thibord et al. 2022 Circulation
+    (PMID 36154123; GWAS Catalog GCST90797305 cross-ancestry combined, GCST90244158
+    European, GCST90244159 African, GCST90244160 Hispanic) whose lead lies more than
+    500 kb from every retained Ghouse lead (one smallest-p variant per 500-kb cluster),
+    plus the GBMI 2025 Blood Adv novel loci (PMID 40554366, Table 1) with an expressible
+    SNV and a consistent direction. Tier B (method=functional-variant-2026 / clinvar-plp-2026):
+    F5 rs4524 (PMID 31420334), ABO non-O rs8176719 and PROCR rs867186 (PMID 38561338),
+    and SERPINC1/PROC/PROS1 variants that ClinVar classifies Pathogenic or Pathogenic/Likely
+    pathogenic with >=2 review stars and a single resolvable allele (SERPINC1 OR 14.0,
+    PMID 29452444; PROC OR 6.5, PMID 7742536; PROS1 loss-of-function OR 14.01 and
+    other PROS1 OR 1.977, PMID 40029645). Tier C: legacy rows kept verbatim.'
+  note: 'Not comparable with other modules'' weights. Weights are not a calibrated
+    polygenic score: several loci are represented by more than one row (ABO: rs2519093
+    legacy, rs635634 Tier A, rs8176719 Tier B; F11: rs2036914 legacy, rs2289252 Tier
+    A; PROCR: rs6060308 Tier A, rs867186 Tier B; fibrinogen: rs1800790 legacy FGB,
+    rs2066864 Tier A FGG), so a summed net weight double-counts those signals. Legacy
+    rows are on a different, larger scale than the formula rows. Tier-B rare-variant
+    ORs are gene-level carrier estimates, not variant-specific.'

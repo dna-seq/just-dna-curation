@@ -1,0 +1,32 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+7742536,10.1182/blood.v85.10.2756.bloodjournal85102756,,true,false,,,,,0,,,,true,10.1182/blood.v85.10.2756.bloodjournal85102756,pubmed,resolved,2026-11-03T12:20:33Z
+8598867,10.1056/NEJM199604253341703,,true,false,,,,,0,,,,true,10.1056/NEJM199604253341703,pubmed,resolved,2026-11-03T12:20:33Z
+9700201,10.1093/hmg/7.9.1453,,true,false,,,,,0,,,,true,10.1093/hmg/7.9.1453,pubmed,resolved,2026-11-03T12:20:33Z
+10477778,10.1056/NEJM199909093411104,,true,false,,,,,0,,,,true,10.1056/NEJM199909093411104,pubmed,resolved,2026-11-03T12:20:33Z
+10666427,10.1056/NEJM200002103420602,,true,false,,,,,0,,,,true,10.1056/NEJM200002103420602,pubmed,resolved,2026-11-03T12:20:33Z
+11723016,10.1161/hc4701.099787,,true,false,,,,,0,,,,true,10.1161/hc4701.099787,pubmed,resolved,2026-11-03T12:20:33Z
+14996674,10.7326/0003-4819-140-5-200403020-00008,,true,false,,,,,0,,,,true,10.7326/0003-4819-140-5-200403020-00008,pubmed,resolved,2026-11-03T12:20:33Z
+16424345,10.1161/01.ATV.0000204731.17646.f2,,true,false,,,,,0,,,,true,10.1161/01.ATV.0000204731.17646.f2,pubmed,resolved,2026-11-03T12:20:33Z
+19404532,10.1160/th08-11-0747,,true,false,,,,,0,,,,true,10.1160/th08-11-0747,pubmed,resolved,2026-11-03T12:20:33Z
+19583818,10.1111/j.1538-7836.2009.03544.x,,true,false,,,,,0,,,,true,10.1111/j.1538-7836.2009.03544.x,pubmed,resolved,2026-11-03T12:20:33Z
+21232005,10.1111/j.1538-7836.2011.04185.x,PMC4532311,true,false,,,,,0,,,,true,10.1111/j.1538-7836.2011.04185.x,pubmed,resolved,2026-11-03T12:20:33Z
+21463476,10.1111/j.1538-7836.2011.04272.x,PMC3110632,true,false,,,,,0,,,,true,10.1111/j.1538-7836.2011.04272.x,pubmed,resolved,2026-11-03T12:20:33Z
+22784820,10.1016/j.jstrokecerebrovasdis.2012.06.002,,true,false,,,,,0,,,,true,10.1016/j.jstrokecerebrovasdis.2012.06.002,pubmed,resolved,2026-11-03T12:20:33Z
+23150947,10.1111/bjh.12132,,true,false,,,,,0,,,,true,10.1111/bjh.12132,pubmed,resolved,2026-11-03T12:20:33Z
+23180602,10.1093/molehr/gas056,,true,false,,,,,0,,,,true,10.1093/molehr/gas056,pubmed,resolved,2026-11-03T12:20:33Z
+23900608,10.1007/s10654-013-9825-8,PMC3935237,true,false,,,,,0,,,,true,10.1007/s10654-013-9825-8,pubmed,resolved,2026-11-03T12:20:33Z
+25091233,10.1016/j.thromres.2014.07.011,,true,false,,,,,0,,,,true,10.1016/j.thromres.2014.07.011,pubmed,resolved,2026-11-03T12:20:33Z
+28373160,10.1161/CIRCGENETICS.116.001643,PMC5395047,true,false,,,,,0,,,,true,10.1161/CIRCGENETICS.116.001643,pubmed,resolved,2026-11-03T12:20:33Z
+29235504,10.1038/s41598-017-17537-1,PMC5727505,true,true,cc by,false,true,true,0,,,,true,10.1038/s41598-017-17537-1,pubmed,resolved,2026-11-03T12:20:33Z
+29452444,10.1055/s-0038-1625983,,true,false,,,,,0,,,,true,10.1055/s-0038-1625983,pubmed,resolved,2026-11-03T12:20:33Z
+30466296,10.1177/2047487318799467,,true,false,,,,,0,,,,true,10.1177/2047487318799467,pubmed,resolved,2026-11-03T12:20:33Z
+31354890,10.1155/2019/5769514,PMC6636499,true,true,cc by,false,true,true,0,,,,true,10.1155/2019/5769514,pubmed,resolved,2026-11-03T12:20:33Z
+31420334,10.1182/blood.2019000435,PMC6871304,true,false,,,,,0,,,,true,10.1182/blood.2019000435,pubmed,resolved,2026-11-03T12:20:33Z
+31948344,10.1177/0268355519897552,,true,false,,,,,0,,,,true,10.1177/0268355519897552,pubmed,resolved,2026-11-03T12:20:33Z
+33512453,10.1182/blood.2020008997,PMC8085481,true,false,,,,,0,,,,true,10.1182/blood.2020008997,pubmed,resolved,2026-11-03T12:20:33Z
+34707639,10.3389/fgene.2021.717621,PMC8542906,true,true,cc by,false,true,true,0,,,,true,10.3389/fgene.2021.717621,pubmed,resolved,2026-11-03T12:20:33Z
+36154123,10.1161/CIRCULATIONAHA.122.059675,PMC10152894,true,false,,,,,0,,,,true,10.1161/CIRCULATIONAHA.122.059675,pubmed,resolved,2026-11-03T12:20:33Z
+36658437,10.1038/s41588-022-01286-7,,true,false,,,,,0,,,,true,10.1038/s41588-022-01286-7,pubmed,resolved,2026-11-03T12:20:33Z
+38561338,10.1038/s41467-024-47178-8,PMC10984941,true,true,cc by,false,true,true,0,,,,true,10.1038/s41467-024-47178-8,pubmed,resolved,2026-11-03T12:20:33Z
+40029645,10.1001/jama.2025.0155,PMC11877412,true,false,,,,,0,,,,true,10.1001/jama.2025.0155,pubmed,resolved,2026-11-03T12:20:33Z
+40554366,10.1182/bloodadvances.2024015790,PMC12495096,true,true,cc by-nc-nd,false,false,true,0,,,,true,10.1182/bloodadvances.2024015790,pubmed,resolved,2026-11-03T12:20:33Z

@@ -1,0 +1,13 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+12783984,10.1152/physiolgenomics.00165.2002,,true,false,,,,,0,,,,true,10.1152/physiolgenomics.00165.2002,pubmed,resolved,2026-11-03T11:59:37Z
+14767871,10.1016/j.metabol.2003.09.010,,true,false,,,,,0,,,,true,10.1016/j.metabol.2003.09.010,pubmed,resolved,2026-11-03T11:59:37Z
+21183627,10.1152/japplphysiol.00973.2010,PMC3098655,true,false,,,,,0,,,,true,10.1152/japplphysiol.00973.2010,pubmed,resolved,2026-11-03T11:59:37Z
+21967077,10.1186/1471-2156-12-84,PMC3193032,true,true,cc by,false,true,true,0,,,,true,10.1186/1471-2156-12-84,pubmed,resolved,2026-11-03T11:59:37Z
+23990238,10.1152/japplphysiol.01487.2012,PMC3841836,true,false,,,,,0,,,,true,10.1152/japplphysiol.01487.2012,pubmed,resolved,2026-11-03T11:59:37Z
+24571688,10.1186/1476-511X-13-40,PMC3941565,true,true,cc by,false,true,true,0,,,,true,10.1186/1476-511X-13-40,pubmed,resolved,2026-11-03T11:59:37Z
+25435667,10.5604/20831862.1120932,PMC4203841,true,true,cc by-nc-nd,false,false,true,0,,,,true,10.5604/20831862.1120932,pubmed,resolved,2026-11-03T11:59:37Z
+31938000,10.5114/biolsport.2019.88752,PMC6945052,true,true,cc by-nc-nd,false,false,true,0,,,,true,10.5114/biolsport.2019.88752,pubmed,resolved,2026-11-03T11:59:37Z
+37400433,10.1038/s41467-023-38234-w,PMC10318084,true,true,cc by,false,true,true,0,,,,true,10.1038/s41467-023-38234-w,pubmed,resolved,2026-11-03T11:59:37Z
+38609671,10.1186/s40798-024-00711-x,PMC11014841,true,true,cc by,false,true,true,0,,,,true,10.1186/s40798-024-00711-x,pubmed,resolved,2026-11-03T11:59:37Z
+40845214,10.1519/JSC.0000000000005192,,true,false,,,,,0,,,,true,10.1519/JSC.0000000000005192,pubmed,resolved,2026-11-03T11:59:37Z
+41574190,10.3389/fphys.2025.1733458,PMC12819181,true,true,cc by,false,true,true,0,,,,true,10.3389/fphys.2025.1733458,pubmed,resolved,2026-11-03T11:59:37Z

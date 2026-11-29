@@ -1,0 +1,28 @@
+[project]
+name = "just-dna-curation"
+version = "0.1.0"
+description = "Curation of just-dna annotation modules from their evidence: one folder per module, one shared corpus."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "just-dna-compiler>=0.9.0",
+    "just-dna-enricher>=0.9.0",
+    "just-dna-format>=0.9.0",
+    "pyyaml>=6.0.3",
+    "typer>=0.27.3",
+]
+
+[project.scripts]
+curate = "just_dna_curation.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/just_dna_curation"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

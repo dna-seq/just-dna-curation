@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "just-dna": {
+      "source": {
+        "source": "github",
+        "repo": "dna-seq/just-module-creator",
+        "ref": "v0.48.24"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "just-module-creator@just-dna": true
+  }
+}

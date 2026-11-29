@@ -1,0 +1,48 @@
+schema_version: '1.0'
+module:
+  name: coronary
+  title: Coronary
+  description: Coronary artery disease risk associations
+  report_title: Coronary Artery Disease
+  icon: heart
+  color: '#db2828'
+  icon_set: fomantic
+  version: 2.0.1
+defaults:
+  curator: just-dna-seq
+  method: expert-curated
+genome_build: GRCh38
+authorship:
+- who: Olga Borysova
+  role: created
+  kind:
+  - human_expert
+- who: AI agent (just-module-creator tooling), 2026 evidence rebuild
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-11-03'
+weighting:
+  scale: 'Mixed, two scales. (1) Rows with method gwas-lead-tierA or functional-tierB
+    (added 2026): weight = -ln(OR) per copy of the row''s effect_allele, additive
+    (heterozygote = -ln OR, effect-allele homozygote = -2 ln OR, other homozygote
+    = 0.0 neutral), rounded to 3 dp; positive = protective, negative = risk. Typical
+    Tier A magnitudes are 0.02-0.3 per copy. Tier B rare-variant weights use the published
+    carrier OR and are capped to [-3, 3]. (2) Rows with method expert-curated (Olga
+    Borysova, v1.x, 27 variants) keep the curator''s original hand-set scale (roughly
+    -1.7 to +1.2), which is not log-odds and is not comparable with scale (1).'
+  method: 'Tier A: every conditionally independent genome-wide-significant (p<5e-8)
+    lead variant of the anchor CAD GWAS Aragam et al. 2022 Nat Genet (PMID 36474045;
+    Supplementary Table 3, 241 signals, plus the 38 cross-ancestry loci of Supplementary
+    Table 17), plus the novel lead SNPs of Tcheandjieu et al. 2022 Nat Med (PMID 35915156;
+    Supplementary Tables 2-3, fixed-effect p<5e-8) lying >500 kb (GRCh37) from every
+    Aragam lead. Per-allele OR from the anchor table; the effect allele is the allele
+    with frequency <0.5 in the anchor, so the common homozygote is the neutral baseline.
+    Tier B: rare functional variants with a published carrier OR (APOB R3527Q, PMID
+    9603795; APOC3 R19X, PMID 24941081). Tier C: legacy rows kept unchanged.'
+  note: Do not sum the two scales together, and do not compare these weights with
+    another module's. A sum of the Tier A rows approximates an unweighted-by-LD polygenic
+    log-odds; legacy rows at the same loci (9p21, SORT1, LPA, PCSK9, LDLR, etc.) can
+    double-count a signal already carried by a Tier A lead. Per-variant effects are
+    small; nothing here is a diagnosis.

@@ -1,0 +1,52 @@
+schema_version: '1.0'
+module:
+  name: vo2max
+  title: VO2 Max
+  description: Athletic performance and oxygen uptake capacity variants
+  report_title: VO2max / Athletic Performance
+  icon: activity
+  color: '#2185d0'
+  icon_set: fomantic
+  version: 2.0.1
+defaults:
+  curator: just-dna-seq
+  method: expert-curated
+genome_build: GRCh38
+authorship:
+- who: Olga Borysova
+  role: created
+  kind:
+  - human
+  - human_expert
+- who: ai-agent (2026 rebuild, just-module-creator)
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-11-03'
+weighting:
+  scale: 'Mixed, two scales. (1) Rows with method ''gwas-derived'' or ''literature-curated''
+    (added 2026, curator ''ai-agent (2026 rebuild, just-module-creator)''): GWAS rows
+    use +beta_SD per copy of the fitness-raising allele x number of copies (het =
+    beta/SD, hom = 2*beta/SD, zero copies = 0.0, neutral), where beta is the per-allele
+    effect on estimated VO2max (ml O2/min/kg fat-free mass) from Cai et al. 2023 (PMID
+    37400433, Supplementary Data 1) and SD = 6.9 ml O2/min/kg FFM; range 0.010 to
+    0.180. Candidate-gene rows use ln(OR) of the published genotype odds ratio (PPARGC1A
+    Gly/Gly = +0.174; ACTN3 = 0.0 for every genotype because the 2025 meta-analysis
+    found no endurance effect). (2) Legacy rows (blank curator/method, i.e. defaults
+    just-dna-seq / expert-curated, by Olga Borysova): curator-set ordinal scale in
+    {-1.0, -0.5, 0, 0.5, 1.0} for VO2max training response; not on the beta scale.'
+  method: 'Tier A: every variant of the 160-variant cardiorespiratory-fitness instrument
+    of Cai et al. 2023 (14 genome-wide-significant leads of the direct UK Biobank
+    fitness GWAS, N=69,416, plus 146 resting-heart-rate GWAS variants retained by
+    radial filtering), minus 22 that could not be represented (8 without rsID on GRCh37
+    only, 12 multi-allelic repeat indels, 2 strand-ambiguous SNPs with EAF 0.42-0.58).
+    Effect alleles and betas transcribed from the paper''s Supplementary Data 1; all
+    betas positive (fitness-raising allele). Tier B: replicated candidate variants
+    with a 2024-2026 meta-analysis. Tier C: legacy rows kept unchanged.'
+  note: 'Positive = favourable (higher fitness), negative = unfavourable. The two
+    scales are NOT comparable: one legacy row (|weight| 0.5-1.0) outweighs the entire
+    sum of the new GWAS rows at typical genotypes, so a module ''net weight'' is dominated
+    by the legacy training-response rows. Not comparable with other modules. Per-variant
+    effects are very small; the 160-variant score explained about 1% of fitness variance
+    in Fenland. Not a diagnosis.'

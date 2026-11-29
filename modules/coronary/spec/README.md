@@ -1,0 +1,141 @@
+# Coronary Artery Disease (coronary) — version 2.0.0
+
+This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
+which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
+linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
+common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
+diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.0.0 (2026 evidence rebuild)
+
+Version 1.x carried 27 hand-curated variants (Olga Borysova). Large GWAS now report hundreds of CAD loci,
+so this version adds every independent genome-wide-significant lead variant from the largest 2022 CAD
+meta-analyses, plus a few rare functional variants with large effects. The 27 original rows are kept unchanged.
+
+| Tier | What | Variants | Genotype rows | Source |
+|---|---|---|---|---|
+| A | GWAS lead variants, Aragam et al. 2022 (anchor) | 257 | 771 | PMID 36474045, Suppl. Tables 3 and 17 |
+| A | Distinct novel loci, Tcheandjieu et al. 2022 | 56 | 168 | PMID 35915156, Suppl. Tables 2 and 3 |
+| B | Rare functional variants (APOB R3527Q, APOC3 R19X) | 2 | 6 | PMID 9603795, PMID 24941081 |
+| C | Legacy expert-curated rows (O. Borysova) | 27 | 81 | v1.1.0 |
+| | **Total** | **342** | **1,026** | 63 papers, 437 study rows |
+
+### Response to co-author comment C68 ("too few meaningful SNPs")
+
+The comment was right for v1.x: 27 variants were a literature-triage selection, not a systematic one.
+v2.0.0 applies a stated, reproducible inclusion rule. Every conditionally independent genome-wide-significant
+signal of the largest CAD GWAS (Aragam 2022: 241 signals at 198 loci in 1.17 million people, plus 38
+cross-ancestry loci with Biobank Japan) is included. So is every novel multi-ancestry locus from the Million
+Veteran Program study (Tcheandjieu 2022) that lies outside those regions, including the first X-chromosome
+CAD loci. Rare high-impact variants come from primary literature. Of 374 anchor candidates, 340 passed the
+locus-distinctness rule. 24 of those were then dropped because their effect allele could not be established
+safely (strand-ambiguous SNPs, multi-allelic indels, an allele mismatch), and 3 were already legacy rows.
+The module now covers 342 variants near 283 genes. Every dropped candidate and its reason is listed in
+`REBUILD_REPORT.md`.
+
+## Inclusion rule (exact)
+
+1. **Tier A — anchor.** Aragam KG et al., *Nat Genet* 2022 (PMID 36474045): all 241 conditionally independent
+   associations (GCTA-COJO, p<5e-8) of Supplementary Table 3, and all 38 loci of Supplementary Table 17
+   (p<5e-8 after meta-analysis with Biobank Japan).
+2. **Tier A — merge.** Tcheandjieu C et al., *Nat Med* 2022 (PMID 35915156): novel lead SNPs from Supplementary
+   Table 2 (Whites, 33) and Table 3 (multi-population, 62) with fixed-effect (METAL) p<5e-8, kept only if they lie more
+   than 500 kb (GRCh37) from every Aragam lead and from each other. Result: 61 distinct leads; 3 MR-MEGA-only loci
+   were excluded (no single per-allele effect).
+3. **Allele checks.** Strand-ambiguous A/T or C/G SNPs are kept only if the study effect-allele frequency is
+   ≤0.40 or ≥0.60 **and** the study's minor allele equals the 1000 Genomes minor allele (Ensembl). Indels are kept
+   only if the study's two alleles map uniquely to the GRCh38 resolved ref/alt pair by length. rsIDs merged in
+   dbSNP are authored under the current ID (rs2457480 → rs527052).
+4. **Tier B.** Rare functional variants with a published carrier odds ratio: APOB R3527Q (R3500Q, familial
+   defective apoB-100; ClinVar Pathogenic/Likely pathogenic, 2 stars; OR 7.0 for ischaemic heart disease, PMID 9603795) and
+   APOC3 R19X (loss-of-function; carrier OR 0.60 pooled across four APOC3 LoF variants, PMID 24941081). LPA
+   rs10455872, PCSK9 R46L, ANGPTL4 E40K, APOE ε2/ε4, the LDLR splice variant rs72658867 and the 9p21 signals are
+   already Tier A anchor leads. LPA rs3798220 and PCSK9 R46L also stay as legacy rows.
+5. **Tier C.** All 27 legacy variants kept unchanged. Where a legacy rsID is itself an anchor lead (rs11591147,
+   rs515135, rs964184), the legacy rows are kept and only the anchor study was added to `studies.csv`.
+
+## Weights (two scales — read before summing)
+
+* **New rows** (`method` = `gwas-lead-tierA` or `functional-tierB`): weight = −ln(OR) per copy of the row's
+  `effect_allele`, additive. The other homozygote is 0.0 (`neutral`), the heterozygote is −ln(OR) and the
+  effect-allele homozygote is −2·ln(OR), rounded to 3 dp. Positive = protective, negative = risk. The effect allele is the allele with
+  frequency <0.5 in the anchor data, so the most common genotype is the neutral baseline. The OR is the anchor's
+  per-allele OR re-expressed for that allele. Tier A magnitudes are 0.02–1.03 (median 0.06 per non-neutral
+  row). Tier B uses the published carrier OR, capped to [−3, 3] (the APOB R3527Q homozygote is capped at −3).
+* **Legacy rows** (`method` empty → default `expert-curated`, curator `just-dna-seq`): Olga Borysova's
+  hand-set scale (about −1.7 to +1.2). It is not log-odds and is not comparable with the new rows.
+* Several legacy rows sit in the same region as a Tier A lead (9p21, SORT1/CELSR2, LPA, PCSK9, LDLR, SMAD3,
+  MIA3, CXCL12, GUCY1A1 and others), so a simple sum double-counts those signals. The module is a set of
+  per-variant annotations, not a polygenic score. For a validated score, use a published PGS (e.g. from the
+  PGS Catalog) instead of summing this column.
+
+## Populations and limits
+
+Effect sizes come mostly from people of European ancestry; the Tcheandjieu and Aragam Table 17 loci add
+African American, Hispanic and East Asian data. Effects may differ in other ancestries. Eight leads are on the X
+chromosome (Tcheandjieu). Genotypes are written as two-copy (female) calls; a man's single X copy usually appears
+as a homozygous call, and how the study scaled male dosage is not stated.
+GWAS leads mark regions; the nearest gene named in each row is not necessarily the causal gene. Gene labels
+use current HGNC symbols where the source used an old one (e.g. GUCY1A3 → GUCY1A1, PPAP2B → PLPP3). The label
+is blank where the source named only an unnamed transcript.
+
+## Sources
+
+* Aragam KG et al. Discovery and systematic characterization of risk variants and genes for coronary artery
+  disease in over a million participants. *Nat Genet* 2022. PMID 36474045. Supplementary Tables 3 and 17
+  (file 41588_2022_1233_MOESM4_ESM.xlsx).
+* Tcheandjieu C et al. Large-scale genome-wide association study of coronary artery disease in genetically
+  diverse populations. *Nat Med* 2022. PMID 35915156. Supplementary Tables 2 and 3 (41591_2022_1891_MOESM3_ESM.xlsx).
+* Clarke R et al. Genetic variants associated with Lp(a) lipoprotein level and coronary disease. *NEJM* 2009. PMID 20032323.
+* Tybjærg-Hansen A et al. Association of mutations in the apolipoprotein B gene with hypercholesterolemia and the
+  risk of ischemic heart disease. *NEJM* 1998. PMID 9603795.
+* TG and HDL Working Group of the Exome Sequencing Project. Loss-of-function mutations in APOC3, triglycerides,
+  and coronary disease. *NEJM* 2014. PMID 24941081.
+* Legacy citations (59 papers) are in `studies.csv`, rows 1–118.
+
+Effect sizes were transcribed from the supplementary workbooks; per-row `provenance_quote` cells are left empty,
+and the source table of each row is named in `studies.csv` → `statistical_test`.
+
+## Authorship and review
+
+Original expert curator: Olga Borysova (v1.x, all `expert-curated` rows). The 2026 rebuild (new rows, studies,
+README, weighting) was AI-assisted (recorded in `authorship:` as `kind: [ai, agent]`). No human has reviewed
+the new rows yet. The independent lay-reader and scientific reviews described in module-voice have not been run.
+
+## Evidence tiers
+
+Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in `priority`
+(S = high, A = medium, B/C/D = low). The tier never changes `weight`. Most variants in this module are
+weak signals, so the top tier is **S**, kept for the few variants that matter on their own. New (2026) rows
+also start their conclusion with the tier's label.
+
+| Tier | Meaning | Variants (of which legacy) |
+|---|---|---|
+| S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 (1) |
+| A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 120 (13) |
+| B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 209 (4) |
+| C | Early evidence (research only): not genome-wide significant for this trait | 8 (8) |
+| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 1 (1) |
+
+S is rare here on purpose: almost every CAD GWAS lead raises risk by a few percent per copy (median OR 1.04). Replication was read from the GWAS Catalog (REST v2, retrieved 2026-11-03; cohorts of different
+publications may overlap). `also_in:<module>` marks the 23 variants that also appear in another just-dna
+module. Summing weights across modules counts those twice. The rules are adapted from the Longevity Map v2
+requirements (`docs/longevitymap_v2/`).
+
+## Corrections to the original expert-curated rows
+
+The 2026 audit of the Generation I content (Supplementary Table S14 of the Just-DNA-Lite paper) found errors that were still present in v1.1.0. Version 2.0.0 corrects them, changing only the cell that was wrong. Each change is recorded with its reason in `provenance.json` and `logs/authoring.log`.
+
+| Variant | Genotype | Field | What was wrong |
+|---|---|---|---|
+| rs4977574 | G/G | conclusion | closing sentence said GG 'does not contain the risk' while the row scores GG as risk (-1.54) |
+| rs383830 | T/T | weight | T/T is the non-risk homozygote: the row's own text says the T allele is not associated with CHD in Europeans and the module names A as the risk allele, so the non-zero risk weight (-0.2) contradicted its own conclusion |
+| rs17514846 | A/C | weight | the conclusion says AC carriers have increased CAD risk but every genotype carried weight 0 |
+| rs17514846 | A/A | weight | the conclusion says AA carriers have increased CAD risk but the weight was 0 |
+| rs12413409 | G/G | conclusion | removed two sentences describing a different SNP (rs7692387, GUCY1A3: aspirin trial, PMID 31228190), which this module covers in its own rs7692387 rows |
+| rs12413409 | A/G | conclusion | as G/G: removed the rs7692387 aspirin-trial sentences, which describe a different SNP |
+| rs7250581 | A/G | weight | the row's own cited estimate for AG (OR 1.06, 95% CI 0.79-1.43, PMID 17554300) is not significant, so a risk weight (-0.5) asserted an effect the cited study did not find |
+| rs7250581 | A/G | conclusion | removed a stray file name ('OA-icon.png') pasted into the PMID bracket and stated that the cited estimate is not significant, matching the corrected neutral weight |
+| rs688034 | C/T | weight | the row's own cited estimate for CT (OR 1.11, 95% CI 0.98-1.25, PMID 17554300) is not significant, so the risk weight (-0.4) asserted an effect the cited study did not find |
+| rs17228212 | C/T | weight | the text gives a per-allele OR (1.26, PMID 17634449), so one copy carries half the two-copy weight (-1.10) on the module's own scale |
+| rs11206510 | C/T | weight | heterozygote and homozygote both carried -0.6 |
