@@ -21,7 +21,9 @@ only author.
 
 **D6 (2026-11-29). The lead runs on the person's server; curator, scout and module on the cluster's login node.**
 The person: "lead is run on server, it should also be availible via zulip". Every seat, the lead included, has a chat
-account. Rejected: every seat on the cluster, as in longevity-loci.
+account. Rejected: every seat on the cluster, as in longevity-loci. **Amended the same day:** on Anton's word through
+the desk's secretary ("why are lead and other essential seats not in just-dna-curation"), the lead was seated on the
+cluster too, until it moves to the server.
 
 **D7 (2026-11-29). One curator seat; a second is a seat of its own, `curator-2`.** The kit lets one session at a time
 hold a seat name on a machine (its D127), so the draft's "several sessions may hold this seat" could not run. A second

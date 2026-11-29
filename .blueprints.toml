@@ -6,8 +6,8 @@ id = "just-dna-curation"
 # repository, which keeps no consumer inbox. The compiler and the registry are filed through their inboxes.
 producers = "dna-seq/just-module-creator"
 
-# Where each seat runs (docs/DECISIONS.md D6): the lead on the person's server, the other three on the cluster's
-# login node, as longevity-loci's do. Every seat has a chat account, so the lead is reached from anywhere.
+# Where each seat runs (docs/DECISIONS.md D6, amended): all four on the cluster's login node for now, the lead to
+# move to the person's server later. Every seat has a chat account, so the lead is reached from anywhere.
 # No [digest.jobs]: no seat here submits cluster jobs yet (no runner seat, docs/seats/README.md).
 
 [seat.lead]
@@ -22,6 +22,11 @@ cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation lead
 # The plan's items whose state asks the lead to act (the kit's lead role, "The plan's states").
 [seat.lead.watch.plan]
 cmd = "sh kit:bin/py.sh kit:classes/lead/plan-watch.py --plan docs/ROADMAP.md"
+
+# The key upstreams' releases from the package index (the kit's duty upstream-index, held by the lead acting while
+# the table has no liaison): the compiler's three packages, which uv.lock carries; final releases only.
+[seat.lead.watch.upstream-index]
+cmd = "sh kit:bin/py.sh kit:drivers/pypi/watch-pypi.py --upstream --final just-dna-format just-dna-compiler just-dna-enricher"
 
 [seat.lead.zulip]
 pool = "~/.config/agent-seat-blueprints/zulip/pool"
