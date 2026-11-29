@@ -48,7 +48,11 @@ First sweep, 2026-11-30, from 2023 (the anchor Ghouse 2023 and later):
 
 ## vo2max
 
-No sweep yet: waits for `REQUIREMENTS.md`.
+First sweep, 2026-11-30, from mid-2023 (after the anchor Cai 2023):
+
+| Date | Query | Sources | Hits | New | Note |
+|---|---|---|---|---|---|
+| 2026-11-30 | ("cardiorespiratory fitness" OR VO2max OR "maximal oxygen uptake" OR "aerobic capacity" OR "exercise capacity") AND (genome-wide OR GWAS), 2023-06 to 2026 | PubMed | 21 | 5 | Øvretveit 2025, Joensuu 2026, Semenova 2023, Terekhov 2025, Yang 2023 queued; the rest MR or off topic; no larger fitness GWAS than the anchor |
 
 ## Requests outside a module's sweep
 
