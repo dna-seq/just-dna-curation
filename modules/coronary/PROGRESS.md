@@ -26,6 +26,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   - Tier A neutral text ("the usual result", then "the other version" carried by 56-66 in 100) misreads: reword
     when the Tier A rows are read.
 
+- From just-dna-lite's two readings (Codex, Claude) of the open genomes' reports, forwarded by the lead (644591010): 94 study rows quote a different PMID than their own (rs8055236's rows for 19956433 and
+  20017983 carry "[PMID 17554300]"); the template contradiction "single-study signal" with "well established" in
+  Tier B conclusions. Both are seed text; curated rows replace them.
+
 ## Done
 
 - rs5742904 (APOB R3527Q): kept at S; one study at abstract depth, replication asked of the scout.
