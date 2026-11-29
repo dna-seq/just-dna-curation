@@ -238,6 +238,36 @@ def _number(value: object) -> float | None:
     return float(value)
 
 
+def check_scales(vocab: Vocab) -> list[str]:
+    """Each scale with a formula and no usable `compute`, named; a legacy scale (formula null) needs none."""
+    return _scale_problems(vocab.scales)
+
+
+def _scale_problems(scales: dict[str, dict]) -> list[str]:
+    """The problems of each scale's compute, cap and rounding, read by `check rows` and by the export alike."""
+    bad = []
+    for name, s in sorted(scales.items()):
+        if s.get("formula") is None:
+            continue
+        c = s.get("compute")
+        if c is None:
+            bad.append(f"weight scale {name}: a formula and no compute (one of neg_log_or, neg_beta, beta_over: K)")
+        elif isinstance(c, dict) and set(c) == {"beta_over"}:
+            k = _number(c["beta_over"])
+            if k is None or k == 0:
+                bad.append(f"weight scale {name}: beta_over takes a non-zero number, not {c['beta_over']!r}")
+        elif c not in ("neg_log_or", "neg_beta"):
+            bad.append(f"weight scale {name}: compute {c!r} is not one of neg_log_or, neg_beta, beta_over: K")
+        cap = s.get("cap")
+        if cap is not None and not (isinstance(cap, list) and len(cap) == 2 and all(_number(x) is not None for x in cap)
+                                    and _number(cap[0]) <= _number(cap[1])):
+            bad.append(f"weight scale {name}: cap {cap!r} is not [lo, hi]")
+        r = s.get("rounding")
+        if r is not None and (isinstance(r, bool) or not isinstance(r, int) or r < 0):
+            bad.append(f"weight scale {name}: rounding {r!r} is not a number of decimal places")
+    return bad
+
+
 def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     """The vocabulary, tolerant of the shapes the curator writes (tiers as names or {name, holds} maps, groups and
     weight scales as maps). A shape it cannot read is a finding on vocab.yaml; None when it cannot be used at all."""
@@ -281,6 +311,9 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                 if g not in groups:
                     rule(f"weight_scales.{name}.groups", f"{g!r} is not a group")
             scales[str(name)] = entry
+    for problem in _scale_problems(scales):
+        name, _, detail = problem.partition(": ")
+        rule("weight_scales." + name.removeprefix("weight scale "), detail)
     has_traits, has_efo = "traits" in raw, "trait_efo_id" in raw
     traits: set[str] | None = None
     if has_traits == has_efo:

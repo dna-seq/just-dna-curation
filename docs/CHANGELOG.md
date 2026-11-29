@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- RM6: `curate check rows` refuses a weight scale the export cannot compute (no or unknown `compute`, a bad cap
+  or rounding), so a curator learns it at the check, not at the export.
 - RM3 landed: `curate export MODULE [--out DIR]` writes a module's `variants.csv` and `studies.csv` from its seed,
   rows, vocabulary and the corpus, keeping the seed's header, order and dialect (no rows gives the seed back byte
   for byte). It refuses a module whose rows fail `curate check rows`, parses every line with just-dna-format 0.9

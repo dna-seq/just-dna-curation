@@ -177,7 +177,7 @@ def test_legacy_rows_keep_their_written_weights(tree: Path) -> None:
 def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tmp_path: Path) -> None:
     mutate_vocab(tree, lambda v: v["weight_scales"]["log_odds"].pop("compute"))
     result = run(tree, tmp_path / "out")
-    assert result.exit_code == 2 and "log_odds" in result.output
+    assert result.exit_code == 1 and "log_odds" in result.output
     assert not (tmp_path / "out").exists()
 
 
