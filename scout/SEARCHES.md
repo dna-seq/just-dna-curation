@@ -32,3 +32,11 @@ No sweep yet: waits for `REQUIREMENTS.md`.
 ## vo2max
 
 No sweep yet: waits for `REQUIREMENTS.md`.
+
+## Requests outside a module's sweep
+
+| Date | Module | Query | Sources | Hits | New | Note |
+|---|---|---|---|---|---|---|
+| 2026-11-29 | vo2max | (COL5A1 OR COL1A1) (tendon OR ligament OR "anterior cruciate" OR injury) meta-analysis | PubMed | 16 | 8 | meta-analyses queued; dog, kidney and osteoporosis hits off topic |
+| 2026-11-29 | vo2max | (tendinopathy OR "anterior cruciate ligament" OR "Achilles") genome-wide association study | PubMed | 50 | 2 | Kim 2017 GWAS and Collins 2023 review queued; first 20 read |
+| 2026-11-29 | coronary, lipidmetabolism, thrombophilia | alpha-1 antitrypsin (PiZ OR "Z allele" OR PiMZ OR rs28929474 OR rs17580) (coronary OR "ischemic heart disease" OR lipoprotein OR cholesterol OR "venous thromboembolism") | PubMed | 28 | 4 | Riis 2022, Manderstedt 2022, Fawcett 2021, Curjuric 2018 queued; the rest lung, liver or case reports |
