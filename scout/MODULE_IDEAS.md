@@ -17,6 +17,43 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
+## v3: what a commercial report covers (DNA Complete, 2026-11-29)
+
+The maintainer shared a set of DNA Complete reports (a commercial whole-genome service) to mine for ideas. Only the
+report titles were read: each names a trait and the one GWAS behind it, as "Trait (First author, year)". About 150
+reports. No genotype, result, file or name from it is kept here.
+
+**What it shows**: the service reports one polygenic score per published GWAS, across almost every body system, and
+leans heavily on curiosity and everyday complaints, not only disease. That is the shape our grouping rule wants:
+many common variants per module, grouped by body system, so most people get a result in each.
+
+Its topics, grouped as modules we could build, with what we have:
+
+| Module | Its topics (one GWAS each) | Ours |
+|---|---|---|
+| Eyes | glaucoma (2 GWAS), keratoconus, corneal thickness and dystrophy, eye colour | new |
+| Skin and hair | acne, wrinkles (2), skin ageing, pigmentation, melanoma, atopic dermatitis, hand eczema | partial: test `skin_quality`, `dermatology_alopecia` |
+| Digestion | IBS (2), gallstones, diverticular disease, hemorrhoids, hernias, stool frequency, Barrett's, eosinophilic esophagitis | partial: test `gut_brain_microbiome` |
+| Pain and joints | migraine, chronic back pain, multisite pain, pain susceptibility, osteoarthritis, carpal tunnel, trigger finger, Dupuytren's | new |
+| Sleep | insomnia, napping, sleep quality, restless legs, REM sleep behaviour | new (v2's sleep and rhythm) |
+| Curiosity: mind and body | left-handedness, ambidexterity, beat synchronization, reaction time, walking pace, Ebbinghaus illusion, systemizing | new |
+| Curiosity: senses | bitter taste, fish, licorice and cinnamon smell | partial: taste and smell modules |
+| Mental health | anxiety (2), depression, PTSD (4), bipolar, ADHD, autism, Tourette's, addiction, gambling, binge eating | partial: public ADHD, personality, risk-taking |
+| Heart and vessels | atrial fibrillation, blood pressure (2), heart failure, aortic stenosis, coronary calcium, stroke, varicose veins, long QT | partial: our coronary; the rest new |
+| Ageing and longevity | longevity, parental lifespan, healthspan, healthy aging, frailty, falling, muscle weakness | partial: longevitymap |
+| Metabolic | type 2 diabetes (3), waist-to-hip ratio, fatty liver, kidney stones, bilirubin, liver iron | partial: test `diabetes_genetics` |
+| Immune and autoimmune | rheumatoid arthritis, lupus, autoimmune thyroid, myasthenia gravis, primary biliary cholangitis, IgA nephropathy, pernicious anemia, Addison's | new |
+| Ears and balance | tinnitus, vertigo, otosclerosis | new |
+| Teeth | dental caries, dental development | new |
+
+Cancers (prostate, lung, melanoma, male breast, testicular), brain imaging traits and blood proteins are in it too;
+they report polygenic risk with little a person can do, so they rank low here.
+
+**What it changes in v2**: the body-system grouping becomes the main plan. Eyes, pain and joints, digestion, sleep and
+the curiosity module gain a ready list of source GWAS, one per trait, to take lead variants from. The first five to
+build, by action and coverage: eyes (glaucoma screening is the action), sleep, pain and joints, digestion, curiosity.
+Each needs its GWAS read for how many replicated lead variants it gives.
+
 ## v2: composition (the maintainer, 2026-11-29)
 
 The maintainer: "If something can extend existing modules just run curator to do it. Regarding new modules think
