@@ -13,8 +13,11 @@ Working state of the scout seat.
 
 ## Module ideas (asked by the maintainer, 2026-11-29)
 
-- Ranked v1 in `scout/MODULE_IDEAS.md` (5e02555), posted in `#just-dna-curation > new module ideas`.
-- Open: an outside interest measure for the `unknown` rows; evidence size per idea; what public `pharmgkb` holds.
-  Default next: the food-and-drink module's evidence, unless the maintainer picks another.
+- Now at v6 (5d109b6): eleven modules from the 153 DNA Complete reports' source studies, duplicates of ours left
+  out; per-report table in `scout/dna-complete/sources.csv`. Posted in `#just-dna-curation > new module ideas`.
+- Open, waiting on the maintainer's pick: for the chosen module, take each study's lead variants from the study
+  itself (supplement or GWAS Catalog), dedupe across its studies, count what replicates. Default first: module 1
+  (sleep, rhythm and quirks).
+- The extraction cost ~1.3M tokens of sub-agents at 85% of the weekly window; the next step is cheaper per module.
 - Sweeps are now due: all four modules left `waits for REQUIREMENTS.md` (db59942). Coronary had a targeted search
   only (2ca48b3); the full sweeps start oldest first.
