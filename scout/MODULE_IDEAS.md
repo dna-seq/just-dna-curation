@@ -43,6 +43,21 @@ evidence, so only what replicates); statin response is already in lipidmetabolis
 modules outside this repository (lactose, apoe_epsilon, bodybuilding) need the module pulled in first
 (`curate pull`), which adds a row to `modules/QUEUE.md`.
 
+**What each idea extends** (for the curator's `curate pull`; registry and version as listed 2026-11-29):
+
+| Idea | Extends | Registry | Version |
+|---|---|---|---|
+| Food and nutrition | `eric-mods/lactose_tolerance` (also `antonkulaga/fut2_secretor`) | public | 1.0.3 (1.1.1) |
+| Alzheimer's beyond APOE | `test-sheep/test_late_onset_alzheimers_kunkle2019` (also `antonkulaga/apoe_epsilon`, public 1.1.1) | test | 0.1.1 |
+| Type 2 diabetes and weight | `livia-zaharia/diabetes_genetics` (also `test-sheep/test_fto_bmi_trace`, test 0.1.1) | test | 0.1.1 |
+| Tendon and injury | `vo2max` (this repository) | here | |
+| Drug response | `just-dna-seq/pharmgkb` (0 variants in the catalog; the ClawBio one-gene test modules are its parts) | public | 1.0.1 |
+| Curiosity: senses | `livia-zaharia/taste_predisposition`, `livia-zaharia/smell_predisposition` (test), `antonkulaga/smell` (public 0.1.1) | test | 0.3.1, 0.2.1 |
+| Brain and eye ageing, metabolic urate, curiosity appearance, sleep and rhythm | nothing: new modules | | |
+
+A test-registry module is the newer draft of some public ones (`test-curated-mau/*`); pull the public one only where
+no test draft exists.
+
 **Curiosity modules**: traits people like to read about themselves, with common variants and published GWAS. Leads
 to verify, not yet read: earwax type (ABCC11), eye colour (HERC2/OCA2), red hair and freckles (MC1R), photic sneeze,
 coriander taste (OR6A2), asparagus smell, motion sickness, chronotype. Ours already: taste and smell (test registry,
