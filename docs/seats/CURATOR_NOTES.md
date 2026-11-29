@@ -29,8 +29,10 @@ Working state of the curator seat.
   session started before it exports it by hand. The module-creator plugin's tools run from the shell through a
   fastmcp stdio client (`StdioTransport` with `env=dict(os.environ)`, else the proxy is lost and every call says
   "Network is unreachable"), run from the plugin's folder with `uv run --no-dev python`.
-- Coronary: rs5742904 done (1689cae); replication of APOB R3527Q asked of the scout (644522043).
-- Next: coronary rs76353203 (APOC3 R19X), by `modules/coronary/PROGRESS.md`.
+- Coronary: rs5742904 (1689cae) and rs76353203 (d60622f) done; replication of APOB R3527Q asked of the scout
+  (644522043). This session has no multiplexer pane, so it cannot compact itself between rows: the person types
+  `/compact`.
+- Next: coronary rs186696265 (LPA, anchor lead at S), by `modules/coronary/PROGRESS.md`.
 
 ## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
 
