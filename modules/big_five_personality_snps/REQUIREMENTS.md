@@ -1,20 +1,81 @@
-# Big Five Personality SNPs: requirements
+# Big Five Personality: requirements
 
-The person's document. The curator reads it whole before the first row and never settles what it
-leaves open; that goes to the person.
+Draft 1, 2026-11-30, by the curator, on Anton's word (644573457: "update or even rework our current big five
+personality module based on it"), from the new anchor, Schwaba et al. 2026, *Nature*, "Robust inference and
+correlates from genetic associations with personality", PMID 42686911 (PMC13589609, open access; title checked
+2026-11-30), its full text and Supplementary Tables 1-49. Anton reads and corrects it. The decisions below each carry
+the default the work follows.
+
+## Why a rework, not an update
+
+The published module (2.1.2, 330 variants) is not a Big Five module in substance. Its variants come from the GWAS
+Catalog for neuroticism (153), worry (78), mood instability (49), wellbeing (33), loneliness (12) and extraversion
+(4); agreeableness, conscientiousness and openness are absent. It was cut by two filters with no evidence behind
+them: protein-coding loci only, and a normalised |weight| >= 1.0. Against Schwaba 2026, only 10 of the 330 are lead
+variants and 39 appear among the independent significant variants of any lead (computed 2026-11-30 from
+Supplementary Tables 6-10).
 
 ## What the module reports
 
-<!-- The trait or condition, for whom, and what a reader learns from a result. -->
+Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
+conscientiousness, neuroticism, openness to experience). Each result says whether the reader's version of a spot
+was linked to slightly higher or lower scores on a trait, compared with the most common version. Every effect is
+tiny: common variants together explain 4.8-9.3 % of the variance in a trait, and no single variant says anything
+useful about one person. Upbringing, life experience and chance matter far more. Not a diagnosis, not a
+psychological assessment.
 
 ## Seed list
 
-<!-- Where the variants come from: the module's current spec, an anchor GWAS, a panel. -->
+- **Anchor:** the lead variants of Schwaba 2026, Supplementary Tables 6 (extraversion), 7 (agreeableness),
+  8 (conscientiousness), 9 (neuroticism), 10 (openness): 1,266 lead rows across the EUR-like, transancestry,
+  AFR-like and MAMA analyses, 822 marked novel. Effect allele, EUR frequency, beta, SE and P per row.
+- **Legacy:** the 330 variants of 2.1.2 (frozen in `seed/`), each read against the anchor (see Decisions 2 and 3).
 
 ## What counts as evidence
 
-<!-- Which study designs set which tier; what replication means here; what drops a row. -->
+| Tier | Holds when |
+|---|---|
+| A | a lead variant of the anchor (P < 5e-8) whose table marks it "Replicated" (reported by an earlier GWAS, same trait) |
+| B | a lead variant of the anchor marked "Novel": genome-wide significant in the anchor only |
+| C | genome-wide significant for a related affective trait (worry, loneliness, wellbeing, mood instability) in its own GWAS, not a lead in the anchor |
+| D | contradicted by the anchor (the opposite direction for the same trait), or no genome-wide significant support |
+
+No tier S: no common variant here has an effect that matters on its own.
+
+- **Replication** is the anchor's own column ("Comparison with past published results"); earlier personality GWAS
+  (GPC, UK Biobank, 23andMe) are partly inside the anchor's 46 cohorts, so "Replicated" means reported before, not
+  independently confirmed; the row says so.
+- **Within-family evidence** (Supplementary Table 47) is the paper's check against family confounding; where it
+  covers a trait, the row may cite it, but it does not change a tier.
+- **Effect numbers** come from the supplement's own tables, the table and row named.
+- **A row is dropped** when its effect allele cannot be resolved on GRCh38 or it is strand-ambiguous with a
+  frequency between 0.4 and 0.6.
+
+## What each row carries
+
+- `trait`: one of the five, or one of the four affective traits on a legacy row;
+- `tier` and its cites; `effect_allele`, `effect_size` (beta per allele), `effect_unit` (as the paper scales each
+  trait, confirmed from its Methods when the vocabulary is written), `direction`;
+- `analysis`: EUR-like, transancestry, AFR-like or MAMA, from the anchor table; `ancestry` of the supporting data;
+- `locus_overlap:` where one variant leads two traits (Supplementary Table 14);
+- a verbatim quote (the anchor's table row) for every effect claim.
+
+## Order of curation
+
+1. The 10 legacy variants that are anchor leads, and the 29 more inside a lead's independent set: the overlap
+   between old and new.
+2. The anchor's "Replicated" leads, trait by trait (tier A).
+3. The "Novel" leads (tier B), checked against the tables by `curate check`, not by hand.
+4. The remaining legacy variants, read against their own GWAS (tier C or D).
 
 ## Decisions left to the module's author
 
-<!-- Open questions, numbered, each answered here once the person decides. -->
+1. **Scope: the five traits only, or also the four affective traits?** Default: the five traits are the module; the
+   affective-trait legacy rows stay as a separate group, tier C at best, so nothing a user saw disappears silently.
+   Against it: a "Big Five" module carrying worry and loneliness is muddier.
+2. **Size: every anchor lead (about 1,260 variants, 3,800 genotype rows) or a subset?** Default: every lead, as the
+   lipid module keeps every GLGC index variant; the report orders by tier. Against it: a large module of tiny
+   effects, which Anton has warned can confuse users.
+3. **Weights.** Default: `-beta`/`beta` per allele on the anchor's scale, oriented so positive means higher on the
+   trait (not "better": higher neuroticism is not a risk in a medical sense), and the README says not to sum them.
+   Against it: a sign that reads as good or bad for traits that are neither.
