@@ -1,0 +1,42 @@
+# Big Five's vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-11-30). Trait ids looked up
+# with the plugin's search_trait_terms (OLS4) on 2026-11-30; they match the ids the 2.1.2 seed already used.
+
+traits:
+  extraversion: EFO_0007913
+  agreeableness: EFO_0007915
+  conscientiousness: EFO_0007912
+  neuroticism: EFO_0007660
+  openness: EFO_0007914
+  worry: EFO_0009589            # legacy affective rows only (REQUIREMENTS, Decision 1)
+  loneliness: EFO_0007865
+  wellbeing: EFO_0007869
+  mood_instability: EFO_0008475
+
+tiers:
+  - {name: A, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}
+  - {name: B, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
+  - {name: C, holds: "genome-wide significant for a related affective trait in its own GWAS, not a lead in the anchor"}
+  - {name: D, holds: "contradicted by the anchor, or no genome-wide significant support"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
+
+groups:
+  anchor_lead: {method: gwas-lead, category: "", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  legacy:      {method: gwas-catalog-2.1.2, category: "", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+
+directions: [higher, lower, unknown]   # on the trait's score; no value implied
+orientation: "as the anchor table prints its effect allele; direction says whether that allele goes with higher or lower scores"
+
+weight_scales:
+  none:
+    compute: none   # scale none: no weight is computed or written (the export needs to accept this; asked of the lead)
+    groups: [anchor_lead, legacy]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the same variant leads two traits (Suppl. Table 14); value: the other trait
+  - "analysis:"           # EUR-like, Transancestry, AFR-like, MAMA, from the anchor table
+  - replicated_earlier    # the anchor marks it reported by an earlier GWAS (cohorts partly shared)
+  - legacy_affective      # a 2.1.2 row for worry, loneliness, wellbeing or mood instability
