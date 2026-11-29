@@ -17,6 +17,27 @@ we already have it fully or partially". Discussed in `#just-dna-curation > new m
   (24 modules), the test registry (48) and this repository's four specs, 2026-11-29.
 - **Evidence**: named here as the source a curator would start from; each is a lead, not yet read for a row.
 
+## v5: in between (the maintainer, 2026-11-29: "Maybe now you overdid grouping, maybe smth in-between")
+
+Eleven modules: v3's fourteen were too small, v4's six too broad. A module here is one thing a person would look up
+("my skin", "my sleep"), with several GWAS under it, so each still gives most people many results.
+
+| # | Module | What it holds | Ours today |
+|---|---|---|---|
+| 1 | Skin, hair and looks | skin ageing, wrinkles, acne, eczema, pigmentation, eye colour, red hair, freckles, hair loss | partial: test skin and alopecia modules |
+| 2 | Senses | glaucoma, keratoconus, cornea, tinnitus, vertigo, otosclerosis, taste, smell, coriander, asparagus | partial: taste and smell modules |
+| 3 | Gut and digestion | IBS, gallstones, diverticular disease, hemorrhoids, hernias, stool frequency, Barrett's, celiac, dental caries | partial: test gut-brain module |
+| 4 | Pain, bones and joints | migraine, back pain, multisite pain, osteoarthritis, carpal tunnel, trigger finger, Dupuytren's, fractures, bone density | new |
+| 5 | Sleep, rhythm and quirks | chronotype, insomnia, napping, restless legs, handedness, beat synchronization, reaction time, photic sneeze, motion sickness | new |
+| 6 | Mood and mind | anxiety, depression, PTSD, ADHD, autism, addiction, cognition | partial: public ADHD, personality, cognition |
+| 7 | Brain ageing | Alzheimer's beyond APOE, Parkinson's, Lewy body dementia, small vessel disease | partial: test Alzheimer's, apoe_epsilon |
+| 8 | Immune and allergy | rheumatoid arthritis, lupus, thyroid, asthma, hay fever, myasthenia, biliary cholangitis | new |
+| 9 | Drugs and diet | CPIC drug genes, G6PD; lactose, caffeine, alcohol flush, vitamin D, B12 | partial: pharmgkb, lactose, fut2 |
+| 10 | Heart and vessels | atrial fibrillation, blood pressure, heart failure, stroke, varicose veins, aortic stenosis | partial: our coronary and lipid stay apart |
+| 11 | Metabolism and liver | type 2 diabetes, weight and waist, fatty liver, urate and gout, kidney stones | partial: test diabetes module |
+
+Order: 5, 1, 2 first (curiosity and new ground), then 9 (most actionable), 4, 3, 7, 6, 10, 11, 8.
+
 ## v4: six large modules (the maintainer, 2026-11-29: "So far the modules you suggest are two small you have to group them larger.")
 
 v3's fourteen groups merged into six, each spanning many GWAS so that every person gets dozens of results in it.
