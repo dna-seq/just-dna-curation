@@ -89,7 +89,7 @@ def new_module_folder(root: Path, name: str, title: str, description: str) -> Pa
     spec_dir.mkdir(parents=True)
     spec = {
         "schema_version": "1.0",
-        "module": {"name": name, "title": title, "description": description, "version": "0.1.0"},
+        "module": {"name": name, "title": title, "report_title": title, "description": description, "version": "0.1.0"},
         "genome_build": "GRCh38",
     }
     (spec_dir / "module_spec.yaml").write_text(yaml.safe_dump(spec, sort_keys=False))

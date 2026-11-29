@@ -132,12 +132,13 @@ def test_computed_weights_follow_the_vocabulary_and_match_the_seed(tree: Path) -
 
 
 def test_a_changed_effect_is_reported_against_the_seed(tree: Path) -> None:
+    before = {(c.rsid, c.genotype, c.seed, c.new) for c in export_module(tree, MODULE).changes}  # the real rows' own
     mutate(tree, lambda d: d["effect"].update(effect_size=1.5))
     result = export_module(tree, MODULE)
     seeded = lines_of(seed(tree), FDB)
     want = {("C/T", seeded["C/T"]["weight"], "-0.405"), ("T/T", seeded["T/T"]["weight"], "-0.811")}
     assert {(c.genotype, c.seed, c.new) for c in result.changes if c.rsid == FDB} == want
-    assert all(c.rsid == FDB for c in result.changes)
+    assert {(c.rsid, c.genotype, c.seed, c.new) for c in result.changes if c.rsid != FDB} == before
 
 
 def test_neg_beta_and_beta_over(tree: Path) -> None:

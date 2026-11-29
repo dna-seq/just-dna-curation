@@ -59,7 +59,10 @@ def test_the_committed_seeds_are_the_pulled_tables() -> None:
     """Every module's seed is its spec table as pulled (polygon 2.0.1, e6f7d0a), which RM5 left unchanged."""
     import subprocess
 
-    for folder in sorted(p for p in (REPO / "modules").iterdir() if (p / "seed").is_dir()):
+    pulled_modules = set(subprocess.run(["git", "ls-tree", "--name-only", "e6f7d0a", "modules/"], cwd=REPO,
+                                        capture_output=True, text=True, check=True).stdout.split())
+    for folder in sorted(p for p in (REPO / "modules").iterdir()
+                         if (p / "seed").is_dir() and f"modules/{p.name}" in pulled_modules):
         for t in SEED_TABLES:
             pulled = subprocess.run(["git", "show", f"e6f7d0a:modules/{folder.name}/spec/{t}"], cwd=REPO,
                                     capture_output=True, check=True).stdout

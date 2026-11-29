@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-29
 
+- `curate new-module` writes `module.report_title`, which format 0.9 requires; the eleven new modules' specs gain
+  it. Reported by the module seat. A new module's spec now fails strict validation only for having no table yet.
 - Eleven new modules from the scout's v6 grouping of the DNA Complete sources (sleep, rhythm and quirks to cancer
   risk), each an empty folder with an empty seed, queued after coronary in the scout's order, each with its own topic
   in `#just-dna-curation`. Approved by the person in the channel.

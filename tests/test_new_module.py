@@ -29,3 +29,15 @@ def test_a_malformed_name_is_refused(tmp_path: Path, name: str) -> None:
     with pytest.raises(typer.BadParameter):
         new_module_folder(tmp_path, name, "T", "")
     assert not (tmp_path / "modules").exists()
+
+
+def test_a_new_modules_spec_fails_strict_validation_only_for_having_no_table_yet(tmp_path: Path) -> None:
+    import subprocess
+    import sys
+    target = new_module_folder(tmp_path, "my_trait", "My trait", "One line")
+    out = subprocess.run([str(Path(sys.executable).parent / "just-dna-compiler"), "validate", "--strict",
+                          str(target / "spec")], capture_output=True, text=True)
+    out = out.stdout + out.stderr
+    errors = [line.strip() for line in out.splitlines() if line.strip().startswith("error:")]
+    assert errors == ["error: module has no recognized table: add variants.csv or a 0.4 table (e.g. "
+                      "pharm_variants.csv, diplotypes.csv, pgs.csv)."]
