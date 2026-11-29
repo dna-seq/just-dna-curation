@@ -6,7 +6,7 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with its
 
 ## RM2 — Checks and fetch
 
-**State:** unattended · **Owner:** lead
+**State:** building (lead, branch build/RM2) · **Owner:** lead
 
 `curate check rows|quotes`, `curate fetch PMID` into `$CURATION_CACHE`, brought over from longevity-loci's `loci`
 and made module-aware: every rule read from the module's `vocab.yaml` (`docs/FORMATS.md`).
