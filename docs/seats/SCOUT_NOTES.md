@@ -11,6 +11,12 @@ Working state of the scout seat.
   replies with the picture: `watchdog.py avatar scout --from ID --says 'TEXT'`.
 - Tools: the repository had no machinery of its own to retire or move; nothing kept.
 
+## Credits
+
+- The maintainer, 2026-11-29: "I also, think it is better not to go all modules curation in parallel as it may such all
+  the credits". So the scout runs no parallel sub-agents and sweeps one module at a time; the DNA Complete extraction
+  (three agents, ~1.3M tokens) is not a pattern to repeat.
+
 ## Module ideas (asked by the maintainer, 2026-11-29)
 
 - Now at v6 (5d109b6): eleven modules from the 153 DNA Complete reports' source studies, duplicates of ours left
