@@ -24,6 +24,9 @@ Working state of the module seat.
   via a validated PGS), as longevitymap 2.0; codex gpt-6.2-sol independently agreed. Default: new modules built
   weight-less; the four existing keep weights until he decides. On his word: the shape goes to the lead (vocab +
   export), the app hides Net weight (just-dna-lite RM12, compiler#54).
+- **Reviser** (just-dna-lite, 644589490): the paper uses only registry-published versions. Once coronary is
+  published, tell the reviser the version and what changed, and send the review findings (example of a module
+  corrected from evidence: full-text quotes, rs515135 direction reversed).
 - **Polygon account** (644583027): his `test-jds-rebuild` token (default) or a new account and namespace.
 
 ## Standing orders
