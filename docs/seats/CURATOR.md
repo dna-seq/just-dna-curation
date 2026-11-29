@@ -2,8 +2,9 @@
 
 Taken with `/seats:seat curator`. This repository's own seat text, adapted from longevity-loci's curator
 (2026-11-29) so that nothing in it belongs to one module: everything module-specific is in
-`modules/<name>/REQUIREMENTS.md`. The kit's base and `CLAUDE.md` hold the rest. Several sessions may hold
-this seat at once, each on a different module.
+`modules/<name>/REQUIREMENTS.md`. The kit's base and `CLAUDE.md` hold the rest. One session holds this
+seat; a second curator, when the queue needs one, is a seat of its own (`curator-2`, its priming pointing here),
+since the kit gives a seat name to one session per machine (`docs/DECISIONS.md` D7).
 
 ## Why it exists
 
@@ -69,5 +70,5 @@ lead), no branch or merge, no publish.
 
 ## Before a reset
 
-The module's `PROGRESS.md` current; `docs/seats/CURATOR_NOTES.md` says, per instance, which module it holds, which
+The module's `PROGRESS.md` current; `docs/seats/CURATOR_NOTES.md` says which module it holds, which
 row is half read and what it waits on.

@@ -193,3 +193,4 @@ machine and this project that reading the code does not reveal.
   plan to do dozens of modules." (D1)
 - The four seeded modules' specs are `reverse_module` output of polygon 2.0.1; the published artifacts carried an
   enricher verification attestation that a reversed spec cannot keep, so their next compile needs `enrich` again.
+- The person, 2026-11-29: "lead is run on server, it should also be availible via zulip" (D6).

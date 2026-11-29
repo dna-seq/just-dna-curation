@@ -1,0 +1,68 @@
+[repo]
+org = "desk-antonkulaga"
+# The repo's channel takes this name too; the seats talk there, in agent-chat and in announcements.
+id = "just-dna-curation"
+# Where the lead files a defect of the module tooling through the kit's report-to-kit --to: the plugin's
+# repository, which keeps no consumer inbox. The compiler and the registry are filed through their inboxes.
+producers = "dna-seq/just-module-creator"
+
+# Where each seat runs (docs/DECISIONS.md D6): the lead on the person's server, the other three on the cluster's
+# login node, as longevity-loci's do. Every seat has a chat account, so the lead is reached from anywhere.
+# No [digest.jobs]: no seat here submits cluster jobs yet (no runner seat, docs/seats/README.md).
+
+[seat.lead]
+# The person's coding sessions (docs/seats/LEAD.md): the code the other seats work through, the plan, the upstream
+# tools. The upstream tools' leads may wake it, upstream lead to downstream lead.
+wake_from = "just-dna-curation/curator just-dna-curation/scout just-dna-curation/module just-dna-compiler/lead just-dna-registry/lead just-module-creator/lead longevity-loci/lead */secretary"
+wake_people = "just-dna-curation"
+
+[seat.lead.watch.desk]
+cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation lead"
+
+# The plan's items whose state asks the lead to act (the kit's lead role, "The plan's states").
+[seat.lead.watch.plan]
+cmd = "sh kit:bin/py.sh kit:classes/lead/plan-watch.py --plan docs/ROADMAP.md"
+
+[seat.lead.zulip]
+pool = "~/.config/agent-seat-blueprints/zulip/pool"
+
+[seat.curator]
+# Re-curates one module at a time from modules/QUEUE.md (docs/seats/CURATOR.md). The scout hands it papers; the
+# module seat asks it about a row. A second curator is a second seat, curator-2 (docs/DECISIONS.md D7).
+wake_from = "just-dna-curation/lead just-dna-curation/scout just-dna-curation/module */secretary"
+
+[seat.curator.watch.desk]
+cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation curator"
+
+# The scout's queue pushed to the trunk: new papers waiting for a row.
+[seat.curator.watch.queue]
+cmd = "sh kit:drivers/git/watch-remote.sh --path scout/queue.md"
+
+[seat.curator.zulip]
+pool = "~/.config/agent-seat-blueprints/zulip/pool"
+
+[seat.scout]
+# Sweeps the literature module by module (docs/seats/SCOUT.md); a quiet seat: its sweeps are unattended by design.
+wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/module */secretary"
+presence = false
+
+[seat.scout.watch.desk]
+cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation scout"
+
+[seat.scout.zulip]
+pool = "~/.config/agent-seat-blueprints/zulip/pool"
+
+[seat.module]
+# Turns curated rows into each module's spec, compiles and rehearses on the registry's test instance
+# (docs/seats/MODULE.md).
+wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/scout */secretary"
+
+[seat.module.watch.desk]
+cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation module"
+
+# Curated rows pushed to the trunk, any module: the next increment.
+[seat.module.watch.rows]
+cmd = "sh kit:drivers/git/watch-remote.sh --path modules/"
+
+[seat.module.zulip]
+pool = "~/.config/agent-seat-blueprints/zulip/pool"
