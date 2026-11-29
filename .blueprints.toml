@@ -6,8 +6,8 @@ id = "just-dna-curation"
 # repository, which keeps no consumer inbox. The compiler and the registry are filed through their inboxes.
 producers = "dna-seq/just-module-creator"
 
-# Where each seat runs (docs/DECISIONS.md D6, amended): all four on the cluster's login node for now, the lead to
-# move to the person's server later. Every seat has a chat account, so the lead is reached from anywhere.
+# Where each seat runs (docs/DECISIONS.md D6): all four on the cluster's login node. Every seat has a chat account,
+# so each is reached from anywhere.
 # No [digest.jobs]: no seat here submits cluster jobs yet (no runner seat, docs/seats/README.md).
 
 [seat.lead]

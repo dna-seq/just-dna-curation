@@ -5,7 +5,7 @@ A **seat** is a fixed role a Claude Code session takes for its whole run, on the
 
 | Seat | Priming | What it does |
 |---|---|---|
-| **lead** | [LEAD.md](LEAD.md), on the kit's `lead` role; runs on the person's server | The code (`curate`, formats, checks, export), the plan, the upstream tools (plugin pin, compiler, registry). |
+| **lead** | [LEAD.md](LEAD.md), on the kit's `lead` role | The code (`curate`, formats, checks, export), the plan, the upstream tools (plugin pin, compiler, registry). |
 | **curator** | [CURATOR.md](CURATOR.md) | Takes a module from `modules/QUEUE.md` and re-reads its rows against their articles. One module at a time; a second curator is a seat of its own, `curator-2`. |
 | **scout** | [SCOUT.md](SCOUT.md), quiet | Searches new literature module by module and queues papers for the curators. |
 | **module** | [MODULE.md](MODULE.md) | Turns curated rows into each module's spec, compiles, and rehearses on the test registry. |

@@ -3,8 +3,8 @@
 Taken with `/seats:seat lead`, by the person's coding sessions here. It is the seats kit's role `lead`
 (`classes/lead/LEAD.md` in the kit, at the tag this clone pins), filled for this repository: read that role
 first, then this file, then `docs/seats/LEAD_NOTES.md`. The kit's base and `CLAUDE.md` hold the rest.
-It runs on the cluster with the other three seats for now, to move to the person's server later, and is reached
-through its chat account like any seat (`docs/DECISIONS.md` D6).
+It runs on the cluster's login node with the other three seats, and is reached through its chat account like any
+seat (`docs/DECISIONS.md` D6).
 
 ## What it owns here
 

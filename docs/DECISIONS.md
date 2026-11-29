@@ -19,11 +19,11 @@ never names the kit's address. The team file lives on the desk (`teams/just-dna-
 is public. Rejected: an overlay (the table untracked, in one clone only), which buys nothing while the person is the
 only author.
 
-**D6 (2026-11-29). The lead runs on the person's server; curator, scout and module on the cluster's login node.**
-The person: "lead is run on server, it should also be availible via zulip". Every seat, the lead included, has a chat
-account. Rejected: every seat on the cluster, as in longevity-loci. **Amended the same day:** on Anton's word through
-the desk's secretary ("why are lead and other essential seats not in just-dna-curation"), the lead was seated on the
-cluster too, until it moves to the server.
+**D6 (2026-11-29). Every seat runs on the cluster's login node, the lead included**, and every seat has a chat
+account. The person: "lead is run on server, it should also be availible via zulip", where "server" meant this
+login node. The adoption read it as a separate machine and drafted the lead there; the person corrected it the same
+day: "It must be at this ... server, I do not know why you invited some imaginary extra server". Rejected: the lead
+on a machine of its own, which nobody asked for.
 
 **D7 (2026-11-29). One curator seat; a second is a seat of its own, `curator-2`.** The kit lets one session at a time
 hold a seat name on a machine (its D127), so the draft's "several sessions may hold this seat" could not run. A second
