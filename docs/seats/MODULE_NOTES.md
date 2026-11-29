@@ -18,6 +18,14 @@ Working state of the module seat.
   the frequency pass, keeping 2.0.1's `frequencies.csv`. ClinVar snapshot is stale (local 2026-11-15, current
   2026-11-22); not refreshed, as the cache is shared with longevity-loci's plugin; not a strict matter.
 
+## Waiting on Anton
+
+- **Weighting** (644585932, answered 644586245): recommended `scale: none` (direction + tier per row; aggregate only
+  via a validated PGS), as longevitymap 2.0; codex gpt-6.2-sol independently agreed. Default: new modules built
+  weight-less; the four existing keep weights until he decides. On his word: the shape goes to the lead (vocab +
+  export), the app hides Net weight (just-dna-lite RM12, compiler#54).
+- **Polygon account** (644583027): his `test-jds-rebuild` token (default) or a new account and namespace.
+
 ## Standing orders
 
 - One module at a time, never all in parallel (Anton, 2026-11-29, 644568792: "it may suck all the credits"). This
