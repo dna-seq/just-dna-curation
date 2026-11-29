@@ -26,3 +26,6 @@ packages = ["src/just_dna_curation"]
 dev = [
     "pytest>=9.2.0",
 ]
+
+[tool.pytest.ini_options]
+markers = ["network: reaches a live service; skipped when it does not answer"]

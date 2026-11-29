@@ -1,0 +1,158 @@
+"""`curate fetch`'s handling of what Europe PMC answers. A local HTTP server plays the service (each case an answer
+the service or a proxy can give); the code under test runs whole, the HTTP request included. One live test against
+Europe PMC itself, skipped when the network does not answer."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import threading
+from collections.abc import Iterator
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+import pytest
+from typer.testing import CliRunner
+
+from just_dna_curation.check import load_note
+from just_dna_curation.cli import app
+from just_dna_curation.fetch import Outcome, Source, fetch, jats_to_text, strip_tags
+
+REPO = Path(__file__).resolve().parent.parent
+PMID = 24941081
+PMCID = "PMC4180269"
+HIT = {"pmcid": PMCID, "isOpenAccess": "Y", "title": "A title.", "abstractText": "An <i>abstract</i> with P<0.001 here."}
+JATS = ('<?xml version="1.0"?><!DOCTYPE article><article><body><sec><title>Results</title><p>Full text.</p>'
+        "<table><tr><td>rs1</td><td>0.6</td></tr></table></sec></body><back><ref-list>refs</ref-list></back></article>")
+
+
+class Service:
+    """Answers by path: the search, and the full text, each a (status, body)."""
+
+    def __init__(self) -> None:
+        self.search: tuple[int, bytes] = (200, b"")
+        self.full: tuple[int, bytes] = (404, b"")
+        self.requests: list[str] = []
+
+
+@pytest.fixture()
+def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
+    for var in ("no_proxy", "NO_PROXY"):
+        monkeypatch.setenv(var, "127.0.0.1,localhost")
+    state = Service()
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self) -> None:  # noqa: N802
+            state.requests.append(self.path)
+            status, body = state.full if self.path.endswith("/fullTextXML") else state.search
+            self.send_response(status)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *args) -> None:
+            pass
+
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    yield state, f"http://127.0.0.1:{server.server_address[1]}/rest"
+    server.shutdown()
+    server.server_close()
+
+
+def search(hits: list[dict]) -> tuple[int, bytes]:
+    return 200, json.dumps({"resultList": {"result": hits}}).encode()
+
+
+def cached(cache: Path) -> tuple[str, dict]:
+    return (cache / f"pmid-{PMID}.txt").read_text(), json.loads((cache / f"pmid-{PMID}.source.json").read_text())
+
+
+def test_jats_to_text() -> None:
+    text = jats_to_text(JATS)
+    assert "Full text.\n" in text and "rs1\t0.6\t" in text and "Results\n" in text
+    assert "refs" not in text and "DOCTYPE" not in text and "<" not in text
+    assert strip_tags("P<0.001 and HR >1 in <i>carriers</i>") == "P<0.001 and HR >1 in carriers"
+
+
+def test_full_text_written_with_its_sidecar(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    got = fetch(PMID, tmp_path, base=base)
+    assert (got.outcome, got.source, got.title) == (Outcome.FETCHED, Source.FULL_TEXT, HIT["title"])
+    text, side = cached(tmp_path)
+    assert text == jats_to_text(JATS)
+    assert side["sha256"] == hashlib.sha256(text.encode()).hexdigest()
+    assert (side["source"], side["pmcid"], side["key"]) == ("full_text", PMCID, f"pmid-{PMID}")
+    assert side["fetched"].endswith("+00:00")  # stored in UTC
+    assert any(r.endswith(f"/{PMCID}/fullTextXML") for r in state.requests)
+    assert not list(tmp_path.glob("*.part"))
+
+
+@pytest.mark.parametrize("full", [(404, b""), (200, b"<article></article>")])
+def test_no_full_text_falls_back_to_the_abstract(service, tmp_path: Path, full) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), full
+    got = fetch(PMID, tmp_path, base=base)
+    assert (got.outcome, got.source) == (Outcome.FETCHED, Source.ABSTRACT)
+    assert cached(tmp_path)[0] == strip_tags(HIT["abstractText"])
+
+
+def test_not_open_access_reads_the_abstract_without_asking_for_full_text(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**HIT, "isOpenAccess": "N"}])
+    assert fetch(PMID, tmp_path, base=base).source is Source.ABSTRACT
+    assert not any(r.endswith("fullTextXML") for r in state.requests)
+
+
+@pytest.mark.parametrize(("search_answer", "full", "outcome"), [
+    (search([]), (404, b""), Outcome.NOT_FOUND),
+    (search([{"title": "No text."}]), (404, b""), Outcome.NO_TEXT),
+    ((200, b"<html>proxy login</html>"), (404, b""), Outcome.MALFORMED),
+    ((200, json.dumps({"changed": True}).encode()), (404, b""), Outcome.MALFORMED),
+    ((400, b"bad request"), (404, b""), Outcome.REFUSED),
+    ((503, b"busy"), (404, b""), Outcome.UNREACHABLE),
+    ((429, b"slow down"), (404, b""), Outcome.UNREACHABLE),
+    (search([HIT]), (502, b""), Outcome.UNREACHABLE),  # a failing full text never falls back to the abstract
+])
+def test_outcomes_are_sorted_and_nothing_is_cached(service, tmp_path: Path, search_answer, full, outcome) -> None:
+    state, base = service
+    state.search, state.full = search_answer, full
+    got = fetch(PMID, tmp_path, base=base)
+    assert got.outcome is outcome and not got
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_an_unreachable_service_keeps_the_cached_text(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([HIT]), (200, JATS.encode())
+    fetch(PMID, tmp_path, base=base)
+    before = cached(tmp_path)
+    state.full = (503, b"")
+    assert fetch(PMID, tmp_path, base=base).outcome is Outcome.UNREACHABLE
+    assert cached(tmp_path) == before
+
+
+def test_nothing_listens_is_unreachable(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("no_proxy", "127.0.0.1")
+    monkeypatch.setenv("NO_PROXY", "127.0.0.1")
+    got = fetch(PMID, tmp_path, timeout=5, base="http://127.0.0.1:9/rest")
+    assert got.outcome is Outcome.UNREACHABLE
+
+
+def test_fetch_command_needs_the_cache(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("CURATION_CACHE", raising=False)
+    result = CliRunner().invoke(app, ["fetch", str(PMID)])
+    assert result.exit_code == 2 and "CURATION_CACHE" in result.output
+
+
+@pytest.mark.network
+def test_live_europe_pmc(tmp_path: Path) -> None:
+    """One real article of the corpus, fetched from Europe PMC: its title is the one its note checked."""
+    got = fetch(9603795, tmp_path, timeout=30)
+    if got.outcome is Outcome.UNREACHABLE:
+        pytest.skip(f"Europe PMC unreachable (no network, or no proxy in the environment): {got.detail}")
+    note = load_note(REPO / "corpus" / "pmid-9603795.md")
+    assert got.outcome is Outcome.FETCHED and got.title == note.title
+    assert (tmp_path / "pmid-9603795.txt").read_text().strip()

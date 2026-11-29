@@ -3,9 +3,8 @@
 The curator's files: a vocabulary per module, a row per variant, a note per article. Adapted from longevity-loci's
 formats, with one change: what longevity-loci fixed for its one module (the axes, the tier ladder, the tokens, the
 weight rules) each module declares in its own `vocab.yaml`, read from its `REQUIREMENTS.md`. The shared shape (the
-verdict, the effect, the studies, the citations, the notes) is the same for every module, so one check (RM2) and one
-export (RM3) serve them all, with nothing module-specific in the code. Neither exists yet: until RM2 lands nothing
-enforces this page, and the curator keeps to it by hand.
+verdict, the effect, the studies, the citations, the notes) is the same for every module, so one check (`curate
+check`, below) and one export (RM3, not built yet) serve them all, with nothing module-specific in the code.
 
 The rows are the source the export writes the module's `spec/variants.csv` and `spec/studies.csv` from; everything
 those tables need that the enricher does not resolve (positions, frequencies, ClinVar's live calls) is in a row or in
@@ -14,7 +13,7 @@ the vocabulary, never read back from the tables the export overwrites.
 ## A module's vocabulary: `modules/<name>/vocab.yaml`
 
 The closed lists and rules a row of this module uses, written once from its `REQUIREMENTS.md` by the curator, before
-the module's first row. A value a row uses that the vocabulary lacks is refused (RM2); a new one is added here first,
+the module's first row. A value a row uses that the vocabulary lacks is refused (`curate check rows`); a new one is added here first,
 in the same commit as the row that needs it, with its reason in `REQUIREMENTS.md` when it changes what counts as
 evidence. The shape:
 
@@ -105,5 +104,62 @@ any note, never as a study's `note`: a study is an article's analysis. Its front
 
 The text of each article read, outside git, keyed as its note, the variable set on the machine and never written as a
 path here. Plain UTF-8: a PDF is converted before it is cached; a supplement goes beside it as
-`<key>.supp-<file name>.txt`. Until `curate fetch` lands (RM2), the plugin's `fetch_fulltext` and
-`fetch_supplementary` fill it. A full text never enters a commit, a message or an issue.
+`<key>.supp-<file name>.txt`. `curate fetch PMID ...` fills it from Europe PMC (below); a supplement still comes
+from the plugin's `fetch_supplementary`. A full text never enters a commit, a message or an issue.
+
+## The checks: `curate check rows`, `curate check quotes`, `curate fetch`
+
+Each prints its findings sorted by module, file and kind, one line per failure and per input missing; the unknowns
+by file with a count; warnings counted by kind (`-v` lists them); the passes only counted. Exit codes, the same for
+both checks: **0** all passed; **1** a failure; **2** an input missing (a module named that has no folder, a module
+with rows and no `vocab.yaml`, no corpus, `CURATION_CACHE` unset or not a directory), which wins over 1, since that
+module was not checked at all; **4** nothing failed but something could not be checked, or nothing was there to
+check, which is not a pass.
+
+`curate check rows [MODULE ...]` (every module with a vocabulary or a row when none is named) reads each
+`modules/<m>/rows/*.yaml` against this page and the module's `vocab.yaml`, and each cite against the corpus. What it
+refuses, by kind:
+
+- `malformed`: a row, vocabulary or cited note that does not parse or is not the shape above. `misnamed`: a file not
+  named by its rsid (or, with no rsid, by `<chrom>-<start>-<ref>-<alt>`). `missing`: a required field absent or empty.
+- `vocab`: a tier, `previous_tier`, group, trait, direction, weight scale or flag token the vocabulary does not
+  hold; a weight scale whose `groups` does not list the row's group.
+- `rule`: verdict not `kept`, `re-tiered`, `dropped`; `verdict_reason` absent unless kept; `previous_tier` absent on
+  a re-tiered row, equal to the tier, or present on any other (read beside `tier` or inside it); `trait` on a row or
+  study of a one-trait module; `effect` absent unless the row's scale is one whose `formula` is null (the scale is
+  `effect.weight_scale`, else the one scale whose `groups` lists the row's group) or its tier is in `neutral_tiers`;
+  `effect_measure` not `OR`, `HR`, `beta` (a beta needs `effect_unit`), `effect_model` not `per_allele`, `carrier`,
+  an `oriented_from` equal to the effect allele; a genotype not one allele or two sorted as just-dna-format sorts
+  them, written twice, a state not `risk`, `protective`, `neutral`, a phenotype over six words, a `weight` on a row
+  that is not legacy (and none on one that is), a state not neutral under a neutral tier; a value-taking flag
+  without its value, and `also_in:` or `eur_only_evidence` written at all; a `clinvar` cite that is not a `db-` note;
+  a study with both or neither of `quote` and `quote_absent`, a `quote_absent`, role, ancestry code or
+  `stat_significance` outside its list, a second anchor for one trait, an empty `population`, a `db-` note,
+  `independent_of_anchor` on a study that is not a replication, a `p_value_num` outside 0 to 1, and a
+  `stat_significance` that disagrees with `p_value_num` by the vocabulary's `significance`: `significant` below its
+  bound, `suggestive` below its bound, else `not_significant` (a p-value at a bound is not below it).
+- `no_note`, `no_quote`: a cite (`tier`, `effect`, `flags`, `clinvar`, `negatives`, and each study's `note#quote`)
+  that the corpus does not resolve. A dropped row needs no tier cites, effect or genotypes; what it has is checked.
+
+Warnings, which fail nothing: `unknown_field` (a field this page does not name, perhaps a typo) and `unverified` (a
+`stat_significance` with no `p_value_num` to compare, a study whose `quote_absent` is `unchecked`). Computed and
+reported per row, never written: `eur_only_evidence` (`true` when every supporting study, an anchor or a
+replication, has ancestry `[EUR]`; `unknown` when one lacks its ancestry or none supports; else `false`) and
+`also_in` (the other modules with a row for the same rsid); counted, and listed with `-v`.
+
+`curate check quotes [--module M]` finds each note's quotes verbatim in `$CURATION_CACHE/<key>.txt` (normalised
+for typographic quotes and dashes, ligatures, soft hyphens, a hyphen at a line break and whitespace; a quote may not
+start or end inside a word). A quote read at `supplement` or `record` depth is looked for in `<key>.supp-*.txt`
+and the article; found in neither while no supplement is cached, it is unknown. No cached text is `no_text`,
+unknown, never a pass; a quote read in the full text and missing from a text whose `curate fetch` sidecar says it is
+only the abstract is `shallow_text`, unknown too. `--module` limits the run to the notes that module's rows cite; a cited key with no note
+fails. A note that breaks the grammar above (front matter, the key its file names, a `## Reading <YYYY-MM-DD>,
+<depth>, <module>` heading whose module part may be left out, readings oldest first, one-line quotes with unique
+ids, `depth` the deepest reading) is `malformed`.
+
+`curate fetch PMID ...` (or a preprint's Europe PMC id, `PPR...`, cached under its `doi-` key) writes Europe PMC's
+open full text, else the abstract, to `$CURATION_CACHE/<key>.txt` with a `<key>.source.json` sidecar (what was
+fetched, from where, when in UTC, the text's sha256). A full text Europe PMC does not serve falls back to the
+abstract; a busy or failing service does not, so a cached full text is never replaced by an abstract. Exit 0 all
+fetched; 1 one has no record (`not_found`), no text (`no_text`), was refused (`refused`, a 4xx) or answered
+something that is not Europe PMC's (`malformed`); 3 the service did not answer (`unreachable`): retry.
