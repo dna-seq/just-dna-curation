@@ -60,8 +60,8 @@ Working state of the curator seat.
   (`pmid-42686911.txt`, `pmid-42686911.supp-41586_2026_10992_MOESM3_ESM.txt`, lead SNPs in sheets 6-10).
   REQUIREMENTS.md drafted (6eb0dfe); three decisions posted in human decisions (644583328), defaults in force.
   The plugin client is copied to `jmc.py` in the account's data area (shared with the other seats).
-- Big Five vocab.yaml in (49af91a): no weights (scale none), directions higher/lower; the lead asked to make the
-  check and export accept them (644589852). The beta's unit is not in the main text (Methods are in Supplementary
+- Big Five vocab.yaml in (49af91a): no weights (scale none), directions higher/lower; the lead made the check and
+  export accept them (644590298): genotype states all `neutral`, no genotype weight, an `effect` kept for details. The beta's unit is not in the main text (Methods are in Supplementary
   Information, the .docx, not yet read): rows say `effect_unit` unknown until read.
 - Next: Big Five rows, the 39 legacy variants in the anchor's lead or independent sets first (computed from
   Suppl. Tables 6-10, column 'Independent Significant SNPs'); then sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
