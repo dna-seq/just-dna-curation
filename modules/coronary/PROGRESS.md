@@ -50,7 +50,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   GUCY1A3, not CNNM2.
 - rs6725887 (WDR12, legacy): kept at A beside the anchor lead rs148812085 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.1e-9); r2 1.00 and matching frequencies pair its C with the lead's T.
-  The seed's mechanism and stroke sentences dropped; the small Iranian null given no weight (allele labels reversed).
+  The seed's mechanism and stroke sentences dropped; the small Iranian null listed with no effect allele (its labels do not match European frequencies).
 - rs17465637 (MIA3, legacy): kept at A beside the anchor lead rs17163363 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.4e-8). A first pass re-tiered it to B, having missed that table, whose
   main text is cached (corpus/pmid-21378990.md); the Codex review caught it. rs599839 now cites the same table.

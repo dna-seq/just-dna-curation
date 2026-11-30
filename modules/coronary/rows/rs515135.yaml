@@ -13,7 +13,8 @@ verdict_reason: >-
   pmid-23202125#q1), the further publication tier A needs; its smaller stage 3 agreed in direction without
   significance (OR 1.03, P 0.40). A first reading set this row at B, holding that those stages lie inside the anchor's
   sample; the anchor's main text names only "prior meta-analyses" of the consortium (pmid-36474045#q27), so the
-  overlap is unknown, which counts by the requirements' default (Decision 3).
+  overlap is unknown, which counts by the requirements' default (Decision 3). Genotype shares are estimated from 1000
+  Genomes allele frequencies (db-ensembl-116#q272).
 tier:
   value: A
   cites: [pmid-36474045#q5, pmid-23202125#q1]
@@ -29,23 +30,26 @@ effect:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: Typical coronary risk at APOB
+    phenotype: No lowered risk at APOB
     conclusion: >-
-      You carry two copies of the common version at this spot near the APOB gene, the result about 2 in 3 people
-      have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on blood
+      You carry two copies of the common C version at this spot near the APOB gene. An estimated 63 in 100 people of
+      European ancestry carry this combination. You have no copy of the T version linked to slightly lower odds of
+      coronary artery disease here. Your overall heart risk depends far more on blood
       pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: protective
     phenotype: Slightly lower coronary risk
     conclusion: >-
-      You carry one copy of a less common version at this spot near the APOB gene, as about 3 in 10 people do. In a
+      You carry one copy of the less common T version at this spot near the APOB gene. An estimated 32 in 100 people
+      of European ancestry carry this combination. In a
       study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
       small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: protective
     phenotype: Slightly lower coronary risk
     conclusion: >-
-      You carry two copies of a less common version at this spot near the APOB gene, as about 3 in 100 people do. In
+      You carry two copies of the less common T version at this spot near the APOB gene. An estimated 4 in 100 people
+      of European ancestry carry this combination. In
       a study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
       small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags: []
@@ -70,18 +74,15 @@ studies:
   - note: pmid-23202125
     quote: q1
     role: replication
-    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls, European and South Asian ancestry"
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by Table 2's header (q8), not counting the CHARGE cohorts (q9); European and South Asian ancestry"
     ancestry: [EUR, SAS]
     independent_of_anchor: unknown
     p_value: "4.80 × 10−10"
     p_value_num: 4.80e-10
     stat_significance: significant
-    effect_allele: C
+    effect_allele: G
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G is the forward-strand C; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
-    sample_size: 163018
-    sample_unit: individuals
-    n_cases: 58379
+    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C, the anchor's common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
     curator: claude-opus-5-5
   - note: pmid-30507093
     quote: q2

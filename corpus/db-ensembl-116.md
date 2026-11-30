@@ -641,3 +641,20 @@ their leads, read 2026-11-30, for the genotype shares their texts estimate.
 > [q266] rest variation/human/rs148812085?pops=1, 1000GENOMES:phase_3:EUR: C 0.8698, T 0.1302
 
 > [q267] rest variation/human/rs148812085?pops=1, 1000GENOMES:phase_3:EAS: C 0.9841, T 0.0159
+
+## Reading 2026-11-30, record, coronary
+
+1000 Genomes phase 3 allele frequencies (Europeans, then East Asians) for the GUCY1A1 legacy row rs7692387 and its
+anchor lead rs3796587, and for the APOB anchor lead rs515135, to estimate genotype shares and check allele pairing.
+
+> [q268] rest variation/human/rs7692387?pops=1, 1000GENOMES:phase_3:EUR: A 0.2048, G 0.7952
+
+> [q269] rest variation/human/rs7692387?pops=1, 1000GENOMES:phase_3:EAS: A 0.2113, G 0.7887
+
+> [q270] rest variation/human/rs3796587?pops=1, 1000GENOMES:phase_3:EUR: C 0.7952, G 0.2048
+
+> [q271] rest variation/human/rs3796587?pops=1, 1000GENOMES:phase_3:EAS: C 0.7867, G 0.2133
+
+> [q272] rest variation/human/rs515135?pops=1, 1000GENOMES:phase_3:EUR: C 0.7962, T 0.2038
+
+> [q273] rest variation/human/rs515135?pops=1, 1000GENOMES:phase_3:EAS: C 0.9167, T 0.0833

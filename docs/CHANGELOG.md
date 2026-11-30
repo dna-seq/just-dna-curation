@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary rows (the curator), fifth Codex review fixed: the WDR12 row lists its small Iranian null; the
+  CARDIoGRAMplusC4D 2013 entries of FURIN, GUCY1A1 and APOB give stage sizes from the quoted table header and say
+  they leave out CHARGE; APOB keeps that paper's printed allele G; GUCY1A1 and APOB genotype shares now cite 1000
+  Genomes frequencies; corpus notes no longer claim study entries their rows do not have.
 - coronary row (the curator): rs3184504 (SH2B3) kept at A beside the anchor lead rs10774625 with
   `locus_overlap:rs10774625`, on CARDIoGRAMplusC4D 2013's Table 1.
 - coronary rows (the curator): rs7692387 (GUCY1A1) and rs515135 (APOB) re-tiered B to A, on CARDIoGRAMplusC4D

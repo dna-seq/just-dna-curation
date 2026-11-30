@@ -16,7 +16,9 @@ verdict_reason: >-
   (pmid-26629484#q4), not a finding, and is dropped. Its "controversive" data and C/C stroke link are dropped too: the
   stroke and coronary overlap study's abstract does not name this locus (pmid-24262325), and a family linkage study
   only restates the earlier GWAS (pmid-28710368#q1). The small Iranian study found no significant association
-  (pmid-26629484#q3), but its labels put C as the common allele, the reverse of Europeans, so it is given no weight.
+  (pmid-26629484#q3); it is listed as a null, too small to count as a large one, and gives no effect allele because
+  its labels put C as the common allele, unlike Europeans, and its table and methods name the alleles in opposite
+  order.
   The other seed citations name no WDR12 result in what was read: a review (pmid-19956433) and the WTCCC scan's
   abstract (pmid-17634449). Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q264).
 tier:
@@ -93,4 +95,15 @@ studies:
     statistical_test: "the anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's C"
     sample_size: 1150260
     sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-26629484
+    quote: q3
+    role: "null"
+    population: "101 angiography-positive coronary artery disease patients and 98 controls (91 in Table 2), Iran"
+    stat_significance: not_significant
+    study_design: candidate_gene_case_control
+    statistical_test: "genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90 %) do not match European frequencies, so no effect allele is given here"
+    sample_size: 199
+    sample_unit: individuals
+    n_cases: 101
     curator: claude-opus-5-5

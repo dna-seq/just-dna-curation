@@ -17,7 +17,7 @@ verdict_reason: >-
   what was read. CARDIoGRAM also tied G's region to hypertension (pmid-21378990#q15). Two seed citations carry no
   weight: the C4D abstract names no 10q24 result (pmid-21378988), and an aspirin trial cited for this row concerns
   GUCY1A3, not CNNM2 (pmid-31228190#q1). A stroke and coronary overlap study found this region associated with large
-  artery stroke (pmid-24262325), not counted for coronary disease. Genotype shares are estimated from 1000 Genomes
+  artery stroke (pmid-24262325#q1), not counted for coronary disease. Genotype shares are estimated from 1000 Genomes
   allele frequencies (db-ensembl-116#q244).
 tier:
   value: A

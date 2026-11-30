@@ -17,7 +17,7 @@ verdict_reason: >-
   weights. The conclusions are rewritten. The seed's sentence on cytokine signalling and heart scarring comes from a
   rat study (pmid-25628389#q1), not a human finding about this variant, and is dropped. The same consortium paper notes
   that the coronary risk allele here goes with lower LDL cholesterol (pmid-23202125#q7), so its coronary link is not
-  explained by raising LDL. A stroke and coronary overlap study links the SH2B3 region to ischemic stroke too (pmid-24262325), not
+  explained by raising LDL. A stroke and coronary overlap study links the SH2B3 region to ischemic stroke too (pmid-24262325#q1), not
   counted for coronary disease. Genotype shares are estimated from 1000 Genomes allele frequencies
   (db-ensembl-116#q256).
 tier:
