@@ -8,7 +8,10 @@ verdict_reason: >-
   publication. Its samples feed the later consortia, so its independence of the anchor is unknown, which counts by the
   requirements' default (Decision 3). The anchor's significance is for its CXCL12 lead rs494207 (A lower-risk, OR
   0.927, P 9.9e-25, pmid-36474045#q35, q36): r2 0.70 and D' 0.95 in 1000 Genomes Europeans, 0.82 in East Asians
-  (db-ensembl-116#q274, q275), a weaker overlap than the other rows beside a lead, but the same signal. The
+  (db-ensembl-116#q274, q275), a weaker overlap than the other rows beside a lead. The anchor's tables do not list
+  this variant, so the anchor leg of tier A is inferred from that lead and from the anchor's holding the consortium
+  samples in which this variant was genome-wide significant (asked in human decisions, 644906545; this is the
+  default). The
   frequencies fix the pairing: this row's T is 0.1451 and the lead's A 0.1173 in Europeans (db-ensembl-116#q280,
   q284). T sitting with the lead's common G would cap r2 near 0.02, so T goes with the lower-risk A and C with the
   higher-risk G. Flagged `locus_overlap:rs494207` and kept beside the lead (Decision 2). Two meta-analyses of published
@@ -28,8 +31,8 @@ genotypes:
     conclusion: >-
       You carry two copies of the common C version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
-      disease, about 8 to 11 % per copy in large studies, most of European ancestry. This module also reports the same
-      signal through rs494207, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes
+      disease, about 8 to 11 % per copy in large studies, most of European ancestry. This module also reports a nearby
+      signal, rs494207, that may partly overlap with this one, and the same signal through rs501120. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
     weight: -0.9
   - genotype: C/T
@@ -39,8 +42,8 @@ genotypes:
       You carry one copy of the less common T version and one of the common C version at this spot near the CXCL12
       gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of C was linked to
       slightly higher odds of coronary artery disease, about 8 to 11 % per copy, so with one copy instead of the usual
-      two your odds here are slightly below those of most people. This module also reports the same signal through
-      rs494207, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far
+      two your odds here are slightly below those of most people. This module also reports a nearby signal, rs494207,
+      that may partly overlap with this one, and the same signal through rs501120. Blood pressure, cholesterol, smoking and diabetes matter far
       more. This is not a diagnosis.
     weight: 0.2
   - genotype: T/T
@@ -50,7 +53,8 @@ genotypes:
       You carry two copies of the less common T version at this spot near the CXCL12 gene. An estimated 2 in 100
       people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
       coronary artery disease, about 8 to 11 % per copy; with no copy of C your odds here are slightly below those of
-      most people. This module also reports the same signal through rs494207, so the two are one finding, not two.
+      most people. This module also reports a nearby signal, rs494207, that may partly overlap with this one, and the same signal
+      through rs501120.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0.3
 flags:
@@ -101,7 +105,7 @@ studies:
     population: "Meta-analysis of 12 published studies, 48,852 cases and 64,386 controls; Asian and European ancestry"
     ancestry: [EUR, EAS]
     p_value: "P < .005"
-    stat_significance: suggestive
+    stat_significance: unknown
     effect_allele: C
     effect_size: 1.11
     effect_measure: OR
@@ -111,4 +115,17 @@ studies:
     sample_size: 113238
     sample_unit: individuals
     n_cases: 48852
+    curator: claude-opus-5-5
+  - note: pmid-23531450
+    quote: q1
+    role: replication
+    population: "Han Chinese case-control study; sample size not in the abstract"
+    ancestry: [EAS]
+    independent_of_anchor: unknown
+    p_value: "P=0.02"
+    p_value_num: 0.02
+    stat_significance: suggestive
+    effect_allele: C
+    study_design: case_control
+    statistical_test: "allele chi-square test, 1 df; no OR for the whole sample in the abstract"
     curator: claude-opus-5-5

@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), seventh Codex review fixed: rs501120 now cites its own genome-wide results (2015,
+  T, P 1.4e-11; 2013, Fisher P 1.8e-9); the PCSK9 row cites the table row, not its header; rows whose anchor lead is
+  linked at r2 0.55 to 0.71 (and LDLR's 0.20) say the anchor leg is inferred, asked in human decisions with that
+  default; texts no longer call a partly linked lead the same finding; missing study entries added.
 - coronary row (the curator): rs1122608 (LDLR) kept at A on three consortium papers, its anchor leg inferred and
   said so; Ensembl lines at LDLR added (q296-q301).
 - coronary row (the curator): rs17228212 (SMAD3) re-tiered C to D with weights 0, its 2007 signal not replicated

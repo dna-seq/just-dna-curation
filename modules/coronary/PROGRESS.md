@@ -4,6 +4,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Open with Anton (human decisions): 644898600 (older consortium papers as the second study; default count them)
+  and 644906545 (a lead at r2 below 0.8 standing in for the anchor; default keep A, anchor leg inferred: rs1746048,
+  rs501120, rs11206510, rs1122608). A different answer re-tiers those rows.
 - rs2943634 (kept at B): a possible proxy replication at the same locus, from the sixth Codex review. The anchor's
   Supplementary Table 2 names rs2972146 as the locus's reported lead (q107 of its cached sheet); Klarin 2017 (PMID
   28714974, UK Biobank) reportedly gives it genome-wide significance, r2 about 0.75 with rs2943634. Its fetch was

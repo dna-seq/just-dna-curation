@@ -13,7 +13,7 @@ verdict_reason: >-
   rs55791371 and its conditionally independent lead there is rs55997232 (T lower-risk, OR 0.892, P 2.3e-44,
   pmid-36474045#q39, q40), linked to this row only at r2 0.20 and D' 0.72 in 1000 Genomes Europeans
   (db-ensembl-116#q296). So the anchor leg of tier A is inferred, not read: the anchor holds the samples in which this
-  variant was genome-wide significant three times over. The partial linkage agrees in direction: this row's T (0.2495)
+  variant was genome-wide significant three times over (asked in human decisions, 644906545; this is the default). The partial linkage agrees in direction: this row's T (0.2495)
   sits with the lead's lower-risk T (0.1113) (db-ensembl-116#q298, q300); the opposite phase would cap r2 near 0.04.
   With r2 0.20 the two are mostly separate, so no `locus_overlap` flag. Smaller studies agree on G: an Italian
   angiography study found T with less coronary disease (pmid-20810930#q1); a meta-analysis of five small case-control

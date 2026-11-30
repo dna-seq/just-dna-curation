@@ -74,7 +74,7 @@ pmid-23180602,23180602,,,,,thrombophilia,rs1799889
 pmid-23202125,23202125,,Large-scale association analysis identifies new risk loci for coronary artery disease.,full_text,coronary,coronary,rs501120|rs515135|rs1122608|rs1333049|rs3184504|rs7692387|rs17514846
 pmid-23247145,23247145,,,,,lipidmetabolism,rs676210
 pmid-23380588,23380588,,Association between PCSK9 and LDLR gene polymorphisms with coronary heart disease: case-control study and meta-analysis.,abstract,,coronary,rs1122608
-pmid-23531450,23531450,,Relationship between chemokine (C-X-C motif) ligand 12 gene variant (rs1746048) and coronary heart disease: case-control study and meta-analysis.,abstract,,coronary,rs1746048
+pmid-23531450,23531450,,Relationship between chemokine (C-X-C motif) ligand 12 gene variant (rs1746048) and coronary heart disease: case-control study and meta-analysis.,abstract,coronary,coronary,rs1746048
 pmid-23659870,23659870,,Common variants in and near IRS1 and subclinical cardiovascular disease in the Framingham Heart Study.,abstract,,coronary,rs2943634
 pmid-23900608,23900608,,,,,thrombophilia,rs6025|rs1799963
 pmid-23903073,23903073,,Genome-wide association study of the five-factor model of personality in young Korean women.,abstract,,big_five_personality_snps,rs2146180
@@ -91,7 +91,7 @@ pmid-25091233,25091233,,,,,thrombophilia,rs2036914
 pmid-25350695,25350695,,,,,lipidmetabolism,rs12740374
 pmid-25435667,25435667,,,,,vo2max,rs1695
 pmid-25628389,25628389,,SH2B3 Is a Genetic Determinant of Cardiac Inflammation and Fibrosis.,abstract,,,
-pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs1122608|rs3184504|rs11206510|rs17228212|rs17514846|rs55730499
+pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs501120|rs1122608|rs3184504|rs11206510|rs17228212|rs17514846|rs55730499
 pmid-26436499,26436499,,,,,coronary,rs383830
 pmid-26629186,26629186,,,,,lipidmetabolism,rs676210
 pmid-26629484,26629484,,Analysis of rs6725887 in the WD Repeat Protein 12 in Association with Coronary Artery Disease in Iranian Patients.,full_text,coronary,coronary,rs6725887
