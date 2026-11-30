@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs55730499 (LPA) kept at A beside the anchor lead rs10455872 with
+  `locus_overlap:rs10455872`, on the 2015 CARDIoGRAMplusC4D meta-analysis's Supplementary Table 5, now read.
 - coronary row (the curator): rs2943634 (IRS1 region) kept at B beside the anchor lead rs952227 with
   `locus_overlap:rs952227`; its seed's stroke sentences dropped from the coronary texts.
 

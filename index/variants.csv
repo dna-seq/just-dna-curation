@@ -3005,7 +3005,7 @@ rs55696093,lipidmetabolism,yes,A,no,,
 rs55707100,lipidmetabolism,yes,A,no,,
 rs55709272,lipidmetabolism,yes,B,no,,
 rs55719615,lipidmetabolism,yes,B,no,,
-rs55730499,coronary,yes,A,no,,
+rs55730499,coronary,yes,A,yes,kept,A
 rs55731231,big_five_personality_snps,yes,,yes,re-tiered,C
 rs55747707,lipidmetabolism,yes,A,no,,
 rs55747751,thrombophilia,yes,B,no,,

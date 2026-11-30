@@ -1,0 +1,122 @@
+rsid: rs55730499
+gene: LPA
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and T is the higher-risk allele. The 2015 CARDIoGRAMplusC4D 1000 Genomes meta-analysis gives T
+  (frequency 0.06) an OR of 1.37 (1.31 to 1.44) per copy, P 5.39e-39, in 55,317 cases and 119,503 controls
+  (pmid-26343387#q3, header q1, q2), and names it the LPA locus's lead variant (q4): the further genome-wide
+  significant publication. The anchor combined prior meta-analyses of that consortium (pmid-36474045#q27), so the two
+  likely overlap, but the text read does not show it: unknown, which counts by the requirements' default (Decision 3).
+  The anchor reports this variant at P 8.26e-186 as the locus's previously reported lead (pmid-36474045#q32), and its
+  conditionally independent lead is rs10455872 (A lower-risk, OR 0.738, so G higher-risk, about 1.36 per copy, P
+  2.2e-186, q33, q34): r2 0.97 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q167). The frequencies fix the
+  pairing: this row's T is 0.0755 and the lead's G 0.0736 in Europeans (db-ensembl-116#q260, q262); T sitting with
+  the lead's common A would cap r2 near 0.006, so T goes with the higher-risk G. Smaller independent studies agree that
+  G of rs10455872 raises risk: in Brazil, G carriers had about twice the odds of coronary lesions, P 0.02
+  (pmid-24776095#q1, q2); in Scottish and Dutch statin users, OR 1.41 for coronary disease (pmid-23903772#q1, its P
+  unreadable in the cached abstract); PROCARDIS gave rs10455872 an OR of 1.70 without naming the allele or model
+  (pmid-20032323#q1), and its replication confirmed the variant's effect on lipoprotein(a) levels (q3), which
+  the texts' advice on a lipoprotein(a) blood test rests on. Not tier S: the per-copy ORs read are 1.33 to 1.37, below 1.5, and the larger figures are
+  carrier or unnamed-model estimates. Flagged `locus_overlap:rs10455872` and kept beside the lead (Decision 2).
+  Borysova's hand-set weights (0, -0.2, -0.4) are kept, as the requirements keep legacy weights. The conclusions are
+  rewritten. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q260).
+tier:
+  value: A
+  cites: [pmid-26343387#q3, pmid-36474045#q32, db-ensembl-116#q167]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No raised risk at LPA
+    conclusion: >-
+      You carry two copies of the common C version at this spot in the LPA gene, which makes lipoprotein(a), a
+      cholesterol-carrying particle in the blood. An estimated 85 in 100 people of European ancestry carry this
+      combination. You have no copy of the T version linked to higher odds of coronary artery disease here. Your
+      overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This
+      is not a diagnosis.
+    weight: 0
+  - genotype: C/T
+    state: risk
+    phenotype: Higher coronary risk at LPA
+    conclusion: >-
+      You carry one copy of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
+      cholesterol-carrying particle in the blood. An estimated 14 in 100 people of European ancestry carry this
+      combination. Each copy of T was linked to about 35 % higher odds of coronary artery disease in large studies of
+      mostly European ancestry. This module also reports the same
+      signal through rs10455872, so the two are one finding, not two. A blood test of lipoprotein(a) measures what
+      this spot affects directly. Blood pressure, cholesterol, smoking and diabetes still matter more overall. This is
+      not a diagnosis.
+    weight: -0.2
+  - genotype: T/T
+    state: risk
+    phenotype: Higher coronary risk at LPA
+    conclusion: >-
+      You carry two copies of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
+      cholesterol-carrying particle in the blood. Fewer than 1 in 100 people of European ancestry carry this
+      combination, by an estimate. Each copy of T was linked to about 35 % higher odds of coronary artery disease in
+      large studies of mostly European ancestry. This module also
+      reports the same signal through rs10455872, so the two are one finding, not two. A blood test of
+      lipoprotein(a) measures what this spot affects directly. Blood pressure, cholesterol, smoking and diabetes still
+      matter more overall. This is not a diagnosis.
+    weight: -0.4
+flags:
+- token: locus_overlap:rs10455872
+  cites:
+  - db-ensembl-116#q167
+  - pmid-36474045#q33
+studies:
+  - note: pmid-26343387
+    quote: q3
+    role: replication
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), 55,317 cases and 119,503 controls for this variant; mostly European ancestry"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "5.39e-39"
+    p_value_num: 5.39e-39
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.37
+    effect_measure: OR
+    ci: "1.31 to 1.44"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, coronary artery disease columns, per effect allele"
+    sample_size: 174820
+    sample_unit: individuals
+    n_cases: 55317
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q34
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,043,110 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs10455872
+    p_value: "2.17831e-186"
+    p_value_num: 2.17831e-186
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 0.7378918572577845
+    effect_measure: OR
+    ci: "0.7229473854618376 to 0.7531452550444065"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs10455872 (A lower-risk, G higher-risk), r2 0.97 with this row's variant in Europeans; its G pairs with this row's T"
+    sample_size: 1043110
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-24776095
+    quote: q1
+    role: other
+    population: "1,394 consecutive patients undergoing coronary angiography, Brazil"
+    ancestry: [AMR]
+    proxy_rsid: rs10455872
+    p_value: "0.02"
+    p_value_num: 0.02
+    stat_significance: suggestive
+    effect_allele: G
+    effect_size: 2.02
+    effect_measure: OR
+    ci: "1.10 to 3.72"
+    study_design: case_control
+    statistical_test: "G carriers (AG or GG) against AA, adjusted; coronary lesions against normal arteries"
+    sample_size: 1394
+    sample_unit: individuals
+    curator: claude-opus-5-5

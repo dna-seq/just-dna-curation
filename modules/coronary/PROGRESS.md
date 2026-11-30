@@ -16,11 +16,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
-  - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
-    lines already in db-ensembl-116 for
-    rs55730499 (LPA), all
-    EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
-    Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
+  - legacy rows beside their Tier A lead (r2 0.88 to 1.00): all eight read and kept with `locus_overlap:` (see
+    Done). Weaker overlaps, next: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
     rs55997232); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
@@ -36,6 +33,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs55730499 (LPA, legacy): kept at A beside the anchor lead rs10455872 with `locus_overlap:` (2026-12-01), on
+  CARDIoGRAMplusC4D 2015's Supplementary Table 5 (T, OR 1.37, P 5.4e-39; the supplement now cached); not S, the per-copy
+  ORs read are below 1.5.
 - rs2943634 (2q36.3, IRS1 region, legacy): kept at B beside the anchor lead rs952227 with `locus_overlap:` (2026-12-01);
   no further genome-wide result read (PAGE P 6.7e-6, WTCCC/German nominal); two small nulls; stroke sentences dropped.
 - rs3184504 (SH2B3, legacy): kept at A beside the anchor lead rs10774625 with `locus_overlap:` (2026-11-30), on
