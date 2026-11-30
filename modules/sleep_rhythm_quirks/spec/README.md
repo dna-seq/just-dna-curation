@@ -1,0 +1,77 @@
+# Sleep, rhythm and quirks, version 1.0.0
+
+A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
+row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
+large study's participants, and how strong the evidence is. **Every effect is small**: no single variant says
+anything useful about one person, and habits, health and chance matter far more. Insomnia and restless legs are
+health complaints; a doctor assesses them, not a DNA file. Not a diagnosis.
+
+Curated in just-dna-curation from `modules/sleep_rhythm_quirks/`: what the module reports and what counts as
+evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. A new
+module: no earlier version, no seed.
+
+## What it holds
+
+Each trait's rows are the genome-wide significant independent lead variants (P < 5e-8) of the largest study of that
+trait, read from the study's own tables:
+
+| Trait | Source study | Variants | A | B | C |
+|---|---|---:|---:|---:|---:|
+| daytime napping | Dashti 2021, PMID 33568662 | 114 | 87 | 27 | |
+| insomnia symptoms | Lane 2019, PMID 30804566 | 56 | 13 | 43 | |
+| restless legs | Didriksen 2020, PMID 33239738 | 25 | 3 | 14 | 8 |
+| walking pace | Timmins 2020, PMID 33128006 | 75 | | 75 | |
+| musical beat synchronization | Niarchou 2022, PMID 35710621 | 70 | | 70 | |
+| left-handedness, ambidexterity | Cuellar-Partida 2021, PMID 32989287 | 40 | | 40 | |
+| reaction time variability | Wootton 2023, PMID 37864076 | 5 | | 5 | |
+| all | | 385 | 103 | 274 | 8 |
+
+| Tier | Holds when |
+|---|---|
+| A | a lead of the source study that replicated: in its own independent replication sample, or genome-wide significant in a later study of the trait with an independent sample, same allele and direction |
+| B | a lead of the source study, genome-wide significant there only (the later studies searched found no independent genome-wide significant replication) |
+| C | not genome-wide significant for the trait (a suggestive lead the study lists) |
+
+Left out (REQUIREMENTS, Decisions): REM sleep behaviour disorder (offered to brain_ageing), bitter taste (the taste
+module), the Ebbinghaus illusion (its one study is paywalled; desk #117's default).
+
+## No weights
+
+The module carries **no per-variant weights** (its vocabulary's one scale is `none`): each row shows the direction of
+its trait association and its evidence tier. The traits are separate, and summing small, correlated effects into a
+number would read as a score it is not.
+
+## Reading the rows
+
+- Effect sizes are as each study reports them: an odds ratio per allele for a yes/no trait (insomnia, restless legs,
+  beat synchronization, handedness), a beta on the study's scale otherwise; `effect_allele` names the allele it is for.
+- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (19 variants): a genotype
+  file may name the two versions the other way round, and its text says "possibly".
+- A variant leading two of the module's traits carries `locus_overlap:` (2); one also in another just-dna module
+  carries `also_in:` (11: Big Five, lipid metabolism, VO2max).
+- The gene named is a label for the spot (the paper's, else Ensembl VEP 116), never a causal claim.
+- Ancestry: every source study is of European-ancestry participants, mostly UK Biobank and 23andMe, which recur across
+  traits. Transfer to other populations is not established.
+
+## Quotes, and what checked them
+
+The 641 study rows quote 616 distinct lines (a few rows share one), every one a line of a table, the row of a lead
+variant as its study prints it: 591 in a supplementary table, 25 in a main-text table (Didriksen 2020's Table 1). `curate check quotes` located each in the
+cached article or named supplement (`../quote_sources.csv`). The enricher's literature pass (strict, full text) found
+none of them: it reads the article's text, not its supplements, and a table row it retrieves is laid out otherwise.
+Its `verification.json` records that as a finding on each of the 641 study rows; it is the reach of the pass, not
+641 wrong quotes.
+
+Licences: five sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
+Cuellar-Partida 2021 (not open access, 56 quoted supplement rows). The module declares CC-BY-4.0; whether quoted table
+rows of those two stand under it is the module owner's call, the same question as Big Five's anchor (desk #114).
+
+## Files
+
+| Table | What it holds |
+|---|---|
+| `variants.csv` | 385 variants x 3 genotypes (1,155 lines) |
+| `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
+| `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
+
+Built with just-dna-compiler and just-dna-enricher 0.9, strict.

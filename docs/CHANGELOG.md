@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-11-30
 
+- sleep_rhythm_quirks 1.0.0 built, its first version, from the curator's 385 rows over seven traits (tier A 103,
+  B 274, C 8): no weights, strict compile passes (digest sha256:f64187e6...), literature pass strict at full text
+  (its 641 findings are table lines the pass does not reach; `curate check quotes` located all 616). Not published
+  (the module seat).
 - A vocabulary tier may name its `priority` (high, medium, low), and the export writes it over the seed's
   convention: Big Five's seed has none, so its report could not order by tier (the module seat).
 - A trait whose ontology id is null in the vocabulary (no EFO term: walking pace) exports with an empty

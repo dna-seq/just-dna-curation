@@ -2,7 +2,26 @@ schema_version: '1.0'
 module:
   name: sleep_rhythm_quirks
   title: Sleep, rhythm and quirks
+  description: Common DNA variants associated with everyday traits of sleep, timing and small oddities
+    (daytime napping, insomnia symptoms, restless legs, walking pace, musical beat synchronization,
+    left-handedness and ambidexterity, reaction time variability), each from the lead variants of
+    the largest genome-wide study of that trait. Each row shows direction and evidence tier only; no
+    per-variant weights. Every effect is small; not a diagnosis.
   report_title: Sleep, rhythm and quirks
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
-  version: 0.1.0
+  icon: moon
+  color: '#2185d0'
+  icon_set: fomantic
+  version: 1.0.0
+defaults:
+  curator: just-dna-curation curator seat
+  method: lead variants of each trait's source GWAS, read from its own tables
 genome_build: GRCh38
+license: CC-BY-4.0
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Each row shows the direction
+    of its trait association and its evidence tier (flag tier:A, B or C).'
+  method: 'Tier A: a lead of the source GWAS that replicated (in its own independent replication sample,
+    or genome-wide significant in a later GWAS with an independent sample, same allele and direction);
+    B: a lead of the source GWAS, genome-wide significant there only; C: not genome-wide significant for
+    the trait.'
+  note: Do not sum anything here into a score. Each trait is separate, and every effect is small.
