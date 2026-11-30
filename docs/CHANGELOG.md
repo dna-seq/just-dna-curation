@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- A seed row that carried no tier and gets one now is `re-tiered` with `previous_tier: none`, which the check
+  confirms against the seed's flags (the curator, at Big Five's first rows: no verdict fitted).
 - `curate export` also writes `modules/<name>/quote_sources.csv`: per exported quote, its reading's depth and the
   cached file `curate check quotes` located it in (the article or a named supplement), or why that is unknown. A
   module's README can then say why the enricher's literature pass, which reads no supplement, finds fewer quotes

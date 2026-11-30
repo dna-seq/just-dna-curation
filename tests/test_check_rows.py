@@ -438,3 +438,28 @@ def test_exit_codes(tree: Path) -> None:
     mutate(tree, lambda r: r.update(verdict="maybe"))
     result = run(MODULE)
     assert result.exit_code == 1 and f"rows/{ROW}.yaml" in result.output
+
+
+def test_previous_tier_none_holds_only_where_the_seed_gave_no_tier(tree: Path) -> None:
+    """A seed line with no tier: flag (all of Big Five's) that curation tiers is re-tiered from none."""
+    import csv
+
+    mutate(tree, lambda r: r.update(verdict="re-tiered", verdict_reason="first tier", previous_tier="none"))
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))  # no seed copied: unverified, a warning, not a pass or a fail
+    assert any(f.kind is Kind.UNVERIFIED and f.where == "previous_tier" for f in findings if f.path == row_path(tree))
+    shutil.copytree(REPO / "modules" / MODULE / "seed", tree / "modules" / MODULE / "seed")
+    seed_path = tree / "modules" / MODULE / "seed" / "variants.csv"
+    lines = list(csv.DictReader(seed_path.open(newline="")))
+    assert any("tier:" in (x["flags"] or "") for x in lines if x["rsid"] == ROW)  # coronary's seed tiers this rsid
+    assert (Kind.RULE, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    for x in lines:
+        if x["rsid"] == ROW:
+            x["flags"] = "|".join(t for t in x["flags"].split("|") if not t.startswith("tier:"))
+    with seed_path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(lines[0]))
+        w.writeheader()
+        w.writerows(lines)
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))
+    assert not any(f.where == "previous_tier" for f in findings if f.path == row_path(tree))

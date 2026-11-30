@@ -8,6 +8,7 @@ module-aware: nothing about one module is written here, every closed list is rea
 
 from __future__ import annotations
 
+import csv
 import glob
 import json
 import math
@@ -451,7 +452,26 @@ def _row_scale(row: dict, vocab: Vocab) -> str | None:
     return vocab.scale_of_group(group) if isinstance(group, str) else None
 
 
-def check_row(path: Path, module: str, row: dict, vocab: Vocab) -> _RowCheck:
+NO_PREVIOUS_TIER = "none"  # previous_tier on a re-tiered row whose seed lines carry no tier: flag
+
+
+def seed_tiers(module_dir: Path) -> dict[str, str] | None:
+    """Each rsid of the module's seed/variants.csv with the tier its flags give ("" when none); None without a seed."""
+    seed = module_dir / "seed" / "variants.csv"
+    if not seed.is_file():
+        return None
+    tiers: dict[str, str] = {}
+    with seed.open(newline="", encoding="utf-8") as f:
+        for line in csv.DictReader(f):
+            rsid = line.get("rsid") or ""
+            if rsid:
+                tier = next((t[5:] for t in re.split(r"[|;]", line.get("flags") or "") if t.startswith("tier:")), "")
+                if tier or rsid not in tiers:
+                    tiers[rsid] = tier
+    return tiers
+
+
+def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, str] | None = None) -> _RowCheck:
     """Every rule of docs/FORMATS.md a row can break on its own; cites are resolved by the caller."""
     c = _RowCheck(module, path, vocab)
     c.unknown_fields(row, ROW_FIELDS, "")
@@ -497,6 +517,13 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab) -> _RowCheck:
     if verdict == "re-tiered":
         if previous is None:
             c.add(Kind.MISSING, "previous_tier", "required on a re-tiered row: the seed's tier")
+        elif previous == NO_PREVIOUS_TIER:
+            rsid = row.get("rsid") if isinstance(row.get("rsid"), str) else path.stem
+            if seed is None or rsid not in seed:
+                c.add(Kind.UNVERIFIED, "previous_tier", f"none: {'no seed' if seed is None else 'the seed lacks ' + rsid}"
+                      " to confirm it carried no tier")
+            elif seed[rsid]:
+                c.add(Kind.RULE, "previous_tier", f"none, yet the seed gives {rsid} tier:{seed[rsid]}")
         elif c.closed(previous, vocab.tiers, "previous_tier", Kind.VOCAB) and previous == tier_value:
             c.add(Kind.RULE, "previous_tier", f"re-tiered, yet the tier is still {previous}")
     elif previous is not None:
@@ -773,12 +800,13 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
         findings += vocab_findings
         if vocab is None:
             continue
+        seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)
             if isinstance(row, str):
                 findings.append(Finding(Kind.MALFORMED, module, path, detail=row))
                 continue
-            c = check_row(path, module, row, vocab)
+            c = check_row(path, module, row, vocab, seed)
             findings.append(Finding(Kind.ROW, module, path))
             findings += c.findings
             for where, cite in c.cites:

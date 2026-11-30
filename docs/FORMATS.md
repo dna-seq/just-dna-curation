@@ -65,7 +65,9 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   leaves the module); `verdict_reason`, required unless `kept`. A dropped row stays in `rows/` with its reason, so it
   is not curated again.
 - `tier`: `value` from the vocabulary and `cites`, the quotes it rests on; `previous_tier`, the seed's, on a
-  `re-tiered` row.
+  `re-tiered` row: `none` where the seed's lines for the rsid carry no `tier:` flag (a seed that tiers nothing, as
+  Big Five's), checked against the seed (a rule failure where the seed gives a tier; unverified where there is no
+  seed or the seed lacks the rsid).
 - `effect`, required unless the row's scale is `legacy` or its tier is neutral:
   - `effect_allele` (one allele as VCF writes it), oriented as the vocabulary's `orientation` says;
   - `effect_size`, `effect_measure` (`OR`, `HR`, `beta`), `effect_unit` (what one unit of a beta is),
@@ -143,7 +145,7 @@ refuses, by kind:
 - `vocab`: a tier, `previous_tier`, group, trait, direction, weight scale or flag token the vocabulary does not
   hold; a weight scale whose `groups` does not list the row's group.
 - `rule`: verdict not `kept`, `re-tiered`, `dropped`; `verdict_reason` absent unless kept; `previous_tier` absent on
-  a re-tiered row, equal to the tier, or present on any other (read beside `tier` or inside it); `trait` on a row or
+  a re-tiered row, equal to the tier, `none` where the seed tiers the rsid, or present on any other (read beside `tier` or inside it); `trait` on a row or
   study of a one-trait module; `effect` absent unless the row's scale is one whose `formula` is null (the scale is
   `effect.weight_scale`, else the one scale whose `groups` lists the row's group) or its tier is in `neutral_tiers`;
   `effect_measure` not `OR`, `HR`, `beta` (a beta needs `effect_unit`), `effect_model` not `per_allele`, `carrier`,

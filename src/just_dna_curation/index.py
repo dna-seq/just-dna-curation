@@ -13,7 +13,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from just_dna_curation.check import _load_row, load_corpus
+from just_dna_curation.check import _load_row, load_corpus, seed_tiers
 
 INDEX_DIR = "index"
 VARIANT_COLUMNS = ("rsid", "module", "in_seed", "seed_tier", "curated", "verdict", "tier")
@@ -28,17 +28,7 @@ def _rsid_key(rsid: str) -> tuple[int, int, str]:
 
 def _seed_tiers(seed: Path) -> dict[str, str]:
     """Each seed rsid with the tier its flags give, empty when none."""
-    tiers: dict[str, str] = {}
-    if not seed.is_file():
-        return tiers
-    with seed.open(newline="", encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            rsid = row.get("rsid") or ""
-            if not rsid:
-                continue
-            tier = next((t[5:] for t in re.split(r"[|;]", row.get("flags") or "") if t.startswith("tier:")), "")
-            tiers.setdefault(rsid, tier)
-    return tiers
+    return seed_tiers(seed.parent.parent) or {}
 
 
 def _seed_citations(seed: Path) -> list[tuple[str, str]]:
