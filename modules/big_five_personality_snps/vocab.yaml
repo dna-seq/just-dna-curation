@@ -13,10 +13,10 @@ traits:
   mood_instability: EFO_0008475
 
 tiers:
-  - {name: A, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}
-  - {name: B, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
-  - {name: C, holds: "genome-wide significant in its own earlier GWAS (neuroticism, or a related affective trait), not a lead in the anchor"}
-  - {name: D, holds: "contradicted by the anchor, or no genome-wide significant support"}
+  - {name: A, priority: high, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}
+  - {name: B, priority: medium, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
+  - {name: C, priority: low, holds: "genome-wide significant in its own earlier GWAS (neuroticism, or a related affective trait), not a lead in the anchor"}
+  - {name: D, priority: low, holds: "contradicted by the anchor, or no genome-wide significant support"}
 neutral_tiers: [A, B, C, D]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
 
 groups:
