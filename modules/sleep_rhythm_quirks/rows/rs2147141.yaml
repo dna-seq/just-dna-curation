@@ -1,6 +1,6 @@
 rsid: rs2147141
 gene: SOX1
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -39,7 +39,7 @@ genotypes:
     diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/G
   state: neutral
-  phenotype: 'One G, one C: in between'
+  phenotype: 'G/C: insomnia odds in between'
   conclusion: >-
     At this spot near the SOX1 gene you carry one copy of the G version and one of the C version.
     In a study of about 453,000 people, each copy of the G version went with slightly higher odds of any insomnia symptoms

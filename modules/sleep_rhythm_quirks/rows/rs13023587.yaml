@@ -1,6 +1,6 @@
 rsid: rs13023587
 gene: FSHR
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'One C, one G: in between'
+  phenotype: 'C/G: napping in between'
   conclusion: >-
     At this spot in the region near the FSHR, STON1-GTF2A1L genes you carry one copy of the C version and one of the G version.
     In a study of about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping

@@ -1,6 +1,6 @@
 rsid: rs246628
 gene: ZNF366
-group: source_lead
+group: handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'One C, one G: in between'
+  phenotype: 'C/G: left-handedness in between'
   conclusion: >-
     At this spot near the ZNF366 gene you carry one copy of the C version and one of the G version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 672,000), each copy of the C version went with

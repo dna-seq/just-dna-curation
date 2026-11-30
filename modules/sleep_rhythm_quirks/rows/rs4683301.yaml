@@ -1,6 +1,6 @@
 rsid: rs4683301
 gene: PTHR1
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     trouble sleeping is for a doctor to assess.
 - genotype: A/T
   state: neutral
-  phenotype: 'One T, one A: in between'
+  phenotype: 'T/A: insomnia odds in between'
   conclusion: >-
     At this spot near the PTHR1 gene you carry one copy of the T version and one of the A version. In a study of about 238,000
     people, each copy of the T version went with slightly higher odds of frequent insomnia symptoms (about 4 % per copy)

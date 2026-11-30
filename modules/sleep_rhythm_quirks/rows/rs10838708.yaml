@@ -1,6 +1,6 @@
 rsid: rs10838708
 gene: PSMC3
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: 'One G, one A: in between'
+  phenotype: 'G/A: insomnia odds in between'
   conclusion: >-
     At this spot near the PSMC3 gene you carry one copy of the G version and one of the A version. In a study of about 238,000
     people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 3 % per copy)

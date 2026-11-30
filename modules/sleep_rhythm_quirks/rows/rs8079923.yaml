@@ -1,6 +1,6 @@
 rsid: rs8079923
 gene: AKAP10
-group: source_lead
+group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
@@ -34,7 +34,7 @@ genotypes:
     and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'One T, one C: in between'
+  phenotype: 'T/C: yes answers in between'
   conclusion: >-
     At this spot near the AKAP10 gene you carry one copy of the T version and one of the C version. In a study of about
     607,000 people, each copy of the T version went with slightly higher odds of answering yes to "Can you clap in time

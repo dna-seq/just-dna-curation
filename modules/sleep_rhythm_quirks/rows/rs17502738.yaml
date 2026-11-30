@@ -1,6 +1,6 @@
 rsid: rs17502738
 gene: ZBTB5
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'One T, one C: in between'
+  phenotype: 'T/C: napping in between'
   conclusion: >-
     At this spot near the ZBTB5 gene you carry one copy of the T version and one of the C version. In a study of about 453,000
     people, each copy of the T version went with very slightly more frequent daytime napping than the C version: about 0.009

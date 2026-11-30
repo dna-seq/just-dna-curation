@@ -1,6 +1,6 @@
 rsid: rs10848650
 gene: SLC6A13
-group: source_lead
+group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'One G, one C: in between'
+  phenotype: 'G/C: yes answers in between'
   conclusion: >-
     At this spot near the SLC6A13 gene you carry one copy of the G version and one of the C version. In a study of about
     607,000 people, each copy of the G version went with slightly higher odds of answering yes to "Can you clap in time

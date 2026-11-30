@@ -4,6 +4,14 @@ Newest first.
 
 ## 2026-12-01
 
+- sleep_rhythm_quirks rows (the curator), for just-dna-lite's report: heterozygote headlines name their trait, and
+  one vocabulary group per trait gives every exported line a `category` (the trait), so reports can group the rows.
+- `curate fetch` reads PMC's own copy at NCBI when Europe PMC serves no full text (an article it holds as not open
+  access): four of coronary's five papers read only as abstracts (WTCCC 2007, Samani 2007 and 2009, PAGE 2011) now
+  cache their full text (the curator). The sidecar's `via` says which service.
+
+## 2026-12-01
+
 - coronary row (the curator): rs181100621 (PKN2-AS1) kept at C, flagged East Asian, from the cited GWAS's supplement.
 - coronary rows (the curator), ninth Codex review fixed: MTHFD1L's verdict now weighs PAGE's genome-wide P (no
   allele) against the anchor's absence and drops a proxy claim of unknown linkage; rs964184 and rs4977574 list every

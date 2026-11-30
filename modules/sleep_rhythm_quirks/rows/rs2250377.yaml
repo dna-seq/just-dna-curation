@@ -1,6 +1,6 @@
 rsid: rs2250377
 gene: SHISA4
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: napping in between'
   conclusion: >-
     At this spot near the SHISA4 gene you carry one copy of the A version and one of the G version. In a study of about
     453,000 people, each copy of the A version went with very slightly more frequent daytime napping than the G version:

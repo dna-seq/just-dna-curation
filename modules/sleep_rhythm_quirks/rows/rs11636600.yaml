@@ -1,6 +1,6 @@
 rsid: rs11636600
 gene: COMMD4
-group: source_lead
+group: walking_pace_lead
 trait: walking_pace
 verdict: added
 verdict_reason: >-
@@ -36,7 +36,7 @@ genotypes:
     habit than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One G, one A: in between'
+  phenotype: 'G/A: walking pace in between'
   conclusion: >-
     At this spot near the COMMD4 gene you carry one copy of the G version and one of the A version. In a study of about
     451,000 people, each copy of the G version went with a very slightly brisker self-reported walking pace than the A version:

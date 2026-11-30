@@ -1,6 +1,6 @@
 rsid: rs2062113
 gene: GOT2
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'One T, one C: in between'
+  phenotype: 'T/C: insomnia odds in between'
   conclusion: >-
     At this spot near the GOT2 gene you carry one copy of the T version and one of the C
     version. In a study of about 238,000 people, each copy of the T version went with slightly higher odds of frequent insomnia

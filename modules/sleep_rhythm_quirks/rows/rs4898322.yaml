@@ -1,6 +1,6 @@
 rsid: rs4898322
 gene: SAT1
-group: source_lead
+group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
@@ -36,7 +36,7 @@ genotypes:
     says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: 'One A, one T: in between'
+  phenotype: 'A/T: yes answers in between'
   conclusion: >-
     This spot is on the X chromosome, of which men carry one copy: in a man's file two
     same letters stand for that one copy. At this spot, whose nearest gene is SAT1, you carry one copy of the A version and one of the T version. In a study of about 607,000 people,

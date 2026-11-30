@@ -1,6 +1,6 @@
 rsid: rs113851554
 gene: MEIS1
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/T
   state: neutral
-  phenotype: 'One T, one G: in between'
+  phenotype: 'T/G: restless-legs odds in between'
   conclusion: >-
     At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of about 481,000
     people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome

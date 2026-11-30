@@ -1,6 +1,6 @@
 rsid: rs12713372
 gene: VRK2
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'One C, one T: in between'
+  phenotype: 'C/T: insomnia odds in between'
   conclusion: >-
     At this spot near the VRK2 gene you carry one copy of the C version and one of the T version. In a study of about 453,000
     people, each copy of the C version went with slightly higher odds of any insomnia symptoms (about 3 % per copy) than

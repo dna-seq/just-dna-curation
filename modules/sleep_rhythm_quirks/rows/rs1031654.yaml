@@ -1,6 +1,6 @@
 rsid: rs1031654
 gene: OLFM4
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     to assess.
 - genotype: A/C
   state: neutral
-  phenotype: 'One C, one A: in between'
+  phenotype: 'C/A: insomnia odds in between'
   conclusion: >-
     At this spot near the OLFM4 gene you carry one copy of the C version and one of
     the A version. In a study of about 238,000 people, each copy of the C version went with slightly higher odds of frequent

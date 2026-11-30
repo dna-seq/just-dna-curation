@@ -1,6 +1,6 @@
 rsid: rs9883093
 gene: GBE1
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/T
   state: neutral
-  phenotype: 'One G, one T: in between'
+  phenotype: 'G/T: napping in between'
   conclusion: >-
     At this spot near the GBE1 gene you carry one copy of the G version and one of the T version. In a study of about 453,000
     people, each copy of the G version went with very slightly more frequent daytime napping than the T version: about 0.007

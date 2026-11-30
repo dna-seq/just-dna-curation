@@ -1,6 +1,6 @@
 rsid: rs340561
 gene: DACH1
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -39,7 +39,7 @@ genotypes:
     it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/T
   state: neutral
-  phenotype: 'One T, one G: in between'
+  phenotype: 'T/G: restless-legs odds in between'
   conclusion: >-
     At this spot, whose nearest gene is DACH1, you carry one copy of the T version and one of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G

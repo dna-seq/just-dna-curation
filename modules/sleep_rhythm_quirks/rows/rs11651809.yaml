@@ -1,6 +1,6 @@
 rsid: rs11651809
 gene: HEXIM2
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -36,7 +36,7 @@ genotypes:
     nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/G
   state: neutral
-  phenotype: 'One G, one C: in between'
+  phenotype: 'G/C: insomnia odds in between'
   conclusion: >-
     At this spot near the HEXIM2 gene you carry one copy of the G version and one of the C version.
     In a study of about 238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms

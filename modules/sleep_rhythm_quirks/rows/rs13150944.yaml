@@ -1,6 +1,6 @@
 rsid: rs13150944
 gene: NKX6-1
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One G, one A: in between'
+  phenotype: 'G/A: napping in between'
   conclusion: >-
     At this spot in the region near the NKX6-1, CDS1 genes you carry one copy of the G version and one of the A version.
     In a study of about 453,000 people, each copy of the G version went with very slightly more frequent daytime napping

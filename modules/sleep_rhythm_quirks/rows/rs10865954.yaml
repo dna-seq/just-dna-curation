@@ -1,6 +1,6 @@
 rsid: rs10865954
 gene: KLHDC8B
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -34,7 +34,7 @@ genotypes:
     about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'One T, one C: in between'
+  phenotype: 'T/C: insomnia odds in between'
   conclusion: >-
     At this spot near the KLHDC8B gene you carry one copy of the T version and one of the C version. In a study of about
     238,000 people, each copy of the T version went with slightly higher odds of frequent insomnia symptoms (about 4 % per

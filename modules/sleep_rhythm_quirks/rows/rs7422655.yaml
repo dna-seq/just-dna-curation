@@ -1,6 +1,6 @@
 rsid: rs7422655
 gene: CRYGD
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'One C, one T: in between'
+  phenotype: 'C/T: napping in between'
   conclusion: >-
     At this spot in the region near the CRYGD, PLEKHM3 genes you carry one copy of the C version and one of the T version.
     In a study of about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping

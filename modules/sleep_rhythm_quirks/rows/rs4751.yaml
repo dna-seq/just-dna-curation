@@ -1,6 +1,6 @@
 rsid: rs4751
 gene: NADK
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: G/T
   state: neutral
-  phenotype: 'One T, one G: in between'
+  phenotype: 'T/G: insomnia odds in between'
   conclusion: >-
     At this spot near the NADK gene you carry one copy of the T version and one of the G version. In a study of about 238,000
     people, each copy of the T version went with slightly higher odds of frequent insomnia symptoms (about 3 % per copy)

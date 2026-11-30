@@ -1,6 +1,6 @@
 rsid: rs35881094
 gene: FANCL
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     to assess.
 - genotype: G/T
   state: neutral
-  phenotype: 'One G, one T: in between'
+  phenotype: 'G/T: insomnia odds in between'
   conclusion: >-
     At this spot near the FANCL gene you carry one copy of the G version and one of the T
     version. In a study of about 238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia

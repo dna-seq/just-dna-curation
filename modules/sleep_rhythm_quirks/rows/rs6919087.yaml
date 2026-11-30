@@ -1,6 +1,6 @@
 rsid: rs6919087
 gene: MDGA1
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/T
   state: neutral
-  phenotype: 'One T, one G: in between'
+  phenotype: 'T/G: napping in between'
   conclusion: >-
     At this spot in the region near the MDGA1, ZFAND3 genes you carry one copy of the T version and one of the G version.
     In a study of about 453,000 people, each copy of the T version went with very slightly more frequent daytime napping

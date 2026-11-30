@@ -1,6 +1,6 @@
 rsid: rs11697176
 gene: MAVS
-group: source_lead
+group: reaction_time_variability_lead
 trait: reaction_time_variability
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'One C, one T: in between'
+  phenotype: 'C/T: reaction variability in between'
   conclusion: >-
     At this spot near the MAVS gene you carry one copy of the C version and one of the T version. In a study of about 404,000
     people, each copy of the C version went with slightly more variable reaction times on a simple computer task than the

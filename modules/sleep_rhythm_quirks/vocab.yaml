@@ -18,8 +18,14 @@ tiers:
   - {name: D, priority: low, holds: "contradicted: the opposite direction, or null, in a larger study of the trait"}
 neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 3): every genotype weighs 0
 
-groups:
-  source_lead: {method: gwas-lead, category: "", source: "each trait's source GWAS (REQUIREMENTS, the table of sections)"}
+groups:   # one per trait, so the export's category names the trait and a report can group rows by it
+  napping_lead: {method: gwas-lead, category: "Napping", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  insomnia_lead: {method: gwas-lead, category: "Insomnia", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  restless_legs_lead: {method: gwas-lead, category: "Restless legs", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  walking_pace_lead: {method: gwas-lead, category: "Walking pace", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  beat_synchronization_lead: {method: gwas-lead, category: "Beat synchronization", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  handedness_lead: {method: gwas-lead, category: "Handedness", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  reaction_time_variability_lead: {method: gwas-lead, category: "Reaction time variability", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it; no value implied
 orientation: "as the source table prints its effect allele; direction says whether that allele goes with more or less of the trait"
@@ -27,7 +33,7 @@ orientation: "as the source table prints its effect allele; direction says wheth
 weight_scales:
   none:
     compute: none
-    groups: [source_lead]
+    groups: [napping_lead, insomnia_lead, restless_legs_lead, walking_pace_lead, beat_synchronization_lead, handedness_lead, reaction_time_variability_lead]
 
 significance:
   significant: 5.0e-8

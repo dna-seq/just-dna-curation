@@ -1,6 +1,6 @@
 rsid: rs385199
 gene: CRHR1
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: 'One A, one C: in between'
+  phenotype: 'A/C: napping in between'
   conclusion: >-
     At this spot in the region near the CRHR1, PLEKHM1 genes you carry one copy of the A version and one of the C version.
     In a study of about 453,000 people, each copy of the A version went with very slightly more frequent daytime napping

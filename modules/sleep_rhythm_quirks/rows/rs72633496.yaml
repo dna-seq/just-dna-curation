@@ -1,6 +1,6 @@
 rsid: rs72633496
 gene: CTNND2
-group: source_lead
+group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     very little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: 'One A, one T: in between'
+  phenotype: 'A/T: yes answers in between'
   conclusion: >-
     At this spot, whose nearest gene is CTNND2, you carry one copy of the A version and one of the T version. In a study of about 607,000 people,
     each copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"

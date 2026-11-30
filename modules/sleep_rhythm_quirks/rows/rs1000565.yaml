@@ -1,6 +1,6 @@
 rsid: rs1000565
 gene: SOX6
-group: source_lead
+group: handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: left-handedness in between'
   conclusion: >-
     At this spot near the SOX6 gene you carry one copy of the A version and one of the G version. In a genetic study of
     handedness (its meta-analysis had an effective sample size of about 687,000), each copy of the A version went with very

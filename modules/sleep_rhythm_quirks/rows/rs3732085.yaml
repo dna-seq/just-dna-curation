@@ -1,6 +1,6 @@
 rsid: rs3732085
 gene: INO80D
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: 'One C, one A: in between'
+  phenotype: 'C/A: napping in between'
   conclusion: >-
     At this spot in the region near the INO80D, NDUFS1, NRP2 genes you carry one copy of the C version and one of the A
     version. In a study of about 453,000 people, each copy of the C version went with very slightly more frequent daytime

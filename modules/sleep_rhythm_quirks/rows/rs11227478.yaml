@@ -1,6 +1,6 @@
 rsid: rs11227478
 gene: NPAS4
-group: source_lead
+group: handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -36,7 +36,7 @@ genotypes:
     by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One G, one A: in between'
+  phenotype: 'G/A: left-handedness in between'
   conclusion: >-
     At this spot near the NPAS4 gene you carry one copy of the G version and one of the A version. In a genetic study of
     handedness (its meta-analysis had an effective sample size of about 670,000), each copy of the G version went with very

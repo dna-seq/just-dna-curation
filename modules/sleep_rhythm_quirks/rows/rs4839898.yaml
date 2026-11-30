@@ -1,6 +1,6 @@
 rsid: rs4839898
 gene: KLHL32
-group: source_lead
+group: walking_pace_lead
 trait: walking_pace
 verdict: added
 verdict_reason: >-
@@ -34,7 +34,7 @@ genotypes:
     by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: walking pace in between'
   conclusion: >-
     At this spot near the KLHL32 gene you carry one copy of the A version and one of the G version. In a study of about
     451,000 people, each copy of the A version went with a very slightly brisker self-reported walking pace than the G version:

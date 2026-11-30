@@ -1,6 +1,6 @@
 rsid: rs58127855
 gene: PMAIP1
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -36,7 +36,7 @@ genotypes:
     to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'One T, one C: in between'
+  phenotype: 'T/C: restless-legs odds in between'
   conclusion: >-
     At this spot near the PMAIP1 gene you carry one copy of the T version and one of the C version. In a study of about
     481,000 people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless legs

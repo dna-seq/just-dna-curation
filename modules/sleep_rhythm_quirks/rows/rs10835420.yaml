@@ -1,6 +1,6 @@
 rsid: rs10835420
 gene: METTL15
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: 'One T, one A: in between'
+  phenotype: 'T/A: napping in between'
   conclusion: >-
     At this spot near the METTL15 gene you carry one copy of the T version and one of the A version. In a study of about
     453,000 people, each copy of the T version went with very slightly more frequent daytime napping than the A version:

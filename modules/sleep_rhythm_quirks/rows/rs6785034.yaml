@@ -1,6 +1,6 @@
 rsid: rs6785034
 gene: VPS8
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: insomnia odds in between'
   conclusion: >-
     At this spot near the VPS8 gene you carry one copy of the A version and one of the G version.
     In a study of about 453,000 people, each copy of the A version went with slightly higher odds of any insomnia symptoms

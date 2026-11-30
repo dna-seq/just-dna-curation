@@ -1,6 +1,6 @@
 rsid: rs351776
 gene: PNOC
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: 'One C, one A: in between'
+  phenotype: 'C/A: napping in between'
   conclusion: >-
     At this spot near the PNOC gene you carry one copy of the C version and one of the A version. In a study of about 453,000
     people, each copy of the C version went with very slightly more frequent daytime napping than the A version: about 0.008

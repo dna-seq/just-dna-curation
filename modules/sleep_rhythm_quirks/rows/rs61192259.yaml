@@ -1,6 +1,6 @@
 rsid: rs61192259
 gene: BTBD9
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     to assess.
 - genotype: A/C
   state: neutral
-  phenotype: 'One A, one C: in between'
+  phenotype: 'A/C: restless-legs odds in between'
   conclusion: >-
     At this spot near the BTBD9 gene you carry one copy of the A version and one of the C version. In a study of about 481,000
     people (10,257 with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome

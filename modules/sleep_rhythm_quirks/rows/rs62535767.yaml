@@ -1,6 +1,6 @@
 rsid: rs62535767
 gene: PTPRD
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'One C, one T: in between'
+  phenotype: 'C/T: restless-legs odds in between'
   conclusion: >-
     At this spot near the PTPRD gene you carry one copy of the C version and one of the T version. In a study of about 481,000
     people (10,257 with restless legs syndrome), each copy of the C version went with higher odds of restless legs syndrome

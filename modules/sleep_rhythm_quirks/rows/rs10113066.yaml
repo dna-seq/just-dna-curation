@@ -1,6 +1,6 @@
 rsid: rs10113066
 gene: ZFHX4
-group: source_lead
+group: handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     and this result says nothing useful about you on its own.
 - genotype: G/T
   state: neutral
-  phenotype: 'One T, one G: in between'
+  phenotype: 'T/G: ambidexterity in between'
   conclusion: >-
     At this spot near the ZFHX4 gene you carry one copy of the T version and one of the G version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 147,000), each copy of the T version went with

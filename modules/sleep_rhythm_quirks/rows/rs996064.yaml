@@ -1,6 +1,6 @@
 rsid: rs996064
 gene: GOLGA8A
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: A/T
   state: neutral
-  phenotype: 'One T, one A: in between'
+  phenotype: 'T/A: restless-legs odds in between'
   conclusion: >-
     At this spot, whose nearest gene is GOLGA8A, you carry one copy of the T version and one of the A version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A

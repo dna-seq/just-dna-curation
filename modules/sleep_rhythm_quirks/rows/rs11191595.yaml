@@ -1,6 +1,6 @@
 rsid: rs11191595
 gene: NT5C2
-group: source_lead
+group: insomnia_lead
 trait: insomnia
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/C
   state: neutral
-  phenotype: 'One A, one C: in between'
+  phenotype: 'A/C: insomnia odds in between'
   conclusion: >-
     At this spot near the NT5C2 gene you carry one copy of the A version and one of the C version. In a study of about 238,000
     people, each copy of the A version went with slightly higher odds of frequent insomnia symptoms (about 10 % per copy)

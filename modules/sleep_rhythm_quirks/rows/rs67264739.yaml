@@ -1,6 +1,6 @@
 rsid: rs67264739
 gene: ADCY2
-group: source_lead
+group: beat_synchronization_lead
 trait: beat_synchronization
 verdict: added
 verdict_reason: >-
@@ -35,7 +35,7 @@ genotypes:
     and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: yes answers in between'
   conclusion: >-
     At this spot near the ADCY2 gene you carry one copy of the A version and one of the G version. In a study of about 607,000
     people, each copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical

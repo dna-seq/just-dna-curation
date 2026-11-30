@@ -61,3 +61,7 @@ The curator's order of work for this module, and why that order.
   numbers right; fixed: headlines say yes answers, not ability; the gene is Table 2's; the closing sentence narrowed;
   cases counted. Gene labels from Ensembl where the table has none now cite a db-ensembl-116 line (also the 13 such
   restless-legs rows).
+- After just-dna-lite's report began showing each genotype's headline (via the module seat, 644909791; 2026-12-01):
+  the 385 heterozygote headlines name their trait ("A/G: napping in between"; six words at most), and each trait has
+  its own group in the vocabulary, so `category` exports the trait's name and a report can group rows by it. Walking
+  pace and beat synchronization still have no EFO term (OLS searched again 2026-12-01: none).

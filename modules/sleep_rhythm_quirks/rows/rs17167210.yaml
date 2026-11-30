@@ -1,6 +1,6 @@
 rsid: rs17167210
 gene: EXOC4
-group: source_lead
+group: reaction_time_variability_lead
 trait: reaction_time_variability
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: reaction variability in between'
   conclusion: >-
     At this spot near the EXOC4 gene you carry one copy of the A version and one of the G version. In a study of about 404,000
     people, each copy of the A version went with slightly more variable reaction times on a simple computer task than the

@@ -1,6 +1,6 @@
 rsid: rs9998136
 gene: ANXA3
-group: source_lead
+group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'One G, one C: in between'
+  phenotype: 'G/C: napping in between'
   conclusion: >-
     At this spot in the region near the ANXA3, BMP2K genes you carry one copy of the G version and one of the C version.
     In a study of about 453,000 people, each copy of the G version went with very slightly more frequent daytime napping

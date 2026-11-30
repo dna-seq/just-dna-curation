@@ -1,6 +1,6 @@
 rsid: rs35987657
 gene: ATP2C1
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'A/G: restless-legs odds in between'
   conclusion: >-
     At this spot, whose nearest gene is ATP2C1, you carry one copy of the A version and one of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G

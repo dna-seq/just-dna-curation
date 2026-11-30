@@ -1,6 +1,6 @@
 rsid: rs112716420
 gene: MICALL2
-group: source_lead
+group: restless_legs_lead
 trait: restless_legs
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     symptoms are for a doctor to assess.
 - genotype: C/G
   state: neutral
-  phenotype: 'One G, one C: in between'
+  phenotype: 'G/C: restless-legs odds in between'
   conclusion: >-
     At this spot near the MICALL2 gene you carry one copy of the G version and one of the C version.
     In a study of about 481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher

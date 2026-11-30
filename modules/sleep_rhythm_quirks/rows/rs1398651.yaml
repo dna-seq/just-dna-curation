@@ -1,6 +1,6 @@
 rsid: rs1398651
 gene: SATB1
-group: source_lead
+group: handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: 'One A, one T: in between'
+  phenotype: 'A/T: left-handedness in between'
   conclusion: >-
     At this spot near the SATB1 gene you carry one copy of the A version and one of the T version. In a genetic study of
     handedness (its meta-analysis had an effective sample size of about 656,000), each copy of the A version went with very
