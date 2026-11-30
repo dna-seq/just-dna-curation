@@ -2,7 +2,7 @@ rsid: rs75614054
 gene: PTCH1
 group: anchor_lead
 trait: neuroticism
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 8.252 written as a beta:
   it is Nagel 2018's meta-analysis Z (pmid-29942085#q18), a z-score, not a beta. It is a lead variant of the anchor for
@@ -13,6 +13,7 @@ verdict_reason: >-
   (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The seed named C the
   effect allele with a positive effect, while its own study record names T; the anchor gives C lower neuroticism, so T is
   the higher-score allele, as the study record says. The seed's orientation is corrected.
+previous_tier: none
 tier:
   value: A
   cites:
@@ -101,8 +102,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.252 for T; directions UKB/23andMe/GPC1
-    ++?
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.252 for T; directions ++?
   sample_size: 430048
   sample_unit: individuals
   curator: claude-opus-5-5

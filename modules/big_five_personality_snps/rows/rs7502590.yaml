@@ -2,7 +2,7 @@ rsid: rs7502590
 gene: BAIAP2
 group: anchor_lead
 trait: neuroticism
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.669 written as a beta,
   on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q12),
@@ -12,6 +12,7 @@ verdict_reason: >-
   earlier GWAS go into its studies as their notes are read. The seed's genotypes were written on A/C; the anchor tests A/G
   (ID 17:79082081:A:G), and Ensembl 116 lists reference A with alternates C and G at GRCh38 17:81108281, minor allele G
   at 0.16 (db-ensembl-116#q1), matching the anchor's A at 0.85. The genotypes are now the anchor's A/A, A/G, G/G.
+previous_tier: none
 tier:
   value: A
   cites:
@@ -86,5 +87,23 @@ studies:
   statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001907456; sample size
     the analysis maximum (Table S4)
   sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29255261
+  quote: q8
+  role: replication
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.731e-14'
+  p_value_num: 1.731e-14
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 7.669 for
+    A; directions +++
+  sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

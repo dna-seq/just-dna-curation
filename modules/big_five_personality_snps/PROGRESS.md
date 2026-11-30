@@ -14,11 +14,12 @@ The curator's order of work for this module, and why that order.
    themselves are in (all neuroticism, tier A, kept; the seed's alleles were wrong for rs7502590 and rs7025144 and
    its orientation for rs75614054). The 29 inside a lead's independent set: the anchor prints no effect of their
    own, so each keeps its earlier GWAS at tier C and names the lead by `in_lead_set:` (vocab and REQUIREMENTS, this
-   batch). 11 done from Nagel 2018 (pmid-29942085, Supplementary Table 2; the seed's "betas" are its Z column; three
+   batch). Verdicts are `re-tiered` with `previous_tier: none` (the lead, ca88515). 11 done from Nagel 2018 (pmid-29942085, Supplementary Table 2; the seed's "betas" are its Z column; three
    more seed genotype sets on the wrong alternate, fixed from Ensembl 116). Next: the 9 from Nagel's item-level
    paper (pmid-29500382: worry, mood swings, loneliness; full text cached, its Supplementary Data to find), 5 from
-   Luciano 2018 (pmid-29255261, MOESM3 workbook), Baselmans 2019 (pmid-30643256, MOESM3) and the rest; then the
-   Replicated leads trait by trait.
+   Luciano 2018 (pmid-29255261, Supplementary Table 6): 4 done, plus Luciano as a second study on rs7107356 and
+   on three batch-1 leads. Next: Baselmans 2019 (pmid-30643256, MOESM3 cached) and the rest; then the Replicated
+   leads trait by trait.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

@@ -48,3 +48,10 @@ an alternate the GWAS did not test (A/C, A/C, A/T); Nagel 2018 tests C/G, A/G an
 
 > [q12] grch37.rest rs8067056 mappings: GRCh37 17:44083948 T/A/C/G; GRCh37 HSCHR17_1:44168656 G/A/T/C | minor_allele: C | MAF: 0.309105
 
+
+rs7830939: multi-allelic (four alleles); the seed wrote A/C, Luciano 2018 tests A/G.
+
+> [q13] rest rs7830939 mappings: GRCh38 8:9522622 A/C/G/T; GRCh38 HG76_PATCH:3828859 C/T/G/A | minor_allele: A | MAF: 0.435047
+
+> [q14] grch37.rest rs7830939 mappings: GRCh37 8:9380132 A/C/G/T | minor_allele: A | MAF: 0.434105
+

@@ -2,7 +2,7 @@ rsid: rs2425752
 gene: NCOA5
 group: anchor_lead
 trait: neuroticism
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.212 written as a beta:
   it is Nagel 2018's meta-analysis Z (pmid-29942085#q15), a z-score, not a beta. It is a lead variant of the anchor for
@@ -12,6 +12,7 @@ verdict_reason: >-
   the anchor's effect, with no weight (scale none); Nagel 2018 is in its studies as a replication that is not independent
   (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The seed's allele and
   direction agree with the anchor's (T, higher).
+previous_tier: none
 tier:
   value: A
   cites:
@@ -100,8 +101,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.212 for T; directions UKB/23andMe/GPC1
-    +++
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.212 for T; directions +++
   sample_size: 449484
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -2,7 +2,7 @@ rsid: rs9298995
 gene: GLIS3
 group: anchor_lead
 trait: neuroticism
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of -7.218 written as a beta,
   on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q9),
@@ -11,6 +11,7 @@ verdict_reason: >-
   reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); its
   earlier GWAS go into its studies as their notes are read. The seed's direction agrees with the anchor's (A lower, so G
   higher).
+previous_tier: none
 tier:
   value: A
   cites:
@@ -84,5 +85,23 @@ studies:
   statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001392331; sample size
     the analysis maximum (Table S4)
   sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29255261
+  quote: q9
+  role: replication
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '5.291e-13'
+  p_value_num: 5.291e-13
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -7.218
+    for A; directions ---
+  sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
