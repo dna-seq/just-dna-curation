@@ -1,15 +1,59 @@
 rsid: rs7692387
 gene: GUCY1A1
 group: legacy
-verdict: dropped
+verdict: kept
 verdict_reason: >-
-  An LD proxy of the anchor's lead at the GUCY1A1 locus, rs3796587 (Aragam 2022), which the module scores: r2 1.00 in
-  1000 Genomes Europeans and 0.99 in East Asians (db-ensembl-116#q151, q152), so keeping both counts one signal twice
-  (REQUIREMENTS: a row is dropped when it is an LD proxy of a kept lead in the same signal). The seed's G/G and A/G
-  texts also advised for and against aspirin from one pharmacogenetic analysis (PMID 31228190), treatment advice the
-  module removes, as in rs3798220; a reader carrying this variant is reported through rs3796587.
+  The legacy row's risk allele stands: CARDIoGRAMplusC4D 2013 reports G (frequency 0.81) as the risk allele, OR 1.08
+  and 1.06 in its first two stages, 1.13 (P 5.5e-4) in its independent third stage, P 2.65e-11 overall
+  (pmid-23202125#q3). Tier B kept, as seeded. It is the same signal as the anchor's GUCY1A1 lead rs3796587 (r2 1.00 in
+  1000 Genomes Europeans, 0.99 in East Asians, db-ensembl-116#q151, q152), flagged `locus_overlap:rs3796587` and kept
+  beside it (Decision 2). Borysova's hand-set weights are kept as the requirements keep legacy weights. The
+  conclusions are rewritten: the seed advised for and against aspirin by genotype from one pharmacogenetic analysis
+  of two primary-prevention trials (PMID 31228190, not read), treatment advice the module removes, as in rs3798220.
 tier:
   value: B
-  cites: [db-ensembl-116#q151, db-ensembl-116#q152]
-flags: []
-studies: []
+  cites: [pmid-23202125#q3]
+genotypes:
+  - genotype: A/A
+    state: neutral
+    phenotype: Typical coronary risk at GUCY1A1
+    conclusion: >-
+      You carry two copies of the less common version at this spot in the GUCY1A1 gene, as about 4 in 100 people of
+      European ancestry do, with no raised chance of coronary artery disease from this spot. Your overall heart risk
+      depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: A/G
+    state: risk
+    phenotype: Slightly higher coronary risk
+    conclusion: >-
+      You carry one copy of the common version at this spot in the GUCY1A1 gene that was linked to slightly higher odds
+      of coronary artery disease, about 6 to 13 % per copy in large European studies. The same signal is reported in
+      this module by a neighbouring spot, rs3796587, so the two are one finding, not two. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.4
+  - genotype: G/G
+    state: risk
+    phenotype: Slightly higher coronary risk
+    conclusion: >-
+      You carry two copies of the common version at this spot in the GUCY1A1 gene, as about 2 in 3 people of European
+      ancestry do; it was linked to slightly higher odds of coronary artery disease, about 6 to 13 % per copy in large
+      European studies. The same signal is reported in this module by a neighbouring spot, rs3796587, so the two are
+      one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+      diagnosis.
+    weight: -0.5
+flags: ["locus_overlap:rs3796587"]
+studies:
+  - note: pmid-23202125
+    quote: q3
+    role: other
+    population: "CARDIoGRAMplusC4D stages 1-2 (European and South Asian) and an independent stage 3 (5,055 cases, 5,617 controls)"
+    ancestry: [EUR, SAS]
+    p_value: "2.65 × 10−11"
+    p_value_num: 2.65e-11
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.13
+    effect_measure: OR
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 2; OR shown is stage 3 alone (P 5.47e-4); stages 1 and 2 OR 1.08 and 1.06; P is all stages combined"
+    curator: claude-opus-5-5

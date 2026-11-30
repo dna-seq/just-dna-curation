@@ -7,7 +7,7 @@ pmid-12783984,12783984,,,,,vo2max,rs17602729
 pmid-14767871,14767871,,,,,vo2max,rs7412|rs429358
 pmid-14996674,14996674,,,,,thrombophilia,rs6025
 pmid-16424345,16424345,,,,,thrombophilia,rs1799889
-pmid-16554528,16554528,,,,,lipidmetabolism,rs11591147|rs28362286|rs67608943
+pmid-16554528,16554528,,"Sequence variations in PCSK9, low LDL, and protection against coronary heart disease.",abstract,coronary,lipidmetabolism,rs11591147|rs28362286|rs67608943
 pmid-16651467,16651467,,,,,lipidmetabolism,rs268
 pmid-16741292,16741292,,,,,lipidmetabolism,rs268
 pmid-17357073,17357073,,,,,lipidmetabolism,rs5128
@@ -44,6 +44,7 @@ pmid-20032323,20032323,,Genetic variants associated with Lp(a) lipoprotein level
 pmid-20098575,20098575,,,,,coronary,rs501120
 pmid-20406466,20406466,,,,,lipidmetabolism,rs7412
 pmid-20429872,20429872,,,,,lipidmetabolism,rs268|rs7412|rs429358
+pmid-20579540,20579540,,"PCSK9 R46L, low-density lipoprotein cholesterol levels, and risk of ischemic heart disease: 3 independent studies and meta-analyses.",abstract,coronary,,rs11591147
 pmid-20810930,20810930,,,,,coronary,rs1122608
 pmid-20832063,20832063,,,,,lipidmetabolism,rs6756629
 pmid-20847302,20847302,,,,,coronary,rs501120

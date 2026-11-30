@@ -7,9 +7,11 @@ verdict_reason: >-
   Tier S kept on the size of the effect and the variant's settled mechanism (familial defective apoB-100, q4), but
   its event estimate is one 1998 study read at abstract depth, about seven carriers in the general population,
   interval 2.2 to 22, P = 0.003 (suggestive by this module's bounds). An independent sample replicates the effect on
-  coronary atherosclerosis: in the Old Order Amish, carriers had 4.41-fold odds of detectable coronary calcium, P <
-  10^-6 in both samples (pmid-21059979#q3, q4). Four later studies pool R3527Q with LDLR and PCSK9 variants and give
-  no figure for it alone (Benn 2016, Beheshti 2018, Khera 2016, Trinder 2020; read 2026-11-30). The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
+  coronary atherosclerosis: in the Old Order Amish the variant's association with coronary calcium had P < 10^-6 in
+  each of two samples (pmid-21059979#q3), and carriers had 4.41-fold odds of detectable calcium (q4, an abstract
+  figure with no P of its own; the study row carries q3's bound). Benn 2016 and Beheshti 2018 pool R3527Q with three
+  LDLR mutations; Khera 2016 and Trinder 2020 report familial hypercholesterolaemia variants of three genes pooled;
+  none gives a figure for R3527Q alone (read 2026-11-30). The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
   the abstract prints no allele letters. No homozygote was observed; the two-copy weight is the rebuild's extrapolation, capped.
 tier:
   value: S

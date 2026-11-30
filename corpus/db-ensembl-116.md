@@ -438,6 +438,6 @@ written as such.
 
 > [q172] rest ld/human/pairwise/rs6725887/rs148812085 (1000GENOMES:phase_3:EAS): r2 1.000000, d_prime 1.000000
 
-rs2943634 has no gene in the seed; the nearest protein-coding gene in Ensembl 116 labels its dropped row.
+rs2943634 has no gene in the seed; the nearest protein-coding gene in Ensembl 116 can label its row.
 
 > [q173] rest overlap/region (feature=gene, biotype=protein_coding) around rs2943634: nearest protein-coding gene, 473477 bp: NYAP2

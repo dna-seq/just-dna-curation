@@ -1,0 +1,93 @@
+rsid: rs11591147
+gene: PCSK9
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands: the anchor lists PCSK9 R46L as a conditionally independent signal of its own, T lower-risk, OR 0.778
+  per copy, P 1.3e-28 (pmid-36474045#q7, q8), and three Copenhagen studies give 46L carriers an OR of 0.70 (0.58 to
+  0.86) for ischaemic heart disease (pmid-20579540#q2), same allele and direction; their independence of the anchor
+  is unknown and counts by the requirements' default (Decision 3). Borysova's hand-set weights (0.7 one copy, 1.2 two)
+  are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's "two to three fold
+  reduced risk" was uncited and larger than any estimate read (about 20 to 30 % lower odds per carrier in the anchor
+  and the Copenhagen studies; Cohen 2006's 47 % is one cohort's figure).
+tier:
+  value: A
+  cites: [pmid-36474045#q7, pmid-20579540#q2]
+genotypes:
+  - genotype: G/G
+    state: neutral
+    phenotype: Typical PCSK9 at R46L
+    conclusion: >-
+      You carry two copies of the common version of this PCSK9 spot, the result about 97 in 100 people of European
+      ancestry have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on
+      blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: G/T
+    state: protective
+    phenotype: PCSK9 R46L, lower LDL
+    conclusion: >-
+      You carry one copy of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol, carried by about 3 in 100
+      people of European ancestry. In a study of over a million people each copy went with about 22 % lower odds of
+      coronary artery disease, and in three Danish studies carriers had about 30 % lower odds of ischaemic heart
+      disease. Blood pressure, cholesterol, smoking and diabetes still matter far more. This is not a diagnosis.
+    weight: 0.7
+  - genotype: T/T
+    state: protective
+    phenotype: Two copies of PCSK9 R46L
+    conclusion: >-
+      You carry two copies of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol; about 2 in 10,000 people
+      of European ancestry do. Each copy went with about 22 % lower odds of coronary artery disease in a study of
+      over a million people; few people with two copies were studied, so their exact risk is less certain. Blood
+      pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: 1.2
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q8
+    role: anchor
+    population: "Meta-analysis of the 5 studies with this exome-array variant, 920,686 participants in its analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "1.32434e-28"
+    p_value_num: 1.32434e-28
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.7777594444345576
+    effect_measure: OR
+    ci: "0.7439825609552747 to 0.8130698018384283"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 920686
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-20579540
+    quote: q2
+    role: replication
+    population: "Copenhagen City Heart Study, Copenhagen General Population Study and Copenhagen Ischemic Heart Disease Study, Denmark, 45,699 people"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    stat_significance: unknown
+    effect_allele: T
+    effect_size: 0.70
+    effect_measure: OR
+    ci: "0.58 to 0.86"
+    study_design: cohort_and_case_control
+    statistical_test: "46L carriers against non-carriers, ischaemic heart disease, the three studies combined"
+    sample_size: 45699
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-16554528
+    quote: q2
+    role: other
+    population: "Atherosclerosis Risk in Communities study, 9,524 white participants, USA"
+    ancestry: [EUR]
+    p_value: "0.003"
+    p_value_num: 0.003
+    stat_significance: suggestive
+    effect_size: 0.50
+    effect_measure: HR
+    ci: "0.32 to 0.79"
+    study_design: prospective_cohort
+    statistical_test: "carriers of the PCSK9 variant common in white subjects against non-carriers, 15-year coronary events; the abstract does not name the variant"
+    sample_size: 9524
+    sample_unit: individuals
+    curator: claude-opus-5-5
