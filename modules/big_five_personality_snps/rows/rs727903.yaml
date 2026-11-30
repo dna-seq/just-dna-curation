@@ -5,16 +5,18 @@ trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -6.37 for A written as a beta;
-  that value is in none of the tables read for this row. The row rests on Nagel 2018 (pmid-29942085#q285): genome-wide significant
-  for neuroticism there, Z -7.217 for A, P 5.318e-13. It is not a lead variant of Schwaba 2026 nor listed among a lead's
-  independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares
-  UK Biobank and 23andMe with the anchor, so the two are not independent. The seed's genotypes were written on A/G, a pair
-  Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (A/G/T, db-ensembl-116#q98) with A and T among its
-  alleles, so the genotypes are now the table's. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level),
-  the same direction once aligned to one allele (if both tables use the same strand), a sample not independent of the first.
-  A/T is strand-ambiguous at a frequency between 0.4 and 0.6 in the tables, so its orientation is unconfirmed: the effect
-  allele is taken as the table prints it (flag strand_unconfirmed; REQUIREMENTS' drop rule). The seed's other record is
-  kept unchecked (pmid-29500382): the analysis behind it is not one of the tables read for this row.
+  it is Nagel 2018 (item-level, worry after embarrassment)'s Z for worrying too long after an embarrassing experience (pmid-29500382#q422,
+  Z -6.366 for A), a z-score, not a beta. The seed allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q285):
+  genome-wide significant for neuroticism there, Z -7.217 for A, P 5.318e-13. It is not a lead variant of Schwaba 2026 nor
+  listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For
+  Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so the two are not independent. The seed's genotypes were
+  written on A/G, a pair Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (A/G/T, db-ensembl-116#q98)
+  with A and T among its alleles, so the genotypes are now the table's. Also genome-wide significant in Luciano 2018, Nagel
+  2018 (item-level), the same direction once aligned to one allele (if both tables use the same strand), a sample not independent
+  of the first. Genome-wide significant for worrying too long after an embarrassing experience in Nagel 2018 (item-level,
+  worry after embarrassment) too, a different analysis, kept as further studies. A/T is strand-ambiguous at a frequency
+  between 0.4 and 0.6 in the tables, so its orientation is unconfirmed: the effect allele is taken as the table prints it
+  (flag strand_unconfirmed; REQUIREMENTS' drop rule).
 previous_tier: none
 tier:
   value: C
@@ -113,13 +115,18 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-29500382
-  quote_absent: unchecked
+  quote: q422
   role: other
   trait: worry
-  population: 367,725 European ancestry individuals, as the seed records it
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
-  study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST006946 for ''Worry too long after an embarrassing experience'',
-    P 2e-10, effect -6.37, allele A'
+  p_value: '1.937e-10'
+  p_value_num: 1.937e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -6.366 for A; directions --
+  sample_size: 363869
+  sample_unit: individuals
   curator: claude-opus-5-5

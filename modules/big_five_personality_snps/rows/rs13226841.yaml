@@ -12,7 +12,8 @@ verdict_reason: >-
   with the anchor, so the two are not independent. The seed's genotypes were written on A/T, a pair Nagel 2018 did not test;
   Ensembl 116 lists the site as multi-allelic (A/C/T, db-ensembl-116#q71) with T and C among its alleles, so the genotypes
   are now the table's. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level), the same direction once aligned
-  to one allele, a sample not independent of the first.
+  to one allele, a sample not independent of the first. Genome-wide significant for worrying too long after an embarrassing
+  experience in Nagel 2018 (item-level, worry after embarrassment) too, a different analysis, kept as further studies.
 previous_tier: none
 tier:
   value: C
@@ -100,5 +101,21 @@ studies:
   study_design: gwas_meta_analysis
   statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -7.486 for T; directions --
   sample_size: 379972
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q386
+  role: other
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.399e-10'
+  p_value_num: 2.399e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -6.333 for T; directions --
+  sample_size: 367207
   sample_unit: individuals
   curator: claude-opus-5-5

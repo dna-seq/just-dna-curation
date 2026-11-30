@@ -11,7 +11,8 @@ verdict_reason: >-
   Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so
   the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level), the same direction
   once aligned to one allele, a sample not independent of the first. Genome-wide significant for worry in Nagel 2018 (item-level),
-  the worry cluster score in Nagel 2018 (worry cluster) too, a different analysis, kept as further studies.
+  the worry cluster score in Nagel 2018 (worry cluster), worrying too long after an embarrassing experience in Nagel 2018
+  (item-level, worry after embarrassment) too, a different analysis, kept as further studies.
 previous_tier: none
 tier:
   value: C
@@ -130,5 +131,21 @@ studies:
   study_design: gwas
   statistical_test: linear regression (PLINK), Supplementary Table 26; Z 6.328 for A
   sample_size: 339828
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q387
+  role: other
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.782e-08'
+  p_value_num: 1.782e-08
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 5.632 for A; directions ++
+  sample_size: 358423
   sample_unit: individuals
   curator: claude-opus-5-5

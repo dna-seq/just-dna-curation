@@ -18,34 +18,35 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: higher moodiness'
+  phenotype: 'Two A: more mood swings reported'
   conclusion: >-
     At this spot near the HTR4 gene you carry two copies of the A version. In an earlier study of about 372,000 people,
-    the A version went with higher mood-swing scores than the G version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    the A version went with a higher chance of answering yes to the questionnaire item on mood swings than the G version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: 'One A, one G: in between'
   conclusion: >-
     At this spot near the HTR4 gene you carry one copy of the A version and one of the G version. In an earlier study of
-    about 372,000 people, each A copy went with higher mood-swing scores than a G copy, on average, so one of each sits
-    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    about 372,000 people, each A copy went with a higher chance of answering yes to the questionnaire item on mood swings
+    than a G copy, on average, so one of each sits in between. The study reports the direction and how strong the statistical
+    evidence is, not how large the difference is on a personality scale. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: less mood swings reported'
+  conclusion: >-
+    At this spot near the HTR4 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
+    the G version went with a lower chance of answering yes to the questionnaire item on mood swings than the A version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
     is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
     Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
     says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
-- genotype: G/G
-  state: neutral
-  phenotype: 'Two G: lower moodiness'
-  conclusion: >-
-    At this spot near the HTR4 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
-    the G version went with lower mood-swing scores than the A version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:

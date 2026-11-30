@@ -53,10 +53,13 @@ The curator's order of work for this module, and why that order.
    Fixed across the generator's rows: the anchor's Table S33 lists 10 of them as independent significant neuroticism
    SNPs (mapped to genes, no effect, no lead), now said in the text and cited; unchecked records keep the seed's
    phenotype label, accession and allele; Luciano's UK Biobank discovery beta named where it is the seed's value.
-   37 left: 33 with no genome-wide significant result in a cached table (rs114658852 among them); rs4484649, rs7218235 (lead sets, tables
-   unreachable); rs2164273 and rs1426371 (Lo 2017 Table 1, extraversion: a trait question for REQUIREMENTS) wait
-   for that table. rs7829975 and rs12682352 now in, citing Ward 2017 and Smith 2016's own tables (Codex reviewed
+   24 left: 20 with no genome-wide significant result in a cached table (well-being and loneliness GWAS, mostly;
+   rs114658852 among them); rs4484649, rs7218235 (lead sets, tables unreachable); rs2164273 and rs1426371 (Lo 2017
+   Table 1, extraversion: a trait question for REQUIREMENTS) wait for that table. rs7829975 and rs12682352 now in, citing Ward 2017 and Smith 2016's own tables (Codex reviewed
    both). On that review, every strand-unconfirmed row's homozygote headline now says "possibly" (71 rows, all tiers).
+   Then 13 more on Nagel item-level Supplementary Data 15 (worrying too long after an embarrassing experience, now
+   cached), which also checks about 40 rows' seed records. On Codex's review, every row resting on a single yes/no item
+   (mood swings, worrier, loneliness, embarrassment worry) now says it was a higher or lower chance of answering yes.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

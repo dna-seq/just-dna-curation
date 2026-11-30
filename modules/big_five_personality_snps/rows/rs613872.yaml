@@ -25,38 +25,40 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: possibly lower moodiness'
+  phenotype: 'Two G: possibly less mood swings'
   conclusion: >-
     At this spot near the TCF4 gene you carry two copies of the G version. In an earlier study of about 373,000 people,
-    the G version went with lower mood-swing scores than the T version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: T and G read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
-- genotype: G/T
-  state: neutral
-  phenotype: 'One T, one G: in between'
-  conclusion: >-
-    At this spot near the TCF4 gene you carry one copy of the T version and one of the G version. In an earlier study of
-    about 373,000 people, each T copy went with higher mood-swing scores than a G copy, on average, so one of each sits
-    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    the G version went with a lower chance of answering yes to the questionnaire item on mood swings than the T version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
     is on a personality scale. Caution: T and G read the same on either DNA strand, so your file may name these two versions
     the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
     people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
     chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One T, one G: in between'
+  conclusion: >-
+    At this spot near the TCF4 gene you carry one copy of the T version and one of the G version. In an earlier study of
+    about 373,000 people, each T copy went with a higher chance of answering yes to the questionnaire item on mood swings
+    than a G copy, on average, so one of each sits in between. The study reports the direction and how strong the statistical
+    evidence is, not how large the difference is on a personality scale. Caution: T and G read the same on either DNA strand,
+    so your file may name these two versions the other way round from the study; this result is uncertain for you. The newest
+    and largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: possibly higher moodiness'
+  phenotype: 'Two T: possibly more mood swings'
   conclusion: >-
     At this spot near the TCF4 gene you carry two copies of the T version. In an earlier study of about 373,000 people,
-    the T version went with higher mood-swing scores than the G version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: T and G read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the T version went with a higher chance of answering yes to the questionnaire item on mood swings than the G version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: T and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: legacy_affective
 - token: strand_unconfirmed

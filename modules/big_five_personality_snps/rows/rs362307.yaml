@@ -1,0 +1,82 @@
+rsid: rs362307
+gene: HTT
+group: legacy
+trait: worry
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -6.13 for C written as a beta;
+  it is Nagel 2018 (item-level, worry after embarrassment)'s Z for worrying too long after an embarrassing experience (pmid-29500382#q401,
+  Z -6.125 for T), a z-score, not a beta. The seed gave it to the other allele or sign; the row follows the paper. The row
+  rests on Nagel 2018 (item-level, worry after embarrassment) (pmid-29500382#q401): genome-wide significant for worrying
+  too long after an embarrassing experience there, Z -6.125 for T, P 9.051e-10. It is not a lead variant of Schwaba 2026
+  nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight.
+  For Nagel 2018 (item-level, worry after embarrassment), its UK Biobank sample is inside the anchor, so the two are not
+  independent. The seed's other record is kept unchecked (pmid-30867560): the analysis behind it is not one of the tables
+  read for this row.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29500382#q401
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: more embarrassment worry reported'
+  conclusion: >-
+    At this spot near the HTT gene you carry two copies of the C version. In an earlier study of about 364,000 people, the
+    C version went with a higher chance of answering yes to the questionnaire item on worrying too long after an embarrassing
+    experience than the T version, on average. The study reports the direction and how strong the statistical evidence is,
+    not how large the difference is on a personality scale. The newest and largest study (about 1.1 million people) does
+    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One C, one T: in between'
+  conclusion: >-
+    At this spot near the HTT gene you carry one copy of the C version and one of the T version. In an earlier study of
+    about 364,000 people, each C copy went with a higher chance of answering yes to the questionnaire item on worrying too
+    long after an embarrassing experience than a T copy, on average, so one of each sits in between. The study reports the
+    direction and how strong the statistical evidence is, not how large the difference is on a personality scale. The newest
+    and largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: less embarrassment worry reported'
+  conclusion: >-
+    At this spot near the HTT gene you carry two copies of the T version. In an earlier study of about 364,000 people, the
+    T version went with a lower chance of answering yes to the questionnaire item on worrying too long after an embarrassing
+    experience than the C version, on average. The study reports the direction and how strong the statistical evidence is,
+    not how large the difference is on a personality scale. The newest and largest study (about 1.1 million people) does
+    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-29500382
+  quote: q401
+  role: anchor
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.051e-10'
+  p_value_num: 9.051e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -6.125 for T; directions --
+  sample_size: 363737
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30867560
+  quote_absent: unchecked
+  role: other
+  trait: worry
+  population: 270,059 British ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007708 for ''Worry/vulnerability (special factor of neuroticism)'',
+    P 1e-09, effect -0.008061, allele C'
+  curator: claude-opus-5-5

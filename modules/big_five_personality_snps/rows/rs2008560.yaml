@@ -23,38 +23,40 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: possibly lower worry'
+  phenotype: 'Two C: possibly less worrying'
   conclusion: >-
     At this spot near the HLA-DQB2 gene you carry two copies of the C version. In an earlier study of about 372,000 people,
-    the C version went with lower worry scores than the G version, on average. The study reports the direction and how strong
-    the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read the same
-    on either DNA strand, so your file may name these two versions the other way round from the study; this result is uncertain
-    for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    the C version went with a lower chance of answering yes to the questionnaire item on being a worrier than the G version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: C/G
   state: neutral
   phenotype: 'One G, one C: in between'
   conclusion: >-
     At this spot near the HLA-DQB2 gene you carry one copy of the G version and one of the C version. In an earlier study
-    of about 372,000 people, each G copy went with higher worry scores than a C copy, on average, so one of each sits in
-    between. The study reports the direction and how strong the statistical evidence is, not how large the difference is
-    on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    of about 372,000 people, each G copy went with a higher chance of answering yes to the questionnaire item on being a
+    worrier than a C copy, on average, so one of each sits in between. The study reports the direction and how strong the
+    statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study; this result is uncertain for
+    you. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: possibly more worrying'
+  conclusion: >-
+    At this spot near the HLA-DQB2 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
+    the G version went with a higher chance of answering yes to the questionnaire item on being a worrier than the C version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
     the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
     people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
     chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
-- genotype: G/G
-  state: neutral
-  phenotype: 'Two G: possibly higher worry'
-  conclusion: >-
-    At this spot near the HLA-DQB2 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
-    the G version went with higher worry scores than the C version, on average. The study reports the direction and how
-    strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read the
-    same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 - token: strand_unconfirmed

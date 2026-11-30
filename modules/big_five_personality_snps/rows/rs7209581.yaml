@@ -20,38 +20,40 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: possibly higher loneliness'
+  phenotype: 'Two C: possibly more loneliness'
   conclusion: >-
     At this spot near the ARHGAP27P2 gene you carry two copies of the C version. In an earlier study of about 370,000 people,
-    the C version went with higher loneliness scores than the G version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
-- genotype: C/G
-  state: neutral
-  phenotype: 'One C, one G: in between'
-  conclusion: >-
-    At this spot near the ARHGAP27P2 gene you carry one copy of the C version and one of the G version. In an earlier study
-    of about 370,000 people, each C copy went with higher loneliness scores than a G copy, on average, so one of each sits
-    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    the C version went with a higher chance of answering yes to the questionnaire item on feeling lonely than the G version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
     is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
     the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
     people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
     chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C, one G: in between'
+  conclusion: >-
+    At this spot near the ARHGAP27P2 gene you carry one copy of the C version and one of the G version. In an earlier study
+    of about 370,000 people, each C copy went with a higher chance of answering yes to the questionnaire item on feeling
+    lonely than a G copy, on average, so one of each sits in between. The study reports the direction and how strong the
+    statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study; this result is uncertain for
+    you. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: possibly lower loneliness'
+  phenotype: 'Two G: possibly less loneliness'
   conclusion: >-
     At this spot near the ARHGAP27P2 gene you carry two copies of the G version. In an earlier study of about 370,000 people,
-    the G version went with lower loneliness scores than the C version, on average. The study reports the direction and
-    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the G version went with a lower chance of answering yes to the questionnaire item on feeling lonely than the C version,
+    on average. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: legacy_affective
 - token: strand_unconfirmed

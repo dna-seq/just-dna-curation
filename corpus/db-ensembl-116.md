@@ -245,3 +245,10 @@ alleles, to see whether the table's pair is among them.
 > [q99] rest rs943035 mappings: GRCh38 10:103079395 T/A/C | minor_allele: C | MAF: 0.418367
 
 > [q100] rest rs9811585 mappings: GRCh38 3:35683104 T/C/G | minor_allele: G | MAF: 0.441915
+
+## Reading 2026-11-30, record, big_five_personality_snps
+
+Legacy variants whose 2.1.2 seed genotypes are not the earlier GWAS table's allele pair: the GRCh38 record's
+alleles, to see whether the table's pair is among them.
+
+> [q101] rest rs793545 mappings: GRCh38 3:107373056 C/A/G/T | minor_allele: C | MAF: 0.462127

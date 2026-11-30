@@ -9,8 +9,10 @@ verdict_reason: >-
   for neuroticism there, Z -7.634 for T, P 2.28e-14. It is not a lead variant of Schwaba 2026 nor listed among a lead's
   independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares
   UK Biobank and 23andMe with the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018,
-  Nagel 2018 (item-level), the same direction once aligned to one allele, a sample not independent of the first. The seed's
-  other record is kept unchecked (pmid-31972866): the analysis behind it is not one of the tables read for this row.
+  Nagel 2018 (item-level), the same direction once aligned to one allele, a sample not independent of the first. Genome-wide
+  significant for worrying too long after an embarrassing experience in Nagel 2018 (item-level, worry after embarrassment)
+  too, a different analysis, kept as further studies. The seed's other record is kept unchecked (pmid-31972866): the analysis
+  behind it is not one of the tables read for this row.
 previous_tier: none
 tier:
   value: C
@@ -97,6 +99,22 @@ studies:
   study_design: gwas_meta_analysis
   statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -7.463 for T; directions --
   sample_size: 380024
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q396
+  role: other
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.382e-10'
+  p_value_num: 2.382e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -6.334 for T; directions --
+  sample_size: 367255
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-31972866
