@@ -1,0 +1,40 @@
+# Sleep, rhythm and quirks: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-11-30). Trait ids
+# searched in EFO through OLS4 on 2026-11-30; a trait with no EFO term found is written as null until one is.
+
+traits:
+  napping: EFO_0009818             # nap during day, self-reported
+  insomnia: EFO_0007876            # insomnia measurement (the symptom, not the MONDO disease)
+  restless_legs: MONDO_0005391     # restless legs syndrome
+  walking_pace: null               # no EFO term found
+  beat_synchronization: null       # no EFO term found
+  handedness: EFO_0009902          # left-handedness and ambidexterity rows
+  reaction_time_variability: EFO_0009702   # intra-individual reaction time variability measurement
+  ebbinghaus_illusion: null        # no EFO term found
+
+tiers:
+  - {name: A, holds: "a lead of the source GWAS that replicated: in its own independent replication sample, or genome-wide significant in a later GWAS of the trait with an independent sample, same allele and direction"}
+  - {name: B, holds: "a lead of the source GWAS (P < 5e-8), genome-wide significant there only"}
+  - {name: C, holds: "not genome-wide significant for the trait (a suggestive lead, or a candidate variant)"}
+  - {name: D, holds: "contradicted: the opposite direction, or null, in a larger study of the trait"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 3): every genotype weighs 0
+
+groups:
+  source_lead: {method: gwas-lead, category: "", source: "each trait's source GWAS (REQUIREMENTS, the table of sections)"}
+
+directions: [higher, lower, unknown]   # on the trait as the study scored it; no value implied
+orientation: "as the source table prints its effect allele; direction says whether that allele goes with more or less of the trait"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [source_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the same variant leads two of the module's traits; value: the other trait
+  - "also_in:"            # the variant is in another just-dna module; value: the module
+  - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+  - small_study           # the source study had fewer than 3,000 participants (REQUIREMENTS: B at most until replicated)
