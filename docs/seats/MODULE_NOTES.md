@@ -66,6 +66,10 @@ plugin's MCP server (none loaded here; bare terminal, no reload typer).
 the seed validates strict (to a scratch folder; `spec/` not written), but 320 of 330 rsids still carry the 2.1.2 hand
 weights beside 10 weightless rows: the mixed scale the coronary review faulted. Not built as a version until the legacy
 rows are read against the anchor (the curator's next batch, the 29 in a lead's independent set, then the rest).
+After 77bf4f1 (754 rsids, 424 of them new anchor leads): the scratch export still has 294 rsids with hand weights;
+strict validation now stops only on positions for the 424 new rsids (resolution table lacks them), which the build's
+enrich pass fills, and on the literature sidecar's quote counts (5 PMIDs), which an online literature pass refreshes.
+Neither is the curator's.
 
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
