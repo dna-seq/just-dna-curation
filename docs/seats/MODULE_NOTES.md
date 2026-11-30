@@ -74,6 +74,16 @@ under a CC-BY module; recording it in licensing.csv makes strict refuse without 
 #114, default keep CC-BY, test instance only. Reviser (644819112): a planned claim in its claim plan (re-curation from primary evidence, the weightless shape, against 2.1.2); nothing drafted until a registry version exists and desk #114 is settled; tell it on publish, with the version and the registry's counts. just-dna-lite/lead (644819930): weightless rows fixed (77e714d), the rest in its RM14; the missing-variant lists sent (Anton 50, 30 multi-allelic; Livia 37). **Next**: the curator is rewriting all rows for the
 review's text fixes (uncommitted at 08:53): rebuild once committed, then the test instance (polygon account, 644583027).
 
+**sleep_rhythm_quirks 1.0.0, built, not published** (2026-11-30; e247aad): first build at the curator's stopping
+point, 385 rows over seven traits (A 103, B 274, C 8), no weights, strict compile, digest
+sha256:f64187e609627a7f4318e8be56b9f7b84b2829d6aec689149375822a7af760e6. Literature pass strict, full text: 0 of 616
+quotes found, all table lines (591 supplement, 25 in Didriksen 2020's Table 1) that `curate check quotes` located.
+Licence: Lane 2019 and Cuellar-Partida 2021 record no open licence (README; the same question as desk #114).
+Genomes (job 6680786, ~1 min; `sleep_rhythm_quirks_rc` unregistered after): Anton 364 annotated, Livia 370; every
+row matching its spec (on-machine review, whole). Findings: curator 7 + vocab priority (644827287), just-dna-lite 6
+(644827373: no trait shown, weight column and prompt text despite 77e714d, alts, duplicate PMIDs, empty-rsid rows,
+RM14 items again). Reviser asked. **Next**: rebuild once the curator answers the findings; then the test instance.
+
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
 Seed check, 2026-11-29: each spec as pulled (polygon `test-jds-modules-2026` 2.0.1, `reverse_module` output) run
