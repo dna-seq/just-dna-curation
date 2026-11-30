@@ -18,7 +18,6 @@ the largest genome-wide study of that trait that the scout found. Sections, one 
 | rhythm | musical beat synchronization | Niarchou 2022, PMID 35710621 |
 | quirks | left-handedness, ambidexterity | Cuellar-Partida 2021, PMID 32989287 |
 | quirks | reaction time variability | Wootton 2023, PMID 37864076 |
-| quirks | Ebbinghaus illusion | Zhu 2021, PMID 32939015 |
 
 Every effect is small and none is a diagnosis: a result says which version of a DNA spot went, on average, with
 more or less of a trait in the study's participants. Habits, health and chance matter far more. Insomnia and
@@ -38,7 +37,9 @@ verdict `added`.
   `locus_overlap:` flag, the trait of the row the one with the smaller P.
 - **Not here:** Khoury 2020 (sleep quality) and Warrier 2019 (systemizing), which the scout could not find in
   PubMed (searched twice, `scout/SEARCHES.md`); bitter taste (Gervis 2023), which is a taste score over earlier
-  GWAS and belongs to the taste module (Decision 2); REM sleep behaviour disorder (Krohn 2022) (Decision 1).
+  GWAS and belongs to the taste module (Decision 2); REM sleep behaviour disorder (Krohn 2022) (Decision 1); the Ebbinghaus illusion (Zhu 2021, PMID 32939015),
+  whose article is paywalled and whose free supplement names neither the independent leads nor the effect allele
+  (Decision 4).
 
 ## What counts as evidence
 
@@ -60,7 +61,7 @@ No tier S: no common variant here matters on its own.
 - **A row is dropped** when its effect allele cannot be resolved on GRCh38 (the source's pair is not the record's).
   An A/T or C/G pair at a frequency between 0.4 and 0.6 is kept with `strand_unconfirmed`, the effect allele as the
   source prints it, and its homozygote headlines say "possibly".
-- **Small single-cohort traits** (the Ebbinghaus illusion, under 3,000 people) stay at B at most until an
+- **Small single-cohort traits** (under 3,000 people) stay at B at most until an
   independent study replicates them, and their text says the study was small.
 
 ## What each row carries (for the row format)
@@ -78,7 +79,7 @@ No tier S: no common variant here matters on its own.
 
 1. The vocabulary (`vocab.yaml`): traits, tiers, flags.
 2. One trait at a time, largest study first: insomnia, napping, walking pace, handedness, beat synchronization,
-   restless legs, reaction time variability, the Ebbinghaus illusion. Each source's lead table read once into its
+   restless legs, reaction time variability. Each source's lead table read once into its
    note, the rows generated from it and checked by `curate check`, a sample reviewed by a second model.
 3. Replication (A against B), trait by trait, from each paper's replication table, then from later GWAS.
 
@@ -94,3 +95,6 @@ Each has a default the curator follows now; none blocks work.
    Against it: this module loses its one senses item.
 3. **No weights.** Default: `scale: none`, direction and tier only, as for Big Five. Against it: the app shows no
    number per trait.
+4. **The Ebbinghaus illusion (Zhu 2021).** Its one study (2,825 Chinese adults) is paywalled, and the free supplement
+   cannot give the leads or alleles. Default (desk #117): left out, reopened if the article is supplied. Against it:
+   the module loses its one perception curiosity.

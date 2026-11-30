@@ -9,7 +9,7 @@ traits:
   beat_synchronization: null       # no EFO term found
   handedness: EFO_0009902          # left-handedness and ambidexterity rows
   reaction_time_variability: EFO_0009702   # intra-individual reaction time variability measurement
-  ebbinghaus_illusion: null        # no EFO term found
+  # ebbinghaus_illusion: left out on desk #117's default (its only study is paywalled)
 
 tiers:
   - {name: A, holds: "a lead of the source GWAS that replicated: in its own independent replication sample, or genome-wide significant in a later GWAS of the trait with an independent sample, same allele and direction"}

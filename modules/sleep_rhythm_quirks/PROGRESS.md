@@ -4,9 +4,9 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): only the abstract and the supplement (Table S1, about 2,000 SNPs with
-   Z and P, no independence mark, Allele1 undefined) are cached; the 55 independent SNPs are in the main text. 2,825
-   Chinese adults: B at most, `small_study`, EAS. If its text stays unreachable, ask Anton whether to keep the trait.
+1. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): paywalled (no PMC copy; the publisher's page asks for
+   institutional access from this network, 2026-11-30); the supplement has no independence mark and Allele1 undefined.
+   Left out on desk #117's default; reopened if Anton supplies the article.
 2. Replication (A against B) from later GWAS: searched 2026-11-30 (PubMed: walking pace, handedness and reaction time
    GWAS since 2020). Walking pace: every later GWAS reuses UK Biobank (multi-trait sarcopenia analyses), not
    independent. Reaction time variability: Wootton 2023 is the only GWAS (its medRxiv preprint is the same study).
