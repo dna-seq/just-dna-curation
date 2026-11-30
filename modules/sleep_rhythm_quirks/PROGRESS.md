@@ -6,8 +6,7 @@ The curator's order of work for this module, and why that order.
 
 1. Beat synchronization, Niarchou 2022 (PMID 35710621): Supplementary Table 2 cached, but it does not say which allele
    its OR is for (A1?) and the paper's text was unreachable (2026-11-30); retry the fetch before writing rows.
-2. Then reaction time variability, the
-   Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
+2. Then the Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
 ## Done
@@ -42,3 +41,7 @@ The curator's order of work for this module, and why that order.
   significant, else C; the earlier literature shares the INTERVAL cohort, so it is no replication). Genes from VEP 116
   where the table gives none. rs113851554 (MEIS1) now leads on restless legs (smaller P) with the insomnia studies kept
   (`locus_overlap:insomnia`). Codex reviewed 9: numbers right; the fixes above came from it.
+- Reaction time variability (2026-11-30): 5 rows, Wootton 2023 Table S3, one lead per locus (its smallest-P independent
+  significant SNP: the paper's seven leads), two indels held; tier B (replication per variant is in the paper's Table 1,
+  not cached; the review read it as P > 0.05 for each). Only the abstract is cached: the unit is unread. Codex reviewed
+  all: numbers right; the first lead rule took four extra locus-2 signals, fixed.

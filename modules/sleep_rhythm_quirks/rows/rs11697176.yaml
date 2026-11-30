@@ -1,0 +1,80 @@
+rsid: rs11697176
+gene: MAVS
+group: source_lead
+trait: reaction_time_variability
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: an independent genome-wide significant lead of Wootton 2023's discovery GWAS of reaction time
+  variability in UK Biobank (Table S3, pmid-37864076#q4; beta -0.0210441 for A1 T, P 1.90191e-08; the smallest-P independent
+  significant SNP of its locus 7), added by the module's build (REQUIREMENTS, seed list). The paper's replication results
+  per variant (its Table 1, read by the second-model review: replication P above 0.05 for every SNV lead here) are not cached,
+  so no replication is counted: tier B, no weight (scale none).
+tier:
+  value: B
+  cites:
+  - pmid-37864076#q4
+effect:
+  effect_allele: T
+  effect_size: -0.0210441
+  effect_measure: beta
+  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
+    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
+    times)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-37864076#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly more variable reactions'
+  conclusion: >-
+    At this spot near the MAVS gene you carry two copies of the C version. In a study of about 404,000 people, each copy
+    of the C version went with slightly more variable reaction times on a simple computer task than the T version, on average;
+    the study gives the direction and its statistical strength, not a size you would notice. The less common of the two
+    is on about 11 % of chromosomes in a European reference panel (the study does not say which). How steady your reactions
+    are depends far more on sleep, attention, age and practice than on any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One C, one T: in between'
+  conclusion: >-
+    At this spot near the MAVS gene you carry one copy of the C version and one of the T version. In a study of about 404,000
+    people, each copy of the C version went with slightly more variable reaction times on a simple computer task than the
+    T version, on average; the study gives the direction and its statistical strength, not a size you would notice. One
+    of each sits in between. The less common of the two is on about 11 % of chromosomes in a European reference panel (the
+    study does not say which). How steady your reactions are depends far more on sleep, attention, age and practice than
+    on any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: slightly steadier reactions'
+  conclusion: >-
+    At this spot near the MAVS gene you carry two copies of the T version. In a study of about 404,000 people, each copy
+    of the C version went with slightly more variable reaction times on a simple computer task than the T version, on average;
+    the study gives the direction and its statistical strength, not a size you would notice. The less common of the two
+    is on about 11 % of chromosomes in a European reference panel (the study does not say which). How steady your reactions
+    are depends far more on sleep, attention, age and practice than on any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-37864076
+  quote: q4
+  role: anchor
+  trait: reaction_time_variability
+  population: Wootton 2023, UK Biobank participants of white British ancestry (404,302)
+  ancestry:
+  - EUR
+  p_value: '1.90191e-08'
+  p_value_num: 1.90191e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0210441
+  effect_measure: beta
+  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
+    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
+    times)
+  study_design: gwas
+  statistical_test: discovery GWAS, beta and SE for A1 (pmid-37864076#q2); SE 0.00374403; Table S3
+  sample_size: 404302
+  sample_unit: individuals
+  curator: claude-opus-5-5
