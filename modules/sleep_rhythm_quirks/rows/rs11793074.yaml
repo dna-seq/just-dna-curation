@@ -1,0 +1,115 @@
+rsid: rs11793074
+gene: ELAVL2
+group: source_lead
+trait: insomnia
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table 2,
+  pmid-30804566#q52; its smallest P 8.00x10-9 in the any insomnia symptoms UK Biobank GWAS), added by the module's build
+  (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT (pmid-30804566#q53:
+  OR 1.03, P 0.104, same direction, P ≥ 0.05); Partners Biobank (pmid-30804566#q54: OR 0.93, P 0.093, the opposite direction).
+  Tier B, no weight (scale none).
+tier:
+  value: B
+  cites:
+  - pmid-30804566#q52
+effect:
+  effect_allele: A
+  effect_size: 1.04
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-30804566#q52
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: higher insomnia odds'
+  conclusion: >-
+    At this spot near the ELAVL2 gene you carry two copies of the A version. In a study of about 453,000 people, each copy
+    of the A version went with slightly higher odds of any insomnia symptoms (about 4 % per copy) than the G version. The
+    G version is the less common one (on about 15 % of chromosomes in the UK Biobank participants). Sleep is shaped far
+    more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
+    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the ELAVL2 gene you carry one copy of the A version and one of the G version. In a study of about
+    453,000 people, each copy of the A version went with slightly higher odds of any insomnia symptoms (about 4 % per copy)
+    than the G version. One of each sits in between. The G version is the less common one (on about 15 % of chromosomes
+    in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping
+    is for a doctor to assess.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower insomnia odds'
+  conclusion: >-
+    At this spot near the ELAVL2 gene you carry two copies of the G version. In a study of about 453,000 people, each copy
+    of the A version went with slightly higher odds of any insomnia symptoms (about 4 % per copy) than the G version. The
+    G version is the less common one (on about 15 % of chromosomes in the UK Biobank participants). Sleep is shaped far
+    more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
+    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+studies:
+- note: pmid-30804566
+  quote: q52
+  role: anchor
+  trait: insomnia
+  population: Lane 2019, any insomnia symptoms, UK Biobank GWAS (345,022 cases, 108,357 controls), UK Biobank participants
+    of European ancestry
+  ancestry:
+  - EUR
+  p_value: 8.00x10-9
+  p_value_num: 8.0e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.04
+  effect_measure: OR
+  study_design: gwas
+  statistical_test: P from the linear mixed model in related individuals, OR from a logistic model of unrelated individuals
+    (pmid-30804566#q12), per copy of A; Supplementary Table 2
+  sample_size: 453379
+  sample_unit: individuals
+  n_cases: 345022
+  curator: claude-opus-5-5
+- note: pmid-30804566
+  quote: q53
+  role: replication
+  trait: insomnia
+  population: HUNT study, Norway, self-reported insomnia symptoms (14,923 cases, 47,610 controls)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.104'
+  p_value_num: 0.104
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 1.03
+  effect_measure: OR
+  study_design: case_control
+  statistical_test: generalized mixed model (SAIGE), Supplementary Table 7 (pmid-30804566#q11); OR per copy of A
+  sample_size: 62533
+  sample_unit: individuals
+  n_cases: 14923
+  curator: claude-opus-5-5
+- note: pmid-30804566
+  quote: q54
+  role: replication
+  trait: insomnia
+  population: Partners Biobank, physician-diagnosed insomnia (2,217 cases, 14,240 controls)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.093'
+  p_value_num: 0.093
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 0.93
+  effect_measure: OR
+  study_design: case_control
+  statistical_test: Supplementary Table 8; OR per copy of A
+  sample_size: 16457
+  sample_unit: individuals
+  n_cases: 2217
+  curator: claude-opus-5-5

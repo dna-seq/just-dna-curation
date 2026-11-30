@@ -50,7 +50,8 @@ verdict `added`.
 
 No tier S: no common variant here matters on its own.
 
-- **Replication** is read from the paper first (its replication cohort and table); a later GWAS counts only when
+- **Replication** is read from the paper first (its replication cohort and table): there it means P < 0.05 with the
+  same allele and direction in a cohort independent of the discovery sample; a later GWAS counts only when
   its sample is not the source's (UK Biobank and 23andMe recur across these traits; the row says which).
 - **Effect numbers** come from the paper's own table, the table and row named; the unit is the paper's (an odds
   ratio per allele for a case-control trait, a beta on the paper's scale otherwise), confirmed from its Methods.

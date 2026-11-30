@@ -1,0 +1,115 @@
+rsid: rs11651809
+gene: HEXIM2/LOC339192
+group: source_lead
+trait: insomnia
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table 2,
+  pmid-30804566#q46; its smallest P 2.10x10-15 in the frequent insomnia symptoms UK Biobank GWAS), added by the module's
+  build (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT (pmid-30804566#q47:
+  OR 1.02, P 0.221, same direction, P ≥ 0.05); Partners Biobank (pmid-30804566#q48: OR 1.0, P 0.945, no direction at the
+  printed precision). Tier B, no weight (scale none).
+tier:
+  value: B
+  cites:
+  - pmid-30804566#q46
+effect:
+  effect_allele: G
+  effect_size: 1.05
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-30804566#q46
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower insomnia odds'
+  conclusion: >-
+    At this spot in the region the study labels HEXIM2/LOC339192 you carry two copies of the C version. In a study of about
+    238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 5 % per
+    copy) than the C version. The G version is the less common one (on about 30 % of chromosomes in the UK Biobank participants).
+    Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
+    nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One G, one C: in between'
+  conclusion: >-
+    At this spot in the region the study labels HEXIM2/LOC339192 you carry one copy of the G version and one of the C version.
+    In a study of about 238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms
+    (about 5 % per copy) than the C version. One of each sits in between. The G version is the less common one (on about
+    30 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
+    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent
+    trouble sleeping is for a doctor to assess.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher insomnia odds'
+  conclusion: >-
+    At this spot in the region the study labels HEXIM2/LOC339192 you carry two copies of the G version. In a study of about
+    238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 5 % per
+    copy) than the C version. The G version is the less common one (on about 30 % of chromosomes in the UK Biobank participants).
+    Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
+    nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+studies:
+- note: pmid-30804566
+  quote: q46
+  role: anchor
+  trait: insomnia
+  population: Lane 2019, frequent insomnia symptoms, UK Biobank GWAS (129,270 cases, 108,357 controls), UK Biobank participants
+    of European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.10x10-15
+  p_value_num: 2.1e-15
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.05
+  effect_measure: OR
+  study_design: gwas
+  statistical_test: P from the linear mixed model in related individuals, OR from a logistic model of unrelated individuals
+    (pmid-30804566#q12), per copy of G; Supplementary Table 2
+  sample_size: 237627
+  sample_unit: individuals
+  n_cases: 129270
+  curator: claude-opus-5-5
+- note: pmid-30804566
+  quote: q47
+  role: replication
+  trait: insomnia
+  population: HUNT study, Norway, self-reported insomnia symptoms (14,923 cases, 47,610 controls)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.221'
+  p_value_num: 0.221
+  stat_significance: not_significant
+  effect_allele: G
+  effect_size: 1.02
+  effect_measure: OR
+  study_design: case_control
+  statistical_test: generalized mixed model (SAIGE), Supplementary Table 7 (pmid-30804566#q11); OR per copy of G
+  sample_size: 62533
+  sample_unit: individuals
+  n_cases: 14923
+  curator: claude-opus-5-5
+- note: pmid-30804566
+  quote: q48
+  role: replication
+  trait: insomnia
+  population: Partners Biobank, physician-diagnosed insomnia (2,217 cases, 14,240 controls)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.945'
+  p_value_num: 0.945
+  stat_significance: not_significant
+  effect_allele: G
+  effect_size: 1.0
+  effect_measure: OR
+  study_design: case_control
+  statistical_test: Supplementary Table 8; OR per copy of G
+  sample_size: 16457
+  sample_unit: individuals
+  n_cases: 2217
+  curator: claude-opus-5-5

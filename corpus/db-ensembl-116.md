@@ -252,3 +252,15 @@ Legacy variants whose 2.1.2 seed genotypes are not the earlier GWAS table's alle
 alleles, to see whether the table's pair is among them.
 
 > [q101] rest rs793545 mappings: GRCh38 3:107373056 C/A/G/T | minor_allele: C | MAF: 0.462127
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Insomnia leads (Lane 2019) whose pair is A/T or C/G at frequency 0.4-0.6: the GRCh38 record holds the pair, but it reads the same on either strand.
+
+> [q102] rest rs10280045 mappings: GRCh38 7:114436339 C/G/T | minor_allele: C | MAF: 0.390699
+
+> [q103] rest rs2147141 mappings: GRCh38 13:112053640 C/A/G | minor_allele: G | MAF: 0.306122
+
+> [q104] rest rs2644128 mappings: GRCh38 1:201824312 C/G | minor_allele: G | MAF: 0.363422
+
+> [q105] rest rs4683301 mappings: GRCh38 3:46889988 A/C/G/T | minor_allele: T | MAF: 0.448391

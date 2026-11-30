@@ -4,9 +4,8 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Insomnia, Lane 2019 (PMID 30804566): its lead table read into the note, rows generated, checked, a sample
-   reviewed by a second model.
-2. Then napping, walking pace, handedness, beat synchronization, restless legs, reaction time variability, the
+1. Napping, Dashti 2021 (PMID 33568662), as insomnia was done.
+2. Then walking pace, handedness, beat synchronization, restless legs, reaction time variability, the
    Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
@@ -17,3 +16,9 @@ The curator's order of work for this module, and why that order.
   Five precedent.
 - vocab.yaml: eight traits; walking pace, beat synchronization and the Ebbinghaus illusion have no EFO term found
   (OLS4, 2026-11-30), written null; vocabulary unchecked until the first row exists.
+- Insomnia (2026-11-30): 57 rows, Lane 2019 Supplementary Table 2, each on its smallest-P UK Biobank analysis
+  (frequent or any symptoms); replication from HUNT (Table 7) and the Partners Biobank (Table 8), independent of UK
+  Biobank: 14 at tier A (P < 0.05, same direction), 43 at B. Codex reviewed 10: numbers right; fixed: the anchor is
+  never the meta-analysis (it pools HUNT and Partners), the models named from the tables' footnotes, headlines say
+  odds not symptom counts, two-name gene labels said as regions, strand caveat wording. REQUIREMENTS: replication
+  in a paper's own cohort means P < 0.05, same allele and direction. Generator: curator-scripts/sleep.
