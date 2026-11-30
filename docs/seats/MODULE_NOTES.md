@@ -71,7 +71,7 @@ Genomes (job 6679110, 1.5 min; big_five_rc unregistered after): Anton 1,521 rows
 its spec line (on-machine review, whole, not sampled). Findings routed: curator 6 (PROGRESS, ba3ac4e), just-dna-lite
 6 (agent-chat), the lead priority (done), here: defaults and weighting text (done). Licence: the anchor is CC BY-NC-ND
 under a CC-BY module; recording it in licensing.csv makes strict refuse without a non-commercial declaration; desk
-#114, default keep CC-BY, test instance only. Reviser asked. **Next**: the curator is rewriting all rows for the
+#114, default keep CC-BY, test instance only. Reviser (644819112): a planned claim in its claim plan (re-curation from primary evidence, the weightless shape, against 2.1.2); nothing drafted until a registry version exists and desk #114 is settled; tell it on publish, with the version and the registry's counts. just-dna-lite/lead (644819930): weightless rows fixed (77e714d), the rest in its RM14; the missing-variant lists sent (Anton 50, 30 multi-allelic; Livia 37). **Next**: the curator is rewriting all rows for the
 review's text fixes (uncommitted at 08:53): rebuild once committed, then the test instance (polygon account, 644583027).
 
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
