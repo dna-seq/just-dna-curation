@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.0
+# Sleep, rhythm and quirks, version 1.0.1
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -8,7 +8,8 @@ health complaints; a doctor assesses them, not a DNA file. Not a diagnosis.
 
 Curated in just-dna-curation from `modules/sleep_rhythm_quirks/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. A new
-module: no earlier version, no seed.
+module: no earlier version, no seed. 1.0.0 was built and reviewed on two genomes, never published; 1.0.1
+carries the review's text fixes (gene labels, strand and chrX wording, tier priorities).
 
 ## What it holds
 
@@ -45,11 +46,13 @@ number would read as a score it is not.
 
 - Effect sizes are as each study reports them: an odds ratio per allele for a yes/no trait (insomnia, restless legs,
   beat synchronization, handedness), a beta on the study's scale otherwise; `effect_allele` names the allele it is for.
-- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (19 variants): a genotype
+- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (20 variants): a genotype
   file may name the two versions the other way round, and its text says "possibly".
 - A variant leading two of the module's traits carries `locus_overlap:` (2); one also in another just-dna module
   carries `also_in:` (11: Big Five, lipid metabolism, VO2max).
-- The gene named is a label for the spot (the paper's, else Ensembl VEP 116), never a causal claim.
+- The gene named is a label for the spot (the paper's, else Ensembl VEP 116; where that is a pseudogene or an
+  unnamed transcript, the nearest protein-coding gene), never a causal claim.
+- Tier sets each row's `priority`: A high, B medium, C low.
 - Ancestry: every source study is of European-ancestry participants, mostly UK Biobank and 23andMe, which recur across
   traits. Transfer to other populations is not established.
 

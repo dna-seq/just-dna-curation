@@ -11,7 +11,7 @@ module:
   icon: moon
   color: '#2185d0'
   icon_set: fomantic
-  version: 1.0.0
+  version: 1.0.1
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of each trait's source GWAS, read from its own tables

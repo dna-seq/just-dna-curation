@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- sleep_rhythm_quirks 1.0.1 built from the curator's fixes to the module seat's review of 1.0.0 (059a790): usable gene
+  labels, strand and chrX wording, tier priorities; strict, digest sha256:0920e87f.... Not published (the module seat).
 - sleep_rhythm_quirks 1.0.0 built, its first version, from the curator's 385 rows over seven traits (tier A 103,
   B 274, C 8): no weights, strict compile passes (digest sha256:f64187e6...), literature pass strict at full text
   (its 641 findings are table lines the pass does not reach; `curate check quotes` located all 616). Not published
