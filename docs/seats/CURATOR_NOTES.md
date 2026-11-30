@@ -63,28 +63,15 @@ Working state of the curator seat.
 - Big Five vocab.yaml in (49af91a): no weights (scale none), directions higher/lower; the lead made the check and
   export accept them (644590298): genotype states all `neutral`, no genotype weight, an `effect` kept for details. The beta's unit is not in the main text (Methods are in Supplementary
   Information, the .docx, not yet read): rows say `effect_unit` unknown until read.
-- Next: Big Five rows, the 39 legacy variants in the anchor's lead or independent sets first (computed from
-  Suppl. Tables 6-10, column 'Independent Significant SNPs'); then sleep_rhythm_quirks (REQUIREMENTS.md and vocab.yaml from its topic's studies), then its rows; coronary's
-  remaining rows wait after it. Coronary's old pointer: by `modules/coronary/PROGRESS.md`. Aragam's
-  supplement is cached (`pmid-36474045.supp-41588_2022_1233_MOESM4_ESM.txt`, each sheet under `## sheet STn`).
-
-## Seed rows, per module (the reversed specs of polygon 2.0.1, `spec/*.csv`)
-
-Every module's `variants.csv` is one row per rsid and genotype, carrying `state` (risk/neutral/protective),
-`weight`, a free-text `conclusion`, `priority`, `gene` and a tier in `flags` (`tier:S|A|B|C`); positions (chrom,
-start, ref, alts) are empty. `studies.csv` is one row per rsid and PMID, mostly GWAS Catalog style (`population`
-holds the catalog's discovery-sample text, `p_value` kept as written, e.g. "2,00E-28", with `p_value_num` beside
-it); effect fields and `provenance_quote` are mostly empty. `literature.csv` is one row per PMID with DOI and
-license status, no quotes authored (`quotes_authored` 0).
-
-| Module | variant rows | rsids | study rows | literature rows |
-|---|---|---|---|---|
-| coronary | 1026 | 342 | 437 | 63 |
-| lipidmetabolism | 3186 | 1062 | 1102 | 45 |
-| thrombophilia | 669 | 223 | 244 | 31 |
-| vo2max | 456 | 152 | 161 | 12 |
-
-Notes for the first row of each: coronary conclusions are long prose paragraphs (ANRIL rs4977574 first);
-thrombophilia leads with F5 rs6025 at `tier:S`; vo2max's tiers sit low (AMPD1 rs17602729 `tier:C`) and its
-literature is thin (12 PMIDs for 152 rsids); lipidmetabolism is the largest and almost all GWAS Catalog hits.
-Few studies carry a quote, so every kept row needs its quotes read fresh into `corpus/`.
+- Big Five rows (2026-11-30): 25 in (336d36a, 8a520b5, c059ed7, 891c141). The 10 seed variants that are anchor
+  leads at tier A; 15 of the 29 inside a lead's independent set at tier C on their own earlier GWAS (Nagel 2018
+  Suppl. Table 2, Luciano 2018 Suppl. Table 6), flag `in_lead_set:`. Verdicts `re-tiered`, `previous_tier: none`
+  (lead, ca88515). The seed's "betas" are those GWAS' meta-analysis Z; several seed genotype sets sit on an
+  alternate the GWAS did not test (Ensembl 116 note, db-ensembl-116). Rows are written by generator scripts kept
+  in the account's data area under curator-scripts/big_five (leads.py, gen.py, setq.py, legacy.py, rows.py,
+  rows2.py, plan.json); the scratchpad copies vanish. Codex reviewed batch 1 (relay codex-delegate, --read-only);
+  its fixes are in 8a520b5.
+- Next: the remaining 14 in lead sets: Baselmans 2019 (pmid-30643256, MOESM3 cached: sheets 4-8 independent
+  signals), Nagel's item-level paper (pmid-29500382, full text cached, 50 Supplementary Data files: find the
+  lead-SNP one), and 29292387, 30867560, 36244801, 31518406, 31168069; then the Replicated leads (tier A) trait by
+  trait, then sleep_rhythm_quirks.
