@@ -12,8 +12,7 @@ verdict_reason: >-
   the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level), Baselmans 2019, the
   same direction once aligned to one allele, samples not independent of the first, or of unknown independence. Genome-wide
   significant for worry in Nagel 2018 (item-level), the worry cluster score in Nagel 2018 (worry cluster), mood swings in
-  Nagel 2018 (item-level) too, a different analysis, kept as further studies. The seed's other record is kept unchecked
-  (pmid-29255261): the analysis behind it is not one of the tables read for this row.
+  Nagel 2018 (item-level) too, a different analysis, kept as further studies.
 previous_tier: none
 tier:
   value: C
@@ -80,8 +79,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.475 for
-    A; directions +++
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.475
+    for A; directions +++; UK Biobank alone (the discovery GWAS): beta -0.046273 for C, P 4.36515832240167e-16'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -166,14 +165,4 @@ studies:
   statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.608 for A; directions ++
   sample_size: 363896
   sample_unit: individuals
-  curator: claude-opus-5-5
-- note: pmid-29255261
-  quote_absent: unchecked
-  role: other
-  trait: neuroticism
-  population: 329,821 European ancestry individuals, as the seed records it
-  ancestry:
-  - EUR
-  study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 4e-16, effect -0.046273, allele field blank'
   curator: claude-opus-5-5

@@ -60,8 +60,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -10.661
-    for A; directions ---
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -10.661
+    for A; directions ---; UK Biobank alone (the discovery GWAS): beta -0.052117 for A, P 1.31522483219224e-20'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -73,5 +73,6 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 1e-14, effect -0.01347, allele field blank'
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007709 for ''General factor of neuroticism'', P 1e-14,
+    effect -0.01347, allele G'
   curator: claude-opus-5-5

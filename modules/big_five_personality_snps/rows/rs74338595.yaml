@@ -1,0 +1,96 @@
+rsid: rs74338595
+gene: ERBB4
+group: legacy
+trait: loneliness
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.02 for T written as a beta;
+  that value is in none of the tables read for this row. The row rests on Nagel 2018 (item-level) (pmid-29500382#q371):
+  genome-wide significant for loneliness there, Z 5.743 for T, P 9.306e-09. It is not a lead variant of Schwaba 2026 nor
+  listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For
+  Nagel 2018 (item-level), its UK Biobank sample is inside the anchor, so the two are not independent. Schwaba 2026's Table
+  S33 (genes mapped to genome-wide significant neuroticism SNPs) lists it among the independent significant SNPs of ERBB4
+  (pmid-42686911#q1306), without an effect or a lead of its own, so it is significant there too but not a lead: tier C stands.
+  The seed's other records are kept unchecked (pmid-29970889, pmid-31518406): the analysis behind it is not one of the tables
+  read for this row.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29500382#q371
+  - pmid-42686911#q1306
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower loneliness'
+  conclusion: >-
+    At this spot near the ERBB4 gene you carry two copies of the C version. In an earlier study of about 373,000 people,
+    the C version went with lower loneliness scores than the T version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the ERBB4 gene you carry one copy of the T version and one of the C version. In an earlier study of
+    about 373,000 people, each T copy went with higher loneliness scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) counts it among its genome-wide significant
+    neuroticism variants, though not as a lead, and prints no result of its own for it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher loneliness'
+  conclusion: >-
+    At this spot near the ERBB4 gene you carry two copies of the T version. In an earlier study of about 373,000 people,
+    the T version went with higher loneliness scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-29500382
+  quote: q371
+  role: anchor
+  trait: loneliness
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.306e-09'
+  p_value_num: 9.306e-09
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 5.743 for T; directions ++
+  sample_size: 373346
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29970889
+  quote_absent: unchecked
+  role: other
+  trait: loneliness
+  population: 487,647 European ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST006924 for ''Loneliness (MTAG)'', P 5e-09, effect 0.013184,
+    allele T'
+  curator: claude-opus-5-5
+- note: pmid-31518406
+  quote_absent: unchecked
+  role: other
+  trait: loneliness
+  population: 511,280 European ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST009463 for ''Loneliness'', P 2e-09, effect 0.02, allele
+    not given in the record'
+  curator: claude-opus-5-5

@@ -80,8 +80,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -5.958
-    for A; directions ---
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -5.958
+    for A; directions ---; UK Biobank alone (the discovery GWAS): beta 0.032001 for G, P 1.29897262889785e-08'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -110,5 +110,6 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 1e-11, effect -6.78, allele field blank'
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST006946 for ''Worry too long after an embarrassing experience'',
+    P 1e-11, effect -6.78, allele A'
   curator: claude-opus-5-5

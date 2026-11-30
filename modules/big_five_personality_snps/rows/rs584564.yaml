@@ -9,14 +9,17 @@ verdict_reason: >-
   for G). The seed allele and sign match it. The row rests on Nagel 2018 (item-level) (pmid-29500382#q218): genome-wide
   significant for mood swings there, Z -6.248 for A, P 4.154e-10. It is not a lead variant of Schwaba 2026 nor listed among
   a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018
-  (item-level), its UK Biobank sample is inside the anchor, so the two are not independent. Genome-wide significant for
-  loneliness in Nagel 2018 (item-level), life satisfaction in Baselmans 2019 (life satisfaction) too, a different analysis,
+  (item-level), its UK Biobank sample is inside the anchor, so the two are not independent. Schwaba 2026's Table S33 (genes
+  mapped to genome-wide significant neuroticism SNPs) lists it among the independent significant SNPs of TCF4 (pmid-42686911#q1305),
+  without an effect or a lead of its own, so it is significant there too but not a lead: tier C stands. Genome-wide significant
+  for loneliness in Nagel 2018 (item-level), life satisfaction in Baselmans 2019 (life satisfaction) too, a different analysis,
   kept as further studies.
 previous_tier: none
 tier:
   value: C
   cites:
   - pmid-29500382#q218
+  - pmid-42686911#q1305
 genotypes:
 - genotype: A/A
   state: neutral
@@ -25,9 +28,10 @@ genotypes:
     At this spot near the TCF4 gene you carry two copies of the A version. In an earlier study of about 372,000 people,
     the A version went with lower mood-swing scores than the G version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/G
   state: neutral
   phenotype: 'One G, one A: in between'
@@ -35,9 +39,10 @@ genotypes:
     At this spot near the TCF4 gene you carry one copy of the G version and one of the A version. In an earlier study of
     about 372,000 people, each G copy went with higher mood-swing scores than an A copy, on average, so one of each sits
     in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
-    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    is on a personality scale. The newest and largest study (about 1.1 million people) counts it among its genome-wide significant
+    neuroticism variants, though not as a lead, and prints no result of its own for it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: higher moodiness'
@@ -45,9 +50,10 @@ genotypes:
     At this spot near the TCF4 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
     the G version went with higher mood-swing scores than the A version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: legacy_affective
 studies:

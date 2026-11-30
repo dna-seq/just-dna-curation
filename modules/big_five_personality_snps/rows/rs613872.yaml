@@ -1,0 +1,119 @@
+rsid: rs613872
+gene: TCF4
+group: legacy
+trait: mood_instability
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.022766946 for G written as
+  a beta; that value is in none of the tables read for this row. The row rests on Nagel 2018 (item-level) (pmid-29500382#q334):
+  genome-wide significant for mood swings there, Z 7.064 for T, P 1.624e-12. It is not a lead variant of Schwaba 2026 nor
+  listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For
+  Nagel 2018 (item-level), its UK Biobank sample is inside the anchor, so the two are not independent. The seed's genotypes
+  were written on A/G, a pair Nagel 2018 (item-level) did not test; Ensembl 116 lists the site as multi-allelic (A/C/G/T,
+  db-ensembl-116#q91) with T and G among its alleles, so the genotypes are now the table's. The record also holds the pair's
+  other-strand reading, and the seed's labels already disagreed with the table, so nothing confirms which strand the table
+  used: the effect allele is taken as the table prints it (flag strand_unconfirmed; REQUIREMENTS' drop rule). Genome-wide
+  significant for loneliness in Nagel 2018 (item-level) too, a different analysis, kept as further studies. The seed's other
+  records are kept unchecked (pmid-29970889, pmid-31168069): the analysis behind it is not one of the tables read for this
+  row.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29500382#q334
+  - db-ensembl-116#q91
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower moodiness'
+  conclusion: >-
+    At this spot near the TCF4 gene you carry two copies of the G version. In an earlier study of about 373,000 people,
+    the G version went with lower mood-swing scores than the T version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: T and G read
+    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
+    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One T, one G: in between'
+  conclusion: >-
+    At this spot near the TCF4 gene you carry one copy of the T version and one of the G version. In an earlier study of
+    about 373,000 people, each T copy went with higher mood-swing scores than a G copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: T and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher moodiness'
+  conclusion: >-
+    At this spot near the TCF4 gene you carry two copies of the T version. In an earlier study of about 373,000 people,
+    the T version went with higher mood-swing scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: T and G read
+    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
+    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q91
+studies:
+- note: pmid-29500382
+  quote: q334
+  role: anchor
+  trait: mood_instability
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.624e-12'
+  p_value_num: 1.624e-12
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 7.064 for T; directions ++
+  sample_size: 373299
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q335
+  role: other
+  trait: loneliness
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '5.255e-10'
+  p_value_num: 5.255e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 6.211 for T; directions ++
+  sample_size: 375913
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29970889
+  quote_absent: unchecked
+  role: other
+  trait: loneliness
+  population: 487,647 European ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST006924 for ''Loneliness (MTAG)'', P 4e-17, effect -0.022767,
+    allele G'
+  curator: claude-opus-5-5
+- note: pmid-31168069
+  quote_absent: unchecked
+  role: other
+  trait: mood_instability
+  population: 157,039 European ancestry cases, 206,666 European ancestry controls, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST008357 for ''Mood instability'', P 1e-14, effect -0.011683,
+    allele not given in the record'
+  curator: claude-opus-5-5

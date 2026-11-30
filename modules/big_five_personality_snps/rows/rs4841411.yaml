@@ -9,15 +9,21 @@ verdict_reason: >-
   and sign match it. The row rests on Luciano 2018 (pmid-29255261#q98): genome-wide significant for neuroticism there, Z
   9.642 for C, P 5.292e-22. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs
   (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with
-  the anchor, so the two are not independent. Also genome-wide significant in Baselmans 2019, the same direction once aligned
-  to one allele (if both tables use the same strand), its independence of the first unknown. C/G is strand-ambiguous at
-  a frequency between 0.4 and 0.6 in the tables, so its orientation is unconfirmed: the effect allele is taken as the table
-  prints it (flag strand_unconfirmed; REQUIREMENTS' drop rule).
+  the anchor, so the two are not independent. Schwaba 2026's Table S33 (genes mapped to genome-wide significant neuroticism
+  SNPs) lists it among the independent significant SNPs of XKR6, RP1L1, C8orf74 (pmid-42686911#q1300, pmid-42686911#q1301,
+  pmid-42686911#q1302), without an effect or a lead of its own, so it is significant there too but not a lead: tier C stands.
+  Also genome-wide significant in Baselmans 2019, the same direction once aligned to one allele (if both tables use the
+  same strand), its independence of the first unknown. C/G is strand-ambiguous at a frequency between 0.4 and 0.6 in the
+  tables, so its orientation is unconfirmed: the effect allele is taken as the table prints it (flag strand_unconfirmed;
+  REQUIREMENTS' drop rule).
 previous_tier: none
 tier:
   value: C
   cites:
   - pmid-29255261#q98
+  - pmid-42686911#q1300
+  - pmid-42686911#q1301
+  - pmid-42686911#q1302
 genotypes:
 - genotype: C/C
   state: neutral
@@ -27,9 +33,10 @@ genotypes:
     the C version went with higher neuroticism scores than the G version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
     the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    is uncertain for you. The newest and largest study (about 1.1 million people) counts it among its genome-wide significant
+    neuroticism variants, though not as a lead, and prints no result of its own for it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
   phenotype: 'One C, one G: in between'
@@ -39,9 +46,9 @@ genotypes:
     in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
     is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
     the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
-    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    people) counts it among its genome-wide significant neuroticism variants, though not as a lead, and prints no result
+    of its own for it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: lower neuroticism'
@@ -50,9 +57,10 @@ genotypes:
     the G version went with lower neuroticism scores than the C version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
     the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    is uncertain for you. The newest and largest study (about 1.1 million people) counts it among its genome-wide significant
+    neuroticism variants, though not as a lead, and prints no result of its own for it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: strand_unconfirmed
   cites:
@@ -70,8 +78,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.642 for
-    C; directions +++
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.642
+    for C; directions +++; UK Biobank alone (the discovery GWAS): beta -0.050646 for G, P 1.67880401812257e-19'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

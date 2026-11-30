@@ -1,0 +1,83 @@
+rsid: rs2075677
+gene: CSE1L
+group: legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.018964553 for A written as
+  a beta; it is Baselmans 2019's beta for positive-affect (pmid-30643256#q79, beta 0.018964553257384 for G). The seed gave
+  it to the other allele or sign; the row follows the paper. The row rests on Baselmans 2019 (pmid-30643256#q79): genome-wide
+  significant for positive-affect there, beta 0.018964553257384 for G, P 2.45116169532668e-14. It is not a lead variant
+  of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS),
+  no weight. For Baselmans 2019, its samples are not shown to be independent of the anchor's. The seed's other record is
+  kept unchecked (pmid-35589828): the analysis behind it is not one of the tables read for this row.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-30643256#q79
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower positive affect'
+  conclusion: >-
+    At this spot near the CSE1L gene you carry two copies of the A version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the A version went with lower positive-affect scores than the G
+    version, on average. In that study's samples A is the more common version and G the less common one (on about 24 % of
+    chromosomes). The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the CSE1L gene you carry one copy of the G version and one of the A version. In an earlier study of
+    the well-being spectrum (2.4 million observations from overlapping samples), each G copy went with higher positive-affect
+    scores than an A copy, on average, so one of each sits in between. In that study's samples A is the more common version
+    and G the less common one (on about 24 % of chromosomes). The study reports the direction and how strong the statistical
+    evidence is, not how large the difference is on a personality scale. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher positive affect'
+  conclusion: >-
+    At this spot near the CSE1L gene you carry two copies of the G version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the G version went with higher positive-affect scores than the
+    A version, on average. In that study's samples A is the more common version and G the less common one (on about 24 %
+    of chromosomes). The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-30643256
+  quote: q79
+  role: anchor
+  trait: wellbeing
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '2.45116169532668e-14'
+  p_value_num: 2.45116169532668e-14
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta 0.018964553257384 for G; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-35589828
+  quote_absent: unchecked
+  role: other
+  trait: wellbeing
+  population: 110,919 Korean ancestry individuals, 563,176 European ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST90128421 for ''Subjective well-being'', P 4e-10, effect
+    0.013317, allele A'
+  curator: claude-opus-5-5

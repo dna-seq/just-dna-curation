@@ -78,8 +78,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -6.523
-    for C; directions ---
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -6.523
+    for C; directions ---; UK Biobank alone (the discovery GWAS): beta 0.034712 for G, P 4.52168183234498e-10'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -108,5 +108,6 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 9e-13, effect not given, allele field blank'
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007084 for ''Neuroticism'', P 9e-13, effect not given,
+    allele not given in the record'
   curator: claude-opus-5-5

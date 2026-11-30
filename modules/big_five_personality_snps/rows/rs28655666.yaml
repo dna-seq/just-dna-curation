@@ -74,5 +74,6 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 2e-09, effect 0.006918, allele field blank'
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST008357 for ''Mood instability'', P 2e-09, effect 0.006918,
+    allele not given in the record'
   curator: claude-opus-5-5

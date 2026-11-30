@@ -1,0 +1,96 @@
+rsid: rs6981523
+gene: XKR6
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.021959106 for T written as
+  a beta; it is Baselmans 2019's beta for neuroticism (pmid-30643256#q80, beta 0.021959105091198 for T). The seed allele
+  and sign match it. The row rests on Luciano 2018 (pmid-29255261#q172): genome-wide significant for neuroticism there,
+  Z 11.85 for T, P 2.144e-32. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Also genome-wide significant in Baselmans 2019, the same direction once
+  aligned to one allele, its independence of the first unknown. The seed's other record is kept unchecked (pmid-27918536):
+  the analysis behind it is not one of the tables read for this row.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29255261#q172
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower neuroticism'
+  conclusion: >-
+    At this spot near the XKR6 gene you carry two copies of the C version. In an earlier study of about 453,000 people,
+    the C version went with lower neuroticism scores than the T version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the XKR6 gene you carry one copy of the T version and one of the C version. In an earlier study of
+    about 453,000 people, each T copy went with higher neuroticism scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher neuroticism'
+  conclusion: >-
+    At this spot near the XKR6 gene you carry two copies of the T version. In an earlier study of about 453,000 people,
+    the T version went with higher neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29255261
+  quote: q172
+  role: anchor
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.144e-32'
+  p_value_num: 2.144e-32
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 11.85
+    for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.054139 for T, P 4.70977326396951e-22'
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q80
+  role: replication
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: '6.99599226757853e-32'
+  p_value_num: 6.99599226757853e-32
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.021959105091198 for T; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-27918536
+  quote_absent: unchecked
+  role: other
+  trait: neuroticism
+  population: 122,867 European ancestry individuals, as the seed records it
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: 'not read: the seed''s GWAS Catalog record GCST004017 for ''Neuroticism'', P 2.9999999999999996e-24,
+    effect 0.098, allele T'
+  curator: claude-opus-5-5

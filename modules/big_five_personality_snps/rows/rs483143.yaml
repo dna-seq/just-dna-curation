@@ -5,7 +5,7 @@ trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014001886 for C written as
-  a beta; it is Baselmans 2019 (well-being spectrum)'s beta for well-being (pmid-30643256#q58, BETA -0.0140018866284227
+  a beta; it is Baselmans 2019 (well-being spectrum)'s beta for well-being (pmid-30643256#q58, beta -0.0140018866284227
   for C). The seed allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q172): genome-wide significant for
   neuroticism there, Z -5.667 for C, P 1.454e-08. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent
   significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank

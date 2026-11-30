@@ -78,8 +78,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -6.704
-    for A; directions ---
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -6.704
+    for A; directions ---; UK Biobank alone (the discovery GWAS): beta -0.03136 for A, P 1.83442516711773e-08'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -9,15 +9,24 @@ verdict_reason: >-
   allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q48): genome-wide significant for neuroticism there,
   Z 8.79 for A, P 1.491e-18. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
   SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe
-  with the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level),
-  the same direction once aligned to one allele, a sample not independent of the first. Genome-wide significant for the
-  worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel 2018 (item-level) too, a different analysis, kept
-  as further studies.
+  with the anchor, so the two are not independent. Schwaba 2026's Table S33 (genes mapped to genome-wide significant neuroticism
+  SNPs) lists it among the independent significant SNPs of ZC3H7B, EP300, L3MBTL2, CHADL, RANGAP1, AL035681.1 (pmid-42686911#q1279,
+  pmid-42686911#q1280, pmid-42686911#q1281, pmid-42686911#q1282, pmid-42686911#q1283, pmid-42686911#q1284), without an effect
+  or a lead of its own, so it is significant there too but not a lead: tier C stands. Also genome-wide significant in Luciano
+  2018, Nagel 2018 (item-level), the same direction once aligned to one allele, a sample not independent of the first. Genome-wide
+  significant for the worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel 2018 (item-level) too, a different
+  analysis, kept as further studies.
 previous_tier: none
 tier:
   value: C
   cites:
   - pmid-29942085#q48
+  - pmid-42686911#q1279
+  - pmid-42686911#q1280
+  - pmid-42686911#q1281
+  - pmid-42686911#q1282
+  - pmid-42686911#q1283
+  - pmid-42686911#q1284
 genotypes:
 - genotype: A/A
   state: neutral
@@ -26,9 +35,10 @@ genotypes:
     At this spot near the EP300 gene you carry two copies of the A version. In an earlier study of about 447,000 people,
     the A version went with higher neuroticism scores than the G version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/G
   state: neutral
   phenotype: 'One A, one G: in between'
@@ -36,9 +46,10 @@ genotypes:
     At this spot near the EP300 gene you carry one copy of the A version and one of the G version. In an earlier study of
     about 447,000 people, each A copy went with higher neuroticism scores than a G copy, on average, so one of each sits
     in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
-    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    is on a personality scale. The newest and largest study (about 1.1 million people) counts it among its genome-wide significant
+    neuroticism variants, though not as a lead, and prints no result of its own for it. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: lower neuroticism'
@@ -46,9 +57,10 @@ genotypes:
     At this spot near the EP300 gene you carry two copies of the G version. In an earlier study of about 447,000 people,
     the G version went with lower neuroticism scores than the A version, on average. The study reports the direction and
     how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    study (about 1.1 million people) counts it among its genome-wide significant neuroticism variants, though not as a lead,
+    and prints no result of its own for it. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 studies:
 - note: pmid-29942085
   quote: q48
@@ -79,8 +91,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.131 for
-    A; directions +++
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.131
+    for A; directions +++; UK Biobank alone (the discovery GWAS): beta 0.035455 for A, P 2.1597326806894e-10'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -5,7 +5,7 @@ trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014247036 for G written as
-  a beta; it is Baselmans 2019 (well-being spectrum)'s beta for well-being (pmid-30643256#q38, BETA -0.0142470355100536
+  a beta; it is Baselmans 2019 (well-being spectrum)'s beta for well-being (pmid-30643256#q38, beta -0.0142470355100536
   for G). The seed allele and sign match it. The row rests on Baselmans 2019 (well-being spectrum) (pmid-30643256#q38):
   genome-wide significant for well-being there, Z -9.38183380715987 for G, P 6.48351170048707e-21. It is not a lead variant
   of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS),

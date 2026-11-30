@@ -48,8 +48,14 @@ The curator's order of work for this module, and why that order.
    Then 39 of the 41 whose seed genotypes were on a pair the table did not test: every site multi-allelic in Ensembl
    116 with both pairs, so the rows take the table's pair (db-ensembl-116, the last reading); Codex reviewed 10: no
    strand flip explains the seed's pairs. Where the record also holds the other-strand reading, or the pair is A/T
-   or C/G, the row is `strand_unconfirmed` (18; REQUIREMENTS and vocab amended). 57 left: 24 citing papers with no
-   note yet (rs11082011 and rs613872 among them), 33 with no genome-wide significant result in a cached table.
+   or C/G, the row is `strand_unconfirmed` (18; REQUIREMENTS and vocab amended).
+   Then 20 more, once 15 cited papers had title-checked notes (records unchecked). Codex reviewed 15: tier C holds.
+   Fixed across the generator's rows: the anchor's Table S33 lists 10 of them as independent significant neuroticism
+   SNPs (mapped to genes, no effect, no lead), now said in the text and cited; unchecked records keep the seed's
+   phenotype label, accession and allele; Luciano's UK Biobank discovery beta named where it is the seed's value.
+   37 left: 33 with no genome-wide significant result in a cached table; rs4484649, rs7218235 (lead sets, tables
+   unreachable); rs7829975 (Ward 2017 Table 2), rs2164273 and rs1426371 (Lo 2017 Table 1, extraversion: a trait
+   question for REQUIREMENTS), rs12682352 (Smith 2016 and its corrigendum) wait for those papers' tables.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare
