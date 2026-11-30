@@ -1,0 +1,86 @@
+rsid: rs6507057
+gene: ASXL3
+group: anchor_lead
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  Not in the 2.1.2 seed: a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q327),
+  added by the rework (REQUIREMENTS, seed list). By the anchor's rule an earlier Big Five GWAS had a significant SNP in
+  the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor, so this is a
+  signal reported before, not an independent confirmation. Tier A, no weight (scale none).
+previous_tier: none
+tier:
+  value: A
+  cites:
+  - pmid-42686911#q327
+  - pmid-42686911#q2
+effect:
+  effect_allele: G
+  effect_size: -0.0093632897135059
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-42686911#q327
+  - pmid-42686911#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: very slightly higher neuroticism'
+  conclusion: >-
+    At this spot you carry two copies of the less common A version (on about 42 % of chromosomes in people of European ancestry).
+    In a study of about 1.1 million people, each copy of the A version went with a very slightly higher neuroticism score
+    than the common G version. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A: very slightly higher neuroticism'
+  conclusion: >-
+    At this spot you carry one copy of the less common A version (on about 42 % of chromosomes in people of European ancestry)
+    and one of the common G version. In a study of about 1.1 million people, each copy of the A version went with a very
+    slightly higher neuroticism score than the common G version. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: Common version, typical neuroticism
+  conclusion: >-
+    At this spot you carry two copies of the common G version, as most people of European ancestry do. The less common A
+    version (on about 42 % of chromosomes in people of European ancestry) went with a very slightly higher neuroticism score
+    in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+flags:
+- token: analysis:EUR-like
+  cites:
+  - pmid-42686911#q327
+- token: replicated_earlier
+  cites:
+  - pmid-42686911#q327
+  - pmid-42686911#q2
+studies:
+- note: pmid-42686911
+  quote: q327
+  role: anchor
+  trait: neuroticism
+  population: cohorts with EUR-like genomes, at most 1,098,209 participants (Revived Genomics of Personality Consortium;
+    Table S4, pmid-42686911#q4)
+  ancestry:
+  - EUR
+  p_value: '3.29262241798463e-11'
+  p_value_num: 3.29262241798463e-11
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0093632897135059
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001411654; sample size
+    the analysis maximum (Table S4)
+  sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -18,8 +18,14 @@ The curator's order of work for this module, and why that order.
    more seed genotype sets on the wrong alternate, fixed from Ensembl 116). Next: the 9 from Nagel's item-level
    paper (pmid-29500382: worry, mood swings, loneliness; full text cached, its Supplementary Data to find), 5 from
    Luciano 2018 (pmid-29255261, Supplementary Table 6): 4 done, plus Luciano as a second study on rs7107356 and
-   on three batch-1 leads. Baselmans 2019 (pmid-30643256, Suppl. Tables 6-7): 3 done (one positive affect, trait wellbeing), plus a second study on rs7830939 and rs6982308. Nagel's item-level GWAS (pmid-29500382, Suppl. Data 6, 8, 11, 17): 8 done (mood swings 4, worry 2, loneliness 1, sum-score 1). Next: the 3 left (rs114658852, rs7218235 from pmid-29292387; rs4484649 from pmid-36244801), then the Replicated
-   leads trait by trait.
+   on three batch-1 leads. Baselmans 2019 (pmid-30643256, Suppl. Tables 6-7): 3 done (one positive affect, trait wellbeing), plus a second study on rs7830939 and rs6982308. Nagel's item-level GWAS (pmid-29500382, Suppl. Data 6, 8, 11, 17): 8 done (mood swings 4, worry 2, loneliness 1, sum-score 1). The 3 left wait: rs114658852 and rs7218235 rest on Turley 2018 (MTAG, pmid-29292387), whose supplement no
+   source serves now (Europe PMC empty, PMC 404) and whose main text does not name them; rs4484649 on Wendt 2023
+   (pmid-36244801), abstract only. They stay seed rows until a table is reachable.
+   Then the Replicated leads (tier A): 424 rows written from the anchor alone (one row per rsid, its smallest-P
+   Replicated trait; a second trait it leads is a second anchor study and `locus_overlap:`), gene from Ensembl VEP
+   116 (REQUIREMENTS' gene rule), nine strand-ambiguous pairs placed by the GRCh38 record. rs8189402 held: the
+   anchor's A/C is not the GRCh38 record's T/A/G (likely the other strand). Next: the Novel leads (tier B), then the
+   remaining legacy rows (C or D).
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

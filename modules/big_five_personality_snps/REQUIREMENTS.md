@@ -59,6 +59,10 @@ No tier S: no common variant here has an effect that matters on its own.
 ## What each row carries
 
 - `trait`: one of the five, or one of the four affective traits on a legacy row;
+- `gene`: the 2.1.2 seed's gene where the seed holds the variant; otherwise the gene Ensembl VEP 116 names for it
+  (the containing gene, or one within 5 kb up- or downstream, by VEP's picked consequence; else the nearest
+  protein-coding gene in Ensembl 116, searched up to 2.5 Mb either side),
+  a label for the spot and never a causal claim, so the text of a row with a VEP gene does not name it;
 - `tier` and its cites; `effect_allele`, `effect_size` (beta per allele), `effect_unit` (as the paper scales each
   trait, confirmed from its Methods when the vocabulary is written), `direction`;
 - `analysis`: EUR-like, transancestry, AFR-like or MAMA, from the anchor table; `ancestry` of the supporting data;

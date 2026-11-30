@@ -62,3 +62,26 @@ rs1282545: multi-allelic; the seed wrote A/T, Nagel's item-level GWAS tests C/T.
 
 > [q16] grch37.rest rs1282545 mappings: GRCh37 3:107199709 T/A/C/G | minor_allele: T | MAF: 0.406749
 
+
+## Reading 2026-11-30, record, big_five_personality_snps
+
+Anchor leads whose allele pair is strand-ambiguous (A/T or C/G) at a EUR frequency of 0.4 to 0.6: the GRCh38 record
+holds the anchor's pair, which places the allele with the anchor's forward-strand harmonisation.
+
+> [q17] rest rs10099225 mappings: GRCh38 8:8361182 G/A/C/T; GRCh38 HG76_PATCH:4986659 G/C/T/A | minor_allele: C | MAF: 0.488815
+
+> [q18] rest rs10974252 mappings: GRCh38 9:3947262 T/A | minor_allele: T | MAF: 0.392661
+
+> [q19] rest rs1123428 mappings: GRCh38 16:52543923 T/A/C/G | minor_allele: T | MAF: 0.451727
+
+> [q20] rest rs1431040 mappings: GRCh38 14:41356549 T/A/C | minor_allele: T | MAF: 0.370879
+
+> [q21] rest rs161345 mappings: GRCh38 7:137361031 T/A/C/G | minor_allele: A | MAF: 0.414835
+
+> [q22] rest rs1983949 mappings: GRCh38 13:67197592 T/A | minor_allele: A | MAF: 0.431711
+
+> [q23] rest rs2512886 mappings: GRCh38 11:131596696 C/G | minor_allele: G | MAF: 0.431711
+
+> [q24] rest rs602546 mappings: GRCh38 11:99653865 A/C/G/T | minor_allele: A | MAF: 0.487637
+
+> [q25] rest rs888194 mappings: GRCh38 12:109549113 C/G/T | minor_allele: G | MAF: 0.470369

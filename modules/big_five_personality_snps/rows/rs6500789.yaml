@@ -1,0 +1,86 @@
+rsid: rs6500789
+gene: RBFOX1
+group: anchor_lead
+trait: extraversion
+verdict: re-tiered
+verdict_reason: >-
+  Not in the 2.1.2 seed: a lead variant of the anchor for extraversion, marked Replicated (Supplementary Table 6, pmid-42686911#q325),
+  added by the rework (REQUIREMENTS, seed list). By the anchor's rule an earlier Big Five GWAS had a significant SNP in
+  the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor, so this is a
+  signal reported before, not an independent confirmation. Tier A, no weight (scale none).
+previous_tier: none
+tier:
+  value: A
+  cites:
+  - pmid-42686911#q325
+  - pmid-42686911#q2
+effect:
+  effect_allele: A
+  effect_size: 0.014124743
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-42686911#q325
+  - pmid-42686911#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: Common version, typical extraversion
+  conclusion: >-
+    At this spot you carry two copies of the common A version, as most people of European ancestry do. The less common G
+    version (on about 41 % of chromosomes in people of European ancestry) went with a very slightly lower extraversion score
+    in a study of about 0.6 million people; you have none. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G: very slightly lower extraversion'
+  conclusion: >-
+    At this spot you carry one copy of the less common G version (on about 41 % of chromosomes in people of European ancestry)
+    and one of the common A version. In a study of about 0.6 million people, each copy of the G version went with a very
+    slightly lower extraversion score than the common A version. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: very slightly lower extraversion'
+  conclusion: >-
+    At this spot you carry two copies of the less common G version (on about 41 % of chromosomes in people of European ancestry).
+    In a study of about 0.6 million people, each copy of the G version went with a very slightly lower extraversion score
+    than the common A version. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: analysis:EUR-like
+  cites:
+  - pmid-42686911#q325
+- token: replicated_earlier
+  cites:
+  - pmid-42686911#q325
+  - pmid-42686911#q2
+studies:
+- note: pmid-42686911
+  quote: q325
+  role: anchor
+  trait: extraversion
+  population: cohorts with EUR-like genomes, at most 619,416 participants (Revived Genomics of Personality Consortium; Table
+    S4, pmid-42686911#q44)
+  ancestry:
+  - EUR
+  p_value: '3.22e-14'
+  p_value_num: 3.22e-14
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.014124743
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 6, SE 0.001861149; sample size
+    the analysis maximum (Table S4)
+  sample_size: 619416
+  sample_unit: individuals
+  curator: claude-opus-5-5
