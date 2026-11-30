@@ -90,7 +90,7 @@ Working state of the curator seat.
   restless legs 25, reaction time 5, beat 70), each from its source GWAS's own lead table, a second-model review per trait.
   Generators in the account's data area, curator-scripts/sleep (one per trait; vepdb.py writes gene lookups as citable
   db-ensembl-116 lines). Ebbinghaus waits for its paper's text (abstract only). Desk #112 (REM sleep), #113 (bitter taste).
-- Big Five after 3.0.0: the module seat's findings 1-3, 5, 6 fixed (d36f6d4 and before); finding 4, the 24 seed lines with
+- Big Five after 3.0.0: the module seat's findings 1-3, 5, 6 fixed (26648b5); finding 4, the 24 seed lines with
   2.1.2 text, asked of the lead (644656934), my lean: minimal rows with unchecked records.
 - Lessons: a table's lead column can include signals that are not leads (check against the paper's own lead list);
   Europe PMC returns 502/503 for hours at a time (retry later, it came back); when two traits share a variant the row
