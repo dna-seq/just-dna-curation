@@ -290,3 +290,11 @@ Handedness leads (Cuellar-Partida 2021) whose pair is A/T or C/G at frequency 0.
 > [q111] rest rs1398651 mappings: GRCh38 3:18125670 T/A/C/G | minor_allele: T | MAF: 0.292582
 
 > [q112] rest rs246628 mappings: GRCh38 5:72594360 C/A/G/T | minor_allele: C | MAF: 0.217425
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Restless-legs variants (Didriksen 2020) whose pair is A/T or C/G at frequency 0.4-0.6: the GRCh38 record holds the pair, but it reads the same on either strand.
+
+> [q113] rest rs10188680 mappings: GRCh38 2:189584800 A/T | minor_allele: T | MAF: 0.355769
+
+> [q114] rest rs45544231 mappings: GRCh38 16:52598818 G/C/T | minor_allele: C | MAF: 0.329082

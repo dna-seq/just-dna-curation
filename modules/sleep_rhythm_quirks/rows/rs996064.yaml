@@ -1,0 +1,94 @@
+rsid: rs996064
+gene: GOLGA8A
+group: source_lead
+trait: restless_legs
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a known restless-legs variant of Didriksen 2020's Table 1 (pmid-33239738#q33; discovery OR
+  1.21 (1.14–1.27) for T, P 2.8 × 10−08), added by the module's build (REQUIREMENTS, seed list). For it, it was reported
+  before (PMID 29029846, pmid-33239738#q7); the literature gives OR 1.21 (1.15–1.27), P 2.96 × 10−09, and this study OR
+  1.21 (1.14–1.27), P 2.8 × 10−08 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
+  the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
+  not independent and this is no replication. Tier B, no weight (scale none). The GRCh38 record lists more alleles (A/G/T);
+  the row reads the two the study tested. The table names no gene; the gene label is Ensembl VEP 116's (nearest protein-coding
+  gene, 1478946 bp), a label for the spot only.
+tier:
+  value: B
+  cites:
+  - pmid-33239738#q33
+effect:
+  effect_allele: T
+  effect_size: 1.21
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33239738#q33
+  - pmid-33239738#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower restless-legs odds'
+  conclusion: >-
+    At this spot here you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
+    syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A version: about 21 %
+    per copy. The T version is the less common one (on about 6 % of chromosomes in the study's participants). Restless legs
+    syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single
+    DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+- genotype: A/T
+  state: neutral
+  phenotype: 'One T, one A: in between'
+  conclusion: >-
+    At this spot here you carry one copy of the T version and one of the A version. In a study of about 481,000 people (10,257
+    with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A
+    version: about 21 % per copy. One of each sits in between. The T version is the less common one (on about 6 % of chromosomes
+    in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
+    can bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome
+    symptoms are for a doctor to assess.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher restless-legs odds'
+  conclusion: >-
+    At this spot here you carry two copies of the T version. In a study of about 481,000 people (10,257 with restless legs
+    syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A version: about 21 %
+    per copy. The T version is the less common one (on about 6 % of chromosomes in the study's participants). Restless legs
+    syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single
+    DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+studies:
+- note: pmid-33239738
+  quote: q33
+  role: anchor
+  trait: restless_legs
+  population: Didriksen 2020 meta-analysis (10,257 cases, 470,725 controls), a variant reported before
+  ancestry:
+  - EUR
+  p_value: 2.8 × 10−08
+  p_value_num: 2.8e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.21
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 1.21 (1.14–1.27)
+  sample_size: 480982
+  sample_unit: individuals
+  n_cases: 10257
+  curator: claude-opus-5-5
+- note: pmid-33239738
+  quote: q33
+  role: replication
+  trait: restless_legs
+  population: the earlier literature (15,126 cases, 95,725 controls; PMID 29029846)
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: 2.96 × 10−09
+  p_value_num: 2.96e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.21
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, literature columns; OR 1.21 (1.15–1.27)
+  curator: claude-opus-5-5

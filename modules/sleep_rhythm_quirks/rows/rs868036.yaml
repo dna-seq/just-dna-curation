@@ -1,0 +1,94 @@
+rsid: rs868036
+gene: MAP2K5
+group: source_lead
+trait: restless_legs
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a known restless-legs variant of Didriksen 2020's Table 1 (pmid-33239738#q32; discovery OR
+  0.83 (0.79–0.86) for T, P 4.67 × 10−28), added by the module's build (REQUIREMENTS, seed list). For it, it was reported
+  before (PMID 29029846, pmid-33239738#q7); the literature gives OR 0.80 (0.77–0.83), P 1.09 × 10−48, and this study OR
+  0.83 (0.79–0.86), P 4.67 × 10−28 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
+  the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
+  not independent and this is no replication. Tier B, no weight (scale none).
+tier:
+  value: B
+  cites:
+  - pmid-33239738#q32
+effect:
+  effect_allele: T
+  effect_size: 0.83
+  effect_measure: OR
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33239738#q32
+  - pmid-33239738#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: higher restless-legs odds'
+  conclusion: >-
+    At this spot near the MAP2K5 gene you carry two copies of the A version. In a study of about 481,000 people (10,257
+    with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the T
+    version: about 20 % per copy. The T version is the less common one (on about 32 % of chromosomes in the study's participants).
+    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse,
+    and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
+    to assess.
+- genotype: A/T
+  state: neutral
+  phenotype: 'One A, one T: in between'
+  conclusion: >-
+    At this spot near the MAP2K5 gene you carry one copy of the A version and one of the T version. In a study of about
+    481,000 people (10,257 with restless legs syndrome), each copy of the A version went with higher odds of restless legs
+    syndrome than the T version: about 20 % per copy. One of each sits in between. The T version is the less common one
+    (on about 32 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron,
+    pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will
+    get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: lower restless-legs odds'
+  conclusion: >-
+    At this spot near the MAP2K5 gene you carry two copies of the T version. In a study of about 481,000 people (10,257
+    with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the T
+    version: about 20 % per copy. The T version is the less common one (on about 32 % of chromosomes in the study's participants).
+    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse,
+    and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
+    to assess.
+studies:
+- note: pmid-33239738
+  quote: q32
+  role: anchor
+  trait: restless_legs
+  population: Didriksen 2020 meta-analysis (10,257 cases, 470,725 controls), a variant reported before
+  ancestry:
+  - EUR
+  p_value: 4.67 × 10−28
+  p_value_num: 4.67e-28
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.83
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 0.83 (0.79–0.86)
+  sample_size: 480982
+  sample_unit: individuals
+  n_cases: 10257
+  curator: claude-opus-5-5
+- note: pmid-33239738
+  quote: q32
+  role: replication
+  trait: restless_legs
+  population: the earlier literature (15,126 cases, 95,725 controls; PMID 29029846)
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: 1.09 × 10−48
+  p_value_num: 1.09e-48
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.8
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, literature columns; OR 0.80 (0.77–0.83)
+  curator: claude-opus-5-5

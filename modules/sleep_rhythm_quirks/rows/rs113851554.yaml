@@ -1,62 +1,107 @@
 rsid: rs113851554
 gene: MEIS1
 group: source_lead
-trait: insomnia
+trait: restless_legs
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Lane 2019 for insomnia symptoms (Supplementary Table 2,
-  pmid-30804566#q40; its smallest P 1.30x10-41 in the frequent insomnia symptoms UK Biobank GWAS), added by the module's
-  build (REQUIREMENTS, seed list). Replicated in the paper's own independent cohort: HUNT (pmid-30804566#q41: OR 1.13, P
-  0.000182, same direction, P < 0.05); Partners Biobank (pmid-30804566#q42: OR 1.28, P 0.0002891, same direction, P < 0.05).
-  Tier A, no weight (scale none). The GRCh38 record lists more alleles (G/A/T); the row reads the two the study tested.
+  Not in any earlier version: a known restless-legs variant of Didriksen 2020's Table 1 (pmid-33239738#q16; discovery OR
+  1.89 (1.83–1.94) for T, P 4.5 × 10−100), added by the module's build (REQUIREMENTS, seed list). For it, it was reported
+  before (PMID 29029846, pmid-33239738#q7); the literature gives OR 2.16 (2.11–2.21), P 1.1 × 10−180, and this study OR
+  1.89 (1.83–1.94), P 4.5 × 10−100 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
+  the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
+  not independent and this is no replication. Tier B, no weight (scale none). The GRCh38 record lists more alleles (G/A/T);
+  the row reads the two the study tested. It is also a lead for insomnia (Lane 2019, P 1.30x10-41; pmid-30804566#q40), replicated
+  there in its own cohorts; those studies are kept and flagged, and the row follows restless legs syndrome, the smaller
+  P.
 tier:
-  value: A
+  value: B
   cites:
-  - pmid-30804566#q40
-  - pmid-30804566#q41
-  - pmid-30804566#q42
+  - pmid-33239738#q16
 effect:
   effect_allele: T
-  effect_size: 1.2
+  effect_size: 1.89
   effect_measure: OR
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
-  - pmid-30804566#q40
+  - pmid-33239738#q16
+  - pmid-33239738#q5
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: lower insomnia odds'
+  phenotype: 'Two G: lower restless-legs odds'
   conclusion: >-
-    At this spot near the MEIS1 gene you carry two copies of the G version. In a study of about 238,000 people, each copy
-    of the T version went with slightly higher odds of frequent insomnia symptoms (about 20 % per copy) than the G version.
-    The T version is the less common one (on about 6 % of chromosomes in the UK Biobank participants). Sleep is shaped far
-    more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot near the MEIS1 gene you carry two copies of the G version. In a study of about 481,000 people (10,257 with
+    restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version:
+    about 89 % per copy. The T version is the less common one (on about 7 % of chromosomes in the study's participants).
+    The same spot is also linked to insomnia symptoms. Restless legs syndrome is a medical condition; low iron, pregnancy
+    and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
+    Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/T
   state: neutral
   phenotype: 'One T, one G: in between'
   conclusion: >-
-    At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of about 238,000
-    people, each copy of the T version went with slightly higher odds of frequent insomnia symptoms (about 20 % per copy)
-    than the G version. One of each sits in between. The T version is the less common one (on about 6 % of chromosomes in
-    the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
-    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping
-    is for a doctor to assess.
+    At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of about 481,000
+    people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome
+    than the G version: about 89 % per copy. One of each sits in between. The T version is the less common one (on about
+    7 % of chromosomes in the study's participants). The same spot is also linked to insomnia symptoms. Restless legs syndrome
+    is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot
+    says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: higher insomnia odds'
+  phenotype: 'Two T: higher restless-legs odds'
   conclusion: >-
-    At this spot near the MEIS1 gene you carry two copies of the T version. In a study of about 238,000 people, each copy
-    of the T version went with slightly higher odds of frequent insomnia symptoms (about 20 % per copy) than the G version.
-    The T version is the less common one (on about 6 % of chromosomes in the UK Biobank participants). Sleep is shaped far
-    more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot near the MEIS1 gene you carry two copies of the T version. In a study of about 481,000 people (10,257 with
+    restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version:
+    about 89 % per copy. The T version is the less common one (on about 7 % of chromosomes in the study's participants).
+    The same spot is also linked to insomnia symptoms. Restless legs syndrome is a medical condition; low iron, pregnancy
+    and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
+    Not a diagnosis: troublesome symptoms are for a doctor to assess.
+flags:
+- token: locus_overlap:insomnia
+  cites:
+  - pmid-30804566#q40
 studies:
+- note: pmid-33239738
+  quote: q16
+  role: anchor
+  trait: restless_legs
+  population: Didriksen 2020 meta-analysis (10,257 cases, 470,725 controls), a variant reported before
+  ancestry:
+  - EUR
+  p_value: 4.5 × 10−100
+  p_value_num: 4.5e-100
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.89
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 1.89 (1.83–1.94)
+  sample_size: 480982
+  sample_unit: individuals
+  n_cases: 10257
+  curator: claude-opus-5-5
+- note: pmid-33239738
+  quote: q16
+  role: replication
+  trait: restless_legs
+  population: the earlier literature (15,126 cases, 95,725 controls; PMID 29029846)
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: 1.1 × 10−180
+  p_value_num: 1.1e-180
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 2.16
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, literature columns; OR 2.16 (2.11–2.21)
+  curator: claude-opus-5-5
 - note: pmid-30804566
   quote: q40
-  role: anchor
+  role: other
   trait: insomnia
   population: Lane 2019, frequent insomnia symptoms, UK Biobank GWAS (129,270 cases, 108,357 controls), UK Biobank participants
     of European ancestry
@@ -77,12 +122,11 @@ studies:
   curator: claude-opus-5-5
 - note: pmid-30804566
   quote: q41
-  role: replication
+  role: other
   trait: insomnia
   population: HUNT study, Norway, self-reported insomnia symptoms (14,923 cases, 47,610 controls)
   ancestry:
   - EUR
-  independent_of_anchor: true
   p_value: '0.000182'
   p_value_num: 0.000182
   stat_significance: not_significant
@@ -97,12 +141,11 @@ studies:
   curator: claude-opus-5-5
 - note: pmid-30804566
   quote: q42
-  role: replication
+  role: other
   trait: insomnia
   population: Partners Biobank, physician-diagnosed insomnia (2,217 cases, 14,240 controls)
   ancestry:
   - EUR
-  independent_of_anchor: true
   p_value: '0.0002891'
   p_value_num: 0.0002891
   stat_significance: not_significant

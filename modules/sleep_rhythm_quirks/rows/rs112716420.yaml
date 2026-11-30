@@ -1,0 +1,92 @@
+rsid: rs112716420
+gene: MICALL2/UNCX
+group: source_lead
+trait: restless_legs
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a new restless-legs variant of Didriksen 2020's Table 1 (pmid-33239738#q15; discovery OR 1.24
+  (1.18–1.30) for G, P 4.9 × 10−14), added by the module's build (REQUIREMENTS, seed list). For it, its follow-up in two
+  independent cohorts gives OR 1.27 (1.17–1.37), P 5.6 × 10−06c (pmid-33239738#q6): same direction, P < 0.05. Tier A, no
+  weight (scale none). The GRCh38 record lists more alleles (C/G/T); the row reads the two the study tested.
+tier:
+  value: A
+  cites:
+  - pmid-33239738#q15
+effect:
+  effect_allele: G
+  effect_size: 1.24
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33239738#q15
+  - pmid-33239738#q5
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower restless-legs odds'
+  conclusion: >-
+    At this spot in the region the study labels MICALL2/UNCX you carry two copies of the C version. In a study of about
+    481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher odds of restless legs
+    syndrome than the C version: about 24 % per copy. The G version is the less common one (on about 8 % of chromosomes
+    in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
+    can bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome
+    symptoms are for a doctor to assess.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One G, one C: in between'
+  conclusion: >-
+    At this spot in the region the study labels MICALL2/UNCX you carry one copy of the G version and one of the C version.
+    In a study of about 481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher
+    odds of restless legs syndrome than the C version: about 24 % per copy. One of each sits in between. The G version is
+    the less common one (on about 8 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
+    low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have
+    it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher restless-legs odds'
+  conclusion: >-
+    At this spot in the region the study labels MICALL2/UNCX you carry two copies of the G version. In a study of about
+    481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher odds of restless legs
+    syndrome than the C version: about 24 % per copy. The G version is the less common one (on about 8 % of chromosomes
+    in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
+    can bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome
+    symptoms are for a doctor to assess.
+studies:
+- note: pmid-33239738
+  quote: q15
+  role: anchor
+  trait: restless_legs
+  population: Didriksen 2020 discovery meta-analysis (Iceland, Denmark, UK, Netherlands, USA; 10,257 cases, 470,725 controls)
+  ancestry:
+  - EUR
+  p_value: 4.9 × 10−14
+  p_value_num: 4.9e-14
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.24
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 1.24 (1.18–1.30)
+  sample_size: 480982
+  sample_unit: individuals
+  n_cases: 10257
+  curator: claude-opus-5-5
+- note: pmid-33239738
+  quote: q15
+  role: replication
+  trait: restless_legs
+  population: 'follow-up: EU-RLS-GENE and RBC-Omics cohorts (6,651 cases, 18,326 controls)'
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: 5.6 × 10−06c
+  p_value_num: 5.6e-06
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 1.27
+  effect_measure: OR
+  study_design: case_control
+  statistical_test: Table 1, follow-up columns; OR 1.27 (1.17–1.37)
+  curator: claude-opus-5-5

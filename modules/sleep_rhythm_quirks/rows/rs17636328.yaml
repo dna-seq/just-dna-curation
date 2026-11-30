@@ -1,0 +1,97 @@
+rsid: rs17636328
+gene: LINC02520
+group: source_lead
+trait: restless_legs
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a known restless-legs variant of Didriksen 2020's Table 1 (pmid-33239738#q20; discovery OR
+  0.90 (0.86–0.94) for G, P 7.63 × 10−08), added by the module's build (REQUIREMENTS, seed list). For it, it was reported
+  before (PMID 29029846, pmid-33239738#q7); the literature gives OR 0.89 (0.86–0.92), P 6.43 × 10−11, and this study OR
+  0.90 (0.86–0.94), P 7.63 × 10−08 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
+  the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
+  not independent and this is no replication. Tier C, no weight (scale none). This study alone does not reach genome-wide
+  significance for it (REQUIREMENTS: tier C, not genome-wide significant in the source; the earlier study's result is kept).
+  The table names no gene; the gene label is Ensembl VEP 116's (intron_variant), a label for the spot only.
+tier:
+  value: C
+  cites:
+  - pmid-33239738#q20
+effect:
+  effect_allele: G
+  effect_size: 0.9
+  effect_measure: OR
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33239738#q20
+  - pmid-33239738#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: higher restless-legs odds'
+  conclusion: >-
+    At this spot here you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
+    syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G version: about 11 %
+    per copy. In this study the link was only nominal; an earlier study found it more clearly. The G version is the less
+    common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
+    low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have
+    it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot here you carry one copy of the A version and one of the G version. In a study of about 481,000 people (10,257
+    with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G
+    version: about 11 % per copy. In this study the link was only nominal; an earlier study found it more clearly. One of
+    each sits in between. The G version is the less common one (on about 20 % of chromosomes in the study's participants).
+    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse,
+    and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
+    to assess.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower restless-legs odds'
+  conclusion: >-
+    At this spot here you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
+    syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G version: about 11 %
+    per copy. In this study the link was only nominal; an earlier study found it more clearly. The G version is the less
+    common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
+    low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have
+    it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+studies:
+- note: pmid-33239738
+  quote: q20
+  role: anchor
+  trait: restless_legs
+  population: Didriksen 2020 meta-analysis (10,257 cases, 470,725 controls), a variant reported before
+  ancestry:
+  - EUR
+  p_value: 7.63 × 10−08
+  p_value_num: 7.63e-08
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 0.9
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 0.90 (0.86–0.94)
+  sample_size: 480982
+  sample_unit: individuals
+  n_cases: 10257
+  curator: claude-opus-5-5
+- note: pmid-33239738
+  quote: q20
+  role: replication
+  trait: restless_legs
+  population: the earlier literature (15,126 cases, 95,725 controls; PMID 29029846)
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: 6.43 × 10−11
+  p_value_num: 6.43e-11
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.89
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, literature columns; OR 0.89 (0.86–0.92)
+  curator: claude-opus-5-5

@@ -4,8 +4,9 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Beat synchronization, Niarchou 2022 (PMID 35710621).
-2. Then restless legs, reaction time variability, the
+1. Beat synchronization, Niarchou 2022 (PMID 35710621): Supplementary Table 2 cached, but it does not say which allele
+   its OR is for (A1?) and the paper's text was unreachable (2026-11-30); retry the fetch before writing rows.
+2. Then reaction time variability, the
    Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
@@ -36,3 +37,8 @@ The curator's order of work for this module, and why that order.
   rs13107325 leads walking pace and left-handedness: the handedness results joined its walking-pace row
   (`locus_overlap:handedness`). Codex reviewed 7: numbers right; fixed: the effective sample size is not a headcount,
   the OR said as 23andMe's, the comparison named, the closing sentence no longer ranks causes.
+- Restless legs (2026-11-30): 25 rows, Didriksen 2020 Table 1 (main text): 5 new variants (3 at A on the paper's
+  independent follow-up, 2 at B, said as unconfirmed first findings), 20 known (B where this study is genome-wide
+  significant, else C; the earlier literature shares the INTERVAL cohort, so it is no replication). Genes from VEP 116
+  where the table gives none. rs113851554 (MEIS1) now leads on restless legs (smaller P) with the insomnia studies kept
+  (`locus_overlap:insomnia`). Codex reviewed 9: numbers right; the fixes above came from it.
