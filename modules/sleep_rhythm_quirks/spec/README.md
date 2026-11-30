@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.1
+# Sleep, rhythm and quirks, version 1.0.2
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -9,7 +9,8 @@ health complaints; a doctor assesses them, not a DNA file. Not a diagnosis.
 Curated in just-dna-curation from `modules/sleep_rhythm_quirks/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. A new
 module: no earlier version, no seed. 1.0.0 was built and reviewed on two genomes, never published; 1.0.1
-carries the review's text fixes (gene labels, strand and chrX wording, tier priorities).
+carried the review's text fixes (gene labels, strand and chrX wording, tier priorities); 1.0.2 names the trait in
+every heterozygote headline and gives each line its trait as `category`, by which a report can group the rows.
 
 ## What it holds
 

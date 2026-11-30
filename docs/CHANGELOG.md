@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- sleep_rhythm_quirks 1.0.2: heterozygote headlines name the trait, every line's `category` is its trait (f13291b);
+  strict, digest sha256:fe94ef4e.... Not published (the module seat).
 - coronary rows (the curator): every curated row's genotype texts open with a tier label, as the seed's 2026 rows
   do (the seed's wording for A and B; new ones for S, C and D), so all rows read alike in the report.
 - sleep_rhythm_quirks rows (the curator), for just-dna-lite's report: heterozygote headlines name their trait, and
