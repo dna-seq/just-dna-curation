@@ -55,3 +55,10 @@ rs7830939: multi-allelic (four alleles); the seed wrote A/C, Luciano 2018 tests 
 
 > [q14] grch37.rest rs7830939 mappings: GRCh37 8:9380132 A/C/G/T | minor_allele: A | MAF: 0.434105
 
+
+rs1282545: multi-allelic; the seed wrote A/T, Nagel's item-level GWAS tests C/T.
+
+> [q15] rest rs1282545 mappings: GRCh38 3:107480862 T/A/C/G | minor_allele: T | MAF: 0.40679
+
+> [q16] grch37.rest rs1282545 mappings: GRCh37 3:107199709 T/A/C/G | minor_allele: T | MAF: 0.406749
+
