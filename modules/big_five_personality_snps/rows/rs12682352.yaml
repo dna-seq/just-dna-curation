@@ -1,0 +1,91 @@
+rsid: rs12682352
+gene: MFHAS1
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.05752 for C written as a
+  beta; it is Luciano 2018's UK Biobank beta for neuroticism (pmid-29255261#q173, UK Biobank beta -0.05752 for C). The seed
+  allele and sign match it. The row rests on Luciano 2018 (pmid-29255261#q173): genome-wide significant for neuroticism
+  there, Z 11.227 for T, P 3.006e-29. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Smith 2016's own table gives it for neuroticism (pmid-27067015#q1: T,
+  beta 0.115, P 1.5 × 10−15), the seed's record of that paper, now read. A corrigendum (PMID 27620839) revises this P to
+  9.0 × 10−15 by the second-model review's reading, still genome-wide significant; its text could not be fetched here, so
+  the row quotes the original table.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29255261#q173
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower neuroticism'
+  conclusion: >-
+    At this spot near the MFHAS1 gene you carry two copies of the C version. In an earlier study of about 453,000 people,
+    the C version went with lower neuroticism scores than the T version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the MFHAS1 gene you carry one copy of the T version and one of the C version. In an earlier study
+    of about 453,000 people, each T copy went with higher neuroticism scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher neuroticism'
+  conclusion: >-
+    At this spot near the MFHAS1 gene you carry two copies of the T version. In an earlier study of about 453,000 people,
+    the T version went with higher neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29255261
+  quote: q173
+  role: anchor
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '3.006e-29'
+  p_value_num: 3.006e-29
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 11.227
+    for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.05752 for C, P 1.11429453359173e-24'
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-27067015
+  quote: q1
+  role: other
+  trait: neuroticism
+  population: Smith 2016 neuroticism GWAS meta-analysis of UK Biobank, GS:SFHS and QIMR (combined N 106,716), people of
+    European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.5 × 10−15
+  p_value_num: 1.5e-15
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.115
+  effect_measure: beta
+  effect_unit: neuroticism score (EPQ-R-S, as each cohort scored it) per copy of T, from additive linear regression, meta-analysed
+    (pmid-27067015#q4)
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis of UK Biobank, GS:SFHS and QIMR, Table 2A; beta 0.115 (SE 0.014) for A1 T, directions
+    +++
+  sample_size: 106716
+  sample_unit: individuals
+  curator: claude-opus-5-5

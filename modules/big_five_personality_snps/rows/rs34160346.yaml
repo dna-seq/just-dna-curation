@@ -23,7 +23,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: lower moodiness'
+  phenotype: 'Two C: possibly lower moodiness'
   conclusion: >-
     At this spot near the DCC gene you carry two copies of the C version. In an earlier study of about 370,000 people, the
     C version went with lower mood-swing scores than the G version, on average. The study reports the direction and how
@@ -46,7 +46,7 @@ genotypes:
     assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: higher moodiness'
+  phenotype: 'Two G: possibly higher moodiness'
   conclusion: >-
     At this spot near the DCC gene you carry two copies of the G version. In an earlier study of about 370,000 people, the
     G version went with higher mood-swing scores than the C version, on average. The study reports the direction and how

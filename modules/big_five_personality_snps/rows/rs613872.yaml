@@ -25,7 +25,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: lower moodiness'
+  phenotype: 'Two G: possibly lower moodiness'
   conclusion: >-
     At this spot near the TCF4 gene you carry two copies of the G version. In an earlier study of about 373,000 people,
     the G version went with lower mood-swing scores than the T version, on average. The study reports the direction and
@@ -48,7 +48,7 @@ genotypes:
     assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: higher moodiness'
+  phenotype: 'Two T: possibly higher moodiness'
   conclusion: >-
     At this spot near the TCF4 gene you carry two copies of the T version. In an earlier study of about 373,000 people,
     the T version went with higher mood-swing scores than the G version, on average. The study reports the direction and

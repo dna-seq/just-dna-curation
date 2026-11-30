@@ -23,7 +23,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: lower worry'
+  phenotype: 'Two C: possibly lower worry'
   conclusion: >-
     At this spot near the HLA-DQB2 gene you carry two copies of the C version. In an earlier study of about 372,000 people,
     the C version went with lower worry scores than the G version, on average. The study reports the direction and how strong
@@ -46,7 +46,7 @@ genotypes:
     assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: higher worry'
+  phenotype: 'Two G: possibly higher worry'
   conclusion: >-
     At this spot near the HLA-DQB2 gene you carry two copies of the G version. In an earlier study of about 372,000 people,
     the G version went with higher worry scores than the C version, on average. The study reports the direction and how

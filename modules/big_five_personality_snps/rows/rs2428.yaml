@@ -25,7 +25,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: higher neuroticism'
+  phenotype: 'Two C: possibly higher neuroticism'
   conclusion: >-
     At this spot near the MFHAS1 gene you carry two copies of the C version. In an earlier study of about 444,000 people,
     the C version went with higher neuroticism scores than the T version, on average. The study reports the direction and
@@ -48,7 +48,7 @@ genotypes:
     assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: lower neuroticism'
+  phenotype: 'Two T: possibly lower neuroticism'
   conclusion: >-
     At this spot near the MFHAS1 gene you carry two copies of the T version. In an earlier study of about 444,000 people,
     the T version went with lower neuroticism scores than the C version, on average. The study reports the direction and

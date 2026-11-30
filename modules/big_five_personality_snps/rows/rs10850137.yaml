@@ -25,7 +25,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: lower neuroticism'
+  phenotype: 'Two C: possibly lower neuroticism'
   conclusion: >-
     At this spot near the MYO1H gene you carry two copies of the C version. In an earlier study of about 429,000 people,
     the C version went with lower neuroticism scores than the G version, on average. The study reports the direction and
@@ -48,7 +48,7 @@ genotypes:
     assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: higher neuroticism'
+  phenotype: 'Two G: possibly higher neuroticism'
   conclusion: >-
     At this spot near the MYO1H gene you carry two copies of the G version. In an earlier study of about 429,000 people,
     the G version went with higher neuroticism scores than the C version, on average. The study reports the direction and

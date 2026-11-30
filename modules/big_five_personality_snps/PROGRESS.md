@@ -53,9 +53,10 @@ The curator's order of work for this module, and why that order.
    Fixed across the generator's rows: the anchor's Table S33 lists 10 of them as independent significant neuroticism
    SNPs (mapped to genes, no effect, no lead), now said in the text and cited; unchecked records keep the seed's
    phenotype label, accession and allele; Luciano's UK Biobank discovery beta named where it is the seed's value.
-   39 left: 33 with no genome-wide significant result in a cached table (rs114658852 among them); rs4484649, rs7218235 (lead sets, tables
-   unreachable); rs7829975 (Ward 2017 Table 2), rs2164273 and rs1426371 (Lo 2017 Table 1, extraversion: a trait
-   question for REQUIREMENTS), rs12682352 (Smith 2016 and its corrigendum) wait for those papers' tables.
+   37 left: 33 with no genome-wide significant result in a cached table (rs114658852 among them); rs4484649, rs7218235 (lead sets, tables
+   unreachable); rs2164273 and rs1426371 (Lo 2017 Table 1, extraversion: a trait question for REQUIREMENTS) wait
+   for that table. rs7829975 and rs12682352 now in, citing Ward 2017 and Smith 2016's own tables (Codex reviewed
+   both). On that review, every strand-unconfirmed row's homozygote headline now says "possibly" (71 rows, all tiers).
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare
