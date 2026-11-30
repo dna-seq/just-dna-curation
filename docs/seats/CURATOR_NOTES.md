@@ -83,4 +83,5 @@ Working state of the curator seat.
   PROGRESS. A generator change goes to every generator that shares the template, and all four are rerun.
 - Next: the 33 legacy variants without a table (their own GWAS: Nagel item files not cached, Kichaev, Hill), the
   2 extraversion rows (Lo 2017 Table 1; REQUIREMENTS' tier C names only neuroticism and affective traits), then the last lead-set ones (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
-  NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then sleep_rhythm_quirks.
+  NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then sleep_rhythm_quirks.- Kit reports (2026-11-30): punch-in's "no account in pool" refusal naming no way out filed as kit #750. A second item
+  (an onboarding bootstrap's marketplace mismatch) was not filed: its details were lost to a context summary.
