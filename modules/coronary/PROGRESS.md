@@ -13,8 +13,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - rs11591147 (PCSK9 R46L): "two to three fold reduced risk", uncited and overstated;
-  - legacy risk rows beside their Tier A lead read as conflicting (CXCL12 rs1746048 vs rs527052; MIA3, CNNM2, SMAD3,
-    GUCY1A1, LDLR; 9p21 rs4977574 with rs1333049 counts one signal twice): mark `locus_overlap:` and say so;
+  - legacy risk rows beside their Tier A lead: the clear proxies are dropped (below). Left to read, with
+    `locus_overlap:` where they stay: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
+    rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
+    rs55997232); no pair returned for the other legacy rows near a lead;
   - rs688034 C/T names "the risk allele" and OR 1.11 (0.98-1.25) without saying it is not significant;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
@@ -29,6 +31,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- Ten legacy rows dropped as LD proxies (EUR r2 0.88 to 1.00) of an anchor lead the module scores (2026-11-30):
+  rs12413409 (CNNM2), rs1333049 and rs4977574 (9p21, both of rs2891168), rs17465637 (MIA3), rs17514846 (FURIN),
+  rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), rs599839 (SORT1), rs6725887 (WDR12); LD lines in db-ensembl-116.
 - rs7692387 (GUCY1A1, legacy): dropped as an LD proxy of the anchor lead rs3796587 (r2 1.00 EUR, 0.99 EAS); its
   aspirin advice goes with it (2026-11-30).
 - rs5742904 again (2026-11-30): the scout's five later studies read. Shen 2010 (Amish, independent) replicates the

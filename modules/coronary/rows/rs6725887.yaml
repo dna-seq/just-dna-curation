@@ -1,0 +1,14 @@
+rsid: rs6725887
+gene: WDR12
+group: legacy
+verdict: dropped
+verdict_reason: >-
+  An LD proxy of the anchor's lead at this locus, rs148812085 (Aragam 2022), which the module scores: r2 1.00 in
+  1000 Genomes Europeans, 1.00 in East Asians (db-ensembl-116#q171, q172). Keeping both counts one signal twice
+  (REQUIREMENTS: a row is dropped when it is an LD proxy of a kept lead in the same signal); a reader carrying
+  this variant is reported through rs148812085.
+tier:
+  value: A
+  cites: [db-ensembl-116#q171, db-ensembl-116#q172]
+flags: []
+studies: []

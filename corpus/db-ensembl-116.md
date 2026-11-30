@@ -391,3 +391,53 @@ from the Ensembl REST LD endpoint over 1000 Genomes phase 3; the two variants ar
 > [q151] rest ld/human/pairwise/rs7692387/rs3796587 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
 
 > [q152] rest ld/human/pairwise/rs7692387/rs3796587 (1000GENOMES:phase_3:EAS): r2 0.988205, d_prime 1.000000
+
+## Reading 2026-11-30, record, coronary
+
+Linkage between ten legacy coronary variants and the anchor's lead at the same locus (Aragam 2022), from the Ensembl
+REST LD endpoint over 1000 Genomes phase 3, Europeans and East Asians. An empty answer (the endpoint returns no pair) is
+written as such.
+
+> [q153] rest ld/human/pairwise/rs12413409/rs77787671 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q154] rest ld/human/pairwise/rs12413409/rs77787671 (1000GENOMES:phase_3:EAS): r2 0.980614, d_prime 0.990260
+
+> [q155] rest ld/human/pairwise/rs1333049/rs2891168 (1000GENOMES:phase_3:EUR): r2 0.876929, d_prime 0.974484
+
+> [q156] rest ld/human/pairwise/rs1333049/rs2891168 (1000GENOMES:phase_3:EAS): r2 0.859402, d_prime 0.938193
+
+> [q157] rest ld/human/pairwise/rs17465637/rs17163363 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q158] rest ld/human/pairwise/rs17465637/rs17163363 (1000GENOMES:phase_3:EAS): r2 0.898016, d_prime 0.995573
+
+> [q159] rest ld/human/pairwise/rs17514846/rs7183988 (1000GENOMES:phase_3:EUR): r2 0.886957, d_prime 0.966547
+
+> [q160] rest ld/human/pairwise/rs17514846/rs7183988 (1000GENOMES:phase_3:EAS): r2 0.771438, d_prime 0.983984
+
+> [q161] rest ld/human/pairwise/rs2943634/rs952227 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q162] rest ld/human/pairwise/rs2943634/rs952227 (1000GENOMES:phase_3:EAS): r2 0.974894, d_prime 1.000000
+
+> [q163] rest ld/human/pairwise/rs3184504/rs10774625 (1000GENOMES:phase_3:EUR): r2 0.949450, d_prime 0.999999
+
+> [q164] rest ld/human/pairwise/rs3184504/rs10774625 (1000GENOMES:phase_3:EAS): r2 1.000000, d_prime 1.000000
+
+> [q165] rest ld/human/pairwise/rs4977574/rs2891168 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q166] rest ld/human/pairwise/rs4977574/rs2891168 (1000GENOMES:phase_3:EAS): r2 1.000000, d_prime 1.000000
+
+> [q167] rest ld/human/pairwise/rs55730499/rs10455872 (1000GENOMES:phase_3:EUR): r2 0.971595, d_prime 1.000000
+
+> [q168] rest ld/human/pairwise/rs55730499/rs10455872 (1000GENOMES:phase_3:EAS): no pair returned
+
+> [q169] rest ld/human/pairwise/rs599839/rs12740374 (1000GENOMES:phase_3:EUR): r2 0.937272, d_prime 0.993940
+
+> [q170] rest ld/human/pairwise/rs599839/rs12740374 (1000GENOMES:phase_3:EAS): r2 0.603957, d_prime 0.974494
+
+> [q171] rest ld/human/pairwise/rs6725887/rs148812085 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q172] rest ld/human/pairwise/rs6725887/rs148812085 (1000GENOMES:phase_3:EAS): r2 1.000000, d_prime 1.000000
+
+rs2943634 has no gene in the seed; the nearest protein-coding gene in Ensembl 116 labels its dropped row.
+
+> [q173] rest overlap/region (feature=gene, biotype=protein_coding) around rs2943634: nearest protein-coding gene, 473477 bp: NYAP2
