@@ -105,3 +105,11 @@ Working state of the curator seat.
 - Lesson (coronary, 2026-11-30, fourth review): before calling a paper unreachable or a tier unsupported, grep
   the cache and the corpus for it (`ls $CURATION_CACHE | grep PMID`, `corpus/pmid-PMID.md`). CARDIoGRAM 2011's main
   text was cached and noted since 11-29; I re-tiered MIA3 to B for want of it. Only its supplement is missing.
+- coronary, 2026-12-01: all eight legacy rows beside a lead and the weaker overlaps (CXCL12 x2, PCSK9, SMAD3 to D,
+  LDLR) read; seven Codex reviews fixed. Two questions open in human decisions with defaults applied: 644898600
+  (older consortium papers count as the second study) and 644906545 (a lead below r2 0.8 standing in for the anchor).
+- Lessons (coronary, 2026-12-01): Nikpay 2015's supplement is cached (pmid-26343387.supp-...) and holds most legacy
+  variants' own results (Suppl. Table 2): look there before resting tier on a proxy. When quoting a sheet row by
+  index, print the line itself before writing it (one quote landed on the header). Ensembl's "no pair returned" is
+  unknown linkage, not none. A seed genotype pair can be on the wrong strand (rs501120 A/T for a C/T SNP): compare
+  seed alleles with Ensembl's before reading the evidence.
