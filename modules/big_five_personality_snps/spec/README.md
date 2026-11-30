@@ -1,125 +1,80 @@
-# Big Five Personality SNPs
+# Big Five Personality SNPs, version 3.0.0
 
-Genome-wide-significant common variants associated with the Big Five personality dimensions
-(neuroticism, extraversion, openness, agreeableness, conscientiousness) and related affective
-traits (wellbeing, worry, loneliness, mood instability), filtered to protein-coding gene loci
-with measurable effect sizes. Curated from the GWAS Catalog (GRCh38), coordinates resolved
-via Ensembl with GA4GH VRS allele identifiers.
+Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
+conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
+linked to slightly higher or lower scores on a trait, compared with the other version, and how strong the evidence
+is. **Every effect is tiny**: common variants together explain 4.8-9.3 % of the variance in a trait (Schwaba 2026),
+and no single variant says anything useful about one person. Upbringing, life experience and chance matter far
+more. Not a diagnosis, not a psychological assessment.
 
-**Not a curated clinical product.** These are statistical associations for extremely polygenic
-traits; no single variant here determines the phenotype. Read every row as a small, probabilistic,
-population-average shift — never as a deterministic or causal assignment.
+Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
+evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What changed in 3.0.0 (a rework, not an update)
+
+2.1.2 held 330 variants from the GWAS Catalog, almost all for neuroticism and related affective traits (worry, mood
+instability, wellbeing, loneliness), 4 for extraversion and none for agreeableness, conscientiousness or openness. They
+had been cut by two filters with no evidence behind them (protein-coding loci only, a normalised |weight| >= 1.0), and
+weighted on a scale made by z-normalising betas of different units.
+
+3.0.0 is built on the lead variants of Schwaba et al. 2026, *Nature*, PMID 42686911 (46 cohorts, 611k to 1.14M
+people, Supplementary Tables 6-10), and re-reads every 2.1.2 variant against it or its own GWAS:
+
+| Tier | Holds when | Variants |
+|---|---|---:|
+| A | a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated (reported by an earlier GWAS; cohorts partly shared) | 434 |
+| B | a lead variant of Schwaba 2026 its table marks Novel | 815 |
+| C | genome-wide significant in its own earlier GWAS (neuroticism or a related affective trait), not a lead in the anchor | 296 |
+| none | a 2.1.2 variant whose source table could not be reached (supplement unavailable, or abstract only); kept as 2.1.2 wrote it | 24 |
+
+Lead variants by trait (a variant leading two traits counts in both): neuroticism 704, extraversion 258,
+conscientiousness 131, openness 126, agreeableness 39. The tier C rows are the earlier module's neuroticism, worry,
+mood instability, wellbeing and loneliness variants, each now citing its own study's table (Nagel 2018, two papers;
+Luciano 2018; Baselmans 2019; others), and naming the anchor lead whose signal it sits in where the anchor lists it
+(`in_lead_set:`). The earlier module's alleles were wrong for several variants and its orientation for others; each
+fix is in the row. Every batch of rows went through a second model's review on a sample.
+
+## No weights
+
+The module carries **no per-variant weights** (its vocabulary's one scale is `none`): each row shows the direction
+of the trait association and the evidence tier. Summing tiny, correlated, partly double-counted effects into a
+number would read as a personality score it is not. An aggregate, where a reader wants one, comes from a published,
+validated polygenic score (`pgs.csv`), computed by the consumer.
+
+The 24 variants still as 2.1.2 wrote them lose 2.1.2's hand-set weights too (72 genotype lines): no line of this
+module carries a weight.
+
+## Reading the rows
+
+- Effect sizes are betas per allele on each trait's scale as the source study reports it; `effect_allele` names the
+  allele the beta is for.
+- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record can confirm carries
+  `strand_unconfirmed`; its text warns that a genotype file may name the two versions the other way round.
+- "Replicated" in the anchor means reported before, partly in the same cohorts, not independently confirmed.
+- The gene named is a label for the spot (Ensembl VEP 116), never a causal claim.
+- Ancestry: the anchor's lead variants come from its EUR-like, transancestry and (few) AFR-like analyses, the row
+  saying which; the earlier GWAS are European-ancestry. Transfer to other populations is not established.
+
+## Quotes, and what checked them
+
+Of 2,225 verbatim quotes, 2,180 are lines of a supplementary table (the anchor's 1,258; Nagel 2018's two papers
+719; Luciano 2018 172; Baselmans 2019 73), 2 are main-text sentences and 43 could not be located (`unchecked`).
+`curate check quotes` located each in the cached article or named supplement (`../quote_sources.csv`). The
+enricher's literature pass (strict, full text) reads main text only: it found the 2 main-text quotes and none of the
+supplement lines, which its `verification.json` records as 1,849 findings. That is the reach of the pass, not 1,849
+wrong quotes.
+
+The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,258 quoted table lines are publisher text in this module,
+which declares CC-BY-4.0. Whether that stands for a commercial distribution is the module owner's call.
 
 ## Files
 
-```
-module_spec.yaml   variants.csv   studies.csv   pgs.csv   resolution.csv   literature.csv   licensing.csv
-```
+| Table | What it holds |
+|---|---|
+| `variants.csv` | 1,569 variants x 3 genotypes (4,707 lines) |
+| `studies.csv` | 2,293 study rows, each with its table, verbatim quote and ancestry |
+| `pgs.csv` | 11 published PGS Catalog scores (neuroticism, wellbeing, worry, loneliness), all from European-ancestry cohorts |
+| `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
+| `licensing.csv` | the sources and the terms each was used under |
 
-| Table | Rows | What it holds |
-|---|---:|---|
-| `variants.csv` | 990 | 330 SNPs x 3 genotypes (ref/ref wild-type + het + hom) |
-| `studies.csv` | 390 | >= 1 GWAS Catalog citation per SNP, with PMID + DOI |
-| `pgs.csv` | 11 | published PGS Catalog polygenic scores for neuroticism, wellbeing, loneliness, worry |
-| `resolution.csv` | 330 | rsid -> GRCh38 coordinate facts (330 resolved, 565 GA4GH VRS allele ids) |
-| `literature.csv` | 24 | every distinct PMID, verified to exist against PubMed |
-| `licensing.csv` | 3 | GWAS Catalog, Ensembl, PubMed — licence and terms each was used under |
-
-`resolution.csv` and `literature.csv` are **enricher-shaped and committed**, so the module compiles
-without a network round-trip: the coordinates and the PMID checks travel with the module.
-
-## Filtering
-
-Two filters were applied to the original 735 SNPs:
-
-1. **Protein-coding genes only.** Non-coding RNA loci (LINC*, MIR*, RN7SL*, SNORD*, SNORA*),
-   uncharacterised loci (LOC*), pseudogenes, and RNA families (Y_RNA, Metazoa_SRP) were dropped.
-   Stale gene symbols were updated (AATK -> LMTK1, TMEM241 -> SLC35D4). Gene-locus agreement
-   was verified against HGNC. This reduced the set from 735 to 632 SNPs.
-
-2. **Effect size cutoff.** Only SNPs with |weight| >= 1.0 (the within-module normalised effect
-   magnitude) were retained, removing the weakest signals. This reduced the set from 632 to 330
-   SNPs. All seven phenotype categories remain represented.
-
-Five rsIDs valid in dbSNP but absent from the Ensembl variation cache were also removed
-(rs1558804, rs3742021, rs3824535, rs62064598, rs707928).
-
-## Phenotype coverage
-
-| Phenotype | SNPs |
-|---|---:|
-| neuroticism | 153 |
-| worry | 78 |
-| mood instability | 49 |
-| wellbeing | 33 |
-| loneliness | 12 |
-| extraversion | 4 |
-| personality trait | 1 |
-
-## Where these SNPs came from
-
-Per-SNP attribution lives in `studies.csv` (one row per SNP x publication, carrying PMID, DOI,
-population, p-value and effect size); `literature.csv` records the PubMed existence check for each
-PMID; `sources.csv` records the databases and their licence terms.
-
-## Database provenance
-
-- **Associations** — NHGRI-EBI GWAS Catalog, genome-wide significant only (p < 5e-8), accessed 2026-08-05.
-- **Coordinates** — Ensembl variation cache (GRCh38), resolved via the just-dna enricher.
-- **Literature** — every PMID verified to exist via PubMed, DOI resolved.
-- **VRS** — GA4GH VRS allele identifiers minted during enrichment (565 across 330 loci).
-
-## Polygenic scores (pgs.csv)
-
-11 published polygenic scores from the [PGS Catalog](https://www.pgscatalog.org/) are referenced,
-covering four of this module's phenotypes. The module carries the score identity and provenance;
-the consumer computes the number from their own genotypes.
-
-| Group | Scores | Example PGS ID | Variants |
-|---|---:|---|---:|
-| neuroticism | 6 | PGS002610 | 196 - 1,059,939 |
-| wellbeing | 2 | PGS001936 | 10,628 - 806,011 |
-| worry | 2 | PGS001021 | 7,714 - 9,747 |
-| loneliness | 1 | PGS001091 | 660 |
-
-All scores were developed in European-ancestry cohorts. No published PGS was found for
-extraversion, openness, agreeableness, or conscientiousness as of August 2026.
-
-## Methodology
-
-This module was created using the **just-module-creator** plugin for Claude Code, which wraps the
-just-dna toolchain (format, compiler, enricher, registry). The workflow:
-
-1. **Discovery.** Genome-wide significant associations (p < 5e-8) were queried from the NHGRI-EBI
-   GWAS Catalog for Big Five personality traits, neuroticism, extraversion, wellbeing, worry,
-   loneliness, and mood instability.
-2. **Gene filtering.** Non-coding RNA loci, pseudogenes, uncharacterised loci (LOC*), and RNA
-   families were removed, keeping only protein-coding genes with biological interpretability.
-   Stale gene symbols were updated against HGNC (AATK -> LMTK1, TMEM241 -> SLC35D4).
-3. **Effect size filtering.** Variants with the weakest standardised effect sizes were removed,
-   reducing the set from 632 to 330 SNPs.
-4. **Weight normalisation.** The GWAS effect sizes (`effect_size` column) span two measurement
-   scales: standardised betas (0.01-0.09) from large meta-analyses and raw betas (5-12) from
-   smaller studies. These cannot be compared directly. Each scale group was z-normalised
-   independently, then both were mapped to a common [-1.5, 1.5] range. Dosage follows an additive
-   model: heterozygous genotypes carry half the per-allele weight, homozygous the full amount,
-   reference genotypes are 0. The original GWAS beta is preserved in the `effect_size` column.
-5. **Resolution.** rsIDs were resolved to GRCh38 coordinates via the Ensembl variation cache
-   (just-dna-enricher), and GA4GH VRS allele identifiers were minted. Five rsIDs valid in dbSNP
-   but absent from Ensembl were excluded.
-6. **Literature verification.** All 24 PMIDs were verified to exist against PubMed.
-7. **Polygenic scores.** 11 published scores from the PGS Catalog were added for neuroticism,
-   wellbeing, worry, and loneliness. The module carries score identity and provenance; the
-   consumer computes PRS from their own genotypes using just-dna-lite / just-prs.
-8. **Compilation.** Strict-mode compilation with `just-dna-compiler`, producing content-addressed
-   parquet artifacts with a reproducible manifest.
-
-## Curation notes
-
-- **`direction`** is `unknown` for carrier genotypes by design: for most of these traits the
-  *clinical valence* of a trait-increasing allele is genuinely undefined (is higher openness
-  protective or risk?). The trait direction lives in the `conclusion` text.
-- **Ancestry.** All associations derive from European-ancestry discovery cohorts. Transferability
-  to other populations is not established for these traits.
-- **`provenance_quote`** is empty throughout `studies.csv`. Filling it requires a human curator to
-  read each paper and locate the sentence that supports the association claim.
+Built with just-dna-compiler and just-dna-enricher 0.9, strict.

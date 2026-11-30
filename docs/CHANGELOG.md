@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-11-30
 
+- Big Five 3.0.0 built from the curator's rework (1,545 rows over the frozen seed: tier A 434, B 815, C 296, 24
+  seed variants unchanged): no weights, strict compile passes (digest sha256:f0b5e244...), literature pass strict
+  with full text (the 2 main-text quotes found; the 2,180 supplement lines out of its reach, located by `curate check
+  quotes`). Not yet on the test instance (the module seat).
 - Under a vocabulary whose every scale is `compute: none`, the export writes the seed lines it keeps with an empty
   weight too: Big Five 3.0.0's 24 uncurated seed variants no longer carry 2.1.2's hand weights (the module seat).
 - A verdict `added`, for a variant the seed never held, checked against the seed (the curator, for Big Five's
