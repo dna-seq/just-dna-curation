@@ -7,7 +7,12 @@ The curator's order of work for this module, and why that order.
 1. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): only the abstract and the supplement (Table S1, about 2,000 SNPs with
    Z and P, no independence mark, Allele1 undefined) are cached; the 55 independent SNPs are in the main text. 2,825
    Chinese adults: B at most, `small_study`, EAS. If its text stays unreachable, ask Anton whether to keep the trait.
-2. Replication (A against B) from later GWAS, trait by trait: walking pace, handedness and reaction time are all B now.
+2. Replication (A against B) from later GWAS: searched 2026-11-30 (PubMed: walking pace, handedness and reaction time
+   GWAS since 2020). Walking pace: every later GWAS reuses UK Biobank (multi-trait sarcopenia analyses), not
+   independent. Reaction time variability: Wootton 2023 is the only GWAS (its medRxiv preprint is the same study).
+   Handedness: one independent GWAS, Song 2023 (Korean, 8,806 adults; `corpus/pmid-37337823.md`), only two of 48
+   leads at P < 0.05 and none genome-wide significant, so no row moves to A. Search again when a new GWAS of these
+   traits appears; nothing else is open here.
 
 ## Done
 
