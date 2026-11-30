@@ -13,7 +13,7 @@ verdict_reason: >-
   duplicating the anchor-era SMAD3 signal. Small studies agree with no effect: Framingham, P 0.78 in 137 events
   (pmid-20017983#q5), and an Iranian case-control study, no significant association (pmid-35768776#q1). The
   Cardiovascular Biomarker Genetics Collaboration's OR 1.11 does not say which allele it counts (pmid-21804106#q1)
-  and is given no weight. Null in a large replication and weak at most in a far larger meta-analysis, the variant
+  and is given no weight. Null in a large replication and short of genome-wide significance in a far larger meta-analysis, the variant
   meets tier D's "null in a large GWAS or meta-analysis". The seed's SMAD3 function sentence is dropped with the
   claimed effect. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q294).
 previous_tier: C
@@ -27,7 +27,8 @@ genotypes:
     conclusion: >-
       You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8 in 100 people of European
       ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
-      follow-up study did not confirm it, and a much larger later study found at most a very small link. This module
+      follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
+      the usual bar for a genetic finding. This module
       gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
     weight: 0
@@ -37,8 +38,8 @@ genotypes:
     conclusion: >-
       You carry one copy of the C version and one of the T version at this spot near the SMAD3 gene. An estimated 41
       in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease
-      in 2007, but a large follow-up study did not confirm it, and a much larger later study found at most a very
-      small link. This module gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history
+      in 2007, but a large follow-up study did not confirm it, and a much larger later study found only a weak
+      result that fell short of the usual bar for a genetic finding. This module gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history
       are what matter. This is not a diagnosis.
     weight: 0
   - genotype: T/T
@@ -47,7 +48,8 @@ genotypes:
     conclusion: >-
       You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50 in 100 people of European
       ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
-      follow-up study did not confirm it, and a much larger later study found at most a very small link. This module
+      follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
+      the usual bar for a genetic finding. This module
       gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
     weight: 0
@@ -97,4 +99,24 @@ studies:
     study_design: cohort
     statistical_test: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
     n_cases: 137
+    curator: claude-opus-5-5
+  - note: pmid-35768776
+    quote: q1
+    role: "null"
+    population: "Small Iranian case-control study"
+    stat_significance: not_significant
+    study_design: candidate_gene_case_control
+    statistical_test: "no significant association; figures in split table cells, not quoted"
+    curator: claude-opus-5-5
+  - note: pmid-21804106
+    quote: q1
+    role: other
+    population: "Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European"
+    ancestry: [EUR]
+    stat_significance: unknown
+    effect_size: 1.11
+    effect_measure: OR
+    ci: "1.05 to 1.17"
+    study_design: meta_analysis
+    statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
     curator: claude-opus-5-5

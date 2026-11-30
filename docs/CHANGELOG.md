@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), eighth Codex review fixed: SMAD3's texts no longer bound the effect from a bare P;
+  LDLR's tier A is stated as provisional on the inferred anchor leg; both rows list every study their verdicts use.
 - coronary row (the curator): rs4977574 (9p21) cites CARDIoGRAM 2011's direct result as its second genome-wide
   publication.
 - coronary rows (the curator), seventh Codex review fixed: rs501120 now cites its own genome-wide results (2015,

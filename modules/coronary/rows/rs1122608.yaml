@@ -12,13 +12,14 @@ verdict_reason: >-
   default (Decision 3). The anchor's own result for this variant is not in the tables read: its LDLR locus reports
   rs55791371 and its conditionally independent lead there is rs55997232 (T lower-risk, OR 0.892, P 2.3e-44,
   pmid-36474045#q39, q40), linked to this row only at r2 0.20 and D' 0.72 in 1000 Genomes Europeans
-  (db-ensembl-116#q296). So the anchor leg of tier A is inferred, not read: the anchor holds the samples in which this
-  variant was genome-wide significant three times over (asked in human decisions, 644906545; this is the default). The partial linkage agrees in direction: this row's T (0.2495)
+  (db-ensembl-116#q296). So the anchor leg of tier A is inferred, not read: the anchor reused summary statistics from those
+  consortia, but whether this variant's results entered it, and at what significance, is not shown. Tier A is
+  provisional on that inference (asked in human decisions, 644906545; this is the default). The partial linkage agrees in direction: this row's T (0.2495)
   sits with the lead's lower-risk T (0.1113) (db-ensembl-116#q298, q300); the opposite phase would cap r2 near 0.04.
   With r2 0.20 the two are mostly separate, so no `locus_overlap` flag. Smaller studies agree on G: an Italian
   angiography study found T with less coronary disease (pmid-20810930#q1); a meta-analysis of five small case-control
-  studies gives G OR 2.09, its model unnamed (pmid-27664493#q1); a Chinese study and meta-analysis found the link in
-  European-ancestry studies but not Asian ones (pmid-23380588#q1). Borysova's hand-set weights (0, -0.5, -1) are kept,
+  studies gives G OR 2.09, its model unnamed (pmid-27664493#q1). A Chinese study and meta-analysis found an
+  association in European-ancestry studies but not Asian ones, naming no allele (pmid-23380588#q1). Borysova's hand-set weights (0, -0.5, -1) are kept,
   as the requirements keep legacy weights. The conclusions are rewritten. A type 2 diabetes study the seed cites does
   not name this variant (pmid-33321069). Genotype shares are estimated from 1000 Genomes allele frequencies
   (db-ensembl-116#q298).
@@ -119,4 +120,40 @@ studies:
     statistical_test: "the anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly separate signal; its T sits with this row's T"
     sample_size: 1132580
     sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-20810930
+    quote: q1
+    role: other
+    population: "692 angiography-confirmed coronary patients and 291 without, Verona, Italy"
+    ancestry: [EUR]
+    stat_significance: unknown
+    effect_allele: T
+    study_design: case_control
+    statistical_test: "T with decreased coronary prevalence; the abstract gives no OR or P for this variant"
+    sample_size: 983
+    sample_unit: individuals
+    n_cases: 692
+    curator: claude-opus-5-5
+  - note: pmid-27664493
+    quote: q1
+    role: other
+    population: "Meta-analysis of five case-control studies, Asian and European"
+    ancestry: [EAS, EUR]
+    stat_significance: unknown
+    effect_allele: G
+    effect_size: 2.09
+    effect_measure: OR
+    ci: "1.48 to 2.97"
+    study_design: meta_analysis
+    statistical_test: "pooled; the genetic model and P are not in the abstract"
+    curator: claude-opus-5-5
+  - note: pmid-23380588
+    quote: q1
+    role: other
+    population: "Han Chinese case-control study (290 cases) and a meta-analysis of seven studies, 20,456 participants"
+    ancestry: [EAS, EUR]
+    p_value: "P<0.05"
+    stat_significance: unknown
+    study_design: meta_analysis
+    statistical_test: "associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract"
     curator: claude-opus-5-5
