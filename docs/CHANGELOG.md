@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs964184 (ZPR1/APOA5) kept at A, the variant itself an anchor lead agreeing with the
+  legacy direction.
 - coronary row (the curator): rs6922269 (MTHFD1L) re-tiered B to C, the anchor having no genome-wide signal there;
   its texts say the evidence is weak and partly contradicted.
 - coronary rows (the curator), eighth Codex review fixed: SMAD3's texts no longer bound the effect from a bare P;

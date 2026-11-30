@@ -389,7 +389,7 @@ rs952227,coronary,yes,B,no,,
 rs954244,lipidmetabolism,yes,A,no,,
 rs960230,lipidmetabolism,yes,B,no,,
 rs962247,sleep_rhythm_quirks,no,,yes,added,A
-rs964184,coronary,yes,A,no,,
+rs964184,coronary,yes,A,yes,kept,A
 rs964184,lipidmetabolism,yes,A,no,,
 rs966541,lipidmetabolism,yes,B,no,,
 rs971415,sleep_rhythm_quirks,no,,yes,added,A

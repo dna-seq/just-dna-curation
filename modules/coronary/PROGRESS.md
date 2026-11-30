@@ -39,6 +39,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs964184 (ZPR1/APOA5, legacy): kept at A (2026-12-01); the variant is itself an anchor lead (C lower-risk, so G
+  higher-risk, P 4.4e-17), with CARDIoGRAM 2011 Table 2 genome-wide (G, OR 1.13); legacy direction agrees, so no
+  re-scoring.
 - rs6922269 (MTHFD1L, legacy): re-tiered B to C (2026-12-01): no genome-wide result in the anchor (its best
   MTHFD1L variant P 1.5e-6) or elsewhere; a Lebanese study found the opposite direction; hand-set weights kept.
 - rs4977574 (9p21): its further publication is now CARDIoGRAM 2011's own result for it (G, OR 1.29, P 1.4e-22),

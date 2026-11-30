@@ -1,0 +1,91 @@
+rsid: rs964184
+gene: ZPR1
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and G is the higher-risk allele. The legacy row's variant is itself one of the anchor's
+  conditionally independent leads: C, the common allele, OR 0.943 (0.931 to 0.956) per copy, P 4.4e-17, lower in all
+  11 studies, so G raises the odds about 1.06 times per copy (pmid-36474045#q43, q44); the anchor also lists it as the
+  locus's reported variant (q45). The legacy direction agrees with the anchor's, so the row keeps its legacy scoring
+  rather than being re-scored as an anchor lead. CARDIoGRAM 2011 gives G (frequency 0.13) an OR of 1.13 (1.10 to
+  1.16), P 1.02e-17 in its combined discovery and replication (pmid-21378990#q17, header q13): the further genome-wide
+  significant publication, its independence of the anchor unknown, which counts by the requirements' default
+  (Decision 3). The same paper ties G to higher LDL and lower HDL cholesterol and, earlier, higher triglycerides (q18).
+  The 2015 consortium meta-analysis found the same direction short of genome-wide significance, OR 1.05, P 5.6e-5
+  (pmid-26343387#q14). The gene label ZPR1 is the seed's, the current name of ZNF259. Borysova's hand-set weights (0,
+  -0.6, -1.2) are kept, as the requirements keep legacy weights. The conclusions are rewritten and their "arthery"
+  typo goes; the hypertriglyceridaemia claim is kept only as the quoted lipid link. Three seed citations name no result
+  for this variant in what was read: a lipid GWAS (pmid-19060906), an Lp-PLA2 study (pmid-22003152) and a
+  false-discovery-rate coronary analysis (pmid-28714975). Genotype shares are estimated from 1000 Genomes allele
+  frequencies (db-ensembl-116#q306).
+tier:
+  value: A
+  cites: [pmid-36474045#q44, pmid-21378990#q17]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No raised risk near APOA5
+    conclusion: >-
+      You carry two copies of the common C version at this spot in the region of the ZPR1 and APOA5 genes. An
+      estimated 70 in 100 people of European ancestry carry this combination. You have no copy of the G version linked
+      to slightly higher odds of coronary artery disease and to less favourable blood fats here. Your overall heart
+      risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
+      diagnosis.
+    weight: 0
+  - genotype: C/G
+    state: risk
+    phenotype: Slightly higher coronary risk near APOA5
+    conclusion: >-
+      You carry one copy of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
+      estimated 27 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
+      higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
+      to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes
+      matter far more. This is not a diagnosis.
+    weight: -0.6
+  - genotype: G/G
+    state: risk
+    phenotype: Slightly higher coronary risk near APOA5
+    conclusion: >-
+      You carry two copies of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
+      estimated 3 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
+      higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
+      to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes
+      matter far more. This is not a diagnosis.
+    weight: -1.2
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q44
+    role: anchor
+    population: "Aragam 2022 meta-analysis, 1,145,480 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "4.40901e-17"
+    p_value_num: 4.40901e-17
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 0.9434018001334233
+    effect_measure: OR
+    ci: "0.930665547790076 to 0.9563123493808934"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 1145480
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q17
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 82,562 people in discovery and 52,930 in replication for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "1.02·10−17"
+    p_value_num: 1.02e-17
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.13
+    effect_measure: OR
+    ci: "1.10 to 1.16"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 2, combined discovery and replication, per risk allele"
+    sample_size: 135492
+    sample_unit: individuals
+    curator: claude-opus-5-5

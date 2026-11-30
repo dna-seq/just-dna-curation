@@ -22,7 +22,7 @@ pmid-18660489,18660489,,,,,lipidmetabolism,rs1800961
 pmid-18775538,18775538,,"Polymorphism in the apolipoprotein(a) gene, plasma lipoprotein(a), cardiovascular disease, and low-dose aspirin therapy.",full_text,coronary,coronary,rs3798220
 pmid-18979498,18979498,,,,,coronary,rs1333049
 pmid-19057464,19057464,,,,,lipidmetabolism,rs5128
-pmid-19060906,19060906,,,,,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000
+pmid-19060906,19060906,,Common variants at 30 loci contribute to polygenic dyslipidemia.,abstract,,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000
 pmid-19060911,19060911,,,,,lipidmetabolism,rs6756629
 pmid-19148283,19148283,,,,,lipidmetabolism,rs328
 pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,abstract,coronary,coronary,rs501120|rs6922269|rs17228212
@@ -60,7 +60,7 @@ pmid-21738485,21738485,,,,,lipidmetabolism,rs471364
 pmid-21804106,21804106,,"Comparative analysis of genome-wide association studies signals for lipids, diabetes, and coronary heart disease: Cardiovascular Biomarker Genetics Collaboration.",full_text,coronary,coronary,rs383830|rs501120|rs6922269|rs17228212|rs17465637
 pmid-21967077,21967077,,,,,vo2max,rs17602729
 pmid-21984477,21984477,,"Genomic risk variants at 1p13.3, 1q41, and 3q22.3 are associated with subsequent cardiovascular outcomes in healthy controls and in established coronary artery disease.",abstract,,coronary,rs17465637
-pmid-22003152,22003152,,,,,coronary,rs964184
+pmid-22003152,22003152,,Eight genetic loci associated with variation in lipoprotein-associated phospholipase A2 mass and activity and coronary heart disease: meta-analysis of genome-wide association studies from five community-based studies.,abstract,,coronary,rs964184
 pmid-22042884,22042884,,Association of genetic variants and incident coronary heart disease in multiethnic cohorts: the PAGE study.,abstract,coronary,coronary,rs501120|rs2943634
 pmid-22174202,22174202,,,,,lipidmetabolism,rs7412
 pmid-22207032,22207032,,"Significant associations of the rs2943634 (2q36.3) genetic polymorphism with adiponectin, high density lipoprotein cholesterol and ischemic stroke.",abstract,coronary,coronary,rs2943634
@@ -109,7 +109,7 @@ pmid-28506971,28506971,,,,,lipidmetabolism,rs5742907
 pmid-28577571,28577571,,,,,lipidmetabolism,rs12740374
 pmid-28614256,28614256,,Association between chemokine CXC ligand 12 gene polymorphism (rs1746048) and coronary heart disease: A MOOSE-compliant meta-analysis.,full_text,coronary,coronary,rs1746048
 pmid-28710368,28710368,,Genome-Wide Linkage Analysis of Large Multiple Multigenerational Families Identifies Novel Genetic Loci for Coronary Artery Disease.,full_text,,coronary,rs6725887
-pmid-28714975,28714975,,,,,coronary,rs964184|rs11591147
+pmid-28714975,28714975,,Association analyses based on false discovery rate implicate new loci for coronary artery disease.,abstract,,coronary,rs964184|rs11591147
 pmid-29020353,29020353,,,,,lipidmetabolism,rs11591147
 pmid-29187730,29187730,,"Genome-wide analysis in UK Biobank identifies four loci associated with mood instability and genetic correlation with major depressive disorder, anxiety disorder and schizophrenia.",full_text,big_five_personality_snps,big_five_personality_snps,rs7829975|rs10959826
 pmid-29212778,29212778,,,,,coronary,rs515135
