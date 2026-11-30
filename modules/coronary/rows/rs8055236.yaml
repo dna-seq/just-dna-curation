@@ -1,0 +1,63 @@
+rsid: rs8055236
+gene: CDH13
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier C kept, as seeded: no publication read is genome-wide significant for this variant, and neither the anchor's
+  tables nor the 2015 consortium's list it. The seed's risk allele G and its genotype odds ratios (1.91 for one copy,
+  2.23 for two) come from the WTCCC 2007 scan, whose cached abstract names no variant (pmid-17554300); its Table 4,
+  seen on PubMed Central but not cached by the repository's fetch, gives those figures with a trend P near 1e-5 and
+  the minor allele T rarer in cases than in controls, which agrees with G as the risk allele. It is not quoted, so the
+  row does not rest its direction on it alone: the direction is the seed's, kept because no read study contradicts it
+  with significance. Framingham's table names T as its risk allele, HR 1.26 per heterozygote, P 0.10 in 137 events
+  (pmid-20017983#q6), a small null whose allele labelling has not matched other studies. The Cardiovascular Biomarker
+  Genetics Collaboration lists it without a result that states the counted allele (pmid-21804106). Borysova's
+  hand-set weights (0, -0.9, -1.7) are kept, as the requirements keep legacy weights at tier C, and the texts say the
+  evidence is weak. The seed's CDH13 function sentence is uncited and dropped. Genotype shares are estimated from 1000
+  Genomes allele frequencies (db-ensembl-116#q308).
+tier:
+  value: C
+  cites: [pmid-20017983#q6]
+genotypes:
+  - genotype: G/G
+    state: risk
+    phenotype: Possibly higher coronary risk at CDH13
+    conclusion: >-
+      You carry two copies of the common G version at this spot in the CDH13 gene. An estimated 67 in 100 people of
+      European ancestry carry this combination. G was linked to higher odds of coronary artery disease in one 2007
+      genome scan, short of the usual bar for a genetic finding, and later studies have not confirmed it. Treat this
+      as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -1.7
+  - genotype: G/T
+    state: risk
+    phenotype: Possibly higher coronary risk at CDH13
+    conclusion: >-
+      You carry one copy of the common G version and one of the less common T version at this spot in the CDH13 gene.
+      An estimated 30 in 100 people of European ancestry carry this combination. G was linked to higher odds of
+      coronary artery disease in one 2007 genome scan, short of the usual bar for a genetic finding, and later studies
+      have not confirmed it. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far
+      more. This is not a diagnosis.
+    weight: -0.9
+  - genotype: T/T
+    state: neutral
+    phenotype: No raised risk at CDH13
+    conclusion: >-
+      You carry two copies of the less common T version at this spot in the CDH13 gene. An estimated 3 in 100 people
+      of European ancestry carry this combination. You have no copy of the G version that one 2007 study linked to
+      higher odds of coronary artery disease, a link later studies have not confirmed. Your overall heart risk depends
+      far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    weight: 0
+flags: []
+studies:
+  - note: pmid-20017983
+    quote: q6
+    role: "null"
+    population: "Framingham, 137 incident coronary heart disease events"
+    ancestry: [EUR]
+    p_value: "0.1045"
+    p_value_num: 0.1045
+    stat_significance: not_significant
+    study_design: cohort
+    statistical_test: "Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling is unclear"
+    n_cases: 137
+    curator: claude-opus-5-5

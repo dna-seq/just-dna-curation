@@ -755,3 +755,11 @@ anchor's best MTHFD1L variant (not genome-wide significant there).
 > [q306] rest variation/human/rs964184?pops=1, 1000GENOMES:phase_3:EUR: C 0.838, G 0.162
 
 > [q307] rest variation/human/rs964184?pops=1, 1000GENOMES:phase_3:EAS: C 0.7599, G 0.2401
+
+## Reading 2026-12-01, record, coronary
+
+1000 Genomes phase 3 allele frequencies for the legacy row rs8055236 (CDH13, 16q23).
+
+> [q308] rest variation/human/rs8055236?pops=1, 1000GENOMES:phase_3:EUR: G 0.8181, T 0.1819
+
+> [q309] rest variation/human/rs8055236?pops=1, 1000GENOMES:phase_3:EAS: G 0.869, T 0.131

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs8055236 (CDH13) kept at C with texts that call the evidence weak.
 - coronary row (the curator): rs964184 (ZPR1/APOA5) kept at A, the variant itself an anchor lead agreeing with the
   legacy direction.
 - coronary row (the curator): rs6922269 (MTHFD1L) re-tiered B to C, the anchor having no genome-wide signal there;

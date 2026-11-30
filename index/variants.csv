@@ -1812,7 +1812,7 @@ rs8054124,lipidmetabolism,yes,B,no,,
 rs8054321,big_five_personality_snps,no,,yes,added,B
 rs8054748,big_five_personality_snps,no,,yes,added,B
 rs8055219,big_five_personality_snps,no,,yes,added,B
-rs8055236,coronary,yes,C,no,,
+rs8055236,coronary,yes,C,yes,kept,C
 rs8055694,big_five_personality_snps,no,,yes,added,B
 rs8058234,big_five_personality_snps,no,,yes,added,B
 rs8066617,lipidmetabolism,yes,B,no,,

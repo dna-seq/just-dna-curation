@@ -4,9 +4,11 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- Open with Anton (human decisions): 644898600 (older consortium papers as the second study; default count them)
-  and 644906545 (a lead at r2 below 0.8 standing in for the anchor; default keep A, anchor leg inferred: rs1746048,
-  rs501120, rs11206510, rs1122608). A different answer re-tiers those rows.
+- Ask the lead whether `curate fetch` could cache a PubMed Central article page when Europe PMC has no open full
+  text (WTCCC 2007, PMC2719288, holds rs688034's and rs8055236's genotype results in Table 4).
+- Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat
+  644898600) and #119 (a lead below r2 0.8 standing in for the anchor, keep A with the anchor leg inferred: rs1746048,
+  rs501120, rs11206510, rs1122608; chat 644906545). A different answer re-tiers those rows.
 - rs2943634 (kept at B): a possible proxy replication at the same locus, from the sixth Codex review. The anchor's
   Supplementary Table 2 names rs2972146 as the locus's reported lead (q107 of its cached sheet); Klarin 2017 (PMID
   28714974, UK Biobank) reportedly gives it genome-wide significance, r2 about 0.75 with rs2943634. Its fetch was
@@ -39,6 +41,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs8055236 (CDH13, legacy): kept at C (2026-12-01), direction G risk as seeded; WTCCC 2007 Table 4 agrees but is
+  only on PubMed Central's page, which `curate fetch` does not cache, so it is not quoted.
 - rs964184 (ZPR1/APOA5, legacy): kept at A (2026-12-01); the variant is itself an anchor lead (C lower-risk, so G
   higher-risk, P 4.4e-17), with CARDIoGRAM 2011 Table 2 genome-wide (G, OR 1.13); legacy direction agrees, so no
   re-scoring.
