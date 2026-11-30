@@ -8,11 +8,14 @@ verdict_reason: >-
   CARDIoGRAMplusC4D 2013 reports the common allele as the risk allele (pmid-23202125#q1). Its sentence on familial
   hypercholesterolaemia is not what the cited study found (pmid-30507093#q2). The row is therefore re-scored as the
   module scores every anchor lead (the rebuild kept the legacy rows only because they existed, README rule 5): T the
-  effect allele, -ln(OR) per copy, the common C/C neutral; the seed's hand-set weights and text are replaced. Tier B,
-  not A: the one further publication's significant stages are cohorts inside the anchor, and its independent
-  stage 3 did not replicate (OR 1.03, P 0.40).
+  effect allele, -ln(OR) per copy, the common C/C neutral; the seed's hand-set weights and text are replaced. Tier A:
+  CARDIoGRAMplusC4D 2013's stages 1 and 2 together are genome-wide significant for the common allele (P 4.80e-10,
+  pmid-23202125#q1), the further publication tier A needs; its smaller stage 3 agreed in direction without
+  significance (OR 1.03, P 0.40). A first reading set this row at B, holding that those stages lie inside the anchor's
+  sample; the anchor's main text names only "prior meta-analyses" of the consortium (pmid-36474045#q27), so the
+  overlap is unknown, which counts by the requirements' default (Decision 3).
 tier:
-  value: B
+  value: A
   cites: [pmid-36474045#q5, pmid-23202125#q1]
 previous_tier: D
 effect:
@@ -67,17 +70,18 @@ studies:
   - note: pmid-23202125
     quote: q1
     role: replication
-    population: "CARDIoGRAMplusC4D stages 1-2 (European and South Asian) and an independent stage 3 (5,055 cases, 5,617 controls)"
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls, European and South Asian ancestry"
     ancestry: [EUR, SAS]
-    independent_of_anchor: false
-    p_value: "2.56 × 10−10"
-    p_value_num: 2.56e-10
+    independent_of_anchor: unknown
+    p_value: "4.80 × 10−10"
+    p_value_num: 4.80e-10
     stat_significance: significant
     effect_allele: C
-    effect_size: 1.07
-    effect_measure: OR
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2, stages 1-3 combined; the paper's effect allele G is the forward-strand C; stage 3 alone OR 1.03, P 0.40"
+    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G is the forward-strand C; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
+    sample_size: 163018
+    sample_unit: individuals
+    n_cases: 58379
     curator: claude-opus-5-5
   - note: pmid-30507093
     quote: q2

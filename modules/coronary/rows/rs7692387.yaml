@@ -1,21 +1,24 @@
 rsid: rs7692387
 gene: GUCY1A1
 group: legacy
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
   The legacy row's risk allele stands: CARDIoGRAMplusC4D 2013 reports G (frequency 0.81) as the risk allele, OR 1.08
   and 1.06 in its first two stages and 1.13 (P 5.5e-4) in its independent third stage, P 2.65e-11 over all stages
   (pmid-23202125#q3). It is the same signal as the anchor's GUCY1A1 lead rs3796587, genome-wide significant there
   (C, OR 1.066 per copy, P 6.0e-23, pmid-36474045#q9, q10): r2 1.00 in 1000 Genomes Europeans and 0.99 in East Asians
   (db-ensembl-116#q151, q152). An r2 of 1 needs equal allele frequencies, so the common G (0.81) pairs with the
-  common C (0.81): the two rows agree in direction. Tier B kept, as seeded, on the anchor's significance through the
-  lead; flagged `locus_overlap:rs3796587` and kept beside it (Decision 2). Borysova's hand-set weights are kept as the
+  common C (0.81): the two rows agree in direction. Re-tiered from B to A: stages 1 and 2 together are genome-wide
+  significant (P 4.57e-9, pmid-23202125#q3), the further publication tier A needs. A first reading held that those
+  stages lie inside the anchor's sample; the anchor's main text names only "prior meta-analyses" of the consortium
+  (pmid-36474045#q27), so the overlap is unknown, which counts by the requirements' default (Decision 3). Flagged `locus_overlap:rs3796587` and kept beside it (Decision 2). Borysova's hand-set weights are kept as the
   requirements keep legacy weights. The conclusions are rewritten: the seed advised for and against aspirin by
   genotype from one pharmacogenetic analysis of two primary-prevention trials (PMID 31228190, not read), treatment
   advice the module removes, as in rs3798220.
+previous_tier: B
 tier:
-  value: B
-  cites: [pmid-36474045#q9, pmid-23202125#q3, db-ensembl-116#q151]
+  value: A
+  cites: [pmid-23202125#q3, pmid-36474045#q10, db-ensembl-116#q151]
 genotypes:
   - genotype: A/A
     state: neutral
@@ -70,15 +73,17 @@ studies:
     curator: claude-opus-5-5
   - note: pmid-23202125
     quote: q3
-    role: other
-    population: "CARDIoGRAMplusC4D stages 1-2 (European and South Asian) and an independent stage 3 (5,055 cases, 5,617 controls)"
+    role: replication
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls, European and South Asian ancestry"
     ancestry: [EUR, SAS]
-    p_value: "5.47 × 10−4"
-    p_value_num: 5.47e-4
-    stat_significance: suggestive
+    independent_of_anchor: unknown
+    p_value: "4.57 × 10−9"
+    p_value_num: 4.57e-9
+    stat_significance: significant
     effect_allele: G
-    effect_size: 1.13
-    effect_measure: OR
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2, stage 3 alone (OR and P); stages 1 and 2 OR 1.08 and 1.06; all stages combined P 2.65e-11"
+    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.08 in stage 1, 1.06 in stage 2); stage 3 (5,055 cases, 5,617 controls) OR 1.13, P 5.47e-4; all stages P 2.65e-11"
+    sample_size: 163018
+    sample_unit: individuals
+    n_cases: 58379
     curator: claude-opus-5-5

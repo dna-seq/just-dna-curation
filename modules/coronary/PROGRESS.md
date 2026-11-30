@@ -4,9 +4,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- rs7692387 (GUCY1A1) and rs515135 (APOB) sit at B on the reading that CARDIoGRAMplusC4D 2013's stages 1-2 lie
-  inside the anchor; that reading is corrected (corpus/pmid-23202125.md, 2026-11-30): unknown, which counts under
-  Decision 3. Re-read both for A, as rs17514846 was.
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22),
   rs3184504 (not genome-wide), rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
@@ -39,6 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs7692387 (GUCY1A1) and rs515135 (APOB): re-tiered B to A (2026-11-30). Both had been held at B on the reading
+  that CARDIoGRAMplusC4D 2013's stages 1-2 lie inside the anchor; corrected to unknown, which counts under Decision 3
+  (asked in human decisions, 644898600, default applied).
 - rs17514846 (FURIN, legacy): re-tiered B to A beside the anchor lead rs7183988 with `locus_overlap:` (2026-11-30),
   on CARDIoGRAMplusC4D 2013 (A, P 4.5e-10 over stages 1-2, overlap with the anchor unknown); r2 0.89 and the
   frequencies pair its A with the lead's T. The anchor's main text cached and read for its samples (q26, q27).
