@@ -86,3 +86,12 @@ Working state of the curator seat.
   NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then sleep_rhythm_quirks.
 - Kit reports (2026-11-30): punch-in's "no account in pool" refusal naming no way out filed as kit #750. A second item
   (an onboarding bootstrap's marketplace mismatch) was not filed: its details were lost to a context summary.
+- sleep_rhythm_quirks (2026-11-30): 385 rows over seven traits (insomnia 57, napping 114, walking pace 75, handedness 40,
+  restless legs 25, reaction time 5, beat 70), each from its source GWAS's own lead table, a second-model review per trait.
+  Generators in the account's data area, curator-scripts/sleep (one per trait; vepdb.py writes gene lookups as citable
+  db-ensembl-116 lines). Ebbinghaus waits for its paper's text (abstract only). Desk #112 (REM sleep), #113 (bitter taste).
+- Big Five after 3.0.0: the module seat's findings 1-3, 5, 6 fixed (d36f6d4 and before); finding 4, the 24 seed lines with
+  2.1.2 text, asked of the lead (644656934), my lean: minimal rows with unchecked records.
+- Lessons: a table's lead column can include signals that are not leads (check against the paper's own lead list);
+  Europe PMC returns 502/503 for hours at a time (retry later, it came back); when two traits share a variant the row
+  follows the smaller P and keeps the other trait's studies.
