@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs11206510 (PCSK9) kept at A beside the anchor lead rs34232196 with
+  `locus_overlap:rs34232196`, on the 2015 consortium's own result; Ensembl lines at PCSK9 added (q286-q291).
 - coronary row (the curator): rs501120 (CXCL12) re-tiered C to A beside the anchor lead rs494207, its genotypes
   relabelled from the seed's mixed-strand A/T to the forward strand's C/T, so a carrier's genotype now matches a line.
 - coronary rows (the curator), sixth Codex review fixed: SH2B3 adds the 2015 consortium's own result (T, OR 1.07,

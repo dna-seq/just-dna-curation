@@ -687,3 +687,20 @@ anchor's lead rs494207, for their locus overlap and allele pairing.
 > [q284] rest variation/human/rs494207?pops=1, 1000GENOMES:phase_3:EUR: A 0.1173, G 0.8827
 
 > [q285] rest variation/human/rs494207?pops=1, 1000GENOMES:phase_3:EAS: A 0.3462, G 0.6538
+
+## Reading 2026-12-01, record, coronary
+
+Linkage and 1000 Genomes phase 3 allele frequencies at PCSK9 (1p32): the legacy row rs11206510 and the anchor's lead
+rs34232196 (near BSND).
+
+> [q286] rest ld/human/pairwise/rs11206510/rs34232196 (1000GENOMES:phase_3:EUR): r2 0.554096, d_prime 0.901776
+
+> [q287] rest ld/human/pairwise/rs11206510/rs34232196 (1000GENOMES:phase_3:EAS): r2 0.244840, d_prime 0.942044
+
+> [q288] rest variation/human/rs11206510?pops=1, 1000GENOMES:phase_3:EUR: C 0.172, T 0.828
+
+> [q289] rest variation/human/rs11206510?pops=1, 1000GENOMES:phase_3:EAS: C 0.0446, T 0.9554
+
+> [q290] rest variation/human/rs34232196?pops=1, 1000GENOMES:phase_3:EUR: C 0.7664, T 0.2336
+
+> [q291] rest variation/human/rs34232196?pops=1, 1000GENOMES:phase_3:EAS: C 0.8552, T 0.1448

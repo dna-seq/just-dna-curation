@@ -1,0 +1,112 @@
+rsid: rs11206510
+gene: PCSK9
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and T is the higher-risk allele. The 2015 CARDIoGRAMplusC4D meta-analysis gives T (frequency 0.85)
+  an OR of 1.08 (1.05 to 1.11), P 2.34e-8, and names it the paper's own lead at PCSK9 (pmid-26343387#q9, header q5,
+  q6): the further genome-wide significant publication. The anchor reused that consortium's data (pmid-36474045#q26,
+  q27), but full inclusion of this estimate's sample is not shown: unknown, which counts by the requirements' default
+  (Decision 3). CARDIoGRAM 2011 found the same allele just short of genome-wide significance, OR 1.08, P 9.1e-8 in
+  102,352 people (pmid-21378990#q16). The anchor's significance near this spot is for rs34232196 (T lower-risk, OR
+  0.948, P 6.6e-20, pmid-36474045#q37, q38), linked to this row at r2 0.55 and D' 0.90 in 1000 Genomes Europeans
+  (db-ensembl-116#q286), a partial overlap; the anchor's own P for this variant is not in the
+  tables read, so its tier-A anchor leg rests on that partly linked lead. The frequencies fix the pairing: this row's C is 0.172 and the lead's T
+  0.2336 in Europeans (db-ensembl-116#q288, q290); C sitting with the lead's common C would cap r2 near 0.06, so this
+  row's C goes with the lower-risk T, and its T with the higher-risk C. The anchor's second PCSK9 signal, rs472495,
+  is not linked to this row by Ensembl. Flagged `locus_overlap:rs34232196` and kept beside the lead (Decision 2).
+  Borysova's hand-set weights (0, -0.3, -0.6) are kept, as the requirements keep legacy weights. The conclusions are
+  rewritten; the seed's sentence on how PCSK9 lowers LDL receptors is uncited and dropped, and its "arthery" typo goes
+  with it. A lipid GWAS the seed cites does not name this locus among its coronary results (pmid-20864672). Genotype
+  shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q288).
+tier:
+  value: A
+  cites: [pmid-26343387#q9, pmid-36474045#q38, db-ensembl-116#q286]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No raised risk at PCSK9
+    conclusion: >-
+      You carry two copies of the less common C version at this spot near the PCSK9 gene. An estimated 3 in 100 people
+      of European ancestry carry this combination. You have no copy of the T version linked to slightly higher odds of
+      coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
+      diabetes and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: C/T
+    state: risk
+    phenotype: Slightly higher coronary risk at PCSK9
+    conclusion: >-
+      You carry one copy of the common T version and one of the less common C version at this spot near the PCSK9
+      gene. An estimated 28 in 100 people of European ancestry carry this combination. Each copy of T was linked to
+      about 8 % higher odds of coronary artery disease in large studies, most of European ancestry. This module also
+      reports a partly overlapping signal through rs34232196, so the two are not separate findings. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.3
+  - genotype: T/T
+    state: risk
+    phenotype: Slightly higher coronary risk at PCSK9
+    conclusion: >-
+      You carry two copies of the common T version at this spot near the PCSK9 gene. An estimated 69 in 100 people of
+      European ancestry carry this combination. Each copy of T was linked to about 8 % higher odds of coronary artery
+      disease in large studies, most of European ancestry. This module also reports a partly overlapping signal
+      through rs34232196, so the two are not separate findings. Blood pressure, cholesterol, smoking and diabetes
+      matter far more. This is not a diagnosis.
+    weight: -0.6
+flags:
+- token: locus_overlap:rs34232196
+  cites:
+  - db-ensembl-116#q286
+  - pmid-36474045#q37
+studies:
+  - note: pmid-26343387
+    quote: q9
+    role: replication
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
+    independent_of_anchor: unknown
+    p_value: "2.34e-08"
+    p_value_num: 2.34e-8
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.08
+    effect_measure: OR
+    ci: "1.05 to 1.11"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 2, additive, per effect allele; rs11206510 is the paper's own lead at PCSK9"
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q16
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 102,352 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "9.10·10−08"
+    p_value_num: 9.1e-8
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 1.08
+    effect_measure: OR
+    ci: "1.05 to 1.11"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference study's OR 1.15 (1.10 to 1.21) in the last column"
+    sample_size: 102352
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q38
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,152,700 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs34232196
+    p_value: "6.59213e-20"
+    p_value_num: 6.59213e-20
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.948077527507235
+    effect_measure: OR
+    ci: "0.9372922485888869 to 0.9589869109847764"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs34232196 (T lower-risk), r2 0.55 with this row's variant in Europeans; its T pairs with this row's C"
+    sample_size: 1152700
+    sample_unit: individuals
+    curator: claude-opus-5-5

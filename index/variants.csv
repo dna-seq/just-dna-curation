@@ -2281,7 +2281,7 @@ rs11184946,sleep_rhythm_quirks,no,,yes,added,B
 rs11189138,big_five_personality_snps,no,,yes,added,B
 rs11191595,sleep_rhythm_quirks,no,,yes,added,B
 rs11204421,big_five_personality_snps,no,,yes,added,B
-rs11206510,coronary,yes,A,no,,
+rs11206510,coronary,yes,A,yes,kept,A
 rs11206803,coronary,yes,B,no,,
 rs11210206,sleep_rhythm_quirks,no,,yes,added,B
 rs11211479,big_five_personality_snps,no,,yes,added,B

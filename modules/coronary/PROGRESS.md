@@ -22,8 +22,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead (r2 0.88 to 1.00): all eight read and kept with `locus_overlap:` (see
-    Done). Weaker overlaps, next: PCSK9
-    rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
+    Done). Weaker overlaps, next:
+    SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
     rs55997232); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
@@ -38,6 +38,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs11206510 (PCSK9, legacy): kept at A beside the anchor lead rs34232196 (r2 0.55) with `locus_overlap:`
+  (2026-12-01), on CARDIoGRAMplusC4D 2015's Supplementary Table 2 (T, OR 1.08, P 2.3e-8). A strand check of the ten
+  unread legacy rows against Ensembl found every seed allele pair on the forward strand (rs501120 was the one
+  exception, fixed).
 - rs501120 (CXCL12, legacy): re-tiered C to A (2026-12-01), its genotypes relabelled from the seed's A/T to the
   forward-strand C/T (the seed's A is the forward T), weights kept by meaning; A rests on two proxies, the anchor's
   lead rs494207 (r2 0.71) and rs1746048 (r2 0.99, CARDIoGRAM 2011 genome-wide).
