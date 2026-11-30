@@ -9,7 +9,7 @@ verdict_reason: >-
   Table 9, pmid-42686911#q15), marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in
   the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe),
   so this is a signal reported before, not an independent confirmation. The row reports the anchor's effect, with no weight
-  (scale none); the earlier GWAS go into its studies once their notes are read. The seed reported it for mood swings (Nagel
+  (scale none); its earlier GWAS go into its studies as their notes are read. The seed reported it for mood swings (Nagel
   2018); the anchor finds it for neuroticism as a lead of the transancestry analysis, P 4.8e-08, just under the bound (pmid-42686911#q15),
   so the row's trait is neuroticism, and the affective origin is flagged until the mood swings study is added to the row.
 tier:

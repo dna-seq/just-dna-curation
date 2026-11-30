@@ -37,7 +37,7 @@ psychological assessment.
 |---|---|
 | A | a lead variant of the anchor (P < 5e-8) whose table marks it "Replicated" (reported by an earlier GWAS, same trait) |
 | B | a lead variant of the anchor marked "Novel": genome-wide significant in the anchor only |
-| C | genome-wide significant for a related affective trait (worry, loneliness, wellbeing, mood instability) in its own GWAS, not a lead in the anchor |
+| C | genome-wide significant in its own earlier GWAS, for neuroticism or a related affective trait (worry, loneliness, wellbeing, mood instability), not a lead in the anchor |
 | D | contradicted by the anchor (the opposite direction for the same trait), or no genome-wide significant support |
 
 No tier S: no common variant here has an effect that matters on its own.
@@ -63,6 +63,8 @@ No tier S: no common variant here has an effect that matters on its own.
   trait, confirmed from its Methods when the vocabulary is written), `direction`;
 - `analysis`: EUR-like, transancestry, AFR-like or MAMA, from the anchor table; `ancestry` of the supporting data;
 - `locus_overlap:` where one variant leads two traits (Supplementary Table 14);
+- `in_lead_set:` where a legacy variant is listed among an anchor lead's independent significant SNPs: the anchor
+  places it in that lead's signal but prints no effect of its own, so the row keeps its earlier GWAS and names the lead;
 - a verbatim quote (the anchor's table row) for every effect claim.
 
 ## Order of curation

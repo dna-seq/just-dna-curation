@@ -12,10 +12,13 @@ The curator's order of work for this module, and why that order.
 3. Done (49af91a): vocab.yaml.
 4. Rows, the 39 legacy variants that are anchor leads or in a lead's independent set first. The 10 that are leads
    themselves are in (all neuroticism, tier A, kept; the seed's alleles were wrong for rs7502590 and rs7025144 and
-   its orientation for rs75614054). Next: the 29 inside a lead's independent set (a legacy row whose variant is
-   not the lead: does it stay beside the lead, or give way to it? Default: the lead's row carries the signal, the
-   legacy row stays at tier C or D on its own GWAS, marked `locus_overlap:`), then the Replicated leads trait by
-   trait.
+   its orientation for rs75614054). The 29 inside a lead's independent set: the anchor prints no effect of their
+   own, so each keeps its earlier GWAS at tier C and names the lead by `in_lead_set:` (vocab and REQUIREMENTS, this
+   batch). 11 done from Nagel 2018 (pmid-29942085, Supplementary Table 2; the seed's "betas" are its Z column; three
+   more seed genotype sets on the wrong alternate, fixed from Ensembl 116). Next: the 9 from Nagel's item-level
+   paper (pmid-29500382: worry, mood swings, loneliness; full text cached, its Supplementary Data to find), 5 from
+   Luciano 2018 (pmid-29255261, MOESM3 workbook), Baselmans 2019 (pmid-30643256, MOESM3) and the rest; then the
+   Replicated leads trait by trait.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

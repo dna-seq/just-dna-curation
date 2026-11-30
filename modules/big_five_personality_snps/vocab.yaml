@@ -15,7 +15,7 @@ traits:
 tiers:
   - {name: A, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}
   - {name: B, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
-  - {name: C, holds: "genome-wide significant for a related affective trait in its own GWAS, not a lead in the anchor"}
+  - {name: C, holds: "genome-wide significant in its own earlier GWAS (neuroticism, or a related affective trait), not a lead in the anchor"}
   - {name: D, holds: "contradicted by the anchor, or no genome-wide significant support"}
 neutral_tiers: [A, B, C, D]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
 
@@ -40,3 +40,4 @@ flags:
   - "analysis:"           # EUR-like, Transancestry, AFR-like, MAMA, from the anchor table
   - replicated_earlier    # the anchor marks it reported by an earlier GWAS (cohorts partly shared)
   - legacy_affective      # a 2.1.2 row for worry, loneliness, wellbeing or mood instability
+  - "in_lead_set:"        # listed among an anchor lead's independent significant SNPs (Tables S6-S10); value: <trait>/<lead rsid>

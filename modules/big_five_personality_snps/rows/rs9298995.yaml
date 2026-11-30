@@ -8,9 +8,9 @@ verdict_reason: >-
   on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q9),
   marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
   LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
-  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
-  earlier GWAS go into its studies once their notes are read. The seed's direction agrees with the anchor's (A lower, so
-  G higher).
+  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); its
+  earlier GWAS go into its studies as their notes are read. The seed's direction agrees with the anchor's (A lower, so G
+  higher).
 tier:
   value: A
   cites:

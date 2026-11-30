@@ -4,14 +4,15 @@ group: anchor_lead
 trait: neuroticism
 verdict: kept
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 8.252 written as a beta,
-  on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q10),
-  marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
-  LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
-  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
-  earlier GWAS go into its studies once their notes are read. The seed named C the effect allele with a positive effect,
-  while its own study record names T; the anchor gives C lower neuroticism, so T is the higher-score allele, as the study
-  record says. The seed's orientation is corrected.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 8.252 written as a beta:
+  it is Nagel 2018's meta-analysis Z (pmid-29942085#q18), a z-score, not a beta. It is a lead variant of the anchor for
+  neuroticism (Supplementary Table 9, pmid-42686911#q10), marked Replicated: by the anchor's rule an earlier Big Five GWAS
+  had a significant SNP in the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with
+  the anchor (UK Biobank, 23andMe), so this is a signal reported before, not an independent confirmation. The row reports
+  the anchor's effect, with no weight (scale none); Nagel 2018 is in its studies as a replication that is not independent
+  (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The seed named C the
+  effect allele with a positive effect, while its own study record names T; the anchor gives C lower neuroticism, so T is
+  the higher-score allele, as the study record says. The seed's orientation is corrected.
 tier:
   value: A
   cites:
@@ -85,5 +86,23 @@ studies:
   statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.002349056; sample size
     the analysis maximum (Table S4)
   sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q18
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.558e-16'
+  p_value_num: 1.558e-16
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.252 for T; directions UKB/23andMe/GPC1
+    ++?
+  sample_size: 430048
   sample_unit: individuals
   curator: claude-opus-5-5

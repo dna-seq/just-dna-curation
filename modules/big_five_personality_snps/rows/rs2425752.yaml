@@ -4,13 +4,14 @@ group: anchor_lead
 trait: neuroticism
 verdict: kept
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.212 written as a beta,
-  on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q13),
-  marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
-  LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
-  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
-  earlier GWAS go into its studies once their notes are read. The seed's allele and direction agree with the anchor's (T,
-  higher).
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.212 written as a beta:
+  it is Nagel 2018's meta-analysis Z (pmid-29942085#q15), a z-score, not a beta. It is a lead variant of the anchor for
+  neuroticism (Supplementary Table 9, pmid-42686911#q13), marked Replicated: by the anchor's rule an earlier Big Five GWAS
+  had a significant SNP in the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with
+  the anchor (UK Biobank, 23andMe), so this is a signal reported before, not an independent confirmation. The row reports
+  the anchor's effect, with no weight (scale none); Nagel 2018 is in its studies as a replication that is not independent
+  (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The seed's allele and
+  direction agree with the anchor's (T, higher).
 tier:
   value: A
   cites:
@@ -84,5 +85,23 @@ studies:
   statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001561463; sample size
     the analysis maximum (Table S4)
   sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q15
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '5.495e-13'
+  p_value_num: 5.495e-13
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.212 for T; directions UKB/23andMe/GPC1
+    +++
+  sample_size: 449484
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -32,3 +32,19 @@ rs6982308: biallelic C/G, reference C, on both assemblies; the anchor's pair.
 > [q5] rest rs6982308 mappings: GRCh38 8:10336262 C/G; GRCh38 HG76_PATCH:3010780 C/G | minor_allele: G | MAF: 0.374019
 
 > [q6] grch37.rest rs6982308 mappings: GRCh37 8:10193772 C/G | minor_allele: G | MAF: 0.374401
+
+rs1002655, rs7144654, rs8067056: each multi-allelic in Ensembl (four alleles), and the 2.1.2 seed wrote its genotypes on
+an alternate the GWAS did not test (A/C, A/C, A/T); Nagel 2018 tests C/G, A/G and C/T, alleles all present here.
+
+> [q7] rest rs1002655 mappings: GRCh38 1:36727076 C/A/G/T | minor_allele: G | MAF: 0.458791
+
+> [q8] grch37.rest rs1002655 mappings: GRCh37 1:37192677 C/A/G/T | minor_allele: G | MAF: 0.458067
+
+> [q9] rest rs7144654 mappings: GRCh38 14:74831934 A/C/G/T | minor_allele: G | MAF: 0.444074
+
+> [q10] grch37.rest rs7144654 mappings: GRCh37 14:75298637 A/C/G/T | minor_allele: G | MAF: 0.442891
+
+> [q11] rest rs8067056 mappings: GRCh38 17:46006582 T/A/C/G; GRCh38 HSCHR17_1_CTG5:781800 G/A/T/C; GRCh38 HSCHR17_2_CTG5:708701 T/A/C/G | minor_allele: None | MAF: None
+
+> [q12] grch37.rest rs8067056 mappings: GRCh37 17:44083948 T/A/C/G; GRCh37 HSCHR17_1:44168656 G/A/T/C | minor_allele: C | MAF: 0.309105
+
