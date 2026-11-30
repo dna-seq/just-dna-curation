@@ -16,7 +16,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
     lines already in db-ensembl-116 for rs12413409 (CNNM2), rs17465637 (MIA3),
-    rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), rs599839 (SORT1), rs6725887 (WDR12), all
+    rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), rs6725887 (WDR12), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
@@ -34,6 +34,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs599839 (SORT1, legacy): kept at A beside the anchor lead rs12740374 with `locus_overlap:` (2026-11-30); the
+  further genome-wide result is Linsel-Nitschke 2010's pooled meta-analysis (G 13 % lower odds, P 2.2e-9); the
+  G-T pairing follows from r2 0.94 at matching minor frequencies; the seed's uncited OR 1.29 removed. All eight
+  rows' and leads' 1000 Genomes frequencies are in db-ensembl-116 (q236 to q267).
 - 9p21 legacy rows rs1333049 (C, Schunkert 2008 OR 1.24 meta) and rs4977574 (G, Xu 2018 Asian meta) kept at A beside
   the anchor lead rs2891168 with `locus_overlap:` (2026-11-30); their seed genotype figures, absent from the abstracts
   read, replaced.

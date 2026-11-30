@@ -574,3 +574,70 @@ the rows' genotype shares are estimated (Hardy-Weinberg proportions, not observe
 > [q234] rest variation/human/rs2891168?pops=1, 1000GENOMES:phase_3:EUR: A 0.508, G 0.492
 
 > [q235] rest variation/human/rs2891168?pops=1, 1000GENOMES:phase_3:EAS: A 0.4692, G 0.5308
+
+Allele frequencies in 1000 Genomes phase 3 for the eight legacy coronary rows kept beside a lead (Decision 2) and
+their leads, read 2026-11-30, for the genotype shares their texts estimate.
+
+> [q236] rest variation/human/rs599839?pops=1, 1000GENOMES:phase_3:EUR: A 0.7783, G 0.2217
+
+> [q237] rest variation/human/rs599839?pops=1, 1000GENOMES:phase_3:EAS: A 0.9345, G 0.0655
+
+> [q238] rest variation/human/rs12740374?pops=1, 1000GENOMES:phase_3:EUR: G 0.7873, T 0.2127
+
+> [q239] rest variation/human/rs12740374?pops=1, 1000GENOMES:phase_3:EAS: G 0.9573, T 0.0427
+
+> [q240] rest variation/human/rs17465637?pops=1, 1000GENOMES:phase_3:EUR: A 0.2624, C 0.7376
+
+> [q241] rest variation/human/rs17465637?pops=1, 1000GENOMES:phase_3:EAS: A 0.3948, C 0.6052
+
+> [q242] rest variation/human/rs17163363?pops=1, 1000GENOMES:phase_3:EUR: C 0.2624, T 0.7376
+
+> [q243] rest variation/human/rs17163363?pops=1, 1000GENOMES:phase_3:EAS: C 0.4187, T 0.5813
+
+> [q244] rest variation/human/rs12413409?pops=1, 1000GENOMES:phase_3:EUR: A 0.0895, G 0.9105
+
+> [q245] rest variation/human/rs12413409?pops=1, 1000GENOMES:phase_3:EAS: A 0.2857, G 0.7143
+
+> [q246] rest variation/human/rs77787671?pops=1, 1000GENOMES:phase_3:EUR: C 0.9105, T 0.0895
+
+> [q247] rest variation/human/rs77787671?pops=1, 1000GENOMES:phase_3:EAS: C 0.7143, T 0.2857
+
+> [q248] rest variation/human/rs17514846?pops=1, 1000GENOMES:phase_3:EUR: A 0.4612, C 0.5388
+
+> [q249] rest variation/human/rs17514846?pops=1, 1000GENOMES:phase_3:EAS: A 0.1587, C 0.8413
+
+> [q250] rest variation/human/rs7183988?pops=1, 1000GENOMES:phase_3:EUR: G 0.5258, T 0.4742
+
+> [q251] rest variation/human/rs7183988?pops=1, 1000GENOMES:phase_3:EAS: G 0.8085, T 0.1915
+
+> [q252] rest variation/human/rs2943634?pops=1, 1000GENOMES:phase_3:EUR: A 0.341, C 0.6521, G 0.007
+
+> [q253] rest variation/human/rs2943634?pops=1, 1000GENOMES:phase_3:EAS: A 0.0843, C 0.9157
+
+> [q254] rest variation/human/rs952227?pops=1, 1000GENOMES:phase_3:EUR: A 0.341, G 0.659
+
+> [q255] rest variation/human/rs952227?pops=1, 1000GENOMES:phase_3:EAS: A 0.0863, G 0.9137
+
+> [q256] rest variation/human/rs3184504?pops=1, 1000GENOMES:phase_3:EUR: C 0.5358, T 0.4642
+
+> [q257] rest variation/human/rs3184504?pops=1, 1000GENOMES:phase_3:EAS: C 0.997, T 0.003
+
+> [q258] rest variation/human/rs10774625?pops=1, 1000GENOMES:phase_3:EUR: A 0.4771, G 0.5229
+
+> [q259] rest variation/human/rs10774625?pops=1, 1000GENOMES:phase_3:EAS: A 0.003, G 0.997
+
+> [q260] rest variation/human/rs55730499?pops=1, 1000GENOMES:phase_3:EUR: C 0.9245, T 0.0755
+
+> [q261] rest variation/human/rs55730499?pops=1, 1000GENOMES:phase_3:EAS: C 0.999, T 0.001
+
+> [q262] rest variation/human/rs10455872?pops=1, 1000GENOMES:phase_3:EUR: A 0.9264, G 0.0736
+
+> [q263] rest variation/human/rs10455872?pops=1, 1000GENOMES:phase_3:EAS: A 0.995, G 0.005
+
+> [q264] rest variation/human/rs6725887?pops=1, 1000GENOMES:phase_3:EUR: C 0.1302, T 0.8698
+
+> [q265] rest variation/human/rs6725887?pops=1, 1000GENOMES:phase_3:EAS: C 0.0159, T 0.9841
+
+> [q266] rest variation/human/rs148812085?pops=1, 1000GENOMES:phase_3:EUR: C 0.8698, T 0.1302
+
+> [q267] rest variation/human/rs148812085?pops=1, 1000GENOMES:phase_3:EAS: C 0.9841, T 0.0159

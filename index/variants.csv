@@ -241,7 +241,7 @@ rs587059,big_five_personality_snps,no,,yes,added,A
 rs588136,coronary,yes,B,no,,
 rs597808,thrombophilia,yes,B,no,,
 rs599550,big_five_personality_snps,yes,,yes,re-tiered,C
-rs599839,coronary,yes,A,no,,
+rs599839,coronary,yes,A,yes,kept,A
 rs600011,big_five_personality_snps,yes,,yes,re-tiered,C
 rs602546,big_five_personality_snps,no,,yes,added,A
 rs603424,lipidmetabolism,yes,B,no,,
