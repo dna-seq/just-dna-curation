@@ -205,7 +205,7 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   direction is carried by `effect_allele` and the weight's sign); `effect_allele`, `effect_size`,
   `effect_measure` from `effect`; `stat_significance` the anchor study's (the row's trait's anchor), `unknown`
   with none; `method` and `category` from the row's group in the vocabulary; `trait_efo_id` the vocabulary's (or
-  the row's trait's id); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, `|`-joined as the seed
+  the row's trait's id; empty where the vocabulary writes the id null, a trait the ontology has no term for); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, `|`-joined as the seed
   writes them; `priority` the one priority the seed's lines of that tier carry, read from the seed at run time
   (a tier the seed gives none or several is left empty and reported); `curator` `just-dna-curation curator seat`;
   `chrom`, `start`, `ref`, `alts` the seed's for that rsid (blank where blank; a row with no rsid takes them from

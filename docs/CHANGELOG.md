@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- A trait whose ontology id is null in the vocabulary (no EFO term: walking pace) exports with an empty
+  `trait_efo_id`, which 0.9 accepts, not the string `None` it refused (the curator, sleep_rhythm_quirks).
 - Big Five 3.0.0 built from the curator's rework (1,545 rows over the frozen seed: tier A 434, B 815, C 296, 24
   seed variants unchanged): no weights, strict compile passes (digest sha256:f0b5e244...), literature pass strict
   with full text (the 2 main-text quotes found; the 2,180 supplement lines out of its reach, located by `curate check

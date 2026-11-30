@@ -226,7 +226,7 @@ class _Context:
     module: str
     vocab: Vocab
     groups: dict[str, dict]  # group name -> its method and category, from vocab.yaml
-    trait_ids: dict[str | None, str]  # trait name (None for a one-trait module) -> its id
+    trait_ids: dict[str | None, str | None]  # trait name (None for a one-trait module) -> its id
     notes: dict[str, Note]
     heads: dict[str, dict]
     priorities: dict[str, set[str]]
@@ -446,8 +446,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         if bad:
             raise InputMissing("; ".join(bad))
         raw = yaml.safe_load((folder / "vocab.yaml").read_text(encoding="utf-8"))
-        trait_ids = ({t: str(i) for t, i in raw["traits"].items()} if "traits" in raw
-                     else {None: str(raw["trait_efo_id"])})
+        # a trait the ontology has no term for is null in the vocabulary: its lines leave trait_efo_id empty
+        trait_ids = ({t: None if i is None else str(i) for t, i in raw["traits"].items()} if "traits" in raw
+                     else {None: None if raw["trait_efo_id"] is None else str(raw["trait_efo_id"])})
         notes, _ = load_corpus(root / "corpus")
         heads = {k: _front_matter(n.path.read_text(encoding="utf-8"))[0] for k, n in notes.items()}
         held, names = holders(root, module)

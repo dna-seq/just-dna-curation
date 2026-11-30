@@ -439,3 +439,13 @@ def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -
     assert [r["weight"] for r in kept] == [""] * len(kept)
     assert [{**r, "weight": ""} for r in seeded] == kept
     assert [r for r in before if r["rsid"] not in curated] == seeded  # a weighted vocabulary keeps them
+
+
+def test_a_trait_with_no_ontology_id_writes_trait_efo_id_empty(tree: Path) -> None:
+    """A vocabulary id that is null (the ontology has no term) is an empty cell, never the string None."""
+    mutate_vocab(tree, lambda v: v.update(trait_efo_id=None))
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    result = export_module(tree, MODULE)
+    for text in (result.variants, result.studies):
+        lines = [r for r in table(text) if r["rsid"] in curated]
+        assert lines and {r["trait_efo_id"] for r in lines} == {""}
