@@ -1,0 +1,89 @@
+rsid: rs4550447
+gene: TUBB3
+group: source_lead
+trait: handedness
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a lead SNP of Cuellar-Partida 2021's meta-analysis of 23andMe, UK Biobank and the International
+  Handedness Consortium for left-handedness (Supplementary Table 2, pmid-32989287#q40; Z 10.117 for C, P 4.67e-24, directions
+  +++ in the order pmid-32989287#q5), added by the module's build (REQUIREMENTS, seed list). Every cohort the paper had
+  is inside the meta-analysis, so no independent replication: tier B, no weight (scale none). The OR is the 23andMe estimate
+  (pmid-32989287#q4), not the meta-analysis's. In the ambidexterity GWAS it gives Z 2.226 for C, P 0.02601 (pmid-32989287#q41),
+  kept as a further study. The GRCh38 record lists more alleles (G/C/T); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-32989287#q40
+effect:
+  effect_allele: C
+  effect_size: 1.05707
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32989287#q40
+  - pmid-32989287#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly more likely left-handed'
+  conclusion: >-
+    At this spot near the TUBB3 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 661,000), each copy of the C version went with very slightly higher odds of being
+    left-handed rather than right-handed than the G version: about 5.7 % per copy in 23andMe's participants. The C version
+    is the less common one (on about 12 % of chromosomes in the study's participants). Which hand you favour is not set
+    by any single DNA spot, and this result says nothing useful about you on its own.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C, one G: in between'
+  conclusion: >-
+    At this spot near the TUBB3 gene you carry one copy of the C version and one of the G version. In a genetic study of
+    handedness (its meta-analysis had an effective sample size of about 661,000), each copy of the C version went with very
+    slightly higher odds of being left-handed rather than right-handed than the G version: about 5.7 % per copy in 23andMe's
+    participants. One of each sits in between. The C version is the less common one (on about 12 % of chromosomes in the
+    study's participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
+    about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: slightly less likely left-handed'
+  conclusion: >-
+    At this spot near the TUBB3 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 661,000), each copy of the C version went with very slightly higher odds of being
+    left-handed rather than right-handed than the G version: about 5.7 % per copy in 23andMe's participants. The C version
+    is the less common one (on about 12 % of chromosomes in the study's participants). Which hand you favour is not set
+    by any single DNA spot, and this result says nothing useful about you on its own.
+studies:
+- note: pmid-32989287
+  quote: q40
+  role: anchor
+  trait: handedness
+  population: Cuellar-Partida 2021, left-handedness, meta-analysis of 23andMe, UK Biobank and the International Handedness
+    Consortium
+  ancestry:
+  - EUR
+  p_value: '4.67e-24'
+  p_value_num: 4.67e-24
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.05707
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 10.117 for C; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
+    size 661141.38 (not a headcount)
+  curator: claude-opus-5-5
+- note: pmid-32989287
+  quote: q41
+  role: other
+  trait: handedness
+  population: Cuellar-Partida 2021, ambidexterity, meta-analysis of 23andMe and UK Biobank (lookup of the left-handedness
+    leads)
+  ancestry:
+  - EUR
+  p_value: '0.02601'
+  p_value_num: 0.02601
+  stat_significance: not_significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 2.226 for C; Supplementary Table 13
+  curator: claude-opus-5-5

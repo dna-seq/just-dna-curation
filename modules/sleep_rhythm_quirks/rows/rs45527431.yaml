@@ -1,0 +1,89 @@
+rsid: rs45527431
+gene: ABT1
+group: source_lead
+trait: handedness
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a lead SNP of Cuellar-Partida 2021's meta-analysis of 23andMe, UK Biobank and the International
+  Handedness Consortium for left-handedness (Supplementary Table 2, pmid-32989287#q42; Z 5.86 for A, P 4.63e-09, directions
+  ++? in the order pmid-32989287#q5), added by the module's build (REQUIREMENTS, seed list). Every cohort the paper had
+  is inside the meta-analysis, so no independent replication: tier B, no weight (scale none). The OR is the 23andMe estimate
+  (pmid-32989287#q4), not the meta-analysis's. In the ambidexterity GWAS it gives Z 2.579 for A, P 0.009897 (pmid-32989287#q43),
+  kept as a further study. The GRCh38 record lists more alleles (A/G/T); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-32989287#q42
+effect:
+  effect_allele: A
+  effect_size: 1.04243
+  effect_measure: OR
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32989287#q42
+  - pmid-32989287#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: slightly more likely left-handed'
+  conclusion: >-
+    At this spot near the ABT1 gene you carry two copies of the A version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 639,000), each copy of the A version went with very slightly higher odds of being
+    left-handed rather than right-handed than the G version: about 4.2 % per copy in 23andMe's participants. The G version
+    is the less common one (on about 9 % of chromosomes in the study's participants). Which hand you favour is not set by
+    any single DNA spot, and this result says nothing useful about you on its own.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the ABT1 gene you carry one copy of the A version and one of the G version. In a genetic study of
+    handedness (its meta-analysis had an effective sample size of about 639,000), each copy of the A version went with very
+    slightly higher odds of being left-handed rather than right-handed than the G version: about 4.2 % per copy in 23andMe's
+    participants. One of each sits in between. The G version is the less common one (on about 9 % of chromosomes in the
+    study's participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
+    about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: slightly less likely left-handed'
+  conclusion: >-
+    At this spot near the ABT1 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 639,000), each copy of the A version went with very slightly higher odds of being
+    left-handed rather than right-handed than the G version: about 4.2 % per copy in 23andMe's participants. The G version
+    is the less common one (on about 9 % of chromosomes in the study's participants). Which hand you favour is not set by
+    any single DNA spot, and this result says nothing useful about you on its own.
+studies:
+- note: pmid-32989287
+  quote: q42
+  role: anchor
+  trait: handedness
+  population: Cuellar-Partida 2021, left-handedness, meta-analysis of 23andMe, UK Biobank and the International Handedness
+    Consortium
+  ancestry:
+  - EUR
+  p_value: '4.63e-09'
+  p_value_num: 4.63e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.04243
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 5.86 for A; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
+    size 638864.0 (not a headcount)
+  curator: claude-opus-5-5
+- note: pmid-32989287
+  quote: q43
+  role: other
+  trait: handedness
+  population: Cuellar-Partida 2021, ambidexterity, meta-analysis of 23andMe and UK Biobank (lookup of the left-handedness
+    leads)
+  ancestry:
+  - EUR
+  p_value: '0.009897'
+  p_value_num: 0.009897
+  stat_significance: not_significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 2.579 for A; Supplementary Table 13
+  curator: claude-opus-5-5

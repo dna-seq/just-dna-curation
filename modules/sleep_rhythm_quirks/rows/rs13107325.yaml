@@ -7,7 +7,9 @@ verdict_reason: >-
   Not in any earlier version: an independent genome-wide significant lead of Timmins 2020 for self-reported walking pace
   in UK Biobank (Supplementary Data 2, pmid-33128006#q29; beta 0.024021 for C, P 6.3e-24), added by the module's build (REQUIREMENTS,
   seed list). The paper has no replication cohort, so it is genome-wide significant in the source only: tier B, no weight
-  (scale none). The GRCh38 record lists more alleles (C/A/T); the row reads the two the study tested.
+  (scale none). The GRCh38 record lists more alleles (C/A/T); the row reads the two the study tested. It is also a lead
+  for left-handedness in Cuellar-Partida 2021 (Z 7.542 for T, P 4.62e-14; pmid-32989287#q67), kept as a further study and
+  flagged; the row stays on walking pace, its smaller P.
 tier:
   value: B
   cites:
@@ -30,8 +32,9 @@ genotypes:
     At this spot near the SLC39A8 gene you carry two copies of the C version. In a study of about 451,000 people, each copy
     of the C version went with a very slightly brisker self-reported walking pace than the T version: about 0.024 of a step
     between the answers slow, steady and brisk. The less common of the two is on about 7 % of chromosomes in the UK Biobank
-    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
-    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    participants (the study does not say which). The same spot is also among the genetic findings for left-handedness. Walking
+    pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'One C, one T: in between'
@@ -39,9 +42,9 @@ genotypes:
     At this spot near the SLC39A8 gene you carry one copy of the C version and one of the T version. In a study of about
     451,000 people, each copy of the C version went with a very slightly brisker self-reported walking pace than the T version:
     about 0.024 of a step between the answers slow, steady and brisk. One of each sits in between. The less common of the
-    two is on about 7 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
-    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you
-    on its own. Not a diagnosis.
+    two is on about 7 % of chromosomes in the UK Biobank participants (the study does not say which). The same spot is also
+    among the genetic findings for left-handedness. Walking pace is shaped far more by fitness, health, age and habit than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: slightly slower walking pace'
@@ -49,8 +52,9 @@ genotypes:
     At this spot near the SLC39A8 gene you carry two copies of the T version. In a study of about 451,000 people, each copy
     of the C version went with a very slightly brisker self-reported walking pace than the T version: about 0.024 of a step
     between the answers slow, steady and brisk. The less common of the two is on about 7 % of chromosomes in the UK Biobank
-    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
-    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    participants (the study does not say which). The same spot is also among the genetic findings for left-handedness. Walking
+    pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
 studies:
 - note: pmid-33128006
   quote: q29
@@ -71,3 +75,40 @@ studies:
   sample_size: 450967
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-32989287
+  quote: q67
+  role: other
+  trait: handedness
+  population: Cuellar-Partida 2021, left-handedness, meta-analysis of 23andMe, UK Biobank and the International Handedness
+    Consortium
+  ancestry:
+  - EUR
+  p_value: '4.62e-14'
+  p_value_num: 4.62e-14
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.05708
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 7.542 for T; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
+    size 686367.46 (not a headcount)
+  curator: claude-opus-5-5
+- note: pmid-32989287
+  quote: q68
+  role: other
+  trait: handedness
+  population: Cuellar-Partida 2021, ambidexterity, meta-analysis of 23andMe and UK Biobank (lookup of the left-handedness
+    leads)
+  ancestry:
+  - EUR
+  p_value: '5.899e-06'
+  p_value_num: 5.899e-06
+  stat_significance: suggestive
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 4.53 for T; Supplementary Table 13
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:handedness
+  cites:
+  - pmid-32989287#q67

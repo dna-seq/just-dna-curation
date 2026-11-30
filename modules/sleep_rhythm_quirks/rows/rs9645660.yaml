@@ -1,0 +1,74 @@
+rsid: rs9645660
+gene: CADM1
+group: source_lead
+trait: handedness
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a lead SNP of Cuellar-Partida 2021's meta-analysis of 23andMe, UK Biobank and the International
+  Handedness Consortium for left-handedness (Supplementary Table 2, pmid-32989287#q66; Z -6.512 for T, P 7.43e-11, directions
+  --- in the order pmid-32989287#q5), added by the module's build (REQUIREMENTS, seed list). Every cohort the paper had
+  is inside the meta-analysis, so no independent replication: tier B, no weight (scale none). The OR is the 23andMe estimate
+  (pmid-32989287#q4), not the meta-analysis's. The GRCh38 record lists more alleles (T/C/G); the row reads the two the study
+  tested.
+tier:
+  value: B
+  cites:
+  - pmid-32989287#q66
+effect:
+  effect_allele: T
+  effect_size: 0.97783
+  effect_measure: OR
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-32989287#q66
+  - pmid-32989287#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly more likely left-handed'
+  conclusion: >-
+    At this spot near the CADM1 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 686,000), each copy of the C version went with very slightly higher odds of being
+    left-handed rather than right-handed than the T version: about 2.3 % per copy in 23andMe's participants. The C version
+    is the less common one (on about 48 % of chromosomes in the study's participants). Which hand you favour is not set
+    by any single DNA spot, and this result says nothing useful about you on its own.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One C, one T: in between'
+  conclusion: >-
+    At this spot near the CADM1 gene you carry one copy of the C version and one of the T version. In a genetic study of
+    handedness (its meta-analysis had an effective sample size of about 686,000), each copy of the C version went with very
+    slightly higher odds of being left-handed rather than right-handed than the T version: about 2.3 % per copy in 23andMe's
+    participants. One of each sits in between. The C version is the less common one (on about 48 % of chromosomes in the
+    study's participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
+    about you on its own.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: slightly less likely left-handed'
+  conclusion: >-
+    At this spot near the CADM1 gene you carry two copies of the T version. In a genetic study of handedness (its meta-analysis
+    had an effective sample size of about 686,000), each copy of the C version went with very slightly higher odds of being
+    left-handed rather than right-handed than the T version: about 2.3 % per copy in 23andMe's participants. The C version
+    is the less common one (on about 48 % of chromosomes in the study's participants). Which hand you favour is not set
+    by any single DNA spot, and this result says nothing useful about you on its own.
+studies:
+- note: pmid-32989287
+  quote: q66
+  role: anchor
+  trait: handedness
+  population: Cuellar-Partida 2021, left-handedness, meta-analysis of 23andMe, UK Biobank and the International Handedness
+    Consortium
+  ancestry:
+  - EUR
+  p_value: '7.43e-11'
+  p_value_num: 7.43e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.97783
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z -6.512 for T; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
+    size 686098.82 (not a headcount)
+  curator: claude-opus-5-5

@@ -4,8 +4,8 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Handedness, Cuellar-Partida 2021 (PMID 32989287).
-2. Then beat synchronization, restless legs, reaction time variability, the
+1. Beat synchronization, Niarchou 2022 (PMID 35710621).
+2. Then restless legs, reaction time variability, the
    Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
@@ -30,3 +30,9 @@ The curator's order of work for this module, and why that order.
   B (no replication cohort); its author correction fixes an author's initial only. Codex reviewed 8: numbers right;
   REQUIREMENTS now say one row per independent lead. The vocab keeps a null trait id (no EFO term); the export
   writes it empty (lead, a51ebb2).
+- Handedness (2026-11-30): 40 rows, Cuellar-Partida 2021 Supplementary Tables 2 (left-handedness, 41 leads) and 12
+  (ambidexterity, 7), all tier B (every cohort is in the meta-analysis); the OR is 23andMe's (footnote), direction the
+  meta-analysis Z; Table 13's ambidexterity lookup kept as a further study. Held 8 insertions or deletions (D/I).
+  rs13107325 leads walking pace and left-handedness: the handedness results joined its walking-pace row
+  (`locus_overlap:handedness`). Codex reviewed 7: numbers right; fixed: the effective sample size is not a headcount,
+  the OR said as 23andMe's, the comparison named, the closing sentence no longer ranks causes.
