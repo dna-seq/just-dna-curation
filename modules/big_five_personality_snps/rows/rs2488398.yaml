@@ -1,0 +1,134 @@
+rsid: rs2488398
+gene: DENND1B
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.015180979 for C written as
+  a beta; it is Baselmans 2019's beta for neuroticism (pmid-30643256#q43, beta -0.0151809793042865 for C). The seed allele
+  and sign match it. The row rests on Nagel 2018 (pmid-29942085#q134): genome-wide significant for neuroticism there, Z
+  -7.031 for C, P 2.052e-12. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Also genome-wide significant in Nagel 2018 (item-level), Baselmans 2019,
+  the same direction once aligned to one allele, samples not independent of the first, or of unknown independence. Genome-wide
+  significant for worry in Nagel 2018 (item-level), the worry cluster score in Nagel 2018 (worry cluster) too, a different
+  analysis, kept as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q134
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower neuroticism'
+  conclusion: >-
+    At this spot near the DENND1B gene you carry two copies of the C version. In an earlier study of about 448,000 people,
+    the C version went with lower neuroticism scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One G, one C: in between'
+  conclusion: >-
+    At this spot near the DENND1B gene you carry one copy of the G version and one of the C version. In an earlier study
+    of about 448,000 people, each G copy went with higher neuroticism scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher neuroticism'
+  conclusion: >-
+    At this spot near the DENND1B gene you carry two copies of the G version. In an earlier study of about 448,000 people,
+    the G version went with higher neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29942085
+  quote: q134
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.052e-12'
+  p_value_num: 2.052e-12
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.031 for C; directions --+
+  sample_size: 447659
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q150
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.447e-08'
+  p_value_num: 1.447e-08
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -5.668 for C; directions --
+  sample_size: 378193
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q43
+  role: replication
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: '3.72114443375994e-15'
+  p_value_num: 3.72114443375994e-15
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0151809793042865 for C; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q149
+  role: other
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '7.998e-13'
+  p_value_num: 7.998e-13
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z -7.161 for C; directions --
+  sample_size: 370615
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q135
+  role: other
+  trait: worry
+  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '4.023e-09'
+  p_value_num: 4.023e-09
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas
+  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -5.883 for C
+  sample_size: 346532
+  sample_unit: individuals
+  curator: claude-opus-5-5

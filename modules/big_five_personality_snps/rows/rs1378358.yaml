@@ -1,0 +1,168 @@
+rsid: rs1378358
+gene: NSF
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 10.86 for T written as a beta;
+  it is Nagel 2018 (item-level)'s Z for neuroticism (pmid-29500382#q99, Z 10.864 for T), a z-score, not a beta. The seed
+  allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q86): genome-wide significant for neuroticism there,
+  Z 10.694 for T, P 1.085e-26. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level),
+  Baselmans 2019, the same direction once aligned to one allele, samples not independent of the first, or of unknown independence.
+  Genome-wide significant for worry in Nagel 2018 (item-level), the worry cluster score in Nagel 2018 (worry cluster), mood
+  swings in Nagel 2018 (item-level) too, a different analysis, kept as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q86
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower neuroticism'
+  conclusion: >-
+    At this spot near the NSF gene you carry two copies of the C version. In an earlier study of about 432,000 people, the
+    C version went with lower neuroticism scores than the T version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis
+    or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the NSF gene you carry one copy of the T version and one of the C version. In an earlier study of
+    about 432,000 people, each T copy went with higher neuroticism scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher neuroticism'
+  conclusion: >-
+    At this spot near the NSF gene you carry two copies of the T version. In an earlier study of about 432,000 people, the
+    T version went with higher neuroticism scores than the C version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis
+    or a psychological assessment.
+studies:
+- note: pmid-29942085
+  quote: q86
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.085e-26'
+  p_value_num: 1.085e-26
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 10.694 for T; directions ++?
+  sample_size: 431870
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29255261
+  quote: q49
+  role: replication
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '6.179e-20'
+  p_value_num: 6.179e-20
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.141 for
+    T; directions +++
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q99
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.715e-27'
+  p_value_num: 1.715e-27
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 10.864 for T; directions ++
+  sample_size: 379817
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q40
+  role: replication
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: '1.6618496340702e-18'
+  p_value_num: 1.6618496340702e-18
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.0196323318836893 for T; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q98
+  role: other
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.926e-08'
+  p_value_num: 1.926e-08
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 5.619 for T; directions ++
+  sample_size: 372195
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q87
+  role: other
+  trait: worry
+  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '4.728e-12'
+  p_value_num: 4.728e-12
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas
+  statistical_test: linear regression (PLINK), Supplementary Table 26; Z 6.914 for T
+  sample_size: 347995
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q97
+  role: other
+  trait: mood_instability
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '6.48e-18'
+  p_value_num: 6.48e-18
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 8.624 for T; directions ++
+  sample_size: 373061
+  sample_unit: individuals
+  curator: claude-opus-5-5

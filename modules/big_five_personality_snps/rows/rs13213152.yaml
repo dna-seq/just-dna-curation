@@ -1,0 +1,69 @@
+rsid: rs13213152
+gene: ZSCAN12
+group: legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014247036 for G written as
+  a beta; it is Baselmans 2019 (well-being spectrum)'s beta for well-being (pmid-30643256#q38, BETA -0.0142470355100536
+  for G). The seed allele and sign match it. The row rests on Baselmans 2019 (well-being spectrum) (pmid-30643256#q38):
+  genome-wide significant for well-being there, Z -9.38183380715987 for G, P 6.48351170048707e-21. It is not a lead variant
+  of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS),
+  no weight. For Baselmans 2019 (well-being spectrum), its samples are not shown to be independent of the anchor's.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-30643256#q38
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: higher well-being'
+  conclusion: >-
+    At this spot near the ZSCAN12 gene you carry two copies of the A version. In an earlier study of the well-being spectrum,
+    the A version went with higher well-being scores than the G version, on average. In that study's samples A is the more
+    common version and G the less common one (on about 10 % of chromosomes). The study reports the direction and how strong
+    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study (about
+    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the ZSCAN12 gene you carry one copy of the A version and one of the G version. In an earlier study
+    of the well-being spectrum, each A copy went with higher well-being scores than a G copy, on average, so one of each
+    sits in between. In that study's samples A is the more common version and G the less common one (on about 10 % of chromosomes).
+    The study reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower well-being'
+  conclusion: >-
+    At this spot near the ZSCAN12 gene you carry two copies of the G version. In an earlier study of the well-being spectrum,
+    the G version went with lower well-being scores than the A version, on average. In that study's samples A is the more
+    common version and G the less common one (on about 10 % of chromosomes). The study reports the direction and how strong
+    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study (about
+    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-30643256
+  quote: q38
+  role: anchor
+  trait: wellbeing
+  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  ancestry:
+  - EUR
+  p_value: '6.48351170048707e-21'
+  p_value_num: 6.48351170048707e-21
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -9.38183380715987 for G; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,66 @@
+rsid: rs1908814
+gene: CTSB
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -8.992 for A written as a beta;
+  it is Luciano 2018's Z for neuroticism (pmid-29255261#q61, Z -8.992 for A), a z-score, not a beta. The seed allele and
+  sign match it. The row rests on Luciano 2018 (pmid-29255261#q61): genome-wide significant for neuroticism there, Z -8.992
+  for A, P 2.438e-19. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
+  Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with the anchor,
+  so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29255261#q61
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower neuroticism'
+  conclusion: >-
+    At this spot near the CTSB gene you carry two copies of the A version. In an earlier study of about 453,000 people,
+    the A version went with lower neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: A/C
+  state: neutral
+  phenotype: 'One C, one A: in between'
+  conclusion: >-
+    At this spot near the CTSB gene you carry one copy of the C version and one of the A version. In an earlier study of
+    about 453,000 people, each C copy went with higher neuroticism scores than an A copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: higher neuroticism'
+  conclusion: >-
+    At this spot near the CTSB gene you carry two copies of the C version. In an earlier study of about 453,000 people,
+    the C version went with higher neuroticism scores than the A version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29255261
+  quote: q61
+  role: anchor
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.438e-19'
+  p_value_num: 2.438e-19
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -8.992
+    for A; directions ---
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5

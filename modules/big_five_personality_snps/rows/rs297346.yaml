@@ -1,0 +1,167 @@
+rsid: rs297346
+gene: SOX6
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 6.23 for A written as a beta;
+  it is Nagel 2018 (item-level)'s Z for mood swings (pmid-29500382#q173, Z 6.233 for A), a z-score, not a beta. The seed
+  allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q152): genome-wide significant for neuroticism there,
+  Z 6.634 for A, P 3.264e-11. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level),
+  Baselmans 2019, the same direction once aligned to one allele, samples not independent of the first, or of unknown independence.
+  Genome-wide significant for mood swings in Nagel 2018 (item-level), positive-affect in Baselmans 2019, well-being in Baselmans
+  2019 (well-being spectrum) too, a different analysis, kept as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q152
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: higher neuroticism'
+  conclusion: >-
+    At this spot near the SOX6 gene you carry two copies of the A version. In an earlier study of about 448,000 people,
+    the A version went with higher neuroticism scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the SOX6 gene you carry one copy of the A version and one of the G version. In an earlier study of
+    about 448,000 people, each A copy went with higher neuroticism scores than a G copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower neuroticism'
+  conclusion: >-
+    At this spot near the SOX6 gene you carry two copies of the G version. In an earlier study of about 448,000 people,
+    the G version went with lower neuroticism scores than the A version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29942085
+  quote: q152
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '3.264e-11'
+  p_value_num: 3.264e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.634 for A; directions ++-
+  sample_size: 447820
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29255261
+  quote: q85
+  role: replication
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.688e-08'
+  p_value_num: 1.688e-08
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 5.641 for
+    A; directions +++
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q174
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '6.561e-11'
+  p_value_num: 6.561e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 6.53 for A; directions ++
+  sample_size: 378364
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q45
+  role: replication
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: '1.19387476791702e-09'
+  p_value_num: 1.19387476791702e-09
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.00928772258246514 for G; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q173
+  role: other
+  trait: mood_instability
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '4.583e-10'
+  p_value_num: 4.583e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.233 for A; directions ++
+  sample_size: 371632
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q47
+  role: other
+  trait: wellbeing
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '1.64758396841377e-09'
+  p_value_num: 1.64758396841377e-09
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta -0.00713029294462146 for G; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q46
+  role: other
+  trait: wellbeing
+  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  ancestry:
+  - EUR
+  p_value: '6.8220562482016e-10'
+  p_value_num: 6.8220562482016e-10
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -6.17016083520171 for G; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5

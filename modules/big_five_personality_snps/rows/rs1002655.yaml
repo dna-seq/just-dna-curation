@@ -8,8 +8,8 @@ verdict_reason: >-
   it is Nagel 2018's meta-analysis Z (pmid-29942085#q3, Z 7.222 for C), a z-score, not a beta. The seed allele and sign
   match it. Genome-wide significant for neuroticism there (P 5.118e-13), not a lead in Schwaba 2026, but listed among the
   independent significant SNPs of the anchor lead neuroticism/rs570399, which carries the signal in its own row: tier C,
-  no weight. For Nagel 2018, its cohorts are all inside the anchor, so the two are not independent. The seed's genotypes
-  were written on A/C, an alternate Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (db-ensembl-116#q7)
+  no weight. For Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so the two are not independent. The seed's
+  genotypes were written on A/C, an alternate Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (db-ensembl-116#q7)
   with Nagel 2018's C and G among its alleles, so the genotypes are now Nagel 2018's. C/G is strand-ambiguous: Ensembl holds
   both C and G, but the pair reads the same on either strand, so the effect allele is taken as Nagel's table prints it,
   its orientation unconfirmed (flag strand_unconfirmed). Nagel's UK Biobank minor allele frequency is 0.307, below REQUIREMENTS'
@@ -22,32 +22,37 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: very slightly higher neuroticism'
+  phenotype: 'Two C: higher neuroticism'
   conclusion: >-
-    At this spot near the GRIK3 gene you carry two copies of the C version. In an earlier study of about 450,000 people,
-    the C version went with very slightly higher neuroticism scores than the G version. The newest and largest study (about
-    1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose
-    own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GRIK3 gene you carry two copies of the C version. In an earlier study of about 444,000 people,
+    the C version went with higher neuroticism scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399),
+    whose own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: C/G
   state: neutral
   phenotype: 'One C, one G: in between'
   conclusion: >-
     At this spot near the GRIK3 gene you carry one copy of the C version and one of the G version. In an earlier study of
-    about 450,000 people, each C copy went with a very slightly higher neuroticism score than a G copy, so your result sits
-    between the two versions' extremes, a tiny difference either way. The newest and largest study (about 1.1 million people)
-    places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose own result is reported
-    separately. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    about 444,000 people, each C copy went with a higher neuroticism score than a G copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) places this spot within a signal
+    it links to personality, led by a nearby variant (rs570399), whose own result is reported separately. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: very slightly lower neuroticism'
+  phenotype: 'Two G: lower neuroticism'
   conclusion: >-
-    At this spot near the GRIK3 gene you carry two copies of the G version. In an earlier study of about 450,000 people,
-    the G version went with very slightly lower neuroticism scores than the C version. The newest and largest study (about
-    1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose
-    own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GRIK3 gene you carry two copies of the G version. In an earlier study of about 444,000 people,
+    the G version went with lower neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399),
+    whose own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: in_lead_set:neuroticism/rs570399
   cites:

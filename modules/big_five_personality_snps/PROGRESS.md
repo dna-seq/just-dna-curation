@@ -36,7 +36,17 @@ The curator's order of work for this module, and why that order.
    people had African-like genomes; strand-ambiguous rows' text warns the reader's file may name the two versions
    the other way round (and the db note no longer says the record places the allele); the common homozygote's
    headline names the less common allele. Scope and size went to the desk (#110, #111), defaults in force.
-   Next: the remaining legacy rows (C or D).
+   Then the legacy variants outside the anchor's lead sets: 198 rows at tier C, each resting on the first
+   genome-wide significant result among Nagel 2018 (Tables 2, 26), Luciano 2018 (Table 6), Nagel item-level
+   (Data 6, 8, 11, 17) and Baselmans 2019 (Tables 4-7); the other tables' results kept as further studies, a seed
+   record no table holds kept unchecked. Codex reviewed 30, then re-checked 16 after the fixes: no number wrong.
+   Fixed: no "very slightly" (a Z or an unscaled beta gives no size); cohort overlap said as UK Biobank and 23andMe
+   shared, not all cohorts nested (the two notes' intros too); UK Biobank-only SNPs said so, with their own N; the
+   worry cluster a different analysis from the worry item; C/G pairs near 0.5 flagged; the common allele named
+   where Baselmans gives a frequency; positive affect not broadened; seed values traced to the analysis that
+   prints them. The 26 in-lead-set rows regenerated with the same wording. 96 left: 41 whose seed alleles are not
+   the table's pair (Ensembl first), 22 citing papers with no note yet, 33 with no genome-wide significant result
+   in a cached table (C or D after reading their own GWAS).
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

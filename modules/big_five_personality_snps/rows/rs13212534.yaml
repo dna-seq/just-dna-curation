@@ -1,0 +1,71 @@
+rsid: rs13212534
+gene: TRIM38
+group: legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.014668344 for A written as
+  a beta; it is Baselmans 2019's beta for positive-affect (pmid-30643256#q37, beta -0.014668343558575 for A). The seed allele
+  and sign match it. The row rests on Baselmans 2019 (pmid-30643256#q37): genome-wide significant for positive-affect there,
+  beta -0.014668343558575 for A, P 4.63456811332479e-11. It is not a lead variant of Schwaba 2026 nor listed among a lead's
+  independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Baselmans 2019, its
+  samples are not shown to be independent of the anchor's.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-30643256#q37
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower positive affect'
+  conclusion: >-
+    At this spot near the TRIM38 gene you carry two copies of the A version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the A version went with lower positive-affect scores than the G
+    version, on average. In that study's samples G is the more common version and A the less common one (on about 9 % of
+    chromosomes). The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the TRIM38 gene you carry one copy of the G version and one of the A version. In an earlier study
+    of the well-being spectrum (2.4 million observations from overlapping samples), each G copy went with higher positive-affect
+    scores than an A copy, on average, so one of each sits in between. In that study's samples G is the more common version
+    and A the less common one (on about 9 % of chromosomes). The study reports the direction and how strong the statistical
+    evidence is, not how large the difference is on a personality scale. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher positive affect'
+  conclusion: >-
+    At this spot near the TRIM38 gene you carry two copies of the G version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the G version went with higher positive-affect scores than the
+    A version, on average. In that study's samples G is the more common version and A the less common one (on about 9 %
+    of chromosomes). The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-30643256
+  quote: q37
+  role: anchor
+  trait: wellbeing
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '4.63456811332479e-11'
+  p_value_num: 4.63456811332479e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta -0.014668343558575 for A; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5

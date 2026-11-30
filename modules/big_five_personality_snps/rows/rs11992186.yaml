@@ -1,0 +1,75 @@
+rsid: rs11992186
+gene: CLDN23
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 10.818 for C written as a beta;
+  it is Luciano 2018's Z for neuroticism (pmid-29255261#q37, Z 10.818 for C), a z-score, not a beta. The seed allele and
+  sign match it. The row rests on Luciano 2018 (pmid-29255261#q37): genome-wide significant for neuroticism there, Z 10.818
+  for C, P 2.817e-27. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
+  Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with the anchor,
+  so the two are not independent. C/G is strand-ambiguous at a frequency between 0.4 and 0.6 in the tables, so its orientation
+  is unconfirmed: the effect allele is taken as the table prints it (flag strand_unconfirmed; REQUIREMENTS' drop rule).
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29255261#q37
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: higher neuroticism'
+  conclusion: >-
+    At this spot near the CLDN23 gene you carry two copies of the C version. In an earlier study of about 453,000 people,
+    the C version went with higher neuroticism scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
+    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
+    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C, one G: in between'
+  conclusion: >-
+    At this spot near the CLDN23 gene you carry one copy of the C version and one of the G version. In an earlier study
+    of about 453,000 people, each C copy went with higher neuroticism scores than a G copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: lower neuroticism'
+  conclusion: >-
+    At this spot near the CLDN23 gene you carry two copies of the G version. In an earlier study of about 453,000 people,
+    the G version went with lower neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. Caution: C and G read
+    the same on either DNA strand, so your file may name these two versions the other way round from the study; this result
+    is uncertain for you. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - pmid-29255261#q37
+studies:
+- note: pmid-29255261
+  quote: q37
+  role: anchor
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.817e-27'
+  p_value_num: 2.817e-27
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.818
+    for C; directions +++
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5

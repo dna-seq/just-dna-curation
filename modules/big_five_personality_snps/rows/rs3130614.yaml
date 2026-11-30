@@ -1,0 +1,102 @@
+rsid: rs3130614
+gene: MICB
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.013812465 for A written as
+  a beta; it is Baselmans 2019's beta for positive-affect (pmid-30643256#q53, beta -0.013812464783559 for A). The seed allele
+  and sign match it. The row rests on Baselmans 2019 (pmid-30643256#q51): genome-wide significant for neuroticism there,
+  beta -0.0174541441041356 for A, P 9.44945849687541e-11. It is not a lead variant of Schwaba 2026 nor listed among a lead's
+  independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Baselmans 2019, its
+  samples are not shown to be independent of the anchor's. Genome-wide significant for positive-affect in Baselmans 2019,
+  life satisfaction in Baselmans 2019 (life satisfaction) too, a different analysis, kept as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-30643256#q51
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower neuroticism'
+  conclusion: >-
+    At this spot near the MICB gene you carry two copies of the A version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the A version went with lower neuroticism scores than the T version,
+    on average. In that study's samples T is the more common version and A the less common one (on about 12 % of chromosomes).
+    The study reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/T
+  state: neutral
+  phenotype: 'One T, one A: in between'
+  conclusion: >-
+    At this spot near the MICB gene you carry one copy of the T version and one of the A version. In an earlier study of
+    the well-being spectrum (2.4 million observations from overlapping samples), each T copy went with higher neuroticism
+    scores than an A copy, on average, so one of each sits in between. In that study's samples T is the more common version
+    and A the less common one (on about 12 % of chromosomes). The study reports the direction and how strong the statistical
+    evidence is, not how large the difference is on a personality scale. The newest and largest study (about 1.1 million
+    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher neuroticism'
+  conclusion: >-
+    At this spot near the MICB gene you carry two copies of the T version. In an earlier study of the well-being spectrum
+    (2.4 million observations from overlapping samples), the T version went with higher neuroticism scores than the A version,
+    on average. In that study's samples T is the more common version and A the less common one (on about 12 % of chromosomes).
+    The study reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+studies:
+- note: pmid-30643256
+  quote: q51
+  role: anchor
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '9.44945849687541e-11'
+  p_value_num: 9.44945849687541e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0174541441041356 for A; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q53
+  role: other
+  trait: wellbeing
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '1.3482052098926e-11'
+  p_value_num: 1.3482052098926e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta -0.013812464783559 for A; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q52
+  role: other
+  trait: wellbeing
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  p_value: '1.18693627041715e-10'
+  p_value_num: 1.18693627041715e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 5; beta -0.0148759111303667 for A; N 2370390 observations,
+    not individuals
+  curator: claude-opus-5-5

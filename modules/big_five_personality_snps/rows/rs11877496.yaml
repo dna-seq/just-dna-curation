@@ -1,0 +1,67 @@
+rsid: rs11877496
+gene: DCC
+group: legacy
+trait: mood_instability
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 6.11 for T written as a beta;
+  it is Nagel 2018 (item-level)'s Z for mood swings (pmid-29500382#q71, Z 6.111 for T), a z-score, not a beta. The seed
+  allele and sign match it. The row rests on Nagel 2018 (item-level) (pmid-29500382#q71): genome-wide significant for mood
+  swings there, Z 6.111 for T, P 9.908e-10. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent
+  significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018 (item-level), its UK
+  Biobank sample is inside the anchor, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29500382#q71
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower moodiness'
+  conclusion: >-
+    At this spot near the DCC gene you carry two copies of the C version. In an earlier study of about 369,000 people, the
+    C version went with lower mood-swing scores than the T version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis
+    or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the DCC gene you carry one copy of the T version and one of the C version. In an earlier study of
+    about 369,000 people, each T copy went with higher mood-swing scores than a C copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher moodiness'
+  conclusion: >-
+    At this spot near the DCC gene you carry two copies of the T version. In an earlier study of about 369,000 people, the
+    T version went with higher mood-swing scores than the C version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis
+    or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-29500382
+  quote: q71
+  role: anchor
+  trait: mood_instability
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.908e-10'
+  p_value_num: 9.908e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.111 for T; directions ++
+  sample_size: 368628
+  sample_unit: individuals
+  curator: claude-opus-5-5

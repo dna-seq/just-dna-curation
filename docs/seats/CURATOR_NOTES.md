@@ -77,5 +77,7 @@ Working state of the curator seat.
   their inputs); each batch reviewed by Codex on a 40-row sample. Questions on the desk: #110 scope (mood rows),
   #111 size (all leads or replicated only), defaults in force. A background waiter written as
   `while pgrep -f PATTERN` matches its own command line and never ends: wait on a pid with `kill -0`.
-- Next: the remaining legacy rows (C or D); then the last 3 in lead sets (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
+- Big Five legacy (2026-11-30): 198 tier C rows outside the lead sets by rows3.py (extract3.py parses every
+  cached table, split3.py sorts clean from held); 96 left, listed in PROGRESS.
+- Next: the 96 legacy rows left (41 allele mismatches, 22 unnoted papers, 33 without a table); then the last 3 in lead sets (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
   NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then sleep_rhythm_quirks.

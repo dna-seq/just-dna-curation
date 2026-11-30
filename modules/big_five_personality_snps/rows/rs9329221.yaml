@@ -1,0 +1,66 @@
+rsid: rs9329221
+gene: MSRA
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -10.922 for T written as a beta;
+  it is Luciano 2018's Z for neuroticism (pmid-29255261#q124, Z -10.922 for T), a z-score, not a beta. The seed allele and
+  sign match it. The row rests on Luciano 2018 (pmid-29255261#q124): genome-wide significant for neuroticism there, Z -10.922
+  for T, P 9.074e-28. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
+  Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with the anchor,
+  so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29255261#q124
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: higher neuroticism'
+  conclusion: >-
+    At this spot near the MSRA gene you carry two copies of the G version. In an earlier study of about 453,000 people,
+    the G version went with higher neuroticism scores than the T version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One G, one T: in between'
+  conclusion: >-
+    At this spot near the MSRA gene you carry one copy of the G version and one of the T version. In an earlier study of
+    about 453,000 people, each G copy went with higher neuroticism scores than a T copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: lower neuroticism'
+  conclusion: >-
+    At this spot near the MSRA gene you carry two copies of the T version. In an earlier study of about 453,000 people,
+    the T version went with lower neuroticism scores than the G version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29255261
+  quote: q124
+  role: anchor
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.074e-28'
+  p_value_num: 9.074e-28
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -10.922
+    for T; directions ---
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5

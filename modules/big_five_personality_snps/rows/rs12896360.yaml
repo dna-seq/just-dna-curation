@@ -1,0 +1,135 @@
+rsid: rs12896360
+gene: YLPM1
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -5.76 for A written as a beta;
+  it is Nagel 2018 (item-level)'s Z for mood swings (pmid-29500382#q86, Z -5.757 for A), a z-score, not a beta. The seed
+  allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q75): genome-wide significant for neuroticism there,
+  Z -7.595 for A, P 3.089e-14. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe
+  with the anchor, so the two are not independent. Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level),
+  the same direction once aligned to one allele, a sample not independent of the first. Genome-wide significant for the
+  worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel 2018 (item-level) too, a different analysis, kept
+  as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q75
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: lower neuroticism'
+  conclusion: >-
+    At this spot near the YLPM1 gene you carry two copies of the A version. In an earlier study of about 432,000 people,
+    the A version went with lower neuroticism scores than the C version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: A/C
+  state: neutral
+  phenotype: 'One C, one A: in between'
+  conclusion: >-
+    At this spot near the YLPM1 gene you carry one copy of the C version and one of the A version. In an earlier study of
+    about 432,000 people, each C copy went with higher neuroticism scores than an A copy, on average, so one of each sits
+    in between. The study reports the direction and how strong the statistical evidence is, not how large the difference
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: higher neuroticism'
+  conclusion: >-
+    At this spot near the YLPM1 gene you carry two copies of the C version. In an earlier study of about 432,000 people,
+    the C version went with higher neuroticism scores than the A version, on average. The study reports the direction and
+    how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+studies:
+- note: pmid-29942085
+  quote: q75
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '3.089e-14'
+  p_value_num: 3.089e-14
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.595 for A; directions --?
+  sample_size: 431999
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29255261
+  quote: q43
+  role: replication
+  trait: neuroticism
+  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '4.62e-13'
+  p_value_num: 4.62e-13
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -7.236
+    for A; directions ---
+  sample_size: 452688
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q87
+  role: replication
+  trait: neuroticism
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '1.747e-13'
+  p_value_num: 1.747e-13
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -7.367 for A; directions --
+  sample_size: 379948
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q76
+  role: other
+  trait: worry
+  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.075e-10'
+  p_value_num: 1.075e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas
+  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -6.456 for A
+  sample_size: 348116
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29500382
+  quote: q86
+  role: other
+  trait: mood_instability
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '8.56e-09'
+  p_value_num: 8.56e-09
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -5.757 for A; directions --
+  sample_size: 373189
+  sample_unit: individuals
+  curator: claude-opus-5-5
