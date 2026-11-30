@@ -39,6 +39,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs6922269 (MTHFD1L, legacy): re-tiered B to C (2026-12-01): no genome-wide result in the anchor (its best
+  MTHFD1L variant P 1.5e-6) or elsewhere; a Lebanese study found the opposite direction; hand-set weights kept.
 - rs4977574 (9p21): its further publication is now CARDIoGRAM 2011's own result for it (G, OR 1.29, P 1.4e-22),
   in place of the rs1333049 route (2026-12-01).
 - rs1122608 (LDLR, legacy): kept at A (2026-12-01) on three consortium papers (CARDIoGRAM 2011, CARDIoGRAMplusC4D

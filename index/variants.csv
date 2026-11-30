@@ -1552,7 +1552,7 @@ rs6913325,lipidmetabolism,yes,B,no,,
 rs6919087,sleep_rhythm_quirks,no,,yes,added,A
 rs6919211,coronary,yes,B,no,,
 rs6919346,lipidmetabolism,yes,A,no,,
-rs6922269,coronary,yes,B,no,,
+rs6922269,coronary,yes,B,yes,re-tiered,C
 rs6923139,big_five_personality_snps,yes,,yes,re-tiered,C
 rs6924805,lipidmetabolism,yes,A,no,,
 rs6925748,big_five_personality_snps,no,,yes,added,B

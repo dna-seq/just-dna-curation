@@ -734,3 +734,16 @@ rs55997232.
 > [q300] rest variation/human/rs55997232?pops=1, 1000GENOMES:phase_3:EUR: C 0.8887, T 0.1113
 
 > [q301] rest variation/human/rs55997232?pops=1, 1000GENOMES:phase_3:EAS: C 0.9861, T 0.0139
+
+## Reading 2026-12-01, record, coronary
+
+Linkage and 1000 Genomes phase 3 allele frequencies at MTHFD1L (6q25): the legacy row rs6922269 and rs803463, the
+anchor's best MTHFD1L variant (not genome-wide significant there).
+
+> [q302] rest ld/human/pairwise/rs6922269/rs803463 (1000GENOMES:phase_3:EUR): no pair returned
+
+> [q303] rest ld/human/pairwise/rs6922269/rs803463 (1000GENOMES:phase_3:EAS): no pair returned
+
+> [q304] rest variation/human/rs6922269?pops=1, 1000GENOMES:phase_3:EUR: A 0.2654, G 0.7346
+
+> [q305] rest variation/human/rs6922269?pops=1, 1000GENOMES:phase_3:EAS: A 0.0337, G 0.9663
