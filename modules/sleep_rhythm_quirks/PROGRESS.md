@@ -4,10 +4,13 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Beat synchronization, Niarchou 2022 (PMID 35710621): Supplementary Table 2 cached, but it does not say which allele
-   its OR is for (A1?) and the paper's text was unreachable (2026-11-30); retry the fetch before writing rows.
-2. Then the Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
-3. Replication (A against B), trait by trait.
+1. Beat synchronization, Niarchou 2022 (PMID 35710621): Supplementary Table 2 cached (69 sentinel SNPs) but it does not
+   say which allele its OR is for (column A1, the SI PDF neither); the paper's text was unreachable all day (Europe PMC
+   502/503). Rows wait for the text; else they cannot pass the drop rule.
+2. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): only the abstract and the supplement (Table S1, about 2,000 SNPs with
+   Z and P, no independence mark, Allele1 undefined) are cached; the 55 independent SNPs are in the main text. 2,825
+   Chinese adults: B at most, `small_study`, EAS. If its text stays unreachable, ask Anton whether to keep the trait.
+3. Replication (A against B) from later GWAS, trait by trait: walking pace, handedness and reaction time are all B now.
 
 ## Done
 
