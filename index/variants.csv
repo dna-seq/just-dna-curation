@@ -2760,7 +2760,7 @@ rs17201923,vo2max,yes,C,no,,
 rs17202763,big_five_personality_snps,no,,yes,added,B
 rs17215866,big_five_personality_snps,no,,yes,added,B
 rs17227629,big_five_personality_snps,no,,yes,added,A
-rs17228212,coronary,yes,C,no,,
+rs17228212,coronary,yes,C,yes,re-tiered,D
 rs17253010,big_five_personality_snps,yes,,yes,re-tiered,C
 rs17263917,coronary,yes,A,no,,
 rs17265513,sleep_rhythm_quirks,no,,yes,added,A

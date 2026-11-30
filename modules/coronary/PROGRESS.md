@@ -23,7 +23,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead (r2 0.88 to 1.00): all eight read and kept with `locus_overlap:` (see
     Done). Weaker overlaps, next:
-    SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
+    LDLR rs1122608 (0.20 with
     rs55997232); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
@@ -38,6 +38,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs17228212 (SMAD3, legacy): re-tiered C to D, weights 0 (seed -0.55, -1.1) (2026-12-01): the 2007 locus did not
+  replicate in 11,550 cases (PMID 19164808) and showed P 0.009 in the 2015 meta-analysis; r2 0.11 with the SMAD3
+  lead, so no `locus_overlap`.
 - rs11206510 (PCSK9, legacy): kept at A beside the anchor lead rs34232196 (r2 0.55) with `locus_overlap:`
   (2026-12-01), on CARDIoGRAMplusC4D 2015's Supplementary Table 2 (T, OR 1.08, P 2.3e-8). A strand check of the ten
   unread legacy rows against Ensembl found every seed allele pair on the forward strand (rs501120 was the one

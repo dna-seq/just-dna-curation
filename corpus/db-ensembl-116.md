@@ -704,3 +704,16 @@ rs34232196 (near BSND).
 > [q290] rest variation/human/rs34232196?pops=1, 1000GENOMES:phase_3:EUR: C 0.7664, T 0.2336
 
 > [q291] rest variation/human/rs34232196?pops=1, 1000GENOMES:phase_3:EAS: C 0.8552, T 0.1448
+
+## Reading 2026-12-01, record, coronary
+
+Linkage and 1000 Genomes phase 3 allele frequencies at SMAD3 (15q22): the legacy row rs17228212 and the anchor-era
+lead rs56062135.
+
+> [q292] rest ld/human/pairwise/rs17228212/rs56062135 (1000GENOMES:phase_3:EUR): r2 0.111811, d_prime 0.999969
+
+> [q293] rest ld/human/pairwise/rs17228212/rs56062135 (1000GENOMES:phase_3:EAS): no pair returned
+
+> [q294] rest variation/human/rs17228212?pops=1, 1000GENOMES:phase_3:EUR: C 0.2903, T 0.7097
+
+> [q295] rest variation/human/rs17228212?pops=1, 1000GENOMES:phase_3:EAS: C 0.001, T 0.999

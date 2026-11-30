@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs17228212 (SMAD3) re-tiered C to D with weights 0, its 2007 signal not replicated
+  in a large follow-up and weak at most in the 2015 meta-analysis.
 - coronary row (the curator): rs11206510 (PCSK9) kept at A beside the anchor lead rs34232196 with
   `locus_overlap:rs34232196`, on the 2015 consortium's own result; Ensembl lines at PCSK9 added (q286-q291).
 - coronary row (the curator): rs501120 (CXCL12) re-tiered C to A beside the anchor lead rs494207, its genotypes

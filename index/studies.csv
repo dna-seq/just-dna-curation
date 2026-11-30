@@ -25,7 +25,7 @@ pmid-19057464,19057464,,,,,lipidmetabolism,rs5128
 pmid-19060906,19060906,,,,,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000
 pmid-19060911,19060911,,,,,lipidmetabolism,rs6756629
 pmid-19148283,19148283,,,,,lipidmetabolism,rs328
-pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,abstract,coronary,coronary,rs501120|rs6922269
+pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,abstract,coronary,coronary,rs501120|rs6922269|rs17228212
 pmid-19171343,19171343,,,,,coronary,rs1333049
 pmid-19380133,19380133,,Significant impact of chromosomal locus 1p13.3 on serum LDL cholesterol and on angiographically characterized coronary atherosclerosis.,abstract,coronary,coronary,rs599839
 pmid-19404532,19404532,,,,,thrombophilia,rs1799963
@@ -91,7 +91,7 @@ pmid-25091233,25091233,,,,,thrombophilia,rs2036914
 pmid-25350695,25350695,,,,,lipidmetabolism,rs12740374
 pmid-25435667,25435667,,,,,vo2max,rs1695
 pmid-25628389,25628389,,SH2B3 Is a Genetic Determinant of Cardiac Inflammation and Fibrosis.,abstract,,,
-pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs3184504|rs11206510|rs17514846|rs55730499
+pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs3184504|rs11206510|rs17228212|rs17514846|rs55730499
 pmid-26436499,26436499,,,,,coronary,rs383830
 pmid-26629186,26629186,,,,,lipidmetabolism,rs676210
 pmid-26629484,26629484,,Analysis of rs6725887 in the WD Repeat Protein 12 in Association with Coronary Artery Disease in Iranian Patients.,full_text,coronary,coronary,rs6725887

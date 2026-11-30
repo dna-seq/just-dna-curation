@@ -1,0 +1,100 @@
+rsid: rs17228212
+gene: SMAD3
+group: legacy
+verdict: re-tiered
+verdict_reason: >-
+  Re-tiered from C to D, its weights set to 0 and every genotype neutral, as the requirements set a D row whose
+  evidence is null (the seed's weights were C/T -0.55 and C/C -1.1, with C the risk allele). The WTCCC scan with the
+  German MI Family Study first reported the locus, below 1.3e-6 combined, short of genome-wide significance
+  (pmid-17634449#q3). Its replication in nine European studies, 11,550 cases and 11,205 controls, failed: "The 15q22.33
+  locus did not replicate" (pmid-19164808#q3). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
+  only a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
+  (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is not flagged as
+  duplicating the anchor-era SMAD3 signal. Small studies agree with no effect: Framingham, P 0.78 in 137 events
+  (pmid-20017983#q5), and an Iranian case-control study, no significant association (pmid-35768776#q1). The
+  Cardiovascular Biomarker Genetics Collaboration's OR 1.11 does not say which allele it counts (pmid-21804106#q1)
+  and is given no weight. Null in a large replication and weak at most in a far larger meta-analysis, the variant
+  meets tier D's "null in a large GWAS or meta-analysis". The seed's SMAD3 function sentence is dropped with the
+  claimed effect. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q294).
+previous_tier: C
+tier:
+  value: D
+  cites: [pmid-19164808#q3, pmid-26343387#q10]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No confirmed effect at SMAD3
+    conclusion: >-
+      You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8 in 100 people of European
+      ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
+      follow-up study did not confirm it, and a much larger later study found at most a very small link. This module
+      gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
+      not a diagnosis.
+    weight: 0
+  - genotype: C/T
+    state: neutral
+    phenotype: No confirmed effect at SMAD3
+    conclusion: >-
+      You carry one copy of the C version and one of the T version at this spot near the SMAD3 gene. An estimated 41
+      in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease
+      in 2007, but a large follow-up study did not confirm it, and a much larger later study found at most a very
+      small link. This module gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history
+      are what matter. This is not a diagnosis.
+    weight: 0
+  - genotype: T/T
+    state: neutral
+    phenotype: No confirmed effect at SMAD3
+    conclusion: >-
+      You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50 in 100 people of European
+      ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
+      follow-up study did not confirm it, and a much larger later study found at most a very small link. This module
+      gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
+      not a diagnosis.
+    weight: 0
+flags: []
+studies:
+  - note: pmid-19164808
+    quote: q3
+    role: "null"
+    population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
+    ancestry: [EUR]
+    stat_significance: not_significant
+    study_design: case_control
+    statistical_test: "replication of the 2007 loci; the abstract gives no figures for 15q22.33"
+    sample_size: 22755
+    sample_unit: individuals
+    n_cases: 11550
+    curator: claude-opus-5-5
+  - note: pmid-26343387
+    quote: q10
+    role: other
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), about 185,000 people; mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
+    p_value: "P = 0.009"
+    p_value_num: 0.009
+    stat_significance: suggestive
+    study_design: gwas_meta_analysis
+    statistical_test: "main text; no allele or OR given for rs17228212"
+    curator: claude-opus-5-5
+  - note: pmid-17634449
+    quote: q3
+    role: other
+    population: "WTCCC, UK, with the German MI Family Study"
+    ancestry: [EUR]
+    p_value: "P<1.3x10(-6)"
+    stat_significance: suggestive
+    study_design: gwas
+    statistical_test: "combined analysis; the abstract gives a threshold, not the locus's own P, and names no allele"
+    curator: claude-opus-5-5
+  - note: pmid-20017983
+    quote: q5
+    role: "null"
+    population: "Framingham, 137 incident coronary heart disease events"
+    ancestry: [EUR]
+    p_value: "0.7781"
+    p_value_num: 0.7781
+    stat_significance: not_significant
+    study_design: cohort
+    statistical_test: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
+    n_cases: 137
+    curator: claude-opus-5-5
