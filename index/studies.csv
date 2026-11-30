@@ -12,7 +12,7 @@ pmid-16651467,16651467,,,,,lipidmetabolism,rs268
 pmid-16741292,16741292,,,,,lipidmetabolism,rs268
 pmid-17357073,17357073,,,,,lipidmetabolism,rs5128
 pmid-17478681,17478681,,,,,coronary,rs4977574
-pmid-17554300,17554300,,,,,coronary,rs383830|rs688034|rs1333049|rs6922269|rs7250581|rs8055236|rs17672135
+pmid-17554300,17554300,,"Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls.",abstract,coronary,coronary,rs383830|rs688034|rs1333049|rs6922269|rs7250581|rs8055236|rs17672135
 pmid-17634449,17634449,,,,,coronary,rs501120|rs599839|rs1333049|rs2943634|rs6725887|rs6922269|rs17228212
 pmid-18193044,18193044,,,,,coronary|lipidmetabolism,rs328|rs11591147
 pmid-18262040,18262040,,,,,coronary,rs599839
@@ -35,9 +35,9 @@ pmid-19660754,19660754,,,,,coronary,rs599839
 pmid-19750184,19750184,,,,,coronary,rs501120|rs599839|rs2943634|rs17228212
 pmid-19951432,19951432,,,,,lipidmetabolism,rs471364
 pmid-19955471,19955471,,,,,coronary,rs501120|rs7250581
-pmid-19956433,19956433,,,,,coronary,rs383830|rs688034|rs1122608|rs1746048|rs2943634|rs6725887|rs7250581|rs8055236|rs17228212|rs17465637|rs17672135
+pmid-19956433,19956433,,Genetics of coronary artery disease: focus on genome-wide association studies.,abstract,coronary,coronary,rs383830|rs688034|rs1122608|rs1746048|rs2943634|rs6725887|rs7250581|rs8055236|rs17228212|rs17465637|rs17672135
 pmid-19965587,19965587,,,,,lipidmetabolism,rs7679
-pmid-20017983,20017983,,,,,coronary,rs688034|rs8055236|rs17228212|rs17672135
+pmid-20017983,20017983,,Evaluation of population impact of candidate polymorphisms for coronary heart disease in the Framingham Heart Study Offspring Cohort.,full_text,coronary,coronary,rs688034|rs8055236|rs17228212|rs17672135
 pmid-20031564,20031564,,,,,lipidmetabolism,rs708272
 pmid-20031606,20031606,,,,,coronary,rs1333049
 pmid-20032323,20032323,,Genetic variants associated with Lp(a) lipoprotein level and coronary disease.,abstract,coronary,coronary|lipidmetabolism,rs3798220|rs10455872

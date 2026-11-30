@@ -19,7 +19,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
     rs55997232); no pair returned for the other legacy rows near a lead;
-  - rs688034 C/T names "the risk allele" and OR 1.11 (0.98-1.25) without saying it is not significant;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
   - curated rows rs186696265 and rs515135 do not open with the tier label as the 2026 rows do: add it, and to the
@@ -33,6 +32,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs688034 (SEZ6L, legacy): kept at C; WTCCC unchecked (abstract only), Framingham null; texts say the evidence
+  is weak (2026-11-30).
 - rs7692387 (GUCY1A1, legacy): kept at B beside the anchor lead rs3796587 with `locus_overlap:` (r2 1.00 EUR, 0.99
   EAS; Decision 2), its aspirin advice removed (2026-11-30). A first pass had dropped it and ten other proxies; the
   Codex review caught that Decision 2 keeps them, and the drops were undone.
