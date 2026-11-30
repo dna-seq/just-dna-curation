@@ -63,15 +63,15 @@ Working state of the curator seat.
 - Big Five vocab.yaml in (49af91a): no weights (scale none), directions higher/lower; the lead made the check and
   export accept them (644590298): genotype states all `neutral`, no genotype weight, an `effect` kept for details. The beta's unit is not in the main text (Methods are in Supplementary
   Information, the .docx, not yet read): rows say `effect_unit` unknown until read.
-- Big Five rows (2026-11-30): 25 in (336d36a, 8a520b5, c059ed7, 891c141). The 10 seed variants that are anchor
-  leads at tier A; 15 of the 29 inside a lead's independent set at tier C on their own earlier GWAS (Nagel 2018
-  Suppl. Table 2, Luciano 2018 Suppl. Table 6), flag `in_lead_set:`. Verdicts `re-tiered`, `previous_tier: none`
-  (lead, ca88515). The seed's "betas" are those GWAS' meta-analysis Z; several seed genotype sets sit on an
-  alternate the GWAS did not test (Ensembl 116 note, db-ensembl-116). Rows are written by generator scripts kept
-  in the account's data area under curator-scripts/big_five (leads.py, gen.py, setq.py, legacy.py, rows.py,
-  rows2.py, plan.json); the scratchpad copies vanish. Codex reviewed batch 1 (relay codex-delegate, --read-only);
-  its fixes are in 8a520b5.
-- Next: the remaining 14 in lead sets: Baselmans 2019 (pmid-30643256, MOESM3 cached: sheets 4-8 independent
-  signals), Nagel's item-level paper (pmid-29500382, full text cached, 50 Supplementary Data files: find the
-  lead-SNP one), and 29292387, 30867560, 36244801, 31518406, 31168069; then the Replicated leads (tier A) trait by
-  trait, then sleep_rhythm_quirks.
+- Big Five rows (2026-11-30): 36 in, through b908ba7. The 10 seed variants that are anchor leads at tier A; 26 of
+  the 29 inside a lead's independent set at tier C on their own earlier GWAS (Nagel 2018, Luciano 2018, Baselmans
+  2019, Nagel 2018 item-level), flag `in_lead_set:`. Verdicts `re-tiered` from `none` (lead, ca88515). The seed's
+  "betas" are those GWAS' Z values; five seed genotype sets sat on an untested alternate (db-ensembl-116). Codex
+  reviewed both batches (codex-delegate relay, --read-only); fixes in 8a520b5 and b908ba7. Generator scripts in the
+  account's data area, curator-scripts/big_five (legacy.py holds the sources, plan.json which rows use which).
+- **A new file must be `git add`ed before `git commit --only -- <dir>`**: on a directory path, `--only` commits
+  tracked files only and leaves new ones untracked, silently. 26 rows sat outside three pushed commits until the
+  reviewer saw them untracked. Check `git status --short` after each commit.
+- Next: the last 3 in lead sets (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
+  NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then the
+  Replicated leads (tier A) trait by trait, written by rows.py from the anchor alone; then sleep_rhythm_quirks.
