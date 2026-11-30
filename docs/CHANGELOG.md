@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary row (the curator): rs17514846 (FURIN) re-tiered B to A beside the anchor lead rs7183988 with
+  `locus_overlap:rs7183988`, on CARDIoGRAMplusC4D 2013; a corpus reading that called that paper's stages 1-2 part of
+  the anchor is corrected to unknown.
 - coronary row (the curator): rs12413409 (CNNM2) kept at A beside the anchor lead rs77787671 with
   `locus_overlap:rs77787671`, on CARDIoGRAM 2011's Table 2; a seed citation about another gene given no weight.
 - coronary row (the curator): rs6725887 (WDR12) kept at A beside the anchor lead rs148812085 with

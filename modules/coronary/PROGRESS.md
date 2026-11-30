@@ -4,6 +4,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- rs7692387 (GUCY1A1) and rs515135 (APOB) sit at B on the reading that CARDIoGRAMplusC4D 2013's stages 1-2 lie
+  inside the anchor; that reading is corrected (corpus/pmid-23202125.md, 2026-11-30): unknown, which counts under
+  Decision 3. Re-read both for A, as rs17514846 was.
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22),
   rs3184504 (not genome-wide), rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
@@ -18,7 +21,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
     lines already in db-ensembl-116 for
-    rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), all
+    rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
@@ -36,6 +39,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs17514846 (FURIN, legacy): re-tiered B to A beside the anchor lead rs7183988 with `locus_overlap:` (2026-11-30),
+  on CARDIoGRAMplusC4D 2013 (A, P 4.5e-10 over stages 1-2, overlap with the anchor unknown); r2 0.89 and the
+  frequencies pair its A with the lead's T. The anchor's main text cached and read for its samples (q26, q27).
 - rs12413409 (CNNM2, legacy): kept at A beside the anchor lead rs77787671 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAM 2011's Table 2 (G, OR 1.12, P 1.0e-9 combined). The seed's aspirin citation (PMID 31228190) is about
   GUCY1A3, not CNNM2.

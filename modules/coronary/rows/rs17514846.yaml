@@ -1,0 +1,97 @@
+rsid: rs17514846
+gene: FURIN
+group: legacy
+verdict: re-tiered
+verdict_reason: >-
+  Re-tiered from B to A, and A is the higher-risk allele. CARDIoGRAMplusC4D 2013 reports A (frequency 0.44) as the
+  risk allele, OR 1.07 in stage 1 and 1.05 in stage 2, P 4.49e-10 over those two stages; its smaller third stage
+  agreed in direction without significance (OR 1.04, P 0.30) (pmid-23202125#q4): the further genome-wide significant
+  publication. The anchor combined earlier CARDIoGRAMplusC4D meta-analyses without naming them in the text read
+  (pmid-36474045#q27), so whether this paper's sample lies inside the anchor's is unknown, which counts by the
+  requirements' default (Decision 3). The anchor's significance is for its lead at the locus, rs7183988 near FES (T
+  higher-risk, OR 1.062, P 2.7e-33, pmid-36474045#q24, q25): r2 0.89 and D' 0.97 in 1000 Genomes Europeans
+  (db-ensembl-116#q159). The frequencies fix the pairing: this row's A is 0.4612 and the lead's T 0.4742 in Europeans
+  (db-ensembl-116#q248, q250). Had A sat with the lead's G instead, r2 could be at most about 0.77, not 0.89, so this
+  row's A goes with the lead's higher-risk T. Flagged `locus_overlap:rs7183988` and kept beside the lead (Decision 2).
+  The seed's weights (0, -0.061, -0.122) are kept, as the requirements keep legacy weights. A laboratory study found
+  the A allele with higher FURIN expression in blood-vessel lining cells (pmid-32067586#q1) and higher blood MCP1, an
+  inflammatory signal (q2); it supports the mechanism, not the size of the risk, and the seed's mechanism wording is
+  kept only as far as that quote goes. The 2015 1000 Genomes meta-analysis the seed also cites does not name this
+  variant in its cached text (pmid-26343387). Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q248).
+previous_tier: B
+tier:
+  value: A
+  cites: [pmid-23202125#q4, pmid-36474045#q25, db-ensembl-116#q159]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No raised risk at FURIN
+    conclusion: >-
+      You carry two copies of the C version at this spot in the FURIN gene. An estimated 29 in 100 people of European
+      ancestry carry this combination. You have no copy of the A version linked to slightly higher odds of coronary
+      artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes
+      and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: A/C
+    state: risk
+    phenotype: Slightly higher coronary risk at FURIN
+    conclusion: >-
+      You carry one copy of the A version and one of the C version at this spot in the FURIN gene. An estimated 50 in
+      100 people of European ancestry carry this combination. Each copy of A was linked to slightly higher odds of
+      coronary artery disease, about 5 to 7 % per copy in large studies of mostly European ancestry, and in laboratory
+      work to more FURIN made by the cells lining blood vessels. This module also reports the same signal through
+      rs7183988, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far
+      more. This is not a diagnosis.
+    weight: -0.061
+  - genotype: A/A
+    state: risk
+    phenotype: Slightly higher coronary risk at FURIN
+    conclusion: >-
+      You carry two copies of the A version at this spot in the FURIN gene. An estimated 21 in 100 people of European
+      ancestry carry this combination. Each copy of A was linked to slightly higher odds of coronary artery disease,
+      about 5 to 7 % per copy in large studies of mostly European ancestry, and in laboratory work to more FURIN made
+      by the cells lining blood vessels. This module also reports the same signal through rs7183988, so the two are
+      one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+      diagnosis.
+    weight: -0.122
+flags:
+- token: locus_overlap:rs7183988
+  cites:
+  - db-ensembl-116#q159
+  - pmid-36474045#q24
+studies:
+  - note: pmid-23202125
+    quote: q4
+    role: replication
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls; mostly European ancestry"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "4.49 × 10−10"
+    p_value_num: 4.49e-10
+    stat_significance: significant
+    effect_allele: A
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.05 in stage 2); stage 3 OR 1.04, P 0.30; all stages P 9.33e-11"
+    sample_size: 163018
+    sample_unit: individuals
+    n_cases: 58379
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q25
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,149,020 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs7183988
+    p_value: "2.68909e-33"
+    p_value_num: 2.68909e-33
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.0622383153006862
+    effect_measure: OR
+    ci: "1.051834113610887 to 1.0727454299987265"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs7183988 (T higher-risk), r2 0.89 with this row's variant in Europeans; its T pairs with this row's A"
+    sample_size: 1149020
+    sample_unit: individuals
+    curator: claude-opus-5-5
