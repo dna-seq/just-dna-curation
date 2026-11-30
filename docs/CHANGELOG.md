@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary row (the curator): rs3184504 (SH2B3) kept at A beside the anchor lead rs10774625 with
+  `locus_overlap:rs10774625`, on CARDIoGRAMplusC4D 2013's Table 1.
 - coronary rows (the curator): rs7692387 (GUCY1A1) and rs515135 (APOB) re-tiered B to A, on CARDIoGRAMplusC4D
   2013's stages 1-2 now read as of unknown overlap with the anchor (Decision 3's default).
 - coronary row (the curator): rs17514846 (FURIN) re-tiered B to A beside the anchor lead rs7183988 with

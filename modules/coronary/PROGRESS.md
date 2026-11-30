@@ -5,7 +5,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 ## Next
 
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22),
-  rs3184504 (not genome-wide), rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
+  rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
   supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
@@ -18,7 +18,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
     lines already in db-ensembl-116 for
-    rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), all
+    rs2943634, rs55730499 (LPA), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
@@ -36,6 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs3184504 (SH2B3, legacy): kept at A beside the anchor lead rs10774625 with `locus_overlap:` (2026-11-30), on
+  CARDIoGRAMplusC4D 2013's Table 1 (T, OR 1.07, P 5.4e-11); CARDIoGRAM 2011 suggestive. The seed's rat-study
+  mechanism sentence dropped.
 - rs7692387 (GUCY1A1) and rs515135 (APOB): re-tiered B to A (2026-11-30). Both had been held at B on the reading
   that CARDIoGRAMplusC4D 2013's stages 1-2 lie inside the anchor; corrected to unknown, which counts under Decision 3
   (asked in human decisions, 644898600, default applied).

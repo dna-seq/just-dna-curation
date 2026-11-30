@@ -1,0 +1,112 @@
+rsid: rs3184504
+gene: SH2B3
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and T is the higher-risk allele. CARDIoGRAMplusC4D 2013's table of known loci gives T (frequency
+  0.40) an OR of 1.07 in its stage 2 (P 6.1e-7) and 1.07 combined, P 5.44e-11 (pmid-23202125#q6, header q5): the
+  further genome-wide significant publication. The anchor combined earlier CARDIoGRAMplusC4D meta-analyses without
+  naming them in the text read (pmid-36474045#q27), so the overlap is unknown, which counts by the requirements'
+  default (Decision 3). CARDIoGRAM 2011 found the same direction short of genome-wide significance (T, OR 1.07, P
+  6.35e-6, pmid-21378990#q9). The anchor's significance is for its lead at the locus, rs10774625 near ATXN2 (A
+  higher-risk, OR 1.058, P 1.5e-28, pmid-36474045#q28, q29): r2 0.95 and D' 1.00 in 1000 Genomes Europeans, r2 1.00 in
+  East Asians (db-ensembl-116#q163, q164). The frequencies fix the pairing: this row's T is 0.4642 and the lead's A
+  0.4771 in Europeans (db-ensembl-116#q256, q258). Had T sat with the lead's G instead, r2 could be at most about
+  0.79, not 0.95, so this row's T goes with the lead's higher-risk A. Flagged `locus_overlap:rs10774625` and kept
+  beside the lead (Decision 2). Borysova's hand-set weights (0, -0.1, -0.7) are kept, as the requirements keep legacy
+  weights. The conclusions are rewritten. The seed's sentence on cytokine signalling and heart scarring comes from a
+  rat study (pmid-25628389#q1), not a human finding about this variant, and is dropped. The same consortium paper notes
+  that the coronary risk allele here goes with lower LDL cholesterol (pmid-23202125#q7), so its coronary link is not
+  explained by raising LDL. A stroke and coronary overlap study links the SH2B3 region to ischemic stroke too (pmid-24262325), not
+  counted for coronary disease. Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q256).
+tier:
+  value: A
+  cites: [pmid-23202125#q6, pmid-36474045#q29, db-ensembl-116#q163]
+genotypes:
+  - genotype: C/C
+    state: neutral
+    phenotype: No raised risk at SH2B3
+    conclusion: >-
+      You carry two copies of the C version at this spot in the SH2B3 gene. An estimated 29 in 100 people of European
+      ancestry carry this combination. You have no copy of the T version linked to slightly higher odds of coronary
+      artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes
+      and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: C/T
+    state: risk
+    phenotype: Slightly higher coronary risk at SH2B3
+    conclusion: >-
+      You carry one copy of the T version and one of the C version at this spot in the SH2B3 gene. An estimated 50 in
+      100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher odds of
+      coronary artery disease, about 6 to 7 % per copy in large studies of mostly European ancestry. This module also
+      reports the same signal through rs10774625, so the two are one finding, not two. Blood pressure, cholesterol,
+      smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.1
+  - genotype: T/T
+    state: risk
+    phenotype: Slightly higher coronary risk at SH2B3
+    conclusion: >-
+      You carry two copies of the T version at this spot in the SH2B3 gene. An estimated 22 in 100 people of European
+      ancestry carry this combination. Each copy of T was linked to slightly higher odds of coronary artery disease,
+      about 6 to 7 % per copy in large studies of mostly European ancestry. This module also reports the same signal
+      through rs10774625, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes
+      matter far more. This is not a diagnosis.
+    weight: -0.7
+flags:
+- token: locus_overlap:rs10774625
+  cites:
+  - db-ensembl-116#q163
+  - pmid-36474045#q28
+studies:
+  - note: pmid-23202125
+    quote: q6
+    role: replication
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; mostly European ancestry"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "5.44 × 10−11"
+    p_value_num: 5.44e-11
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.07
+    effect_measure: OR
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1 (known loci), combined OR and P; stage 2 alone OR 1.07, P 6.13e-7"
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q9
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 67,746 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "6.35·10−06"
+    p_value_num: 6.35e-6
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 1.07
+    effect_measure: OR
+    ci: "1.04 to 1.10"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele"
+    sample_size: 67746
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q29
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,109,120 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs10774625
+    p_value: "1.46629e-28"
+    p_value_num: 1.46629e-28
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 1.0582634394170405
+    effect_measure: OR
+    ci: "1.0477209762360074 to 1.0689119838281382"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with this row's T"
+    sample_size: 1109120
+    sample_unit: individuals
+    curator: claude-opus-5-5
