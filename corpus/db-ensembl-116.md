@@ -158,3 +158,90 @@ holds the anchor's pair, but an A/T or C/G pair reads the same on either strand,
 > [q58] rest rs9545108 mappings: GRCh38 13:79411175 T/A | minor_allele: A | MAF: 0.310636
 
 > [q59] rest rs9614090 mappings: GRCh38 22:29873918 T/A/C | minor_allele: A | MAF: 0.337912
+
+## Reading 2026-11-30, record, big_five_personality_snps
+
+Legacy variants whose 2.1.2 seed genotypes are not the earlier GWAS table's allele pair: the GRCh38 record's
+alleles, to see whether the table's pair is among them.
+
+> [q60] rest rs1039916 mappings: GRCh38 8:8828344 A/C/G/T | minor_allele: A | MAF: 0.401491
+
+> [q61] rest rs1045430 mappings: GRCh38 14:74663532 T/C/G | minor_allele: None | MAF: None
+
+> [q62] rest rs10737693 mappings: GRCh38 1:197629900 T/A/C | minor_allele: T | MAF: 0.28179
+
+> [q63] rest rs10750866 mappings: GRCh38 11:57637306 A/C/G | minor_allele: G | MAF: 0.283556
+
+> [q64] rest rs1077393 mappings: GRCh38 6:31642752 A/C/G | minor_allele: None | MAF: None
+
+> [q65] rest rs10850137 mappings: GRCh38 12:109436989 C/A/G/T | minor_allele: G | MAF: 0.345173
+
+> [q66] rest rs11082011 mappings: GRCh38 18:37565159 C/G/T | minor_allele: T | MAF: 0.487049
+
+> [q67] rest rs11130306 mappings: GRCh38 3:52507237 A/C/G/T | minor_allele: A | MAF: 0.367739
+
+> [q68] rest rs11576073 mappings: GRCh38 1:36735079 A/C/G | minor_allele: G | MAF: 0.427198
+
+> [q69] rest rs11690710 mappings: GRCh38 2:58257037 A/C/G | minor_allele: G | MAF: 0.252943
+
+> [q70] rest rs12155745 mappings: GRCh38 8:11504768 G/C/T | minor_allele: None | MAF: None
+
+> [q71] rest rs13226841 mappings: GRCh38 7:126749354 T/A/C | minor_allele: C | MAF: 0.258242
+
+> [q72] rest rs1427041 mappings: GRCh38 18:37628357 A/C/G/T | minor_allele: A | MAF: 0.249608
+
+> [q73] rest rs1565001 mappings: GRCh38 9:11786602 C/A/G/T | minor_allele: C | MAF: 0.193289
+
+> [q74] rest rs1642294 mappings: GRCh38 18:55707682 C/A/G/T | minor_allele: C | MAF: 0.0671115
+
+> [q75] rest rs17487484 mappings: GRCh38 18:53196913 T/A/G | minor_allele: G | MAF: 0.308673
+
+> [q76] rest rs17665188 mappings: GRCh38 17:46279985 T/A/C | minor_allele: None | MAF: None
+
+> [q77] rest rs1881193 mappings: GRCh38 17:46171403 T/A/C | minor_allele: None | MAF: None
+
+> [q78] rest rs2008560 mappings: GRCh38 6:32761957 C/A/G/T | minor_allele: C | MAF: 0.292386
+
+> [q79] rest rs204893 mappings: GRCh38 6:32126816 T/A/C | minor_allele: T | MAF: 0.489796
+
+> [q80] rest rs2428 mappings: GRCh38 8:8783635 C/A/G/T | minor_allele: C | MAF: 0.419152
+
+> [q81] rest rs2627019 mappings: GRCh38 2:147971481 T/A/C/G | minor_allele: T | MAF: 0.362049
+
+> [q82] rest rs2953805 mappings: GRCh38 8:9057247 T/A/C/G | minor_allele: T | MAF: 0.497253
+
+> [q83] rest rs34160346 mappings: GRCh38 18:53457069 C/A/G | minor_allele: G | MAF: 0.17916
+
+> [q84] rest rs34328494 mappings: GRCh38 8:10278537 T/A/C/G | minor_allele: C | MAF: 0.271978
+
+> [q85] rest rs353547 mappings: GRCh38 3:52234850 T/A/C | minor_allele: T | MAF: 0.348901
+
+> [q86] rest rs35851103 mappings: GRCh38 8:12012051 T/A/C/G | minor_allele: T | MAF: 0.391091
+
+> [q87] rest rs3759741 mappings: GRCh38 14:74880338 A/C/G/T | minor_allele: A | MAF: 0.334969
+
+> [q88] rest rs4578918 mappings: GRCh38 20:46093017 T/A/C | minor_allele: T | MAF: 0.148352
+
+> [q89] rest rs4799461 mappings: GRCh38 18:37605895 A/C/G/T | minor_allele: None | MAF: None
+
+> [q90] rest rs5758268 mappings: GRCh38 22:41226415 A/G/T | minor_allele: T | MAF: 0.375196
+
+> [q91] rest rs613872 mappings: GRCh38 18:55543071 G/A/C/T | minor_allele: None | MAF: None
+
+> [q92] rest rs62054807 mappings: GRCh38 17:45838131 C/A/T | minor_allele: None | MAF: None
+
+> [q93] rest rs6791142 mappings: GRCh38 3:136658535 T/A/C | minor_allele: T | MAF: 0.43387
+
+> [q94] rest rs7104036 mappings: GRCh38 11:47440589 A/C/G | minor_allele: G | MAF: 0.329867
+
+> [q95] rest rs7152906 mappings: GRCh38 14:74658837 T/A/C | minor_allele: C | MAF: 0.342033
+
+> [q96] rest rs722599 mappings: GRCh38 14:74860740 T/A/C | minor_allele: C | MAF: 0.41405
+
+> [q97] rest rs7228159 mappings: GRCh38 18:55437022 A/G/T | minor_allele: A | MAF: 0.418564
+
+> [q98] rest rs727903 mappings: GRCh38 7:126738788 A/G/T | minor_allele: T | MAF: 0.310832
+
+> [q99] rest rs943035 mappings: GRCh38 10:103079395 T/A/C | minor_allele: C | MAF: 0.418367
+
+> [q100] rest rs9811585 mappings: GRCh38 3:35683104 T/C/G | minor_allele: G | MAF: 0.441915

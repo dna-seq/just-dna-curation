@@ -1,0 +1,87 @@
+rsid: rs943035
+gene: CNNM2
+group: legacy
+trait: worry
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 7.165 for T written as a beta;
+  it is Nagel 2018 (item-level)'s Z for worry (pmid-29500382#q348, Z 7.165 for T), a z-score, not a beta. The seed allele
+  and sign match it. The row rests on Nagel 2018 (item-level) (pmid-29500382#q348): genome-wide significant for worry there,
+  Z 7.165 for T, P 7.76e-13. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant
+  SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018 (item-level), its UK Biobank sample
+  is inside the anchor, so the two are not independent. The seed's genotypes were written on A/T, a pair Nagel 2018 (item-level)
+  did not test; Ensembl 116 lists the site as multi-allelic (A/C/T, db-ensembl-116#q99) with T and C among its alleles,
+  so the genotypes are now the table's. Genome-wide significant for the worry cluster score in Nagel 2018 (worry cluster)
+  too, a different analysis, kept as further studies.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29500382#q348
+  - db-ensembl-116#q99
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: lower worry'
+  conclusion: >-
+    At this spot near the CNNM2 gene you carry two copies of the C version. In an earlier study of about 372,000 people,
+    the C version went with lower worry scores than the T version, on average. The study reports the direction and how strong
+    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study (about
+    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the CNNM2 gene you carry one copy of the T version and one of the C version. In an earlier study of
+    about 372,000 people, each T copy went with higher worry scores than a C copy, on average, so one of each sits in between.
+    The study reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: higher worry'
+  conclusion: >-
+    At this spot near the CNNM2 gene you carry two copies of the T version. In an earlier study of about 372,000 people,
+    the T version went with higher worry scores than the C version, on average. The study reports the direction and how
+    strong the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis
+    or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-29500382
+  quote: q348
+  role: anchor
+  trait: worry
+  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '7.76e-13'
+  p_value_num: 7.76e-13
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 7.165 for T; directions ++
+  sample_size: 372190
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q286
+  role: other
+  trait: worry
+  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.896e-13'
+  p_value_num: 9.896e-13
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas
+  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -7.132 for C
+  sample_size: 347990
+  sample_unit: individuals
+  curator: claude-opus-5-5

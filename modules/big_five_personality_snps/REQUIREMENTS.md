@@ -54,7 +54,10 @@ No tier S: no common variant here has an effect that matters on its own.
   A strand-ambiguous pair (A/T, C/G) at a frequency between 0.4 and 0.6 reads the same on either strand, so no
   reference record can confirm its orientation: such a row is kept with the effect allele as its source prints it
   and the flag `strand_unconfirmed` (amended 2026-11-30 on the second-model review; it first said the anchor's
-  harmonisation placed it, which the anchor's Methods leave implicit).
+  harmonisation placed it, which the anchor's Methods leave implicit). A legacy row whose seed genotypes were written on an allele pair the source table did not test takes the table's
+  pair when the GRCh38 record holds it; where the record also holds that pair's other-strand reading, or the pair is
+  A/T or C/G, nothing confirms which strand the table used, and the row carries `strand_unconfirmed` (2026-11-30,
+  second-model review).
 - `trait`: one of the five, or one of the four affective traits on a legacy row;
 - `gene`: the 2.1.2 seed's gene where the seed holds the variant; otherwise the gene Ensembl VEP 116 names for it
   (the containing gene, or one within 5 kb up- or downstream, by VEP's picked consequence; else the nearest

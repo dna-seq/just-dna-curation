@@ -44,9 +44,12 @@ The curator's order of work for this module, and why that order.
    shared, not all cohorts nested (the two notes' intros too); UK Biobank-only SNPs said so, with their own N; the
    worry cluster a different analysis from the worry item; C/G pairs near 0.5 flagged; the common allele named
    where Baselmans gives a frequency; positive affect not broadened; seed values traced to the analysis that
-   prints them. The 26 in-lead-set rows regenerated with the same wording. 96 left: 41 whose seed alleles are not
-   the table's pair (Ensembl first), 22 citing papers with no note yet, 33 with no genome-wide significant result
-   in a cached table (C or D after reading their own GWAS).
+   prints them. The 26 in-lead-set rows regenerated with the same wording.
+   Then 39 of the 41 whose seed genotypes were on a pair the table did not test: every site multi-allelic in Ensembl
+   116 with both pairs, so the rows take the table's pair (db-ensembl-116, the last reading); Codex reviewed 10: no
+   strand flip explains the seed's pairs. Where the record also holds the other-strand reading, or the pair is A/T
+   or C/G, the row is `strand_unconfirmed` (18; REQUIREMENTS and vocab amended). 57 left: 24 citing papers with no
+   note yet (rs11082011 and rs613872 among them), 33 with no genome-wide significant result in a cached table.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare
