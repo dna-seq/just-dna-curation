@@ -41,6 +41,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs181100621 (PKN2-AS1, legacy): kept at C with `ancestry_specific:EAS` (2026-12-01), on the Korean GWAS's Table S4
+  (A, OR 2.2, P 9.6e-6, hypertension subgroup). Left for the PubMed Central fetch: rs17672135, rs383830, rs7250581
+  (WTCCC 2007 Table 4) and rs688034.
 - rs8055236 (CDH13, legacy): kept at C (2026-12-01), direction G risk as seeded; WTCCC 2007 Table 4 agrees but is
   only on PubMed Central's page, which `curate fetch` does not cache, so it is not quoted.
 - rs964184 (ZPR1/APOA5, legacy): kept at A (2026-12-01); the variant is itself an anchor lead (C lower-risk, so G

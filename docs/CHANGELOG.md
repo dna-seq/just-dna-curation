@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs181100621 (PKN2-AS1) kept at C, flagged East Asian, from the cited GWAS's supplement.
 - coronary rows (the curator), ninth Codex review fixed: MTHFD1L's verdict now weighs PAGE's genome-wide P (no
   allele) against the anchor's absence and drops a proxy claim of unknown linkage; rs964184 and rs4977574 list every
   study their verdicts use; SMAD3 wording kept to its sources.

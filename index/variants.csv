@@ -3615,7 +3615,7 @@ rs151191319,lipidmetabolism,yes,B,no,,
 rs151235402,lipidmetabolism,yes,A,no,,
 rs180705493,lipidmetabolism,yes,B,no,,
 rs181058325,lipidmetabolism,yes,B,no,,
-rs181100621,coronary,yes,C,no,,
+rs181100621,coronary,yes,C,yes,kept,C
 rs181372486,lipidmetabolism,yes,B,no,,
 rs181454159,vo2max,yes,C,no,,
 rs181976063,lipidmetabolism,yes,B,no,,

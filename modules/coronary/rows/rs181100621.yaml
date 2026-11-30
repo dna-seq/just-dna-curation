@@ -1,0 +1,63 @@
+rsid: rs181100621
+gene: PKN2-AS1
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier C kept, as seeded, and A is the higher-risk allele. The one study cited, a Korean GWAS of cardiovascular disease
+  within people with hypertension, diabetes or dyslipidaemia, reports this variant only in its hypertension subgroup:
+  minor allele A, coronary artery disease OR 2.208 (1.555 to 3.136), P 9.6e-6 (pmid-33632238#q3, header q1, q2),
+  short of genome-wide significance, the paper's own text not naming it. The variant is rare in East Asians (A
+  0.0139) and absent in Europeans in 1000 Genomes by the same table, so it is flagged `ancestry_specific:EAS`; the
+  anchor's tables do not list it. Borysova's hand-set weights (0, -0.1, -0.3) are kept, as the requirements keep
+  legacy weights at tier C. The seed's "ia NOT" typo goes with the rewritten texts.
+tier:
+  value: C
+  cites: [pmid-33632238#q3]
+genotypes:
+  - genotype: A/A
+    state: risk
+    phenotype: Possibly higher coronary risk, East Asian
+    conclusion: >-
+      You carry two copies of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
+      Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
+      artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
+      Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.3
+  - genotype: A/G
+    state: risk
+    phenotype: Possibly higher coronary risk, East Asian
+    conclusion: >-
+      You carry one copy of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
+      Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
+      artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
+      Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.1
+  - genotype: G/G
+    state: neutral
+    phenotype: No raised risk at PKN2-AS1
+    conclusion: >-
+      You carry two copies of the common G version at this spot near the PKN2-AS1 gene, as nearly everyone does. You
+      have no copy of the rare A version that one Korean study linked to higher odds of coronary artery disease. Your
+      overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is
+      not a diagnosis.
+    weight: 0
+flags:
+- token: ancestry_specific:EAS
+  cites:
+  - pmid-33632238#q3
+studies:
+  - note: pmid-33632238
+    quote: q3
+    role: other
+    population: "KoGES_HEXA City Cohort, Korean adults with hypertension (CAD analysis)"
+    ancestry: [EAS]
+    p_value: "9.612e-06"
+    p_value_num: 9.612e-6
+    stat_significance: suggestive
+    effect_allele: A
+    effect_size: 2.208
+    effect_measure: OR
+    ci: "1.555 to 3.136"
+    study_design: gwas
+    statistical_test: "Table S4, discovery GWAS in the hypertension group, logistic regression with covariates"
+    curator: claude-opus-5-5
