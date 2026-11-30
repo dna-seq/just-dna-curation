@@ -2772,7 +2772,7 @@ rs17344196,big_five_personality_snps,no,,yes,added,B
 rs17380117,vo2max,yes,C,no,,
 rs17406518,coronary,yes,B,no,,
 rs17441033,big_five_personality_snps,no,,yes,added,A
-rs17465637,coronary,yes,A,no,,
+rs17465637,coronary,yes,A,yes,re-tiered,B
 rs17476313,big_five_personality_snps,no,,yes,added,B
 rs17476364,lipidmetabolism,yes,A,no,,
 rs17481131,big_five_personality_snps,no,,yes,added,A

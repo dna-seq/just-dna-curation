@@ -15,7 +15,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
-    lines already in db-ensembl-116 for rs12413409 (CNNM2), rs17465637 (MIA3),
+    lines already in db-ensembl-116 for rs12413409 (CNNM2),
     rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), rs6725887 (WDR12), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
@@ -34,6 +34,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs17465637 (MIA3, legacy): re-tiered A to B beside the anchor lead rs17163363 with `locus_overlap:` (2026-11-30);
+  C higher-risk (Koch 2011 OR 1.17 and 1.37; CBGC 2012 OR 1.10), but no further genome-wide result in the texts
+  read; CARDIoGRAM 2011 may hold one and is not readable here.
 - rs599839 (SORT1, legacy): kept at A beside the anchor lead rs12740374 with `locus_overlap:` (2026-11-30); the
   further genome-wide result is Linsel-Nitschke 2010's pooled meta-analysis (G 13 % lower odds, P 2.2e-9); the
   G-T pairing follows from r2 0.94 at matching minor frequencies; the seed's uncited OR 1.29 removed. All eight
