@@ -7,8 +7,8 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | Priority | Module | Holder | State |
 |---|---|---|---|
 | 1 | coronary | | paused: large-effect rows done (5 of 342), the rest after big_five_personality_snps |
-| 2 | big_five_personality_snps | curator | curating, REQUIREMENTS.md to draft from the paper; pulled from the public registry 2.1.2 (antonkulaga); the 2026 Nature Big Five GWAS to read; spec valid strict as pulled (2026-11-29) |
-| 3 | sleep_rhythm_quirks | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
+| 2 | big_five_personality_snps | | curated to a stopping point (1,545 rows; 24 legacy seed lines wait for unreachable tables); the version step (compile, the two open genomes, reviewers, reviser) waits on the lead and module seat; scope and size on desk #110, #111 (2026-11-30) |
+| 3 | sleep_rhythm_quirks | curator | drafting `REQUIREMENTS.md` (the lead, 644572649: sleep and quirks after coronary's large-effect rows); new, no published version; sources: scout v6 (2026-11-30) |
 | 4 | skin_looks | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 5 | eyes_ears | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 6 | gut_liver_teeth | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
