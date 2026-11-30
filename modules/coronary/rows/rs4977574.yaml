@@ -3,26 +3,29 @@ gene: CDKN2B-AS1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands through its signal: rs4977574 is in complete linkage with the anchor's 9p21 lead rs2891168 (r2 1.00
-  in 1000 Genomes Europeans and East Asians, db-ensembl-116#q165, q166), which the anchor finds genome-wide
-  significant (G higher-risk, OR 0.840 for A, P 5.0e-278, pmid-36474045#q11, q12); the same signal replicated at
-  genome-wide significance through rs1333049 (pmid-18362232#q3). An r2 of 1 needs equal allele frequencies, and the two
-  variants' G alleles have the same frequency in both populations, so this row's G is the anchor's higher-risk G. In
-  Asian populations G is the risk allele too (allelic OR 1.18, two copies 1.46, pmid-30278588#q2, q3). Flagged
-  `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights (-1.3 one copy, -1.54
-  two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's European figures
-  (1.3 and 1.54, attributed to PMID 17478681) are not in that paper's abstract, which names no SNP
-  (pmid-17478681#q1).
+  Tier A stands. The anchor reports rs4977574 itself: G, OR 1.19 per copy (1.18 to 1.21), P 3.0e-163 in 618,861
+  participants of its sex-stratified analysis (pmid-36474045#q13, q14, q15); and its 9p21 lead rs2891168 is in complete
+  linkage with it (r2 1.00 in 1000 Genomes Europeans and East Asians, db-ensembl-116#q165, q166), G higher-risk there
+  too (pmid-36474045#q11, q12), the two variants' G alleles equally frequent (db-ensembl-116#q228, q234). The further
+  genome-wide significant publication is for the same signal through rs1333049 (Schunkert 2008, P 6.0e-10,
+  pmid-18362232#q3), whose C is taken to pair with this G because both are the risk allele of one signal (r2 0.88, D'
+  0.97); the LD records give no phase, and the sample's independence of the anchor is unknown, which counts by the
+  requirements' default. In Asian populations G is the risk allele too (allelic OR 1.18, P 0.010, pmid-30278588#q2,
+  q3). Flagged `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights (-1.3 one
+  copy, -1.54 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's
+  European figures (1.3 and 1.54, attributed to PMID 17478681) are not in that paper's abstract, which names no SNP
+  (pmid-17478681#q1). Genotype shares in the texts are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q228).
 tier:
   value: A
-  cites: [pmid-36474045#q11, db-ensembl-116#q165, pmid-18362232#q3]
+  cites: [pmid-36474045#q15, pmid-18362232#q3]
 genotypes:
   - genotype: A/A
     state: neutral
     phenotype: Lower-risk version at 9p21
     conclusion: >-
       You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, the region most studied
-      for coronary artery disease; about 26 in 100 people of European ancestry carry this combination. It is the
+      for coronary artery disease; an estimated 26 in 100 people of European ancestry carry this combination. It is the
       lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
     weight: 0
@@ -30,9 +33,8 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
-      You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people do.
-      In a study of over a million people this signal went with about 19 % higher odds of coronary artery disease per
-      copy of G, and Asian studies found the same direction. This module also reports the same signal through
+      You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In
+      a study of over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports the same signal through
       rs2891168 and rs1333049, so they are one finding, not three. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
     weight: -1.3
@@ -40,9 +42,9 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
-      You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about 24 in 100 people
-      of European ancestry do. In a study of over a million people this signal went with about 19 % higher odds of
-      coronary artery disease per copy of G, about 1.4 times the odds for two copies, and Asian studies found the same
+      You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100
+      people of European ancestry do. In a study of over 600,000 people each copy of G went with about 19 % higher odds
+      of coronary artery disease, about 1.4 times the odds for two copies if the copies add up, and Asian studies found the same
       direction. This module also reports the same signal through rs2891168 and rs1333049, so they are one finding,
       not three. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -1.54
@@ -52,6 +54,23 @@ flags:
   - db-ensembl-116#q165
   - pmid-36474045#q11
 studies:
+  - note: pmid-36474045
+    quote: q15
+    role: anchor
+    population: "Aragam 2022, sex-stratified meta-analysis, 618,861 participants of 32 studies; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "2.96e-163"
+    p_value_num: 2.96e-163
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.191741878
+    effect_measure: OR
+    ci: "1.176791468 to 1.206882224"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 9, the combined (both sexes) estimate"
+    sample_size: 618861
+    sample_unit: individuals
+    curator: claude-opus-5-5
   - note: pmid-36474045
     quote: q12
     role: other
@@ -94,6 +113,4 @@ studies:
     stat_significance: unknown
     study_design: gwas
     statistical_test: "the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show"
-    sample_size: 23000
-    sample_unit: individuals
     curator: claude-opus-5-5

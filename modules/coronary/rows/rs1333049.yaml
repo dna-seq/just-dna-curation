@@ -3,14 +3,17 @@ gene: CDKN2B-AS1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands: the 9p21.3 signal was genome-wide significant in WTCCC (P 1.8e-14) and replicated in the independent
-  German MI Family Study (P 3.4e-6, pmid-17634449#q1); C is the risk allele, OR 1.29 per copy over seven case-control
-  studies and 1.24 in a meta-analysis of 12,004 cases (P 6.0e-10, pmid-18362232#q1, q2, q3). It is the same signal as
-  the anchor's 9p21 lead rs2891168 (G higher-risk, OR 0.840 for A, P 5.0e-278, pmid-36474045#q11, q12): r2 0.88 in 1000
-  Genomes Europeans and 0.86 in East Asians (db-ensembl-116#q155, q156), flagged `locus_overlap:rs2891168` and kept
-  beside it (Decision 2), so a reader is told the two count one signal. Borysova's hand-set weights (-0.9 one copy,
-  -1.6 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's "1.5x" and
-  "1,9x" figures are not in the abstracts read, which give 1.24 to 1.29 per copy.
+  Tier A stands. The 9p21.3 signal was genome-wide significant in WTCCC (P 1.8e-14, pmid-17634449#q1) and, as a further
+  publication, in Schunkert 2008's meta-analysis with earlier published samples (OR 1.24, P 6.0e-10, pmid-18362232#q3),
+  where C is the risk allele, OR 1.29 per copy over its own seven case-control studies (pmid-18362232#q1, q2); that
+  meta-analysis's independence of the anchor is unknown, which counts by the requirements' default. The anchor's
+  genome-wide significance is for its 9p21 lead rs2891168 (G higher-risk, OR 0.840 for A, P 5.0e-278,
+  pmid-36474045#q11, q12): r2 0.88 in 1000 Genomes Europeans and 0.86 in East Asians, D' 0.97 (db-ensembl-116#q155,
+  q156). This row's C is taken to pair with the lead's G because both are the risk allele of one signal; the LD records
+  give no phase. Flagged `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights
+  (-0.9 one copy, -1.6 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the
+  seed's "1.5x" and "1,9x" figures are not in the abstracts read. Genotype shares in the texts are estimated from 1000
+  Genomes allele frequencies (db-ensembl-116#q230).
 tier:
   value: A
   cites: [pmid-17634449#q1, pmid-18362232#q3, pmid-36474045#q11]
@@ -20,7 +23,7 @@ genotypes:
     phenotype: Lower-risk version at 9p21
     conclusion: >-
       You carry two copies of the G version at this 9p21 spot near the CDKN2B-AS1 gene, the region most studied for
-      coronary artery disease; about 28 in 100 people of European ancestry carry this combination. It is the
+      coronary artery disease; an estimated 28 in 100 people of European ancestry carry this combination. It is the
       lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
     weight: 0
@@ -29,17 +32,17 @@ genotypes:
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
       You carry one copy of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as about half of people of
-      European ancestry do. In studies of several thousand patients each copy of C went with about 24 to 29 % higher
-      odds of coronary artery disease. This module also reports the same signal through rs2891168, so the two are one
+      European ancestry do. In seven case-control studies each copy of C went with about 29 % higher odds of coronary
+      artery disease. This module also reports the same signal through rs2891168, so the two are one
       finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.9
   - genotype: C/C
     state: risk
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
-      You carry two copies of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as about 22 in 100 people of
-      European ancestry do. In studies of several thousand patients each copy of C went with about 24 to 29 % higher
-      odds of coronary artery disease, so two copies add up to roughly 1.5 to 1.7 times the odds. This module
+      You carry two copies of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as an estimated 22 in 100
+      people of European ancestry do. In seven case-control studies each copy of C went with about 29 % higher odds of
+      coronary artery disease, roughly 1.7 times the odds for two copies if the copies add up. This module
       also reports the same signal through rs2891168, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -1.6

@@ -3,12 +3,16 @@ gene: SEZ6L
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier C stands: the variant is not genome-wide significant for coronary disease in anything read. Its source, the
-  WTCCC 2007 scan (PMID 17554300), could be read at abstract depth only, so the seed's genotype odds ratios (1.11,
-  0.98 to 1.25, for one T; 1.62, 1.34 to 1.95, for two) are unchecked; the one-copy interval crosses 1, which the
-  seed's text did not say. The Framingham Offspring cohort found no association (P 0.50, 137 events,
-  pmid-20017983#q3), too small to count as a contradiction. Borysova's hand-set weights (0, 0, -0.7) are kept as the
-  requirements keep legacy weights; the conclusions are rewritten to say how weak the evidence is.
+  Tier C stands on what could be read: the variant is not genome-wide significant for coronary disease in anything
+  read. Its source, the WTCCC 2007 scan (PMID 17554300), could be read at abstract depth only, so the seed's genotype
+  odds ratios (1.11, 0.98 to 1.25, for one T; 1.62, 1.34 to 1.95, for two) are unchecked; the one-copy interval crosses
+  1, which the seed's text did not say. The Framingham Offspring cohort found no association (P 0.50, 137 events,
+  pmid-20017983#q3), too small to count as a contradiction. A second-model review reports a null in CARDIoGRAM 2011's
+  supplementary tables (84,005 participants, OR 1.009, P 0.56); that supplement is not reachable from here
+  (2026-11-30), and if it reads so the row goes to D with its weights at 0 (REQUIREMENTS, tier D). Until then
+  Borysova's hand-set weights (0, 0, -0.7) are kept as the requirements keep legacy weights; the conclusions are
+  rewritten to say how weak and unconfirmed the evidence is. Genotype shares are estimated from 1000 Genomes allele
+  frequencies (db-ensembl-116#q232).
 tier:
   value: C
   cites: [pmid-20017983#q3]
@@ -17,9 +21,9 @@ genotypes:
     state: neutral
     phenotype: Common version at SEZ6L
     conclusion: >-
-      You carry two copies of the common version at this spot near the SEZ6L gene, as about half of people of European
-      ancestry do. Nothing here changes your chance of coronary artery disease, which depends far more on blood
-      pressure, cholesterol, smoking, diabetes and family history.
+      You carry two copies of the common version at this spot near the SEZ6L gene, as an estimated half of people of
+      European ancestry do. No clear effect on coronary artery disease has been shown for this spot; your heart risk
+      depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
     weight: 0
   - genotype: C/T
     state: neutral
@@ -27,14 +31,15 @@ genotypes:
     conclusion: >-
       You carry one copy of the T version at this spot near the SEZ6L gene. An early study saw slightly higher odds of
       coronary artery disease with one copy, but the result could have been chance, and a later study found no link.
-      This result does not change your heart risk.
+      No clear effect has been shown; blood pressure, cholesterol, smoking and diabetes matter far more.
     weight: 0
   - genotype: T/T
     state: risk
     phenotype: Weak, unconfirmed coronary link
     conclusion: >-
-      You carry two copies of the T version at this spot near the SEZ6L gene, as about 1 in 10 people of European
-      ancestry do. One early study linked two copies to higher odds of coronary artery disease; a later, smaller
+      You carry two copies of the T version at this spot near the SEZ6L gene, as an estimated 1 in 10 people of
+      European ancestry do. One early study linked two copies to higher odds of coronary artery disease (a result not
+      checked here); a later, smaller
       study found no clear link, and large studies have not confirmed it. Treat this as weak evidence: blood pressure,
       cholesterol, smoking and diabetes matter far more.
     weight: -0.7
@@ -63,7 +68,7 @@ studies:
     effect_measure: HR
     ci: "0.84, 1.43"
     study_design: prospective_cohort
-    statistical_test: "unadjusted Cox model, heterozygotes against the reference genotype; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
+    statistical_test: "unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
     n_cases: 137
     curator: claude-opus-5-5
   - note: pmid-19956433

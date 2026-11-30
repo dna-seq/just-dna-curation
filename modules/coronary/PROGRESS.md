@@ -4,6 +4,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; not reachable from here on
+  2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
 
 - Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),

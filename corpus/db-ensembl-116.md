@@ -553,3 +553,24 @@ The module seat's review of 1.0.0: rows whose source labels the spot with a clon
 > [q226] rest overlap/region (feature=gene, biotype=protein_coding) around rs9845387: nearest protein-coding gene, 0 bp: LSAMP
 
 > [q227] rest rs10081960 mappings: GRCh38 1:169143161-169143161 C/G | minor_allele: G | MAF: 0.239992
+
+## Reading 2026-11-30, record, coronary
+
+Allele frequencies in 1000 Genomes phase 3 (Europeans, East Asians) for coronary's 9p21 rows and rs688034, from which
+the rows' genotype shares are estimated (Hardy-Weinberg proportions, not observed counts).
+
+> [q228] rest variation/human/rs4977574?pops=1, 1000GENOMES:phase_3:EUR: A 0.508, G 0.492
+
+> [q229] rest variation/human/rs4977574?pops=1, 1000GENOMES:phase_3:EAS: A 0.4692, G 0.5308
+
+> [q230] rest variation/human/rs1333049?pops=1, 1000GENOMES:phase_3:EUR: C 0.4722, G 0.5278
+
+> [q231] rest variation/human/rs1333049?pops=1, 1000GENOMES:phase_3:EAS: C 0.5367, G 0.4633
+
+> [q232] rest variation/human/rs688034?pops=1, 1000GENOMES:phase_3:EUR: C 0.6918, T 0.3082
+
+> [q233] rest variation/human/rs688034?pops=1, 1000GENOMES:phase_3:EAS: C 0.998, T 0.002
+
+> [q234] rest variation/human/rs2891168?pops=1, 1000GENOMES:phase_3:EUR: A 0.508, G 0.492
+
+> [q235] rest variation/human/rs2891168?pops=1, 1000GENOMES:phase_3:EAS: A 0.4692, G 0.5308
