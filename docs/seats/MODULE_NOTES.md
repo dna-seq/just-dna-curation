@@ -62,14 +62,17 @@ retrieved main text; sent to the curator. Strict compile passes, content signatu
 sha256:72ce994190b82b9723a5a2f483e0d7c0f8b81ace5a0823e3bcf549308291ba9d. Rehearsal waits for a session with the
 plugin's MCP server (none loaded here; bare terminal, no reload typer).
 
-**big_five_personality_snps, after the curator's first batch (336d36a, 2026-11-30)**: the export of its 10 rows over
-the seed validates strict (to a scratch folder; `spec/` not written), but 320 of 330 rsids still carry the 2.1.2 hand
-weights beside 10 weightless rows: the mixed scale the coronary review faulted. Not built as a version until the legacy
-rows are read against the anchor (the curator's next batch, the 29 in a lead's independent set, then the rest).
-After 77bf4f1 (754 rsids, 424 of them new anchor leads): the scratch export still has 294 rsids with hand weights;
-strict validation now stops only on positions for the 424 new rsids (resolution table lacks them), which the build's
-enrich pass fills, and on the literature sidecar's quote counts (5 PMIDs), which an online literature pass refreshes.
-Neither is the curator's.
+**big_five_personality_snps 3.0.0, built, not published** (2026-11-30; 49626f6, d9dc117): the curator's rework at its
+stopping point, 1,569 variants (A 434, B 815, C 296, 24 seed variants unchanged), no weights (the export blanks seed
+weights under a weightless vocab, 091ebb5), tier priorities (90fd806). Strict compile, digest
+sha256:c9375728237b3677cad3ba12c246a663c25fa5837dd9ee8cdbc9dbb8b479837b. Literature pass strict, full text: it reads
+main text only, so 1,849 supplement quotes are findings of its reach; `curate check quotes` located them.
+Genomes (job 6679110, 1.5 min; big_five_rc unregistered after): Anton 1,521 rows, Livia 1,535, every row matching
+its spec line (on-machine review, whole, not sampled). Findings routed: curator 6 (PROGRESS, ba3ac4e), just-dna-lite
+6 (agent-chat), the lead priority (done), here: defaults and weighting text (done). Licence: the anchor is CC BY-NC-ND
+under a CC-BY module; recording it in licensing.csv makes strict refuse without a non-commercial declaration; desk
+#114, default keep CC-BY, test instance only. Reviser asked. **Next**: the curator is rewriting all rows for the
+review's text fixes (uncommitted at 08:53): rebuild once committed, then the test instance (polygon account, 644583027).
 
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
