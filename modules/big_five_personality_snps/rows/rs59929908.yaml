@@ -33,26 +33,27 @@ genotypes:
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 9 % of chromosomes in people of European ancestry).
     In a study of about 619,000 people, each copy of the C version went with a very slightly higher extraversion score than
-    the common T version. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the common T version. The study counts this spot as new: no earlier personality study had reported it. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: 'One C: very slightly higher extraversion'
   conclusion: >-
     At this spot you carry one copy of the less common C version (on about 9 % of chromosomes in people of European ancestry)
     and one of the common T version. In a study of about 619,000 people, each copy of the C version went with a very slightly
-    higher extraversion score than the common T version. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    higher extraversion score than the common T version. The study counts this spot as new: no earlier personality study
+    had reported it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: no copy of C'
   conclusion: >-
     At this spot you carry two copies of the T version, the more common one in people of European ancestry. The less common
     C version (on about 9 % of chromosomes in people of European ancestry) went with a very slightly higher extraversion
-    score in a study of about 619,000 people; you have none. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    score in a study of about 619,000 people; you have none. The study counts this spot as new: no earlier personality study
+    had reported it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

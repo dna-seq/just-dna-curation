@@ -33,26 +33,27 @@ genotypes:
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 40 % of chromosomes in people of European ancestry).
     In a study of about 568,000 people, each copy of the A version went with a very slightly higher openness score than
-    the common C version. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the common C version. The study counts this spot as new: no earlier personality study had reported it. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/C
   state: neutral
   phenotype: 'One A: very slightly higher openness'
   conclusion: >-
     At this spot you carry one copy of the less common A version (on about 40 % of chromosomes in people of European ancestry)
     and one of the common C version. In a study of about 568,000 people, each copy of the A version went with a very slightly
-    higher openness score than the common C version. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    higher openness score than the common C version. The study counts this spot as new: no earlier personality study had
+    reported it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
   phenotype: 'Two C: no copy of A'
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less common
     A version (on about 40 % of chromosomes in people of European ancestry) went with a very slightly higher openness score
-    in a study of about 568,000 people; you have none. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    in a study of about 568,000 people; you have none. The study counts this spot as new: no earlier personality study had
+    reported it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

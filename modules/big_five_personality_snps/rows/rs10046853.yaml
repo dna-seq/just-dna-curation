@@ -34,32 +34,35 @@ genotypes:
   state: neutral
   phenotype: 'Two C: possibly no G copy'
   conclusion: >-
-    At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less common
-    G version (on about 45 % of chromosomes in people of European ancestry) went with a very slightly lower neuroticism
-    score in a study of about 1.1 million people; you have none. Caution: C and G read the same on either DNA strand, so
-    your file may name these two versions the other way round from the study; this result is uncertain for you. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the C version, the slightly more common one in people of European ancestry. The
+    less common G version (on about 45 % of chromosomes in people of European ancestry) went with a very slightly lower
+    neuroticism score in a study of about 1.1 million people; you have none. Caution: C and G read the same on either DNA
+    strand, so your file may name these two versions the other way round from the study; this result is uncertain for you.
+    The study counts this spot as new: no earlier personality study had reported it. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
   phenotype: 'One G: very slightly lower neuroticism'
   conclusion: >-
-    At this spot you carry one copy of the less common G version (on about 45 % of chromosomes in people of European ancestry)
-    and one of the common C version. In a study of about 1.1 million people, each copy of the G version went with a very
-    slightly lower neuroticism score than the common C version. Caution: C and G read the same on either DNA strand, so
-    your file may name these two versions the other way round from the study; this result is uncertain for you. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry one copy of the slightly less common G version (on about 45 % of chromosomes in people of European
+    ancestry) and one of the common C version. In a study of about 1.1 million people, each copy of the G version went with
+    a very slightly lower neuroticism score than the slightly more common C version. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study; this result is uncertain for
+    you. The study counts this spot as new: no earlier personality study had reported it. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: possibly slightly lower neuroticism'
   conclusion: >-
-    At this spot you carry two copies of the less common G version (on about 45 % of chromosomes in people of European ancestry).
-    In a study of about 1.1 million people, each copy of the G version went with a very slightly lower neuroticism score
-    than the common C version. Caution: C and G read the same on either DNA strand, so your file may name these two versions
-    the other way round from the study; this result is uncertain for you. Personality is shaped far more by upbringing,
-    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the slightly less common G version (on about 45 % of chromosomes in people of European
+    ancestry). In a study of about 1.1 million people, each copy of the G version went with a very slightly lower neuroticism
+    score than the slightly more common C version. Caution: C and G read the same on either DNA strand, so your file may
+    name these two versions the other way round from the study; this result is uncertain for you. The study counts this
+    spot as new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

@@ -31,28 +31,30 @@ genotypes:
   state: neutral
   phenotype: 'Two A: very slightly higher conscientiousness'
   conclusion: >-
-    At this spot you carry two copies of the less common A version (on about 47 % of chromosomes in people of European ancestry).
-    In a study of about 608,000 people, each copy of the A version went with a very slightly higher conscientiousness score
-    than the common G version. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the slightly less common A version (on about 47 % of chromosomes in people of European
+    ancestry). In a study of about 608,000 people, each copy of the A version went with a very slightly higher conscientiousness
+    score than the slightly more common G version. The study counts this spot as new: no earlier personality study had reported
+    it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: 'One A: very slightly higher conscientiousness'
   conclusion: >-
-    At this spot you carry one copy of the less common A version (on about 47 % of chromosomes in people of European ancestry)
-    and one of the common G version. In a study of about 608,000 people, each copy of the A version went with a very slightly
-    higher conscientiousness score than the common G version. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot you carry one copy of the slightly less common A version (on about 47 % of chromosomes in people of European
+    ancestry) and one of the common G version. In a study of about 608,000 people, each copy of the A version went with
+    a very slightly higher conscientiousness score than the slightly more common G version. The study counts this spot as
+    new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: no copy of A'
   conclusion: >-
-    At this spot you carry two copies of the G version, the more common one in people of European ancestry. The less common
-    A version (on about 47 % of chromosomes in people of European ancestry) went with a very slightly higher conscientiousness
-    score in a study of about 608,000 people; you have none. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot you carry two copies of the G version, the slightly more common one in people of European ancestry. The
+    less common A version (on about 47 % of chromosomes in people of European ancestry) went with a very slightly higher
+    conscientiousness score in a study of about 608,000 people; you have none. The study counts this spot as new: no earlier
+    personality study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

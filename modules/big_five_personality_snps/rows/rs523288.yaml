@@ -32,26 +32,30 @@ genotypes:
   conclusion: >-
     At this spot you carry two copies of the A version, the more common one in people of European ancestry. The less common
     T version (on about 24 % of chromosomes in people of European ancestry) went with a very slightly lower neuroticism
-    score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    score in a study of about 1.1 million people; you have none. The study counts this spot as reported before by an earlier
+    personality study; those studies shared participants with it, so this is not an independent confirmation. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/T
   state: neutral
   phenotype: 'One T: very slightly lower neuroticism'
   conclusion: >-
     At this spot you carry one copy of the less common T version (on about 24 % of chromosomes in people of European ancestry)
     and one of the common A version. In a study of about 1.1 million people, each copy of the T version went with a very
-    slightly lower neuroticism score than the common A version. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    slightly lower neuroticism score than the common A version. The study counts this spot as reported before by an earlier
+    personality study; those studies shared participants with it, so this is not an independent confirmation. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: very slightly lower neuroticism'
   conclusion: >-
     At this spot you carry two copies of the less common T version (on about 24 % of chromosomes in people of European ancestry).
     In a study of about 1.1 million people, each copy of the T version went with a very slightly lower neuroticism score
-    than the common A version. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    than the common A version. The study counts this spot as reported before by an earlier personality study; those studies
+    shared participants with it, so this is not an independent confirmation. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

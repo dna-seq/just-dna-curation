@@ -75,15 +75,13 @@ The curator's order of work for this module, and why that order.
 
 ## Next (after 3.0.0, from the module seat's run on the two open genomes, 644652306)
 
-1. rs7720482: its C/T pair is not what either genome carries (T/G); check the anchor's pair against GRCh38 again.
-2. rs6982308 and rs1002655 carry `strand_unconfirmed` without the caution sentence (and rs6982308 without "possibly"):
-   the 10 seed leads' generator (rows.py) predates the strand wording; bring it to genA's template.
-3. Tier A rows never say "reported before, not independently confirmed", which REQUIREMENTS asks; tier B never says
-   new. Add one sentence to each in genA, genB and rows.py.
+1. Done (2026-11-30): rs7720482 dropped; the anchor's ID puts it on chromosome 1 (1:61738636), Ensembl 116 maps the rsID to chromosome 5. Every other anchor row's chromosome matches.
+2. Done: rs6982308 and rs1002655 carry the caution and "possibly" (rows.py, rows2.py).
+3. Done: tier A rows say reported before with shared participants, tier B rows say new (genA, genB, rows.py).
 4. The 24 seed lines keep 2.1.2's text (sex-specific results shown to anyone, no "Not a diagnosis", no strand
    caution): either rows for them at C or D, or the export's seed lines carry a minimal corrected text (ask the lead).
-5. `locus_overlap:` rows name one trait in the text; name the second.
-6. "less common" at 45-50 %: say "about as common" there; inferred-reference genotypes (no call in the file) are
+5. Done: a row leading two traits names the second in its text.
+6. Done: at 45-50 % the text says "slightly less common" and "slightly more common"; inferred-reference genotypes (no call in the file) are
    the app's wording, reported to just-dna-lite by the module seat.
 
 ## Done
