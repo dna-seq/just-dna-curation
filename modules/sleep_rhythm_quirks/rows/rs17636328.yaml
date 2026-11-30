@@ -1,5 +1,5 @@
 rsid: rs17636328
-gene: LINC02520
+gene: CCDC167
 group: source_lead
 trait: restless_legs
 verdict: added
@@ -13,6 +13,8 @@ verdict_reason: >-
   significance for it (REQUIREMENTS: tier C, not genome-wide significant in the source; the earlier study's result is kept).
   The table names no gene; the gene label is from Ensembl 116 (intron_variant; db-ensembl-116#q144), a label for the spot
   only.
+  Gene label: the source's "LINC02520" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (22826 bp, db-ensembl-116#q195), a label only.
 tier:
   value: C
   cites:
@@ -32,7 +34,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: higher restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot near the CCDC167 gene you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G version: about 11 %
     per copy. In this study the link was only nominal; an earlier study found it more clearly. The G version is the less
     common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
@@ -42,7 +44,7 @@ genotypes:
   state: neutral
   phenotype: 'One A, one G: in between'
   conclusion: >-
-    At this spot here you carry one copy of the A version and one of the G version. In a study of about 481,000 people (10,257
+    At this spot near the CCDC167 gene you carry one copy of the A version and one of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G
     version: about 11 % per copy. In this study the link was only nominal; an earlier study found it more clearly. One of
     each sits in between. The G version is the less common one (on about 20 % of chromosomes in the study's participants).
@@ -53,7 +55,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: lower restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot near the CCDC167 gene you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the A version went with higher odds of restless legs syndrome than the G version: about 11 %
     per copy. In this study the link was only nominal; an earlier study found it more clearly. The G version is the less
     common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;

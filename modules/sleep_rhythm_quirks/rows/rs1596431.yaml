@@ -1,5 +1,5 @@
 rsid: rs1596431
-gene: LINC01339
+gene: CETN3
 group: source_lead
 trait: beat_synchronization
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   answered yes, pmid-35710621#q6), added by the module's build (REQUIREMENTS, seed list). The paper had no replication GWAS
   (pmid-35710621#q8): tier B, no weight (scale none). The table names no gene; the gene label is from Ensembl 116 (intron_variant;
   db-ensembl-116#q122), a label for the spot only.
+  Gene label: the source's "LINC01339" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (278983 bp, db-ensembl-116#q193), a label only.
 tier:
   value: B
   cites:
@@ -28,7 +30,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: slightly fewer yes answers'
   conclusion: >-
-    At this spot here you carry two copies of the G version. In a study of about 607,000 people, each copy of the T version
+    At this spot near the CETN3 gene you carry two copies of the G version. In a study of about 607,000 people, each copy of the T version
     went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
     5 % per copy. The less common of the two is on about 19 % of chromosomes in the study's participants (the table does
     not say which). A single DNA spot like this says very little about any one person's sense of rhythm, and this result
@@ -37,7 +39,7 @@ genotypes:
   state: neutral
   phenotype: 'One T, one G: in between'
   conclusion: >-
-    At this spot here you carry one copy of the T version and one of the G version. In a study of about 607,000 people,
+    At this spot near the CETN3 gene you carry one copy of the T version and one of the G version. In a study of about 607,000 people,
     each copy of the T version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
     than the G version: about 5 % per copy. One of each sits in between. The less common of the two is on about 19 % of
     chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very little
@@ -46,7 +48,7 @@ genotypes:
   state: neutral
   phenotype: 'Two T: slightly more yes answers'
   conclusion: >-
-    At this spot here you carry two copies of the T version. In a study of about 607,000 people, each copy of the T version
+    At this spot near the CETN3 gene you carry two copies of the T version. In a study of about 607,000 people, each copy of the T version
     went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
     5 % per copy. The less common of the two is on about 19 % of chromosomes in the study's participants (the table does
     not say which). A single DNA spot like this says very little about any one person's sense of rhythm, and this result

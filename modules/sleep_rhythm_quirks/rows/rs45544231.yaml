@@ -32,7 +32,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: possibly higher restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the C version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is CASC16, you carry two copies of the C version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the C version went with higher odds of restless legs syndrome than the G version: about 22 %
     per copy. The G version is the less common one (on about 42 % of chromosomes in the study's participants). Caution:
     G and C swap names when the DNA is read from its other strand, so your file may name these two versions the other way
@@ -43,18 +43,17 @@ genotypes:
   state: neutral
   phenotype: 'One C, one G: in between'
   conclusion: >-
-    At this spot here you carry one copy of the C version and one of the G version. In a study of about 481,000 people (10,257
+    At this spot, whose nearest gene is CASC16, you carry one copy of the C version and one of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the C version went with higher odds of restless legs syndrome than the G
     version: about 22 % per copy. One of each sits in between. The G version is the less common one (on about 42 % of chromosomes
-    in the study's participants). Caution: G and C swap names when the DNA is read from its other strand, so your file may
-    name these two versions the other way round from the study; this result is uncertain for you. Restless legs syndrome
+    in the study's participants). Caution: G and C swap names when the DNA is read from its other strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. Restless legs syndrome
     is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot
     says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: possibly lower restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is CASC16, you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the C version went with higher odds of restless legs syndrome than the G version: about 22 %
     per copy. The G version is the less common one (on about 42 % of chromosomes in the study's participants). Caution:
     G and C swap names when the DNA is read from its other strand, so your file may name these two versions the other way

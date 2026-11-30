@@ -441,3 +441,115 @@ written as such.
 rs2943634 has no gene in the seed; the nearest protein-coding gene in Ensembl 116 can label its row.
 
 > [q173] rest overlap/region (feature=gene, biotype=protein_coding) around rs2943634: nearest protein-coding gene, 473477 bp: NYAP2
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+The module seat's review of 1.0.0: rows whose source labels the spot with a clone, pseudogene, LOC or two-name cell get the nearest protein-coding gene (0 bp: the variant lies inside it); and rs10081960's record, a C/G pair near the strand rule's frequency bound.
+
+> [q174] rest overlap/region (feature=gene, biotype=protein_coding) around rs10113066: nearest protein-coding gene, 488657 bp: ZFHX4
+
+> [q175] rest overlap/region (feature=gene, biotype=protein_coding) around rs10257273: nearest protein-coding gene, 6902 bp: TMEM225B
+
+> [q176] rest overlap/region (feature=gene, biotype=protein_coding) around rs1031654: nearest protein-coding gene, 754637 bp: OLFM4
+
+> [q177] rest overlap/region (feature=gene, biotype=protein_coding) around rs10744255: nearest protein-coding gene, 762592 bp: TMEM132B
+
+> [q178] rest overlap/region (feature=gene, biotype=protein_coding) around rs11097861: nearest protein-coding gene, 59332 bp: CXXC4
+
+> [q179] rest overlap/region (feature=gene, biotype=protein_coding) around rs11125776: nearest protein-coding gene, 1009972 bp: FANCL
+
+> [q180] rest overlap/region (feature=gene, biotype=protein_coding) around rs11184946: nearest protein-coding gene, 414071 bp: PRMT6
+
+> [q181] rest overlap/region (feature=gene, biotype=protein_coding) around rs11210206: nearest protein-coding gene, 712314 bp: LRRIQ3
+
+> [q182] rest overlap/region (feature=gene, biotype=protein_coding) around rs112716420: nearest protein-coding gene, 85455 bp: MICALL2
+
+> [q183] rest overlap/region (feature=gene, biotype=protein_coding) around rs11635495: nearest protein-coding gene, 8761 bp: C15orf61
+
+> [q184] rest overlap/region (feature=gene, biotype=protein_coding) around rs11636600: nearest protein-coding gene, 18853 bp: COMMD4
+
+> [q185] rest overlap/region (feature=gene, biotype=protein_coding) around rs11651809: nearest protein-coding gene, 7613 bp: HEXIM2
+
+> [q186] rest overlap/region (feature=gene, biotype=protein_coding) around rs11793831: nearest protein-coding gene, 327786 bp: ELAVL2
+
+> [q187] rest overlap/region (feature=gene, biotype=protein_coding) around rs11804386: nearest protein-coding gene, 55164 bp: LMO4
+
+> [q188] rest overlap/region (feature=gene, biotype=protein_coding) around rs12450895: nearest protein-coding gene, 25399 bp: PRAC2
+
+> [q189] rest overlap/region (feature=gene, biotype=protein_coding) around rs1430205: nearest protein-coding gene, 113292 bp: TMEM161B
+
+> [q190] rest overlap/region (feature=gene, biotype=protein_coding) around rs1531133: nearest protein-coding gene, 0 bp: CRIPT
+
+> [q191] rest overlap/region (feature=gene, biotype=protein_coding) around rs1544637: nearest protein-coding gene, 102510 bp: HNRNPA1L3
+
+> [q192] rest overlap/region (feature=gene, biotype=protein_coding) around rs1592757: nearest protein-coding gene, 991480 bp: NUDT12
+
+> [q193] rest overlap/region (feature=gene, biotype=protein_coding) around rs1596431: nearest protein-coding gene, 278983 bp: CETN3
+
+> [q194] rest overlap/region (feature=gene, biotype=protein_coding) around rs1652376: nearest protein-coding gene, 0 bp: NPC1
+
+> [q195] rest overlap/region (feature=gene, biotype=protein_coding) around rs17636328: nearest protein-coding gene, 22826 bp: CCDC167
+
+> [q196] rest overlap/region (feature=gene, biotype=protein_coding) around rs17669584: nearest protein-coding gene, 44287 bp: GOSR1
+
+> [q197] rest overlap/region (feature=gene, biotype=protein_coding) around rs1863115: nearest protein-coding gene, 0 bp: LRRC37A2
+
+> [q198] rest overlap/region (feature=gene, biotype=protein_coding) around rs1923770: nearest protein-coding gene, 159170 bp: OLFM4
+
+> [q199] rest overlap/region (feature=gene, biotype=protein_coding) around rs1942262: nearest protein-coding gene, 16099 bp: TCF4
+
+> [q200] rest overlap/region (feature=gene, biotype=protein_coding) around rs2062113: nearest protein-coding gene, 707909 bp: GOT2
+
+> [q201] rest overlap/region (feature=gene, biotype=protein_coding) around rs2147141: nearest protein-coding gene, 13509 bp: SOX1
+
+> [q202] rest overlap/region (feature=gene, biotype=protein_coding) around rs2192338: nearest protein-coding gene, 844487 bp: BCL11A
+
+> [q203] rest overlap/region (feature=gene, biotype=protein_coding) around rs2431108: nearest protein-coding gene, 1049450 bp: NUDT12
+
+> [q204] rest overlap/region (feature=gene, biotype=protein_coding) around rs2453873: nearest protein-coding gene, 232187 bp: ETNK1
+
+> [q205] rest overlap/region (feature=gene, biotype=protein_coding) around rs246628: nearest protein-coding gene, 86932 bp: ZNF366
+
+> [q206] rest overlap/region (feature=gene, biotype=protein_coding) around rs2613503: nearest protein-coding gene, 91552 bp: NEGR1
+
+> [q207] rest overlap/region (feature=gene, biotype=protein_coding) around rs28061: nearest protein-coding gene, 0 bp: PPIP5K2
+
+> [q208] rest overlap/region (feature=gene, biotype=protein_coding) around rs2956278: nearest protein-coding gene, 555036 bp: SLC6A15
+
+> [q209] rest overlap/region (feature=gene, biotype=protein_coding) around rs302165: nearest protein-coding gene, 0 bp: HDAC9
+
+> [q210] rest overlap/region (feature=gene, biotype=protein_coding) around rs3104778: nearest protein-coding gene, 51938 bp: TOX3
+
+> [q211] rest overlap/region (feature=gene, biotype=protein_coding) around rs314280: nearest protein-coding gene, 0 bp: LIN28B
+
+> [q212] rest overlap/region (feature=gene, biotype=protein_coding) around rs324017: nearest protein-coding gene, 0 bp: NAB2
+
+> [q213] rest overlap/region (feature=gene, biotype=protein_coding) around rs35859241: nearest protein-coding gene, 3248 bp: DMXL2
+
+> [q214] rest overlap/region (feature=gene, biotype=protein_coding) around rs35881094: nearest protein-coding gene, 454376 bp: FANCL
+
+> [q215] rest overlap/region (feature=gene, biotype=protein_coding) around rs4577309: nearest protein-coding gene, 0 bp: MFSD6
+
+> [q216] rest overlap/region (feature=gene, biotype=protein_coding) around rs476141: nearest protein-coding gene, 35425 bp: ZBTB18
+
+> [q217] rest overlap/region (feature=gene, biotype=protein_coding) around rs4886140: nearest protein-coding gene, 406198 bp: DIAPH3
+
+> [q218] rest overlap/region (feature=gene, biotype=protein_coding) around rs62158170: nearest protein-coding gene, 45597 bp: PAX8
+
+> [q219] rest overlap/region (feature=gene, biotype=protein_coding) around rs6593005: nearest protein-coding gene, 518704 bp: POM121L12
+
+> [q220] rest overlap/region (feature=gene, biotype=protein_coding) around rs6785034: nearest protein-coding gene, 10033 bp: VPS8
+
+> [q221] rest overlap/region (feature=gene, biotype=protein_coding) around rs6798941: nearest protein-coding gene, 0 bp: STIMATE-MUSTN1
+
+> [q222] rest overlap/region (feature=gene, biotype=protein_coding) around rs72826719: nearest protein-coding gene, 175824 bp: MEIS1
+
+> [q223] rest overlap/region (feature=gene, biotype=protein_coding) around rs8012503: nearest protein-coding gene, 285986 bp: MDGA2
+
+> [q224] rest overlap/region (feature=gene, biotype=protein_coding) around rs8016028: nearest protein-coding gene, 388632 bp: FOXG1
+
+> [q225] rest overlap/region (feature=gene, biotype=protein_coding) around rs9626920: nearest protein-coding gene, 55853 bp: WNT7B
+
+> [q226] rest overlap/region (feature=gene, biotype=protein_coding) around rs9845387: nearest protein-coding gene, 0 bp: LSAMP
+
+> [q227] rest rs10081960 mappings: GRCh38 1:169143161-169143161 C/G | minor_allele: G | MAF: 0.239992

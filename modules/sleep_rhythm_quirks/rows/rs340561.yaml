@@ -31,7 +31,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: lower restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is DACH1, you carry two copies of the G version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version: about 7 %
     per copy. In this study the link was only nominal; an earlier study found it more clearly. The T version is the less
     common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
@@ -41,7 +41,7 @@ genotypes:
   state: neutral
   phenotype: 'One T, one G: in between'
   conclusion: >-
-    At this spot here you carry one copy of the T version and one of the G version. In a study of about 481,000 people (10,257
+    At this spot, whose nearest gene is DACH1, you carry one copy of the T version and one of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G
     version: about 7 % per copy. In this study the link was only nominal; an earlier study found it more clearly. One of
     each sits in between. The T version is the less common one (on about 20 % of chromosomes in the study's participants).
@@ -52,7 +52,7 @@ genotypes:
   state: neutral
   phenotype: 'Two T: higher restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the T version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is DACH1, you carry two copies of the T version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version: about 7 %
     per copy. In this study the link was only nominal; an earlier study found it more clearly. The T version is the less
     common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;

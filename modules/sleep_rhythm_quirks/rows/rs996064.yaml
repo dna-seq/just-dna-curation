@@ -31,7 +31,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: lower restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is GOLGA8A, you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A version: about 21 %
     per copy. The T version is the less common one (on about 6 % of chromosomes in the study's participants). Restless legs
     syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single
@@ -40,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'One T, one A: in between'
   conclusion: >-
-    At this spot here you carry one copy of the T version and one of the A version. In a study of about 481,000 people (10,257
+    At this spot, whose nearest gene is GOLGA8A, you carry one copy of the T version and one of the A version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A
     version: about 21 % per copy. One of each sits in between. The T version is the less common one (on about 6 % of chromosomes
     in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
@@ -50,7 +50,7 @@ genotypes:
   state: neutral
   phenotype: 'Two T: higher restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the T version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is GOLGA8A, you carry two copies of the T version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the T version went with higher odds of restless legs syndrome than the A version: about 21 %
     per copy. The T version is the less common one (on about 6 % of chromosomes in the study's participants). Restless legs
     syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single

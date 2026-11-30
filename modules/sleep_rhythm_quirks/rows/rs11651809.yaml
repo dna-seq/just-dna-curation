@@ -1,5 +1,5 @@
 rsid: rs11651809
-gene: HEXIM2/LOC339192
+gene: HEXIM2
 group: source_lead
 trait: insomnia
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   build (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT (pmid-30804566#q47:
   OR 1.02, P 0.221, same direction, P ≥ 0.05); Partners Biobank (pmid-30804566#q48: OR 1.0, P 0.945, no direction at the
   printed precision). Tier B, no weight (scale none).
+  Gene label: the source's "HEXIM2/LOC339192" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (7613 bp, db-ensembl-116#q185), a label only.
 tier:
   value: B
   cites:
@@ -27,7 +29,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: lower insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels HEXIM2/LOC339192 you carry two copies of the C version. In a study of about
+    At this spot near the HEXIM2 gene you carry two copies of the C version. In a study of about
     238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 5 % per
     copy) than the C version. The G version is the less common one (on about 30 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
@@ -36,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'One G, one C: in between'
   conclusion: >-
-    At this spot in the region the study labels HEXIM2/LOC339192 you carry one copy of the G version and one of the C version.
+    At this spot near the HEXIM2 gene you carry one copy of the G version and one of the C version.
     In a study of about 238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms
     (about 5 % per copy) than the C version. One of each sits in between. The G version is the less common one (on about
     30 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
@@ -46,7 +48,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: higher insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels HEXIM2/LOC339192 you carry two copies of the G version. In a study of about
+    At this spot near the HEXIM2 gene you carry two copies of the G version. In a study of about
     238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 5 % per
     copy) than the C version. The G version is the less common one (on about 30 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says

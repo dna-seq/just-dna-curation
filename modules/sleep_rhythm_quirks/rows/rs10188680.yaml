@@ -44,7 +44,7 @@ genotypes:
     syndrome than the A version: about 9 % per copy. This was a first finding that the study's own follow-up in other cohorts
     did not confirm, so the size is uncertain. One of each sits in between. The T version is the less common one (on about
     41 % of chromosomes in the study's participants). Caution: T and A swap names when the DNA is read from its other strand,
-    so your file may name these two versions the other way round from the study; this result is uncertain for you. Restless
+    so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. Restless
     legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no
     single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: T/T

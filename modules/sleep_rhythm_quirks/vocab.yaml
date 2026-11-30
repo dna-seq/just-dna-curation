@@ -12,10 +12,10 @@ traits:
   # ebbinghaus_illusion: left out on desk #117's default (its only study is paywalled)
 
 tiers:
-  - {name: A, holds: "a lead of the source GWAS that replicated: in its own independent replication sample, or genome-wide significant in a later GWAS of the trait with an independent sample, same allele and direction"}
-  - {name: B, holds: "a lead of the source GWAS (P < 5e-8), genome-wide significant there only"}
-  - {name: C, holds: "not genome-wide significant for the trait (a suggestive lead, or a candidate variant)"}
-  - {name: D, holds: "contradicted: the opposite direction, or null, in a larger study of the trait"}
+  - {name: A, priority: high, holds: "a lead of the source GWAS that replicated: in its own independent replication sample, or genome-wide significant in a later GWAS of the trait with an independent sample, same allele and direction"}
+  - {name: B, priority: medium, holds: "a lead of the source GWAS (P < 5e-8), genome-wide significant there only"}
+  - {name: C, priority: low, holds: "not genome-wide significant for the trait (a suggestive lead, or a candidate variant)"}
+  - {name: D, priority: low, holds: "contradicted: the opposite direction, or null, in a larger study of the trait"}
 neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 3): every genotype weighs 0
 
 groups:

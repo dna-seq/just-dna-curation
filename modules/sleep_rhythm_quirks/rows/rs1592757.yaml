@@ -1,5 +1,5 @@
 rsid: rs1592757
-gene: NUDT12/RAB9P1
+gene: NUDT12
 group: source_lead
 trait: insomnia
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   build (REQUIREMENTS, seed list). Replicated in the paper's own independent cohort: HUNT (pmid-30804566#q74: OR 1.03, P
   0.0276, same direction, P < 0.05); Partners Biobank (pmid-30804566#q75: OR 0.97, P 0.415, the opposite direction). Tier
   A, no weight (scale none). The GRCh38 record lists more alleles (G/A/C); the row reads the two the study tested.
+  Gene label: the source's "NUDT12/RAB9P1" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (991480 bp, db-ensembl-116#q192), a label only.
 tier:
   value: A
   cites:
@@ -28,7 +30,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: higher insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels NUDT12/RAB9P1 you carry two copies of the C version. In a study of about
+    At this spot near the NUDT12 gene you carry two copies of the C version. In a study of about
     238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms (about 4 % per
     copy) than the G version. The C version is the less common one (on about 36 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
@@ -37,7 +39,7 @@ genotypes:
   state: neutral
   phenotype: 'One C, one G: in between'
   conclusion: >-
-    At this spot in the region the study labels NUDT12/RAB9P1 you carry one copy of the C version and one of the G version.
+    At this spot near the NUDT12 gene you carry one copy of the C version and one of the G version.
     In a study of about 238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms
     (about 4 % per copy) than the G version. One of each sits in between. The C version is the less common one (on about
     36 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
@@ -47,7 +49,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: lower insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels NUDT12/RAB9P1 you carry two copies of the G version. In a study of about
+    At this spot near the NUDT12 gene you carry two copies of the G version. In a study of about
     238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms (about 4 % per
     copy) than the G version. The C version is the less common one (on about 36 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says

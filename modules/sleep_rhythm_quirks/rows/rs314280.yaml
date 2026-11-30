@@ -1,5 +1,5 @@
 rsid: rs314280
-gene: RP3-439I14.1
+gene: LIN28B
 group: source_lead
 trait: insomnia
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   build (REQUIREMENTS, seed list). Not replicated at P < 0.05 in the paper's own independent cohorts: HUNT (pmid-30804566#q125:
   OR 0.99, P 0.544, the opposite direction); Partners Biobank (pmid-30804566#q126: OR 0.99, P 0.760, the opposite direction).
   Tier B, no weight (scale none). The GRCh38 record lists more alleles (A/G/T); the row reads the two the study tested.
+  Gene label: the source's "RP3-439I14.1" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (0 bp, db-ensembl-116#q211), a label only.
 tier:
   value: B
   cites:
@@ -27,7 +29,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: lower insomnia odds'
   conclusion: >-
-    At this spot near the RP3-439I14.1 gene you carry two copies of the A version. In a study of about 238,000 people, each
+    At this spot in the LIN28B gene you carry two copies of the A version. In a study of about 238,000 people, each
     copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 4 % per copy) than the A version.
     The A version is the less common one (on about 45 % of chromosomes in the UK Biobank participants). Sleep is shaped
     far more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful
@@ -36,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'One G, one A: in between'
   conclusion: >-
-    At this spot near the RP3-439I14.1 gene you carry one copy of the G version and one of the A version. In a study of
+    At this spot in the LIN28B gene you carry one copy of the G version and one of the A version. In a study of
     about 238,000 people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about
     4 % per copy) than the A version. One of each sits in between. The A version is the less common one (on about 45 % of
     chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than
@@ -46,7 +48,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: higher insomnia odds'
   conclusion: >-
-    At this spot near the RP3-439I14.1 gene you carry two copies of the G version. In a study of about 238,000 people, each
+    At this spot in the LIN28B gene you carry two copies of the G version. In a study of about 238,000 people, each
     copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 4 % per copy) than the A version.
     The A version is the less common one (on about 45 % of chromosomes in the UK Biobank participants). Sleep is shaped
     far more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful

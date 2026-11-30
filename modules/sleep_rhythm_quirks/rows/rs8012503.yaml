@@ -1,5 +1,5 @@
 rsid: rs8012503
-gene: LINC00648
+gene: MDGA2
 group: source_lead
 trait: handedness
 verdict: added
@@ -10,6 +10,8 @@ verdict_reason: >-
   is inside the meta-analysis, so no independent replication: tier B, no weight (scale none). The OR is the 23andMe estimate
   (pmid-32989287#q4), not the meta-analysis's. In the ambidexterity GWAS it gives Z 2.416 for C, P 0.01569 (pmid-32989287#q61),
   kept as a further study.
+  Gene label: the source's "LINC00648" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (285986 bp, db-ensembl-116#q223), a label only.
 tier:
   value: B
   cites:
@@ -29,7 +31,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: slightly more likely left-handed'
   conclusion: >-
-    At this spot near the LINC00648 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
+    At this spot near the MDGA2 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
     had an effective sample size of about 687,000), each copy of the C version went with very slightly higher odds of being
     left-handed rather than right-handed than the G version: about 3.1 % per copy in 23andMe's participants. The G version
     is the less common one (on about 12 % of chromosomes in the study's participants). Which hand you favour is not set
@@ -38,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'One C, one G: in between'
   conclusion: >-
-    At this spot near the LINC00648 gene you carry one copy of the C version and one of the G version. In a genetic study
+    At this spot near the MDGA2 gene you carry one copy of the C version and one of the G version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 687,000), each copy of the C version went with
     very slightly higher odds of being left-handed rather than right-handed than the G version: about 3.1 % per copy in
     23andMe's participants. One of each sits in between. The G version is the less common one (on about 12 % of chromosomes
@@ -48,7 +50,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: slightly less likely left-handed'
   conclusion: >-
-    At this spot near the LINC00648 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
+    At this spot near the MDGA2 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
     had an effective sample size of about 687,000), each copy of the C version went with very slightly higher odds of being
     left-handed rather than right-handed than the G version: about 3.1 % per copy in 23andMe's participants. The G version
     is the less common one (on about 12 % of chromosomes in the study's participants). Which hand you favour is not set

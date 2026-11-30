@@ -16,6 +16,12 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- The module seat's review of 1.0.0 on the two genomes (644827287), 2026-11-30: 78 unusable gene labels replaced by
+  the nearest protein-coding gene with an Ensembl cite; "At this spot here" now names the nearest gene; the bare "Not
+  a diagnosis." dropped from napping, walking pace and reaction time (insomnia and restless legs keep their doctor
+  line); strand-ambiguous heterozygotes say one of each reads the same; the two chrX rows say a man has one copy;
+  rs10081960 flagged strand_unconfirmed; vocab tiers carry priority. Finding 7 needs nothing: EFO_0009902 is
+  handedness, ambidexterity in its definition. Script: curator-scripts/sleep/review_fix_1_0_0.py.
 - REQUIREMENTS.md drafted (2026-11-30) from the scout's plan; decisions on the desk: #112 REM sleep behaviour
   disorder (default: left to brain_ageing), #113 bitter taste (default: the taste module); scale none by the Big
   Five precedent.

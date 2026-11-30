@@ -1,5 +1,5 @@
 rsid: rs112716420
-gene: MICALL2/UNCX
+gene: MICALL2
 group: source_lead
 trait: restless_legs
 verdict: added
@@ -8,6 +8,8 @@ verdict_reason: >-
   (1.18–1.30) for G, P 4.9 × 10−14), added by the module's build (REQUIREMENTS, seed list). For it, its follow-up in two
   independent cohorts gives OR 1.27 (1.17–1.37), P 5.6 × 10−06c (pmid-33239738#q6): same direction, P < 0.05. Tier A, no
   weight (scale none). The GRCh38 record lists more alleles (C/G/T); the row reads the two the study tested.
+  Gene label: the source's "MICALL2/UNCX" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (85455 bp, db-ensembl-116#q182), a label only.
 tier:
   value: A
   cites:
@@ -27,7 +29,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: lower restless-legs odds'
   conclusion: >-
-    At this spot in the region the study labels MICALL2/UNCX you carry two copies of the C version. In a study of about
+    At this spot near the MICALL2 gene you carry two copies of the C version. In a study of about
     481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher odds of restless legs
     syndrome than the C version: about 24 % per copy. The G version is the less common one (on about 8 % of chromosomes
     in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
@@ -37,7 +39,7 @@ genotypes:
   state: neutral
   phenotype: 'One G, one C: in between'
   conclusion: >-
-    At this spot in the region the study labels MICALL2/UNCX you carry one copy of the G version and one of the C version.
+    At this spot near the MICALL2 gene you carry one copy of the G version and one of the C version.
     In a study of about 481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher
     odds of restless legs syndrome than the C version: about 24 % per copy. One of each sits in between. The G version is
     the less common one (on about 8 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
@@ -47,7 +49,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: higher restless-legs odds'
   conclusion: >-
-    At this spot in the region the study labels MICALL2/UNCX you carry two copies of the G version. In a study of about
+    At this spot near the MICALL2 gene you carry two copies of the G version. In a study of about
     481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher odds of restless legs
     syndrome than the C version: about 24 % per copy. The G version is the less common one (on about 8 % of chromosomes
     in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines

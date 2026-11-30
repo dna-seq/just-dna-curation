@@ -44,8 +44,7 @@ genotypes:
     At this spot near the FOXP2 gene you carry one copy of the G version and one of the C version. In a study of about 238,000
     people, each copy of the G version went with slightly higher odds of frequent insomnia symptoms (about 4 % per copy)
     than the C version. One of each sits in between. The C version is the less common one (on about 43 % of chromosomes
-    in the UK Biobank participants). Caution: G and C swap names when the DNA is read from its other strand, so your file
-    may name these two versions the other way round from the study; this result is uncertain for you. Sleep is shaped far
+    in the UK Biobank participants). Caution: G and C swap names when the DNA is read from its other strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. Sleep is shaped far
     more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: G/G

@@ -34,7 +34,7 @@ genotypes:
     people, each copy of the A version went with very slightly more frequent daytime napping than the G version: about 0.008
     of a step between the answers never/rarely, sometimes and usually. The G version is the less common one (on about 50
     % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'One A, one G: in between'
@@ -44,7 +44,7 @@ genotypes:
     the G version: about 0.008 of a step between the answers never/rarely, sometimes and usually. One of each sits in between.
     The G version is the less common one (on about 50 % of chromosomes in the UK Biobank participants). Napping is shaped
     far more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about
-    you on its own. Not a diagnosis.
+    you on its own.
 - genotype: G/G
   state: neutral
   phenotype: 'Two G: slightly less napping'
@@ -53,7 +53,7 @@ genotypes:
     people, each copy of the A version went with very slightly more frequent daytime napping than the G version: about 0.008
     of a step between the answers never/rarely, sometimes and usually. The G version is the less common one (on about 50
     % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q101

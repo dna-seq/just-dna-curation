@@ -1,5 +1,5 @@
 rsid: rs10744255
-gene: LINC02350
+gene: TMEM132B
 group: source_lead
 trait: beat_synchronization
 verdict: added
@@ -10,6 +10,8 @@ verdict_reason: >-
   (pmid-35710621#q8): tier B, no weight (scale none). The GRCh38 record lists more alleles (C/A/G); the row reads the two
   the study tested. The table names no gene; the gene label is from Ensembl 116 (intron_variant; db-ensembl-116#q116), a
   label for the spot only.
+  Gene label: the source's "LINC02350" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (762592 bp, db-ensembl-116#q177), a label only.
 tier:
   value: B
   cites:
@@ -29,7 +31,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: slightly more yes answers'
   conclusion: >-
-    At this spot here you carry two copies of the C version. In a study of about 607,000 people, each copy of the C version
+    At this spot near the TMEM132B gene you carry two copies of the C version. In a study of about 607,000 people, each copy of the C version
     went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
     4 % per copy. The less common of the two is on about 23 % of chromosomes in the study's participants (the table does
     not say which). A single DNA spot like this says very little about any one person's sense of rhythm, and this result
@@ -38,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'One C, one G: in between'
   conclusion: >-
-    At this spot here you carry one copy of the C version and one of the G version. In a study of about 607,000 people,
+    At this spot near the TMEM132B gene you carry one copy of the C version and one of the G version. In a study of about 607,000 people,
     each copy of the C version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
     than the G version: about 4 % per copy. One of each sits in between. The less common of the two is on about 23 % of
     chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very little
@@ -47,7 +49,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: slightly fewer yes answers'
   conclusion: >-
-    At this spot here you carry two copies of the G version. In a study of about 607,000 people, each copy of the C version
+    At this spot near the TMEM132B gene you carry two copies of the G version. In a study of about 607,000 people, each copy of the C version
     went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
     4 % per copy. The less common of the two is on about 23 % of chromosomes in the study's participants (the table does
     not say which). A single DNA spot like this says very little about any one person's sense of rhythm, and this result

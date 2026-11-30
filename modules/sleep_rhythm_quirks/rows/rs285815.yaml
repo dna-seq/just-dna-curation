@@ -37,7 +37,7 @@ genotypes:
     % of chromosomes in the UK Biobank participants). Caution: T and A swap names when the DNA is read from its other strand,
     so your file may name these two versions the other way round from the study; this result is uncertain for you. Napping
     is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis.
+    useful about you on its own.
 - genotype: A/T
   state: neutral
   phenotype: 'One T, one A: in between'
@@ -46,9 +46,8 @@ genotypes:
     In a study of about 453,000 people, each copy of the T version went with very slightly more frequent daytime napping
     than the A version: about 0.008 of a step between the answers never/rarely, sometimes and usually. One of each sits
     in between. The T version is the less common one (on about 46 % of chromosomes in the UK Biobank participants). Caution:
-    T and A swap names when the DNA is read from its other strand, so your file may name these two versions the other way
-    round from the study; this result is uncertain for you. Napping is shaped far more by age, work, sleep at night and
-    health than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    T and A swap names when the DNA is read from its other strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: possibly slightly more napping'
@@ -59,7 +58,7 @@ genotypes:
     % of chromosomes in the UK Biobank participants). Caution: T and A swap names when the DNA is read from its other strand,
     so your file may name these two versions the other way round from the study; this result is uncertain for you. Napping
     is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis.
+    useful about you on its own.
 flags:
 - token: strand_unconfirmed
   cites:

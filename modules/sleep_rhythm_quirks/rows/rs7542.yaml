@@ -43,8 +43,7 @@ genotypes:
     people, each copy of the C version went with slightly higher odds of answering yes to "Can you clap in time with a musical
     beat?" than the G version: about 5 % per copy. One of each sits in between. The less common of the two is on about 46
     % of chromosomes in the study's participants (the table does not say which). Caution: G and C swap names when the DNA
-    is read from its other strand, so your file may name these two versions the other way round from the study; this result
-    is uncertain for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this
+    is read from its other strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. A single DNA spot like this says very little about any one person's sense of rhythm, and this
     result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral

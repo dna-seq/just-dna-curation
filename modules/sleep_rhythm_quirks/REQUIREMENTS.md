@@ -60,7 +60,8 @@ No tier S: no common variant here matters on its own.
 - **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5, else `not_significant`.
 - **A row is dropped** when its effect allele cannot be resolved on GRCh38 (the source's pair is not the record's).
   An A/T or C/G pair at a frequency between 0.4 and 0.6 is kept with `strand_unconfirmed`, the effect allele as the
-  source prints it, and its homozygote headlines say "possibly".
+  source prints it, and its homozygote headlines say "possibly"; its heterozygote text says that one of each reads
+  the same from either strand. A variant on the X chromosome says that a man carries one copy.
 - **Small single-cohort traits** (under 3,000 people) stay at B at most until an
   independent study replicates them, and their text says the study was small.
 
@@ -71,7 +72,9 @@ No tier S: no common variant here matters on its own.
 - no per-variant weights (`scale: none`), as in the Big Five module: every genotype state `neutral`; the report
   shows direction and tier, never a sum (Decision 3);
 - `gene`: the paper's gene where it names one, else the VEP 116 gene (containing, or within 5 kb), else the nearest
-  protein-coding gene up to 2.5 Mb; a label for the spot, never a causal claim;
+  protein-coding gene up to 2.5 Mb; a label for the spot, never a causal claim. Where the paper's label is not a
+  protein-coding gene a reader can use (a clone or LOC id, a pseudogene, two names in one cell), the nearest
+  protein-coding gene replaces it, and the verdict names the paper's label (the module seat's review of 1.0.0);
 - `ancestry` of the supporting data; `locus_overlap:` and `also_in:<module>` where they apply;
 - a verbatim quote (the paper's table row) for every effect claim.
 

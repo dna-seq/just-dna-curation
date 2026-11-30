@@ -1,5 +1,5 @@
 rsid: rs9626920
-gene: MIRLET7BHG
+gene: WNT7B
 group: source_lead
 trait: beat_synchronization
 verdict: added
@@ -8,6 +8,8 @@ verdict_reason: >-
   2, pmid-35710621#q145; OR 1.05 for A1 G, P 1.04e-11; A1 is the effect allele, pmid-35710621#q4, pmid-35710621#q146; cases
   answered yes, pmid-35710621#q6), added by the module's build (REQUIREMENTS, seed list). The paper had no replication GWAS
   (pmid-35710621#q8): tier B, no weight (scale none).
+  Gene label: the source's "MIRLET7BHG" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (55853 bp, db-ensembl-116#q225), a label only.
 tier:
   value: B
   cites:
@@ -27,7 +29,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: slightly fewer yes answers'
   conclusion: >-
-    At this spot near the MIRLET7BHG gene you carry two copies of the A version. In a study of about 607,000 people, each
+    At this spot near the WNT7B gene you carry two copies of the A version. In a study of about 607,000 people, each
     copy of the G version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
     than the A version: about 5 % per copy. The less common of the two is on about 41 % of chromosomes in the study's participants
     (the table does not say which). A single DNA spot like this says very little about any one person's sense of rhythm,
@@ -36,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'One G, one A: in between'
   conclusion: >-
-    At this spot near the MIRLET7BHG gene you carry one copy of the G version and one of the A version. In a study of about
+    At this spot near the WNT7B gene you carry one copy of the G version and one of the A version. In a study of about
     607,000 people, each copy of the G version went with slightly higher odds of answering yes to "Can you clap in time
     with a musical beat?" than the A version: about 5 % per copy. One of each sits in between. The less common of the two
     is on about 41 % of chromosomes in the study's participants (the table does not say which). A single DNA spot like this
@@ -45,7 +47,7 @@ genotypes:
   state: neutral
   phenotype: 'Two G: slightly more yes answers'
   conclusion: >-
-    At this spot near the MIRLET7BHG gene you carry two copies of the G version. In a study of about 607,000 people, each
+    At this spot near the WNT7B gene you carry two copies of the G version. In a study of about 607,000 people, each
     copy of the G version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
     than the A version: about 5 % per copy. The less common of the two is on about 41 % of chromosomes in the study's participants
     (the table does not say which). A single DNA spot like this says very little about any one person's sense of rhythm,

@@ -1,5 +1,5 @@
 rsid: rs2431108
-gene: RP11-6N13.1
+gene: NUDT12
 group: source_lead
 trait: napping
 verdict: added
@@ -10,6 +10,8 @@ verdict_reason: >-
   also past the paper's own Bonferroni threshold). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold
   was stricter, pmid-33568662#q12), no weight (scale none). The GRCh38 record lists more alleles (T/A/C); the row reads
   the two the study tested.
+  Gene label: the source's "RP11-6N13.1" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (1049450 bp, db-ensembl-116#q203), a label only.
 tier:
   value: A
   cites:
@@ -31,30 +33,30 @@ genotypes:
   state: neutral
   phenotype: 'Two C: slightly more napping'
   conclusion: >-
-    At this spot near the RP11-6N13.1 gene you carry two copies of the C version. In a study of about 453,000 people, each
+    At this spot near the NUDT12 gene you carry two copies of the C version. In a study of about 453,000 people, each
     copy of the C version went with very slightly more frequent daytime napping than the T version: about 0.013 of a step
     between the answers never/rarely, sometimes and usually. The C version is the less common one (on about 33 % of chromosomes
     in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: 'One C, one T: in between'
   conclusion: >-
-    At this spot near the RP11-6N13.1 gene you carry one copy of the C version and one of the T version. In a study of about
+    At this spot near the NUDT12 gene you carry one copy of the C version and one of the T version. In a study of about
     453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the T version:
     about 0.013 of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The C version
     is the less common one (on about 33 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
     age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis.
+    own.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: slightly less napping'
   conclusion: >-
-    At this spot near the RP11-6N13.1 gene you carry two copies of the T version. In a study of about 453,000 people, each
+    At this spot near the NUDT12 gene you carry two copies of the T version. In a study of about 453,000 people, each
     copy of the C version went with very slightly more frequent daytime napping than the T version: about 0.013 of a step
     between the answers never/rarely, sometimes and usually. The C version is the less common one (on about 33 % of chromosomes
     in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q117

@@ -1,5 +1,5 @@
 rsid: rs11125776
-gene: LINC01793
+gene: FANCL
 group: source_lead
 trait: napping
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q32: beta 0.00381, P 0.0298, same direction, P < 0.05).
   Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no weight
   (scale none).
+  Gene label: the source's "LINC01793" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (1009972 bp, db-ensembl-116#q179), a label only.
 tier:
   value: A
   cites:
@@ -30,30 +32,30 @@ genotypes:
   state: neutral
   phenotype: 'Two G: slightly less napping'
   conclusion: >-
-    At this spot near the LINC01793 gene you carry two copies of the G version. In a study of about 453,000 people, each
+    At this spot near the FANCL gene you carry two copies of the G version. In a study of about 453,000 people, each
     copy of the T version went with very slightly more frequent daytime napping than the G version: about 0.012 of a step
     between the answers never/rarely, sometimes and usually. The G version is the less common one (on about 15 % of chromosomes
     in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/T
   state: neutral
   phenotype: 'One T, one G: in between'
   conclusion: >-
-    At this spot near the LINC01793 gene you carry one copy of the T version and one of the G version. In a study of about
+    At this spot near the FANCL gene you carry one copy of the T version and one of the G version. In a study of about
     453,000 people, each copy of the T version went with very slightly more frequent daytime napping than the G version:
     about 0.012 of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The G version
     is the less common one (on about 15 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
     age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis.
+    own.
 - genotype: T/T
   state: neutral
   phenotype: 'Two T: slightly more napping'
   conclusion: >-
-    At this spot near the LINC01793 gene you carry two copies of the T version. In a study of about 453,000 people, each
+    At this spot near the FANCL gene you carry two copies of the T version. In a study of about 453,000 people, each
     copy of the T version went with very slightly more frequent daytime napping than the G version: about 0.012 of a step
     between the answers never/rarely, sometimes and usually. The G version is the less common one (on about 15 % of chromosomes
     in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+    DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q31

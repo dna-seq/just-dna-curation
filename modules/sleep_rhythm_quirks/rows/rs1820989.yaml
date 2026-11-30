@@ -31,7 +31,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: higher restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is C1D, you carry two copies of the A version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the A version went with higher odds of restless legs syndrome than the C version: about 12 %
     per copy. The A version is the less common one (on about 47 % of chromosomes in the study's participants). Restless
     legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no
@@ -40,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'One A, one C: in between'
   conclusion: >-
-    At this spot here you carry one copy of the A version and one of the C version. In a study of about 481,000 people (10,257
+    At this spot, whose nearest gene is C1D, you carry one copy of the A version and one of the C version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the A version went with higher odds of restless legs syndrome than the C
     version: about 12 % per copy. One of each sits in between. The A version is the less common one (on about 47 % of chromosomes
     in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines
@@ -50,7 +50,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: lower restless-legs odds'
   conclusion: >-
-    At this spot here you carry two copies of the C version. In a study of about 481,000 people (10,257 with restless legs
+    At this spot, whose nearest gene is C1D, you carry two copies of the C version. In a study of about 481,000 people (10,257 with restless legs
     syndrome), each copy of the A version went with higher odds of restless legs syndrome than the C version: about 12 %
     per copy. The A version is the less common one (on about 47 % of chromosomes in the study's participants). Restless
     legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no

@@ -1,5 +1,5 @@
 rsid: rs9845387
-gene: BZW1L1/LOC285194
+gene: LSAMP
 group: source_lead
 trait: insomnia
 verdict: added
@@ -9,6 +9,8 @@ verdict_reason: >-
   build (REQUIREMENTS, seed list). Replicated in the paper's own independent cohort: HUNT (pmid-30804566#q182: OR 1.09,
   P 0.0108, same direction, P < 0.05); Partners Biobank (pmid-30804566#q183: OR 1.07, P 0.468, same direction, P ≥ 0.05).
   Tier A, no weight (scale none).
+  Gene label: the source's "BZW1L1/LOC285194" is not a protein-coding gene a reader can use; the nearest protein-coding gene
+  in Ensembl 116 labels the spot (0 bp, db-ensembl-116#q226), a label only.
 tier:
   value: A
   cites:
@@ -28,7 +30,7 @@ genotypes:
   state: neutral
   phenotype: 'Two A: lower insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels BZW1L1/LOC285194 you carry two copies of the A version. In a study of about
+    At this spot in the LSAMP gene you carry two copies of the A version. In a study of about
     238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms (about 10 %
     per copy) than the A version. The A version is the less common one (on about 4 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
@@ -37,7 +39,7 @@ genotypes:
   state: neutral
   phenotype: 'One C, one A: in between'
   conclusion: >-
-    At this spot in the region the study labels BZW1L1/LOC285194 you carry one copy of the C version and one of the A version.
+    At this spot in the LSAMP gene you carry one copy of the C version and one of the A version.
     In a study of about 238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms
     (about 10 % per copy) than the A version. One of each sits in between. The A version is the less common one (on about
     4 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
@@ -47,7 +49,7 @@ genotypes:
   state: neutral
   phenotype: 'Two C: higher insomnia odds'
   conclusion: >-
-    At this spot in the region the study labels BZW1L1/LOC285194 you carry two copies of the C version. In a study of about
+    At this spot in the LSAMP gene you carry two copies of the C version. In a study of about
     238,000 people, each copy of the C version went with slightly higher odds of frequent insomnia symptoms (about 10 %
     per copy) than the A version. The A version is the less common one (on about 4 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
