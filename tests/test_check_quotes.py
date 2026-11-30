@@ -69,8 +69,9 @@ def test_quotes_located_in_a_built_cache(tree: Path) -> None:
 
 def test_a_quote_the_text_lacks_is_not_found(tree: Path) -> None:
     fill_cache(tree)
-    key, note = sorted(notes(tree).items())[0]
-    qid, quote = sorted(note.quotes.items())[0]
+    # the first quote looked for in the article (a supplement- or record-depth quote is looked for elsewhere)
+    key, note, qid, quote = next((k, n, i, q) for k, n in sorted(notes(tree).items())
+                                 for i, q in sorted(n.quotes.items()) if q.depth not in ("supplement", "record"))
     text = (tree / "cache" / f"{key}.txt").read_text()
     words = quote.text.split()
     (tree / "cache" / f"{key}.txt").write_text(text.replace(quote.text, " ".join(words[:-1] + ["not"] + words[-1:])))
