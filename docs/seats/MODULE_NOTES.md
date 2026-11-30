@@ -82,7 +82,10 @@ Licence: Lane 2019 and Cuellar-Partida 2021 record no open licence (README; the 
 Genomes (job 6680786, ~1 min; `sleep_rhythm_quirks_rc` unregistered after): Anton 364 annotated, Livia 370; every
 row matching its spec (on-machine review, whole). Findings: curator 7 + vocab priority (644827287), just-dna-lite 6
 (644827373: no trait shown, weight column and prompt text despite 77e714d, alts, duplicate PMIDs, empty-rsid rows,
-RM14 items again). Reviser asked. **Next**: rebuild once the curator answers the findings; then the test instance.
+RM14 items again; f4eada6 fixed the prompt half). Reviser asked. Curator fixed 1-6 (059a790; 7 needs nothing).
+**1.0.1** (d2ce4e1): digest sha256:0920e87f5ffd6ae9d2ecaf90d1f7d17d5ea3c7abd6871adc525f4f4af4c544a8; genomes again
+(job 6680788): Anton 364, Livia 370, every conclusion equal to its spec line, priorities present, unregistered.
+**Next**: the test instance, once Anton answers the account (644583027).
 
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
