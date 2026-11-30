@@ -32,7 +32,7 @@ genotypes:
     state: neutral
     phenotype: No lowered risk at APOB
     conclusion: >-
-      You carry two copies of the common C version at this spot near the APOB gene. An estimated 63 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the common C version at this spot near the APOB gene. An estimated 63 in 100 people of
       European ancestry carry this combination. You have no copy of the T version linked to slightly lower odds of
       coronary artery disease here. Your overall heart risk depends far more on blood
       pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
@@ -40,7 +40,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk
     conclusion: >-
-      You carry one copy of the less common T version at this spot near the APOB gene. An estimated 32 in 100 people
+      Well established, small effect (research grade): You carry one copy of the less common T version at this spot near the APOB gene. An estimated 32 in 100 people
       of European ancestry carry this combination. In a
       study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
       small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
@@ -48,7 +48,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk
     conclusion: >-
-      You carry two copies of the less common T version at this spot near the APOB gene. An estimated 4 in 100 people
+      Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the APOB gene. An estimated 4 in 100 people
       of European ancestry carry this combination. In
       a study of over a million people, each copy was linked to about 6 % lower odds of coronary artery disease, a
       small effect. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.

@@ -25,14 +25,14 @@ genotypes:
     state: neutral
     phenotype: Typical coronary risk at this spot
     conclusion: >-
-      You carry two copies of the common version at this spot near the PLG gene, the result about 97 in 100 people
+      Well established, larger effect (research grade): You carry two copies of the common version at this spot near the PLG gene, the result about 97 in 100 people
       have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on blood
       pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: risk
     phenotype: Noticeably higher coronary risk
     conclusion: >-
-      You carry one copy of a less common version at a spot near the PLG gene, carried by about 3 in 100 people. In a
+      Well established, larger effect (research grade): You carry one copy of a less common version at a spot near the PLG gene, carried by about 3 in 100 people. In a
       study of over a million people, each copy of this version was linked to roughly 1.7 times the odds of coronary
       artery disease, one of the larger effects found for a common spot. Which gene it acts through is not certain.
       Blood pressure, cholesterol, smoking and diabetes still matter more, and a cholesterol test shows what can be
@@ -41,7 +41,7 @@ genotypes:
     state: risk
     phenotype: Markedly higher coronary risk
     conclusion: >-
-      You carry two copies of a less common version at a spot near the PLG gene; fewer than 1 in 1,000 people do. In
+      Well established, larger effect (research grade): You carry two copies of a less common version at a spot near the PLG gene; fewer than 1 in 1,000 people do. In
       a study of over a million people, each copy was linked to roughly 1.7 times the odds of coronary artery
       disease, so two copies may roughly add up to that twice over, though few people with two copies were studied.
       Which gene it acts through is not certain. Blood pressure, cholesterol, smoking and diabetes still matter, and

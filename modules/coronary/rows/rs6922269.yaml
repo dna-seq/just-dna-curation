@@ -30,7 +30,7 @@ genotypes:
     state: risk
     phenotype: Possibly higher coronary risk at MTHFD1L
     conclusion: >-
-      You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7 in 100 people of European
+      Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7 in 100 people of European
       ancestry carry this combination. A was linked to higher odds of coronary artery disease in a 2007 study, but
       larger later studies did not confirm it at the usual bar for a genetic finding, and one study in Lebanon found
       the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more.
@@ -40,7 +40,7 @@ genotypes:
     state: risk
     phenotype: Possibly higher coronary risk at MTHFD1L
     conclusion: >-
-      You carry one copy of the A version and one of the G version at this spot in the MTHFD1L gene. An estimated 39
+      Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L gene. An estimated 39
       in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery
       disease in a 2007 study, but larger later studies did not confirm it at the usual bar for a genetic finding, and
       one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and
@@ -50,7 +50,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at MTHFD1L
     conclusion: >-
-      You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated 54 in 100 people of
+      Weak evidence (research grade): You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated 54 in 100 people of
       European ancestry carry this combination. You have no copy of the A version that a 2007 study linked to higher
       odds of coronary artery disease, a link later studies did not confirm. Your overall heart risk depends far more
       on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.

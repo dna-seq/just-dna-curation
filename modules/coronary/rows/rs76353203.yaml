@@ -25,13 +25,13 @@ genotypes:
     state: neutral
     phenotype: Typical APOC3, no R19X change
     conclusion: >-
-      You do not carry the APOC3 R19X change. This is the result almost everyone has; it says nothing about your other
+      Well established, larger effect (research grade): You do not carry the APOC3 R19X change. This is the result almost everyone has; it says nothing about your other
       inherited or lifestyle risks for heart disease.
   - genotype: C/T
     state: protective
     phenotype: Rare APOC3 change, lower triglycerides
     conclusion: >-
-      You carry one copy of the APOC3 R19X change, which switches off one copy of a gene that slows the clearing of
+      Well established, larger effect (research grade): You carry one copy of the APOC3 R19X change, which switches off one copy of a gene that slows the clearing of
       blood fats. In a study of about 111,000 people, carriers of this or one of three similar rare changes had about
       40 % lower triglycerides and about 40 % lower risk of coronary heart disease than non-carriers. The estimate was
       made for the four changes together, not for this one alone. About 1 in 150 people in that study carried one of
@@ -40,7 +40,7 @@ genotypes:
     state: protective
     phenotype: Two copies of the APOC3 change
     conclusion: >-
-      You carry two copies of the APOC3 R19X change, which switches off a gene that slows the clearing of blood fats.
+      Well established, larger effect (research grade): You carry two copies of the APOC3 R19X change, which switches off a gene that slows the clearing of blood fats.
       Two copies are very rare: the study behind this result saw nobody with two, so the effect of two copies is
       extrapolated from carriers of one, who had about 40 % lower triglycerides and about 40 % lower risk of coronary
       heart disease. Your measured blood fats and other risk factors still matter more than this result.

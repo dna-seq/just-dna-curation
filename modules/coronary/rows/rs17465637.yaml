@@ -27,7 +27,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at MIA3
     conclusion: >-
-      You carry two copies of the less common A version at this spot in the MIA3 gene. An estimated 7 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the MIA3 gene. An estimated 7 in 100 people of
       European ancestry carry this combination. You have no copy of the C version linked to slightly higher odds of
       coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
@@ -36,7 +36,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at MIA3
     conclusion: >-
-      You carry one copy of the common C version at this spot in the MIA3 gene. An estimated 39 in 100 people of
+      Well established, small effect (research grade): You carry one copy of the common C version at this spot in the MIA3 gene. An estimated 39 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 7 to 14 % per copy in large studies of European ancestry. This module also reports the same signal through rs17163363, so the two are one finding, not two. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
@@ -45,7 +45,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at MIA3
     conclusion: >-
-      You carry two copies of the common C version at this spot in the MIA3 gene. An estimated 54 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the common C version at this spot in the MIA3 gene. An estimated 54 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 7 to 14 % per copy in large studies of European ancestry. In a German study, people with two
       copies had about 1.4 times the odds of a heart attack of people with none. This module also reports the

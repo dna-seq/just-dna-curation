@@ -29,7 +29,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at PCSK9
     conclusion: >-
-      You carry two copies of the less common C version at this spot near the PCSK9 gene. An estimated 3 in 100 people
+      Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the PCSK9 gene. An estimated 3 in 100 people
       of European ancestry carry this combination. You have no copy of the T version linked to slightly higher odds of
       coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
@@ -38,7 +38,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at PCSK9
     conclusion: >-
-      You carry one copy of the common T version and one of the less common C version at this spot near the PCSK9
+      Well established, small effect (research grade): You carry one copy of the common T version and one of the less common C version at this spot near the PCSK9
       gene. An estimated 28 in 100 people of European ancestry carry this combination. Each copy of T was linked to
       about 8 % higher odds of coronary artery disease in large studies, most of European ancestry. This module also
       reports a nearby signal, rs34232196, that may partly overlap with this one. Blood pressure,
@@ -48,7 +48,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at PCSK9
     conclusion: >-
-      You carry two copies of the common T version at this spot near the PCSK9 gene. An estimated 69 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the common T version at this spot near the PCSK9 gene. An estimated 69 in 100 people of
       European ancestry carry this combination. Each copy of T was linked to about 8 % higher odds of coronary artery
       disease in large studies, most of European ancestry. This module also reports a partly overlapping signal,
       rs34232196, that may partly overlap with this one. Blood pressure, cholesterol, smoking and diabetes

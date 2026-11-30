@@ -30,7 +30,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at LPA
     conclusion: >-
-      You carry two copies of the common C version at this spot in the LPA gene, which makes lipoprotein(a), a
+      Well established, moderate effect (research grade): You carry two copies of the common C version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. An estimated 85 in 100 people of European ancestry carry this
       combination. You have no copy of the T version linked to higher odds of coronary artery disease here. Your
       overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This
@@ -40,7 +40,7 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at LPA
     conclusion: >-
-      You carry one copy of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
+      Well established, moderate effect (research grade): You carry one copy of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. An estimated 14 in 100 people of European ancestry carry this
       combination. Each copy of T was linked to about 35 % higher odds of coronary artery disease in large studies of
       mostly European ancestry. This module also reports the same
@@ -52,7 +52,7 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at LPA
     conclusion: >-
-      You carry two copies of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
+      Well established, moderate effect (research grade): You carry two copies of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. Fewer than 1 in 100 people of European ancestry carry this
       combination, by an estimate. Each copy of T was linked to about 35 % higher odds of coronary artery disease in
       large studies of mostly European ancestry. This module also

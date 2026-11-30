@@ -38,7 +38,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at CXCL12
     conclusion: >-
-      You carry two copies of the less common C version at this spot near the CXCL12 gene. An estimated 2 in 100
+      Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the CXCL12 gene. An estimated 2 in 100
       people of European ancestry carry this combination. You have no copy of the T version linked to slightly higher
       odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol,
       smoking, diabetes and family history. This is not a diagnosis.
@@ -47,7 +47,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at CXCL12
     conclusion: >-
-      You carry one copy of the common T version and one of the less common C version at this spot near the CXCL12
+      Well established, small effect (research grade): You carry one copy of the common T version and one of the less common C version at this spot near the CXCL12
       gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher odds of coronary artery disease, about 8
       % per copy in large studies, most of European ancestry. This module also reports the same signal through
       rs1746048, so the two are one finding, and a nearby signal, rs494207, that may partly overlap. Blood pressure, cholesterol, smoking and diabetes
@@ -57,7 +57,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at CXCL12
     conclusion: >-
-      You carry two copies of the common T version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the common T version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
       European ancestry carry this combination. Each copy of T was
       linked to slightly higher odds of coronary artery disease, about 8 % per copy in large studies, most of
       European ancestry. This module also reports the same signal through rs1746048, so the two are one finding,

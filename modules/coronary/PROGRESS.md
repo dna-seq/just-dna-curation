@@ -30,8 +30,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
     Done). Weaker overlaps: all read (see Done); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
-  - curated rows rs186696265 and rs515135 do not open with the tier label as the 2026 rows do: add it, and to the
-    other curated rows, so all rows read alike;
+  - tier labels: done 2026-12-01, every curated row's texts open with one (A and B as the seed words them; S "Well
+    established, larger effect", the LPA row "moderate effect", C "Weak evidence", D "Not confirmed", each "(research
+    grade)"); a row read later takes its tier's label;
   - Tier A neutral text ("the usual result", then "the other version" carried by 56-66 in 100) misreads: reword
     when the Tier A rows are read.
 

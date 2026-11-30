@@ -18,7 +18,7 @@ genotypes:
     state: risk
     phenotype: Possibly higher coronary risk, East Asian
     conclusion: >-
-      You carry two copies of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
+      Weak evidence (research grade): You carry two copies of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
       artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
@@ -27,7 +27,7 @@ genotypes:
     state: risk
     phenotype: Possibly higher coronary risk, East Asian
     conclusion: >-
-      You carry one copy of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
+      Weak evidence (research grade): You carry one copy of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
       artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
@@ -36,7 +36,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at PKN2-AS1
     conclusion: >-
-      You carry two copies of the common G version at this spot near the PKN2-AS1 gene, as nearly everyone does. You
+      Weak evidence (research grade): You carry two copies of the common G version at this spot near the PKN2-AS1 gene, as nearly everyone does. You
       have no copy of the rare A version that one Korean study linked to higher odds of coronary artery disease. Your
       overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is
       not a diagnosis.

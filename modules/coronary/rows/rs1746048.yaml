@@ -29,7 +29,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at CXCL12
     conclusion: >-
-      You carry two copies of the common C version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
+      Well established, small effect (research grade): You carry two copies of the common C version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 8 to 11 % per copy in large studies, most of European ancestry. This module also reports a nearby
       signal, rs494207, that may partly overlap with this one, and the same signal through rs501120. Blood pressure, cholesterol, smoking and diabetes
@@ -39,7 +39,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk at CXCL12
     conclusion: >-
-      You carry one copy of the less common T version and one of the common C version at this spot near the CXCL12
+      Well established, small effect (research grade): You carry one copy of the less common T version and one of the common C version at this spot near the CXCL12
       gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of C was linked to
       slightly higher odds of coronary artery disease, about 8 to 11 % per copy, so with one copy instead of the usual
       two your odds here are slightly below those of most people. This module also reports a nearby signal, rs494207,
@@ -50,7 +50,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk at CXCL12
     conclusion: >-
-      You carry two copies of the less common T version at this spot near the CXCL12 gene. An estimated 2 in 100
+      Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the CXCL12 gene. An estimated 2 in 100
       people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
       coronary artery disease, about 8 to 11 % per copy; with no copy of C your odds here are slightly below those of
       most people. This module also reports a nearby signal, rs494207, that may partly overlap with this one, and the same signal

@@ -26,7 +26,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk near APOA5
     conclusion: >-
-      You carry two copies of the common C version at this spot in the region of the ZPR1 and APOA5 genes. An
+      Well established, small effect (research grade): You carry two copies of the common C version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 70 in 100 people of European ancestry carry this combination. You have no copy of the G version linked
       to slightly higher odds of coronary artery disease and to less favourable blood fats here. Your overall heart
       risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
@@ -36,7 +36,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk near APOA5
     conclusion: >-
-      You carry one copy of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
+      Well established, small effect (research grade): You carry one copy of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 27 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
       higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
       to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes
@@ -46,7 +46,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk near APOA5
     conclusion: >-
-      You carry two copies of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
+      Well established, small effect (research grade): You carry two copies of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 3 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
       higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
       to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes

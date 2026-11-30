@@ -21,7 +21,7 @@ genotypes:
     state: neutral
     phenotype: Common version at SEZ6L
     conclusion: >-
-      You carry two copies of the common version at this spot near the SEZ6L gene, as an estimated half of people of
+      Weak evidence (research grade): You carry two copies of the common version at this spot near the SEZ6L gene, as an estimated half of people of
       European ancestry do. No clear effect on coronary artery disease has been shown for this spot; your heart risk
       depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
     weight: 0
@@ -29,7 +29,7 @@ genotypes:
     state: neutral
     phenotype: One copy, no clear effect
     conclusion: >-
-      You carry one copy of the T version at this spot near the SEZ6L gene. An early study saw slightly higher odds of
+      Weak evidence (research grade): You carry one copy of the T version at this spot near the SEZ6L gene. An early study saw slightly higher odds of
       coronary artery disease with one copy, but the result could have been chance, and a later study found no link.
       No clear effect has been shown; blood pressure, cholesterol, smoking and diabetes matter far more.
     weight: 0
@@ -37,7 +37,7 @@ genotypes:
     state: risk
     phenotype: Weak, unconfirmed coronary link
     conclusion: >-
-      You carry two copies of the T version at this spot near the SEZ6L gene, as an estimated 1 in 10 people of
+      Weak evidence (research grade): You carry two copies of the T version at this spot near the SEZ6L gene, as an estimated 1 in 10 people of
       European ancestry do. One early study linked two copies to higher odds of coronary artery disease (a result not
       checked here); a later, smaller
       study found no clear link, and large studies have not confirmed it. Treat this as weak evidence: blood pressure,

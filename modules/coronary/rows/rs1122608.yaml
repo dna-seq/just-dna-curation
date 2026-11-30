@@ -31,7 +31,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at LDLR
     conclusion: >-
-      You carry two copies of the common G version at this spot near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this
+      Well established, small effect (research grade): You carry two copies of the common G version at this spot near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this
       combination. Each copy of G was linked to slightly higher odds of coronary artery disease, about 8 to 14 % per
       copy in large studies, most of European ancestry. Blood pressure, cholesterol, smoking and diabetes matter far
       more. This is not a diagnosis.
@@ -40,7 +40,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at LDLR
     conclusion: >-
-      You carry one copy of the common G version and one of the less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of
+      Well established, small effect (research grade): You carry one copy of the common G version and one of the less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
       disease, about 8 to 14 % per copy in large studies, most of European ancestry. Blood pressure, cholesterol,
       smoking and diabetes matter far more. This is not a diagnosis.
@@ -49,7 +49,7 @@ genotypes:
     state: neutral
     phenotype: No raised risk at LDLR
     conclusion: >-
-      You carry two copies of the less common T version at this spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this
+      Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this
       combination. You have no copy of the G version linked to slightly higher odds of coronary artery disease here.
       Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
       This is not a diagnosis.

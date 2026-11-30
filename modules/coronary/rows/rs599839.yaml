@@ -28,7 +28,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at SORT1
     conclusion: >-
-      You carry two copies of the common A version at this spot near the PSRC1 and SORT1 genes. An estimated 61 in
+      Well established, small effect (research grade): You carry two copies of the common A version at this spot near the PSRC1 and SORT1 genes. An estimated 61 in
       100 people of European ancestry carry this combination. Each copy of A was linked to about 10 % higher odds of
       coronary artery disease in large studies of European ancestry, and the other version, G, to lower LDL ("bad")
       cholesterol in the blood. This module also reports the same
@@ -39,7 +39,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk at SORT1
     conclusion: >-
-      You carry one copy of the common A version and one of the less common G version at this spot near the PSRC1
+      Well established, small effect (research grade): You carry one copy of the common A version and one of the less common G version at this spot near the PSRC1
       and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination. Each copy of A was
       linked to about 10 % higher odds of coronary artery disease in large studies of European ancestry, and G to
       lower LDL ("bad") cholesterol in the blood. This module also reports
@@ -50,7 +50,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk at SORT1
     conclusion: >-
-      You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes. An estimated 5
+      Well established, small effect (research grade): You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes. An estimated 5
       in 100 people of European ancestry carry this combination. Each copy of G was linked to lower LDL ("bad")
       cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of European
       ancestry, and a Mexican study found the same direction. This

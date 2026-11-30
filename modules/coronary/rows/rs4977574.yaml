@@ -24,7 +24,7 @@ genotypes:
     state: neutral
     phenotype: Lower-risk version at 9p21
     conclusion: >-
-      You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, the region most studied
+      Well established, small effect (research grade): You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, the region most studied
       for coronary artery disease; an estimated 26 in 100 people of European ancestry carry this combination. It is the
       lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
@@ -33,7 +33,7 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
-      You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In
+      Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In
       a study of over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports the same signal through
       rs2891168 and rs1333049, so they are one finding, not three. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
@@ -42,7 +42,7 @@ genotypes:
     state: risk
     phenotype: Higher coronary risk at 9p21
     conclusion: >-
-      You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100
+      Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100
       people of European ancestry do. In a study of over 600,000 people each copy of G went with about 19 % higher odds
       of coronary artery disease, about 1.4 times the odds for two copies if the copies add up, and Asian studies found the same
       direction. This module also reports the same signal through rs2891168 and rs1333049, so they are one finding,

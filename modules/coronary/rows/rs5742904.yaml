@@ -29,13 +29,13 @@ genotypes:
     state: neutral
     phenotype: Typical apoB, no FDB change
     conclusion: >-
-      You do not carry the APOB R3527Q change that causes familial defective apolipoprotein B-100. This is the result
+      Well established, larger effect (research grade): You do not carry the APOB R3527Q change that causes familial defective apolipoprotein B-100. This is the result
       almost everyone has; it tells you nothing about your other inherited or lifestyle risks for heart disease.
   - genotype: C/T
     state: risk
     phenotype: Familial defective apoB-100 carrier
     conclusion: >-
-      You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
+      Well established, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
       study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers and were several times
       more common among people with heart disease than in the general population. The study was small, so the exact
       size of the risk is uncertain, but the cholesterol effect is large. A standard blood cholesterol test shows
@@ -45,7 +45,7 @@ genotypes:
     state: risk
     phenotype: Two copies of the FDB change
     conclusion: >-
-      You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. Two copies
+      Well established, larger effect (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. Two copies
       are very rare, and the study behind this result saw none, so the risk for two copies is extrapolated from
       carriers of one: one copy raises cholesterol strongly and was linked to a several-fold higher chance of heart
       disease. A standard blood cholesterol test shows your actual LDL level; please discuss this result with a
