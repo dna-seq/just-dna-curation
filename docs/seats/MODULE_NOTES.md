@@ -62,7 +62,12 @@ retrieved main text; sent to the curator. Strict compile passes, content signatu
 sha256:72ce994190b82b9723a5a2f483e0d7c0f8b81ace5a0823e3bcf549308291ba9d. Rehearsal waits for a session with the
 plugin's MCP server (none loaded here; bare terminal, no reload typer).
 
-No version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
+**big_five_personality_snps, after the curator's first batch (336d36a, 2026-11-30)**: the export of its 10 rows over
+the seed validates strict (to a scratch folder; `spec/` not written), but 320 of 330 rsids still carry the 2.1.2 hand
+weights beside 10 weightless rows: the mixed scale the coronary review faulted. Not built as a version until the legacy
+rows are read against the anchor (the curator's next batch, the 29 in a lead's independent set, then the rest).
+
+Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
 Seed check, 2026-11-29: each spec as pulled (polygon `test-jds-modules-2026` 2.0.1, `reverse_module` output) run
 through `just-dna-compiler validate --strict` (0.9.0, the same `compiler.validate_spec(strict=True)` the plugin's
