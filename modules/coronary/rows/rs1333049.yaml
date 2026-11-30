@@ -1,0 +1,101 @@
+rsid: rs1333049
+gene: CDKN2B-AS1
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands: the 9p21.3 signal was genome-wide significant in WTCCC (P 1.8e-14) and replicated in the independent
+  German MI Family Study (P 3.4e-6, pmid-17634449#q1); C is the risk allele, OR 1.29 per copy over seven case-control
+  studies and 1.24 in a meta-analysis of 12,004 cases (P 6.0e-10, pmid-18362232#q1, q2, q3). It is the same signal as
+  the anchor's 9p21 lead rs2891168 (G higher-risk, OR 0.840 for A, P 5.0e-278, pmid-36474045#q11, q12): r2 0.88 in 1000
+  Genomes Europeans and 0.86 in East Asians (db-ensembl-116#q155, q156), flagged `locus_overlap:rs2891168` and kept
+  beside it (Decision 2), so a reader is told the two count one signal. Borysova's hand-set weights (-0.9 one copy,
+  -1.6 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's "1.5x" and
+  "1,9x" figures are not in the abstracts read, which give 1.24 to 1.29 per copy.
+tier:
+  value: A
+  cites: [pmid-17634449#q1, pmid-18362232#q3, pmid-36474045#q11]
+genotypes:
+  - genotype: G/G
+    state: neutral
+    phenotype: Lower-risk version at 9p21
+    conclusion: >-
+      You carry two copies of the G version at this 9p21 spot near the CDKN2B-AS1 gene, the region most studied for
+      coronary artery disease; about 28 in 100 people of European ancestry carry this combination. It is the
+      lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
+      diabetes and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: C/G
+    state: risk
+    phenotype: Higher coronary risk at 9p21
+    conclusion: >-
+      You carry one copy of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as about half of people of
+      European ancestry do. In studies of several thousand patients each copy of C went with about 24 to 29 % higher
+      odds of coronary artery disease. This module also reports the same signal through rs2891168, so the two are one
+      finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.9
+  - genotype: C/C
+    state: risk
+    phenotype: Higher coronary risk at 9p21
+    conclusion: >-
+      You carry two copies of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as about 22 in 100 people of
+      European ancestry do. In studies of several thousand patients each copy of C went with about 24 to 29 % higher
+      odds of coronary artery disease, so two copies add up to roughly 1.5 to 1.7 times the odds. This module
+      also reports the same signal through rs2891168, so the two are one finding, not two. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -1.6
+flags:
+- token: locus_overlap:rs2891168
+  cites:
+  - db-ensembl-116#q155
+  - pmid-36474045#q11
+studies:
+  - note: pmid-17634449
+    quote: q1
+    role: other
+    population: "WTCCC, 1,926 coronary artery disease cases and 2,938 controls, UK; German MI Family Study, 875 cases and 1,644 controls"
+    ancestry: [EUR]
+    p_value: "1.80x10(-14)"
+    p_value_num: 1.8e-14
+    stat_significance: significant
+    study_design: gwas
+    statistical_test: "WTCCC scan; replication in the German study P 3.40x10(-6); the abstract names no allele"
+    sample_size: 7383
+    sample_unit: individuals
+    n_cases: 2801
+    curator: claude-opus-5-5
+  - note: pmid-18362232
+    quote: q3
+    role: replication
+    population: "Seven case-control studies (4,645 cases, 5,177 controls) and a meta-analysis with published samples, 12,004 cases and 28,949 controls; European"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "6.04x10(-10)"
+    p_value_num: 6.04e-10
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.24
+    effect_measure: OR
+    ci: "1.20 to 1.29"
+    study_design: meta_analysis
+    statistical_test: "per-allele meta-analysis; the seven new studies pooled: OR 1.29 (1.22 to 1.37)"
+    sample_size: 40953
+    sample_unit: individuals
+    n_cases: 12004
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q12
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,192,790 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs2891168
+    p_value: "4.99003e-278"
+    p_value_num: 4.99003e-278
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 0.8400633275886263
+    effect_measure: OR
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs2891168 (A lower-risk), r2 0.88 with this row's variant in Europeans"
+    sample_size: 1192790
+    sample_unit: individuals
+    curator: claude-opus-5-5
