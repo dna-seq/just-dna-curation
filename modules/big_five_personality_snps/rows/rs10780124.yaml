@@ -45,7 +45,7 @@ genotypes:
     a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: the more common version'
+  phenotype: 'Two T: no copy of C'
   conclusion: >-
     At this spot you carry two copies of the T version, the more common one in people of European ancestry. The less common
     C version (on about 31 % of chromosomes in people of European ancestry) went with a very slightly higher extraversion

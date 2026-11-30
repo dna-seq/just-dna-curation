@@ -45,7 +45,7 @@ genotypes:
     a psychological assessment.
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: the more common version'
+  phenotype: 'Two C: no copy of A'
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less common
     A version (on about 17 % of chromosomes in people of European ancestry) went with a very slightly lower neuroticism

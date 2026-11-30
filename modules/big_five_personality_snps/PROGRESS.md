@@ -27,8 +27,16 @@ The curator's order of work for this module, and why that order.
    anchor's A/C is not the GRCh38 record's T/A/G (likely the other strand). Verdict `added` (1055cf7). Codex
    reviewed a sample of 40: no number wrong; fixed "typical" and "as most people do" (a chromosome frequency does
    not say that), and strand-ambiguous rows now say their orientation is unconfirmed (flag `strand_unconfirmed`,
-   REQUIREMENTS' drop rule amended), 11 rows. Next: the Novel leads (tier B), then the
-   remaining legacy rows (C or D).
+   REQUIREMENTS' drop rule amended), 11 rows.
+   Then the Novel leads (tier B): 815 rows the same way (3 AFR-like, 3 multi-trait, 34 strand-ambiguous); every
+   allele pair is in the GRCh38 record on a primary chromosome (rsid-matched: the anchor's IDs are GRCh37), none
+   held, every one has a VEP gene. Codex reviewed a sample of 40: no number wrong. Fixed in tiers A and B: the
+   reason no longer says Novel means significant "in the anchor alone" (q2: outside the 250 kb locus of, or
+   LD-independent of, past hits; two leads are in LD with a past hit further away); AFR-like rows say their study's
+   people had African-like genomes; strand-ambiguous rows' text warns the reader's file may name the two versions
+   the other way round (and the db note no longer says the record places the allele); the common homozygote's
+   headline names the less common allele. Scope and size went to the desk (#110, #111), defaults in force.
+   Next: the remaining legacy rows (C or D).
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
    Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare

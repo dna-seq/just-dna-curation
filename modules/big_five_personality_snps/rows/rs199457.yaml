@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: the more common version'
+  phenotype: 'Two C: no copy of T'
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less common
     T version (on about 20 % of chromosomes in people of European ancestry) went with a very slightly higher neuroticism

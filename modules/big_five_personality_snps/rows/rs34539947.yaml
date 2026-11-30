@@ -1,0 +1,92 @@
+rsid: rs34539947
+gene: TRHDE
+group: anchor_lead
+trait: extraversion
+verdict: added
+verdict_reason: >-
+  Not in the 2.1.2 seed: a lead variant of the anchor for extraversion, marked Novel (Supplementary Table 6, pmid-42686911#q875),
+  added by the rework (REQUIREMENTS, seed list). By the anchor's rule a lead is Novel when it lies outside the 250 kb locus
+  of, or is LD-independent of, every significant SNP of past Big Five GWAS (pmid-42686911#q2): a signal earlier GWAS did
+  not report, though it may sit near or in LD with an earlier hit. The REQUIREMENTS read Novel as tier B: no weight (scale
+  none). C/G is strand-ambiguous at a EUR frequency of 0.58: Ensembl 116 holds the pair at the site (db-ensembl-116#q47),
+  but an A/T or C/G pair reads the same on either strand, so the effect allele is taken as the anchor prints it and its
+  orientation is unconfirmed (flag strand_unconfirmed; REQUIREMENTS' drop rule).
+tier:
+  value: B
+  cites:
+  - pmid-42686911#q875
+  - pmid-42686911#q2
+effect:
+  effect_allele: G
+  effect_size: 0.01495748
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-42686911#q875
+  - pmid-42686911#q1
+  - db-ensembl-116#q47
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: very slightly lower extraversion'
+  conclusion: >-
+    At this spot you carry two copies of the less common C version (on about 42 % of chromosomes in people of European ancestry).
+    In a study of about 619,000 people, each copy of the C version went with a very slightly lower extraversion score than
+    the common G version. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C: very slightly lower extraversion'
+  conclusion: >-
+    At this spot you carry one copy of the less common C version (on about 42 % of chromosomes in people of European ancestry)
+    and one of the common G version. In a study of about 619,000 people, each copy of the C version went with a very slightly
+    lower extraversion score than the common G version. Caution: C and G read the same on either DNA strand, so your file
+    may name these two versions the other way round from the study; this result is uncertain for you. Personality is shaped
+    far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: no copy of C'
+  conclusion: >-
+    At this spot you carry two copies of the G version, the more common one in people of European ancestry. The less common
+    C version (on about 42 % of chromosomes in people of European ancestry) went with a very slightly lower extraversion
+    score in a study of about 619,000 people; you have none. Caution: C and G read the same on either DNA strand, so your
+    file may name these two versions the other way round from the study; this result is uncertain for you. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: analysis:EUR-like
+  cites:
+  - pmid-42686911#q875
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q47
+studies:
+- note: pmid-42686911
+  quote: q875
+  role: anchor
+  trait: extraversion
+  population: cohorts with EUR-like genomes, at most 619,416 participants (Revived Genomics of Personality Consortium; Table
+    S4, pmid-42686911#q44)
+  ancestry:
+  - EUR
+  p_value: '3.93e-10'
+  p_value_num: 3.93e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.01495748
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 6, SE 0.002390574; sample size
+    the analysis maximum (Table S4)
+  sample_size: 619416
+  sample_unit: individuals
+  curator: claude-opus-5-5
