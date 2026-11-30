@@ -4,8 +4,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-3. rs5742904 again: the scout queued five later studies (2ca48b3); Benn 2016 (PMID 26908947) and Beheshti 2018
-   (PMID 29593013) full texts are the best chance of a per-mutation replication; Shen 2010 replicates calcium only.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
 
 - Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),
@@ -32,6 +30,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs5742904 again (2026-11-30): the scout's five later studies read. Shen 2010 (Amish, independent) replicates the
+  effect on coronary calcium and is now a replication on the row; Benn 2016, Beheshti 2018 and Khera 2016 are
+  paywalled (abstracts only), and they and Trinder 2020 pool R3527Q with other FH variants. S kept.
 - rs5742904 (APOB R3527Q): kept at S; one study at abstract depth, replication asked of the scout.
 - rs76353203 (APOC3 R19X): kept at S; the OR is pooled over four LoF variants, read at full text.
 - rs186696265 (PLG / LPA region): kept at S from Aragam's Supplementary Tables 3, 10, 31; the workbook is cached,

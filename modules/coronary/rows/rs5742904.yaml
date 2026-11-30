@@ -5,9 +5,11 @@ verdict: kept
 verdict_reason: >-
   The seed's effect stands as the one study it cites prints it (carrier OR 7.0 for ischaemic heart disease, q2).
   Tier S kept on the size of the effect and the variant's settled mechanism (familial defective apoB-100, q4), but
-  its support is one 1998 study read at abstract depth, about seven carriers in the general population, interval
-  2.2 to 22, P = 0.003 (suggestive by this module's bounds). A replication is wanted before S counts as robust:
-  asked of the scout. The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
+  its event estimate is one 1998 study read at abstract depth, about seven carriers in the general population,
+  interval 2.2 to 22, P = 0.003 (suggestive by this module's bounds). An independent sample replicates the effect on
+  coronary atherosclerosis: in the Old Order Amish, carriers had 4.41-fold odds of detectable coronary calcium, P <
+  10^-6 in both samples (pmid-21059979#q3, q4). Four later studies pool R3527Q with LDLR and PCSK9 variants and give
+  no figure for it alone (Benn 2016, Beheshti 2018, Khera 2016, Trinder 2020; read 2026-11-30). The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
   the abstract prints no allele letters. No homozygote was observed; the two-copy weight is the rebuild's extrapolation, capped.
 tier:
   value: S
@@ -65,4 +67,22 @@ studies:
     sample_size: 10203
     sample_unit: individuals
     n_cases: 948
+    curator: claude-opus-5-5
+  - note: pmid-21059979
+    quote: q4
+    role: replication
+    population: "Old Order Amish, Lancaster County, USA: 1,504 people in two samples, coronary calcium scanned in 1,018"
+    ancestry: [EUR]
+    independent_of_anchor: true
+    p_value: "< 10(-6)"
+    p_value_num: 1.0e-6
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 4.41
+    effect_measure: OR
+    ci: "2.69-7.21"
+    study_design: family_based_cohort
+    statistical_test: "carriers against non-carriers, odds of detectable coronary artery calcium"
+    sample_size: 1018
+    sample_unit: individuals
     curator: claude-opus-5-5
