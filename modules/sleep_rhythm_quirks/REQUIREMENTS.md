@@ -31,8 +31,9 @@ studies, each study's own genome-wide significant lead variants (P < 5e-8, the i
 reports), taken from its tables or supplement, never from memory or the GWAS Catalog alone. Every row is
 verdict `added`.
 
-- **One locus, one row per trait.** Where a study reports several variants for one signal, its lead is the row;
-  two studies of one trait reporting one locus give one row with both studies.
+- **One independent signal, one row.** Each lead the paper calls independent is a row, so a locus can hold two
+  rows when the paper reports two independent leads in it; a variant the paper reports only as correlated with a lead
+  is not a row. Two studies of one trait reporting one signal give one row with both studies.
 - **A variant in two traits** (a lead for both napping and insomnia) is one row with both studies and a
   `locus_overlap:` flag, the trait of the row the one with the smaller P.
 - **Not here:** Khoury 2020 (sleep quality) and Warrier 2019 (systemizing), which the scout could not find in
