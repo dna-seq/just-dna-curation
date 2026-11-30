@@ -5,13 +5,13 @@ trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 8.723 written as a beta:
-  it is Nagel 2018's meta-analysis Z (pmid-29942085#q17), a z-score, not a beta. It is a lead variant of the anchor for
-  neuroticism (Supplementary Table 9, pmid-42686911#q14), marked Replicated: by the anchor's rule an earlier Big Five GWAS
-  had a significant SNP in the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with
-  the anchor (UK Biobank, 23andMe), so this is a signal reported before, not an independent confirmation. The row reports
-  the anchor's effect, with no weight (scale none); Nagel 2018 is in its studies as a replication that is not independent
-  (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The seed's direction
-  agrees with the anchor's (A higher, so G lower).
+  it is Luciano 2018's meta-analysis Z (pmid-29255261#q10), a z-score, not a beta (Nagel 2018 gives 8.71). It is a lead
+  variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q14), marked Replicated: by the anchor's rule
+  an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in LD with it (pmid-42686911#q2), and those
+  GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal reported before, not an independent confirmation.
+  The row reports the anchor's effect, with no weight (scale none); Nagel 2018 is in its studies as a replication that is
+  not independent (its three cohorts are inside the anchor); the other earlier GWAS follow as their notes are read. The
+  seed's direction agrees with the anchor's (A higher, so G lower).
 previous_tier: none
 tier:
   value: A

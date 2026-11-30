@@ -1,0 +1,71 @@
+rsid: rs242947
+gene: MAPT-AS1
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -7.144 for A written as a beta;
+  it is Nagel 2018's meta-analysis Z (pmid-29942085#q5, Z -7.144 for A), a z-score, not a beta. The seed allele and sign
+  match it. Genome-wide significant for neuroticism there (P 9.054e-13), not a lead in Schwaba 2026, but listed among the
+  independent significant SNPs of anchor leads neuroticism/rs111273167, neuroticism/rs199457, which carry the signal in
+  their own row: tier C, no weight. For Nagel 2018, its cohorts are all inside the anchor, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: very slightly lower neuroticism'
+  conclusion: >-
+    At this spot near the MAPT-AS1 gene you carry two copies of the A version. In an earlier study of about 450,000 people,
+    the A version went with very slightly lower neuroticism scores than the G version. The newest and largest study (about
+    1.1 million people) places this spot within a signal it links to personality, led by nearby variants (rs111273167, rs199457),
+    whose own results are reported separately. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the MAPT-AS1 gene you carry one copy of the G version and one of the A version. In an earlier study
+    of about 450,000 people, each G copy went with a very slightly higher neuroticism score than a A copy, so your result
+    sits between the two versions' extremes, a tiny difference either way. The newest and largest study (about 1.1 million
+    people) places this spot within a signal it links to personality, led by nearby variants (rs111273167, rs199457), whose
+    own results are reported separately. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: very slightly higher neuroticism'
+  conclusion: >-
+    At this spot near the MAPT-AS1 gene you carry two copies of the G version. In an earlier study of about 450,000 people,
+    the G version went with very slightly higher neuroticism scores than the A version. The newest and largest study (about
+    1.1 million people) places this spot within a signal it links to personality, led by nearby variants (rs111273167, rs199457),
+    whose own results are reported separately. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+flags:
+- token: in_lead_set:neuroticism/rs111273167
+  cites:
+  - pmid-42686911#q19
+- token: in_lead_set:neuroticism/rs199457
+  cites:
+  - pmid-42686911#q20
+studies:
+- note: pmid-29942085
+  quote: q5
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.054e-13'
+  p_value_num: 9.054e-13
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.144 for A; directions --?
+  sample_size: 429910
+  sample_unit: individuals
+  curator: claude-opus-5-5

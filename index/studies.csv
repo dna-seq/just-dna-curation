@@ -119,16 +119,16 @@ pmid-30278588,30278588,,,,,coronary,rs4977574
 pmid-30279531,30279531,,,,,big_five_personality_snps,rs7618327|rs34841991|rs79520962
 pmid-30466296,30466296,,,,,thrombophilia,rs1801133
 pmid-30507093,30507093,,The Study of rs693 and rs515135 in APOB in People with Familial Hypercholestrolemia.,full_text,coronary,coronary,rs515135
-pmid-30595370,30595370,,,,,big_five_personality_snps,rs1282545|rs2071754|rs10896636|rs11090045
+pmid-30595370,30595370,,Leveraging Polygenic Functional Enrichment to Improve GWAS Power.,abstract,big_five_personality_snps,big_five_personality_snps,rs1282545|rs2071754|rs10896636|rs11090045
 pmid-30643256,30643256,,Multivariate genome-wide analyses of the well-being spectrum.,supplement,big_five_personality_snps,big_five_personality_snps,rs297346|rs427731|rs483143|rs584564|rs1150752|rs1150757|rs1378358|rs1557341|rs2071754|rs2075677|rs2488398|rs2921378|rs3115672|rs3130614|rs3734572|rs3768684|rs4671459|rs4841411|rs4841662|rs6589377|rs6906565|rs6923139|rs6981523|rs6982308|rs7107356|rs7830939|rs7832968|rs9298995|rs10087341|rs10096511|rs10512249|rs10774909|rs10959560|rs10959767|rs10960067|rs11082011|rs12962538|rs13212534|rs13213152|rs13282477|rs61687445|rs61905363|rs62551639|rs62553458|rs62620225|rs66530963|rs72740550|rs113322852|rs116537337
-pmid-30867560,30867560,,,,,big_five_personality_snps,rs2428|rs199470|rs199529|rs362307|rs393155|rs1986972|rs2532263|rs7818437|rs8067056|rs11783418|rs12155745|rs34328494|rs62054807|rs113434679
+pmid-30867560,30867560,,"Genetic contributions to two special factors of neuroticism are associated with affluence, higher intelligence, better health, and longer life.",full_text,big_five_personality_snps,big_five_personality_snps,rs2428|rs199470|rs199529|rs362307|rs393155|rs1986972|rs2532263|rs7818437|rs8067056|rs11783418|rs12155745|rs34328494|rs62054807|rs113434679
 pmid-30926973,30926973,,,,,lipidmetabolism,rs6544713
 pmid-30944368,30944368,,,,,lipidmetabolism,rs328
-pmid-31168069,31168069,,,,,big_five_personality_snps,rs613872|rs7818437|rs28655666|rs56116032|rs56403421
+pmid-31168069,31168069,,"The genomic basis of mood instability: identification of 46 loci in 363,705 UK Biobank participants, genetic correlation with psychiatric disorders, and association with gene expression and function.",full_text,big_five_personality_snps,big_five_personality_snps,rs613872|rs7818437|rs28655666|rs56116032|rs56403421
 pmid-31228190,31228190,,,,,coronary,rs7692387|rs12413409
 pmid-31354890,31354890,,,,,thrombophilia,rs1800790
 pmid-31420334,31420334,,,,,thrombophilia,rs4524|rs2036914|rs2519093
-pmid-31518406,31518406,,,,,big_five_personality_snps,rs599550|rs773020|rs74338595
+pmid-31518406,31518406,,Phenome-wide investigation of health outcomes associated with genetic predisposition to loneliness.,full_text,big_five_personality_snps,big_five_personality_snps,rs599550|rs773020|rs74338595
 pmid-31675503,31675503,,,,,lipidmetabolism,rs12740374
 pmid-31739638,31739638,,,,,lipidmetabolism,rs708272
 pmid-31883534,31883534,,,,,coronary,rs7692387

@@ -1,0 +1,70 @@
+rsid: rs1002655
+gene: GRIK3
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 7.222 for C written as a beta;
+  it is Nagel 2018's meta-analysis Z (pmid-29942085#q3, Z 7.222 for C), a z-score, not a beta. The seed allele and sign
+  match it. Genome-wide significant for neuroticism there (P 5.118e-13), not a lead in Schwaba 2026, but listed among the
+  independent significant SNPs of the anchor lead neuroticism/rs570399, which carries the signal in its own row: tier C,
+  no weight. For Nagel 2018, its cohorts are all inside the anchor, so the two are not independent. The seed's genotypes
+  were written on A/C, an alternate Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (db-ensembl-116#q7)
+  with Nagel 2018's C and G among its alleles, so the genotypes are now Nagel 2018's. C/G is strand-ambiguous; the row takes
+  the strand from Nagel's table, whose C and G the GRCh38 record holds, not confirmed independently (REQUIREMENTS' drop
+  rule counts the paper's table as placing it).
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29942085#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: very slightly higher neuroticism'
+  conclusion: >-
+    At this spot near the GRIK3 gene you carry two copies of the C version. In an earlier study of about 450,000 people,
+    the C version went with very slightly higher neuroticism scores than the G version. The newest and largest study (about
+    1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose
+    own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C, one G: in between'
+  conclusion: >-
+    At this spot near the GRIK3 gene you carry one copy of the C version and one of the G version. In an earlier study of
+    about 450,000 people, each C copy went with a very slightly higher neuroticism score than a G copy, so your result sits
+    between the two versions' extremes, a tiny difference either way. The newest and largest study (about 1.1 million people)
+    places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose own result is reported
+    separately. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: very slightly lower neuroticism'
+  conclusion: >-
+    At this spot near the GRIK3 gene you carry two copies of the G version. In an earlier study of about 450,000 people,
+    the G version went with very slightly lower neuroticism scores than the C version. The newest and largest study (about
+    1.1 million people) places this spot within a signal it links to personality, led by a nearby variant (rs570399), whose
+    own result is reported separately. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: in_lead_set:neuroticism/rs570399
+  cites:
+  - pmid-42686911#q16
+studies:
+- note: pmid-29942085
+  quote: q3
+  role: anchor
+  trait: neuroticism
+  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '5.118e-13'
+  p_value_num: 5.118e-13
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.222 for C; directions +++
+  sample_size: 443935
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -26,6 +26,11 @@ The curator's order of work for this module, and why that order.
    with the common version; the Ensembl lookups cited (db-ensembl-116); "Replicated" explained as reported before
    in overlapping cohorts. Open: the earlier GWAS (Nagel 2018 x2, Luciano 2018, Baselmans 2019) go into each lead
    row's studies, and the affective rows' own results with them, once their notes are read; `kept` is the nearest
-   verdict for a seed row that had no tier (asked of the lead).
+   verdict for a seed row that had no tier (asked of the lead; now `re-tiered` from `none`, ca88515).
+   Batch 2 (the 26 tier C rows) reviewed by Codex: every allele, sign, P, N and all 48 `in_lead_set:` flags matched.
+   Fixed: the rows had not entered a commit (`commit --only` on a directory skips new files; now `git add` first);
+   the text compares the two versions where the source does not say which allele is common (REQUIREMENTS amended);
+   the seed's other studies kept (read where found, else `unchecked`) so the export drops none; Baselmans'
+   independence `unknown`; rs1002655's strand note and rs11090045's seed value corrected.
 
 ## Done

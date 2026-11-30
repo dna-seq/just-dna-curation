@@ -98,13 +98,12 @@ studies:
     samples
   ancestry:
   - EUR
-  independent_of_anchor: false
+  independent_of_anchor: unknown
   p_value: '6.1135476811752e-31'
   p_value_num: 6.1135476811752e-31
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.0214548288345783 for G
-  sample_size: 2370390
-  sample_unit: observations
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.0214548288345783 for G; N 2370390 observations,
+    not individuals
   curator: claude-opus-5-5

@@ -65,6 +65,12 @@ No tier S: no common variant here has an effect that matters on its own.
 - `locus_overlap:` where one variant leads two traits (Supplementary Table 14);
 - `in_lead_set:` where a legacy variant is listed among an anchor lead's independent significant SNPs: the anchor
   places it in that lead's signal but prints no effect of its own, so the row keeps its earlier GWAS and names the lead;
+- a tier C row whose study gives a Z (or a beta of unstated scale) rather than a usable beta carries no `effect`
+  block (the scale weighs nothing, so none is needed): the direction is the study's sign for its allele, written in
+  the study entry and the text;
+- a reader's genotype is compared with the most common version where the source gives an allele's frequency (the
+  anchor's leads); where it gives only a minor allele frequency without saying which allele is minor (the earlier
+  GWAS behind tier C), the text compares the two versions, the heterozygote said to sit in between;
 - a verbatim quote (the anchor's table row) for every effect claim.
 
 ## Order of curation
