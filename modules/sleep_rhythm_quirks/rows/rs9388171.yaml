@@ -1,0 +1,83 @@
+rsid: rs9388171
+gene: POU3F2
+group: source_lead
+trait: beat_synchronization
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a sentinel SNP of Niarchou 2022's GWAS of beat synchronization in 23andMe (Supplementary Table
+  2, pmid-35710621#q141; OR 0.96 for A1 G, P 2.16e-10; A1 is the effect allele, pmid-35710621#q4, pmid-35710621#q142; cases
+  answered yes, pmid-35710621#q6), added by the module's build (REQUIREMENTS, seed list). The paper had no replication GWAS
+  (pmid-35710621#q8): tier B, no weight (scale none). The table names no gene; the gene label is from Ensembl 116 (nearest
+  protein-coding gene, 706724 bp; db-ensembl-116#q131), a label for the spot only. G/C is strand-ambiguous at a minor-allele
+  frequency of 0.48: its orientation is unconfirmed (flag strand_unconfirmed).
+tier:
+  value: B
+  cites:
+  - pmid-35710621#q141
+effect:
+  effect_allele: G
+  effect_size: 0.96
+  effect_measure: OR
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-35710621#q141
+  - pmid-35710621#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: possibly more yes answers'
+  conclusion: >-
+    At this spot here you carry two copies of the C version. In a study of about 607,000 people, each copy of the C version
+    went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
+    4 % per copy. The less common of the two is on about 48 % of chromosomes in the study's participants (the table does
+    not say which). Caution: G and C swap names when the DNA is read from its other strand, so your file may name these
+    two versions the other way round from the study; this result is uncertain for you. A single DNA spot like this says
+    very little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+- genotype: C/G
+  state: neutral
+  phenotype: 'One C, one G: in between'
+  conclusion: >-
+    At this spot here you carry one copy of the C version and one of the G version. In a study of about 607,000 people,
+    each copy of the C version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
+    than the G version: about 4 % per copy. One of each sits in between. The less common of the two is on about 48 % of
+    chromosomes in the study's participants (the table does not say which). Caution: G and C swap names when the DNA is
+    read from its other strand, so your file may name these two versions the other way round from the study; this result
+    is uncertain for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this
+    result says nothing useful about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: possibly fewer yes answers'
+  conclusion: >-
+    At this spot here you carry two copies of the G version. In a study of about 607,000 people, each copy of the C version
+    went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than the G version: about
+    4 % per copy. The less common of the two is on about 48 % of chromosomes in the study's participants (the table does
+    not say which). Caution: G and C swap names when the DNA is read from its other strand, so your file may name these
+    two versions the other way round from the study; this result is uncertain for you. A single DNA spot like this says
+    very little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q137
+studies:
+- note: pmid-35710621
+  quote: q141
+  role: anchor
+  trait: beat_synchronization
+  population: Niarchou 2022, 23andMe research participants of European ancestry (606,825)
+  ancestry:
+  - EUR
+  p_value: '2.16e-10'
+  p_value_num: 2.16e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.96
+  effect_measure: OR
+  study_design: gwas
+  statistical_test: additive logistic regression (pmid-35710621#q7); yes answers counted as cases (pmid-35710621#q5); SE
+    0.01; Supplementary Table 2
+  sample_size: 606825
+  sample_unit: individuals
+  n_cases: 555660
+  curator: claude-opus-5-5

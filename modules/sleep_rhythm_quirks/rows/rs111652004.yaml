@@ -10,8 +10,8 @@ verdict_reason: >-
   0.83 (0.77–0.88), P 2.2 × 10−11 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
   the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
   not independent and this is no replication. Tier B, no weight (scale none). The GRCh38 record lists more alleles (G/A/T);
-  the row reads the two the study tested. The table names no gene; the gene label is Ensembl VEP 116's (nearest protein-coding
-  gene, 115910 bp), a label for the spot only.
+  the row reads the two the study tested. The table names no gene; the gene label is from Ensembl 116 (nearest protein-coding
+  gene, 115910 bp; db-ensembl-116#q140), a label for the spot only.
 tier:
   value: B
   cites:

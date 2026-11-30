@@ -10,7 +10,7 @@ verdict_reason: >-
   0.82 (0.79–0.85), P 5.71 × 10−34 (same direction). The discovery includes the INTERVAL cohort (pmid-33239738#q8), which
   the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
   not independent and this is no replication. Tier B, no weight (scale none). The GRCh38 record lists more alleles (G/C/T);
-  the row reads the two the study tested. The table names no gene; the gene label is Ensembl VEP 116's (intron_variant),
+  the row reads the two the study tested. The table names no gene; the gene label is from Ensembl 116 (intron_variant; db-ensembl-116#q149),
   a label for the spot only. G/C is strand-ambiguous at an effect-allele frequency of 0.42: its orientation is unconfirmed
   (flag strand_unconfirmed).
 tier:

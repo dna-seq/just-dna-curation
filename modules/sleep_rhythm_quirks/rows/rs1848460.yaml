@@ -12,7 +12,7 @@ verdict_reason: >-
   not independent and this is no replication. Tier C, no weight (scale none). This study alone does not reach genome-wide
   significance for it (REQUIREMENTS: tier C, not genome-wide significant in the source; the earlier study's result is kept).
   The GRCh38 record lists more alleles (A/C/G/T); the row reads the two the study tested. The table names no gene; the gene
-  label is Ensembl VEP 116's (nearest protein-coding gene, 348497 bp), a label for the spot only.
+  label is from Ensembl 116 (nearest protein-coding gene, 348497 bp; db-ensembl-116#q146), a label for the spot only.
 tier:
   value: C
   cites:

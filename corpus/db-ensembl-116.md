@@ -298,3 +298,87 @@ Restless-legs variants (Didriksen 2020) whose pair is A/T or C/G at frequency 0.
 > [q113] rest rs10188680 mappings: GRCh38 2:189584800 A/T | minor_allele: T | MAF: 0.355769
 
 > [q114] rest rs45544231 mappings: GRCh38 16:52598818 G/C/T | minor_allele: C | MAF: 0.329082
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Beat-synchronization rows (Niarchou 2022): the gene label each row without a source gene carries, from VEP 116 (picked consequence) or, with none, the nearest protein-coding gene.
+
+> [q115] rest overlap/region (feature=gene, biotype=protein_coding) around rs10168817: nearest protein-coding gene, 524025 bp: TMEM182
+
+> [q116] rest vep/homo_sapiens/id/rs10744255?pick=1: gene LINC02350, most severe consequence intron_variant
+
+> [q117] rest overlap/region (feature=gene, biotype=protein_coding) around rs10877461: nearest protein-coding gene, 842793 bp: TAFA2
+
+> [q118] rest overlap/region (feature=gene, biotype=protein_coding) around rs10885458: nearest protein-coding gene, 103358 bp: HABP2
+
+> [q119] rest vep/homo_sapiens/id/rs11210206?pick=1: gene LINC01360, most severe consequence intron_variant
+
+> [q120] rest overlap/region (feature=gene, biotype=protein_coding) around rs11996434: nearest protein-coding gene, 475954 bp: ZFHX4
+
+> [q121] rest overlap/region (feature=gene, biotype=protein_coding) around rs12913592: nearest protein-coding gene, 1478752 bp: SPESP1
+
+> [q122] rest vep/homo_sapiens/id/rs1596431?pick=1: gene LINC01339, most severe consequence intron_variant
+
+> [q123] rest overlap/region (feature=gene, biotype=protein_coding) around rs1832909: nearest protein-coding gene, 930946 bp: ASTN2
+
+> [q124] rest overlap/region (feature=gene, biotype=protein_coding) around rs1901739: nearest protein-coding gene, 1462187 bp: MCC
+
+> [q125] rest vep/homo_sapiens/id/rs2453873?pick=1: gene LINC02955, most severe consequence intron_variant
+
+> [q126] rest overlap/region (feature=gene, biotype=protein_coding) around rs28392605: nearest protein-coding gene, 1432996 bp: CTNND2
+
+> [q127] rest vep/homo_sapiens/id/rs476141?pick=1: gene LINC02774, most severe consequence intron_variant
+
+> [q128] rest overlap/region (feature=gene, biotype=protein_coding) around rs4898322: nearest protein-coding gene, 1499326 bp: SAT1
+
+> [q129] rest overlap/region (feature=gene, biotype=protein_coding) around rs72633496: nearest protein-coding gene, 974950 bp: CTNND2
+
+> [q130] rest overlap/region (feature=gene, biotype=protein_coding) around rs764935655: nearest protein-coding gene, 100821 bp: MOSPD2
+
+> [q131] rest overlap/region (feature=gene, biotype=protein_coding) around rs9388171: nearest protein-coding gene, 706724 bp: POU3F2
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Beat-synchronization leads (Niarchou 2022) whose pair is A/T or C/G at frequency 0.4-0.6: the GRCh38 record holds the pair, but it reads the same on either strand.
+
+> [q132] rest rs10497355 mappings: GRCh38 2:170017699 A/G/T | minor_allele: T | MAF: 0.395408
+
+> [q133] rest rs10848650 mappings: GRCh38 12:268041 G/C | minor_allele: C | MAF: 0.325942
+
+> [q134] rest rs2849543 mappings: GRCh38 6:162668552 G/A/C/T | minor_allele: None | MAF: None
+
+> [q135] rest rs72633496 mappings: GRCh38 5:12879457 T/A/G | minor_allele: T | MAF: 0.355573
+
+> [q136] rest rs7542 mappings: GRCh38 16:30114519 G/C/T | minor_allele: None | MAF: None
+
+> [q137] rest rs9388171 mappings: GRCh38 6:98127850 C/G | minor_allele: G | MAF: 0.392661
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Restless-legs rows (Didriksen 2020): the gene label each row without a source gene carries, from VEP 116 (picked consequence) or, with none, the nearest protein-coding gene.
+
+> [q138] rest overlap/region (feature=gene, biotype=protein_coding) around rs10208712: nearest protein-coding gene, 138848 bp: DCDC2C
+
+> [q139] rest overlap/region (feature=gene, biotype=protein_coding) around rs10952927: nearest protein-coding gene, 29954 bp: ZNF804B
+
+> [q140] rest overlap/region (feature=gene, biotype=protein_coding) around rs111652004: nearest protein-coding gene, 115910 bp: SEMA6D
+
+> [q141] rest overlap/region (feature=gene, biotype=protein_coding) around rs12046503: nearest protein-coding gene, 403957 bp: PRMT6
+
+> [q142] rest vep/homo_sapiens/id/rs12450895?pick=1: gene LINC02086, most severe consequence intron_variant
+
+> [q143] rest overlap/region (feature=gene, biotype=protein_coding) around rs12962305: nearest protein-coding gene, 1174555 bp: RIT2
+
+> [q144] rest vep/homo_sapiens/id/rs17636328?pick=1: gene LINC02520, most severe consequence intron_variant
+
+> [q145] rest overlap/region (feature=gene, biotype=protein_coding) around rs1820989: nearest protein-coding gene, 198372 bp: C1D
+
+> [q146] rest overlap/region (feature=gene, biotype=protein_coding) around rs1848460: nearest protein-coding gene, 348497 bp: CNTN4
+
+> [q147] rest overlap/region (feature=gene, biotype=protein_coding) around rs340561: nearest protein-coding gene, 406654 bp: DACH1
+
+> [q148] rest overlap/region (feature=gene, biotype=protein_coding) around rs35987657: nearest protein-coding gene, 33781 bp: ATP2C1
+
+> [q149] rest vep/homo_sapiens/id/rs45544231?pick=1: gene CASC16, most severe consequence intron_variant
+
+> [q150] rest overlap/region (feature=gene, biotype=protein_coding) around rs996064: nearest protein-coding gene, 1478946 bp: GOLGA8A

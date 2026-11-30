@@ -11,7 +11,8 @@ verdict_reason: >-
   the earlier study also analysed (by the second-model review's reading of its Methods, not cached here), so the two are
   not independent and this is no replication. Tier C, no weight (scale none). This study alone does not reach genome-wide
   significance for it (REQUIREMENTS: tier C, not genome-wide significant in the source; the earlier study's result is kept).
-  The table names no gene; the gene label is Ensembl VEP 116's (intron_variant), a label for the spot only.
+  The table names no gene; the gene label is from Ensembl 116 (intron_variant; db-ensembl-116#q142), a label for the spot
+  only.
 tier:
   value: C
   cites:

@@ -4,13 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Beat synchronization, Niarchou 2022 (PMID 35710621): Supplementary Table 2 cached (69 sentinel SNPs) but it does not
-   say which allele its OR is for (column A1, the SI PDF neither); the paper's text was unreachable all day (Europe PMC
-   502/503). Rows wait for the text; else they cannot pass the drop rule.
-2. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): only the abstract and the supplement (Table S1, about 2,000 SNPs with
+1. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): only the abstract and the supplement (Table S1, about 2,000 SNPs with
    Z and P, no independence mark, Allele1 undefined) are cached; the 55 independent SNPs are in the main text. 2,825
    Chinese adults: B at most, `small_study`, EAS. If its text stays unreachable, ask Anton whether to keep the trait.
-3. Replication (A against B) from later GWAS, trait by trait: walking pace, handedness and reaction time are all B now.
+2. Replication (A against B) from later GWAS, trait by trait: walking pace, handedness and reaction time are all B now.
 
 ## Done
 
@@ -48,3 +45,8 @@ The curator's order of work for this module, and why that order.
   significant SNP: the paper's seven leads), two indels held; tier B (replication per variant is in the paper's Table 1,
   not cached; the review read it as P > 0.05 for each). Only the abstract is cached: the unit is unread. Codex reviewed
   all: numbers right; the first lead rule took four extra locus-2 signals, fixed.
+- Beat synchronization (2026-11-30): 70 rows, Niarchou 2022 Supplementary Table 2 with the paper's Table 2 (A1 is the
+  effect allele; cases answered yes to the clapping question), all tier B (no replication GWAS). Codex reviewed 9:
+  numbers right; fixed: headlines say yes answers, not ability; the gene is Table 2's; the closing sentence narrowed;
+  cases counted. Gene labels from Ensembl where the table has none now cite a db-ensembl-116 line (also the 13 such
+  restless-legs rows).
