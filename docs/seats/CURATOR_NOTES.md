@@ -77,7 +77,10 @@ Working state of the curator seat.
   their inputs); each batch reviewed by Codex on a 40-row sample. Questions on the desk: #110 scope (mood rows),
   #111 size (all leads or replicated only), defaults in force. A background waiter written as
   `while pgrep -f PATTERN` matches its own command line and never ends: wait on a pid with `kill -0`.
-- Big Five legacy (2026-11-30): 198 tier C rows outside the lead sets by rows3.py (extract3.py parses every
-  cached table, split3.py sorts clean from held); 96 left, listed in PROGRESS.
-- Next: the 96 legacy rows left (41 allele mismatches, 22 unnoted papers, 33 without a table); then the last 3 in lead sets (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
+- Big Five legacy (2026-11-30): 1,532 rows in all; rows3.py writes every legacy row outside the lead sets
+  (`rows3.py all`: c3.txt plus batch3.json), extract3.py parses every cached table for every seed variant,
+  split3.py sorts what is left; rerunning genA, genB, rows2 and rows3 reproduces the committed rows. 37 left, in
+  PROGRESS. A generator change goes to every generator that shares the template, and all four are rerun.
+- Next: the 33 legacy variants without a table (their own GWAS: Nagel item files not cached, Kichaev, Hill), the
+  2 extraversion rows (Lo 2017 Table 1; REQUIREMENTS' tier C names only neuroticism and affective traits), then the last lead-set ones (rs114658852, rs7218235: Turley 2018 MTAG, pmid-29292387, full text cached, its
   NIHMS supplement-4.xlsx has no direct URL yet; rs4484649: Wendt 2023, pmid-36244801, abstract only); then sleep_rhythm_quirks.
