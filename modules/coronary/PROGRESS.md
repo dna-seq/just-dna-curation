@@ -37,8 +37,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - rs7692387 (GUCY1A1, legacy): kept at B beside the anchor lead rs3796587 with `locus_overlap:` (r2 1.00 EUR, 0.99
   EAS; Decision 2), its aspirin advice removed (2026-11-30). A first pass had dropped it and ten other proxies; the
   Codex review caught that Decision 2 keeps them, and the drops were undone.
-- rs11591147 (PCSK9 R46L, legacy): kept at A on the anchor's own signal (OR 0.778, P 1.3e-28) and Benn 2010's three
-  Copenhagen studies (OR 0.70); the uncited "two to three fold" removed.
+- rs11591147 (PCSK9 R46L, legacy): re-tiered A to B (second Codex review): the anchor's own signal (OR 0.778, P
+  1.3e-28) is genome-wide significant, Benn 2010's Copenhagen studies (OR 0.70) are not; the uncited "two to three
+  fold" removed. rs7692387 now cites the anchor's lead rs3796587 as proxy evidence for its B.
 - rs5742904 again (2026-11-30): the scout's five later studies read. Shen 2010 (Amish, independent) replicates the
   effect on coronary calcium and is now a replication on the row; Benn 2016, Beheshti 2018 and Khera 2016 are
   paywalled (abstracts only), and they and Trinder 2020 pool R3527Q with other FH variants. S kept.

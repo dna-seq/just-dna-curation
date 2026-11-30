@@ -1,18 +1,21 @@
 rsid: rs11591147
 gene: PCSK9
 group: legacy
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
-  Tier A stands: the anchor lists PCSK9 R46L as a conditionally independent signal of its own, T lower-risk, OR 0.778
-  per copy, P 1.3e-28 (pmid-36474045#q7, q8), and three Copenhagen studies give 46L carriers an OR of 0.70 (0.58 to
-  0.86) for ischaemic heart disease (pmid-20579540#q2), same allele and direction; their independence of the anchor
-  is unknown and counts by the requirements' default (Decision 3). Borysova's hand-set weights (0.7 one copy, 1.2 two)
-  are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's "two to three fold
-  reduced risk" was uncited and larger than any estimate read (about 20 to 30 % lower odds per carrier in the anchor
-  and the Copenhagen studies; Cohen 2006's 47 % is one cohort's figure).
+  Re-tiered from A to B. The anchor lists PCSK9 R46L as a conditionally independent signal of its own, T lower-risk,
+  OR 0.778 per copy, P 1.3e-28 (pmid-36474045#q7, q8), but no further publication read is genome-wide significant for
+  it, which tier A requires: three Copenhagen studies give 46L carriers against non-carriers an OR of 0.70 (0.58 to
+  0.86) for ischaemic heart disease (pmid-20579540#q2), same allele and direction, short of 5e-8; Cohen 2006's ARIC
+  result (HR 0.50, P 0.003) names no variant in its abstract (pmid-16554528#q2). The seed's A rested on GWAS Catalog
+  entries not read here. Borysova's hand-set weights (0.7 one copy, 1.2 two) are kept as the requirements keep legacy
+  weights. The conclusions are rewritten: the seed's "two to three fold reduced risk" was uncited and larger than any
+  estimate read (about 22 % lower odds per copy in the anchor, about 30 % lower odds for carriers in the Copenhagen
+  studies).
 tier:
-  value: A
-  cites: [pmid-36474045#q7, pmid-20579540#q2]
+  value: B
+  cites: [pmid-36474045#q7, pmid-36474045#q8]
+previous_tier: A
 genotypes:
   - genotype: G/G
     state: neutral
@@ -27,7 +30,7 @@ genotypes:
     phenotype: PCSK9 R46L, lower LDL
     conclusion: >-
       You carry one copy of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol, carried by about 3 in 100
-      people of European ancestry. In a study of over a million people each copy went with about 22 % lower odds of
+      people of European ancestry. In a study of about 920,000 people each copy went with about 22 % lower odds of
       coronary artery disease, and in three Danish studies carriers had about 30 % lower odds of ischaemic heart
       disease. Blood pressure, cholesterol, smoking and diabetes still matter far more. This is not a diagnosis.
     weight: 0.7
@@ -37,7 +40,7 @@ genotypes:
     conclusion: >-
       You carry two copies of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol; about 2 in 10,000 people
       of European ancestry do. Each copy went with about 22 % lower odds of coronary artery disease in a study of
-      over a million people; few people with two copies were studied, so their exact risk is less certain. Blood
+      about 920,000 people; few people with two copies were studied, so their exact risk is less certain. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 1.2
 flags: []

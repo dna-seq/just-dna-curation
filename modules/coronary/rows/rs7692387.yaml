@@ -4,19 +4,22 @@ group: legacy
 verdict: kept
 verdict_reason: >-
   The legacy row's risk allele stands: CARDIoGRAMplusC4D 2013 reports G (frequency 0.81) as the risk allele, OR 1.08
-  and 1.06 in its first two stages, 1.13 (P 5.5e-4) in its independent third stage, P 2.65e-11 overall
-  (pmid-23202125#q3). Tier B kept, as seeded. It is the same signal as the anchor's GUCY1A1 lead rs3796587 (r2 1.00 in
-  1000 Genomes Europeans, 0.99 in East Asians, db-ensembl-116#q151, q152), flagged `locus_overlap:rs3796587` and kept
-  beside it (Decision 2). Borysova's hand-set weights are kept as the requirements keep legacy weights. The
-  conclusions are rewritten: the seed advised for and against aspirin by genotype from one pharmacogenetic analysis
-  of two primary-prevention trials (PMID 31228190, not read), treatment advice the module removes, as in rs3798220.
+  and 1.06 in its first two stages and 1.13 (P 5.5e-4) in its independent third stage, P 2.65e-11 over all stages
+  (pmid-23202125#q3). It is the same signal as the anchor's GUCY1A1 lead rs3796587, genome-wide significant there
+  (C, OR 1.066 per copy, P 6.0e-23, pmid-36474045#q9, q10): r2 1.00 in 1000 Genomes Europeans and 0.99 in East Asians
+  (db-ensembl-116#q151, q152). An r2 of 1 needs equal allele frequencies, so the common G (0.81) pairs with the
+  common C (0.81): the two rows agree in direction. Tier B kept, as seeded, on the anchor's significance through the
+  lead; flagged `locus_overlap:rs3796587` and kept beside it (Decision 2). Borysova's hand-set weights are kept as the
+  requirements keep legacy weights. The conclusions are rewritten: the seed advised for and against aspirin by
+  genotype from one pharmacogenetic analysis of two primary-prevention trials (PMID 31228190, not read), treatment
+  advice the module removes, as in rs3798220.
 tier:
   value: B
-  cites: [pmid-23202125#q3]
+  cites: [pmid-36474045#q9, pmid-23202125#q3, db-ensembl-116#q151]
 genotypes:
   - genotype: A/A
     state: neutral
-    phenotype: Typical coronary risk at GUCY1A1
+    phenotype: No raised risk at GUCY1A1
     conclusion: >-
       You carry two copies of the less common version at this spot in the GUCY1A1 gene, as about 4 in 100 people of
       European ancestry do, with no raised chance of coronary artery disease from this spot. Your overall heart risk
@@ -27,7 +30,7 @@ genotypes:
     phenotype: Slightly higher coronary risk
     conclusion: >-
       You carry one copy of the common version at this spot in the GUCY1A1 gene that was linked to slightly higher odds
-      of coronary artery disease, about 6 to 13 % per copy in large European studies. The same signal is reported in
+      of coronary artery disease, about 6 to 13 % per copy in large studies of mostly European ancestry. The same signal is reported in
       this module by a neighbouring spot, rs3796587, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.4
@@ -36,24 +39,46 @@ genotypes:
     phenotype: Slightly higher coronary risk
     conclusion: >-
       You carry two copies of the common version at this spot in the GUCY1A1 gene, as about 2 in 3 people of European
-      ancestry do; it was linked to slightly higher odds of coronary artery disease, about 6 to 13 % per copy in large
-      European studies. The same signal is reported in this module by a neighbouring spot, rs3796587, so the two are
+      ancestry do; it was linked to slightly higher odds of coronary artery disease, about 6 to 13 % per copy in large studies
+      of mostly European ancestry. The same signal is reported in this module by a neighbouring spot, rs3796587, so the two are
       one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
       diagnosis.
     weight: -0.5
-flags: ["locus_overlap:rs3796587"]
+flags:
+- token: locus_overlap:rs3796587
+  cites:
+  - db-ensembl-116#q151
+  - pmid-36474045#q9
 studies:
+  - note: pmid-36474045
+    quote: q10
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,122,920 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs3796587
+    p_value: "6.03668e-23"
+    p_value_num: 6.03668e-23
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.0656297084853932
+    effect_measure: OR
+    ci: "1.0522530234673693 to 1.0791764435751021"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs3796587, r2 1.00 with this row's variant in Europeans; its C pairs with this row's G"
+    sample_size: 1122920
+    sample_unit: individuals
+    curator: claude-opus-5-5
   - note: pmid-23202125
     quote: q3
     role: other
     population: "CARDIoGRAMplusC4D stages 1-2 (European and South Asian) and an independent stage 3 (5,055 cases, 5,617 controls)"
     ancestry: [EUR, SAS]
-    p_value: "2.65 × 10−11"
-    p_value_num: 2.65e-11
-    stat_significance: significant
+    p_value: "5.47 × 10−4"
+    p_value_num: 5.47e-4
+    stat_significance: suggestive
     effect_allele: G
     effect_size: 1.13
     effect_measure: OR
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2; OR shown is stage 3 alone (P 5.47e-4); stages 1 and 2 OR 1.08 and 1.06; P is all stages combined"
+    statistical_test: "Table 2, stage 3 alone (OR and P); stages 1 and 2 OR 1.08 and 1.06; all stages combined P 2.65e-11"
     curator: claude-opus-5-5
