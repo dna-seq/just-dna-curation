@@ -89,3 +89,19 @@ studies:
     sample_size: 135492
     sample_unit: individuals
     curator: claude-opus-5-5
+  - note: pmid-26343387
+    quote: q14
+    role: replication
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
+    independent_of_anchor: unknown
+    p_value: "5.6e-05"
+    p_value_num: 5.6e-5
+    stat_significance: suggestive
+    effect_allele: G
+    effect_size: 1.05
+    effect_measure: OR
+    ci: "1.03 to 1.08"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 2, additive, per effect allele"
+    curator: claude-opus-5-5

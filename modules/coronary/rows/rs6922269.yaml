@@ -6,11 +6,15 @@ verdict_reason: >-
   Re-tiered from B to C. Tier B needs genome-wide significance in the anchor, and the anchor has none at MTHFD1L: its
   best variant there, rs803463, reaches only P 1.5e-6, listed among its wider associations at 1 % false-discovery rate
   (pmid-36474045#q41, q42), and rs6922269 itself is not in the tables read; Ensembl gives no linkage value for the two
-  (db-ensembl-116#q302). No other publication read is genome-wide significant for it. The WTCCC scan found it and the
+  (db-ensembl-116#q302). The tier ladder's C reads "not genome-wide significant for CAD", and one publication read is:
+  the US PAGE cohorts report this variant associated with incident coronary events in white participants, P
+  5.1e-10, without an allele or effect size in the abstract (pmid-22042884#q1). C is kept as the closest tier for a
+  variant genome-wide significant in one cohort analysis but not in the anchor, a far larger study, where the region
+  reaches only P 1.5e-6; B and A both need the anchor. The WTCCC scan found it and the
   German MI Family Study replicated it at adjusted P below 0.05 (pmid-17634449#q2). A nine-study European replication
   of 11,550 cases found only P 0.020, "not statistically significant after correction for multiple testing"
-  (pmid-19164808#q2). In a Lebanese cohort the published risk allele A went the other way, OR 0.68 per copy, P 0.0035
-  (pmid-22216278#q1, q2). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it
+  (pmid-19164808#q2). In a Lebanese cohort the published risk allele A went the other way, OR 0.68 per copy for heart
+  attack, P 0.0035 (pmid-22216278#q1, q2), and stayed protective for CAD after Bonferroni correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it
   counts (pmid-21804106#q1). The direction the row keeps, A the higher-risk allele, is the seed's; the Lebanese study's
   Table 1 also names A as the published risk allele, in cells split across lines of the cached text and not quoted.
   The evidence for that direction is weak and partly contradicted, which the texts say.
@@ -87,14 +91,13 @@ studies:
     effect_size: 0.68
     effect_measure: OR
     study_design: cohort
-    statistical_test: "logistic regression on the published risk allele's count (q2), myocardial infarction, adjusted; the opposite direction"
+    statistical_test: "the abstract's OR for myocardial infarction, logistic regression on the published risk allele's count (q2); the opposite direction"
     curator: claude-opus-5-5
   - note: pmid-36474045
     quote: q42
     role: other
-    population: "Aragam 2022 meta-analysis, 1,205,520 participants for rs803463; mostly European ancestry"
+    population: "Aragam 2022 meta-analysis, 1,205,520 participants for rs803463, a different MTHFD1L variant; mostly European ancestry"
     ancestry: [EUR]
-    proxy_rsid: rs803463
     p_value: "1.49736e-06"
     p_value_num: 1.49736e-6
     stat_significance: suggestive
@@ -103,7 +106,7 @@ studies:
     effect_measure: OR
     ci: "1.0150517349612742 to 1.036113421855257"
     study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 10 (associations at 1 % false-discovery rate), the anchor's best MTHFD1L variant; its linkage with this row's variant is unknown, so no allele pairing is drawn"
+    statistical_test: "Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn"
     sample_size: 1205520
     sample_unit: individuals
     curator: claude-opus-5-5
@@ -118,4 +121,15 @@ studies:
     ci: "1.03 to 1.16"
     study_design: meta_analysis
     statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
+    curator: claude-opus-5-5
+  - note: pmid-22042884
+    quote: q1
+    role: other
+    population: "PAGE, four US prospective cohorts; up to 26,617 white participants with 6,626 incident coronary events"
+    ancestry: [EUR]
+    p_value: "P=5.1 × 10(-10)"
+    p_value_num: 5.1e-10
+    stat_significance: significant
+    study_design: cohort
+    statistical_test: "Cox proportional hazards, additive; the abstract names no allele or hazard ratio"
     curator: claude-opus-5-5

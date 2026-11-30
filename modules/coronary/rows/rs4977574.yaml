@@ -132,3 +132,15 @@ studies:
     sample_size: 84256
     sample_unit: individuals
     curator: claude-opus-5-5
+  - note: pmid-18362232
+    quote: q3
+    role: other
+    population: "Schunkert 2008 meta-analysis of the 9p21 signal, European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs1333049
+    p_value: "P=6.04x10(-10)"
+    p_value_num: 6.04e-10
+    stat_significance: significant
+    study_design: meta_analysis
+    statistical_test: "the same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's replication"
+    curator: claude-opus-5-5

@@ -8,9 +8,9 @@ verdict_reason: >-
   German MI Family Study first reported the locus, below 1.3e-6 combined, short of genome-wide significance
   (pmid-17634449#q3). Its replication in nine European studies, 11,550 cases and 11,205 controls, failed: "The 15q22.33
   locus did not replicate" (pmid-19164808#q3). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
-  only a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
+  what it calls a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
   (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is not flagged as
-  duplicating the anchor-era SMAD3 signal. Small studies agree with no effect: Framingham, P 0.78 in 137 events
+  duplicating the anchor-era SMAD3 signal. Small studies found no significant association: Framingham, P 0.78 in 137 events
   (pmid-20017983#q5), and an Iranian case-control study, no significant association (pmid-35768776#q1). The
   Cardiovascular Biomarker Genetics Collaboration's OR 1.11 does not say which allele it counts (pmid-21804106#q1)
   and is given no weight. Null in a large replication and short of genome-wide significance in a far larger meta-analysis, the variant

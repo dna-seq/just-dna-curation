@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), ninth Codex review fixed: MTHFD1L's verdict now weighs PAGE's genome-wide P (no
+  allele) against the anchor's absence and drops a proxy claim of unknown linkage; rs964184 and rs4977574 list every
+  study their verdicts use; SMAD3 wording kept to its sources.
 - coronary row (the curator): rs8055236 (CDH13) kept at C with texts that call the evidence weak.
 - coronary row (the curator): rs964184 (ZPR1/APOA5) kept at A, the variant itself an anchor lead agreeing with the
   legacy direction.
