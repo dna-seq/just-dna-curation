@@ -95,3 +95,10 @@ Working state of the curator seat.
 - Lessons: a table's lead column can include signals that are not leads (check against the paper's own lead list);
   Europe PMC returns 502/503 for hours at a time (retry later, it came back); when two traits share a variant the row
   follows the smaller P and keeps the other trait's studies.
+- sleep_rhythm_quirks curated to a stopping point (2026-11-30): later-GWAS replication searched, none qualifies
+  (e5482a3); Ebbinghaus paywalled, left out on desk #117's default; the module seat built 1.0.0. Holder cleared.
+- coronary resumed (2026-11-30, holder: curator): rs5742904 replication read (Shen 2010 Amish calcium added),
+  rs11591147 kept at A, rs7692387 kept at B with `locus_overlap:` and its aspirin text removed (ba9bca6).
+- Lesson (coronary, 2026-11-30): I dropped eleven legacy rows as LD proxies on the "dropped" bullet alone; Decision 2
+  of the same REQUIREMENTS keeps them beside the lead with `locus_overlap:`. Codex caught it and the drops were undone.
+  Read a module's Decisions before any drop or re-tier, not only its evidence section.
