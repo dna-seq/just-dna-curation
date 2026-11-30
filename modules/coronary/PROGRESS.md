@@ -18,7 +18,15 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   rs1122608: both rows now cite it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
   supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
-4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
+4. Legacy rows: all read but rs17672135, rs383830, rs7250581 (WTCCC 2007 Table 4) and rs688034, waiting on the
+   PubMed Central fetch. Then the 2026 leads against their supplement tables. A first scripted pass (2026-12-01) of
+   the 256 seed anchor-study lines not yet in a row: every Table 3 lead's effect allele, OR and P match Table 10 but
+   for five indels and two leads absent from Table 10 (rs6919211, rs17080093, to read in Table 3); the 29 Table 17
+   lines match its Biobank Japan-inclusive P, and none of the 29 is genome-wide in the primary analysis alone, which
+   their texts should say; two Table 17 lines were not found (rs5867305, rs75655731). The five indels (rs34229028,
+   rs36002015, rs35510806, rs72447384, rs5820757, and rs62956461 in Table 17) carry the seed's shifted allele
+   notation (C/CC where the anchor writes A/AC): the same insertion, its effect allele "no insertion" in both; whether
+   a genotype file's indel matches that notation is the module seat's to check.
 
 - Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),
   unreadable in Drive. Look at it as a possible East Asian extension once the seed's rows are read; its coronary
