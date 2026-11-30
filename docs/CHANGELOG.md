@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- Under a vocabulary whose every scale is `compute: none`, the export writes the seed lines it keeps with an empty
+  weight too: Big Five 3.0.0's 24 uncurated seed variants no longer carry 2.1.2's hand weights (the module seat).
 - A verdict `added`, for a variant the seed never held, checked against the seed (the curator, for Big Five's
   424 anchor leads: `re-tiered` from `none` gave each an unverified warning). The export counts it with the added rsids.
 - A seed row that carried no tier and gets one now is `re-tiered` with `previous_tier: none`, which the check

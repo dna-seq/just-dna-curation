@@ -213,7 +213,9 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   dropped by a row, or in a row not dropped), plus the seed's `also_in` for modules outside this repository, kept
   as the seed has them and reported.
 - **weight**: by the row's scale's `compute` (above), 0 under a neutral tier; a legacy scale's genotypes keep
-  their written `weight`.
+  their written `weight`. When every scale of the vocabulary is `compute: none`, a seed line with no row writes an empty
+  `weight` too (no scale is left to keep its hand weight on), counted on the output; the rest of the line is the
+  seed's.
 - **studies.csv**, one line per row study: `pmid` from the note's front matter (or `NONE` and its `doi`),
   `population`, `p_value`, `p_value_num`, `stat_significance`, `effect_allele`, `effect_size`, `effect_measure`,
   `effect_unit`, `statistical_test`, `study_design`, `sample_size`, `sample_unit`, `n_cases`, `ancestry`

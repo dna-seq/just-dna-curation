@@ -419,3 +419,23 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
     assert after.variants == before.variants and after.studies == before.studies
     assert after.counts["added"] == before.counts["added"]
     assert after.counts["kept"] + after.counts["re-tiered"] == before.counts["kept"] + before.counts["re-tiered"] - 1
+
+
+def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
+    """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
+    before = table(export_module(tree, MODULE).variants)
+
+    def weightless(v: dict) -> None:
+        for scale in v["weight_scales"].values():
+            scale["compute"] = "none"
+    mutate_vocab(tree, weightless)
+    for path in (folder(tree) / "rows").glob("*.yaml"):  # a legacy row's written weights have no scale left either
+        mutate(tree, lambda d: [g.pop("weight", None) for g in d.get("genotypes") or []], path.stem)
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    after = table(export_module(tree, MODULE).variants)
+    seeded = [r for r in seed(tree) if r["rsid"] not in curated]
+    kept = [r for r in after if r["rsid"] not in curated]
+    assert any(r["weight"] for r in seeded)  # the fixture's seed carries hand weights to blank
+    assert [r["weight"] for r in kept] == [""] * len(kept)
+    assert [{**r, "weight": ""} for r in seeded] == kept
+    assert [r for r in before if r["rsid"] not in curated] == seeded  # a weighted vocabulary keeps them

@@ -485,9 +485,15 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     v_lines: list[list[str]] = []
     placed: set[str] = set()
     ri = v_header.index("rsid")
+    # a vocabulary whose every scale weighs nothing leaves a seed line no scale to keep its hand weight on
+    wi = v_header.index("weight") if "weight" in v_header else None
+    weightless = ctx is not None and bool(ctx.vocab.scales) and all(ctx.vocab.unweighted(n) for n in ctx.vocab.scales)
     for line in v_seed:
         r = line[ri]
         if r not in rows:
+            if weightless and wi is not None and line[wi] != "":
+                line = [*line[:wi], "", *line[wi + 1:]]
+                out.counts["seed weights blanked"] += 1
             v_lines.append(line)
             out.counts["seed lines kept"] += 1
         elif r not in placed:
