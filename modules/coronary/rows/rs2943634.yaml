@@ -1,0 +1,128 @@
+rsid: rs2943634
+gene: IRS1
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier B kept, as seeded, and the direction stands: C is the higher-risk allele, A the lower-risk one. The anchor's
+  significance is for its lead at the locus, rs952227 (A lower-risk, OR 0.963, P 1.1e-12, pmid-36474045#q30, q31; IRS1
+  the nearest gene there): r2 1.00 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q161). At r2 1 the alleles
+  pair one to one, and the frequencies say which pair: this row's A and the lead's A are both 0.341 in Europeans
+  (db-ensembl-116#q252, q254), so this row's A goes with the lead's lower-risk A. No further publication read is
+  genome-wide significant for it, which tier A needs. The WTCCC scan found it and the German MI Family Study replicated
+  it at a nominal level (pmid-17634449#q2). The US PAGE cohorts found it associated with incident coronary events in
+  white participants, P 6.7e-6, without an allele in the abstract (pmid-22042884#q1). The Cardiovascular Biomarker
+  Genetics Collaboration's OR 1.08 does not say which allele it counts (pmid-21804106#q5). Two small cohorts found no
+  association with heart attack: EPIC-Potsdam, A HR 1.02, P 0.83 in 211 cases (pmid-22207032#q1), and Framingham, P
+  0.55 in 137 events (pmid-20017983#q4); both are far too small to count as a large null. Flagged
+  `locus_overlap:rs952227` and kept beside the lead (Decision 2). Borysova's hand-set weights (+0.2, 0, -0.8) are
+  kept, as the requirements keep legacy weights. The conclusions are rewritten. The seed's stroke sentences rest on
+  the EPIC-Potsdam abstract, where A went with lower ischemic stroke risk (HR 0.66), a different disease; they are
+  dropped from the coronary texts. A Framingham study found no link with artery-wall measures (pmid-23659870#q1). A
+  review the seed cites has no abstract or cached text (pmid-19750184). Genotype shares are estimated from 1000
+  Genomes allele frequencies (db-ensembl-116#q252).
+tier:
+  value: B
+  cites: [pmid-36474045#q31, db-ensembl-116#q161]
+genotypes:
+  - genotype: A/A
+    state: protective
+    phenotype: Slightly lower coronary risk near IRS1
+    conclusion: >-
+      You carry two copies of the less common A version at this spot near the IRS1 gene. An estimated 12 in 100
+      people of European ancestry carry this combination. Each copy of A was linked to slightly lower odds of
+      coronary artery disease, about 4 % per copy, in a study of over a million people of mostly European ancestry.
+      This module also reports the same signal through rs952227, so the two are one finding, not two. Blood
+      pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: 0.2
+  - genotype: A/C
+    state: neutral
+    phenotype: Typical coronary risk near IRS1
+    conclusion: >-
+      You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
+      C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
+      European ancestry carry this combination. This module counts it as neither raising nor lowering your risk. It
+      also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: 0
+  - genotype: C/C
+    state: risk
+    phenotype: Slightly higher coronary risk near IRS1
+    conclusion: >-
+      You carry two copies of the common C version at this spot near the IRS1 gene. An estimated 43 in 100 people of
+      European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
+      disease, about 4 % per copy, in a study of over a million people of mostly European ancestry. This module also
+      reports the same signal through rs952227, so the two are one finding, not two. Blood pressure, cholesterol,
+      smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.8
+flags:
+- token: locus_overlap:rs952227
+  cites:
+  - db-ensembl-116#q161
+  - pmid-36474045#q30
+studies:
+  - note: pmid-36474045
+    quote: q31
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,150,790 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs952227
+    p_value: "1.1234e-12"
+    p_value_num: 1.1234e-12
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 0.9633624134760763
+    effect_measure: OR
+    ci: "0.9535069139886431 to 0.9733197799439393"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this row's A"
+    sample_size: 1150790
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-22042884
+    quote: q1
+    role: other
+    population: "PAGE, four US prospective cohorts; up to 26,617 white participants with 6,626 incident coronary events"
+    ancestry: [EUR]
+    p_value: "6.7 × 10(-6)"
+    p_value_num: 6.7e-6
+    stat_significance: suggestive
+    study_design: cohort
+    statistical_test: "Cox proportional hazards, additive; the abstract names no allele or hazard ratio"
+    curator: claude-opus-5-5
+  - note: pmid-17634449
+    quote: q2
+    role: other
+    population: "WTCCC, UK, with replication in the German MI Family Study"
+    ancestry: [EUR]
+    stat_significance: suggestive
+    study_design: gwas
+    statistical_test: "replicated in the German study at adjusted P below 0.05; the abstract gives no allele, OR or exact P"
+    curator: claude-opus-5-5
+  - note: pmid-22207032
+    quote: q1
+    role: "null"
+    population: "EPIC-Potsdam case-cohort, Germany: a subcohort of 1,891 and 211 incident myocardial infarctions"
+    ancestry: [EUR]
+    p_value: "0.83"
+    p_value_num: 0.83
+    stat_significance: not_significant
+    effect_allele: A
+    effect_size: 1.02
+    effect_measure: HR
+    ci: "0.82 to 1.28"
+    study_design: cohort
+    statistical_test: "additive, adjusted for age and sex; myocardial infarction"
+    n_cases: 211
+    curator: claude-opus-5-5
+  - note: pmid-20017983
+    quote: q4
+    role: "null"
+    population: "Framingham, 137 incident coronary events"
+    ancestry: [EUR]
+    p_value: "0.5508"
+    p_value_num: 0.5508
+    stat_significance: not_significant
+    study_design: cohort
+    statistical_test: "Table 1; heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the table's risk allele C, whose labelling is unclear"
+    n_cases: 137
+    curator: claude-opus-5-5

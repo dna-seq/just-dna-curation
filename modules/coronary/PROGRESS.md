@@ -18,7 +18,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
     lines already in db-ensembl-116 for
-    rs2943634, rs55730499 (LPA), all
+    rs55730499 (LPA), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
@@ -36,6 +36,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs2943634 (2q36.3, IRS1 region, legacy): kept at B beside the anchor lead rs952227 with `locus_overlap:` (2026-12-01);
+  no further genome-wide result read (PAGE P 6.7e-6, WTCCC/German nominal); two small nulls; stroke sentences dropped.
 - rs3184504 (SH2B3, legacy): kept at A beside the anchor lead rs10774625 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAMplusC4D 2013's Table 1 (T, OR 1.07, P 5.4e-11); CARDIoGRAM 2011 suggestive. The seed's rat-study
   mechanism sentence dropped.

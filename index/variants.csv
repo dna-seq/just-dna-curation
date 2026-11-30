@@ -1041,7 +1041,7 @@ rs2921378,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2925979,lipidmetabolism,yes,A,no,,
 rs2928576,lipidmetabolism,yes,B,no,,
 rs2943023,sleep_rhythm_quirks,no,,yes,added,B
-rs2943634,coronary,yes,B,no,,
+rs2943634,coronary,yes,B,yes,kept,B
 rs2944830,big_five_personality_snps,no,,yes,added,B
 rs2947795,lipidmetabolism,yes,B,no,,
 rs2953805,big_five_personality_snps,yes,,yes,re-tiered,C

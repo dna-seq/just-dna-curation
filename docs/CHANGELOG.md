@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 2026-12-01
+
+- coronary row (the curator): rs2943634 (IRS1 region) kept at B beside the anchor lead rs952227 with
+  `locus_overlap:rs952227`; its seed's stroke sentences dropped from the coronary texts.
+
 ## 2026-11-30
 
 - coronary rows (the curator), fifth Codex review fixed: the WDR12 row lists its small Iranian null; the
