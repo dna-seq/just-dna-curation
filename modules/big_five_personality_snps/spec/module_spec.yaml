@@ -14,8 +14,8 @@ module:
   icon_set: fomantic
   version: 3.0.0
 defaults:
-  curator: ai-module-creator
-  method: GWAS Catalog p<5e-8; GRCh38 forward-strand validated vs dbSNP/gnomAD
+  curator: just-dna-curation curator seat
+  method: lead variants of Schwaba 2026 (PMID 42686911), legacy variants re-read against their own GWAS
 genome_build: GRCh38
 authorship:
 - who: ai-module-creator
@@ -25,3 +25,12 @@ authorship:
   - agent
   at: '2026-08-14'
 license: CC-BY-4.0
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Each row shows the direction
+    of its trait association and its evidence tier (flag tier:A, B or C; none on the 24 variants kept as
+    2.1.2 wrote them).'
+  method: 'Tier A: a lead variant of Schwaba 2026 its table marks Replicated (reported before, in partly
+    shared cohorts); B: a lead it marks Novel; C: genome-wide significant in its own earlier GWAS
+    (neuroticism or a related affective trait), not an anchor lead.'
+  note: Do not sum anything here into a personality score. An aggregate, where wanted, comes from a published
+    polygenic score (pgs.csv), computed by the consumer.
