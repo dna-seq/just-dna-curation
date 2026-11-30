@@ -33,7 +33,7 @@ Working state of the scout seat.
 - The extraction cost ~1.3M tokens of sub-agents at 85% of the weekly window; the next step is cheaper per module.
 - Sweeps: all four seeded modules had their first sweep on 2026-11-30 (coronary ecf42a9, lipidmetabolism b9042f1,
   thrombophilia 2e101ff, vo2max in the commit after). Next sweep of each reruns its queries from 2026-11-30. The eleven new modules are swept when each reaches the queue; their source studies
-  come first (sleep_rhythm_quirks done, 2026-11-29). Big Five: Schwaba 2026 queued; the curator has it.
+  come first, queued ahead of the curator one module at a time (sleep_rhythm_quirks 2026-11-29; skin_looks 469808b, eyes_ears d1ee651, gut_liver_teeth 9c142ce; next bones_joints_pain). Big Five: Schwaba 2026 queued; the curator has it.
 
 ## How the overlap with our modules was checked (2026-11-29, for the joint table)
 
