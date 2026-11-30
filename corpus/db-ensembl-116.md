@@ -658,3 +658,32 @@ anchor lead rs3796587, and for the APOB anchor lead rs515135, to estimate genoty
 > [q272] rest variation/human/rs515135?pops=1, 1000GENOMES:phase_3:EUR: C 0.7962, T 0.2038
 
 > [q273] rest variation/human/rs515135?pops=1, 1000GENOMES:phase_3:EAS: C 0.9167, T 0.0833
+
+## Reading 2026-12-01, record, coronary
+
+Linkage and 1000 Genomes phase 3 allele frequencies at CXCL12 (10q11): the legacy rows rs1746048 and rs501120 and the
+anchor's lead rs494207, for their locus overlap and allele pairing.
+
+> [q274] rest ld/human/pairwise/rs1746048/rs494207 (1000GENOMES:phase_3:EUR): r2 0.704333, d_prime 0.948597
+
+> [q275] rest ld/human/pairwise/rs1746048/rs494207 (1000GENOMES:phase_3:EAS): r2 0.824683, d_prime 0.984768
+
+> [q276] rest ld/human/pairwise/rs501120/rs494207 (1000GENOMES:phase_3:EUR): r2 0.713885, d_prime 0.958830
+
+> [q277] rest ld/human/pairwise/rs501120/rs494207 (1000GENOMES:phase_3:EAS): r2 0.973839, d_prime 0.995545
+
+> [q278] rest ld/human/pairwise/rs1746048/rs501120 (1000GENOMES:phase_3:EUR): r2 0.992042, d_prime 1.000000
+
+> [q279] rest ld/human/pairwise/rs1746048/rs501120 (1000GENOMES:phase_3:EAS): r2 0.848177, d_prime 0.989957
+
+> [q280] rest variation/human/rs1746048?pops=1, 1000GENOMES:phase_3:EUR: C 0.8549, T 0.1451
+
+> [q281] rest variation/human/rs1746048?pops=1, 1000GENOMES:phase_3:EAS: C 0.6895, T 0.3105
+
+> [q282] rest variation/human/rs501120?pops=1, 1000GENOMES:phase_3:EUR: C 0.1461, T 0.8539
+
+> [q283] rest variation/human/rs501120?pops=1, 1000GENOMES:phase_3:EAS: C 0.3423, T 0.6577
+
+> [q284] rest variation/human/rs494207?pops=1, 1000GENOMES:phase_3:EUR: A 0.1173, G 0.8827
+
+> [q285] rest variation/human/rs494207?pops=1, 1000GENOMES:phase_3:EAS: A 0.3462, G 0.6538

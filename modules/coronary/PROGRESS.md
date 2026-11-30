@@ -4,8 +4,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22),
-  rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
+- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22)
+  and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
   supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
@@ -17,7 +17,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead (r2 0.88 to 1.00): all eight read and kept with `locus_overlap:` (see
-    Done). Weaker overlaps, next: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
+    Done). Weaker overlaps, next: CXCL12 rs501120 (r2 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
     rs55997232); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
@@ -33,6 +33,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs1746048 (CXCL12, legacy): kept at A beside the anchor lead rs494207 with `locus_overlap:` (2026-12-01), on
+  CARDIoGRAM 2011's Table 1 (C, OR 1.09, P 2.1e-10); r2 0.70, the frequencies pair its T with the lead's A.
 - rs55730499 (LPA, legacy): kept at A beside the anchor lead rs10455872 with `locus_overlap:` (2026-12-01), on
   CARDIoGRAMplusC4D 2015's Supplementary Table 5 (T, OR 1.37, P 5.4e-39; the supplement now cached); not S, the per-copy
   ORs read are below 1.5.

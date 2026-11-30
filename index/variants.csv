@@ -643,7 +643,7 @@ rs1706755,big_five_personality_snps,no,,yes,added,A
 rs1711171,lipidmetabolism,yes,B,no,,
 rs1716393,lipidmetabolism,yes,B,no,,
 rs1729951,big_five_personality_snps,yes,,yes,re-tiered,C
-rs1746048,coronary,yes,A,no,,
+rs1746048,coronary,yes,A,yes,kept,A
 rs1767141,lipidmetabolism,yes,B,no,,
 rs1785039,big_five_personality_snps,no,,yes,added,B
 rs1799809,thrombophilia,yes,B,no,,

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs1746048 (CXCL12) kept at A beside the anchor lead rs494207 with
+  `locus_overlap:rs494207`; Ensembl linkage and frequencies at CXCL12 added to the Ensembl note (q274-q285).
 - coronary row (the curator): rs55730499 (LPA) kept at A beside the anchor lead rs10455872 with
   `locus_overlap:rs10455872`, on the 2015 CARDIoGRAMplusC4D meta-analysis's Supplementary Table 5, now read.
 - coronary row (the curator): rs2943634 (IRS1 region) kept at B beside the anchor lead rs952227 with

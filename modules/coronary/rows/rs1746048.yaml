@@ -1,0 +1,114 @@
+rsid: rs1746048
+gene: CXCL12
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and C is the higher-risk allele. CARDIoGRAM 2011 gives C (frequency 0.87) an OR of 1.09 (1.07 to
+  1.13) per copy, P 2.12e-10, in 136,416 people (pmid-21378990#q10, header q4): the further genome-wide significant
+  publication. Its samples feed the later consortia, so its independence of the anchor is unknown, which counts by the
+  requirements' default (Decision 3). The anchor's significance is for its CXCL12 lead rs494207 (A lower-risk, OR
+  0.927, P 9.9e-25, pmid-36474045#q35, q36): r2 0.70 and D' 0.95 in 1000 Genomes Europeans, 0.82 in East Asians
+  (db-ensembl-116#q274, q275), a weaker overlap than the other rows beside a lead, but the same signal. The
+  frequencies fix the pairing: this row's T is 0.1451 and the lead's A 0.1173 in Europeans (db-ensembl-116#q280,
+  q284). T sitting with the lead's common G would cap r2 near 0.02, so T goes with the lower-risk A and C with the
+  higher-risk G. Flagged `locus_overlap:rs494207` and kept beside the lead (Decision 2). Two meta-analyses of published
+  studies agree, C OR 1.11 to 1.12 per allele (pmid-28614256#q1, pmid-23531450#q2), as does a Han Chinese sample, P
+  0.02 (pmid-23531450#q1); they pool the same consortium studies and give no genome-wide P. Borysova's hand-set
+  weights (-0.9, +0.2, +0.3) are kept, as the requirements keep legacy weights. The conclusions are rewritten; the
+  seed's meta-analysis figures are kept only as far as the quotes go. The seed's last citation, a Korean GWAS, does
+  not name this variant (pmid-33632238). Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q280).
+tier:
+  value: A
+  cites: [pmid-21378990#q10, pmid-36474045#q36, db-ensembl-116#q274]
+genotypes:
+  - genotype: C/C
+    state: risk
+    phenotype: Slightly higher coronary risk at CXCL12
+    conclusion: >-
+      You carry two copies of the common C version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
+      European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
+      disease, about 8 to 11 % per copy in large studies, most of European ancestry. This module also reports the same
+      signal through rs494207, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes
+      matter far more. This is not a diagnosis.
+    weight: -0.9
+  - genotype: C/T
+    state: protective
+    phenotype: Slightly lower coronary risk at CXCL12
+    conclusion: >-
+      You carry one copy of the less common T version and one of the common C version at this spot near the CXCL12
+      gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of C was linked to
+      slightly higher odds of coronary artery disease, about 8 to 11 % per copy, so with one copy instead of the usual
+      two your odds here are slightly below those of most people. This module also reports the same signal through
+      rs494207, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far
+      more. This is not a diagnosis.
+    weight: 0.2
+  - genotype: T/T
+    state: protective
+    phenotype: Slightly lower coronary risk at CXCL12
+    conclusion: >-
+      You carry two copies of the less common T version at this spot near the CXCL12 gene. An estimated 2 in 100
+      people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
+      coronary artery disease, about 8 to 11 % per copy; with no copy of C your odds here are slightly below those of
+      most people. This module also reports the same signal through rs494207, so the two are one finding, not two.
+      Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: 0.3
+flags:
+- token: locus_overlap:rs494207
+  cites:
+  - db-ensembl-116#q274
+  - pmid-36474045#q35
+studies:
+  - note: pmid-21378990
+    quote: q10
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 136,416 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "2.12·10−10"
+    p_value_num: 2.12e-10
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.09
+    effect_measure: OR
+    ci: "1.07 to 1.13"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference study's OR 1.33 (1.20 to 1.48) in the last column"
+    sample_size: 136416
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q36
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,145,540 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs494207
+    p_value: "9.93508e-25"
+    p_value_num: 9.93508e-25
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 0.9268531872637841
+    effect_measure: OR
+    ci: "0.913509724409142 to 0.94039155554329"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs494207 (A lower-risk), r2 0.70 with this row's variant in Europeans; its A pairs with this row's T"
+    sample_size: 1145540
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-28614256
+    quote: q1
+    role: other
+    population: "Meta-analysis of 12 published studies, 48,852 cases and 64,386 controls; Asian and European ancestry"
+    ancestry: [EUR, EAS]
+    p_value: "P < .005"
+    stat_significance: suggestive
+    effect_allele: C
+    effect_size: 1.11
+    effect_measure: OR
+    ci: "1.09 to 1.14"
+    study_design: meta_analysis
+    statistical_test: "allele model, pooled; P printed only as below .005"
+    sample_size: 113238
+    sample_unit: individuals
+    n_cases: 48852
+    curator: claude-opus-5-5
