@@ -1,0 +1,76 @@
+rsid: rs301817
+gene: RERE
+group: source_lead
+trait: napping
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
+  Data 1, pmid-33568662#q141; beta 0.0073 for A, P 1.6e-09), added by the module's build (REQUIREMENTS, seed list). Replication
+  in 23andMe, independent of UK Biobank: 23andMe tested only a proxy (rs301802 (r2=1.00; A/T), pmid-33568662#q142), not
+  counted. Tier B (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no
+  weight (scale none). The GRCh38 record lists more alleles (C/A/G/T); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-33568662#q141
+effect:
+  effect_allele: A
+  effect_size: 0.0073
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33568662#q141
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: slightly more napping'
+  conclusion: >-
+    At this spot near the RERE gene you carry two copies of the A version. In a study of about 453,000 people, each copy
+    of the A version went with very slightly more frequent daytime napping than the C version: about 0.007 of a step between
+    the answers never/rarely, sometimes and usually. The C version is the less common one (on about 41 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'One A, one C: in between'
+  conclusion: >-
+    At this spot near the RERE gene you carry one copy of the A version and one of the C version. In a study of about 453,000
+    people, each copy of the A version went with very slightly more frequent daytime napping than the C version: about 0.007
+    of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The C version is the
+    less common one (on about 41 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly less napping'
+  conclusion: >-
+    At this spot near the RERE gene you carry two copies of the C version. In a study of about 453,000 people, each copy
+    of the A version went with very slightly more frequent daytime napping than the C version: about 0.007 of a step between
+    the answers never/rarely, sometimes and usually. The C version is the less common one (on about 41 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33568662
+  quote: q141
+  role: anchor
+  trait: napping
+  population: Dashti 2021, UK Biobank participants of European ancestry (452,633)
+  ancestry:
+  - EUR
+  p_value: '1.6e-09'
+  p_value_num: 1.6e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0073
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model, additive (pmid-33568662#q8); SE 0.0012; Supplementary Data 1
+  sample_size: 452633
+  sample_unit: individuals
+  curator: claude-opus-5-5

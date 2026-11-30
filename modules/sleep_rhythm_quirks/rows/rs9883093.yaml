@@ -1,0 +1,98 @@
+rsid: rs9883093
+gene: GBE1
+group: source_lead
+trait: napping
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
+  Data 1, pmid-33568662#q233; beta 0.007341 for G, P 4.5e-09), added by the module's build (REQUIREMENTS, seed list). Replication
+  in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q234: beta 0.006535, P 2.46e-07, same direction, P < 0.05,
+  also past the paper's own Bonferroni threshold). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold
+  was stricter, pmid-33568662#q12), no weight (scale none).
+tier:
+  value: A
+  cites:
+  - pmid-33568662#q233
+  - pmid-33568662#q234
+effect:
+  effect_allele: G
+  effect_size: 0.007341
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33568662#q233
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: slightly more napping'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry two copies of the G version. In a study of about 453,000 people, each copy
+    of the G version went with very slightly more frequent daytime napping than the T version: about 0.007 of a step between
+    the answers never/rarely, sometimes and usually. The T version is the less common one (on about 37 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One G, one T: in between'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry one copy of the G version and one of the T version. In a study of about 453,000
+    people, each copy of the G version went with very slightly more frequent daytime napping than the T version: about 0.007
+    of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The T version is the
+    less common one (on about 37 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: slightly less napping'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry two copies of the T version. In a study of about 453,000 people, each copy
+    of the G version went with very slightly more frequent daytime napping than the T version: about 0.007 of a step between
+    the answers never/rarely, sometimes and usually. The T version is the less common one (on about 37 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33568662
+  quote: q233
+  role: anchor
+  trait: napping
+  population: Dashti 2021, UK Biobank participants of European ancestry (452,633)
+  ancestry:
+  - EUR
+  p_value: '4.5e-09'
+  p_value_num: 4.5e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.007341
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model, additive (pmid-33568662#q8); SE 0.00125779; Supplementary Data 1
+  sample_size: 452633
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-33568662
+  quote: q234
+  role: replication
+  trait: napping
+  population: 23andMe research participants of European ancestry (541,333)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '2.45622300304741e-07'
+  p_value_num: 2.45622300304741e-07
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 0.0065345757
+  effect_measure: beta
+  effect_unit: napping days per week binned to never/rarely (0-1), sometimes (2-5), usually (6-7), per copy of the effect
+    allele (pmid-33568662#q10)
+  study_design: gwas
+  statistical_test: additive linear regression (pmid-33568662#q11); Supplementary Data 2, 23andMe columns
+  sample_size: 541333
+  sample_unit: individuals
+  curator: claude-opus-5-5

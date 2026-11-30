@@ -1,0 +1,99 @@
+rsid: rs3732085
+gene: INO80D
+group: source_lead
+trait: napping
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
+  Data 1, pmid-33568662#q159; beta 0.00720767 for C, P 1.5e-08), added by the module's build (REQUIREMENTS, seed list).
+  Replication in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q160: beta 0.005454, P 1.76e-05, same direction,
+  P < 0.05, also past the paper's own Bonferroni threshold). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's
+  own threshold was stricter, pmid-33568662#q12), no weight (scale none). The GRCh38 record lists more alleles (C/A/T);
+  the row reads the two the study tested.
+tier:
+  value: A
+  cites:
+  - pmid-33568662#q159
+  - pmid-33568662#q160
+effect:
+  effect_allele: C
+  effect_size: 0.00720767
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33568662#q159
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: slightly less napping'
+  conclusion: >-
+    At this spot in the region near the INO80D, NDUFS1, NRP2 genes you carry two copies of the A version. In a study of
+    about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the A version:
+    about 0.007 of a step between the answers never/rarely, sometimes and usually. The A version is the less common one
+    (on about 36 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
+    and health than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'One C, one A: in between'
+  conclusion: >-
+    At this spot in the region near the INO80D, NDUFS1, NRP2 genes you carry one copy of the C version and one of the A
+    version. In a study of about 453,000 people, each copy of the C version went with very slightly more frequent daytime
+    napping than the A version: about 0.007 of a step between the answers never/rarely, sometimes and usually. One of each
+    sits in between. The A version is the less common one (on about 36 % of chromosomes in the UK Biobank participants).
+    Napping is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly more napping'
+  conclusion: >-
+    At this spot in the region near the INO80D, NDUFS1, NRP2 genes you carry two copies of the C version. In a study of
+    about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the A version:
+    about 0.007 of a step between the answers never/rarely, sometimes and usually. The A version is the less common one
+    (on about 36 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
+    and health than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33568662
+  quote: q159
+  role: anchor
+  trait: napping
+  population: Dashti 2021, UK Biobank participants of European ancestry (452,633)
+  ancestry:
+  - EUR
+  p_value: '1.5e-08'
+  p_value_num: 1.5e-08
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.00720767
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model, additive (pmid-33568662#q8); SE 0.00126622; Supplementary Data 1
+  sample_size: 452633
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-33568662
+  quote: q160
+  role: replication
+  trait: napping
+  population: 23andMe research participants of European ancestry (541,333)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '1.75553897924522e-05'
+  p_value_num: 1.75553897924522e-05
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 0.0054541675
+  effect_measure: beta
+  effect_unit: napping days per week binned to never/rarely (0-1), sometimes (2-5), usually (6-7), per copy of the effect
+    allele (pmid-33568662#q10)
+  study_design: gwas
+  statistical_test: additive linear regression (pmid-33568662#q11); Supplementary Data 2, 23andMe columns
+  sample_size: 541333
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,76 @@
+rsid: rs936944
+gene: TCAIM
+group: source_lead
+trait: napping
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
+  Data 1, pmid-33568662#q223; beta 0.00913528 for G, P 3.2e-08), added by the module's build (REQUIREMENTS, seed list).
+  Replication in 23andMe, independent of UK Biobank: 23andMe had no result for it (pmid-33568662#q224). Tier B (P < 0.05,
+  same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no weight (scale none). The
+  GRCh38 record lists more alleles (G/A/C/T); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-33568662#q223
+effect:
+  effect_allele: G
+  effect_size: 0.00913528
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33568662#q223
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: slightly less napping'
+  conclusion: >-
+    At this spot near the TCAIM gene you carry two copies of the A version. In a study of about 453,000 people, each copy
+    of the G version went with very slightly more frequent daytime napping than the A version: about 0.009 of a step between
+    the answers never/rarely, sometimes and usually. The G version is the less common one (on about 16 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the TCAIM gene you carry one copy of the G version and one of the A version. In a study of about 453,000
+    people, each copy of the G version went with very slightly more frequent daytime napping than the A version: about 0.009
+    of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The G version is the
+    less common one (on about 16 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: slightly more napping'
+  conclusion: >-
+    At this spot near the TCAIM gene you carry two copies of the G version. In a study of about 453,000 people, each copy
+    of the G version went with very slightly more frequent daytime napping than the A version: about 0.009 of a step between
+    the answers never/rarely, sometimes and usually. The G version is the less common one (on about 16 % of chromosomes
+    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33568662
+  quote: q223
+  role: anchor
+  trait: napping
+  population: Dashti 2021, UK Biobank participants of European ancestry (452,633)
+  ancestry:
+  - EUR
+  p_value: '3.2e-08'
+  p_value_num: 3.2e-08
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.00913528
+  effect_measure: beta
+  effect_unit: napping frequency (Never/rarely, Sometimes, Usually, treated as a continuous score) per copy of the effect
+    allele (pmid-33568662#q9, pmid-33568662#q7)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model, additive (pmid-33568662#q8); SE 0.00164374; Supplementary Data 1
+  sample_size: 452633
+  sample_unit: individuals
+  curator: claude-opus-5-5

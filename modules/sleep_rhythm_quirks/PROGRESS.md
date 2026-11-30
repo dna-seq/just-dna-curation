@@ -4,8 +4,8 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Napping, Dashti 2021 (PMID 33568662), as insomnia was done.
-2. Then walking pace, handedness, beat synchronization, restless legs, reaction time variability, the
+1. Walking pace, Timmins 2020 (PMID 33128006) with its author correction (PMID 33173067).
+2. Then handedness, beat synchronization, restless legs, reaction time variability, the
    Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
@@ -22,3 +22,7 @@ The curator's order of work for this module, and why that order.
   never the meta-analysis (it pools HUNT and Partners), the models named from the tables' footnotes, headlines say
   odds not symptom counts, two-name gene labels said as regions, strand caveat wording. REQUIREMENTS: replication
   in a paper's own cohort means P < 0.05, same allele and direction. Generator: curator-scripts/sleep.
+- Napping (2026-11-30): 114 rows, Dashti 2021 Supplementary Data 1 (UK Biobank, 123 leads), replication from 23andMe
+  (Supplementary Data 2, independent; a proxy not counted): 87 at A, 27 at B. Held 9 whose pair is not the GRCh38
+  record's or that have no single record (mostly indels). Codex reviewed 10: numbers right; fixed: "never/rarely",
+  the 23andMe unit and model quoted from the Methods.

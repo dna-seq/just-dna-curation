@@ -264,3 +264,15 @@ Insomnia leads (Lane 2019) whose pair is A/T or C/G at frequency 0.4-0.6: the GR
 > [q104] rest rs2644128 mappings: GRCh38 1:201824312 C/G | minor_allele: G | MAF: 0.363422
 
 > [q105] rest rs4683301 mappings: GRCh38 3:46889988 A/C/G/T | minor_allele: T | MAF: 0.448391
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Napping leads (Dashti 2021) whose pair is A/T or C/G at frequency 0.4-0.6: the GRCh38 record holds the pair, but it reads the same on either strand.
+
+> [q106] rest rs13023587 mappings: GRCh38 2:49186721 C/G | minor_allele: C | MAF: 0.42033
+
+> [q107] rest rs1843815 mappings: GRCh38 1:98124159 A/C/T | minor_allele: T | MAF: 0.406201
+
+> [q108] rest rs2417268 mappings: GRCh38 12:13340972 A/T | minor_allele: T | MAF: 0.401688
+
+> [q109] rest rs285815 mappings: GRCh38 8:105096075 T/A/C/G | minor_allele: T | MAF: 0.343995
