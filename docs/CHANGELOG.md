@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary row (the curator): rs12413409 (CNNM2) kept at A beside the anchor lead rs77787671 with
+  `locus_overlap:rs77787671`, on CARDIoGRAM 2011's Table 2; a seed citation about another gene given no weight.
 - coronary row (the curator): rs6725887 (WDR12) kept at A beside the anchor lead rs148812085 with
   `locus_overlap:rs148812085`, on CARDIoGRAM 2011's Table 1; its seed's mechanism and stroke sentences dropped as
   unsupported by what they cite.

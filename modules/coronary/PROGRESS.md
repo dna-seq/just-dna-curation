@@ -17,7 +17,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
-    lines already in db-ensembl-116 for rs12413409 (CNNM2),
+    lines already in db-ensembl-116 for
     rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
@@ -36,6 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs12413409 (CNNM2, legacy): kept at A beside the anchor lead rs77787671 with `locus_overlap:` (2026-11-30), on
+  CARDIoGRAM 2011's Table 2 (G, OR 1.12, P 1.0e-9 combined). The seed's aspirin citation (PMID 31228190) is about
+  GUCY1A3, not CNNM2.
 - rs6725887 (WDR12, legacy): kept at A beside the anchor lead rs148812085 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.1e-9); r2 1.00 and matching frequencies pair its C with the lead's T.
   The seed's mechanism and stroke sentences dropped; the small Iranian null given no weight (allele labels reversed).

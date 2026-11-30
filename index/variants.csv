@@ -2489,7 +2489,7 @@ rs12388118,thrombophilia,yes,B,no,,
 rs12405761,sleep_rhythm_quirks,no,,yes,added,B
 rs12406068,big_five_personality_snps,no,,yes,added,A
 rs12406245,lipidmetabolism,yes,B,no,,
-rs12413409,coronary,yes,A,no,,
+rs12413409,coronary,yes,A,yes,kept,A
 rs12414988,sleep_rhythm_quirks,no,,yes,added,B
 rs12418276,big_five_personality_snps,no,,yes,added,A
 rs12420205,big_five_personality_snps,yes,,yes,re-tiered,C

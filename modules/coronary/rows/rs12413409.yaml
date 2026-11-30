@@ -1,0 +1,97 @@
+rsid: rs12413409
+gene: CNNM2
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and G is the higher-risk allele. CARDIoGRAM 2011's Table 2 gives G (frequency 0.89) an OR of 1.12
+  (1.08 to 1.16) per copy, P 1.03e-9, in its combined discovery and replication analysis of 129,741 people
+  (pmid-21378990#q14, header q13): the further genome-wide significant publication. Its samples feed the later
+  consortia, so its independence of the anchor is unknown, which counts by the requirements' default (Decision 3).
+  The anchor's significance is for its lead at the locus, rs77787671 (T lower-risk, OR 0.934, P 2.8e-15,
+  pmid-36474045#q22, q23): r2 1.00 and D' 1.00 in 1000 Genomes Europeans, r2 0.98 in East Asians (db-ensembl-116#q153,
+  q154). At r2 1 the alleles pair one to one, and the frequencies say which pair: this row's A and the lead's T are
+  both 0.0895 in Europeans (db-ensembl-116#q244, q246), so this row's G goes with the lead's common, higher-risk C.
+  Flagged `locus_overlap:rs77787671` and kept beside the lead (Decision 2). Borysova's hand-set weights (0, -0.2,
+  -0.8) are kept, as the requirements keep legacy weights. The conclusions are rewritten; the seed's "CNNM2 gene
+  affects the risk" is softened, since the region holds CYP17A1, CNNM2 and NT5C2 and which gene acts is not settled in
+  what was read. CARDIoGRAM also tied G's region to hypertension (pmid-21378990#q15). Two seed citations carry no
+  weight: the C4D abstract names no 10q24 result (pmid-21378988), and an aspirin trial cited for this row concerns
+  GUCY1A3, not CNNM2 (pmid-31228190#q1). A stroke and coronary overlap study found this region associated with large
+  artery stroke (pmid-24262325), not counted for coronary disease. Genotype shares are estimated from 1000 Genomes
+  allele frequencies (db-ensembl-116#q244).
+tier:
+  value: A
+  cites: [pmid-21378990#q14, pmid-36474045#q23, db-ensembl-116#q153]
+genotypes:
+  - genotype: G/G
+    state: risk
+    phenotype: Slightly higher coronary risk at CNNM2
+    conclusion: >-
+      You carry two copies of the common G version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An
+      estimated 83 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
+      higher odds of coronary artery disease, about 7 to 12 % per copy in large studies of mostly European ancestry.
+      This module also reports the same signal through rs77787671, so the two are one finding, not two. Blood
+      pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.8
+  - genotype: A/G
+    state: risk
+    phenotype: Slightly higher coronary risk at CNNM2
+    conclusion: >-
+      You carry one copy of the common G version and one of the less common A version at this spot in the region of
+      the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in 100 people of European ancestry carry this combination.
+      Each copy of G was linked to slightly higher odds of coronary artery disease, about 7 to 12 % per copy in large
+      studies of mostly European ancestry. This module also reports the same signal through rs77787671, so the two
+      are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+      diagnosis.
+    weight: -0.2
+  - genotype: A/A
+    state: neutral
+    phenotype: No raised risk at CNNM2
+    conclusion: >-
+      You carry two copies of the less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2
+      genes. About 1 in 100 people of European ancestry carry this combination, by an estimate. You have no copy of
+      the G version linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends
+      far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    weight: 0
+flags:
+- token: locus_overlap:rs77787671
+  cites:
+  - db-ensembl-116#q153
+  - pmid-36474045#q22
+studies:
+  - note: pmid-21378990
+    quote: q14
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 80,940 people in the discovery meta-analysis and 48,801 in replication for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "1.03·10−09"
+    p_value_num: 1.03e-9
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.12
+    effect_measure: OR
+    ci: "1.08 to 1.16"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 2, combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4"
+    sample_size: 129741
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q23
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,114,330 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs77787671
+    p_value: "2.76094e-15"
+    p_value_num: 2.76094e-15
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.933778799661284
+    effect_measure: OR
+    ci: "0.9180422913629226 to 0.9497850533687122"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs77787671 (T lower-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's A"
+    sample_size: 1114330
+    sample_unit: individuals
+    curator: claude-opus-5-5
