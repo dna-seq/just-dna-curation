@@ -207,7 +207,7 @@ rs483143,big_five_personality_snps,yes,,yes,re-tiered,C
 rs488635,lipidmetabolism,yes,B,no,,
 rs494207,coronary,yes,A,no,,
 rs495146,big_five_personality_snps,no,,yes,added,B
-rs501120,coronary,yes,C,no,,
+rs501120,coronary,yes,C,yes,re-tiered,A
 rs503460,big_five_personality_snps,no,,yes,added,B
 rs507666,lipidmetabolism,yes,A,no,,
 rs508293,lipidmetabolism,yes,B,no,,

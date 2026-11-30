@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs501120 (CXCL12) re-tiered C to A beside the anchor lead rs494207, its genotypes
+  relabelled from the seed's mixed-strand A/T to the forward strand's C/T, so a carrier's genotype now matches a line.
 - coronary rows (the curator), sixth Codex review fixed: SH2B3 adds the 2015 consortium's own result (T, OR 1.07,
   P 1.0e-9) and no longer pairs the 2013 Fisher-combined P with an OR; the 2013 entries of FURIN, GUCY1A1 and APOB
   name the Fisher method; consortium entries carry their South and East Asian samples; the LPA texts no longer say
