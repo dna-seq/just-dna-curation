@@ -1,0 +1,83 @@
+rsid: rs75614054
+gene: PTCH1
+group: anchor_lead
+trait: neuroticism
+verdict: kept
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, its catalog z statistic written as a beta (8.252).
+  It is a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q10), so the
+  row now reports the anchor's effect, with no weight (scale none). The seed named C the effect allele with the catalog's
+  positive z, while its own catalog record names T; the anchor gives C lower neuroticism, so T is the higher-score allele,
+  as the catalog record says. The seed's orientation is corrected.
+tier:
+  value: A
+  cites:
+  - pmid-42686911#q10
+  - pmid-42686911#q2
+effect:
+  effect_allele: C
+  effect_size: -0.024577130635182
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-42686911#q10
+  - pmid-42686911#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: No copy linked to higher neuroticism
+  conclusion: >-
+    At this spot near the PTCH1 gene you carry two copies of the C version. In a study of about 1.1 million people, each
+    C copy went with a very slightly lower neuroticism score than the T version. The T version is on about 9 % of chromosomes
+    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: One copy linked to higher neuroticism
+  conclusion: >-
+    At this spot near the PTCH1 gene you carry one copy of the T version and one of the C version. In a study of about 1.1
+    million people, each T copy went with a very slightly higher neuroticism score. The T version is on about 9 % of chromosomes
+    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: Two copies linked to higher neuroticism
+  conclusion: >-
+    At this spot near the PTCH1 gene you carry two copies of the T version. In a study of about 1.1 million people, each
+    copy went with a very slightly higher neuroticism score. The T version is on about 9 % of chromosomes in people of European
+    ancestry. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: analysis:EUR-like
+  cites:
+  - pmid-42686911#q10
+- token: replicated_earlier
+  cites:
+  - pmid-42686911#q10
+  - pmid-42686911#q2
+studies:
+- note: pmid-42686911
+  quote: q10
+  role: anchor
+  trait: neuroticism
+  population: 45 cohorts with EUR-like genomes, at most 1,098,209 participants (Revived Genomics of Personality Consortium)
+  ancestry:
+  - EUR
+  p_value: '1.28346461074927e-25'
+  p_value_num: 1.28346461074927e-25
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.024577130635182
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.002349056; sample size
+    the analysis maximum (Table S4)
+  sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5

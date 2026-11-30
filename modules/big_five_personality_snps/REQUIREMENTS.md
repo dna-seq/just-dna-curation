@@ -50,8 +50,11 @@ No tier S: no common variant here has an effect that matters on its own.
 - **Effect numbers** come from the supplement's own tables, the table and row named.
 - **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5 (the GWAS convention), else
   `not_significant`.
-- **A row is dropped** when its effect allele cannot be resolved on GRCh38 or it is strand-ambiguous with a
-  frequency between 0.4 and 0.6.
+- **A row is dropped** when its effect allele cannot be resolved on GRCh38, or it is strand-ambiguous (A/T, C/G) with
+  a frequency between 0.4 and 0.6 and no source places it on the forward strand. The anchor's alleles are harmonised
+  to the 1000 Genomes forward strand, so an anchor lead whose pair matches the GRCh38 record is resolved (rs6982308,
+  C/G at 0.48, the strongest neuroticism signal; amended 2026-11-30 at its row). A legacy row resting only on the
+  GWAS Catalog is not.
 
 ## What each row carries
 

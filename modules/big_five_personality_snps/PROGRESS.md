@@ -9,7 +9,13 @@ The curator's order of work for this module, and why that order.
    GWAS. Title-check the PMID first.
 2. Done (6eb0dfe): draft REQUIREMENTS.md from it: what the module reports, the inclusion rule (its lead-variant table), tiers, what
    becomes of the 330 seed variants (kept where the new GWAS supports them, re-tiered or dropped otherwise).
-3. Done (49af91a): vocab.yaml. Next: the rows, the 39 legacy variants that are anchor leads or in a lead's
-   independent set first.
+3. Done (49af91a): vocab.yaml.
+4. Rows, the 39 legacy variants that are anchor leads or in a lead's independent set first. The 10 that are leads
+   themselves are in (all neuroticism, tier A, kept; the seed's alleles were wrong for rs7502590 and rs7025144 and
+   its orientation for rs75614054). Next: the 29 inside a lead's independent set (a legacy row whose variant is
+   not the lead: does it stay beside the lead, or give way to it? Default: the lead's row carries the signal, the
+   legacy row stays at tier C or D on its own GWAS, marked `locus_overlap:`), then the Replicated leads trait by
+   trait.
+5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol).
 
 ## Done

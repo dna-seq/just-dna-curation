@@ -1,0 +1,83 @@
+rsid: rs11090045
+gene: ZC3H7B
+group: anchor_lead
+trait: neuroticism
+verdict: kept
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, its catalog z statistic written as a beta (8.723).
+  It is a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q14), so the
+  row now reports the anchor's effect, with no weight (scale none). The seed's direction agrees with the anchor's (A higher,
+  so G lower).
+tier:
+  value: A
+  cites:
+  - pmid-42686911#q14
+  - pmid-42686911#q2
+effect:
+  effect_allele: G
+  effect_size: -0.016894755357181
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-42686911#q14
+  - pmid-42686911#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: Two copies linked to higher neuroticism
+  conclusion: >-
+    At this spot near the ZC3H7B gene you carry two copies of the A version. In a study of about 1.1 million people, each
+    copy went with a very slightly higher neuroticism score. The A version is on about 30 % of chromosomes in people of
+    European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: One copy linked to higher neuroticism
+  conclusion: >-
+    At this spot near the ZC3H7B gene you carry one copy of the A version and one of the G version. In a study of about
+    1.1 million people, each A copy went with a very slightly higher neuroticism score. The A version is on about 30 % of
+    chromosomes in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: No copy linked to higher neuroticism
+  conclusion: >-
+    At this spot near the ZC3H7B gene you carry two copies of the G version. In a study of about 1.1 million people, each
+    G copy went with a very slightly lower neuroticism score than the A version. The A version is on about 30 % of chromosomes
+    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: analysis:EUR-like
+  cites:
+  - pmid-42686911#q14
+- token: replicated_earlier
+  cites:
+  - pmid-42686911#q14
+  - pmid-42686911#q2
+studies:
+- note: pmid-42686911
+  quote: q14
+  role: anchor
+  trait: neuroticism
+  population: 45 cohorts with EUR-like genomes, at most 1,098,209 participants (Revived Genomics of Personality Consortium)
+  ancestry:
+  - EUR
+  p_value: '6.7206511486322e-29'
+  p_value_num: 6.7206511486322e-29
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.016894755357181
+  effect_measure: beta
+  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
+    stated in the paper's main text (pmid-42686911#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001514458; sample size
+    the analysis maximum (Table S4)
+  sample_size: 1098209
+  sample_unit: individuals
+  curator: claude-opus-5-5
