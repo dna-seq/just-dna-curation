@@ -8,8 +8,9 @@ verdict_reason: >-
   added by the rework (REQUIREMENTS, seed list). By the anchor's rule an earlier Big Five GWAS had a significant SNP in
   the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor, so this is a
   signal reported before, not an independent confirmation. Tier A, no weight (scale none). A/T is strand-ambiguous at a
-  EUR frequency of 0.54; the anchor's alleles are harmonised to the 1000 Genomes forward strand and Ensembl 116 holds the
-  same pair at the site (db-ensembl-116#q21), so the allele is placed (REQUIREMENTS' drop rule).
+  EUR frequency of 0.54: Ensembl 116 holds the pair at the site (db-ensembl-116#q21), but an A/T or C/G pair reads the same
+  on either strand, so the effect allele is taken as the anchor prints it and its orientation is unconfirmed (flag strand_unconfirmed;
+  REQUIREMENTS' drop rule).
 tier:
   value: A
   cites:
@@ -48,11 +49,11 @@ genotypes:
     a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: Common version, typical neuroticism
+  phenotype: 'Two T: the more common version'
   conclusion: >-
-    At this spot you carry two copies of the common T version, as most people of European ancestry do. The less common A
-    version (on about 46 % of chromosomes in people of European ancestry) went with a very slightly lower neuroticism score
-    in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing, life experience
+    At this spot you carry two copies of the T version, the more common one in people of European ancestry. The less common
+    A version (on about 46 % of chromosomes in people of European ancestry) went with a very slightly lower neuroticism
+    score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing, life experience
     and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
     a psychological assessment.
 flags:
@@ -63,6 +64,9 @@ flags:
   cites:
   - pmid-42686911#q181
   - pmid-42686911#q2
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q21
 studies:
 - note: pmid-42686911
   quote: q181

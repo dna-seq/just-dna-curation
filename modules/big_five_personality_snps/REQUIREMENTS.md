@@ -50,14 +50,11 @@ No tier S: no common variant here has an effect that matters on its own.
 - **Effect numbers** come from the supplement's own tables, the table and row named.
 - **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5 (the GWAS convention), else
   `not_significant`.
-- **A row is dropped** when its effect allele cannot be resolved on GRCh38, or it is strand-ambiguous (A/T, C/G) with
-  a frequency between 0.4 and 0.6 and no source places it on the forward strand. The anchor's alleles are harmonised
-  to the 1000 Genomes forward strand, so an anchor lead whose pair matches the GRCh38 record is resolved (rs6982308,
-  C/G at 0.48, the strongest neuroticism signal; amended 2026-11-30 at its row). A legacy row resting only on the
-  GWAS Catalog is not.
-
-## What each row carries
-
+- **A row is dropped** when its effect allele cannot be resolved on GRCh38 (the source's pair is not the record's).
+  A strand-ambiguous pair (A/T, C/G) at a frequency between 0.4 and 0.6 reads the same on either strand, so no
+  reference record can confirm its orientation: such a row is kept with the effect allele as its source prints it
+  and the flag `strand_unconfirmed` (amended 2026-11-30 on the second-model review; it first said the anchor's
+  harmonisation placed it, which the anchor's Methods leave implicit).
 - `trait`: one of the five, or one of the four affective traits on a legacy row;
 - `gene`: the 2.1.2 seed's gene where the seed holds the variant; otherwise the gene Ensembl VEP 116 names for it
   (the containing gene, or one within 5 kb up- or downstream, by VEP's picked consequence; else the nearest

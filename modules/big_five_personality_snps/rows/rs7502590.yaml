@@ -34,11 +34,11 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: Common version, typical neuroticism
+  phenotype: 'Two A: the more common version'
   conclusion: >-
-    At this spot near the BAIAP2 gene you carry two copies of the common A version, as most people of European ancestry
-    do. The less common G version (on about 15 % of chromosomes in people of European ancestry) went with a very slightly
-    lower neuroticism score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing,
+    At this spot near the BAIAP2 gene you carry two copies of the A version, the more common one in people of European ancestry.
+    The less common G version (on about 15 % of chromosomes in people of European ancestry) went with a very slightly lower
+    neuroticism score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing,
     life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
     a diagnosis or a psychological assessment.
 - genotype: A/G

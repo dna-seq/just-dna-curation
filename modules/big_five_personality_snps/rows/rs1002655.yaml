@@ -10,9 +10,10 @@ verdict_reason: >-
   independent significant SNPs of the anchor lead neuroticism/rs570399, which carries the signal in its own row: tier C,
   no weight. For Nagel 2018, its cohorts are all inside the anchor, so the two are not independent. The seed's genotypes
   were written on A/C, an alternate Nagel 2018 did not test; Ensembl 116 lists the site as multi-allelic (db-ensembl-116#q7)
-  with Nagel 2018's C and G among its alleles, so the genotypes are now Nagel 2018's. C/G is strand-ambiguous; the row takes
-  the strand from Nagel's table, whose C and G the GRCh38 record holds, not confirmed independently (REQUIREMENTS' drop
-  rule counts the paper's table as placing it).
+  with Nagel 2018's C and G among its alleles, so the genotypes are now Nagel 2018's. C/G is strand-ambiguous: Ensembl holds
+  both C and G, but the pair reads the same on either strand, so the effect allele is taken as Nagel's table prints it,
+  its orientation unconfirmed (flag strand_unconfirmed). Nagel's UK Biobank minor allele frequency is 0.307, below REQUIREMENTS'
+  0.4-0.6 window.
 previous_tier: none
 tier:
   value: C
@@ -51,6 +52,9 @@ flags:
 - token: in_lead_set:neuroticism/rs570399
   cites:
   - pmid-42686911#q16
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q7
 studies:
 - note: pmid-29942085
   quote: q3
