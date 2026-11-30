@@ -20,6 +20,9 @@ Working state of the module seat.
 
 ## Waiting on Anton
 
+- **On the desk (2026-12-01, Anton away)**: #120 the test-registry account (default: nothing published), #121 weights of
+  the four older modules (default: keep as they are; new modules weightless), #114 licence (sleep_rhythm_quirks added).
+
 - **Weighting** (644585932, answered 644586245): recommended `scale: none` (direction + tier per row; aggregate only
   via a validated PGS), as longevitymap 2.0; codex gpt-6.2-sol independently agreed. Default: new modules built
   weight-less; the four existing keep weights until he decides. On his word: the shape goes to the lead (vocab +
