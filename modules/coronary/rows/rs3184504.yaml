@@ -4,10 +4,12 @@ group: legacy
 verdict: kept
 verdict_reason: >-
   Tier A stands, and T is the higher-risk allele. CARDIoGRAMplusC4D 2013's table of known loci gives T (frequency
-  0.40) an OR of 1.07 in its stage 2 (P 6.1e-7) and 1.07 combined, P 5.44e-11 (pmid-23202125#q6, header q5): the
-  further genome-wide significant publication. The anchor combined earlier CARDIoGRAMplusC4D meta-analyses without
+  0.40) an OR of 1.07 in its stage 2 (P 6.1e-7) and 1.07 combined, P 5.44e-11 (pmid-23202125#q6, header q5; that P
+  combines the two stages by Fisher's method, q10), and the 2015 CARDIoGRAMplusC4D meta-analysis gives T an OR of
+  1.07 (1.04 to 1.09), P 1.03e-9 (pmid-26343387#q7, header q5, q6): the further genome-wide significant publications. The anchor combined earlier CARDIoGRAMplusC4D meta-analyses without
   naming them in the text read (pmid-36474045#q27), so the overlap is unknown, which counts by the requirements'
-  default (Decision 3). CARDIoGRAM 2011 found the same direction short of genome-wide significance (T, OR 1.07, P
+  default (Decision 3); both consortia's data were reused by the anchor, but full inclusion of these samples is not
+  shown. CARDIoGRAM 2011 found the same direction short of genome-wide significance (T, OR 1.07, P
   6.35e-6, pmid-21378990#q9). The anchor's significance is for its lead at the locus, rs10774625 near ATXN2 (A
   higher-risk, OR 1.058, P 1.5e-28, pmid-36474045#q28, q29): r2 0.95 and D' 1.00 in 1000 Genomes Europeans, r2 1.00 in
   East Asians (db-ensembl-116#q163, q164). The frequencies fix the pairing: this row's T is 0.4642 and the lead's A
@@ -22,7 +24,7 @@ verdict_reason: >-
   (db-ensembl-116#q256).
 tier:
   value: A
-  cites: [pmid-23202125#q6, pmid-36474045#q29, db-ensembl-116#q163]
+  cites: [pmid-26343387#q7, pmid-23202125#q6, pmid-36474045#q29, db-ensembl-116#q163]
 genotypes:
   - genotype: C/C
     state: neutral
@@ -62,17 +64,15 @@ studies:
   - note: pmid-23202125
     quote: q6
     role: replication
-    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; mostly European ancestry"
-    ancestry: [EUR]
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry"
+    ancestry: [EUR, SAS]
     independent_of_anchor: unknown
     p_value: "5.44 × 10−11"
     p_value_num: 5.44e-11
     stat_significance: significant
     effect_allele: T
-    effect_size: 1.07
-    effect_measure: OR
     study_design: gwas_meta_analysis
-    statistical_test: "Table 1 (known loci), combined OR and P; stage 2 alone OR 1.07, P 6.13e-7"
+    statistical_test: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7"
     curator: claude-opus-5-5
   - note: pmid-21378990
     quote: q9
@@ -109,4 +109,20 @@ studies:
     statistical_test: "the anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with this row's T"
     sample_size: 1109120
     sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-26343387
+    quote: q7
+    role: replication
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
+    independent_of_anchor: unknown
+    p_value: "1.03e-09"
+    p_value_num: 1.03e-9
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.07
+    effect_measure: OR
+    ci: "1.04 to 1.09"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 2, additive, per effect allele; rs3184504 is the paper's own lead at SH2B3"
     curator: claude-opus-5-5

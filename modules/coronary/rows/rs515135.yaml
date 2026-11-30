@@ -82,7 +82,7 @@ studies:
     stat_significance: significant
     effect_allele: G
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C, the anchor's common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
+    statistical_test: "Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C, the anchor's common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
     curator: claude-opus-5-5
   - note: pmid-30507093
     quote: q2

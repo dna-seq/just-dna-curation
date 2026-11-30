@@ -12,8 +12,8 @@ verdict_reason: >-
   it at a nominal level (pmid-17634449#q2). The US PAGE cohorts found it associated with incident coronary events in
   white participants, P 6.7e-6, without an allele in the abstract (pmid-22042884#q1). The Cardiovascular Biomarker
   Genetics Collaboration's OR 1.08 does not say which allele it counts (pmid-21804106#q5). Two small cohorts found no
-  association with heart attack: EPIC-Potsdam, A HR 1.02, P 0.83 in 211 cases (pmid-22207032#q1), and Framingham, P
-  0.55 in 137 events (pmid-20017983#q4); both are far too small to count as a large null. Flagged
+  association: EPIC-Potsdam with heart attack, A HR 1.02, P 0.83 in 211 cases (pmid-22207032#q1), and Framingham with
+  coronary heart disease, P 0.55 in 137 events (pmid-20017983#q4); both are far too small to count as a large null. Flagged
   `locus_overlap:rs952227` and kept beside the lead (Decision 2). Borysova's hand-set weights (+0.2, 0, -0.8) are
   kept, as the requirements keep legacy weights. The conclusions are rewritten. The seed's stroke sentences rest on
   the EPIC-Potsdam abstract, where A went with lower ischemic stroke risk (HR 0.66), a different disease; they are
@@ -36,11 +36,12 @@ genotypes:
     weight: 0.2
   - genotype: A/C
     state: neutral
-    phenotype: Typical coronary risk near IRS1
+    phenotype: In between at IRS1
     conclusion: >-
       You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
-      European ancestry carry this combination. This module counts it as neither raising nor lowering your risk. It
+      European ancestry carry this combination. In the large studies each copy counts, so your odds here lie between
+      those of people with two A and people with two C; this module's score gives the combination zero weight. It
       also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0

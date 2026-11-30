@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- rs2943634 (kept at B): a possible proxy replication at the same locus, from the sixth Codex review. The anchor's
+  Supplementary Table 2 names rs2972146 as the locus's reported lead (q107 of its cached sheet); Klarin 2017 (PMID
+  28714974, UK Biobank) reportedly gives it genome-wide significance, r2 about 0.75 with rs2943634. Its fetch was
+  unreachable on 2026-12-01: retry, then establish the allele phase and whether its sample is inside the anchor (UK
+  Biobank is, q26) before any change of tier.
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22)
   and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the

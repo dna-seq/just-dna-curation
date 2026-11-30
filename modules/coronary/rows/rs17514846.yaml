@@ -72,7 +72,7 @@ studies:
     stat_significance: significant
     effect_allele: A
     study_design: gwas_meta_analysis
-    statistical_test: "Table 2, combined stages 1 and 2 (no combined OR printed; OR 1.07 in stage 1, 1.05 in stage 2); stage 3 OR 1.04, P 0.30; all stages P 9.33e-11"
+    statistical_test: "Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in stage 1, 1.05 in stage 2); stage 3 OR 1.04, P 0.30; all stages P 9.33e-11"
     curator: claude-opus-5-5
   - note: pmid-36474045
     quote: q25

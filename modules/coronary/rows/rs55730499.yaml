@@ -7,7 +7,8 @@ verdict_reason: >-
   (frequency 0.06) an OR of 1.37 (1.31 to 1.44) per copy, P 5.39e-39, in 55,317 cases and 119,503 controls
   (pmid-26343387#q3, header q1, q2), and names it the LPA locus's lead variant (q4): the further genome-wide
   significant publication. The anchor combined prior meta-analyses of that consortium (pmid-36474045#q27), so the two
-  likely overlap, but the text read does not show it: unknown, which counts by the requirements' default (Decision 3).
+  overlap at least in part (the anchor reused this consortium's data, q26), but full inclusion of this estimate's
+  sample is not shown: unknown, which counts by the requirements' default (Decision 3).
   The anchor reports this variant at P 8.26e-186 as the locus's previously reported lead (pmid-36474045#q32), and its
   conditionally independent lead is rs10455872 (A lower-risk, OR 0.738, so G higher-risk, about 1.36 per copy, P
   2.2e-186, q33, q34): r2 0.97 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q167). The frequencies fix the
@@ -43,8 +44,8 @@ genotypes:
       cholesterol-carrying particle in the blood. An estimated 14 in 100 people of European ancestry carry this
       combination. Each copy of T was linked to about 35 % higher odds of coronary artery disease in large studies of
       mostly European ancestry. This module also reports the same
-      signal through rs10455872, so the two are one finding, not two. A blood test of lipoprotein(a) measures what
-      this spot affects directly. Blood pressure, cholesterol, smoking and diabetes still matter more overall. This is
+      signal through rs10455872, so the two are one finding, not two. A blood test of lipoprotein(a), a level this
+      region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still matter more overall. This is
       not a diagnosis.
     weight: -0.2
   - genotype: T/T
@@ -56,7 +57,7 @@ genotypes:
       combination, by an estimate. Each copy of T was linked to about 35 % higher odds of coronary artery disease in
       large studies of mostly European ancestry. This module also
       reports the same signal through rs10455872, so the two are one finding, not two. A blood test of
-      lipoprotein(a) measures what this spot affects directly. Blood pressure, cholesterol, smoking and diabetes still
+      lipoprotein(a), a level this region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still
       matter more overall. This is not a diagnosis.
     weight: -0.4
 flags:
@@ -68,8 +69,8 @@ studies:
   - note: pmid-26343387
     quote: q3
     role: replication
-    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), 55,317 cases and 119,503 controls for this variant; mostly European ancestry"
-    ancestry: [EUR]
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), 55,317 cases and 119,503 controls for this variant; mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
     independent_of_anchor: unknown
     p_value: "5.39e-39"
     p_value_num: 5.39e-39

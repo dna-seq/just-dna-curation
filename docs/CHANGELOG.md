@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), sixth Codex review fixed: SH2B3 adds the 2015 consortium's own result (T, OR 1.07,
+  P 1.0e-9) and no longer pairs the 2013 Fisher-combined P with an OR; the 2013 entries of FURIN, GUCY1A1 and APOB
+  name the Fisher method; consortium entries carry their South and East Asian samples; the LPA texts no longer say
+  the variant acts on lipoprotein(a) directly; the IRS1-region A/C text says the zero weight is the module's choice.
 - coronary row (the curator): rs1746048 (CXCL12) kept at A beside the anchor lead rs494207 with
   `locus_overlap:rs494207`; Ensembl linkage and frequencies at CXCL12 added to the Ensembl note (q274-q285).
 - coronary row (the curator): rs55730499 (LPA) kept at A beside the anchor lead rs10455872 with
