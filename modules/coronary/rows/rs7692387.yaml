@@ -1,0 +1,15 @@
+rsid: rs7692387
+gene: GUCY1A1
+group: legacy
+verdict: dropped
+verdict_reason: >-
+  An LD proxy of the anchor's lead at the GUCY1A1 locus, rs3796587 (Aragam 2022), which the module scores: r2 1.00 in
+  1000 Genomes Europeans and 0.99 in East Asians (db-ensembl-116#q151, q152), so keeping both counts one signal twice
+  (REQUIREMENTS: a row is dropped when it is an LD proxy of a kept lead in the same signal). The seed's G/G and A/G
+  texts also advised for and against aspirin from one pharmacogenetic analysis (PMID 31228190), treatment advice the
+  module removes, as in rs3798220; a reader carrying this variant is reported through rs3796587.
+tier:
+  value: B
+  cites: [db-ensembl-116#q151, db-ensembl-116#q152]
+flags: []
+studies: []

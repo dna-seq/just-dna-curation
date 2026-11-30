@@ -12,7 +12,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
-  - high: rs7692387 G/G advises aspirin (PMID 31228190): treatment advice, removed as in rs3798220;
   - rs11591147 (PCSK9 R46L): "two to three fold reduced risk", uncited and overstated;
   - legacy risk rows beside their Tier A lead read as conflicting (CXCL12 rs1746048 vs rs527052; MIA3, CNNM2, SMAD3,
     GUCY1A1, LDLR; 9p21 rs4977574 with rs1333049 counts one signal twice): mark `locus_overlap:` and say so;
@@ -30,6 +29,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs7692387 (GUCY1A1, legacy): dropped as an LD proxy of the anchor lead rs3796587 (r2 1.00 EUR, 0.99 EAS); its
+  aspirin advice goes with it (2026-11-30).
 - rs5742904 again (2026-11-30): the scout's five later studies read. Shen 2010 (Amish, independent) replicates the
   effect on coronary calcium and is now a replication on the row; Benn 2016, Beheshti 2018 and Khera 2016 are
   paywalled (abstracts only), and they and Trinder 2020 pool R3527Q with other FH variants. S kept.

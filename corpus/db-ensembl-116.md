@@ -382,3 +382,12 @@ Restless-legs rows (Didriksen 2020): the gene label each row without a source ge
 > [q149] rest vep/homo_sapiens/id/rs45544231?pick=1: gene CASC16, most severe consequence intron_variant
 
 > [q150] rest overlap/region (feature=gene, biotype=protein_coding) around rs996064: nearest protein-coding gene, 1478946 bp: GOLGA8A
+
+## Reading 2026-11-30, record, coronary
+
+Linkage between the legacy GUCY1A1 variant rs7692387 and the anchor's lead at the same locus, rs3796587 (Aragam 2022),
+from the Ensembl REST LD endpoint over 1000 Genomes phase 3; the two variants are one signal in both ancestries.
+
+> [q151] rest ld/human/pairwise/rs7692387/rs3796587 (1000GENOMES:phase_3:EUR): r2 1.000000, d_prime 1.000000
+
+> [q152] rest ld/human/pairwise/rs7692387/rs3796587 (1000GENOMES:phase_3:EAS): r2 0.988205, d_prime 1.000000
