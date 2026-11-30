@@ -401,3 +401,21 @@ def test_quote_sources_leaves_out_a_dropped_row_and_flags_a_missing_quote(tree: 
     after = table(export_module(tree, MODULE, cache).quote_sources)
     assert FDB not in {r["rsid"] for r in after}
     assert after == [r for r in first if r["rsid"] != FDB]
+
+
+def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> None:
+    import csv as _csv
+
+    for name in ("variants.csv", "studies.csv"):
+        p = folder(tree) / "seed" / name
+        lines = [x for x in _csv.DictReader(p.open(newline="")) if x["rsid"] != FDB]
+        with p.open("w", newline="") as f:
+            w = _csv.DictWriter(f, fieldnames=list(lines[0]), lineterminator="\r\n")
+            w.writeheader()
+            w.writerows(lines)
+    before = export_module(tree, MODULE)
+    mutate(tree, lambda d: (d.pop("verdict_reason", None), d.pop("previous_tier", None), d.update(verdict="added")))
+    after = export_module(tree, MODULE)
+    assert after.variants == before.variants and after.studies == before.studies
+    assert after.counts["added"] == before.counts["added"]
+    assert after.counts["kept"] + after.counts["re-tiered"] == before.counts["kept"] + before.counts["re-tiered"] - 1

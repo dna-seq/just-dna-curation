@@ -463,3 +463,26 @@ def test_previous_tier_none_holds_only_where_the_seed_gave_no_tier(tree: Path) -
     findings = check_rows(tree, [MODULE])
     assert not failing(findings, row_path(tree))
     assert not any(f.where == "previous_tier" for f in findings if f.path == row_path(tree))
+
+
+def test_added_holds_only_for_an_rsid_the_seed_lacks(tree: Path) -> None:
+    """A lead the seed never held is `added`: checked against the seed, unverified with no seed."""
+    import csv
+
+    mutate(tree, lambda r: (r.pop("verdict_reason", None), r.update(verdict="added")))
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))
+    assert any(f.kind is Kind.UNVERIFIED and f.where == "verdict" for f in findings if f.path == row_path(tree))
+    shutil.copytree(REPO / "modules" / MODULE / "seed", tree / "modules" / MODULE / "seed")
+    assert (Kind.RULE, "verdict") in failing(check_rows(tree, [MODULE]), row_path(tree))  # coronary's seed holds it
+    seed_path = tree / "modules" / MODULE / "seed" / "variants.csv"
+    lines = [x for x in csv.DictReader(seed_path.open(newline="")) if x["rsid"] != ROW]
+    with seed_path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(lines[0]))
+        w.writeheader()
+        w.writerows(lines)
+    findings = check_rows(tree, [MODULE])
+    assert not failing(findings, row_path(tree))
+    assert not any(f.where == "verdict" for f in findings if f.path == row_path(tree))
+    mutate(tree, lambda r: r.update(previous_tier="none"))
+    assert (Kind.RULE, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))

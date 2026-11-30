@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- A verdict `added`, for a variant the seed never held, checked against the seed (the curator, for Big Five's
+  424 anchor leads: `re-tiered` from `none` gave each an unverified warning). The export counts it with the added rsids.
 - A seed row that carried no tier and gets one now is `re-tiered` with `previous_tier: none`, which the check
   confirms against the seed's flags (the curator, at Big Five's first rows: no verdict fitted).
 - `curate export` also writes `modules/<name>/quote_sources.csv`: per exported quote, its reading's depth and the

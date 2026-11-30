@@ -62,7 +62,9 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
 - `rsid`; `gene` as the module's gene rule states it; `group` from the vocabulary; `trait`, when the vocabulary has
   `traits`: the trait the weight is scored on.
 - `verdict`: `kept` (tier and effect stand), `re-tiered` (the effect stands, the tier moved), `dropped` (the row
-  leaves the module); `verdict_reason`, required unless `kept`. A dropped row stays in `rows/` with its reason, so it
+  leaves the module), `added` (a variant the seed never held, checked against the seed: a rule failure where the
+  seed holds the rsid, unverified where the module has no seed); `verdict_reason`, required on `re-tiered` and
+  `dropped`. A dropped row stays in `rows/` with its reason, so it
   is not curated again.
 - `tier`: `value` from the vocabulary and `cites`, the quotes it rests on; `previous_tier`, the seed's, on a
   `re-tiered` row: `none` where the seed's lines for the rsid carry no `tier:` flag (a seed that tiers nothing, as
@@ -144,7 +146,7 @@ refuses, by kind:
   named by its rsid (or, with no rsid, by `<chrom>-<start>-<ref>-<alt>`). `missing`: a required field absent or empty.
 - `vocab`: a tier, `previous_tier`, group, trait, direction, weight scale or flag token the vocabulary does not
   hold; a weight scale whose `groups` does not list the row's group.
-- `rule`: verdict not `kept`, `re-tiered`, `dropped`; `verdict_reason` absent unless kept; `previous_tier` absent on
+- `rule`: verdict not `kept`, `re-tiered`, `dropped`, `added`; `added` for an rsid the seed holds; `verdict_reason` absent on a re-tiered or dropped row; `previous_tier` absent on
   a re-tiered row, equal to the tier, `none` where the seed tiers the rsid, or present on any other (read beside `tier` or inside it); `trait` on a row or
   study of a one-trait module; `effect` absent unless the row's scale is one whose `formula` is null (the scale is
   `effect.weight_scale`, else the one scale whose `groups` lists the row's group) or its tier is in `neutral_tiers`;

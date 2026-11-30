@@ -356,7 +356,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
 # ---------------------------------------------------------------------------------------------------------------
 # Rows
 
-VERDICTS = ("kept", "re-tiered", "dropped")
+VERDICTS = ("kept", "re-tiered", "dropped", "added")
 EFFECT_MEASURES = ("OR", "HR", "beta")
 EFFECT_MODELS = ("per_allele", "carrier")
 STATES = ("risk", "protective", "neutral")
@@ -498,6 +498,12 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
     if verdict in ("re-tiered", "dropped") and not _present(row.get("verdict_reason")):
         c.add(Kind.MISSING, "verdict_reason", f"required on a {verdict} row")
     dropped = verdict == "dropped"
+    if verdict == "added":
+        key = rsid if isinstance(rsid, str) and _present(rsid) else path.stem
+        if seed is None:
+            c.add(Kind.UNVERIFIED, "verdict", "added: no seed to confirm it lacks the rsid")
+        elif key in seed:
+            c.add(Kind.RULE, "verdict", f"added, yet the seed holds {key}: kept, re-tiered or dropped")
 
     # tier
     tier = row.get("tier")

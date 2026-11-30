@@ -468,7 +468,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         if row["verdict"] == "dropped":
             out.counts["dropped"] += 1
             continue
-        out.counts["re-tiered" if row["verdict"] == "re-tiered" else "kept"] += 1
+        if row["verdict"] != "added":  # an added row is counted as added, with every rsid the seed lacks
+            out.counts[row["verdict"]] += 1
         new = variant_lines(row, path, seed_by_rsid.get(key, []), ctx)
         built_v[key] = [_as_line(x, v_header, "variants.csv") for x in new]
         built_s[key] = [_as_line(x, s_header, "studies.csv") for x in study_lines(row, ctx, s_header)]
