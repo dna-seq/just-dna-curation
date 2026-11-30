@@ -58,7 +58,7 @@ class Gap(StrEnum):
     EFFECT_DIRECTION = "effect.direction: carried by effect_allele; direction per genotype is its state (the seed's convention)"
     CLINVAR = "clinvar entry: no 0.9 column for accession, classification, stars, snapshot"
     NEGATIVE_TEXT = "negatives entry without text: not written"
-    NO_PRIORITY = "priority empty: the seed has no single priority for this tier"
+    NO_PRIORITY = "priority empty: the vocabulary names none for this tier and the seed has no single one"
     NO_ALLELE = "effect allele in no genotype of the row: every computed weight is 0"
     SEED_DIRECTION = "seed lines whose direction is not their state (the export writes the state)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
@@ -291,7 +291,8 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
         else:
             out.gap(Gap.NEGATIVE_TEXT, rsid)
     priorities = ctx.priorities.get(tier, set())
-    priority = next(iter(priorities)) if len(priorities) == 1 else ""
+    # the vocabulary's tier priority first; else the one priority the seed's lines of that tier carry
+    priority = ctx.vocab.priorities.get(tier) or (next(iter(priorities)) if len(priorities) == 1 else "")
     if not priority:
         out.gap(Gap.NO_PRIORITY, f"tier {tier}: " + (", ".join(sorted(priorities)) if priorities else "none in the seed"))
     flags = [f"tier:{tier}"]

@@ -28,7 +28,8 @@ evidence. The shape:
 - `trait_efo_id`: the module's trait, when it scores one; or `traits`, a map from each trait name the rows may carry
   to its EFO or MONDO id, when it scores several (lipidmetabolism's LDL-C, TG, Lp(a); vo2max's fitness and training
   response). Exactly one of the two.
-- `tiers`: the ladder, best first, each with one line saying when it holds (copied from the requirements).
+- `tiers`: the ladder, best first, each with one line saying when it holds (copied from the requirements). A tier
+  may name its `priority` (`high`, `medium`, `low`), which the export writes on its lines over the seed's convention.
   `neutral_tiers`: the tiers whose genotypes are all neutral and weigh 0, only where the requirements say so (empty
   otherwise).
 - `groups`: the seed's groups (coronary's anchor leads, merged novel loci, rare functional, legacy), each with the
@@ -206,7 +207,7 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `effect_measure` from `effect`; `stat_significance` the anchor study's (the row's trait's anchor), `unknown`
   with none; `method` and `category` from the row's group in the vocabulary; `trait_efo_id` the vocabulary's (or
   the row's trait's id; empty where the vocabulary writes the id null, a trait the ontology has no term for); `flags` `tier:<X>`, the row's tokens, then `also_in:<module>`, `|`-joined as the seed
-  writes them; `priority` the one priority the seed's lines of that tier carry, read from the seed at run time
+  writes them; `priority` the tier's own in the vocabulary, else the one priority the seed's lines of that tier carry, read from the seed at run time
   (a tier the seed gives none or several is left empty and reported); `curator` `just-dna-curation curator seat`;
   `chrom`, `start`, `ref`, `alts` the seed's for that rsid (blank where blank; a row with no rsid takes them from
   its file name). `also_in` names this repository's other modules that hold the rsid now (in their seed and not

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-11-30
 
+- A vocabulary tier may name its `priority` (high, medium, low), and the export writes it over the seed's
+  convention: Big Five's seed has none, so its report could not order by tier (the module seat).
 - A trait whose ontology id is null in the vocabulary (no EFO term: walking pace) exports with an empty
   `trait_efo_id`, which 0.9 accepts, not the string `None` it refused (the curator, sleep_rhythm_quirks).
 - Big Five 3.0.0 built from the curator's rework (1,545 rows over the frozen seed: tier A 434, B 815, C 296, 24

@@ -201,6 +201,7 @@ class Vocab:
     suggestive: float | None
     flags_plain: set[str]
     flags_valued: set[str]  # each without its trailing ':'
+    priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -273,6 +274,9 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
     return bad
 
 
+PRIORITIES = ("high", "medium", "low")  # the published seeds' values of variants.csv's priority
+
+
 def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     """The vocabulary, tolerant of the shapes the curator writes (tiers as names or {name, holds} maps, groups and
     weight scales as maps). A shape it cannot read is a finding on vocab.yaml; None when it cannot be used at all."""
@@ -291,6 +295,13 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     if not tiers:
         rule("tiers", "a list of tier names, or of {name, holds} maps, best first")
         tiers = []
+    priorities: dict[str, str] = {}
+    for entry in raw.get("tiers") if isinstance(raw.get("tiers"), list) else []:
+        if isinstance(entry, dict) and "priority" in entry:
+            if entry["priority"] in PRIORITIES:
+                priorities[str(entry.get("name"))] = entry["priority"]
+            else:
+                rule(f"tiers.{entry.get('name')}.priority", f"{entry['priority']!r} is not one of {', '.join(PRIORITIES)}")
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -348,7 +359,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     vocab = Vocab(
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
-        flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")},
+        flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
     )
     return vocab, bad
 

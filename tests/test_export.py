@@ -449,3 +449,26 @@ def test_a_trait_with_no_ontology_id_writes_trait_efo_id_empty(tree: Path) -> No
     for text in (result.variants, result.studies):
         lines = [r for r in table(text) if r["rsid"] in curated]
         assert lines and {r["trait_efo_id"] for r in lines} == {""}
+
+
+def test_a_tier_priority_in_the_vocabulary_is_written_over_the_seed_convention(tree: Path) -> None:
+    rows = {p.stem: read_yaml(p) for p in (folder(tree) / "rows").glob("*.yaml")}
+    tiers = {r["tier"]["value"] for r in rows.values() if r["verdict"] != "dropped"}
+    before = table(export_module(tree, MODULE).variants)
+    pick = {t: ("low" if {x["priority"] for x in before if x["rsid"] in rows and x["flags"].startswith(f"tier:{t}")} != {"low"}
+                else "high") for t in tiers}  # a priority each tier's lines do not carry now
+
+    def name_them(v: dict) -> None:
+        v["tiers"] = [({"name": e} if isinstance(e, str) else e) for e in v["tiers"]]
+        for e in v["tiers"]:
+            if e["name"] in pick:
+                e["priority"] = pick[e["name"]]
+    mutate_vocab(tree, name_them)
+    after = table(export_module(tree, MODULE).variants)
+    for x in after:
+        if x["rsid"] in rows and rows[x["rsid"]]["verdict"] != "dropped":
+            assert x["priority"] == pick[rows[x["rsid"]]["tier"]["value"]]
+    assert [x for x in after if x["rsid"] not in rows] == [x for x in before if x["rsid"] not in rows]
+    mutate_vocab(tree, lambda v: v["tiers"][0].update(priority="urgent"))
+    with pytest.raises(Refused):
+        export_module(tree, MODULE)
