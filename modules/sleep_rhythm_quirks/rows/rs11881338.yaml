@@ -1,0 +1,83 @@
+rsid: rs11881338
+gene: CRTC1
+group: source_lead
+trait: walking_pace
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: an independent genome-wide significant lead of Timmins 2020 for self-reported walking pace
+  in UK Biobank (Supplementary Data 2, pmid-33128006#q22; beta -0.00739265 for T, P 3.7e-09), added by the module's build
+  (REQUIREMENTS, seed list). The paper has no replication cohort, so it is genome-wide significant in the source only: tier
+  B, no weight (scale none). The GRCh38 record lists more alleles (T/A/C/G); the row reads the two the study tested. T/A
+  is strand-ambiguous at a minor-allele frequency of 0.49: its orientation is unconfirmed (flag strand_unconfirmed).
+tier:
+  value: B
+  cites:
+  - pmid-33128006#q22
+effect:
+  effect_allele: T
+  effect_size: -0.00739265
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33128006#q22
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: possibly brisker walking pace'
+  conclusion: >-
+    At this spot near the CRTC1 gene you carry two copies of the A version. In a study of about 451,000 people, each copy
+    of the A version went with a very slightly brisker self-reported walking pace than the T version: about 0.007 of a step
+    between the answers slow, steady and brisk. The less common of the two is on about 49 % of chromosomes in the UK Biobank
+    participants (the study does not say which). Caution: T and A swap names when the DNA is read from its other strand,
+    so your file may name these two versions the other way round from the study; this result is uncertain for you. Walking
+    pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
+- genotype: A/T
+  state: neutral
+  phenotype: 'One A, one T: in between'
+  conclusion: >-
+    At this spot near the CRTC1 gene you carry one copy of the A version and one of the T version. In a study of about 451,000
+    people, each copy of the A version went with a very slightly brisker self-reported walking pace than the T version:
+    about 0.007 of a step between the answers slow, steady and brisk. One of each sits in between. The less common of the
+    two is on about 49 % of chromosomes in the UK Biobank participants (the study does not say which). Caution: T and A
+    swap names when the DNA is read from its other strand, so your file may name these two versions the other way round
+    from the study; this result is uncertain for you. Walking pace is shaped far more by fitness, health, age and habit
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: possibly slower walking pace'
+  conclusion: >-
+    At this spot near the CRTC1 gene you carry two copies of the T version. In a study of about 451,000 people, each copy
+    of the A version went with a very slightly brisker self-reported walking pace than the T version: about 0.007 of a step
+    between the answers slow, steady and brisk. The less common of the two is on about 49 % of chromosomes in the UK Biobank
+    participants (the study does not say which). Caution: T and A swap names when the DNA is read from its other strand,
+    so your file may name these two versions the other way round from the study; this result is uncertain for you. Walking
+    pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q110
+studies:
+- note: pmid-33128006
+  quote: q22
+  role: anchor
+  trait: walking_pace
+  population: Timmins 2020, UK Biobank participants of European ancestry (450,967)
+  ancestry:
+  - EUR
+  p_value: '3.7e-09'
+  p_value_num: 3.7e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.00739265
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00125804; Supplementary Data 2
+  sample_size: 450967
+  sample_unit: individuals
+  curator: claude-opus-5-5

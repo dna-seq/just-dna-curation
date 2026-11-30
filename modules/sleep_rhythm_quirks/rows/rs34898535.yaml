@@ -1,0 +1,73 @@
+rsid: rs34898535
+gene: STX1B
+group: source_lead
+trait: walking_pace
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: an independent genome-wide significant lead of Timmins 2020 for self-reported walking pace
+  in UK Biobank (Supplementary Data 2, pmid-33128006#q45; beta -0.00706068 for C, P 3.3e-08), added by the module's build
+  (REQUIREMENTS, seed list). The paper has no replication cohort, so it is genome-wide significant in the source only: tier
+  B, no weight (scale none). The GRCh38 record lists more alleles (C/A/G/T); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-33128006#q45
+effect:
+  effect_allele: C
+  effect_size: -0.00706068
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33128006#q45
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: slightly slower walking pace'
+  conclusion: >-
+    At this spot near the STX1B gene you carry two copies of the C version. In a study of about 451,000 people, each copy
+    of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.007 of a step
+    between the answers slow, steady and brisk. The less common of the two is on about 38 % of chromosomes in the UK Biobank
+    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One T, one C: in between'
+  conclusion: >-
+    At this spot near the STX1B gene you carry one copy of the T version and one of the C version. In a study of about 451,000
+    people, each copy of the T version went with a very slightly brisker self-reported walking pace than the C version:
+    about 0.007 of a step between the answers slow, steady and brisk. One of each sits in between. The less common of the
+    two is on about 38 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
+    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: slightly brisker walking pace'
+  conclusion: >-
+    At this spot near the STX1B gene you carry two copies of the T version. In a study of about 451,000 people, each copy
+    of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.007 of a step
+    between the answers slow, steady and brisk. The less common of the two is on about 38 % of chromosomes in the UK Biobank
+    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
+    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33128006
+  quote: q45
+  role: anchor
+  trait: walking_pace
+  population: Timmins 2020, UK Biobank participants of European ancestry (450,967)
+  ancestry:
+  - EUR
+  p_value: '3.3e-08'
+  p_value_num: 3.3e-08
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.00706068
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00129437; Supplementary Data 2
+  sample_size: 450967
+  sample_unit: individuals
+  curator: claude-opus-5-5

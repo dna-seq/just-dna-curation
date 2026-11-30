@@ -4,8 +4,8 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-1. Walking pace, Timmins 2020 (PMID 33128006) with its author correction (PMID 33173067).
-2. Then handedness, beat synchronization, restless legs, reaction time variability, the
+1. Handedness, Cuellar-Partida 2021 (PMID 32989287).
+2. Then beat synchronization, restless legs, reaction time variability, the
    Ebbinghaus illusion, in that order (REQUIREMENTS, order of curation).
 3. Replication (A against B), trait by trait.
 
@@ -26,3 +26,7 @@ The curator's order of work for this module, and why that order.
   (Supplementary Data 2, independent; a proxy not counted): 87 at A, 27 at B. Held 9 whose pair is not the GRCh38
   record's or that have no single record (mostly indels). Codex reviewed 10: numbers right; fixed: "never/rarely",
   the 23andMe unit and model quoted from the Methods.
+- Walking pace (2026-11-30): 75 rows, Timmins 2020 Supplementary Data 2 (75 independent leads in 70 loci), all tier
+  B (no replication cohort); its author correction fixes an author's initial only. Codex reviewed 8: numbers right;
+  REQUIREMENTS now say one row per independent lead. The vocab keeps a null trait id (no EFO term); the export
+  writes it empty (lead, a51ebb2).

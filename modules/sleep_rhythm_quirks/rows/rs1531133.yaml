@@ -1,0 +1,73 @@
+rsid: rs1531133
+gene: PIGF:CRIPT
+group: source_lead
+trait: walking_pace
+verdict: added
+verdict_reason: >-
+  Not in any earlier version: an independent genome-wide significant lead of Timmins 2020 for self-reported walking pace
+  in UK Biobank (Supplementary Data 2, pmid-33128006#q31; beta -0.00709157 for A, P 2.5e-08), added by the module's build
+  (REQUIREMENTS, seed list). The paper has no replication cohort, so it is genome-wide significant in the source only: tier
+  B, no weight (scale none). The GRCh38 record lists more alleles (A/C/G); the row reads the two the study tested.
+tier:
+  value: B
+  cites:
+  - pmid-33128006#q31
+effect:
+  effect_allele: A
+  effect_size: -0.00709157
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33128006#q31
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: slightly slower walking pace'
+  conclusion: >-
+    At this spot near the PIGF:CRIPT gene you carry two copies of the A version. In a study of about 451,000 people, each
+    copy of the G version went with a very slightly brisker self-reported walking pace than the A version: about 0.007 of
+    a step between the answers slow, steady and brisk. The less common of the two is on about 42 % of chromosomes in the
+    UK Biobank participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and
+    habit than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the PIGF:CRIPT gene you carry one copy of the G version and one of the A version. In a study of about
+    451,000 people, each copy of the G version went with a very slightly brisker self-reported walking pace than the A version:
+    about 0.007 of a step between the answers slow, steady and brisk. One of each sits in between. The less common of the
+    two is on about 42 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
+    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: slightly brisker walking pace'
+  conclusion: >-
+    At this spot near the PIGF:CRIPT gene you carry two copies of the G version. In a study of about 451,000 people, each
+    copy of the G version went with a very slightly brisker self-reported walking pace than the A version: about 0.007 of
+    a step between the answers slow, steady and brisk. The less common of the two is on about 42 % of chromosomes in the
+    UK Biobank participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and
+    habit than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis.
+studies:
+- note: pmid-33128006
+  quote: q31
+  role: anchor
+  trait: walking_pace
+  population: Timmins 2020, UK Biobank participants of European ancestry (450,967)
+  ancestry:
+  - EUR
+  p_value: '2.5e-08'
+  p_value_num: 2.5e-08
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.00709157
+  effect_measure: beta
+  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00126803; Supplementary Data 2
+  sample_size: 450967
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -276,3 +276,9 @@ Napping leads (Dashti 2021) whose pair is A/T or C/G at frequency 0.4-0.6: the G
 > [q108] rest rs2417268 mappings: GRCh38 12:13340972 A/T | minor_allele: T | MAF: 0.401688
 
 > [q109] rest rs285815 mappings: GRCh38 8:105096075 T/A/C/G | minor_allele: T | MAF: 0.343995
+
+## Reading 2026-11-30, record, sleep_rhythm_quirks
+
+Walking-pace leads (Timmins 2020) whose pair is A/T or C/G at frequency 0.4-0.6: the GRCh38 record holds the pair, but it reads the same on either strand.
+
+> [q110] rest rs11881338 mappings: GRCh38 19:18727204 T/A/C/G | minor_allele: T | MAF: 0.448195
