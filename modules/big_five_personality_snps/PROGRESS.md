@@ -16,6 +16,12 @@ The curator's order of work for this module, and why that order.
    not the lead: does it stay beside the lead, or give way to it? Default: the lead's row carries the signal, the
    legacy row stays at tier C or D on its own GWAS, marked `locus_overlap:`), then the Replicated leads trait by
    trait.
-5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol).
+5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
+   (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
+   Table S9. Fixed: the seed's "z statistic" was an inference, now not claimed; headlines name the allele and compare
+   with the common version; the Ensembl lookups cited (db-ensembl-116); "Replicated" explained as reported before
+   in overlapping cohorts. Open: the earlier GWAS (Nagel 2018 x2, Luciano 2018, Baselmans 2019) go into each lead
+   row's studies, and the affective rows' own results with them, once their notes are read; `kept` is the nearest
+   verdict for a seed row that had no tier (asked of the lead).
 
 ## Done

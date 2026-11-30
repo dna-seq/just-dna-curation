@@ -4,10 +4,13 @@ group: anchor_lead
 trait: neuroticism
 verdict: kept
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, its catalog z statistic written as a beta (-7.218).
-  It is a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q9), so the
-  row now reports the anchor's effect, with no weight (scale none). The seed's direction agrees with the anchor's (A lower,
-  so G higher).
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of -7.218 written as a beta,
+  on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q9),
+  marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
+  LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
+  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
+  earlier GWAS go into its studies once their notes are read. The seed's direction agrees with the anchor's (A lower, so
+  G higher).
 tier:
   value: A
   cites:
@@ -28,28 +31,31 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: No copy linked to higher neuroticism
+  phenotype: 'Two A: very slightly lower neuroticism'
   conclusion: >-
-    At this spot near the GLIS3 gene you carry two copies of the A version. In a study of about 1.1 million people, each
-    A copy went with a very slightly lower neuroticism score than the G version. The G version is on about 61 % of chromosomes
-    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GLIS3 gene you carry two copies of the less common A version (on about 39 % of chromosomes in
+    people of European ancestry). In a study of about 1.1 million people, each copy of the A version went with a very slightly
+    lower neuroticism score than the common G version. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/G
   state: neutral
-  phenotype: One copy linked to higher neuroticism
+  phenotype: 'One A: very slightly lower neuroticism'
   conclusion: >-
-    At this spot near the GLIS3 gene you carry one copy of the G version and one of the A version. In a study of about 1.1
-    million people, each G copy went with a very slightly higher neuroticism score. The G version is on about 61 % of chromosomes
-    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GLIS3 gene you carry one copy of the less common A version (on about 39 % of chromosomes in people
+    of European ancestry) and one of the common G version. In a study of about 1.1 million people, each copy of the A version
+    went with a very slightly lower neuroticism score than the common G version. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: Two copies linked to higher neuroticism
+  phenotype: Common version, typical neuroticism
   conclusion: >-
-    At this spot near the GLIS3 gene you carry two copies of the G version. In a study of about 1.1 million people, each
-    copy went with a very slightly higher neuroticism score. The G version is on about 61 % of chromosomes in people of
-    European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the GLIS3 gene you carry two copies of the common G version, as most people of European ancestry do.
+    The less common A version (on about 39 % of chromosomes in people of European ancestry) went with a very slightly lower
+    neuroticism score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

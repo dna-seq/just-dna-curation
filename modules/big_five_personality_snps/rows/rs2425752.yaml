@@ -4,10 +4,13 @@ group: anchor_lead
 trait: neuroticism
 verdict: kept
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, its catalog z statistic written as a beta (7.212).
-  It is a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q13), so the
-  row now reports the anchor's effect, with no weight (scale none). The seed's allele and direction agree with the anchor's
-  (T, higher).
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.212 written as a beta,
+  on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q13),
+  marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
+  LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
+  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
+  earlier GWAS go into its studies once their notes are read. The seed's allele and direction agree with the anchor's (T,
+  higher).
 tier:
   value: A
   cites:
@@ -28,28 +31,31 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: No copy linked to higher neuroticism
+  phenotype: Common version, typical neuroticism
   conclusion: >-
-    At this spot near the NCOA5 gene you carry two copies of the C version. In a study of about 1.1 million people, each
-    C copy went with a very slightly lower neuroticism score than the T version. The T version is on about 26 % of chromosomes
-    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the NCOA5 gene you carry two copies of the common C version, as most people of European ancestry do.
+    The less common T version (on about 26 % of chromosomes in people of European ancestry) went with a very slightly higher
+    neuroticism score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: One copy linked to higher neuroticism
+  phenotype: 'One T: very slightly higher neuroticism'
   conclusion: >-
-    At this spot near the NCOA5 gene you carry one copy of the T version and one of the C version. In a study of about 1.1
-    million people, each T copy went with a very slightly higher neuroticism score. The T version is on about 26 % of chromosomes
-    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the NCOA5 gene you carry one copy of the less common T version (on about 26 % of chromosomes in people
+    of European ancestry) and one of the common C version. In a study of about 1.1 million people, each copy of the T version
+    went with a very slightly higher neuroticism score than the common C version. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: Two copies linked to higher neuroticism
+  phenotype: 'Two T: very slightly higher neuroticism'
   conclusion: >-
-    At this spot near the NCOA5 gene you carry two copies of the T version. In a study of about 1.1 million people, each
-    copy went with a very slightly higher neuroticism score. The T version is on about 26 % of chromosomes in people of
-    European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the NCOA5 gene you carry two copies of the less common T version (on about 26 % of chromosomes in
+    people of European ancestry). In a study of about 1.1 million people, each copy of the T version went with a very slightly
+    higher neuroticism score than the common C version. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: analysis:EUR-like
   cites:

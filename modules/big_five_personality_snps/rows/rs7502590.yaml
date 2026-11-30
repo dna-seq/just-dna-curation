@@ -4,11 +4,14 @@ group: anchor_lead
 trait: neuroticism
 verdict: kept
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, its catalog z statistic written as a beta (7.669).
-  It is a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q12), so the
-  row now reports the anchor's effect, with no weight (scale none). The seed's genotypes were written on A/C; the anchor
-  tests A/G (ID 17:79082081:A:G), and Ensembl (GRCh37 17:79082081, read 2026-11-30) lists A/C/G there, its minor allele
-  G at 0.16, matching the anchor's A at 0.85. The genotypes are now the anchor's A/A, A/G, G/G.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect size of 7.669 written as a beta,
+  on a scale the anchor does not share. It is a lead variant of the anchor for neuroticism (Supplementary Table 9, pmid-42686911#q12),
+  marked Replicated: by the anchor's rule an earlier Big Five GWAS had a significant SNP in the same 250 kb locus or in
+  LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor (UK Biobank, 23andMe), so this is a signal
+  reported before, not an independent confirmation. The row reports the anchor's effect, with no weight (scale none); the
+  earlier GWAS go into its studies once their notes are read. The seed's genotypes were written on A/C; the anchor tests
+  A/G (ID 17:79082081:A:G), and Ensembl 116 lists reference A with alternates C and G at GRCh38 17:81108281, minor allele
+  G at 0.16 (db-ensembl-116#q1), matching the anchor's A at 0.85. The genotypes are now the anchor's A/A, A/G, G/G.
 tier:
   value: A
   cites:
@@ -26,32 +29,35 @@ effect:
   cites:
   - pmid-42686911#q12
   - pmid-42686911#q1
+  - db-ensembl-116#q1
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: Two copies linked to higher neuroticism
+  phenotype: Common version, typical neuroticism
   conclusion: >-
-    At this spot near the BAIAP2 gene you carry two copies of the A version. In a study of about 1.1 million people, each
-    copy went with a very slightly higher neuroticism score. The A version is on about 85 % of chromosomes in people of
-    European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
-    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the BAIAP2 gene you carry two copies of the common A version, as most people of European ancestry
+    do. The less common G version (on about 15 % of chromosomes in people of European ancestry) went with a very slightly
+    lower neuroticism score in a study of about 1.1 million people; you have none. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: One copy linked to higher neuroticism
+  phenotype: 'One G: very slightly lower neuroticism'
   conclusion: >-
-    At this spot near the BAIAP2 gene you carry one copy of the A version and one of the G version. In a study of about
-    1.1 million people, each A copy went with a very slightly higher neuroticism score. The A version is on about 85 % of
-    chromosomes in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the BAIAP2 gene you carry one copy of the less common G version (on about 15 % of chromosomes in people
+    of European ancestry) and one of the common A version. In a study of about 1.1 million people, each copy of the G version
+    went with a very slightly lower neuroticism score than the common A version. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: No copy linked to higher neuroticism
+  phenotype: 'Two G: very slightly lower neuroticism'
   conclusion: >-
-    At this spot near the BAIAP2 gene you carry two copies of the G version. In a study of about 1.1 million people, each
-    G copy went with a very slightly lower neuroticism score than the A version. The A version is on about 85 % of chromosomes
-    in people of European ancestry. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the BAIAP2 gene you carry two copies of the less common G version (on about 15 % of chromosomes in
+    people of European ancestry). In a study of about 1.1 million people, each copy of the G version went with a very slightly
+    lower neuroticism score than the common A version. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: analysis:EUR-like
   cites:

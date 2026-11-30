@@ -1,4 +1,5 @@
 key,pmid,doi,title,depth,curated_in,seed_cites_in,rsids
+db-ensembl-116,,,,record,,,
 pmid-10477778,10477778,,,,,thrombophilia,rs6025
 pmid-10666427,10666427,,,,,thrombophilia,rs6025
 pmid-11723016,11723016,,,,,thrombophilia,rs5918
