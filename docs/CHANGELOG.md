@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs4977574 (9p21) cites CARDIoGRAM 2011's direct result as its second genome-wide
+  publication.
 - coronary rows (the curator), seventh Codex review fixed: rs501120 now cites its own genome-wide results (2015,
   T, P 1.4e-11; 2013, Fisher P 1.8e-9); the PCSK9 row cites the table row, not its header; rows whose anchor lead is
   linked at r2 0.55 to 0.71 (and LDLR's 0.20) say the anchor leg is inferred, asked in human decisions with that

@@ -12,8 +12,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   28714974, UK Biobank) reportedly gives it genome-wide significance, r2 about 0.75 with rs2943634. Its fetch was
   unreachable on 2026-12-01: retry, then establish the allele phase and whether its sample is inside the anchor (UK
   Biobank is, q26) before any change of tier.
-- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22)
-  and rs1122608: cite it when each row is read; rs4977574 may add it.
+- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covered rs4977574 and
+  rs1122608: both rows now cite it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
   supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
@@ -39,6 +39,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs4977574 (9p21): its further publication is now CARDIoGRAM 2011's own result for it (G, OR 1.29, P 1.4e-22),
+  in place of the rs1333049 route (2026-12-01).
 - rs1122608 (LDLR, legacy): kept at A (2026-12-01) on three consortium papers (CARDIoGRAM 2011, CARDIoGRAMplusC4D
   2013 and 2015); the anchor's own result for it is not in the tables read (its LDLR lead rs55997232 is at r2 0.20),
   so the anchor leg is inferred; no `locus_overlap`.

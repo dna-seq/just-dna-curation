@@ -7,10 +7,10 @@ verdict_reason: >-
   participants of its sex-stratified analysis (pmid-36474045#q13, q14, q15); and its 9p21 lead rs2891168 is in complete
   linkage with it (r2 1.00 in 1000 Genomes Europeans and East Asians, db-ensembl-116#q165, q166), G higher-risk there
   too (pmid-36474045#q11, q12), the two variants' G alleles equally frequent (db-ensembl-116#q228, q234). The further
-  genome-wide significant publication is for the same signal through rs1333049 (Schunkert 2008, P 6.0e-10,
-  pmid-18362232#q3), whose C is taken to pair with this G because both are the risk allele of one signal (r2 0.88, D'
-  0.97); the LD records give no phase, and the sample's independence of the anchor is unknown, which counts by the
-  requirements' default. In Asian populations G is the risk allele too (allelic OR 1.18, P 0.010, pmid-30278588#q2,
+  genome-wide significant publication reports this variant directly: CARDIoGRAM 2011 gives G an OR of 1.29 (1.23 to
+  1.36) per copy, P 1.35e-22, in 84,256 people (pmid-21378990#q8, header q4); its samples' independence of the anchor
+  is unknown, which counts by the requirements' default (Decision 3). The same signal was earlier genome-wide
+  significant through rs1333049 (Schunkert 2008, P 6.0e-10, pmid-18362232#q3). In Asian populations G is the risk allele too (allelic OR 1.18, P 0.010, pmid-30278588#q2,
   q3). Flagged `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights (-1.3 one
   copy, -1.54 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's
   European figures (1.3 and 1.54, attributed to PMID 17478681) are not in that paper's abstract, which names no SNP
@@ -18,7 +18,7 @@ verdict_reason: >-
   (db-ensembl-116#q228).
 tier:
   value: A
-  cites: [pmid-36474045#q15, pmid-18362232#q3]
+  cites: [pmid-36474045#q15, pmid-21378990#q8]
 genotypes:
   - genotype: A/A
     state: neutral
@@ -113,4 +113,22 @@ studies:
     stat_significance: unknown
     study_design: gwas
     statistical_test: "the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show"
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q8
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 84,256 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "1.35·10−22"
+    p_value_num: 1.35e-22
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.29
+    effect_measure: OR
+    ci: "1.23 to 1.36"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column"
+    sample_size: 84256
+    sample_unit: individuals
     curator: claude-opus-5-5
