@@ -321,3 +321,83 @@ def test_an_unweighted_scale_writes_no_weight_and_needs_no_effect(tree: Path) ->
     result = export_module(tree, MODULE)
     lines = [r for r in table(result.variants) if r["rsid"] == FDB]
     assert lines and all(r["weight"] == "" for r in lines)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Where each quote was located (quote_sources.csv)
+
+def _cites(tree: Path) -> set[tuple[str, str, str]]:
+    """Every (rsid, note, quote) the module's exported rows cite, read from the rows at run time."""
+    out = set()
+    for path in (folder(tree) / "rows").glob("*.yaml"):
+        row = read_yaml(path)
+        if row["verdict"] != "dropped":
+            out |= {(row.get("rsid") or path.stem, s["note"], "" if s.get("quote") is None else str(s["quote"]))
+                    for s in row.get("studies") or []}
+    return out
+
+
+def _cache_of(tree: Path, supplement_of: str | None = None) -> Path:
+    """Each note's quotes as its cached article; one note's supplement-depth quotes in a supplement file instead."""
+    from just_dna_curation.check import load_corpus
+
+    cache = tree / "cache"
+    cache.mkdir()
+    notes, _ = load_corpus(tree / "corpus")
+    for key, note in notes.items():
+        supp = key == supplement_of
+        main = [q.text for q in note.quotes.values() if not (supp and q.depth == "supplement")]
+        (cache / f"{key}.txt").write_text("\n".join(f"Before. {t} After." for t in main))
+        if supp:
+            (cache / f"{key}.supp-table_s1.txt").write_text(
+                "\n".join(f"Row. {q.text} End." for q in note.quotes.values() if q.depth == "supplement"))
+    return cache
+
+
+def test_quote_sources_names_the_file_each_quote_was_located_in(tree: Path) -> None:
+    from just_dna_curation.check import load_corpus
+
+    notes, _ = load_corpus(tree / "corpus")
+    cites = _cites(tree)
+    with_supp = sorted({n for _, n, q in cites if q and notes[n].quotes[q].depth == "supplement"})
+    if not with_supp:
+        pytest.skip("no exported quote of this module is read at supplement depth")
+    cache = _cache_of(tree, with_supp[0])
+    lines = table(export_module(tree, MODULE, cache).quote_sources)
+    assert {(r["rsid"], r["note"], r["quote"]) for r in lines} == cites
+    assert [rsid_key(r["rsid"]) for r in lines] == sorted(rsid_key(r["rsid"]) for r in lines)
+    for r in lines:
+        if not r["quote"]:
+            assert (r["result"], r["file"]) == ("quote_absent", "")
+            continue
+        q = notes[r["note"]].quotes[r["quote"]]
+        assert r["depth"] == q.depth and r["result"] == "located"
+        in_supp = r["note"] == with_supp[0] and q.depth == "supplement"
+        assert r["file"] == (f"{r['note']}.supp-table_s1.txt" if in_supp else f"{r['note']}.txt")
+
+
+def test_quote_sources_says_unknown_without_a_cache_or_a_cached_text(tree: Path, tmp_path: Path,
+                                                                    monkeypatch: pytest.MonkeyPatch) -> None:
+    lines = table(export_module(tree, MODULE).quote_sources)
+    assert {r["result"] for r in lines if r["quote"]} == {"no_cache"}
+    empty = tmp_path / "empty-cache"
+    empty.mkdir()
+    lines = table(export_module(tree, MODULE, empty).quote_sources)
+    assert {r["result"] for r in lines if r["quote"]} <= {"no_text"}  # nothing cached: unknown, never not_found
+    monkeypatch.delenv("CURATION_CACHE", raising=False)
+    out = tmp_path / "out"
+    res = run(tree, out)
+    assert res.exit_code == 0, res.output
+    assert "each says no_cache" in res.output
+    assert table((out / "quote_sources.csv").read_text()) == table(export_module(tree, MODULE).quote_sources)
+
+
+def test_quote_sources_leaves_out_a_dropped_row_and_flags_a_missing_quote(tree: Path) -> None:
+    cache = _cache_of(tree)
+    (cache / f"{read_yaml(folder(tree) / 'rows' / f'{FDB}.yaml')['studies'][0]['note']}.txt").write_text("unrelated")
+    first = table(export_module(tree, MODULE, cache).quote_sources)
+    assert "not_found" in {r["result"] for r in first if r["rsid"] == FDB}
+    mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
+    after = table(export_module(tree, MODULE, cache).quote_sources)
+    assert FDB not in {r["rsid"] for r in after}
+    assert after == [r for r in first if r["rsid"] != FDB]

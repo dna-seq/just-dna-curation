@@ -222,6 +222,14 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `direction`; a `clinvar` entry), a `quote_absent`, a negative without text, a tier with no priority, an effect
   allele in no genotype. And per genotype, each curated row whose weight differs from the seed's (seed against
   export), so the curator sees what curation changed.
+- **`quote_sources.csv`**, beside `spec/` in the module folder (into `--out` when given; the compiler never reads
+  it): one line per exported row's cited quote, `rsid`, `pmid`, `note`, `quote` (its id), `depth` (the reading's),
+  `result` and `file`, sorted by rsid number, then note and quote. `result` is what `curate check quotes` finds in
+  `$CURATION_CACHE`: `located` (`file` the cached file it is in: `<key>.txt`, or a supplement's
+  `<key>.supp-<name>.txt`), `not_found`, `no_text` or `shallow_text` (unknown: what it was read in is not cached,
+  or only its abstract is), `no_cache` (the export ran without `$CURATION_CACHE`, said on its output: unknown), or
+  `quote_absent` (the study cites no quote). It lets a module's README say why the enricher's literature pass,
+  which searches only an abstract or a body text, finds fewer quotes than were authored (dna-seq/just-dna-compiler#53).
 
 ## The joint index: `index/variants.csv`, `index/studies.csv`
 

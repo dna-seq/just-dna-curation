@@ -139,7 +139,8 @@ verdicts only.
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), every line parsed by just-dna-format 0.9 (exit 1 refused, nothing written).
+  (default the module's `spec/`), every line parsed by just-dna-format 0.9 (exit 1 refused, nothing written); and
+  `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is

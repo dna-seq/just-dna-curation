@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-11-30
 
+- `curate export` also writes `modules/<name>/quote_sources.csv`: per exported quote, its reading's depth and the
+  cached file `curate check quotes` located it in (the article or a named supplement), or why that is unknown. A
+  module's README can then say why the enricher's literature pass, which reads no supplement, finds fewer quotes
+  than were authored (RM8; upstream dna-seq/just-dna-compiler#53).
 - A weight scale may be `compute: none`: no weight is computed or written, and a row needs no effect. The check and
   the export accept it, for Big Five and the new modules (no per-variant weights). The seed-direction test is scoped
   to weighted modules: Big Five's seed writes `unknown` for carriers.

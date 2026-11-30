@@ -25,8 +25,8 @@ from just_dna_compiler.compiler.load import load_csv_rows
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
-    FAILING, INPUT_MISSING, Note, Vocab, _front_matter, check_scales, _load_row, _number, _row_scale, check_rows, load_corpus,
-    load_vocab,
+    FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, check_scales, _load_row, _number, _row_scale,
+    check_rows, load_corpus, load_vocab,
 )
 from just_dna_curation.seed import SEED_TABLES
 
@@ -37,6 +37,11 @@ COMPUTES = ("neg_log_or", "neg_beta", "beta_over")
 FLAG_SEP = "|"  # the seed's: tier:A|also_in:lipidmetabolism
 MULTI_SEP = ";"  # a list cell (ancestry), which 0.9 splits on , ; or |
 LINE_END = "\r\n"  # the seed's dialect: csv's minimal quoting, CRLF
+QUOTE_SOURCES = "quote_sources.csv"
+QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "file")
+# result: where `curate check quotes` stands on the quote. located (file names the cached file it is in), not_found,
+# no_text and shallow_text (unknown: the file it was read in is not cached, or only its abstract is), no_cache (the
+# export ran without $CURATION_CACHE: unknown), quote_absent (the study cites no quote).
 POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
 
 
@@ -73,6 +78,7 @@ class Export:
     module: str
     variants: str = ""
     studies: str = ""
+    quote_sources: str = ""
     counts: Counter[str] = field(default_factory=Counter)
     gaps: Counter[tuple[Gap, str]] = field(default_factory=Counter)
     changes: list[WeightChange] = field(default_factory=list)
@@ -350,6 +356,37 @@ def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, s
     return sorted(lines, key=lambda x: (x["pmid"], tuple(x.get(c, "") for c in header)))
 
 
+def quote_sources(rows: dict[str, tuple[Path, dict]], ctx: _Context | None, root: Path, cache: Path | None) -> str:
+    """Per exported study, where its quote was located in the cache, one line per (rsid, note, quote), sorted."""
+    cites: set[tuple[str, str, str]] = set()
+    for key, (_, row) in rows.items():
+        if row["verdict"] == "dropped":
+            continue
+        for s in row.get("studies") or []:
+            cites.add((row.get("rsid") or key, s["note"], "" if s.get("quote") is None else str(s["quote"])))
+    where: dict[tuple[str, str], tuple[str, str]] = {}
+    if cache is not None and cites:
+        for f in check_quotes(root / "corpus", cache, {n for _, n, _ in cites}):
+            if f.where:
+                file = (f.detail.removeprefix("in ") or f"{f.path.stem}.txt") if f.kind is Kind.LOCATED else ""
+                where[(f.path.stem, f.where)] = (f.kind.value, file)
+    lines = []
+    for rsid, note, qid in sorted(cites, key=lambda c: (rsid_key(c[0]), c[1], c[2])):
+        head = ctx.heads[note] if ctx else {}
+        if not qid:
+            result, file, depth = "quote_absent", "", ""
+        else:
+            depth = ctx.notes[note].quotes[qid].depth if ctx else ""
+            result, file = ("no_cache", "") if cache is None else where.get((note, qid), (Kind.NO_TEXT.value, ""))
+        lines.append({"rsid": rsid, "pmid": str(head.get("pmid") or ""), "note": note, "quote": qid, "depth": depth,
+                      "result": result, "file": file})
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=QUOTE_SOURCE_COLUMNS, lineterminator="\n")
+    w.writeheader()
+    w.writerows(lines)
+    return buf.getvalue()
+
+
 # ---------------------------------------------------------------------------------------------------------------
 # The module
 
@@ -372,8 +409,9 @@ def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
     return errors
 
 
-def export_module(root: Path, module: str) -> Export:
-    """The projection, in memory and validated. InputMissing (exit 2), Refused (exit 1)."""
+def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
+    """The projection, in memory and validated. InputMissing (exit 2), Refused (exit 1). With `cache`, each exported
+    quote is looked up there for `quote_sources`; without, each says no_cache."""
     folder = root / "modules" / module
     if not folder.is_dir():
         raise InputMissing(f"no module folder: {folder}")
@@ -480,10 +518,15 @@ def export_module(root: Path, module: str) -> Export:
     errors = _validate(out.variants, out.studies, build)
     if errors:
         raise Refused([f"just-dna-format 0.9 refuses {e}" for e in errors])
+    out.quote_sources = quote_sources(rows, ctx, root, cache)
     return out
 
 
-def write(result: Export, out_dir: Path) -> None:
+def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
+    """The two tables into `out_dir`; quote_sources.csv into `sources_dir` (the module folder, outside spec/, which
+    the compiler reads)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "variants.csv").write_text(result.variants, encoding="utf-8", newline="")
     (out_dir / "studies.csv").write_text(result.studies, encoding="utf-8", newline="")
+    sources_dir.mkdir(parents=True, exist_ok=True)
+    (sources_dir / QUOTE_SOURCES).write_text(result.quote_sources, encoding="utf-8", newline="")

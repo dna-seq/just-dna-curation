@@ -1,6 +1,8 @@
 """`curate`: add a module folder (from scratch or pulled from a registry), freeze its seed, export its rows, check rows
 and quotes, fetch articles."""
 
+import csv
+import io
 import json
 import os
 import re
@@ -17,7 +19,7 @@ from just_dna_curation.check import (
     FAILING, INFO, INPUT_MISSING, UNKNOWN, WARNING, Finding, Kind, check_quotes, check_rows, cited_notes, exit_code,
     summary,
 )
-from just_dna_curation.export import InputMissing, Refused, export_module, write
+from just_dna_curation.export import QUOTE_SOURCES, InputMissing, Refused, export_module, write
 from just_dna_curation.fetch import Outcome, fetch
 from just_dna_curation.seed import SeedExists, seed_module
 
@@ -178,15 +180,19 @@ def seed(
 @app.command("export")
 def export_cmd(
     module: str = typer.Argument(..., help="The module's name."),
-    out: Path | None = typer.Option(None, "--out", help="Where to write; the module's spec/ by default."),
+    out: Path | None = typer.Option(None, "--out", help="Where to write; the module's spec/ by default, and "
+                                    "quote_sources.csv beside it in the module folder (into --out when given)."),
     root: Path = typer.Option(Path("."), help="The repository root."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List each gap's details."),
 ) -> None:
     """The module's rows and its seed written as variants.csv and studies.csv (docs/FORMATS.md, the export).
     Exit 0 written, 1 refused (the rows fail their check, or 0.9 refuses a line; nothing written), 2 an input
-    missing (module, seed, vocabulary, a weight scale with no compute)."""
+    missing (module, seed, vocabulary, a weight scale with no compute). Each exported quote is looked up in
+    $CURATION_CACHE for quote_sources.csv; with no cache each line says no_cache, and the run says so."""
+    env = os.environ.get("CURATION_CACHE", "")
+    cache = Path(env) if env and Path(env).is_dir() else None
     try:
-        result = export_module(root, module)
+        result = export_module(root, module, cache)
     except InputMissing as e:
         typer.echo(f"input missing: {e}", err=True)
         raise typer.Exit(2) from e
@@ -196,12 +202,17 @@ def export_cmd(
         typer.echo("nothing written")
         raise typer.Exit(1) from e
     target = out if out is not None else root / "modules" / module / "spec"
-    write(result, target)
+    sources_dir = out if out is not None else root / "modules" / module
+    write(result, target, sources_dir)
     c = result.counts
     typer.echo(f"{module}: rows kept {c['kept']}, re-tiered {c['re-tiered']}, dropped {c['dropped']}, "
                f"added (not in the seed) {c['added']}; seed variant lines unchanged {c['seed lines kept']}")
     typer.echo(f"wrote {target / 'variants.csv'} ({c['variants.csv lines']} lines) and "
                f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.9")
+    results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
+    typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
+    if cache is None and results:
+        typer.echo(f"CURATION_CACHE names no directory ({env!r}): no quote was looked up, each says no_cache")
     for reason, n, details in result.by_reason():
         shown = f": {', '.join(details)}" if details and (verbose or len(details) <= 3) else ""
         typer.echo(f"gap ({n}) {reason.value}{shown}")
