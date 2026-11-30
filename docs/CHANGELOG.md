@@ -4,6 +4,14 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary rows (the curator): rs5742904 gains an independent replication (Shen 2010, Amish, coronary calcium);
+  rs11591147 re-tiered A to B; rs7692387 kept at B with `locus_overlap:` and its aspirin advice removed; rs688034
+  kept at C with texts that say the evidence is weak; the 9p21 rows rs1333049 and rs4977574 kept at A with
+  `locus_overlap:rs2891168`. A first pass that dropped eleven legacy rows as LD proxies was undone: Decision 2 keeps
+  them. Each batch went through a Codex review.
+- sleep_rhythm_quirks rows after the module seat's review of 1.0.0 (the curator): 78 gene labels a reader could not
+  use replaced by the nearest protein-coding gene, strand and X-chromosome wording, rs10081960 flagged
+  `strand_unconfirmed`, tier priorities in the vocabulary; the Ebbinghaus illusion left out on desk #117's default.
 - sleep_rhythm_quirks 1.0.1 built from the curator's fixes to the module seat's review of 1.0.0 (059a790): usable gene
   labels, strand and chrX wording, tier priorities; strict, digest sha256:0920e87f.... Not published (the module seat).
 - sleep_rhythm_quirks 1.0.0 built, its first version, from the curator's 385 rows over seven traits (tier A 103,
