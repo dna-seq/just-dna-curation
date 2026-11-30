@@ -102,3 +102,6 @@ Working state of the curator seat.
 - Lesson (coronary, 2026-11-30): I dropped eleven legacy rows as LD proxies on the "dropped" bullet alone; Decision 2
   of the same REQUIREMENTS keeps them beside the lead with `locus_overlap:`. Codex caught it and the drops were undone.
   Read a module's Decisions before any drop or re-tier, not only its evidence section.
+- Lesson (coronary, 2026-11-30, fourth review): before calling a paper unreachable or a tier unsupported, grep
+  the cache and the corpus for it (`ls $CURATION_CACHE | grep PMID`, `corpus/pmid-PMID.md`). CARDIoGRAM 2011's main
+  text was cached and noted since 11-29; I re-tiered MIA3 to B for want of it. Only its supplement is missing.
