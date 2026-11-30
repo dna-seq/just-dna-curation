@@ -1506,7 +1506,7 @@ rs6707559,lipidmetabolism,yes,B,no,,
 rs6708784,lipidmetabolism,yes,A,no,,
 rs6710091,lipidmetabolism,yes,B,no,,
 rs6725323,big_five_personality_snps,no,,yes,added,A
-rs6725887,coronary,yes,A,no,,
+rs6725887,coronary,yes,A,yes,kept,A
 rs6729898,big_five_personality_snps,no,,yes,added,B
 rs6734238,lipidmetabolism,yes,B,no,,
 rs6734476,big_five_personality_snps,no,,yes,added,B

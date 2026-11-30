@@ -4,7 +4,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22), rs6725887,
+- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22),
   rs3184504 (not genome-wide), rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
 - rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
   supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
@@ -18,7 +18,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead, each to be kept with `locus_overlap:` (Decision 2) when read; Ensembl LD
     lines already in db-ensembl-116 for rs12413409 (CNNM2),
-    rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), rs6725887 (WDR12), all
+    rs17514846 (FURIN), rs2943634, rs3184504 (SH2B3), rs55730499 (LPA), all
     EUR r2 0.88 to 1.00; the LD gives strength, not phase, so each row's allele pairing is read from its studies.
     Weaker overlaps: CXCL12 rs1746048 and rs501120 (r2 0.70 and 0.71 with rs494207 in EUR), PCSK9
     rs11206510 (0.55 with rs34232196), SMAD3 rs17228212 (0.11 with rs56062135), LDLR rs1122608 (0.20 with
@@ -36,6 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs6725887 (WDR12, legacy): kept at A beside the anchor lead rs148812085 with `locus_overlap:` (2026-11-30), on
+  CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.1e-9); r2 1.00 and matching frequencies pair its C with the lead's T.
+  The seed's mechanism and stroke sentences dropped; the small Iranian null given no weight (allele labels reversed).
 - rs17465637 (MIA3, legacy): kept at A beside the anchor lead rs17163363 with `locus_overlap:` (2026-11-30), on
   CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.4e-8). A first pass re-tiered it to B, having missed that table, whose
   main text is cached (corpus/pmid-21378990.md); the Codex review caught it. rs599839 now cites the same table.

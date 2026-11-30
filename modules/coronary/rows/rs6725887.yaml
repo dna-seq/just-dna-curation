@@ -1,0 +1,96 @@
+rsid: rs6725887
+gene: WDR12
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A stands, and C is the higher-risk allele. CARDIoGRAM 2011 gives C (frequency 0.15) an OR of 1.14 (1.09 to
+  1.19) per copy, P 1.12e-9, in 77,954 people (pmid-21378990#q7, header q4): the further genome-wide significant
+  publication. Its samples feed the later consortia, so its independence of the anchor is unknown, which counts by the
+  requirements' default (Decision 3). The anchor's significance is for its lead at the locus, rs148812085 near NBEAL1
+  (T higher-risk, OR 1.121, P 5.1e-50, pmid-36474045#q20, q21): r2 1.00 and D' 1.00 in 1000 Genomes Europeans and East
+  Asians (db-ensembl-116#q171, q172). At r2 1 the alleles pair one to one, and the frequencies say which pair: this
+  row's C and the lead's T are both 0.1302 in Europeans (db-ensembl-116#q264, q266), so this row's C goes with the
+  lead's higher-risk T. Flagged `locus_overlap:rs148812085` and kept beside the lead (Decision 2). Borysova's hand-set
+  weights (0, -0.3, -0.8) are kept, as the requirements keep legacy weights. The conclusions are rewritten. The seed's
+  mechanism sentence (WDR12 in neovascularization and lipid levels) is an Iranian paper's summary of earlier work
+  (pmid-26629484#q4), not a finding, and is dropped. Its "controversive" data and C/C stroke link are dropped too: the
+  stroke and coronary overlap study's abstract does not name this locus (pmid-24262325), and a family linkage study
+  only restates the earlier GWAS (pmid-28710368#q1). The small Iranian study found no significant association
+  (pmid-26629484#q3), but its labels put C as the common allele, the reverse of Europeans, so it is given no weight.
+  The other seed citations name no WDR12 result in what was read: a review (pmid-19956433) and the WTCCC scan's
+  abstract (pmid-17634449). Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q264).
+tier:
+  value: A
+  cites: [pmid-21378990#q7, pmid-36474045#q21, db-ensembl-116#q171]
+genotypes:
+  - genotype: T/T
+    state: neutral
+    phenotype: No raised risk at WDR12
+    conclusion: >-
+      You carry two copies of the common T version at this spot near the WDR12 and NBEAL1 genes. An estimated 76 in
+      100 people of European ancestry carry this combination. You have no copy of the C version linked to slightly
+      higher odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure,
+      cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    weight: 0
+  - genotype: C/T
+    state: risk
+    phenotype: Slightly higher coronary risk at WDR12
+    conclusion: >-
+      You carry one copy of the less common C version at this spot near the WDR12 and NBEAL1 genes. An estimated 23 in
+      100 people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
+      coronary artery disease, about 12 to 14 % per copy in large studies of mostly European ancestry. This module
+      also reports the same signal through rs148812085, so the two are one finding, not two. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.3
+  - genotype: C/C
+    state: risk
+    phenotype: Slightly higher coronary risk at WDR12
+    conclusion: >-
+      You carry two copies of the less common C version at this spot near the WDR12 and NBEAL1 genes. An estimated 2
+      in 100 people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
+      coronary artery disease, about 12 to 14 % per copy in large studies of mostly European ancestry. This module
+      also reports the same signal through rs148812085, so the two are one finding, not two. Blood pressure,
+      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.8
+flags:
+- token: locus_overlap:rs148812085
+  cites:
+  - db-ensembl-116#q171
+  - pmid-36474045#q20
+studies:
+  - note: pmid-21378990
+    quote: q7
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 77,954 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "1.12·10−09"
+    p_value_num: 1.12e-9
+    stat_significance: significant
+    effect_allele: C
+    effect_size: 1.14
+    effect_measure: OR
+    ci: "1.09 to 1.19"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column"
+    sample_size: 77954
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q21
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,150,260 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs148812085
+    p_value: "5.10459e-50"
+    p_value_num: 5.10459e-50
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 1.1205448049187376
+    effect_measure: OR
+    ci: "1.1038609005079065 to 1.1374808721394494"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's C"
+    sample_size: 1150260
+    sample_unit: individuals
+    curator: claude-opus-5-5

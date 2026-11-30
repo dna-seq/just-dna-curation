@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-11-30
 
+- coronary row (the curator): rs6725887 (WDR12) kept at A beside the anchor lead rs148812085 with
+  `locus_overlap:rs148812085`, on CARDIoGRAM 2011's Table 1; its seed's mechanism and stroke sentences dropped as
+  unsupported by what they cite.
 - coronary rows (the curator), legacy rows beside a lead: rs599839 (SORT1) kept at A with
   `locus_overlap:rs12740374`, its seed's OR 1.29 traced to the locus's first report; rs17465637 (MIA3) kept at A with
   `locus_overlap:rs17163363` (a first pass had re-tiered it to B, missing CARDIoGRAM 2011's Table 1 in the cache;
