@@ -2,7 +2,7 @@ rsid: rs2512886
 gene: NTM
 group: anchor_lead
 trait: neuroticism
-verdict: re-tiered
+verdict: added
 verdict_reason: >-
   Not in the 2.1.2 seed: a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q233),
   added by the rework (REQUIREMENTS, seed list). By the anchor's rule an earlier Big Five GWAS had a significant SNP in
@@ -10,7 +10,6 @@ verdict_reason: >-
   signal reported before, not an independent confirmation. Tier A, no weight (scale none). C/G is strand-ambiguous at a
   EUR frequency of 0.48; the anchor's alleles are harmonised to the 1000 Genomes forward strand and Ensembl 116 holds the
   same pair at the site (db-ensembl-116#q23), so the allele is placed (REQUIREMENTS' drop rule).
-previous_tier: none
 tier:
   value: A
   cites:

@@ -2,13 +2,12 @@ rsid: rs28580355
 gene: DLGAP2
 group: anchor_lead
 trait: neuroticism
-verdict: re-tiered
+verdict: added
 verdict_reason: >-
   Not in the 2.1.2 seed: a lead variant of the anchor for neuroticism, marked Replicated (Supplementary Table 9, pmid-42686911#q244),
   added by the rework (REQUIREMENTS, seed list). By the anchor's rule an earlier Big Five GWAS had a significant SNP in
   the same 250 kb locus or in LD with it (pmid-42686911#q2), and those GWAS share cohorts with the anchor, so this is a
   signal reported before, not an independent confirmation. Tier A, no weight (scale none).
-previous_tier: none
 tier:
   value: A
   cites:
