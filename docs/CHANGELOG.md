@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator), tenth Codex review: MTHFD1L's verdict names the anchor's nearby genome-wide lead
+  (largely separate) and PAGE's result, its texts no longer say later studies did not confirm it, and the Lebanese
+  entry takes the Results' adjusted OR and design.
 - sleep_rhythm_quirks 1.0.2: heterozygote headlines name the trait, every line's `category` is its trait (f13291b);
   strict, digest sha256:fe94ef4e.... Not published (the module seat).
 - coronary rows (the curator): every curated row's genotype texts open with a tier label, as the seed's 2026 rows

@@ -3,18 +3,20 @@ gene: MTHFD1L
 group: legacy
 verdict: re-tiered
 verdict_reason: >-
-  Re-tiered from B to C. Tier B needs genome-wide significance in the anchor, and the anchor has none at MTHFD1L: its
-  best variant there, rs803463, reaches only P 1.5e-6, listed among its wider associations at 1 % false-discovery rate
-  (pmid-36474045#q41, q42), and rs6922269 itself is not in the tables read; Ensembl gives no linkage value for the two
-  (db-ensembl-116#q302). The tier ladder's C reads "not genome-wide significant for CAD", and one publication read is:
+  Re-tiered from B to C. Tier B needs genome-wide significance in the anchor for this variant, and the anchor does not
+  show it. rs6922269 itself is not in the tables read. The anchor's genome-wide lead in the region, rs17080093 near
+  PLEKHG1 (P 2.4e-8), is one its gene ranking assigns to MTHFD1L (pmid-36474045#q46), but the two variants' European
+  frequencies (A 0.2654 against T 0.0795) cap their r2 at about 0.24, so that lead does not carry this one. Its
+  MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42; Ensembl gives no linkage value, db-ensembl-116#q302). The tier ladder's C reads "not genome-wide significant for CAD", and one publication read is:
   the US PAGE cohorts report this variant associated with incident coronary events in white participants, P
   5.1e-10, without an allele or effect size in the abstract (pmid-22042884#q1). C is kept as the closest tier for a
-  variant genome-wide significant in one cohort analysis but not in the anchor, a far larger study, where the region
-  reaches only P 1.5e-6; B and A both need the anchor. The WTCCC scan found it and the
+  variant genome-wide significant in one cohort analysis but not shown so in the anchor, a far larger study; B and A
+  both need the anchor, and the ladder has no tier for this pattern (raised on the desk with #119). The WTCCC scan found it and the
   German MI Family Study replicated it at adjusted P below 0.05 (pmid-17634449#q2). A nine-study European replication
   of 11,550 cases found only P 0.020, "not statistically significant after correction for multiple testing"
   (pmid-19164808#q2). In a Lebanese cohort the published risk allele A went the other way, OR 0.68 per copy for heart
-  attack, P 0.0035 (pmid-22216278#q1, q2), and stayed protective for CAD after Bonferroni correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it
+  attack, P 0.0035 (pmid-22216278#q1, q2; adjusted additive OR 0.69, 0.53 to 0.88, in the Results, q4), and stayed protective for CAD
+  after Bonferroni correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it
   counts (pmid-21804106#q1). The direction the row keeps, A the higher-risk allele, is the seed's; the Lebanese study's
   Table 1 also names A as the published risk allele, in cells split across lines of the cached text and not quoted.
   The evidence for that direction is weak and partly contradicted, which the texts say.
@@ -31,9 +33,9 @@ genotypes:
     phenotype: Possibly higher coronary risk at MTHFD1L
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7 in 100 people of European
-      ancestry carry this combination. A was linked to higher odds of coronary artery disease in a 2007 study, but
-      larger later studies did not confirm it at the usual bar for a genetic finding, and one study in Lebanon found
-      the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more.
+      ancestry carry this combination. A was linked to higher odds of coronary artery disease in a 2007 study, and a
+      US cohort analysis later found this spot strongly linked to heart disease, but other large studies did not
+      confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more.
       This is not a diagnosis.
     weight: -1.1
   - genotype: A/G
@@ -42,8 +44,8 @@ genotypes:
     conclusion: >-
       Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L gene. An estimated 39
       in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery
-      disease in a 2007 study, but larger later studies did not confirm it at the usual bar for a genetic finding, and
-      one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and
+      disease in a 2007 study, and a US cohort analysis later found this spot strongly linked to heart disease, but
+      other large studies did not confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
     weight: -0.7
   - genotype: G/G
@@ -52,7 +54,7 @@ genotypes:
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated 54 in 100 people of
       European ancestry carry this combination. You have no copy of the A version that a 2007 study linked to higher
-      odds of coronary artery disease, a link later studies did not confirm. Your overall heart risk depends far more
+      odds of coronary artery disease, a link later studies have confirmed only in part. Your overall heart risk depends far more
       on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
     weight: 0
 flags: []
@@ -81,17 +83,18 @@ studies:
     n_cases: 11550
     curator: claude-opus-5-5
   - note: pmid-22216278
-    quote: q1
+    quote: q4
     role: other
     population: "Lebanese catheterisation cohort, about 2,000 patients"
     p_value: "p=0.0035"
     p_value_num: 0.0035
     stat_significance: suggestive
     effect_allele: A
-    effect_size: 0.68
+    effect_size: 0.69
     effect_measure: OR
-    study_design: cohort
-    statistical_test: "the abstract's OR for myocardial infarction, logistic regression on the published risk allele's count (q2); the opposite direction"
+    ci: "0.53 to 0.88"
+    study_design: cross_sectional
+    statistical_test: "Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract rounds to 0.68); a retrospective cross-sectional design (q5); the opposite direction"
     curator: claude-opus-5-5
   - note: pmid-36474045
     quote: q42
