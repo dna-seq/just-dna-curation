@@ -90,3 +90,21 @@ studies:
   sample_size: 1098209
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-30643256
+  quote: q9
+  role: replication
+  trait: neuroticism
+  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+    samples
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: '6.1135476811752e-31'
+  p_value_num: 6.1135476811752e-31
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.0214548288345783 for G
+  sample_size: 2370390
+  sample_unit: observations
+  curator: claude-opus-5-5

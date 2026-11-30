@@ -18,7 +18,7 @@ The curator's order of work for this module, and why that order.
    more seed genotype sets on the wrong alternate, fixed from Ensembl 116). Next: the 9 from Nagel's item-level
    paper (pmid-29500382: worry, mood swings, loneliness; full text cached, its Supplementary Data to find), 5 from
    Luciano 2018 (pmid-29255261, Supplementary Table 6): 4 done, plus Luciano as a second study on rs7107356 and
-   on three batch-1 leads. Next: Baselmans 2019 (pmid-30643256, MOESM3 cached) and the rest; then the Replicated
+   on three batch-1 leads. Baselmans 2019 (pmid-30643256, Suppl. Tables 6-7): 3 done (one positive affect, trait wellbeing), plus a second study on rs7830939 and rs6982308. Next: the 11 left (Nagel's item-level paper pmid-29500382 for 8; 29292387 for 2; 31518406), then the Replicated
    leads trait by trait.
 5. After each batch: a second model's review of the new rows (Anton: ChatGPT 6.2 sol). Batch 1 reviewed by Codex
    (it named itself GPT-6; the relay ran Codex's default model): every allele, beta, P, direction and tier matched
