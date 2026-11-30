@@ -717,3 +717,20 @@ lead rs56062135.
 > [q294] rest variation/human/rs17228212?pops=1, 1000GENOMES:phase_3:EUR: C 0.2903, T 0.7097
 
 > [q295] rest variation/human/rs17228212?pops=1, 1000GENOMES:phase_3:EAS: C 0.001, T 0.999
+
+## Reading 2026-12-01, record, coronary
+
+Linkage and 1000 Genomes phase 3 allele frequencies at LDLR (19p13): the legacy row rs1122608 and the anchor's lead
+rs55997232.
+
+> [q296] rest ld/human/pairwise/rs1122608/rs55997232 (1000GENOMES:phase_3:EUR): r2 0.195954, d_prime 0.721107
+
+> [q297] rest ld/human/pairwise/rs1122608/rs55997232 (1000GENOMES:phase_3:EAS): no pair returned
+
+> [q298] rest variation/human/rs1122608?pops=1, 1000GENOMES:phase_3:EUR: G 0.7505, T 0.2495
+
+> [q299] rest variation/human/rs1122608?pops=1, 1000GENOMES:phase_3:EAS: G 0.9206, T 0.0794
+
+> [q300] rest variation/human/rs55997232?pops=1, 1000GENOMES:phase_3:EUR: C 0.8887, T 0.1113
+
+> [q301] rest variation/human/rs55997232?pops=1, 1000GENOMES:phase_3:EAS: C 0.9861, T 0.0139

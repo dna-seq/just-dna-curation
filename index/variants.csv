@@ -440,7 +440,7 @@ rs1106612,big_five_personality_snps,no,,yes,added,B
 rs1107850,lipidmetabolism,yes,B,no,,
 rs1109254,big_five_personality_snps,no,,yes,added,B
 rs1121985,lipidmetabolism,yes,B,no,,
-rs1122608,coronary,yes,A,no,,
+rs1122608,coronary,yes,A,yes,kept,A
 rs1123428,big_five_personality_snps,no,,yes,added,A
 rs1123571,lipidmetabolism,yes,A,no,,
 rs1126673,lipidmetabolism,yes,A,no,,

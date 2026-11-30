@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary row (the curator): rs1122608 (LDLR) kept at A on three consortium papers, its anchor leg inferred and
+  said so; Ensembl lines at LDLR added (q296-q301).
 - coronary row (the curator): rs17228212 (SMAD3) re-tiered C to D with weights 0, its 2007 signal not replicated
   in a large follow-up and weak at most in the 2015 meta-analysis.
 - coronary row (the curator): rs11206510 (PCSK9) kept at A beside the anchor lead rs34232196 with

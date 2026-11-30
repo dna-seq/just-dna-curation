@@ -1,0 +1,122 @@
+rsid: rs1122608
+gene: LDLR
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier A kept, as seeded, and G is the higher-risk allele; one leg of it is not read directly, as said below. Three
+  consortium papers find G genome-wide significant: CARDIoGRAM 2011, OR 1.14 (1.09 to 1.18) per copy, P 9.73e-10 in
+  49,693 people (pmid-21378990#q11, header q4); CARDIoGRAMplusC4D 2013, combined P 6.33e-14 by Fisher's method, printed
+  OR 1.10 (pmid-23202125#q11, header q5, method q10); and the 2015 meta-analysis, OR 1.08 (1.05 to 1.10), P 2.73e-11
+  (pmid-26343387#q11, header q6). The anchor reused those consortia's data (pmid-36474045#q26, q27); whether their
+  samples lie wholly inside it is not shown, so their independence is unknown, which counts by the requirements'
+  default (Decision 3). The anchor's own result for this variant is not in the tables read: its LDLR locus reports
+  rs55791371 and its conditionally independent lead there is rs55997232 (T lower-risk, OR 0.892, P 2.3e-44,
+  pmid-36474045#q39, q40), linked to this row only at r2 0.20 and D' 0.72 in 1000 Genomes Europeans
+  (db-ensembl-116#q296). So the anchor leg of tier A is inferred, not read: the anchor holds the samples in which this
+  variant was genome-wide significant three times over. The partial linkage agrees in direction: this row's T (0.2495)
+  sits with the lead's lower-risk T (0.1113) (db-ensembl-116#q298, q300); the opposite phase would cap r2 near 0.04.
+  With r2 0.20 the two are mostly separate, so no `locus_overlap` flag. Smaller studies agree on G: an Italian
+  angiography study found T with less coronary disease (pmid-20810930#q1); a meta-analysis of five small case-control
+  studies gives G OR 2.09, its model unnamed (pmid-27664493#q1); a Chinese study and meta-analysis found the link in
+  European-ancestry studies but not Asian ones (pmid-23380588#q1). Borysova's hand-set weights (0, -0.5, -1) are kept,
+  as the requirements keep legacy weights. The conclusions are rewritten. A type 2 diabetes study the seed cites does
+  not name this variant (pmid-33321069). Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q298).
+tier:
+  value: A
+  cites: [pmid-21378990#q11, pmid-26343387#q11, pmid-23202125#q11]
+genotypes:
+  - genotype: G/G
+    state: risk
+    phenotype: Slightly higher coronary risk at LDLR
+    conclusion: >-
+      You carry two copies of the common G version at this spot near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this
+      combination. Each copy of G was linked to slightly higher odds of coronary artery disease, about 8 to 14 % per
+      copy in large studies, most of European ancestry. Blood pressure, cholesterol, smoking and diabetes matter far
+      more. This is not a diagnosis.
+    weight: -1
+  - genotype: G/T
+    state: risk
+    phenotype: Slightly higher coronary risk at LDLR
+    conclusion: >-
+      You carry one copy of the common G version and one of the less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of
+      European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
+      disease, about 8 to 14 % per copy in large studies, most of European ancestry. Blood pressure, cholesterol,
+      smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.5
+  - genotype: T/T
+    state: neutral
+    phenotype: No raised risk at LDLR
+    conclusion: >-
+      You carry two copies of the less common T version at this spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this
+      combination. You have no copy of the G version linked to slightly higher odds of coronary artery disease here.
+      Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
+      This is not a diagnosis.
+    weight: 0
+flags: []
+studies:
+  - note: pmid-21378990
+    quote: q11
+    role: replication
+    population: "CARDIoGRAM 2011, European ancestry; 49,693 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "9.73·10−10"
+    p_value_num: 9.73e-10
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.14
+    effect_measure: OR
+    ci: "1.09 to 1.18"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column"
+    sample_size: 49693
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-26343387
+    quote: q11
+    role: replication
+    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples"
+    ancestry: [EUR, SAS, EAS]
+    independent_of_anchor: unknown
+    p_value: "2.73e-11"
+    p_value_num: 2.73e-11
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 1.08
+    effect_measure: OR
+    ci: "1.05 to 1.10"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 2, additive, per effect allele, for the published SNP"
+    curator: claude-opus-5-5
+  - note: pmid-23202125
+    quote: q11
+    role: replication
+    population: "CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry"
+    ancestry: [EUR, SAS]
+    independent_of_anchor: unknown
+    p_value: "6.33 × 10−14"
+    p_value_num: 6.33e-14
+    stat_significance: significant
+    effect_allele: G
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6"
+    curator: claude-opus-5-5
+  - note: pmid-36474045
+    quote: q40
+    role: other
+    population: "Aragam 2022 meta-analysis, 1,132,580 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    proxy_rsid: rs55997232
+    p_value: "2.32626e-44"
+    p_value_num: 2.32626e-44
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.8918502871559691
+    effect_measure: OR
+    ci: "0.8776445618164093 to 0.9062859491250062"
+    study_design: gwas_meta_analysis
+    statistical_test: "the anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly separate signal; its T sits with this row's T"
+    sample_size: 1132580
+    sample_unit: individuals
+    curator: claude-opus-5-5

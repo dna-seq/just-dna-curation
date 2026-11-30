@@ -22,9 +22,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - From the module seat's review of 2.1.0's reports on the two open genomes (644585488), to take when coronary
   resumes, first among the legacy rows:
   - legacy rows beside their Tier A lead (r2 0.88 to 1.00): all eight read and kept with `locus_overlap:` (see
-    Done). Weaker overlaps, next:
-    LDLR rs1122608 (0.20 with
-    rs55997232); no pair returned for the other legacy rows near a lead;
+    Done). Weaker overlaps: all read (see Done); no pair returned for the other legacy rows near a lead;
   - legacy studies repeat one paper's description under every PMID (rs4977574, rs17465637, rs1122608, rs8055236);
   - typos in legacy text ("increases increases", "x1,3", "arthery", "ia NOT", "allelle");
   - curated rows rs186696265 and rs515135 do not open with the tier label as the 2026 rows do: add it, and to the
@@ -38,6 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- rs1122608 (LDLR, legacy): kept at A (2026-12-01) on three consortium papers (CARDIoGRAM 2011, CARDIoGRAMplusC4D
+  2013 and 2015); the anchor's own result for it is not in the tables read (its LDLR lead rs55997232 is at r2 0.20),
+  so the anchor leg is inferred; no `locus_overlap`.
 - rs17228212 (SMAD3, legacy): re-tiered C to D, weights 0 (seed -0.55, -1.1) (2026-12-01): the 2007 locus did not
   replicate in 11,550 cases (PMID 19164808) and showed P 0.009 in the 2015 meta-analysis; r2 0.11 with the SMAD3
   lead, so no `locus_overlap`.
