@@ -3,32 +3,35 @@ gene: SORT1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands. The legacy row's direction is confirmed: G is the lower-risk allele and A the higher-risk one. Linsel-
-  Nitschke 2010 found each copy of G went with 13 % lower odds of coronary artery disease, P 2.2e-9, in a meta-analysis
-  pooled with earlier genome-wide studies (pmid-19660754#q1). That study is the further genome-wide significant
-  publication; its overlap with the anchor's samples is unknown, which counts by the requirements' default. The anchor's
-  genome-wide significance is for its SORT1/CELSR2 lead rs12740374 (T lower-risk, OR 0.909, P 1.4e-57,
-  pmid-36474045#q16, q17): r2 0.94 and D' 0.99 in 1000 Genomes Europeans (db-ensembl-116#q169). The pairing of this
-  row's G with the lead's T follows from those numbers. G is 0.22 and T 0.21 in Europeans (db-ensembl-116#q236, q238).
-  If G sat with the lead's common G instead, r2 could be at most about 0.08, not 0.94. Smaller independent samples agree
-  in direction. In a Mexican study G had OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography
-  patients, G carriers had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the
-  lead (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep legacy weights.
-  The conclusions are rewritten. The seed's OR 1.29 (1.18 to 1.40, P 0.0006), credited to the German MI Family Study,
-  is in none of the texts read. Its "1.4x" and "1.3x" figures are dropped with it. Genotype shares are estimated from
-  1000 Genomes allele frequencies (db-ensembl-116#q236).
+  Tier A stands. The legacy row's direction is confirmed: A is the higher-risk allele and G the lower-risk one.
+  CARDIoGRAM 2011 gives A an OR of 1.11 (1.08 to 1.15) per copy, P 2.89e-10, in 83,873 people (pmid-21378990#q5,
+  header q4): the further genome-wide significant publication. Its samples feed the later consortia, so its
+  independence of the anchor is unknown, which counts by the requirements' default (Decision 3). Linsel-Nitschke 2010
+  agrees: each copy of G went with a 13 % decrease of CAD risk, P 2.2e-9, in a meta-analysis pooled with earlier
+  genome-wide studies (pmid-19660754#q1); the abstract does not say whether the 13 % is an odds ratio. The anchor's
+  significance is for its SORT1/CELSR2 lead rs12740374 (T lower-risk, OR 0.909, P 1.4e-57, pmid-36474045#q16, q17): r2
+  0.94 and D' 0.99 in 1000 Genomes Europeans (db-ensembl-116#q169). The pairing of this row's G with the lead's T
+  follows from those numbers. G is 0.22 and T 0.21 in Europeans (db-ensembl-116#q236, q238). If G sat with the lead's
+  common G instead, r2 could be at most about 0.08, not 0.94. Smaller independent samples agree in direction. In a
+  Mexican study G had OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography patients, carriers of the
+  rare allele had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the lead
+  (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep legacy weights. The
+  conclusions are rewritten. The seed's OR 1.29 (1.18 to 1.40) is the reference OR CARDIoGRAM's table gives for the
+  locus's first report (pmid-21378990#q5), Samani 2007's combined analysis by its PMID in the seed; the seed's
+  "adjusted p=0.0006" beside it is not in any text read here. The seed's "1.4x" and "1.3x" are dropped. Genotype
+  shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q236).
 tier:
   value: A
-  cites: [pmid-19660754#q1, pmid-36474045#q17, db-ensembl-116#q169]
+  cites: [pmid-21378990#q5, pmid-36474045#q17, db-ensembl-116#q169]
 genotypes:
   - genotype: A/A
     state: risk
     phenotype: Slightly higher coronary risk at SORT1
     conclusion: >-
-      You carry two copies of the common A version at this spot near the PSRC1 and SORT1 genes, which help set how
-      much LDL ("bad") cholesterol the liver releases. An estimated 61 in 100 people of European ancestry carry this
-      combination. The less common G version goes with lower LDL cholesterol and about 9 to 13 % lower odds of coronary
-      artery disease per copy, so you have neither copy of that small benefit. This module also reports the same
+      You carry two copies of the common A version at this spot near the PSRC1 and SORT1 genes. An estimated 61 in
+      100 people of European ancestry carry this combination. Each copy of A was linked to about 10 % higher odds of
+      coronary artery disease in large studies of European ancestry, and the other version, G, to lower LDL ("bad")
+      cholesterol in the blood. This module also reports the same
       signal through rs12740374, so the two are one finding, not two. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
     weight: -1.2
@@ -37,9 +40,9 @@ genotypes:
     phenotype: Slightly higher coronary risk at SORT1
     conclusion: >-
       You carry one copy of the common A version and one of the less common G version at this spot near the PSRC1
-      and SORT1 genes, which help set how much LDL ("bad") cholesterol the liver releases. An estimated 35 in 100
-      people of European ancestry carry this combination. Each copy of G went with lower LDL cholesterol and about 9
-      to 13 % lower odds of coronary artery disease in studies of mostly European ancestry. This module also reports
+      and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination. Each copy of A was
+      linked to about 10 % higher odds of coronary artery disease in large studies of European ancestry, and G to
+      lower LDL ("bad") cholesterol in the blood. This module also reports
       the same signal through rs12740374, so the two are one finding, not two. Blood pressure, cholesterol, smoking
       and diabetes matter far more. This is not a diagnosis.
     weight: -0.6
@@ -47,10 +50,10 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk at SORT1
     conclusion: >-
-      You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes, which help set
-      how much LDL ("bad") cholesterol the liver releases. An estimated 5 in 100 people of European ancestry carry
-      this combination. Each copy of G went with lower LDL cholesterol and about 9 to 13 % lower odds of coronary
-      artery disease in studies of mostly European ancestry, and a Mexican study found the same direction. This
+      You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes. An estimated 5
+      in 100 people of European ancestry carry this combination. Each copy of G was linked to lower LDL ("bad")
+      cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of European
+      ancestry, and a Mexican study found the same direction. This
       module also reports the same signal through rs12740374, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0.5
@@ -60,20 +63,35 @@ flags:
   - db-ensembl-116#q169
   - pmid-36474045#q16
 studies:
-  - note: pmid-19660754
-    quote: q1
+  - note: pmid-21378990
+    quote: q5
     role: replication
-    population: "Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of coronary artery disease; European"
+    population: "CARDIoGRAM 2011, European ancestry; 83,873 people for this variant"
     ancestry: [EUR]
     independent_of_anchor: unknown
+    p_value: "2.89·10−10"
+    p_value_num: 2.89e-10
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 1.11
+    effect_measure: OR
+    ci: "1.08 to 1.15"
+    study_design: gwas_meta_analysis
+    statistical_test: "Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column"
+    sample_size: 83873
+    sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-19660754
+    quote: q1
+    role: other
+    population: "Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of coronary artery disease; European"
+    ancestry: [EUR]
     p_value: "2.18 x 10(-9)"
     p_value_num: 2.18e-9
     stat_significance: significant
     effect_allele: G
-    effect_size: 0.87
-    effect_measure: OR
     study_design: meta_analysis
-    statistical_test: "pooled meta-analysis, 13 % decrease per G (90 % CI 10 to 17 %), read as OR 0.87; its own four samples 9 % decrease (90 % CI 4 to 14 %), P not in the abstract"
+    statistical_test: "pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract"
     curator: claude-opus-5-5
   - note: pmid-36474045
     quote: q17

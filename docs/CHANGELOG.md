@@ -5,8 +5,9 @@ Newest first.
 ## 2026-11-30
 
 - coronary rows (the curator), legacy rows beside a lead: rs599839 (SORT1) kept at A with
-  `locus_overlap:rs12740374`, its seed's uncited OR 1.29 removed; rs17465637 (MIA3) re-tiered A to B with
-  `locus_overlap:rs17163363`, no further genome-wide result in the texts read. 1000 Genomes frequencies for the eight
+  `locus_overlap:rs12740374`, its seed's OR 1.29 traced to the locus's first report; rs17465637 (MIA3) kept at A with
+  `locus_overlap:rs17163363` (a first pass had re-tiered it to B, missing CARDIoGRAM 2011's Table 1 in the cache;
+  the Codex review caught it, and both rows now cite that table). 1000 Genomes frequencies for the eight
   such rows and their leads added to the Ensembl note.
 - coronary rows (the curator): rs5742904 gains an independent replication (Shen 2010, Amish, coronary calcium);
   rs11591147 re-tiered A to B; rs7692387 kept at B with `locus_overlap:` and its aspirin advice removed; rs688034

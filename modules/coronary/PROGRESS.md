@@ -4,8 +4,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; not reachable from here on
-  2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
+- CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covers rs4977574 (G, P 1.35e-22), rs6725887,
+  rs3184504 (not genome-wide), rs1746048 and rs1122608: cite it when each row is read; rs4977574 may add it.
+- rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
+  supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
 4. The other 26 legacy rows, then the Tier A leads against their supplement tables.
 
 - Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),
@@ -34,9 +36,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
-- rs17465637 (MIA3, legacy): re-tiered A to B beside the anchor lead rs17163363 with `locus_overlap:` (2026-11-30);
-  C higher-risk (Koch 2011 OR 1.17 and 1.37; CBGC 2012 OR 1.10), but no further genome-wide result in the texts
-  read; CARDIoGRAM 2011 may hold one and is not readable here.
+- rs17465637 (MIA3, legacy): kept at A beside the anchor lead rs17163363 with `locus_overlap:` (2026-11-30), on
+  CARDIoGRAM 2011's Table 1 (C, OR 1.14, P 1.4e-8). A first pass re-tiered it to B, having missed that table, whose
+  main text is cached (corpus/pmid-21378990.md); the Codex review caught it. rs599839 now cites the same table.
 - rs599839 (SORT1, legacy): kept at A beside the anchor lead rs12740374 with `locus_overlap:` (2026-11-30); the
   further genome-wide result is Linsel-Nitschke 2010's pooled meta-analysis (G 13 % lower odds, P 2.2e-9); the
   G-T pairing follows from r2 0.94 at matching minor frequencies; the seed's uncited OR 1.29 removed. All eight
