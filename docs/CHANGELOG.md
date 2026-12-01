@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator): six insertion/deletion leads (rs34229028, rs36002015, rs35510806, rs72447384,
+  rs5820757, rs62956461) rewritten from the seed's shifted notation into VCF allele strings, so genotype files match
+  them; weights and texts unchanged.
 - coronary row (the curator), tenth Codex review: MTHFD1L's verdict names the anchor's nearby genome-wide lead
   (largely separate) and PAGE's result, its texts no longer say later studies did not confirm it, and the Lebanese
   entry takes the Results' adjusted OR and design.

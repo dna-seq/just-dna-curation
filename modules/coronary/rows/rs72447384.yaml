@@ -1,0 +1,77 @@
+rsid: rs72447384
+gene: C1S
+group: anchor_lead
+verdict: kept
+verdict_reason: >-
+  Tier B kept, as seeded; only the genotype names change. The seed wrote this insertion/deletion in a
+  shifted notation (ATTTAA/ATTTAA, A/ATTTAA, A/A) that a VCF genotype never matches: just-dna-lite's run of the seed on an open genome
+  found a call here and no matching genotype (module seat, 644911562). The row writes the anchor's own allele strings,
+  T and TATTTA, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
+  length. The anchor gives T (frequency 0.1234) an OR of 0.9452, P 2.45249e-11 (pmid-36474045#q52);
+  the effect is written for the less common allele, T, as the seed scored it, so the common
+  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
+tier:
+  value: B
+  cites: [pmid-36474045#q52]
+effect:
+  effect_allele: T
+  effect_size: 0.9452185579264816
+  effect_measure: OR
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites: [pmid-36474045#q52]
+genotypes:
+  - genotype: TATTTA/TATTTA
+    state: neutral
+    phenotype: Typical coronary risk at this spot
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of the more common version at this spot
+      near the C1S gene, which is the usual result and carries the baseline chance of coronary artery disease (narrowing
+      of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by about 23
+      in 100 people, slightly lowers that chance. The link comes from a genome-wide study of over a million people (Aragam
+      et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk depends far more on
+      blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+  - genotype: T/TATTTA
+    state: protective
+    phenotype: Slightly lower coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry one copy of a less common version at a spot near the
+      C1S gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 22 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+  - genotype: T/T
+    state: protective
+    phenotype: Slightly lower coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of a less common version at a spot near the
+      C1S gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 2 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q52
+    role: anchor
+    population: "Aragam 2022 meta-analysis, 933,182 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "2.45249e-11"
+    p_value_num: 2.45249e-11
+    stat_significance: significant
+    effect_allele: T
+    effect_size: 0.9452185579264816
+    effect_measure: OR
+    ci: "0.9297131444893263 to 0.9609825649387435"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 933182
+    sample_unit: individuals
+    curator: claude-opus-5-5

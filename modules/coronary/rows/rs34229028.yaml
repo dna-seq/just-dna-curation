@@ -1,0 +1,78 @@
+rsid: rs34229028
+gene: FNDC3B
+group: anchor_lead
+verdict: kept
+verdict_reason: >-
+  Tier B kept, as seeded; only the genotype names change. The seed wrote this insertion/deletion in a
+  shifted notation (C/C, C/CC, CC/CC) that a VCF genotype never matches: just-dna-lite's run of the seed on an open genome
+  found a call here and no matching genotype (module seat, 644911562). The row writes the anchor's own allele strings,
+  A and AC, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
+  length. The anchor gives A (frequency 0.6074) an OR of 0.9664, P 3.11172e-09 (pmid-36474045#q47);
+  the effect is written for the less common allele, AC, as the seed scored it, so the common
+  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
+tier:
+  value: B
+  cites: [pmid-36474045#q47]
+effect:
+  effect_allele: AC
+  effect_size: 1.0347887504091373
+  effect_measure: OR
+  effect_model: per_allele
+  oriented_from: A
+  direction: risk
+  weight_scale: log_odds
+  cites: [pmid-36474045#q47]
+genotypes:
+  - genotype: A/A
+    state: neutral
+    phenotype: Typical coronary risk at this spot
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of the more common version at this spot
+      near the FNDC3B gene, which is the usual result and carries the baseline chance of coronary artery disease
+      (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by
+      about 63 in 100 people, very slightly raises that chance. The link comes from a genome-wide study of over a million
+      people (Aragam et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk
+      depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+  - genotype: A/AC
+    state: risk
+    phenotype: Very slightly higher coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry one copy of a less common version at a spot near the
+      FNDC3B gene that is linked to a very slightly higher chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 48 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+  - genotype: AC/AC
+    state: risk
+    phenotype: Slightly higher coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of a less common version at a spot near the
+      FNDC3B gene that is linked to a slightly higher chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 15 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q47
+    role: anchor
+    population: "Aragam 2022 meta-analysis, 895,590 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "3.11172e-09"
+    p_value_num: 3.11172e-09
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 0.9663808188914091
+    effect_measure: OR
+    ci: "0.9555112941740278 to 0.9773739910929197"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 895590
+    sample_unit: individuals
+    curator: claude-opus-5-5

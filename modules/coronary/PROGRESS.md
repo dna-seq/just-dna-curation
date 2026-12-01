@@ -25,8 +25,8 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
    lines match its Biobank Japan-inclusive P, and none of the 29 is genome-wide in the primary analysis alone, which
    their texts should say; two Table 17 lines were not found (rs5867305, rs75655731). The five indels (rs34229028,
    rs36002015, rs35510806, rs72447384, rs5820757, and rs62956461 in Table 17) carry the seed's shifted allele
-   notation (C/CC where the anchor writes A/AC): the same insertion, its effect allele "no insertion" in both; whether
-   a genotype file's indel matches that notation is the module seat's to check.
+   notation (C/CC where the anchor writes A/AC); a VCF never matches it (the module seat, 644911562), so all six are
+   now rows in the anchor's and VCF's allele strings, weights unchanged (2026-12-01).
 
 - Cross-check from DNA Complete (5d109b6): its coronary report rests on Koyama 2020 (Biobank Japan CAD GWAS),
   unreadable in Drive. Look at it as a possible East Asian extension once the seed's rows are read; its coronary

@@ -1,0 +1,78 @@
+rsid: rs5820757
+gene: ZNF652
+group: anchor_lead
+verdict: kept
+verdict_reason: >-
+  Tier B kept, as seeded; only the genotype names change. The seed wrote this insertion/deletion in a
+  shifted notation (A/A, A/AA, AA/AA) that a VCF genotype never matches: just-dna-lite's run of the seed on an open genome
+  found a call here and no matching genotype (module seat, 644911562). The row writes the anchor's own allele strings,
+  G and GA, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
+  length. The anchor gives G (frequency 0.551) an OR of 0.9537, P 7.30119e-17 (pmid-36474045#q50);
+  the effect is written for the less common allele, GA, as the seed scored it, so the common
+  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
+tier:
+  value: B
+  cites: [pmid-36474045#q50]
+effect:
+  effect_allele: GA
+  effect_size: 1.0485329534470487
+  effect_measure: OR
+  effect_model: per_allele
+  oriented_from: G
+  direction: risk
+  weight_scale: log_odds
+  cites: [pmid-36474045#q50]
+genotypes:
+  - genotype: G/G
+    state: neutral
+    phenotype: Typical coronary risk at this spot
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of the more common version at this spot
+      near the ZNF652 gene, which is the usual result and carries the baseline chance of coronary artery disease
+      (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by
+      about 70 in 100 people, very slightly raises that chance. The link comes from a genome-wide study of over a million
+      people (Aragam et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk
+      depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+  - genotype: G/GA
+    state: risk
+    phenotype: Very slightly higher coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry one copy of a less common version at a spot near the
+      ZNF652 gene that is linked to a very slightly higher chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 49 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+  - genotype: GA/GA
+    state: risk
+    phenotype: Slightly higher coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of a less common version at a spot near the
+      ZNF652 gene that is linked to a slightly higher chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 20 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q50
+    role: anchor
+    population: "Aragam 2022 meta-analysis, 901,685 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "7.30119e-17"
+    p_value_num: 7.30119e-17
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 0.9537134686253811
+    effect_measure: OR
+    ci: "0.9431528164296842 to 0.9643923703484671"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 901685
+    sample_unit: individuals
+    curator: claude-opus-5-5

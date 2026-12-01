@@ -1,0 +1,77 @@
+rsid: rs36002015
+gene: RASGEF1B
+group: anchor_lead
+verdict: kept
+verdict_reason: >-
+  Tier B kept, as seeded; only the genotype names change. The seed wrote this insertion/deletion in a
+  shifted notation (TT/TT, T/TT, T/T) that a VCF genotype never matches: just-dna-lite's run of the seed on an open genome
+  found a call here and no matching genotype (module seat, 644911562). The row writes the anchor's own allele strings,
+  G and GT, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
+  length. The anchor gives G (frequency 0.3207) an OR of 0.9597, P 8.19593e-13 (pmid-36474045#q48);
+  the effect is written for the less common allele, G, as the seed scored it, so the common
+  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
+tier:
+  value: B
+  cites: [pmid-36474045#q48]
+effect:
+  effect_allele: G
+  effect_size: 0.9596796961859863
+  effect_measure: OR
+  effect_model: per_allele
+  direction: protective
+  weight_scale: log_odds
+  cites: [pmid-36474045#q48]
+genotypes:
+  - genotype: GT/GT
+    state: neutral
+    phenotype: Typical coronary risk at this spot
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of the more common version at this spot
+      near the RASGEF1B gene, which is the usual result and carries the baseline chance of coronary artery disease
+      (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by
+      about 54 in 100 people, very slightly lowers that chance. The link comes from a genome-wide study of over a million
+      people (Aragam et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk
+      depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+  - genotype: G/GT
+    state: protective
+    phenotype: Very slightly lower coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry one copy of a less common version at a spot near the
+      RASGEF1B gene that is linked to a very slightly lower chance of coronary artery disease (narrowing of the heart's
+      own arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 44 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+  - genotype: G/G
+    state: protective
+    phenotype: Slightly lower coronary risk
+    conclusion: >-
+      Single-study signal, small effect (research grade): You carry two copies of a less common version at a spot near the
+      RASGEF1B gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own
+      arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more
+      common version. About 10 in 100 people in the study population carry this combination. The link is well established
+      statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene
+      the spot acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+      blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not
+      destiny.
+flags: []
+studies:
+  - note: pmid-36474045
+    quote: q48
+    role: anchor
+    population: "Aragam 2022 meta-analysis, 985,081 participants in this signal's analysis; mostly European ancestry"
+    ancestry: [EUR]
+    p_value: "8.19593e-13"
+    p_value_num: 8.19593e-13
+    stat_significance: significant
+    effect_allele: G
+    effect_size: 0.9596796961859863
+    effect_measure: OR
+    ci: "0.9489253257221405 to 0.9705559481940786"
+    study_design: gwas_meta_analysis
+    statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
+    sample_size: 985081
+    sample_unit: individuals
+    curator: claude-opus-5-5
