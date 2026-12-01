@@ -9,7 +9,7 @@ verdict_reason: >-
   T and TATTTA, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
   length. The anchor gives T (frequency 0.1234) an OR of 0.9452, P 2.45249e-11 (pmid-36474045#q52);
   the effect is written for the less common allele, T, as the seed scored it, so the common
-  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
+  homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's, with the two template fixes the seed lines get (vocab.yaml seed_text_fixes).
 tier:
   value: B
   cites: [pmid-36474045#q52]
@@ -24,10 +24,10 @@ effect:
 genotypes:
   - genotype: TATTTA/TATTTA
     state: neutral
-    phenotype: Typical coronary risk at this spot
+    phenotype: Baseline coronary risk at this spot
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
-      near the C1S gene, which is the usual result and carries the baseline chance of coronary artery disease (narrowing
+      near the C1S gene, which this module takes as the baseline chance of coronary artery disease (narrowing
       of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by about 23
       in 100 people, slightly lowers that chance. The link comes from a genome-wide study of over a million people (Aragam
       et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk depends far more on

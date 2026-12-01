@@ -9,7 +9,7 @@ verdict_reason: >-
   gives CA (frequency 0.8597) a combined OR of 0.967 (exp of its beta), P 3.856e-8, genome-wide significant only with
   Biobank Japan added; the primary analysis alone gives P 0.0014 (pmid-36474045#q53). The effect is written for the
   less common allele, C, as the seed scored it, so the common homozygote stays the neutral baseline and the exported
-  weights equal the seed's. Texts are the seed's.
+  weights equal the seed's. Texts are the seed's, with the two template fixes the seed lines get (vocab.yaml seed_text_fixes).
 tier:
   value: B
   cites: [pmid-36474045#q53]
@@ -25,10 +25,10 @@ effect:
 genotypes:
   - genotype: CA/CA
     state: neutral
-    phenotype: Typical coronary risk at this spot
+    phenotype: Baseline coronary risk at this spot
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
-      near the SKP2 gene, which is the usual result and carries the baseline chance of coronary artery disease (narrowing
+      near the SKP2 gene, which this module takes as the baseline chance of coronary artery disease (narrowing
       of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by about 26
       in 100 people, very slightly raises that chance. The link comes from a genome-wide study of over a million people
       (Aragam et al. 2022, PMID 36474045). Each such spot has only a small effect, and your overall heart risk depends far

@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary vocabulary (the curator): three `seed_text_fixes` (the lead's 0c786e2) correct the seed's template text on
+  1,204 lines: tier B leads open "Genome-wide in one large study" (not "Single-study signal"), and the common
+  homozygote is "the baseline", not "the usual result"; the seven indel rows carry the same wording.
 - A module's vocabulary may list `seed_text_fixes` (field, from, to, reason): literal replacements the export makes
   in the prose of seed lines with no row, counted, a fix matching nothing reported. For template faults across many
   uncurated seed lines (coronary's 915: 'Single-study signal' beside 'well established', 'the usual result'; the

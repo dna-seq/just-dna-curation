@@ -48,3 +48,16 @@ flags:
   - x_linked              # the Tcheandjieu X-chromosome leads, written as two-copy calls
   - "ancestry_specific:"  # AFR, AMR, EAS, SAS: a signal found only in that ancestry
   - legacy_corrected      # a legacy cell the 2026 audit corrected (README corrections table)
+seed_text_fixes:
+  - field: conclusion
+    from: "Single-study signal, small effect (research grade):"
+    to: "Genome-wide in one large study, small effect (research grade):"
+    reason: "the B lines then say the link is well established statistically; the label contradicted them (module seat, 2.2.0 run, 644916106)"
+  - field: conclusion
+    from: ", which is the usual result and carries the baseline chance of coronary artery disease"
+    to: ", which this module takes as the baseline chance of coronary artery disease"
+    reason: "two copies of the more common allele is not the usual result where most people carry the other version (e.g. 63 in 100 carriers leave about 37 in 100 with this pair)"
+  - field: phenotype
+    from: "Typical coronary risk at this spot"
+    to: "Baseline coronary risk at this spot"
+    reason: "the same: the common homozygote is the scoring baseline, not necessarily the typical genotype"
