@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.4 (the module seat): the curator's closed batch (fef5dac, 860f93d): six Table 17 leads A to B,
+  genotype shares said as estimates (628 conclusions); weights unchanged; strict.
 - coronary vocabulary (the curator): a seed text fix marks the genotype share as an estimate ("are estimated to carry
   this combination, from its allele frequencies"), 596 seed lines and 26 lines in 13 rows (Codex review 15, which
   found no independent replication that would keep the six re-tiered Table 17 leads at A).
