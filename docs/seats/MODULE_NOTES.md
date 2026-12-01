@@ -108,7 +108,11 @@ sha256:5e67ae0d575f1bafd65e8f8dbf1c991d1dac64b50797caac7c57c804d3007dd8; genomes
 reviewed whole: every row equals its spec, the 2.2.0 fixes in, the text fixes broke nothing. Routed: curator 5
 (644921722: legacy rows against their leads unexplained, rs11591147, rs5742904, rs2943634, LPA causal wording),
 just-dna-lite 1 new (644921727: Livia's rs1333049 inferred reference beside two heterozygous linked calls).
-**Next**: rebuild on the curator's next closed batch; the test registry on desk #120.
+**2.3.2** (7c1cdc7): the curator's answers to 2.3.1's review (c79ef7e: comparison genotype named on legacy rows,
+Lp(a) a risk factor; rs11591147 and rs5742904 kept, reasons accepted); digest
+sha256:20ec30fefc392a9ead670c7644ed718624f11e77db7738ad742a5261637920b6; genomes (job 6682393) 329/335, every conclusion
+equal to its spec (text-only change from the reviewed 2.3.1: checked by script, not a full review).
+**Next**: the test registry on desk #120; rebuild on the curator's next closed batch.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
 call: Livia has four called, all "probed, no match". Told the curator to write resolution.csv's left-aligned ref/alt.
