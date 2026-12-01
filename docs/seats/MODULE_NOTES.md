@@ -88,7 +88,12 @@ row matching its spec (on-machine review, whole). Findings: curator 7 + vocab pr
 RM14 items again; f4eada6 fixed the prompt half). Reviser (644866760): no claim of its own; enters the paper's Table 1 with the registry's counts if published before the table is re-dated, so tell it on publish. Curator fixed 1-6 (059a790; 7 needs nothing).
 **1.0.1** (d2ce4e1): digest sha256:0920e87f5ffd6ae9d2ecaf90d1f7d17d5ea3c7abd6871adc525f4f4af4c544a8; genomes again
 (job 6680788): Anton 364, Livia 370, every conclusion equal to its spec line, priorities present, unregistered.
-**Next**: the test instance, once Anton answers the account (644583027).
+**1.0.2** (c41ccee, 2026-12-01): heterozygote headlines name the trait, `category` = trait (f13291b, after just-dna-lite
+644909604); digest sha256:fe94ef4edde93453bb005f7764c009c88c4bffbb52e350517ec1b47477dee25c; genomes (job 6681672) 364/370,
+unregistered. **Next**: the test registry, once Anton answers desk #120.
+
+**coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
+call: Livia has four called, all "probed, no match". Told the curator to write resolution.csv's left-aligned ref/alt.
 
 Earlier: no version in progress on any module; no curated rows yet (every `rows/` holds only `.gitkeep`).
 
