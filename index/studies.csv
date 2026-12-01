@@ -12,8 +12,8 @@ pmid-16651467,16651467,,,,,lipidmetabolism,rs268
 pmid-16741292,16741292,,,,,lipidmetabolism,rs268
 pmid-17357073,17357073,,,,,lipidmetabolism,rs5128
 pmid-17478681,17478681,,A common allele on chromosome 9 associated with coronary heart disease.,abstract,coronary,coronary,rs4977574
-pmid-17554300,17554300,,"Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls.",abstract,coronary,coronary,rs383830|rs688034|rs1333049|rs6922269|rs7250581|rs8055236|rs17672135
-pmid-17634449,17634449,,Genomewide association analysis of coronary artery disease.,abstract,coronary,coronary,rs501120|rs599839|rs1333049|rs2943634|rs6725887|rs6922269|rs17228212|rs17465637
+pmid-17554300,17554300,,"Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls.",full_text,coronary,coronary,rs383830|rs688034|rs1333049|rs6922269|rs7250581|rs8055236|rs17672135
+pmid-17634449,17634449,,Genomewide association analysis of coronary artery disease.,full_text,coronary,coronary,rs501120|rs599839|rs1333049|rs2943634|rs6725887|rs6922269|rs17228212|rs17465637
 pmid-18193044,18193044,,,,,coronary|lipidmetabolism,rs328|rs11591147
 pmid-18262040,18262040,,LDL-cholesterol concentrations: a genome-wide association study.,full_text,,coronary,rs599839
 pmid-18362232,18362232,,Repeated replication and a prospective meta-analysis of the association between chromosome 9p21.3 and coronary artery disease.,abstract,coronary,coronary,rs1333049|rs4977574
@@ -25,7 +25,7 @@ pmid-19057464,19057464,,,,,lipidmetabolism,rs5128
 pmid-19060906,19060906,,Common variants at 30 loci contribute to polygenic dyslipidemia.,abstract,,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000
 pmid-19060911,19060911,,,,,lipidmetabolism,rs6756629
 pmid-19148283,19148283,,,,,lipidmetabolism,rs328
-pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,abstract,coronary,coronary,rs501120|rs6922269|rs17228212
+pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,full_text,coronary,coronary,rs501120|rs2943634|rs6922269|rs17228212
 pmid-19171343,19171343,,,,,coronary,rs1333049
 pmid-19380133,19380133,,Significant impact of chromosomal locus 1p13.3 on serum LDL cholesterol and on angiographically characterized coronary atherosclerosis.,abstract,coronary,coronary,rs599839
 pmid-19404532,19404532,,,,,thrombophilia,rs1799963
@@ -61,7 +61,7 @@ pmid-21804106,21804106,,"Comparative analysis of genome-wide association studies
 pmid-21967077,21967077,,,,,vo2max,rs17602729
 pmid-21984477,21984477,,"Genomic risk variants at 1p13.3, 1q41, and 3q22.3 are associated with subsequent cardiovascular outcomes in healthy controls and in established coronary artery disease.",abstract,,coronary,rs17465637
 pmid-22003152,22003152,,Eight genetic loci associated with variation in lipoprotein-associated phospholipase A2 mass and activity and coronary heart disease: meta-analysis of genome-wide association studies from five community-based studies.,abstract,,coronary,rs964184
-pmid-22042884,22042884,,Association of genetic variants and incident coronary heart disease in multiethnic cohorts: the PAGE study.,abstract,coronary,coronary,rs501120|rs2943634|rs6922269
+pmid-22042884,22042884,,Association of genetic variants and incident coronary heart disease in multiethnic cohorts: the PAGE study.,full_text,coronary,coronary,rs501120|rs2943634|rs6922269|rs17228212
 pmid-22174202,22174202,,,,,lipidmetabolism,rs7412
 pmid-22207032,22207032,,"Significant associations of the rs2943634 (2q36.3) genetic polymorphism with adiponectin, high density lipoprotein cholesterol and ischemic stroke.",abstract,coronary,coronary,rs2943634
 pmid-22216278,22216278,,Large scale association analysis identifies three susceptibility loci for coronary artery disease.,full_text,coronary,coronary,rs6922269

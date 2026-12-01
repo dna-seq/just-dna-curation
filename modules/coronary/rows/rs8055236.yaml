@@ -4,12 +4,10 @@ group: legacy
 verdict: kept
 verdict_reason: >-
   Tier C kept, as seeded: no publication read is genome-wide significant for this variant, and neither the anchor's
-  tables nor the 2015 consortium's list it. The seed's risk allele G and its genotype odds ratios (1.91 for one copy,
-  2.23 for two) come from the WTCCC 2007 scan, whose cached abstract names no variant (pmid-17554300); its Table 4,
-  seen on PubMed Central but not cached by the repository's fetch, gives those figures with a trend P near 1e-5 and
-  the minor allele T rarer in cases than in controls, which agrees with G as the risk allele. It is not quoted, so the
-  row does not rest its direction on it alone: the direction is the seed's, kept because no read study contradicts it
-  with significance. Framingham's table names T as its risk allele, HR 1.26 per heterozygote, P 0.10 in 137 events
+  tables nor the 2015 consortium's list it. The seed's risk allele G and its genotype odds ratios come from the WTCCC 2007
+  scan's Table 4: risk allele G, minor allele T, OR 1.91 (1.33 to 2.74) for one copy and 2.23 (1.56 to 3.17) for two,
+  trend P 9.7e-6, the minor T rarer in cases (0.162) than controls (0.198) (pmid-17554300#q6, header q2): short of
+  genome-wide significance, and not repeated in what was read. Framingham's table names T as its risk allele, HR 1.26 per heterozygote, P 0.10 in 137 events
   (pmid-20017983#q6), a small null whose allele labelling has not matched other studies. The Cardiovascular Biomarker
   Genetics Collaboration lists it without a result that states the counted allele (pmid-21804106). Borysova's
   hand-set weights (0, -0.9, -1.7) are kept, as the requirements keep legacy weights at tier C, and the texts say the
@@ -17,7 +15,7 @@ verdict_reason: >-
   Genomes allele frequencies (db-ensembl-116#q308).
 tier:
   value: C
-  cites: [pmid-20017983#q6]
+  cites: [pmid-17554300#q6, pmid-20017983#q6]
 genotypes:
   - genotype: G/G
     state: risk
@@ -49,6 +47,21 @@ genotypes:
     weight: 0
 flags: []
 studies:
+  - note: pmid-17554300
+    quote: q6
+    role: other
+    population: "WTCCC, about 2,000 UK coronary cases and 3,000 shared controls"
+    ancestry: [EUR]
+    p_value: "5.60 × 10-06"
+    p_value_num: 5.6e-6
+    stat_significance: suggestive
+    effect_allele: G
+    effect_size: 2.23
+    effect_measure: OR
+    ci: "1.56 to 3.17"
+    study_design: gwas
+    statistical_test: "Table 4, two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's P; trend P 9.73e-6"
+    curator: claude-opus-5-5
   - note: pmid-20017983
     quote: q6
     role: "null"

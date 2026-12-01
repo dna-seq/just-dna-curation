@@ -8,9 +8,10 @@ verdict_reason: >-
   the nearest gene there): r2 1.00 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q161). At r2 1 the alleles
   pair one to one, and the frequencies say which pair: this row's A and the lead's A are both 0.341 in Europeans
   (db-ensembl-116#q252, q254), so this row's A goes with the lead's lower-risk A. No further publication read is
-  genome-wide significant for it, which tier A needs. The WTCCC scan found it and the German MI Family Study replicated
-  it at a nominal level (pmid-17634449#q2). The US PAGE cohorts found it associated with incident coronary events in
-  white participants, P 6.7e-6, without an allele in the abstract (pmid-22042884#q1). The Cardiovascular Biomarker
+  genome-wide significant for it, which tier A needs. The WTCCC scan found C the risk allele, OR 1.22
+  (1.11 to 1.33), P 1.2e-5, and the German MI Family Study replicated it, OR 1.20, P 0.004 (pmid-17634449#q6, q7,
+  header q5); a nine-study European replication found OR 1.05, P 0.032 (pmid-19164808#q7); the US PAGE study's women
+  gave C an HR of 1.07 (1.04 to 1.11), P 6.7e-6 (pmid-22042884#q5, header q3). The Cardiovascular Biomarker
   Genetics Collaboration's OR 1.08 does not say which allele it counts (pmid-21804106#q5). Two small cohorts found no
   association: EPIC-Potsdam with heart attack, A HR 1.02, P 0.83 in 211 cases (pmid-22207032#q1), and Framingham with
   coronary heart disease, P 0.55 in 137 events (pmid-20017983#q4); both are far too small to count as a large null. Flagged
@@ -80,24 +81,55 @@ studies:
     sample_unit: individuals
     curator: claude-opus-5-5
   - note: pmid-22042884
-    quote: q1
+    quote: q5
     role: other
-    population: "PAGE, four US prospective cohorts; up to 26,617 white participants with 6,626 incident coronary events"
+    population: "PAGE, WHI white participants, 3,963 incident coronary events among 12,316"
     ancestry: [EUR]
-    p_value: "6.7 × 10(-6)"
+    p_value: "6.7 × 10−6"
     p_value_num: 6.7e-6
     stat_significance: suggestive
+    effect_allele: C
+    effect_size: 1.07
+    effect_measure: HR
+    ci: "1.04 to 1.11"
     study_design: cohort
-    statistical_test: "Cox proportional hazards, additive; the abstract names no allele or hazard ratio"
+    statistical_test: "Table 3, Cox, coded allele C"
+    sample_size: 12316
+    sample_unit: individuals
+    n_cases: 3963
     curator: claude-opus-5-5
   - note: pmid-17634449
-    quote: q2
+    quote: q6
     role: other
-    population: "WTCCC, UK, with replication in the German MI Family Study"
+    population: "WTCCC, UK; replicated in the German MI Family Study (q7)"
     ancestry: [EUR]
+    p_value: "1.19×10−5"
+    p_value_num: 1.19e-5
     stat_significance: suggestive
+    effect_allele: C
+    effect_size: 1.22
+    effect_measure: OR
+    ci: "1.11 to 1.33"
     study_design: gwas
-    statistical_test: "replicated in the German study at adjusted P below 0.05; the abstract gives no allele, OR or exact P"
+    statistical_test: "Table 2, WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004"
+    curator: claude-opus-5-5
+  - note: pmid-19164808
+    quote: q7
+    role: other
+    population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
+    ancestry: [EUR]
+    p_value: "3.22×10−2"
+    p_value_num: 0.0322
+    stat_significance: suggestive
+    effect_allele: C
+    effect_size: 1.05
+    effect_measure: OR
+    ci: "1.00 to 1.09"
+    study_design: case_control
+    statistical_test: "Table 2, pooled, CAD, per risk allele C; corrected P 0.419"
+    sample_size: 22755
+    sample_unit: individuals
+    n_cases: 11550
     curator: claude-opus-5-5
   - note: pmid-22207032
     quote: q1

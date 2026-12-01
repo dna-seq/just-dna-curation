@@ -4,6 +4,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Seven abstract-depth quotes (pmid-17634449 q1-q3, pmid-19164808 q1-q3, pmid-22042884 q1) are not_found since the
+  re-fetch replaced those abstracts with PMC full texts that lack them; asked the lead to keep the abstract
+  (644913466). The rows now cite the full-text table rows instead.
 - Ask the lead whether `curate fetch` could cache a PubMed Central article page when Europe PMC has no open full
   text (WTCCC 2007, PMC2719288, holds rs688034's and rs8055236's genotype results in Table 4).
 - Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat

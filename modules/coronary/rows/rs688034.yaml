@@ -4,9 +4,9 @@ group: legacy
 verdict: kept
 verdict_reason: >-
   Tier C stands on what could be read: the variant is not genome-wide significant for coronary disease in anything
-  read. Its source, the WTCCC 2007 scan (PMID 17554300), could be read at abstract depth only, so the seed's genotype
-  odds ratios (1.11, 0.98 to 1.25, for one T; 1.62, 1.34 to 1.95, for two) are unchecked; the one-copy interval crosses
-  1, which the seed's text did not say. The Framingham Offspring cohort found no association (P 0.50, 137 events,
+  read. Its source, the WTCCC 2007 scan, is now read in full: Table 4 gives risk allele T, OR 1.11 (0.98 to 1.25)
+  for one copy and 1.62 (1.34 to 1.95) for two, genotypic P 3.8e-6, trend P 6.9e-6 (pmid-17554300#q8, header q2),
+  short of genome-wide significance; the one-copy interval crosses 1, which the seed's text did not say. The Framingham Offspring cohort found no association (P 0.50, 137 events,
   pmid-20017983#q3), too small to count as a contradiction. A second-model review reports a null in CARDIoGRAM 2011's
   supplementary tables (84,005 participants, OR 1.009, P 0.56); that supplement is not reachable from here
   (2026-11-30), and if it reads so the row goes to D with its weights at 0 (REQUIREMENTS, tier D). Until then
@@ -15,7 +15,7 @@ verdict_reason: >-
   frequencies (db-ensembl-116#q232).
 tier:
   value: C
-  cites: [pmid-20017983#q3]
+  cites: [pmid-17554300#q8, pmid-20017983#q3]
 genotypes:
   - genotype: C/C
     state: neutral
@@ -38,20 +38,27 @@ genotypes:
     phenotype: Weak, unconfirmed coronary link
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the T version at this spot near the SEZ6L gene, as an estimated 1 in 10 people of
-      European ancestry do. One early study linked two copies to higher odds of coronary artery disease (a result not
-      checked here); a later, smaller
+      European ancestry do. One early study linked two copies to about 1.6 times the odds of coronary artery disease,
+      short of the usual bar for a genetic finding; a later, smaller
       study found no clear link, and large studies have not confirmed it. Treat this as weak evidence: blood pressure,
       cholesterol, smoking and diabetes matter far more.
     weight: -0.7
 flags: []
 studies:
   - note: pmid-17554300
-    quote_absent: unchecked
+    quote: q8
     role: other
     population: "1,926 coronary artery disease cases and 2,938 controls, UK (as the seed records it)"
     ancestry: [EUR]
-    stat_significance: unknown
+    p_value: "3.75 × 10-06"
+    p_value_num: 3.75e-6
+    stat_significance: suggestive
+    effect_allele: T
+    effect_size: 1.62
+    effect_measure: OR
+    ci: "1.34 to 1.95"
     study_design: gwas
+    statistical_test: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's P; trend P 6.90e-6"
     sample_size: 4864
     sample_unit: individuals
     n_cases: 1926

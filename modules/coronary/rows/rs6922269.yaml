@@ -3,31 +3,30 @@ gene: MTHFD1L
 group: legacy
 verdict: re-tiered
 verdict_reason: >-
-  Re-tiered from B to C. Tier B needs genome-wide significance in the anchor for this variant, and the anchor does not
-  show it. rs6922269 itself is not in the tables read. The anchor's genome-wide lead in the region, rs17080093 near
-  PLEKHG1 (P 2.4e-8, pmid-36474045#q46), but the two variants' European frequencies (A 0.2654 against T 0.0795) cap
-  their r2 at about 0.24, so that lead cannot tag this variant strongly and does not stand in for it; whether the two
-  reflect one underlying signal is not settled. Its
-  MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42; Ensembl gives no linkage value, db-ensembl-116#q302). The tier ladder's C reads "not genome-wide significant for CAD", and one publication read is:
-  the US PAGE cohorts report this variant associated with incident coronary events in white participants, P
-  5.1e-10, without an allele or effect size in the abstract (pmid-22042884#q1). C is kept as the closest tier for a
-  variant genome-wide significant in one cohort analysis but not shown so in the anchor, a far larger study; B and A
-  both need the anchor, and the ladder has no tier for this pattern (raised on the desk with #119). The WTCCC scan found it and the
-  German MI Family Study replicated it at adjusted P below 0.05 (pmid-17634449#q2). A nine-study European replication
-  of 11,550 cases found only P 0.020, "not statistically significant after correction for multiple testing"
-  (pmid-19164808#q2). In a Lebanese cohort the published risk allele A went the other way, OR 0.68 per copy for heart
-  attack, P 0.0035 (pmid-22216278#q1, q2; adjusted additive OR 0.69, 0.53 to 0.88, in the Results, q4), and stayed protective for CAD
-  after Bonferroni correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it
-  counts (pmid-21804106#q1). The direction the row keeps, A the higher-risk allele, is the seed's; the Lebanese study's
-  Table 1 also names A as the published risk allele, in cells split across lines of the cached text and not quoted.
-  The evidence for that direction is weak and partly contradicted, which the texts say.
-  Borysova's hand-set weights (0, -0.7, -1.1) are kept, as the requirements keep legacy weights at tier C. The
-  conclusions are rewritten: the seed's "1.2x" and "1.6x" are uncited. Genotype shares are estimated from 1000 Genomes
-  allele frequencies (db-ensembl-116#q304).
+  Re-tiered from B to C, and A is the higher-risk allele in the European-ancestry studies. Tier B needs genome-wide
+  significance in the anchor for this variant, and the anchor does not show it: rs6922269 is not in its tables. Its
+  genome-wide lead in the region, rs17080093 near PLEKHG1 (P 2.4e-8, pmid-36474045#q46), cannot tag this variant
+  strongly, the two variants' European frequencies (A 0.2654 against T 0.0795) capping their r2 at about 0.24; whether
+  they reflect one underlying signal is not settled. Its MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42;
+  Ensembl gives no linkage value, db-ensembl-116#q302). The variant's own evidence, all with A as the risk allele: the
+  WTCCC scan, A OR 1.17 for one copy and 1.65 for two, trend P 6.3e-6 (pmid-17554300#q5, header q2); per copy 1.23
+  (1.13 to 1.35) there and 1.24 (1.09 to 1.41), P 0.001, in the German MI Family Study (pmid-17634449#q8, q9, header
+  q5); a nine-study European replication of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after
+  correction (pmid-19164808#q8, header q5); and the US PAGE study's women, HR 1.11 (1.07 to 1.15) per A, P 5.1e-10 in
+  3,995 events (pmid-22042884#q4, header q3), genome-wide significant. The tier ladder's C reads "not genome-wide
+  significant for CAD", which that last result contradicts; C is kept as the closest tier for a variant genome-wide
+  significant in one cohort analysis but not shown so in the anchor, a far larger study, since B and A both need the
+  anchor (raised on the desk with #119). In a Lebanese cohort A went the other way, adjusted OR 0.69 (0.53 to 0.88)
+  per copy for heart attack, P 0.0035 (pmid-22216278#q4, q2), and stayed protective for CAD after Bonferroni
+  correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it counts
+  in the text read (pmid-21804106#q1). Borysova's hand-set weights (0, -0.7, -1.1) are kept, as the requirements keep
+  legacy weights at tier C. The conclusions are rewritten: the seed's "1.2x" and "1.6x" are close to WTCCC's
+  genotype ORs but uncited there. Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q304).
 previous_tier: B
 tier:
   value: C
-  cites: [pmid-17634449#q2, pmid-19164808#q2, pmid-36474045#q42]
+  cites: [pmid-22042884#q4, pmid-17634449#q8, pmid-19164808#q8]
 genotypes:
   - genotype: A/A
     state: risk
@@ -61,24 +60,34 @@ genotypes:
 flags: []
 studies:
   - note: pmid-17634449
-    quote: q2
+    quote: q8
     role: other
-    population: "WTCCC, UK, with replication in the German MI Family Study"
+    population: "WTCCC, UK; replicated in the German MI Family Study (q9)"
     ancestry: [EUR]
+    p_value: "6.33×10−6"
+    p_value_num: 6.33e-6
     stat_significance: suggestive
+    effect_allele: A
+    effect_size: 1.23
+    effect_measure: OR
+    ci: "1.13 to 1.35"
     study_design: gwas
-    statistical_test: "replicated in the German study at adjusted P below 0.05; the abstract gives no allele, OR or exact P"
+    statistical_test: "Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001"
     curator: claude-opus-5-5
   - note: pmid-19164808
-    quote: q2
+    quote: q8
     role: other
     population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
     ancestry: [EUR]
-    p_value: "P=0.020"
-    p_value_num: 0.02
+    p_value: "1.96×10−2"
+    p_value_num: 0.0196
     stat_significance: suggestive
+    effect_allele: A
+    effect_size: 1.05
+    effect_measure: OR
+    ci: "1.01 to 1.10"
     study_design: case_control
-    statistical_test: "combined analysis; not significant after correction for multiple testing; no allele or OR in the abstract"
+    statistical_test: "Table 2, pooled, CAD, per risk allele A; corrected P 0.255"
     sample_size: 22755
     sample_unit: individuals
     n_cases: 11550
@@ -127,13 +136,20 @@ studies:
     statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
     curator: claude-opus-5-5
   - note: pmid-22042884
-    quote: q1
+    quote: q4
     role: other
-    population: "PAGE, four US prospective cohorts; up to 26,617 white participants with 6,626 incident coronary events"
+    population: "PAGE, WHI white participants, 3,995 incident coronary events among 12,394"
     ancestry: [EUR]
-    p_value: "P=5.1 × 10(-10)"
+    p_value: "5.1 ×10−10"
     p_value_num: 5.1e-10
     stat_significance: significant
+    effect_allele: A
+    effect_size: 1.11
+    effect_measure: HR
+    ci: "1.07 to 1.15"
     study_design: cohort
-    statistical_test: "Cox proportional hazards, additive; the abstract names no allele or hazard ratio"
+    statistical_test: "Table 3, Cox, coded allele A"
+    sample_size: 12394
+    sample_unit: individuals
+    n_cases: 3995
     curator: claude-opus-5-5

@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), from full texts newly cached through PubMed Central (WTCCC 2007, Samani 2007 and 2009,
+  PAGE 2011): SMAD3's tier D now rests on the variant-level null (C, OR 1.00, P 0.893); MTHFD1L, rs501120,
+  rs2943634, CDH13 and rs688034 cite their table rows with alleles in place of abstract-level or unread entries.
 - coronary rows (the curator), eleventh Codex review: the indel rows pass; MTHFD1L's linkage claim narrowed to what the
   frequency bound shows, and rs5820757 names the third allele it does not score.
 - coronary rows (the curator): six insertion/deletion leads (rs34229028, rs36002015, rs35510806, rs72447384,

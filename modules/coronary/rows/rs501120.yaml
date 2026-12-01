@@ -21,10 +21,11 @@ verdict_reason: >-
   anchor is unknown, which counts by the requirements' default (Decision 3). The anchor leg is not read: the anchor's
   tables do not list this variant, and its CXCL12 lead is linked at r2 0.71, so that leg is inferred from the lead and
   from the anchor's holding the consortium samples in which this variant was genome-wide significant (asked in human
-  decisions, 644906545; this is the default). Earlier studies, short of genome-wide significance: WTCCC with the
-  German MI Family Study, below 1.3e-6 (pmid-17634449#q3); a nine-study European replication, OR 1.11, P 4.3e-4
-  (pmid-19164808#q1); ARIC, HR 1.14, P 0.03 (pmid-19955471#q1); PAGE, P 1.4e-6 (pmid-22042884#q1); none names the
-  allele in what was read. The seed's OR 1.33 (1.20 to 1.48) is the reference OR
+  decisions, 644906545; this is the default). Earlier studies, short of genome-wide significance, all with T (forward) as the
+  risk allele where named: WTCCC with the German MI Family Study, OR 1.33 (1.20 to 1.48), P 9.5e-8 combined
+  (pmid-17634449#q13, header q11, q12); a nine-study European replication, OR 1.11, P 4.3e-4 (pmid-19164808#q9, header
+  q5); PAGE, HR 1.10 per coded A, the forward T, P 1.4e-6 (pmid-22042884#q7); and ARIC, HR 1.14, P 0.03, no allele in
+  its abstract (pmid-19955471#q1). The seed's OR 1.33 (1.20 to 1.48) is the reference OR
   CARDIoGRAM's table gives for this locus's first report (pmid-21378990#q10, last column). Flagged
   `locus_overlap:rs494207` and kept beside the lead (Decision 2). The seed's endothelial and neutrophil sentence is
   uncited and dropped; a DNA biobank design paper the seed cites reports no result (pmid-20098575). Genotype shares
@@ -136,18 +137,19 @@ studies:
     sample_unit: individuals
     curator: claude-opus-5-5
   - note: pmid-19164808
-    quote: q1
+    quote: q9
     role: other
     population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
     ancestry: [EUR]
-    p_value: "4.34 x 10(-4)"
+    p_value: "4.34×10−4"
     p_value_num: 4.34e-4
     stat_significance: suggestive
+    effect_allele: T
     effect_size: 1.11
     effect_measure: OR
     ci: "1.05 to 1.18"
     study_design: case_control
-    statistical_test: "combined analysis; the abstract names no allele"
+    statistical_test: "Table 2, pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)"
     sample_size: 22755
     sample_unit: individuals
     n_cases: 11550
@@ -167,23 +169,35 @@ studies:
     n_cases: 1362
     curator: claude-opus-5-5
   - note: pmid-17634449
-    quote: q3
+    quote: q13
     role: other
     population: "WTCCC, UK, with the German MI Family Study"
     ancestry: [EUR]
-    p_value: "P<1.3x10(-6)"
+    p_value: "9.46×10−8"
+    p_value_num: 9.46e-8
     stat_significance: suggestive
+    effect_allele: T
+    effect_size: 1.33
+    effect_measure: OR
+    ci: "1.20 to 1.48"
     study_design: gwas
-    statistical_test: "combined analysis; the abstract gives a threshold, not the locus's own P, and names no allele"
+    statistical_test: "Table 3, combined analysis, per risk allele T (minor allele C); WTCCC 1.24, German 1.54"
     curator: claude-opus-5-5
   - note: pmid-22042884
-    quote: q1
+    quote: q7
     role: other
-    population: "PAGE, four US prospective cohorts; up to 26,617 white participants with 6,626 incident coronary events"
+    population: "PAGE, WHI and CHS white participants, 5,117 incident coronary events among 15,591"
     ancestry: [EUR]
-    p_value: "P=1.4 × 10(-6)"
+    p_value: "1.4 × 10−6"
     p_value_num: 1.4e-6
     stat_significance: suggestive
+    effect_allele: A
+    effect_size: 1.10
+    effect_measure: HR
+    ci: "1.06 to 1.15"
     study_design: cohort
-    statistical_test: "Cox proportional hazards, additive; the abstract names no allele or hazard ratio"
+    statistical_test: "Table 3, Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)"
+    sample_size: 15591
+    sample_unit: individuals
+    n_cases: 5117
     curator: claude-opus-5-5

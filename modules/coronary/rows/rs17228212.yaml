@@ -7,7 +7,10 @@ verdict_reason: >-
   evidence is null (the seed's weights were C/T -0.55 and C/C -1.1, with C the risk allele). The WTCCC scan with the
   German MI Family Study first reported the locus, below 1.3e-6 combined, short of genome-wide significance
   (pmid-17634449#q3). Its replication in nine European studies, 11,550 cases and 11,205 controls, failed: "The 15q22.33
-  locus did not replicate" (pmid-19164808#q3). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
+  locus did not replicate" (pmid-19164808#q3), and its Table 2 gives C, the 2007 risk allele, an OR of 1.00 (0.95 to
+  1.04), P 0.893 (q10, header q5): an effect of the size first reported, 1.21 (1.13 to 1.30) combined, P 1.98e-7
+  (pmid-17634449#q14, header q11, q12), lies outside that interval. In US women of the PAGE study the coded T had HR
+  0.97 (0.94 to 1.00), P 0.09 (pmid-22042884#q6). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
   what it calls a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
   (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is not flagged as
   duplicating the anchor-era SMAD3 signal. Small studies found no significant association: Framingham, P 0.78 in 137 events
@@ -19,7 +22,7 @@ verdict_reason: >-
 previous_tier: C
 tier:
   value: D
-  cites: [pmid-19164808#q3, pmid-26343387#q10]
+  cites: [pmid-19164808#q10, pmid-26343387#q10]
 genotypes:
   - genotype: C/C
     state: neutral
@@ -56,13 +59,19 @@ genotypes:
 flags: []
 studies:
   - note: pmid-19164808
-    quote: q3
+    quote: q10
     role: "null"
     population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
     ancestry: [EUR]
+    p_value: "0.893"
+    p_value_num: 0.893
     stat_significance: not_significant
+    effect_allele: C
+    effect_size: 1.00
+    effect_measure: OR
+    ci: "0.95 to 1.04"
     study_design: case_control
-    statistical_test: "replication of the 2007 loci; the abstract gives no figures for 15q22.33"
+    statistical_test: "Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521"
     sample_size: 22755
     sample_unit: individuals
     n_cases: 11550
@@ -79,14 +88,19 @@ studies:
     statistical_test: "main text; no allele or OR given for rs17228212"
     curator: claude-opus-5-5
   - note: pmid-17634449
-    quote: q3
+    quote: q14
     role: other
     population: "WTCCC, UK, with the German MI Family Study"
     ancestry: [EUR]
-    p_value: "P<1.3x10(-6)"
+    p_value: "1.98×10−7"
+    p_value_num: 1.98e-7
     stat_significance: suggestive
+    effect_allele: C
+    effect_size: 1.21
+    effect_measure: OR
+    ci: "1.13 to 1.30"
     study_design: gwas
-    statistical_test: "combined analysis; the abstract gives a threshold, not the locus's own P, and names no allele"
+    statistical_test: "Table 3, combined analysis, per risk allele C; WTCCC 1.19, German 1.26"
     curator: claude-opus-5-5
   - note: pmid-20017983
     quote: q5
@@ -119,4 +133,22 @@ studies:
     ci: "1.05 to 1.17"
     study_design: meta_analysis
     statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
+    curator: claude-opus-5-5
+  - note: pmid-22042884
+    quote: q6
+    role: "null"
+    population: "PAGE, WHI white participants, 4,003 events among 12,404"
+    ancestry: [EUR]
+    p_value: "0.09"
+    p_value_num: 0.09
+    stat_significance: not_significant
+    effect_allele: T
+    effect_size: 0.97
+    effect_measure: HR
+    ci: "0.94 to 1.00"
+    study_design: cohort
+    statistical_test: "Table 3, Cox, coded allele T"
+    sample_size: 12404
+    sample_unit: individuals
+    n_cases: 4003
     curator: claude-opus-5-5
