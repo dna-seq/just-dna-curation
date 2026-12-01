@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- `seed_text_fixes` entries take an optional `rsids` list: the fix rewrites only those variants' kept seed lines,
+  and the export reports each listed rsid it left unchanged, with why (curated, not in the seed, text lacks `from`).
+  Four export tests now turn the module's own fixes off before comparing kept lines with the seed (the lead).
 - coronary rows (the curator): rs75655731 (LINC00599), an anchor lead the scripted pass missed for the asterisk
   Supplementary Table 17 puts on it, gets a row: tier B and the seed's weights kept, its texts now say the result is
   genome-wide only with Biobank Japan added (P 0.009 in the European samples alone) and give genotype shares for

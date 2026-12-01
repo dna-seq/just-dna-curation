@@ -202,7 +202,7 @@ class Vocab:
     flags_plain: set[str]
     flags_valued: set[str]  # each without its trailing ':'
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
-    seed_text_fixes: list[dict[str, str]] = field(default_factory=list)  # {field, from, to, reason}, in order
+    seed_text_fixes: list[dict] = field(default_factory=list)  # {field, from, to, reason[, rsids]}, in order
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -307,12 +307,12 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     fixes: list[dict[str, str]] = []
     raw_fixes = raw.get("seed_text_fixes") or []
     if not isinstance(raw_fixes, list):
-        rule("seed_text_fixes", "a list of {field, from, to, reason}")
+        rule("seed_text_fixes", "a list of {field, from, to, reason[, rsids]}")
         raw_fixes = []
     for i, fx in enumerate(raw_fixes):
         where = f"seed_text_fixes[{i}]"
-        if not isinstance(fx, dict) or set(fx) - {"field", "from", "to", "reason"}:
-            rule(where, "a map of field, from, to and reason, nothing else")
+        if not isinstance(fx, dict) or set(fx) - {"field", "from", "to", "reason", "rsids"}:
+            rule(where, "a map of field, from, to, reason and optionally rsids, nothing else")
         elif fx.get("field") not in TEXT_FIX_FIELDS:
             rule(f"{where}.field", f"{fx.get('field')!r} is not one of {', '.join(TEXT_FIX_FIELDS)}")
         elif not isinstance(fx.get("from"), str) or not fx["from"]:
@@ -321,8 +321,12 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"{where}.to", "the literal text put in its place (empty deletes it)")
         elif not isinstance(fx.get("reason"), str) or not fx["reason"].strip():
             rule(f"{where}.reason", "why the seed's text is wrong, required")
+        elif "rsids" in fx and (not isinstance(fx["rsids"], list) or not fx["rsids"]
+                                or not all(isinstance(r, str) and r.strip() for r in fx["rsids"])
+                                or len(set(fx["rsids"])) != len(fx["rsids"])):
+            rule(f"{where}.rsids", "a non-empty list of distinct rsids the fix is scoped to")
         else:
-            fixes.append({k: fx[k] for k in ("field", "from", "to", "reason")})
+            fixes.append({k: fx[k] for k in ("field", "from", "to", "reason", "rsids") if k in fx})
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:

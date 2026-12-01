@@ -97,6 +97,7 @@ def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
 
 
 def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     out, before = table(result.variants), seed(tree)
@@ -186,6 +187,7 @@ def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tm
 # Verdicts and new rows
 
 def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     result = export_module(tree, MODULE)
     assert FDB not in {r["rsid"] for r in table(result.variants)}
@@ -426,6 +428,7 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
 
 def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
     """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     before = table(export_module(tree, MODULE).variants)
 
     def weightless(v: dict) -> None:
@@ -515,6 +518,7 @@ def test_a_seed_allele_off_the_record_is_reported_and_a_rows_refuses(tree: Path)
 def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
     """vocab.yaml seed_text_fixes: a literal replacement in a seed line's prose, never in a curated row's line."""
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # the module's own fixes off: the baseline is the seed
     before = table(export_module(tree, MODULE).variants)
     kept = [r for r in before if r["rsid"] not in curated]
     words = next(w for r in kept for w in [" ".join(r["conclusion"].split()[:3])] if w)  # a phrase a seed line holds
@@ -533,3 +537,33 @@ def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
     mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "conclusion", "from": words, "to": "x"}]))
     with pytest.raises(Refused):  # a fix without its reason fails the vocabulary
         export_module(tree, MODULE)
+
+
+def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
+    """seed_text_fixes[].rsids: the fix rewrites the listed rsids' kept seed lines only, and names each listed rsid it
+    did not change, with why (curated, not in the seed)."""
+    curated = sorted(p.stem for p in (folder(tree) / "rows").glob("*.yaml"))
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # the module's own fixes off: the baseline is the seed
+    before = table(export_module(tree, MODULE).variants)
+    kept = [r for r in before if r["rsid"] not in curated]
+    # a phrase two kept rsids both carry, so leaving one out of the scope shows the scope holds
+    words, mine, other = next((w, a, b) for a in kept for w in [" ".join(a["conclusion"].split()[:3])] if w
+                              for b in kept if b["rsid"] != a["rsid"] and w in b["conclusion"])
+    absent = "rs1"
+    assert absent not in {r["rsid"] for r in before}
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "conclusion", "from": words, "to": "SCOPED",
+                                                             "reason": "test", "rsids": [mine["rsid"], curated[0], absent]}]))
+    result = export_module(tree, MODULE)
+    after = table(result.variants)
+    for b, a in zip(before, after):
+        want = b["conclusion"].replace(words, "SCOPED") if b["rsid"] == mine["rsid"] else b["conclusion"]
+        assert a == {**b, "conclusion": want}
+    assert result.counts["seed text fixes applied"] == sum(r["rsid"] == mine["rsid"] and words in r["conclusion"] for r in kept)
+    reasons = {r: d for r, _, d in result.by_reason()}
+    assert {d.split(":")[0] for d in reasons[Gap.TEXT_FIX_RSID_UNUSED]} == {f"{curated[0]} (curated)", f"{absent} (not in the seed)"}
+    assert Gap.TEXT_FIX_UNUSED not in reasons
+    for bad in ([], [mine["rsid"], mine["rsid"]], "rs1"):
+        mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "conclusion", "from": words, "to": "x",
+                                                                 "reason": "test", "rsids": bad}]))
+        with pytest.raises(Refused):  # an empty, repeating or non-list scope fails the vocabulary
+            export_module(tree, MODULE)
