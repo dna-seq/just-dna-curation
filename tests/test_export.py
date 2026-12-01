@@ -475,3 +475,38 @@ def test_a_tier_priority_in_the_vocabulary_is_written_over_the_seed_convention(t
     mutate_vocab(tree, lambda v: v["tiers"][0].update(priority="urgent"))
     with pytest.raises(Refused):
         export_module(tree, MODULE)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Genotype alleles against the variant's record (spec/resolution.csv)
+
+def _with_resolution(tree: Path) -> list[dict[str, str]]:
+    shutil.copy(REPO / "modules" / MODULE / "spec" / "resolution.csv", folder(tree) / "spec" / "resolution.csv")
+    return table((folder(tree) / "spec" / "resolution.csv").read_text(newline=""))
+
+
+def _record(resolution: list[dict[str, str]], rsid: str) -> set[str]:
+    return {a for r in resolution if r["rsid"] == rsid for a in (r["ref"], *r["alts"].split(",")) if a}
+
+
+def test_alleles_unchecked_without_a_resolution(tree: Path) -> None:
+    result = export_module(tree, MODULE)
+    reasons = {r: details for r, _, details in result.by_reason()}
+    exported = {r["rsid"] for r in table(result.variants) if r["genotype"]}
+    assert set(reasons[Gap.ALLELES_UNCHECKED]) == exported  # unknown, said per rsid, never a pass
+
+
+def test_a_seed_allele_off_the_record_is_reported_and_a_rows_refuses(tree: Path) -> None:
+    resolution = _with_resolution(tree)
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    stray = {r["rsid"] for r in seed(tree) if r["genotype"] and r["rsid"] in {x["rsid"] for x in resolution}
+             and not set(r["genotype"].split("/")) <= _record(resolution, r["rsid"])} - curated
+    reasons = {r: details for r, _, details in export_module(tree, MODULE).by_reason()}
+    assert {d.split()[0] for d in reasons.get(Gap.SEED_ALLELE, [])} == stray
+    assert Gap.ALLELES_UNCHECKED not in reasons or not set(reasons[Gap.ALLELES_UNCHECKED]) & curated
+    record = _record(resolution, FDB)
+    off = next(b for b in ("A", "C", "G", "T", "AT", "CG") if b not in record)  # a base, else an indel allele
+    mutate(tree, lambda d: d["genotypes"][0].update(genotype=f"{off}/{off}"))
+    with pytest.raises(Refused) as e:
+        export_module(tree, MODULE)
+    assert any(line.startswith(f"{FDB}: genotype allele {off}") for line in e.value.lines)

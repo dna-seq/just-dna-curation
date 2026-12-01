@@ -61,6 +61,8 @@ class Gap(StrEnum):
     NO_PRIORITY = "priority empty: the vocabulary names none for this tier and the seed has no single one"
     NO_ALLELE = "effect allele in no genotype of the row: every computed weight is 0"
     SEED_DIRECTION = "seed lines whose direction is not their state (the export writes the state)"
+    SEED_ALLELE = "seed genotype with an allele that is neither the record's ref nor an alt (spec/resolution.csv): no genome matches it"
+    ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
 
 
@@ -410,6 +412,35 @@ def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
     return errors
 
 
+def check_alleles(resolution: Path, header: list[str], lines: list[list[str]], curated: set[str], out: Export) -> list[str]:
+    """Each line's genotype alleles against its rsid's ref and alts in the module's last resolution (the enricher's
+    record of the variant); a curated row's mismatch is returned as a refusal, a seed line's is reported."""
+    if "genotype" not in header or "rsid" not in header:
+        return []
+    record: dict[str, set[str]] = {}
+    if resolution.is_file():
+        with resolution.open(newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("rsid") and r.get("ref"):
+                    record.setdefault(r["rsid"], set()).update({r["ref"], *(a for a in (r.get("alts") or "").split(",") if a)})
+    gi, ri = header.index("genotype"), header.index("rsid")
+    refusals: dict[str, set[str]] = defaultdict(set)
+    for line in lines:
+        rsid, genotype = line[ri], line[gi]
+        if not rsid or not genotype:
+            continue
+        if rsid not in record:
+            out.gap(Gap.ALLELES_UNCHECKED, rsid)
+            continue
+        stray = {a for a in re.split(r"[/|]", genotype) if a and a not in record[rsid]}
+        if stray and rsid in curated:
+            refusals[rsid] |= stray
+        elif stray:
+            out.gap(Gap.SEED_ALLELE, f"{rsid} {genotype} (record {'/'.join(sorted(record[rsid]))})")
+    return [f"{r}: genotype allele {', '.join(sorted(a))} is neither the record's ref nor an alt "
+            f"({'/'.join(sorted(record[r]))}, spec/resolution.csv)" for r, a in sorted(refusals.items(), key=lambda x: rsid_key(x[0]))]
+
+
 def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     """The projection, in memory and validated. InputMissing (exit 2), Refused (exit 1). With `cache`, each exported
     quote is looked up there for `quote_sources`; without, each says no_cache."""
@@ -518,6 +549,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     for r in sorted(set(built_s) - placed_s, key=rsid_key):
         s_lines += built_s[r]
 
+    bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
+    if bad_rows:
+        raise Refused(bad_rows)
     out.variants, out.studies = render(v_header, v_lines), render(s_header, s_lines)
     out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
     spec_yaml = folder / "spec" / "module_spec.yaml"

@@ -224,6 +224,10 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `effect_unit`, `statistical_test`, `study_design`, `sample_size`, `sample_unit`, `n_cases`, `ancestry`
   (`;`-joined), `proxy_rsid`, `curator`, `trait_efo_id` as on the variant (the study's trait's id), and
   `provenance_quote` the quote's verbatim text from the note (empty under `quote_absent`).
+- **Every genotype allele is checked against the variant's record**, the ref and alts in the module's last
+  `spec/resolution.csv` (the enricher's): a curated row's allele that is neither refuses the export (exit 1, the
+  rsid and the record named); a seed line's is reported (a shifted indel notation carried from an older build,
+  which no genome file matches). An rsid the resolution lacks, or a module with none, is reported unchecked.
 - **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into 0.9's `VariantRow` and
   `StudyRow` before anything is written; a refusal is printed verbatim.
 - **Reported by reason, with a count, never dropped silently**: what 0.9 has no column for (a study's `ci`,
