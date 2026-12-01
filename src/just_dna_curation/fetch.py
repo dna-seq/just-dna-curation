@@ -27,6 +27,10 @@ EUROPE_PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 SEARCH = "{base}/search?query=EXT_ID:{pmid}%20AND%20SRC:{src}&resultType=core&format=json"
 PREPRINT = re.compile(r"^PPR\d+$")  # a preprint's Europe PMC id; its text, where Europe PMC holds one, is JATS as an article's
 FULLTEXT = "{base}/{pmcid}/fullTextXML"
+# NCBI's own copy of a PMC article: it serves the JATS of many an article Europe PMC holds as not open access (an
+# author manuscript, a free-to-read article), and says so with no <body> where the publisher forbids it
+NCBI_EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
+PMC_EFETCH = "{ncbi}?db=pmc&id={number}"
 RETRYABLE_HTTP = frozenset({408, 425, 429, 500, 502, 503, 504})
 
 
@@ -106,8 +110,9 @@ def _write(path: Path, text: str) -> None:
     os.replace(tmp, path)
 
 
-def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC) -> Fetched:
-    """Fetch one article's text into the cache; the open full text when Europe PMC has one, else the abstract.
+def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH) -> Fetched:
+    """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
+    NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not,
     so a transient fault never replaces a cached full text by an abstract. `pmid` is a PMID, or a preprint's Europe
     PMC id (`PPR…`), cached under the preprint's note key `doi-<DOI>` (`/` as `_`)."""
@@ -144,13 +149,26 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
             if body.strip():
                 text, source = body, Source.FULL_TEXT
         if text is None:
-            log.info("%s: no full text from %s (%s); the abstract instead", key, pmcid, full.detail or "empty")
+            log.info("%s: no full text from Europe PMC for %s (%s)", key, pmcid, full.detail or "empty")
+    via = "europepmc" if text is not None else None
+    if text is None and pmcid and not preprint and pmcid.startswith("PMC"):
+        url = PMC_EFETCH.format(ncbi=ncbi, number=pmcid[3:])
+        pmc = _request(url, timeout)
+        if pmc.outcome is Outcome.UNREACHABLE:
+            return Fetched(pmc.outcome, key, title=hit.get("title"), detail=pmc.detail)
+        xml = pmc.body.decode("utf-8", errors="replace") if pmc.outcome is None else ""
+        if re.search(r"<body\b", xml):
+            body = jats_to_text(xml[xml.index("<body"):])
+            if body.strip():
+                text, source, via = body, Source.FULL_TEXT, "ncbi-pmc"
+        if text is None:
+            log.info("%s: no full text from NCBI for %s (%s); the abstract instead", key, pmcid, pmc.detail or "no body")
     abstract = strip_tags(hit.get("abstractText") or "")
     if text is None and abstract.strip():
-        text, source, url = abstract, Source.ABSTRACT, search
+        text, source, url, via = abstract, Source.ABSTRACT, search, "europepmc"
     if text is None or source is None:
         return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"))
-    sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "url": url,
+    sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()}
     _write(cache / f"{key}.txt", text)

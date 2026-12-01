@@ -182,8 +182,10 @@ ids, `depth` the deepest reading) is `malformed`.
 
 `curate fetch PMID ...` (or a preprint's Europe PMC id, `PPR...`, cached under its `doi-` key) writes Europe PMC's
 open full text, else the abstract, to `$CURATION_CACHE/<key>.txt` with a `<key>.source.json` sidecar (what was
-fetched, from where, when in UTC, the text's sha256). A full text Europe PMC does not serve falls back to the
-abstract; a busy or failing service does not, so a cached full text is never replaced by an abstract. Exit 0 all
+fetched, from where, when in UTC, the text's sha256). A full text Europe PMC does not serve (an article it holds
+as not open access) is asked of PMC's own copy at NCBI (efetch, the article's JATS; `via: ncbi-pmc` in the
+sidecar, else `europepmc`); one neither serves (NCBI's copy has no body where the publisher forbids it) falls back to
+the abstract. A busy or failing service does not, so a cached full text is never replaced by an abstract. Exit 0 all
 fetched; 1 one has no record (`not_found`), no text (`no_text`), was refused (`refused`, a 4xx) or answered
 something that is not Europe PMC's (`malformed`); 3 the service did not answer (`unreachable`): retry.
 

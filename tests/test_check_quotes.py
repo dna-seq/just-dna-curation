@@ -5,6 +5,7 @@ notes' own quotes, mutated per test. No article text is written into the reposit
 from __future__ import annotations
 
 import os
+import re
 import shutil
 from pathlib import Path
 
@@ -120,7 +121,8 @@ def test_module_limits_to_the_notes_its_rows_cite(tree: Path, monkeypatch: pytes
     keys, bad = cited_notes(tree, MODULE)
     assert not bad and "pmid-1" not in keys
     found = check_quotes(tree / "corpus", tree / "cache", keys, MODULE)
-    assert {f.path.stem for f in found} == keys
+    quoted = {k for k in keys if notes(tree)[k].quotes}  # a cited note may hold no quote yet: it gives no finding
+    assert {f.path.stem for f in found} == quoted
     monkeypatch.setenv("CURATION_CACHE", str(tree / "cache"))
     out = CliRunner().invoke(app, ["check", "quotes", "--module", MODULE, "--root", str(tree), "-q"])
     assert out.exit_code == 0 and "pmid-1.md" not in out.output
@@ -160,7 +162,7 @@ def test_reading_heading_module_part_is_optional(tree: Path) -> None:
 
 
 @pytest.mark.parametrize("breakage", [
-    lambda t: t.replace("## Reading 2026-11-29", "## Reading 29 Nov 2026"),
+    lambda t: re.sub(r"## Reading (\d{4})-(\d\d)-(\d\d)", r"## Reading \3.\2.\1", t, count=1),
     lambda t: t.replace("> [q2]", "> [q1]"),
     lambda t: t.replace("depth: ", "depth: record_", 1),
     lambda t: t.replace("key: ", "key: x", 1),

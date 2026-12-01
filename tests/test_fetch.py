@@ -32,6 +32,7 @@ class Service:
     def __init__(self) -> None:
         self.search: tuple[int, bytes] = (200, b"")
         self.full: tuple[int, bytes] = (404, b"")
+        self.ncbi: tuple[int, bytes] = (404, b"")  # NCBI's efetch of the PMC copy
         self.requests: list[str] = []
 
 
@@ -44,7 +45,8 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self) -> None:  # noqa: N802
             state.requests.append(self.path)
-            status, body = state.full if self.path.endswith("/fullTextXML") else state.search
+            status, body = (state.full if self.path.endswith("/fullTextXML") else
+                            state.ncbi if self.path.startswith("/efetch") else state.search)
             self.send_response(status)
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
@@ -56,7 +58,7 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
     server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
-    yield state, f"http://127.0.0.1:{server.server_address[1]}/rest"
+    yield state, f"http://127.0.0.1:{server.server_address[1]}"
     server.shutdown()
     server.server_close()
 
@@ -79,7 +81,7 @@ def test_jats_to_text() -> None:
 def test_full_text_written_with_its_sidecar(service, tmp_path: Path) -> None:
     state, base = service
     state.search, state.full = search([HIT]), (200, JATS.encode())
-    got = fetch(PMID, tmp_path, base=base)
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
     assert (got.outcome, got.source, got.title) == (Outcome.FETCHED, Source.FULL_TEXT, HIT["title"])
     text, side = cached(tmp_path)
     assert text == jats_to_text(JATS)
@@ -94,7 +96,7 @@ def test_full_text_written_with_its_sidecar(service, tmp_path: Path) -> None:
 def test_no_full_text_falls_back_to_the_abstract(service, tmp_path: Path, full) -> None:
     state, base = service
     state.search, state.full = search([HIT]), full
-    got = fetch(PMID, tmp_path, base=base)
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
     assert (got.outcome, got.source) == (Outcome.FETCHED, Source.ABSTRACT)
     assert cached(tmp_path)[0] == strip_tags(HIT["abstractText"])
 
@@ -102,7 +104,7 @@ def test_no_full_text_falls_back_to_the_abstract(service, tmp_path: Path, full) 
 def test_not_open_access_reads_the_abstract_without_asking_for_full_text(service, tmp_path: Path) -> None:
     state, base = service
     state.search = search([{**HIT, "isOpenAccess": "N"}])
-    assert fetch(PMID, tmp_path, base=base).source is Source.ABSTRACT
+    assert fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch').source is Source.ABSTRACT
     assert not any(r.endswith("fullTextXML") for r in state.requests)
 
 
@@ -119,7 +121,7 @@ def test_not_open_access_reads_the_abstract_without_asking_for_full_text(service
 def test_outcomes_are_sorted_and_nothing_is_cached(service, tmp_path: Path, search_answer, full, outcome) -> None:
     state, base = service
     state.search, state.full = search_answer, full
-    got = fetch(PMID, tmp_path, base=base)
+    got = fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
     assert got.outcome is outcome and not got
     assert list(tmp_path.iterdir()) == []
 
@@ -127,10 +129,10 @@ def test_outcomes_are_sorted_and_nothing_is_cached(service, tmp_path: Path, sear
 def test_an_unreachable_service_keeps_the_cached_text(service, tmp_path: Path) -> None:
     state, base = service
     state.search, state.full = search([HIT]), (200, JATS.encode())
-    fetch(PMID, tmp_path, base=base)
+    fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch')
     before = cached(tmp_path)
     state.full = (503, b"")
-    assert fetch(PMID, tmp_path, base=base).outcome is Outcome.UNREACHABLE
+    assert fetch(PMID, tmp_path, base=base + '/rest', ncbi=base + '/efetch').outcome is Outcome.UNREACHABLE
     assert cached(tmp_path) == before
 
 
@@ -156,3 +158,30 @@ def test_live_europe_pmc(tmp_path: Path) -> None:
     note = load_note(REPO / "corpus" / "pmid-9603795.md")
     assert got.outcome is Outcome.FETCHED and got.title == note.title
     assert (tmp_path / "pmid-9603795.txt").read_text().strip()
+
+
+@pytest.mark.parametrize("open_access", ["Y", "N"])
+def test_no_europe_pmc_full_text_reads_pmcs_own_copy(service, tmp_path: Path, open_access: str) -> None:
+    """An article in PMC that Europe PMC serves no full text for: NCBI's JATS of it, the sidecar saying so."""
+    state, base = service
+    state.search, state.ncbi = search([{**HIT, "isOpenAccess": open_access}]), (200, JATS.encode())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert (got.outcome, got.source) == (Outcome.FETCHED, Source.FULL_TEXT)
+    text, side = cached(tmp_path)
+    assert text == jats_to_text(JATS) and side["via"] == "ncbi-pmc"
+    assert side["url"].endswith(f"/efetch?db=pmc&id={PMCID[3:]}")
+
+
+@pytest.mark.parametrize("ncbi", [(404, b""), (200, b"<pmc-articleset><article><front>no body: not allowed</front></article></pmc-articleset>")])
+def test_pmcs_copy_without_a_body_falls_back_to_the_abstract(service, tmp_path: Path, ncbi) -> None:
+    state, base = service
+    state.search, state.ncbi = search([{**HIT, "isOpenAccess": "N"}]), ncbi
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert got.source is Source.ABSTRACT and cached(tmp_path)[1]["via"] == "europepmc"
+
+
+def test_pmcs_copy_unreachable_caches_nothing(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.ncbi = search([{**HIT, "isOpenAccess": "N"}]), (503, b"")
+    assert fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch").outcome is Outcome.UNREACHABLE
+    assert list(tmp_path.iterdir()) == []

@@ -145,7 +145,7 @@ verdicts only.
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
-- `uv run curate fetch PMID ...`: an article's open full text, else its abstract, from Europe PMC into
+- `uv run curate fetch PMID ...`: an article's full text from Europe PMC, else PMC's copy at NCBI, else its abstract, into
   `$CURATION_CACHE` (exit 3: unreachable, retry).
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
