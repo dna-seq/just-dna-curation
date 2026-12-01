@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator): rs75655731 (LINC00599), an anchor lead the scripted pass missed for the asterisk
+  Supplementary Table 17 puts on it, gets a row: tier B and the seed's weights kept, its texts now say the result is
+  genome-wide only with Biobank Japan added (P 0.009 in the European samples alone) and give genotype shares for
+  Europeans and East Asians. rs6919211, the other lead absent from Table 10, matches the seed in Table 3.
 - coronary 2.3.2: legacy rows name their comparison genotype, Lp(a) a risk factor not a cause (c79ef7e); strict,
   digest sha256:20ec30fe.... Not published (the module seat).
 - coronary rows (the curator), after the module seat's review of 2.3.1: legacy rows beside a lead now say what each

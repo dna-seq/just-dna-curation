@@ -12,8 +12,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   legacy hand-set weights score the common genotype as risk beside leads that call the same people neutral (CDH13
   G/G -1.7 at tier C, rs501120 T/T -1.4, MIA3 C/C -1.2, ...): the requirements keep legacy weights, so that is a
   question for Anton: desk #122 (tier C weights to 0?) and #123 (re-centre legacy weights?), defaults keep them.
-- Ask the lead whether `curate fetch` could cache a PubMed Central article page when Europe PMC has no open full
-  text (WTCCC 2007, PMC2719288, holds rs688034's and rs8055236's genotype results in Table 4).
 - Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat
   644898600) and #119 (a lead below r2 0.8 standing in for the anchor, keep A with the anchor leg inferred: rs1746048,
   rs501120, rs11206510, rs1122608; chat 644906545). A different answer re-tiers those rows.
@@ -24,14 +22,13 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   Biobank is, q26) before any change of tier.
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covered rs4977574 and
   rs1122608: both rows now cite it.
-- rs688034: read CARDIoGRAM 2011's supplementary tables (Schunkert, PMID 21378990; its main text is cached, the
-  supplement not, 2026-11-30): a reported null in 84,005 people would move it to D with weights 0.
-4. Legacy rows: all read but rs17672135, rs383830, rs7250581 (WTCCC 2007 Table 4) and rs688034, waiting on the
-   PubMed Central fetch. Then the 2026 leads against their supplement tables. A first scripted pass (2026-12-01) of
+4. Legacy rows: all read (WTCCC 2007 Table 4 fetched through PubMed Central, 2026-12-01). Then the 2026 leads against their supplement tables. A first scripted pass (2026-12-01) of
    the 256 seed anchor-study lines not yet in a row: every Table 3 lead's effect allele, OR and P match Table 10 but
-   for five indels and two leads absent from Table 10 (rs6919211, rs17080093, to read in Table 3); the 29 Table 17
-   lines match its Biobank Japan-inclusive P, and none of the 29 is genome-wide in the primary analysis alone, which
-   their texts should say; two Table 17 lines were not found (rs5867305, rs75655731). The five indels (rs34229028,
+   for five indels and two leads absent from Table 10 (rs6919211, rs17080093: both read in Table 3, both match the
+   seed); the 29 Table 17 lines match its Biobank Japan-inclusive P, and none of the 29 is genome-wide in the primary
+   analysis alone, which their texts should say; the two Table 17 lines first not found carry an asterisk in the table
+   (rs5867305, rs75655731), and both are now rows (rs75655731's texts say it is genome-wide only with Biobank Japan,
+   2026-12-01). The five indels (rs34229028,
    rs36002015, rs35510806, rs72447384, rs5820757, and rs62956461 in Table 17) carry the seed's shifted allele
    notation (C/CC where the anchor writes A/AC); a VCF never matches it (the module seat, 644911562), so all six are
    now rows in the anchor's and VCF's allele strings, weights unchanged (2026-12-01).

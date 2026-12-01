@@ -780,3 +780,14 @@ anchor's best MTHFD1L variant (not genome-wide significant there).
 > [q314] rest variation/human/rs7250581?pops=1, 1000GENOMES:phase_3:EUR: A 0.163, G 0.837
 
 > [q315] rest variation/human/rs7250581?pops=1, 1000GENOMES:phase_3:EAS: G 1
+
+## Reading 2026-12-01, record, coronary
+
+Alleles and 1000 Genomes phase 3 frequencies for the anchor lead rs75655731 (LINC00599, 8p23). The seed's alleles, C
+and G, are two of Ensembl's three; C is rare in Europeans and about 8 in 100 in East Asians.
+
+> [q316] rest variation/human/rs75655731?pops=1, 1000GENOMES:phase_3:EUR: C 0.003, G 0.997
+
+> [q317] rest variation/human/rs75655731?pops=1, 1000GENOMES:phase_3:EAS: C 0.0843, G 0.9157
+
+> [q318] rest variation/human/rs75655731, GRCh38 8:9863884 allele string G/A/C
