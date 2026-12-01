@@ -29,7 +29,7 @@ genotypes:
     state: protective
     phenotype: Slightly lower coronary risk near IRS1
     conclusion: >-
-      Single-study signal, small effect (research grade): You carry two copies of the less common A version at this spot near the IRS1 gene. An estimated 12 in 100
+      Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A version at this spot near the IRS1 gene. An estimated 12 in 100
       people of European ancestry carry this combination. Each copy of A was linked to slightly lower odds of
       coronary artery disease, about 4 % per copy, in a study of over a million people of mostly European ancestry.
       This module also reports the same signal through rs952227, so the two are one finding, not two. Blood
@@ -39,10 +39,10 @@ genotypes:
     state: neutral
     phenotype: In between at IRS1
     conclusion: >-
-      Single-study signal, small effect (research grade): You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
+      Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
       European ancestry carry this combination. In the large studies each copy counts, so your odds here lie between
-      those of people with two A and people with two C; this module's score gives the combination zero weight. It
+      those of people with two A and people with two C; this module gives the combination no weight, a choice of the module's scoring. It
       also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0
@@ -50,7 +50,7 @@ genotypes:
     state: risk
     phenotype: Slightly higher coronary risk near IRS1
     conclusion: >-
-      Single-study signal, small effect (research grade): You carry two copies of the common C version at this spot near the IRS1 gene. An estimated 43 in 100 people of
+      Genome-wide in one large study, small effect (research grade): You carry two copies of the common C version at this spot near the IRS1 gene. An estimated 43 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 4 % per copy, in a study of over a million people of mostly European ancestry. This module also
       reports the same signal through rs952227, so the two are one finding, not two. Blood pressure, cholesterol,

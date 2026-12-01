@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), on CARDIoGRAM 2011's supplementary Table 5 (now cached from the publisher): rs688034
+  (SEZ6L), rs17672135 (FMN2) and rs7250581 (VSTM2B) re-tiered C to D with weights 0, null in 81,000 to 84,000 people;
+  APC and SMAD3 gain the same null; MTHFD1L and CDH13 gain its weaker same-direction results. Curated B rows open
+  "Genome-wide in one large study"; rs5742904's label and rs2943634's A/C wording corrected.
 - coronary rows (the curator): rs383830 (APC) re-tiered C to D with weights 0, its seed's risk allele contradicted by
   its sources; rs7250581 (VSTM2B) and rs17672135 (FMN2) kept at C on WTCCC 2007's Table 4; rs5867305 (SKP2) rewritten
   in VCF allele strings like the six indels before it.

@@ -1,8 +1,11 @@
 rsid: rs688034
 gene: SEZ6L
 group: legacy
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
+  Re-tiered from C to D, its weights set to 0 and every genotype neutral (the seed's were T/T -0.7, others 0), as the
+  requirements set a row null in a large meta-analysis: CARDIoGRAM 2011's Supplementary Table 5 gives C, OR 1.009 (0.979 to 1.040), P 0.56 in 84,005 people
+  (pmid-21378990#q28, header q20, q21). What follows is the earlier reading, kept for the record.
   Tier C stands on what could be read: the variant is not genome-wide significant for coronary disease in anything
   read. Its source, the WTCCC 2007 scan, is now read in full: Table 4 gives risk allele T, OR 1.11 (0.98 to 1.25)
   for one copy and 1.62 (1.34 to 1.95) for two, genotypic P 3.8e-6, trend P 6.9e-6 (pmid-17554300#q8, header q2),
@@ -13,38 +16,54 @@ verdict_reason: >-
   Borysova's hand-set weights (0, 0, -0.7) are kept as the requirements keep legacy weights; the conclusions are
   rewritten to say how weak and unconfirmed the evidence is. Genotype shares are estimated from 1000 Genomes allele
   frequencies (db-ensembl-116#q232).
+previous_tier: C
 tier:
-  value: C
-  cites: [pmid-17554300#q8, pmid-20017983#q3]
+  value: D
+  cites: [pmid-21378990#q28, pmid-17554300#q8, pmid-20017983#q3]
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: Common version at SEZ6L
+    phenotype: No confirmed effect at SEZ6L
     conclusion: >-
-      Weak evidence (research grade): You carry two copies of the common version at this spot near the SEZ6L gene, as an estimated half of people of
-      European ancestry do. No clear effect on coronary artery disease has been shown for this spot; your heart risk
-      depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
+      Not confirmed (research grade): You carry C/C at this spot near the SEZ6L gene. About 48 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: C/T
     state: neutral
-    phenotype: One copy, no clear effect
+    phenotype: No confirmed effect at SEZ6L
     conclusion: >-
-      Weak evidence (research grade): You carry one copy of the T version at this spot near the SEZ6L gene. An early study saw slightly higher odds of
-      coronary artery disease with one copy, but the result could have been chance, and a later study found no link.
-      No clear effect has been shown; blood pressure, cholesterol, smoking and diabetes matter far more.
+      Not confirmed (research grade): You carry C/T at this spot near the SEZ6L gene. About 43 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: T/T
-    state: risk
-    phenotype: Weak, unconfirmed coronary link
+    state: neutral
+    phenotype: No confirmed effect at SEZ6L
     conclusion: >-
-      Weak evidence (research grade): You carry two copies of the T version at this spot near the SEZ6L gene, as an estimated 1 in 10 people of
-      European ancestry do. One early study linked two copies to about 1.6 times the odds of coronary artery disease,
-      short of the usual bar for a genetic finding; a later, smaller
-      study found no clear link, and large studies have not confirmed it. Treat this as weak evidence: blood pressure,
-      cholesterol, smoking and diabetes matter far more.
-    weight: -0.7
+      Not confirmed (research grade): You carry T/T at this spot near the SEZ6L gene. About 9 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+    weight: 0
 flags: []
 studies:
+  - note: pmid-21378990
+    quote: q28
+    role: "null"
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 84,005 people for this variant"
+    ancestry: [EUR]
+    p_value: "5.62E-01"
+    p_value_num: 0.562
+    stat_significance: not_significant
+    effect_allele: C
+    effect_size: 1.009
+    effect_measure: OR
+    ci: "0.979 to 1.040"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
+    sample_size: 84005
+    sample_unit: individuals
+    curator: claude-opus-5-5
   - note: pmid-17554300
     quote: q8
     role: other

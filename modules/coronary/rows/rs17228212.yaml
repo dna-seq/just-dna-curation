@@ -10,7 +10,8 @@ verdict_reason: >-
   locus did not replicate" (pmid-19164808#q3), and its Table 2 gives C, the 2007 risk allele, an OR of 1.00 (0.95 to
   1.04), P 0.893 (q10, header q5): an effect of the size first reported, 1.21 (1.13 to 1.30) combined, P 1.98e-7
   (pmid-17634449#q14, header q11, q12), lies outside that interval. In US women of the PAGE study the coded T had HR
-  0.97 (0.94 to 1.00), P 0.09 (pmid-22042884#q6). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
+  0.97 (0.94 to 1.00), P 0.09 (pmid-22042884#q6). CARDIoGRAM 2011 found C null too, OR 1.014 (0.983 to 1.046), P 0.38 in 84,169 people
+  (pmid-21378990#q25). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
   what it calls a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
   (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is not flagged as
   duplicating the anchor-era SMAD3 signal. Small studies found no significant association: Framingham, P 0.78 in 137 events
@@ -151,4 +152,21 @@ studies:
     sample_size: 12404
     sample_unit: individuals
     n_cases: 4003
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q25
+    role: "null"
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 84,169 people for this variant"
+    ancestry: [EUR]
+    p_value: "3.82E-01"
+    p_value_num: 0.382
+    stat_significance: not_significant
+    effect_allele: C
+    effect_size: 1.014
+    effect_measure: OR
+    ci: "0.983 to 1.046"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
+    sample_size: 84169
+    sample_unit: individuals
     curator: claude-opus-5-5

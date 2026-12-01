@@ -7,7 +7,8 @@ verdict_reason: >-
   tables nor the 2015 consortium's list it. The seed's risk allele G and its genotype odds ratios come from the WTCCC 2007
   scan's Table 4: risk allele G, minor allele T, OR 1.91 (1.33 to 2.74) for one copy and 2.23 (1.56 to 3.17) for two,
   trend P 9.7e-6, the minor T rarer in cases (0.162) than controls (0.198) (pmid-17554300#q6, header q2): short of
-  genome-wide significance, and not repeated in what was read. Framingham's table names T as its risk allele, HR 1.26 per heterozygote, P 0.10 in 137 events
+  genome-wide significance. CARDIoGRAM 2011 found the same G with a much smaller OR, 1.039 (1.004 to 1.075), P 0.027 in
+  80,936 people (pmid-21378990#q26), nominal only. Framingham's table names T as its risk allele, HR 1.26 per heterozygote, P 0.10 in 137 events
   (pmid-20017983#q6), a small null whose allele labelling has not matched other studies. The Cardiovascular Biomarker
   Genetics Collaboration lists it without a result that states the counted allele (pmid-21804106). Borysova's
   hand-set weights (0, -0.9, -1.7) are kept, as the requirements keep legacy weights at tier C, and the texts say the
@@ -73,4 +74,22 @@ studies:
     study_design: cohort
     statistical_test: "Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling is unclear"
     n_cases: 137
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q26
+    role: replication
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 80,936 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "2.73E-02"
+    p_value_num: 0.0273
+    stat_significance: suggestive
+    effect_allele: G
+    effect_size: 1.039
+    effect_measure: OR
+    ci: "1.004 to 1.075"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
+    sample_size: 80936
+    sample_unit: individuals
     curator: claude-opus-5-5

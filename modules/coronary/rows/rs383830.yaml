@@ -6,9 +6,11 @@ verdict_reason: >-
   Re-tiered from C to D, its weights set to 0 and every genotype neutral: the seed's direction is contradicted by its
   own sources. The seed scored A as the risk allele (A/A -0.9, A/T -0.6, T/T 0). Its source, the WTCCC 2007 scan,
   names T the risk allele and A the minor one, A rarer in cases (0.182) than in controls (0.220), OR 1.60 for one T
-  and 1.92 for two, trend P 5.7e-6, short of genome-wide significance (pmid-17554300#q4, header q2). A Han Chinese
-  study the seed also cites found no association overall and T the risk allele in men, OR 1.27, P 0.046
-  (pmid-26436499#q1). A weight on A asserts an effect the evidence denies, so the requirements' tier D rule applies
+  and 1.92 for two, trend P 5.7e-6, short of genome-wide significance (pmid-17554300#q4, header q2). CARDIoGRAM 2011 found T null, OR 1.029 (0.994 to 1.064), P 0.10 in 83,548 people
+  (pmid-21378990#q23, header q20, q21), a large null that by itself meets tier D. A Han Chinese study the seed also
+  cites found no association overall and a T effect in men, OR 1.27, P 0.046 (pmid-26436499#q1); rs383830 is an A/T
+  pair, and that study's T is the minor allele while WTCCC's T is the major one, so the two may print opposite
+  strands and that result is not counted as agreement. A weight on A asserts an effect the evidence denies, so the requirements' tier D rule applies
   (REQUIREMENTS, tier D); reversing Borysova's hand-set weights onto T would be a weight the module never set, and the
   T evidence is itself short of genome-wide significance. The Cardiovascular Biomarker Genetics Collaboration's OR
   1.10 does not say which allele it counts in the text read (pmid-21804106#q1). The seed's text is replaced. Genotype
@@ -16,7 +18,7 @@ verdict_reason: >-
 previous_tier: C
 tier:
   value: D
-  cites: [pmid-17554300#q4, pmid-26436499#q1]
+  cites: [pmid-17554300#q4, pmid-21378990#q23]
 genotypes:
   - genotype: A/A
     state: neutral
@@ -76,4 +78,21 @@ studies:
     ci: "1.004 to 1.598"
     study_design: case_control
     statistical_test: "men only; no association in the whole sample"
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q23
+    role: "null"
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 83,548 people for this variant"
+    ancestry: [EUR]
+    p_value: "1.02E-01"
+    p_value_num: 0.102
+    stat_significance: not_significant
+    effect_allele: T
+    effect_size: 1.029
+    effect_measure: OR
+    ci: "0.994 to 1.064"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
+    sample_size: 83548
+    sample_unit: individuals
     curator: claude-opus-5-5

@@ -11,9 +11,10 @@ verdict_reason: >-
   Ensembl gives no linkage value, db-ensembl-116#q302). The variant's own evidence, all with A as the risk allele: the
   WTCCC scan, A OR 1.17 for one copy and 1.65 for two, trend P 6.3e-6 (pmid-17554300#q5, header q2); per copy 1.23
   (1.13 to 1.35) there and 1.24 (1.09 to 1.41), P 0.001, in the German MI Family Study (pmid-17634449#q8, q9, header
-  q5); a nine-study European replication of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after
+  q5), combined P 2.90e-8 by the Results (q15); a nine-study European replication of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after
   correction (pmid-19164808#q8, header q5); and the US PAGE study's women, HR 1.11 (1.07 to 1.15) per A, P 5.1e-10 in
-  3,995 events (pmid-22042884#q4, header q3), genome-wide significant. The tier ladder's C reads "not genome-wide
+  3,995 events (pmid-22042884#q4, header q3), genome-wide significant; and CARDIoGRAM 2011, OR 1.063 (1.031 to 1.095), P 7.4e-5 in 83,946 people
+  (pmid-21378990#q24). The tier ladder's C reads "not genome-wide
   significant for CAD", which that last result contradicts; C is kept as the closest tier for a variant genome-wide
   significant in one cohort analysis but not shown so in the anchor, a far larger study, since B and A both need the
   anchor (raised on the desk with #119). In a Lebanese cohort A went the other way, adjusted OR 0.69 (0.53 to 0.88)
@@ -152,4 +153,22 @@ studies:
     sample_size: 12394
     sample_unit: individuals
     n_cases: 3995
+    curator: claude-opus-5-5
+  - note: pmid-21378990
+    quote: q24
+    role: replication
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant"
+    ancestry: [EUR]
+    independent_of_anchor: unknown
+    p_value: "7.38E-05"
+    p_value_num: 7.38e-05
+    stat_significance: suggestive
+    effect_allele: A
+    effect_size: 1.063
+    effect_measure: OR
+    ci: "1.031 to 1.095"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
+    sample_size: 83946
+    sample_unit: individuals
     curator: claude-opus-5-5

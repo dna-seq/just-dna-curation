@@ -1,8 +1,11 @@
 rsid: rs7250581
 gene: VSTM2B
 group: legacy
-verdict: kept
+verdict: re-tiered
 verdict_reason: >-
+  Re-tiered from C to D, its weights set to 0 and every genotype neutral (the seed's were G/G -0.8, others 0), as the
+  requirements set a row null in a large meta-analysis: CARDIoGRAM 2011's Supplementary Table 5 gives G, OR 1.023 (0.986 to 1.060), P 0.22 in 81,100 people
+  (pmid-21378990#q27, header q20, q21). What follows is the earlier reading, kept for the record.
   Tier C kept, as seeded, and G is the higher-risk allele, two copies carrying it. The WTCCC 2007 scan names G the
   risk allele and A the minor one, A rarer in cases (0.182) than controls (0.220): OR 1.06 (0.79 to 1.43) for one G,
   not significant, and 1.40 (1.05 to 1.86) for two, trend P 9.1e-6, short of genome-wide significance
@@ -11,40 +14,54 @@ verdict_reason: >-
   1.60, P 0.05, at the edge of nominal significance, the allele not named in its abstract (pmid-19955471#q1). The variant is monomorphic in 1000 Genomes
   East Asians (db-ensembl-116#q315). The seed's text is replaced. Genotype shares are estimated from 1000 Genomes
   allele frequencies (db-ensembl-116#q314).
+previous_tier: C
 tier:
-  value: C
-  cites: [pmid-17554300#q7]
+  value: D
+  cites: [pmid-21378990#q27, pmid-17554300#q7]
 genotypes:
   - genotype: A/A
     state: neutral
-    phenotype: No raised risk at VSTM2B
+    phenotype: No confirmed effect at VSTM2B
     conclusion: >-
-      Weak evidence (research grade): You carry two copies of the less common A version at this spot near the VSTM2B
-      gene. An estimated 3 in 100 people of European ancestry carry this combination. You do not carry the two-copy G
-      combination that an early genome scan linked to higher odds of coronary artery disease. Your overall heart risk
-      depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+      Not confirmed (research grade): You carry A/A at this spot near the VSTM2B gene. About 3 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: A/G
     state: neutral
-    phenotype: No raised risk at VSTM2B
+    phenotype: No confirmed effect at VSTM2B
     conclusion: >-
-      Weak evidence (research grade): You carry one copy of the A version and one of the common G version at this spot
-      near the VSTM2B gene. An estimated 27 in 100 people of European ancestry carry this combination. An early genome
-      scan found no clear link for one copy of G; only two copies went with higher odds of coronary artery disease.
-      Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
-      This is not a diagnosis.
+      Not confirmed (research grade): You carry A/G at this spot near the VSTM2B gene. About 27 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: G/G
-    state: risk
-    phenotype: Possibly higher coronary risk at VSTM2B
+    state: neutral
+    phenotype: No confirmed effect at VSTM2B
     conclusion: >-
-      Weak evidence (research grade): You carry two copies of the common G version at this spot near the VSTM2B gene.
-      An estimated 70 in 100 people of European ancestry carry this combination. In one early genome scan, two copies of
-      G went with about 1.4 times the odds of coronary artery disease, short of the usual bar for a genetic finding and
-      not confirmed since. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.8
+      Not confirmed (research grade): You carry G/G at this spot near the VSTM2B gene. About 70 in 100 people of European ancestry carry this combination, by an estimate. Although
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+    weight: 0
 flags: []
 studies:
+  - note: pmid-21378990
+    quote: q27
+    role: "null"
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 81,100 people for this variant"
+    ancestry: [EUR]
+    p_value: "2.24E-01"
+    p_value_num: 0.224
+    stat_significance: not_significant
+    effect_allele: G
+    effect_size: 1.023
+    effect_measure: OR
+    ci: "0.986 to 1.060"
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
+    sample_size: 81100
+    sample_unit: individuals
+    curator: claude-opus-5-5
   - note: pmid-17554300
     quote: q7
     role: other
