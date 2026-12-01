@@ -13,10 +13,11 @@ verdict_reason: >-
   (1.13 to 1.35) there and 1.24 (1.09 to 1.41), P 0.001, in the German MI Family Study (pmid-17634449#q8, q9, header
   q5), combined P 2.90e-8 by the Results (q15); a nine-study European replication of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after
   correction (pmid-19164808#q8, header q5); and the US PAGE study's women, HR 1.11 (1.07 to 1.15) per A, P 5.1e-10 in
-  3,995 events (pmid-22042884#q4, header q3), genome-wide significant; and CARDIoGRAM 2011, OR 1.063 (1.031 to 1.095), P 7.4e-5 in 83,946 people
-  (pmid-21378990#q24). The tier ladder's C reads "not genome-wide
-  significant for CAD", which that last result contradicts; C is kept as the closest tier for a variant genome-wide
-  significant in one cohort analysis but not shown so in the anchor, a far larger study, since B and A both need the
+  3,995 events (pmid-22042884#q4, header q3); and CARDIoGRAM 2011, OR 1.063 (1.031 to 1.095), P 7.4e-5 in 83,946 people
+  (pmid-21378990#q24). Two of these analyses pass the genome-wide threshold, Samani 2007's combined P 2.90e-8 and PAGE's
+  5.1e-10. The tier ladder's C reads "not genome-wide significant for CAD", which they contradict; C is kept as the
+  closest tier for a variant genome-wide significant in earlier analyses but not shown so in the anchor, a far larger
+  study, since B and A both need the
   anchor (raised on the desk with #119). In a Lebanese cohort A went the other way, adjusted OR 0.69 (0.53 to 0.88)
   per copy for heart attack, P 0.0035 (pmid-22216278#q4, q2), and stayed protective for CAD after Bonferroni
   correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it counts
@@ -156,10 +157,9 @@ studies:
     curator: claude-opus-5-5
   - note: pmid-21378990
     quote: q24
-    role: replication
-    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant"
+    role: other
+    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant (it pools WTCCC and the German MI Family Study)"
     ancestry: [EUR]
-    independent_of_anchor: unknown
     p_value: "7.38E-05"
     p_value_num: 7.38e-05
     stat_significance: suggestive
@@ -171,4 +171,16 @@ studies:
     statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
     sample_size: 83946
     sample_unit: individuals
+    curator: claude-opus-5-5
+  - note: pmid-17634449
+    quote: q15
+    role: other
+    population: "WTCCC with the German MI Family Study, combined"
+    ancestry: [EUR]
+    p_value: "2.90×10−8"
+    p_value_num: 2.9e-8
+    stat_significance: significant
+    effect_allele: A
+    study_design: gwas
+    statistical_test: "combined analysis of the two studies, as the Results state; no combined OR printed"
     curator: claude-opus-5-5

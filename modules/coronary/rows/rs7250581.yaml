@@ -24,7 +24,8 @@ genotypes:
     phenotype: No confirmed effect at VSTM2B
     conclusion: >-
       Not confirmed (research grade): You carry A/A at this spot near the VSTM2B gene. About 3 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: A/G
@@ -32,7 +33,8 @@ genotypes:
     phenotype: No confirmed effect at VSTM2B
     conclusion: >-
       Not confirmed (research grade): You carry A/G at this spot near the VSTM2B gene. About 27 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: G/G
@@ -40,7 +42,8 @@ genotypes:
     phenotype: No confirmed effect at VSTM2B
     conclusion: >-
       Not confirmed (research grade): You carry G/G at this spot near the VSTM2B gene. About 70 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
 flags: []

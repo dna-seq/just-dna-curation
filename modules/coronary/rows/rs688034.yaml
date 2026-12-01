@@ -26,7 +26,8 @@ genotypes:
     phenotype: No confirmed effect at SEZ6L
     conclusion: >-
       Not confirmed (research grade): You carry C/C at this spot near the SEZ6L gene. About 48 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: C/T
@@ -34,7 +35,8 @@ genotypes:
     phenotype: No confirmed effect at SEZ6L
     conclusion: >-
       Not confirmed (research grade): You carry C/T at this spot near the SEZ6L gene. About 43 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
   - genotype: T/T
@@ -42,7 +44,8 @@ genotypes:
     phenotype: No confirmed effect at SEZ6L
     conclusion: >-
       Not confirmed (research grade): You carry T/T at this spot near the SEZ6L gene. About 9 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no link, so this module gives this spot no weight.
+      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
+      link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
     weight: 0
 flags: []

@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), thirteenth Codex review: MTHFD1L lists Samani 2007's combined P 2.9e-8 and names both
+  genome-wide analyses; CARDIoGRAM 2011 is no replication for CDH13 and MTHFD1L (it pools WTCCC); texts no longer read
+  a per-copy null as a two-copy one, nor a nearby variant's estimate as this one's; APC's strand caveat rests on the
+  abstract alone.
 - coronary rows (the curator), on CARDIoGRAM 2011's supplementary Table 5 (now cached from the publisher): rs688034
   (SEZ6L), rs17672135 (FMN2) and rs7250581 (VSTM2B) re-tiered C to D with weights 0, null in 81,000 to 84,000 people;
   APC and SMAD3 gain the same null; MTHFD1L and CDH13 gain its weaker same-direction results. Curated B rows open

@@ -9,8 +9,8 @@ verdict_reason: >-
   and 1.92 for two, trend P 5.7e-6, short of genome-wide significance (pmid-17554300#q4, header q2). CARDIoGRAM 2011 found T null, OR 1.029 (0.994 to 1.064), P 0.10 in 83,548 people
   (pmid-21378990#q23, header q20, q21), a large null that by itself meets tier D. A Han Chinese study the seed also
   cites found no association overall and a T effect in men, OR 1.27, P 0.046 (pmid-26436499#q1); rs383830 is an A/T
-  pair, and that study's T is the minor allele while WTCCC's T is the major one, so the two may print opposite
-  strands and that result is not counted as agreement. A weight on A asserts an effect the evidence denies, so the requirements' tier D rule applies
+  pair, which reads the same on either strand, so that study's printed T need not be WTCCC's T, and its result is
+  not counted as agreement. A weight on A asserts an effect the evidence denies, so the requirements' tier D rule applies
   (REQUIREMENTS, tier D); reversing Borysova's hand-set weights onto T would be a weight the module never set, and the
   T evidence is itself short of genome-wide significance. The Cardiovascular Biomarker Genetics Collaboration's OR
   1.10 does not say which allele it counts in the text read (pmid-21804106#q1). The seed's text is replaced. Genotype
