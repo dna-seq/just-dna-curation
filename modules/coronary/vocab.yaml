@@ -68,10 +68,10 @@ seed_text_fixes:
   - field: conclusion
     from: "The link is well established statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene the spot acts through is not known for certain."
     to: "The link reached genome-wide significance in a study of over a million people (Aragam et al. 2022, PMID 36474045) only once a Japanese sample was added; in the main, mostly European analysis it fell short. Which gene the spot acts through is not known for certain."
-    reason: "these 28 leads come from the anchor's Supplementary Table 17, genome-wide only with Biobank Japan pooled in; their primary-analysis P runs from 5.7e-8 to 2.7e-5 (corpus/pmid-36474045.md q54-q55 for the table and its footnote)"
-    rsids: [rs1019016, rs10852238, rs111806192, rs11721038, rs12641981, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs16968377, rs215634, rs2277383, rs2652682, rs3935875, rs4452, rs4954580, rs62405422, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs7903146, rs8075861, rs9399136, rs9400480]
+    reason: "these 22 leads (28 before six became rows) come from the anchor's Supplementary Table 17, genome-wide only with Biobank Japan pooled in; their primary-analysis P runs from 5.7e-8 to 2.7e-5 (corpus/pmid-36474045.md q54-q55 for the table and its footnote)"
+    rsids: [rs1019016, rs10852238, rs111806192, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs215634, rs2277383, rs2652682, rs4452, rs4954580, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs8075861, rs9399136, rs9400480]
   - field: conclusion
     from: "The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045)."
     to: "The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide significance only once a Japanese sample was added."
-    reason: "the same 28 Table 17 leads: the baseline line names the study without saying its result needed the East Asian sample"
-    rsids: [rs1019016, rs10852238, rs111806192, rs11721038, rs12641981, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs16968377, rs215634, rs2277383, rs2652682, rs3935875, rs4452, rs4954580, rs62405422, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs7903146, rs8075861, rs9399136, rs9400480]
+    reason: "the same 22 Table 17 leads: the baseline line names the study without saying its result needed the East Asian sample"
+    rsids: [rs1019016, rs10852238, rs111806192, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs215634, rs2277383, rs2652682, rs4452, rs4954580, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs8075861, rs9399136, rs9400480]

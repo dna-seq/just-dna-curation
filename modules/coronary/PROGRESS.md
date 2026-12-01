@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Six Table 17 leads re-tiered A to B (2026-12-01, the seed cited no further publication): rs11721038 (MECOM),
+  rs12641981 (GNPDA2), rs62405422 (TFAP2B), rs3935875 (GPSM1), rs7903146 (TCF7L2), rs16968377 (PIP4K2B). Look for an
+  independent genome-wide replication of each (same allele and direction, sample not inside the anchor's); one found
+  moves that row back to A.
 - From the module seat's run of 2.2.0 on the two genomes (644916106): the seed's 621 tier B lines still open
   "Single-study signal" and then say "well established statistically"; curated B rows now open "Genome-wide in one
   large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels) or an export-level

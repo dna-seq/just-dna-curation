@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), after the module seat's 2.3.3 run: six Table 17 leads the seed set at tier A while
+  citing only the anchor (rs11721038, rs12641981, rs62405422, rs3935875, rs7903146, rs16968377) are re-tiered to B,
+  weights unchanged, their texts opening with the B label; the scoped text fixes now list the other 22.
 - coronary 2.3.3 (the module seat): the curator's closed batch (9709578, 470fad9, d911248): rs75655731 a
   row, the 31 Table 17 leads say genome-wide only with Biobank Japan (93 conclusions); weights unchanged; strict.
 - coronary vocabulary (the curator): two `seed_text_fixes` scoped to the 28 anchor leads from Supplementary Table 17
