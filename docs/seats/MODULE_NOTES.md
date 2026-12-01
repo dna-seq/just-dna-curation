@@ -103,7 +103,12 @@ inferred risk rows, tier hidden). Mine done: weighting note and tier table (d72e
 digest sha256:3dc8f65ab60aa1377bc4c546f79eef0184f697f0f46fbdae2023e7b7c1e4972a; literature 60/117. Genomes (job 6682162):
 Anton 329, Livia 335, every conclusion equal to its spec line, rs5867305 matched (CA/CA) on both. No full review: the
 diff from the reviewed 2.2.0 is four rows and labels, and the lead's `seed_text_fixes` (the 594 seed B lines) brings
-the next build: review that one whole. **Next**: rebuild when the lead's seed-text fix and the curator's use of it land.
+the next build: review that one whole. **2.3.1** (9544f7c): seed_text_fixes applied (c9ac14c, 1,204); digest
+sha256:5e67ae0d575f1bafd65e8f8dbf1c991d1dac64b50797caac7c57c804d3007dd8; genomes (job 6682295) Anton 329, Livia 335;
+reviewed whole: every row equals its spec, the 2.2.0 fixes in, the text fixes broke nothing. Routed: curator 5
+(644921722: legacy rows against their leads unexplained, rs11591147, rs5742904, rs2943634, LPA causal wording),
+just-dna-lite 1 new (644921727: Livia's rs1333049 inferred reference beside two heterozygous linked calls).
+**Next**: rebuild on the curator's next closed batch; the test registry on desk #120.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
 call: Livia has four called, all "probed, no match". Told the curator to write resolution.csv's left-aligned ref/alt.
