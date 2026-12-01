@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary vocabulary (the curator): a seed text fix marks the genotype share as an estimate ("are estimated to carry
+  this combination, from its allele frequencies"), 596 seed lines and 26 lines in 13 rows (Codex review 15, which
+  found no independent replication that would keep the six re-tiered Table 17 leads at A).
 - coronary rows (the curator), after the module seat's 2.3.3 run: six Table 17 leads the seed set at tier A while
   citing only the anchor (rs11721038, rs12641981, rs62405422, rs3935875, rs7903146, rs16968377) are re-tiered to B,
   weights unchanged, their texts opening with the B label; the scoped text fixes now list the other 22.

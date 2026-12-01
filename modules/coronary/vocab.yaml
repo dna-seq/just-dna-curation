@@ -75,3 +75,7 @@ seed_text_fixes:
     to: "The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide significance only once a Japanese sample was added."
     reason: "the same 22 Table 17 leads: the baseline line names the study without saying its result needed the East Asian sample"
     rsids: [rs1019016, rs10852238, rs111806192, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs215634, rs2277383, rs2652682, rs4452, rs4954580, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs8075861, rs9399136, rs9400480]
+  - field: conclusion
+    from: "people in the study population carry this combination."
+    to: "people in the study population are estimated to carry this combination, from its allele frequencies."
+    reason: "the share is a Hardy-Weinberg estimate from the anchor's reported allele frequency, not a count of genotypes (Codex review 15)"
