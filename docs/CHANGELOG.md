@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.0 built from the curator's closed batch (cca132f): 37 curated rows, three legacy rows and rs688034 to
+  D, rs5867305 in VCF alleles; strict, digest sha256:3dc8f65a...; literature pass 60 of 117 quotes found. Not
+  published (the module seat).
 - coronary rows (the curator), thirteenth Codex review: MTHFD1L lists Samani 2007's combined P 2.9e-8 and names both
   genome-wide analyses; CARDIoGRAM 2011 is no replication for CDH13 and MTHFD1L (it pools WTCCC); texts no longer read
   a per-copy null as a two-copy one, nor a nearby variant's estimate as this one's; APC's strand caveat rests on the

@@ -1,10 +1,19 @@
-# Coronary Artery Disease (coronary) — version 2.2.0
+# Coronary Artery Disease (coronary) — version 2.3.0
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
 linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.3.0 (the rest of the legacy rows)
+
+37 variants are now curated rows (2.2.0: 33), from the curator's batch reviewed on the two open genomes. The three
+legacy rows still in 1.x text (rs383830, rs17672135, rs7250581) and SEZ6L rs688034 are read against WTCCC 2007 and
+CARDIoGRAM 2011's supplement, and are at tier D: null in 81,000-84,000 people. rs5867305 is written in the GRCh38 VCF
+alleles, so a genome file matches it. Curated tier B rows open "Genome-wide in one large study"; the seed's tier B
+lines still open "Single-study signal", which needs a row per lead (queued). The legacy rows' weights wait on the
+owner (desk #121, #122, #123).
 
 ## What changed in 2.2.0 (the legacy rows re-read)
 
@@ -135,13 +144,13 @@ Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in
 weak signals, so the top tier is **S**, kept for the few variants that matter on their own. New (2026) rows
 also start their conclusion with the tier's label.
 
-| Tier | Meaning | Variants (2.2.0) |
+| Tier | Meaning | Variants (2.3.0) |
 |---|---|---|
 | S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 |
 | A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 123 |
 | B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 207 |
-| C | Early evidence (research only): not genome-wide significant for this trait | 7 |
-| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 1 |
+| C | Early evidence (research only): not genome-wide significant for this trait | 3 |
+| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 5 |
 
 S is rare here on purpose: almost every CAD GWAS lead raises risk by a few percent per copy (median OR 1.04). Replication was read from the GWAS Catalog (REST v2, retrieved 2026-11-03; cohorts of different
 publications may overlap). `also_in:<module>` marks the 23 variants that also appear in another just-dna
