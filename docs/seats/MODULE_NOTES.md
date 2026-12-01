@@ -92,6 +92,15 @@ RM14 items again; f4eada6 fixed the prompt half). Reviser (644866760): no claim 
 644909604); digest sha256:fe94ef4edde93453bb005f7764c009c88c4bffbb52e350517ec1b47477dee25c; genomes (job 6681672) 364/370,
 unregistered. **Next**: the test registry, once Anton answers desk #120.
 
+**coronary 2.2.0, built, not published** (77460ee, 2026-12-01): the curator's closed batch (1eb2888), 33 rows; digest
+sha256:d5e65ad22239ddd5db58a17acc2d9ebe233e16451a48de6069a51e689e8c8d24; literature 44/98. Genomes (job 6681869): Anton
+328, Livia 334, every row matching its spec; the six indels now match (5/6, 6/6). Review findings: curator 6 (644916106:
+legacy rows against their leads, hand weights on common genotypes, tier wording, rs2943634, raw 1.x rows, rs5867305;
+the last two fixed in f041e5c), just-dna-lite 4 (644916124: summed two-scale header, |weight| order across scales,
+inferred risk rows, tier hidden). Mine done: weighting note and tier table (d72eb3e). Three non-commercial sources
+(README; desk #114). Seed indels in the old notation also in thrombophilia (14) and vo2max (4), told curator and lead
+(644914847). **Next**: rebuild when the curator closes the next batch.
+
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
 call: Livia has four called, all "probed, no match". Told the curator to write resolution.csv's left-aligned ref/alt.
 
