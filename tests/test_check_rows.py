@@ -235,10 +235,12 @@ def test_no_trait_when_the_vocabulary_scores_one(tree: Path) -> None:
 
 
 def test_one_anchor_per_trait(tree: Path) -> None:
+    n = len(read(row_path(tree))["studies"])  # the copy lands after the row's own studies
     mutate(tree, lambda r: r["studies"].append(dict(r["studies"][0])))
-    assert (Kind.RULE, "studies[1].role") in failing(check_rows(tree, [MODULE]), row_path(tree))
+    assert (Kind.RULE, f"studies[{n}].role") in failing(check_rows(tree, [MODULE]), row_path(tree))
     mutate_vocab(tree, _several_traits)
-    mutate(tree, lambda r: (r.update(trait="cad"), r["studies"][0].update(trait="cad"), r["studies"][1].update(trait="mi")))
+    mutate(tree, lambda r: (r.update(trait="cad"), [x.update(trait="cad") for x in r["studies"]],
+                            r["studies"][n].update(trait="mi")))  # the copied anchor scores the other trait
     assert not failing(check_rows(tree, [MODULE]), row_path(tree))
 
 
@@ -372,11 +374,15 @@ def test_eur_only_evidence_follows_the_studies_ancestry(tree: Path) -> None:
     want = {}
     for p in rows:
         supporting = [s for s in read(p)["studies"] if s["role"] in ("anchor", "replication")]
-        want[p] = "true" if all(s["ancestry"] == ["EUR"] for s in supporting) else "false"
+        if not supporting or any(not s.get("ancestry") for s in supporting):
+            want[p] = "unknown"  # nothing supports the row, or a supporting study's ancestry is not written
+        else:
+            want[p] = "true" if all(s["ancestry"] == ["EUR"] for s in supporting) else "false"
     assert got == want
-    mutate(tree, lambda r: r["studies"][0].pop("ancestry"))
+    first = next(i for i, x in enumerate(read(row_path(tree))["studies"]) if x["role"] in ("anchor", "replication"))
+    mutate(tree, lambda r: r["studies"][first].pop("ancestry"))
     assert eur_only_evidence(read(row_path(tree))) == "unknown"
-    mutate(tree, lambda r: r["studies"][0].update(role="null", ancestry=["EUR"]))
+    mutate(tree, lambda r: [x.update(role="null", ancestry=["EUR"]) for x in r["studies"]])
     assert eur_only_evidence(read(row_path(tree))) == "unknown"  # no supporting study
 
 

@@ -158,7 +158,10 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
             return Fetched(pmc.outcome, key, title=hit.get("title"), detail=pmc.detail)
         xml = pmc.body.decode("utf-8", errors="replace") if pmc.outcome is None else ""
         if re.search(r"<body\b", xml):
-            body = jats_to_text(xml[xml.index("<body"):])
+            body = jats_to_text(xml)  # the whole article, front matter and its abstract too, as Europe PMC's path
+            abstract_first = strip_tags(hit.get("abstractText") or "").strip()
+            if abstract_first and " ".join(abstract_first.split()) not in " ".join(body.split()):
+                body = abstract_first + "\n\n" + body  # a copy whose front lacks the abstract: Europe PMC's first
             if body.strip():
                 text, source, via = body, Source.FULL_TEXT, "ncbi-pmc"
         if text is None:

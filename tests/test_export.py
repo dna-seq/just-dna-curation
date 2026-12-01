@@ -252,7 +252,10 @@ def test_study_cells_carry_the_note_and_its_quote(tree: Path) -> None:
     result = export_module(tree, MODULE)
     studies = [r for r in table(result.studies) if r["rsid"] == FDB]
     assert len(studies) == len(row["studies"])
-    for s, r in zip(row["studies"], studies):
+    by_pmid = {r["pmid"]: r for r in studies}  # the export sorts a row's studies by pmid, not in the row's order
+    assert len(by_pmid) == len(studies)
+    for s in row["studies"]:
+        r = by_pmid[s["note"].removeprefix("pmid-")]
         note = load_note(tree / "corpus" / f"{s['note']}.md")
         assert r["provenance_quote"] == note.quotes[s["quote"]].text
         assert r["pmid"] == s["note"].removeprefix("pmid-")

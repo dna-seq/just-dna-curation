@@ -168,7 +168,12 @@ def test_no_europe_pmc_full_text_reads_pmcs_own_copy(service, tmp_path: Path, op
     got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
     assert (got.outcome, got.source) == (Outcome.FETCHED, Source.FULL_TEXT)
     text, side = cached(tmp_path)
-    assert text == jats_to_text(JATS) and side["via"] == "ncbi-pmc"
+    assert side["via"] == "ncbi-pmc" and jats_to_text(JATS) in text
+    assert text.startswith(strip_tags(HIT["abstractText"]))  # JATS without the abstract: Europe PMC's, first
+    with_abstract = JATS.replace("<body>", f"<front><abstract><p>{strip_tags(HIT['abstractText'])}</p></abstract></front><body>")
+    state.ncbi = (200, with_abstract.encode())
+    fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert cached(tmp_path)[0] == jats_to_text(with_abstract)  # the copy's own abstract, not a second one
     assert side["url"].endswith(f"/efetch?db=pmc&id={PMCID[3:]}")
 
 
