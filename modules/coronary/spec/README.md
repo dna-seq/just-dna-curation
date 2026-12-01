@@ -135,13 +135,13 @@ Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in
 weak signals, so the top tier is **S**, kept for the few variants that matter on their own. New (2026) rows
 also start their conclusion with the tier's label.
 
-| Tier | Meaning | Variants (of which legacy) |
+| Tier | Meaning | Variants (2.2.0) |
 |---|---|---|
-| S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 (1) |
-| A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 120 (13) |
-| B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 210 (4) |
-| C | Early evidence (research only): not genome-wide significant for this trait | 8 (8) |
-| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 0 (0) |
+| S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 |
+| A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 123 |
+| B | Single-study signal, small effect (research grade): genome-wide significant in the anchor GWAS only | 207 |
+| C | Early evidence (research only): not genome-wide significant for this trait | 7 |
+| D | Not supported: contradicted, or null in large GWAS / meta-analysis | 1 |
 
 S is rare here on purpose: almost every CAD GWAS lead raises risk by a few percent per copy (median OR 1.04). Replication was read from the GWAS Catalog (REST v2, retrieved 2026-11-03; cohorts of different
 publications may overlap). `also_in:<module>` marks the 23 variants that also appear in another just-dna

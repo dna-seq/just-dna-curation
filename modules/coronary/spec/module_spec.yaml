@@ -40,9 +40,10 @@ weighting:
     Aragam lead. Per-allele OR from the anchor table; the effect allele is the allele
     with frequency <0.5 in the anchor, so the common homozygote is the neutral baseline.
     Tier B: rare functional variants with a published carrier OR (APOB R3527Q, PMID
-    9603795; APOC3 R19X, PMID 24941081). Tier C: legacy rows kept unchanged.'
+    9603795; APOC3 R19X, PMID 24941081). Since 2.2.0 the 1.x legacy rows are re-read and carry the tier their
+    evidence earns (S to D), each beside the anchor lead whose signal it sits in (flag locus_overlap); their weights
+    stay on scale (2).'
   note: Do not sum the two scales together, and do not compare these weights with
-    another module's. A sum of the Tier A rows approximates an unweighted-by-LD polygenic
-    log-odds; legacy rows at the same loci (9p21, SORT1, LPA, PCSK9, LDLR, etc.) can
-    double-count a signal already carried by a Tier A lead. Per-variant effects are
-    small; nothing here is a diagnosis.
+    another module's. Summing even the scale (1) rows is not a risk score, since the rows are correlated; legacy rows at
+    the same loci (9p21, SORT1, LPA, PCSK9, LDLR, etc.) carry a signal a lead already carries, and some genotypes
+    are inferred, not read. Per-variant effects are small; nothing here is a diagnosis.
