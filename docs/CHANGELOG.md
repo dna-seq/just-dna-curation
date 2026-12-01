@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- A module's vocabulary may list `seed_text_fixes` (field, from, to, reason): literal replacements the export makes
+  in the prose of seed lines with no row, counted, a fix matching nothing reported. For template faults across many
+  uncurated seed lines (coronary's 915: 'Single-study signal' beside 'well established', 'the usual result'; the
+  curator), without a row per lead.
 - coronary 2.3.0 built from the curator's closed batch (cca132f): 37 curated rows, three legacy rows and rs688034 to
   D, rs5867305 in VCF alleles; strict, digest sha256:3dc8f65a...; literature pass 60 of 117 quotes found. Not
   published (the module seat).

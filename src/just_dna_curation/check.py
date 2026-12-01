@@ -202,6 +202,7 @@ class Vocab:
     flags_plain: set[str]
     flags_valued: set[str]  # each without its trailing ':'
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
+    seed_text_fixes: list[dict[str, str]] = field(default_factory=list)  # {field, from, to, reason}, in order
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -274,7 +275,8 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
     return bad
 
 
-PRIORITIES = ("high", "medium", "low")  # the published seeds' values of variants.csv's priority
+PRIORITIES = ("high", "medium", "low")
+TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives")  # the seed's prose columns a text fix may touch  # the published seeds' values of variants.csv's priority
 
 
 def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
@@ -302,6 +304,25 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                 priorities[str(entry.get("name"))] = entry["priority"]
             else:
                 rule(f"tiers.{entry.get('name')}.priority", f"{entry['priority']!r} is not one of {', '.join(PRIORITIES)}")
+    fixes: list[dict[str, str]] = []
+    raw_fixes = raw.get("seed_text_fixes") or []
+    if not isinstance(raw_fixes, list):
+        rule("seed_text_fixes", "a list of {field, from, to, reason}")
+        raw_fixes = []
+    for i, fx in enumerate(raw_fixes):
+        where = f"seed_text_fixes[{i}]"
+        if not isinstance(fx, dict) or set(fx) - {"field", "from", "to", "reason"}:
+            rule(where, "a map of field, from, to and reason, nothing else")
+        elif fx.get("field") not in TEXT_FIX_FIELDS:
+            rule(f"{where}.field", f"{fx.get('field')!r} is not one of {', '.join(TEXT_FIX_FIELDS)}")
+        elif not isinstance(fx.get("from"), str) or not fx["from"]:
+            rule(f"{where}.from", "the literal text to replace, not empty")
+        elif not isinstance(fx.get("to"), str):
+            rule(f"{where}.to", "the literal text put in its place (empty deletes it)")
+        elif not isinstance(fx.get("reason"), str) or not fx["reason"].strip():
+            rule(f"{where}.reason", "why the seed's text is wrong, required")
+        else:
+            fixes.append({k: fx[k] for k in ("field", "from", "to", "reason")})
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -360,6 +381,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
+        seed_text_fixes=fixes,
     )
     return vocab, bad
 

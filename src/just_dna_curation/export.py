@@ -62,6 +62,7 @@ class Gap(StrEnum):
     NO_ALLELE = "effect allele in no genotype of the row: every computed weight is 0"
     SEED_DIRECTION = "seed lines whose direction is not their state (the export writes the state)"
     SEED_ALLELE = "seed genotype with an allele that is neither the record's ref nor an alt (spec/resolution.csv): no genome matches it"
+    TEXT_FIX_UNUSED = "seed text fix that matched no kept seed line (vocab.yaml seed_text_fixes)"
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
 
@@ -520,6 +521,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     ri = v_header.index("rsid")
     # a vocabulary whose every scale weighs nothing leaves a seed line no scale to keep its hand weight on
     wi = v_header.index("weight") if "weight" in v_header else None
+    fixes = ctx.vocab.seed_text_fixes if ctx is not None else []
+    used: Counter[int] = Counter()
     weightless = ctx is not None and bool(ctx.vocab.scales) and all(ctx.vocab.unweighted(n) for n in ctx.vocab.scales)
     for line in v_seed:
         r = line[ri]
@@ -527,6 +530,11 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             if weightless and wi is not None and line[wi] != "":
                 line = [*line[:wi], "", *line[wi + 1:]]
                 out.counts["seed weights blanked"] += 1
+            for n, fx in enumerate(fixes):
+                fi = v_header.index(fx["field"]) if fx["field"] in v_header else None
+                if fi is not None and fx["from"] in line[fi]:
+                    line = [*line[:fi], line[fi].replace(fx["from"], fx["to"]), *line[fi + 1:]]
+                    used[n] += 1
             v_lines.append(line)
             out.counts["seed lines kept"] += 1
         elif r not in placed:
@@ -535,6 +543,11 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     for r in sorted(set(built_v) - placed, key=rsid_key):
         v_lines += built_v[r]
         out.counts["added"] += 1
+    for n, fx in enumerate(fixes):
+        if used[n]:
+            out.counts["seed text fixes applied"] += used[n]
+        else:
+            out.gap(Gap.TEXT_FIX_UNUSED, f"{fx['field']}: {fx['from'][:60]}")
     # studies: the same, a curated rsid's studies at the place of its first seed study
     s_lines: list[list[str]] = []
     placed_s: set[str] = set()

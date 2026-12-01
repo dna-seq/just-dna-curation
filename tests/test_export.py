@@ -510,3 +510,26 @@ def test_a_seed_allele_off_the_record_is_reported_and_a_rows_refuses(tree: Path)
     with pytest.raises(Refused) as e:
         export_module(tree, MODULE)
     assert any(line.startswith(f"{FDB}: genotype allele {off}") for line in e.value.lines)
+
+
+def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
+    """vocab.yaml seed_text_fixes: a literal replacement in a seed line's prose, never in a curated row's line."""
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    before = table(export_module(tree, MODULE).variants)
+    kept = [r for r in before if r["rsid"] not in curated]
+    words = next(w for r in kept for w in [" ".join(r["conclusion"].split()[:3])] if w)  # a phrase a seed line holds
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[
+        {"field": "conclusion", "from": words, "to": "REPLACED", "reason": "test"},
+        {"field": "phenotype", "from": "no seed line says this", "to": "x", "reason": "test"}]))
+    result = export_module(tree, MODULE)
+    after = table(result.variants)
+    for b, a in zip(before, after):
+        want = b["conclusion"].replace(words, "REPLACED") if b["rsid"] not in curated else b["conclusion"]
+        assert a["conclusion"] == want and {k: v for k, v in a.items() if k != "conclusion"} == \
+            {k: v for k, v in b.items() if k != "conclusion"}
+    assert result.counts["seed text fixes applied"] == sum(words in r["conclusion"] for r in kept)
+    reasons = {r: d for r, _, d in result.by_reason()}
+    assert reasons[Gap.TEXT_FIX_UNUSED] == ["phenotype: no seed line says this"]
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "conclusion", "from": words, "to": "x"}]))
+    with pytest.raises(Refused):  # a fix without its reason fails the vocabulary
+        export_module(tree, MODULE)

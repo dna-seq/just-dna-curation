@@ -30,6 +30,10 @@ evidence. The shape:
   response). Exactly one of the two.
 - `tiers`: the ladder, best first, each with one line saying when it holds (copied from the requirements). A tier
   may name its `priority` (`high`, `medium`, `low`), which the export writes on its lines over the seed's convention.
+- `seed_text_fixes` (optional): a list of `{field, from, to, reason}`, a literal replacement the export makes in the
+  prose of the seed lines it keeps (no row), `field` one of `conclusion`, `phenotype`, `negatives`, applied in order;
+  `reason` says why the seed's text is wrong. For a template fault across many uncurated seed lines; a curated row's
+  text is its own and never touched.
   `neutral_tiers`: the tiers whose genotypes are all neutral and weigh 0, only where the requirements say so (empty
   otherwise).
 - `groups`: the seed's groups (coronary's anchor leads, merged novel loci, rare functional, legacy), each with the
@@ -224,6 +228,8 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `effect_unit`, `statistical_test`, `study_design`, `sample_size`, `sample_unit`, `n_cases`, `ancestry`
   (`;`-joined), `proxy_rsid`, `curator`, `trait_efo_id` as on the variant (the study's trait's id), and
   `provenance_quote` the quote's verbatim text from the note (empty under `quote_absent`).
+- **Seed text fixes**: the vocabulary's `seed_text_fixes` rewrite the kept seed lines' prose (counted on the
+  output); a fix that matches no kept seed line is reported.
 - **Every genotype allele is checked against the variant's record**, the ref and alts in the module's last
   `spec/resolution.csv` (the enricher's): a curated row's allele that is neither refuses the export (exit 1, the
   rsid and the record named); a seed line's is reported (a shifted indel notation carried from an older build,

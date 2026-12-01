@@ -207,6 +207,8 @@ def export_cmd(
     c = result.counts
     typer.echo(f"{module}: rows kept {c['kept']}, re-tiered {c['re-tiered']}, dropped {c['dropped']}, "
                f"added (not in the seed) {c['added']}; seed variant lines unchanged {c['seed lines kept']}")
+    if c["seed text fixes applied"]:
+        typer.echo(f"seed text fixes applied {c['seed text fixes applied']} (vocab.yaml seed_text_fixes)")
     if c["seed weights blanked"]:
         typer.echo(f"seed weights blanked {c['seed weights blanked']}: every scale of the vocabulary is compute: none, "
                    "so no seed line keeps a hand weight")
