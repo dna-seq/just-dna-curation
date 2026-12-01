@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.1: the seed's template texts fixed through `seed_text_fixes` (c9ac14c, 1,204 fixes); strict,
+  digest sha256:5e67ae0d.... Not published (the module seat).
 - coronary vocabulary (the curator): three `seed_text_fixes` (the lead's 0c786e2) correct the seed's template text on
   1,204 lines: tier B leads open "Genome-wide in one large study" (not "Single-study signal"), and the common
   homozygote is "the baseline", not "the usual result"; the seven indel rows carry the same wording.
