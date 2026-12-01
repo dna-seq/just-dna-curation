@@ -13,7 +13,7 @@ verdict_reason: >-
   q317, q318). Not flagged `ancestry_specific:EAS`, since the European estimate points the same way. The seed's texts
   said "well established statistically" and gave genotype shares from the study's European frequency; the rewritten
   texts say the result is genome-wide only with the Japanese sample and give shares for both ancestries from 1000
-  Genomes. Weights are the seed's.
+  Genomes, estimated under Hardy-Weinberg. Weights are the seed's.
 tier:
   value: B
   cites: [pmid-36474045#q54, pmid-36474045#q55]
@@ -32,10 +32,7 @@ genotypes:
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the common G version at
       this spot near the LINC00599 gene, which this module takes as the baseline chance of coronary artery disease
-      (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). Almost everyone of European
-      ancestry and about 84 in 100 East Asians carry this combination. The other version, C, was linked to a slightly
-      lower chance in a study of over a million people (Aragam et al. 2022, PMID 36474045), but only once a Japanese
-      sample, where C is more common, was added. Blood pressure, cholesterol, smoking, diabetes and family history
+      (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). An estimated 99 in 100 people of European ancestry and 84 in 100 East Asians carry this combination. The other version, C, was linked to a slightly lower chance in a study of over a million people (Aragam et al. 2022, PMID 36474045); the link reached genome-wide significance only once a Japanese sample, where C is more common, was added. Blood pressure, cholesterol, smoking, diabetes and family history
       matter far more. This is not a diagnosis.
   - genotype: C/G
     state: protective
@@ -45,8 +42,7 @@ genotypes:
       at a spot near the LINC00599 gene. Each copy of C was linked to about 8 % lower odds of coronary artery disease
       (narrowing of the heart's own arteries, which can cause chest pain or a heart attack) in a study of over a
       million people (Aragam et al. 2022, PMID 36474045). The link reached genome-wide significance only once a Japanese
-      sample was added; in the European samples alone it was weak, though in the same direction. Fewer than 1 in 100
-      people of European ancestry and about 15 in 100 East Asians carry this combination. Blood pressure, cholesterol,
+      sample was added; in the main, mostly European analysis it was weak, though in the same direction. An estimated fewer than 1 in 100 people of European ancestry and 15 in 100 East Asians carry this combination. Blood pressure, cholesterol,
       smoking, diabetes and family history matter far more. This is not a diagnosis.
   - genotype: C/C
     state: protective
@@ -56,8 +52,7 @@ genotypes:
       at a spot near the LINC00599 gene. Each copy of C was linked to about 8 % lower odds of coronary artery disease
       (narrowing of the heart's own arteries, which can cause chest pain or a heart attack) in a study of over a
       million people (Aragam et al. 2022, PMID 36474045). The link reached genome-wide significance only once a Japanese
-      sample was added; in the European samples alone it was weak, though in the same direction. This combination is
-      very rare in people of European ancestry and carried by fewer than 1 in 100 East Asians. Blood pressure,
+      sample was added; in the main, mostly European analysis it was weak, though in the same direction. This combination is estimated to be very rare in people of European ancestry and carried by fewer than 1 in 100 East Asians. Blood pressure,
       cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis.
 flags: []
 studies:
@@ -73,5 +68,5 @@ studies:
     effect_size: 0.9178380482072837
     effect_measure: OR
     study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 0.008963, not genome-wide (q55)"
+    statistical_test: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 0.008963, not genome-wide (q54; q55 the footnote on the starred leads)"
     curator: claude-opus-5-5

@@ -6,7 +6,7 @@ Newest first.
 
 - coronary vocabulary (the curator): two `seed_text_fixes` scoped to the 28 anchor leads from Supplementary Table 17
   (the lead's c0385c9) replace "well established statistically" with "reached genome-wide significance ... only once a
-  Japanese sample was added; in the European samples alone it fell short" (84 lines); the Table 17 rows rs5867305 and
+  Japanese sample was added; in the main, mostly European analysis it fell short" (84 lines); the Table 17 rows rs5867305 and
   rs62956461 carry the same wording. Weights unchanged.
 - `seed_text_fixes` entries take an optional `rsids` list: the fix rewrites only those variants' kept seed lines,
   and the export reports each listed rsid it left unchanged, with why (curated, not in the seed, text lacks `from`).
