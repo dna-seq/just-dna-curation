@@ -41,7 +41,7 @@ genotypes:
       Well established, small effect (research grade): You carry one copy of the common T version and one of the less common C version at this spot near the PCSK9
       gene. An estimated 28 in 100 people of European ancestry carry this combination. Each copy of T was linked to
       about 8 % higher odds of coronary artery disease in large studies, most of European ancestry. This module also
-      reports a nearby signal, rs34232196, that may partly overlap with this one. Blood pressure,
+      reports a nearby signal, rs34232196, that may partly overlap with this one. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.3
   - genotype: T/T
@@ -51,7 +51,7 @@ genotypes:
       Well established, small effect (research grade): You carry two copies of the common T version at this spot near the PCSK9 gene. An estimated 69 in 100 people of
       European ancestry carry this combination. Each copy of T was linked to about 8 % higher odds of coronary artery
       disease in large studies, most of European ancestry. This module also reports a partly overlapping signal,
-      rs34232196, that may partly overlap with this one. Blood pressure, cholesterol, smoking and diabetes
+      rs34232196, that may partly overlap with this one. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
     weight: -0.6
 flags:

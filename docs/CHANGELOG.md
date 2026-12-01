@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator), after the module seat's review of 2.3.1: legacy rows beside a lead now say what each
+  genotype is compared with (their lower-risk homozygote, or hand-set scores with no zero), so a reader sees why the
+  legacy and lead lines can point different ways; rs2943634's A/C wording simplified; a seed text fix calls high
+  Lp(a) a risk factor, not a cause (18 lines).
 - coronary 2.3.1: the seed's template texts fixed through `seed_text_fixes` (c9ac14c, 1,204 fixes); strict,
   digest sha256:5e67ae0d.... Not published (the module seat).
 - coronary vocabulary (the curator): three `seed_text_fixes` (the lead's 0c786e2) correct the seed's template text on

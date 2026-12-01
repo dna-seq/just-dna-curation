@@ -38,7 +38,7 @@ genotypes:
       Well established, small effect (research grade): You carry one copy of the common G version at this spot in the GUCY1A1 gene. An estimated 33 in 100 people of
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
       disease, about 6 to 13 % per copy in large studies of mostly European ancestry. The same signal is reported in
-      this module by a neighbouring spot, rs3796587, so the two are one finding, not two. Blood pressure,
+      this module by a neighbouring spot, rs3796587, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.4
   - genotype: G/G
@@ -49,7 +49,7 @@ genotypes:
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
       disease, about 6 to 13 % per copy in large studies
       of mostly European ancestry. The same signal is reported in this module by a neighbouring spot, rs3796587, so the two are
-      one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+      one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
       diagnosis.
     weight: -0.5
 flags:

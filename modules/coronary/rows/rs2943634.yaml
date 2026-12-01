@@ -32,7 +32,7 @@ genotypes:
       Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A version at this spot near the IRS1 gene. An estimated 12 in 100
       people of European ancestry carry this combination. Each copy of A was linked to slightly lower odds of
       coronary artery disease, about 4 % per copy, through a nearby variant studied in over a million people of mostly European ancestry.
-      This module also reports the same signal through rs952227, so the two are one finding, not two. Blood
+      This module also reports the same signal through rs952227, so the two are one finding, not two. Here you are compared with people who carry A/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0.2
   - genotype: A/C
@@ -42,7 +42,7 @@ genotypes:
       Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
       European ancestry carry this combination. In the large studies each copy counts, so your odds here lie between
-      those of people with two A and people with two C; this module gives the combination no weight, a choice of the module's scoring. It
+      those of people with two A and people with two C; this module gives the combination no weight. It
       also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0
@@ -53,7 +53,7 @@ genotypes:
       Genome-wide in one large study, small effect (research grade): You carry two copies of the common C version at this spot near the IRS1 gene. An estimated 43 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 4 % per copy, through a nearby variant studied in over a million people of mostly European ancestry. This module also
-      reports the same signal through rs952227, so the two are one finding, not two. Blood pressure, cholesterol,
+      reports the same signal through rs952227, so the two are one finding, not two. Here you are compared with people who carry A/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol,
       smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.8
 flags:

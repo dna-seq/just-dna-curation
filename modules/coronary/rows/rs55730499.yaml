@@ -44,7 +44,7 @@ genotypes:
       cholesterol-carrying particle in the blood. An estimated 14 in 100 people of European ancestry carry this
       combination. Each copy of T was linked to about 35 % higher odds of coronary artery disease in large studies of
       mostly European ancestry. This module also reports the same
-      signal through rs10455872, so the two are one finding, not two. A blood test of lipoprotein(a), a level this
+      signal through rs10455872, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. A blood test of lipoprotein(a), a level this
       region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still matter more overall. This is
       not a diagnosis.
     weight: -0.2
@@ -56,7 +56,7 @@ genotypes:
       cholesterol-carrying particle in the blood. Fewer than 1 in 100 people of European ancestry carry this
       combination, by an estimate. Each copy of T was linked to about 35 % higher odds of coronary artery disease in
       large studies of mostly European ancestry. This module also
-      reports the same signal through rs10455872, so the two are one finding, not two. A blood test of
+      reports the same signal through rs10455872, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. A blood test of
       lipoprotein(a), a level this region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still
       matter more overall. This is not a diagnosis.
     weight: -0.4

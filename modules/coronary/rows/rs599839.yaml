@@ -32,7 +32,7 @@ genotypes:
       100 people of European ancestry carry this combination. Each copy of A was linked to about 10 % higher odds of
       coronary artery disease in large studies of European ancestry, and the other version, G, to lower LDL ("bad")
       cholesterol in the blood. This module also reports the same
-      signal through rs12740374, so the two are one finding, not two. Blood pressure, cholesterol, smoking and
+      signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
     weight: -1.2
   - genotype: A/G
@@ -43,7 +43,7 @@ genotypes:
       and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination. Each copy of A was
       linked to about 10 % higher odds of coronary artery disease in large studies of European ancestry, and G to
       lower LDL ("bad") cholesterol in the blood. This module also reports
-      the same signal through rs12740374, so the two are one finding, not two. Blood pressure, cholesterol, smoking
+      the same signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking
       and diabetes matter far more. This is not a diagnosis.
     weight: -0.6
   - genotype: G/G
@@ -54,7 +54,7 @@ genotypes:
       in 100 people of European ancestry carry this combination. Each copy of G was linked to lower LDL ("bad")
       cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of European
       ancestry, and a Mexican study found the same direction. This
-      module also reports the same signal through rs12740374, so the two are one finding, not two. Blood pressure,
+      module also reports the same signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: 0.5
 flags:

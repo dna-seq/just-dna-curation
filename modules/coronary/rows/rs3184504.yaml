@@ -42,7 +42,7 @@ genotypes:
       Well established, small effect (research grade): You carry one copy of the T version and one of the C version at this spot in the SH2B3 gene. An estimated 50 in
       100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher odds of
       coronary artery disease, about 6 to 7 % per copy in large studies of mostly European ancestry. This module also
-      reports the same signal through rs10774625, so the two are one finding, not two. Blood pressure, cholesterol,
+      reports the same signal through rs10774625, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol,
       smoking and diabetes matter far more. This is not a diagnosis.
     weight: -0.1
   - genotype: T/T
@@ -52,7 +52,7 @@ genotypes:
       Well established, small effect (research grade): You carry two copies of the T version at this spot in the SH2B3 gene. An estimated 22 in 100 people of European
       ancestry carry this combination. Each copy of T was linked to slightly higher odds of coronary artery disease,
       about 6 to 7 % per copy in large studies of mostly European ancestry. This module also reports the same signal
-      through rs10774625, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes
+      through rs10774625, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
     weight: -0.7
 flags:

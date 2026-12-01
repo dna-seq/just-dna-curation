@@ -61,3 +61,7 @@ seed_text_fixes:
     from: "Typical coronary risk at this spot"
     to: "Baseline coronary risk at this spot"
     reason: "the same: the common homozygote is the scoring baseline, not necessarily the typical genotype"
+  - field: conclusion
+    from: "higher levels are a well-established cause of artery narrowing."
+    to: "higher levels are a well-established risk factor for artery narrowing."
+    reason: "the module's only causal claim, and no study in the corpus is cited for causation; risk factor is what the cited association studies show (module seat, 2.3.1 review, 644921722)"

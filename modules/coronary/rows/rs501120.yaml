@@ -51,7 +51,7 @@ genotypes:
       Well established, small effect (research grade): You carry one copy of the common T version and one of the less common C version at this spot near the CXCL12
       gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher odds of coronary artery disease, about 8
       % per copy in large studies, most of European ancestry. This module also reports the same signal through
-      rs1746048, so the two are one finding, and a nearby signal, rs494207, that may partly overlap. Blood pressure, cholesterol, smoking and diabetes
+      rs1746048, so the two are one finding, and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
     weight: -1.3
   - genotype: T/T
@@ -62,7 +62,7 @@ genotypes:
       European ancestry carry this combination. Each copy of T was
       linked to slightly higher odds of coronary artery disease, about 8 % per copy in large studies, most of
       European ancestry. This module also reports the same signal through rs1746048, so the two are one finding,
-      and a nearby signal, rs494207, that may partly overlap. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+      and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
     weight: -1.4
 flags:
 - token: locus_overlap:rs494207
