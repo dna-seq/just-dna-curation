@@ -118,6 +118,10 @@ sha256:dd0192ea61112b5ff75d3474f563e124c6c04c8dd908fcc19a5d3dadbe77da87; genomes
 conclusion equal to its spec (match on `rsid_coronary_rc`, sorted alleles: the VCF's `rsid` is often empty), 31 Table 17
 lines each. Read the changed lines: 18 lines of six tier A leads open "Well established" yet cite only Aragam and say
 genome-wide only with Japan; routed to the curator.
+**2.3.4** (9d34c56): the curator's answer (fef5dac, 860f93d, Codex review 15): the six leads A to B, genotype shares
+said as estimates (628 conclusions), weights unchanged; digest
+sha256:3946c2c09e3336bfba6adbaa7d6823b2cc92b2bf8895274478406842b2c741da; genomes (job 6685244) 329/335, every conclusion
+equal to its spec, the six at low priority with the B label in both.
 **Next**: the test registry on desk #120; rebuild on the curator's next closed batch.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
