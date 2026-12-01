@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.2: legacy rows name their comparison genotype, Lp(a) a risk factor not a cause (c79ef7e); strict,
+  digest sha256:20ec30fe.... Not published (the module seat).
 - coronary rows (the curator), after the module seat's review of 2.3.1: legacy rows beside a lead now say what each
   genotype is compared with (their lower-risk homozygote, or hand-set scores with no zero), so a reader sees why the
   legacy and lead lines can point different ways; rs2943634's A/C wording simplified; a seed text fix calls high

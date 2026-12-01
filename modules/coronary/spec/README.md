@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.3.1
+# Coronary Artery Disease (coronary) — version 2.3.2
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -13,7 +13,8 @@ legacy rows still in 1.x text (rs383830, rs17672135, rs7250581) and SEZ6L rs6880
 CARDIoGRAM 2011's supplement, and are at tier D: null in 81,000-84,000 people. rs5867305 is written in the GRCh38 VCF
 alleles, so a genome file matches it. Tier B lines open "Genome-wide in one large study"; 2.3.1 carries the same
 wording into the seed's lines (1,204 text fixes through the vocabulary's `seed_text_fixes`), so no line says
-"Single-study signal" any more. The legacy rows' weights wait on the
+"Single-study signal" any more. 2.3.2: each legacy row beside an anchor lead says which genotype it is compared
+with, so a reader sees why the two can point different ways; high Lp(a) is called a risk factor, not a cause. The legacy rows' weights wait on the
 owner (desk #121, #122, #123).
 
 ## What changed in 2.2.0 (the legacy rows re-read)
