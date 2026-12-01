@@ -26,7 +26,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
    the 256 seed anchor-study lines not yet in a row: every Table 3 lead's effect allele, OR and P match Table 10 but
    for five indels and two leads absent from Table 10 (rs6919211, rs17080093: both read in Table 3, both match the
    seed); the 29 Table 17 lines match its Biobank Japan-inclusive P, and none of the 29 is genome-wide in the primary
-   analysis alone, which their texts should say; the two Table 17 lines first not found carry an asterisk in the table
+   analysis alone, which their texts now say (two scoped seed_text_fixes, 2026-12-01); the two Table 17 lines first not found carry an asterisk in the table
    (rs5867305, rs75655731), and both are now rows (rs75655731's texts say it is genome-wide only with Biobank Japan,
    2026-12-01). The five indels (rs34229028,
    rs36002015, rs35510806, rs72447384, rs5820757, and rs62956461 in Table 17) carry the seed's shifted allele
