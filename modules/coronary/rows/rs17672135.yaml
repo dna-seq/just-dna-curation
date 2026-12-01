@@ -1,0 +1,71 @@
+rsid: rs17672135
+gene: FMN2
+group: legacy
+verdict: kept
+verdict_reason: >-
+  Tier C kept, as seeded, and T is the higher-risk allele, as the seed scores it. The WTCCC 2007 scan names T the risk
+  allele and C the minor one, C rarer in cases (0.108) than controls (0.134), trend P 1.0e-4 and genotypic P 2.4e-6,
+  short of genome-wide significance (pmid-17554300#q3, header q2). Its genotype ORs (0.70, 0.61 to 0.81, for the
+  heterozygote; 1.32, 0.79 to 2.22, for the homozygote) do not fit one reference genotype with T as the risk allele,
+  so the row relies on the allele frequencies and the named risk allele, not on those ORs. Framingham found no
+  association, P 0.33 in 137 events, its own allele labelling unclear (pmid-20017983#q7). Borysova's hand-set weights
+  (T/T -0.3, C/T 0, C/C +0.2) are kept, as the requirements keep legacy weights at tier C. The seed's text is
+  replaced. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q310).
+tier:
+  value: C
+  cites: [pmid-17554300#q3]
+genotypes:
+  - genotype: C/C
+    state: protective
+    phenotype: Possibly lower coronary risk at FMN2
+    conclusion: >-
+      Weak evidence (research grade): You carry two copies of the less common C version at this spot near the FMN2
+      gene, as about 1 in 100 people of European ancestry do, by an estimate. In one early genome scan C was a little
+      rarer in people with coronary artery disease, short of the usual bar for a genetic finding and not confirmed
+      since. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: 0.2
+  - genotype: C/T
+    state: neutral
+    phenotype: No clear effect at FMN2
+    conclusion: >-
+      Weak evidence (research grade): You carry one copy of the C version and one of the common T version at this spot
+      near the FMN2 gene. An estimated 19 in 100 people of European ancestry carry this combination. This module gives
+      the combination no weight; an early genome scan's result here was weak and has not been confirmed. Your overall
+      heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
+      diagnosis.
+    weight: 0
+  - genotype: T/T
+    state: risk
+    phenotype: Possibly higher coronary risk at FMN2
+    conclusion: >-
+      Weak evidence (research grade): You carry two copies of the common T version at this spot near the FMN2 gene. An
+      estimated 79 in 100 people of European ancestry carry this combination. In one early genome scan T was a little
+      more common in people with coronary artery disease, short of the usual bar for a genetic finding and not
+      confirmed since. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    weight: -0.3
+flags: []
+studies:
+  - note: pmid-17554300
+    quote: q3
+    role: other
+    population: "WTCCC, about 2,000 UK coronary cases and 3,000 shared controls"
+    ancestry: [EUR]
+    p_value: "1.04 × 10-04"
+    p_value_num: 1.04e-4
+    stat_significance: suggestive
+    effect_allele: T
+    study_design: gwas
+    statistical_test: "Table 4, trend test; risk allele T, minor allele C (control frequency 0.134, case 0.108); the genotype ORs are not used, their reference unclear"
+    curator: claude-opus-5-5
+  - note: pmid-20017983
+    quote: q7
+    role: "null"
+    population: "Framingham, 137 incident coronary heart disease events"
+    ancestry: [EUR]
+    p_value: "0.3286"
+    p_value_num: 0.3286
+    stat_significance: not_significant
+    study_design: cohort
+    statistical_test: "Table 1; heterozygote HR 1.20 (0.83 to 1.73), homozygote 1.44 (0.69 to 2.99) for the table's risk allele C, whose labelling is unclear"
+    n_cases: 137
+    curator: claude-opus-5-5

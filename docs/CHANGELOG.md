@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator): rs383830 (APC) re-tiered C to D with weights 0, its seed's risk allele contradicted by
+  its sources; rs7250581 (VSTM2B) and rs17672135 (FMN2) kept at C on WTCCC 2007's Table 4; rs5867305 (SKP2) rewritten
+  in VCF allele strings like the six indels before it.
+- `curate export` checks every genotype allele against the variant's record in `spec/resolution.csv`: a curated row
+  off the record refuses, a seed line is reported (coronary 1 variant, thrombophilia 14, VO2max 4, all indels in a
+  shifted notation that no genome matched; the module seat). The strict compile does not catch these.
 - coronary 2.2.0 built from the curator's closed batch (1eb2888): 33 curated rows, the legacy rows re-read, six
   indels in VCF alleles; strict, digest sha256:d5e65ad2...; literature pass 44 of 98 quotes found. Not published (the
   module seat).

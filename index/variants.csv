@@ -175,7 +175,7 @@ rs362307,sleep_rhythm_quirks,no,,yes,added,B
 rs365032,sleep_rhythm_quirks,no,,yes,added,C
 rs367070,lipidmetabolism,yes,B,no,,
 rs375235,big_five_personality_snps,no,,yes,added,B
-rs383830,coronary,yes,C,no,,
+rs383830,coronary,yes,C,yes,re-tiered,D
 rs384116,lipidmetabolism,yes,B,no,,
 rs385199,sleep_rhythm_quirks,no,,yes,added,A
 rs388016,sleep_rhythm_quirks,no,,yes,added,A
@@ -1388,7 +1388,7 @@ rs5760309,coronary,yes,B,no,,
 rs5760435,big_five_personality_snps,no,,yes,added,B
 rs5762532,sleep_rhythm_quirks,no,,yes,added,B
 rs5820757,coronary,yes,B,yes,kept,B
-rs5867305,coronary,yes,B,no,,
+rs5867305,coronary,yes,B,yes,kept,B
 rs5929743,coronary,yes,B,no,,
 rs5934659,coronary,yes,B,no,,
 rs5937809,big_five_personality_snps,no,,yes,added,B
@@ -1646,7 +1646,7 @@ rs7235757,big_five_personality_snps,no,,yes,added,A
 rs7240986,big_five_personality_snps,no,,yes,added,A
 rs7245993,big_five_personality_snps,no,,yes,added,B
 rs7246865,coronary,yes,A,no,,
-rs7250581,coronary,yes,C,no,,
+rs7250581,coronary,yes,C,yes,kept,C
 rs7251653,big_five_personality_snps,no,,yes,added,B
 rs7251733,lipidmetabolism,yes,A,no,,
 rs7251903,vo2max,yes,C,no,,
@@ -2798,7 +2798,7 @@ rs17642632,big_five_personality_snps,yes,,yes,re-tiered,C
 rs17665188,big_five_personality_snps,yes,,yes,re-tiered,C
 rs17669584,sleep_rhythm_quirks,no,,yes,added,B
 rs17671611,big_five_personality_snps,yes,,yes,re-tiered,C
-rs17672135,coronary,yes,C,no,,
+rs17672135,coronary,yes,C,yes,kept,C
 rs17680741,coronary,yes,A,no,,
 rs17689024,lipidmetabolism,yes,B,no,,
 rs17692129,big_five_personality_snps,no,,yes,added,B

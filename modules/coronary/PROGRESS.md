@@ -4,9 +4,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- Seven abstract-depth quotes (pmid-17634449 q1-q3, pmid-19164808 q1-q3, pmid-22042884 q1) are not_found since the
-  re-fetch replaced those abstracts with PMC full texts that lack them; asked the lead to keep the abstract
-  (644913466). The rows now cite the full-text table rows instead.
 - Ask the lead whether `curate fetch` could cache a PubMed Central article page when Europe PMC has no open full
   text (WTCCC 2007, PMC2719288, holds rs688034's and rs8055236's genotype results in Table 4).
 - Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat
@@ -53,6 +50,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Done
 
+- WTCCC legacy rows (2026-12-01), on its Table 4 now cached: rs383830 (APC) re-tiered C to D, weights 0, the seed's
+  risk allele A contradicted by WTCCC and the Chinese study (both T); rs7250581 (VSTM2B) and rs17672135 (FMN2) kept at
+  C. rs5867305 (SKP2), a seventh shifted indel found by the module seat, rewritten as C/CA, weights unchanged. Legacy
+  rows: only rs688034 left open, on CARDIoGRAM 2011's supplement.
 - rs181100621 (PKN2-AS1, legacy): kept at C with `ancestry_specific:EAS` (2026-12-01), on the Korean GWAS's Table S4
   (A, OR 2.2, P 9.6e-6, hypertension subgroup). Left for the PubMed Central fetch: rs17672135, rs383830, rs7250581
   (WTCCC 2007 Table 4) and rs688034.
