@@ -6,7 +6,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 - From the module seat's run of 2.2.0 on the two genomes (644916106): the seed's 621 tier B lines still open
   "Single-study signal" and then say "well established statistically"; curated B rows now open "Genome-wide in one
-  large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels). And
+  large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels) or an export-level
+  text substitution; the neutral lines also call two copies of the common version "the usual result" where most people
+  carry the other version. Route asked of the lead (2026-12-01). And
   legacy hand-set weights score the common genotype as risk beside leads that call the same people neutral (CDH13
   G/G -1.7 at tier C, rs501120 T/T -1.4, MIA3 C/C -1.2, ...): the requirements keep legacy weights, so that is a
   question for Anton: desk #122 (tier C weights to 0?) and #123 (re-centre legacy weights?), defaults keep them.
