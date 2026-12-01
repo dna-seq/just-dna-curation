@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.3.2
+# Coronary Artery Disease (coronary) — version 2.3.3
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -15,7 +15,9 @@ alleles, so a genome file matches it. Tier B lines open "Genome-wide in one larg
 wording into the seed's lines (1,204 text fixes through the vocabulary's `seed_text_fixes`), so no line says
 "Single-study signal" any more. 2.3.2: each legacy row beside an anchor lead says which genotype it is compared
 with, so a reader sees why the two can point different ways; high Lp(a) is called a risk factor, not a cause. The legacy rows' weights wait on the
-owner (desk #121, #122, #123).
+owner (desk #121, #122, #123). 2.3.3: the 31 anchor leads from its Supplementary Table 17 (rs75655731 now a
+curated row among them) say they reach genome-wide significance only once the Japanese sample is added, not in the
+main, mostly European analysis; weights unchanged.
 
 ## What changed in 2.2.0 (the legacy rows re-read)
 

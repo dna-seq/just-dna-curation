@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.3 (the module seat): the curator's closed batch (9709578, 470fad9, d911248): rs75655731 a
+  row, the 31 Table 17 leads say genome-wide only with Biobank Japan (93 conclusions); weights unchanged; strict.
 - coronary vocabulary (the curator): two `seed_text_fixes` scoped to the 28 anchor leads from Supplementary Table 17
   (the lead's c0385c9) replace "well established statistically" with "reached genome-wide significance ... only once a
   Japanese sample was added; in the main, mostly European analysis it fell short" (84 lines); the Table 17 rows rs5867305 and
