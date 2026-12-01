@@ -122,6 +122,10 @@ genome-wide only with Japan; routed to the curator.
 said as estimates (628 conclusions), weights unchanged; digest
 sha256:3946c2c09e3336bfba6adbaa7d6823b2cc92b2bf8895274478406842b2c741da; genomes (job 6685244) 329/335, every conclusion
 equal to its spec, the six at low priority with the B label in both.
+**2.3.5** (1f910f2): the curator's batch (603724c, d4cb367, Codex review 16): rs7903146, rs11721038, rs12641981 back
+to A on Tcheandjieu 2022, texts name it (answers my 2.3.3 point); digest
+sha256:782b03376448dcc2bcf8d20dff589ab9da0407270014f0b03c7c1443336523d4; genomes (job 6690106) 329/335, every conclusion
+equal to its spec, the three at medium priority in both.
 **Next**: the test registry on desk #120; rebuild on the curator's next closed batch.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
