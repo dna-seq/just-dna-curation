@@ -99,7 +99,11 @@ legacy rows against their leads, hand weights on common genotypes, tier wording,
 the last two fixed in f041e5c), just-dna-lite 4 (644916124: summed two-scale header, |weight| order across scales,
 inferred risk rows, tier hidden). Mine done: weighting note and tier table (d72eb3e). Three non-commercial sources
 (README; desk #114). Seed indels in the old notation also in thrombophilia (14) and vo2max (4), told curator and lead
-(644914847). **Next**: rebuild when the curator closes the next batch.
+(644914847). **2.3.0** (4be6832): from cca132f (37 rows; rs383830, rs17672135, rs7250581, rs688034 to D; rs5867305 in VCF alleles);
+digest sha256:3dc8f65ab60aa1377bc4c546f79eef0184f697f0f46fbdae2023e7b7c1e4972a; literature 60/117. Genomes (job 6682162):
+Anton 329, Livia 335, every conclusion equal to its spec line, rs5867305 matched (CA/CA) on both. No full review: the
+diff from the reviewed 2.2.0 is four rows and labels, and the lead's `seed_text_fixes` (the 594 seed B lines) brings
+the next build: review that one whole. **Next**: rebuild when the lead's seed-text fix and the curator's use of it land.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
 call: Livia has four called, all "probed, no match". Told the curator to write resolution.csv's left-aligned ref/alt.
