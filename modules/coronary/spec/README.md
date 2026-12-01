@@ -1,10 +1,29 @@
-# Coronary Artery Disease (coronary) — version 2.1.0
+# Coronary Artery Disease (coronary) — version 2.2.0
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
 linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.2.0 (the legacy rows re-read)
+
+33 variants are now curated rows (2.1.0: 5), each citing a verbatim quote, the study's ancestry and its sample size;
+the other 309 are as in 2.0.1. Most of the 27 legacy rows from 1.x were re-read against their own GWAS and the
+anchor (Aragam 2022):
+
+- Where a legacy variant sits in an anchor lead's signal, it is kept beside that lead and says so
+  (`locus_overlap:` the lead): PCSK9 rs11206510, CDKN2B-AS1 rs1333049 and rs4977574, SORT1 rs599839, LPA rs55730499,
+  CXCL12 rs1746048 and rs501120, MIA3, WDR12, CNNM2, FURIN, SH2B3, GUCY1A1, IRS1.
+- Tiers moved where the evidence did: FURIN rs17514846 B to A, CXCL12 rs501120 C to A, GUCY1A1 rs7692387 B to A
+  (its aspirin advice removed), APOB rs515135 to A; PCSK9 rs11591147 A to B; MTHFD1L rs6922269 B to C; SMAD3
+  rs17228212 C to D, weight 0. SEZ6L rs688034, CDH13 rs8055236 and PKN2-AS1 rs181100621 (East Asian) stay at C.
+- Six anchor insertions and deletions (FNDC3B, RASGEF1B, CENPW, CNPY2, C1S, ZNF652) are written in the GRCh38 VCF
+  alleles a genome file uses; the 2.0.1 notation (C/CC for A/AC) matched no file. rs5867305 is still in the old
+  notation, for the next batch.
+- Weights keep 2.0's two scales until the owner decides on weighting (desk #121); never sum the two.
+- Three quoted sources are non-commercial (PMID 21804106, CC BY-NC; 28614256 and 30278588, CC BY-NC-ND) under a
+  CC-BY module: the owner's call, the same as Big Five's (desk #114).
 
 ## What changed in 2.1.0 (re-curation from full text begins)
 

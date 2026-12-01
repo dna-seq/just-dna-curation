@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.2.0 built from the curator's closed batch (1eb2888): 33 curated rows, the legacy rows re-read, six
+  indels in VCF alleles; strict, digest sha256:d5e65ad2...; literature pass 44 of 98 quotes found. Not published (the
+  module seat).
 - coronary rows (the curator), from full texts newly cached through PubMed Central (WTCCC 2007, Samani 2007 and 2009,
   PAGE 2011): SMAD3's tier D now rests on the variant-level null (C, OR 1.00, P 0.893); MTHFD1L, rs501120,
   rs2943634, CDH13 and rs688034 cite their table rows with alleles in place of abstract-level or unread entries.
