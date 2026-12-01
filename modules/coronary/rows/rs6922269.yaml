@@ -5,8 +5,9 @@ verdict: re-tiered
 verdict_reason: >-
   Re-tiered from B to C. Tier B needs genome-wide significance in the anchor for this variant, and the anchor does not
   show it. rs6922269 itself is not in the tables read. The anchor's genome-wide lead in the region, rs17080093 near
-  PLEKHG1 (P 2.4e-8), is one its gene ranking assigns to MTHFD1L (pmid-36474045#q46), but the two variants' European
-  frequencies (A 0.2654 against T 0.0795) cap their r2 at about 0.24, so that lead does not carry this one. Its
+  PLEKHG1 (P 2.4e-8, pmid-36474045#q46), but the two variants' European frequencies (A 0.2654 against T 0.0795) cap
+  their r2 at about 0.24, so that lead cannot tag this variant strongly and does not stand in for it; whether the two
+  reflect one underlying signal is not settled. Its
   MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42; Ensembl gives no linkage value, db-ensembl-116#q302). The tier ladder's C reads "not genome-wide significant for CAD", and one publication read is:
   the US PAGE cohorts report this variant associated with incident coronary events in white participants, P
   5.1e-10, without an allele or effect size in the abstract (pmid-22042884#q1). C is kept as the closest tier for a

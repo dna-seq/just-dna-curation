@@ -6,7 +6,8 @@ verdict_reason: >-
   Tier B kept, as seeded; only the genotype names change. The seed wrote this insertion/deletion in a
   shifted notation (A/A, A/AA, AA/AA) that a VCF genotype never matches: just-dna-lite's run of the seed on an open genome
   found a call here and no matching genotype (module seat, 644911562). The row writes the anchor's own allele strings,
-  G and GA, which are also the GRCh38 VCF alleles, each seed allele mapped to the one of the same
+  G and GA, which are also GRCh38 VCF alleles (the GRCh38 record also has a rarer GAAA, which neither the anchor nor
+  the seed scores, so a call carrying it matches no line here), each seed allele mapped to the one of the same
   length. The anchor gives G (frequency 0.551) an OR of 0.9537, P 7.30119e-17 (pmid-36474045#q50);
   the effect is written for the less common allele, GA, as the seed scored it, so the common
   homozygote stays the neutral baseline and the exported weights equal the seed's. Texts are the seed's.
