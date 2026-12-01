@@ -113,3 +113,6 @@ Working state of the curator seat.
   index, print the line itself before writing it (one quote landed on the header). Ensembl's "no pair returned" is
   unknown linkage, not none. A seed genotype pair can be on the wrong strand (rs501120 A/T for a C/T SNP): compare
   seed alleles with Ensembl's before reading the evidence.
+- Lesson (2026-12-01, twice): `git commit --only` takes a shared file whole, so the lead's uncommitted CHANGELOG line
+  went out in f13291b and again in f041e5c. Before naming docs/CHANGELOG.md (or any shared file) in a commit, read the
+  full `git diff` of that file, not its stat; if a line is not mine, leave the file out and ask its writer.
