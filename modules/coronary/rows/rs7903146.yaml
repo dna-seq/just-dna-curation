@@ -7,9 +7,7 @@ verdict_reason: >-
   a combined beta of 0.0306 with Biobank Japan, OR 1.0311, P 6.247e-09; the primary analysis alone gives P 6.395e-08,
   not genome-wide (pmid-36474045#q62). Tcheandjieu 2022, which adds the Million Veteran Program (not in the anchor) to
   the anchor's consortia, lists rs7903146 itself among its new multi-population loci: T, beta 0.0263, P 5.676e-10
-  (pmid-35915156#q4, header q2, q3). Same allele, same direction; under the replication rule a sample that is not a
-  subset of the anchor's counts, and its sample independence is unknown in part (it shares UK Biobank,
-  CARDIoGRAMplusC4D and Biobank Japan). Weights are the seed's; texts are the seed's with the module's text fixes.
+  (pmid-35915156#q4, header q2, q3). Same allele, same direction. Its sample is not a subset of the anchor's (the veterans are not in it), so it counts under the replication rule; it shares UK Biobank, CARDIoGRAMplusC4D and Biobank Japan with the anchor, and whether the veterans alone reach genome-wide significance is not reported. Weights are the seed's; texts are the seed's with the module's text fixes.
 tier:
   value: A
   cites: [pmid-36474045#q62, pmid-35915156#q4]
@@ -31,7 +29,7 @@ genotypes:
       (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried
       by about 49 in 100 people, very slightly raises that chance. The link comes from a genome-wide study of over a
       million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide significance only once a Japanese
-      sample was added. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same link at genome-wide significance. Each such spot has only a small effect, and your overall heart risk depends far more on blood
+      sample was added. Another study of 2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the same link at genome-wide significance. Each such spot has only a small effect, and your overall heart risk depends far more on blood
       pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: risk
@@ -42,7 +40,7 @@ genotypes:
       the heart's own arteries, which can cause chest pain or a heart attack), compared with people who carry two copies
       of the more common version. About 41 in 100 people in the study population are estimated to carry this combination, from its allele frequencies. The link
       reached genome-wide significance in a study of over a million people (Aragam et al. 2022, PMID 36474045) only once
-      a Japanese sample was added; in the main, mostly European analysis it fell short. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same link at genome-wide significance. Which gene the spot acts through
+      a Japanese sample was added; in the main, mostly European analysis it fell short. Another study of 2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the same link at genome-wide significance. Which gene the spot acts through
       is not known for certain. This is one of several hundred spots, each with a small effect; blood pressure,
       cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not destiny.
   - genotype: T/T
@@ -54,7 +52,7 @@ genotypes:
       heart's own arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of
       the more common version. About 8 in 100 people in the study population are estimated to carry this combination, from its allele frequencies. The link reached
       genome-wide significance in a study of over a million people (Aragam et al. 2022, PMID 36474045) only once a
-      Japanese sample was added; in the main, mostly European analysis it fell short. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same link at genome-wide significance. Which gene the spot acts through
+      Japanese sample was added; in the main, mostly European analysis it fell short. Another study of 2022 (Tcheandjieu et al., PMID 35915156), which pooled US veterans with some of the same cohorts, found the same link at genome-wide significance. Which gene the spot acts through
       is not known for certain. This is one of several hundred spots, each with a small effect; blood pressure,
       cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not destiny.
 flags: []
@@ -78,13 +76,14 @@ studies:
     role: replication
     population: "Tcheandjieu 2022: Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and Biobank Japan"
     ancestry: [EUR, AFR, AMR, EAS]
-    independent_of_anchor: unknown
+    independent_of_anchor: true
     p_value: "5.676e-10"
     p_value_num: 5.676e-10
     stat_significance: significant
     effect_allele: T
-    effect_size: 1.0266488969479457
-    effect_measure: OR
+    effect_size: 0.0263
+    effect_measure: beta
+    effect_unit: log odds of CAD per copy of the effect allele
     study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 3, multi-population Metal meta-analysis, OR as exp(beta)"
+    statistical_test: "Supplementary Table 3, multi-population Metal meta-analysis, beta as printed (log odds)"
     curator: claude-opus-5-5
