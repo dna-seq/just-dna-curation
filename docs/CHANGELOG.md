@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary 2.3.5 (the module seat): the curator's closed batch (603724c, d4cb367): rs7903146, rs11721038 and
+  rs12641981 back to A on Tcheandjieu 2022 (9 lines); weights unchanged; strict.
 - coronary rows (the curator): three of the six Table 17 leads re-tiered to B go back to A with a further
   publication, Tcheandjieu 2022 (PMID 35915156, adding the Million Veteran Program; its supplementary tables cached):
   rs7903146 (TCF7L2) itself, rs11721038 (MECOM) through rs16853198 (r2 0.94) and rs12641981 (GNPDA2) through

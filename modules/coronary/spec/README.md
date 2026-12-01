@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.3.4
+# Coronary Artery Disease (coronary) — version 2.3.5
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -19,7 +19,8 @@ owner (desk #121, #122, #123). 2.3.3: the 31 anchor leads from its Supplementary
 curated row among them) say they reach genome-wide significance only once the Japanese sample is added, not in the
 main, mostly European analysis; weights unchanged. 2.3.4: six of those leads (rs11721038, rs12641981, rs16968377,
 rs3935875, rs62405422, rs7903146) move from A to B, since no further publication replicates them; genotype shares
-are said as estimates from allele frequencies; weights unchanged.
+are said as estimates from allele frequencies; weights unchanged. 2.3.5: three of the six go back to A on Tcheandjieu 2022 (PMID
+35915156, with the Million Veteran Program; cohorts partly shared with the anchor): rs7903146, rs11721038, rs12641981.
 
 ## What changed in 2.2.0 (the legacy rows re-read)
 
@@ -150,11 +151,11 @@ Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in
 weak signals, so the top tier is **S**, kept for the few variants that matter on their own. New (2026) rows
 also start their conclusion with the tier's label.
 
-| Tier | Meaning | Variants (2.3.4) |
+| Tier | Meaning | Variants (2.3.5) |
 |---|---|---|
 | S | Strong evidence: an effect large enough to matter on its own (OR/HR ≥ 1.5 or ≤ 0.67, or ≥ 0.5 SD), robustly supported | 4 |
-| A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 117 |
-| B | Genome-wide in one large study, small effect (research grade): genome-wide significant in the anchor GWAS only | 213 |
+| A | Well established, small effect (research grade): genome-wide significant in the anchor GWAS and in ≥ 1 further publication, same direction | 120 |
+| B | Genome-wide in one large study, small effect (research grade): genome-wide significant in the anchor GWAS only | 210 |
 | C | Early evidence (research only): not genome-wide significant for this trait | 3 |
 | D | Not supported: contradicted, or null in large GWAS / meta-analysis | 5 |
 
