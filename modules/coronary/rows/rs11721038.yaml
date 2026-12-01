@@ -1,19 +1,19 @@
 rsid: rs11721038
 gene: MECOM
 group: anchor_lead
-verdict: re-tiered
+verdict: kept
 verdict_reason: >-
-  Re-tiered A to B. The seed set tier A but cites only the anchor (Aragam 2022) for this lead, and the anchor's
-  Supplementary Table 2 of previously reported loci does not list it; no further publication with an independent
-  sample is cited, which tier A needs (REQUIREMENTS.md, the tier table). Supplementary Table 17 gives T (frequency
-  0.9055) a beta of 0.0450 in the primary meta-analysis pooled with Biobank Japan, OR 1.0460, P 3.451e-09; the primary
-  analysis alone gives P 1.079e-06, not genome-wide (pmid-36474045#q58). The effect is written for C, as the seed
-  scored it, with the OR inverted. Weights are the seed's; texts are the seed's with the module's text fixes, opening
-  with the tier B label. A replication found later would move it back to A.
+  Tier A, as seeded, now with its further publication. The anchor's Supplementary Table 17 gives T (frequency 0.9055)
+  a combined beta of 0.0450 with Biobank Japan, OR 1.0460, P 3.451e-09; the primary analysis alone gives P 1.079e-06,
+  not genome-wide (pmid-36474045#q58). Tcheandjieu 2022, which adds the Million Veteran Program (not in the anchor) to
+  the anchor's consortia, gives MECOM's lead rs16853198 A (frequency 0.9204) a beta of 0.04, P 1.992e-08
+  (pmid-35915156#q5, header q2, q3). rs16853198 and this row's variant have r2 0.94 and D' 1.00 in 1000 Genomes
+  Europeans (db-ensembl-116#q319); T (0.9125) pairs with A (0.9175) by frequency (q320, q321), the opposite phase
+  capping r2 near 0.01. So the common T raises risk in both. The effect is written for C, as the seed scored it, with
+  the OR inverted. Weights are the seed's; texts are the seed's with the module's text fixes.
 tier:
-  value: B
-  cites: [pmid-36474045#q58]
-previous_tier: A
+  value: A
+  cites: [pmid-36474045#q58, pmid-35915156#q5, db-ensembl-116#q319]
 effect:
   effect_allele: C
   effect_size: 0.956001697791291
@@ -28,35 +28,35 @@ genotypes:
     state: neutral
     phenotype: Baseline coronary risk at this spot
     conclusion: >-
-      Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at
+      Well established, small effect (research grade): You carry two copies of the more common version at
       this spot near the MECOM gene, which this module takes as the baseline chance of coronary artery disease
       (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The other version, carried
       by about 18 in 100 people, very slightly lowers that chance. The link comes from a genome-wide study of over a
       million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide significance only once a Japanese
-      sample was added. Each such spot has only a small effect, and your overall heart risk depends far more on blood
+      sample was added. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same signal at genome-wide significance, through a nearby variant inherited together with this one. Each such spot has only a small effect, and your overall heart risk depends far more on blood
       pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: protective
     phenotype: Very slightly lower coronary risk
     conclusion: >-
-      Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version at a
+      Well established, small effect (research grade): You carry one copy of a less common version at a
       spot near the MECOM gene that is linked to a very slightly lower chance of coronary artery disease (narrowing of
       the heart's own arteries, which can cause chest pain or a heart attack), compared with people who carry two copies
       of the more common version. About 17 in 100 people in the study population are estimated to carry this combination, from its allele frequencies. The link
       reached genome-wide significance in a study of over a million people (Aragam et al. 2022, PMID 36474045) only once
-      a Japanese sample was added; in the main, mostly European analysis it fell short. Which gene the spot acts through
+      a Japanese sample was added; in the main, mostly European analysis it fell short. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same signal at genome-wide significance, through a nearby variant inherited together with this one. Which gene the spot acts through
       is not known for certain. This is one of several hundred spots, each with a small effect; blood pressure,
       cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not destiny.
   - genotype: C/C
     state: protective
     phenotype: Slightly lower coronary risk
     conclusion: >-
-      Genome-wide in one large study, small effect (research grade): You carry two copies of a less common version at a
+      Well established, small effect (research grade): You carry two copies of a less common version at a
       spot near the MECOM gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the
       heart's own arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of
       the more common version. Fewer than 1 in 100 people in the study population are estimated to carry this combination, from its allele frequencies. The link
       reached genome-wide significance in a study of over a million people (Aragam et al. 2022, PMID 36474045) only once
-      a Japanese sample was added; in the main, mostly European analysis it fell short. Which gene the spot acts through
+      a Japanese sample was added; in the main, mostly European analysis it fell short. A later study that added US veterans (Tcheandjieu et al. 2022, PMID 35915156) found the same signal at genome-wide significance, through a nearby variant inherited together with this one. Which gene the spot acts through
       is not known for certain. This is one of several hundred spots, each with a small effect; blood pressure,
       cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and not destiny.
 flags: []
@@ -74,4 +74,20 @@ studies:
     effect_measure: OR
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 1.079e-06, not genome-wide"
+    curator: claude-opus-5-5
+  - note: pmid-35915156
+    quote: q5
+    role: replication
+    population: "Tcheandjieu 2022: Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and Biobank Japan"
+    ancestry: [EUR, AFR, AMR, EAS]
+    independent_of_anchor: unknown
+    proxy_rsid: rs16853198
+    p_value: "1.992e-08"
+    p_value_num: 1.992e-08
+    stat_significance: significant
+    effect_allele: A
+    effect_size: 1.0408107741923882
+    effect_measure: OR
+    study_design: gwas_meta_analysis
+    statistical_test: "Supplementary Table 3, multi-population Metal meta-analysis, OR as exp(beta); lead rs16853198, r2 with this row's variant in db-ensembl-116#q319"
     curator: claude-opus-5-5

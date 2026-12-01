@@ -791,3 +791,22 @@ and G, are two of Ensembl's three; C is rare in Europeans and about 8 in 100 in 
 > [q317] rest variation/human/rs75655731?pops=1, 1000GENOMES:phase_3:EAS: C 0.0843, G 0.9157
 
 > [q318] rest variation/human/rs75655731, GRCh38 8:9863884 allele string G/A/C
+
+## Reading 2026-12-01, record, coronary
+
+LD and 1000 Genomes European frequencies pairing two Table 17 leads with Tcheandjieu 2022's leads at the same loci
+(pmid-35915156): MECOM rs11721038 with rs16853198, GNPDA2 rs12641981 with rs10938398. In each pair the alleles of
+matching frequency go together (T with A at MECOM, T with A at GNPDA2); the opposite phase would cap r2 near 0.01 and
+0.5 respectively, below the reported r2.
+
+> [q319] rest ld/human/pairwise/rs11721038/rs16853198 (1000GENOMES:phase_3:EUR): r2 0.938072, d_prime 1.000000
+
+> [q320] rest variation/human/rs11721038?pops=1, 1000GENOMES:phase_3:EUR: C 0.0875, T 0.9125
+
+> [q321] rest variation/human/rs16853198?pops=1, 1000GENOMES:phase_3:EUR: A 0.9175, G 0.0825
+
+> [q322] rest ld/human/pairwise/rs12641981/rs10938398 (1000GENOMES:phase_3:EUR): r2 0.991869, d_prime 1.000000
+
+> [q323] rest variation/human/rs12641981?pops=1, 1000GENOMES:phase_3:EUR: C 0.5815, T 0.4185
+
+> [q324] rest variation/human/rs10938398?pops=1, 1000GENOMES:phase_3:EUR: A 0.4205, G 0.5795

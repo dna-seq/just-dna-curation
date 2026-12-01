@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-01
 
+- coronary rows (the curator): three of the six Table 17 leads re-tiered to B go back to A with a further
+  publication, Tcheandjieu 2022 (PMID 35915156, adding the Million Veteran Program; its supplementary tables cached):
+  rs7903146 (TCF7L2) itself, rs11721038 (MECOM) through rs16853198 (r2 0.94) and rs12641981 (GNPDA2) through
+  rs10938398 (r2 0.99), same allele and direction; their texts name the study. TFAP2B, GPSM1 and PIP4K2B stay at B.
 - coronary 2.3.4 (the module seat): the curator's closed batch (fef5dac, 860f93d): six Table 17 leads A to B,
   genotype shares said as estimates (628 conclusions); weights unchanged; strict.
 - coronary vocabulary (the curator): a seed text fix marks the genotype share as an estimate ("are estimated to carry
