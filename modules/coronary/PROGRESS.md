@@ -8,6 +8,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   rs12641981 (GNPDA2), rs62405422 (TFAP2B), rs3935875 (GPSM1), rs7903146 (TCF7L2), rs16968377 (PIP4K2B). Look for an
   independent genome-wide replication of each (same allele and direction, sample not inside the anchor's); one found
   moves that row back to A.
+  First look (2026-12-01): Tcheandjieu 2022 (PMID 35915156, Nat Med; the Million Veteran Program pooled with
+  CARDIoGRAMplusC4D, UK Biobank and Biobank Japan; full text cached) names TCF7L2 among its 95 new genome-wide CAD
+  loci. Under Decision 3 it counts (the veterans are outside the anchor). Its lead variant, allele and LD with rs7903146
+  are in its supplementary tables, not yet cached. The other five genes are not in its main text.
 - From the module seat's run of 2.2.0 on the two genomes (644916106): the seed's 621 tier B lines still open
   "Single-study signal" and then say "well established statistically"; curated B rows now open "Genome-wide in one
   large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels) or an export-level
