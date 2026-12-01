@@ -112,6 +112,12 @@ just-dna-lite 1 new (644921727: Livia's rs1333049 inferred reference beside two 
 Lp(a) a risk factor; rs11591147 and rs5742904 kept, reasons accepted); digest
 sha256:20ec30fefc392a9ead670c7644ed718624f11e77db7738ad742a5261637920b6; genomes (job 6682393) 329/335, every conclusion
 equal to its spec (text-only change from the reviewed 2.3.1: checked by script, not a full review).
+**2.3.3** (2c94dfb): the curator's Table 17 batch (9709578, 470fad9, d911248: rs75655731 a row, 31 leads say
+genome-wide only with Biobank Japan, 93 conclusions, weights unchanged); digest
+sha256:dd0192ea61112b5ff75d3474f563e124c6c04c8dd908fcc19a5d3dadbe77da87; genomes (job 6685113) 329/335, every
+conclusion equal to its spec (match on `rsid_coronary_rc`, sorted alleles: the VCF's `rsid` is often empty), 31 Table 17
+lines each. Read the changed lines: 18 lines of six tier A leads open "Well established" yet cite only Aragam and say
+genome-wide only with Japan; routed to the curator.
 **Next**: the test registry on desk #120; rebuild on the curator's next closed batch.
 
 **coronary insertions** (curator 644911228, answered): six seed insertions in shifted notation (C/CC) never match a VCF
