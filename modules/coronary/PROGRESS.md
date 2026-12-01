@@ -9,7 +9,7 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels). And
   legacy hand-set weights score the common genotype as risk beside leads that call the same people neutral (CDH13
   G/G -1.7 at tier C, rs501120 T/T -1.4, MIA3 C/C -1.2, ...): the requirements keep legacy weights, so that is a
-  question for Anton.
+  question for Anton: desk #122 (tier C weights to 0?) and #123 (re-centre legacy weights?), defaults keep them.
 - Ask the lead whether `curate fetch` could cache a PubMed Central article page when Europe PMC has no open full
   text (WTCCC 2007, PMC2719288, holds rs688034's and rs8055236's genotype results in Table 4).
 - Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat
