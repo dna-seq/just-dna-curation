@@ -24,7 +24,6 @@ genotypes:
       Genome-wide in one large study, moderate effect (research grade): You carry two copies of the common version of this PCSK9 spot, the result about 97 in 100 people of European
       ancestry have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on
       blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
-    weight: 0
   - genotype: G/T
     state: protective
     phenotype: PCSK9 R46L, lower LDL
@@ -33,7 +32,6 @@ genotypes:
       people of European ancestry. In a study of about 920,000 people each copy went with about 22 % lower odds of
       coronary artery disease, and in three Danish studies carriers had about 30 % lower odds of ischaemic heart
       disease. Blood pressure, cholesterol, smoking and diabetes still matter far more. This is not a diagnosis.
-    weight: 0.7
   - genotype: T/T
     state: protective
     phenotype: Two copies of PCSK9 R46L
@@ -42,7 +40,6 @@ genotypes:
       of European ancestry do. Each copy went with about 22 % lower odds of coronary artery disease in a study of
       about 920,000 people; few people with two copies were studied, so their exact risk is less certain. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 1.2
 flags: []
 studies:
   - note: pmid-36474045

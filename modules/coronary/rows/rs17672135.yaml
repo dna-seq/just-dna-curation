@@ -27,7 +27,6 @@ genotypes:
       an early genome scan linked T to slightly higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
       link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
-    weight: 0
   - genotype: C/T
     state: neutral
     phenotype: No confirmed effect at FMN2
@@ -36,7 +35,6 @@ genotypes:
       an early genome scan linked T to slightly higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
       link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
-    weight: 0
   - genotype: T/T
     state: neutral
     phenotype: No confirmed effect at FMN2
@@ -45,7 +43,6 @@ genotypes:
       an early genome scan linked T to slightly higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
       link for each copy, so this module gives this spot no weight.
       Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
-    weight: 0
 flags: []
 studies:
   - note: pmid-21378990

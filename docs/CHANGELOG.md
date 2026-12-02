@@ -2,6 +2,15 @@
 
 Newest first.
 
+## 2026-12-02
+
+- coronary has no weights (desk #121, option 1, the person: "yes, we can drop the hand-set weiights"): its three
+  scales are `compute: none`, the 26 legacy rows lose their hand weights, and the export writes every genotype's weight
+  empty, seed lines included; nothing else in variants.csv changes. A weight on a weightless scale now fails the row
+  check saying the scale weighs nothing, instead of saying it is not a legacy row. Done by the lead while the curator
+  waits for the account's weekly limit. The weight tests now run on coronary as it weighed before
+  (`tests/fixtures/coronary_weighted.yaml`), since no module in the repository weighs any more.
+
 ## 2026-12-01
 
 - coronary 2.3.5 (the module seat): the curator's closed batch (603724c, d4cb367): rs7903146, rs11721038 and

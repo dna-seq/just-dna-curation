@@ -31,7 +31,6 @@ genotypes:
       European ancestry carry this combination. You have no copy of the C version linked to slightly higher odds of
       coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
-    weight: 0
   - genotype: A/C
     state: risk
     phenotype: Slightly higher coronary risk at MIA3
@@ -40,7 +39,6 @@ genotypes:
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
       disease, about 7 to 14 % per copy in large studies of European ancestry. This module also reports the same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.8
   - genotype: C/C
     state: risk
     phenotype: Slightly higher coronary risk at MIA3
@@ -51,7 +49,6 @@ genotypes:
       copies had about 1.4 times the odds of a heart attack of people with none. This module also reports the
       same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
-    weight: -1.2
 flags:
 - token: locus_overlap:rs17163363
   cites:

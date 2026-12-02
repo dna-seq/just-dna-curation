@@ -14,6 +14,7 @@ import pytest
 import yaml
 from typer.testing import CliRunner
 
+from weighted import weighted
 from just_dna_curation.cli import app
 from just_dna_curation.export import CURATOR, Gap, InputMissing, Refused, export_module, rsid_key
 
@@ -97,6 +98,7 @@ def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
 
 
 def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
@@ -117,6 +119,7 @@ def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: 
 # Weights
 
 def test_computed_weights_follow_the_vocabulary_and_match_the_seed(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     row = read_yaml(folder(tree) / "rows" / f"{FDB}.yaml")
     scale = read_yaml(folder(tree) / "vocab.yaml")["weight_scales"][row["effect"]["weight_scale"]]
     lo, hi = scale["cap"]
@@ -133,6 +136,7 @@ def test_computed_weights_follow_the_vocabulary_and_match_the_seed(tree: Path) -
 
 
 def test_a_changed_effect_is_reported_against_the_seed(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     before = {(c.rsid, c.genotype, c.seed, c.new) for c in export_module(tree, MODULE).changes}  # the real rows' own
     mutate(tree, lambda d: d["effect"].update(effect_size=1.5))
     result = export_module(tree, MODULE)
@@ -154,12 +158,14 @@ def test_neg_beta_and_beta_over(tree: Path) -> None:
 
 
 def test_a_measure_the_compute_does_not_read_is_refused(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate(tree, lambda d: d["effect"].update(effect_measure="beta", effect_unit="SD per allele"))
     with pytest.raises(Refused, match="neg_log_or reads an OR or HR"):
         export_module(tree, MODULE)
 
 
 def test_legacy_rows_keep_their_written_weights(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     weights = [-0.7, 0.0, 0.35]
 
     def to_legacy(d: dict) -> None:
@@ -187,6 +193,7 @@ def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tm
 # Verdicts and new rows
 
 def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     result = export_module(tree, MODULE)
@@ -428,6 +435,7 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
 
 def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
     """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
     before = table(export_module(tree, MODULE).variants)
 

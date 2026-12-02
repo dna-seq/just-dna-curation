@@ -35,7 +35,6 @@ genotypes:
       the usual bar for a genetic finding. This module
       gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
-    weight: 0
   - genotype: C/T
     state: neutral
     phenotype: No confirmed effect at SMAD3
@@ -45,7 +44,6 @@ genotypes:
       in 2007, but a large follow-up study did not confirm it, and a much larger later study found only a weak
       result that fell short of the usual bar for a genetic finding. This module gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history
       are what matter. This is not a diagnosis.
-    weight: 0
   - genotype: T/T
     state: neutral
     phenotype: No confirmed effect at SMAD3
@@ -56,7 +54,6 @@ genotypes:
       the usual bar for a genetic finding. This module
       gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
-    weight: 0
 flags: []
 studies:
   - note: pmid-19164808

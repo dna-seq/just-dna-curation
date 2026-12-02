@@ -51,9 +51,10 @@ evidence. The shape:
   places; none when absent). A genotype weighs 0 with no copy of the effect allele, w with one, 2w with two, then
   capped, then rounded. A scale with a formula and no usable `compute` (or a malformed cap or rounding) is a rule failure of
   `curate check rows`, the scale named, so the export, which runs that check first, refuses it too;
-  a legacy scale (formula null) has none. `compute: none`, with no formula, is a scale that weighs nothing: its
+  a legacy scale (formula null) has none. `compute: none` is a scale that weighs nothing (a formula
+  beside it, as coronary keeps its old ones, is a record only): its
   rows' genotypes are written with an empty weight and need no `effect` (one written is kept for its details), and a
-  genotype `weight` is refused; the new-module default since the module seat's recommendation to the person
+  genotype `weight`, a legacy row's hand weight too, is refused, saying the scale weighs nothing; the new-module default since the module seat's recommendation to the person
   (no per-variant weights, 2026-11-30).
 - `significance`: the p-value bounds the module labels with just-dna-format's `significant` and `suggestive`
   (`significant: 5e-8`, `suggestive: 0.05` where the requirements count a nominal replication as suggestive), so the

@@ -28,7 +28,6 @@ genotypes:
       gene. An estimated 4 in 100 people of European ancestry carry this combination. An early genome scan linked the
       other version, T, to slightly higher odds of coronary artery disease, short of the usual bar for a genetic
       finding, and it has not been confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 0
   - genotype: A/T
     state: neutral
     phenotype: No confirmed effect at APC
@@ -37,7 +36,6 @@ genotypes:
       the APC gene. An estimated 31 in 100 people of European ancestry carry this combination. An early genome scan
       linked T to slightly higher odds of coronary artery disease, short of the usual bar for a genetic finding, and it
       has not been confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 0
   - genotype: T/T
     state: neutral
     phenotype: No confirmed effect at APC
@@ -46,7 +44,6 @@ genotypes:
       estimated 66 in 100 people of European ancestry carry this combination. An early genome scan linked T to slightly
       higher odds of coronary artery disease, short of the usual bar for a genetic finding, and it has not been
       confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 0
 flags: []
 studies:
   - note: pmid-17554300

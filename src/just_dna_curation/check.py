@@ -650,7 +650,9 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                 c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
             c.need(g, "conclusion", where)
             if "weight" in g:
-                if not legacy:
+                if unweighted:
+                    c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")
+                elif not legacy:
                     c.add(Kind.RULE, f"{where}weight", f"a weight is written only on a legacy row (scale {scale})")
                 elif _number(g["weight"]) is None:
                     c.add(Kind.RULE, f"{where}weight", f"{g['weight']!r} is not a number")

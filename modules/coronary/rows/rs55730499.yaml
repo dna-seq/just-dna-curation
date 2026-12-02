@@ -35,7 +35,6 @@ genotypes:
       combination. You have no copy of the T version linked to higher odds of coronary artery disease here. Your
       overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This
       is not a diagnosis.
-    weight: 0
   - genotype: C/T
     state: risk
     phenotype: Higher coronary risk at LPA
@@ -47,7 +46,6 @@ genotypes:
       signal through rs10455872, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. A blood test of lipoprotein(a), a level this
       region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still matter more overall. This is
       not a diagnosis.
-    weight: -0.2
   - genotype: T/T
     state: risk
     phenotype: Higher coronary risk at LPA
@@ -59,7 +57,6 @@ genotypes:
       reports the same signal through rs10455872, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. A blood test of
       lipoprotein(a), a level this region of the gene is known to influence, shows your actual level. Blood pressure, cholesterol, smoking and diabetes still
       matter more overall. This is not a diagnosis.
-    weight: -0.4
 flags:
 - token: locus_overlap:rs10455872
   cites:

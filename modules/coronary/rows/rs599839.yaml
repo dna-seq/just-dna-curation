@@ -34,7 +34,6 @@ genotypes:
       cholesterol in the blood. This module also reports the same
       signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
-    weight: -1.2
   - genotype: A/G
     state: risk
     phenotype: Slightly higher coronary risk at SORT1
@@ -45,7 +44,6 @@ genotypes:
       lower LDL ("bad") cholesterol in the blood. This module also reports
       the same signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking
       and diabetes matter far more. This is not a diagnosis.
-    weight: -0.6
   - genotype: G/G
     state: protective
     phenotype: Slightly lower coronary risk at SORT1
@@ -56,7 +54,6 @@ genotypes:
       ancestry, and a Mexican study found the same direction. This
       module also reports the same signal through rs12740374, so the two are one finding, not two. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 0.5
 flags:
 - token: locus_overlap:rs12740374
   cites:

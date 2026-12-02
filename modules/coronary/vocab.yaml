@@ -20,23 +20,24 @@ groups:
 directions: [risk, protective, unknown]
 orientation: "minor allele in the anchor (frequency < 0.5), so the common homozygote is the neutral baseline"
 
-weight_scales:
+weight_scales:   # every scale weighs nothing: no weights, direction and tier per row (desk #121, option 1, 2026-12-04)
   log_odds:
     formula: "-ln(OR) per copy of the effect allele"
-    compute: neg_log_or   # the machine key the export computes by (docs/FORMATS.md)
+    compute: none   # was neg_log_or; no weights (desk #121)
     model: additive
     cap: null
     rounding: 3
     groups: [anchor_lead, merged_novel]
   log_odds_capped:
     formula: "-ln(OR) per copy of the effect allele, OR the published carrier OR"
-    compute: neg_log_or
+    compute: none   # was neg_log_or; no weights (desk #121)
     model: additive
     cap: [-3, 3]
     rounding: 3
     groups: [rare_functional]
   legacy:
-    formula: null   # Borysova's hand-set scale (about -1.7 to +1.2), written on the genotypes
+    formula: null   # Borysova's hand-set scale (about -1.7 to +1.2), dropped (desk #121)
+    compute: none
     groups: [legacy]
 
 significance:

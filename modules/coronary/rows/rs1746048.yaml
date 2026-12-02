@@ -34,7 +34,6 @@ genotypes:
       disease, about 8 to 11 % per copy in large studies, most of European ancestry. This module also reports a nearby
       signal, rs494207, that may partly overlap with this one, and the same signal through rs501120. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
-    weight: -0.9
   - genotype: C/T
     state: protective
     phenotype: Slightly lower coronary risk at CXCL12
@@ -45,7 +44,6 @@ genotypes:
       two your odds here are slightly below those of most people. This module also reports a nearby signal, rs494207,
       that may partly overlap with this one, and the same signal through rs501120. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
       more. This is not a diagnosis.
-    weight: 0.2
   - genotype: T/T
     state: protective
     phenotype: Slightly lower coronary risk at CXCL12
@@ -56,7 +54,6 @@ genotypes:
       most people. This module also reports a nearby signal, rs494207, that may partly overlap with this one, and the same signal
       through rs501120. This module's hand-set scores here are not measured against the most common combination, as the neighbouring rows' are, so the lines can point different ways for the same person.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: 0.3
 flags:
 - token: locus_overlap:rs494207
   cites:

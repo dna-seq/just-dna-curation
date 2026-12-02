@@ -35,7 +35,6 @@ genotypes:
       combination. Each copy of G was linked to slightly higher odds of coronary artery disease, about 8 to 14 % per
       copy in large studies, most of European ancestry. Blood pressure, cholesterol, smoking and diabetes matter far
       more. This is not a diagnosis.
-    weight: -1
   - genotype: G/T
     state: risk
     phenotype: Slightly higher coronary risk at LDLR
@@ -44,7 +43,6 @@ genotypes:
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
       disease, about 8 to 14 % per copy in large studies, most of European ancestry. Blood pressure, cholesterol,
       smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.5
   - genotype: T/T
     state: neutral
     phenotype: No raised risk at LDLR
@@ -53,7 +51,6 @@ genotypes:
       combination. You have no copy of the G version linked to slightly higher odds of coronary artery disease here.
       Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
       This is not a diagnosis.
-    weight: 0
 flags: []
 studies:
   - note: pmid-21378990

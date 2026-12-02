@@ -26,7 +26,6 @@ genotypes:
       coronary artery disease; an estimated 28 in 100 people of European ancestry carry this combination. It is the
       lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
       diabetes and family history. This is not a diagnosis.
-    weight: 0
   - genotype: C/G
     state: risk
     phenotype: Higher coronary risk at 9p21
@@ -35,7 +34,6 @@ genotypes:
       European ancestry do. In seven case-control studies each copy of C went with about 29 % higher odds of coronary
       artery disease. This module also reports the same signal through rs2891168, so the two are one
       finding, not two. Here you are compared with people who carry G/G; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.9
   - genotype: C/C
     state: risk
     phenotype: Higher coronary risk at 9p21
@@ -45,7 +43,6 @@ genotypes:
       coronary artery disease, roughly 1.7 times the odds for two copies if the copies add up. This module
       also reports the same signal through rs2891168, so the two are one finding, not two. Here you are compared with people who carry G/G; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -1.6
 flags:
 - token: locus_overlap:rs2891168
   cites:

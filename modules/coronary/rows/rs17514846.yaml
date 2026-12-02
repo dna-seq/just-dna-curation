@@ -32,7 +32,6 @@ genotypes:
       ancestry carry this combination. You have no copy of the A version linked to slightly higher odds of coronary
       artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes
       and family history. This is not a diagnosis.
-    weight: 0
   - genotype: A/C
     state: risk
     phenotype: Slightly higher coronary risk at FURIN
@@ -43,7 +42,6 @@ genotypes:
       work to more FURIN made by the cells lining blood vessels. This module also reports the same signal through
       rs7183988, so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
       more. This is not a diagnosis.
-    weight: -0.061
   - genotype: A/A
     state: risk
     phenotype: Slightly higher coronary risk at FURIN
@@ -54,7 +52,6 @@ genotypes:
       by the cells lining blood vessels. This module also reports the same signal through rs7183988, so the two are
       one finding, not two. Here you are compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
       diagnosis.
-    weight: -0.122
 flags:
 - token: locus_overlap:rs7183988
   cites:

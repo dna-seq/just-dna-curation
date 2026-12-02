@@ -21,7 +21,6 @@ genotypes:
       Well established, larger effect (research grade): You carry two copies of the common version of this LPA spot, the result about 96 in 100 people of European
       ancestry have. It does not raise your lipoprotein(a), a blood fat linked to heart disease, though other LPA
       variants can. A one-time Lp(a) blood test shows your actual level.
-    weight: 0
   - genotype: C/T
     state: risk
     phenotype: Higher Lp(a), higher heart risk
@@ -31,7 +30,6 @@ genotypes:
       level was about eight times that of non-carriers. In several studies carriers had roughly 1.5 to 2 times the
       chance of coronary artery disease or a heart attack. A one-time Lp(a) blood test shows your actual level, which
       matters more than this DNA result; a doctor can tell you what it means for you.
-    weight: -1
   - genotype: C/C
     state: risk
     phenotype: Two copies, much higher Lp(a)
@@ -40,7 +38,6 @@ genotypes:
       the highest lipoprotein(a) levels in a large study, about fifteen times those of non-carriers, and one copy
       alone was linked to roughly 1.5 to 2 times the chance of coronary artery disease. A one-time Lp(a) blood test
       shows your actual level; please discuss this result with a doctor.
-    weight: -1.5
 flags: []
 studies:
   - note: pmid-20032323

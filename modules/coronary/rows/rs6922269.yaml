@@ -39,7 +39,6 @@ genotypes:
       US cohort analysis later found this spot strongly linked to heart disease, but other large studies did not
       confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more.
       This is not a diagnosis.
-    weight: -1.1
   - genotype: A/G
     state: risk
     phenotype: Possibly higher coronary risk at MTHFD1L
@@ -49,7 +48,6 @@ genotypes:
       disease in a 2007 study, and a US cohort analysis later found this spot strongly linked to heart disease, but
       other large studies did not confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and
       diabetes matter far more. This is not a diagnosis.
-    weight: -0.7
   - genotype: G/G
     state: neutral
     phenotype: No raised risk at MTHFD1L
@@ -58,7 +56,6 @@ genotypes:
       European ancestry carry this combination. You have no copy of the A version that a 2007 study linked to higher
       odds of coronary artery disease, a link later studies have confirmed only in part. Your overall heart risk depends far more
       on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
-    weight: 0
 flags: []
 studies:
   - note: pmid-17634449

@@ -22,7 +22,6 @@ genotypes:
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
       artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.3
   - genotype: A/G
     state: risk
     phenotype: Possibly higher coronary risk, East Asian
@@ -31,7 +30,6 @@ genotypes:
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
       artery disease, short of the usual bar for a genetic finding and not yet repeated. Treat this as weak evidence.
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.1
   - genotype: G/G
     state: neutral
     phenotype: No raised risk at PKN2-AS1
@@ -40,7 +38,6 @@ genotypes:
       have no copy of the rare A version that one Korean study linked to higher odds of coronary artery disease. Your
       overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is
       not a diagnosis.
-    weight: 0
 flags:
 - token: ancestry_specific:EAS
   cites:

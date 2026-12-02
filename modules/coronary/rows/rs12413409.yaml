@@ -32,7 +32,6 @@ genotypes:
       higher odds of coronary artery disease, about 7 to 12 % per copy in large studies of mostly European ancestry.
       This module also reports the same signal through rs77787671, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-    weight: -0.8
   - genotype: A/G
     state: risk
     phenotype: Slightly higher coronary risk at CNNM2
@@ -43,7 +42,6 @@ genotypes:
       studies of mostly European ancestry. This module also reports the same signal through rs77787671, so the two
       are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
       diagnosis.
-    weight: -0.2
   - genotype: A/A
     state: neutral
     phenotype: No raised risk at CNNM2
@@ -52,7 +50,6 @@ genotypes:
       genes. About 1 in 100 people of European ancestry carry this combination, by an estimate. You have no copy of
       the G version linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends
       far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
-    weight: 0
 flags:
 - token: locus_overlap:rs77787671
   cites:

@@ -11,6 +11,7 @@ import pytest
 import yaml
 from typer.testing import CliRunner
 
+from weighted import weighted
 from just_dna_curation.check import (
     CITE, FAILING, Kind, check_rows, eur_only_evidence, expected_significance, load_vocab,
 )
@@ -128,6 +129,7 @@ def test_unparsable_row_is_malformed(tree: Path) -> None:
 
 @pytest.mark.parametrize("field", ["gene", "group", "verdict", "tier", "effect", "genotypes"])
 def test_a_required_field_is_missing(tree: Path, field: str) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate(tree, lambda r: r.pop(field))
     assert (Kind.MISSING, field) in failing(check_rows(tree, [MODULE]), row_path(tree))
 
@@ -247,6 +249,7 @@ def test_one_anchor_per_trait(tree: Path) -> None:
 # ---- the effect, the scale and the genotypes
 
 def test_effect_not_required_on_a_legacy_row(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     vocab = vocab_of(tree)
     legacy_scale = next(n for n, s in sorted(vocab.scales.items()) if s.get("formula") is None)
     legacy_group = vocab.scales[legacy_scale]["groups"][0]
@@ -261,6 +264,15 @@ def test_effect_not_required_on_a_legacy_row(tree: Path) -> None:
 def test_weight_only_on_a_legacy_row(tree: Path) -> None:
     mutate(tree, lambda r: r["genotypes"][0].update(weight=0.0))
     assert (Kind.RULE, "genotypes[0].weight") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def test_no_weight_on_a_scale_that_weighs_nothing(tree: Path) -> None:
+    """compute: none on every scale (desk #121): a genotype weight, legacy or not, is refused and says why."""
+    mutate_vocab(tree, lambda v: [s.update(compute="none") for s in v["weight_scales"].values()])
+    mutate(tree, lambda r: r["genotypes"][0].update(weight=0.5))
+    found = check_rows(tree, [MODULE])
+    assert (Kind.RULE, "genotypes[0].weight") in failing(found, row_path(tree))
+    assert any("weighs nothing" in f.detail for f in found if f.path == row_path(tree) and f.where == "genotypes[0].weight")
 
 
 def test_neutral_tier_needs_no_effect_and_every_genotype_neutral(tree: Path) -> None:
@@ -291,6 +303,7 @@ def test_effect_and_genotype_rules(tree: Path, where: str, change) -> None:
 
 
 def test_effect_missing_on_a_scored_row(tree: Path) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate(tree, lambda r: r.pop("effect"))
     assert (Kind.MISSING, "effect") in failing(check_rows(tree, [MODULE]), row_path(tree))
 
@@ -418,6 +431,7 @@ def test_a_vocabulary_with_both_or_neither_trait_form(tree: Path) -> None:
     lambda v: v["weight_scales"]["log_odds_capped"].update(cap=[3, -3]),
 ])
 def test_a_scale_the_export_cannot_compute_fails_the_row_check(tree: Path, change) -> None:
+    weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     mutate_vocab(tree, change)
     vocab_file = tree / "modules" / MODULE / "vocab.yaml"
     assert any(f[0] is Kind.RULE and f[1].startswith("weight_scales.")

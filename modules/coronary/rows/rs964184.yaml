@@ -31,7 +31,6 @@ genotypes:
       to slightly higher odds of coronary artery disease and to less favourable blood fats here. Your overall heart
       risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
       diagnosis.
-    weight: 0
   - genotype: C/G
     state: risk
     phenotype: Slightly higher coronary risk near APOA5
@@ -41,7 +40,6 @@ genotypes:
       higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
       to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
-    weight: -0.6
   - genotype: G/G
     state: risk
     phenotype: Slightly higher coronary risk near APOA5
@@ -51,7 +49,6 @@ genotypes:
       higher odds of coronary artery disease, about 6 to 13 % per copy in large studies, most of European ancestry, and
       to higher LDL ("bad") and lower HDL ("good") cholesterol. Blood pressure, cholesterol, smoking and diabetes
       matter far more. This is not a diagnosis.
-    weight: -1.2
 flags: []
 studies:
   - note: pmid-36474045
