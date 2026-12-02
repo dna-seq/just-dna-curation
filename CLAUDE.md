@@ -220,3 +220,5 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-11-29, a step after each module version: "As soon as you finalize the model annotate Anton and
   livia genomes with it, apply reviewers at output report and ask reviser if we need to mention in the manuscript"
   (the reviser: just-dna-lite/reviser; the genomes: the two whose owners open-sourced them).
+- The person, 2026-12-02: "please tell all agents to give issues not as names like #118 but as urls I can actually click on":
+  every issue or pull request in a message, desk question or report he reads is its full URL, never a bare `#N`.
