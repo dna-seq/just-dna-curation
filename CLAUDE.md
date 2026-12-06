@@ -127,7 +127,7 @@ verdicts only.
 ## 4. Build, run, test
 
 - `uv sync`: the environment (Python 3.13, uv; never `uv pip install`). It carries `just-dna-compiler`,
-  `just-dna-enricher` and `just-dna-format` 0.9.
+  `just-dna-enricher` and `just-dna-format` 0.10.
 - The module-creator plugin (`dna-seq/just-module-creator`, marketplace `just-dna`) is enabled for every clone by
   `.claude/settings.json`, pinned at a tag; the lead moves the pin.
 - `uv run pytest`: the tests.
@@ -139,7 +139,7 @@ verdicts only.
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), every line parsed by just-dna-format 0.9 (exit 1 refused, nothing written); and
+  (default the module's `spec/`), every line parsed by just-dna-format 0.10 (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).

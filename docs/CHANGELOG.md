@@ -4,6 +4,13 @@ Newest first.
 
 ## 2026-12-06
 
+- just-dna-format, -compiler and -enricher move to 0.10.0 together (0.10 readers refuse nothing 0.9 wrote; a 0.9
+  reader refuses some 0.10 output, so the three are raised at once). The export parses every line with 0.10's
+  `VariantRow` and `StudyRow`, and a new module's empty seed gets 0.10's authored columns: `conclusion_lay` and
+  `conclusion_concise` in variants.csv, `effect_direction` in studies.csv. Seeds already frozen keep their 0.9
+  headers; the seed test now checks a new seed against the installed format and the frozen ones as its subsequence.
+  Mapping a row's study direction to the new `effect_direction` column is not done yet.
+
 - coronary's REQUIREMENTS.md says the module writes no weights: a dated amendment at its top (desk
   https://github.com/longevity-genie/desk/issues/121), and Decision 1 marked decided. Older row verdicts that say
   "weights kept" stay as they are, since they record the state when they were written. Done by the lead while the

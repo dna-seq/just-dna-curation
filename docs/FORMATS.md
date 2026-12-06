@@ -201,7 +201,7 @@ something that is not Europe PMC's (`malformed`); 3 the service did not answer (
 Writes the module's `variants.csv` and `studies.csv` (into its `spec/` unless `--out` names another directory)
 from its `seed/`, `rows/`, `vocab.yaml` and the corpus, never from the tables it writes. Exit **0** written; **1**
 refused, nothing written: the module's `curate check rows` fails (run first, in the same process), a line
-just-dna-format 0.9 refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
+just-dna-format 0.10 refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
 no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
 
 - **The seed's shape is kept**: its header and column order, its line order and its dialect (minimal quoting,
@@ -237,9 +237,9 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `spec/resolution.csv` (the enricher's): a curated row's allele that is neither refuses the export (exit 1, the
   rsid and the record named); a seed line's is reported (a shifted indel notation carried from an older build,
   which no genome file matches). An rsid the resolution lacks, or a module with none, is reported unchecked.
-- **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into 0.9's `VariantRow` and
+- **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into 0.10's `VariantRow` and
   `StudyRow` before anything is written; a refusal is printed verbatim.
-- **Reported by reason, with a count, never dropped silently**: what 0.9 has no column for (a study's `ci`,
+- **Reported by reason, with a count, never dropped silently**: what 0.10 has no column for (a study's `ci`,
   `role`, `independent_of_anchor`; the effect's `effect_unit` on a variant, `effect_model`, `oriented_from`,
   `direction`; a `clinvar` entry), a `quote_absent`, a negative without text, a tier with no priority, an effect
   allele in no genotype. And per genotype, each curated row whose weight differs from the seed's (seed against

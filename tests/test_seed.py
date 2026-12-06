@@ -70,8 +70,12 @@ def test_the_committed_seeds_are_the_pulled_tables() -> None:
 
 
 def test_a_new_module_gets_an_empty_seed_with_the_published_modules_headers(tmp_path: Path) -> None:
+    # A new module's seed carries the installed just-dna-format's authored columns. Coronary's seed was frozen
+    # under an older format, so its header is those columns minus the ones added since, in the same order.
     from just_dna_curation.cli import new_module_folder
+    from just_dna_curation.seed import authored_headers
     target = new_module_folder(tmp_path, "sleep_test", "Sleep test", "")
-    for name in ("variants.csv", "studies.csv"):
-        published = (REPO / "modules" / "coronary" / "seed" / name).read_bytes().split(b"\r\n")[0]
-        assert (target / "seed" / name).read_bytes() == published + b"\r\n"
+    for name, header in authored_headers().items():
+        assert (target / "seed" / name).read_bytes() == ",".join(header).encode() + b"\r\n"
+        published = (REPO / "modules" / "coronary" / "seed" / name).read_bytes().split(b"\r\n")[0].decode().split(",")
+        assert [c for c in header if c in published] == published, name
