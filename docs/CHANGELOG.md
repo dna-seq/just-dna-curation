@@ -2,6 +2,13 @@
 
 Newest first.
 
+## 2026-12-06
+
+- coronary's REQUIREMENTS.md says the module writes no weights: a dated amendment at its top (desk
+  https://github.com/longevity-genie/desk/issues/121), and Decision 1 marked decided. Older row verdicts that say
+  "weights kept" stay as they are, since they record the state when they were written. Done by the lead while the
+  curator is stalled on the usage-limit menu.
+
 ## 2026-12-02
 
 - coronary has no weights (desk #121, option 1, the person: "yes, we can drop the hand-set weiights"): its three

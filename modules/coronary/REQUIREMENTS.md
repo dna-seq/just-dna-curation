@@ -4,6 +4,12 @@ Draft 1, 2026-11-29, by the curator, from the module's 2.0 rebuild (`spec/README
 `spec/module_spec.yaml`, version 2.0.1). Anton reads and corrects it; he is not asked to write it. Where this draft and
 the rebuild README disagree, the README is the source and this file is the bug.
 
+**Amended 2026-12-02 (desk https://github.com/longevity-genie/desk/issues/121, Anton chose option 1): the module writes
+no weights.** Every scale in `vocab.yaml` is `compute: none`, the 26 legacy rows lost their hand-set `weight:` lines,
+and the export blanks the seed's weights too (commit 4603716). Wherever this file below says a weight is kept, set to
+0 or re-scored, read it as history: tier, `state`, effect and conclusions still follow those rules, but no number is
+written. Row verdicts from before 2026-12-02 that say "weights kept" or "weights 0" record that earlier state.
+
 The curator reads it whole before the first row. What it lists under "Decisions" is the author's; each carries the
 default the work follows until he says otherwise.
 
@@ -86,8 +92,8 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
 
 Each has a default the curator follows now; none blocks work.
 
-1. **Two weight scales in one module.** Default: kept as the rebuild defines them (log-odds for A/B, Borysova's scale
-   for legacy), the README's "do not sum" warning kept.
+1. **Two weight scales in one module.** Decided 2026-12-02 (desk https://github.com/longevity-genie/desk/issues/121):
+   no weights at all. The scales stay in `vocab.yaml` as `compute: none`, with their formulas kept as a record.
 2. **Legacy rows that duplicate a Tier A signal.** Default: kept beside the lead, marked by `locus_overlap`; neither
    is dropped.
 3. **Replication by overlapping cohorts.** Default: a GWAS Catalog replication counts unless the curator finds the
