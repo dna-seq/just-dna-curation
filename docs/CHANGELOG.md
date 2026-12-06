@@ -4,8 +4,8 @@ Newest first.
 
 ## 2026-12-06
 
-- just-dna-format, -compiler and -enricher move to 0.10.0 together (0.10 readers refuse nothing 0.9 wrote; a 0.9
-  reader refuses some 0.10 output, so the three are raised at once). The export parses every line with 0.10's
+- just-dna-format, -compiler and -enricher move to 0.10.0 together (the release lists breaks only for a 0.9
+  reader of 0.10 output, and the three require each other at 0.10.0). The export parses every line with 0.10's
   `VariantRow` and `StudyRow`, and a new module's empty seed gets 0.10's authored columns: `conclusion_lay` and
   `conclusion_concise` in variants.csv, `effect_direction` in studies.csv. Seeds already frozen keep their 0.9
   headers; the seed test now checks a new seed against the installed format and the frozen ones as its subsequence.
