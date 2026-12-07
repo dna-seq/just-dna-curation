@@ -9,7 +9,7 @@ Newest first.
   `VariantRow` and `StudyRow`, and a new module's empty seed gets 0.10's authored columns: `conclusion_lay` and
   `conclusion_concise` in variants.csv, `effect_direction` in studies.csv. Seeds already frozen keep their 0.9
   headers; the seed test now checks a new seed against the installed format and the frozen ones as its subsequence.
-  The export writes the module's own seed header, so a module frozen under 0.9 (all four now) gets none of the new
+  The export writes the module's own seed header, so a module frozen under 0.9 (all 16 so far) gets none of the new
   columns, and a new module gets them empty: a row has no field for them yet (a study carries its printed effect
   size; 0.10 meant `effect_direction` for one that prints none). A field is added when a curator needs one.
 
