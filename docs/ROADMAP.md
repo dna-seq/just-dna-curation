@@ -9,5 +9,5 @@ blocked: desk https://github.com/longevity-genie/desk/issues/141 (default: not n
 
 just-dna-format 0.10 adds `conclusion_lay` and `conclusion_concise` beside each genotype's `conclusion` (the same
 claim for a lay reader and for a table cell). A row could carry both per genotype, checked like `conclusion` and
-written by the export; a frozen seed's lines would keep them empty. Whether to is Anton's: it doubles the prose a
+written by the export; a frozen seed's lines would keep them empty. Whether to is Anton's: it triples the prose a
 curator writes per row (a cost in credits on every module), against a report a lay reader can follow.
