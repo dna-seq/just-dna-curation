@@ -222,3 +222,8 @@ machine and this project that reading the code does not reveal.
   (the reviser: just-dna-lite/reviser; the genomes: the two whose owners open-sourced them).
 - The person, 2026-12-02: "please tell all agents to give issues not as names like #118 but as urls I can actually click on":
   every issue or pull request in a message, desk question or report he reads is its full URL, never a bare `#N`.
+- The person, 2026-12-07, angry that seats asked for his go without highlighting it (relayed by the desk's secretary): an
+  ask for his go, confirmation or decision opens with `:red_circle: **Your go needed:**`, the question in one sentence,
+  the options and what happens without an answer; it is copied, one post per decision with a link to the first ask, to
+  `#just-dna-curation > human decisions`, its first character ❓ open, ⛔ blocker, ✅ fixed or ↩️ withdrawn; the outcome is
+  replied there, and the topic resolved once nothing is open. A desk question keeps such a copy too.

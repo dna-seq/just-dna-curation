@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-08
+
+- CLAUDE.md §8: asks for the person's go carry a red line and a copy in `#just-dna-curation > human decisions`.
+
 ## 2026-12-06
 
 - just-dna-format, -compiler and -enricher move to 0.10.0 together (the release lists breaks only for a 0.9
