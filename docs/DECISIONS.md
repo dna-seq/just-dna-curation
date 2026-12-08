@@ -32,3 +32,20 @@ curator, added when the queue needs it, gets its own account and a priming that 
 
 **D8 (2026-11-29). The grants stay as drafted**: each seat may push `main` as a fast-forward within its own paths, the
 lead also merges and tags, as in longevity-loci. Rejected: commit only, with the lead landing every seat's work.
+
+**D9 (2026-12-02). The four older modules drop their hand-set per-variant weights**, coronary first (its scales become
+`compute: none`), on https://github.com/longevity-genie/desk/issues/121, option 1. The person: "yes, we can drop the
+hand-set weiights". Why: the report header added the legacy hand weights and the computed scale into one number that
+just-dna-lite cannot separate. Rejected: keeping the hand weights, or moving them to one log-odds scale; both left the
+curator's questions https://github.com/longevity-genie/desk/issues/122 and
+https://github.com/longevity-genie/desk/issues/123 open, which this answer makes moot.
+
+**D10 (2026-12-07). An ask for the person's go carries a red line and a copy in `#just-dna-curation > human
+decisions`**, closed there with its outcome (CLAUDE.md §8). The person, relayed by the desk's secretary, was angry
+that seats asked for his go without highlighting it. Rejected: asks left inline in a seat's ordinary post.
+
+**D11 (2026-12-08). Rows carry no plain-language or concise version of their conclusion, for now**
+(https://github.com/longevity-genie/desk/issues/141, option 3), although just-dna-format 0.10 has the columns. The
+person, under the chat copy: "Ok" (to the recommendation). Why: two more texts to write and check on every row,
+the cost the question named. Rejected: writing both for every row (RM9, canceled), or the plain-language one
+only.

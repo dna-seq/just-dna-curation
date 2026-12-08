@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-09
+
+- docs/DECISIONS.md records the person's calls since D8: D9 (no hand-set weights in the older modules, desk 121), D10 (asks for his go carry a red line), D11 (no lay or concise conclusions for now, desk 141), as the kit's base rule D267 asks.
+
 ## 2026-12-08
 
 - RM9 closed, not built: rows carry no lay or concise conclusion beside `conclusion` (desk
