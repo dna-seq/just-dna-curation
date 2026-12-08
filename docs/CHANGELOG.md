@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-08
 
+- RM9 closed, not built: rows carry no lay or concise conclusion beside `conclusion` (desk
+  https://github.com/longevity-genie/desk/issues/141, the person: "Ok" to not now).
 - CLAUDE.md §8: asks for the person's go carry a red line and a copy in `#just-dna-curation > human decisions`.
 
 ## 2026-12-06
