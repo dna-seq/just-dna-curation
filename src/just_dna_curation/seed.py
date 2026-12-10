@@ -35,7 +35,7 @@ STAMPED_VARIANT_FIELDS = frozenset({"variant_key", "authored_ident", "locus_inde
 
 
 def authored_headers() -> dict[str, list[str]]:
-    """The authored columns of variants.csv and studies.csv, in just-dna-format 0.10's own field order."""
+    """The authored columns of variants.csv and studies.csv, in just-dna-format 0.11's own field order."""
     from just_dna_format.spec import StudyRow, VariantRow
     return {"variants.csv": [f for f in VariantRow.model_fields if f not in STAMPED_VARIANT_FIELDS],
             "studies.csv": list(StudyRow.model_fields)}

@@ -293,7 +293,7 @@ def test_a_row_failing_its_check_refuses_the_export(tree: Path, tmp_path: Path) 
 
 
 def test_a_line_the_format_refuses_writes_nothing(tree: Path, tmp_path: Path) -> None:
-    # the check has no rule for it; 0.10's StudyRow refuses a sample_size with no sample_unit
+    # the check has no rule for it; 0.11's StudyRow refuses a sample_size with no sample_unit
     mutate(tree, lambda d: d["studies"][0].pop("sample_unit"))
     out = tmp_path / "out"
     out.mkdir()

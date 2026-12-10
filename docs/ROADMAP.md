@@ -7,11 +7,11 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 Every item below waits on its seat coming off the client's usage-limit menu, where curator, module and scout have sat
 since 2026-12-02 (kit https://github.com/winternewt/agent-seat-blueprints/issues/954); each starts as its seat resumes.
 
-## RM10 — Coronary rebuilt without weights, under 0.10, on both genomes
+## RM10 — Coronary rebuilt without weights, under 0.11, on both genomes
 **State:** unattended
 **Owner:** module
 
-Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/longevity-genie/desk/issues/121) with just-dna-compiler 0.10, strict; ask
+Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/longevity-genie/desk/issues/121) with just-dna-compiler 0.11, strict (an rsID dbSNP lists as unsupported now refuses: drop it, keep the coordinates); ask
 `needs_recompile` and `needs_rederive` for what 0.9 left. Annotate Anton's and Livia's genomes, apply the reviewers to
 the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8).
 

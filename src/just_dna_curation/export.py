@@ -4,7 +4,7 @@ imported), with one change of shape: here the rows replace part of a seed that k
 column order, line order and CSV dialect are kept, and an export with no rows gives the seed back byte for byte.
 
 The export reads `seed/`, `rows/`, `vocab.yaml` and `corpus/`, never the tables it writes. It refuses a module whose
-`curate check rows` fails; every line it writes is parsed by just-dna-format 0.10's own `VariantRow` / `StudyRow`
+`curate check rows` fails; every line it writes is parsed by just-dna-format 0.11's own `VariantRow` / `StudyRow`
 through the compiler's own CSV loader before anything is written. What the format has no place for is reported by
 reason with a count (`Gap`), never dropped silently; what curation changed in a weight is reported per genotype."""
 
@@ -35,7 +35,7 @@ from just_dna_curation.seed import SEED_TABLES
 CURATOR = "just-dna-curation curator seat"
 COMPUTES = ("neg_log_or", "neg_beta", "beta_over")
 FLAG_SEP = "|"  # the seed's: tier:A|also_in:lipidmetabolism
-MULTI_SEP = ";"  # a list cell (ancestry), which 0.10 splits on , ; or |
+MULTI_SEP = ";"  # a list cell (ancestry), which 0.11 splits on , ; or |
 LINE_END = "\r\n"  # the seed's dialect: csv's minimal quoting, CRLF
 QUOTE_SOURCES = "quote_sources.csv"
 QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "file")
@@ -48,15 +48,15 @@ POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[A
 class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
-    STUDY_CI = "study ci: no 0.10 column (the interval stays in the row)"
-    STUDY_ROLE = "study role: no 0.10 column (anchor, replication, null, other stay in the row)"
-    STUDY_INDEPENDENT = "study independent_of_anchor: no 0.10 column"
+    STUDY_CI = "study ci: no 0.11 column (the interval stays in the row)"
+    STUDY_ROLE = "study role: no 0.11 column (anchor, replication, null, other stay in the row)"
+    STUDY_INDEPENDENT = "study independent_of_anchor: no 0.11 column"
     QUOTE_ABSENT = "study quote_absent: provenance_quote left empty"
     EFFECT_UNIT = "effect.effect_unit: no variants.csv column (each study's own effect_unit is written)"
-    EFFECT_MODEL = "effect.effect_model: no 0.10 column"
-    ORIENTED_FROM = "effect.oriented_from: no 0.10 column"
+    EFFECT_MODEL = "effect.effect_model: no 0.11 column"
+    ORIENTED_FROM = "effect.oriented_from: no 0.11 column"
     EFFECT_DIRECTION = "effect.direction: carried by effect_allele; direction per genotype is its state (the seed's convention)"
-    CLINVAR = "clinvar entry: no 0.10 column for accession, classification, stars, snapshot"
+    CLINVAR = "clinvar entry: no 0.11 column for accession, classification, stars, snapshot"
     NEGATIVE_TEXT = "negatives entry without text: not written"
     NO_PRIORITY = "priority empty: the vocabulary names none for this tier and the seed has no single one"
     NO_ALLELE = "effect allele in no genotype of the row: every computed weight is 0"
@@ -403,7 +403,7 @@ def _as_line(values: dict[str, str], header: list[str], table: str) -> list[str]
 
 
 def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
-    """Every line through the compiler's own CSV loader and 0.10's VariantRow / StudyRow; the refusals verbatim."""
+    """Every line through the compiler's own CSV loader and 0.11's VariantRow / StudyRow; the refusals verbatim."""
     with tempfile.TemporaryDirectory() as tmp:
         errors = []
         for name, text, model in (("variants.csv", variants, VariantRow), ("studies.csv", studies, StudyRow)):
@@ -582,7 +582,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         build = (yaml.safe_load(spec_yaml.read_text(encoding="utf-8")) or {}).get("genome_build") or build
     errors = _validate(out.variants, out.studies, build)
     if errors:
-        raise Refused([f"just-dna-format 0.10 refuses {e}" for e in errors])
+        raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
     out.quote_sources = quote_sources(rows, ctx, root, cache)
     return out
 

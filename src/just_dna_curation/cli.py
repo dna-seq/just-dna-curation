@@ -186,7 +186,7 @@ def export_cmd(
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List each gap's details."),
 ) -> None:
     """The module's rows and its seed written as variants.csv and studies.csv (docs/FORMATS.md, the export).
-    Exit 0 written, 1 refused (the rows fail their check, or 0.10 refuses a line; nothing written), 2 an input
+    Exit 0 written, 1 refused (the rows fail their check, or 0.11 refuses a line; nothing written), 2 an input
     missing (module, seed, vocabulary, a weight scale with no compute). Each exported quote is looked up in
     $CURATION_CACHE for quote_sources.csv; with no cache each line says no_cache, and the run says so."""
     env = os.environ.get("CURATION_CACHE", "")
@@ -213,7 +213,7 @@ def export_cmd(
         typer.echo(f"seed weights blanked {c['seed weights blanked']}: every scale of the vocabulary is compute: none, "
                    "so no seed line keeps a hand weight")
     typer.echo(f"wrote {target / 'variants.csv'} ({c['variants.csv lines']} lines) and "
-               f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.10")
+               f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.11")
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
     if cache is None and results:
