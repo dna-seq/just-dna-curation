@@ -27,8 +27,6 @@ the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8).
 
 The rows the scout queued for coronary (`scout/queue.md`; the rs5742904 cohort papers first), then the queue's order of
 work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weights kept" stay as history (08d9427).
-Withdraw https://github.com/longevity-genie/desk/issues/122 and
-https://github.com/longevity-genie/desk/issues/123 as moot: there are no weights left to zero or re-centre.
 
 ## RM13 — Requirements drafts for the ten new modules
 **State:** unattended

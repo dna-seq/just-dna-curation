@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-11
+
+- The lead withdrew the curator's desk questions https://github.com/longevity-genie/desk/issues/122 and https://github.com/longevity-genie/desk/issues/123 as moot (D9: no hand-set weights left), since the curator is still stopped; RM12 drops that step.
+
 ## 2026-12-10
 
 - The just-dna packages move to 0.11.0 (`just-dna-compiler`, `just-dna-enricher`, `just-dna-format` `>=0.11.0`, `uv.lock` relocked). 0.11 is a fixes release: the authored columns of `variants.csv` and `studies.csv` are those of 0.10, in the same order, so no seed and no row changes. What 0.11 changes is in enrichment and the derived tables (`resolution.csv`, `sources.csv`, `literature.csv` are re-derived), which this repository does not write. Two of its changes reach our modules at their next compile: an rsID dbSNP lists as unsupported now refuses in both modes (drop it, keep the coordinates), and a manifest compiled before 0.11 may overstate `literature.quotes_checked` until literature enrichment re-runs. Version text in the code, FORMATS.md, CLAUDE.md §4 and RM10 says 0.11. The tests pass under 0.11.0 (164, and the network test with the proxy set).
