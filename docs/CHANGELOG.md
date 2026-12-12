@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- CLAUDE.md §8: after each publish, just-dna-lite/writer is told to update the paper (Anton, 2026-12-13).
 - The module-creator plugin pin moves v0.48.24 → v0.48.32 (`.claude/settings.json`): clearer answers from `enrich_module`, `refresh_sidecar`, `audit_module`, `lookup_variant` and the drafts, `sequence_uri` for offline reference bases, and the registry client at 0.37.0. Seats take it at their next restart. The plugin still runs just-dna 0.10, as both registries serve (format 0.10.0, read 2026-12-13); this repository's 0.11 changes no authored column, so its exports compile there.
 - `uv lock -U`: eight indirect packages moved up (cryptography 51.0.1, httpx2 2.18.1, huggingface-hub 2.7.0 among them); just-dna 0.11.0 is still the newest.
 - Coronary (the curator, RM12): the last five papers the scout queued for coronary are read into the corpus (Fawcett 2021, Curjuric 2018, Kavousi 2023, de Vries 2025, Jain 2024); none moves a tier or adds a row: SERPINA1 S and Z lie outside the seed, calcium is another trait, one is a preprint, one sits inside the anchor sample.
