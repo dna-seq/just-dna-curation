@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- skin_looks: REQUIREMENTS.md drafted (the curator, RM13): seven traits from the scout's source studies, the tier ladder with an MTAG rule for melanoma, four decisions for Anton with their defaults.
 - Coronary (the curator, RM12): the three tier-B leads searched for an independent replication; only Jordà 2025's MTAG names one (PIP4K2B), run on the anchor's own statistics, so all three stay at B.
 - The curator refers new plans and conflicting studies to model-reviewer and separates release blockers from later improvements.
 - Model-reviewer reviews plans and paper selection, weighs disputed claims and recommends a useful first release or next increment.
