@@ -70,3 +70,9 @@ its own earlier studies support. The person: "Keep the five traits as the module
 mood-related variants as a separate group, marked with the lowest evidence level that their own earlier studies
 support. Nothing users saw before vanishes." The cost he accepted: a module called "Big Five" that also reports
 worry and loneliness reads as muddier. Rejected: dropping the old worry, loneliness and mood variants.
+
+**D15 (2026-12-13). Big Five stays CC-BY-4.0 with its verbatim quotes of Schwaba et al. 2026 (CC BY-NC-ND)**
+(https://github.com/longevity-genie/desk/issues/114, option 1); the module's README states the paper's terms, and its
+licensing table does not list the paper, since listing it makes the compiler require a non-commercial module. The
+person: "Keep CC-BY for bigfive". Rejected: declaring the module CC-BY-NC-4.0 (option 2), or replacing the 1,258
+quotes with table-and-row references (option 3).
