@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-13
 
+- Big Five 3.0.1 (the module seat): the curator's fixes from 3.0.0's genome run (26648b5; rs7720482 dropped, 3,747
+  conclusions), `resolution.csv` re-derived under 0.11 (coordinates unchanged), the README states the owner keeps
+  CC-BY-4.0 (desk issue 114, D15); strict.
 - coronary (the curator): 22 conclusion lines no longer speak of weights or hand-set scores, and rs1333049 G/G reads as the comparison group, not a lower-risk version (the module seat's review of 2.3.6).
 - Model-reviewer reviewed the first four RM13 plans and proposed smaller first releases and criteria for handling conflicting studies.
 - Model-reviewer compared all 16 queued modules in [the readiness table](seats/MODEL_REVIEWER_NOTES.md) and maintains one editable post per module topic.

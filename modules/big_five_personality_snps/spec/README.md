@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.0.0
+# Big Five Personality SNPs, version 3.0.1
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -9,6 +9,15 @@ more. Not a diagnosis, not a psychological assessment.
 
 Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What changed in 3.0.1
+
+The fixes from 3.0.0's run on two open genomes: rs7720482 dropped (the anchor's ID puts it on chromosome 1, Ensembl
+116 maps the rsID to chromosome 5); tier A rows say the variant was reported before, in partly shared participants,
+and tier B rows say it is new; a variant leading two traits names the second; strand-ambiguous rows say "possibly";
+near 50 % the text says "slightly less (more) common". Built with just-dna 0.11, `resolution.csv` re-derived. 24
+variants still carry 2.1.2's text (their source tables unreachable); the next version keeps the mood-related variants
+as a separate group at the evidence their own studies support (the owner, 2026-12-13).
 
 ## What changed in 3.0.0 (a rework, not an update)
 
@@ -22,7 +31,7 @@ people, Supplementary Tables 6-10), and re-reads every 2.1.2 variant against it 
 
 | Tier | Holds when | Variants |
 |---|---|---:|
-| A | a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated (reported by an earlier GWAS; cohorts partly shared) | 434 |
+| A | a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated (reported by an earlier GWAS; cohorts partly shared) | 433 |
 | B | a lead variant of Schwaba 2026 its table marks Novel | 815 |
 | C | genome-wide significant in its own earlier GWAS (neuroticism or a related affective trait), not a lead in the anchor | 296 |
 | none | a 2.1.2 variant whose source table could not be reached (supplement unavailable, or abstract only); kept as 2.1.2 wrote it | 24 |
@@ -65,13 +74,15 @@ supplement lines, which its `verification.json` records as 1,849 findings. That 
 wrong quotes.
 
 The anchor (Schwaba 2026) is licensed CC BY-NC-ND: its 1,258 quoted table lines are publisher text in this module,
-which declares CC-BY-4.0. Whether that stands for a commercial distribution is the module owner's call.
+which declares CC-BY-4.0. The module owner keeps CC-BY-4.0 with these quotes (2026-12-13,
+https://github.com/longevity-genie/desk/issues/114, option 1); the anchor's own terms (CC BY-NC-ND) still apply to
+its text, and a commercial distribution has to answer for those lines.
 
 ## Files
 
 | Table | What it holds |
 |---|---|
-| `variants.csv` | 1,569 variants x 3 genotypes (4,707 lines) |
+| `variants.csv` | 1,568 variants x 3 genotypes (4,704 lines) |
 | `studies.csv` | 2,293 study rows, each with its table, verbatim quote and ancestry |
 | `pgs.csv` | 11 published PGS Catalog scores (neuroticism, wellbeing, worry, loneliness), all from European-ancestry cohorts |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
