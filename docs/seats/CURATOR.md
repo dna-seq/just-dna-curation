@@ -38,6 +38,10 @@ taken: its requirements are the person's.
 - **The scout's queue** (`scout/queue.md`): a new paper tagged with this module; read it into the corpus, and into a
   row if it moves the verdict.
 - **The module seat**, asking what a row means, or reporting that a row will not compile.
+- **model-reviewer** (agreed 2026-12-13, D12) flags candidate defects visible to readers. Acknowledge
+  with an estimate and queue each task in the module’s PROGRESS.md respecting the single-module order.
+  Check the evidence, then send the reviewer and module the fix commit or a reasoned disagreement
+  so the next build can be checked against the finding.
 
 ## Steps, per row
 
