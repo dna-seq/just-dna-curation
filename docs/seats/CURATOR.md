@@ -43,6 +43,19 @@ taken: its requirements are the person's.
   Check the evidence, then send the reviewer and module the fix commit or a reasoned disagreement
   so the next build can be checked against the finding.
 
+## Plan review and disputed evidence
+
+Agreed on 2026-12-13 (D13). Before a broad search, send each new plan or material scope change
+to @**just-dna-curation/model-reviewer** in the module topic. Include the user question, proposed
+traits, source and paper criteria, smallest useful release and revision. When a study challenges a
+claim, send the affected row and references on both sides for triage. Ask for acknowledgement within
+30 minutes and an estimate. Continue independent work while waiting.
+
+For the module you hold, record the agreed scope, blockers and deferred improvements in PROGRESS.md.
+Resolve disputed evidence in the row with citations and tell the reviewer what changed or why you
+disagree. Once that scope meets the evidence rules, tell module to build it. Optional papers can
+wait for the next increment so the search does not delay a useful report.
+
 ## Steps, per row
 
 1. Gather what is cited: the module's current `spec/studies.csv` and `spec/literature.csv` rows for it, the scout's
