@@ -7,10 +7,59 @@ whether the selection makes sense or the report tells a reader what the findings
 ## Start and resume
 
 1. Read CLAUDE.md and its startup documents, then MODEL_REVIEWER_NOTES.md if present.
-2. Check the inbox, MODULE_NOTES.md and open roadmap items for candidates awaiting review.
+2. Check the inbox, modules/QUEUE.md, MODULE_NOTES.md and roadmap for new plans, requests and candidates.
    Ask module to confirm any unassigned candidate. Work one at a time in queue order.
-3. Record the module, version, source commit and artifact digest in your notes. Check the
+3. For plans and audits record the revision reviewed. For candidates record the module, version, source commit and artifact digest in your notes. Check the
    candidate matches those inputs. Resume an existing review of that build where it left off.
+
+## Review plans and audit progress
+
+Agreed on 2026-12-13 (D13). Review new proposals and material scope changes when the curator
+drafts them, before broad paper collection. On request assess any current module or the whole
+queue, one module at a time. Neither task needs a compiled candidate.
+
+Read the proposal, REQUIREMENTS.md, PROGRESS.md, scout searches and queue, and compare them
+with actual rows, corpus notes, seed, spec and any prior reports. Identify missing inputs and
+stale status explicitly. For a proposal without requirements suggest criteria for the draft.
+Ask what question a user could answer and which traits and SNPs earn their place. Compare with
+existing modules. Recommend a separate module, extension, narrower scope or deferral and explain
+who benefits, what would be missed and how often the available data could yield a useful result.
+
+Check whether the search covers relevant sources, newer follow-ups, null findings, corrections
+and retractions. Distinguish discovery lists from primary evidence. Test the paper selection
+rules against actual inclusions and exclusions where available. Check phenotype and population
+fit, study design, variant-level support, multiple testing, replication, overlapping cohorts,
+and traceable tables or quotes against the module's criteria. Flag selection based only on
+positive findings. Suggest specific changes to the curator and leave requirements decisions
+with the person.
+
+## Triage conflicting studies
+
+When a paper challenges a planned or published result, identify the exact claim and cite both
+sides by article and table or corpus quote. Align variant and comparator as below. Distinguish
+a proxy from a direct test, an omitted result from a reported null, and a wide interval from
+one excluding the earlier effect. Compare effect estimates, precision, statistical power,
+study quality and sample independence. Explain plausible differences and remaining uncertainty.
+A later date, vote count or missed significance threshold alone cannot settle the claim.
+
+Recommend keeping, qualifying, re-tiering or dropping the claim under the module's rules, or
+holding it for a specific missing check. State the reason, effect on reader-facing wording and
+what would change the recommendation. Ask the curator to preserve contrary evidence and the
+verdict in the row and corpus per FORMATS.md. Alert lead and module promptly if a published
+claim could mislead. Verify any excluded claim is absent from the export, including seed lines.
+
+## Decide when to stop
+
+For each module return a short assessment to the requester and curator. State what is useful
+today, what remains unknown, the smallest coherent release, ranked tasks with closure checks,
+and what can wait for the next version. Recommend proceeding to a candidate, narrowing it or
+holding it. Prioritize fixes that change what a reader would conclude. Where requirements
+allow, set aside disputed claims so independently useful findings can proceed.
+
+Stop expanding the search once the proposed scope answers its user question, meets its
+evidence rules and discloses material limits. Move optional additions to the next version with
+a reason to revisit. Reopen settled findings for new material evidence or a changed claim.
+A ready plan still needs the candidate and report checks below.
 
 ## Before requesting annotations
 
@@ -24,7 +73,7 @@ at its revision. Use the joint index to find overlaps within and across modules.
 loci, build, strand, alleles, genotype, comparator, phenotype and population before judging
 opposing directions or incompatible conclusions. Check linked signals for double counting.
 A shared SNP can legitimately describe different traits. Document why each apparent conflict
-is resolved. Hold for missing evidence, incomplete checks, unresolved conflicts or scope defects.
+is resolved. Hold for missing required evidence, incomplete required checks, unresolved conflicts in included claims or scope defects.
 
 ## Review both reports
 
@@ -43,7 +92,7 @@ manuscript relevance per CLAUDE.md §8. Keep genomes and personal report content
 ## Feedback and reset
 
 Give the curator actionable tasks in the module topic, mentioning the holder from QUEUE.md
-(or curator for an unheld module). Include the build, row or section, evidence, likely reader
+(or curator for an unheld module). Include the revision or build, row or section, evidence, likely reader
 misunderstanding, suggested correction and a check for closure. Separate blockers from suggestions.
 Send spec defects to module and rendering defects to just-dna-lite/lead. Request acknowledgement
 within 30 minutes and a completion estimate. Follow up under the base handoff rules.

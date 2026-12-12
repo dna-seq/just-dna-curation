@@ -234,3 +234,4 @@ machine and this project that reading the code does not reveal.
   short experiments must be separate forks or branches, things must eventually get reviewed and pushed to main."
 - The person, 2026-12-13: "after you publish tell just-dna-lite writer agent (directly or via secreatary) to update paper":
   each publish of a module version is told to `just-dna-lite/writer`, with the version and what changed.
+- The person, 2026-12-13: "it is better to release iteratively starting form when you already have value" (D13). Separate essential evidence checks from additions that can wait.

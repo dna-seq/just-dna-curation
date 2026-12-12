@@ -56,3 +56,10 @@ The person named the seat “model-reviewer” to “judge from user perspective
 and conflicting SNPs before requesting both annotations from just-dna-lite/lead and returns
 corrections to the curator. Leaving this solely with the builder would lose an independent
 reading of what users see. Production authority stays with the person.
+
+## D13 — Review for an iterative release (2026-12-13)
+
+Extending D12, the person said “it is better to release iteratively starting form when you already have value”.
+Review plans, paper selection and conflicting studies early, and audit progress on request. Recommend
+a useful supported scope and defer optional additions. Waiting for every possible paper would delay
+useful results. Each included claim still needs the module's evidence standard and both report checks.

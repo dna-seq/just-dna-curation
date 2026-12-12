@@ -48,7 +48,7 @@ in [docs/ADDING_A_MODULE.md](docs/ADDING_A_MODULE.md).
 Five seats work here (see [docs/seats/README.md](docs/seats/README.md)): **lead** (the code, the plan,
 upstream tooling), **curator** (reads the evidence row by row), **scout** (new literature), **module**
 (compiles and rehearses each module on the test registry) and **model-reviewer**
-(checks candidate composition, SNP conflicts and both example reports).
+(reviews curation plans, disputed evidence, release scope and both example reports).
 
 Article full texts are never committed: the repository is public and the articles are not ours. Notes
 keep citations, verbatim quotes and verdicts.
