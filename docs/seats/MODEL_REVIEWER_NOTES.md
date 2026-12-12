@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Confirm both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
+| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. Quote check blocked here by unset CURATION_CACHE. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify quotes and both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
 | coronary | First · high value with known defects | 2.3.6 ran on both genomes. All 342 variants have blank weights. 44 have curated rows. G/G at rs1333049 reads “lower-risk” alongside a neutral state. | Curator should clarify the comparator and remove obsolete scoring language. Lite should correct summary boxes, sort order and weight help. Rebuild and check both reports. Leave the three unresolved replication upgrades at B. |
 | big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. The 3.0.1 rebuild follows a dropped variant and text fixes. 1,544 curated rows and 24 unchanged seed variants. | Reconcile the export with the rows, including rs7720482. Keep legacy mood results separate with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
 
@@ -42,10 +42,10 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Next · best new curiosity topic | Seven-trait draft, nine queued entries. | Start with eye colour and pigmentation. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
-| eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Check cohort overlap and distinguish glaucoma from corneal measurements. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
-| gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft, sixteen queued entries including two IBS studies. | Compare IBS definitions and samples. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
-| bones_joints_pain | Next · concrete everyday question | Twelve-trait draft, twelve queued entries. | Check the Stanaway correction and distinguish fracture from proxy endpoints. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
+| skin_looks | Next · best new curiosity topic | Seven-trait draft, nine queued entries. | Curator to start with eye colour and pigmentation and check the acne correction before adding acne. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
+| eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
+| gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft, sixteen queued entries including two IBS studies. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
+| bones_joints_pain | Next · concrete everyday question | Twelve-trait draft, twelve queued entries. | Curator to start with osteoarthritis and back pain. Check the Stanaway correction against Suri and distinguish fracture from proxy endpoints. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
 | heart_vessels | Next · distinct if bounded | Proposal includes blood pressure and atrial fibrillation. | Scout the primary tables for blood pressure first. Separate systolic and diastolic effects, check shared loci and route coronary calcium to coronary. |
 | brain_ageing | Narrow · high interpretation burden | Proposal combines dementia, imaging and stroke. | Choose one disease endpoint. Verify case definitions, proxy cases and ancestry. Exclude imaging surrogates from disease claims and check overlap with existing coverage. |
 | mood_mind_habits | Defer · too many different questions | Proposal spans psychiatric conditions, habits and reproductive traits. | Select one defined phenotype with independent evidence. Exclude duplicate ADHD and Big Five coverage. Test wording for stigma and false individual prediction before widening scope. |
@@ -64,6 +64,13 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
   and confirm test rehearsal. No candidate has independent sign-off here yet.
 - [Test registry access](https://github.com/longevity-genie/desk/issues/120) was still open
   at review. Confirm access with module before scheduling rehearsal.
+
+## RM13 plan review · 13 December
+
+Sent the curator the four draft reviews and guidance for the next six. Before the first rows,
+check how the curator resolves primary trait selection by relevance, genome-wide inclusion
+versus exploratory C rows, replication thresholds and whether a null actually contradicts the
+reported effect. The four recommendations above are pending curator feedback.
 
 ## Follow-up
 
