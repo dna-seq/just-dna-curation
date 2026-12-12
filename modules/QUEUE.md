@@ -12,7 +12,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 4 | skin_looks | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 5 | eyes_ears | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 6 | gut_liver_teeth | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 7 | bones_joints_pain | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
+| 7 | bones_joints_pain | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 8 | heart_vessels | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 9 | brain_ageing | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 10 | mood_mind_habits | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
