@@ -25,6 +25,15 @@ never memory; log every hand edit with `record_override`; a check that could not
 A row that will not compile, or that the format cannot say, goes back to that module's curator by message, naming
 the module, the row and the field. It is never fixed here by editing a row.
 
+## Release candidates
+
+Agreed on 2026-12-13 (D12). For every candidate record its version, source commit, digest and review state
+in MODULE_NOTES.md. Mention @**just-dna-curation/model-reviewer** in the module topic with those details
+and access to the build. Ask for acknowledgement within 30 minutes and an estimate. Coordinate RM10 and
+RM11 through the same review to avoid duplicate runs. Stage on Polygon as needed after conflict clearance.
+Wait for both report reviews before recommending release. Resubmit changed builds. After publication
+tell just-dna-lite/writer the version and changes per CLAUDE.md §8.
+
 ## Never
 
 - Publishes to the registry's production instance: the person's, on their explicit word for that version.
