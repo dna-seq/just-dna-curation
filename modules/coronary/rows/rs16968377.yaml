@@ -9,7 +9,8 @@ verdict_reason: >-
   0.9412) a beta of -0.0551 in the primary meta-analysis pooled with Biobank Japan, OR 0.9464, P 3.046e-08; the
   primary analysis alone gives P 5.369e-07, not genome-wide (pmid-36474045#q63). The effect is written for C, as the
   seed scored it, with the OR inverted. Weights are the seed's; texts are the seed's with the module's text fixes,
-  opening with the tier B label. A replication found later would move it back to A.
+  opening with the tier B label.  Jordà 2025's MTAG reaches P 1.6e-8 for it, but its CAD input is the anchor's own statistics, P 5.4e-7 there
+  (pmid-41022758#q1, q3; read 2026-12-13): no independent sample. A replication found later would move it back to A.
 tier:
   value: B
   cites: [pmid-36474045#q63]

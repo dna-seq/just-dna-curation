@@ -14,6 +14,10 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
   Tcheandjieu 2022 (PMID 35915156, supplementary tables cached) replicates three (rs7903146, rs11721038 through
   rs16853198, rs12641981 through rs10938398): back at A, 2026-12-01. Still B: rs62405422 (TFAP2B), rs3935875 (GPSM1),
   rs16968377 (PIP4K2B), none of them among its loci.
+  Search of 2026-12-13 (literature_search by rsid, Semantic Scholar rate-limited for two of the three): only the anchor
+  for rs62405422 and rs3935875; for rs16968377 Jordà 2025 (corpus/pmid-41022758), an MTAG on the anchor's own
+  statistics, so no replication. All three stay at B; look again when a CAD GWAS without UK Biobank or
+  CARDIoGRAMplusC4D appears (FinnGen's own release, if its sample is outside the anchor's, is the one to check).
 - From the module seat's run of 2.2.0 on the two genomes (644916106): the seed's 621 tier B lines still open
   "Single-study signal" and then say "well established statistically"; curated B rows now open "Genome-wide in one
   large study". Rewriting the seed lines means a row per lead (scripted, weights unchanged, as for the indels) or an export-level

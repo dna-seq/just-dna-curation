@@ -10,10 +10,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, by the roadmap** (docs/ROADMAP.md):
-  - **RM12** (mine): the scout queue for coronary is read through (2026-12-13, five notes, no tier moved). Next: the
-    order of work in `modules/coronary/PROGRESS.md`: TFAP2B rs62405422, GPSM1 rs3935875, PIP4K2B rs16968377 at B
-    wanting an independent replication; Klarin 2017 read (B stands), its quotes unchecked until
-    `curate fetch` caches it (asked of the lead: fall back to NCBI on Europe PMC's HTTP 500).
+  - **RM12** (mine): scout queue read through and the three tier-B leads searched (2026-12-13), all stay at B; open:
+    Klarin 2017's quotes unchecked until `curate fetch` falls back to NCBI on Europe PMC's HTTP 500 (asked of the
+    lead, 649631769), then `curate fetch 28714974` and `check quotes`. Coronary otherwise waits for new papers.
   - **RM13** (mine): `REQUIREMENTS.md` drafts for the ten new modules, skin_looks to cancer_risk (`modules/QUEUE.md`),
     drafted as db59942 did for three: Anton reads after, defaults in force. Curation stays one module at a time.
   - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew for the

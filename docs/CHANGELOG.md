@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Coronary (the curator, RM12): the three tier-B leads searched for an independent replication; only Jordà 2025's MTAG names one (PIP4K2B), run on the anchor's own statistics, so all three stay at B.
 - The curator refers new plans and conflicting studies to model-reviewer and separates release blockers from later improvements.
 - Model-reviewer reviews plans and paper selection, weighs disputed claims and recommends a useful first release or next increment.
 - `curate fetch`: Europe PMC's full text failing (a 5xx or a timeout) now falls through to PMC's own copy at NCBI, as a 404 did; the abstract still never replaces it, and with no NCBI copy the fetch stays unreachable. Klarin 2017 (PMID 28714974) fetches in full now, for the curator.
