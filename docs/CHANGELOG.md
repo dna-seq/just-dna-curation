@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- gut_liver_teeth: REQUIREMENTS.md drafted (the curator, RM13): fifteen traits, HFE C282Y and UGT1A1 the possible tier S rows, five decisions for Anton with their defaults.
 - DECISIONS D14: Big Five keeps the old mood-related variants as a separate, lowest-evidence group (desk issue 110, answered in human decisions).
 - eyes_ears: REQUIREMENTS.md drafted (the curator, RM13): eight traits of eye and ear, the TCF4 Fuchs spot the one possible tier S, three decisions for Anton with their defaults.
 - skin_looks: REQUIREMENTS.md drafted (the curator, RM13): seven traits from the scout's source studies, the tier ladder with an MTAG rule for melanoma, four decisions for Anton with their defaults.
