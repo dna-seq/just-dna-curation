@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- coronary 2.3.7 (the module seat): the curator's e4fe891 (22 conclusions no longer name weights, rs1333049 G/G as
+  the comparison group); `resolution.csv` re-derived, equal to 2.3.6's; strict.
 - Model-reviewer compared 14 more published artifacts for shared sites, caller tables and potential loss of distinct results.
 - Model-reviewer compared three published modules for overlap and updated Coronary and Big Five readiness.
 - Big Five 3.0.1 (the module seat): the curator's fixes from 3.0.0's genome run (26648b5; rs7720482 dropped, 3,747
