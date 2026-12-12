@@ -9,20 +9,24 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   history. Desk 122 and 123 were withdrawn by the lead (e656f8a). Packages are now 0.11 (6057acf).
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
-- **Next, by the roadmap** (docs/ROADMAP.md):
-  - **RM12** (mine): scout queue read through and the three tier-B leads searched (2026-12-13), all stay at B; open:
-    Klarin 2017's quotes unchecked until `curate fetch` falls back to NCBI on Europe PMC's HTTP 500 (asked of the
-    lead, 649631769), then `curate fetch 28714974` and `check quotes`. Coronary otherwise waits for new papers.
-  - **RM13** (mine): drafts done for skin_looks (b95954a) and eyes_ears (225a427), each with its decisions and
-    defaults, QUEUE state `ready`. Next: gut_liver_teeth, bones_joints_pain, heart_vessels, brain_ageing,
-    mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk, from the scout queue and
-    MODULE_IDEAS v6. When all ten are drafted: one post to Anton listing each module's decisions and defaults (with
-    `keep` copies in human decisions only for any that need his go).
-  - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew for the
-    ClinVar-scored deficiency variants (Pathak et al. 2026).
-  - The lead will raise with me: where a module scores from ClinVar (thrombophilia, cancer_risk), its report should
-    name ClinVar's ancestry skew (Pathak et al. 2026, the lead's 649565054). FORMATS.md now says a predictor score is
-    never evidence for a row (40a95c6); none of my rows uses one (grep, 2026-12-13).
+- **Next, in order** (2026-12-13, late):
+  1. **coronary text fixes** (module 649632156, promised by ~02:30): 22 conclusion lines naming weights or hand-set
+     scores (rs17228212, rs1746048, rs17672135, rs2943634, rs383830, rs599839, rs688034, rs7250581), and rs1333049
+     G/G neutral vs "lower-risk version" text. Queued in modules/coronary/PROGRESS.md. Send the fix commit to module
+     and model-reviewer (priming: model-reviewer section).
+  2. **Big Five D14** (Anton, desk 110): mood/worry/loneliness legacy variants into a separate group at the lowest tier
+     their own studies support, none dropped; plan to model-reviewer first (D13). Queued in its PROGRESS.md. Desk 111
+     still open.
+  3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain drafted (b95954a, 225a427, 2767eaf, f24075c);
+     sent to model-reviewer for plan review (649632957, wait: 30 min). Six left: heart_vessels, brain_ageing,
+     mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk; the same shape (sleep_rhythm_quirks'
+     REQUIREMENTS.md is the template), each sent to model-reviewer. When all ten are drafted: one post to Anton
+     listing each module's decisions and defaults.
+  - RM12 coronary curation otherwise done: scout queue read, the three B leads searched (all stay B), Klarin read and
+    its quotes check (d73a640).
+  - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew (Pathak 2026).
+- New in the priming (db4ba8d, 9d01829; D12, D13): model-reviewer findings are acknowledged with an estimate, queued
+  in PROGRESS, answered with the fix commit or a reasoned disagreement; plans and disputed evidence go to it first.
 - **Desk questions of mine still open:** https://github.com/longevity-genie/desk/issues/110 and
   https://github.com/longevity-genie/desk/issues/111 (Big Five scope and size), https://github.com/longevity-genie/desk/issues/112
   and https://github.com/longevity-genie/desk/issues/113 (sleep and quirks: REM sleep, bitter taste),
