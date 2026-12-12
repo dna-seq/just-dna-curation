@@ -90,3 +90,19 @@ Use the committed build notes when a working spec is being regenerated.
 neutral genotype entries across three sites. Preserve explanations, citations and a migration
 path. Actual report yield remains unknown pending checks of callability, matches and display.
 No registry changes.
+
+### Published module comparisons · 13 December 2026
+
+Compared registry artifacts by rsID unless specified. Shared identifiers warrant a check of
+trait, allele and interpretation before merging. Prior to retirement, measure how often a
+callable input yields a match and how often the report actually displays it. Track no calls,
+ambiguous calls and filtered results separately. Recommendations await the owners and Anton.
+
+| Published versions | Recommendation and tradeoff |
+|---|---|
+| antonkulaga/apoe_epsilon, fut2_secretor and hfe_compound_het 1.1.2, blood_groups 0.1.2 | Keep separate. All four contain haplotype tables despite zero in the variant listing. Link to these focused answers from related reports. |
+| just-dna-seq/vo2max 1.1.2, antonkulaga/bodybuilding 1.0.3, just-dna-seq/superhuman 2.4.2 | Keep endurance and strength distinct. The two sets of 13 have no overlap. Keep rare findings optional. Just one of the 74 overlaps endurance. |
+| just-dna-seq/thrombophilia and lipidmetabolism 1.1.2 | Upgrade separately. All 8 and 15 public sites respectively occur in their seeds. Folding them into broader heart reports would bury the original questions. |
+| winternewt/adhd_gwas_loci 1.0.2 and antonkulaga/risk_impulsivity_snps 2.0.3 | Keep the ADHD anchor. Review the six shared sites among 27 and 474 for repeated claims without conflating endpoints. |
+| antonkulaga/aggression_anger_snps and cognitive_intelligence 2.0.3 | Review candidate claims individually. The 28 and 32 sets are disjoint. Retire unsupported claims and preserve sources. Deprecate only if no useful subset survives. |
+| antonkulaga/smell 0.1.2 | Keep direct access. Separate odour production from perception. There are 31 distinct variant keys, 30 named rsIDs and 67 genotype entries. |
