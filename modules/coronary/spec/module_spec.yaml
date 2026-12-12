@@ -7,7 +7,7 @@ module:
   icon: heart
   color: '#db2828'
   icon_set: fomantic
-  version: 2.3.5
+  version: 2.3.6
 defaults:
   curator: just-dna-seq
   method: expert-curated
@@ -24,26 +24,17 @@ authorship:
   - agent
   at: '2026-11-03'
 weighting:
-  scale: 'Mixed, two scales. (1) Rows with method gwas-lead-tierA or functional-tierB
-    (added 2026): weight = -ln(OR) per copy of the row''s effect_allele, additive
-    (heterozygote = -ln OR, effect-allele homozygote = -2 ln OR, other homozygote
-    = 0.0 neutral), rounded to 3 dp; positive = protective, negative = risk. Tier A
-    magnitudes are 0.02-1.03 per copy (median 0.06). Tier B rare-variant weights use the published
-    carrier OR and are capped to [-3, 3]. (2) Rows with method expert-curated (Olga
-    Borysova, v1.x, 27 variants) keep the curator''s original hand-set scale (roughly
-    -1.7 to +1.2), which is not log-odds and is not comparable with scale (1).'
-  method: 'Tier A: every conditionally independent genome-wide-significant (p<5e-8)
-    lead variant of the anchor CAD GWAS Aragam et al. 2022 Nat Genet (PMID 36474045;
-    Supplementary Table 3, 241 signals, plus the 38 cross-ancestry loci of Supplementary
-    Table 17), plus the novel lead SNPs of Tcheandjieu et al. 2022 Nat Med (PMID 35915156;
-    Supplementary Tables 2-3, fixed-effect p<5e-8) lying >500 kb (GRCh37) from every
-    Aragam lead. Per-allele OR from the anchor table; the effect allele is the allele
-    with frequency <0.5 in the anchor, so the common homozygote is the neutral baseline.
-    Tier B: rare functional variants with a published carrier OR (APOB R3527Q, PMID
-    9603795; APOC3 R19X, PMID 24941081). Since 2.2.0 the 1.x legacy rows are re-read and carry the tier their
-    evidence earns (S to D), each beside the anchor lead whose signal it sits in (flag locus_overlap); their weights
-    stay on scale (2).'
-  note: Do not sum the two scales together, and do not compare these weights with
-    another module's. Summing even the scale (1) rows is not a risk score, since the rows are correlated; legacy rows at
-    the same loci (9p21, SORT1, LPA, PCSK9, LDLR, etc.) carry a signal a lead already carries, and some genotypes
-    are inferred, not read. Per-variant effects are small; nothing here is a diagnosis.
+  scale: 'none: no per-variant weights since 2.3.6; every genotype''s weight is empty. Each row shows the
+    direction of its association with coronary artery disease, its effect size as the source reports it
+    (effect_size, effect_allele) and its evidence tier (flag tier:S to D).'
+  method: 'Tier A: a conditionally independent genome-wide-significant (p<5e-8) lead variant of the anchor
+    CAD GWAS Aragam et al. 2022 Nat Genet (PMID 36474045; Supplementary Table 3, plus the cross-ancestry
+    loci of Supplementary Table 17) confirmed in at least one further publication, or a novel lead of
+    Tcheandjieu et al. 2022 Nat Med (PMID 35915156) lying >500 kb from every Aragam lead; tier B: a lead
+    genome-wide significant in one study only; S: an effect large enough to matter alone; C and D: not
+    genome-wide significant, or contradicted. The 1.x legacy rows (Olga Borysova) are re-read and carry the
+    tier their evidence earns, each beside the anchor lead whose signal it sits in (flag locus_overlap).
+    Their hand-set weights and the 2.x log-odds weights were dropped in 2.3.6 (the owner, desk issue 121).'
+  note: Do not sum anything here into a score. The rows are correlated, legacy rows at the same loci
+    carry a signal a lead already carries, and some genotypes are inferred, not read. An aggregate comes
+    from a published, validated polygenic score. Per-variant effects are small; nothing here is a diagnosis.

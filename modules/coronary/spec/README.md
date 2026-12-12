@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.3.5
+# Coronary Artery Disease (coronary) — version 2.3.6
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -20,7 +20,8 @@ curated row among them) say they reach genome-wide significance only once the Ja
 main, mostly European analysis; weights unchanged. 2.3.4: six of those leads (rs11721038, rs12641981, rs16968377,
 rs3935875, rs62405422, rs7903146) move from A to B, since no further publication replicates them; genotype shares
 are said as estimates from allele frequencies; weights unchanged. 2.3.5: three of the six go back to A on Tcheandjieu 2022 (PMID
-35915156, with the Million Veteran Program; cohorts partly shared with the anchor): rs7903146, rs11721038, rs12641981.
+35915156, with the Million Veteran Program; cohorts partly shared with the anchor): rs7903146, rs11721038, rs12641981. 2.3.6: no weights (below); built with just-dna 0.11, `resolution.csv` re-derived
+under it (same coordinates and alleles; the six indels now placed by ClinVar and dbSNP together).
 
 ## What changed in 2.2.0 (the legacy rows re-read)
 
@@ -96,20 +97,16 @@ The module now covers 342 variants near 283 genes. Every dropped candidate and i
 5. **Tier C.** All 27 legacy variants kept unchanged. Where a legacy rsID is itself an anchor lead (rs11591147,
    rs964184; rs515135 until 2.1.0, now re-scored on the anchor), the legacy rows are kept and only the anchor study was added to `studies.csv`.
 
-## Weights (two scales — read before summing)
+## No weights (since 2.3.6)
 
-* **New rows** (`method` = `gwas-lead-tierA` or `functional-tierB`): weight = −ln(OR) per copy of the row's
-  `effect_allele`, additive. The other homozygote is 0.0 (`neutral`), the heterozygote is −ln(OR) and the
-  effect-allele homozygote is −2·ln(OR), rounded to 3 dp. Positive = protective, negative = risk. The effect allele is the allele with
-  frequency <0.5 in the anchor data, so the most common genotype is the neutral baseline. The OR is the anchor's
-  per-allele OR re-expressed for that allele. Tier A magnitudes are 0.02–1.03 (median 0.06 per non-neutral
-  row). Tier B uses the published carrier OR, capped to [−3, 3] (the APOB R3527Q homozygote is capped at −3).
-* **Legacy rows** (`method` empty → default `expert-curated`, curator `just-dna-seq`): Olga Borysova's
-  hand-set scale (about −1.7 to +1.2). It is not log-odds and is not comparable with the new rows.
-* Several legacy rows sit in the same region as a Tier A lead (9p21, SORT1/CELSR2, LPA, PCSK9, LDLR, SMAD3,
-  MIA3, CXCL12, GUCY1A1 and others), so a simple sum double-counts those signals. The module is a set of
-  per-variant annotations, not a polygenic score. For a validated score, use a published PGS (e.g. from the
-  PGS Catalog) instead of summing this column.
+The module carries **no per-variant weights**: every genotype's `weight` is empty (the owner's call, desk issue
+https://github.com/longevity-genie/desk/issues/121, option 1). Until 2.3.5 it carried two scales in one column
+(-ln(OR) per allele for the 2026 rows, Olga Borysova's hand-set scale for the 27 legacy rows), and the report
+header summed them into one number that meant nothing. Each row now shows the direction of its association, its
+effect size as the source reports it (`effect_size`, `effect_measure`, `effect_allele`) and its evidence tier.
+Several legacy rows sit in the same region as a lead (9p21, SORT1/CELSR2, LPA, PCSK9, LDLR, SMAD3, MIA3, CXCL12,
+GUCY1A1 and others), and the rows are correlated: the module is a set of per-variant annotations, not a polygenic
+score. For an aggregate, use a published, validated PGS (e.g. from the PGS Catalog).
 
 ## Populations and limits
 
