@@ -22,6 +22,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
      mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk; the same shape (sleep_rhythm_quirks'
      REQUIREMENTS.md is the template), each sent to model-reviewer. When all ten are drafted: one post to Anton
      listing each module's decisions and defaults.
+  - **Existing modules review** (Anton in the terminal, 2026-12-13): nine `existing: <name>` topics opened in
+    #just-dna-curation asking model-reviewer keep/merge/delete for the small or overlapping published modules
+    (649633236 to 649633315). When it answers: one summary to Anton as a red-line decision (his go), copied to human
+    decisions with `keep`. Three are other accounts' modules (eric-mods, ksuha-dna, winternewt): not ours to delete.
+  - Coronary text fixes done (e4fe891); model-reviewer's plan review of the four drafts recorded in their PROGRESS.
   - RM12 coronary curation otherwise done: scout queue read, the three B leads searched (all stay B), Klarin read and
     its quotes check (d73a640).
   - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew (Pathak 2026).
