@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- eyes_ears: REQUIREMENTS.md drafted (the curator, RM13): eight traits of eye and ear, the TCF4 Fuchs spot the one possible tier S, three decisions for Anton with their defaults.
 - skin_looks: REQUIREMENTS.md drafted (the curator, RM13): seven traits from the scout's source studies, the tier ladder with an MTAG rule for melanoma, four decisions for Anton with their defaults.
 - Coronary (the curator, RM12): the three tier-B leads searched for an independent replication; only Jordà 2025's MTAG names one (PIP4K2B), run on the anchor's own statistics, so all three stay at B.
 - The curator refers new plans and conflicting studies to model-reviewer and separates release blockers from later improvements.
