@@ -16,8 +16,8 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. Quote check blocked here by unset CURATION_CACHE. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify quotes and both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
-| coronary | First · high value with known defects | 2.3.6 ran on both genomes. All 342 variants have blank weights. 44 have curated rows. G/G at rs1333049 reads “lower-risk” alongside a neutral state. | Curator should clarify the comparator and remove obsolete scoring language. Lite should correct summary boxes, sort order and weight help. Rebuild and check both reports. Leave the three unresolved replication upgrades at B. |
-| big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. The 3.0.1 rebuild follows a dropped variant and text fixes. 1,544 curated rows and 24 unchanged seed variants. | Reconcile the export with the rows, including rs7720482. Keep legacy mood results separate with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
+| coronary | First · high value with known defects | 2.3.6 ran on both genomes. All 342 variants have blank weights. 44 have curated rows. Curator fixed the rs1333049 comparator and obsolete scoring text in e4fe891. | Module to rebuild and verify the exported fixes. Lite should correct summary boxes, sort order and weight help. Rebuild and check both reports. Leave the three unresolved replication upgrades at B. |
+| big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. 3.0.1 built strict under 0.11 in 42bd138. 1,544 curated rows and 24 unchanged seed variants. | Module to confirm the two report runs. Curator to separate legacy mood results with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
 
 ## Existing modules awaiting re-curation
 
@@ -70,7 +70,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 Sent the curator the four draft reviews and guidance for the next six. Before the first rows,
 check how the curator resolves primary trait selection by relevance, genome-wide inclusion
 versus exploratory C rows, replication thresholds and whether a null actually contradicts the
-reported effect. The four recommendations above are pending curator feedback.
+reported effect. The curator recorded all four reviews in PROGRESS.md (2737e30).
 
 ## Follow-up
 
@@ -79,5 +79,14 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
 Next, confirm the Sleep build with module, get the curator's triage of the two new papers
-and check both rendered reports. Watch for the Coronary text fixes and the Big Five rebuild.
+and check both rendered reports. Watch for the Coronary rebuild and the Big Five mood grouping.
 Use the committed build notes when a working spec is being regenerated.
+
+## Published modules outside the queue
+
+13 December. Recommended keeping eric-mods/lactose_tolerance 1.0.4 focused on one finding
+(two linked markers, six genotype entries). Recommended merging ksuha-dna/placebo_response_claude
+1.0.3 into placebo_response_research 2.0.3 with owner coordination. Both have the same nine
+neutral genotype entries across three sites. Preserve explanations, citations and a migration
+path. Actual report yield remains unknown pending checks of callability, matches and display.
+No registry changes.

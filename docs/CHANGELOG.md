@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Model-reviewer compared three published modules for overlap and updated Coronary and Big Five readiness.
 - Big Five 3.0.1 (the module seat): the curator's fixes from 3.0.0's genome run (26648b5; rs7720482 dropped, 3,747
   conclusions), `resolution.csv` re-derived under 0.11 (coordinates unchanged), the README states the owner keeps
   CC-BY-4.0 (desk issue 114, D15); strict.
