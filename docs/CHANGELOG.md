@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- `curate fetch`: Europe PMC's full text failing (a 5xx or a timeout) now falls through to PMC's own copy at NCBI, as a 404 did; the abstract still never replaces it, and with no NCBI copy the fetch stays unreachable. Klarin 2017 (PMID 28714974) fetches in full now, for the curator.
 - The curator queues review findings and returns fixes or evidence for disagreement.
 - The module seat sends each candidate to model-reviewer before recommending release.
 - Added model-reviewer to check module scope and SNP conflicts before coordinating and reviewing both genome reports.

@@ -190,3 +190,21 @@ def test_pmcs_copy_unreachable_caches_nothing(service, tmp_path: Path) -> None:
     state.search, state.ncbi = search([{**HIT, "isOpenAccess": "N"}]), (503, b"")
     assert fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch").outcome is Outcome.UNREACHABLE
     assert list(tmp_path.iterdir()) == []
+
+
+@pytest.mark.parametrize("full", [(500, b""), (503, b"busy")])
+def test_a_failing_europe_pmc_full_text_reads_pmcs_own_copy(service, tmp_path: Path, full) -> None:
+    """Europe PMC's full text answering 5xx (Klarin 2017, PMC5577383): NCBI's copy is read, never the abstract."""
+    state, base = service
+    state.search, state.full, state.ncbi = search([HIT]), full, (200, JATS.encode())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert (got.outcome, got.source) == (Outcome.FETCHED, Source.FULL_TEXT)
+    assert cached(tmp_path)[1]["via"] == "ncbi-pmc"
+
+
+@pytest.mark.parametrize("ncbi", [(404, b""), (503, b""), (200, b"<pmc-articleset><article><front>no body</front></article></pmc-articleset>")])
+def test_a_failing_europe_pmc_full_text_without_pmcs_copy_stays_unreachable(service, tmp_path: Path, ncbi) -> None:
+    state, base = service
+    state.search, state.full, state.ncbi = search([HIT]), (500, b""), ncbi
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert got.outcome is Outcome.UNREACHABLE and list(tmp_path.iterdir()) == []

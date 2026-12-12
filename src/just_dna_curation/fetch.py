@@ -113,7 +113,8 @@ def _write(path: Path, text: str) -> None:
 def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH) -> Fetched:
     """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
-    A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not,
+    A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
+    (PMC's copy at NCBI is still asked then, and only its full text is taken),
     so a transient fault never replaces a cached full text by an abstract. `pmid` is a PMID, or a preprint's Europe
     PMC id (`PPR…`), cached under the preprint's note key `doi-<DOI>` (`/` as `_`)."""
     preprint = isinstance(pmid, str)
@@ -136,6 +137,7 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
             return Fetched(Outcome.MALFORMED, key, title=hit.get("title"), detail="the preprint's record has no DOI")
         key = "doi-" + hit["doi"].replace("/", "_")
     text, source, url = None, None, None
+    failing: _Reply | None = None  # Europe PMC's full text failing (5xx, timeout), not refusing it
     pmcid = hit.get("pmcid")
     if preprint and pmid in (hit.get("fullTextIdList") or {}).get("fullTextId", []):
         pmcid = pmid
@@ -143,7 +145,9 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
         url = FULLTEXT.format(base=base.rstrip("/"), pmcid=pmcid)
         full = _request(url, timeout)
         if full.outcome is Outcome.UNREACHABLE:
-            return Fetched(full.outcome, key, title=hit.get("title"), detail=full.detail)
+            failing = full  # PMC's own copy at NCBI may still serve it; never the abstract in its place
+            if preprint or not pmcid.startswith("PMC"):
+                return Fetched(full.outcome, key, title=hit.get("title"), detail=full.detail)
         if full.outcome is None:
             body = jats_to_text(full.body.decode("utf-8", errors="replace"))
             if body.strip():
@@ -164,6 +168,8 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
                 body = abstract_first + "\n\n" + body  # a copy whose front lacks the abstract: Europe PMC's first
             if body.strip():
                 text, source, via = body, Source.FULL_TEXT, "ncbi-pmc"
+        if text is None and failing is not None:
+            return Fetched(failing.outcome, key, title=hit.get("title"), detail=failing.detail)
         if text is None:
             log.info("%s: no full text from NCBI for %s (%s); the abstract instead", key, pmcid, pmc.detail or "no body")
     abstract = strip_tags(hit.get("abstractText") or "")
