@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- DECISIONS D14: Big Five keeps the old mood-related variants as a separate, lowest-evidence group (desk issue 110, answered in human decisions).
 - eyes_ears: REQUIREMENTS.md drafted (the curator, RM13): eight traits of eye and ear, the TCF4 Fuchs spot the one possible tier S, three decisions for Anton with their defaults.
 - skin_looks: REQUIREMENTS.md drafted (the curator, RM13): seven traits from the scout's source studies, the tier ladder with an MTAG rule for melanoma, four decisions for Anton with their defaults.
 - Coronary (the curator, RM12): the three tier-B leads searched for an independent replication; only Jordà 2025's MTAG names one (PIP4K2B), run on the anchor's own statistics, so all three stay at B.

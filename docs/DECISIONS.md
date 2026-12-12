@@ -63,3 +63,10 @@ Extending D12, the person said “it is better to release iteratively starting f
 Review plans, paper selection and conflicting studies early, and audit progress on request. Recommend
 a useful supported scope and defer optional additions. Waiting for every possible paper would delay
 useful results. Each included claim still needs the module's evidence standard and both report checks.
+
+**D14 (2026-12-13). Big Five keeps the five traits as its core and the old mood-related variants as a separate
+group** (https://github.com/longevity-genie/desk/issues/110), each of those marked with the lowest evidence level
+its own earlier studies support. The person: "Keep the five traits as the module's core, and keep the old
+mood-related variants as a separate group, marked with the lowest evidence level that their own earlier studies
+support. Nothing users saw before vanishes." The cost he accepted: a module called "Big Five" that also reports
+worry and loneliness reads as muddier. Rejected: dropping the old worry, loneliness and mood variants.
