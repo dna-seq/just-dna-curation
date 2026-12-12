@@ -13,8 +13,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   - **RM12** (mine): scout queue read through and the three tier-B leads searched (2026-12-13), all stay at B; open:
     Klarin 2017's quotes unchecked until `curate fetch` falls back to NCBI on Europe PMC's HTTP 500 (asked of the
     lead, 649631769), then `curate fetch 28714974` and `check quotes`. Coronary otherwise waits for new papers.
-  - **RM13** (mine): `REQUIREMENTS.md` drafts for the ten new modules, skin_looks to cancer_risk (`modules/QUEUE.md`),
-    drafted as db59942 did for three: Anton reads after, defaults in force. Curation stays one module at a time.
+  - **RM13** (mine): drafts done for skin_looks (b95954a) and eyes_ears (225a427), each with its decisions and
+    defaults, QUEUE state `ready`. Next: gut_liver_teeth, bones_joints_pain, heart_vessels, brain_ageing,
+    mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk, from the scout queue and
+    MODULE_IDEAS v6. When all ten are drafted: one post to Anton listing each module's decisions and defaults (with
+    `keep` copies in human decisions only for any that need his go).
   - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew for the
     ClinVar-scored deficiency variants (Pathak et al. 2026).
   - The lead will raise with me: where a module scores from ClinVar (thrombophilia, cancer_risk), its report should
