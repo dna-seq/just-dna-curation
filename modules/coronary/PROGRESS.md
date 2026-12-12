@@ -4,10 +4,6 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
-- From the module seat's review of 2.3.6 (649632156, 2026-12-13), next for coronary: 22 conclusion lines still speak of
-  weights or hand-set scores (rs17228212, rs1746048, rs17672135, rs2943634, rs383830, rs599839, rs688034, rs7250581):
-  reword without weights; rs1333049 G/G is neutral but its text says "lower-risk version": make the state and the
-  text agree. Then tell module and model-reviewer the fix commit.
 - Scout queue read through for coronary (2026-12-13): the rs5742904 cohort papers (2026-11-30) and the last five
   (corpus/pmid-33981765, 29432934, 37770635, 40313769, 39673284); none moves a tier or adds a row. Kavousi 2023,
   de Vries 2025 and Jain 2024 name none of the three leads still at B in their main text.

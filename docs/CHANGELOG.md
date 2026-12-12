@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- coronary (the curator): 22 conclusion lines no longer speak of weights or hand-set scores, and rs1333049 G/G reads as the comparison group, not a lower-risk version (the module seat's review of 2.3.6).
 - Model-reviewer reviewed the first four RM13 plans and proposed smaller first releases and criteria for handling conflicting studies.
 - Model-reviewer compared all 16 queued modules in [the readiness table](seats/MODEL_REVIEWER_NOTES.md) and maintains one editable post per module topic.
 - DECISIONS D15: Big Five stays CC-BY-4.0 with its verbatim quotes; the README names the paper's terms (desk issue 114).

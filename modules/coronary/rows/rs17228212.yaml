@@ -32,8 +32,7 @@ genotypes:
       Not confirmed (research grade): You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8 in 100 people of European
       ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
       follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
-      the usual bar for a genetic finding. This module
-      gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
+      the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
   - genotype: C/T
     state: neutral
@@ -42,7 +41,7 @@ genotypes:
       Not confirmed (research grade): You carry one copy of the C version and one of the T version at this spot near the SMAD3 gene. An estimated 41
       in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease
       in 2007, but a large follow-up study did not confirm it, and a much larger later study found only a weak
-      result that fell short of the usual bar for a genetic finding. This module gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history
+      result that fell short of the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history
       are what matter. This is not a diagnosis.
   - genotype: T/T
     state: neutral
@@ -51,8 +50,7 @@ genotypes:
       Not confirmed (research grade): You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50 in 100 people of European
       ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
       follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
-      the usual bar for a genetic finding. This module
-      gives it no weight. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
+      the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
       not a diagnosis.
 flags: []
 studies:

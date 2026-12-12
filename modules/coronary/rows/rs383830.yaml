@@ -27,7 +27,7 @@ genotypes:
       Not confirmed (research grade): You carry two copies of the less common A version at this spot near the APC
       gene. An estimated 4 in 100 people of European ancestry carry this combination. An early genome scan linked the
       other version, T, to slightly higher odds of coronary artery disease, short of the usual bar for a genetic
-      finding, and it has not been confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+      finding, and it has not been confirmed. No effect on coronary disease is confirmed for this spot. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: A/T
     state: neutral
     phenotype: No confirmed effect at APC
@@ -35,7 +35,7 @@ genotypes:
       Not confirmed (research grade): You carry one copy of the A version and one of the T version at this spot near
       the APC gene. An estimated 31 in 100 people of European ancestry carry this combination. An early genome scan
       linked T to slightly higher odds of coronary artery disease, short of the usual bar for a genetic finding, and it
-      has not been confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+      has not been confirmed. No effect on coronary disease is confirmed for this spot. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: neutral
     phenotype: No confirmed effect at APC
@@ -43,7 +43,7 @@ genotypes:
       Not confirmed (research grade): You carry two copies of the common T version at this spot near the APC gene. An
       estimated 66 in 100 people of European ancestry carry this combination. An early genome scan linked T to slightly
       higher odds of coronary artery disease, short of the usual bar for a genetic finding, and it has not been
-      confirmed. This module gives this spot no weight. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+      confirmed. No effect on coronary disease is confirmed for this spot. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags: []
 studies:
   - note: pmid-17554300
