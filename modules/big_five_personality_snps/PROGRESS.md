@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- D14 (Anton, 2026-12-13, https://github.com/longevity-genie/desk/issues/110): the five traits stay the core; the old
+  worry, loneliness and mood variants become a separate group at the lowest evidence tier their own earlier studies
+  support; none is dropped. To do after coronary's text fixes: group and re-tier those rows, plan sent to
+  model-reviewer first (D13). https://github.com/longevity-genie/desk/issues/111 (all 1,260 leads or the 440) still open.
 1. Done 2026-11-30: read the new anchor at full text and its supplement: Schwaba et al. 2026, Nature, PMID 42686911 (PMC13589609;
    queued by the scout, a34a3cb): 46 cohorts, 611k to 1.14M people, 1,260 lead variants (824 novel), within-family
    GWAS. Title-check the PMID first.
