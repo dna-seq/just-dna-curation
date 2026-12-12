@@ -25,11 +25,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 - Open with Anton on the desk, defaults applied: #118 (older consortium papers count as the second study; chat
   644898600) and #119 (a lead below r2 0.8 standing in for the anchor, keep A with the anchor leg inferred: rs1746048,
   rs501120, rs11206510, rs1122608; chat 644906545). A different answer re-tiers those rows.
-- rs2943634 (kept at B): a possible proxy replication at the same locus, from the sixth Codex review. The anchor's
-  Supplementary Table 2 names rs2972146 as the locus's reported lead (q107 of its cached sheet); Klarin 2017 (PMID
-  28714974, UK Biobank) reportedly gives it genome-wide significance, r2 about 0.75 with rs2943634. Its fetch was
-  unreachable on 2026-12-01: retry, then establish the allele phase and whether its sample is inside the anchor (UK
-  Biobank is, q26) before any change of tier.
+- rs2943634 (kept at B): Klarin 2017 read 2026-12-13 (corpus/pmid-28714974): rs2972146 is genome-wide only with UK
+  Biobank, inside the anchor; no independent replication, B stands. Its three quotes wait for a cached copy (Europe
+  PMC's HTTP 500; the lead asked to let `curate fetch` fall back to NCBI).
 - CARDIoGRAM 2011's Table 1 (corpus/pmid-21378990.md q5 to q11) also covered rs4977574 and
   rs1122608: both rows now cite it.
 4. Legacy rows: all read (WTCCC 2007 Table 4 fetched through PubMed Central, 2026-12-01). Then the 2026 leads against their supplement tables. A first scripted pass (2026-12-01) of

@@ -8,7 +8,9 @@ verdict_reason: >-
   the nearest gene there): r2 1.00 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q161). At r2 1 the alleles
   pair one to one, and the frequencies say which pair: this row's A and the lead's A are both 0.341 in Europeans
   (db-ensembl-116#q252, q254), so this row's A goes with the lead's lower-risk A. No further publication read is
-  genome-wide significant for it, which tier A needs. The WTCCC scan found C the risk allele, OR 1.22
+  genome-wide significant for it, which tier A needs. Klarin 2017's IRS1 lead rs2972146 (T risk, P 1.46e-9) is
+  genome-wide only with UK Biobank, inside the anchor's sample; its exome stage alone gives P 2.0e-7 (pmid-28714974#q3,
+  read 2026-12-13), so it is no independent replication and the tier stays B. The WTCCC scan found C the risk allele, OR 1.22
   (1.11 to 1.33), P 1.2e-5, and the German MI Family Study replicated it, OR 1.20, P 0.004 (pmid-17634449#q6, q7,
   header q5); a nine-study European replication found OR 1.05, P 0.032 (pmid-19164808#q7); the US PAGE study's women
   gave C an HR of 1.07 (1.04 to 1.11), P 6.7e-6 (pmid-22042884#q5, header q3). The Cardiovascular Biomarker
