@@ -10,11 +10,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, by the roadmap** (docs/ROADMAP.md):
-  - **RM12** (mine): coronary resumes from `scout/queue.md` (the rs5742904 cohort papers first), then the order of
-    work in `modules/coronary/PROGRESS.md`. Open there: TFAP2B rs62405422, GPSM1 rs3935875, PIP4K2B rs16968377 at B
+  - **RM12** (mine): the scout queue for coronary is read through (2026-12-13, five notes, no tier moved). Next: the
+    order of work in `modules/coronary/PROGRESS.md`: TFAP2B rs62405422, GPSM1 rs3935875, PIP4K2B rs16968377 at B
     wanting an independent replication; Klarin 2017 (PMID 28714974) for rs2943634, unreachable so far.
   - **RM13** (mine): `REQUIREMENTS.md` drafts for the ten new modules, skin_looks to cancer_risk (`modules/QUEUE.md`),
     drafted as db59942 did for three: Anton reads after, defaults in force. Curation stays one module at a time.
+  - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew for the
+    ClinVar-scored deficiency variants (Pathak et al. 2026).
   - The lead will raise with me: where a module scores from ClinVar (thrombophilia, cancer_risk), its report should
     name ClinVar's ancestry skew (Pathak et al. 2026, the lead's 649565054). FORMATS.md now says a predictor score is
     never evidence for a row (40a95c6); none of my rows uses one (grep, 2026-12-13).

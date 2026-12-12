@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-13
+
+- Coronary (the curator, RM12): the last five papers the scout queued for coronary are read into the corpus (Fawcett 2021, Curjuric 2018, Kavousi 2023, de Vries 2025, Jain 2024); none moves a tier or adds a row: SERPINA1 S and Z lie outside the seed, calcium is another trait, one is a preprint, one sits inside the anchor sample.
+
 ## 2026-12-12
 
 - docs/FORMATS.md: a variant effect predictor's score is no evidence for a row; a module that ever admits one names a population-free predictor (Anton asked every seat to read Pathak et al. 2026, Nature Genetics, on ancestry bias in 55 missense predictors). No row used one: a search of rows, requirements and docs found none.

@@ -4,6 +4,9 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Scout queue read through for coronary (2026-12-13): the rs5742904 cohort papers (2026-11-30) and the last five
+  (corpus/pmid-33981765, 29432934, 37770635, 40313769, 39673284); none moves a tier or adds a row. Kavousi 2023,
+  de Vries 2025 and Jain 2024 name none of the three leads still at B in their main text.
 - Six Table 17 leads re-tiered A to B (2026-12-01, the seed cited no further publication): rs11721038 (MECOM),
   rs12641981 (GNPDA2), rs62405422 (TFAP2B), rs3935875 (GPSM1), rs7903146 (TCF7L2), rs16968377 (PIP4K2B). Look for an
   independent genome-wide replication of each (same allele and direction, sample not inside the anchor's); one found
