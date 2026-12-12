@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. Quote check blocked here by unset CURATION_CACHE. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify quotes and both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
-| coronary | First · high value with known defects | 2.3.6 ran on both genomes. All 342 variants have blank weights. 44 have curated rows. Curator fixed the rs1333049 comparator and obsolete scoring text in e4fe891. | Module to rebuild and verify the exported fixes. Lite should correct summary boxes, sort order and weight help. Rebuild and check both reports. Leave the three unresolved replication upgrades at B. |
+| coronary | First · report checks pending | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Module to confirm both reports for this build. Reviewer to check the comparator, summary boxes, sort order and weight help with Lite. Leave the three replication upgrades at B. |
 | big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. 3.0.1 built strict under 0.11 in 42bd138. 1,544 curated rows and 24 unchanged seed variants. | Module to confirm the two report runs. Curator to separate legacy mood results with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
 
 ## Existing modules awaiting re-curation
@@ -46,7 +46,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft, sixteen queued entries including two IBS studies. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft, twelve queued entries. | Curator to start with osteoarthritis and back pain. Check the Stanaway correction against Suri and distinguish fracture from proxy endpoints. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
-| heart_vessels | Next · distinct if bounded | Proposal includes blood pressure and atrial fibrillation. | Scout the primary tables for blood pressure first. Separate systolic and diastolic effects, check shared loci and route coronary calcium to coronary. |
+| heart_vessels | Next · distinct if bounded | Scout mapped both pressure reports to one Keaton 2024 study (PMID 38689001). Tables 1–3 group 40 systolic, 42 diastolic and 31 pulse-pressure leads. | Curator to draft separate endpoints and check alleles and shared loci. Treat novel leads as single-study pending independent replication. Start with systolic and diastolic results. Defer expansion. |
 | brain_ageing | Narrow · high interpretation burden | Proposal combines dementia, imaging and stroke. | Choose one disease endpoint. Verify case definitions, proxy cases and ancestry. Exclude imaging surrogates from disease claims and check overlap with existing coverage. |
 | mood_mind_habits | Defer · too many different questions | Proposal spans psychiatric conditions, habits and reproductive traits. | Select one defined phenotype with independent evidence. Exclude duplicate ADHD and Big Five coverage. Test wording for stigma and false individual prediction before widening scope. |
 | immune_inflammation | Narrow · reusable structure across traits | Proposal mixes autoimmune diagnoses, infection and protein levels. | Begin with one well-defined autoimmune outcome. Check linkage and ancestry for shared loci. Defer protein associations and infection outcomes. |
@@ -79,7 +79,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
 Next, confirm the Sleep build with module, get the curator's triage of the two new papers
-and check both rendered reports. Watch for the Coronary rebuild and the Big Five mood grouping.
+and check both rendered reports. Watch for the Coronary 2.3.7 reports and the Big Five mood grouping.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue
