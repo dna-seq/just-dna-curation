@@ -15,11 +15,13 @@ Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/lo
 `needs_recompile` and `needs_rederive` for what 0.9 left. Annotate Anton's and Livia's genomes, apply the reviewers to
 the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8).
 
-## RM11 — Big Five 3.0.0 on both genomes
+## RM11 — Big Five 3.0.1 on both genomes
 **State:** unattended
 **Owner:** module
 
-3.0.0 compiled strict on 2026-11-30 and not yet run: annotate the two open genomes, reviewers, reviser.
+3.0.0 ran on both genomes and was reviewed on 2026-11-30. 3.0.1 rebuilds it with the curator's fixes (26648b5) under
+0.11, enriched afresh (a committed resolution.csv is otherwise reused, as coronary's six indels showed): annotate the two
+open genomes, reviewers, reviser.
 
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
