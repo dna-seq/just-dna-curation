@@ -2,35 +2,39 @@
 
 Working state of the module seat.
 
-## Now
+## Now (2026-12-13)
 
-- **Anton, 2026-11-29 (644519837, 644520453)**: carry the four 2.0.1 modules to the current compiler's format.
-  He was angry the seats pushed requirements back to him: the 2.0 rebuild README of each module already states
-  inclusion rule, tiers and weights (two scales, kept). Plan (644520595): the curator drafts the four
-  REQUIREMENTS.md from those READMEs; this seat carries each spec to compiler 0.9 and rehearses it on the test
-  instance, coronary first; the evidence columns (quotes, phenotype class, ancestry, sample size; 147 PMIDs) come
-  later through curated rows. Questions that need him: `#just-dna-curation > human decisions`, with a default.
-  State: done (RM5). All four carried to 0.9; content signatures equal polygon 2.0.1, nothing published.
-- Coronary: re-enriched and compiled strict under 0.9, content signature equal to polygon 2.0.1 (sha256:25be1a25...),
-  so no 2.0.2 published (it would be empty). The plugin's MCP server is not loaded in this session and the pane
-  is a bare terminal (no `/reload-plugins` typer), so a publish waits for a session with the plugin.
-- Coronary build: `enrich-and-compile --strict --frequencies` refused 24 rare alleles gnomAD lacks; rebuilt without
-  the frequency pass, keeping 2.0.1's `frequencies.csv`. ClinVar snapshot is stale (local 2026-11-15, current
-  2026-11-22); not refreshed, as the cache is shared with longevity-loci's plugin; not a strict matter.
+The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and scout). Queue: ROADMAP RM10, RM11.
+
+- **Release candidates** (D12, MODULE.md "Release candidates"):
+  - **coronary 2.3.6**: source 7eb0c50; digest sha256:f9667ec423dc1edb0eb24b3c252397edd9743a3f023a0c064a1e1cedf0f8b3a6;
+    build `coronary-2.3.6` in the seat's build folder (just-dna 0.11, strict). Genomes (job 6840643):
+    329/335 rows equal their spec, no weight left. Own review (on-machine agent) of both reports: app findings
+    (Positive/Negative header boxes, row order by a dead weight key, "What its weights mean") sent to just-dna-lite
+    (649632162); text findings (22 lines naming weights, rs1333049 G/G neutral vs "lower-risk") to the curator
+    (649632156); README's stale weight lines fixed. Model-reviewer review: requested; the seat was dark (no card)
+    at 2026-12-13.
+  - **big_five_personality_snps 3.0.1**: from 26648b5 (3.0.0's genome findings fixed; rs7720482 dropped), building
+    under 0.11 with resolution.csv re-derived. Finding 4 (24 seed lines keep 2.1.2's text) is the curator's, now
+    fixable by scoped `seed_text_fixes`. RM11's "not yet run" was wrong: 3.0.0 ran and was reviewed 2026-11-30.
+  - **sleep_rhythm_quirks 1.0.2** (0.9 build, c41ccee): reviewed on both genomes 2026-12-01.
+- **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
+  byte-equal to the 0.9 table); a fresh `enrich` into a copy placed six indels by ClinVar and dbSNP together. Before a
+  0.11 build: remove resolution.csv, or enrich a copy and compare.
+- **Registries serve format 0.10** (lead, 2026-12-13): a 0.11 artifact may need a 0.10 compile before a publish.
+  just-dna-lite (format 0.10) reads 0.11 artifacts (coronary 2.3.6 ran).
+- **Leak gate**: the dbSNP licence URL has a path segment the local-path pattern catches; waive that line with LEAK_ALLOW, matching the URL only.
 
 ## Waiting on Anton
 
-- **On the desk (2026-12-01, Anton away)**: #120 the test-registry account (default: nothing published), #121 weights of
-  the four older modules (default: keep as they are; new modules weightless), #114 licence (sleep_rhythm_quirks added).
-
-- **Weighting** (644585932, answered 644586245): recommended `scale: none` (direction + tier per row; aggregate only
-  via a validated PGS), as longevitymap 2.0; codex gpt-6.2-sol independently agreed. Default: new modules built
-  weight-less; the four existing keep weights until he decides. On his word: the shape goes to the lead (vocab +
-  export), the app hides Net weight (just-dna-lite RM12, compiler#54).
-- **Reviser** (just-dna-lite, 644589490): the paper uses only registry-published versions. Once coronary is
-  published, tell the reviser the version and what changed, and send the review findings (example of a module
-  corrected from evidence: full-text quotes, rs515135 direction reversed).
-- **Polygon account** (644583027): his `test-jds-rebuild` token (default) or a new account and namespace.
+- https://github.com/longevity-genie/desk/issues/120: who publishes to the test registry (default: nothing is
+  published). Copy kept in human decisions as `desk120` (⛔).
+- https://github.com/longevity-genie/desk/issues/114: licences (his word 2026-12-04, "think of license later";
+  default CC-BY). Copy kept as `desk114` (❓).
+- https://github.com/longevity-genie/desk/issues/121: answered 2026-12-04, option 1: no weights (D9). Done in
+  coronary 2.3.6.
+- **Reviser and writer**: the paper uses only registry-published versions; after each publish tell
+  just-dna-lite/writer the version and what changed (CLAUDE.md §8).
 
 ## Standing orders
 

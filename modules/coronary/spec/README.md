@@ -14,8 +14,8 @@ CARDIoGRAM 2011's supplement, and are at tier D: null in 81,000-84,000 people. r
 alleles, so a genome file matches it. Tier B lines open "Genome-wide in one large study"; 2.3.1 carries the same
 wording into the seed's lines (1,204 text fixes through the vocabulary's `seed_text_fixes`), so no line says
 "Single-study signal" any more. 2.3.2: each legacy row beside an anchor lead says which genotype it is compared
-with, so a reader sees why the two can point different ways; high Lp(a) is called a risk factor, not a cause. The legacy rows' weights wait on the
-owner (desk #121, #122, #123). 2.3.3: the 31 anchor leads from its Supplementary Table 17 (rs75655731 now a
+with, so a reader sees why the two can point different ways; high Lp(a) is called a risk factor, not a cause. The legacy rows' weights waited on the
+owner; 2.3.6 drops every weight (https://github.com/longevity-genie/desk/issues/121). 2.3.3: the 31 anchor leads from its Supplementary Table 17 (rs75655731 now a
 curated row among them) say they reach genome-wide significance only once the Japanese sample is added, not in the
 main, mostly European analysis; weights unchanged. 2.3.4: six of those leads (rs11721038, rs12641981, rs16968377,
 rs3935875, rs62405422, rs7903146) move from A to B, since no further publication replicates them; genotype shares
@@ -38,7 +38,8 @@ anchor (Aragam 2022):
 - Six anchor insertions and deletions (FNDC3B, RASGEF1B, CENPW, CNPY2, C1S, ZNF652) are written in the GRCh38 VCF
   alleles a genome file uses; the 2.0.1 notation (C/CC for A/AC) matched no file. rs5867305 is still in the old
   notation, for the next batch.
-- Weights keep 2.0's two scales until the owner decides on weighting (desk #121); never sum the two.
+- Weights kept 2.0's two scales until the owner decided on weighting; 2.3.6 drops them all
+  (https://github.com/longevity-genie/desk/issues/121).
 - Three quoted sources are non-commercial (PMID 21804106, CC BY-NC; 28614256 and 30278588, CC BY-NC-ND) under a
   CC-BY module: the owner's call, the same as Big Five's (desk #114).
 
@@ -144,7 +145,7 @@ the new rows yet. The independent lay-reader and scientific reviews described in
 ## Evidence tiers
 
 Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in `priority`
-(S = high, A = medium, B/C/D = low). The tier never changes `weight`. Most variants in this module are
+(S = high, A = medium, B/C/D = low). The tier is evidence only: the module carries no weights (since 2.3.6). Most variants in this module are
 weak signals, so the top tier is **S**, kept for the few variants that matter on their own. New (2026) rows
 also start their conclusion with the tier's label.
 
@@ -158,7 +159,7 @@ also start their conclusion with the tier's label.
 
 S is rare here on purpose: almost every CAD GWAS lead raises risk by a few percent per copy (median OR 1.04). Replication was read from the GWAS Catalog (REST v2, retrieved 2026-11-03; cohorts of different
 publications may overlap). `also_in:<module>` marks the 23 variants that also appear in another just-dna
-module. Summing weights across modules counts those twice. The rules are adapted from the Longevity Map v2
+module: a reader adding up findings across modules would count those signals twice. The rules are adapted from the Longevity Map v2
 requirements (`docs/longevitymap_v2/`).
 
 ## Corrections to the original expert-curated rows
