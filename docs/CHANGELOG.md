@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-11
 
+- CLAUDE.md §8: human-decisions questions are posted with `watchdog.py keep` and edited in place to ✅ or ↩️; lasting work lands on main. Sync to main checked: one clone, main = origin/main, nothing to land.
+
 - The lead withdrew the curator's desk questions https://github.com/longevity-genie/desk/issues/122 and https://github.com/longevity-genie/desk/issues/123 as moot (D9: no hand-set weights left), since the curator is still stopped; RM12 drops that step.
 
 ## 2026-12-10

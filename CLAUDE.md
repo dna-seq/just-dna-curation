@@ -227,3 +227,8 @@ machine and this project that reading the code does not reveal.
   the options and what happens without an answer; it is copied, one post per decision with a link to the first ask, to
   `#just-dna-curation > human decisions`, its first character ❓ open, ⛔ blocker, ✅ fixed or ↩️ withdrawn; the outcome is
   replied there, and the topic resolved once nothing is open. A desk question keeps such a copy too.
+- The person, 2026-12-11 (relayed by the desk's secretary): "put the first checkbox or similar icon before the question so
+  I will scan visually". A question in `#just-dna-curation > human decisions` is posted with `watchdog.py keep SEAT NAME
+  '#just-dna-curation>human decisions' FILE` (one NAME per question), opening with ❓ or ⛔; once settled, the same post is
+  edited by running `keep` again with that NAME, opening with ✅ or ↩️ and the outcome. The person, the same day: "Only
+  short experiments must be separate forks or branches, things must eventually get reviewed and pushed to main."
