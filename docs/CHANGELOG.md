@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-12
+
+- docs/FORMATS.md: a variant effect predictor's score is no evidence for a row; a module that ever admits one names a population-free predictor (Anton asked every seat to read Pathak et al. 2026, Nature Genetics, on ancestry bias in 55 missense predictors). No row used one: a search of rows, requirements and docs found none.
+
 ## 2026-12-11
 
 - CLAUDE.md §8: human-decisions questions are posted with `watchdog.py keep` and edited in place to ✅ or ↩️; lasting work lands on main. Sync to main checked: one clone, main = origin/main, nothing to land.

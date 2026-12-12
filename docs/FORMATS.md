@@ -94,6 +94,11 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   check computes both, the first from the other modules' rows, the second from the studies' `ancestry`.
 - `clinvar`, only where the requirements score a variant from ClinVar: `accession`, `classification`, `stars`,
   `snapshot` (the ClinVar release read), and its `cites` to that release's `db-` note.
+  A variant effect predictor's score (CADD, REVEL, MetaRNN, AlphaMissense and the like) is no evidence for a row:
+  no field takes one, and a conclusion never rests on one. Predictors trained on clinical labels or tuned on
+  population variants score variants of under-represented ancestries as damaging far more often than European ones
+  (Pathak et al. 2026, https://doi.org/10.1038/s41588-026-02873-8: 55 missense predictors, 14 ancestry groups). A
+  module whose requirements ever admit one names a population-free predictor and records the reason there.
 - `negatives`, optional: what the effect allele does against the reader's interest elsewhere, each entry a
   `text` (the reader's words, which the export writes) with its `cites`.
 - `studies`: one per study and trait that the row rests on or that tested it, the null ones kept. Each:
