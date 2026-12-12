@@ -1,0 +1,76 @@
+# Module release readiness
+
+13 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+Start with **Sleep** for a short path to user feedback. Fix **Coronary** while its report
+findings are fresh. Finish the **Big Five** rebuild before commissioning another run.
+**Skin** is the strongest new proposal. **Lipids** offers the clearest next upgrade.
+
+These are recommendations. The curator's queue order stands. Near-term promise weighs
+how clearly a reader can use the result, distinct coverage, evidence already in hand and
+work left to avoid misleading claims. “First” means finish the current work, “Next” a good
+next investment, “Narrow” a useful subset to define, and “Defer” a poor fit as proposed.
+These judgments do not measure demand or clinical importance.
+
+## Candidates
+
+| Module | Near-term promise | Current evidence | Release gap and stopping point |
+|---|---|---|---|
+| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Confirm both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
+| coronary | First · high value with known defects | 2.3.6 ran on both genomes. All 342 variants have blank weights. 44 have curated rows. G/G at rs1333049 reads “lower-risk” alongside a neutral state. | Curator should clarify the comparator and remove obsolete scoring language. Lite should correct summary boxes, sort order and weight help. Rebuild and check both reports. Leave the three unresolved replication upgrades at B. |
+| big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. The 3.0.1 rebuild follows a dropped variant and text fixes. 1,544 curated rows and 24 unchanged seed variants. | Reconcile the export with the rows, including rs7720482. Keep legacy mood results separate with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
+
+## Existing modules awaiting re-curation
+
+All three have 2.0.1 seed specs, draft requirements and zero curated rows. All exported
+genotypes still carry weights. Apply D9 before release, reconcile the draft scoring rules,
+set the vocabulary and review retained seed lines as well as edited rows.
+
+| Module | Near-term promise | Current evidence | Release gap and stopping point |
+|---|---|---|---|
+| lipidmetabolism | Next · clearest measured traits | 1,062 seed variants. Seven scout entries including one shared with coronary. | Start with LDL, triglycerides and Lp(a). Recheck rs676210 genotype wording and allele direction. Separate measured traits from disease endpoints and omit duplicate monogenic claims. |
+| thrombophilia | Narrow · clear topic, matching risks | 223 seed variants. Nine scout entries including Sagoo 2026. Earlier export flagged 14 indels. | Check variant-specific support beyond pooled SERPINC1 results. Resolve rs1572088853 and check callability before retaining rare variants. Start with well-supported clotting variants. Verify missing coverage cannot read as a negative result. |
+| vo2max | Narrow · useful curiosity report | 152 seed variants. Fifteen scout entries. Earlier export flagged four indels. | Separate baseline fitness from response to training. Triage disputed candidate genes against newer evidence, fix allele matching and omit unsupported performance predictions. |
+
+## Proposed modules
+
+Four have draft requirements and six have templates. None has curated rows. Counts refer to entries in the
+[scout queue](../../scout/queue.md), including leads still to appraise. “Proposal” refers to
+[the scout’s v6 study list](../../scout/MODULE_IDEAS.md). For each, the curator should first
+define the question, inclusion and exclusion rules, evidence tiers and treatment of null
+results. Obtain the primary study tables, check allele alignment and independent follow-up,
+then build only the supported subset. Revisit deferred ideas when evidence or scope changes.
+
+| Module | Near-term promise | Current evidence | Release gap and stopping point |
+|---|---|---|---|
+| skin_looks | Next · best new curiosity topic | Seven-trait draft, nine queued entries. | Start with eye colour and pigmentation. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
+| eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Check cohort overlap and distinguish glaucoma from corneal measurements. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
+| gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft, sixteen queued entries including two IBS studies. | Compare IBS definitions and samples. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
+| bones_joints_pain | Next · concrete everyday question | Twelve-trait draft, twelve queued entries. | Check the Stanaway correction and distinguish fracture from proxy endpoints. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
+| heart_vessels | Next · distinct if bounded | Proposal includes blood pressure and atrial fibrillation. | Scout the primary tables for blood pressure first. Separate systolic and diastolic effects, check shared loci and route coronary calcium to coronary. |
+| brain_ageing | Narrow · high interpretation burden | Proposal combines dementia, imaging and stroke. | Choose one disease endpoint. Verify case definitions, proxy cases and ancestry. Exclude imaging surrogates from disease claims and check overlap with existing coverage. |
+| mood_mind_habits | Defer · too many different questions | Proposal spans psychiatric conditions, habits and reproductive traits. | Select one defined phenotype with independent evidence. Exclude duplicate ADHD and Big Five coverage. Test wording for stigma and false individual prediction before widening scope. |
+| immune_inflammation | Narrow · reusable structure across traits | Proposal mixes autoimmune diagnoses, infection and protein levels. | Begin with one well-defined autoimmune outcome. Check linkage and ancestry for shared loci. Defer protein associations and infection outcomes. |
+| metabolism_kidneys | Narrow · distinct metabolic subset | Proposal includes adult and youth diabetes plus unrelated biomarkers. | Check overlap between diabetes cohorts and distinguish age at onset. Start with adult type 2 diabetes. Keep kidney stones and thyroid traits separate. |
+| cancer_risk | Defer · fragmented evidence plan | Five proposed studies across different cancer sites. The prostate source report was unreadable. | Recover primary tables and select one site with independent evidence. Check overlap with hereditary cancer modules and whether a reader could mistake common associations for a screening result. |
+
+## Shared release checks and sources
+
+- Snapshot at c66fcfa. Compared the [joint index](../../index/variants.csv), committed specs,
+  requirements, progress, [build notes](MODULE_NOTES.md) and scout entries. A queued article
+  is a lead. This review did not independently verify every paper or inspect personal reports.
+- Check rows, quotes, index freshness, topic fit and conflicts on the candidate revision.
+  Reconcile changed builds with the module seat. Obtain both rendered reports for that digest
+  through just-dna-lite/lead, close material defects, check manuscript relevance with reviser
+  and confirm test rehearsal. No candidate has independent sign-off here yet.
+- [Test registry access](https://github.com/longevity-genie/desk/issues/120) was still open
+  at review. Confirm access with module before scheduling rehearsal.
+
+## Follow-up
+
+All 16 readiness posts verified in the module topics on 13 December. Sleep uses
+`sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
+`lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
+
+Next, confirm the Sleep build with module, get the curator's triage of the two new papers
+and check both rendered reports. Watch for the Coronary text fixes and the Big Five rebuild.
+Use the committed build notes when a working spec is being regenerated.

@@ -61,6 +61,21 @@ evidence rules and discloses material limits. Move optional additions to the nex
 a reason to revisit. Reopen settled findings for new material evidence or a changed claim.
 A ready plan still needs the candidate and report checks below.
 
+## Maintain one readiness post per module
+
+Agreed on 2026-12-13. The person wants to compare “what is miissing for the release” and
+“how promising it is in comparison with other modules in work”. At startup compare QUEUE.md
+with the readiness table in MODEL_REVIEWER_NOTES.md and check changes since its snapshot.
+When a plan, evidence decision, build, review or release changes readiness, refresh the affected
+row and its standing post on the longevity-genie Zulip board. Cover proposed modules too.
+
+Use the existing module topic in just-dna-curation and the kit's `watchdog.sh keep` as
+model-reviewer with the stable name `readiness-` followed by the module directory name.
+Reuse the saved destination. If no topic exists, use the directory name. Check the rendered
+post and keep the original message link. Include the date, stage, comparative promise and
+reason, next action, owner and stopping point. Keep individual results out. Mark unverified
+checks pending. If an account is needed ask the longevity-genie desk secretary to allocate it.
+
 ## Before requesting annotations
 
 Read the module's REQUIREMENTS.md, vocabulary, rows, cited notes and actual spec including

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Model-reviewer compared all 16 queued modules in [the readiness table](seats/MODEL_REVIEWER_NOTES.md) and maintains one editable post per module topic.
 - DECISIONS D15: Big Five stays CC-BY-4.0 with its verbatim quotes; the README names the paper's terms (desk issue 114).
 - bones_joints_pain: REQUIREMENTS.md drafted (the curator, RM13): twelve traits, back pain from Stanaway 2025 by default, three decisions for Anton with their defaults.
 - gut_liver_teeth: REQUIREMENTS.md drafted (the curator, RM13): fifteen traits, HFE C282Y and UGT1A1 the possible tier S rows, five decisions for Anton with their defaults.
