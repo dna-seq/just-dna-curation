@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Added model-reviewer to check module scope and SNP conflicts before coordinating and reviewing both genome reports.
 - Coronary (the curator, RM12): Klarin 2017 read from its PMC author manuscript; its IRS1 lead is genome-wide only with UK Biobank, inside the anchor, so rs2943634 stays at B. Its quotes wait for a cached copy: `curate fetch` stops at Europe PMC's HTTP 500 without trying NCBI (asked of the lead).
 - CLAUDE.md §8: after each publish, just-dna-lite/writer is told to update the paper (Anton, 2026-12-13).
 - coronary 2.3.6 (the module seat): no per-variant weights (desk issue 121, D9; the curator's 4603716), the spec's

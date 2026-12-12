@@ -6,14 +6,14 @@ id = "just-dna-curation"
 # repository, which keeps no consumer inbox. The compiler and the registry are filed through their inboxes.
 producers = "dna-seq/just-module-creator"
 
-# Where each seat runs (docs/DECISIONS.md D6): all four on the cluster's login node. Every seat has a chat account,
+# Where each seat runs (docs/DECISIONS.md D6): all on the cluster's login node. Every seat has a chat account,
 # so each is reached from anywhere.
 # No [digest.jobs]: no seat here submits cluster jobs yet (no runner seat, docs/seats/README.md).
 
 [seat.lead]
 # The person's coding sessions (docs/seats/LEAD.md): the code the other seats work through, the plan, the upstream
 # tools. The upstream tools' leads may wake it, upstream lead to downstream lead.
-wake_from = "just-dna-curation/curator just-dna-curation/scout just-dna-curation/module just-dna-compiler/lead just-dna-registry/lead just-module-creator/lead longevity-loci/lead */secretary"
+wake_from = "just-dna-curation/curator just-dna-curation/scout just-dna-curation/module just-dna-compiler/lead just-dna-registry/lead just-module-creator/lead longevity-loci/lead just-dna-curation/model-reviewer */secretary"
 wake_people = "just-dna-curation"
 
 [seat.lead.watch.desk]
@@ -34,7 +34,7 @@ pool = "~/.config/agent-seat-blueprints/zulip/pool"
 [seat.curator]
 # Re-curates one module at a time from modules/QUEUE.md (docs/seats/CURATOR.md). The scout hands it papers; the
 # module seat asks it about a row. A second curator is a second seat, curator-2 (docs/DECISIONS.md D7).
-wake_from = "just-dna-curation/lead just-dna-curation/scout just-dna-curation/module */secretary"
+wake_from = "just-dna-curation/lead just-dna-curation/scout just-dna-curation/module just-dna-curation/model-reviewer */secretary"
 wake_people = "just-dna-curation"
 
 [seat.curator.watch.desk]
@@ -62,7 +62,7 @@ pool = "~/.config/agent-seat-blueprints/zulip/pool"
 [seat.module]
 # Turns curated rows into each module's spec, compiles and rehearses on the registry's test instance
 # (docs/seats/MODULE.md).
-wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/scout */secretary"
+wake_from = "just-dna-curation/lead just-dna-curation/curator just-dna-curation/scout just-dna-curation/model-reviewer */secretary"
 wake_people = "just-dna-curation"
 
 [seat.module.watch.desk]
@@ -73,4 +73,14 @@ cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation modu
 cmd = "sh kit:drivers/git/watch-remote.sh --path modules/"
 
 [seat.module.zulip]
+pool = "~/.config/agent-seat-blueprints/zulip/pool"
+
+[seat.model-reviewer]
+wake_from = "just-dna-curation/module just-dna-curation/curator just-dna-curation/lead just-dna-lite/lead */secretary"
+wake_people = "just-dna-curation"
+
+[seat.model-reviewer.watch.desk]
+cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation model-reviewer"
+
+[seat.model-reviewer.zulip]
 pool = "~/.config/agent-seat-blueprints/zulip/pool"

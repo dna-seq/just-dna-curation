@@ -9,6 +9,7 @@ A **seat** is a fixed role a Claude Code session takes for its whole run, on the
 | **curator** | [CURATOR.md](CURATOR.md) | Takes a module from `modules/QUEUE.md` and re-reads its rows against their articles. One module at a time; a second curator is a seat of its own, `curator-2`. |
 | **scout** | [SCOUT.md](SCOUT.md), quiet | Searches new literature module by module and queues papers for the curators. |
 | **module** | [MODULE.md](MODULE.md) | Turns curated rows into each module's spec, compiles, and rehearses on the test registry. |
+| **model-reviewer** | [MODEL_REVIEWER.md](MODEL_REVIEWER.md) | Reviews topic fit and SNP conflicts, then both genome reports with just-dna-lite. |
 
 ```mermaid
 flowchart TD
@@ -17,6 +18,9 @@ flowchart TD
     scout["<b>scout</b><br/>sweeps per module"] -- "scout/queue.md" --> curator
     curator -- "modules/&lt;name&gt;/rows/, corpus/" --> module["<b>module</b><br/>spec, compile, rehearse"]
     module -- "tool faults" --> lead["<b>lead</b><br/>code, plan, upstream"]
+    module -- "candidate" --> reviewer["model-reviewer"]
+    reviewer -- "corrections" --> curator
+    reviewer <-->|"annotations and reports"| lite["just-dna-lite/lead"]
     lead -. "code and checks" .-> curator
 ```
 

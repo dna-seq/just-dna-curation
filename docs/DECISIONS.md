@@ -49,3 +49,10 @@ that seats asked for his go without highlighting it. Rejected: asks left inline 
 person, under the chat copy: "Ok" (to the recommendation). Why: two more texts to write and check on every row,
 the cost the question named. Rejected: writing both for every row (RM9, canceled), or the plain-language one
 only.
+
+## D12 — Independent review of release candidates (2026-12-13)
+
+The person named the seat “model-reviewer” to “judge from user perspective”. It checks topic fit
+and conflicting SNPs before requesting both annotations from just-dna-lite/lead and returns
+corrections to the curator. Leaving this solely with the builder would lose an independent
+reading of what users see. Production authority stays with the person.
