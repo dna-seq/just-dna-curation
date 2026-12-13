@@ -12,11 +12,13 @@ https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his wo
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
 - **Big Five 3.2.3 on the polygon** (2026-12-14 00:24 CET; f173a37, receipt 96c424f): genome job 6856424 all equal; reports
-  attached zipped in its topic (HTML 12 MB > Zulip's 10 MB). Waits on the reviewer, then a production ask.
+  sent privately to the reviewer (649793565; topic posts taken down under the new rule). Waits on the reviewer.
 - **The registry renumbers on its own**: 2026-12-13 16:35 UTC it recompiled our polygon versions to format 0.11 as the next
   patch (sleep 1.0.5, Big Five 3.2.2, coronary 2.3.9; content signatures unchanged). Before every build, read the
   registry's latest_version and pick the next free number; coronary's rewrite = 2.3.10 unless lead says 2.4.0 (649793207).
-- **Reports are attached in each module's topic for Anton** (649791902); zip any over 10 MB.
+- **No report reaches Anton before model-reviewer passes its collapsed view** (lead's rule 649792743, after Anton's "the
+  report is disgrace" 649792631): reports go privately to the reviewer first; topic attachments only after it passes (zip
+  over 10 MB). Coronary's rewrite ships as 2.4.0 (lead 649793396). skin_looks stays a research preview, not for Anton.
 - **Big Five 3.2.1 withdrawn from prod too** (lead 649790643: headlines lack the trait; kept copy prod-bigfive-321 ↩️; desk 187
   now sleep alone). Curator order: coronary headlines (RM16), Big Five trait+scale, Sleep units, skin_looks scale key; I build
   each on hand-off. Reviewer (649790509): sleep proceeds on Anton's word.
