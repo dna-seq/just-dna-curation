@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- `curate check rows`: a p-value, signed per-copy beta or odds ratio printed in a genotype's headline or conclusion must equal a value of the row's own fields at the printed precision (sign per named allele included); a typed-in number fails the row.
 - Recorded the full numeric review required before rebuilding and checked the source columns for 385 Sleep and 1,257 Big Five associations.
 
 - Added review checks for genotype highlighting and the direction of reported effects. Traced the reversed comparison for rs11090045 to Table S9.

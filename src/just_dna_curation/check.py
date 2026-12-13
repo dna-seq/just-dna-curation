@@ -481,6 +481,64 @@ class _RowCheck:
                 self.cites.append((f"{where}cites", c))
 
 
+_NUM = r"\d+(?:\.\d+)?(?:\s*[eE]\s*[-−–]?\d+|\s*[×x·]\s*10\s*\^?\s*[-−–]?\d+)?"
+P_IN_TEXT = re.compile(r"(?<![\w.])[Pp](?:[- ]value)?\s*(?:=|of)\s*(" + _NUM + r")")
+SIGNED_IN_TEXT = re.compile(r"(?<![\w.])([+−–-])\s?(\d+\.\d+)(?:\s+per\s+([ACGT]+)\s+copy)?")
+OR_IN_TEXT = re.compile(r"(?<![\w.])(?:OR|odds ratio)\s*(?:=|of)?\s*(\d+\.\d+)")
+
+
+def _parse_number(text: str) -> tuple[float, int] | None:
+    """A number as printed, and its significant digits (what the text claims to know)."""
+    t = re.sub(r"\s+", "", text).replace("−", "-").replace("–", "-")
+    m = re.fullmatch(r"(\d+(?:\.\d+)?)(?:[eE](-?\d+)|[×x·]10\^?(-?\d+))?", t)
+    if not m:
+        return None
+    mantissa, exp = m.group(1), m.group(2) or m.group(3)
+    digits = len(mantissa.replace(".", "").lstrip("0")) or 1
+    return float(mantissa) * (10 ** int(exp) if exp else 1), digits
+
+
+def _agrees(printed: float, digits: int, actual: float, decimals: int | None = None) -> bool:
+    """The printed value is the actual one rounded as printed (decimals for a fixed-point effect, else significant
+    digits); a printed value with more precision than the field is held to the field."""
+    if decimals is not None:
+        return abs(round(actual, decimals) - printed) < 10 ** -decimals / 2 + 1e-12
+    if actual == 0:
+        return printed == 0
+    return float(f"{actual:.{digits}g}") == float(f"{printed:.{digits}g}")
+
+
+def text_number_problems(text: str, row: dict) -> list[str]:
+    """Each p-value, signed effect and odds ratio a genotype's text prints, held against the row's own fields: a number
+    the text prints that no field carries is one typed in, not copied (docs/FORMATS.md, the real-values rule)."""
+    studies = [s for s in row.get("studies") or [] if isinstance(s, dict)]
+    effects = [e for e in [row.get("effect")] + studies if isinstance(e, dict)]
+    ps = [v for v in (_number(s.get("p_value_num", s.get("p_value"))) for s in studies) if v is not None]
+    signed = [(e.get("effect_allele"), v) for e in effects
+              if e.get("effect_measure") == "beta" and (v := _number(e.get("effect_size"))) is not None]
+    ors = [v for e in effects if e.get("effect_measure") == "OR" and (v := _number(e.get("effect_size")))]
+    problems: list[str] = []
+    for m in P_IN_TEXT.finditer(text):
+        got = _parse_number(m.group(1))
+        if got and not any(_agrees(got[0], got[1], p) for p in ps):
+            problems.append(f"prints P = {m.group(1)}, which no study of the row carries ({', '.join(f'{p:.3g}' for p in ps) or 'none'})")
+    for m in SIGNED_IN_TEXT.finditer(text):
+        sign = -1.0 if m.group(1) in "−–-" else 1.0
+        value, decimals, allele = sign * float(m.group(2)), len(m.group(2).split(".")[1]), m.group(3)
+        if allele:  # per copy of a named allele: the effect allele's beta, or its negative for the other allele
+            wanted = [b if allele == ea else -b for ea, b in signed if isinstance(ea, str)]
+        else:  # a genotype against another: one or two copies' worth, either sign
+            wanted = [k * b for _, b in signed for k in (1, -1, 2, -2)]
+        if not any(_agrees(value, 0, w, decimals) for w in wanted):
+            where = f" per {allele} copy" if allele else ""
+            problems.append(f"prints {m.group(0).strip()}, which no beta of the row gives{where}")
+    for m in OR_IN_TEXT.finditer(text):
+        printed = float(m.group(1)); decimals = len(m.group(1).split(".")[1])
+        if not any(_agrees(printed, 0, o, decimals) or _agrees(printed, 0, 1 / o, decimals) for o in ors):
+            problems.append(f"prints OR {m.group(1)}, which no odds ratio of the row (or its inverse) gives")
+    return problems
+
+
 def _row_scale(row: dict, vocab: Vocab) -> str | None:
     effect = row.get("effect")
     if isinstance(effect, dict) and isinstance(effect.get("weight_scale"), str):
@@ -648,7 +706,11 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             phenotype = c.need(g, "phenotype", where)
             if isinstance(phenotype, str) and len(phenotype.split()) > 6:
                 c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
-            c.need(g, "conclusion", where)
+            conclusion = c.need(g, "conclusion", where)
+            for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
+                if isinstance(text, str):
+                    for detail in text_number_problems(text, row):
+                        c.add(Kind.RULE, f"{where}{field}", detail)
             if "weight" in g:
                 if unweighted:
                     c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")

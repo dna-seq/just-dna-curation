@@ -506,3 +506,43 @@ def test_added_holds_only_for_an_rsid_the_seed_lacks(tree: Path) -> None:
     assert not any(f.where == "verdict" for f in findings if f.path == row_path(tree))
     mutate(tree, lambda r: r.update(previous_tier="none"))
     assert (Kind.RULE, "previous_tier") in failing(check_rows(tree, [MODULE]), row_path(tree))
+
+
+def _numbers_in_text(row: dict) -> tuple[float, str, float, float]:
+    """The row's own values, read from the fixture: a study's p, the row's effect allele and beta, an OR."""
+    p = next(s["p_value_num"] for s in row["studies"] if s.get("p_value_num") is not None)
+    beta = next((e for e in [row["effect"], *row["studies"]] if e.get("effect_measure") == "beta"), None)
+    odds = next((e for e in [row["effect"], *row["studies"]] if e.get("effect_measure") == "OR"), None)
+    return p, (beta or {}).get("effect_allele"), (beta or {}).get("effect_size"), (odds or {}).get("effect_size")
+
+
+@pytest.mark.parametrize("rsid", [ROW, "rs12641981"])
+def test_a_number_a_genotype_text_prints_must_be_one_the_row_carries(tree: Path, rsid: str) -> None:
+    """Anton, 2026-12-13: "do we know that numbers from paper or you make it up out of nowhere?" A p-value, a signed
+    per-copy beta or an odds ratio printed in a genotype's text is held against the row's own fields."""
+    row = read(row_path(tree, rsid))
+    p, allele, beta, odds = _numbers_in_text(row)
+    other = next(a for a in "ACGT" if a != allele) if allele else None
+    right = [f"P = {p:.2g}"]
+    wrong = [f"P = {p * 1000:.2g}"]
+    if beta is not None:
+        right += [f"{beta:+.3f} per {allele} copy", f"{-beta:+.3f} per {other} copy"]
+        wrong += [f"{-beta:+.3f} per {allele} copy", f"{beta * 3:+.3f} per {allele} copy"]
+    if odds is not None:
+        right += [f"OR {odds:.2f}", f"OR {1 / odds:.2f}"]
+        wrong += [f"OR {odds + 0.5:.2f}"]
+    where = "genotypes[0].conclusion"
+
+    def with_text(text: str):
+        def change(d: dict) -> None:
+            d["genotypes"][0]["conclusion"] = d["genotypes"][0]["conclusion"] + " " + text
+        return change
+
+    for text in right:
+        mutate(tree, with_text(text), rsid)
+        assert (Kind.RULE, where) not in failing(check_rows(tree, [MODULE]), row_path(tree, rsid)), text
+        write(row_path(tree, rsid), row)
+    for text in wrong:
+        mutate(tree, with_text(text), rsid)
+        assert (Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, rsid)), text
+        write(row_path(tree, rsid), row)
