@@ -11,6 +11,10 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **skin_looks 0.1.0 built, not published** (4a02346; curator 7ae5730, reviewer test-build clearance 649761313): 15 rows,
+  local digest sha256:f9062b51…e265; genomes (job 6853718, jobs/skin_looks_rc.sbatch) Anton 14, Livia 15, every row equal
+  to its spec. **Polygon refuses**: it serves format 0.11, the plugin (v0.48.32, newest tag) speaks 0.10 (HTTP 409);
+  with the lead. Staged copy ready; once the plugin speaks 0.11, publish `spec/` directly (no staging).
 - **sleep 1.0.4 on the polygon** (2026-12-13 13:34Z): built strict from db78676 (the curator's dc2046a + f0cb0b9, past
   model-reviewer's gate 649720157); local digest sha256:c465d03d…9265, polygon artifact
   sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071; resolution.csv re-derived, byte-equal to
