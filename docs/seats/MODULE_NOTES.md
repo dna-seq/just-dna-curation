@@ -16,7 +16,10 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
     sha256:10a79bb4127068309b48a8af12b01a02e7ae3c7fe597ecb4f3e797338d31464b; genomes (job 6840835) 1,520/1,534 rows,
     every annotated row equal to its spec; rs4269101 and rs238150 (seed, A/T at multi-allelic sites) give calls no
     text (to the curator, 649633860). Submitted to model-reviewer (649633808). Next: 3.1.0 with D14's grouping.
-  - **sleep_rhythm_quirks 1.0.2** (0.9 build, c41ccee): reviewed on both genomes 2026-12-01.
+  - **sleep_rhythm_quirks 1.0.2**: published to the polygon 2026-12-13 (6260a8b), test-just-dna-curation, artifact
+    sha256:fe94ef4e... (registry compile, 0.10); writer and reviser told (649644794). Production: Anton's word.
+- **Test registry account** (D16): `just-dna-curation` on the polygon, namespace `test-just-dna-curation`, saved by the
+  module-creator plugin on this machine (its state file); never copy the token or install-id anywhere.
 - **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
   byte-equal to the 0.9 table); a fresh `enrich` into a copy placed six indels by ClinVar and dbSNP together. Before a
   0.11 build: remove resolution.csv, or enrich a copy and compare.
@@ -26,10 +29,10 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
 
 ## Waiting on Anton
 
-- https://github.com/longevity-genie/desk/issues/120: who publishes to the test registry (default: nothing is
-  published). Copy kept in human decisions as `desk120` (⛔).
+- https://github.com/longevity-genie/desk/issues/120: answered (D16), the seat publishes to the polygon itself;
+  `desk120` kept copy ✅.
 - https://github.com/longevity-genie/desk/issues/114: licences (his word 2026-12-04, "think of license later";
-  default CC-BY). Copy kept as `desk114` (❓).
+  default CC-BY). Answered option 1 (D15); `desk114` ✅.
 - https://github.com/longevity-genie/desk/issues/121: answered 2026-12-04, option 1: no weights (D9). Done in
   coronary 2.3.6.
 - **Reviser and writer**: the paper uses only registry-published versions; after each publish tell
