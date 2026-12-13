@@ -1,0 +1,78 @@
+rsid: rs77310623
+gene: RAB32
+group: skin_lightness_lead
+trait: skin_lightness
+verdict: added
+verdict_reason: >-
+  A lead variant of Kim 2024 for skin lightness (L*), Table 1 (pmid-38849341#q13): A1 A, beta +0.097, P 9.64 × 10−14, EAF
+  0.074. Supplementary Data 4 (pmid-38849341#q28) gives no replication result for it: tier B, no weight. The pair A/G is in
+  the GRCh38 record (Ensembl, G/A). The gene is the paper's nearest or colocalized gene, a label, not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-38849341#q13
+effect:
+  effect_allele: A
+  effect_size: 0.097
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1 (pmid-38849341#q2)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38849341#q13
+  - pmid-38849341#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'A copies: 2 (+0.097 each)'
+  conclusion: >-
+    At this spot near the RAB32 gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the A version went with a skin lightness score +0.097 per copy compared with the G
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 9.6e-14). The A version is on about 7 % of chromosomes in that study.
+    These spots were found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun
+    exposure, age and skin care change skin colour far more than any single DNA spot, and this result says nothing useful
+    about you on its own.
+- genotype: A/G
+  state: neutral
+  phenotype: 'A copies: 1 (+0.097 each)'
+  conclusion: >-
+    At this spot near the RAB32 gene you carry one copy of the A version and one of the G version. In a study of 48,433 people
+    of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.097 per copy
+    compared with the G version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
+    measured from photographs of sun-exposed skin; positive means lighter; P = 9.6e-14). The A version is on about 7 % of
+    chromosomes in that study. These spots were found in people of East Asian ancestry and may act differently, or not at
+    all, in other ancestries. Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this
+    result says nothing useful about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'A copies: 0 (reference)'
+  conclusion: >-
+    At this spot near the RAB32 gene you carry two copies of the G version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the A version went with a skin lightness score +0.097 per copy compared with the G
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 9.6e-14). The A version is on about 7 % of chromosomes in that study.
+    These spots were found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun
+    exposure, age and skin care change skin colour far more than any single DNA spot, and this result says nothing useful
+    about you on its own.
+studies:
+- note: pmid-38849341
+  quote: q13
+  role: anchor
+  trait: skin_lightness
+  population: Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
+  ancestry:
+  - EAS
+  p_value: 9.64 × 10−14
+  p_value_num: 9.64e-14
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.097
+  effect_measure: beta
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression, meta-analysis of two camera groups, Table 1; SE 0.013
+  sample_size: 48433
+  sample_unit: individuals
+  curator: claude-opus-5-5

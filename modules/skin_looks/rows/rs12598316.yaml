@@ -1,0 +1,102 @@
+rsid: rs12598316
+gene: SPIRE2
+group: skin_lightness_lead
+trait: skin_lightness
+verdict: added
+verdict_reason: >-
+  A lead variant of Kim 2024 for skin lightness (L*), Table 1 (pmid-38849341#q19): A1 A, beta +0.059, P 5.06 × 10−9, EAF 0.132.
+  Its replication (Supplementary Data 4, pmid-38849341#q34) gave beta -0.0029, P 0.92; whether that group is separate from
+  the discovery participants is not stated plainly, so tier A waits (model-reviewer, 649633018): tier B, no weight. The pair
+  A/C is in the GRCh38 record (Ensembl, C/A/G/T). The gene is the paper's nearest or colocalized gene, a label, not a causal
+  claim.
+tier:
+  value: B
+  cites:
+  - pmid-38849341#q19
+effect:
+  effect_allele: A
+  effect_size: 0.059
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1 (pmid-38849341#q2)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38849341#q19
+  - pmid-38849341#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'A copies: 2 (+0.059 each)'
+  conclusion: >-
+    At this spot near the SPIRE2 gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P = 0.92). These spots were
+    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
+    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
+    own.
+- genotype: A/C
+  state: neutral
+  phenotype: 'A copies: 1 (+0.059 each)'
+  conclusion: >-
+    At this spot near the SPIRE2 gene you carry one copy of the A version and one of the C version. In a study of 48,433 people
+    of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy
+    compared with the C version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
+    measured from photographs of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of
+    chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P
+    = 0.92). These spots were found in people of East Asian ancestry and may act differently, or not at all, in other ancestries.
+    Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this result says nothing useful
+    about you on its own.
+- genotype: C/C
+  state: neutral
+  phenotype: 'A copies: 0 (reference)'
+  conclusion: >-
+    At this spot near the SPIRE2 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P = 0.92). These spots were
+    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
+    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
+    own.
+studies:
+- note: pmid-38849341
+  quote: q19
+  role: anchor
+  trait: skin_lightness
+  population: Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
+  ancestry:
+  - EAS
+  p_value: 5.06 × 10−9
+  p_value_num: 5.06e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.059
+  effect_measure: beta
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression, meta-analysis of two camera groups, Table 1; SE 0.01
+  sample_size: 48433
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-38849341
+  quote: q34
+  role: replication
+  trait: skin_lightness
+  population: Kim 2024 replication group, 4,992 people of East Asian ancestry in South Korea
+  ancestry:
+  - EAS
+  independent_of_anchor: unknown
+  p_value: '0.9245'
+  p_value_num: 0.9245
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: -0.0029
+  effect_measure: beta
+  study_design: gwas
+  statistical_test: Supplementary Data 4, replication GWAS; SE 0.0306
+  sample_size: 4992
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,107 @@
+rsid: rs9853827
+gene: PISRT1
+group: skin_lightness_lead
+trait: skin_lightness
+verdict: added
+verdict_reason: >-
+  A lead variant of Kim 2024 for skin lightness (L*), Table 1 (pmid-38849341#q8): A1 T, beta +0.039, P 1.57 × 10−8, EAF 0.409.
+  Its replication (Supplementary Data 4, pmid-38849341#q23) gave beta +0.0312, P 0.13; whether that group is separate from
+  the discovery participants is not stated plainly, so tier A waits (model-reviewer, 649633018): tier B, no weight. The pair
+  T/A is in the GRCh38 record (Ensembl, A/C/G/T). The gene is the paper's nearest or colocalized gene, a label, not a causal
+  claim.
+tier:
+  value: B
+  cites:
+  - pmid-38849341#q8
+effect:
+  effect_allele: T
+  effect_size: 0.039
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1 (pmid-38849341#q2)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38849341#q8
+  - pmid-38849341#q2
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'T copies: 2 (+0.039 each)'
+  conclusion: >-
+    At this spot near the PISRT1 gene you carry two copies of the T version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the T version went with a skin lightness score +0.039 per copy compared with the A
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 1.6e-8). The T version is on about 41 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the same comparison gave +0.0312 per copy (P = 0.13). Caution: T and A
+    read the same on either DNA strand, so your file may name these two versions the other way round from the study; this
+    result is uncertain for you. These spots were found in people of East Asian ancestry and may act differently, or not at
+    all, in other ancestries. Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this
+    result says nothing useful about you on its own.
+- genotype: A/T
+  state: neutral
+  phenotype: 'T copies: 1 (+0.039 each)'
+  conclusion: >-
+    At this spot near the PISRT1 gene you carry one copy of the T version and one of the A version. In a study of 48,433 people
+    of East Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score +0.039 per copy
+    compared with the A version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
+    measured from photographs of sun-exposed skin; positive means lighter; P = 1.6e-8). The T version is on about 41 % of
+    chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave +0.0312 per copy (P
+    = 0.13). Caution: T and A read the same on either DNA strand, so your file may name these two versions the other way round
+    from the study; this result is uncertain for you. These spots were found in people of East Asian ancestry and may act
+    differently, or not at all, in other ancestries. Sun exposure, age and skin care change skin colour far more than any
+    single DNA spot, and this result says nothing useful about you on its own.
+- genotype: A/A
+  state: neutral
+  phenotype: 'T copies: 0 (reference)'
+  conclusion: >-
+    At this spot near the PISRT1 gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the T version went with a skin lightness score +0.039 per copy compared with the A
+    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
+    of sun-exposed skin; positive means lighter; P = 1.6e-8). The T version is on about 41 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the same comparison gave +0.0312 per copy (P = 0.13). Caution: T and A
+    read the same on either DNA strand, so your file may name these two versions the other way round from the study; this
+    result is uncertain for you. These spots were found in people of East Asian ancestry and may act differently, or not at
+    all, in other ancestries. Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this
+    result says nothing useful about you on its own.
+flags:
+- token: strand_unconfirmed
+studies:
+- note: pmid-38849341
+  quote: q8
+  role: anchor
+  trait: skin_lightness
+  population: Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
+  ancestry:
+  - EAS
+  p_value: 1.57 × 10−8
+  p_value_num: 1.57e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.039
+  effect_measure: beta
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression, meta-analysis of two camera groups, Table 1; SE 0.007
+  sample_size: 48433
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-38849341
+  quote: q23
+  role: replication
+  trait: skin_lightness
+  population: Kim 2024 replication group, 4,992 people of East Asian ancestry in South Korea
+  ancestry:
+  - EAS
+  independent_of_anchor: unknown
+  p_value: '0.128'
+  p_value_num: 0.128
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: 0.0312
+  effect_measure: beta
+  study_design: gwas
+  statistical_test: Supplementary Data 4, replication GWAS; SE 0.0205
+  sample_size: 4992
+  sample_unit: individuals
+  curator: claude-opus-5-5
