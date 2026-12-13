@@ -12,7 +12,7 @@ The plugin pin is on module-creator v0.48.33 (format 0.11), so publishes are no 
 `spec/` as committed (staging for 0.10 retired): skin_looks 0.1.0 to the polygon, then Sleep 1.0.4, Big Five 3.2.1 and
 coronary 2.3.8 to production, each on Anton's go (asked 649747778, 649747793, 649747811); just-dna-lite/writer and reviser are told each version.
 
-## RM16 — Coronary in real values, then 2.3.9
+## RM16 — Coronary in real values, then 2.4.0
 **State:** urgent
 **Owner:** curator
 
