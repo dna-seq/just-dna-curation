@@ -245,3 +245,7 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-13, reading coronary 2.3.8: "in short description we want some real signal while in a protective-risk
   scale we want to see something visual as your words are not very useful": headlines carry the real value (OR or beta per
   copy, the gene), never a word grade ("slightly", "moderately"); the risk-to-protection picture is a bar in just-dna-lite's report.
+- The person, 2026-12-14: "come up with some icon/colors/bold formating on per module basis so I will see for each module
+  what is the state, what is next, if there are reports for me and Livia to assess": the lead keeps one post per module in
+  `#just-dna-curation > module status` (`watchdog.py keep lead status-<module> ...`), 🟢 his turn / 🟡 seats working /
+  🔴 blocked, with links to both genomes' reports and the open ask, edited in place whenever a module's state moves.
