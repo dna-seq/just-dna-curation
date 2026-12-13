@@ -11,7 +11,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
   0. Real values in row texts done 2026-12-13: Sleep dc2046a, Big Five 72a5350, coronary IRS1 b46fb5f; model-reviewer
-     cleared by model-reviewer for rebuild (module). Next: skin_looks, its eye colour pilot per its PROGRESS and REQUIREMENTS.
+     cleared by model-reviewer for rebuild (module). Next: skin_looks: eye colour blocked on desk https://github.com/longevity-genie/desk/issues/188 (supplement download), so East Asian skin colour first (PROGRESS).
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
