@@ -14,7 +14,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
      model-reviewer 649713129), in this order: sleep_rhythm_quirks (385 labels and conclusions say "in between"),
      then Big Five (spec in its PROGRESS), then coronary's one IRS1 headline. Per-allele beta or OR with unit and
      comparator where the study prints one, direction only otherwise; never a Z as an effect; the two-copy value is
-     2 x beta and said so. Both production asks withdrawn. Then model-reviewer rechecks both genomes. Before skin_looks.
+     2 x beta and said so. Every number in a label or conclusion must equal the row's effect/p/N fields (lead 649713379);
+     model-reviewer checks all mechanically, sign per allele included. Both production asks withdrawn. Before skin_looks.
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
