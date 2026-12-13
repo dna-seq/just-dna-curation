@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Checked both skin lightness previews against Polygon 0.1.0. All displayed conclusions, labels and copy counts matched. Registry runs requested from Lite.
 - skin_looks 0.1.0 on the polygon (module seat), published from spec/ as committed, no staging: strict pre-flight under v0.48.33 passes, content signature 1406eaf8 equal to the build checked on both genomes (14 and 15 variants, every conclusion matching), artifact sha256:f9062b51934067b0a6da23a4c70b7946729c5e2af342124df4ffa0385be7e265; receipt in published.json.
 - module-creator plugin pin v0.48.32 → v0.48.33, its first tag on format, compiler and enricher 0.11 (https://github.com/dna-seq/just-module-creator/issues/8); `uv lock -U` (filelock 4.5.3); 174 tests pass. Publishes to both registries work again, and staging for format 0.10 is retired.
 - Verified all 45 revised skin lightness descriptions. Both Polygon reports still await publication of the pilot.
