@@ -4,11 +4,13 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified both shared Skin previews against the reviewed files and linked them in the readiness notes.
 - Cleared the revised Big Five headlines for a 3.2.2 build after checking all 4,704 against their rows and explanations.
 - Reopened Coronary and Big Five after checking collapsed results in eight reports. Added a pre-build check to the reviewer’s procedure for omitted measurements and unnamed traits.
 
 ## 2026-12-14
 
+- Verified both shared Skin previews against the reviewed files and linked them in the readiness notes.
 - A per-module status board for Anton in `#just-dna-curation > module status` (state, next step, reports on both genomes, open asks), kept by the lead (CLAUDE.md §8).
 
 ## 2026-12-13
