@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Cleared Big Five and Coronary for rebuild after verifying the two sample-size corrections and the IRS1 comparison.
+
 - big_five_personality_snps and coronary (the curator, model-reviewer 649720715, 649720817): rs72833342 says its N is a participation-weighted effective sample size (100,928) and rs13213152 that its 2.4 million are observations from overlapping samples, neither a count of people; coronary rs2943634's heterozygote headline is "Linked result at rs952227" and its text names the study's comparison, A against G at rs952227.
 - Cleared Sleep for the 1.0.4 rebuild after checking the walking pace citations, reaction-time units and full export.
 

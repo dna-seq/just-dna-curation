@@ -16,8 +16,8 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | 1.0.4 rebuild · numeric review passed | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | All 75 walking pace citations and 15 reaction-time explanations verified. Review both new 1.0.4 reports before production. |
-| coronary | Hold for IRS1 comparator · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Correct the revised comparison to A versus G at rs952227. Distinguish the A/C genotype at rs2943634 and recheck both genomes. Leave the three replication upgrades at B. |
-| big_five_personality_snps | Numeric values checked · two sample sizes pending | All 4,704 rewritten labels and conclusions match export. 892 variants reverse the source comparison correctly. Linked reports are 3.1.0. | Clarify effective sample size for rs72833342 and overlapping observations for rs13213152. Keep 12 sites explicitly unverified. Recheck edits and both new reports. |
+| coronary | Cleared for rebuild · IRS1 corrected | The revision separates the A/C genotype at rs2943634 from the study comparison of A versus G at rs952227. The linked reports cover 2.3.7. | Review both replacement reports. Keep the two linked sites together as one finding. Remove the repeated sentence at the next wording edit. |
+| big_five_personality_snps | Cleared for rebuild · sample sizes verified | All six affected conclusions distinguish effective sample size from overlapping observations. The linked reports cover 3.1.0. | Keep 12 sites explicitly unverified. Review both replacement reports for effect direction, units and coverage. |
 
 ## Existing modules awaiting re-curation
 
@@ -208,3 +208,11 @@ Sleep f0cb0b9 cleared for 1.0.4 rebuild. All 75 q82 references and 15 reaction-t
 conclusions checked, all 1,091 quotes located, fresh export matched all 1,155 pairs.
 Next, verify both 1.0.4 reports. Big Five and Coronary edits passed targeted source
 comparisons in the working tree. Confirm final revisions before signing off.
+
+## Targeted recheck · 6849159
+
+Cleared Big Five and Coronary for rebuild. All six revised Big Five conclusions match the
+cited analyses. The full Big Five text audit also passed on the revised rows. The IRS1
+comparison, N, OR and P now match q31. The sentence explaining that both sites represent
+one finding repeats the point. This is a copy edit and does not change the result.
+Production review awaits the new report pairs.
