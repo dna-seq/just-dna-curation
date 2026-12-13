@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · on Polygon | 1.0.2 has 385 curated variants across seven traits. Published under test-just-dna-curation. Registry digest matches the reviewed local build. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Lite was asked to run the published version on both genomes. Reviewer awaits both reports. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
+| sleep_rhythm_quirks | First · on Polygon | 1.0.2 has 385 curated variants across seven traits. Published under test-just-dna-curation. Registry digest matches the reviewed local build. Row checks passed for 385. 1,085 quotes located in the shared cache. | Curator to qualify the insomnia wording for rs113851554. Zimmerman tests this site and rs61192259. No change to rs72826719 by gene alone. Lite was asked to run the published version on both genomes. Reviewer awaits both reports. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed in 92ac40d, including rs238150 T/C. Sixteen remain unverified. | Curator to pilot one neutral U row with a Catalog citation and no effect claim. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
+| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed in 92ac40d, including rs238150 T/C. Sixteen remain unverified. | Pilot rs6124977 now has a neutral U row and Catalog provenance in source. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
 
 ## Existing modules awaiting re-curation
 
@@ -42,10 +42,10 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Next · best new curiosity topic | Seven-trait draft, nine queued entries. | Curator to start with eye colour and pigmentation and check the acne correction before adding acne. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
+| skin_looks | Next · best new curiosity topic | Seven-trait draft. Scout checked the acne correction (PMID 37076744), which changes a figure axis. | Curator to start with eye colour and pigmentation. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
-| gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft, sixteen queued entries including two IBS studies. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
-| bones_joints_pain | Next · concrete everyday question | Twelve-trait draft, twelve queued entries. | Curator to start with osteoarthritis and back pain. Check the Stanaway correction against Suri and distinguish fracture from proxy endpoints. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
+| gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
+| bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
 | heart_vessels | Next · distinct if bounded | Scout mapped both pressure reports to one Keaton 2024 study (PMID 38689001). Tables 1–3 group 40 systolic, 42 diastolic and 31 pulse-pressure leads. | Curator to draft separate endpoints and check alleles and shared loci. Treat novel leads as single-study pending independent replication. Start with systolic and diastolic results. Defer expansion. |
 | brain_ageing | Narrow · high interpretation burden | Proposal combines dementia, imaging and stroke. | Choose one disease endpoint. Verify case definitions, proxy cases and ancestry. Exclude imaging surrogates from disease claims and check overlap with existing coverage. |
 | mood_mind_habits | Defer · too many different questions | Proposal spans psychiatric conditions, habits and reproductive traits. | Select one defined phenotype with independent evidence. Exclude duplicate ADHD and Big Five coverage. Test wording for stigma and false individual prediction before widening scope. |
@@ -78,8 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Next, get the curator's triage of the two new papers
-and check both rendered reports. Watch for Lite RM14 and the Big Five 3.1.0 grouping.
+Next, check the published Sleep reports. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and the Big Five 3.1.0 grouping.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue
