@@ -7,16 +7,15 @@ Working state of the module seat.
 The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and scout). Queue: ROADMAP RM10, RM11.
 
 - **Release candidates** (D12, MODULE.md "Release candidates"):
-  - **coronary 2.3.6**: source 7eb0c50; digest sha256:f9667ec423dc1edb0eb24b3c252397edd9743a3f023a0c064a1e1cedf0f8b3a6;
-    build `coronary-2.3.6` in the seat's build folder (just-dna 0.11, strict). Genomes (job 6840643):
-    329/335 rows equal their spec, no weight left. Own review (on-machine agent) of both reports: app findings
-    (Positive/Negative header boxes, row order by a dead weight key, "What its weights mean") sent to just-dna-lite
-    (649632162); text findings (22 lines naming weights, rs1333049 G/G neutral vs "lower-risk") to the curator
-    (649632156); README's stale weight lines fixed. Model-reviewer review: requested; the seat was dark (no card)
-    at 2026-12-13.
-  - **big_five_personality_snps 3.0.1**: from 26648b5 (3.0.0's genome findings fixed; rs7720482 dropped), building
-    under 0.11 with resolution.csv re-derived. Finding 4 (24 seed lines keep 2.1.2's text) is the curator's, now
-    fixable by scoped `seed_text_fixes`. RM11's "not yet run" was wrong: 3.0.0 ran and was reviewed 2026-11-30.
+  - **coronary 2.3.7** (replaces 2.3.6, whose own review routed: app findings to just-dna-lite 649632162, texts to
+    the curator, fixed in e4fe891): source 1d471df; digest
+    sha256:6ecb5c2ded6d3a4b536103cc354f18a0b21231f128a243f9b4e746226c7c2bba; genomes (job 6840866) 329/335 equal to spec,
+    no conclusion naming a weight. Model-reviewer: 2.3.6 reviewed ("high value with known defects"), 2.3.7 resubmitted
+    (649633804). Open on the app's side: summary boxes, row order, weight help.
+  - **big_five_personality_snps 3.0.1**: source 42bd138; digest
+    sha256:10a79bb4127068309b48a8af12b01a02e7ae3c7fe597ecb4f3e797338d31464b; genomes (job 6840835) 1,520/1,534 rows,
+    every annotated row equal to its spec; rs4269101 and rs238150 (seed, A/T at multi-allelic sites) give calls no
+    text (to the curator, 649633860). Submitted to model-reviewer (649633808). Next: 3.1.0 with D14's grouping.
   - **sleep_rhythm_quirks 1.0.2** (0.9 build, c41ccee): reviewed on both genomes 2026-12-01.
 - **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
   byte-equal to the 0.9 table); a fresh `enrich` into a copy placed six indels by ClinVar and dbSNP together. Before a
