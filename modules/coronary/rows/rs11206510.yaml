@@ -27,7 +27,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: No raised risk at PCSK9
+    phenotype: "Coronary: 0 T (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the PCSK9 gene. An estimated 3 in 100 people
       of European ancestry carry this combination. You have no copy of the T version linked to slightly higher odds of
@@ -35,7 +35,7 @@ genotypes:
       diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: risk
-    phenotype: Slightly higher coronary risk at PCSK9
+    phenotype: "Coronary: 1 T (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the common T version and one of the less common C version at this spot near the PCSK9
       gene. An estimated 28 in 100 people of European ancestry carry this combination. Each copy of T was linked to
@@ -44,7 +44,7 @@ genotypes:
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: risk
-    phenotype: Slightly higher coronary risk at PCSK9
+    phenotype: "Coronary: 2 T (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common T version at this spot near the PCSK9 gene. An estimated 69 in 100 people of
       European ancestry carry this combination. Each copy of T was linked to about 8 % higher odds of coronary artery

@@ -24,7 +24,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: No raised risk near APOA5
+    phenotype: "Coronary: 2 C (OR 0.943 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common C version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 70 in 100 people of European ancestry carry this combination. You have no copy of the G version linked
@@ -33,7 +33,7 @@ genotypes:
       diagnosis.
   - genotype: C/G
     state: risk
-    phenotype: Slightly higher coronary risk near APOA5
+    phenotype: "Coronary: 1 C (OR 0.943 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 27 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
@@ -42,7 +42,7 @@ genotypes:
       matter far more. This is not a diagnosis.
   - genotype: G/G
     state: risk
-    phenotype: Slightly higher coronary risk near APOA5
+    phenotype: "Coronary: 0 C (OR 0.943 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common G version at this spot in the region of the ZPR1 and APOA5 genes. An
       estimated 3 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly

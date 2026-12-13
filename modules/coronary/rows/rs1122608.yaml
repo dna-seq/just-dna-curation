@@ -29,7 +29,7 @@ tier:
 genotypes:
   - genotype: G/G
     state: risk
-    phenotype: Slightly higher coronary risk at LDLR
+    phenotype: "Coronary: 2 G (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common G version at this spot near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this
       combination. Each copy of G was linked to slightly higher odds of coronary artery disease, about 8 to 14 % per
@@ -37,7 +37,7 @@ genotypes:
       more. This is not a diagnosis.
   - genotype: G/T
     state: risk
-    phenotype: Slightly higher coronary risk at LDLR
+    phenotype: "Coronary: 1 G (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the common G version and one of the less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
@@ -45,7 +45,7 @@ genotypes:
       smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: neutral
-    phenotype: No raised risk at LDLR
+    phenotype: "Coronary: 0 G (OR 1.08 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this
       combination. You have no copy of the G version linked to slightly higher odds of coronary artery disease here.

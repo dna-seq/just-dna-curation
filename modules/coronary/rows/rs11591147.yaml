@@ -19,14 +19,14 @@ previous_tier: A
 genotypes:
   - genotype: G/G
     state: neutral
-    phenotype: Typical PCSK9 at R46L
+    phenotype: "Coronary: 0 T (OR 0.778 each)"
     conclusion: >-
       Genome-wide in one large study, moderate effect (research grade): You carry two copies of the common version of this PCSK9 spot, the result about 97 in 100 people of European
       ancestry have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on
       blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: G/T
     state: protective
-    phenotype: PCSK9 R46L, lower LDL
+    phenotype: "Coronary: 1 T (OR 0.778 each)"
     conclusion: >-
       Genome-wide in one large study, moderate effect (research grade): You carry one copy of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol, carried by about 3 in 100
       people of European ancestry. In a study of about 920,000 people each copy went with about 22 % lower odds of
@@ -34,7 +34,7 @@ genotypes:
       disease. Blood pressure, cholesterol, smoking and diabetes still matter far more. This is not a diagnosis.
   - genotype: T/T
     state: protective
-    phenotype: Two copies of PCSK9 R46L
+    phenotype: "Coronary: 2 T (OR 0.778 each)"
     conclusion: >-
       Genome-wide in one large study, moderate effect (research grade): You carry two copies of PCSK9 R46L, a version that lowers LDL ("bad") cholesterol; about 2 in 10,000 people
       of European ancestry do. Each copy went with about 22 % lower odds of coronary artery disease in a study of

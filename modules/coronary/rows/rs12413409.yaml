@@ -25,7 +25,7 @@ tier:
 genotypes:
   - genotype: G/G
     state: risk
-    phenotype: Slightly higher coronary risk at CNNM2
+    phenotype: "Coronary: 2 G (OR 1.12 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common G version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An
       estimated 83 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
@@ -34,7 +34,7 @@ genotypes:
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: A/G
     state: risk
-    phenotype: Slightly higher coronary risk at CNNM2
+    phenotype: "Coronary: 1 G (OR 1.12 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the common G version and one of the less common A version at this spot in the region of
       the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in 100 people of European ancestry carry this combination.
@@ -44,7 +44,7 @@ genotypes:
       diagnosis.
   - genotype: A/A
     state: neutral
-    phenotype: No raised risk at CNNM2
+    phenotype: "Coronary: 0 G (OR 1.12 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2
       genes. About 1 in 100 people of European ancestry carry this combination, by an estimate. You have no copy of

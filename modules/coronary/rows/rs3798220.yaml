@@ -16,14 +16,14 @@ tier:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: Typical Lp(a) at this spot
+    phenotype: "Coronary: 0 C (OR 1.54 each)"
     conclusion: >-
       Well established, larger effect (research grade): You carry two copies of the common version of this LPA spot, the result about 96 in 100 people of European
       ancestry have. It does not raise your lipoprotein(a), a blood fat linked to heart disease, though other LPA
       variants can. A one-time Lp(a) blood test shows your actual level.
   - genotype: C/T
     state: risk
-    phenotype: Higher Lp(a), higher heart risk
+    phenotype: "Coronary: 1 C (OR 1.54 each)"
     conclusion: >-
       Well established, larger effect (research grade): You carry one copy of the LPA I4399M version, carried by about 4 in 100 people of European ancestry. Carriers
       have much higher lipoprotein(a), a blood fat linked to heart disease: in one large study of women their median
@@ -32,7 +32,7 @@ genotypes:
       matters more than this DNA result; a doctor can tell you what it means for you.
   - genotype: C/C
     state: risk
-    phenotype: Two copies, much higher Lp(a)
+    phenotype: "Coronary: 2 C (OR 1.54 each)"
     conclusion: >-
       Well established, larger effect (research grade): You carry two copies of the LPA I4399M version; fewer than 1 in 1,000 people do. People with two copies had
       the highest lipoprotein(a) levels in a large study, about fifteen times those of non-carriers, and one copy

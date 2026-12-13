@@ -4,6 +4,12 @@ The curator's order of work for this module, and why that order (REQUIREMENTS.md
 
 ## Next
 
+- Headlines as numbers (Anton 649789926, 2026-12-14): the 47 rows' phenotypes now read `Coronary: k E (OR x each)`
+  (`not confirmed (OR x)` for the four unconfirmed legacy leads), E and x from the row's effect block, else one study
+  of the row by role (anchor, replication, null, other; Aragam 2022, then CARDIoGRAMplusC4D 2015, then CARDIoGRAM 2011),
+  never a proxy study (generator: the curator's coronary/headlines.py). rs17514846 and rs7692387 keep
+  their words: their only OR is the anchor's proxy lead's. The 894 seed lines wait for an export option
+  (`seed_headline`, asked of the lead 649790467). The risk-protection bar is just-dna-lite's (asked 649790127).
 - Scout queue read through for coronary (2026-12-13): the rs5742904 cohort papers (2026-11-30) and the last five
   (corpus/pmid-33981765, 29432934, 37770635, 40313769, 39673284); none moves a tier or adds a row. Kavousi 2023,
   de Vries 2025 and Jain 2024 name none of the three leads still at B in their main text.

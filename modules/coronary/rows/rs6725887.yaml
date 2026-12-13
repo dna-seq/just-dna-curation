@@ -27,7 +27,7 @@ tier:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: No raised risk at WDR12
+    phenotype: "Coronary: 0 C (OR 1.14 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common T version at this spot near the WDR12 and NBEAL1 genes. An estimated 76 in
       100 people of European ancestry carry this combination. You have no copy of the C version linked to slightly
@@ -35,7 +35,7 @@ genotypes:
       cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/T
     state: risk
-    phenotype: Slightly higher coronary risk at WDR12
+    phenotype: "Coronary: 1 C (OR 1.14 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the less common C version at this spot near the WDR12 and NBEAL1 genes. An estimated 23 in
       100 people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of
@@ -44,7 +44,7 @@ genotypes:
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
     state: risk
-    phenotype: Slightly higher coronary risk at WDR12
+    phenotype: "Coronary: 2 C (OR 1.14 each)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the WDR12 and NBEAL1 genes. An estimated 2
       in 100 people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of

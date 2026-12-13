@@ -32,7 +32,7 @@ tier:
 genotypes:
   - genotype: A/A
     state: risk
-    phenotype: Possibly higher coronary risk at MTHFD1L
+    phenotype: "Coronary: 2 A (OR 1.026 each)"
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7 in 100 people of European
       ancestry carry this combination. A was linked to higher odds of coronary artery disease in a 2007 study, and a
@@ -41,7 +41,7 @@ genotypes:
       This is not a diagnosis.
   - genotype: A/G
     state: risk
-    phenotype: Possibly higher coronary risk at MTHFD1L
+    phenotype: "Coronary: 1 A (OR 1.026 each)"
     conclusion: >-
       Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L gene. An estimated 39
       in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery
@@ -50,7 +50,7 @@ genotypes:
       diabetes matter far more. This is not a diagnosis.
   - genotype: G/G
     state: neutral
-    phenotype: No raised risk at MTHFD1L
+    phenotype: "Coronary: 0 A (OR 1.026 each)"
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated 54 in 100 people of
       European ancestry carry this combination. You have no copy of the A version that a 2007 study linked to higher

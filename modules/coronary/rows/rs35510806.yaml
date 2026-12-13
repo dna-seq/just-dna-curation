@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: Baseline coronary risk at this spot
+    phenotype: "Coronary: 0 TA (OR 0.967 each)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the CENPW gene, which this module takes as the baseline chance of coronary artery disease (narrowing
@@ -35,7 +35,7 @@ genotypes:
       more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: T/TA
     state: protective
-    phenotype: Very slightly lower coronary risk
+    phenotype: "Coronary: 1 TA (OR 0.967 each)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version at a spot near the
       CENPW gene that is linked to a very slightly lower chance of coronary artery disease (narrowing of the heart's own
@@ -47,7 +47,7 @@ genotypes:
       destiny.
   - genotype: TA/TA
     state: protective
-    phenotype: Slightly lower coronary risk
+    phenotype: "Coronary: 2 TA (OR 0.967 each)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of a less common version at a spot near the
       CENPW gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own

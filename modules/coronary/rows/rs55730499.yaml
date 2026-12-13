@@ -28,7 +28,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: No raised risk at LPA
+    phenotype: "Coronary: 0 T (OR 1.37 each)"
     conclusion: >-
       Well established, moderate effect (research grade): You carry two copies of the common C version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. An estimated 85 in 100 people of European ancestry carry this
@@ -37,7 +37,7 @@ genotypes:
       is not a diagnosis.
   - genotype: C/T
     state: risk
-    phenotype: Higher coronary risk at LPA
+    phenotype: "Coronary: 1 T (OR 1.37 each)"
     conclusion: >-
       Well established, moderate effect (research grade): You carry one copy of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. An estimated 14 in 100 people of European ancestry carry this
@@ -48,7 +48,7 @@ genotypes:
       not a diagnosis.
   - genotype: T/T
     state: risk
-    phenotype: Higher coronary risk at LPA
+    phenotype: "Coronary: 2 T (OR 1.37 each)"
     conclusion: >-
       Well established, moderate effect (research grade): You carry two copies of the less common T version at this spot in the LPA gene, which makes lipoprotein(a), a
       cholesterol-carrying particle in the blood. Fewer than 1 in 100 people of European ancestry carry this
