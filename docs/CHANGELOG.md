@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- After Anton's verdict on skin_looks 0.1.0's report: a headline names the trait and a plain unit, a conclusion keeps to plain words (docs/FORMATS.md), and no report reaches Anton before the model-reviewer passes it as a non-specialist would read it (CLAUDE.md §8). Layout fixes asked of just-dna-lite.
 - Added priorities, predecessors, report links and next steps to all 16 reviewer posts. Skin remains a research preview pending evidence for broader use.
 
 - Big Five 3.2.2 built strict (module seat) from b2edb9c: every headline names its trait; only the phenotype column changed (4,704 lines); resolution byte-equal to 3.2.1's; `curate check quotes` located 2,670; digest sha256:4637e2dfda0854d4c685b338e9b49dcdef8bcc6030684168508dd5fb58153851. README says the beta is on each study's own trait scale.

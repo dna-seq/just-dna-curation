@@ -93,7 +93,10 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
   an effect's size, and a genotype is never paraphrased as "in between", "same" or "different" in place of the value
-  (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?"). The named allele is the row's
+  (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?"). The headline names the trait in
+  plain words before the count, with a plain unit ("Skin lightness · 1 A (+0.06 SD each)", "Coronary disease: 2 T (OR
+  1.08 each)"), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
+  0.1.0's report: "the report is disgrace"). The named allele is the row's
   effect allele (its effect's, else its anchor study's), the one the report bolds: a headline counts its copies
   ("G copies: 1 (-0.0169 each)"), never the other allele's (the model-reviewer, 2026-12-13: Big Five 3.2.0's reports
   counted "two A" beside a bold G). `curate check rows` fails a headline counting another allele's copies, and holds every
