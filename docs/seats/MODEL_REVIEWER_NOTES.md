@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 1,155 published annotation rows match the local build, including the revised insomnia wording. Previous report review covered 1.0.2. | Lite to run the published version on both genomes. Reviewer to check the revised wording and distinction between unsupported and missing calls. Defer extra traits. |
+| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 1,155 published annotation rows match the local build, including the revised insomnia wording. Both local 1.0.3 previews match the build. Each silently omits two unsupported calls. | Lite to run the published version on both genomes. Reviewer to check the revised wording and distinction between unsupported and missing calls. Defer extra traits. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
 | big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 4,704 annotation rows match the local build. Local reports passed the mood grouping review. The 24 legacy sites include 12 C and 12 U. | Lite to run the published version on both genomes. Reviewer to verify the registry digest in both reports and check unsupported calls at rs4269101 and weight help under RM14. |
 
@@ -125,4 +125,4 @@ in its module topic once, then verify the links.
 
 Local previews under D18 are separate from the pending Polygon reports. Big Five 3.1.0 and
 Coronary 2.3.7 were posted in their respective topics and downloaded byte-for-byte intact.
-Sleep 1.0.3 requested from module. Confirm the local digest before posting.
+Sleep 1.0.3 (eaa31e58) posted and downloads verified. All 734 rendered conclusions matched. Check Lite’s handling of unsupported calls on the published run.

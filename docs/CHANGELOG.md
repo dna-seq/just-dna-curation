@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified both Sleep 1.0.3 local HTML previews and their Zulip downloads. Each report omits two unsupported calls.
+
 - Reviewed Brain Ageing draft 1 and proposed an ischemic stroke pilot with separate checks for overlapping cohorts and imaging endpoints.
 
 - Reviewed the Heart and Vessels plan and proposed a pressure-only preview. Flagged the mismatch between population QT interval and long QT syndrome susceptibility.
