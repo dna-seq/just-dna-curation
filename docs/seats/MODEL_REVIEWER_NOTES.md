@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | 1.0.4 rebuild · numeric review passed | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | All 75 walking pace citations and 15 reaction-time explanations verified. Review both new 1.0.4 reports before production. |
-| coronary | Cleared for rebuild · IRS1 corrected | The revision separates the A/C genotype at rs2943634 from the study comparison of A versus G at rs952227. The linked reports cover 2.3.7. | Review both replacement reports. Keep the two linked sites together as one finding. Remove the repeated sentence at the next wording edit. |
+| coronary | Cleared for rebuild · IRS1 corrected | The revision separates the A/C genotype at rs2943634 from the study comparison of A versus G at rs952227. The linked reports cover 2.3.7. | Review both replacement reports. Keep the two linked sites together as one finding. Repeated sentence removed and rechecked. |
 | big_five_personality_snps | Cleared for rebuild · sample sizes verified | All six affected conclusions distinguish effective sample size from overlapping observations. The linked reports cover 3.1.0. | Keep 12 sites explicitly unverified. Review both replacement reports for effect direction, units and coverage. |
 
 ## Existing modules awaiting re-curation
@@ -213,6 +213,6 @@ comparisons in the working tree. Confirm final revisions before signing off.
 
 Cleared Big Five and Coronary for rebuild. All six revised Big Five conclusions match the
 cited analyses. The full Big Five text audit also passed on the revised rows. The IRS1
-comparison, N, OR and P now match q31. The sentence explaining that both sites represent
-one finding repeats the point. This is a copy edit and does not change the result.
+comparison, N, OR and P now match q31. The revision a289836 now explains that both sites represent
+one finding once. The repeated sentence was removed and the source comparison still passes.
 Production review awaits the new report pairs.

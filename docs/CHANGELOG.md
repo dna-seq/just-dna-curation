@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Rechecked the shorter IRS1 explanation and confirmed that the allele comparison and study values are unchanged.
+
 - sleep_rhythm_quirks 1.0.4 built strict (module seat): the curator's real-values rewrite (dc2046a, f0cb0b9), every label and conclusion with the effect allele, its copies, the study's per-copy value and the anchor's P; digest sha256:c465d03d86fd51e64115af621471fc6030f0d0f6927607026901cae6c5eb9265; resolution.csv re-derived from scratch, byte-equal to 1.0.3's; `curate check quotes` located 1,091.
 - Cleared Big Five and Coronary for rebuild after verifying the two sample-size corrections and the IRS1 comparison.
 
