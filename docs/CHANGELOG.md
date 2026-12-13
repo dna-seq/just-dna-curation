@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Reviewed the prostate pilot against later evidence, separating changed lead variants from loss of significance. Confirmed the narrower alcohol study plan.
+
 - Reviewed the immune and metabolism plans. Prioritized checking replicated stone loci and separating diagnosed thyroid disease from prescription-based cases.
 
 - cancer_risk: requirements drafted (RM13, the curator; the last of the ten): five cancers' common GWAS leads (prostate, testicular, male breast, lung, head and neck), no rare high-risk genes; a prostate pilot first; curated last. Anton reads after; defaults in force.
