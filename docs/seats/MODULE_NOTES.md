@@ -2,19 +2,31 @@
 
 Working state of the module seat.
 
-## Now (2026-12-13)
+## Now (2026-12-13, evening)
 
-The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and scout). Queue: ROADMAP RM10, RM11.
+All three built modules are on the polygon, each run by Lite on both genomes and cleared by model-reviewer. Production
+asks for sleep 1.0.3 and Big Five 3.1.0 were **withdrawn** (↩️, `prod-sleep`, `prod-bigfive`): Anton wants **real
+values** in the texts instead of copy counts ("in between", "two copies same/different"). Next is that rewrite,
+module by module, then a new version through the full flow.
 
-- **Release candidates** (D12, MODULE.md "Release candidates"):
-  - **coronary 2.3.7**: published to the polygon 2026-12-13 (721b5f5, artifact sha256:c1c41ee2...), cleared by
-    model-reviewer after Lite's RM14 (649711858); Lite run requested (649712353). Production review awaits that run.
-  - **big_five_personality_snps 3.1.0**: published to the polygon 2026-12-13 (source fa8ed17, artifact
-    sha256:5d88385c...), cleared by model-reviewer (649675751). Lite run requested (649676681).
-  - **sleep_rhythm_quirks**: 1.0.2 published and reviewed; **1.0.3** published 2026-12-13 (source 92b46ed, artifact
-    sha256:47a60aba...), Lite run requested (649676681). Before production: Lite's uncovered-call display (RM14), then
-    Anton's go with a red line (D10).
-  - **Staging for the 0.10 registry** (the lead, 649676469): publish from `stage_for_010.py MODULE` in the build folder
+- **Next action**: the curator's sleep real-values rewrite is committed (dc2046a) and with model-reviewer for a full
+  audit **before** any build (649719835). When the reviewer passes it (or the curator says the batch closed after its
+  fixes): export sleep, bump to **1.0.4**, remove spec/resolution.csv, literature --strict --fulltext, enrich-and-compile
+  --strict, commit; run local on both genomes (`jobs/sleep_rhythm_quirks_rc.sbatch`, register as sleep_rhythm_quirks_rc,
+  check rows against spec by `rsid_<name>_rc` + sorted alleles); stage (`stage_for_010.py`), publish to the polygon,
+  receipt into spec/published.json with source_commit and staged; one post to just-dna-lite lead/writer/reviser;
+  submit to model-reviewer (D12: version, commit, digest, paths by DM, ack in 30 min). Then Big Five **3.2.0**, then
+  coronary **2.3.8** (its IRS1 headline), same way. The lead's `curate check rows` now fails a text number that differs
+  from its row's fields.
+- **Flow per version** (D12, D16 amended): build → local genome check → polygon (staged) → Lite runs the published
+  version → model-reviewer reviews and attaches both reports in the module topic → production ask to Anton per module
+  (🔴/:red_circle: Your go needed, options: new namespace just-dna-curation (irreversible) / his own / not now;
+  kept copy in human decisions with `watchdog.py keep module NAME`, ❓ then ✅ or ↩️).
+- **Published on the polygon** (test-just-dna-curation): sleep_rhythm_quirks 1.0.2, 1.0.3 (47a60aba); big_five 3.1.0
+  (5d88385c); coronary 2.3.7 (c1c41ee2). Lite runs: sleep 364/370, Big Five 1,519/1,533, coronary 329/335.
+- **Lite report fixes landed** (RM14 0eded09, 15fcd77, 6427215): weightless summary, tier order, uncovered calls listed,
+  source cell, effect allele bold, plain "not in the report" box.
+- **Staging for the 0.10 registry** (the lead, 649676469): publish from `stage_for_010.py MODULE` in the build folder
     (copies spec/, drops only literature.csv's supplementary_files), and add `source_commit` and `staged` to the repo's
     published.json. Stops once the registries serve 0.11.
 - **Test registry account** (D16): `just-dna-curation` on the polygon, namespace `test-just-dna-curation`, saved by the
