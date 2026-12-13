@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps (the curator, D14 change 2): 8 of the 24 seed variants that had no row now have one at tier C in `affective_legacy`, each read in its source study's own table: wellbeing rs34841991, rs79520962, rs7618327 (Baselmans 2018), rs238150 (its pair is T/C, not the seed's A/T), rs6904596, rs11827828 (Kim 2022, Suppl. Table 3); loneliness rs773020 (Day 2018, with Abdellaoui 2019) and rs72833342 (Schoeler 2023, significant only in the participation-weighted analysis, and the text says so).
 - Big Five review confirmed coverage of all 24 remaining seed variants and recommended testing a distinct unverified label for 16 inaccessible source tables.
 - big_five_personality_snps (the curator, D14): the 74 worry, mood instability, wellbeing and loneliness rows form their own group, `affective_legacy`, exported under category "Related mood traits (earlier studies)"; every other line under "Big Five personality". No tier or text changed.
 - Big Five D14 plan review identified two flagged core leads and mood results outside the 74 proposed rows. The new group needs a visible export category.

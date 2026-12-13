@@ -1,0 +1,71 @@
+rsid: rs72833342
+gene: DPYSL3
+group: affective_legacy
+trait: loneliness
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (Schoeler 2023, weighted GWA) with no tier and a beta of -0.02913
+  for T. Schoeler 2023 Supplementary Table 4 (pmid-37106081#q3) prints for loneliness, A1 T: weighted beta -0.02913, P 3.28e-8
+  (effective N 100,928); the standard GWAS of the same people gives beta -0.012, P 1.8e-4, not genome-wide significant. Tier
+  C rests on the weighted analysis, which reweights UK Biobank participants to correct for who takes part; the text says it
+  held only there. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
+  Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related affective trait), no
+  weight; group affective_legacy by D14.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-37106081#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: more loneliness reported'
+  conclusion: >-
+    At this spot near the DPYSL3 gene you carry two copies of the G version. In an earlier study of UK Biobank participants,
+    the G version went with slightly higher reported loneliness than the T version, on average. The link reached the usual
+    threshold only in an analysis reweighted for who takes part in UK Biobank, not in the standard analysis of the same people.
+    The newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
+    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One T, one G: in between'
+  conclusion: >-
+    At this spot near the DPYSL3 gene you carry one copy of the T version and one of the G version. In an earlier study of
+    UK Biobank participants, each T copy went with slightly lower reported loneliness than a G copy, on average, so one of
+    each sits in between. The link reached the usual threshold only in an analysis reweighted for who takes part in UK Biobank,
+    not in the standard analysis of the same people. The newest and largest personality study (about 1.1 million people) does
+    not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: less loneliness reported'
+  conclusion: >-
+    At this spot near the DPYSL3 gene you carry two copies of the T version. In an earlier study of UK Biobank participants,
+    the T version went with slightly lower reported loneliness than the G version, on average. The link reached the usual
+    threshold only in an analysis reweighted for who takes part in UK Biobank, not in the standard analysis of the same people.
+    The newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
+    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-37106081
+  quote: q3
+  role: anchor
+  trait: loneliness
+  population: Schoeler 2023, UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '3.2837e-08'
+  p_value_num: 3.2837e-08
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas
+  statistical_test: >-
+    Supplementary Table 4, participation-weighted GWA: beta -0.02913 for T (A2 G), effective N 100,928; standard GWA beta
+    -0.012127, P 0.000184 (N 279,941)
+  sample_size: 100928
+  sample_unit: individuals
+  curator: claude-opus-5-5

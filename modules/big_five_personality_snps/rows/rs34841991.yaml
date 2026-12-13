@@ -1,0 +1,67 @@
+rsid: rs34841991
+gene: STAU1
+group: affective_legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 0.022 for C written as a beta;
+  Baselmans 2018 Table 1 (pmid-30279531#q4) prints Z 6.367 and beta 0.022 for C (hedonic well-being (multivariate)), P 1.92E-10,
+  N 221575. The seed allele and sign match it. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent
+  significant SNPs (Supplementary Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for
+  a related affective trait), no weight; group affective_legacy by D14. The study's UK Biobank sample is inside the anchor's
+  cohorts, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-30279531#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Two C: more happiness reported'
+  conclusion: >-
+    At this spot near the STAU1 gene you carry two copies of the C version. In an earlier study of about 222,000 UK Biobank
+    participants, the C version went with slightly higher reported happiness (hedonic wellbeing) than the T version, on average.
+    In that study the C version made up about 24 % of the versions at this spot and the T version the rest. The newest and
+    largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are
+    shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'One C, one T: in between'
+  conclusion: >-
+    At this spot near the STAU1 gene you carry one copy of the C version and one of the T version. In an earlier study of
+    about 222,000 UK Biobank participants, each C copy went with slightly higher reported happiness (hedonic wellbeing) than
+    a T copy, on average, so one of each sits in between. In that study the C version made up about 24 % of the versions at
+    this spot and the T version the rest. The newest and largest personality study (about 1.1 million people) does not list
+    it among its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: less happiness reported'
+  conclusion: >-
+    At this spot near the STAU1 gene you carry two copies of the T version. In an earlier study of about 222,000 UK Biobank
+    participants, the T version went with slightly lower reported happiness (hedonic wellbeing) than the C version, on average.
+    In that study the C version made up about 24 % of the versions at this spot and the T version the rest. The newest and
+    largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are
+    shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-30279531
+  quote: q4
+  role: anchor
+  trait: wellbeing
+  population: Baselmans & Bartels 2018, UK Biobank, people of British ancestry
+  ancestry:
+  - EUR
+  p_value: '1.92E-10'
+  p_value_num: 1.92e-10
+  stat_significance: significant
+  effect_allele: C
+  study_design: gwas
+  statistical_test: 'Table 1, hedonic well-being (multivariate): Z 6.367, beta 0.022 (SE as printed) for C, EAF 0.24'
+  sample_size: 221575
+  sample_unit: individuals
+  curator: claude-opus-5-5

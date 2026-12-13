@@ -1,0 +1,68 @@
+rsid: rs11827828
+gene: SIK3
+group: affective_legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (Kim 2022, GCST90128422) with no tier and a beta of -0.016 for
+  A; Kim 2022 Supplementary Table 3 (pmid-35589828#q5) prints the same: A1 A, frequency 0.147, beta -0.016, P 9.81e-10, N
+  562459. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables
+  6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related affective trait), no weight;
+  group affective_legacy by D14. UK Biobank and 23andMe are among the anchor's cohorts, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-35589828#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: less wellbeing reported'
+  conclusion: >-
+    At this spot near the SIK3 gene you carry two copies of the A version. In an earlier study of about 562,000 people of
+    European ancestry, the A version went with slightly lower subjective wellbeing scores than the G version, on average.
+    In that study the A version made up about 15 % of the versions at this spot and the G version the rest. The newest and
+    largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are
+    shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. In an earlier study of about
+    562,000 people of European ancestry, each A copy went with slightly lower subjective wellbeing scores than a G copy, on
+    average, so one of each sits in between. In that study the A version made up about 15 % of the versions at this spot and
+    the G version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
+    lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: more wellbeing reported'
+  conclusion: >-
+    At this spot near the SIK3 gene you carry two copies of the G version. In an earlier study of about 562,000 people of
+    European ancestry, the G version went with slightly higher subjective wellbeing scores than the A version, on average.
+    In that study the A version made up about 15 % of the versions at this spot and the G version the rest. The newest and
+    largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are
+    shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-35589828
+  quote: q5
+  role: anchor
+  trait: wellbeing
+  population: >-
+    Kim 2022 European meta-analysis of UK Biobank, 23andMe and Okbay et al. 2016, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '9.81e-10'
+  p_value_num: 9.81e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Supplementary Table 3, European meta-analysis, all cohorts: beta -0.016 for A (A1/A2 A/G), A1 frequency 0.147
+  sample_size: 562459
+  sample_unit: individuals
+  curator: claude-opus-5-5

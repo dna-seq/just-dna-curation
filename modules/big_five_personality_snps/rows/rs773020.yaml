@@ -1,0 +1,86 @@
+rsid: rs773020
+gene: OSTF1
+group: affective_legacy
+trait: loneliness
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier, from Day 2018 (MTAG, beta -0.0206 for G) and Abdellaoui
+  2019 (-0.03, allele not given). Day 2018 Supplementary Data 1 (pmid-29970889#q3) prints effect allele G, frequency 0.100,
+  MTAG beta -0.0206, P 1.58e-9, and for the single loneliness question beta -0.0079, P 4.8e-9. Abdellaoui 2019 Table 1 (pmid-31518406#q4)
+  lists it at P 1.43e-9 with alleles A/G and does not say which allele its beta is for, so its direction is not used. It is
+  not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10).
+  Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related affective trait), no weight; group affective_legacy
+  by D14. Both studies draw on UK Biobank, inside the anchor's cohorts.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-29970889#q3
+  - pmid-31518406#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: more loneliness reported'
+  conclusion: >-
+    At this spot near the OSTF1 gene you carry two copies of the A version. In an earlier study of about 452,000 UK Biobank
+    participants, the A version went with slightly higher reported loneliness than the G version, on average. In that study
+    the G version made up about 10 % of the versions at this spot and the A version the rest. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One G, one A: in between'
+  conclusion: >-
+    At this spot near the OSTF1 gene you carry one copy of the G version and one of the A version. In an earlier study of
+    about 452,000 UK Biobank participants, each G copy went with slightly lower reported loneliness than an A copy, on average,
+    so one of each sits in between. In that study the G version made up about 10 % of the versions at this spot and the A
+    version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its lead
+    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: less loneliness reported'
+  conclusion: >-
+    At this spot near the OSTF1 gene you carry two copies of the G version. In an earlier study of about 452,000 UK Biobank
+    participants, the G version went with slightly lower reported loneliness than the A version, on average. In that study
+    the G version made up about 10 % of the versions at this spot and the A version the rest. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+studies:
+- note: pmid-29970889
+  quote: q3
+  role: anchor
+  trait: loneliness
+  population: Day 2018, UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.58103626977e-09'
+  p_value_num: 1.58103626977e-09
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas
+  statistical_test: >-
+    Supplementary Data 1, MTAG of three loneliness measures: beta -0.0206 for G, z -6.04; single loneliness variable (BOLT-LMM)
+    beta -0.0079, P 4.8e-9
+  sample_size: 452302
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-31518406
+  quote: q4
+  role: replication
+  trait: loneliness
+  population: Abdellaoui 2019 loneliness GWAS meta-analysis, UK Biobank among its samples
+  ancestry:
+  - EUR
+  independent_of_anchor: false
+  p_value: 1.43E–09
+  p_value_num: 1.43e-09
+  stat_significance: significant
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Table 1: A1/A2 A/G, standardised beta -0.03 (SE 0.005); the paper does not say which allele the beta is for
+  curator: claude-opus-5-5
