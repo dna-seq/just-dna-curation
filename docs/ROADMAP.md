@@ -23,6 +23,17 @@ and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent
 genotype with a copy of the effect allele on a row with a measured OR or beta fails when its headline prints no value
 (Anton, 649790144: "It was very obvious that short text is not informative").
 
+## RM17 — `curate validate`: hallucination measured against independent sources
+**State:** unattended
+**Owner:** lead
+
+Anton, 2026-12-14 (649793819): reviewers may object that modules are AI-curated with no human geneticist; validate
+with the least human and gated effort. Per module, reported with counts and 95% intervals: (1) provenance, the share of
+values located verbatim in the paper's text; (2) precision and recall of the anchor rows against the paper's lead-SNP
+table; (3) concordance of allele, direction and p with the GWAS Catalog (a source that never filled a value), effect-allele
+frequency with gnomAD. Sleep, Big Five and coronary first; results in `#just-dna-curation > validation`. A blind
+second-model extraction and a sized human audit wait for Anton's yes; phenotypes on open genomes wait for eye colour.
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
