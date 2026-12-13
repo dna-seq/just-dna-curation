@@ -7,7 +7,8 @@ Working state of the module seat.
 **Production asks out** (17:5x CET, after model-reviewer cleared all six published reports, 649728882):
 sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod-bigfive-321`), coronary 2.3.8
 (649747811, `prod-coronary-238`). Options: 1 new namespace just-dna-curation (irreversible), 2 his own, 3 not now
-(default). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
+(default). He asked if we hold a default-namespace key: none for production (649756382). Desk
+https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
 - **sleep 1.0.4 on the polygon** (2026-12-13 13:34Z): built strict from db78676 (the curator's dc2046a + f0cb0b9, past
