@@ -17,7 +17,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | 1.0.4 on Polygon · d9edf79f | All 1,155 registry annotations match the audited export. Both local previews passed for all 734 displayed results, including allele highlighting, counts and labels. | Lite to deliver both published reports. Verify registry provenance and wording before production. |
 | coronary | 2.3.8 on Polygon · f8f6bc34 | All 1,026 annotations match the local artifact. Both local previews passed for all 664 results, including the corrected IRS1 comparison. | Verify both published reports before production. |
-| big_five_personality_snps | Cleared for replacement build · 3.2.0 held | Revised export uses the study allele consistently. Counts agree across 3,052 previously displayed genotypes. Linked 3.2.0 previews still have the discrepancy. | Review both regenerated reports before production. |
+| big_five_personality_snps | 3.2.1 on Polygon · 606019cf | All 4,704 annotations match the audited export. Zero allele-count disagreements across 3,052 results in both local reports. | Verify both published reports before production. Keep 3.2.0 withdrawn. |
 
 ## Existing modules awaiting re-curation
 
@@ -231,3 +231,6 @@ Coronary 2.3.8 source 66a3b00 receipt 225082f. Both local 3ab52bbb downloads ver
 (649725427), counts and labels reconcile. Only IRS1 A/C changed. Awaiting Polygon reports.
 Big Five b363767 verified across 4,704 exported genotypes. All 1,248 numeric sites now
 name the study allele. Checked against both prior reports as a regression check only.
+
+Big Five 3.2.1 source b93521c. Local 62286416 ZIP verified (649726404). The replacement
+reports passed allele, count, label and conclusion checks. Awaiting both runs on Polygon 606019cf.
