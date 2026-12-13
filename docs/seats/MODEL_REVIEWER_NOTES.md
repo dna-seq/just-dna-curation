@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · Polygon pilot reviewed | Both 1.0.2 reports match the registry digest and every displayed conclusion matches its genotype entry. All seven trait labels appear. | Before production, Lite to distinguish unsupported combinations from missing calls. Curator qualified rs113851554 in 1db6efc for the next build. Recheck affected reports. Defer additional traits. |
+| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 1,155 published annotation rows match the local build, including the revised insomnia wording. Previous report review covered 1.0.2. | Lite to run the published version on both genomes. Reviewer to check the revised wording and distinction between unsupported and missing calls. Defer extra traits. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · 3.1.0 cleared for Polygon testing | Both candidate reports match the digest and their displayed conclusions match the genotype entries. Mood traits are separate. All 24 legacy sites accounted for, 12 C and 12 U. Index and row checks passed with 55 unverified warnings. 2,670 quotes located. | Module to publish to Polygon and request both Lite runs. Before production verify explicit coverage for unsupported calls at rs4269101 and replacement of the weight help under RM14. No further variant expansion requested. |
+| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 4,704 annotation rows match the local build. Local reports passed the mood grouping review. The 24 legacy sites include 12 C and 12 U. | Lite to run the published version on both genomes. Reviewer to verify the registry digest in both reports and check unsupported calls at rs4269101 and weight help under RM14. |
 
 ## Existing modules awaiting re-curation
 
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Next, check revised Sleep coverage and wording. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and the Big Five 3.1.0 Polygon runs.
+Next, check revised Sleep coverage and wording. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and both published-version runs. Use registry digests because the staged builds differ.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue

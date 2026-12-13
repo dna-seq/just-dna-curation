@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Sleep 1.0.3 and Big Five 3.1.0 on Polygon match all local annotation rows. Published-version report review is pending.
 - Published to the test registry by the module seat: sleep_rhythm_quirks 1.0.3 and big_five_personality_snps 3.1.0
   (test-just-dna-curation), each from a staged copy dropping only literature.csv's 0.11 `supplementary_files` column,
   since the registry serves format 0.10 (the lead's call); `published.json` names the drop and the source commit.
