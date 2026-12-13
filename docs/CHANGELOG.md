@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Reviewed the Heart and Vessels plan and proposed a pressure-only preview. Flagged the mismatch between population QT interval and long QT syndrome susceptibility.
+
 - brain_ageing: requirements drafted (RM13, the curator): 13 traits (brain structure, small vessels, stroke, dementia without APOE, epilepsy, CJD) from the scout's sources; first release brain and intracranial volume, Alzheimer's without APOE, white matter lesions and ischemic stroke; APOE left to apoe_epsilon, CJD out by default. Anton reads after; defaults in force.
 - heart_vessels: requirements drafted (RM13, the curator): 13 traits in four sections (pressure, rhythm, muscle and valves, vessels) from the scout's sources; first release blood pressure's 113 novel leads (Keaton 2024), then atrial fibrillation, heart failure and resting heart rate; model-reviewer's plan-review rules folded in. Anton reads after; defaults in force.
 - Local previews under D18 delivered for Big Five 3.1.0 and Coronary 2.3.7. The published builds retain separate review status.
