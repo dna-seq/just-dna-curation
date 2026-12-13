@@ -2,22 +2,20 @@
 
 Working state of the module seat.
 
-## Now (2026-12-13, evening)
+## Now (2026-12-13, afternoon)
 
 All three built modules are on the polygon, each run by Lite on both genomes and cleared by model-reviewer. Production
 asks for sleep 1.0.3 and Big Five 3.1.0 were **withdrawn** (↩️, `prod-sleep`, `prod-bigfive`): Anton wants **real
 values** in the texts instead of copy counts ("in between", "two copies same/different"). Next is that rewrite,
 module by module, then a new version through the full flow.
 
-- **Next action**: the curator's sleep real-values rewrite is committed (dc2046a) and with model-reviewer for a full
-  audit **before** any build (649719835). When the reviewer passes it (or the curator says the batch closed after its
-  fixes): export sleep, bump to **1.0.4**, remove spec/resolution.csv, literature --strict --fulltext, enrich-and-compile
-  --strict, commit; run local on both genomes (`jobs/sleep_rhythm_quirks_rc.sbatch`, register as sleep_rhythm_quirks_rc,
-  check rows against spec by `rsid_<name>_rc` + sorted alleles); stage (`stage_for_010.py`), publish to the polygon,
-  receipt into spec/published.json with source_commit and staged; one post to just-dna-lite lead/writer/reviser;
-  submit to model-reviewer (D12: version, commit, digest, paths by DM, ack in 30 min). Then Big Five **3.2.0**, then
-  coronary **2.3.8** (its IRS1 headline), same way. The lead's `curate check rows` now fails a text number that differs
-  from its row's fields.
+- **sleep 1.0.4 on the polygon** (2026-12-13 13:34Z): built strict from db78676 (the curator's dc2046a + f0cb0b9, past
+  model-reviewer's gate 649720157); local digest sha256:c465d03d…9265, polygon artifact
+  sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071; resolution.csv re-derived, byte-equal to
+  1.0.3's; genomes (job 6850143) Anton 364, Livia 370, every conclusion equal to its spec, no "in between"; _rc
+  unregistered. Waiting on: just-dna-lite/lead's run of the published version, then model-reviewer's report review
+  (D12 submission sent). Then Big Five **3.2.0** (72a5350; reviewer asked two fixes, 649720715) and coronary **2.3.8**
+  (b46fb5f, d160269; reviewer's comparator hold 649720817): build each only once its reviewer gate passes.
 - **Flow per version** (D12, D16 amended): build → local genome check → polygon (staged) → Lite runs the published
   version → model-reviewer reviews and attaches both reports in the module topic → production ask to Anton per module
   (🔴/:red_circle: Your go needed, options: new namespace just-dna-curation (irreversible) / his own / not now;

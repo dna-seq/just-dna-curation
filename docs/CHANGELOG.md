@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks 1.0.4 published to the test registry (test-just-dna-curation, artifact sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071, from db78676 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 364, Livia 370).
 - Rechecked the shorter IRS1 explanation and confirmed that the allele comparison and study values are unchanged.
 
 - sleep_rhythm_quirks 1.0.4 built strict (module seat): the curator's real-values rewrite (dc2046a, f0cb0b9), every label and conclusion with the effect allele, its copies, the study's per-copy value and the anchor's P; digest sha256:c465d03d86fd51e64115af621471fc6030f0d0f6927607026901cae6c5eb9265; resolution.csv re-derived from scratch, byte-equal to 1.0.3's; `curate check quotes` located 1,091.
