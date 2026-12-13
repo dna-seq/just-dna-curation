@@ -1,0 +1,15 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/skin_looks@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "skin_looks",
+    "version": "0.1.0",
+    "owner": null,
+    "artifact_digest": "sha256:f9062b51934067b0a6da23a4c70b7946729c5e2af342124df4ffa0385be7e265",
+    "content_signature": "sha256:1406eaf8c3110e6873ee96cb54e53744e6a69d294a05b2ed6226dda5a1562ccc",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T20:57:04+00:00",
+    "source_commit": "4a02346"
+  }
+]
