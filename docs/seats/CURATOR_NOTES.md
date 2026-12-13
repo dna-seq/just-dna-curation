@@ -2,36 +2,23 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-13)
+## State (2026-12-14)
 
-- **Module held: skin_looks** (QUEUE.md, fee4653; coronary released, waits for papers). Weights were dropped from the older modules on desk
-  https://github.com/longevity-genie/desk/issues/121 (D9, 4603716); legacy verdicts saying "weights kept" stay as
-  history. Desk 122 and 123 were withdrawn by the lead (e656f8a). Packages are now 0.11 (6057acf).
+- **Module held: skin_looks** (QUEUE.md). Coronary is also open for RM16 (urgent, mine) until 2.4.0 passes review.
+- Weights were dropped from the older modules (desk https://github.com/longevity-genie/desk/issues/121, D9).
+- **Headlines carry values (Anton 649789926, 649790144; FORMATS: trait named, plain unit, plain-word conclusions;
+  no report reaches Anton before the model-reviewer passes it as a lay reader):**
+  - Coronary RM16: rows f8d962d (`Coronary disease: k E (OR x/copy)`, proxy-only rows `(proxy rsN)`), 894 seed lines
+    by the export's `vocab.yaml seed_values` (d398e4a, my code with tests, lead-approved 649790621). With module for
+    2.4.0 (649794242), then model-reviewer. The bar is just-dna-lite/lead's (ETA ~4 h from 2026-12-14 00:00).
+  - Big Five: trait-named headlines b2edb9c, built 3.2.3 by module, held by the reviewer for sharing.
+- **skin_looks 0.2.0**: eye colour, 50 autosomal Simcoe 2021 leads at B (ea52bde), with the model-reviewer
+  (649794894). Next per PROGRESS: tanning (Visconti 2018) as its own section, then Liu 2015, Hysi 2018, MC1R. The
+  East Asian rows stay as a labelled research preview (lead 649792531).
+- **Desk questions of mine:** 111-119 and 188 withdrawn 2026-12-14 (defaults applied, or moot). Desk
+  https://github.com/longevity-genie/desk/issues/110 still has the `taken` label; check it daily.
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
-  the account"; no restart). Resumed 2026-12-13.
-- **Next, in order** (2026-12-13, late):
-  0. Real values in row texts done 2026-12-13: Sleep dc2046a, Big Five 72a5350, coronary IRS1 b46fb5f; model-reviewer
-     cleared by model-reviewer for rebuild (module). skin_looks: lightness pilot 159dfc9 with reviewer and module; eye colour blocked on desk https://github.com/longevity-genie/desk/issues/188.
-  1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
-  1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
-  2. Coronary text fixes done (e4fe891); coronary waits for new papers.
-  3. RM13 done: all ten drafted and plan-reviewed; decisions posted to Anton (649710130). Next: the first queue module
-     with no holder and state ready (modules/QUEUE.md), read whole first; its pilot as REQUIREMENTS says.
-  - Existing modules review answered (2026-12-13, summary to Anton in general chat): keep all, delete none; merge the
-    two ksuha-dna placebo modules only with that owner; aggression and cognition rows retired one by one, scoped ones into
-    mood_mind_habits when curated.
-  - Coronary text fixes done (e4fe891); model-reviewer's plan review of the four drafts recorded in their PROGRESS.
-  - RM12 coronary curation otherwise done: scout queue read, the three B leads searched (all stay B), Klarin read and
-    its quotes check (d73a640).
-  - Lead, 649630762: when I next touch thrombophilia, its report text names ClinVar's ancestry skew (Pathak 2026).
-- New in the priming (db4ba8d, 9d01829; D12, D13): model-reviewer findings are acknowledged with an estimate, queued
-  in PROGRESS, answered with the fix commit or a reasoned disagreement; plans and disputed evidence go to it first.
-- **Desk questions of mine still open:** https://github.com/longevity-genie/desk/issues/110 and
-  https://github.com/longevity-genie/desk/issues/111 (Big Five scope and size), https://github.com/longevity-genie/desk/issues/112
-  and https://github.com/longevity-genie/desk/issues/113 (sleep and quirks: REM sleep, bitter taste),
-  https://github.com/longevity-genie/desk/issues/117 (Ebbinghaus paywalled), https://github.com/longevity-genie/desk/issues/118
-  and https://github.com/longevity-genie/desk/issues/119 (coronary tier ladder). Each runs on its default; check each
-  daily against the present and post only when a fact moved.
+  the account"; no restart).
 
 ## How the work runs here
 
