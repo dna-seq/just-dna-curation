@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Hold for revised wording · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Replace “in between” in 385 labels and conclusions with study effects. Recheck both genomes. |
+| sleep_rhythm_quirks | Numeric review passed · rebuild next | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | Add the walking pace sample citation. Review both new reports for allele comparisons and reaction time units before production. |
 | coronary | Hold for IRS1 wording · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Replace “In between at IRS1” and recheck both genomes. Leave the three replication upgrades at B. |
 | big_five_personality_snps | Hold for revised wording · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Remove “in between” from 308 labels and explanations. Both rs2164273 sample sizes verified in a fresh export. Verify effects and recheck both genomes. |
 
@@ -174,3 +174,15 @@ The old row used 122,886 and 169,507, correct for the other three Lo anchors. Cu
 (649717359) to correct sample_size and statistical_test before rebuild. Verified both
 numbers in f0cc00e and a fresh isolated export. The published build predates this fix. Day q1 gives up to 452,302 for rs773020. The 13 pmid-30643256
 anchors lack sample_size. Do not infer a participant count from an unrelated field.
+
+## Sleep numeric audit · dc2046a
+
+Cleared for rebuild only. Index, 385 rows, 1,090 quotes and isolated export passed.
+Checked both texts for all 1,155 genotypes against the row and cited study columns, including
+copies, per-allele values, P, rounded N, cases, frequencies, direction and comparator.
+103 variants explain the other allele. Reciprocal odds and reversed beta directions agree.
+Temporary mutations of P, OR and allele each failed the audit. No source files changed.
+The Timmins N is supported by q82 but the 75 rows omit the promised direct citation.
+For the five reaction-time loci check that reader text identifies the transformed scale
+[described in Methods](https://www.nature.com/articles/s41380-023-02292-9). Never label it milliseconds.
+Review both genomes on the replacement build. The prior 1.0.3 reports cannot clear it.
