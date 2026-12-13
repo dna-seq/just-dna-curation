@@ -11,6 +11,11 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **coronary 2.3.8 withdrawn from production** (2026-12-13 ~23:00 UTC): Anton (649789926) found its headlines say nothing
+  real; the lead asked the curator for the real-values rewrite (649790024: OR per copy with gene or site, no slightly/moderately
+  grades; the risk bar is just-dna-lite's). Kept copy prod-coronary-238 now ↩️; desk 187 Update (comment 7682112616) leaves
+  sleep and Big Five only. Next: on the curator's hand-off and reviewer gate, build coronary's next version in 0.11, genomes,
+  polygon, reports to the reviewer.
 - **skin_looks 0.1.0 on the polygon** (2026-12-13 20:57 UTC; spec 4a02346, rows unchanged since curator 7ae5730): published
   from `spec/` directly under plugin v0.48.33 (format 0.11, pin 62a0f00); artifact sha256:f9062b51…e265, content signature
   1406eaf8 equal to the build the genomes checked (job 6853718: Anton 14, Livia 15, every row equal to its spec).
