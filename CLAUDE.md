@@ -239,3 +239,6 @@ machine and this project that reading the code does not reveal.
   just must be one of us and it should inform just-dna-lite lead to run published module on anton and livia genome and
   give results and report back for the review to module reviewer" (D16: the module seat publishes; just-dna-lite/lead
   runs the published version on both genomes and reports to the model-reviewer).
+- The person, 2026-12-13: "every module must be run on me and Livia and html report must be attached in the module topic and
+  astra should review report as well": each version, once on the polygon, is run on both genomes by just-dna-lite/lead;
+  the two HTML reports are attached in the module's own topic; the model-reviewer reviews them before any production ask.

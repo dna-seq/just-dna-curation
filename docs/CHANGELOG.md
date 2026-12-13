@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- CLAUDE.md §8: every module version is run on both open genomes, its two HTML reports attached in the module's topic and reviewed by the model-reviewer (Anton, 2026-12-13).
 - coronary 2.3.7 published to the test registry (test-just-dna-curation, staged as the two before it), cleared by
   model-reviewer on both genomes' reports after just-dna-lite's RM14.
 - Cleared Coronary 2.3.7 for Polygon testing after verifying the revised local reports, summary counts, tier order and downloaded attachments.
