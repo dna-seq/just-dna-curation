@@ -44,8 +44,7 @@ genotypes:
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
       European ancestry carry this combination. In 1,150,790 participants, the study reported an odds ratio of 0.963
       per A compared with G at nearby rs952227 (P = 1.1e-12). The two sites tracked together in the European reference
-      panel. They represent one finding. It
-      also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
+      panel. They represent one finding. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
     state: risk
