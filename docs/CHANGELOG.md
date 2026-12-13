@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Held Big Five 3.2.0 after comparing the allele named in each result with the study allele counted in both local reports.
+
 - big_five_personality_snps 3.2.0 published to the test registry (test-just-dna-curation, artifact sha256:29d6f3a3d0f2cb2f3b011cc06c82a429ed70690fa87999b2d455884c70b23c8e, from 5e74898 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 1,519, Livia 1,533).
 - big_five_personality_snps 3.2.0 built strict (module seat): the curator's real-values rewrite (72a5350, 6849159; model-reviewer 649721383), effect allele, copies, per-copy value and P in every text; digest sha256:ac9d09f422ed324b7ce75340eda9a84a4cac520c86d22591176136a188008f98; resolution.csv re-derived, byte-equal to 3.1.0's; `curate check quotes` located 2,670.
 - Verified Sleep 1.0.4 Polygon annotations and both local report downloads, including all 734 displayed labels and allele counts.
