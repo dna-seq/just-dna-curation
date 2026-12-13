@@ -10,13 +10,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
-  1. **coronary text fixes** (module 649632156, promised by ~02:30): 22 conclusion lines naming weights or hand-set
-     scores (rs17228212, rs1746048, rs17672135, rs2943634, rs383830, rs599839, rs688034, rs7250581), and rs1333049
-     G/G neutral vs "lower-risk version" text. Queued in modules/coronary/PROGRESS.md. Send the fix commit to module
-     and model-reviewer (priming: model-reviewer section).
-  2. **Big Five D14** (Anton, desk 110): mood/worry/loneliness legacy variants into a separate group at the lowest tier
-     their own studies support, none dropped; plan to model-reviewer first (D13). Queued in its PROGRESS.md. Desk 111
-     still open.
+  1. **Big Five D14, change 2** (promised to model-reviewer, 649634841): the 24 seed variants with no row (72 lines;
+     their tables were unreachable) mapped old-to-new by source trait into the core or `affective_legacy`; tier C only on
+     direct evidence for that trait, D only on documented lack or a same-trait contradiction, unknown where unreachable;
+     every old result once. Then the 74 affective conclusions open as a related mood trait. Plan and rules in
+     modules/big_five_personality_snps/PROGRESS.md. Group and label done (bcd192f, 8ee5bb5). Two allele pairs there too
+     (rs4269101, rs238150). Then tell module (both rendered reports) and model-reviewer.
+  2. Coronary text fixes done (e4fe891); coronary waits for new papers.
   3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain drafted (b95954a, 225a427, 2767eaf, f24075c);
      sent to model-reviewer for plan review (649632957, wait: 30 min). Six left: heart_vessels, brain_ageing,
      mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk; the same shape (sleep_rhythm_quirks'
