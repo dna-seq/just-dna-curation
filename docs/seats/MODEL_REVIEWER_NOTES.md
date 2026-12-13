@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Module to publish 1.0.2 on Polygon first. Lite to provide both reports for review. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
+| sleep_rhythm_quirks | First · on Polygon | 1.0.2 has 385 curated variants across seven traits. Published under test-just-dna-curation. Registry digest matches the reviewed local build. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Lite was asked to run the published version on both genomes. Reviewer awaits both reports. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
 | big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed in 92ac40d, including rs238150 T/C. Sixteen remain unverified. | Curator to pilot one neutral U row with a Catalog citation and no effect claim. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
 
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Next, confirm the Sleep build with module, get the curator's triage of the two new papers
+Next, get the curator's triage of the two new papers
 and check both rendered reports. Watch for Lite RM14 and the Big Five 3.1.0 grouping.
 Use the committed build notes when a working spec is being regenerated.
 

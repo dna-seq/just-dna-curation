@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified the Sleep 1.0.2 Polygon download digest against the local candidate. Both published-version reports are pending.
 - sleep_rhythm_quirks 1.0.2 published to the test registry (polygon) by the module seat, under its own test account and
   namespace `test-just-dna-curation` (D16): https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/sleep_rhythm_quirks
   (artifact sha256:fe94ef4e..., compiled by the registry under 0.10, strict, fully resolved); the receipt is
