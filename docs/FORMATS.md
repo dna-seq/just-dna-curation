@@ -89,6 +89,11 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   `state` (`risk`, `protective`, `neutral`), `phenotype` (the reader's headline, at most six words),
   `conclusion` (plain words, every claim about the effect resting on a cite of the row), and `weight` only on a
   `legacy` row: the seed's hand-set weight, as the requirements keep it.
+  The headline and the conclusion give the study's real value where it reports one: the effect per copy of the named
+  allele (a beta with its unit, or an OR), its comparator allele, the p-value and the number of people studied. Where
+  the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
+  an effect's size, and a genotype is never paraphrased as "in between", "same" or "different" in place of the value
+  (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?").
 - `flags`: one entry per token, `token` from the vocabulary and `cites` where the token is a claim about the
   evidence (`locus_overlap:`, `selection_on_same_data`). `also_in:` and `eur_only_evidence` are not written: the
   check computes both, the first from the other modules' rows, the second from the studies' `ancestry`.

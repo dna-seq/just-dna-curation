@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- docs/FORMATS.md: a genotype's headline and conclusion give the study's real per-copy effect (beta with unit, or OR), comparator, p and N where reported, direction only otherwise; no "in between" paraphrase, no Z as a size (Anton on Big Five 3.1.0).
 - Reopened Sleep and Big Five review after reader feedback. Counted ambiguous labels and checked which genotype rows carry numeric effects.
 
 - Verified all Coronary 2.3.7 Polygon annotations against the local build and recorded the additional Astra review request.
