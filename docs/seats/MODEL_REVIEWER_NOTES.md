@@ -47,7 +47,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | One of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Verify eye colour coding from the supplied supplement. Check European evidence separately from tanning. |
+| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | Two of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Eye colour ea52bde has 50 autosomal leads. Correct 40 negative and 45 reference headlines. [ST4](https://www.science.org/doi/suppl/10.1126/sciadv.abd1239) remains unavailable after headless HTTP 403. Keep tier B. Check European evidence separately from tanning. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
@@ -274,6 +274,8 @@ Eight reports, 4,479 displayed rows. No collapsed row linked to PubMed. Of 734 S
 were 27 and zero of 29. For Big Five 3.2.1 they were 449 and 415 of 3,052. Coronary 2.3.8
 had 62 and 62 of 664, with no structured ancestry for 577. Count unique publications separately
 from analyses. Missing ancestry is unknown. A null follow-up is not automatically a contradiction.
+
+[Interactive Coronary prototype](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649795273) uses five selected examples. Name the outcome beside every odds estimate. Tested all 15 genotype choices at desktop and mobile widths.
 
 ## Reproducible headline audit · 14 December
 
