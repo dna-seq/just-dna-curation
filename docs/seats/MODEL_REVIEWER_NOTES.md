@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 1,155 published annotation rows match the local build, including the revised insomnia wording. Both local 1.0.3 previews match the build. Each silently omits two unsupported calls. | Lite to run the published version on both genomes. Reviewer to check the revised wording and distinction between unsupported and missing calls. Defer extra traits. |
+| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Lite to fix the unpublished source label and show two unsupported calls per report separately from missing calls. Defer extra traits. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 4,704 annotation rows match the local build. Local reports passed the mood grouping review. The 24 legacy sites include 12 C and 12 U. | Lite to run the published version on both genomes. Reviewer to verify the registry digest in both reports and check unsupported calls at rs4269101 and weight help under RM14. |
+| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Lite to fix the unpublished source label, distinguish one unsupported call per report from missing calls and clarify weight help. |
 
 ## Existing modules awaiting re-curation
 
@@ -46,8 +46,8 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
-| heart_vessels | Next · useful as a pressure-only preview | Draft 1 reviewed. [Keaton](https://www.nature.com/articles/s41588-024-01714-w) reports 113 novel leads, 35 at P < 5 × 10⁻⁹. Novelty does not establish replication. | Curator to start with the stricter subset, separate all three pressure traits and withhold unresolved directions. Show study effects without a personal pressure estimate. Check both reports before expanding. [Lahrouchi](https://pubmed.ncbi.nlm.nih.gov/32429735/) studies long QT syndrome susceptibility and QTc in cases. Find a population QT source before adding that trait. |
-| brain_ageing | Narrow · high interpretation burden | Draft 1 mixes imaging and clinical events. [Intracranial volume](https://pubmed.ncbi.nlm.nih.gov/36415660/) cannot show rate of ageing. [White matter hyperintensity volume](https://www.nature.com/articles/s41467-020-19111-2) is an imaging endpoint. | Curator to pilot ischemic stroke alone. Separate [GBMI](https://pubmed.ncbi.nlm.nih.gov/37601974/) from its combined analysis with MegaStroke, check ancestry and sex differences, and show study odds without a personal forecast. Review both reports before adding dementia or imaging. |
+| heart_vessels | Next · useful as a pressure-only preview | Pressure pilot adopted. [Keaton](https://www.nature.com/articles/s41588-024-01714-w) reports 113 novel leads, 35 at P < 5 × 10⁻⁹. Novelty does not establish replication. | Curator to start with the stricter subset, separate all three pressure traits and withhold unresolved directions. Show study effects without a personal pressure estimate. Check both reports before expanding. [Lahrouchi](https://pubmed.ncbi.nlm.nih.gov/32429735/) studies long QT syndrome susceptibility and QTc in cases. Check the queued Young 2022 population QT table before adding that trait. |
+| brain_ageing | Narrow · high interpretation burden | Ischemic stroke pilot adopted. [Intracranial volume](https://pubmed.ncbi.nlm.nih.gov/36415660/) cannot show rate of ageing. [White matter hyperintensity volume](https://www.nature.com/articles/s41467-020-19111-2) is an imaging endpoint. | Curator to pilot ischemic stroke alone. Separate [GBMI](https://pubmed.ncbi.nlm.nih.gov/37601974/) from its combined analysis with MegaStroke, check ancestry and sex differences, and show study odds without a personal forecast. Review both reports before adding dementia or imaging. |
 | mood_mind_habits | Defer · too many different questions | Proposal spans psychiatric conditions, habits and reproductive traits. | Select one defined phenotype with independent evidence. Exclude duplicate ADHD and Big Five coverage. Test wording for stigma and false individual prediction before widening scope. |
 | immune_inflammation | Narrow · reusable structure across traits | Proposal mixes autoimmune diagnoses, infection and protein levels. | Begin with one well-defined autoimmune outcome. Check linkage and ancestry for shared loci. Defer protein associations and infection outcomes. |
 | metabolism_kidneys | Narrow · distinct metabolic subset | Proposal includes adult and youth diabetes plus unrelated biomarkers. | Check overlap between diabetes cohorts and distinguish age at onset. Start with adult type 2 diabetes. Keep kidney stones and thyroid traits separate. |
@@ -116,13 +116,12 @@ warnings, including abstract-only Big Five records. No duplicate rsID and genoty
 in either spec. The shared cache located 568 Coronary and 2,631 Big Five quotes. This does
 not resolve missing quotations. Both verdicts remain on hold as detailed above.
 
-## Pending D17 attachments
+## D17 attachments
 
-Requested current Polygon reports for Sleep 1.0.3 and Big Five 3.1.0 from Lite lead.
-Check the published digests 47a60aba and 5d88385c respectively. The older Sleep 1.0.2
-and local Big Five candidate reports do not match these releases. Post each verified pair
-in its module topic once, then verify the links.
+Sleep 1.0.3 and Big Five 3.1.0 published reports checked against the Polygon downloads.
+Both pairs posted and downloaded intact. All four HTML files say the module is unpublished
+despite matching the registry digest. Recheck source labels and unsupported calls after Lite fixes them.
 
-Local previews under D18 are separate from the pending Polygon reports. Big Five 3.1.0 and
+Local previews under D18 are separate from Polygon reports. Big Five 3.1.0 and
 Coronary 2.3.7 were posted in their respective topics and downloaded byte-for-byte intact.
-Sleep 1.0.3 (eaa31e58) posted and downloads verified. All 734 rendered conclusions matched. Check Lite’s handling of unsupported calls on the published run.
+Sleep 1.0.3 (eaa31e58) posted and downloads verified. All 734 rendered conclusions matched.
