@@ -17,7 +17,9 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
     every annotated row equal to its spec; rs4269101 and rs238150 (seed, A/T at multi-allelic sites) give calls no
     text (to the curator, 649633860). Submitted to model-reviewer (649633808). Next: 3.1.0 with D14's grouping.
   - **sleep_rhythm_quirks 1.0.2**: published to the polygon 2026-12-13 (6260a8b), test-just-dna-curation, artifact
-    sha256:fe94ef4e... (registry compile, 0.10); writer and reviser told (649644794). Production: Anton's word.
+    sha256:fe94ef4e... (registry compile, 0.10); writer and reviser told (649644794). Model-reviewer passed the published build on both genomes'
+    reports (649674039). Before production: Lite's uncovered-call display (RM14) and the curator's rs113851554
+    Zimmerman wording (sleep PROGRESS item 0, then 1.0.3); then ask Anton's go with a red line (D10).
 - **Test registry account** (D16): `just-dna-curation` on the polygon, namespace `test-just-dna-curation`, saved by the
   module-creator plugin on this machine (its state file); never copy the token or install-id anywhere.
 - **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
