@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Reopened Sleep and Big Five review after reader feedback. Counted ambiguous labels and checked which genotype rows carry numeric effects.
+
 - Verified all Coronary 2.3.7 Polygon annotations against the local build and recorded the additional Astra review request.
 
 - CLAUDE.md §8: every module version is run on both open genomes, its two HTML reports attached in the module's topic and reviewed by the model-reviewer (Anton, 2026-12-13).
