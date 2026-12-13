@@ -25,7 +25,11 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
 - **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
   byte-equal to the 0.9 table); a fresh `enrich` into a copy placed six indels by ClinVar and dbSNP together. Before a
   0.11 build: remove resolution.csv, or enrich a copy and compare.
-- **Registries serve format 0.10** (lead, 2026-12-13): a 0.11 artifact may need a 0.10 compile before a publish.
+- **Registries serve format 0.10** (lead, 2026-12-13): the polygon refuses 0.11 specs at the plugin's strict validate:
+  `literature.csv [supplementary_files]: Extra inputs are not permitted` (0.11 RM496). Asked the lead (649676411):
+  staged copy without the column (recommended), wait for 0.11 registries, or a 0.10 literature pass. All publishes held.
+- **Edit traces**: plugin v0.48.32 writes `spec/logs/trace/*.jsonl` on spec edits; anything in `logs/` publishes, so move
+  it to the build folder's `edit-traces/` before a publish (sleep 1.0.3's is there).
   just-dna-lite (format 0.10) reads 0.11 artifacts (coronary 2.3.6 ran).
 - **Leak gate**: the dbSNP licence URL has a path segment the local-path pattern catches; waive that line with LEAK_ALLOW, matching the URL only.
 
