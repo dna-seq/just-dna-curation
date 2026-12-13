@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'G copies: 0 (reference)'
+  phenotype: "Wellbeing · 0 G (reference)"
   conclusion: >-
     At this spot near the CACNA2D3 gene you carry two copies of the A version. In an earlier study of about 108,000 UK
     Biobank participants, the A version went with slightly higher reported sense of meaning in life (eudaimonic
@@ -29,7 +29,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'G copies: 1 (lower wellbeing)'
+  phenotype: "Wellbeing · 1 G (lower)"
   conclusion: >-
     At this spot near the CACNA2D3 gene you carry one copy of the G version and one of the A version. In an earlier
     study of about 108,000 UK Biobank participants, each G copy went with slightly lower reported sense of meaning in
@@ -40,7 +40,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'G copies: 2 (lower wellbeing)'
+  phenotype: "Wellbeing · 2 G (lower)"
   conclusion: >-
     At this spot near the CACNA2D3 gene you carry two copies of the G version. In an earlier study of about 108,000 UK
     Biobank participants, the G version went with slightly lower reported sense of meaning in life (eudaimonic

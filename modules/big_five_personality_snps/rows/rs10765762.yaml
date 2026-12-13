@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Worry · 0 T (reference)"
   conclusion: >-
     At this spot near the FAM76B gene you carry two copies of the C version. In an earlier study of about 364,000
     people, the C version went with a higher chance of answering yes to the questionnaire item on being a worrier than
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'T copies: 1 (lower worry)'
+  phenotype: "Worry · 1 T (lower)"
   conclusion: >-
     At this spot near the FAM76B gene you carry one copy of the C version and one of the T version. In an earlier study
     of about 364,000 people, each C copy went with a higher chance of answering yes to the questionnaire item on being a
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (lower worry)'
+  phenotype: "Worry · 2 T (lower)"
   conclusion: >-
     At this spot near the FAM76B gene you carry two copies of the T version. In an earlier study of about 364,000
     people, the T version went with a lower chance of answering yes to the questionnaire item on being a worrier than

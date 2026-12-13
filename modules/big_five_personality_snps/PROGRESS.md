@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Done 2026-12-14 (the curator's big_five/headlines.py): **the headline names the trait** (model-reviewer 649790586,
+  after Anton 649790144; 1,975 results showed a bare number): `Neuroticism · 1 G (−0.0169 each)`,
+  `Neuroticism · 0 G (reference)`, direction-only `Worry · 2 A (higher)`, unverified `Wellbeing: source table
+  unverified`. All 1,568 rows, 4,704 headlines; check rows passes. Next: the module seat's 3.2.2 build, then the
+  reviewer's collapsed-view check and both genomes.
 - Done 2026-12-13 (curator-scripts/big_five/realvalues.py): **real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real
   values?"; 649712907, of the Result label "One A, one G: in between": "bullshit, why do we have such column at
   all?"; lead 649713020; model-reviewer 649713025). Draft of five rows posted (649713052). The rewrite, all 1,568 rows:

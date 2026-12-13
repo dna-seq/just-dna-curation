@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Mood instability · 0 T (reference)"
   conclusion: >-
     At this spot near the PLCL1 gene you carry two copies of the C version. In an earlier study of about 361,000 people,
     the C version went with a lower chance of answering yes to the questionnaire item on mood swings than the T version,
@@ -28,7 +28,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'T copies: 1 (higher mood instability)'
+  phenotype: "Mood instability · 1 T (higher)"
   conclusion: >-
     At this spot near the PLCL1 gene you carry one copy of the T version and one of the C version. In an earlier study
     of about 361,000 people, each T copy went with a higher chance of answering yes to the questionnaire item on mood
@@ -39,7 +39,7 @@ genotypes:
     psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (higher mood instability)'
+  phenotype: "Mood instability · 2 T (higher)"
   conclusion: >-
     At this spot near the PLCL1 gene you carry two copies of the T version. In an earlier study of about 361,000 people,
     the T version went with a higher chance of answering yes to the questionnaire item on mood swings than the C

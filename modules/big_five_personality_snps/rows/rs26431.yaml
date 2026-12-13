@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (higher worry)'
+  phenotype: "Worry · 2 C (higher)"
   conclusion: >-
     At this spot near the PAM gene you carry two copies of the C version. In an earlier study of about 371,000 people,
     the C version went with a higher chance of answering yes to the questionnaire item on being a worrier than the G
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: C/G
   state: neutral
-  phenotype: 'C copies: 1 (higher worry)'
+  phenotype: "Worry · 1 C (higher)"
   conclusion: >-
     At this spot near the PAM gene you carry one copy of the C version and one of the G version. In an earlier study of
     about 371,000 people, each C copy went with a higher chance of answering yes to the questionnaire item on being a
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: "Worry · 0 C (reference)"
   conclusion: >-
     At this spot near the PAM gene you carry two copies of the G version. In an earlier study of about 371,000 people,
     the G version went with a lower chance of answering yes to the questionnaire item on being a worrier than the C

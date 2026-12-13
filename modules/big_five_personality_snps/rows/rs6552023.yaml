@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'A copies: 2 (+0.0102 each)'
+  phenotype: "Extraversion · 2 A (+0.0102 each)"
   conclusion: >-
     At this spot you carry two copies of the A version, the more common one in people of European ancestry. Each copy of
     the more common A version went with an extraversion score +0.0102 per copy compared with the less common G version
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'A copies: 1 (+0.0102 each)'
+  phenotype: "Extraversion · 1 A (+0.0102 each)"
   conclusion: >-
     At this spot you carry one copy of the less common G version (on about 39 % of chromosomes in people of European
     ancestry) and one of the common A version. In a study of about 619,000 people, each copy of the A version went with
@@ -50,7 +50,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'A copies: 0 (reference)'
+  phenotype: "Extraversion · 0 A (reference)"
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 39 % of chromosomes in people of European
     ancestry). In a study of about 619,000 people, each copy of the A version went with an extraversion score +0.0102

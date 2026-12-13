@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (+0.0127 each)'
+  phenotype: "Neuroticism · 2 C (+0.0127 each)"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 19 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the C version went with a neuroticism score +0.0127
@@ -39,7 +39,7 @@ genotypes:
     a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'C copies: 1 (+0.0127 each)'
+  phenotype: "Neuroticism · 1 C (+0.0127 each)"
   conclusion: >-
     At this spot you carry one copy of the less common C version (on about 19 % of chromosomes in people of European
     ancestry) and one of the common T version. In a study of about 1.1 million people, each copy of the C version went
@@ -50,7 +50,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: "Neuroticism · 0 C (reference)"
   conclusion: >-
     At this spot you carry two copies of the T version, the more common one in people of European ancestry. The less
     common C version (on about 19 % of chromosomes in people of European ancestry) went with a neuroticism score +0.0127

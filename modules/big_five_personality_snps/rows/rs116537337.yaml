@@ -19,7 +19,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'G copies: 0 (reference)'
+  phenotype: "Neuroticism · 0 G (reference)"
   conclusion: >-
     At this spot near the ZKSCAN3 gene you carry two copies of the A version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the A version went with lower neuroticism scores than
@@ -31,7 +31,7 @@ genotypes:
     assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'G copies: 1 (higher neuroticism)'
+  phenotype: "Neuroticism · 1 G (higher)"
   conclusion: >-
     At this spot near the ZKSCAN3 gene you carry one copy of the G version and one of the A version. In an earlier study
     of the well-being spectrum (2.4 million observations from overlapping samples), each G copy went with higher
@@ -43,7 +43,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'G copies: 2 (higher neuroticism)'
+  phenotype: "Neuroticism · 2 G (higher)"
   conclusion: >-
     At this spot near the ZKSCAN3 gene you carry two copies of the G version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the G version went with higher neuroticism scores than

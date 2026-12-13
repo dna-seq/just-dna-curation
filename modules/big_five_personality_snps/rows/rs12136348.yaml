@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Openness · 0 T (reference)"
   conclusion: >-
     At this spot you carry two copies of the C version, the slightly more common one in people of European ancestry. The
     less common T version (on about 46 % of chromosomes in people of European ancestry) went with an openness score
@@ -39,7 +39,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'T copies: 1 (+0.0154 each)'
+  phenotype: "Openness · 1 T (+0.0154 each)"
   conclusion: >-
     At this spot you carry one copy of the slightly less common T version (on about 46 % of chromosomes in people of
     European ancestry) and one of the common C version. In a study of about 568,000 people, each copy of the T version
@@ -49,7 +49,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (+0.0154 each)'
+  phenotype: "Openness · 2 T (+0.0154 each)"
   conclusion: >-
     At this spot you carry two copies of the slightly less common T version (on about 46 % of chromosomes in people of
     European ancestry). In a study of about 568,000 people, each copy of the T version went with an openness score

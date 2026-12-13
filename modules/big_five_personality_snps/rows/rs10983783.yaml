@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Mood instability · 0 T (reference)"
   conclusion: >-
     At this spot near the TLR4 gene you carry two copies of the G version. In an earlier study of about 373,000 people,
     the G version went with a higher chance of answering yes to the questionnaire item on mood swings than the T
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: G/T
   state: neutral
-  phenotype: 'T copies: 1 (lower mood instability)'
+  phenotype: "Mood instability · 1 T (lower)"
   conclusion: >-
     At this spot near the TLR4 gene you carry one copy of the G version and one of the T version. In an earlier study of
     about 373,000 people, each G copy went with a higher chance of answering yes to the questionnaire item on mood
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (lower mood instability)'
+  phenotype: "Mood instability · 2 T (lower)"
   conclusion: >-
     At this spot near the TLR4 gene you carry two copies of the T version. In an earlier study of about 373,000 people,
     the T version went with a lower chance of answering yes to the questionnaire item on mood swings than the G version,

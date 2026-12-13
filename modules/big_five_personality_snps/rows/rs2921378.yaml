@@ -21,7 +21,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (higher neuroticism)'
+  phenotype: "Neuroticism · 2 C (higher)"
   conclusion: >-
     At this spot near the ERI1 gene you carry two copies of the C version. In an earlier study of about 453,000 people,
     the C version went with higher neuroticism scores than the G version, on average. P = 2.8e-29. The study reports the
@@ -33,7 +33,7 @@ genotypes:
     assessment.
 - genotype: C/G
   state: neutral
-  phenotype: 'C copies: 1 (higher neuroticism)'
+  phenotype: "Neuroticism · 1 C (higher)"
   conclusion: >-
     At this spot near the ERI1 gene you carry one copy of the C version and one of the G version. In an earlier study of
     about 453,000 people, each C copy went with higher neuroticism scores than a G copy, on average. P = 2.8e-29. The
@@ -45,7 +45,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: "Neuroticism · 0 C (reference)"
   conclusion: >-
     At this spot near the ERI1 gene you carry two copies of the G version. In an earlier study of about 453,000 people,
     the G version went with lower neuroticism scores than the C version, on average. P = 2.8e-29. The study reports the

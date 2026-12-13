@@ -19,7 +19,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Neuroticism · 0 T (reference)"
   conclusion: >-
     At this spot near the MC4R gene you carry two copies of the C version. In an earlier study of about 432,000 people,
     the C version went with higher neuroticism scores than the T version, on average. P = 6.8e-9. The study reports the
@@ -29,7 +29,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'T copies: 1 (lower neuroticism)'
+  phenotype: "Neuroticism · 1 T (lower)"
   conclusion: >-
     At this spot near the MC4R gene you carry one copy of the C version and one of the T version. In an earlier study of
     about 432,000 people, each C copy went with higher neuroticism scores than a T copy, on average. P = 6.8e-9. The
@@ -39,7 +39,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (lower neuroticism)'
+  phenotype: "Neuroticism · 2 T (lower)"
   conclusion: >-
     At this spot near the MC4R gene you carry two copies of the T version. In an earlier study of about 432,000 people,
     the T version went with lower neuroticism scores than the C version, on average. P = 6.8e-9. The study reports the

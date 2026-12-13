@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (higher wellbeing)'
+  phenotype: "Wellbeing · 2 C (higher)"
   conclusion: >-
     At this spot near the STAU1 gene you carry two copies of the C version. In an earlier study of about 222,000 UK
     Biobank participants, the C version went with slightly higher reported happiness (hedonic wellbeing) than the T
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'C copies: 1 (higher wellbeing)'
+  phenotype: "Wellbeing · 1 C (higher)"
   conclusion: >-
     At this spot near the STAU1 gene you carry one copy of the C version and one of the T version. In an earlier study
     of about 222,000 UK Biobank participants, each C copy went with slightly higher reported happiness (hedonic
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: "Wellbeing · 0 C (reference)"
   conclusion: >-
     At this spot near the STAU1 gene you carry two copies of the T version. In an earlier study of about 222,000 UK
     Biobank participants, the T version went with slightly lower reported happiness (hedonic wellbeing) than the C

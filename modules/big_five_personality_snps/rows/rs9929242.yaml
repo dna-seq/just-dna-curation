@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'A copies: 2 (lower mood instability)'
+  phenotype: "Mood instability · 2 A (lower)"
   conclusion: >-
     At this spot near the PSMD7-DT gene you carry two copies of the A version. In an earlier study of about 369,000
     people, the A version went with a lower chance of answering yes to the questionnaire item on mood swings than the G
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'A copies: 1 (lower mood instability)'
+  phenotype: "Mood instability · 1 A (lower)"
   conclusion: >-
     At this spot near the PSMD7-DT gene you carry one copy of the G version and one of the A version. In an earlier
     study of about 369,000 people, each G copy went with a higher chance of answering yes to the questionnaire item on
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'A copies: 0 (reference)'
+  phenotype: "Mood instability · 0 A (reference)"
   conclusion: >-
     At this spot near the PSMD7-DT gene you carry two copies of the G version. In an earlier study of about 369,000
     people, the G version went with a higher chance of answering yes to the questionnaire item on mood swings than the A
