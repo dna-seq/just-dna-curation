@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps (the curator; Anton's real values, lead 649713231): every genotype's short label carries the per-copy beta of the allele the text names ("C copies: 2 (+0.0147 each)", the other homozygote "(reference)"), or for a Z-only row its direction ("A copies: 2 (lower worry)"); U rows keep "Source table unverified". The 3,744 "very slightly higher/lower" sentences give the per-copy beta, its comparator, the unstated unit and P; the Z-only rows gain their P and lose "one of each sits in between". Signs follow the named allele, checked against the old wording for every row.
 - Checked all 1,155 Sleep genotype labels and conclusions before rebuild, including reversed comparisons for 103 variants. New reports still need review.
 
 - sleep_rhythm_quirks (the curator; Anton's real values, lead 649713231): every genotype's short label now carries the per-copy effect of the named effect allele ("C copies: 2 (+0.00775 each)", "A copies: 1 (OR 1.0175 each)", the other homozygote "(reference)"), from the row's effect block; "One of each sits in between." is gone from all 385 rows, and each conclusion gives the anchor study's P, saying where it and the odds ratio come from different analyses (handedness, Lane 2019).

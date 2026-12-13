@@ -4,7 +4,7 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real
+- Done 2026-12-13 (curator-scripts/big_five/realvalues.py): **real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real
   values?"; 649712907, of the Result label "One A, one G: in between": "bullshit, why do we have such column at
   all?"; lead 649713020; model-reviewer 649713025). Draft of five rows posted (649713052). The rewrite, all 1,568 rows:
   - the `phenotype` label (Lite's Result column) carries the value, never "in between", "no copy of", "very slightly":

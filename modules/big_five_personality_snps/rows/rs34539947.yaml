@@ -32,36 +32,39 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: possibly slightly lower extraversion'
+  phenotype: 'C copies: 2 (-0.015 each)'
   conclusion: >-
-    At this spot you carry two copies of the less common C version (on about 42 % of chromosomes in people of European ancestry).
-    In a study of about 619,000 people, each copy of the C version went with a very slightly lower extraversion score than
-    the common G version. Caution: C and G read the same on either DNA strand, so your file may name these two versions
-    the other way round from the study; this result is uncertain for you. The study counts this spot as new: no earlier
-    personality study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the less common C version (on about 42 % of chromosomes in people of European
+    ancestry). In a study of about 619,000 people, each copy of the C version went with a extraversion score -0.015 per
+    copy compared with the G version (on the study's score scale, whose unit the paper does not state; P = 3.9e-10).
+    Caution: C and G read the same on either DNA strand, so your file may name these two versions the other way round
+    from the study; this result is uncertain for you. The study counts this spot as new: no earlier personality study
+    had reported it. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
-  phenotype: 'One C: very slightly lower extraversion'
+  phenotype: 'C copies: 1 (-0.015 each)'
   conclusion: >-
-    At this spot you carry one copy of the less common C version (on about 42 % of chromosomes in people of European ancestry)
-    and one of the common G version. In a study of about 619,000 people, each copy of the C version went with a very slightly
-    lower extraversion score than the common G version. Caution: C and G read the same on either DNA strand, so your file
-    may name these two versions the other way round from the study; this result is uncertain for you. The study counts this
-    spot as new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot you carry one copy of the less common C version (on about 42 % of chromosomes in people of European
+    ancestry) and one of the common G version. In a study of about 619,000 people, each copy of the C version went with
+    a extraversion score -0.015 per copy compared with the G version (on the study's score scale, whose unit the paper
+    does not state; P = 3.9e-10). Caution: C and G read the same on either DNA strand, so your file may name these two
+    versions the other way round from the study; this result is uncertain for you. The study counts this spot as new: no
+    earlier personality study had reported it. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: possibly no C copy'
+  phenotype: 'C copies: 0 (reference)'
   conclusion: >-
-    At this spot you carry two copies of the G version, the more common one in people of European ancestry. The less common
-    C version (on about 42 % of chromosomes in people of European ancestry) went with a very slightly lower extraversion
-    score in a study of about 619,000 people; you have none. Caution: C and G read the same on either DNA strand, so your
-    file may name these two versions the other way round from the study; this result is uncertain for you. The study counts
-    this spot as new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot you carry two copies of the G version, the more common one in people of European ancestry. The less
+    common C version (on about 42 % of chromosomes in people of European ancestry) went with a extraversion score -0.015
+    per copy (on the study's score scale, whose unit the paper does not state; P = 3.9e-10) in a study of about 619,000
+    people; you have none. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study; this result is uncertain for you. The study counts this spot as new: no earlier
+    personality study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: analysis:EUR-like
   cites:

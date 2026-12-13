@@ -18,37 +18,37 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: higher well-being'
+  phenotype: 'G copies: 0 (reference)'
   conclusion: >-
-    At this spot near the ZSCAN12 gene you carry two copies of the A version. In an earlier study of the well-being spectrum,
-    the A version went with higher well-being scores than the G version, on average. In that study's samples A is the more
-    common version and G the less common one (on about 10 % of chromosomes). The study reports the direction and how strong
-    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study (about
-    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot near the ZSCAN12 gene you carry two copies of the A version. In an earlier study of the well-being
+    spectrum, the A version went with higher well-being scores than the G version, on average. P = 6.5e-21. In that
+    study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The study
+    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'One A, one G: in between'
+  phenotype: 'G copies: 1 (lower wellbeing)'
   conclusion: >-
     At this spot near the ZSCAN12 gene you carry one copy of the A version and one of the G version. In an earlier study
-    of the well-being spectrum, each A copy went with higher well-being scores than a G copy, on average, so one of each
-    sits in between. In that study's samples A is the more common version and G the less common one (on about 10 % of chromosomes).
-    The study reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing
-    useful about you on its own. Not a diagnosis or a psychological assessment.
+    of the well-being spectrum, each A copy went with higher well-being scores than a G copy, on average. P = 6.5e-21.
+    In that study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The
+    study reports the direction and how strong the statistical evidence is, not how large the difference is on a
+    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: lower well-being'
+  phenotype: 'G copies: 2 (lower wellbeing)'
   conclusion: >-
-    At this spot near the ZSCAN12 gene you carry two copies of the G version. In an earlier study of the well-being spectrum,
-    the G version went with lower well-being scores than the A version, on average. In that study's samples A is the more
-    common version and G the less common one (on about 10 % of chromosomes). The study reports the direction and how strong
-    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study (about
-    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot near the ZSCAN12 gene you carry two copies of the G version. In an earlier study of the well-being
+    spectrum, the G version went with lower well-being scores than the A version, on average. P = 6.5e-21. In that
+    study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The study
+    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
+    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:

@@ -20,32 +20,33 @@ genotypes:
   state: neutral
   phenotype: Source table unverified
   conclusion: >-
-    At this spot near the SIK3 gene you carry two copies of the A version. Source table unverified: the GWAS Catalog records
-    an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting this spot,
-    but we could not reach the study's own table to check its result, so no direction is given here. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far
-    more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about
-    you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SIK3 gene you carry two copies of the A version. Source table unverified: the GWAS Catalog
+    records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting
+    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The
+    newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
+    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: Source table unverified
   conclusion: >-
-    At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. Source table unverified:
-    the GWAS Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry)
-    as reporting this spot, but we could not reach the study's own table to check its result, so no direction is given here.
-    The newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result
-    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. Source table
+    unverified: the GWAS Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and
+    European ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
+    direction is given here. The newest and largest personality study (about 1.1 million people) does not list it among
+    its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: G/G
   state: neutral
   phenotype: Source table unverified
   conclusion: >-
-    At this spot near the SIK3 gene you carry two copies of the G version. Source table unverified: the GWAS Catalog records
-    an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting this spot,
-    but we could not reach the study's own table to check its result, so no direction is given here. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far
-    more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about
-    you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the SIK3 gene you carry two copies of the G version. Source table unverified: the GWAS Catalog
+    records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as reporting
+    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The
+    newest and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
+    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 - token: source_table_missing:kim2022_crossancestry_table

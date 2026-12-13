@@ -18,34 +18,34 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: less extraversion reported'
+  phenotype: 'G copies: 0 (reference)'
   conclusion: >-
-    At this spot near the PCDH15 gene you carry two copies of the A version. In an earlier study of about 123,000 people of
-    European ancestry, the A version went with slightly lower extraversion scores than the G version, on average. In that
-    study the G version made up about 45 % of the versions at this spot and the A version the rest. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
-    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
-    its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PCDH15 gene you carry two copies of the A version. In an earlier study of about 123,000 people
+    of European ancestry, the A version went with slightly lower extraversion scores than the G version, on average. P =
+    4.2e-8. In that study the G version made up about 45 % of the versions at this spot and the A version the rest. The
+    newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'One G, one A: in between'
+  phenotype: 'G copies: 1 (higher extraversion)'
   conclusion: >-
-    At this spot near the PCDH15 gene you carry one copy of the G version and one of the A version. In an earlier study of
-    about 123,000 people of European ancestry, each G copy went with slightly higher extraversion scores than an A copy, on
-    average, so one of each sits in between. In that study the G version made up about 45 % of the versions at this spot and
-    the A version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PCDH15 gene you carry one copy of the G version and one of the A version. In an earlier study
+    of about 123,000 people of European ancestry, each G copy went with slightly higher extraversion scores than an A
+    copy, on average. P = 4.2e-8. In that study the G version made up about 45 % of the versions at this spot and the A
+    version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: more extraversion reported'
+  phenotype: 'G copies: 2 (higher extraversion)'
   conclusion: >-
-    At this spot near the PCDH15 gene you carry two copies of the G version. In an earlier study of about 123,000 people of
-    European ancestry, the G version went with slightly higher extraversion scores than the A version, on average. In that
-    study the G version made up about 45 % of the versions at this spot and the A version the rest. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
-    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
-    its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PCDH15 gene you carry two copies of the G version. In an earlier study of about 123,000 people
+    of European ancestry, the G version went with slightly higher extraversion scores than the A version, on average. P
+    = 4.2e-8. In that study the G version made up about 45 % of the versions at this spot and the A version the rest.
+    The newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
+    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-27918536
   quote: q5

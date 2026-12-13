@@ -19,35 +19,37 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: more embarrassment worry reported'
+  phenotype: 'A copies: 2 (higher worry)'
   conclusion: >-
     At this spot near the SCAI gene you carry two copies of the A version. In an earlier study of about 367,000 people,
-    the A version went with a higher chance of answering yes to the questionnaire item on worrying too long after an embarrassing
-    experience than the C version, on average. The study reports the direction and how strong the statistical evidence is,
-    not how large the difference is on a personality scale. The newest and largest study (about 1.1 million people) does
-    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the A version went with a higher chance of answering yes to the questionnaire item on worrying too long after an
+    embarrassing experience than the C version, on average. P = 7.2e-10. The study reports the direction and how strong
+    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis or a psychological assessment.
 - genotype: A/C
   state: neutral
-  phenotype: 'One A, one C: in between'
+  phenotype: 'A copies: 1 (higher worry)'
   conclusion: >-
     At this spot near the SCAI gene you carry one copy of the A version and one of the C version. In an earlier study of
-    about 367,000 people, each A copy went with a higher chance of answering yes to the questionnaire item on worrying too
-    long after an embarrassing experience than a C copy, on average, so one of each sits in between. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality scale. The newest
-    and largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
-    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you
-    on its own. Not a diagnosis or a psychological assessment.
+    about 367,000 people, each A copy went with a higher chance of answering yes to the questionnaire item on worrying
+    too long after an embarrassing experience than a C copy, on average. P = 7.2e-10. The study reports the direction
+    and how strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
+    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: less embarrassment worry reported'
+  phenotype: 'A copies: 0 (reference)'
   conclusion: >-
     At this spot near the SCAI gene you carry two copies of the C version. In an earlier study of about 367,000 people,
-    the C version went with a lower chance of answering yes to the questionnaire item on worrying too long after an embarrassing
-    experience than the A version, on average. The study reports the direction and how strong the statistical evidence is,
-    not how large the difference is on a personality scale. The newest and largest study (about 1.1 million people) does
-    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    the C version went with a lower chance of answering yes to the questionnaire item on worrying too long after an
+    embarrassing experience than the A version, on average. P = 7.2e-10. The study reports the direction and how strong
+    the statistical evidence is, not how large the difference is on a personality scale. The newest and largest study
+    (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:
