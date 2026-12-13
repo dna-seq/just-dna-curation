@@ -11,6 +11,14 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **RM17 V5, direction replication (mine; lead 649794132)**: script and outputs in the build folder, replication/
+  (replicate.py, uv --script; FinnGen R12 + Pan-UKB read remotely by tabix, hg38ToHg19 liftover). Sleep 1.0.4 posted
+  (649795792): RLS FinnGen 25/25, insomnia FinnGen 39/55, Pan-UKB 100 % (overlaps the source studies). Big Five 3.2.3 run
+  was in the background (big_five_3.2.3.summary): post its table in validation. Next: make it `curate replicate` with
+  tests (649795842); asked just-dna-lite/lead where it lives (default this repo).
+- **Coronary 2.4.0**: the reviewer cleared it for build at b5a1360 (649795908). Keep reports private; no dosage bars on
+  carrier sites; study-level effect_unit only for verified additive effects (649796687). Build after the curator's next
+  hand-off, if one is pending.
 - **Big Five 3.2.3 on the polygon** (2026-12-14 00:24 CET; f173a37, receipt 96c424f): genome job 6856424 all equal; reports
   sent privately to the reviewer (649793565; topic posts taken down under the new rule). Waits on the reviewer.
 - **The registry renumbers on its own**: 2026-12-13 16:35 UTC it recompiled our polygon versions to format 0.11 as the next
