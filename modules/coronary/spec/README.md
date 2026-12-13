@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.3.7
+# Coronary Artery Disease (coronary) — version 2.3.8
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -23,7 +23,9 @@ are said as estimates from allele frequencies; weights unchanged. 2.3.5: three o
 35915156, with the Million Veteran Program; cohorts partly shared with the anchor): rs7903146, rs11721038, rs12641981. 2.3.6: no weights (below); built with just-dna 0.11, `resolution.csv` re-derived
 under it (same coordinates and alleles; the six indels now placed by ClinVar and dbSNP together). 2.3.7: the 2.3.6
 review's text fixes: no conclusion mentions weights or hand-set scores any more, and rs1333049 G/G is said as the
-comparison group ("No raised risk at 9p21").
+comparison group ("No raised risk at 9p21"). 2.3.8: rs2943634 (IRS1) A/C no longer says "in between": its headline
+is "Linked result at rs952227" and its text gives the study's own comparison, A against G at rs952227, with its OR,
+P and N.
 
 ## What changed in 2.2.0 (the legacy rows re-read)
 

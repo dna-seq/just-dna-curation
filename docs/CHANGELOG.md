@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- coronary 2.3.8 built strict (module seat): rs2943634 (IRS1) A/C gives the study's own comparison, A against G at rs952227 (the curator's b46fb5f, d160269, a289836; model-reviewer 649721401, 649721610); digest sha256:3ab52bbb3088e1794c6a5ae8b67141302d63f11d76925f9665832eae8df95f9e; resolution.csv re-derived, byte-equal to 2.3.7's; `curate check quotes` located 568.
 - Held Big Five 3.2.0 after comparing the allele named in each result with the study allele counted in both local reports.
 
 - big_five_personality_snps 3.2.0 published to the test registry (test-just-dna-curation, artifact sha256:29d6f3a3d0f2cb2f3b011cc06c82a429ed70690fa87999b2d455884c70b23c8e, from 5e74898 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 1,519, Livia 1,533).
