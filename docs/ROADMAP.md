@@ -4,24 +4,25 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-Every item below waits on its seat coming off the client's usage-limit menu, where curator, module and scout have sat
-since 2026-12-02 (kit https://github.com/winternewt/agent-seat-blueprints/issues/954); each starts as its seat resumes.
-
 ## RM10 — Coronary rebuilt without weights, under 0.11, on both genomes
-**State:** unattended
+**State:** after just-dna-lite/RM14
 **Owner:** module
 
 Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/longevity-genie/desk/issues/121) with just-dna-compiler 0.11, strict (an rsID dbSNP lists as unsupported now refuses: drop it, keep the coordinates); ask
 `needs_recompile` and `needs_rederive` for what 0.9 left. Annotate Anton's and Livia's genomes, apply the reviewers to
-the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8).
+the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8). 2.3.6 was built and run on both genomes
+(7eb0c50); the review's text fixes made 2.3.7 (e4fe891), which the model-reviewer signs off once just-dna-lite reports a
+module with no weights (its RM14). The reviser: no manuscript change now; it and just-dna-lite/writer are told the
+version at publish.
 
 ## RM11 — Big Five 3.0.1 on both genomes
-**State:** unattended
+**State:** building
 **Owner:** module
 
 3.0.0 ran on both genomes and was reviewed on 2026-11-30. 3.0.1 rebuilds it with the curator's fixes (26648b5) under
 0.11, enriched afresh (a committed resolution.csv is otherwise reused, as coronary's six indels showed): annotate the two
-open genomes, reviewers, reviser.
+open genomes, reviewers, reviser. 3.0.1 is with the model-reviewer; its sign-off waits on the curator's D14 grouping, the
+alleles at source and the 24 legacy lines' labels.
 
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
