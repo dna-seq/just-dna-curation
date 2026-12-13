@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified all 50 autosomal eye colour leads against the supplied ST4 workbook and flagged a discrepancy in direction counts.
 - Drafted production report validation and rechecked the corrected Coronary carrier labels and all 150 eye colour headlines.
 - Recorded the shared report vocabulary proposal and checked IrisPlex marker coverage against the eye colour pilot.
 - Tested an interactive Coronary table and flagged 40 eye colour headlines with a misleading direction. The missing replication workbook limits evidence grading.
