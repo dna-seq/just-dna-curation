@@ -164,5 +164,5 @@ Still open: study-level N and remaining sources, all rewritten text and both rep
 
 All 1,257 Schwaba anchor trait and sample-size pairs match a quoted study summary. Use the
 anchor trait for each comparison, as nine secondary associations describe another trait.
-Walking pace N 450,967 appears in the corpus summary only. Requested a verbatim source
-from curator (649713877) before clearing the 75 affected rows.
+Walking pace N 450,967 matches all 75 anchor rows and the exact cached text of pmid-33128006 q82.
+All 1,090 Sleep quotes located. Verify q82 citations and rendered sample sizes after rewrite.
