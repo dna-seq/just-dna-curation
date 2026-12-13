@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Reviewed the collapsed evidence in eight reports and added reader checks before sharing. Skin 0.1.0 and Big Five 3.2.3 remain on hold despite matching annotation data.
 - Big Five 3.2.3 on the test registry (module seat): the 3.2.2 build renumbered, since the registry had already recompiled 3.2.1 to format 0.11 as 3.2.2 (it did the same to sleep 1.0.4 → 1.0.5 and coronary 2.3.8 → 2.3.9, content unchanged). Checked on both genomes (job 6856424): every conclusion equal to its spec, 1,519 and 1,533; trait-named headlines in both reports. Artifact sha256:4637e2dfda0854d4c685b338e9b49dcdef8bcc6030684168508dd5fb58153851.
 - After Anton's verdict on skin_looks 0.1.0's report: a headline names the trait and a plain unit, a conclusion keeps to plain words (docs/FORMATS.md), and no report reaches Anton before the model-reviewer passes it as a non-specialist would read it (CLAUDE.md §8). Layout fixes asked of just-dna-lite.
 - Added priorities, predecessors, report links and next steps to all 16 reviewer posts. Skin remains a research preview pending evidence for broader use.

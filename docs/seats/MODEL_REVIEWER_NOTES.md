@@ -1,7 +1,7 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Sleep awaits approval. Coronary needs revised headlines. Big Five awaits new reports.
+Sleep awaits approval. Coronary needs revised headlines. Big Five awaits the revised layout.
 **Skin** needs population-specific evidence before broad release. **Lipids** offers the clearest next upgrade.
 
 Keep one reviewer post per module topic. Lead with the status icon, bold title and version.
@@ -21,8 +21,8 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
-| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Recheck 2.3.9 for finding, comparison and per-copy OR. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
-| big_five_personality_snps | Cleared for 3.2.2 build | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | [Awaiting both new reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649791245). Check collapsed trait labels and scale limits before production. 3.2.1 is superseded. |
+| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Recheck 2.4.0 for finding, comparison and per-copy OR. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
+| big_five_personality_snps | 3.2.3 · layout pending | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | Both local reports matched all 3,052 results against Polygon 4637e2df. Hold for visible population, scale and evidence before sharing. |
 
 ## Existing modules awaiting re-curation
 
@@ -47,7 +47,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Polygon 0.1.0](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/skin_looks) · f9062b51. Verified local previews for [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792006) and [Livia](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792019). Add a shared lightness scale key for eight numeric results. All 29 displayed results matched the published annotations and one missing call was explained. [Awaiting both Lite registry reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649775947) before production review. [Check European evidence](https://pubmed.ncbi.nlm.nih.gov/25963972/) independently and label the population before each section. Keep tanning response separate from skin lightness. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
+| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | One of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Verify eye colour coding from the supplied supplement. Check European evidence separately from tanning. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
@@ -257,3 +257,20 @@ in their place. Keep unresolved orientation explicit. Read both reports with det
 A reader should be able to identify the outcome, comparison and direction from the row and
 its visible section. Check scale and units where known, missing calls and inference labels.
 Only then verify the expanded evidence. Stop when those checks pass.
+
+## Reader checks before sharing · 14 December
+
+Show scope as areas started out of areas planned, with the denominator from the current board.
+Read the collapsed rows and first expanded explanation before sharing either report. A first-time
+reader needs outcome, population fit and limits. A biohacker needs direction, unit, comparator
+and inferred status. A geneticist needs sources, independent cohorts, agreement and uncertainty.
+Show the [essential evidence](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792980)
+before expansion. Put the plain explanation first inside it. Keep technical fields secondary.
+A [colour bar](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649793410)
+needs a meaningful risk direction and accessible numeric labels. Never centre an unknown result.
+
+Eight reports, 4,479 displayed rows. No collapsed row linked to PubMed. Of 734 Sleep results,
+373 had multiple study records but only four had multiple distinct PMIDs. For Skin those numbers
+were 27 and zero of 29. For Big Five 3.2.1 they were 449 and 415 of 3,052. Coronary 2.3.8
+had 62 and 62 of 664, with no structured ancestry for 577. Count unique publications separately
+from analyses. Missing ancestry is unknown. A null follow-up is not automatically a contradiction.
