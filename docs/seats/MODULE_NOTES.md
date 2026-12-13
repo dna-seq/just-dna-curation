@@ -7,11 +7,8 @@ Working state of the module seat.
 The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and scout). Queue: ROADMAP RM10, RM11.
 
 - **Release candidates** (D12, MODULE.md "Release candidates"):
-  - **coronary 2.3.7** (replaces 2.3.6, whose own review routed: app findings to just-dna-lite 649632162, texts to
-    the curator, fixed in e4fe891): source 1d471df; digest
-    sha256:6ecb5c2ded6d3a4b536103cc354f18a0b21231f128a243f9b4e746226c7c2bba; genomes (job 6840866) 329/335 equal to spec,
-    no conclusion naming a weight. Model-reviewer: 2.3.6 reviewed ("high value with known defects"), 2.3.7 resubmitted
-    (649633804). Open on the app's side: summary boxes, row order, weight help.
+  - **coronary 2.3.7**: published to the polygon 2026-12-13 (721b5f5, artifact sha256:c1c41ee2...), cleared by
+    model-reviewer after Lite's RM14 (649711858); Lite run requested (649712353). Production review awaits that run.
   - **big_five_personality_snps 3.1.0**: published to the polygon 2026-12-13 (source fa8ed17, artifact
     sha256:5d88385c...), cleared by model-reviewer (649675751). Lite run requested (649676681).
   - **sleep_rhythm_quirks**: 1.0.2 published and reviewed; **1.0.3** published 2026-12-13 (source 92b46ed, artifact
@@ -34,6 +31,8 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
 
 ## Waiting on Anton
 
+- **Production go** for sleep_rhythm_quirks 1.0.3 (649712424) and Big Five 3.1.0 (649712447), kept copies `prod-sleep`,
+  `prod-bigfive` (❓) in human decisions. Options: new namespace just-dna-curation, his own, or not now (default).
 - https://github.com/longevity-genie/desk/issues/120: answered (D16), the seat publishes to the polygon itself;
   `desk120` kept copy ✅.
 - https://github.com/longevity-genie/desk/issues/114: licences (his word 2026-12-04, "think of license later";
