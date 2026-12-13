@@ -1,8 +1,7 @@
 # Module release readiness
 
 13 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Start with **Sleep** for a short path to user feedback. Fix **Coronary** while its report
-findings are fresh. Finish the **Big Five** rebuild before commissioning another run.
+Sleep, Coronary and Big Five passed report review. Production decisions are pending.
 **Skin** is the strongest new proposal. **Lipids** offers the clearest next upgrade.
 
 These are recommendations. The curator's queue order stands. Near-term promise weighs
@@ -42,7 +41,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Next · best new curiosity topic | Seven-trait draft. Scout checked the acne correction (PMID 37076744), which changes a figure axis. | Curator to start with eye colour and pigmentation. Check population fit and overlap with skin_quality. Distinguish imprecise nulls from contradictions in tier D. Keep melanoma separate. |
+| skin_looks | Next · strongest new curiosity pilot | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Build requested](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649761313). Review both reports for clear limits on personal prediction, short explanations and safe handling of three ambiguous strands. Remove the unsupported skin care comparison. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Cleared the skin lightness pilot for report testing and recorded the follow-up evidence and wording changes needed before release.
 - skin_looks (the curator): first rows, the skin lightness pilot: Kim 2024's 15 lead variants genome-wide significant for lightness (L*) in 48,433 East Asians, each with its per-copy beta, P, frequency and the study's own replication; all tier B (replication independence not stated); three A/T or C/G pairs near 0.5 flagged strand_unconfirmed. The module's vocab.yaml written. Eye colour waits for its supplement (desk 188).
 - Linked each reviewed module to its production decision in the readiness posts.
 
