@@ -31,8 +31,8 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
 
 ## Waiting on Anton
 
-- **Production go** for sleep_rhythm_quirks 1.0.3 (649712424) and Big Five 3.1.0 (649712447), kept copies `prod-sleep`,
-  `prod-bigfive` (❓) in human decisions. Options: new namespace just-dna-curation, his own, or not now (default).
+- **Production asks** for sleep 1.0.3 and Big Five 3.1.0 withdrawn 2026-12-13 (↩️): Anton wants real values instead of
+  copy-count headlines ("in between"); the curator rewrites Big Five, then sleep and coronary; new versions, same review.
 - https://github.com/longevity-genie/desk/issues/120: answered (D16), the seat publishes to the polygon itself;
   `desk120` kept copy ✅.
 - https://github.com/longevity-genie/desk/issues/114: licences (his word 2026-12-04, "think of license later";
