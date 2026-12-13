@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- mood_mind_habits: requirements drafted (RM13, the curator): 17 traits in mood, neurodevelopment, habits and life course from the scout's sources; a problematic alcohol use pilot first; diagnosed cases for any clinical claim; the Big Five mood traits stay in big_five_personality_snps. Anton reads after; defaults in force.
 - Verified both Polygon report pairs for Sleep and Big Five. Recorded misleading source labels and omitted unsupported calls. Confirmed the pressure and stroke pilots in the revised plans.
 
 - Verified both Sleep 1.0.3 local HTML previews and their Zulip downloads. Each report omits two unsupported calls.
