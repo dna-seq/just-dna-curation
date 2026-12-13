@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Checked all 4,704 Big Five genotype entries and flagged two missing sample-size explanations before rebuild.
+
 - coronary (the curator; Anton's real values): rs2943634's heterozygote headline "In between at IRS1" is now "A copies: 1 (OR 0.963 each)" and its text gives the anchor's OR and P (1.1e-12, through the lead rs952227) instead of "your odds lie between".
 - big_five_personality_snps (the curator; Anton's real values, lead 649713231): every genotype's short label carries the per-copy beta of the allele the text names ("C copies: 2 (+0.0147 each)", the other homozygote "(reference)"), or for a Z-only row its direction ("A copies: 2 (lower worry)"); U rows keep "Source table unverified". The 3,744 "very slightly higher/lower" sentences give the per-copy beta, its comparator, the unstated unit and P; the Z-only rows gain their P and lose "one of each sits in between". Signs follow the named allele, checked against the old wording for every row.
 - Checked all 1,155 Sleep genotype labels and conclusions before rebuild, including reversed comparisons for 103 variants. New reports still need review.

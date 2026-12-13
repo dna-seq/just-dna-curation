@@ -17,7 +17,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Numeric review passed · rebuild next | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | Add the walking pace sample citation. Review both new reports for allele comparisons and reaction time units before production. |
 | coronary | Hold for IRS1 wording · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Replace “In between at IRS1” and recheck both genomes. Leave the three replication upgrades at B. |
-| big_five_personality_snps | Hold for revised wording · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Remove “in between” from 308 labels and explanations. Both rs2164273 sample sizes verified in a fresh export. Verify effects and recheck both genomes. |
+| big_five_personality_snps | Numeric values checked · two sample sizes pending | All 4,704 rewritten labels and conclusions match export. 892 variants reverse the source comparison correctly. Linked reports are 3.1.0. | Clarify effective sample size for rs72833342 and overlapping observations for rs13213152. Keep 12 sites explicitly unverified. Recheck edits and both new reports. |
 
 ## Existing modules awaiting re-curation
 
@@ -186,3 +186,15 @@ The Timmins N is supported by q82 but the 75 rows omit the promised direct citat
 For the five reaction-time loci check that reader text identifies the transformed scale
 [described in Methods](https://www.nature.com/articles/s41380-023-02292-9). Never label it milliseconds.
 Review both genomes on the replacement build. The prior 1.0.3 reports cannot clear it.
+
+## Big Five audit · 72a5350
+
+Index, 1,568 rows, 2,670 quotes and isolated export passed with 55 unverified warnings.
+All 4,704 label and conclusion pairs checked. The 3,744 beta entries preserve the sign
+for the displayed allele. The 924 direction-only entries include studies without usable scale,
+not only Z statistics. All 36 unverified entries withhold direction. Their catalogue sample
+descriptions agree with row metadata but remain unverified against the original tables.
+An intentional P and sign change at rs11090045 failed the temporary audit.
+Two omissions to fix before rebuilding. For rs72833342, pmid-37106081 q3 reports effective
+N 100,928 in the weighted analysis. For rs13213152, pmid-30643256 q38 gives 2,370,390
+observations with overlapping samples. Neither figure counts unique participants.
