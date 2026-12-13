@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+0. Next increment, a wording check (model-reviewer 649646785, after 1.0.2): Zimmerman 2026 (PMID 42186847, cached) on
+   rs113851554 and rs61192259. rs113851554: qualify the separate insomnia sentence (symptom overlap with restless legs may
+   account for it); keep the restless legs result. rs72826719 not tested there: no change by gene alone. Akçimen 2026
+   (PMID 43108143, cached) names rs113851554: check cohort overlap and exact endpoints before any tier change. No new sweep.
 1. Ebbinghaus illusion, Zhu 2021 (PMID 32939015): paywalled (no PMC copy; the publisher's page asks for
    institutional access from this network, 2026-11-30); the supplement has no independence mark and Allele1 undefined.
    Left out on desk #117's default; reopened if Anton supplies the article.
