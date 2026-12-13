@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps 3.2.0 built strict (module seat): the curator's real-values rewrite (72a5350, 6849159; model-reviewer 649721383), effect allele, copies, per-copy value and P in every text; digest sha256:ac9d09f422ed324b7ce75340eda9a84a4cac520c86d22591176136a188008f98; resolution.csv re-derived, byte-equal to 3.1.0's; `curate check quotes` located 2,670.
 - Verified Sleep 1.0.4 Polygon annotations and both local report downloads, including all 734 displayed labels and allele counts.
 
 - sleep_rhythm_quirks 1.0.4 published to the test registry (test-just-dna-curation, artifact sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071, from db78676 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 364, Livia 370).
