@@ -48,7 +48,7 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 - **A variant in two traits** is one row per release question: the displayed trait is the one its section asks about,
   never chosen by the smaller P across traits; no tier passes from one trait to another; the other trait is named in a
   `locus_overlap:` flag.
-- **Parkinson's disease** is named in the scout's overlap note but has no source in the plan; it waits for the scout.
+- **Parkinson's disease**: sources queued by the scout (8fa51d9: Nalls 2019, PMID 31701892, with proxy cases; Kim 2024, PMID 38155330); a later increment, under the dementia rule for proxy evidence.
 
 ## What counts as evidence
 
