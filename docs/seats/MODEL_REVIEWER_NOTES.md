@@ -21,7 +21,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
-| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Hold 2.4.0 for six carrier headlines incorrectly labelled per copy. Check rs5742904 and rs76353203 before rebuilding. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
+| coronary | Build cleared · 2.4.0 | All 628 nonzero per-copy results matched. All six carrier headlines now avoid dosage claims. | Review both reports privately. Check rs5742904 and rs76353203 for absent dosage bars and describe the two-copy effect as unknown. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
 | big_five_personality_snps | 3.2.3 · layout pending | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | Both local reports matched all 3,052 results against Polygon 4637e2df. Hold for visible population, scale and evidence before sharing. |
 
 ## Existing modules awaiting re-curation
@@ -47,7 +47,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | Two of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Eye colour ea52bde has 50 autosomal leads. Correct 40 negative and 45 reference headlines. [ST4](https://www.science.org/doi/suppl/10.1126/sciadv.abd1239) remains unavailable after headless HTTP 403. Keep tier B. Check European evidence separately from tanning. |
+| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | Two of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Eye colour ea52bde has 50 autosomal leads. All 150 revised headlines passed at 26ec8e8. [ST4](https://www.science.org/doi/suppl/10.1126/sciadv.abd1239) remains unavailable after headless HTTP 403. Keep tier B. Check European evidence separately from tanning. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
@@ -410,3 +410,29 @@ if len(sys.argv) > 1:
               r"/copy|per copy|each", r["phenotype"], re.I)))
 
 ```
+
+## Production report validation draft · 14 December
+
+[Lite interface request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649795866).
+Awaiting Lite confirmation. The following is proposed for the paper, pending production runs.
+
+1. Freeze the production registry listing and eligibility rules before running. List every module,
+   version, digest, renderer revision and exclusion reason. Apply the single-variant checks to
+   genotype tables only. Report haplotypes, scores and prediction models separately.
+2. Run the same two public genomes locally. Verify downloaded and displayed identities against
+   the frozen release. Join the observed calls and rendered rows to the artifact by variant and
+   genotype. Reconcile missing, unsupported and inferred calls separately. Reject duplicate
+   matches and unexplained omissions. A failed download or missing model is unknown.
+3. Compare headline and expanded conclusion with the artifact. Independently parse phenotype,
+   allele, copy count, units and effect at displayed precision against structured fields. Require
+   the comparison model before interpreting a bar. A carrier estimate cannot be multiplied by
+   dosage. Report ambiguous orientation and missing fields separately.
+4. Test corrupt copies in isolation and rerun real historical faults. At d398e4a six carrier
+   headlines mislabelled a carrier estimate per copy. At b5a1360 the same check flagged zero
+   of six. Of the original 632 numeric carrier-positive genotypes, 628 use the per-copy model.
+   The four remaining nonzero genotypes belong to the carrier model and were examined separately.
+5. Publish aggregate counts per module, run and check, with eligible, passed, failed, unassessable
+   and excluded denominators. Keep genome-level records private. Separate the full genotype
+   export audit from the subset reached by the two genomes. Report seeded fault detection
+   separately from observed errors. This tests fidelity to the artifact, not predictive validity,
+   clinical validity or the truth of source claims.
