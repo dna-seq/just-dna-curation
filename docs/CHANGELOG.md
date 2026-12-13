@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Big Five D14 plan review identified two flagged core leads and mood results outside the 74 proposed rows. The new group needs a visible export category.
 - Model-reviewer checked the four candidate HTML reports, confirmed the Coronary wording fixes and flagged remaining display and Big Five coverage gaps.
 - Model-reviewer checked the Coronary 2.3.7 export and recorded the shared source for both blood pressure reports.
 - coronary 2.3.7 (the module seat): the curator's e4fe891 (22 conclusions no longer name weights, rs1333049 G/G as
