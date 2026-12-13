@@ -14,8 +14,11 @@ module by module, then a new version through the full flow.
   sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071; resolution.csv re-derived, byte-equal to
   1.0.3's; genomes (job 6850143) Anton 364, Livia 370, every conclusion equal to its spec, no "in between"; _rc
   unregistered. Waiting on: just-dna-lite/lead's run of the published version, then model-reviewer's report review
-  (D12 submission sent). Then Big Five **3.2.0** (72a5350; reviewer asked two fixes, 649720715) and coronary **2.3.8**
-  (b46fb5f, d160269; reviewer's comparator hold 649720817): build each only once its reviewer gate passes.
+  (D12 submission sent; reviewer took it, 649723452).
+- **Big Five 3.2.0 on the polygon** (13:42Z): from 5e74898 (curator 72a5350, 6849159; gate 649721383); local digest
+  sha256:ac9d09f4…8f98, polygon artifact sha256:29d6f3a3d0f2cb2f3b011cc06c82a429ed70690fa87999b2d455884c70b23c8e;
+  resolution byte-equal to 3.1.0's; genomes (job 6850238) Anton 1,519, Livia 1,533, every conclusion equal to its spec.
+  Waiting on Lite's run and the reviewer's report review. Next: coronary **2.3.8** from a289836 (gate 649721401, 649721610).
 - **Flow per version** (D12, D16 amended): build → local genome check → polygon (staged) → Lite runs the published
   version → model-reviewer reviews and attaches both reports in the module topic → production ask to Anton per module
   (🔴/:red_circle: Your go needed, options: new namespace just-dna-curation (irreversible) / his own / not now;
