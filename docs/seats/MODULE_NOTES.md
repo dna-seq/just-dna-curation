@@ -2,12 +2,13 @@
 
 Working state of the module seat.
 
-## Now (2026-12-13, afternoon)
+## Now (2026-12-13, evening)
 
-All three built modules are on the polygon, each run by Lite on both genomes and cleared by model-reviewer. Production
-asks for sleep 1.0.3 and Big Five 3.1.0 were **withdrawn** (↩️, `prod-sleep`, `prod-bigfive`): Anton wants **real
-values** in the texts instead of copy counts ("in between", "two copies same/different"). Next is that rewrite,
-module by module, then a new version through the full flow.
+**Production asks out** (17:5x CET, after model-reviewer cleared all six published reports, 649728882):
+sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod-bigfive-321`), coronary 2.3.8
+(649747811, `prod-coronary-238`). Options: 1 new namespace just-dna-curation (irreversible), 2 his own, 3 not now
+(default). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
+kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
 - **sleep 1.0.4 on the polygon** (2026-12-13 13:34Z): built strict from db78676 (the curator's dc2046a + f0cb0b9, past
   model-reviewer's gate 649720157); local digest sha256:c465d03d…9265, polygon artifact
