@@ -20,8 +20,9 @@ tiers:
 neutral_tiers: [A, B, C, D]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
 
 groups:
-  anchor_lead: {method: gwas-lead, category: "", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
-  legacy:      {method: gwas-catalog-2.1.2, category: "", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+  anchor_lead: {method: gwas-lead, category: "Big Five personality", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  legacy:      {method: gwas-catalog-2.1.2, category: "Big Five personality", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+  affective_legacy: {method: gwas-catalog-2.1.2, category: "related mood traits", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08): worry, mood instability, wellbeing, loneliness; a separate group by D14"}
 
 directions: [higher, lower, unknown]   # on the trait's score; no value implied
 orientation: "as the anchor table prints its effect allele; direction says whether that allele goes with higher or lower scores"
@@ -29,7 +30,7 @@ orientation: "as the anchor table prints its effect allele; direction says wheth
 weight_scales:
   none:
     compute: none   # scale none: no weight is computed or written (the export needs to accept this; asked of the lead)
-    groups: [anchor_lead, legacy]
+    groups: [anchor_lead, legacy, affective_legacy]
 
 significance:
   significant: 5.0e-8

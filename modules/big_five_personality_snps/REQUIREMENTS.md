@@ -90,6 +90,11 @@ No tier S: no common variant here has an effect that matters on its own.
 1. **Scope: the five traits only, or also the four affective traits?** Default: the five traits are the module; the
    affective-trait legacy rows stay as a separate group, tier C at best, so nothing a user saw disappears silently.
    Against it: a "Big Five" module carrying worry and loneliness is muddier.
+   **Decided 2026-12-13 (D14, https://github.com/longevity-genie/desk/issues/110):** Anton: "Keep the five traits as
+   the module's core, and keep the old mood-related variants as a separate group, marked with the lowest evidence level
+   that their own earlier studies support. Nothing users saw before vanishes." The 74 rows for worry, mood instability,
+   wellbeing and loneliness are group `affective_legacy`, category "related mood traits"; the rest are category "Big
+   Five personality".
 2. **Size: every anchor lead (about 1,260 variants, 3,800 genotype rows) or a subset?** Default: every lead, as the
    lipid module keeps every GLGC index variant; the report orders by tier. Against it: a large module of tiny
    effects, which Anton has warned can confuse users.

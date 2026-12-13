@@ -6,7 +6,8 @@ The curator's order of work for this module, and why that order.
 
 - D14 (Anton, 2026-12-13, https://github.com/longevity-genie/desk/issues/110): the five traits stay the core; the old
   worry, loneliness and mood variants become a separate group at the lowest evidence tier their own earlier studies
-  support; none is dropped. To do after coronary's text fixes: group and re-tier those rows, plan sent to
+  support; none is dropped. Step 1 done 2026-12-13: group `affective_legacy` (74 rows), categories set; plan to
+  model-reviewer 649634243. Left: each conclusion opens as a related mood trait; tiers re-checked (all C now). Was: To do after coronary's text fixes: group and re-tier those rows, plan sent to
   model-reviewer first (D13). https://github.com/longevity-genie/desk/issues/111 (all 1,260 leads or the 440) still open.
 - With D14 (module 649633860): seed lines rs4269101 (3:18722051, alts A,C,G) and rs238150 (20:49235382, alts A,C) are
   written A/T; both open genomes carry T/G or T/C there, so their calls get no text. Read the alleles from the source
