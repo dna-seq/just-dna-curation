@@ -161,3 +161,8 @@ and 1,257 Big Five Schwaba anchors matched quoted rsID, allele, effect and P by 
 Handedness ORs round to five decimal places and belong to 23andMe. Meta-analysis effective
 sample sizes and P belong to a separate analysis. Check the Lane analysis columns separately.
 Still open: study-level N and remaining sources, all rewritten text and both reports per build.
+
+All 1,257 Schwaba anchor trait and sample-size pairs match a quoted study summary. Use the
+anchor trait for each comparison, as nine secondary associations describe another trait.
+Walking pace N 450,967 appears in the corpus summary only. Requested a verbatim source
+from curator (649713877) before clearing the 75 affected rows.

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Checked Schwaba sample sizes by trait and requested the missing walking pace sample-size quote.
+
 - `curate check rows`: a p-value, signed per-copy beta or odds ratio printed in a genotype's headline or conclusion must equal a value of the row's own fields at the printed precision (sign per named allele included); a typed-in number fails the row.
 - Recorded the full numeric review required before rebuilding and checked the source columns for 385 Sleep and 1,257 Big Five associations.
 
