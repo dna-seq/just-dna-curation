@@ -10,9 +10,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
-  1. **Big Five D14, change 2**: mapping (15dcb92) and the 8 tier C rows (92ac40d) done. Next: the 16 unknowns as tier
-     `U`, pilot one row first, exactly as modules/big_five_personality_snps/PROGRESS.md says (model-reviewer 649641312).
-     Desk #110 taken (label). Generator: curator-scripts/big_five/d14.py.
+  1. **Big Five D14, change 2**: mapping (15dcb92), 8 tier C rows (92ac40d), tier U and pilot row rs6124977 (1f30f2b).
+     Waiting: module's strict 0.11 build and Lite check of the pilot (649672970, wait). Then the other 15 with
+     curator-scripts/big_five/d14u.py (fill its U table; seed pairs against Ensembl; rs4269101 never a G effect from A/T;
+     rs2146180's trait left unspecified; rs1426371 also has a Nagel 2018 worry record, read Nagel's cached supplement).
+     Then both reports reconciled (module), model-reviewer told.
+  1b. Sleep: model-reviewer's Zimmerman wording check queued (PROGRESS item 0), after Big Five.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
   3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain drafted (b95954a, 225a427, 2767eaf, f24075c);
      sent to model-reviewer for plan review (649632957, wait: 30 min). Six left: heart_vessels, brain_ageing,
