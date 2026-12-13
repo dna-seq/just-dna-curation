@@ -12,22 +12,21 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
     sha256:6ecb5c2ded6d3a4b536103cc354f18a0b21231f128a243f9b4e746226c7c2bba; genomes (job 6840866) 329/335 equal to spec,
     no conclusion naming a weight. Model-reviewer: 2.3.6 reviewed ("high value with known defects"), 2.3.7 resubmitted
     (649633804). Open on the app's side: summary boxes, row order, weight help.
-  - **big_five_personality_snps 3.1.0** (replaces 3.0.1, held by the reviewer for D14): source fa8ed17; digest
-    sha256:d26ca585a38cc910327d7f1eb092ff7b8a0ede7519ca26649edbbd37ab39233a; two sections (1,476 + 92), tiers A 433, B 815,
-    C 308, U 12. Genomes (job 6844571): every annotated row equal to its spec; HTML sections reconcile; rs4269101's call
-    uncovered (curator's choice; Lite RM14 shows it). Submitted to model-reviewer.
-  - **sleep_rhythm_quirks 1.0.2**: published to the polygon 2026-12-13 (6260a8b), test-just-dna-curation, artifact
-    sha256:fe94ef4e... (registry compile, 0.10); writer and reviser told (649644794). Model-reviewer passed the published build on both genomes'
-    reports (649674039). Before production: Lite's uncovered-call display (RM14) and the curator's rs113851554
-    Zimmerman wording (sleep PROGRESS item 0, then 1.0.3); then ask Anton's go with a red line (D10).
+  - **big_five_personality_snps 3.1.0**: published to the polygon 2026-12-13 (source fa8ed17, artifact
+    sha256:5d88385c...), cleared by model-reviewer (649675751). Lite run requested (649676681).
+  - **sleep_rhythm_quirks**: 1.0.2 published and reviewed; **1.0.3** published 2026-12-13 (source 92b46ed, artifact
+    sha256:47a60aba...), Lite run requested (649676681). Before production: Lite's uncovered-call display (RM14), then
+    Anton's go with a red line (D10).
+  - **Staging for the 0.10 registry** (the lead, 649676469): publish from `stage_for_010.py MODULE` in the build folder
+    (copies spec/, drops only literature.csv's supplementary_files), and add `source_commit` and `staged` to the repo's
+    published.json. Stops once the registries serve 0.11.
 - **Test registry account** (D16): `just-dna-curation` on the polygon, namespace `test-just-dna-curation`, saved by the
   module-creator plugin on this machine (its state file); never copy the token or install-id anywhere.
 - **0.11 builds reuse a committed resolution.csv**: enrich-and-compile did not re-derive it (coronary's came out
   byte-equal to the 0.9 table); a fresh `enrich` into a copy placed six indels by ClinVar and dbSNP together. Before a
   0.11 build: remove resolution.csv, or enrich a copy and compare.
 - **Registries serve format 0.10** (lead, 2026-12-13): the polygon refuses 0.11 specs at the plugin's strict validate:
-  `literature.csv [supplementary_files]: Extra inputs are not permitted` (0.11 RM496). Asked the lead (649676411):
-  staged copy without the column (recommended), wait for 0.11 registries, or a 0.10 literature pass. All publishes held.
+  `literature.csv [supplementary_files]: Extra inputs are not permitted` (0.11 RM496). Lead chose the staged copy.
 - **Edit traces**: plugin v0.48.32 writes `spec/logs/trace/*.jsonl` on spec edits; anything in `logs/` publishes, so move
   it to the build folder's `edit-traces/` before a publish (sleep 1.0.3's is there).
   just-dna-lite (format 0.10) reads 0.11 artifacts (coronary 2.3.6 ran).
