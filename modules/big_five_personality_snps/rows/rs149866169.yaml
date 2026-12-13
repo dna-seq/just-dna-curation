@@ -1,0 +1,65 @@
+rsid: rs149866169
+gene: ZNF184
+group: affective_legacy
+trait: wellbeing
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005325, Turley 2018) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q4)
+  is cited for that provenance. The study's own table could not be reached (Turley 2018 Supplementary Tables: served by no
+  source (Europe PMC lists none, PMC 404), the main text names none of them), so its result, allele and direction are unverified:
+  tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair
+  A/T is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
+previous_tier: none
+tier:
+  value: U
+  cites:
+  - db-gwas-catalog-2026-12-08#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the ZNF184 gene you carry two copies of the A version. Source table unverified: the GWAS Catalog records
+    an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this spot, but we
+    could not reach the study's own table to check its result, so no direction is given here. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
+- genotype: A/T
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the ZNF184 gene you carry one copy of the A version and one of the T version. Source table unverified:
+    the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting
+    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
+    and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing
+    are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the ZNF184 gene you carry two copies of the T version. Source table unverified: the GWAS Catalog records
+    an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this spot, but we
+    could not reach the study's own table to check its result, so no direction is given here. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
+flags:
+- token: legacy_affective
+- token: source_table_missing:turley2018_supplement
+- token: strand_unconfirmed
+studies:
+- note: pmid-29292387
+  quote_absent: unchecked
+  role: other
+  trait: wellbeing
+  population: Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  study_design: gwas
+  statistical_test: >-
+    not read: Turley 2018 Supplementary Tables: served by no source (Europe PMC lists none, PMC 404), the main text names
+    none of them
+  curator: claude-opus-5-5

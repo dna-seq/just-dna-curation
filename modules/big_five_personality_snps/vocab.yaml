@@ -11,6 +11,7 @@ traits:
   loneliness: EFO_0007865
   wellbeing: EFO_0007869
   mood_instability: EFO_0008475
+  personality_unspecified: EFO_0004365   # rs2146180 only: the GWAS Catalog's "personality dimensions" (Kim 2013), none of the five named; the seed's own id
 
 tiers:
   - {name: A, priority: high, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}

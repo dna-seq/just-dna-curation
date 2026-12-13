@@ -31,7 +31,8 @@ The curator's order of work for this module, and why that order.
   - The 8 C rows landed (92ac40d), accepted by model-reviewer (649641312).
   - Pilot U row rs6124977 written; check rows, check quotes and export pass (U in the mood section, no direction). The plugin's 0.9 compiler refuses the spec's 0.11 literature column, so the strict build and Lite display go to the module seat. Then the other 15 (d14u.py; rs1426371 also has a Nagel 2018 worry record in the Catalog, P 2e-8, to read in Nagel's cached supplement).
   - Lo 2017's full text fetched 2026-12-13: Table 1 checks the four extraversion variants (rs1426371, rs57590327, rs2164273, rs6481128), now tier C in the core; rs1426371 keeps Nagel 2018's worry result (S26, P 1.6e-8) as a further study. REQUIREMENTS' C line widened to the five traits. 12 left for U (the pilot rs6124977 and 11 more).
-  - **The unknowns as tier `U`** (model-reviewer 649641312): `U` defined in vocab.yaml (tiers, neutral_tiers,
+  - Done 2026-12-13: the pilot passed (module 649673955: 3.1.0-pilot strict, both genomes, U badge and headline, neutral); the other 11 written (model-reviewer 649674154). Every seed rsid has a row. Next: the module builds 3.1.0 and checks both reports reconcile all 24 once; model-reviewer reviews.
+  - The unknowns as tier `U` (plan) (model-reviewer 649641312): `U` defined in vocab.yaml (tiers, neutral_tiers,
     priority low) and REQUIREMENTS' tier table; reader text "Source table unverified"; the tier cites the actual GWAS
     Catalog record (a `db-gwas-catalog-<release>` note), the study `quote_absent: unchecked`, the missing table recorded
     in the row; no effect values, no directional headline, no genotype prediction; rs2146180's trait left unspecified;

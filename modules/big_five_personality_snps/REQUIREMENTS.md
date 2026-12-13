@@ -59,7 +59,7 @@ No tier S: no common variant here has an effect that matters on its own.
   pair when the GRCh38 record holds it; where the record also holds that pair's other-strand reading, or the pair is
   A/T or C/G, nothing confirms which strand the table used, and the row carries `strand_unconfirmed` (2026-11-30,
   second-model review).
-- `trait`: one of the five, or one of the four affective traits on a legacy row;
+- `trait`: one of the five, or one of the four affective traits on a legacy row, or `personality_unspecified` for the one seed record (rs2146180) whose study names no single trait (tier U only);
 - `gene`: the 2.1.2 seed's gene where the seed holds the variant; otherwise the gene Ensembl VEP 116 names for it
   (the containing gene, or one within 5 kb up- or downstream, by VEP's picked consequence; else the nearest
   protein-coding gene in Ensembl 116, searched up to 2.5 Mb either side),

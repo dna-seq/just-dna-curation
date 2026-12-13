@@ -1,0 +1,61 @@
+rsid: rs4484649
+gene: RP1L1
+group: legacy
+trait: neuroticism
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90258646, Wendt 2023) with no tier; the Catalog record
+  (db-gwas-catalog-2026-12-08#q15) is cited for that provenance. The study's own table could not be reached (Wendt 2023 supplement:
+  not reached; the full text does not name it), so its result, allele and direction are unverified: tier U (REQUIREMENTS;
+  model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair A/C is in the GRCh38
+  record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
+previous_tier: none
+tier:
+  value: U
+  cites:
+  - db-gwas-catalog-2026-12-08#q15
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the RP1L1 gene you carry two copies of the A version. Source table unverified: the GWAS Catalog records
+    an earlier study of neuroticism (Wendt 2023, about 129,000 men of European ancestry) as reporting this spot, but we could
+    not reach the study's own table to check its result, so no direction is given here. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+- genotype: A/C
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the RP1L1 gene you carry one copy of the A version and one of the C version. Source table unverified:
+    the GWAS Catalog records an earlier study of neuroticism (Wendt 2023, about 129,000 men of European ancestry) as reporting
+    this spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
+    and largest personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
+    far more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about
+    you on its own. Not a diagnosis or a psychological assessment.
+- genotype: C/C
+  state: neutral
+  phenotype: Source table unverified
+  conclusion: >-
+    At this spot near the RP1L1 gene you carry two copies of the C version. Source table unverified: the GWAS Catalog records
+    an earlier study of neuroticism (Wendt 2023, about 129,000 men of European ancestry) as reporting this spot, but we could
+    not reach the study's own table to check its result, so no direction is given here. The newest and largest personality
+    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not
+    a diagnosis or a psychological assessment.
+flags:
+- token: source_table_missing:wendt2023_supplement
+studies:
+- note: pmid-36244801
+  quote_absent: unchecked
+  role: other
+  trait: neuroticism
+  population: Wendt 2023, about 129,000 men of European ancestry (as the GWAS Catalog records it)
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  study_design: gwas
+  statistical_test: 'not read: Wendt 2023 supplement: not reached; the full text does not name it'
+  curator: claude-opus-5-5

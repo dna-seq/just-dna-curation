@@ -78,7 +78,7 @@ pmid-23380588,23380588,,Association between PCSK9 and LDLR gene polymorphisms wi
 pmid-23531450,23531450,,Relationship between chemokine (C-X-C motif) ligand 12 gene variant (rs1746048) and coronary heart disease: case-control study and meta-analysis.,abstract,coronary,coronary,rs1746048
 pmid-23659870,23659870,,Common variants in and near IRS1 and subclinical cardiovascular disease in the Framingham Heart Study.,abstract,,coronary,rs2943634
 pmid-23900608,23900608,,,,,thrombophilia,rs6025|rs1799963
-pmid-23903073,23903073,,Genome-wide association study of the five-factor model of personality in young Korean women.,abstract,,big_five_personality_snps,rs2146180
+pmid-23903073,23903073,,Genome-wide association study of the five-factor model of personality in young Korean women.,abstract,big_five_personality_snps,big_five_personality_snps,rs2146180
 pmid-23903772,23903772,,Robust association of the LPA locus with low-density lipoprotein cholesterol lowering response to statin treatment in a meta-analysis of 30 467 individuals from both randomized control trials and observational studies and association with coronary artery disease outcome during statin treatment.,abstract,,,
 pmid-23990238,23990238,,,,,vo2max,rs884736|rs6090314|rs6552828
 pmid-24097068,24097068,,,,,lipidmetabolism,rs1800961
@@ -99,7 +99,7 @@ pmid-26629484,26629484,,Analysis of rs6725887 in the WD Repeat Protein 12 in Ass
 pmid-26908947,26908947,,Mutations causative of familial hypercholesterolaemia: screening of 98 098 individuals from the Copenhagen General Population Study estimated a prevalence of 1 in 217.,abstract,,,
 pmid-27050191,27050191,,Diagnostic Yield and Clinical Utility of Sequencing Familial Hypercholesterolemia Genes in Patients With Severe Hypercholesterolemia.,abstract,,,
 pmid-27067015,27067015,,Genome-wide analysis of over 106 000 individuals identifies 9 neuroticism-associated loci.,full_text,big_five_personality_snps,big_five_personality_snps,rs12682352
-pmid-27089181,27089181,,"Genetic variants associated with subjective well-being, depressive symptoms, and neuroticism identified through genome-wide analyses.",abstract,,big_five_personality_snps,rs7554469
+pmid-27089181,27089181,,"Genetic variants associated with subjective well-being, depressive symptoms, and neuroticism identified through genome-wide analyses.",abstract,big_five_personality_snps,big_five_personality_snps,rs7554469
 pmid-27608031,27608031,,,,,lipidmetabolism,rs708272
 pmid-27664493,27664493,,Association of rs1122608 with Coronary Artery Disease and Lipid Profile: A Meta-analysis.,abstract,coronary,coronary,rs1122608
 pmid-27918536,27918536,,Genome-wide analyses for personality traits identify six genomic loci and show correlations with psychiatric disorders.,full_text,big_five_personality_snps,big_five_personality_snps,rs1426371|rs2164273|rs6481128|rs6981523|rs57590327
