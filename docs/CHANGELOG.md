@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-13
 
+- Published to the test registry by the module seat: sleep_rhythm_quirks 1.0.3 and big_five_personality_snps 3.1.0
+  (test-just-dna-curation), each from a staged copy dropping only literature.csv's 0.11 `supplementary_files` column,
+  since the registry serves format 0.10 (the lead's call); `published.json` names the drop and the source commit.
 - Big Five 3.1.0 passed candidate review for Polygon testing. Production review awaits Lite coverage and help updates.
 - sleep_rhythm_quirks 1.0.3 (the module seat): the curator's 1db6efc (rs113851554: insomnia link largely restless legs,
   Zimmerman 2026; 3 conclusions); `resolution.csv` re-derived; strict under 0.11.

@@ -10,5 +10,19 @@
     "content_signature": "sha256:1be4d860a39596e5d01ede0b381f841ede5e8405bb59ff6792fb7b89fdadf450",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-13T01:19:24+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/sleep_rhythm_quirks@1.0.3",
+    "namespace": "test-just-dna-curation",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.3",
+    "owner": null,
+    "artifact_digest": "sha256:47a60abad1781fec7855593dfcf19d655fbae8d197f82639a78ba0f883907a40",
+    "content_signature": "sha256:65b6afa735bd5dbf20b00a3218cc080f55fb7e545bcd936f2e4389d58fda8e30",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T06:50:20+00:00",
+    "source_commit": "92b46ed",
+    "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
   }
 ]
