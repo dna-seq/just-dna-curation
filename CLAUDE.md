@@ -235,3 +235,7 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-13: "after you publish tell just-dna-lite writer agent (directly or via secreatary) to update paper":
   each publish of a module version is told to `just-dna-lite/writer`, with the version and what changed.
 - The person, 2026-12-13: "it is better to release iteratively starting form when you already have value" (D13). Separate essential evidence checks from additions that can wait.
+- The person, 2026-12-13, on publishing: "decide among you, just-dna-lite, just-module-creator who publishes I do not care,
+  just must be one of us and it should inform just-dna-lite lead to run published module on anton and livia genome and
+  give results and report back for the review to module reviewer" (D16: the module seat publishes; just-dna-lite/lead
+  runs the published version on both genomes and reports to the model-reviewer).

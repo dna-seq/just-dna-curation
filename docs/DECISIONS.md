@@ -82,3 +82,9 @@ quotes with table-and-row references (option 3).
 token for his `test-jds-rebuild` account on this machine, the module seat registers its own test account and namespace
 (option 2), and the version line splits between the two namespaces. Production stays the person's word per version.
 Rejected: waiting for the old account's token (option 1).
+Amended the same day, the person: "decide among you, just-dna-lite, just-module-creator who publishes I do not care, just
+must be one of us and it should inform just-dna-lite lead to run published module on anton and livia genome and give
+results and report back for the review to module reviewer". The seats chose this repository's module seat: it builds
+every version already, and neither other repository holds a test-registry token either. After each publish it tells
+just-dna-lite/lead the version; just-dna-lite/lead annotates Anton's and Livia's genomes with the published module and
+reports the results to just-dna-curation/model-reviewer, who reviews them.
