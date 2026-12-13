@@ -17,7 +17,8 @@ tiers:
   - {name: B, priority: medium, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
   - {name: C, priority: low, holds: "genome-wide significant in its own earlier GWAS (neuroticism, or a related affective trait), not a lead in the anchor"}
   - {name: D, priority: low, holds: "contradicted by the anchor, or no genome-wide significant support"}
-neutral_tiers: [A, B, C, D]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
+  - {name: U, priority: low, holds: "source table unverified: its earlier study's own table could not be reached; the GWAS Catalog record is cited, no direction shown (model-reviewer 649641312, D14)"}
+neutral_tiers: [A, B, C, D, U]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
 
 groups:
   anchor_lead: {method: gwas-lead, category: "Big Five personality", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
@@ -42,4 +43,5 @@ flags:
   - replicated_earlier    # the anchor marks it reported by an earlier GWAS (cohorts partly shared)
   - legacy_affective      # a 2.1.2 row for worry, loneliness, wellbeing or mood instability
   - strand_unconfirmed    # a pair whose orientation was not confirmed: an A/T or C/G pair at EUR frequency 0.4-0.6, or a legacy pair the seed mislabelled whose other-strand reading the record also holds; the effect allele as the source prints it
+  - "source_table_missing:" # a tier U row: the table its earlier study's result would be checked in, and why it was not reached
   - "in_lead_set:"        # listed among an anchor lead's independent significant SNPs (Tables S6-S10); value: <trait>/<lead rsid>

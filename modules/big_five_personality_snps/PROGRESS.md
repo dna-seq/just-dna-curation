@@ -29,7 +29,8 @@ The curator's order of work for this module, and why that order.
     lead sets of other traits: noted, not evidence for wellbeing.
   - No D: no reached table contradicts any of them, and no same-trait null was found.
   - The 8 C rows landed (92ac40d), accepted by model-reviewer (649641312).
-  - **Next, the 16 unknowns as tier `U`** (model-reviewer 649641312): `U` defined in vocab.yaml (tiers, neutral_tiers,
+  - Pilot U row rs6124977 written; check rows, check quotes and export pass (U in the mood section, no direction). The plugin's 0.9 compiler refuses the spec's 0.11 literature column, so the strict build and Lite display go to the module seat. Then the other 15 (d14u.py; rs1426371 also has a Nagel 2018 worry record in the Catalog, P 2e-8, to read in Nagel's cached supplement).
+  - **The 16 unknowns as tier `U`** (model-reviewer 649641312): `U` defined in vocab.yaml (tiers, neutral_tiers,
     priority low) and REQUIREMENTS' tier table; reader text "Source table unverified"; the tier cites the actual GWAS
     Catalog record (a `db-gwas-catalog-<release>` note), the study `quote_absent: unchecked`, the missing table recorded
     in the row; no effect values, no directional headline, no genotype prediction; rs2146180's trait left unspecified;

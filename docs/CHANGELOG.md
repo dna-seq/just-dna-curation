@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps (the curator, D14 change 2): tier `U`, "Source table unverified" (vocab, neutral_tiers, REQUIREMENTS), for a seed variant whose earlier study's table cannot be reached: the GWAS Catalog record cited (`corpus/db-gwas-catalog-2026-12-08.md`, the 16 source records), the study unchecked, no direction. One pilot row, rs6124977 (Turley 2018); the other 15 wait for the pilot's build and Lite check.
 - Verified the Sleep 1.0.2 Polygon download digest against the local candidate. Both published-version reports are pending.
 - sleep_rhythm_quirks 1.0.2 published to the test registry (polygon) by the module seat, under its own test account and
   namespace `test-just-dna-curation` (D16): https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/sleep_rhythm_quirks

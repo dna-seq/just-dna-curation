@@ -39,6 +39,7 @@ psychological assessment.
 | B | a lead variant of the anchor marked "Novel": genome-wide significant in the anchor only |
 | C | genome-wide significant in its own earlier GWAS, for neuroticism or a related affective trait (worry, loneliness, wellbeing, mood instability), not a lead in the anchor |
 | D | contradicted by the anchor (the opposite direction for the same trait), or no genome-wide significant support |
+| U | source table unverified: a seed variant whose earlier study's own table could not be reached; the row cites the GWAS Catalog record, keeps the study unchecked, names the missing table (`source_table_missing:`) and shows no effect, direction or genotype prediction; the reader sees "Source table unverified". Not D: unknown is not a lack of support (added 2026-12-13 on model-reviewer's review of D14, 649641312) |
 
 No tier S: no common variant here has an effect that matters on its own.
 

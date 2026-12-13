@@ -1419,7 +1419,7 @@ rs6102343,coronary,yes,A,no,,
 rs6120879,lipidmetabolism,yes,B,no,,
 rs6120890,lipidmetabolism,yes,B,no,,
 rs6123685,lipidmetabolism,yes,B,no,,
-rs6124977,big_five_personality_snps,yes,,no,,
+rs6124977,big_five_personality_snps,yes,,yes,re-tiered,U
 rs6131709,big_five_personality_snps,no,,yes,added,B
 rs6132574,thrombophilia,yes,B,no,,
 rs6136469,big_five_personality_snps,no,,yes,added,B
