@@ -49,6 +49,11 @@ flags:
   - x_linked              # the Tcheandjieu X-chromosome leads, written as two-copy calls
   - "ancestry_specific:"  # AFR, AMR, EAS, SAS: a signal found only in that ancestry
   - legacy_corrected      # a legacy cell the 2026 audit corrected (README corrections table)
+seed_values:
+  prefix: "Coronary disease"
+  outcome: "coronary artery disease"
+  reason: "headlines gave word grades with no value (Anton 649789926, model-reviewer 649790398): each kept seed line now heads with the OR per copy of its effect allele and states it, with the study's P, in its text"
+
 seed_text_fixes:
   - field: conclusion
     from: "Single-study signal, small effect (research grade):"
@@ -76,6 +81,38 @@ seed_text_fixes:
     to: "The link comes from a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), and reached genome-wide significance only once a Japanese sample was added."
     reason: "the same 22 Table 17 leads: the baseline line names the study without saying its result needed the East Asian sample"
     rsids: [rs1019016, rs10852238, rs111806192, rs12864131, rs1430158, rs1536608, rs157333, rs16952537, rs215634, rs2277383, rs2652682, rs4452, rs4954580, rs646668, rs6656344, rs6953441, rs7077962, rs73025613, rs738408, rs8075861, rs9399136, rs9400480]
+  - field: conclusion
+    from: "linked to a very slightly higher chance"
+    to: "linked to a higher chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a very slightly lower chance"
+    to: "linked to a lower chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a slightly higher chance"
+    to: "linked to a higher chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a slightly lower chance"
+    to: "linked to a lower chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a moderately higher chance"
+    to: "linked to a higher chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a moderately lower chance"
+    to: "linked to a lower chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a noticeably higher chance"
+    to: "linked to a higher chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
+  - field: conclusion
+    from: "linked to a noticeably lower chance"
+    to: "linked to a lower chance"
+    reason: "a word grade with no value behind it (Anton 649789926); the odds ratio per copy now follows in the text (seed_values)"
   - field: conclusion
     from: "people in the study population carry this combination."
     to: "people in the study population are estimated to carry this combination, from its allele frequencies."

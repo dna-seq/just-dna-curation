@@ -63,6 +63,7 @@ class Gap(StrEnum):
     SEED_DIRECTION = "seed lines whose direction is not their state (the export writes the state)"
     SEED_ALLELE = "seed genotype with an allele that is neither the record's ref nor an alt (spec/resolution.csv): no genome matches it"
     TEXT_FIX_UNUSED = "seed text fix that matched no kept seed line (vocab.yaml seed_text_fixes)"
+    SEED_VALUES_NONE = "kept seed line without an odds ratio and its allele, its words kept (vocab.yaml seed_values)"
     TEXT_FIX_RSID_UNUSED = "scoped seed text fix that changed no kept seed line of a listed rsid (curated, not in the seed, or its text lacks `from`)"
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
@@ -523,6 +524,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     # a vocabulary whose every scale weighs nothing leaves a seed line no scale to keep its hand weight on
     wi = v_header.index("weight") if "weight" in v_header else None
     fixes = ctx.vocab.seed_text_fixes if ctx is not None else []
+    seed_p = _seed_p(s_header, s_seed)
     used: Counter[int] = Counter()
     hit: set[tuple[int, str]] = set()  # (fix, rsid) a scoped fix changed
     weightless = ctx is not None and bool(ctx.vocab.scales) and all(ctx.vocab.unweighted(n) for n in ctx.vocab.scales)
@@ -540,6 +542,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
                     line = [*line[:fi], line[fi].replace(fx["from"], fx["to"]), *line[fi + 1:]]
                     used[n] += 1
                     hit.add((n, r))
+            if ctx is not None and ctx.vocab.seed_values:
+                line = _seed_values(line, v_header, ctx.vocab.seed_values, seed_p.get(r), out)
             v_lines.append(line)
             out.counts["seed lines kept"] += 1
         elif r not in placed:
@@ -585,6 +589,69 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
     out.quote_sources = quote_sources(rows, ctx, root, cache)
     return out
+
+
+def _fmt_or(x: float) -> str:
+    """An odds ratio to three decimals, trailing zeros cut to two (1.10, 1.028, 0.96)."""
+    s = f"{x:.3f}".rstrip("0")
+    return s if len(s.split(".")[1]) >= 2 else f"{x:.2f}"
+
+
+def _fmt_p(p: float) -> str:
+    return f"{p:.2g}".replace("e-0", "e-")
+
+
+def _seed_p(header: list[str], lines: list[list[str]]) -> dict[str, tuple[str, float, float]]:
+    """Per rsid, its first seed study with an odds ratio, allele and p-value: (allele, OR, p)."""
+    out: dict[str, tuple[str, float, float]] = {}
+    col = {k: header.index(k) for k in ("rsid", "effect_allele", "effect_size", "effect_measure", "p_value_num")
+           if k in header}
+    if len(col) < 5:
+        return out
+    for line in lines:
+        r = line[col["rsid"]]
+        if r in out or line[col["effect_measure"]] != "OR":
+            continue
+        try:
+            out[r] = (line[col["effect_allele"]], float(line[col["effect_size"]]), float(line[col["p_value_num"]]))
+        except ValueError:
+            continue
+    return out
+
+
+def _same_effect(study: tuple[str, float, float] | None, e: str, x: float) -> bool:
+    """The study gives this line's effect: the same allele and OR, or the other allele and its reciprocal (the seed
+    oriented some lines to the risk-raising allele, OR 1.0358 for G where its study gives 0.9655 for C)."""
+    if not study or study[1] <= 0:
+        return False
+    return math.isclose(study[1], x, rel_tol=1e-9) if study[0] == e else math.isclose(1 / study[1], x, rel_tol=2e-3)
+
+
+def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str, float, float] | None,
+                 out: Export) -> list[str]:
+    """A kept seed line's headline as `<prefix>: k E (OR x/copy)` and, after its conclusion's first sentence, the
+    odds ratio per copy, and the p-value of its rsid's seed study where that study gives the same effect, from the line's own effect and its rsid's seed study (vocab.yaml
+    seed_values). A line without an odds ratio and its allele keeps its words and is counted."""
+    get = {k: line[header.index(k)] for k in ("rsid", "genotype", "effect_allele", "effect_size", "effect_measure")}
+    e, m = get["effect_allele"], get["effect_measure"]
+    try:
+        x = float(get["effect_size"])
+    except ValueError:
+        x = None
+    if m != "OR" or not e or x is None:
+        out.gap(Gap.SEED_VALUES_NONE, get["rsid"])
+        return line
+    k = get["genotype"].split("/").count(e)
+    line = list(line)
+    line[header.index("phenotype")] = f"{sv['prefix']}: {k} {e} (OR {_fmt_or(x)}/copy)"
+    ci = header.index("conclusion")
+    text = line[ci]
+    p = f" (P = {_fmt_p(study[2])})" if _same_effect(study, e, x) else ""
+    sentence = f" In the study, each copy of {e} went with {_fmt_or(x)} times the odds of {sv['outcome']}{p}."
+    cut = text.find(". ")
+    line[ci] = text[:cut + 1] + sentence + text[cut + 1:] if cut >= 0 else text + sentence
+    out.counts["seed values written"] += 1
+    return line
 
 
 def write(result: Export, out_dir: Path, sources_dir: Path) -> None:

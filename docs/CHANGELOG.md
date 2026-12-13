@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-14
 
+- `vocab.yaml seed_values`: `curate export` heads each kept seed line with its OR per copy (`Coronary disease: 2 T
+  (OR 1.10/copy)`) and states it, with its study's P, in the text; lines without an OR keep their words, counted.
+  Coronary uses it for its 894 seed lines, and its seed texts lose the word grades ("slightly", "moderately") (RM16;
+  Anton 649789926).
 - ROADMAP RM17: `curate validate`, hallucination measured against the papers and independent sources, after Anton's concern about reviewers (649793819).
 - Reviewed the collapsed evidence in eight reports and added reader checks before sharing. Skin 0.1.0 and Big Five 3.2.3 remain on hold despite matching annotation data.
 - Big Five 3.2.3 on the test registry (module seat): the 3.2.2 build renumbered, since the registry had already recompiled 3.2.1 to format 0.11 as 3.2.2 (it did the same to sleep 1.0.4 → 1.0.5 and coronary 2.3.8 → 2.3.9, content unchanged). Checked on both genomes (job 6856424): every conclusion equal to its spec, 1,519 and 1,533; trait-named headlines in both reports. Artifact sha256:4637e2dfda0854d4c685b338e9b49dcdef8bcc6030684168508dd5fb58153851.

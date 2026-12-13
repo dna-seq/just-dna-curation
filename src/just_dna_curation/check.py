@@ -203,6 +203,7 @@ class Vocab:
     flags_valued: set[str]  # each without its trailing ':'
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
     seed_text_fixes: list[dict] = field(default_factory=list)  # {field, from, to, reason[, rsids]}, in order
+    seed_values: dict | None = None  # {prefix, outcome, reason}: kept seed lines' headline and a sentence from their effect
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -327,6 +328,15 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"{where}.rsids", "a non-empty list of distinct rsids the fix is scoped to")
         else:
             fixes.append({k: fx[k] for k in ("field", "from", "to", "reason", "rsids") if k in fx})
+    seed_values = raw.get("seed_values")
+    if seed_values is not None:
+        if not isinstance(seed_values, dict) or set(seed_values) != {"prefix", "outcome", "reason"} \
+                or not all(isinstance(v, str) and v.strip() for v in seed_values.values()):
+            rule("seed_values", "a map of prefix, outcome and reason, each a non-empty text, nothing else")
+            seed_values = None
+        elif len(seed_values["prefix"].split()) > 2:
+            rule("seed_values.prefix", "at most two words (the finding), so the headline stays within six")
+            seed_values = None
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -385,7 +395,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
-        seed_text_fixes=fixes,
+        seed_text_fixes=fixes, seed_values=seed_values,
     )
     return vocab, bad
 

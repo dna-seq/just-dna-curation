@@ -99,7 +99,7 @@ def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
 
 def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     out, before = table(result.variants), seed(tree)
@@ -194,7 +194,7 @@ def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tm
 
 def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     result = export_module(tree, MODULE)
     assert FDB not in {r["rsid"] for r in table(result.variants)}
@@ -436,7 +436,7 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
 def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
     """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # kept seed lines compared with the seed: its own fixes off
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
     before = table(export_module(tree, MODULE).variants)
 
     def weightless(v: dict) -> None:
@@ -526,7 +526,7 @@ def test_a_seed_allele_off_the_record_is_reported_and_a_rows_refuses(tree: Path)
 def test_a_seed_text_fix_rewrites_the_kept_seed_lines_only(tree: Path) -> None:
     """vocab.yaml seed_text_fixes: a literal replacement in a seed line's prose, never in a curated row's line."""
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
-    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # the module's own fixes off: the baseline is the seed
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # the module's own fixes off: the baseline is the seed and seed_values
     before = table(export_module(tree, MODULE).variants)
     kept = [r for r in before if r["rsid"] not in curated]
     words = next(w for r in kept for w in [" ".join(r["conclusion"].split()[:3])] if w)  # a phrase a seed line holds
@@ -551,7 +551,7 @@ def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
     """seed_text_fixes[].rsids: the fix rewrites the listed rsids' kept seed lines only, and names each listed rsid it
     did not change, with why (curated, not in the seed)."""
     curated = sorted(p.stem for p in (folder(tree) / "rows").glob("*.yaml"))
-    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[]))  # the module's own fixes off: the baseline is the seed
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # the module's own fixes off: the baseline is the seed and seed_values
     before = table(export_module(tree, MODULE).variants)
     kept = [r for r in before if r["rsid"] not in curated]
     # a phrase two kept rsids both carry, so leaving one out of the scope shows the scope holds
@@ -575,3 +575,79 @@ def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
                                                                  "reason": "test", "rsids": bad}]))
         with pytest.raises(Refused):  # an empty, repeating or non-list scope fails the vocabulary
             export_module(tree, MODULE)
+
+
+def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_own_effect(tree: Path) -> None:
+    """vocab.yaml seed_values: a kept seed line with an odds ratio and its allele gets `<prefix>: k E (OR x/copy)`,
+    k the allele's copies in its genotype, and one sentence after its conclusion's first; its P only when its rsid's
+    seed study gives the same effect (the same allele and OR, or the other allele and its reciprocal). A curated line and a line without an OR are left as the seed has them."""
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    mutate_vocab(tree, lambda v: (v.pop("seed_values", None), v.update(seed_text_fixes=[])))
+    before = table(export_module(tree, MODULE).variants)
+    mutate_vocab(tree, lambda v: v.update(seed_values={"prefix": "Coronary disease", "outcome": "coronary artery disease",
+                                                        "reason": "test"}))
+    result = export_module(tree, MODULE)
+    after = table(result.variants)
+    studies = {}
+    for s in seed(tree, "studies.csv"):
+        if s["effect_measure"] == "OR" and s["rsid"] not in studies:
+            try:
+                studies[s["rsid"]] = (s["effect_allele"], float(s["effect_size"]), float(s["p_value_num"]))
+            except ValueError:
+                pass
+    written = none = 0
+    for b, a in zip(before, after, strict=True):
+        if b["rsid"] in curated:
+            assert a == b
+            continue
+        e = b["effect_allele"]
+        if b["effect_measure"] != "OR" or not e or not b["effect_size"]:
+            assert a == b
+            none += 1
+            continue
+        x = float(b["effect_size"])
+        k = b["genotype"].split("/").count(e)
+        assert a["phenotype"].startswith(f"Coronary disease: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
+        printed = float(a["phenotype"].split("(OR ")[1].split("/")[0])
+        assert abs(printed - x) <= 0.0005 + 1e-12
+        assert len(a["phenotype"].split()) <= 6
+        added = a["conclusion"].replace(b["conclusion"][: b["conclusion"].find(". ") + 1], "", 1)
+        assert added.startswith(f" In the study, each copy of {e} went with ")
+        assert f" times the odds of coronary artery disease" in added
+        st = studies.get(b["rsid"])
+        same = bool(st) and (math.isclose(st[1], x, rel_tol=1e-9) if st[0] == e else math.isclose(1 / st[1], x, rel_tol=2e-3))
+        assert ("(P = " in added) == same
+        if same:
+            assert f"(P = {st[2]:.2g}".replace("e-0", "e-") in added
+        assert {k2: v for k2, v in a.items() if k2 not in ("phenotype", "conclusion")} == \
+            {k2: v for k2, v in b.items() if k2 not in ("phenotype", "conclusion")}
+        written += 1
+    assert written and result.counts["seed values written"] == written
+    reasons = {r: n for r, n, _ in result.by_reason()}
+    assert reasons.get(Gap.SEED_VALUES_NONE, 0) == none
+    for bad in ({"prefix": "Coronary"}, {"prefix": "Three word finding", "outcome": "x", "reason": "x"},
+                {"prefix": "C", "outcome": "", "reason": "x"}):
+        mutate_vocab(tree, lambda v: v.update(seed_values=bad))
+        with pytest.raises(Refused):  # a malformed seed_values fails the vocabulary
+            export_module(tree, MODULE)
+
+
+def test_seed_values_keep_the_words_of_a_line_without_an_odds_ratio_and_count_it(tree: Path) -> None:
+    """A kept seed line whose effect_size is blank keeps its seed text and is named under SEED_VALUES_NONE."""
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    path = folder(tree) / "seed" / "variants.csv"
+    text = path.read_text(newline="")
+    rows = table(text)
+    target = next(r for r in rows if r["rsid"] not in curated and r["effect_size"])
+    target["effect_size"] = ""
+    buf = io.StringIO(newline="")
+    w = csv.DictWriter(buf, fieldnames=list(rows[0]), lineterminator="\r\n" if "\r\n" in text else "\n")
+    w.writeheader(); w.writerows(rows)
+    path.write_text(buf.getvalue(), newline="")
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[], seed_values={"prefix": "Coronary disease",
+                                                                           "outcome": "coronary artery disease", "reason": "test"}))
+    result = export_module(tree, MODULE)
+    line = next(r for r in table(result.variants) if r["rsid"] == target["rsid"] and r["genotype"] == target["genotype"])
+    assert line["phenotype"] == target["phenotype"] and line["conclusion"] == target["conclusion"]
+    reasons = {r: d for r, _, d in result.by_reason()}
+    assert reasons[Gap.SEED_VALUES_NONE] == [target["rsid"]]

@@ -209,6 +209,9 @@ def export_cmd(
                f"added (not in the seed) {c['added']}; seed variant lines unchanged {c['seed lines kept']}")
     if c["seed text fixes applied"]:
         typer.echo(f"seed text fixes applied {c['seed text fixes applied']} (vocab.yaml seed_text_fixes)")
+    if c["seed values written"]:
+        typer.echo(f"seed values written {c['seed values written']} (vocab.yaml seed_values); lines without an odds "
+                   "ratio keep their words, counted below as a gap")
     if c["seed weights blanked"]:
         typer.echo(f"seed weights blanked {c['seed weights blanked']}: every scale of the vocabulary is compute: none, "
                    "so no seed line keeps a hand weight")

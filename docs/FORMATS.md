@@ -36,6 +36,13 @@ evidence. The shape:
   text is its own and never touched. An optional `rsids` (a non-empty list) scopes the fix to those variants' kept
   seed lines; each listed rsid it changed nothing for is reported, with why (curated, not in the seed, or its text
   lacks `from`).
+- `seed_values` (optional): `{prefix, outcome, reason}`, the finding in at most two words (`Coronary disease`), the
+  outcome as the text names it, and why. The export heads each kept seed line with an odds ratio and its allele
+  `<prefix>: k E (OR x/copy)`, k the allele's copies in the genotype, x to three decimals, and adds after its
+  conclusion's first sentence `In the study, each copy of E went with x times the odds of <outcome> (P = p).`, the
+  P from its rsid's seed study where that study gives the same effect (the same allele and OR, or the other allele and
+  its reciprocal). It runs after `seed_text_fixes`. A line without an odds ratio and its allele keeps its words and is
+  counted as a gap. Curated rows are never touched: their headlines are their own.
   `neutral_tiers`: the tiers whose genotypes are all neutral and weigh 0, only where the requirements say so (empty
   otherwise).
 - `groups`: the seed's groups (coronary's anchor leads, merged novel loci, rare functional, legacy), each with the
@@ -95,7 +102,7 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   an effect's size, and a genotype is never paraphrased as "in between", "same" or "different" in place of the value
   (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?"). The headline names the trait in
   plain words before the count, with a plain unit ("Skin lightness · 1 A (+0.06 SD each)", "Coronary disease: 2 T (OR
-  1.08 each)"), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
+  1.08/copy)"), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
   0.1.0's report: "the report is disgrace"). The named allele is the row's
   effect allele (its effect's, else its anchor study's), the one the report bolds: a headline counts its copies
   ("G copies: 1 (-0.0169 each)"), never the other allele's (the model-reviewer, 2026-12-13: Big Five 3.2.0's reports
