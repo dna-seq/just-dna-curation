@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Revised reports verified. Both name the registry and list two unsupported calls each. Defer extra traits. |
+| sleep_rhythm_quirks | Reviewer cleared · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Module to request production approval. |
 | coronary | First · awaiting revised reports | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Lite changes landed. Fresh reports requested from module to check summary counts, ordering and wording. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Revised reports verified. Both name the registry, list one unsupported call each and explain how to read the results. |
+| big_five_personality_snps | Reviewer cleared · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Module to request production approval. |
 
 ## Existing modules awaiting re-curation
 
@@ -61,7 +61,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 - Check rows, quotes, index freshness, topic fit and conflicts on the candidate revision.
   Reconcile changed builds with the module seat. Obtain both rendered reports for that digest
   through just-dna-lite/lead, close material defects, check manuscript relevance with reviser
-  and confirm test rehearsal. No candidate has independent sign-off here yet.
+  and confirm test rehearsal. See version-specific verdicts above.
 - Under D16 module publishes to Polygon and notifies just-dna-lite/lead. Review both reports
   from that published version against its registry identity and digest. Production remains separate.
 
@@ -114,7 +114,7 @@ Interactive behaviour and a full independent replay of the genotype matches rema
 The joint index check passed. Across both candidates 1,588 rows passed with 48 unverified
 warnings, including abstract-only Big Five records. No duplicate rsID and genotype pairs
 in either spec. The shared cache located 568 Coronary and 2,631 Big Five quotes. This does
-not resolve missing quotations. Both verdicts remain on hold as detailed above.
+not resolve missing quotations. These were earlier candidates. Current verdicts appear above.
 
 ## D17 attachments
 
@@ -125,3 +125,13 @@ All four name the registry and version and list all six unsupported calls separa
 Local previews under D18 are separate from Polygon reports. Big Five 3.1.0 and
 Coronary 2.3.7 were posted in their respective topics and downloaded byte-for-byte intact.
 Sleep 1.0.3 (eaa31e58) posted and downloads verified. All 734 rendered conclusions matched.
+
+
+## Production review · 13 December
+
+Sleep 1.0.3 and Big Five 3.1.0 cleared for separate production requests on the reviewed content.
+Index and 1,953 curated rows passed with 55 unverified warnings retained. The 16 shared
+sites concern different traits, including two overlaps with coronary. No duplicate variant
+and genotype pairs within either spec. All 1,155 and 4,704 annotation keys, categories
+and conclusions match the reviewed local builds. The only spec changes since 92b46ed
+and fa8ed17 respectively are publication records. Recheck any changed content before release.
