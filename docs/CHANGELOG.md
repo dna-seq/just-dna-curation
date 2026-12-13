@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-14
+
+- Reopened Coronary and Big Five after checking collapsed results in eight reports. Added a pre-build check to the reviewer’s procedure for omitted measurements and unnamed traits.
+
 ## 2026-12-13
 
 - Anton's call on coronary's word-graded headlines recorded (CLAUDE.md §8); ROADMAP RM16 has the curator rewrite coronary in real values for a 2.3.9; the risk-to-protection bar is asked of just-dna-lite.

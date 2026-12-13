@@ -1,7 +1,7 @@
 # Module release readiness
 
-13 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Sleep, Coronary and Big Five passed report review. Production decisions are pending.
+14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+Sleep awaits approval. Coronary and Big Five need new headlines before release.
 **Skin** is the strongest new proposal. **Lipids** offers the clearest next upgrade.
 
 These are recommendations. The curator's queue order stands. Near-term promise weighs
@@ -14,9 +14,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Some explanations reverse the comparison and name the other allele. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
-| coronary | Reviewer cleared · 2.3.8 · f8f6bc34 | Both Polygon reports passed. All 664 results match. IRS1 distinguishes the linked finding from the measured comparison. The counts are not a score. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747811). |
-| big_five_personality_snps | Reviewer cleared · 3.2.1 · 606019cf | Both Polygon reports passed. Copy counts agree across 3,052 results. Each report identifies one unsupported call. The 12 sites with unverified sources retain their labels. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747793). |
+| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
+| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Recheck 2.3.9 for finding, comparison and per-copy OR. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
+| big_five_personality_snps | Reopened · 3.2.1 | 1,975 of 3,052 results show a number without naming the trait. Another 689 say reference without naming it. | [Curator task](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790586). Name the trait alongside the measured value or reference. Preserve unknown units and unverified labels. |
 
 ## Existing modules awaiting re-curation
 
@@ -41,7 +41,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Next · strongest new curiosity pilot | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Polygon 0.1.0](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/skin_looks) · f9062b51. Both local previews passed. All 29 displayed results matched the published annotations and one missing call was explained. [Awaiting both Lite registry reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649775947) before production review. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
+| skin_looks | Next · strongest new curiosity pilot | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Polygon 0.1.0](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/skin_looks) · f9062b51. Local previews need a shared lightness scale key for eight numeric results. All 29 displayed results matched the published annotations and one missing call was explained. [Awaiting both Lite registry reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649775947) before production review. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
@@ -241,3 +241,13 @@ registry labels, annotation tables, genotypes and order against local runs, conc
 allele emphasis, copy counts and unsupported calls. All 4,450 results matched. Verified the
 downloads in Sleep 649728503, Big Five 649728663 and Coronary 649728766. These supersede
 the earlier holds for these versions only. No production authorization given by reviewer.
+
+## Collapsed report review · 14 December
+
+[Paired audit](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790398) supersedes
+Coronary and Big Five clearance above. Before every build, compare each carrier headline with
+the measured OR or beta, named allele and study trait. Reject omitted numbers and word grades
+in their place. Keep unresolved orientation explicit. Read both reports with details closed first.
+A reader should be able to identify the outcome, comparison and direction from the row and
+its visible section. Check scale and units where known, missing calls and inference labels.
+Only then verify the expanded evidence. Stop when those checks pass.
