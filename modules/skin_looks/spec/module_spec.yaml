@@ -2,7 +2,24 @@ schema_version: '1.0'
 module:
   name: skin_looks
   title: Skin and looks
+  description: Common DNA variants associated with how skin looks. This first version holds skin lightness
+    only, the 15 lead variants of the largest genome-wide study of it in East Asian participants (Kim 2024).
+    Each row shows direction and evidence tier only; no per-variant weights. Every effect is small, and these
+    results cannot predict a person's skin tone. Not a diagnosis.
   report_title: Skin and looks
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  icon: sun
+  color: '#f2711c'
+  icon_set: fomantic
   version: 0.1.0
+defaults:
+  curator: just-dna-curation curator seat
+  method: lead variants of the source GWAS, read from its own tables
 genome_build: GRCh38
+license: CC-BY-4.0
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Each row shows the direction
+    of its trait association and its evidence tier (flag tier:B).'
+  method: 'Tier A: a lead of the source GWAS that replicated in an independent sample, same allele and
+    direction; B: a lead of the source GWAS, genome-wide significant there only. All rows of this version
+    are B: the study does not say plainly that its replication group is separate from discovery.'
+  note: Do not sum anything here into a score. Every effect is small.

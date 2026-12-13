@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- skin_looks 0.1.0 built strict (module seat): the curator's skin lightness pilot (7ae5730; model-reviewer 649761313), 15 variants from Kim 2024, tier B, no weights; its first spec (module_spec, README, licensing); digest sha256:f9062b51934067b0a6da23a4c70b7946729c5e2af342124df4ffa0385be7e265; `curate check quotes` located 35.
 - Cleared the skin lightness pilot for report testing and recorded the follow-up evidence and wording changes needed before release.
 - skin_looks (the curator): first rows, the skin lightness pilot: Kim 2024's 15 lead variants genome-wide significant for lightness (L*) in 48,433 East Asians, each with its per-copy beta, P, frequency and the study's own replication; all tier B (replication independence not stated); three A/T or C/G pairs near 0.5 flagged strand_unconfirmed. The module's vocab.yaml written. Eye colour waits for its supplement (desk 188).
 - Linked each reviewed module to its production decision in the readiness posts.
