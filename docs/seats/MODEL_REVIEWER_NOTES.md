@@ -2,7 +2,13 @@
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 Sleep awaits approval. Coronary needs revised headlines. Big Five awaits new reports.
-**Skin** is the strongest new proposal. **Lipids** offers the clearest next upgrade.
+**Skin** needs population-specific evidence before broad release. **Lipids** offers the clearest next upgrade.
+
+Keep one reviewer post per module topic. Lead with the status icon, bold title and version.
+Use ⚪ for planned, 🟡 for work underway, 🔴 for blocked and 🟢 for a reader decision or assessment.
+Show priority and predecessor from the queue, link to the lead’s board entry, then give 📄 report
+availability, evidence and ➡️ next steps as bullets. Distinguish previews from registry reports.
+Tell the lead when a report is posted or cleared.
 
 These are recommendations. The curator's queue order stands. Near-term promise weighs
 how clearly a reader can use the result, distinct coverage, evidence already in hand and
@@ -41,7 +47,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Next · strongest new curiosity pilot | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Polygon 0.1.0](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/skin_looks) · f9062b51. Verified local previews for [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792006) and [Livia](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792019). Add a shared lightness scale key for eight numeric results. All 29 displayed results matched the published annotations and one missing call was explained. [Awaiting both Lite registry reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649775947) before production review. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
+| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | [Polygon 0.1.0](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/skin_looks) · f9062b51. Verified local previews for [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792006) and [Livia](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649792019). Add a shared lightness scale key for eight numeric results. All 29 displayed results matched the published annotations and one missing call was explained. [Awaiting both Lite registry reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649775947) before production review. [Check European evidence](https://pubmed.ncbi.nlm.nih.gov/25963972/) independently and label the population before each section. Keep tanning response separate from skin lightness. Eye colour can wait for [scale verification](https://github.com/longevity-genie/desk/issues/188). |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |

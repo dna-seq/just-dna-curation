@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Added priorities, predecessors, report links and next steps to all 16 reviewer posts. Skin remains a research preview pending evidence for broader use.
+
 - Big Five 3.2.2 built strict (module seat) from b2edb9c: every headline names its trait; only the phenotype column changed (4,704 lines); resolution byte-equal to 3.2.1's; `curate check quotes` located 2,670; digest sha256:4637e2dfda0854d4c685b338e9b49dcdef8bcc6030684168508dd5fb58153851. README says the beta is on each study's own trait scale.
 - The status board covers all 16 modules in QUEUE.md priority order, planned ones with what they cover, their requirements and their next steps; its post sources live in docs/seats/board/.
 - Verified both shared Skin previews against the reviewed files and linked them in the readiness notes.
