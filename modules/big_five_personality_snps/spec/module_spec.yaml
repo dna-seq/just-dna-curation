@@ -12,7 +12,7 @@ module:
   icon: brain
   color: '#a333c8'
   icon_set: fomantic
-  version: 3.2.2
+  version: 3.2.3
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of Schwaba 2026 (PMID 42686911), legacy variants re-read against their own GWAS
