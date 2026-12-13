@@ -89,12 +89,26 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
   and lipid spots recur in `coronary` and `lipidmetabolism`);
 - a verbatim quote (the paper's table row) for every effect claim.
 
+## Plan review (model-reviewer, 649707750, 2026-12-13)
+
+- Unresolved palindromic (A/T, C/G) alleles carry no directional claim.
+- Replication uses the paper's own criterion, multiplicity included. Before any downgrade on discordance, alleles,
+  endpoint, ancestry and cohort overlap are aligned; an underpowered null stays unresolved.
+- The 1,723 pruned known signals plus the 113 novel do not exhaust Keaton's 2,103 signals: a later increment says which
+  set it takes.
+- QT interval: Lahrouchi 2020 studied susceptibility to the long QT syndrome and QTc within cases, not QT in the
+  population; a population QT source is found separately, or QT is deferred.
+- The traits table has 13 rows for 15 endpoints (blood pressure's three); each later source is checked against newer
+  studies as its trait opens.
+
 ## Order of curation
 
 1. The vocabulary (`vocab.yaml`): traits, tiers, flags.
-2. First release (D13, iterative): blood pressure's 113 novel leads (one paper, tables already located), then atrial
-   fibrillation, heart failure and resting heart rate, each source's lead table read once into its note, the rows
-   generated from it and checked by `curate check`, a sample reviewed by a second model.
+2. First release (D13; narrowed by model-reviewer's plan review, 649707750, 2026-12-13): blood pressure alone, the
+   35 of Keaton 2024's 113 novel leads that meet its stricter one-stage threshold P < 5e-9, still tier B; systolic,
+   diastolic and pulse pressure kept apart; each row shows the study's effect and population, never a personal
+   estimate or a count of adverse alleles. Then stop for the two reports (Anton's and Livia's genomes) before atrial
+   fibrillation or heart failure.
 3. Later increments: aortic stenosis, varicose veins, QT interval, LV wall thickness, heart rate variability, syncope,
    fibromuscular dysplasia, homocysteine, hypertrophic cardiomyopathy; then blood pressure's known signals; then
    replication (A against B), trait by trait.

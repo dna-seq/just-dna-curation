@@ -82,13 +82,25 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 - `ancestry`; `locus_overlap:`; `also_in:<module>` where a variant is in another just-dna module;
 - a verbatim quote (the paper's table row) for every effect claim.
 
+## Plan review (model-reviewer, 649707940, 2026-12-13)
+
+- Surakka 2023: its independent ischemic leads, case definitions and effect units checked against its own tables.
+  GBMI and GBMI + MegaStroke share data, so one never replicates the other. Sex and ancestry differences are checked
+  before directions are pooled; strand-ambiguous directions are withheld. Rows show study associations, never a
+  personal forecast, and a missing call is never read as reassurance.
+- Epilepsy is parked until its relevance to ageing is clear; CJD stays deferred; APOE stays separate.
+- Nawaz 2022 includes head-circumference estimates: head or brain size does not measure the rate of ageing, and the
+  rows must not say it does.
+- Sargurupremraj 2020 measured white matter hyperintensity volume; its overlap with Armstrong 2020 is checked before
+  their signals count as distinct.
+- Later dementia rows need genome-wide significance in diagnosed cases against controls for a clinical claim; proxy
+  evidence is recorded apart; the APOE omission is stated prominently, even in an empty report.
+
 ## Order of curation
 
 1. The vocabulary (`vocab.yaml`).
-2. First release (D13, iterative): brain volume and intracranial volume (a curiosity, no health weight), then
-   Alzheimer's disease without APOE (Wightman 2021's case-control leads), then white matter lesions and ischemic
-   stroke, each source's lead table read once into its note and checked by `curate check`, a sample reviewed by a
-   second model.
+2. First release (D13; narrowed by model-reviewer's plan review, 649707940, 2026-12-13): an ischemic stroke pilot,
+   labelled as such, from Surakka 2023's independent ischemic stroke leads; then stop for Anton's and Livia's reports.
 3. Later increments: the other traits, then replication (A against B), trait by trait.
 
 ## Decisions left to the module's author
