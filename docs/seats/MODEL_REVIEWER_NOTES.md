@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · on Polygon | 1.0.2 has 385 curated variants across seven traits. Published under test-just-dna-curation. Registry digest matches the reviewed local build. Row checks passed for 385. 1,085 quotes located in the shared cache. | Curator to qualify the insomnia wording for rs113851554. Zimmerman tests this site and rs61192259. No change to rs72826719 by gene alone. Lite was asked to run the published version on both genomes. Reviewer awaits both reports. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
+| sleep_rhythm_quirks | First · Polygon pilot reviewed | Both 1.0.2 reports match the registry digest and every displayed conclusion matches its genotype entry. All seven trait labels appear. | Before production, Lite to distinguish unsupported combinations from missing calls. Curator to qualify insomnia wording for rs113851554. Recheck affected reports. Defer additional traits. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed in 92ac40d, including rs238150 T/C. Sixteen remain unverified. | Pilot rs6124977 now has a neutral U row and Catalog provenance in source. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
+| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed. Nagel supports worry at rs1426371, with extraversion still unverified. Proposed mapping now nine C and fifteen U. | Pilot rs6124977 now has a neutral U row and Catalog provenance in source. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
 
 ## Existing modules awaiting re-curation
 
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Next, check the published Sleep reports. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and the Big Five 3.1.0 grouping.
+Next, check revised Sleep coverage and wording. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and the Big Five 3.1.0 grouping.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue

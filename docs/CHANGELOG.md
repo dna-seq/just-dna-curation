@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- The published Sleep 1.0.2 reports match the artifact for every displayed conclusion. Big Five review supports rs1426371 for worry only.
 - Sleep review narrowed the insomnia wording check to rs113851554. Updated three plans for published corrections and recorded the first Big Five U row.
 - big_five_personality_snps (the curator, D14 change 2): tier `U`, "Source table unverified" (vocab, neutral_tiers, REQUIREMENTS), for a seed variant whose earlier study's table cannot be reached: the GWAS Catalog record cited (`corpus/db-gwas-catalog-2026-12-08.md`, the 16 source records), the study unchecked, no direction. One pilot row, rs6124977 (Turley 2018); the other 15 wait for the pilot's build and Lite check.
 - Verified the Sleep 1.0.2 Polygon download digest against the local candidate. Both published-version reports are pending.
