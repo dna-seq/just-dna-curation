@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Held the Coronary rewrite for the measured allele comparison at the IRS1 lead variant.
+
 - Checked all 4,704 Big Five genotype entries and flagged two missing sample-size explanations before rebuild.
 
 - coronary (the curator; Anton's real values): rs2943634's heterozygote headline "In between at IRS1" is now "A copies: 1 (OR 0.963 each)" and its text gives the anchor's OR and P (1.1e-12, through the lead rs952227) instead of "your odds lie between".

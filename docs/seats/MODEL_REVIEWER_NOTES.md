@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Numeric review passed · rebuild next | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | Add the walking pace sample citation. Review both new reports for allele comparisons and reaction time units before production. |
-| coronary | Hold for IRS1 wording · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Replace “In between at IRS1” and recheck both genomes. Leave the three replication upgrades at B. |
+| coronary | Hold for IRS1 comparator · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Correct the revised comparison to A versus G at rs952227. Distinguish the A/C genotype at rs2943634 and recheck both genomes. Leave the three replication upgrades at B. |
 | big_five_personality_snps | Numeric values checked · two sample sizes pending | All 4,704 rewritten labels and conclusions match export. 892 variants reverse the source comparison correctly. Linked reports are 3.1.0. | Clarify effective sample size for rs72833342 and overlapping observations for rs13213152. Keep 12 sites explicitly unverified. Recheck edits and both new reports. |
 
 ## Existing modules awaiting re-curation
@@ -198,3 +198,8 @@ An intentional P and sign change at rs11090045 failed the temporary audit.
 Two omissions to fix before rebuilding. For rs72833342, pmid-37106081 q3 reports effective
 N 100,928 in the weighted analysis. For rs13213152, pmid-30643256 q38 gives 2,370,390
 observations with overlapping samples. Neither figure counts unique participants.
+
+Coronary b46fb5f held. The rs2943634 A/C conclusion quotes OR 0.963 and P 1.1e-12
+correctly but implies the study compared A with C at rs952227. Aragam q30 and q31 give
+A versus G there, N 1,150,790. Ensembl q161, q252 and q254 support linkage in the European
+reference sample. Curator asked to separate measured and inferred comparisons (649720817).
