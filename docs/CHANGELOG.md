@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks 1.0.4 built strict (module seat): the curator's real-values rewrite (dc2046a, f0cb0b9), every label and conclusion with the effect allele, its copies, the study's per-copy value and the anchor's P; digest sha256:c465d03d86fd51e64115af621471fc6030f0d0f6927607026901cae6c5eb9265; resolution.csv re-derived from scratch, byte-equal to 1.0.3's; `curate check quotes` located 1,091.
 - Cleared Big Five and Coronary for rebuild after verifying the two sample-size corrections and the IRS1 comparison.
 
 - big_five_personality_snps and coronary (the curator, model-reviewer 649720715, 649720817): rs72833342 says its N is a participation-weighted effective sample size (100,928) and rs13213152 that its 2.4 million are observations from overlapping samples, neither a count of people; coronary rs2943634's heterozygote headline is "Linked result at rs952227" and its text names the study's comparison, A against G at rs952227.
