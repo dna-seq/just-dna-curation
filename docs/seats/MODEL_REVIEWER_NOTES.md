@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. Quote check blocked here by unset CURATION_CACHE. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify quotes and both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
-| coronary | First · report checks pending | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Module to confirm both reports for this build. Reviewer to check the comparator, summary boxes, sort order and weight help with Lite. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · strong curiosity value | 3.0.0 ran on both genomes. 3.0.1 built strict under 0.11 in 42bd138. 1,544 curated rows and 24 unchanged seed variants. | Module to confirm the two report runs. Curator to separate legacy mood results with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
+| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
+| coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
+| big_five_personality_snps | First · strong curiosity value | 3.0.1 built strict under 0.11 in 42bd138. Both HTML digests match. Missing detail rows at multiallelic sites block sign-off. | For 3.1.0 verify rs4269101 and rs238150 against source alleles. Explain unsupported calls explicitly. Curator to separate legacy mood results with evidence limits per D14 and verify CC-BY-4.0 per D15. Verify both reports group traits clearly without implying a personality score. Defer expanding the study set. |
 
 ## Existing modules awaiting re-curation
 
@@ -79,7 +79,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
 Next, confirm the Sleep build with module, get the curator's triage of the two new papers
-and check both rendered reports. Watch for the Coronary 2.3.7 reports and the Big Five mood grouping.
+and check both rendered reports. Watch for Lite RM14 and the Big Five 3.1.0 grouping.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue
@@ -106,3 +106,13 @@ ambiguous calls and filtered results separately. Recommendations await the owner
 | winternewt/adhd_gwas_loci 1.0.2 and antonkulaga/risk_impulsivity_snps 2.0.3 | Keep the ADHD anchor. Review the six shared sites among 27 and 474 for repeated claims without conflating endpoints. |
 | antonkulaga/aggression_anger_snps and cognitive_intelligence 2.0.3 | Review candidate claims individually. The 28 and 32 sets are disjoint. Retire unsupported claims and preserve sources. Deprecate only if no useful subset survives. |
 | antonkulaga/smell 0.1.2 | Keep direct access. Separate odour production from perception. There are 31 distinct variant keys, 30 named rsIDs and 67 genotype entries. |
+
+## Candidate checks · 13 December 2026
+
+Compared the artifact digests recorded in MODULE_NOTES.md with both manifests and the four
+HTML reports from jobs 6840866 and 6840835. Reviewed the HTML text and detail counts locally.
+Interactive behaviour and a full independent replay of the genotype matches remain unchecked.
+The joint index check passed. Across both candidates 1,588 rows passed with 48 unverified
+warnings, including abstract-only Big Five records. No duplicate rsID and genotype pairs
+in either spec. The shared cache located 568 Coronary and 2,631 Big Five quotes. This does
+not resolve missing quotations. Both verdicts remain on hold as detailed above.
