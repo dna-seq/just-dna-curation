@@ -34,8 +34,9 @@ loneliness, wellbeing, mood instability) stay in `big_five_personality_snps`. Se
 Every common effect is small and none is a diagnosis or a forecast: a result says which version of a DNA spot went, on
 average, with slightly higher or lower odds, or slightly more or less of a behaviour, in the study's participants.
 Each condition's rows say that upbringing, circumstances and chance matter far more, that no variant here says a
-person has or will have the condition, and that anyone struggling should talk to a doctor; habit rows say that
-choices and surroundings shape a habit far more than these spots.
+person has or will have the condition, and that anyone struggling should talk to a doctor; habit rows say
+what was measured and make no inference about drinking, willpower, diagnosis or safe intake; an empty result gives no
+reassurance (model-reviewer, 649709684).
 
 ## Seed list
 
@@ -86,8 +87,14 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 ## Order of curation
 
 1. The vocabulary (`vocab.yaml`).
-2. First release (D13), a pilot labelled as such: problematic alcohol use (Zhou 2023), a habit the reader can act on,
-   its diagnosed-case leads only; then stop for Anton's and Livia's reports.
+2. First release (D13; revised by model-reviewer's plan review, 649709684, 2026-12-13): one endpoint, a pilot labelled
+   "Alcohol use disorder associations in research"; then stop for Anton's and Livia's reports. Zhou 2023 combines
+   alcohol use disorder with AUDIT-P, so the pilot takes only a diagnosed-case analysis with its own genome-wide P and
+   effect; combined-only hits stay outside the clinical set. The candidate source PMID 40322774 (PMC12048032) is checked
+   first: its cohort definitions, controls and Supplementary Table 2 against its effect tables; of its 105 significant
+   variants in 37 loci, independent leads only, allele, unit and ancestry-specific direction verified; shared cohorts
+   never count as replication; an apparent reversal is resolved before a direction is shown. If no eligible lead
+   survives, the endpoint is held.
 3. Later increments: physical activity and sensation seeking, then depression, anxiety, bipolar disorder and PTSD,
    then the neurodevelopmental traits; replication (A against B) trait by trait.
 
