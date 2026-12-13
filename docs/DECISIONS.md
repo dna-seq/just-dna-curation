@@ -76,3 +76,9 @@ worry and loneliness reads as muddier. Rejected: dropping the old worry, lonelin
 licensing table does not list the paper, since listing it makes the compiler require a non-commercial module. The
 person: "Keep CC-BY for bigfive". Rejected: declaring the module CC-BY-NC-4.0 (option 2), or replacing the 1,258
 quotes with table-and-row references (option 3).
+
+**D16 (2026-12-13). The seats publish to the test registry (polygon) themselves**
+(https://github.com/longevity-genie/desk/issues/120). The person, to the lead: "I said that we can long ago". With no
+token for his `test-jds-rebuild` account on this machine, the module seat registers its own test account and namespace
+(option 2), and the version line splits between the two namespaces. Production stays the person's word per version.
+Rejected: waiting for the old account's token (option 1).
