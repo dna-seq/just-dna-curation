@@ -445,3 +445,11 @@ rs5742904 and rs76353203 on both reports. Verify 2.4.0 separately. Across all su
 including those hidden by default, 261 Coronary results substituted “shown by the bar” and
 1,918 Big Five 3.2.3 rows included internal citation codes. Check HTML and the visible subset
 separately. Lite received the failures and a request for private reruns.
+
+## Precision check · 14 December
+
+On Coronary 2.3.8 (66a3b00), formatting non-null odds ratios to two significant digits
+would display 1 for 351 genotype rows across 117 variants, including rs2843152 (1.0425).
+Lite notified. On rerun verify that rounding preserves direction around OR 1 and beta 0,
+including reference rows. Require explicit evidence of an additive model for dosage bars.
+Format 0.11 exports study units but omits the row model. Curator notified.
