@@ -96,3 +96,10 @@ topics devoted to each module” and “Mine and Livia genomes are public anyway
 The reviewer attaches the reports for those two public genomes to the corresponding module
 topic after verifying the published build. Private delivery alone would separate the reports
 from the module discussion. The choice covers only these reports.
+
+## D18 — Local previews pending registry runs (2026-12-13)
+
+Temporary amendment to D17. Anton asked “So maybe until we fix the problem you produce reports
+from local installations”. Use the same module topics for verified local previews of both
+public genomes. Include the local version and digest so readers can distinguish them from
+the later Polygon reports. Waiting for registry runs alone delays feedback.

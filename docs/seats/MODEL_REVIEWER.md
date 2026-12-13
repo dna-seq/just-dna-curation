@@ -111,6 +111,9 @@ digest in both runs first. Check for unrelated private data, credentials and mac
 Use filenames that identify the module, version and person. Verify both attachments and
 record the message link in the topic’s readiness post. Keep raw genomes, other people’s
 reports and individual findings out of chat. If a pair is pending, say which run is missing.
+Agreed on 2026-12-13 (D18). While registry runs are delayed, use the same checks and topics
+for local previews. Label the local digest and version and keep the published review pending.
+If HTML exceeds the upload limit, zip the unchanged pair and verify the downloaded archive.
 
 ## Feedback and reset
 

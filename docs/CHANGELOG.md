@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Local previews under D18 delivered for Big Five 3.1.0 and Coronary 2.3.7. The published builds retain separate review status.
 - D17 records the reviewer’s handoff of the two public-genome HTML reports to each module’s Zulip topic.
 - Sleep 1.0.3 and Big Five 3.1.0 on Polygon match all local annotation rows. Published-version report review is pending.
 - Published to the test registry by the module seat: sleep_rhythm_quirks 1.0.3 and big_five_personality_snps 3.1.0

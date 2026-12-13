@@ -122,3 +122,7 @@ Requested current Polygon reports for Sleep 1.0.3 and Big Five 3.1.0 from Lite l
 Check the published digests 47a60aba and 5d88385c respectively. The older Sleep 1.0.2
 and local Big Five candidate reports do not match these releases. Post each verified pair
 in its module topic once, then verify the links.
+
+Local previews under D18 are separate from the pending Polygon reports. Big Five 3.1.0 and
+Coronary 2.3.7 were posted in their respective topics and downloaded byte-for-byte intact.
+Sleep 1.0.3 requested from module. Confirm the local digest before posting.
