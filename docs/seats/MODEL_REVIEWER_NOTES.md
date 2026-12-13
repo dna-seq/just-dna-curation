@@ -16,8 +16,8 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | 1.0.4 on Polygon · d9edf79f | All 1,155 registry annotations match the audited export. Both local previews passed for all 734 displayed results, including allele highlighting, counts and labels. | Lite to deliver both published reports. Verify registry provenance and wording before production. |
-| coronary | Cleared for rebuild · IRS1 corrected | The revision separates the A/C genotype at rs2943634 from the study comparison of A versus G at rs952227. The linked reports cover 2.3.7. | Review both replacement reports. Keep the two linked sites together as one finding. Repeated sentence removed and rechecked. |
-| big_five_personality_snps | Hold · 3.2.0 on Polygon · 29d6f3a3 | All 4,704 annotations match the local artifact. Across 3,052 displayed results, 1,749 name a different allele from the highlighted study allele and 1,125 show different counts. | Curator to use the study allele consistently for copy count, effect sign and comparator. Recheck both genomes for agreement with the bold allele and Copies column. |
+| coronary | 2.3.8 on Polygon · f8f6bc34 | All 1,026 annotations match the local artifact. Both local previews passed for all 664 results, including the corrected IRS1 comparison. | Verify both published reports before production. |
+| big_five_personality_snps | Cleared for replacement build · 3.2.0 held | Revised export uses the study allele consistently. Counts agree across 3,052 previously displayed genotypes. Linked 3.2.0 previews still have the discrepancy. | Review both regenerated reports before production. |
 
 ## Existing modules awaiting re-curation
 
@@ -226,3 +226,8 @@ Big Five 3.2.0 source 5e74898, receipt 53e0287. Local previews ac9d09f4 verified
 respective fields. The fields use different comparisons. For example, the rs11090045
 A/A spec counts two A while Lite correctly counts zero G. Keep the study allele G and
 its negative beta throughout. Hold production until the displayed comparisons agree.
+
+Coronary 2.3.8 source 66a3b00 receipt 225082f. Both local 3ab52bbb downloads verified
+(649725427), counts and labels reconcile. Only IRS1 A/C changed. Awaiting Polygon reports.
+Big Five b363767 verified across 4,704 exported genotypes. All 1,248 numeric sites now
+name the study allele. Checked against both prior reports as a regression check only.

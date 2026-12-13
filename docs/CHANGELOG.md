@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified both Coronary 2.3.8 previews and cleared the revised Big Five allele counts for a replacement build.
+
 - `curate check rows` fails a headline that counts copies of an allele other than the row's effect allele (its effect's, else its anchor study's), the allele the report bolds (model-reviewer 649724848: Big Five 3.2.0 counted "two A" beside a bold G in 1,749 report rows); docs/FORMATS.md says so. Every module passes, the curator's Big Five rewrite included.
 - big_five_personality_snps (the curator, model-reviewer 649724848): the study's own allele throughout: every label counts the effect allele with its own beta ("G copies: 0 (reference)"), and every per-copy sentence names that allele, its beta and the other allele as comparator (1,784 + 892 sentences turned around, each asserted against the beta); "a openness" and "a extraversion" read "an".
 - coronary 2.3.8 published to the test registry (test-just-dna-curation, artifact sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7, from 66a3b00 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 329, Livia 335).
