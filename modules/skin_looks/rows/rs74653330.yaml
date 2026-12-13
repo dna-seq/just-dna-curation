@@ -34,10 +34,8 @@ genotypes:
     living in South Korea, each copy of the T version went with a skin lightness score +0.345 per copy compared with the C
     version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
     of sun-exposed skin; positive means lighter; P = 2.4e-137). The T version is on about 6 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave +0.297 per copy (P = 6.4e-14). These spots were
-    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
-    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
-    own.
+    In the study's replication group (4,992 people) the same comparison gave +0.297 per copy (P = 6.4e-14). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/T
   state: neutral
   phenotype: 'T copies: 1 (+0.345 each)'
@@ -47,9 +45,7 @@ genotypes:
     compared with the C version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
     measured from photographs of sun-exposed skin; positive means lighter; P = 2.4e-137). The T version is on about 6 % of
     chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave +0.297 per copy (P
-    = 6.4e-14). These spots were found in people of East Asian ancestry and may act differently, or not at all, in other ancestries.
-    Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this result says nothing useful
-    about you on its own.
+    = 6.4e-14). These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/C
   state: neutral
   phenotype: 'T copies: 0 (reference)'
@@ -58,10 +54,8 @@ genotypes:
     living in South Korea, each copy of the T version went with a skin lightness score +0.345 per copy compared with the C
     version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
     of sun-exposed skin; positive means lighter; P = 2.4e-137). The T version is on about 6 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave +0.297 per copy (P = 6.4e-14). These spots were
-    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
-    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
-    own.
+    In the study's replication group (4,992 people) the same comparison gave +0.297 per copy (P = 6.4e-14). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q18

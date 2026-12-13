@@ -34,10 +34,8 @@ genotypes:
     living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
     version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
     of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P = 0.92). These spots were
-    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
-    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
-    own.
+    In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: A/C
   state: neutral
   phenotype: 'A copies: 1 (+0.059 each)'
@@ -46,10 +44,8 @@ genotypes:
     of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy
     compared with the C version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
     measured from photographs of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of
-    chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P
-    = 0.92). These spots were found in people of East Asian ancestry and may act differently, or not at all, in other ancestries.
-    Sun exposure, age and skin care change skin colour far more than any single DNA spot, and this result says nothing useful
-    about you on its own.
+    chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy,
+    P = 0.92). These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/C
   state: neutral
   phenotype: 'A copies: 0 (reference)'
@@ -58,10 +54,8 @@ genotypes:
     living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
     version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
     of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave -0.0029 per copy (P = 0.92). These spots were
-    found in people of East Asian ancestry and may act differently, or not at all, in other ancestries. Sun exposure, age
-    and skin care change skin colour far more than any single DNA spot, and this result says nothing useful about you on its
-    own.
+    In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q19
