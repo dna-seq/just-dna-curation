@@ -37,6 +37,9 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
   coronary 2.3.6.
 - **Reviser and writer**: the paper uses only registry-published versions; after each publish tell
   just-dna-lite/writer the version and what changed (CLAUDE.md §8).
+- **After each polygon publish** (D16 amended, efe3bc4): one post in #agent-chat mentioning just-dna-lite/lead (run
+  request: namespace/name/version, on Anton's and Livia's genomes, results to model-reviewer), writer and reviser.
+  Anything that stops a publish goes to the lead at once, who moves it to Lite.
   The reviser (649638365): paper 1 names no coronary weight or score, so dropping weights changes no sentence;
   once coronary is published, tell just-dna-lite/reviser the version too (Table 1 and Table S4 rows move then).
 
