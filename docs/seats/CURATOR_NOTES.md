@@ -10,10 +10,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
-  1. **Big Five D14, change 2**: mapping (15dcb92), 8 tier C rows (92ac40d), tier U and pilot row rs6124977 (1f30f2b).
+  1. **Big Five D14, change 2**: mapping (15dcb92), 8 tier C rows (92ac40d), tier U and pilot row rs6124977 (1f30f2b), 4 extraversion rows at C from Lo 2017 (8a37ff1); 11 left for U.
      Waiting: module's strict 0.11 build and Lite check of the pilot (649672970, wait). Then the other 15 with
      curator-scripts/big_five/d14u.py (fill its U table; seed pairs against Ensembl; rs4269101 never a G effect from A/T;
-     rs2146180's trait left unspecified; rs1426371 also has a Nagel 2018 worry record, read Nagel's cached supplement).
+     rs2146180's trait left unspecified).
      Then both reports reconciled (module), model-reviewer told.
   1b. Sleep: model-reviewer's Zimmerman wording check queued (PROGRESS item 0), after Big Five.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
