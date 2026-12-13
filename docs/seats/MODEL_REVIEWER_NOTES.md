@@ -277,6 +277,20 @@ from analyses. Missing ancestry is unknown. A null follow-up is not automaticall
 
 [Interactive Coronary prototype](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649795273) uses five selected examples. Name the outcome beside every odds estimate. Tested all 15 genotype choices at desktop and mobile widths.
 
+## Shared wording proposal · 14 December
+
+[Proposed vocabulary](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649795694)
+for review while the lead settles shared rules. Distinguish the genome reference from the study
+comparator. Mark direct, inferred, missing and unsupported calls separately. State the outcome,
+direction, magnitude, unit and comparison model. Count papers and analyses separately.
+Distinguish agreement in direction from independent replication, inconclusive from conflicting,
+and incomparable from unknown. Separate predictions from associations.
+
+Eye colour at ea52bde contains two of six IrisPlex inputs. [Input review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649795643).
+Check exact marker identity, allele orientation and model version. Require a missing-input test for
+rs12913832 and verify partial-input uncertainty against the [manual](https://hirisplex.erasmusmc.nl/pdf/hirisplex.erasmusmc.nl.pdf#page=4).
+The lead owns upstream compatibility.
+
 ## Reproducible headline audit · 14 December
 
 Frozen d398e4a. Unit is a genotype headline in the exported CSV, not an individual, independent

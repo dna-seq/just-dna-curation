@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Recorded the shared report vocabulary proposal and checked IrisPlex marker coverage against the eye colour pilot.
 - Tested an interactive Coronary table and flagged 40 eye colour headlines with a misleading direction. The missing replication workbook limits evidence grading.
 - Added a reproducible headline audit to the reviewer notes. It identified six carrier comparisons labelled per copy in the Coronary candidate.
 - `vocab.yaml seed_values`: `curate export` heads each kept seed line with its OR per copy (`Coronary disease: 2 T
