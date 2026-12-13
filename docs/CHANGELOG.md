@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Cleared Sleep for the 1.0.4 rebuild after checking the walking pace citations, reaction-time units and full export.
+
 - sleep_rhythm_quirks (the curator, model-reviewer 649720157): the 75 walking pace rows cite their N (pmid-33128006#q82); the 5 reaction time variability rows state, and cite from the now-cached full text (pmid-37864076#q9), that their betas are on a rank-based inverse normal transformed scale.
 - Held the Coronary rewrite for the measured allele comparison at the IRS1 lead variant.
 

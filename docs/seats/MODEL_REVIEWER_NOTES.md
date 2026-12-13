@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Numeric review passed · rebuild next | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | Add the walking pace sample citation. Review both new reports for allele comparisons and reaction time units before production. |
+| sleep_rhythm_quirks | 1.0.4 rebuild · numeric review passed | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | All 75 walking pace citations and 15 reaction-time explanations verified. Review both new 1.0.4 reports before production. |
 | coronary | Hold for IRS1 comparator · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Correct the revised comparison to A versus G at rs952227. Distinguish the A/C genotype at rs2943634 and recheck both genomes. Leave the three replication upgrades at B. |
 | big_five_personality_snps | Numeric values checked · two sample sizes pending | All 4,704 rewritten labels and conclusions match export. 892 variants reverse the source comparison correctly. Linked reports are 3.1.0. | Clarify effective sample size for rs72833342 and overlapping observations for rs13213152. Keep 12 sites explicitly unverified. Recheck edits and both new reports. |
 
@@ -203,3 +203,8 @@ Coronary b46fb5f held. The rs2943634 A/C conclusion quotes OR 0.963 and P 1.1e-1
 correctly but implies the study compared A with C at rs952227. Aragam q30 and q31 give
 A versus G there, N 1,150,790. Ensembl q161, q252 and q254 support linkage in the European
 reference sample. Curator asked to separate measured and inferred comparisons (649720817).
+
+Sleep f0cb0b9 cleared for 1.0.4 rebuild. All 75 q82 references and 15 reaction-time
+conclusions checked, all 1,091 quotes located, fresh export matched all 1,155 pairs.
+Next, verify both 1.0.4 reports. Big Five and Coronary edits passed targeted source
+comparisons in the working tree. Confirm final revisions before signing off.
