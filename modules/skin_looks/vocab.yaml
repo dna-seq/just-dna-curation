@@ -4,6 +4,7 @@
 
 traits:
   skin_lightness: OBA_VT0002095    # skin pigmentation (OBA; EFO_0007009 "skin pigmentation measurement" is obsolete, replaced by it); Kim 2024's L*
+  tanning: EFO_0004279              # suntan (EFO); Visconti 2018, low against high tan response
   eye_colour: EFO_0003949           # eye color (EFO); Simcoe 2021, self-rated 0 (blue) to 6 (dark brown)
 
 tiers:
@@ -17,6 +18,7 @@ neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 4
 groups:   # one per trait, so the export's category names it
   skin_lightness_lead: {method: gwas-lead, category: "Skin colour (East Asian)", source: "Kim 2024, PMID 38849341, Table 1"}
   eye_colour_lead: {method: gwas-lead, category: "Eye colour", source: "Simcoe 2021, PMID 33692100, Table 1"}
+  tanning_lead: {method: gwas-lead, category: "Tanning (European)", source: "Visconti 2018, PMID 29739929, Table 1"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it
 orientation: "as the source table prints its effect allele (A1); direction says whether that allele goes with more or less of the trait"
@@ -24,7 +26,7 @@ orientation: "as the source table prints its effect allele (A1); direction says 
 weight_scales:
   none:
     compute: none
-    groups: [skin_lightness_lead, eye_colour_lead]
+    groups: [skin_lightness_lead, eye_colour_lead, tanning_lead]
 
 significance:
   significant: 5.0e-8
