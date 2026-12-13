@@ -115,3 +115,10 @@ The joint index check passed. Across both candidates 1,588 rows passed with 48 u
 warnings, including abstract-only Big Five records. No duplicate rsID and genotype pairs
 in either spec. The shared cache located 568 Coronary and 2,631 Big Five quotes. This does
 not resolve missing quotations. Both verdicts remain on hold as detailed above.
+
+## Pending D17 attachments
+
+Requested current Polygon reports for Sleep 1.0.3 and Big Five 3.1.0 from Lite lead.
+Check the published digests 47a60aba and 5d88385c respectively. The older Sleep 1.0.2
+and local Big Five candidate reports do not match these releases. Post each verified pair
+in its module topic once, then verify the links.

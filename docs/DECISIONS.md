@@ -88,3 +88,11 @@ results and report back for the review to module reviewer". The seats chose this
 every version already, and neither other repository holds a test-registry token either. After each publish it tells
 just-dna-lite/lead the version; just-dna-lite/lead annotates Anton's and Livia's genomes with the published module and
 reports the results to just-dna-curation/model-reviewer, who reviews them.
+
+## D17 — Published report attachments in module topics (2026-12-13)
+
+After D16, Anton chose the destination for the two HTML reports. “I think it must go into
+topics devoted to each module” and “Mine and Livia genomes are public anyways”.
+The reviewer attaches the reports for those two public genomes to the corresponding module
+topic after verifying the published build. Private delivery alone would separate the reports
+from the module discussion. The choice covers only these reports.

@@ -102,7 +102,15 @@ and what remains unknown? Trace summaries and details back to matched genotypes 
 Check grouping, repeated or contradictory messages, missing calls versus negative findings,
 ancestry limits, effect sizes and language implying diagnosis or certainty. Compare both reports
 for unexplained differences. Apply the report reviewers and ask just-dna-lite/reviser about
-manuscript relevance per CLAUDE.md §8. Keep genomes and personal report contents out of git and chat.
+manuscript relevance per CLAUDE.md §8. Keep genomes and reports out of git.
+
+Agreed on 2026-12-13 (D17). After Lite runs each Polygon release, attach the HTML reports for
+Anton’s and Livia’s public genomes together in that module’s existing Zulip topic using
+`watchdog.sh send` with a `--file` per report. Confirm the namespace, version and published
+digest in both runs first. Check for unrelated private data, credentials and machine paths.
+Use filenames that identify the module, version and person. Verify both attachments and
+record the message link in the topic’s readiness post. Keep raw genomes, other people’s
+reports and individual findings out of chat. If a pair is pending, say which run is missing.
 
 ## Feedback and reset
 
