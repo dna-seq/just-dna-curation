@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- docs/VALIDATION.md, draft 1: the checks that validate a module for the paper (V1 to V8), which modules each fits, where its code lives, after Anton (649795729).
 - Checked three private report pairs on the new layout and reviewed tanning effects and the three eye colour overlaps.
 - Verified all 50 autosomal eye colour leads against the supplied ST4 workbook and flagged a discrepancy in direction counts.
 - Drafted production report validation and rechecked the corrected Coronary carrier labels and all 150 eye colour headlines.
