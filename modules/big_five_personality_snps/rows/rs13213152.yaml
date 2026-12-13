@@ -21,7 +21,7 @@ genotypes:
   phenotype: 'G copies: 0 (reference)'
   conclusion: >-
     At this spot near the ZSCAN12 gene you carry two copies of the A version. In an earlier study of the well-being
-    spectrum, the A version went with higher well-being scores than the G version, on average. P = 6.5e-21. In that
+    spectrum (about 2.4 million observations from overlapping samples, not a count of people), the A version went with higher well-being scores than the G version, on average. P = 6.5e-21. In that
     study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
     scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
@@ -32,7 +32,7 @@ genotypes:
   phenotype: 'G copies: 1 (lower wellbeing)'
   conclusion: >-
     At this spot near the ZSCAN12 gene you carry one copy of the A version and one of the G version. In an earlier study
-    of the well-being spectrum, each A copy went with higher well-being scores than a G copy, on average. P = 6.5e-21.
+    of the well-being spectrum (about 2.4 million observations from overlapping samples, not a count of people), each A copy went with higher well-being scores than a G copy, on average. P = 6.5e-21.
     In that study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on a
     personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
@@ -43,7 +43,7 @@ genotypes:
   phenotype: 'G copies: 2 (lower wellbeing)'
   conclusion: >-
     At this spot near the ZSCAN12 gene you carry two copies of the G version. In an earlier study of the well-being
-    spectrum, the G version went with lower well-being scores than the A version, on average. P = 6.5e-21. In that
+    spectrum (about 2.4 million observations from overlapping samples, not a count of people), the G version went with lower well-being scores than the A version, on average. P = 6.5e-21. In that
     study's samples A is the more common version and G the less common one (on about 10 % of chromosomes). The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
     scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality

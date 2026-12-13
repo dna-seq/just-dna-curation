@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps and coronary (the curator, model-reviewer 649720715, 649720817): rs72833342 says its N is a participation-weighted effective sample size (100,928) and rs13213152 that its 2.4 million are observations from overlapping samples, neither a count of people; coronary rs2943634's heterozygote headline is "Linked result at rs952227" and its text names the study's comparison, A against G at rs952227.
 - Cleared Sleep for the 1.0.4 rebuild after checking the walking pace citations, reaction-time units and full export.
 
 - sleep_rhythm_quirks (the curator, model-reviewer 649720157): the 75 walking pace rows cite their N (pmid-33128006#q82); the 5 reaction time variability rows state, and cite from the now-cached full text (pmid-37864076#q9), that their betas are on a rank-based inverse normal transformed scale.

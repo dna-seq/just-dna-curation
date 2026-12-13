@@ -38,12 +38,13 @@ genotypes:
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: A/C
     state: neutral
-    phenotype: 'A copies: 1 (OR 0.963 each)'
+    phenotype: Linked result at rs952227
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
-      European ancestry carry this combination. In the large study each A copy went with odds of coronary artery
-      disease about 0.963 times those of a C copy (P = 1.1e-12, measured at the nearby lead variant rs952227). It
+      European ancestry carry this combination. In 1,150,790 participants, the study reported an odds ratio of 0.963
+      per A compared with G at nearby rs952227 (P = 1.1e-12). The two sites tracked together in the European reference
+      panel. They represent one finding. It
       also reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
