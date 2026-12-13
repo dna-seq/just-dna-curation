@@ -17,7 +17,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 9 | brain_ageing | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 10 | mood_mind_habits | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 12 | metabolism_kidneys | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
+| 12 | metabolism_kidneys | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 13 | cancer_risk | | waits for `REQUIREMENTS.md`; new, no published version; sources: scout v6; spec: no table yet, valid otherwise (2026-11-29) |
 | 14 | lipidmetabolism | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 | 15 | thrombophilia | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |

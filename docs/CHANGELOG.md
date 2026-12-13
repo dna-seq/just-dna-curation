@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- metabolism_kidneys: requirements drafted (RM13, the curator): 9 traits (type 2 diabetes, waist-to-hip, kidney stones, TSH, metabolites, mitochondrial copy number and heteroplasmy) from the scout's sources; a kidney stones pilot first; heteroplasmy out (a genotype file cannot carry it). Anton reads after; defaults in force.
 - Reviewed the Mood, Mind and Habits pilot. Separated combined alcohol questionnaire evidence from diagnosed cases and identified a disorder-specific source for verification.
 
 - immune_inflammation: requirements drafted (RM13, the curator): 14 traits (autoimmune conditions, airways and lungs, critical COVID-19, inflammatory proteins) from the scout's sources; an autoimmune thyroid pilot first, outside the HLA region; HLA leads flagged with a direct-typing caveat. Anton reads after; defaults in force.
