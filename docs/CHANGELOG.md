@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- cancer_risk: requirements drafted (RM13, the curator; the last of the ten): five cancers' common GWAS leads (prostate, testicular, male breast, lung, head and neck), no rare high-risk genes; a prostate pilot first; curated last. Anton reads after; defaults in force.
 - metabolism_kidneys: requirements drafted (RM13, the curator): 9 traits (type 2 diabetes, waist-to-hip, kidney stones, TSH, metabolites, mitochondrial copy number and heteroplasmy) from the scout's sources; a kidney stones pilot first; heteroplasmy out (a genotype file cannot carry it). Anton reads after; defaults in force.
 - Reviewed the Mood, Mind and Habits pilot. Separated combined alcohol questionnaire evidence from diagnosed cases and identified a disorder-specific source for verification.
 

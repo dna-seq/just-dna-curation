@@ -32,7 +32,7 @@ The rows the scout queued for coronary (`scout/queue.md`; the rs5742904 cohort p
 work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weights kept" stay as history (08d9427).
 
 ## RM13 — Requirements drafts for the ten new modules
-**State:** unattended
+**State:** unattended (all ten drafted 2026-12-13; the plan reviews of the last three and one post to Anton with every module's decisions remain)
 **Owner:** curator
 
 skin_looks to cancer_risk wait for `REQUIREMENTS.md` (`modules/QUEUE.md`). Drafted as for the three ready modules
