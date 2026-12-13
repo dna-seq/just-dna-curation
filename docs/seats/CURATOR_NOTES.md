@@ -4,14 +4,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-13)
 
-- **Module held: coronary** (QUEUE.md). Weights were dropped from the older modules on desk
+- **Module held: skin_looks** (QUEUE.md, fee4653; coronary released, waits for papers). Weights were dropped from the older modules on desk
   https://github.com/longevity-genie/desk/issues/121 (D9, 4603716); legacy verdicts saying "weights kept" stay as
   history. Desk 122 and 123 were withdrawn by the lead (e656f8a). Packages are now 0.11 (6057acf).
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
   0. Real values in row texts done 2026-12-13: Sleep dc2046a, Big Five 72a5350, coronary IRS1 b46fb5f; model-reviewer
-     audits all, module rebuilds. Answer the audit's findings. Then skin_looks (lead's answer on 649710167 pending).
+     cleared by model-reviewer for rebuild (module). Next: skin_looks, its eye colour pilot per its PROGRESS and REQUIREMENTS.
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
