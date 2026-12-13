@@ -28,9 +28,15 @@ The curator's order of work for this module, and why that order.
     -> `legacy`. The anchor also lists rs7218235 (neuroticism, rs12938775) and rs114658852 (extraversion, rs682026) in
     lead sets of other traits: noted, not evidence for wellbeing.
   - No D: no reached table contradicts any of them, and no same-trait null was found.
-  - How an unknown is written: a vocabulary tier `U` (unchecked; the source table could not be reached; the Catalog's
-    record shown, unverified), proposed to model-reviewer before the rows. The rows move each line into its group and
-    category and give it the module's current text.
+  - The 8 C rows landed (92ac40d), accepted by model-reviewer (649641312).
+  - **Next, the 16 unknowns as tier `U`** (model-reviewer 649641312): `U` defined in vocab.yaml (tiers, neutral_tiers,
+    priority low) and REQUIREMENTS' tier table; reader text "Source table unverified"; the tier cites the actual GWAS
+    Catalog record (a `db-gwas-catalog-<release>` note), the study `quote_absent: unchecked`, the missing table recorded
+    in the row; no effect values, no directional headline, no genotype prediction; rs2146180's trait left unspecified;
+    rs4269101 never given a G effect from A/T. A row with no valid tier cite is held. **Pilot one real U row** through
+    check rows, check quotes, export, strict build and the Lite display (U visible, distinct from D, in its section)
+    before the other 15; a reader refusing U goes verbatim to the lead, the status pending. Then all 24 reconciled
+    once in both reports (module seat), and model-reviewer told.
 - With D14 (module 649633860): seed lines rs4269101 (3:18722051, alts A,C,G) and rs238150 (20:49235382, alts A,C) are
   written A/T; both open genomes carry T/G or T/C there, so their calls get no text. Read the alleles from the source
   when these lines get rows.

@@ -10,12 +10,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
-  1. **Big Five D14, change 2** (promised to model-reviewer, 649634841): the 24 seed variants with no row (72 lines;
-     their tables were unreachable) mapped old-to-new by source trait into the core or `affective_legacy`; tier C only on
-     direct evidence for that trait, D only on documented lack or a same-trait contradiction, unknown where unreachable;
-     every old result once. Then the 74 affective conclusions open as a related mood trait. Plan and rules in
-     modules/big_five_personality_snps/PROGRESS.md. Group and label done (bcd192f, 8ee5bb5). Two allele pairs there too
-     (rs4269101, rs238150). Then tell module (both rendered reports) and model-reviewer.
+  1. **Big Five D14, change 2**: mapping (15dcb92) and the 8 tier C rows (92ac40d) done. Next: the 16 unknowns as tier
+     `U`, pilot one row first, exactly as modules/big_five_personality_snps/PROGRESS.md says (model-reviewer 649641312).
+     Desk #110 taken (label). Generator: curator-scripts/big_five/d14.py.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
   3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain drafted (b95954a, 225a427, 2767eaf, f24075c);
      sent to model-reviewer for plan review (649632957, wait: 30 min). Six left: heart_vessels, brain_ageing,
