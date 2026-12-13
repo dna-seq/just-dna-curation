@@ -4,7 +4,22 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real values?"): draft of five rows posted (649713052): each genotype line gives the effect against the other homozygote and per copy on the study's scale, the allele's frequency, P and N; Lo 2017 (cohort scales) gives no number; U gives none, the Catalog P only; the anchor's per-variant beta unit is not stated in its Methods, said once per section. Apply to all rows (generators genA.py, genB.py, rows*.py, d14*.py), model-reviewer checks a sample, then the module rebuilds.
+- **Real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real
+  values?"; 649712907, of the Result label "One A, one G: in between": "bullshit, why do we have such column at
+  all?"; lead 649713020; model-reviewer 649713025). Draft of five rows posted (649713052). The rewrite, all 1,568 rows:
+  - the `phenotype` label (Lite's Result column) carries the value, never "in between", "no copy of", "very slightly":
+    A/B rows "<trait> +0.021 vs T/T" (k copies x beta against the other homozygote; that homozygote "<trait> baseline");
+    C rows with a beta in their table (Kim, Baselmans, Day, Schoeler) the same on their scale; C rows with a Z only
+    (Nagel, Luciano, Baselmans 2019, Lo) "<k> <allele> copies: lower <trait>" with no number; U "Source table unverified";
+  - the conclusion: the direction sentences (templates "each copy of the X version went with a very slightly ...", "The
+    less common X version ... went with ...; you have ...", "... so one of each sits in between", "The study reports
+    the direction ... not how large") replaced by one numeric sentence: per-copy effect on the study's scale, this
+    genotype's difference from the other homozygote, P, N; the allele frequency kept; the anchor's unit unstated, said
+    once; every other sentence (replicated/new, strand caution, lead-set, locus overlap, disclaimers) kept as is;
+  - anchor numbers from each row's anchor study entry (effect_size, effect_allele, p_value, sample_size) and the
+    frequency from the conclusion's own "on about N %" (already the table's EUR frequency);
+  - check rows, check quotes, export; model-reviewer reviews a sample; module rebuilds (3.1.0's production ask
+    withdrawn by the lead, 649713050).
 - D14 (Anton, 2026-12-13, https://github.com/longevity-genie/desk/issues/110): the five traits stay the core; the old
   worry, loneliness and mood variants become a separate group at the lowest evidence tier their own earlier studies
   support; none is dropped. Step 1 done 2026-12-13: group `affective_legacy` (74 rows), categories set; plan to
