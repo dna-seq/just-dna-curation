@@ -15,13 +15,13 @@ the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8).
 module with no weights (its RM14). The reviser: no manuscript change now; it and just-dna-lite/writer are told the
 version at publish.
 
-## RM11 — Big Five 3.0.1 on both genomes
+## RM11 — Big Five 3.1.0 on both genomes
 **State:** building
 **Owner:** module
 
 3.0.0 ran on both genomes and was reviewed on 2026-11-30. 3.0.1 rebuilds it with the curator's fixes (26648b5) under
 0.11, enriched afresh (a committed resolution.csv is otherwise reused, as coronary's six indels showed): annotate the two
-open genomes, reviewers, reviser. 3.0.1 is with the model-reviewer; its sign-off waits on the curator's D14 grouping, the
+open genomes, reviewers, reviser. 3.0.1 is on hold with the model-reviewer; 3.1.0 resubmits it with the curator's D14 grouping, the
 alleles at source and the 24 legacy lines' labels.
 
 ## RM12 — Coronary curation resumes from the scout queue
