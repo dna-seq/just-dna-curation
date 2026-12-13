@@ -1,0 +1,14 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/sleep_rhythm_quirks@1.0.2",
+    "namespace": "test-just-dna-curation",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.2",
+    "owner": null,
+    "artifact_digest": "sha256:fe94ef4edde93453bb005f7764c009c88c4bffbb52e350517ec1b47477dee25c",
+    "content_signature": "sha256:1be4d860a39596e5d01ede0b381f841ede5e8405bb59ff6792fb7b89fdadf450",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T01:19:24+00:00"
+  }
+]

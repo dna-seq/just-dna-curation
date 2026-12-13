@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks 1.0.2 published to the test registry (polygon) by the module seat, under its own test account and
+  namespace `test-just-dna-curation` (D16): https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/sleep_rhythm_quirks
+  (artifact sha256:fe94ef4e..., compiled by the registry under 0.10, strict, fully resolved); the receipt is
+  `spec/published.json`; the README states the licence decision (desk issue 114), amended on the card too.
 - Reviewer updated the Polygon handoff for D16 and recorded the eight newly curated Big Five mood variants.
 - DECISIONS D16 amended, CLAUDE.md §8: the module seat publishes; after each publish just-dna-lite/lead runs the published module on Anton's and Livia's genomes and reports to the model-reviewer.
 - DECISIONS D16: the seats publish to the test registry themselves, under a test account of their own (desk issue 120).

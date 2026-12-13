@@ -35,7 +35,7 @@ trait, read from the study's own tables:
 | C | not genome-wide significant for the trait (a suggestive lead the study lists) |
 
 Left out (REQUIREMENTS, Decisions): REM sleep behaviour disorder (offered to brain_ageing), bitter taste (the taste
-module), the Ebbinghaus illusion (its one study is paywalled; desk #117's default).
+module), the Ebbinghaus illusion (its one study is paywalled; https://github.com/longevity-genie/desk/issues/117's default).
 
 ## No weights
 
@@ -67,8 +67,9 @@ Its `verification.json` records that as a finding on each of the 641 study rows;
 641 wrong quotes.
 
 Licences: five sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
-Cuellar-Partida 2021 (not open access, 56 quoted supplement rows). The module declares CC-BY-4.0; whether quoted table
-rows of those two stand under it is the module owner's call, the same question as Big Five's anchor (desk #114).
+Cuellar-Partida 2021 (not open access, 56 quoted supplement rows). The module declares CC-BY-4.0, and the module owner keeps it
+with these quotes (2026-12-13, https://github.com/longevity-genie/desk/issues/114, option 1); the two papers' own
+terms still apply to their text.
 
 ## Files
 
