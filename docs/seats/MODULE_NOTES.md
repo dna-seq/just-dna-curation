@@ -18,7 +18,8 @@ module by module, then a new version through the full flow.
 - **Big Five 3.2.0 on the polygon** (13:42Z): from 5e74898 (curator 72a5350, 6849159; gate 649721383); local digest
   sha256:ac9d09f4…8f98, polygon artifact sha256:29d6f3a3d0f2cb2f3b011cc06c82a429ed70690fa87999b2d455884c70b23c8e;
   resolution byte-equal to 3.1.0's; genomes (job 6850238) Anton 1,519, Livia 1,533, every conclusion equal to its spec.
-  Waiting on Lite's run and the reviewer's report review.
+  **Held** (649724848): Result counted the opposite allele from the study allele in 1,749 rows; curator revised in
+  b363767; on the reviewer's recheck pass, build **3.2.1** from it, same flow. No production ask for 3.2.0.
 - **coronary 2.3.8 on the polygon** (13:48Z): from 66a3b00 (curator b46fb5f, d160269, a289836; gates 649721401, 649721610),
   only rs2943634 A/C's text changed; local digest sha256:3ab52bbb…5f9e, polygon artifact
   sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7; resolution byte-equal to 2.3.7's; genomes (job
