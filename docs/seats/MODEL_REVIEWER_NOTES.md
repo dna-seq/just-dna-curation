@@ -1,7 +1,7 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Sleep awaits approval. Coronary and Big Five need new headlines before release.
+Sleep awaits approval. Coronary needs revised headlines. Big Five awaits new reports.
 **Skin** is the strongest new proposal. **Lipids** offers the clearest next upgrade.
 
 These are recommendations. The curator's queue order stands. Near-term promise weighs
@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
 | coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Recheck 2.3.9 for finding, comparison and per-copy OR. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
-| big_five_personality_snps | Reopened · 3.2.1 | 1,975 of 3,052 results show a number without naming the trait. Another 689 say reference without naming it. | [Curator task](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790586). Name the trait alongside the measured value or reference. Preserve unknown units and unverified labels. |
+| big_five_personality_snps | Cleared for 3.2.2 build | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | [Awaiting both new reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649791245). Check collapsed trait labels and scale limits before production. Linked reports below are for 3.2.1 only. |
 
 ## Existing modules awaiting re-curation
 
