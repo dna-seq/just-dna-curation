@@ -97,7 +97,8 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 - The 1,723 pruned known signals plus the 113 novel do not exhaust Keaton's 2,103 signals: a later increment says which
   set it takes.
 - QT interval: Lahrouchi 2020 studied susceptibility to the long QT syndrome and QTc within cases, not QT in the
-  population; a population QT source is found separately, or QT is deferred.
+  population; the population QT source is Young 2022 (PMID 36050321, multi-ancestry, queued by the scout, 8fa51d9),
+  Lahrouchi kept for the syndrome only.
 - The traits table has 13 rows for 15 endpoints (blood pressure's three); each later source is checked against newer
   studies as its trait opens.
 
