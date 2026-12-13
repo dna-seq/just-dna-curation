@@ -31,8 +31,8 @@ Sections:
 
 Every common effect is small and none is a diagnosis: a result says which version of a DNA spot went, on average, with
 slightly higher or lower odds, or a slightly higher or lower protein level, in the study's participants. The condition
-rows say that symptoms and a blood test, not a DNA file, tell whether someone has the condition, and that most carriers
-of any of these versions never develop it.
+rows say that most carriers of any of these versions never develop the condition, and carry no prompt to get tested
+(model-reviewer, 649709873).
 
 ## Seed list
 
@@ -87,8 +87,13 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 ## Order of curation
 
 1. The vocabulary (`vocab.yaml`).
-2. First release (D13), a pilot labelled as such: autoimmune thyroid disease (Saevarsdottir 2020), common and cheap to
-   test for, its diagnosed-case leads outside the HLA region; then stop for Anton's and Livia's reports.
+2. First release (D13; conditional, by model-reviewer's plan review, 649709873, 2026-12-13): an autoimmune thyroid
+   disease pilot outside the HLA region, labelled as a pilot; then stop for Anton's and Livia's reports before
+   expanding. Saevarsdottir 2020 (PMID 32581359) is checked against its expanded study (PMC11233504); the Icelandic
+   and UK cohorts recur in both, so one never replicates the other. Its inclusion by prescription is accounted for
+   apart: a diagnosed-case claim needs a diagnosis-only estimate with its own genome-wide result, else the claim is
+   held. The MHC bounds and genome build are recorded. No subtype, TSH, other autoimmune condition or HLA type is
+   inferred from a pooled association. The omitted HLA coverage is explained even in an empty report.
 3. Later increments: rheumatoid arthritis, type 1 diabetes and lupus, then the airway traits, the protein levels, the
    rarer conditions; replication (A against B) trait by trait.
 

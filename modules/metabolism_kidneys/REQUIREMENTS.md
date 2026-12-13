@@ -27,7 +27,8 @@ stay in `lipidmetabolism`. Sections:
 Every common effect is small and none is a diagnosis: a result says which version of a DNA spot went, on average, with
 slightly higher or lower odds, or a slightly higher or lower level, in the study's participants. The diabetes rows say
 that weight, activity and diet move the risk far more than any spot here and that a blood sugar test, not a DNA file,
-says where someone stands; the kidney stone rows say that drinking enough water matters more than these spots.
+says where someone stands; the kidney stone rows give no recurrence, composition or genotype-specific water advice
+(model-reviewer, 649709884).
 
 ## Seed list
 
@@ -78,9 +79,15 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 ## Order of curation
 
 1. The vocabulary (`vocab.yaml`).
-2. First release (D13), a pilot labelled as such: kidney stones (Hao 2023), a few leads and a clear thing the reader
-   can do; then stop for Anton's and Livia's reports.
-3. Later increments: type 2 diabetes (its diagnosed-case leads, the largest set), waist-to-hip ratio, TSH level, then
+2. First release (D13; confirmed and narrowed by model-reviewer's plan review, 649709884, 2026-12-13): a kidney
+   stones pilot, labelled as such, starting with the 23 of Hao 2023's 28 novel loci that passed its Japanese
+   replication (P < 0.00179, its Table 1). Before tier A: the replication sample is independent, the variant is the
+   same (not a proxy), and the effect allele and direction match; a missed replication threshold alone does not
+   contradict the discovery. UK Biobank's case ascertainment is checked beside FinnGen's N20 (which includes ureter
+   stones). No recurrence, stone-composition or genotype-specific water advice. Then stop for Anton's and Livia's
+   reports.
+3. Later increments: type 2 diabetes (its diagnosed-case leads; youth-onset and adult kept apart; the existing
+   diabetes module's coverage checked before expanding), waist-to-hip ratio, TSH level, then
    the metabolites and mitochondrial traits; replication (A against B) trait by trait.
 
 ## Decisions left to the module's author
