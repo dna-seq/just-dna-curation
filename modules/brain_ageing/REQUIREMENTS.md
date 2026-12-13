@@ -1,20 +1,106 @@
 # Brain ageing: requirements
 
-The person's document. The curator reads it whole before the first row and never settles what it
-leaves open; that goes to the person.
+Draft 1, 2026-12-13, by the curator, from the scout's module plan (`scout/MODULE_IDEAS.md`, v6 row 7, and its overlap
+note: "Alzheimer's beyond APOE, Parkinson's, Lewy body dementia, small vessel disease; partial: test Alzheimer's,
+apoe_epsilon"). The scout queue holds no entry for it yet. Anton reads and corrects it; he is not asked to write it.
+What it lists under "Decisions" is the author's; each carries the default the work follows until he says otherwise.
+It folds in the plan-review rules model-reviewer set for the other RM13 drafts (649633018, 2026-12-13).
 
 ## What the module reports
 
-<!-- The trait or condition, for whom, and what a reader learns from a result. -->
+Where the reader's DNA sits on how the brain ages: its size and wiring, the small-vessel changes that build up with
+age, stroke, and the common variants behind Alzheimer's disease and Lewy body dementia other than APOE. Sections:
+
+| Section | Trait | Source GWAS (scout plan; each PMID taken from a search when the trait is curated) |
+|---|---|---|
+| structure | brain volume | Jansen 2020 |
+| structure | intracranial volume | Nawaz 2022 |
+| structure | structural connectivity | Wainberg 2024 |
+| small vessels | white matter lesions | Armstrong 2020 |
+| small vessels | cerebral small vessel disease | Sargurupremraj 2020 |
+| stroke | ischemic stroke | Surakka 2023 |
+| stroke | lacunar stroke | Traylor 2021 |
+| dementia | Alzheimer's disease (APOE excluded, Decision 1) | Wightman 2021; Dalmasso 2024 |
+| dementia | resilience to Alzheimer's pathology | Dumitrescu 2020 |
+| dementia | Alzheimer's-related proteins | Oatman 2023 |
+| dementia | Lewy body dementia | Chia 2021 |
+| other | epilepsy | Song 2021 |
+| other | Creutzfeldt-Jakob disease | Jones 2020 (Decision 2) |
+
+Every common effect is small and none is a diagnosis or a forecast: a result says which version of a DNA spot went, on
+average, with slightly higher or lower odds, or a slightly larger or smaller measure, in the study's participants. The
+dementia rows say plainly that no common variant here decides whether a person develops dementia, that the largest
+movable factors are blood pressure, hearing, physical activity, smoking and education, and that worries about memory
+go to a doctor. A reader who wants APOE is pointed to the `apoe_epsilon` module.
 
 ## Seed list
 
-<!-- Where the variants come from: the module's current spec, an anchor GWAS, a panel. -->
+There is no published version and no seed (`seed/` holds only headers). The rows are written from the source studies,
+each study's own genome-wide significant lead variants (P < 5e-8, the independent leads the paper reports), taken from
+its tables or supplement, never from memory or the GWAS Catalog alone. Every row is verdict `added`.
+
+- **One independent signal, one row**; a variant reported only as correlated with a lead is not a row; two studies of
+  one trait reporting one signal give one row with both studies.
+- **APOE is not here** (Decision 1): leads in the APOE region (chromosome 19, the APOE/TOMM40/APOC1 block, as the
+  source paper bounds it) are left out, and the dementia rows point to `apoe_epsilon`.
+- **Proxy cases.** Wightman 2021 adds UK Biobank "family history of dementia" proxy cases; its rows say so, and its
+  leads count for Alzheimer's only where the paper reports them for its case-control analysis too, else tier C.
+- **A variant in two traits** is one row per release question: the displayed trait is the one its section asks about,
+  never chosen by the smaller P across traits; no tier passes from one trait to another; the other trait is named in a
+  `locus_overlap:` flag.
+- **Parkinson's disease** is named in the scout's overlap note but has no source in the plan; it waits for the scout.
 
 ## What counts as evidence
 
-<!-- Which study designs set which tier; what replication means here; what drops a row. -->
+| Tier | Holds when |
+|---|---|
+| A | a lead of the source GWAS that replicated: in the paper's own independent replication sample, or genome-wide significant in a later GWAS of the same trait whose sample is independent of the source's, same allele and direction |
+| B | a lead of the source GWAS, genome-wide significant there only |
+| C | not genome-wide significant for the trait (a suggestive lead, a proxy-only or multi-trait signal, a small study's hit): kept in a research queue, not in the first release |
+| D | contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same trait; an inconclusive finding is recorded apart, not as D |
+
+- **Replication** is read from the paper first: P < 0.05 with the same allele and direction in a cohort independent of
+  the discovery sample. Alzheimer's consortia (IGAP, EADB, ADSP) and UK Biobank recur across these studies; a later
+  GWAS counts only when its sample is not the source's, and an upgrade to A waits while independence is unknown.
+- **Effect numbers** come from the paper's own table, the table and row named; the unit is the paper's (an odds ratio
+  per allele for a disease, a beta on the paper's scale for a measure), confirmed from its Methods.
+- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5, else `not_significant`.
+- **Ancestry is said** on every row.
+- **A row is dropped** when its effect allele cannot be resolved on GRCh38. An A/T or C/G pair at a frequency between
+  0.4 and 0.6 is kept with `strand_unconfirmed`, as in sleep_rhythm_quirks.
+- **Small studies** (under 3,000 cases, as rare-disease GWAS often are) stay at C at most until an independent study
+  replicates them, and their text says the study was small.
+- **A predictor score is no evidence** for a row (docs/FORMATS.md).
+
+## What each row carries (for the row format)
+
+- `trait` (one of the section traits) and `tier` with its cites;
+- `effect_allele`, `effect_size`, `effect_measure` (OR or beta), `effect_unit`, `direction`, from the source;
+- no per-variant weights (`scale: none`, D9): every genotype state `neutral`; direction and tier only, never a sum
+  (Decision 4);
+- `gene` as in sleep_rhythm_quirks (a label, never a causal claim);
+- `ancestry`; `locus_overlap:`; `also_in:<module>` where a variant is in another just-dna module;
+- a verbatim quote (the paper's table row) for every effect claim.
+
+## Order of curation
+
+1. The vocabulary (`vocab.yaml`).
+2. First release (D13, iterative): brain volume and intracranial volume (a curiosity, no health weight), then
+   Alzheimer's disease without APOE (Wightman 2021's case-control leads), then white matter lesions and ischemic
+   stroke, each source's lead table read once into its note and checked by `curate check`, a sample reviewed by a
+   second model.
+3. Later increments: the other traits, then replication (A against B), trait by trait.
 
 ## Decisions left to the module's author
 
-<!-- Open questions, numbered, each answered here once the person decides. -->
+Each has a default the curator follows now; none blocks work.
+
+1. **APOE.** Default: left out here, the reader pointed to `apoe_epsilon`, which already reports it. Against it: an
+   Alzheimer's section without its largest common factor can read as reassuring to an APOE e4 carrier who has not
+   loaded the other module.
+2. **Creutzfeldt-Jakob disease.** A rare, fatal prion disease; its common leads (PRNP codon 129 among them) say little
+   to a reader and can alarm. Default: left out of the first release, kept for a later increment only if Anton wants
+   it. Against it: PRNP codon 129 is a well-known curiosity that readers ask about.
+3. **Stroke here or in heart_vessels.** Default: here, beside the small-vessel traits it shares spots with. Against it:
+   readers may look for stroke beside blood pressure.
+4. **No weights.** Default: `scale: none`, direction and tier only (D9). Against it: the app shows no number per trait.
