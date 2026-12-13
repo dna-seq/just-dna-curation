@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Reviewed Brain Ageing draft 1 and proposed an ischemic stroke pilot with separate checks for overlapping cohorts and imaging endpoints.
+
 - Reviewed the Heart and Vessels plan and proposed a pressure-only preview. Flagged the mismatch between population QT interval and long QT syndrome susceptibility.
 
 - brain_ageing: requirements drafted (RM13, the curator): 13 traits (brain structure, small vessels, stroke, dementia without APOE, epilepsy, CJD) from the scout's sources; first release brain and intracranial volume, Alzheimer's without APOE, white matter lesions and ischemic stroke; APOE left to apoe_epsilon, CJD out by default. Anton reads after; defaults in force.
