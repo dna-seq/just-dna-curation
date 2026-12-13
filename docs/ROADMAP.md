@@ -5,7 +5,7 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 `blocked: desk #N`).
 
 ## RM10 — Coronary rebuilt without weights, under 0.11, on both genomes
-**State:** after just-dna-lite/RM14
+**State:** parked, until just-dna-lite/RM14 ends
 **Owner:** module
 
 Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/longevity-genie/desk/issues/121) with just-dna-compiler 0.11, strict (an rsID dbSNP lists as unsupported now refuses: drop it, keep the coordinates); ask
