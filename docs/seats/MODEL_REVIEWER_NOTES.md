@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Some explanations reverse the comparison and name the other allele. | Module to request separate production approval for this version. |
-| coronary | Reviewer cleared · 2.3.8 · f8f6bc34 | Both Polygon reports passed. All 664 results match. IRS1 distinguishes the linked finding from the measured comparison. The counts are not a score. | Module to request separate production approval for this version. |
-| big_five_personality_snps | Reviewer cleared · 3.2.1 · 606019cf | Both Polygon reports passed. Copy counts agree across 3,052 results. Each report identifies one unsupported call. The 12 sites with unverified sources retain their labels. | Module to request separate production approval for this version. |
+| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Some explanations reverse the comparison and name the other allele. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
+| coronary | Reviewer cleared · 2.3.8 · f8f6bc34 | Both Polygon reports passed. All 664 results match. IRS1 distinguishes the linked finding from the measured comparison. The counts are not a score. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747811). |
+| big_five_personality_snps | Reviewer cleared · 3.2.1 · 606019cf | Both Polygon reports passed. Copy counts agree across 3,052 results. Each report identifies one unsupported call. The 12 sites with unverified sources retain their labels. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747793). |
 
 ## Existing modules awaiting re-curation
 

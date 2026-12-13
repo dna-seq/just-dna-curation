@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Linked each reviewed module to its production decision in the readiness posts.
+
 - Cleared Sleep 1.0.4, Big Five 3.2.1 and Coronary 2.3.8 for production requests after checking all six Polygon reports and downloaded attachments.
 
 - Verified Big Five 3.2.1 local reports and Polygon annotations. The two columns agree for every displayed allele count.
