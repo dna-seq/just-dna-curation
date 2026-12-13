@@ -1,0 +1,74 @@
+rsid: rs4778218
+gene: OCA2
+group: eye_colour_lead
+trait: eye_colour
+verdict: added
+verdict_reason: >-
+  The lead SNP of region 39 in Simcoe 2021's Table 1 (pmid-33692100#q43): reference (effect) allele G, beta -0.520 on the
+  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P <1 × 10−330, N 157483. Its replication in VisiGen is in table
+  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair G/A is in the GRCh38 record (Ensembl,
+  A/C/G/T). The gene is the paper's nearest gene, a label, not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-33692100#q43
+effect:
+  effect_allele: G
+  effect_size: -0.52
+  effect_measure: beta
+  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy (pmid-33692100#q1)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33692100#q43
+  - pmid-33692100#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Browner eyes: 2 G (-0.520 points/copy)'
+  conclusion: >-
+    At this spot near the OCA2 gene you carry two copies of the G version. In a study of 157,483 people of European ancestry
+    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
+    -0.520 points compared with the A version (P below 1e-330, the smallest the study printed); a plus means browner, a minus
+    bluer. The G version is on about 83 % of chromosomes in that study. Most of the difference between blue and brown eyes
+    comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the
+    best guide to your eye colour.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Browner eyes: 1 G (-0.520 points/copy)'
+  conclusion: >-
+    At this spot near the OCA2 gene you carry one copy of the G version and one of the A version. In a study of 157,483 people
+    of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version
+    went with a score -0.520 points compared with the A version (P below 1e-330, the smallest the study printed); a plus means
+    browner, a minus bluer. The G version is on about 83 % of chromosomes in that study. Most of the difference between blue
+    and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour
+    itself is the best guide to your eye colour.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Browner eyes: 0 G (reference)'
+  conclusion: >-
+    At this spot near the OCA2 gene you carry two copies of the A version. In a study of 157,483 people of European ancestry
+    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
+    -0.520 points compared with the A version (P below 1e-330, the smallest the study printed); a plus means browner, a minus
+    bluer. The G version is on about 83 % of chromosomes in that study. Most of the difference between blue and brown eyes
+    comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the
+    best guide to your eye colour.
+studies:
+- note: pmid-33692100
+  quote: q43
+  role: anchor
+  trait: eye_colour
+  population: Simcoe 2021 discovery, 23andMe research participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: <1 × 10−330
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.52
+  effect_measure: beta
+  study_design: gwas
+  statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.01
+  sample_size: 157483
+  sample_unit: individuals
+  curator: claude-opus-5-5

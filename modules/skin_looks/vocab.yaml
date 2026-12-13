@@ -4,7 +4,7 @@
 
 traits:
   skin_lightness: OBA_VT0002095    # skin pigmentation (OBA; EFO_0007009 "skin pigmentation measurement" is obsolete, replaced by it); Kim 2024's L*
-  eye_colour: null                 # waits for its supplement (desk https://github.com/longevity-genie/desk/issues/188)
+  eye_colour: EFO_0003949           # eye color (EFO); Simcoe 2021, self-rated 0 (blue) to 6 (dark brown)
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own: the eye colour spots the source reports as predicting colour, robustly replicated"}
