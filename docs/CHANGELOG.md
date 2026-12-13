@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- Big Five U pilot verified on both reports. Lo Table 1 supersedes the earlier worry-only assessment of rs1426371. Twelve sites remain unverified including the pilot.
 - big_five_personality_snps (the curator, D14 change 2): Lo 2017's full text, reached on a fresh fetch, checks the four extraversion seed variants; rs1426371, rs57590327, rs2164273 and rs6481128 are tier C rows in the core, and rs1426371 also cites Nagel 2018's worry result. Tier C now holds for any of the five traits' own earlier GWAS, not only neuroticism.
 - The published Sleep 1.0.2 reports match the artifact for every displayed conclusion. Big Five review supports rs1426371 for worry only.
 - Sleep review narrowed the insomnia wording check to rs113851554. Updated three plans for published corrections and recorded the first Big Five U row.
