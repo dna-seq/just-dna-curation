@@ -10,13 +10,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
   the account"; no restart). Resumed 2026-12-13.
 - **Next, in order** (2026-12-13, late):
-  0. **Real values in row texts** (Anton 649712820, 649712907; lead 649713231; rule in docs/FORMATS.md 3a5b5a1;
-     model-reviewer 649713129), in this order: sleep_rhythm_quirks (385 labels and conclusions say "in between"),
-     then Big Five (spec in its PROGRESS), then coronary's one IRS1 headline. Per-allele beta or OR with unit and
-     comparator where the study prints one, direction only otherwise; never a Z as an effect; the two-copy value is
-     2 x beta and said so. Every number in a label or conclusion must equal the row's effect/p/N fields (lead 649713379);
-     model-reviewer checks all mechanically, sign per allele included; `curate check rows` now fails a printed P, signed
-     per-copy beta or OR no row field gives (lead 8159e68): run it before each hand-off. Both production asks withdrawn.
+  0. Real values in row texts done 2026-12-13: Sleep dc2046a, Big Five 72a5350, coronary IRS1 b46fb5f; model-reviewer
+     audits all, module rebuilds. Answer the audit's findings. Then skin_looks (lead's answer on 649710167 pending).
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
