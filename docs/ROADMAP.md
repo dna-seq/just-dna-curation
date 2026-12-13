@@ -12,6 +12,15 @@ The plugin pin is on module-creator v0.48.33 (format 0.11), so publishes are no 
 `spec/` as committed (staging for 0.10 retired): skin_looks 0.1.0 to the polygon, then Sleep 1.0.4, Big Five 3.2.1 and
 coronary 2.3.8 to production, each on Anton's go (asked 649747778, 649747793, 649747811); just-dna-lite/writer and reviser are told each version.
 
+## RM16 — Coronary in real values, then 2.3.9
+**State:** urgent
+**Owner:** curator
+
+Anton, 2026-12-13 (649789926): the headlines' word grades ("Slightly higher coronary risk", 132 genotypes) say nothing
+real. Rewrite coronary under docs/FORMATS.md as Big Five was: headline the OR per copy of the effect allele and the gene,
+conclusion the OR, comparator, P and N; `curate check rows coronary`; then the model-reviewer, the module seat's 2.3.9 build
+and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent-chat, 649790040).
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator

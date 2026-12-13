@@ -242,3 +242,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-13: "every module must be run on me and Livia and html report must be attached in the module topic and
   astra should review report as well": each version, once on the polygon, is run on both genomes by just-dna-lite/lead;
   the two HTML reports are attached in the module's own topic; the model-reviewer reviews them before any production ask.
+- The person, 2026-12-13, reading coronary 2.3.8: "in short description we want some real signal while in a protective-risk
+  scale we want to see something visual as your words are not very useful": headlines carry the real value (OR or beta per
+  copy, the gene), never a word grade ("slightly", "moderately"); the risk-to-protection picture is a bar in just-dna-lite's report.
