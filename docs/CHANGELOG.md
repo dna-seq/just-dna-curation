@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps (the curator, model-reviewer 649724848): the study's own allele throughout: every label counts the effect allele with its own beta ("G copies: 0 (reference)"), and every per-copy sentence names that allele, its beta and the other allele as comparator (1,784 + 892 sentences turned around, each asserted against the beta); "a openness" and "a extraversion" read "an".
 - coronary 2.3.8 published to the test registry (test-just-dna-curation, artifact sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7, from 66a3b00 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 329, Livia 335).
 - coronary 2.3.8 built strict (module seat): rs2943634 (IRS1) A/C gives the study's own comparison, A against G at rs952227 (the curator's b46fb5f, d160269, a289836; model-reviewer 649721401, 649721610); digest sha256:3ab52bbb3088e1794c6a5ae8b67141302d63f11d76925f9665832eae8df95f9e; resolution.csv re-derived, byte-equal to 2.3.7's; `curate check quotes` located 568.
 - Held Big Five 3.2.0 after comparing the allele named in each result with the study allele counted in both local reports.

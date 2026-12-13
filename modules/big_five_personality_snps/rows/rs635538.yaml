@@ -33,10 +33,10 @@ genotypes:
     At this spot you carry two copies of the A version, the more common one in people of European ancestry. The less
     common G version (on about 9 % of chromosomes in people of European ancestry) went with a neuroticism score -0.0187
     per copy (on the study's score scale, whose unit the paper does not state; P = 2.8e-14) in a study of about 1.1
-    million people; you have none. The study counts this spot as reported before by an earlier personality study; those
-    studies shared participants with it, so this is not an independent confirmation. Personality is shaped far more by
-    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
-    its own. Not a diagnosis or a psychological assessment.
+    million people; you have no G copy. The study counts this spot as reported before by an earlier personality study;
+    those studies shared participants with it, so this is not an independent confirmation. Personality is shaped far
+    more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: 'G copies: 1 (-0.0187 each)'

@@ -30,33 +30,33 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'G copies: 0 (reference)'
+  phenotype: 'A copies: 2 (+0.0661 each)'
   conclusion: >-
-    At this spot you carry two copies of the A version, the more common one in people of European ancestry. The less
-    common G version (on about 36 % of chromosomes in people of European ancestry) went with a agreeableness score
-    -0.0661 per copy (on the study's score scale, whose unit the paper does not state; P = 2e-8) in a study of about
-    43,000 people whose genomes are African-like; you have none. The study counts this spot as new: no earlier
-    personality study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot you carry two copies of the A version, the more common one in people of European ancestry. Each copy of
+    the more common A version went with an agreeableness score +0.0661 per copy compared with the less common G version
+    (on about 36 % of chromosomes in people of European ancestry) (on the study's score scale, whose unit the paper does
+    not state; P = 2e-8) in a study of about 43,000 people whose genomes are African-like; you have no G copy. The study
+    counts this spot as new: no earlier personality study had reported it. Personality is shaped far more by upbringing,
+    life experience and chance than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'G copies: 1 (-0.0661 each)'
+  phenotype: 'A copies: 1 (+0.0661 each)'
   conclusion: >-
     At this spot you carry one copy of the less common G version (on about 36 % of chromosomes in people of European
     ancestry) and one of the common A version. In a study of about 43,000 people whose genomes are African-like, each
-    copy of the G version went with a agreeableness score -0.0661 per copy compared with the A version (on the study's
+    copy of the A version went with an agreeableness score +0.0661 per copy compared with the G version (on the study's
     score scale, whose unit the paper does not state; P = 2e-8). The study counts this spot as new: no earlier
     personality study had reported it. Personality is shaped far more by upbringing, life experience and chance than by
     any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'G copies: 2 (-0.0661 each)'
+  phenotype: 'A copies: 0 (reference)'
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 36 % of chromosomes in people of European
-    ancestry). In a study of about 43,000 people whose genomes are African-like, each copy of the G version went with a
-    agreeableness score -0.0661 per copy compared with the A version (on the study's score scale, whose unit the paper
+    ancestry). In a study of about 43,000 people whose genomes are African-like, each copy of the A version went with an
+    agreeableness score +0.0661 per copy compared with the G version (on the study's score scale, whose unit the paper
     does not state; P = 2e-8). The study counts this spot as new: no earlier personality study had reported it.
     Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.

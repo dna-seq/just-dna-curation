@@ -33,37 +33,38 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (+0.0232 each)'
+  phenotype: 'T copies: 0 (reference)'
   conclusion: >-
     At this spot near the ZSCAN16-AS1 gene you carry two copies of the less common C version (on about 4 % of
-    chromosomes in people of European ancestry). In a study of about 1.1 million people, each copy of the C version went
-    with a neuroticism score +0.0232 per copy compared with the T version (on the study's score scale, whose unit the
+    chromosomes in people of European ancestry). In a study of about 1.1 million people, each copy of the T version went
+    with a neuroticism score -0.0232 per copy compared with the C version (on the study's score scale, whose unit the
     paper does not state; P = 1.6e-11). The study counts this spot as reported before by an earlier personality study;
     those studies shared participants with it, so this is not an independent confirmation. Personality is shaped far
     more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: 'C copies: 1 (+0.0232 each)'
+  phenotype: 'T copies: 1 (-0.0232 each)'
   conclusion: >-
     At this spot near the ZSCAN16-AS1 gene you carry one copy of the less common C version (on about 4 % of chromosomes
     in people of European ancestry) and one of the common T version. In a study of about 1.1 million people, each copy
-    of the C version went with a neuroticism score +0.0232 per copy compared with the T version (on the study's score
+    of the T version went with a neuroticism score -0.0232 per copy compared with the C version (on the study's score
     scale, whose unit the paper does not state; P = 1.6e-11). The study counts this spot as reported before by an
     earlier personality study; those studies shared participants with it, so this is not an independent confirmation.
     Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: 'T copies: 2 (-0.0232 each)'
   conclusion: >-
     At this spot near the ZSCAN16-AS1 gene you carry two copies of the T version, the more common one in people of
-    European ancestry. The less common C version (on about 4 % of chromosomes in people of European ancestry) went with
-    a neuroticism score +0.0232 per copy (on the study's score scale, whose unit the paper does not state; P = 1.6e-11)
-    in a study of about 1.1 million people; you have none. The study counts this spot as reported before by an earlier
-    personality study; those studies shared participants with it, so this is not an independent confirmation.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    European ancestry. Each copy of the more common T version went with a neuroticism score -0.0232 per copy compared
+    with the less common C version (on about 4 % of chromosomes in people of European ancestry) (on the study's score
+    scale, whose unit the paper does not state; P = 1.6e-11) in a study of about 1.1 million people; you have no C copy.
+    The study counts this spot as reported before by an earlier personality study; those studies shared participants
+    with it, so this is not an independent confirmation. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

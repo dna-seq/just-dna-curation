@@ -28,37 +28,38 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'A copies: 2 (+0.0195 each)'
+  phenotype: 'G copies: 0 (reference)'
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 4 % of chromosomes in people of European
-    ancestry). In a study of about 1.1 million people, each copy of the A version went with a neuroticism score +0.0195
-    per copy compared with the G version (on the study's score scale, whose unit the paper does not state; P = 1.1e-8).
+    ancestry). In a study of about 1.1 million people, each copy of the G version went with a neuroticism score -0.0195
+    per copy compared with the A version (on the study's score scale, whose unit the paper does not state; P = 1.1e-8).
     The study counts this spot as reported before by an earlier personality study; those studies shared participants
     with it, so this is not an independent confirmation. Personality is shaped far more by upbringing, life experience
     and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
     a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: 'A copies: 1 (+0.0195 each)'
+  phenotype: 'G copies: 1 (-0.0195 each)'
   conclusion: >-
     At this spot you carry one copy of the less common A version (on about 4 % of chromosomes in people of European
-    ancestry) and one of the common G version. In a study of about 1.1 million people, each copy of the A version went
-    with a neuroticism score +0.0195 per copy compared with the G version (on the study's score scale, whose unit the
+    ancestry) and one of the common G version. In a study of about 1.1 million people, each copy of the G version went
+    with a neuroticism score -0.0195 per copy compared with the A version (on the study's score scale, whose unit the
     paper does not state; P = 1.1e-8). The study counts this spot as reported before by an earlier personality study;
     those studies shared participants with it, so this is not an independent confirmation. Personality is shaped far
     more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: 'A copies: 0 (reference)'
+  phenotype: 'G copies: 2 (-0.0195 each)'
   conclusion: >-
-    At this spot you carry two copies of the G version, the more common one in people of European ancestry. The less
-    common A version (on about 4 % of chromosomes in people of European ancestry) went with a neuroticism score +0.0195
-    per copy (on the study's score scale, whose unit the paper does not state; P = 1.1e-8) in a study of about 1.1
-    million people; you have none. The study counts this spot as reported before by an earlier personality study; those
-    studies shared participants with it, so this is not an independent confirmation. Personality is shaped far more by
-    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
-    its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry two copies of the G version, the more common one in people of European ancestry. Each copy of
+    the more common G version went with a neuroticism score -0.0195 per copy compared with the less common A version (on
+    about 4 % of chromosomes in people of European ancestry) (on the study's score scale, whose unit the paper does not
+    state; P = 1.1e-8) in a study of about 1.1 million people; you have no A copy. The study counts this spot as
+    reported before by an earlier personality study; those studies shared participants with it, so this is not an
+    independent confirmation. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 flags:
 - token: analysis:EUR-like
   cites:

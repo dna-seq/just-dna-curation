@@ -35,7 +35,7 @@ genotypes:
   phenotype: 'A copies: 2 (-0.0103 each)'
   conclusion: >-
     At this spot you carry two copies of the slightly less common A version (on about 46 % of chromosomes in people of
-    European ancestry). In a study of about 663,000 people, each copy of the A version went with a extraversion score
+    European ancestry). In a study of about 663,000 people, each copy of the A version went with an extraversion score
     -0.0103 per copy compared with the T version (on the study's score scale, whose unit the paper does not state; P =
     7.1e-9). Caution: A and T read the same on either DNA strand, so your file may name these two versions the other way
     round from the study; this result is uncertain for you. The study counts this spot as new: no earlier personality
@@ -47,7 +47,7 @@ genotypes:
   conclusion: >-
     At this spot you carry one copy of the slightly less common A version (on about 46 % of chromosomes in people of
     European ancestry) and one of the common T version. In a study of about 663,000 people, each copy of the A version
-    went with a extraversion score -0.0103 per copy compared with the T version (on the study's score scale, whose unit
+    went with an extraversion score -0.0103 per copy compared with the T version (on the study's score scale, whose unit
     the paper does not state; P = 7.1e-9). Caution: A and T read the same on either DNA strand, so your file may name
     these two versions the other way round from the study; this result is uncertain for you. The study counts this spot
     as new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience
@@ -58,12 +58,12 @@ genotypes:
   phenotype: 'A copies: 0 (reference)'
   conclusion: >-
     At this spot you carry two copies of the T version, the slightly more common one in people of European ancestry. The
-    less common A version (on about 46 % of chromosomes in people of European ancestry) went with a extraversion score
+    less common A version (on about 46 % of chromosomes in people of European ancestry) went with an extraversion score
     -0.0103 per copy (on the study's score scale, whose unit the paper does not state; P = 7.1e-9) in a study of about
-    663,000 people; you have none. Caution: A and T read the same on either DNA strand, so your file may name these two
-    versions the other way round from the study; this result is uncertain for you. The study counts this spot as new: no
-    earlier personality study had reported it. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    663,000 people; you have no A copy. Caution: A and T read the same on either DNA strand, so your file may name these
+    two versions the other way round from the study; this result is uncertain for you. The study counts this spot as
+    new: no earlier personality study had reported it. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
     psychological assessment.
 flags:
 - token: analysis:Transancestry

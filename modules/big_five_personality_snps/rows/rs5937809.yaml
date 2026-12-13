@@ -32,9 +32,9 @@ genotypes:
   phenotype: 'C copies: 0 (reference)'
   conclusion: >-
     At this spot you carry two copies of the A version, the more common one in people of European ancestry. The less
-    common C version (on about 29 % of chromosomes in people of European ancestry) went with a agreeableness score
+    common C version (on about 29 % of chromosomes in people of European ancestry) went with an agreeableness score
     -0.0247 per copy (on the study's score scale, whose unit the paper does not state; P = 9.8e-9) in a study of about
-    568,000 people; you have none. The study counts this spot as new: no earlier personality study had reported it.
+    568,000 people; you have no C copy. The study counts this spot as new: no earlier personality study had reported it.
     Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/C
@@ -43,8 +43,8 @@ genotypes:
   conclusion: >-
     At this spot you carry one copy of the less common C version (on about 29 % of chromosomes in people of European
     ancestry) and one of the common A version. In a study of about 568,000 people, each copy of the C version went with
-    a agreeableness score -0.0247 per copy compared with the A version (on the study's score scale, whose unit the paper
-    does not state; P = 9.8e-9). The study counts this spot as new: no earlier personality study had reported it.
+    an agreeableness score -0.0247 per copy compared with the A version (on the study's score scale, whose unit the
+    paper does not state; P = 9.8e-9). The study counts this spot as new: no earlier personality study had reported it.
     Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
@@ -52,7 +52,7 @@ genotypes:
   phenotype: 'C copies: 2 (-0.0247 each)'
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 29 % of chromosomes in people of European
-    ancestry). In a study of about 568,000 people, each copy of the C version went with a agreeableness score -0.0247
+    ancestry). In a study of about 568,000 people, each copy of the C version went with an agreeableness score -0.0247
     per copy compared with the A version (on the study's score scale, whose unit the paper does not state; P = 9.8e-9).
     The study counts this spot as new: no earlier personality study had reported it. Personality is shaped far more by
     upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
