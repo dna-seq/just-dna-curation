@@ -37,7 +37,7 @@ psychological assessment.
 |---|---|
 | A | a lead variant of the anchor (P < 5e-8) whose table marks it "Replicated" (reported by an earlier GWAS, same trait) |
 | B | a lead variant of the anchor marked "Novel": genome-wide significant in the anchor only |
-| C | genome-wide significant in its own earlier GWAS, for neuroticism or a related affective trait (worry, loneliness, wellbeing, mood instability), not a lead in the anchor |
+| C | genome-wide significant in its own earlier GWAS for the row's trait (one of the five, or a related affective trait: worry, loneliness, wellbeing, mood instability), not a lead in the anchor (widened from neuroticism and the affective traits on 2026-12-13, D14 change 2, when Lo 2017's extraversion table was reached) |
 | D | contradicted by the anchor (the opposite direction for the same trait), or no genome-wide significant support |
 | U | source table unverified: a seed variant whose earlier study's own table could not be reached; the row cites the GWAS Catalog record, keeps the study unchecked, names the missing table (`source_table_missing:`) and shows no effect, direction or genotype prediction; the reader sees "Source table unverified". Not D: unknown is not a lack of support (added 2026-12-13 on model-reviewer's review of D14, 649641312) |
 

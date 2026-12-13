@@ -15,7 +15,7 @@ traits:
 tiers:
   - {name: A, priority: high, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}
   - {name: B, priority: medium, holds: "a lead variant of Schwaba 2026 its table marks Novel"}
-  - {name: C, priority: low, holds: "genome-wide significant in its own earlier GWAS (neuroticism, or a related affective trait), not a lead in the anchor"}
+  - {name: C, priority: low, holds: "genome-wide significant in its own earlier GWAS for the row's trait (one of the five, or a related affective trait), not a lead in the anchor"}
   - {name: D, priority: low, holds: "contradicted by the anchor, or no genome-wide significant support"}
   - {name: U, priority: low, holds: "source table unverified: its earlier study's own table could not be reached; the GWAS Catalog record is cited, no direction shown (model-reviewer 649641312, D14)"}
 neutral_tiers: [A, B, C, D, U]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0

@@ -1,0 +1,86 @@
+rsid: rs1426371
+gene: WSCD2
+group: legacy
+trait: extraversion
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (Lo 2017, GCST004015) with no tier and a beta of -0.023 for
+  A (the GPC beta). Lo 2017 Table 1 (pmid-27918536#q6) prints A1 A, frequency 0.28, P 2.09×10−11 in the discovery meta-analysis
+  and 9.54×10−15 in the final one; the seed allele and sign match it. It is also genome-wide significant for worry in Nagel
+  2018 (pmid-29942085#q307: A, beta 0.01565, P 1.615e-8), kept as a further study; the row follows extraversion, its smaller
+  P. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables
+  6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for the row's trait), no weight; group legacy
+  (core) by D14. 23andMe, GPC and UK Biobank are among the anchor's cohorts, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-27918536#q6
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Two A: less extraversion reported'
+  conclusion: >-
+    At this spot near the WSCD2 gene you carry two copies of the A version. In an earlier study of about 123,000 people of
+    European ancestry, the A version went with slightly lower extraversion scores than the G version, on average. In that
+    study the A version made up about 28 % of the versions at this spot and the G version the rest. The newest and largest
+    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'One A, one G: in between'
+  conclusion: >-
+    At this spot near the WSCD2 gene you carry one copy of the A version and one of the G version. In an earlier study of
+    about 123,000 people of European ancestry, each A copy went with slightly lower extraversion scores than a G copy, on
+    average, so one of each sits in between. In that study the A version made up about 28 % of the versions at this spot and
+    the G version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
+    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: more extraversion reported'
+  conclusion: >-
+    At this spot near the WSCD2 gene you carry two copies of the G version. In an earlier study of about 123,000 people of
+    European ancestry, the G version went with slightly higher extraversion scores than the A version, on average. In that
+    study the A version made up about 28 % of the versions at this spot and the G version the rest. The newest and largest
+    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
+studies:
+- note: pmid-27918536
+  quote: q6
+  role: anchor
+  trait: extraversion
+  population: Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.09×10−11
+  p_value_num: 2.09e-11
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 2.09×10−11, N 122,886; betas on cohort scales
+    (GPC -0.023 for A); final analysis with 23andMe replication, deCODE and UK Biobank P 9.54×10−15, N 169,507
+  sample_size: 122886
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29942085
+  quote: q307
+  role: other
+  trait: worry
+  population: Nagel 2018 meta-analysis of UK Biobank and 23andMe, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.615e-08'
+  p_value_num: 1.615e-08
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Supplementary Table 26, worry: beta 0.01565 for A, frequency 0.2557; the worry lead of its locus (Supplementary Table
+    27)
+  sample_size: 337603
+  sample_unit: individuals
+  curator: claude-opus-5-5

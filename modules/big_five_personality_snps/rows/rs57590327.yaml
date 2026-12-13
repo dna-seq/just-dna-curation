@@ -1,0 +1,67 @@
+rsid: rs57590327
+gene: GBE1
+group: legacy
+trait: extraversion
+verdict: re-tiered
+verdict_reason: >-
+  The seed (2.1.2) carried this variant from the GWAS Catalog (Lo 2017, GCST004015) with no tier and a beta of 0.026 for T
+  (the GPC beta). Lo 2017 Table 1 (pmid-27918536#q3) prints A1 T, frequency 0.26, P 1.61×10−9 in the discovery meta-analysis
+  and 1.26×10−9 in the final one; the seed allele and sign match it. It is not a lead variant of Schwaba 2026 nor listed among
+  a lead's independent significant SNPs (Supplementary Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its
+  own earlier GWAS for the row's trait), no weight; group legacy (core) by D14. 23andMe, GPC and UK Biobank are among the
+  anchor's cohorts, so the two are not independent.
+previous_tier: none
+tier:
+  value: C
+  cites:
+  - pmid-27918536#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Two G: less extraversion reported'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry two copies of the G version. In an earlier study of about 123,000 people of
+    European ancestry, the G version went with slightly lower extraversion scores than the T version, on average. In that
+    study the T version made up about 26 % of the versions at this spot and the G version the rest. The newest and largest
+    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: 'One T, one G: in between'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry one copy of the T version and one of the G version. In an earlier study of about
+    123,000 people of European ancestry, each T copy went with slightly higher extraversion scores than a G copy, on average,
+    so one of each sits in between. In that study the T version made up about 26 % of the versions at this spot and the G
+    version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
+    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Two T: more extraversion reported'
+  conclusion: >-
+    At this spot near the GBE1 gene you carry two copies of the T version. In an earlier study of about 123,000 people of
+    European ancestry, the T version went with slightly higher extraversion scores than the G version, on average. In that
+    study the T version made up about 26 % of the versions at this spot and the G version the rest. The newest and largest
+    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
+    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful about you on
+    its own. Not a diagnosis or a psychological assessment.
+studies:
+- note: pmid-27918536
+  quote: q3
+  role: anchor
+  trait: extraversion
+  population: Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.61×10−9
+  p_value_num: 1.61e-09
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 1.61×10−9, N 122,886; betas on cohort scales
+    (GPC 0.026 for T); final analysis with 23andMe replication, deCODE and UK Biobank P 1.26×10−9, N 169,507
+  sample_size: 122886
+  sample_unit: individuals
+  curator: claude-opus-5-5
