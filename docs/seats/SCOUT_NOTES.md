@@ -69,3 +69,7 @@ for reg in ["https://module-registry.just-dna.life","https://module-polygon.just
             print(key,len(rs))
         except Exception as ex: print("fail",key,ex)
 ```
+
+## Downloads: headless browser before asking a person (Anton, 2026-12-14)
+
+Anton (649795483): "in ALL cases after failure to download programmatically or through MCP-s a headless browser attempt must be carried out and only if it also failed, then you can ask humans". Order: curl/E-utilities, then MCP tools (fetch_supplementary, fetch_fulltext), then a headless Chromium (Playwright browsers are installed for this account), then a person. On 2026-12-14 the auto-mode classifier refused the headless step as "unauthorized access"; filed as https://github.com/winternewt/agent-seat-blueprints/issues/1252. Until it is widened, say that the classifier is the blocker and that a person can approve the step in the seat's session. Never skip TLS verification (`curl -k` was refused, rightly).
