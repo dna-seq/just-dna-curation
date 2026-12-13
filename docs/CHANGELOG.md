@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps 3.2.1 built strict (module seat): every label counts the study's effect allele (the curator's b363767; model-reviewer 649725582), replacing 3.2.0, held (649724848); digest sha256:62286416a8dd18124502460e02a61bfb316ad6c6d12f06ffa2fead850f8f0819; resolution.csv re-derived, byte-equal.
 - Verified both Coronary 2.3.8 previews and cleared the revised Big Five allele counts for a replacement build.
 
 - `curate check rows` fails a headline that counts copies of an allele other than the row's effect allele (its effect's, else its anchor study's), the allele the report bolds (model-reviewer 649724848: Big Five 3.2.0 counted "two A" beside a bold G in 1,749 report rows); docs/FORMATS.md says so. Every module passes, the curator's Big Five rewrite included.

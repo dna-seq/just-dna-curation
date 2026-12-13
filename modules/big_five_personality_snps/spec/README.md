@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.2.0
+# Big Five Personality SNPs, version 3.2.1
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -9,6 +9,10 @@ more. Not a diagnosis, not a psychological assessment.
 
 Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What changed in 3.2.1
+
+Every label and text now counts the study's effect allele, the one the report highlights, with its own per-copy value and the other allele as the comparison; 3.2.0 sometimes counted the opposite allele in the label. Same values, variants and tiers.
 
 ## What changed in 3.2.0
 
