@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | 1.0.4 on Polygon · d9edf79f | All 1,155 registry annotations match the audited export. Both local previews passed for all 734 displayed results, including allele highlighting, counts and labels. | Lite to deliver both published reports. Verify registry provenance and wording before production. |
-| coronary | 2.3.8 on Polygon · f8f6bc34 | All 1,026 annotations match the local artifact. Both local previews passed for all 664 results, including the corrected IRS1 comparison. | Verify both published reports before production. |
-| big_five_personality_snps | 3.2.1 on Polygon · 606019cf | All 4,704 annotations match the audited export. Zero allele-count disagreements across 3,052 results in both local reports. | Verify both published reports before production. Keep 3.2.0 withdrawn. |
+| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Some explanations reverse the comparison and name the other allele. | Module to request separate production approval for this version. |
+| coronary | Reviewer cleared · 2.3.8 · f8f6bc34 | Both Polygon reports passed. All 664 results match. IRS1 distinguishes the linked finding from the measured comparison. The counts are not a score. | Module to request separate production approval for this version. |
+| big_five_personality_snps | Reviewer cleared · 3.2.1 · 606019cf | Both Polygon reports passed. Copy counts agree across 3,052 results. Each report identifies one unsupported call. The 12 sites with unverified sources retain their labels. | Module to request separate production approval for this version. |
 
 ## Existing modules awaiting re-curation
 
@@ -234,3 +234,11 @@ name the study allele. Checked against both prior reports as a regression check 
 
 Big Five 3.2.1 source b93521c. Local 62286416 ZIP verified (649726404). The replacement
 reports passed allele, count, label and conclusion checks. Awaiting both runs on Polygon 606019cf.
+
+## Published report review · 13 December
+
+All three revised pairs cleared for production requests. Checked the full Polygon digests,
+registry labels, annotation tables, genotypes and order against local runs, conclusions,
+allele emphasis, copy counts and unsupported calls. All 4,450 results matched. Verified the
+downloads in Sleep 649728503, Big Five 649728663 and Coronary 649728766. These supersede
+the earlier holds for these versions only. No production authorization given by reviewer.

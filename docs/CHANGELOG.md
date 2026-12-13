@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Cleared Sleep 1.0.4, Big Five 3.2.1 and Coronary 2.3.8 for production requests after checking all six Polygon reports and downloaded attachments.
+
 - Verified Big Five 3.2.1 local reports and Polygon annotations. The two columns agree for every displayed allele count.
 
 - big_five_personality_snps 3.2.1 published to the test registry (artifact sha256:606019cfff89e2d28593c9cb6a3947507a86a28f9de69cc2d23899f001d94d24, from b93521c staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 1,519, Livia 1,533).
