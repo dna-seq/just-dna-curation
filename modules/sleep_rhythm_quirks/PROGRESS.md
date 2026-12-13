@@ -4,7 +4,7 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-0. Next increment, a wording check (model-reviewer 649646785, after 1.0.2): Zimmerman 2026 (PMID 42186847, cached) on
+0. Done 2026-12-13 (wording only, no tier moved, so Akçimen's cohort and endpoint check was not needed): a wording check (model-reviewer 649646785, after 1.0.2): Zimmerman 2026 (PMID 42186847, cached) on
    rs113851554 and rs61192259. rs113851554: qualify the separate insomnia sentence (symptom overlap with restless legs may
    account for it); keep the restless legs result. rs72826719 not tested there: no change by gene alone. Akçimen 2026
    (PMID 43108143, cached) names rs113851554: check cohort overlap and exact endpoints before any tier change. No new sweep.

@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks (the curator, model-reviewer 649646785): rs113851554's insomnia sentence now says Zimmerman 2026 found the link largely reflects restless legs, with only a small link to insomnia without restless legs (OR 1.07); the restless legs result stands, no tier changed. New note pmid-42186847.
+- Big Five 3.1.0 (the module seat): the curator's D14 batch (bcd192f to dfdda33): two sections by `category` ("Big Five
+  personality", "Related mood traits (earlier studies)"), the 24 seed variants as rows (12 at C, 12 at the new tier U,
+  source table unverified); `resolution.csv` re-derived; strict under 0.11.
 - big_five_personality_snps (the curator, D14 change 2 done): the last 11 seed variants with no row are tier U ("Source table unverified"), after the pilot passed the module's strict build and both genomes (3.1.0-pilot): 7 Turley 2018 and 2 Kim 2022 cross-ancestry and 1 Okbay 2016 wellbeing results in the mood section, Wendt 2023's neuroticism result and Kim 2013's "personality dimensions" (trait `personality_unspecified`) in the core; A/T pairs flagged strand_unconfirmed. Every seed variant now has a row: 24 reconciled, 8 + 4 at C, 12 at U, none at D.
 - Big Five U pilot verified on both reports. Lo Table 1 supersedes the earlier worry-only assessment of rs1426371. Twelve sites remain unverified including the pilot.
 - big_five_personality_snps (the curator, D14 change 2): Lo 2017's full text, reached on a fresh fetch, checks the four extraversion seed variants; rs1426371, rs57590327, rs2164273 and rs6481128 are tier C rows in the core, and rs1426371 also cites Nagel 2018's worry result. Tier C now holds for any of the five traits' own earlier GWAS, not only neuroticism.

@@ -35,7 +35,7 @@ genotypes:
     At this spot near the MEIS1 gene you carry two copies of the G version. In a study of about 481,000 people (10,257 with
     restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version:
     about 89 % per copy. The T version is the less common one (on about 7 % of chromosomes in the study's participants).
-    The same spot is also linked to insomnia symptoms. Restless legs syndrome is a medical condition; low iron, pregnancy
+    The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely reflects restless legs, with only a small link to insomnia left in people without restless legs. Restless legs syndrome is a medical condition; low iron, pregnancy
     and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
     Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/T
@@ -45,7 +45,7 @@ genotypes:
     At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of about 481,000
     people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome
     than the G version: about 89 % per copy. One of each sits in between. The T version is the less common one (on about
-    7 % of chromosomes in the study's participants). The same spot is also linked to insomnia symptoms. Restless legs syndrome
+    7 % of chromosomes in the study's participants). The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely reflects restless legs, with only a small link to insomnia left in people without restless legs. Restless legs syndrome
     is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot
     says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: T/T
@@ -55,7 +55,7 @@ genotypes:
     At this spot near the MEIS1 gene you carry two copies of the T version. In a study of about 481,000 people (10,257 with
     restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the G version:
     about 89 % per copy. The T version is the less common one (on about 7 % of chromosomes in the study's participants).
-    The same spot is also linked to insomnia symptoms. Restless legs syndrome is a medical condition; low iron, pregnancy
+    The same spot is also linked to insomnia symptoms; a 2026 study found that this link largely reflects restless legs, with only a small link to insomnia left in people without restless legs. Restless legs syndrome is a medical condition; low iron, pregnancy
     and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
     Not a diagnosis: troublesome symptoms are for a doctor to assess.
 flags:
@@ -157,4 +157,20 @@ studies:
   sample_size: 16457
   sample_unit: individuals
   n_cases: 2217
+  curator: claude-opus-5-5
+- note: pmid-42186847
+  quote: q2
+  role: other
+  trait: insomnia
+  population: Zimmerman 2026, UK Biobank participants with the newer sleep questionnaires, insomnia without restless legs
+  ancestry:
+  - EUR
+  p_value: '0.003'
+  p_value_num: 0.003
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: 1.07
+  effect_measure: OR
+  study_design: cohort
+  statistical_test: multinomial logistic regression, 'insomnia only' group against no disorder; OR per copy of the minor allele T; the authors read the main effect as running through restless legs (q4)
   curator: claude-opus-5-5
