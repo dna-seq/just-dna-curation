@@ -15,7 +15,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | 1.0.4 rebuild · numeric review passed | All 1,155 rewritten labels and conclusions match the fresh export. Study values and reversed comparisons checked. Linked reports are the earlier 1.0.3 version. | All 75 walking pace citations and 15 reaction-time explanations verified. Review both new 1.0.4 reports before production. |
+| sleep_rhythm_quirks | 1.0.4 on Polygon · d9edf79f | All 1,155 registry annotations match the audited export. Both local previews passed for all 734 displayed results, including allele highlighting, counts and labels. | Lite to deliver both published reports. Verify registry provenance and wording before production. |
 | coronary | Cleared for rebuild · IRS1 corrected | The revision separates the A/C genotype at rs2943634 from the study comparison of A versus G at rs952227. The linked reports cover 2.3.7. | Review both replacement reports. Keep the two linked sites together as one finding. Repeated sentence removed and rechecked. |
 | big_five_personality_snps | Cleared for rebuild · sample sizes verified | All six affected conclusions distinguish effective sample size from overlapping observations. The linked reports cover 3.1.0. | Keep 12 sites explicitly unverified. Review both replacement reports for effect direction, units and coverage. |
 
@@ -216,3 +216,7 @@ cited analyses. The full Big Five text audit also passed on the revised rows. Th
 comparison, N, OR and P now match q31. The revision a289836 now explains that both sites represent
 one finding once. The repeated sentence was removed and the source comparison still passes.
 Production review awaits the new report pairs.
+
+Sleep 1.0.4 source db78676, receipt 63a0909. Local c465d03d reports verified and downloaded
+intact (649723640). Both separate two unsupported calls. Polygon d9edf79f has the same
+annotations. Request 649723110 is with Lite for the published pair. Do not reuse 1.0.3.

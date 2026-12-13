@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified Sleep 1.0.4 Polygon annotations and both local report downloads, including all 734 displayed labels and allele counts.
+
 - sleep_rhythm_quirks 1.0.4 published to the test registry (test-just-dna-curation, artifact sha256:d9edf79fee9e19273547ed268b8f419968c8d388f5d56eb9cf870d47624be071, from db78676 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 364, Livia 370).
 - Rechecked the shorter IRS1 explanation and confirmed that the allele comparison and study values are unchanged.
 
