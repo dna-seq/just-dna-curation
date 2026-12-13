@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- heart_vessels: requirements drafted (RM13, the curator): 13 traits in four sections (pressure, rhythm, muscle and valves, vessels) from the scout's sources; first release blood pressure's 113 novel leads (Keaton 2024), then atrial fibrillation, heart failure and resting heart rate; model-reviewer's plan-review rules folded in. Anton reads after; defaults in force.
 - Local previews under D18 delivered for Big Five 3.1.0 and Coronary 2.3.7. The published builds retain separate review status.
 - D17 records the reviewer’s handoff of the two public-genome HTML reports to each module’s Zulip topic.
 - Sleep 1.0.3 and Big Five 3.1.0 on Polygon match all local annotation rows. Published-version report review is pending.

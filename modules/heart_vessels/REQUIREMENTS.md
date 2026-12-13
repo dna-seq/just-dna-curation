@@ -1,20 +1,115 @@
 # Heart and vessels: requirements
 
-The person's document. The curator reads it whole before the first row and never settles what it
-leaves open; that goes to the person.
+Draft 1, 2026-12-13, by the curator, from the scout's module plan (`scout/MODULE_IDEAS.md`, v6 row 9) and the scout
+queue's entry for this module (Keaton 2024, 2026-12-13). Anton reads and corrects it; he is not asked to write it.
+What it lists under "Decisions" is the author's; each carries the default the work follows until he says otherwise.
+It folds in the plan-review rules model-reviewer set for the other RM13 drafts (649633018, 2026-12-13).
 
 ## What the module reports
 
-<!-- The trait or condition, for whom, and what a reader learns from a result. -->
+Where the reader's DNA sits on common heart and blood-vessel traits, each from the largest genome-wide study of that
+trait the scout found. Coronary artery disease, coronary calcium and blood lipids stay in their own modules
+(`coronary`, `lipidmetabolism`). Sections, one per group of traits:
+
+| Section | Trait | Source GWAS (scout plan; each PMID taken from a search when the trait is curated) |
+|---|---|---|
+| pressure | systolic, diastolic and pulse pressure | Keaton 2024, PMID 38689001 (scout queue, PMC11096100) |
+| rhythm | atrial fibrillation | Miyazawa 2023 |
+| rhythm | resting heart rate | van de Vegte 2023 |
+| rhythm | heart rate variability | Tegegne 2023 |
+| rhythm | QT interval (long QT) | Lahrouchi 2020 |
+| rhythm | fainting (syncope) | Aegisdottir 2023 |
+| muscle and valves | heart failure | Rasooly 2023 |
+| muscle and valves | left ventricular wall thickness | Ning 2023 |
+| muscle and valves | aortic stenosis | Small 2023 |
+| muscle and valves | hypertrophic cardiomyopathy | Harper 2021 (Decision 1) |
+| vessels | varicose veins | Levin 2023 |
+| vessels | fibromuscular dysplasia | Georges 2021 |
+| vessels | homocysteine level | Liu 2021 (Decision 2) |
+
+Every common effect is small and none is a diagnosis: a result says which version of a DNA spot went, on average, with
+a slightly higher or lower value, or slightly higher or lower odds, in the study's participants. Blood pressure, heart
+rhythm and heart failure are health matters; each row says that a measurement or a doctor, not a DNA file, tells the
+reader where they stand, and that blood pressure in particular is cheap to measure and moved far more by weight, salt,
+alcohol and exercise than by any variant here.
 
 ## Seed list
 
-<!-- Where the variants come from: the module's current spec, an anchor GWAS, a panel. -->
+There is no published version and no seed (`seed/` holds only headers). The rows are written from the source studies,
+each study's own genome-wide significant lead variants (P < 5e-8, the independent leads the paper reports), taken from
+its tables or supplement, never from memory or the GWAS Catalog alone. Every row is verdict `added`.
+
+- **One independent signal, one row.** Each lead the paper calls independent is a row; a variant reported only as
+  correlated with a lead is not. Two studies of one trait reporting one signal give one row with both studies.
+- **Blood pressure** (Keaton 2024): the first release takes the 113 novel loci of its main-text Tables 1-3 (40 with
+  systolic, 42 with diastolic and 31 with pulse pressure as primary trait), each row under its primary trait; the 1,723
+  known independent signals (Supplementary Table 4) wait for a later increment (Decision 3). The 113 come from one
+  meta-analysis with no separate replication stage, so they are single-study findings (tier B).
+- **A variant in two traits** is one row per release question: the displayed trait is the one its section asks about,
+  never chosen by the smaller P across traits, and no tier passes from one trait to another (model-reviewer); the other
+  trait is named in a `locus_overlap:` flag.
+- **Coronary calcium** (Kavousi 2023) goes to `coronary`, not here.
 
 ## What counts as evidence
 
-<!-- Which study designs set which tier; what replication means here; what drops a row. -->
+| Tier | Holds when |
+|---|---|
+| A | a lead of the source GWAS that replicated: in the paper's own independent replication sample, or genome-wide significant in a later GWAS of the same trait whose sample is independent of the source's, same allele and direction |
+| B | a lead of the source GWAS, genome-wide significant there only |
+| C | not genome-wide significant for the trait (a suggestive lead, a multi-trait locus not genome-wide for the trait alone, a small study's hit): kept in a research queue, not in the first release |
+| D | contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same trait; an inconclusive finding is recorded apart, not as D |
+
+- **Replication** is read from the paper first (its replication cohort and table): P < 0.05 with the same allele and
+  direction in a cohort independent of the discovery sample. A later GWAS counts only when its sample is not the
+  source's (UK Biobank, MVP, FinnGen and 23andMe recur across these traits; the row says which). An upgrade to A waits
+  while independence is unknown.
+- **A multi-trait (MTAG) locus** counts for the trait only when a GWAS of that trait alone reaches P < 5e-8 for it.
+- **Effect numbers** come from the paper's own table, the table and row named; the unit is the paper's (mmHg per
+  allele for blood pressure, milliseconds for QT, beats per minute for heart rate, an odds ratio per allele for a
+  case-control trait), confirmed from its Methods.
+- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5, else `not_significant`.
+- **Ancestry is said.** Every row carries the ancestry of its data; a result from one ancestry says that the spot may
+  act differently in others.
+- **A row is dropped** when its effect allele cannot be resolved on GRCh38 (the source's pair is not the record's). An
+  A/T or C/G pair at a frequency between 0.4 and 0.6 is kept with `strand_unconfirmed`, as in sleep_rhythm_quirks.
+- **No rare disease variants.** Long QT and hypertrophic cardiomyopathy have rare variants of large effect in clinical
+  gene panels; this module reports only common GWAS leads, and its text says a family history or symptoms go to a
+  cardiologist, not to this report (Decision 1).
+- **A predictor score is no evidence** for a row (docs/FORMATS.md).
+
+## What each row carries (for the row format)
+
+- `trait` (one of the section traits) and `tier` with its cites;
+- `effect_allele`, `effect_size`, `effect_measure` (beta or OR), `effect_unit`, `direction`, from the source;
+- no per-variant weights (`scale: none`, D9): every genotype state `neutral`; the report shows direction and tier,
+  never a sum (Decision 4);
+- `gene` as in sleep_rhythm_quirks (the paper's gene, else the VEP gene, else the nearest protein-coding gene; a label,
+  never a causal claim);
+- `ancestry`; `locus_overlap:`, and `also_in:<module>` where a variant is in another just-dna module (blood pressure
+  and lipid spots recur in `coronary` and `lipidmetabolism`);
+- a verbatim quote (the paper's table row) for every effect claim.
+
+## Order of curation
+
+1. The vocabulary (`vocab.yaml`): traits, tiers, flags.
+2. First release (D13, iterative): blood pressure's 113 novel leads (one paper, tables already located), then atrial
+   fibrillation, heart failure and resting heart rate, each source's lead table read once into its note, the rows
+   generated from it and checked by `curate check`, a sample reviewed by a second model.
+3. Later increments: aortic stenosis, varicose veins, QT interval, LV wall thickness, heart rate variability, syncope,
+   fibromuscular dysplasia, homocysteine, hypertrophic cardiomyopathy; then blood pressure's known signals; then
+   replication (A against B), trait by trait.
 
 ## Decisions left to the module's author
 
-<!-- Open questions, numbered, each answered here once the person decides. -->
+Each has a default the curator follows now; none blocks work.
+
+1. **Long QT and hypertrophic cardiomyopathy.** Both are best known as rare inherited conditions. Default: their
+   common GWAS leads only, last in the order, each row saying that it is not a test for the inherited condition.
+   Against it: a reader may still take a "hypertrophic cardiomyopathy" line as a screening result.
+2. **Homocysteine (MTHFR).** MTHFR C677T is widely over-read. Default: report the homocysteine level only, with no
+   heart-disease claim, and say that folate intake moves the level more. Against it: readers who look for MTHFR expect
+   the popular claims, and the module does not make them.
+3. **Blood pressure's size.** Default: the 113 novel leads first, the 1,723 known signals in a later increment.
+   Against it: the known signals are the better replicated ones (reported before), so the first release shows the less
+   certain half; taking all ~1,840 at once makes a very large module of tiny effects.
+4. **No weights.** Default: `scale: none`, direction and tier only (D9). Against it: the app shows no number per trait.
