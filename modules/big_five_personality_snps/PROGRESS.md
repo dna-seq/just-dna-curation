@@ -13,6 +13,24 @@ The curator's order of work for this module, and why that order.
   same-trait contradiction, unknown where the table is unreachable; every old result accounted for once. Then each
   affective conclusion opens as a related mood trait, and the module seat checks both rendered reports. Was: To do after coronary's text fixes: group and re-tier those rows, plan sent to
   model-reviewer first (D13). https://github.com/longevity-genie/desk/issues/111 (all 1,260 leads or the 440) still open.
+- D14 change 2, mapping read 2026-12-13 (the 24 seed variants with no row, each by its source study's own table):
+  - **C, table reached (8, all `affective_legacy`)**: wellbeing rs34841991, rs79520962, rs7618327 (Baselmans 2018,
+    pmid-30279531, Table 1 in the text); rs238150, rs6904596, rs11827828 (Kim 2022, pmid-35589828, Suppl. Table 3,
+    European meta; rs238150's pair there is T/C, not the seed's A/T); loneliness rs773020 (Abdellaoui 2019,
+    pmid-31518406, its table; Day 2018 pmid-29970889 Suppl. Data 1 as a second study), rs72833342 (Schoeler 2023,
+    pmid-37106081, Suppl. Table 4, weighted GWA P 3.28e-8; standard GWA P 1.8e-4).
+  - **Unknown, table not reachable (16)**: wellbeing, Turley 2018 MTAG (supplement served nowhere) rs148466862,
+    rs7218235, rs34761973, rs149866169, rs114658852, rs1400867, rs6124977; Kim 2022 cross-ancestry (main text abstract
+    only) rs7128071, rs4269101; Okbay 2016 rs7554469 (supplement not scriptable) -> `affective_legacy`. Extraversion,
+    Lo 2017 Table 1 (not in the cached text, supplement inventory not determinable) rs1426371, rs6481128, rs57590327,
+    rs2164273; neuroticism, Wendt 2023 (abstract) rs4484649 (the anchor lists it in two neuroticism lead sets,
+    rs6982308 and rs13270267, `in_lead_set:`); "personality dimensions", Kim HN 2013 (no supplement found) rs2146180
+    -> `legacy`. The anchor also lists rs7218235 (neuroticism, rs12938775) and rs114658852 (extraversion, rs682026) in
+    lead sets of other traits: noted, not evidence for wellbeing.
+  - No D: no reached table contradicts any of them, and no same-trait null was found.
+  - How an unknown is written: a vocabulary tier `U` (unchecked; the source table could not be reached; the Catalog's
+    record shown, unverified), proposed to model-reviewer before the rows. The rows move each line into its group and
+    category and give it the module's current text.
 - With D14 (module 649633860): seed lines rs4269101 (3:18722051, alts A,C,G) and rs238150 (20:49235382, alts A,C) are
   written A/T; both open genomes carry T/G or T/C there, so their calls get no text. Read the alleles from the source
   when these lines get rows.
