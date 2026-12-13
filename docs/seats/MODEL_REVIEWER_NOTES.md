@@ -146,3 +146,9 @@ status. Explain missing results in plain language. Report a study estimate per n
 with its scale and comparator when supported. A Z statistic is not a per-copy effect.
 Big Five 3.1.0 has 3,744 rows with beta and 960 without, including all 308 “in between” rows.
 Sleep has effect sizes on all 1,155 rows. Coronary has one such label and no such conclusions.
+
+Review the revised builds in order, Sleep, Big Five, Coronary, on both genomes. Check that
+genotype emphasis is readable without colour and its legend distinguishes the reference
+base from the study allele. Compare the direction and comparator against the source before
+rounding. For rs11090045 the recorded Table S9 row (pmid-42686911 q14) gives −0.016895
+per G versus A. The reversed comparison gives +0.017 per A versus G after rounding.
