@@ -8,6 +8,9 @@ The curator's order of work for this module, and why that order.
   worry, loneliness and mood variants become a separate group at the lowest evidence tier their own earlier studies
   support; none is dropped. To do after coronary's text fixes: group and re-tier those rows, plan sent to
   model-reviewer first (D13). https://github.com/longevity-genie/desk/issues/111 (all 1,260 leads or the 440) still open.
+- With D14 (module 649633860): seed lines rs4269101 (3:18722051, alts A,C,G) and rs238150 (20:49235382, alts A,C) are
+  written A/T; both open genomes carry T/G or T/C there, so their calls get no text. Read the alleles from the source
+  when these lines get rows.
 1. Done 2026-11-30: read the new anchor at full text and its supplement: Schwaba et al. 2026, Nature, PMID 42686911 (PMC13589609;
    queued by the scout, a34a3cb): 46 cohorts, 611k to 1.14M people, 1,260 lead variants (824 novel), within-family
    GWAS. Title-check the PMID first.
