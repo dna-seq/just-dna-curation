@@ -13,11 +13,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
-  3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain drafted (b95954a, 225a427, 2767eaf, f24075c);
-     sent to model-reviewer for plan review (649632957, wait: 30 min). Six left: heart_vessels, brain_ageing,
-     mood_mind_habits, immune_inflammation, metabolism_kidneys, cancer_risk; the same shape (sleep_rhythm_quirks'
-     REQUIREMENTS.md is the template), each sent to model-reviewer. When all ten are drafted: one post to Anton
-     listing each module's decisions and defaults.
+  3. **RM13**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain (plan-reviewed), heart_vessels (1c382ee,
+     sent 649707572) and brain_ageing (65f38f4, sent 649707659) drafted; model-reviewer's plan-review rules
+     (649633018) are folded into the new drafts. Four left: mood_mind_habits (aggression and cognition rows' scoped
+     parts come here), immune_inflammation, metabolism_kidneys, cancer_risk; same shape (heart_vessels is the newest
+     template), each sent to model-reviewer. When all ten are drafted: one post to Anton listing each module's
+     decisions and defaults.
   - Existing modules review answered (2026-12-13, summary to Anton in general chat): keep all, delete none; merge the
     two ksuha-dna placebo modules only with that owner; aggression and cognition rows retired one by one, scoped ones into
     mood_mind_habits when curated.
