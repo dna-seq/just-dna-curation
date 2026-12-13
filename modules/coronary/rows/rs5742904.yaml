@@ -27,13 +27,13 @@ effect:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: "Coronary disease: 0 T (OR 7.00/copy)"
+    phenotype: "Coronary disease: non-carrier (reference)"
     conclusion: >-
       Rare change, larger effect (research grade): You do not carry the APOB R3527Q change that causes familial defective apolipoprotein B-100. This is the result
       almost everyone has; it tells you nothing about your other inherited or lifestyle risks for heart disease.
   - genotype: C/T
     state: risk
-    phenotype: "Coronary disease: 1 T (OR 7.00/copy)"
+    phenotype: "Coronary disease: carrier (OR 7.00)"
     conclusion: >-
       Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
       study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers and were several times
@@ -43,7 +43,7 @@ genotypes:
       change.
   - genotype: T/T
     state: risk
-    phenotype: "Coronary disease: 2 T (OR 7.00/copy)"
+    phenotype: "Coronary disease: two copies, never studied"
     conclusion: >-
       Rare change, larger effect (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. Two copies
       are very rare, and the study behind this result saw none, so the risk for two copies is extrapolated from
