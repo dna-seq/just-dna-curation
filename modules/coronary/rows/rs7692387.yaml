@@ -24,7 +24,7 @@ tier:
 genotypes:
   - genotype: A/A
     state: neutral
-    phenotype: No raised risk at GUCY1A1
+    phenotype: "Coronary disease: 0 G (proxy rs3796587)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the GUCY1A1 gene. An estimated 4 in 100
       people of European ancestry carry this combination. You have no copy of the G version linked to slightly higher
@@ -32,7 +32,7 @@ genotypes:
       depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: A/G
     state: risk
-    phenotype: Slightly higher coronary risk
+    phenotype: "Coronary disease: 1 G (proxy rs3796587)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the common G version at this spot in the GUCY1A1 gene. An estimated 33 in 100 people of
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery
@@ -41,7 +41,7 @@ genotypes:
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: G/G
     state: risk
-    phenotype: Slightly higher coronary risk
+    phenotype: "Coronary disease: 2 G (proxy rs3796587)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common G version at this spot in the GUCY1A1 gene. An estimated 63 in 100 people of
       European ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery

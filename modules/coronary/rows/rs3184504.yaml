@@ -28,7 +28,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: "Coronary: 0 T (OR 1.07 each)"
+    phenotype: "Coronary disease: 0 T (OR 1.07/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the C version at this spot in the SH2B3 gene. An estimated 29 in 100 people of European
       ancestry carry this combination. You have no copy of the T version linked to slightly higher odds of coronary
@@ -36,7 +36,7 @@ genotypes:
       and family history. This is not a diagnosis.
   - genotype: C/T
     state: risk
-    phenotype: "Coronary: 1 T (OR 1.07 each)"
+    phenotype: "Coronary disease: 1 T (OR 1.07/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the T version and one of the C version at this spot in the SH2B3 gene. An estimated 50 in
       100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher odds of
@@ -45,7 +45,7 @@ genotypes:
       smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: risk
-    phenotype: "Coronary: 2 T (OR 1.07 each)"
+    phenotype: "Coronary disease: 2 T (OR 1.07/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the T version at this spot in the SH2B3 gene. An estimated 22 in 100 people of European
       ancestry carry this combination. Each copy of T was linked to slightly higher odds of coronary artery disease,

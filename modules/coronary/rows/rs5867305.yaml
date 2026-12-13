@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: CA/CA
     state: neutral
-    phenotype: "Coronary: 0 C (OR 1.034 each)"
+    phenotype: "Coronary disease: 0 C (OR 1.034/copy)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the SKP2 gene, which this module takes as the baseline chance of coronary artery disease (narrowing
@@ -34,7 +34,7 @@ genotypes:
       more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
   - genotype: C/CA
     state: risk
-    phenotype: "Coronary: 1 C (OR 1.034 each)"
+    phenotype: "Coronary disease: 1 C (OR 1.034/copy)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version at a spot near the
       SKP2 gene that is linked to a very slightly higher chance of coronary artery disease (narrowing of the heart's own
@@ -44,7 +44,7 @@ genotypes:
       destiny.
   - genotype: C/C
     state: risk
-    phenotype: "Coronary: 2 C (OR 1.034 each)"
+    phenotype: "Coronary disease: 2 C (OR 1.034/copy)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of a less common version at a spot near the
       SKP2 gene that is linked to a slightly higher chance of coronary artery disease (narrowing of the heart's own
