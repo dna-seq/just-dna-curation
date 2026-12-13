@@ -5,14 +5,14 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 `blocked: desk #N`).
 
 ## RM10 — Coronary rebuilt without weights, under 0.11, on both genomes
-**State:** parked, until just-dna-lite/RM14 ends
+**State:** unattended
 **Owner:** module
 
 Build coronary 2.3.6 from 4603716 onward (weights dropped, https://github.com/longevity-genie/desk/issues/121) with just-dna-compiler 0.11, strict (an rsID dbSNP lists as unsupported now refuses: drop it, keep the coordinates); ask
 `needs_recompile` and `needs_rederive` for what 0.9 left. Annotate Anton's and Livia's genomes, apply the reviewers to
 the report, and ask just-dna-lite/reviser whether the manuscript needs it (§8). 2.3.6 was built and run on both genomes
-(7eb0c50); the review's text fixes made 2.3.7 (e4fe891), which the model-reviewer signs off once just-dna-lite reports a
-module with no weights (its RM14). The reviser: no manuscript change now; it and just-dna-lite/writer are told the
+(7eb0c50); the review's text fixes made 2.3.7 (e4fe891), which the model-reviewer signs off now that just-dna-lite reports a
+module with no weights (its RM14, https://github.com/dna-seq/just-dna-lite/commit/0eded09). The reviser: no manuscript change now; it and just-dna-lite/writer are told the
 version at publish.
 
 ## RM11 — Big Five 3.1.0 on both genomes
