@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Reviewer to verify both reports with Lite. Verify trait grouping and uncertainty for single-study findings. Rehearse on Polygon. Leave extra traits for later. |
+| sleep_rhythm_quirks | First · closest | 1.0.2 has 385 curated variants across seven traits. Module reports both genomes reviewed on compiler 0.9. Row checks passed for 385. 1,085 quotes located in the shared cache. | Check Zimmerman 2026 against rs72826719 and the insomnia wording for rs113851554. Check the Akçimen 2026 replication table. Module to publish 1.0.2 on Polygon first. Lite to provide both reports for review. Verify trait grouping and uncertainty for single-study findings. Leave extra traits for later. |
 | coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Curator reports eight with tables and 16 unverified. | Curator to pilot one neutral U row with a Catalog citation and no effect claim. Module and Lite to verify the label, separate section and unsupported calls on both reports. Check rs238150 T/C and leave rs4269101 unresolved without direct evidence. |
+| big_five_personality_snps | First · hold for 3.1.0 | 3.0.1 has missing multiallelic results. The 74 mood rows now have a separate category in source. All 24 remaining seed variants mapped. Eight C rows landed in 92ac40d, including rs238150 T/C. Sixteen remain unverified. | Curator to pilot one neutral U row with a Catalog citation and no effect claim. Module and Lite to verify the label, separate section and unsupported calls on both reports. Leave rs4269101 unresolved without direct evidence. |
 
 ## Existing modules awaiting re-curation
 
@@ -62,8 +62,8 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
   Reconcile changed builds with the module seat. Obtain both rendered reports for that digest
   through just-dna-lite/lead, close material defects, check manuscript relevance with reviser
   and confirm test rehearsal. No candidate has independent sign-off here yet.
-- [Test registry access](https://github.com/longevity-genie/desk/issues/120) was still open
-  at review. Confirm access with module before scheduling rehearsal.
+- Under D16 module publishes to Polygon and notifies just-dna-lite/lead. Review both reports
+  from that published version against its registry identity and digest. Production remains separate.
 
 ## RM13 plan review · 13 December
 
