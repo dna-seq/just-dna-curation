@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Flagged two incorrect sample sizes for Big Five rs2164273 during the remaining anchor checks. Correction pending with curator.
+
 - Verified the new walking pace quotation against cached text and all 75 sample sizes. All 1,090 Sleep quotes were located.
 
 - Verified both Coronary 2.3.7 Polygon downloads, including allele highlighting and counts. The IRS1 headline still needs revision.

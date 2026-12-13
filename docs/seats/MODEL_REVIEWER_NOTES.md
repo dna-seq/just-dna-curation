@@ -17,7 +17,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Hold for revised wording · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Replace “in between” in 385 labels and conclusions with study effects. Recheck both genomes. |
 | coronary | Hold for IRS1 wording · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Replace “In between at IRS1” and recheck both genomes. Leave the three replication upgrades at B. |
-| big_five_personality_snps | Hold for revised wording · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Remove “in between” from 308 labels and explanations. Verify per-allele values where supported and recheck both genomes. |
+| big_five_personality_snps | Hold for revised wording · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Remove “in between” from 308 labels and explanations. Correct rs2164273 discovery and final sample sizes. Verify effects and recheck both genomes. |
 
 ## Existing modules awaiting re-curation
 
@@ -166,3 +166,11 @@ All 1,257 Schwaba anchor trait and sample-size pairs match a quoted study summar
 anchor trait for each comparison, as nine secondary associations describe another trait.
 Walking pace N 450,967 matches all 75 anchor rows and the exact cached text of pmid-33128006 q82.
 All 1,090 Sleep quotes located. Verify q82 citations and rendered sample sizes after rewrite.
+
+Big Five preflight, remaining 308 anchor associations. Alleles and P match the quoted
+columns. Of 294 with N in the variant table, rs2164273 alone differs. Lo 2017 Table 1
+(pmid-27918536 q4) gives discovery P 1.79e-8 with 122,845 and final P 1.61e-9 with 169,466.
+The row uses 122,886 and 169,507, correct for the other three Lo anchors. Curator asked
+(649717359) to correct sample_size and statistical_test before rebuild. Recheck both
+numbers and export. Day q1 gives up to 452,302 for rs773020. The 13 pmid-30643256
+anchors lack sample_size. Do not infer a participant count from an unrelated field.
