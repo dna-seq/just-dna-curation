@@ -8,7 +8,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 |---|---|---|---|
 | 1 | coronary | curator | curating: 47 curated rows beside the seed; scout queue read and the tier-B leads searched (2026-12-13); waits for new papers |
 | 2 | big_five_personality_snps | | curated to a stopping point (1,545 rows; 24 legacy seed lines wait for unreachable tables); 3.0.0 compiled strict by the module seat (2026-11-30), on the two open genomes next, then reviewers and reviser; scope and size on desk #110, #111 (2026-11-30) |
-| 3 | sleep_rhythm_quirks | | curated to a stopping point (385 rows, seven traits; later-GWAS replication searched, none found); Ebbinghaus illusion left out on desk #117's default; 1.0.1 compiled strict by the module seat, run on the two open genomes and reviewed (2026-11-30); test instance next |
+| 3 | sleep_rhythm_quirks | | published to the test registry as test-just-dna-curation/sleep_rhythm_quirks 1.0.2 (2026-12-13, D16): 385 rows, seven traits, reviewed on two open genomes; production waits on Anton |
 | 4 | skin_looks | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 5 | eyes_ears | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 6 | gut_liver_teeth | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
