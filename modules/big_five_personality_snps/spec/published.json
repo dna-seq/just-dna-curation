@@ -26,5 +26,19 @@
     "published_at": "2026-12-13T13:42:35+00:00",
     "source_commit": "5e74898",
     "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.1",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.1",
+    "owner": null,
+    "artifact_digest": "sha256:606019cfff89e2d28593c9cb6a3947507a86a28f9de69cc2d23899f001d94d24",
+    "content_signature": "sha256:01e279d939e0413fec13dca8b4457f5ed05bd93dc0fee29825851e4480fe8f11",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T13:58:16+00:00",
+    "source_commit": "b93521c",
+    "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
   }
 ]

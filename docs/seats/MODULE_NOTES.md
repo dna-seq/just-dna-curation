@@ -19,7 +19,14 @@ module by module, then a new version through the full flow.
   sha256:ac9d09f4…8f98, polygon artifact sha256:29d6f3a3d0f2cb2f3b011cc06c82a429ed70690fa87999b2d455884c70b23c8e;
   resolution byte-equal to 3.1.0's; genomes (job 6850238) Anton 1,519, Livia 1,533, every conclusion equal to its spec.
   **Held** (649724848): Result counted the opposite allele from the study allele in 1,749 rows; curator revised in
-  b363767; on the reviewer's recheck pass, build **3.2.1** from it, same flow. No production ask for 3.2.0.
+  b363767. No production ask for 3.2.0.
+- **Big Five 3.2.1 on the polygon** (13:58Z): from b93521c (gate 649725582); local digest sha256:62286416…0819, polygon
+  artifact sha256:606019cfff89e2d28593c9cb6a3947507a86a28f9de69cc2d23899f001d94d24; genomes (job 6850367) 1,519/1,533,
+  every conclusion equal to its spec. Waiting on Lite's run and the reviewer's report review.
+- **Staged copies grow edit traces after staging**: the plugin's hook writes `logs/trace/*.jsonl` into the staged spec when
+  the staging Bash call writes variants.csv, so `stage_for_010.py`'s ignore does not stop it. Before every publish:
+  `ls staged/<m>/spec/logs` and move it to edit-traces/. Big Five 3.2.1 went up once with one (row hashes only), was
+  deleted from the polygon and republished clean.
 - **coronary 2.3.8 on the polygon** (13:48Z): from 66a3b00 (curator b46fb5f, d160269, a289836; gates 649721401, 649721610),
   only rs2943634 A/C's text changed; local digest sha256:3ab52bbb…5f9e, polygon artifact
   sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7; resolution byte-equal to 2.3.7's; genomes (job

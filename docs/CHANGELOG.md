@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- big_five_personality_snps 3.2.1 published to the test registry (artifact sha256:606019cfff89e2d28593c9cb6a3947507a86a28f9de69cc2d23899f001d94d24, from b93521c staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 1,519, Livia 1,533).
 - big_five_personality_snps 3.2.1 built strict (module seat): every label counts the study's effect allele (the curator's b363767; model-reviewer 649725582), replacing 3.2.0, held (649724848); digest sha256:62286416a8dd18124502460e02a61bfb316ad6c6d12f06ffa2fead850f8f0819; resolution.csv re-derived, byte-equal.
 - Verified both Coronary 2.3.8 previews and cleared the revised Big Five allele counts for a replacement build.
 
