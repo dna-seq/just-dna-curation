@@ -1,0 +1,16 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/coronary@2.3.7",
+    "namespace": "test-just-dna-curation",
+    "name": "coronary",
+    "version": "2.3.7",
+    "owner": null,
+    "artifact_digest": "sha256:c1c41ee2ecd7a52e63610f98c8951d5e4a5551501f85e1dbde9903a54a79251a",
+    "content_signature": "sha256:ad5d71028eb8dc2d973946f9c0398fb9288cc44ff1260913a9e0062f0071b506",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T12:01:02+00:00",
+    "source_commit": "1d471df",
+    "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
+  }
+]

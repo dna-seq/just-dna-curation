@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- coronary 2.3.7 published to the test registry (test-just-dna-curation, staged as the two before it), cleared by
+  model-reviewer on both genomes' reports after just-dna-lite's RM14.
 - Cleared Coronary 2.3.7 for Polygon testing after verifying the revised local reports, summary counts, tier order and downloaded attachments.
 
 - Cleared Sleep 1.0.3 and Big Five 3.1.0 for separate production approval requests after rechecking rows, overlaps and report fixes.
