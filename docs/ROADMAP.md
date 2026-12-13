@@ -19,7 +19,9 @@ coronary 2.3.8 to production, each on Anton's go (asked 649747778, 649747793, 64
 Anton, 2026-12-13 (649789926): the headlines' word grades ("Slightly higher coronary risk", 132 genotypes) say nothing
 real. Rewrite coronary under docs/FORMATS.md as Big Five was: headline the OR per copy of the effect allele and the gene,
 conclusion the OR, comparator, P and N; `curate check rows coronary`; then the model-reviewer, the module seat's 2.3.9 build
-and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent-chat, 649790040).
+and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent-chat, 649790040). Once it lands, the lead adds to `curate check rows`: a
+genotype with a copy of the effect allele on a row with a measured OR or beta fails when its headline prints no value
+(Anton, 649790144: "It was very obvious that short text is not informative").
 
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
