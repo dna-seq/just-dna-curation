@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Reviewer cleared · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Module to request production approval. |
-| coronary | Cleared for Polygon testing · local 6ecb5c2d | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. Module to stage on Polygon and request both registry reports. Leave the three replication upgrades at B. |
-| big_five_personality_snps | Reviewer cleared · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Module to request production approval. |
+| sleep_rhythm_quirks | Reviewer cleared · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Approval requested. Additional Astra review pending reviewer identification. |
+| coronary | Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Awaiting both Polygon reports. Leave the three replication upgrades at B. |
+| big_five_personality_snps | Reviewer cleared · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Approval requested. Additional Astra review pending reviewer identification. |
 
 ## Existing modules awaiting re-curation
 
@@ -135,3 +135,11 @@ sites concern different traits, including two overlaps with coronary. No duplica
 and genotype pairs within either spec. All 1,155 and 4,704 annotation keys, categories
 and conclusions match the reviewed local builds. The only spec changes since 92b46ed
 and fa8ed17 respectively are publication records. Recheck any changed content before release.
+
+
+## Additional report review
+
+Anton requested Astra review as well (649712592). Module requested clarification (649712672).
+Once identified, coordinate review of each published pair in the existing curation topics,
+record findings and resolve material defects before recommending publication. The previous
+clearances cover model-reviewer only. No reports forwarded to unrelated accounts.
