@@ -13,11 +13,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   1. **Big Five D14, change 2 done** (dfdda33): all 24 reconciled (12 C, 12 U). Waiting: module builds 3.1.0 and reconciles both reports; model-reviewer reviews. Then tell just-dna-lite/writer at publish (module does).
   1b. Sleep: Zimmerman wording check done (1db6efc), sent to module and model-reviewer.
   2. Coronary text fixes done (e4fe891); coronary waits for new papers.
-  3. **RM13**: all ten drafted 2026-12-13. Plan-reviewed: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain,
-     heart_vessels, brain_ageing (0d0f5ad). Waiting for model-reviewer: mood_mind_habits (fb8bb0c, 649709499),
-     immune_inflammation (107ee42, 649709604), metabolism_kidneys (a2ead7a, 649709683), cancer_risk (450d769,
-     649709753); fold each review into its REQUIREMENTS and PROGRESS as for heart_vessels. Then one post to Anton
-     (#just-dna-curation, red-line rules if any go is asked) listing each module's decisions and defaults.
+  3. RM13 done: all ten drafted and plan-reviewed; decisions posted to Anton (649710130). Next: the first queue module
+     with no holder and state ready (modules/QUEUE.md), read whole first; its pilot as REQUIREMENTS says.
   - Existing modules review answered (2026-12-13, summary to Anton in general chat): keep all, delete none; merge the
     two ksuha-dna placebo modules only with that owner; aggression and cognition rows retired one by one, scoped ones into
     mood_mind_habits when curated.

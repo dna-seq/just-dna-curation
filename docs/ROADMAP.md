@@ -31,13 +31,6 @@ alleles at source and the 24 legacy lines' labels.
 The rows the scout queued for coronary (`scout/queue.md`; the rs5742904 cohort papers first), then the queue's order of
 work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weights kept" stay as history (08d9427).
 
-## RM13 — Requirements drafts for the ten new modules
-**State:** unattended (all ten drafted 2026-12-13; the plan reviews of the last three and one post to Anton with every module's decisions remain)
-**Owner:** curator
-
-skin_looks to cancer_risk wait for `REQUIREMENTS.md` (`modules/QUEUE.md`). Drafted as for the three ready modules
-(db59942): Anton reads after, the defaults in force. Curation itself stays one module at a time.
-
 ## RM14 — Scout sweeps every module
 **State:** unattended
 **Owner:** scout

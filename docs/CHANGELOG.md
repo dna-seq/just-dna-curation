@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- RM13 done (the curator): all ten new modules' requirements drafted and plan-reviewed by model-reviewer, each with a narrowed pilot; the decisions and defaults posted to Anton (649710130). Curation follows modules/QUEUE.md, one module at a time.
 - Reviewed the prostate pilot against later evidence, separating changed lead variants from loss of significance. Confirmed the narrower alcohol study plan.
 
 - Reviewed the immune and metabolism plans. Prioritized checking replicated stone loci and separating diagnosed thyroid disease from prescription-based cases.
