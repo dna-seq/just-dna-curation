@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Recorded the full numeric review required before rebuilding and checked the source columns for 385 Sleep and 1,257 Big Five associations.
+
 - Added review checks for genotype highlighting and the direction of reported effects. Traced the reversed comparison for rs11090045 to Table S9.
 
 - docs/FORMATS.md: a genotype's headline and conclusion give the study's real per-copy effect (beta with unit, or OR), comparator, p and N where reported, direction only otherwise; no "in between" paraphrase, no Z as a size (Anton on Big Five 3.1.0).

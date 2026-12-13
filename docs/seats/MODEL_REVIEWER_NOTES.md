@@ -152,3 +152,12 @@ genotype emphasis is readable without colour and its legend distinguishes the re
 base from the study allele. Compare the direction and comparator against the source before
 rounding. For rs11090045 the recorded Table S9 row (pmid-42686911 q14) gives −0.016895
 per G versus A. The reversed comparison gives +0.017 per A versus G after rounding.
+
+Pre-build gate (lead 649713379). Check every revised headline and conclusion mechanically
+against row fields and the cited quotes, including allele reversal, rounding, sample scope,
+frequencies, P and N. Hold unmatched numbers for resolution. Request revisions from curator
+before module builds. Current source preflight only, before rewrites: all 385 Sleep anchors
+and 1,257 Big Five Schwaba anchors matched quoted rsID, allele, effect and P by source column.
+Handedness ORs round to five decimal places and belong to 23andMe. Meta-analysis effective
+sample sizes and P belong to a separate analysis. Check the Lane analysis columns separately.
+Still open: study-level N and remaining sources, all rewritten text and both reports per build.
