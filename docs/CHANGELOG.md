@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Confirmed the corrected rs2164273 discovery and final sample sizes in a fresh Big Five export against Lo Table 1.
+
 - Flagged two incorrect sample sizes for Big Five rs2164273 during the remaining anchor checks. Correction pending with curator.
 
 - Verified the new walking pace quotation against cached text and all 75 sample sizes. All 1,090 Sleep quotes were located.
