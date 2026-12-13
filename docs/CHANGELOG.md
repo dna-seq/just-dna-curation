@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- The status board covers all 16 modules in QUEUE.md priority order, planned ones with what they cover, their requirements and their next steps; its post sources live in docs/seats/board/.
 - Verified both shared Skin previews against the reviewed files and linked them in the readiness notes.
 - Cleared the revised Big Five headlines for a 3.2.2 build after checking all 4,704 against their rows and explanations.
 - Reopened Coronary and Big Five after checking collapsed results in eight reports. Added a pre-build check to the reviewer’s procedure for omitted measurements and unnamed traits.

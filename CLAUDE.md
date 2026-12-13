@@ -249,3 +249,7 @@ machine and this project that reading the code does not reveal.
   what is the state, what is next, if there are reports for me and Livia to assess": the lead keeps one post per module in
   `#just-dna-curation > module status` (`watchdog.py keep lead status-<module> ...`), 🟢 his turn / 🟡 seats working /
   🔴 blocked, with links to both genomes' reports and the open ask, edited in place whenever a module's state moves.
+  Its sources are `docs/seats/board/STATUS_<SLOT>.md`, one per kept post, slot = the keep NAME upper-cased; posts run in
+  QUEUE.md priority order, so a slot's name is its position, not its module (STATUS_SLEEP holds #1 coronary,
+  STATUS_CORONARY #3 sleep; STATUS_P<n> priority n). Anton, the same day: "if module is only planned we should already see
+  a bullet point of what needs to be done, priority level": every module in modules/QUEUE.md has a post, planned ones too.
