@@ -11,12 +11,15 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **Big Five 3.2.1 withdrawn from prod too** (lead 649790643: headlines lack the trait; kept copy prod-bigfive-321 ↩️; desk 187
+  now sleep alone). Curator order: coronary headlines (RM16), Big Five trait+scale, Sleep units, skin_looks scale key; I build
+  each on hand-off. Reviewer (649790509): sleep proceeds on Anton's word.
 - **sleep 1.0.4 and Big Five 3.2.1 ready for prod in 0.11** (2026-12-13): `uv run just-dna-compiler compile spec OUT --strict`
   (compiler 0.11.0, builds/*-f011) from spec/ as committed; content signatures equal the polygon receipts (9ee0d082,
   01e279d9), so no genome recheck. On Anton's choice (desk 187): registry_publish spec/ to prod directly.
   **The plugin MCP fell back to 0.48.32** after the second reload (installed_plugins.json still registers 0.48.32 for this
-  clone) and refuses supplementary_files; asked the lead to update it (649790222). Until then, check with the repo's uv
-  env, and do not publish through the MCP.
+  clone) and refuses supplementary_files; the lead updated it (649790609, 8254fe7); reload, then confirm the server says 0.48.33
+  before any publish.
 - **coronary 2.3.8 withdrawn from production** (2026-12-13 ~23:00 UTC): Anton (649789926) found its headlines say nothing
   real; the lead asked the curator for the real-values rewrite (649790024: OR per copy with gene or site, no slightly/moderately
   grades; the risk bar is just-dna-lite's). Kept copy prod-coronary-238 now ↩️; desk 187 Update (comment 7682112616) leaves
