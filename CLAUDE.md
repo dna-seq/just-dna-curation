@@ -253,3 +253,7 @@ machine and this project that reading the code does not reveal.
   QUEUE.md priority order, so a slot's name is its position, not its module (STATUS_SLEEP holds #1 coronary,
   STATUS_CORONARY #3 sleep; STATUS_P<n> priority n). Anton, the same day: "if module is only planned we should already see
   a bullet point of what needs to be done, priority level": every module in modules/QUEUE.md has a post, planned ones too.
+- The person, 2026-12-14, on skin_looks 0.1.0's report: "the report is disgrace". No report is posted to him to assess until
+  the model-reviewer has read its collapsed view and first expanded row as a non-specialist and passed it; every headline
+  names the trait and a plain unit; conclusions in plain words; a module whose evidence does not fit a typical reader is a
+  research preview and is not sent to him.
