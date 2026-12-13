@@ -4,6 +4,7 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Real values in the text** (Anton, 649712820: "your two copies different/same is stupid. Can we just give real values?"): draft of five rows posted (649713052): each genotype line gives the effect against the other homozygote and per copy on the study's scale, the allele's frequency, P and N; Lo 2017 (cohort scales) gives no number; U gives none, the Catalog P only; the anchor's per-variant beta unit is not stated in its Methods, said once per section. Apply to all rows (generators genA.py, genB.py, rows*.py, d14*.py), model-reviewer checks a sample, then the module rebuilds.
 - D14 (Anton, 2026-12-13, https://github.com/longevity-genie/desk/issues/110): the five traits stay the core; the old
   worry, loneliness and mood variants become a separate group at the lowest evidence tier their own earlier studies
   support; none is dropped. Step 1 done 2026-12-13: group `affective_legacy` (74 rows), categories set; plan to
