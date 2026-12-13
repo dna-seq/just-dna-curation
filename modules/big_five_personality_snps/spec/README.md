@@ -1,4 +1,4 @@
-# Big Five Personality SNPs, version 3.0.1
+# Big Five Personality SNPs, version 3.1.0
 
 Common DNA variants associated with the five broad personality traits (extraversion, agreeableness,
 conscientiousness, neuroticism, openness to experience). Each row says whether a person's version of a spot was
@@ -9,6 +9,16 @@ more. Not a diagnosis, not a psychological assessment.
 
 Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What changed in 3.1.0 (two sections; every variant read)
+
+The owner's call (2026-12-13): the five traits stay the module's core, and the earlier module's mood-related variants
+(worry, mood instability, wellbeing, loneliness) become a separate group at the evidence their own studies support.
+Every line now carries a `category`: "Big Five personality" (1,476 variants) or "Related mood traits (earlier
+studies)" (92), by which a report shows them as two sections. The 24 variants 2.1.2 had left as written now have rows:
+12 at tier C from their own studies' tables (8 mood, 4 extraversion from Lo 2017 Table 1) and 12 at a new tier **U**,
+"source table unverified": the GWAS Catalog records a study for them, but the study's own table could not be reached
+or does not name them, so they carry no direction and say so. No variant is at D.
 
 ## What changed in 3.0.1
 
@@ -33,8 +43,8 @@ people, Supplementary Tables 6-10), and re-reads every 2.1.2 variant against it 
 |---|---|---:|
 | A | a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated (reported by an earlier GWAS; cohorts partly shared) | 433 |
 | B | a lead variant of Schwaba 2026 its table marks Novel | 815 |
-| C | genome-wide significant in its own earlier GWAS (neuroticism or a related affective trait), not a lead in the anchor | 296 |
-| none | a 2.1.2 variant whose source table could not be reached (supplement unavailable, or abstract only); kept as 2.1.2 wrote it | 24 |
+| C | genome-wide significant in its own earlier GWAS (a Big Five trait, or neuroticism's related mood traits), not a lead in the anchor | 308 |
+| U | a 2.1.2 variant the GWAS Catalog records for a study whose own table could not be reached or does not name it; no direction (3.1.0) | 12 |
 
 Lead variants by trait (a variant leading two traits counts in both): neuroticism 704, extraversion 258,
 conscientiousness 131, openness 126, agreeableness 39. The tier C rows are the earlier module's neuroticism, worry,
