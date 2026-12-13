@@ -4,7 +4,7 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Real values in the text** (Anton, lead 649713231, FORMATS 3a5b5a1): all 385 labels and conclusions drop "in between" for the per-copy effect (OR or beta with unit and comparator), P and N, generated from the row's own fields. Model-reviewer's preflight (649713726): all 385 anchors match; for the 40 handedness rows keep the 23andMe OR apart from the meta-analysis P and effective N; for Lane keep the OR model apart from the P analysis. Model-reviewer audits every revised text before the rebuild.
+- Done 2026-12-13 (curator-scripts/sleep/realvalues.py): **real values in the text** (Anton, lead 649713231, FORMATS 3a5b5a1): all 385 labels and conclusions drop "in between" for the per-copy effect (OR or beta with unit and comparator), P and N, generated from the row's own fields. Model-reviewer's preflight (649713726): all 385 anchors match; for the 40 handedness rows keep the 23andMe OR apart from the meta-analysis P and effective N; for Lane keep the OR model apart from the P analysis. Model-reviewer audits every revised text before the rebuild.
 0. Done 2026-12-13 (wording only, no tier moved, so Akçimen's cohort and endpoint check was not needed): a wording check (model-reviewer 649646785, after 1.0.2): Zimmerman 2026 (PMID 42186847, cached) on
    rs113851554 and rs61192259. rs113851554: qualify the separate insomnia sentence (symptom overlap with restless legs may
    account for it); keep the restless legs result. rs72826719 not tested there: no change by gene alone. Akçimen 2026

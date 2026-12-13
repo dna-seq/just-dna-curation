@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks (the curator; Anton's real values, lead 649713231): every genotype's short label now carries the per-copy effect of the named effect allele ("C copies: 2 (+0.00775 each)", "A copies: 1 (OR 1.0175 each)", the other homozygote "(reference)"), from the row's effect block; "One of each sits in between." is gone from all 385 rows, and each conclusion gives the anchor study's P, saying where it and the odds ratio come from different analyses (handedness, Lane 2019).
 - Confirmed the corrected rs2164273 discovery and final sample sizes in a fresh Big Five export against Lo Table 1.
 
 - Flagged two incorrect sample sizes for Big Five rs2164273 during the remaining anchor checks. Correction pending with curator.

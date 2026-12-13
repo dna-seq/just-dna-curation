@@ -25,32 +25,34 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: slightly slower walking pace'
+  phenotype: 'T copies: 0 (reference)'
   conclusion: >-
-    At this spot near the KNTC1 gene you carry two copies of the C version. In a study of about 451,000 people, each copy
-    of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.009 of a step
-    between the answers slow, steady and brisk. The less common of the two is on about 26 % of chromosomes in the UK Biobank
-    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the KNTC1 gene you carry two copies of the C version. In a study of about 451,000 people, each
+    copy of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.009
+    of a step between the answers slow, steady and brisk. P = 1.8e-9. The less common of the two is on about 26 % of
+    chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped far more by
+    fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you on its
+    own.
 - genotype: C/T
   state: neutral
-  phenotype: 'T/C: walking pace in between'
+  phenotype: 'T copies: 1 (+0.00866 each)'
   conclusion: >-
-    At this spot near the KNTC1 gene you carry one copy of the T version and one of the C version. In a study of about 451,000
-    people, each copy of the T version went with a very slightly brisker self-reported walking pace than the C version:
-    about 0.009 of a step between the answers slow, steady and brisk. One of each sits in between. The less common of the
-    two is on about 26 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
-    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot near the KNTC1 gene you carry one copy of the T version and one of the C version. In a study of about
+    451,000 people, each copy of the T version went with a very slightly brisker self-reported walking pace than the C
+    version: about 0.009 of a step between the answers slow, steady and brisk. P = 1.8e-9. The less common of the two is
+    on about 26 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
+    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about
+    you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: slightly brisker walking pace'
+  phenotype: 'T copies: 2 (+0.00866 each)'
   conclusion: >-
-    At this spot near the KNTC1 gene you carry two copies of the T version. In a study of about 451,000 people, each copy
-    of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.009 of a step
-    between the answers slow, steady and brisk. The less common of the two is on about 26 % of chromosomes in the UK Biobank
-    participants (the study does not say which). Walking pace is shaped far more by fitness, health, age and habit than
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the KNTC1 gene you carry two copies of the T version. In a study of about 451,000 people, each
+    copy of the T version went with a very slightly brisker self-reported walking pace than the C version: about 0.009
+    of a step between the answers slow, steady and brisk. P = 1.8e-9. The less common of the two is on about 26 % of
+    chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped far more by
+    fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you on its
+    own.
 studies:
 - note: pmid-33128006
   quote: q58

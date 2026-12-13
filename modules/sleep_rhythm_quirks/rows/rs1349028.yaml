@@ -25,31 +25,31 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: slightly more yes answers'
+  phenotype: 'T copies: 0 (reference)'
   conclusion: >-
-    At this spot near the EIF4E3 gene you carry two copies of the A version. In a study of about 607,000 people, each copy
-    of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than
-    the T version: about 5 % per copy. The less common of the two is on about 26 % of chromosomes in the study's participants
-    (the table does not say which). A single DNA spot like this says very little about any one person's sense of rhythm,
-    and this result says nothing useful about you on its own.
+    At this spot near the EIF4E3 gene you carry two copies of the A version. In a study of about 607,000 people, each
+    copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
+    than the T version: about 5 % per copy. P = 1.5e-9. The less common of the two is on about 26 % of chromosomes in
+    the study's participants (the table does not say which). A single DNA spot like this says very little about any one
+    person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: 'A/T: yes answers in between'
+  phenotype: 'T copies: 1 (OR 0.95 each)'
   conclusion: >-
     At this spot near the EIF4E3 gene you carry one copy of the A version and one of the T version. In a study of about
     607,000 people, each copy of the A version went with slightly higher odds of answering yes to "Can you clap in time
-    with a musical beat?" than the T version: about 5 % per copy. One of each sits in between. The less common of the two
-    is on about 26 % of chromosomes in the study's participants (the table does not say which). A single DNA spot like this
-    says very little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+    with a musical beat?" than the T version: about 5 % per copy. P = 1.5e-9. The less common of the two is on about 26
+    % of chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very
+    little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: slightly fewer yes answers'
+  phenotype: 'T copies: 2 (OR 0.95 each)'
   conclusion: >-
-    At this spot near the EIF4E3 gene you carry two copies of the T version. In a study of about 607,000 people, each copy
-    of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?" than
-    the T version: about 5 % per copy. The less common of the two is on about 26 % of chromosomes in the study's participants
-    (the table does not say which). A single DNA spot like this says very little about any one person's sense of rhythm,
-    and this result says nothing useful about you on its own.
+    At this spot near the EIF4E3 gene you carry two copies of the T version. In a study of about 607,000 people, each
+    copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
+    than the T version: about 5 % per copy. P = 1.5e-9. The less common of the two is on about 26 % of chromosomes in
+    the study's participants (the table does not say which). A single DNA spot like this says very little about any one
+    person's sense of rhythm, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-35710621
   quote: q49

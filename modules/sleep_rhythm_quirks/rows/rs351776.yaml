@@ -29,32 +29,32 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Two A: slightly less napping'
+  phenotype: 'C copies: 0 (reference)'
   conclusion: >-
     At this spot near the PNOC gene you carry two copies of the A version. In a study of about 453,000 people, each copy
-    of the C version went with very slightly more frequent daytime napping than the A version: about 0.008 of a step between
-    the answers never/rarely, sometimes and usually. The A version is the less common one (on about 45 % of chromosomes
-    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own.
+    of the C version went with very slightly more frequent daytime napping than the A version: about 0.008 of a step
+    between the answers never/rarely, sometimes and usually. P = 8.4e-10. The A version is the less common one (on about
+    45 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: 'C/A: napping in between'
+  phenotype: 'C copies: 1 (+0.00755 each)'
   conclusion: >-
-    At this spot near the PNOC gene you carry one copy of the C version and one of the A version. In a study of about 453,000
-    people, each copy of the C version went with very slightly more frequent daytime napping than the A version: about 0.008
-    of a step between the answers never/rarely, sometimes and usually. One of each sits in between. The A version is the
-    less common one (on about 45 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
-    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis.
+    At this spot near the PNOC gene you carry one copy of the C version and one of the A version. In a study of about
+    453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the A version:
+    about 0.008 of a step between the answers never/rarely, sometimes and usually. P = 8.4e-10. The A version is the
+    less common one (on about 45 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age,
+    work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis.
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: slightly more napping'
+  phenotype: 'C copies: 2 (+0.00755 each)'
   conclusion: >-
     At this spot near the PNOC gene you carry two copies of the C version. In a study of about 453,000 people, each copy
-    of the C version went with very slightly more frequent daytime napping than the A version: about 0.008 of a step between
-    the answers never/rarely, sometimes and usually. The A version is the less common one (on about 45 % of chromosomes
-    in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health than by any single
-    DNA spot, and this result says nothing useful about you on its own.
+    of the C version went with very slightly more frequent daytime napping than the A version: about 0.008 of a step
+    between the answers never/rarely, sometimes and usually. P = 8.4e-10. The A version is the less common one (on about
+    45 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q155

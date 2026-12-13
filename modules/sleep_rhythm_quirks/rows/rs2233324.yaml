@@ -27,32 +27,34 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: slightly less likely left-handed'
+  phenotype: 'C copies: 2 (OR 0.9598 each)'
   conclusion: >-
-    At this spot near the NDRG1 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
-    had an effective sample size of about 686,000), each copy of the G version went with very slightly higher odds of being
-    left-handed rather than right-handed than the C version: about 4.2 % per copy in 23andMe's participants. The C version
-    is the less common one (on about 16 % of chromosomes in the study's participants). Which hand you favour is not set
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the NDRG1 gene you carry two copies of the C version. In a genetic study of handedness (its
+    meta-analysis had an effective sample size of about 686,000), each copy of the G version went with very slightly
+    higher odds of being left-handed rather than right-handed than the C version: about 4.2 % per copy in 23andMe's
+    participants. Its P value, 1.9e-14, is from the meta-analysis; the odds ratio is from 23andMe's participants alone.
+    The C version is the less common one (on about 16 % of chromosomes in the study's participants). Which hand you
+    favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'G/C: left-handedness in between'
+  phenotype: 'C copies: 1 (OR 0.9598 each)'
   conclusion: >-
     At this spot near the NDRG1 gene you carry one copy of the G version and one of the C version. In a genetic study of
-    handedness (its meta-analysis had an effective sample size of about 686,000), each copy of the G version went with very
-    slightly higher odds of being left-handed rather than right-handed than the C version: about 4.2 % per copy in 23andMe's
-    participants. One of each sits in between. The C version is the less common one (on about 16 % of chromosomes in the
-    study's participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
-    about you on its own.
+    handedness (its meta-analysis had an effective sample size of about 686,000), each copy of the G version went with
+    very slightly higher odds of being left-handed rather than right-handed than the C version: about 4.2 % per copy in
+    23andMe's participants. Its P value, 1.9e-14, is from the meta-analysis; the odds ratio is from 23andMe's
+    participants alone. The C version is the less common one (on about 16 % of chromosomes in the study's participants).
+    Which hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: slightly more likely left-handed'
+  phenotype: 'C copies: 0 (reference)'
   conclusion: >-
-    At this spot near the NDRG1 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
-    had an effective sample size of about 686,000), each copy of the G version went with very slightly higher odds of being
-    left-handed rather than right-handed than the C version: about 4.2 % per copy in 23andMe's participants. The C version
-    is the less common one (on about 16 % of chromosomes in the study's participants). Which hand you favour is not set
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the NDRG1 gene you carry two copies of the G version. In a genetic study of handedness (its
+    meta-analysis had an effective sample size of about 686,000), each copy of the G version went with very slightly
+    higher odds of being left-handed rather than right-handed than the C version: about 4.2 % per copy in 23andMe's
+    participants. Its P value, 1.9e-14, is from the meta-analysis; the odds ratio is from 23andMe's participants alone.
+    The C version is the less common one (on about 16 % of chromosomes in the study's participants). Which hand you
+    favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-32989287
   quote: q32

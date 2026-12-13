@@ -25,34 +25,34 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: lower restless-legs odds'
+  phenotype: 'T copies: 0 (reference)'
   conclusion: >-
     At this spot near the RANBP17 gene you carry two copies of the C version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the C
-    version: about 10 % per copy. The T version is the less common one (on about 33 % of chromosomes in the study's participants).
-    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse,
-    and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
-    to assess.
+    version: about 10 % per copy. P = 4.3e-8. The T version is the less common one (on about 33 % of chromosomes in the
+    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
+    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: 'T/C: restless-legs odds in between'
+  phenotype: 'T copies: 1 (OR 1.1 each)'
   conclusion: >-
     At this spot near the RANBP17 gene you carry one copy of the T version and one of the C version. In a study of about
-    481,000 people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless legs
-    syndrome than the C version: about 10 % per copy. One of each sits in between. The T version is the less common one
-    (on about 33 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron,
-    pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will
-    get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    481,000 people (10,257 with restless legs syndrome), each copy of the T version went with higher odds of restless
+    legs syndrome than the C version: about 10 % per copy. P = 4.3e-8. The T version is the less common one (on about 33
+    % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy
+    and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
+    Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: higher restless-legs odds'
+  phenotype: 'T copies: 2 (OR 1.1 each)'
   conclusion: >-
     At this spot near the RANBP17 gene you carry two copies of the T version. In a study of about 481,000 people (10,257
     with restless legs syndrome), each copy of the T version went with higher odds of restless legs syndrome than the C
-    version: about 10 % per copy. The T version is the less common one (on about 33 % of chromosomes in the study's participants).
-    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse,
-    and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
-    to assess.
+    version: about 10 % per copy. P = 4.3e-8. The T version is the less common one (on about 33 % of chromosomes in the
+    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
+    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 studies:
 - note: pmid-33239738
   quote: q9

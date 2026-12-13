@@ -28,32 +28,32 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: slightly more napping'
+  phenotype: 'C copies: 2 (+0.0108 each)'
   conclusion: >-
-    At this spot in the region near the FNDC5, HPCA genes you carry two copies of the C version. In a study of about 453,000
-    people, each copy of the C version went with very slightly more frequent daytime napping than the T version: about 0.011
-    of a step between the answers never/rarely, sometimes and usually. The T version is the less common one (on about 18
-    % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health
-    than by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot in the region near the FNDC5, HPCA genes you carry two copies of the C version. In a study of about
+    453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the T version:
+    about 0.011 of a step between the answers never/rarely, sometimes and usually. P = 1e-11. The T version is the less
+    common one (on about 18 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'C/T: napping in between'
+  phenotype: 'C copies: 1 (+0.0108 each)'
   conclusion: >-
     At this spot in the region near the FNDC5, HPCA genes you carry one copy of the C version and one of the T version.
     In a study of about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping
-    than the T version: about 0.011 of a step between the answers never/rarely, sometimes and usually. One of each sits
-    in between. The T version is the less common one (on about 18 % of chromosomes in the UK Biobank participants). Napping
-    is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
-    useful about you on its own.
+    than the T version: about 0.011 of a step between the answers never/rarely, sometimes and usually. P = 1e-11. The T
+    version is the less common one (on about 18 % of chromosomes in the UK Biobank participants). Napping is shaped far
+    more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about
+    you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'Two T: slightly less napping'
+  phenotype: 'C copies: 0 (reference)'
   conclusion: >-
-    At this spot in the region near the FNDC5, HPCA genes you carry two copies of the T version. In a study of about 453,000
-    people, each copy of the C version went with very slightly more frequent daytime napping than the T version: about 0.011
-    of a step between the answers never/rarely, sometimes and usually. The T version is the less common one (on about 18
-    % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and health
-    than by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot in the region near the FNDC5, HPCA genes you carry two copies of the T version. In a study of about
+    453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the T version:
+    about 0.011 of a step between the answers never/rarely, sometimes and usually. P = 1e-11. The T version is the less
+    common one (on about 18 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q129

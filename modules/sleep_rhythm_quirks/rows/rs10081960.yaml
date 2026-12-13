@@ -28,32 +28,40 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Two C: possibly less likely left-handed'
+  phenotype: 'C copies: 2 (OR 0.9766 each)'
   conclusion: >-
-    At this spot near the NME7 gene you carry two copies of the C version. In a genetic study of handedness (its meta-analysis
-    had an effective sample size of about 656,000), each copy of the G version went with very slightly higher odds of being
-    left-handed rather than right-handed than the C version: about 2.4 % per copy in 23andMe's participants. The G version
-    is the less common one (on about 40 % of chromosomes in the study's participants). Caution: C and G swap names when the DNA is read from its other strand, so your file may name these two versions the other way round from the study; this result is uncertain for you. Which hand you favour is not set
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the NME7 gene you carry two copies of the C version. In a genetic study of handedness (its
+    meta-analysis had an effective sample size of about 656,000), each copy of the G version went with very slightly
+    higher odds of being left-handed rather than right-handed than the C version: about 2.4 % per copy in 23andMe's
+    participants. Its P value, 3e-9, is from the meta-analysis; the odds ratio is from 23andMe's participants alone. The
+    G version is the less common one (on about 40 % of chromosomes in the study's participants). Caution: C and G swap
+    names when the DNA is read from its other strand, so your file may name these two versions the other way round from
+    the study; this result is uncertain for you. Which hand you favour is not set by any single DNA spot, and this
+    result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'G/C: left-handedness in between'
+  phenotype: 'C copies: 1 (OR 0.9766 each)'
   conclusion: >-
     At this spot near the NME7 gene you carry one copy of the G version and one of the C version. In a genetic study of
-    handedness (its meta-analysis had an effective sample size of about 656,000), each copy of the G version went with very
-    slightly higher odds of being left-handed rather than right-handed than the C version: about 2.4 % per copy in 23andMe's
-    participants. One of each sits in between. The G version is the less common one (on about 40 % of chromosomes in the
-    study's participants). Caution: C and G swap names when the DNA is read from its other strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes no difference. Which hand you favour is not set by any single DNA spot, and this result says nothing useful
-    about you on its own.
+    handedness (its meta-analysis had an effective sample size of about 656,000), each copy of the G version went with
+    very slightly higher odds of being left-handed rather than right-handed than the C version: about 2.4 % per copy in
+    23andMe's participants. Its P value, 3e-9, is from the meta-analysis; the odds ratio is from 23andMe's participants
+    alone. The G version is the less common one (on about 40 % of chromosomes in the study's participants). Caution: C
+    and G swap names when the DNA is read from its other strand, so a file may name them the other way round from the
+    study; with one of each, as you carry, that makes no difference. Which hand you favour is not set by any single DNA
+    spot, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'Two G: possibly more likely left-handed'
+  phenotype: 'C copies: 0 (reference)'
   conclusion: >-
-    At this spot near the NME7 gene you carry two copies of the G version. In a genetic study of handedness (its meta-analysis
-    had an effective sample size of about 656,000), each copy of the G version went with very slightly higher odds of being
-    left-handed rather than right-handed than the C version: about 2.4 % per copy in 23andMe's participants. The G version
-    is the less common one (on about 40 % of chromosomes in the study's participants). Caution: C and G swap names when the DNA is read from its other strand, so your file may name these two versions the other way round from the study; this result is uncertain for you. Which hand you favour is not set
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the NME7 gene you carry two copies of the G version. In a genetic study of handedness (its
+    meta-analysis had an effective sample size of about 656,000), each copy of the G version went with very slightly
+    higher odds of being left-handed rather than right-handed than the C version: about 2.4 % per copy in 23andMe's
+    participants. Its P value, 3e-9, is from the meta-analysis; the odds ratio is from 23andMe's participants alone. The
+    G version is the less common one (on about 40 % of chromosomes in the study's participants). Caution: C and G swap
+    names when the DNA is read from its other strand, so your file may name these two versions the other way round from
+    the study; this result is uncertain for you. Which hand you favour is not set by any single DNA spot, and this
+    result says nothing useful about you on its own.
 flags:
 - token: strand_unconfirmed
   cites:
