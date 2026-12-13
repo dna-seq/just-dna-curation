@@ -4,7 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
-- big_five_personality_snps (the curator, D14): the 74 worry, mood instability, wellbeing and loneliness rows form their own group, `affective_legacy`, exported under category "related mood traits"; every other line under "Big Five personality". No tier or text changed.
+- big_five_personality_snps (the curator, D14): the 74 worry, mood instability, wellbeing and loneliness rows form their own group, `affective_legacy`, exported under category "Related mood traits (earlier studies)"; every other line under "Big Five personality". No tier or text changed.
 - Big Five D14 plan review identified two flagged core leads and mood results outside the 74 proposed rows. The new group needs a visible export category.
 - Model-reviewer checked the four candidate HTML reports, confirmed the Coronary wording fixes and flagged remaining display and Big Five coverage gaps.
 - Model-reviewer checked the Coronary 2.3.7 export and recorded the shared source for both blood pressure reports.
