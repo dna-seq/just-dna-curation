@@ -15,9 +15,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Lite to fix the unpublished source label and show two unsupported calls per report separately from missing calls. Defer extra traits. |
-| coronary | First · hold for Lite RM14 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both HTML digests match. Lite to fix Positive and Negative boxes and weight help. Module to regenerate both reports for ordering and wording review. Leave the three replication upgrades at B. |
-| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Lite to fix the unpublished source label, distinguish one unsupported call per report from missing calls and clarify weight help. |
+| sleep_rhythm_quirks | First · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Revised reports verified. Both name the registry and list two unsupported calls each. Defer extra traits. |
+| coronary | First · awaiting revised reports | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Lite changes landed. Fresh reports requested from module to check summary counts, ordering and wording. Leave the three replication upgrades at B. |
+| big_five_personality_snps | First · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Revised reports verified. Both name the registry, list one unsupported call each and explain how to read the results. |
 
 ## Existing modules awaiting re-curation
 
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Next, check revised Sleep coverage and wording. Curator follow-up requested on rs113851554 (PMID 42186847). Watch for Lite RM14 and both published-version runs. Use registry digests because the staged builds differ.
+Sleep and Big Five published report checks complete. Next, review regenerated Coronary 2.3.7 on both genomes.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue
@@ -119,8 +119,8 @@ not resolve missing quotations. Both verdicts remain on hold as detailed above.
 ## D17 attachments
 
 Sleep 1.0.3 and Big Five 3.1.0 published reports checked against the Polygon downloads.
-Both pairs posted and downloaded intact. All four HTML files say the module is unpublished
-despite matching the registry digest. Recheck source labels and unsupported calls after Lite fixes them.
+Both pairs posted and downloaded intact. Replacement files verified after the Lite fixes.
+All four name the registry and version and list all six unsupported calls separately.
 
 Local previews under D18 are separate from Polygon reports. Big Five 3.1.0 and
 Coronary 2.3.7 were posted in their respective topics and downloaded byte-for-byte intact.

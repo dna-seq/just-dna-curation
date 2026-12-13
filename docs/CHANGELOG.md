@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified corrected Sleep and Big Five reports against Polygon. All four name the registry and now show previously omitted calls. Replaced the readiness links.
+
 - RM13 done (the curator): all ten new modules' requirements drafted and plan-reviewed by model-reviewer, each with a narrowed pilot; the decisions and defaults posted to Anton (649710130). Curation follows modules/QUEUE.md, one module at a time.
 - Reviewed the prostate pilot against later evidence, separating changed lead variants from loss of significance. Confirmed the narrower alcohol study plan.
 
