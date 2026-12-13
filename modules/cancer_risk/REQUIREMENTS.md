@@ -21,10 +21,9 @@ and others) belong to clinical genetic testing and are not here (Decision 1). Se
 | smoking-related | head and neck (aerodigestive) cancer | Lesseur 2021 |
 
 Every effect here is small and none is a diagnosis or a forecast: a result says which version of a DNA spot went, on
-average, with slightly higher or lower odds of the cancer in the study's participants. Each row says that most people
-with any of these versions never develop the cancer, that a family history, symptoms or screening questions go to a
-doctor, and, for lung and head and neck cancer, that smoking and alcohol outweigh every variant here many times over.
-A report with no calls says the same: no reassurance is read from a missing result.
+average, with slightly higher or lower odds of the cancer in the study's participants. Each row says what the study measured
+and makes no claim about the reader's lifetime outcome or about lifestyle effect sizes (model-reviewer, 649710043);
+a report with no calls gives no reassurance and clears no inherited syndrome.
 
 ## Seed list
 
@@ -80,8 +79,15 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 The last module in the queue (low action, by the scout's ranking).
 
 1. The vocabulary (`vocab.yaml`).
-2. First release (D13), a pilot labelled as such: prostate cancer (Conti 2021), the cancer where a reader has a
-   screening conversation to have, its overall-cancer leads; then stop for Anton's and Livia's reports.
+2. First release (D13; amended by model-reviewer's plan review, 649710043, 2026-12-13): prostate cancer only, a pilot
+   labelled "Prostate cancer associations in research", its applicability (people with a prostate) explained before
+   the rows, an empty report included. Conti 2021 is crosswalked to Wang's Supplementary Table 4 (PMC10841479): across
+   prior studies 114 leads remained, 150 changed and 18 fell below threshold. The pilot starts with the retained common
+   leads for overall diagnosis, after checking effect allele, ancestry, case definition and PSA detection bias
+   (PMC10287565). Reused cohorts never upgrade replication. A replacement lead can tag the same signal: LD and
+   conditional results are checked before two leads count separately. The 18 are held pending a power and direction
+   review; a loss of significance alone is no contradiction. Subtype-only evidence stays apart. No personal odds, no
+   screening recommendation, no clearance of an inherited syndrome. Then stop for Anton's and Livia's reports.
 3. Later increments: lung and head and neck cancer, testicular and male breast cancer; replication (A against B)
    cancer by cancer.
 
