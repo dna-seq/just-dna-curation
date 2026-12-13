@@ -12,10 +12,10 @@ The seat sat on the usage-limit menu 2026-12-02 to 2026-12-13 (with curator and 
     sha256:6ecb5c2ded6d3a4b536103cc354f18a0b21231f128a243f9b4e746226c7c2bba; genomes (job 6840866) 329/335 equal to spec,
     no conclusion naming a weight. Model-reviewer: 2.3.6 reviewed ("high value with known defects"), 2.3.7 resubmitted
     (649633804). Open on the app's side: summary boxes, row order, weight help.
-  - **big_five_personality_snps 3.0.1**: source 42bd138; digest
-    sha256:10a79bb4127068309b48a8af12b01a02e7ae3c7fe597ecb4f3e797338d31464b; genomes (job 6840835) 1,520/1,534 rows,
-    every annotated row equal to its spec; rs4269101 and rs238150 (seed, A/T at multi-allelic sites) give calls no
-    text (to the curator, 649633860). Submitted to model-reviewer (649633808). Next: 3.1.0 with D14's grouping.
+  - **big_five_personality_snps 3.1.0** (replaces 3.0.1, held by the reviewer for D14): source fa8ed17; digest
+    sha256:d26ca585a38cc910327d7f1eb092ff7b8a0ede7519ca26649edbbd37ab39233a; two sections (1,476 + 92), tiers A 433, B 815,
+    C 308, U 12. Genomes (job 6844571): every annotated row equal to its spec; HTML sections reconcile; rs4269101's call
+    uncovered (curator's choice; Lite RM14 shows it). Submitted to model-reviewer.
   - **sleep_rhythm_quirks 1.0.2**: published to the polygon 2026-12-13 (6260a8b), test-just-dna-curation, artifact
     sha256:fe94ef4e... (registry compile, 0.10); writer and reviser told (649644794). Model-reviewer passed the published build on both genomes'
     reports (649674039). Before production: Lite's uncovered-call display (RM14) and the curator's rs113851554
