@@ -546,3 +546,19 @@ def test_a_number_a_genotype_text_prints_must_be_one_the_row_carries(tree: Path,
         mutate(tree, with_text(text), rsid)
         assert (Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, rsid)), text
         write(row_path(tree, rsid), row)
+
+
+@pytest.mark.parametrize("rsid", [ROW, "rs12641981"])
+def test_a_headline_counts_copies_of_the_rows_effect_allele_only(tree: Path, rsid: str) -> None:
+    """The model-reviewer, 2026-12-13, of Big Five 3.2.0's reports: Result counted "two A" beside a bold G in Copies.
+    A headline counts copies of the row's effect allele, the one the report bolds; a count of another allele fails."""
+    from just_dna_curation.check import row_effect_allele
+    row = read(row_path(tree, rsid))
+    allele = row_effect_allele(row)
+    assert allele is not None
+    other = next(a for a in "ACGT" if a != allele)
+    where = "genotypes[0].phenotype"
+    for headline, fails in ((f"{allele} copies: 1", False), (f"{other} copies: 1", True), (f"{other} copy: 1", True)):
+        mutate(tree, lambda d, h=headline: d["genotypes"][0].__setitem__("phenotype", h), rsid)
+        assert ((Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, rsid))) is fails, headline
+        write(row_path(tree, rsid), row)

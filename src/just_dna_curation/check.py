@@ -539,6 +539,28 @@ def text_number_problems(text: str, row: dict) -> list[str]:
     return problems
 
 
+COPIES_IN_HEADLINE = re.compile(r"\b([ACGT]+) cop(?:y|ies)\b")
+
+
+def row_effect_allele(row: dict) -> str | None:
+    """The allele the row's effect is stated for: its own effect's, else its anchor study's; None when neither names one."""
+    effect = row.get("effect")
+    if isinstance(effect, dict) and isinstance(effect.get("effect_allele"), str):
+        return effect["effect_allele"]
+    anchor = next((s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") == "anchor"), None)
+    return anchor.get("effect_allele") if anchor and isinstance(anchor.get("effect_allele"), str) else None
+
+
+def headline_allele_problems(headline: str, row: dict) -> list[str]:
+    """Each allele a headline counts copies of that is not the row's effect allele: the report bolds the effect allele
+    beside the headline, and a count of the other one reads as a contradiction (docs/FORMATS.md, the real-values rule)."""
+    allele = row_effect_allele(row)
+    if allele is None:
+        return []
+    return [f"counts {m.group(0)}; the row's effect allele is {allele}, whose copies the headline counts"
+            for m in COPIES_IN_HEADLINE.finditer(headline) if m.group(1) != allele]
+
+
 def _row_scale(row: dict, vocab: Vocab) -> str | None:
     effect = row.get("effect")
     if isinstance(effect, dict) and isinstance(effect.get("weight_scale"), str):
@@ -706,6 +728,9 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             phenotype = c.need(g, "phenotype", where)
             if isinstance(phenotype, str) and len(phenotype.split()) > 6:
                 c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
+            if isinstance(phenotype, str):
+                for detail in headline_allele_problems(phenotype, row):
+                    c.add(Kind.RULE, f"{where}phenotype", detail)
             conclusion = c.need(g, "conclusion", where)
             for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
                 if isinstance(text, str):
