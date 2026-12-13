@@ -5,6 +5,8 @@ Newest first.
 ## 2026-12-13
 
 - Big Five 3.1.0 passed candidate review for Polygon testing. Production review awaits Lite coverage and help updates.
+- sleep_rhythm_quirks 1.0.3 (the module seat): the curator's 1db6efc (rs113851554: insomnia link largely restless legs,
+  Zimmerman 2026; 3 conclusions); `resolution.csv` re-derived; strict under 0.11.
 - sleep_rhythm_quirks (the curator, model-reviewer 649646785): rs113851554's insomnia sentence now says Zimmerman 2026 found the link largely reflects restless legs, with only a small link to insomnia without restless legs (OR 1.07); the restless legs result stands, no tier changed. New note pmid-42186847.
 - Big Five 3.1.0 (the module seat): the curator's D14 batch (bcd192f to dfdda33): two sections by `category` ("Big Five
   personality", "Related mood traits (earlier studies)"), the 24 seed variants as rows (12 at C, 12 at the new tier U,
