@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Verified both Coronary 2.3.7 Polygon downloads, including allele highlighting and counts. The IRS1 headline still needs revision.
+
 - Checked Schwaba sample sizes by trait and requested the missing walking pace sample-size quote.
 
 - `curate check rows`: a p-value, signed per-copy beta or odds ratio printed in a genotype's headline or conclusion must equal a value of the row's own fields at the printed precision (sign per named allele included); a typed-in number fails the row.

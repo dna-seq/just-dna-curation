@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Hold for revised wording · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Replace “in between” in 385 labels and conclusions with study effects. Recheck both genomes. |
-| coronary | Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Check the IRS1 headline and both Polygon reports. Leave the three replication upgrades at B. |
+| coronary | Hold for IRS1 wording · Polygon 2.3.7 · c1c41ee2 | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. All 1,026 Polygon rows match the local build. Both Polygon downloads verified. Study allele highlighting and counts match all 664 rows. Replace “In between at IRS1” and recheck both genomes. Leave the three replication upgrades at B. |
 | big_five_personality_snps | Hold for revised wording · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Remove “in between” from 308 labels and explanations. Verify per-allele values where supported and recheck both genomes. |
 
 ## Existing modules awaiting re-curation
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Sleep and Big Five published report checks complete. Coronary 2.3.7 local rerun verified. Direct calls start at tier A, inferred calls at S. Counts exclude inferred calls and carry no score. Next, check both Polygon reports.
+Sleep and Big Five published report checks complete. Coronary 2.3.7 local rerun verified. Direct calls start at tier A, inferred calls at S. Counts exclude inferred calls and carry no score. Polygon reports checked. Recheck the next build after the IRS1 revision.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue
