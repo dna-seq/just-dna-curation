@@ -21,7 +21,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
-| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Recheck 2.4.0 for finding, comparison and per-copy OR. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
+| coronary | Reopened · 2.3.8 | 606 of 664 collapsed results show generic wording. The spec omits the odds ratio in all 632 carrier headlines with a measured OR. | Hold 2.4.0 for six carrier headlines incorrectly labelled per copy. Check rs5742904 and rs76353203 before rebuilding. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
 | big_five_personality_snps | 3.2.3 · layout pending | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | Both local reports matched all 3,052 results against Polygon 4637e2df. Hold for visible population, scale and evidence before sharing. |
 
 ## Existing modules awaiting re-curation
@@ -274,3 +274,123 @@ Eight reports, 4,479 displayed rows. No collapsed row linked to PubMed. Of 734 S
 were 27 and zero of 29. For Big Five 3.2.1 they were 449 and 415 of 3,052. Coronary 2.3.8
 had 62 and 62 of 664, with no structured ancestry for 577. Count unique publications separately
 from analyses. Missing ancestry is unknown. A null follow-up is not automatically a contradiction.
+
+## Reproducible headline audit · 14 December
+
+Frozen d398e4a. Unit is a genotype headline in the exported CSV, not an individual, independent
+variant or claim verified against a paper. Test named allele, copies, measure and effect to half
+the last displayed decimal. Exclude missing numeric pairs and zero copies from this numeric test.
+At that revision run this block with uv run python, passing the variants.csv produced by
+curate export coronary --out in a fresh directory as the sole argument. Without the argument only
+the three frozen spec files are tested. The last check uses the two explicit carrier models only.
+
+| Export | Numeric agreement | Zero copies | No numeric pair |
+|---|---:|---:|---:|
+| Sleep 1.0.4 | 770/770 | 385 | 0 |
+| Big Five 3.2.3 | 2496/2496 | 1248 | 960 |
+| Coronary 2.3.8 | 0/632 | 316 | 78 |
+| Coronary candidate d398e4a | 632/632 | 316 | 78 |
+
+Old Coronary had 629 headlines without digits and three with digits only in gene or protein
+names, checked manually. All 15,592 single changes on the 3,898 matching texts were detected.
+These are constructed controls. The separate model check failed on six of six carrier headlines
+in the candidate, including zero copies. Numeric agreement alone missed the erroneous per-copy
+claim. Do not extrapolate to an overall AI error rate. The [combined design](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649794139)
+also needs to suppress dosage bars on carrier comparisons.
+
+```python
+"""Audit the headline field used by the report. Run from the repository root."""
+import csv
+import io
+import re
+import subprocess
+import sys
+from pathlib import Path
+from collections import Counter
+from decimal import Decimal
+
+revision = "d398e4a1ddd5aa95ce009279dacc08a29fcc6bce"
+number = r"[+-]?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?"
+formats = [
+    re.compile(prefix + rf" \((?P<or>OR )?(?P<value>{number})(?: each|/copy)\)")
+    for prefix in (r"(?P<a>[ACGT]+) copies: (?P<n>[12])",
+                   r"Coronary disease: (?P<n>[12]) (?P<a>[ACGT]+)", r".+ · (?P<n>[12]) (?P<a>[ACGT]+)")
+]
+
+def audit(row, headline):
+    allele = row["effect_allele"]
+    copies = row["genotype"].split("/").count(allele)
+    for pattern in formats:
+        match = pattern.fullmatch(headline.replace("−", "-"))
+        if match:
+            break
+    else:
+        return "missing" if not re.search(r"\d", headline) else "unparsed"
+    if match["a"] != allele or int(match["n"]) != copies:
+        return "allele_or_count"
+    if ("OR" if match["or"] else "beta") != row["effect_measure"]:
+        return "measure"
+    shown = Decimal(match["value"])
+    tolerance = Decimal(1).scaleb(shown.as_tuple().exponent) / 2
+    exact = Decimal(row["effect_size"])
+    if abs(shown - exact) > tolerance:
+        return "value"
+    return "pass"
+
+for module in ("sleep_rhythm_quirks", "big_five_personality_snps", "coronary", "candidate"):
+    if module == "candidate" and len(sys.argv) == 1:
+        continue
+    path = f"{revision}:modules/{module}/spec/variants.csv"
+    data = (Path(sys.argv[1]).read_text() if module == "candidate" else
+            subprocess.check_output(["git", "show", path], encoding="utf-8"))
+    totals, caught = Counter(), Counter()
+    for row in csv.DictReader(io.StringIO(data)):
+        allele = row["effect_allele"]
+        if not row["effect_size"] or not allele:
+            totals["no_numeric_pair"] += 1
+            continue
+        if allele not in row["genotype"].split("/"):
+            totals["zero_copies"] += 1
+            continue
+        text = row["phenotype"]
+        result = audit(row, text)
+        totals[result] += 1
+        if result != "pass":
+            continue
+        match = next(m for p in formats if (m := p.fullmatch(text.replace("−", "-"))))
+        for field, replacement in [
+            ("a", "C" if allele == "A" else "A"),
+            ("n", str(3 - int(match["n"]))),
+            ("value", str(Decimal(match["value"]) + 1)),
+            ("value", ""),
+        ]:
+            start, end = match.span(field)
+            altered = text[:start] + replacement + text[end:]
+            if audit(row, altered) == "pass":
+                raise ValueError((module, row["rsid"], altered))
+            caught[field if replacement else "removed"] += 1
+    print(module, dict(totals), dict(caught))
+
+if len(sys.argv) > 1:
+    import tarfile
+    import yaml
+
+    archive = subprocess.check_output(
+        ["git", "archive", revision, "modules/coronary/rows"]
+    )
+    carriers = set()
+    with tarfile.open(fileobj=io.BytesIO(archive)) as files:
+        for entry in files:
+            if entry.name.endswith(".yaml"):
+                item = yaml.safe_load(files.extractfile(entry))
+                if (item.get("effect") or {}).get("effect_model") == "carrier":
+                    carriers.add(item["rsid"])
+    with open(sys.argv[1], encoding="utf-8") as source:
+        subset = [r for r in csv.DictReader(source) if r["rsid"] in carriers]
+    if not carriers or {r["rsid"] for r in subset} != carriers:
+        raise ValueError("Incomplete carrier coverage")
+    print("carrier headlines", len(subset), "per-copy wording",
+          Counter(r["rsid"] for r in subset if re.search(
+              r"/copy|per copy|each", r["phenotype"], re.I)))
+
+```

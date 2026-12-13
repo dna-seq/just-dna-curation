@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Added a reproducible headline audit to the reviewer notes. It identified six carrier comparisons labelled per copy in the Coronary candidate.
 - `vocab.yaml seed_values`: `curate export` heads each kept seed line with its OR per copy (`Coronary disease: 2 T
   (OR 1.10/copy)`) and states it, with its study's P, in the text; lines without an OR keep their words, counted.
   Coronary uses it for its 894 seed lines, and its seed texts lose the word grades ("slightly", "moderately") (RM16;
