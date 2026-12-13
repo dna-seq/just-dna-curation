@@ -17,9 +17,8 @@ effect:
   effect_allele: T
   effect_size: -0.0210441
   effect_measure: beta
-  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
-    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
-    times)
+  effect_unit: reaction time variability, rank-based inverse normal transformed, per copy of A1 (pmid-37864076#q2,
+    pmid-37864076#q9)
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -32,7 +31,7 @@ genotypes:
   conclusion: >-
     At this spot near the MAVS gene you carry two copies of the C version. In a study of about 404,000 people, each copy
     of the C version went with slightly more variable reaction times on a simple computer task than the T version, on
-    average; the study gives the direction and its statistical strength, not a size you would notice. P = 1.9e-8. The
+    average; the study gives the direction and its statistical strength, not a size you would notice (its effects are on a rank-based inverse normal transformed scale). P = 1.9e-8. The
     less common of the two is on about 11 % of chromosomes in a European reference panel (the study does not say which).
     How steady your reactions are depends far more on sleep, attention, age and practice than on any single DNA spot,
     and this result says nothing useful about you on its own.
@@ -43,7 +42,7 @@ genotypes:
     At this spot near the MAVS gene you carry one copy of the C version and one of the T version. In a study of about
     404,000 people, each copy of the C version went with slightly more variable reaction times on a simple computer task
     than the T version, on average; the study gives the direction and its statistical strength, not a size you would
-    notice. P = 1.9e-8. The less common of the two is on about 11 % of chromosomes in a European reference panel (the
+    notice (its effects are on a rank-based inverse normal transformed scale). P = 1.9e-8. The less common of the two is on about 11 % of chromosomes in a European reference panel (the
     study does not say which). How steady your reactions are depends far more on sleep, attention, age and practice than
     on any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: T/T
@@ -52,7 +51,7 @@ genotypes:
   conclusion: >-
     At this spot near the MAVS gene you carry two copies of the T version. In a study of about 404,000 people, each copy
     of the C version went with slightly more variable reaction times on a simple computer task than the T version, on
-    average; the study gives the direction and its statistical strength, not a size you would notice. P = 1.9e-8. The
+    average; the study gives the direction and its statistical strength, not a size you would notice (its effects are on a rank-based inverse normal transformed scale). P = 1.9e-8. The
     less common of the two is on about 11 % of chromosomes in a European reference panel (the study does not say which).
     How steady your reactions are depends far more on sleep, attention, age and practice than on any single DNA spot,
     and this result says nothing useful about you on its own.
@@ -70,9 +69,8 @@ studies:
   effect_allele: T
   effect_size: -0.0210441
   effect_measure: beta
-  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
-    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
-    times)
+  effect_unit: reaction time variability, rank-based inverse normal transformed, per copy of A1 (pmid-37864076#q2,
+    pmid-37864076#q9)
   study_design: gwas
   statistical_test: discovery GWAS, beta and SE for A1 (pmid-37864076#q2); SE 0.00374403; Table S3
   sample_size: 404302

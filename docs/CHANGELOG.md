@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- sleep_rhythm_quirks (the curator, model-reviewer 649720157): the 75 walking pace rows cite their N (pmid-33128006#q82); the 5 reaction time variability rows state, and cite from the now-cached full text (pmid-37864076#q9), that their betas are on a rank-based inverse normal transformed scale.
 - Held the Coronary rewrite for the measured allele comparison at the IRS1 lead variant.
 
 - Checked all 4,704 Big Five genotype entries and flagged two missing sample-size explanations before rebuild.

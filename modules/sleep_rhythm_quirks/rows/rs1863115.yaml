@@ -20,9 +20,8 @@ effect:
   effect_allele: A
   effect_size: 0.0166057
   effect_measure: beta
-  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
-    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
-    times)
+  effect_unit: reaction time variability, rank-based inverse normal transformed, per copy of A1 (pmid-37864076#q2,
+    pmid-37864076#q9)
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -35,7 +34,7 @@ genotypes:
   conclusion: >-
     At this spot in the LRRC37A2 and ARL17A region you carry two copies of the A version. In a study of about 404,000
     people, each copy of the A version went with slightly more variable reaction times on a simple computer task than
-    the C version, on average; the study gives the direction and its statistical strength, not a size you would notice.
+    the C version, on average; the study gives the direction and its statistical strength, not a size you would notice (its effects are on a rank-based inverse normal transformed scale).
     P = 2.5e-10. The less common of the two is on about 25 % of chromosomes in a European reference panel (the study
     does not say which). How steady your reactions are depends far more on sleep, attention, age and practice than on
     any single DNA spot, and this result says nothing useful about you on its own.
@@ -46,7 +45,7 @@ genotypes:
     At this spot in the LRRC37A2 and ARL17A region you carry one copy of the A version and one of the C version. In a
     study of about 404,000 people, each copy of the A version went with slightly more variable reaction times on a
     simple computer task than the C version, on average; the study gives the direction and its statistical strength, not
-    a size you would notice. P = 2.5e-10. The less common of the two is on about 25 % of chromosomes in a European
+    a size you would notice (its effects are on a rank-based inverse normal transformed scale). P = 2.5e-10. The less common of the two is on about 25 % of chromosomes in a European
     reference panel (the study does not say which). How steady your reactions are depends far more on sleep, attention,
     age and practice than on any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/C
@@ -55,7 +54,7 @@ genotypes:
   conclusion: >-
     At this spot in the LRRC37A2 and ARL17A region you carry two copies of the C version. In a study of about 404,000
     people, each copy of the A version went with slightly more variable reaction times on a simple computer task than
-    the C version, on average; the study gives the direction and its statistical strength, not a size you would notice.
+    the C version, on average; the study gives the direction and its statistical strength, not a size you would notice (its effects are on a rank-based inverse normal transformed scale).
     P = 2.5e-10. The less common of the two is on about 25 % of chromosomes in a European reference panel (the study
     does not say which). How steady your reactions are depends far more on sleep, attention, age and practice than on
     any single DNA spot, and this result says nothing useful about you on its own.
@@ -73,9 +72,8 @@ studies:
   effect_allele: A
   effect_size: 0.0166057
   effect_measure: beta
-  effect_unit: reaction time variability, per copy of A1 (pmid-37864076#q2); the scale is in the paper's Methods, not cached
-    here (the second-model review reads it as a rank-based inverse-normal transform of the within-person SD of reaction
-    times)
+  effect_unit: reaction time variability, rank-based inverse normal transformed, per copy of A1 (pmid-37864076#q2,
+    pmid-37864076#q9)
   study_design: gwas
   statistical_test: discovery GWAS, beta and SE for A1 (pmid-37864076#q2); SE 0.00262379; Table S3
   sample_size: 404302

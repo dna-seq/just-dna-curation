@@ -69,7 +69,7 @@ studies:
   effect_measure: beta
   effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
   study_design: gwas
-  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00139297; Supplementary Data 2
+  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00139297; Supplementary Data 2; N 450,967 (pmid-33128006#q82)
   sample_size: 450967
   sample_unit: individuals
   curator: claude-opus-5-5
