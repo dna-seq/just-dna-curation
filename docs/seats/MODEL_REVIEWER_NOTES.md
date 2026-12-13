@@ -16,7 +16,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Reviewer cleared · 1.0.3 on Polygon | Registry digest 47a60aba. All 734 displayed conclusions match Polygon. Revised insomnia evidence visible in both reports. | Both reports name the registry and list two unsupported calls each. Module to request production approval. |
-| coronary | First · awaiting revised reports | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Lite changes landed. Fresh reports requested from module to check summary counts, ordering and wording. Leave the three replication upgrades at B. |
+| coronary | Cleared for Polygon testing · local 6ecb5c2d | 2.3.7 built strict. No weight wording in 1,026 exported conclusions. rs1333049 G/G now has a neutral state and a no-raised-risk headline. | Both revised summaries reconcile. All 664 conclusions match. Module to stage on Polygon and request both registry reports. Leave the three replication upgrades at B. |
 | big_five_personality_snps | Reviewer cleared · 3.1.0 on Polygon | Registry digest 5d88385c. All 3,052 displayed conclusions match Polygon. Earlier mood studies appear separately. | Both reports list one unsupported call each. Keep the 12 unverified legacy sites labelled. Module to request production approval. |
 
 ## Existing modules awaiting re-curation
@@ -78,7 +78,7 @@ All 16 readiness posts verified in the module topics on 13 December. Sleep uses
 `sleep rhythm quirks`, Big Five uses `big five personality`. The two new topics use
 `lipidmetabolism` and `vo2max`. Keep the same destinations on edits.
 
-Sleep and Big Five published report checks complete. Next, review regenerated Coronary 2.3.7 on both genomes.
+Sleep and Big Five published report checks complete. Coronary 2.3.7 local rerun verified. Direct calls start at tier A, inferred calls at S. Counts exclude inferred calls and carry no score. Next, check both Polygon reports.
 Use the committed build notes when a working spec is being regenerated.
 
 ## Published modules outside the queue

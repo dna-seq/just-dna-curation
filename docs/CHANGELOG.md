@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-13
 
+- Cleared Coronary 2.3.7 for Polygon testing after verifying the revised local reports, summary counts, tier order and downloaded attachments.
+
 - Cleared Sleep 1.0.3 and Big Five 3.1.0 for separate production approval requests after rechecking rows, overlaps and report fixes.
 
 - Verified corrected Sleep and Big Five reports against Polygon. All four name the registry and now show previously omitted calls. Replaced the readiness links.
