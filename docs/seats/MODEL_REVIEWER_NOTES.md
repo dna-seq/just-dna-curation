@@ -47,7 +47,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | Two of ten expanded areas started. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Eye colour ea52bde has 50 autosomal leads. All 150 revised headlines passed at 26ec8e8. ST4 received. 27 of 48 tested meet the corrected threshold. Two unavailable. Reconcile 48 matching signs in ST4 versus 47 in the article. Check European evidence separately from tanning. |
+| skin_looks | Research preview · limited population coverage | [Kim 2024](https://pubmed.ncbi.nlm.nih.gov/38849341/) · 15 East Asian skin lightness leads, tier B, unweighted. No shared rsIDs. Follow-up independence unknown. Eight nominal same-direction results, six inconclusive including rs12598316, one missing (rs77310623). | Three of ten expanded areas started. Tanning cbecef8 has 17 new rows with matching ORs. Verify replication direction separately. For three shared loci follow the smaller discovery P rule, retaining both studies. Both registry reports matched all 29 results. Withhold for audience fit, unclear scale and hidden evidence. Eye colour ea52bde has 50 autosomal leads. All 150 revised headlines passed at 26ec8e8. ST4 received. 27 of 48 tested meet the corrected threshold. Two unavailable. Reconcile 48 matching signs in ST4 versus 47 in the article. Check European evidence separately from tanning. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
@@ -414,7 +414,7 @@ if len(sys.argv) > 1:
 ## Production report validation draft · 14 December
 
 [Lite interface request](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649795866).
-Awaiting Lite confirmation. The following is proposed for the paper, pending production runs.
+Lite accepted ownership of the JSON run manifest (649796063). The following is proposed for the paper, pending production runs.
 
 1. Freeze the production registry listing and eligibility rules before running. List every module,
    version, digest, renderer revision and exclusion reason. Apply the single-variant checks to
@@ -436,3 +436,12 @@ Awaiting Lite confirmation. The following is proposed for the paper, pending pro
    export audit from the subset reached by the two genomes. Report seeded fault detection
    separately from observed errors. This tests fidelity to the artifact, not predictive validity,
    clinical validity or the truth of source claims.
+
+## Private layout review · Lite 425f834
+
+Three pairs checked in Chromium, details opened on the first row of each. Keep private pending fixes.
+Skin 0.1.0 lacks a clear scale. Coronary 2.3.8 still displayed carrier ORs as per copy for
+rs5742904 and rs76353203 on both reports. Verify 2.4.0 separately. Across all summary rows,
+including those hidden by default, 261 Coronary results substituted “shown by the bar” and
+1,918 Big Five 3.2.3 rows included internal citation codes. Check HTML and the visible subset
+separately. Lite received the failures and a request for private reruns.

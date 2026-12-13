@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Checked three private report pairs on the new layout and reviewed tanning effects and the three eye colour overlaps.
 - Verified all 50 autosomal eye colour leads against the supplied ST4 workbook and flagged a discrepancy in direction counts.
 - Drafted production report validation and rechecked the corrected Coronary carrier labels and all 150 eye colour headlines.
 - Recorded the shared report vocabulary proposal and checked IrisPlex marker coverage against the eye colour pilot.
