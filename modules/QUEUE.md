@@ -6,10 +6,10 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | curator | curating; 2.3.7 published to the test registry as test-just-dna-curation/coronary (2026-12-13), no weights, cleared by model-reviewer |
+| 1 | coronary | | waits for new papers (curator released it 2026-12-13); 2.3.7 published to the test registry as test-just-dna-curation/coronary (2026-12-13), no weights, cleared by model-reviewer |
 | 2 | big_five_personality_snps | | published to the test registry as test-just-dna-curation/big_five_personality_snps 3.1.0 (2026-12-13): 1,568 variants in two sections (D14), tiers A/B/C/U; cleared by model-reviewer; production waits on Anton |
 | 3 | sleep_rhythm_quirks | | published to the test registry as test-just-dna-curation/sleep_rhythm_quirks 1.0.3 (2026-12-13; 1.0.2 before it), 385 rows, seven traits, reviewed on two open genomes; production waits on Anton |
-| 4 | skin_looks | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 4 | skin_looks | curator | curating (taken 2026-12-13): eye colour pilot first, per its PROGRESS; requirements drafted 2026-12-13, Anton reads after, defaults in force; new, no published version; spec: no table yet |
 | 5 | eyes_ears | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 6 | gut_liver_teeth | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 7 | bones_joints_pain | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
