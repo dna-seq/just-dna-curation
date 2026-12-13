@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-13
 
+- coronary 2.3.8 published to the test registry (test-just-dna-curation, artifact sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7, from 66a3b00 staged for format 0.10); on both genomes every conclusion equals its spec line (Anton 329, Livia 335).
 - coronary 2.3.8 built strict (module seat): rs2943634 (IRS1) A/C gives the study's own comparison, A against G at rs952227 (the curator's b46fb5f, d160269, a289836; model-reviewer 649721401, 649721610); digest sha256:3ab52bbb3088e1794c6a5ae8b67141302d63f11d76925f9665832eae8df95f9e; resolution.csv re-derived, byte-equal to 2.3.7's; `curate check quotes` located 568.
 - Held Big Five 3.2.0 after comparing the allele named in each result with the study allele counted in both local reports.
 

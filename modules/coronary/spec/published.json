@@ -12,5 +12,19 @@
     "published_at": "2026-12-13T12:01:02+00:00",
     "source_commit": "1d471df",
     "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/coronary@2.3.8",
+    "namespace": "test-just-dna-curation",
+    "name": "coronary",
+    "version": "2.3.8",
+    "owner": null,
+    "artifact_digest": "sha256:f8f6bc348a432a403c204429aba8eb924df9234726132a87f67567695d2d46c7",
+    "content_signature": "sha256:45a60d8ebdfe0b2c0cba46a9b23f15566f29d59e1aa4198b01b4f8f1b775ce69",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-13T13:48:24+00:00",
+    "source_commit": "66a3b00",
+    "staged": "published from a copy of this spec with only literature.csv's supplementary_files column dropped (just-dna-format 0.11, RM496; absent reads as unknown), because the registry serves format 0.10 (the lead, 2026-12-13)"
   }
 ]
