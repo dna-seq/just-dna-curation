@@ -10,7 +10,7 @@ Forward report bugs to Lite once per issue and collect further evidence in that 
 
 ## Shared report check · 14 December
 
-Red hair proposal reviewed (649882362). Check Morgan supplementary tables for independent signals and genotype denominators before grading individual variants. Keep marginal odds ratios out of genotype headlines. Await the curator’s eligible subset. Skin 0.3.0 first Lite render on 97344a7 matches its receipt and all 184 findings. Nine tables fit at three desktop widths. Await the second report before sharing.
+Red hair proposal reviewed (649882362). Check Morgan supplementary tables for independent signals and genotype denominators before grading individual variants. Keep marginal odds ratios out of genotype headlines. Curator cleared to draft nine MC1R signals (649882910). Check conditional selection against the supplement, allele resolution for rs555179612 and a single merged rs1805007 row with separate trait evidence. Keep V60L on hold. No genotype percentages. Skin 0.3.0 first Lite render on 97344a7 matches its receipt and all 184 findings. Nine tables fit at three desktop widths. Await the second report before sharing.
 
 Coronary follow-up (649829997). Both rs17514846 carrier conclusions now separate the lab sentence in the working tree. Verify the next build. The proxy odds ratio belongs with coronary odds, separate from the laboratory observation about FURIN expression. Four-module row check at 9d85fd10 showed 78 unverified warnings and no per-copy warning.
 
