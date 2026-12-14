@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Recorded the production report review scope and separate checks for combined phenotypes, drug and ClinVar reports.
+
 - Verified eight refreshed reports against the four test registry versions and checked bar labels on every displayed result.
 
 - skin_looks 0.2.3 (from 6b7fb00) and Big Five 3.2.6 (from b697778) built strict (module seat): headlines say the direction in words; wording only, resolution byte-equal; digests sha256:fad064abb66ac0b47944116fd4a6d2fdcc42d1cd3afae995a21f11a743e853e8 and sha256:66a180c1fcf77b416ea96db9d4fed5df601d411cced0b10e10047bc8e3b5d8ec.

@@ -14,7 +14,9 @@ and source revisions. All 4,611 findings and conclusions match. All 1,497 displa
 row bars have endpoint labels. Skin passed Chromium alignment checks. These reruns
 retain superseded wording and stay private. Check the incoming Skin 0.2.3, Big Five 3.2.6, Sleep 1.0.7 and Coronary 2.4.1 builds
 again as they arrive. Keep separate the 24 production modules requested in 649821939,
-scope awaiting Lite confirmation. Done when each available pair matches its registry
+confirmed by Lite in 649822719 with an estimate of 60–90 minutes for 48 reports.
+Check combined phenotype and drug sections on their own terms. For sparse ClinVar
+reports distinguish zero matches from unavailable calls and failed annotation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record
 unsupported inputs and unresolved evidence separately. No HTML is stored under modules/.
 
