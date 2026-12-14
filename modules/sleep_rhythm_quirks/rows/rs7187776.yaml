@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'A copies: 2 (+0.00942 each)'
+  phenotype: "Walking pace: 2 A (+0.00942 points/copy)"
   conclusion: >-
     At this spot near the TUFM gene you carry two copies of the A version. In a study of about 451,000 people, each copy
     of the A version went with a very slightly brisker self-reported walking pace than the G version: about 0.009 of a
@@ -35,7 +35,7 @@ genotypes:
     own.
 - genotype: A/G
   state: neutral
-  phenotype: 'A copies: 1 (+0.00942 each)'
+  phenotype: "Walking pace: 1 A (+0.00942 points/copy)"
   conclusion: >-
     At this spot near the TUFM gene you carry one copy of the A version and one of the G version. In a study of about
     451,000 people, each copy of the A version went with a very slightly brisker self-reported walking pace than the G
@@ -45,7 +45,7 @@ genotypes:
     about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'A copies: 0 (reference)'
+  phenotype: "Walking pace: 0 A copies"
   conclusion: >-
     At this spot near the TUFM gene you carry two copies of the G version. In a study of about 451,000 people, each copy
     of the A version went with a very slightly brisker self-reported walking pace than the G version: about 0.009 of a

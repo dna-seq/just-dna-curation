@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'T copies: 0 (reference)'
+  phenotype: "Walking pace: 0 T copies"
   conclusion: >-
     At this spot near the TGFBRAP1 gene you carry two copies of the C version. In a study of about 451,000 people, each
     copy of the C version went with a very slightly brisker self-reported walking pace than the T version: about 0.024
@@ -35,7 +35,7 @@ genotypes:
     own.
 - genotype: C/T
   state: neutral
-  phenotype: 'T copies: 1 (-0.0242 each)'
+  phenotype: "Walking pace: 1 T (-0.0242 points/copy)"
   conclusion: >-
     At this spot near the TGFBRAP1 gene you carry one copy of the C version and one of the T version. In a study of
     about 451,000 people, each copy of the C version went with a very slightly brisker self-reported walking pace than
@@ -45,7 +45,7 @@ genotypes:
     about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'T copies: 2 (-0.0242 each)'
+  phenotype: "Walking pace: 2 T (-0.0242 points/copy)"
   conclusion: >-
     At this spot near the TGFBRAP1 gene you carry two copies of the T version. In a study of about 451,000 people, each
     copy of the C version went with a very slightly brisker self-reported walking pace than the T version: about 0.024

@@ -26,7 +26,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'G copies: 0 (reference)'
+  phenotype: "Napping: 0 G copies"
   conclusion: >-
     At this spot near the MTRNR2L9 gene you carry two copies of the A version. In a study of about 453,000 people, each
     copy of the G version went with very slightly more frequent daytime napping than the A version: about 0.007 of a
@@ -35,7 +35,7 @@ genotypes:
     and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'G copies: 1 (+0.00713 each)'
+  phenotype: "Napping: 1 G (+0.00713 points/copy)"
   conclusion: >-
     At this spot near the MTRNR2L9 gene you carry one copy of the G version and one of the A version. In a study of
     about 453,000 people, each copy of the G version went with very slightly more frequent daytime napping than the A
@@ -45,7 +45,7 @@ genotypes:
     its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'G copies: 2 (+0.00713 each)'
+  phenotype: "Napping: 2 G (+0.00713 points/copy)"
   conclusion: >-
     At this spot near the MTRNR2L9 gene you carry two copies of the G version. In a study of about 453,000 people, each
     copy of the G version went with very slightly more frequent daytime napping than the A version: about 0.007 of a

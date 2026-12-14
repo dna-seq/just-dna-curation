@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'G copies: 2 (+0.0103 each)'
+  phenotype: "Walking pace: 2 G (+0.0103 points/copy)"
   conclusion: >-
     At this spot near the FTO gene you carry two copies of the G version. In a study of about 451,000 people, each copy
     of the G version went with a very slightly brisker self-reported walking pace than the T version: about 0.010 of a
@@ -35,7 +35,7 @@ genotypes:
     own.
 - genotype: G/T
   state: neutral
-  phenotype: 'G copies: 1 (+0.0103 each)'
+  phenotype: "Walking pace: 1 G (+0.0103 points/copy)"
   conclusion: >-
     At this spot near the FTO gene you carry one copy of the G version and one of the T version. In a study of about
     451,000 people, each copy of the G version went with a very slightly brisker self-reported walking pace than the T
@@ -45,7 +45,7 @@ genotypes:
     about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'G copies: 0 (reference)'
+  phenotype: "Walking pace: 0 G copies"
   conclusion: >-
     At this spot near the FTO gene you carry two copies of the T version. In a study of about 451,000 people, each copy
     of the G version went with a very slightly brisker self-reported walking pace than the T version: about 0.010 of a
