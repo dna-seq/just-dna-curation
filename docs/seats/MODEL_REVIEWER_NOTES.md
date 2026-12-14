@@ -8,10 +8,11 @@ The shared layout is in use. Big Five and Skin reopened after the collapsed dire
 
 ### Report refresh requested in 649821856
 
-Lite main 4eeb5f2 verified. Both Skin 0.2.2 previews use it and 73 bars passed the
-Chromium alignment check. The previous Sleep 1.0.6, Coronary 2.4.0 and Big Five
-3.2.5 manifests still name dea0fa6. Lite confirmed a rerun of current pairs (649821950).
-Check the incoming Skin 0.2.3, Big Five 3.2.6, Sleep 1.0.7 and Coronary 2.4.1 builds
+Lite main 4eeb5f2 verified. Reruns received (649822382) for Skin 0.2.2, Sleep 1.0.6,
+Coronary 2.4.0 and Big Five 3.2.5. Eight private reports match their published digests
+and source revisions. All 4,611 findings and conclusions match. All 1,497 displayed
+row bars have endpoint labels. Skin passed Chromium alignment checks. These reruns
+retain superseded wording and stay private. Check the incoming Skin 0.2.3, Big Five 3.2.6, Sleep 1.0.7 and Coronary 2.4.1 builds
 again as they arrive. Keep separate the 24 production modules requested in 649821939,
 scope awaiting Lite confirmation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record
