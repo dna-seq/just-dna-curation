@@ -52,6 +52,10 @@ genotypes:
     than the A version: about 5 % per copy. P = 1.7e-11. The less common of the two is on about 37 % of chromosomes in
     the study's participants (the table does not say which). A single DNA spot like this says very little about any one
     person's sense of rhythm, and this result says nothing useful about you on its own.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q331
 studies:
 - note: pmid-35710621
   quote: q29
