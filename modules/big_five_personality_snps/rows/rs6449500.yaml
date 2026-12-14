@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Openness · 2 A (-0.0183 each)"
+  phenotype: "Openness · 2 A (-0.0183 score/copy)"
   conclusion: >-
     At this spot you carry two copies of the slightly less common A version (on about 48 % of chromosomes in people of
     European ancestry). In a study of about 568,000 people, each copy of the A version went with an openness score
@@ -39,7 +39,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Openness · 1 A (-0.0183 each)"
+  phenotype: "Openness · 1 A (-0.0183 score/copy)"
   conclusion: >-
     At this spot you carry one copy of the slightly less common A version (on about 48 % of chromosomes in people of
     European ancestry) and one of the common G version. In a study of about 568,000 people, each copy of the A version
