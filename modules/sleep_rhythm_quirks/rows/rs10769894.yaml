@@ -25,34 +25,35 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Restless legs: 2 A (OR 0.89/copy)"
+  phenotype: "Restless legs: 2 A (OR 0.89)"
   conclusion: >-
     At this spot near the LMO1 gene you carry two copies of the A version. In a study of about 481,000 people (10,257
-    with restless legs syndrome), each copy of the G version went with higher odds of restless legs syndrome than the A
-    version: about 12 % per copy. P = 5.8e-12. The A version is the less common one (on about 45 % of chromosomes in the
-    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
-    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
-    troublesome symptoms are for a doctor to assess.
+    with restless legs syndrome), the G version went with higher odds of restless legs syndrome than the A version
+    (odds ratio 1.12; the paper does not say whether this is per copy, and we could not verify it). P = 5.8e-12. The A
+    version is the less common one (on about 45 % of chromosomes in the study's participants). Restless legs syndrome
+    is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
+    spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Restless legs: 1 A (OR 0.89/copy)"
+  phenotype: "Restless legs: 1 A (OR 0.89)"
   conclusion: >-
     At this spot near the LMO1 gene you carry one copy of the G version and one of the A version. In a study of about
-    481,000 people (10,257 with restless legs syndrome), each copy of the G version went with higher odds of restless
-    legs syndrome than the A version: about 12 % per copy. P = 5.8e-12. The A version is the less common one (on about
-    45 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy
-    and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
-    Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    481,000 people (10,257 with restless legs syndrome), the G version went with higher odds of restless legs syndrome
+    than the A version (odds ratio 1.12; the paper does not say whether this is per copy, and we could not verify it).
+    P = 5.8e-12. The A version is the less common one (on about 45 % of chromosomes in the study's participants).
+    Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it
+    worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are
+    for a doctor to assess.
 - genotype: G/G
   state: neutral
   phenotype: "Restless legs: 0 A copies"
   conclusion: >-
     At this spot near the LMO1 gene you carry two copies of the G version. In a study of about 481,000 people (10,257
-    with restless legs syndrome), each copy of the G version went with higher odds of restless legs syndrome than the A
-    version: about 12 % per copy. P = 5.8e-12. The A version is the less common one (on about 45 % of chromosomes in the
-    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
-    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
-    troublesome symptoms are for a doctor to assess.
+    with restless legs syndrome), the G version went with higher odds of restless legs syndrome than the A version
+    (odds ratio 1.12; the paper does not say whether this is per copy, and we could not verify it). P = 5.8e-12. The A
+    version is the less common one (on about 45 % of chromosomes in the study's participants). Restless legs syndrome
+    is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
+    spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 studies:
 - note: pmid-33239738
   quote: q12

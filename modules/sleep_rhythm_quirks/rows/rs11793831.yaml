@@ -27,37 +27,38 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Insomnia: 2 G (OR 1.03/copy)"
+  phenotype: "Insomnia: 2 G (OR 1.03)"
   conclusion: >-
-    At this spot near the ELAVL2 gene you carry two copies of the G version. In a study of about 453,000 people, each
-    copy of the G version went with slightly higher odds of any insomnia symptoms (about 3 % per copy) than the T
-    version. Its P value, 2.1e-8, is from the study's main (mixed-model) analysis; the odds ratio is from a separate
-    logistic model of unrelated participants. The T version is the less common one (on about 42 % of chromosomes in the
-    UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA
-    spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping
-    is for a doctor to assess.
+    At this spot near the ELAVL2 gene you carry two copies of the G version. In a study of about 453,000 people, the G
+    version went with higher odds of any insomnia symptoms than the T version (odds ratio 1.03; the paper does not say
+    whether this is per copy, and we could not verify it). Its P value, 2.1e-8, is from the study's main (mixed-model)
+    analysis; the odds ratio is from a separate logistic model of unrelated participants. The T version is the less
+    common one (on about 42 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits,
+    stress, health and surroundings than by any single DNA spot, and this result says nothing useful about your sleep
+    on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: G/T
   state: neutral
-  phenotype: "Insomnia: 1 G (OR 1.03/copy)"
+  phenotype: "Insomnia: 1 G (OR 1.03)"
   conclusion: >-
-    At this spot near the ELAVL2 gene you carry one copy of the G version and one of the T version. In a study of about
-    453,000 people, each copy of the G version went with slightly higher odds of any insomnia symptoms (about 3 % per
-    copy) than the T version. Its P value, 2.1e-8, is from the study's main (mixed-model) analysis; the odds ratio is
-    from a separate logistic model of unrelated participants. The T version is the less common one (on about 42 % of
-    chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
-    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
-    persistent trouble sleeping is for a doctor to assess.
+    At this spot near the ELAVL2 gene you carry one copy of the G version and one of the T version. In a study of
+    about 453,000 people, the G version went with higher odds of any insomnia symptoms than the T version (odds ratio
+    1.03; the paper does not say whether this is per copy, and we could not verify it). Its P value, 2.1e-8, is from
+    the study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated
+    participants. The T version is the less common one (on about 42 % of chromosomes in the UK Biobank participants).
+    Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result
+    says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to
+    assess.
 - genotype: T/T
   state: neutral
   phenotype: "Insomnia: 0 G copies"
   conclusion: >-
-    At this spot near the ELAVL2 gene you carry two copies of the T version. In a study of about 453,000 people, each
-    copy of the G version went with slightly higher odds of any insomnia symptoms (about 3 % per copy) than the T
-    version. Its P value, 2.1e-8, is from the study's main (mixed-model) analysis; the odds ratio is from a separate
-    logistic model of unrelated participants. The T version is the less common one (on about 42 % of chromosomes in the
-    UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA
-    spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping
-    is for a doctor to assess.
+    At this spot near the ELAVL2 gene you carry two copies of the T version. In a study of about 453,000 people, the G
+    version went with higher odds of any insomnia symptoms than the T version (odds ratio 1.03; the paper does not say
+    whether this is per copy, and we could not verify it). Its P value, 2.1e-8, is from the study's main (mixed-model)
+    analysis; the odds ratio is from a separate logistic model of unrelated participants. The T version is the less
+    common one (on about 42 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits,
+    stress, health and surroundings than by any single DNA spot, and this result says nothing useful about your sleep
+    on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 studies:
 - note: pmid-30804566
   quote: q55

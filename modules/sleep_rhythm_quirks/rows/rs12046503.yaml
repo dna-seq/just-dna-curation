@@ -29,34 +29,37 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Restless legs: 2 C (OR 1.15/copy)"
+  phenotype: "Restless legs: 2 C (OR 1.15)"
   conclusion: >-
-    At this spot, whose nearest gene is PRMT6, you carry two copies of the C version. In a study of about 481,000 people
-    (10,257 with restless legs syndrome), each copy of the C version went with higher odds of restless legs syndrome
-    than the T version: about 15 % per copy. P = 1.1e-17. The C version is the less common one (on about 41 % of
-    chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and
-    some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not
-    a diagnosis: troublesome symptoms are for a doctor to assess.
+    At this spot, whose nearest gene is PRMT6, you carry two copies of the C version. In a study of about 481,000
+    people (10,257 with restless legs syndrome), the C version went with higher odds of restless legs syndrome than
+    the T version (odds ratio 1.15; the paper does not say whether this is per copy, and we could not verify it). P =
+    1.1e-17. The C version is the less common one (on about 41 % of chromosomes in the study's participants). Restless
+    legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and
+    no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
+    to assess.
 - genotype: C/T
   state: neutral
-  phenotype: "Restless legs: 1 C (OR 1.15/copy)"
+  phenotype: "Restless legs: 1 C (OR 1.15)"
   conclusion: >-
-    At this spot, whose nearest gene is PRMT6, you carry one copy of the C version and one of the T version. In a study
-    of about 481,000 people (10,257 with restless legs syndrome), each copy of the C version went with higher odds of
-    restless legs syndrome than the T version: about 15 % per copy. P = 1.1e-17. The C version is the less common one
-    (on about 41 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron,
-    pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or
-    will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    At this spot, whose nearest gene is PRMT6, you carry one copy of the C version and one of the T version. In a
+    study of about 481,000 people (10,257 with restless legs syndrome), the C version went with higher odds of
+    restless legs syndrome than the T version (odds ratio 1.15; the paper does not say whether this is per copy, and
+    we could not verify it). P = 1.1e-17. The C version is the less common one (on about 41 % of chromosomes in the
+    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
+    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 - genotype: T/T
   state: neutral
   phenotype: "Restless legs: 0 C copies"
   conclusion: >-
-    At this spot, whose nearest gene is PRMT6, you carry two copies of the T version. In a study of about 481,000 people
-    (10,257 with restless legs syndrome), each copy of the C version went with higher odds of restless legs syndrome
-    than the T version: about 15 % per copy. P = 1.1e-17. The C version is the less common one (on about 41 % of
-    chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and
-    some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not
-    a diagnosis: troublesome symptoms are for a doctor to assess.
+    At this spot, whose nearest gene is PRMT6, you carry two copies of the T version. In a study of about 481,000
+    people (10,257 with restless legs syndrome), the C version went with higher odds of restless legs syndrome than
+    the T version (odds ratio 1.15; the paper does not say whether this is per copy, and we could not verify it). P =
+    1.1e-17. The C version is the less common one (on about 41 % of chromosomes in the study's participants). Restless
+    legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and
+    no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
+    to assess.
 studies:
 - note: pmid-33239738
   quote: q17
