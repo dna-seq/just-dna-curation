@@ -1,6 +1,15 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+## Pending report checks · 14 December
+
+Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
+Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
+Index passed. Row check retained 20 unverified warnings. Recheck all ten items on the Lite pair.
+Coronary 1.1.3 and 2.4.0 on Lite 7d5323b fixed the unspecified row label but the summary still
+claims studies never named ancestry when only the codes are absent. Retest after Lite answers
+649943571. Verify the planned report checker against this regression too.
+
 ## Review record and retrospective · 14 December
 
 Use the ten checks in [the reviewer brief](MODEL_REVIEWER.md) for each pair. Record
@@ -180,7 +189,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Skin 0.3.0 reviewed | All 369 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892901) verified after download. | Production decision pending. |
+| skin_looks | 0.3.1 local review | [Checklist](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632737). All 381 findings match. | Await Lite pair and manifests. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |

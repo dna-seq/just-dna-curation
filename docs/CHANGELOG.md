@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Checked Skin 0.3.1 local ancestry marks against study codes. Flagged the remaining Coronary summary contradiction.
 - Recorded the reviewer retrospective, the limits of manifest checks and regression cases for the standing checklist.
 - MODEL_REVIEWER.md: a ten-point report checklist, one line per miss that reached Anton today, each with its incident and whether code enforces it (Anton, 649941270).
 - vocab.yaml `study_ancestry`: a paper's population, matched on the study line's text, gets its ancestry codes with the quotes behind them; the export writes them on every uncoded line it matches, seed lines included (curator 649936373: 298 of coronary's 303 uncoded lines). Tests break-checked.
