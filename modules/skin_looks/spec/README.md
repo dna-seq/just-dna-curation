@@ -1,4 +1,4 @@
-# Skin and looks, version 0.2.2
+# Skin and looks, version 0.2.3
 
 A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -8,6 +8,12 @@ person's own colouring.** Not a diagnosis.
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
 in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+
+## What changed in 0.2.3
+
+Headlines say the direction in words: `Eyes bluer: 1 T (−2.605 points/copy)` or `Eyes browner`, `Tans worse` or `Tans
+better`, `Lighter skin` or `Darker skin`, and Liu 2015's MC1R row `Lower photo saturation`, its darkness rating kept apart
+in the text. Wording only, same variants and values as 0.2.2.
 
 ## What changed in 0.2.2
 

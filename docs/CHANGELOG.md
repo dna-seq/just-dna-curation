@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- skin_looks 0.2.3 (from 6b7fb00) and Big Five 3.2.6 (from b697778) built strict (module seat): headlines say the direction in words; wording only, resolution byte-equal; digests sha256:fad064abb66ac0b47944116fd4a6d2fdcc42d1cd3afae995a21f11a743e853e8 and sha256:66a180c1fcf77b416ea96db9d4fed5df601d411cced0b10e10047bc8e3b5d8ec.
 - Recorded the report renderer revision and which candidate report pairs still used the older layout.
 
 - Headlines say the direction (Anton 649813209): `seed_values` takes optional `higher` and `lower` (two words each); coronary reads `Higher odds: 2 T (OR 1.08/copy)`, Big Five `Higher neuroticism`, Sleep `More napping` and `Higher odds` with the endpoint in the category (handedness split into left-handedness and ambidexterity), skin `Eyes bluer` and `Tans worse`.
