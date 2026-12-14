@@ -34,6 +34,17 @@ table; (3) concordance of allele, direction and p with the GWAS Catalog (a sourc
 frequency with gnomAD. Sleep, Big Five and coronary first; results in `#just-dna-curation > validation`. A blind
 second-model extraction and a sized human audit wait for Anton's yes; phenotypes on open genomes wait for eye colour.
 
+## RM18 — Headlines written by the export; `curate check alleles`
+**State:** urgent
+**Owner:** lead
+
+From the seats' retro for Anton (649941270, curator 649945120): six mechanical headline passes and 15 throwaway scripts
+today. (1) lead: vocab `headline: {trait: {name, unit, higher, lower}}`; `curate export` writes
+`<Direction> <trait>: k E (value unit[/copy])` from effect, effect_model and genotype, the zero-copy, carrier and
+unknown-model forms as docs/FORMATS.md has them; a row's `phenotype` only overrides. (2) curator, reviewed by the lead:
+`curate check alleles`, each effect allele and printed frequency against the GRCh38 record and 1000 Genomes Europeans
+(reverse-strand letter, frequency fitting the other allele, palindrome at 0.4 to 0.6, allele not in the record).
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
