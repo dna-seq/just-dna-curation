@@ -42,14 +42,14 @@ genotypes:
       your actual LDL level, and a doctor can tell you what it means for you; about 1 in 1,000 people carry this
       change.
   - genotype: T/T
-    state: risk
-    phenotype: "Coronary disease: two copies, never studied"
+    state: neutral
+    phenotype: "Coronary disease: two copies, effect unknown"
     conclusion: >-
-      Rare change, larger effect (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. Two copies
-      are very rare, and the study behind this result saw none, so the risk for two copies is extrapolated from
-      carriers of one: one copy raises cholesterol strongly and was linked to a several-fold higher chance of heart
-      disease. A standard blood cholesterol test shows your actual LDL level; please discuss this result with a
-      doctor.
+      Effect unknown (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective
+      apolipoprotein B-100. Two copies are very rare, and the study behind this result saw none, so it could not
+      estimate their effect. In that study, people with one copy had strongly raised cholesterol and were several
+      times more common among people with heart disease. A standard blood cholesterol test shows your actual LDL
+      level; please discuss this result with a doctor.
 flags: []
 studies:
   - note: pmid-9603795

@@ -37,13 +37,14 @@ genotypes:
       made for the four changes together, not for this one alone. About 1 in 150 people in that study carried one of
       them. Your measured blood fats and other risk factors still matter more than this result.
   - genotype: T/T
-    state: protective
-    phenotype: "Coronary disease: two copies, never studied"
+    state: neutral
+    phenotype: "Coronary disease: two copies, effect unknown"
     conclusion: >-
-      Well established, larger effect (research grade): You carry two copies of the APOC3 R19X change, which switches off a gene that slows the clearing of blood fats.
-      Two copies are very rare: the study behind this result saw nobody with two, so the effect of two copies is
-      extrapolated from carriers of one, who had about 40 % lower triglycerides and about 40 % lower risk of coronary
-      heart disease. Your measured blood fats and other risk factors still matter more than this result.
+      Effect unknown (research grade): You carry two copies of the APOC3 R19X change, which switches off a gene that
+      slows the clearing of blood fats. Two copies are very rare: the study behind this result saw nobody with two, so
+      it could not estimate their effect. In that study, people with one copy of this or one of three similar rare
+      changes had about 40 % lower triglycerides and about 40 % lower risk of coronary heart disease than non-
+      carriers. Your measured blood fats and other risk factors still matter more than this result.
 flags: []
 studies:
   - note: pmid-24941081
