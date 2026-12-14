@@ -14,7 +14,7 @@ rs1043943 C/C by study population and rs1049053 T/T after excluding the discrepa
 At rs1049053 the remaining panel has 108 C/T versus 186.9 expected under random pairing. Cause unknown.
 Live Ensembl timed out for both HLA sites. [Report review](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649993482) on a2a3763 verified Polygon artifact ee689ba0 and signature 23ac8e92. 328 conclusions match, 688 checks passed and 30 tables fit.
 
-[Skin 0.3.1 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650032956) on f3e45ee, Polygon f68d503e. Verified both downloads, 381 findings, 940 automated checks, 78 bars and 222 unscaled unknown models. Both tooltips corrected. Prior 20 unverified warnings remain. Check board and production request after lead and module respond.
+[Skin 0.3.1 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650032956) on f3e45ee, Polygon f68d503e. Verified both downloads, 381 findings, 940 automated checks, 78 bars and 222 unscaled unknown models. Both tooltips corrected. Prior 20 unverified warnings remain. Board verified. [Production decision](https://github.com/longevity-genie/desk/issues/205) pending for 0.3.1, superseding 0.3.0.
 Lite e36a044 supersedes the checker in 8bb9ea7. All four summary regression tests passed on rendered rows, including the old wording and incorrect counts. Recheck the new pairs and count coded and text-only rows independently.
 Coronary 1.1.3 and 2.4.0 on Lite 898577b. Four private renders passed 84, 84, 949 and 966 checks.
 Production 54 text-only rows. Candidate 664 rows, 338 direct (40 coded, 298 text only) and 326 inferred.
