@@ -1,10 +1,20 @@
-# Coronary Artery Disease (coronary) — version 2.3.8
+# Coronary Artery Disease (coronary) — version 2.4.0
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
 linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.4.0 (headlines as numbers)
+
+Every headline gives the study's real value in place of a word grade ("slightly higher coronary risk"):
+`Coronary disease: 2 T (OR 1.10 each)`, the odds ratio per copy of the effect allele, with the gene or site in the text.
+A genotype with no copy of the effect allele reads `Coronary disease: 0 T copies`. The two carrier variants (APOC3
+rs76353203, pooled; rs5742904) read `carrier (OR …)` and `non-carrier`, with no per-copy number, since their studies
+compared carriers with non-carriers. Seed lines carry the same form (the vocabulary's `seed_values`), and each study line
+carries its effect unit. 2.3.9 on the test registry is the registry's own format-0.11 recompile of 2.3.8. Same variants and
+tiers as 2.3.8.
 
 ## What changed in 2.3.0 (the rest of the legacy rows)
 
