@@ -1,5 +1,6 @@
 📦 **Existing production modules** (main registry, 24), and what happens to each
-Every one gets the shared report columns from just-dna-lite (Phenotype, bar, evidence; ETA ~2 h), with no curation needed for that.
+📄 **Reports on Anton and Livia, all 24 (14 Dec, reviewed, tables fit):** [index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210)
+⚠️ **Not yet everywhere:** no production report shows effect bars yet; coronary, lipids, longevitymap, thrombophilia, VO2max and superhuman lack a separate Finding column; drug response uses grouped sections; the rule-based ones show call status. Each closes when its module is re-curated or just-dna-lite renders it.
 
 🟡 **Being replaced by our curation:**
 • just-dna-seq/coronary 1.1.3 → our coronary 2.4.0 (#1)
