@@ -10,12 +10,10 @@ Six marker loci distinguish marker evidence from lifespan. Of 697 study lines on
 [Panel notes](https://github.com/dna-seq/longevity-loci/issues/10#issuecomment-7699802468) support rs2758603 C/T and rs9275160 A/G by larger panel,
 rs1043943 C/C by study population and rs1049053 T/T after excluding the discrepant gnomAD record.
 At rs1049053 the remaining panel has 108 C/T versus 186.9 expected under random pairing. Cause unknown.
-Live Ensembl timed out for both HLA sites. Recheck both renders, including inferred calls, before clearance.
-A panel baseline does not justify a personal lifespan claim. Check the two “slightly longer” summaries at rs1049053.
+Live Ensembl timed out for both HLA sites. [Report review](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649993482) on a2a3763 verified Polygon artifact ee689ba0 and signature 23ac8e92. 328 conclusions match, 688 checks passed and 30 tables fit. Recheck 72 tier D labels and tier key after Lite responds. The inferred-call decision is separate.
 
-Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
-Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
-Index passed. Row check retained 20 unverified warnings. Recheck all ten items on the Lite pair.
+[Skin 0.3.1 previews](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649993416) on 898577b matched Polygon f68d503e. Both downloads verified byte for byte. 381 findings match 175b19a. 930 checks passed and 20 tables fit. 20 row warnings remain unverified. Recheck rs12913832 and rs4268748 tooltips with Lite after correction.
+
 Lite e36a044 supersedes the checker in 8bb9ea7. All four summary regression tests passed on rendered rows, including the old wording and incorrect counts. Recheck the new pairs and count coded and text-only rows independently.
 Coronary 1.1.3 and 2.4.0 on Lite 898577b. Four private renders passed 84, 84, 949 and 966 checks.
 Production 54 text-only rows. Candidate 664 rows, 338 direct (40 coded, 298 text only) and 326 inferred.

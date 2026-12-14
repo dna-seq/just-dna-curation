@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Checked both Skin and Longevity Map Polygon report pairs. Sent two contradictory Skin tooltips and 72 unclear Longevity tier D labels to Lite.
+
 - Verified corrected ancestry summaries in four Coronary reports. The candidate still has 241 per-copy claims that conflict with their tooltips.
 
 - ROADMAP: RM17 (our validation checks, V1–V4) and RM18 (export-written headlines, `check alleles`) done and removed; docs/VALIDATION.md says what remains and whose it is.
