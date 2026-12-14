@@ -2,7 +2,7 @@
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 The shared layout is in use. Big Five passed paired review.
-**Skin** needs population-specific evidence before broad release. **Lipids** offers the clearest next upgrade.
+**Skin** passed for four scoped areas. **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
 
@@ -63,7 +63,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | 0.2.1 · research preview | Lite 1604318 paired review. All 159 findings, categories and conclusions match. Of 82 suppressed estimates, 66 cite inference and 16 cite orientation, including five with both flags. | Keep private. European eye colour and tanning are useful, lightness evidence is East Asian. Curator to review Liu 2015, counting BTNS as discovery (649804986). Recheck the next build. |
+| skin_looks | 0.2.2 passed for reader assessment | All 161 results match Polygon c329c8f2. [Anton and Livia reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649812222) verified after download. | Four areas covered. Liu contributes one dedicated and four secondary results. Keep evidence for separate traits distinct. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |

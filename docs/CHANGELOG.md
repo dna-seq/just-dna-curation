@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Cleared Skin 0.2.2 for assessment of four areas and verified both Polygon reports after download.
+
 - Cleared Big Five 3.2.5 for reader assessment and verified both downloaded Polygon reports.
 
 - skin_looks 0.2.2 built strict (module seat) from 591d515: skin colour in Europeans (Liu 2015, one new MC1R row at B, four secondary studies on existing rows, its two outcomes said apart); 83 variants, resolution re-derived (83 resolved, the 82 old sites unchanged), reference allele and rsID 83/83; digest sha256:c329c8f2690379e91a500d528eed7dc45febb41d3ac117460b824c5e39b8700e.
