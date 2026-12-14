@@ -1,15 +1,15 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-The shared layout is in use. Big Five passed paired review.
-**Skin** passed for four scoped areas. **Lipids** offers the clearest next upgrade.
+The shared layout is in use. Big Five and Skin reopened after the collapsed direction check.
+**Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
 
 Whenever the [standard](../FORMATS.md) changes, reopen every existing report pair.
 Done when both private HTMLs for each candidate show Gene, Your genotype, Phenotype,
 Finding, Bar and Evidence in order, or REQUIREMENTS explains a specific exception.
-Check actual row values across groups, read status, effect allele, comparator, units,
+Read the collapsed row alone. Can a reader tell what increases or decreases without decoding a sign or opening details? Verify the wording against the measured endpoint. Check actual row values across groups, read status, effect allele, comparator, units,
 carrier versus additive wording, population, distinct papers and agreement. Expand rows
 to check conclusion first and technical details separate. Record version and gaps in each topic.
 
@@ -36,9 +36,9 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | Check supported study units and both private reports on 1.0.7. |
-| coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | Remove two-copy extrapolation at rs5742904 and rs76353203. Check supported study units and both private reports on 2.4.1. |
-| big_five_personality_snps | 3.2.5 passed | Lite dea0fa6, Polygon a0322729. All 3,052 genotype results matched. [Anton and Livia reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649811541) verified after download. | Reader assessment. Reviser asked about manuscript relevance (649811707). |
+| sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | 770 numeric headlines need plain direction (649813209). Name the direction for each endpoint. Preserve uncertain models and check units. Recheck both reports. |
+| coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
+| big_five_personality_snps | 3.2.5 reopened | Lite dea0fa6, Polygon a0322729. All 3,052 genotype results matched. [Anton and Livia reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649811541) verified after download. | 2,496 numeric headlines need plain direction (649813209). Name higher or lower study scores. Keep the scale caveat. Recheck both reports. |
 
 ## Existing modules awaiting re-curation
 
@@ -63,7 +63,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | 0.2.2 passed for reader assessment | All 161 results match Polygon c329c8f2. [Anton and Livia reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649812222) verified after download. | Four areas covered. Liu contributes one dedicated and four secondary results. Keep evidence for separate traits distinct. |
+| skin_looks | 0.2.2 reopened | All 161 results match Polygon c329c8f2. [Anton and Livia reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649812222) verified after download. | 150 numeric headlines need plain direction (649813209). Show the direction of each scale, including toward blue or brown. Recheck both reports. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
