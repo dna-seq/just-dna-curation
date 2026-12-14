@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified corrected ancestry summaries in four Coronary reports. The candidate still has 241 per-copy claims that conflict with their tooltips.
+
 - ROADMAP: RM17 (our validation checks, V1–V4) and RM18 (export-written headlines, `check alleles`) done and removed; docs/VALIDATION.md says what remains and whose it is.
 - Reviewed Longevity Map 3.0.1 against 3.0.0 and checked four disputed baselines against the cited panel counts. Both report reviews remain open.
 

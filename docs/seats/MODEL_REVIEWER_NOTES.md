@@ -17,9 +17,10 @@ Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261
 Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
 Index passed. Row check retained 20 unverified warnings. Recheck all ten items on the Lite pair.
 Lite e36a044 supersedes the checker in 8bb9ea7. All four summary regression tests passed on rendered rows, including the old wording and incorrect counts. Recheck the new pairs and count coded and text-only rows independently.
-Coronary 1.1.3 and 2.4.0 on Lite 7d5323b fixed the unspecified row label but the summary still
-claims studies never named ancestry when only the codes are absent. Retest after Lite answers
-649943571. Verify the planned report checker against this regression too.
+Coronary 1.1.3 and 2.4.0 on Lite 898577b. Four private renders passed 84, 84, 949 and 966 checks.
+Production 54 text-only rows. Candidate 664 rows, 338 direct (40 coded, 298 text only) and 326 inferred.
+All four ancestry summaries now agree. Eight tables fit three widths. Hold 2.4.0 until the next build
+states direction and resolves 241 of 287 /copy findings contradicting their tooltips. Check citations separately.
 
 ## Review record and retrospective · 14 December
 
