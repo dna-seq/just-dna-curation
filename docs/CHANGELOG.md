@@ -30,6 +30,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate validate MODULE...`: each cited PubMed study against the GWAS Catalog's entry for the same paper (allele, direction, p), recall of the anchor papers' variants, 95 % Wilson intervals; `modules/<name>/validation.csv`. First run: 650 of 650 comparable citations agree in direction (Sleep 300, Big Five 310, coronary 40), none disagrees. Tests on real rows and Catalog entries, break-checked (RM17, docs/VALIDATION.md).
 - Verified both shared Skin previews against the reviewed files and linked them in the readiness notes.
 - A per-module status board for Anton in `#just-dna-curation > module status` (state, next step, reports on both genomes, open asks), kept by the lead (CLAUDE.md §8).
 

@@ -15,8 +15,8 @@ module reports it with their numbers.
 |---|---|---|---|---|---|
 | V1 | Every quote a row cites is found word for word in the paper's cached full text | the paper itself | every module | `curate check quotes` | runs |
 | V2 | Every number a genotype's text prints (P, beta, OR) is one the row's fields carry; every headline counts the effect allele | the row itself (consistency) | every module | `curate check rows` | runs |
-| V3 | Each cited study's variant, effect allele, direction and p against the GWAS Catalog's entry for the same paper | EBI's curators, who filled none of our values | modules built from GWAS papers the Catalog indexes | `curate validate` | first run 2026-12-14 |
-| V4 | Recall of each anchor paper's variants the Catalog lists (what the module left out, and why) | EBI's curators | as V3 | `curate validate` | first run 2026-12-14 |
+| V3 | Each cited study's variant, effect allele, direction and p against the GWAS Catalog's entry for the same paper | EBI's curators, who filled none of our values | modules built from GWAS papers the Catalog indexes | `curate validate` | runs: 650 of 650 compared agree in direction (Sleep 300/300, Big Five 310/310, coronary 40/40) |
+| V4 | Recall of each anchor paper's variants the Catalog lists (what the module left out, and why) | EBI's curators | as V3 | `curate validate` | runs: Sleep 298/316; Big Five and coronary low because their anchors' Catalog entries span traits and loci the modules hold as seed lines, not rows (to read per paper) |
 | V5 | Direction replicated in an independent cohort's public summary statistics (FinnGen R12, Pan-UK Biobank) | another cohort | GWAS-based traits those cohorts measured | the module seat's script, to move into code shared with just-dna-lite | running |
 | V6 | Direction against the weight of the same variant in PGS Catalog scores for the same trait (just-dna-lite's processed copy) | the score's authors; often the same GWAS, so it checks transcription, not biology | traits with a published score | just-dna-lite (proposed) | proposed |
 | V7 | Known-answer genomes: synthetic genotypes planted, the report must come out exactly as expected | the pipeline's own expectation | every module | just-dna-lite (proposed) | proposed |
@@ -37,3 +37,12 @@ Checks on what a module states (V1 to V4) live here, in `curate`. Checks that ne
 (V5 to V8) live in just-dna-lite, which holds the genomes, the processed PGS Catalog and the report pipeline, so that one
 tested implementation validates every module for the paper. Each prints the same table: per module, n checked, agreeing,
 disagreeing, unknown, with a 95 % Wilson interval.
+
+## `curate validate`, as it stands
+
+Each PubMed study a row cites is compared with the GWAS Catalog's associations for the same paper (v2 API, cached
+under `$CURATION_CACHE/gwas-catalog/`). Per comparison: `agrees`, `p_differs` (allele and direction agree, the
+p-values more than a factor of 10 apart: the Catalog often records another analysis of the paper, such as a combined
+sample), `direction_differs` (a fault until shown otherwise; exit 1), and the unknowns, never counted either way:
+`not_listed`, `no_size`, `catalog_allele_unknown`, `allele_unmatched`, `no_pmid`. A study reporting only a Z takes its
+sign for the allele it names. `modules/<name>/validation.csv` keeps every comparison.

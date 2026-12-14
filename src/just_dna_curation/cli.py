@@ -345,3 +345,31 @@ def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' 
         raise typer.Exit(3)
     if not all(results):
         raise typer.Exit(1)
+
+
+@app.command("validate")
+def validate_cmd(
+    modules: list[str] = typer.Argument(..., help="Modules whose rows to hold against the GWAS Catalog."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    refresh: bool = typer.Option(False, "--refresh", help="Read the Catalog again instead of the cached copy."),
+) -> None:
+    """Each row's anchor effect against the GWAS Catalog (EBI's curators, a source that filled none of our values):
+    the same variant listed for the same paper, its allele, direction and p-value; writes modules/<name>/validation.csv.
+    A variant the Catalog does not list is unknown, not wrong. Exit 0, 1 when a direction disagrees, 3 when the
+    Catalog was unreachable for a paper (retry)."""
+    from just_dna_curation.fetch import _get
+    from just_dna_curation.validate import Status, summary, validate_module, write_rows
+
+    cache = _cache()
+    failed = unreachable = False
+    for module in modules:
+        result = _run(validate_module, root, module, cache, lambda url: _get(url, 60.0), refresh)
+        write_rows(result, root / "modules" / module / "validation.csv")
+        for line in summary(result):
+            typer.echo(line)
+        failed |= result.counts()[Status.DIRECTION_DIFFERS] > 0
+        unreachable |= bool(result.unreachable)
+    if unreachable:
+        raise typer.Exit(3)
+    if failed:
+        raise typer.Exit(1)
