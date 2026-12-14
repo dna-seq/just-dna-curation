@@ -21,7 +21,7 @@ real. Rewrite coronary under docs/FORMATS.md as Big Five was: headline the OR pe
 conclusion the OR, comparator, P and N; `curate check rows coronary`; then the model-reviewer, the module seat's 2.3.9 build
 and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent-chat, 649790040). Once it lands, the lead adds to `curate check rows`: a
 genotype with a copy of the effect allele on a row with a measured OR or beta fails when its headline prints no value
-(Anton, 649790144: "It was very obvious that short text is not informative").
+(Anton, 649790144: "It was very obvious that short text is not informative"). With it, the check requires `effect_unit` on every OR and HR (row and study), once the curator has added them to Sleep and coronary (9a1cbcb).
 
 ## RM17 — `curate validate`: hallucination measured against independent sources
 **State:** unattended
