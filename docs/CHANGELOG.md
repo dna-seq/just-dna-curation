@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- docs/FORMATS.md: several populations are never "universal"; the text names them and the direction; the report marks whether the evidence includes the reader's ancestry (asked of just-dna-lite, with the collapsed-Evidence population bug), after Anton (649932215).
 - Cleared Skin 0.3.0 and Sleep 1.0.7 reports for production decisions. Held the separate red hair draft for allele and statistical checks.
 - Narrowed the red hair draft to nine candidate signals, including one existing hair colour row.
 

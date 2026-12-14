@@ -165,7 +165,7 @@ The collapsed row, in this order (what the row's fields give; just-dna-lite rend
 
 The words, everywhere: **effect allele** (the allele the study counted), **comparator** (the allele or group it was
 compared with), **per copy** / **carriers vs non-carriers** for the model, **reference** only for the genome sequence.
-A headline never uses "normal", "safe", "baseline risk", "slightly" or "moderately". The expanded row opens with the
+A headline never uses "normal", "safe", "baseline risk", "slightly" or "moderately". Several populations are never "universal": a text names them and says whether the direction agreed ("same direction in European and East Asian studies"), each with its own value where the papers give one, since the size, the tagging of the causal variant and the allele frequencies differ between ancestries (Anton, 2026-12-14). The report marks whether the evidence includes the reader's inferred ancestry, from each study's `ancestry`. The expanded row opens with the
 conclusion in plain words; database fields (method, priority, ontology term, ref and alt alleles) sit under "technical details".
 
 ## A note: `corpus/<key>.md`
