@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Checked replacement Sleep and Big Five pairs and recorded remaining tooltip and score wording issues.
+
 - Held Coronary 2.4.0 for inconsistent study units and unsupported two-copy wording.
 
 - Coronary 2.4.0 built strict (module seat) from e457928: headlines give the OR per copy, carrier rows read carrier/non-carrier, zero copies the count only; same variants and tiers; resolution byte-equal; genomes job 6857578, every conclusion equal to its spec (329, 335); digest sha256:e6dfb2b6dc4fbacfd7128abdd9aef64537e9b812c7948c03e69868208f89d152.
