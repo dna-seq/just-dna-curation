@@ -1,0 +1,102 @@
+"""`curate check alleles`: rows of the repository held against the GRCh38 records Ensembl returned on 2026-12-14 for
+three variants (tests/fixtures/ensembl/, trimmed to the alleles and the 1000 Genomes European frequencies), the record
+the check reads; expected values come from those records at run time."""
+
+from __future__ import annotations
+
+import shutil
+import urllib.error
+from pathlib import Path
+
+import pytest
+import yaml
+from typer.testing import CliRunner
+
+from just_dna_curation.alleles import COMPLEMENT, check_alleles, record, row_findings
+from just_dna_curation.check import Kind
+from just_dna_curation.cli import app
+
+REPO = Path(__file__).resolve().parent.parent
+FIXTURES = REPO / "tests" / "fixtures"
+MODULE = "skin_looks"
+CLEAN, PALINDROME, SECOND = "rs12821256", "rs17184180", "rs16891982"  # hair colour KITLG; eye colour SLC24A4 (A/T); SLC45A2
+
+
+def offline(url: str) -> bytes:
+    raise urllib.error.URLError("no network in this test")
+
+
+@pytest.fixture()
+def tree(tmp_path: Path) -> Path:
+    rows = tmp_path / "modules" / MODULE / "rows"
+    rows.mkdir(parents=True)
+    for rs in (CLEAN, PALINDROME, SECOND):
+        shutil.copy(REPO / "modules" / MODULE / "rows" / f"{rs}.yaml", rows / f"{rs}.yaml")
+    shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", tmp_path / "modules" / MODULE / "vocab.yaml")
+    shutil.copytree(FIXTURES / "ensembl", tmp_path / "cache" / "ensembl")
+    return tmp_path
+
+
+def load(tree: Path, rs: str) -> dict:
+    return yaml.safe_load((tree / "modules" / MODULE / "rows" / f"{rs}.yaml").read_text())
+
+
+def save(tree: Path, rs: str, row: dict) -> None:
+    (tree / "modules" / MODULE / "rows" / f"{rs}.yaml").write_text(yaml.safe_dump(row, sort_keys=False, allow_unicode=True))
+
+
+def rules(findings) -> list[tuple[str, str]]:
+    return sorted((f.path.stem, f.where) for f in findings if f.kind is Kind.RULE)
+
+
+def test_the_repository_rows_agree_with_their_records(tree: Path) -> None:
+    found = check_alleles(tree, [MODULE], tree / "cache", offline)
+    assert rules(found) == []
+    assert sum(f.kind is Kind.ROW for f in found) == 3
+
+
+def test_an_effect_allele_printed_on_the_reverse_strand_fails(tree: Path) -> None:
+    row = load(tree, SECOND)
+    rec = record(SECOND, tree / "cache", offline)
+    # an allele the record lacks whose complement it holds: printed on the reverse strand
+    rev = next(a for a in "ACGT" if a not in rec["alleles"] and a.translate(COMPLEMENT) in rec["alleles"])
+    row["effect"]["effect_allele"] = rev
+    got = [f for f in row_findings(row, rec, MODULE, Path("x.yaml")) if f.kind is Kind.RULE]
+    assert [(f.where, f.detail.split(":")[0]) for f in got] == [("effect.effect_allele", f"{rev} is printed on the reverse strand")]
+
+
+def test_an_allele_in_neither_strand_of_the_record_fails(tree: Path) -> None:
+    row = load(tree, CLEAN)
+    rec = record(CLEAN, tree / "cache", offline)
+    row["effect"]["effect_allele"] = "AT"  # an indel allele the SNV record cannot hold
+    row["genotypes"][0]["genotype"] = "AT/AT"
+    got = sorted((f.where, f.detail) for f in row_findings(row, rec, MODULE, Path("x.yaml")) if f.kind is Kind.RULE)
+    assert [w for w, _ in got] == ["effect.effect_allele", "genotypes"]
+    assert all("is not in the record" in d or "not in the record" in d for _, d in got)
+
+
+def test_a_palindrome_near_one_half_needs_strand_unconfirmed(tree: Path) -> None:
+    row = load(tree, PALINDROME)
+    rec = record(PALINDROME, tree / "cache", offline)
+    e = row["effect"]["effect_allele"]
+    assert 0.4 <= rec["eur"][e] <= 0.6 and any(f["token"] == "strand_unconfirmed" for f in row["flags"])
+    assert rules(row_findings(row, rec, MODULE, Path("p.yaml"))) == []
+    row["flags"] = [f for f in row["flags"] if f["token"] != "strand_unconfirmed"]
+    assert rules(row_findings(row, rec, MODULE, Path("p.yaml"))) == [("p", "flags")]
+
+
+def test_a_record_that_cannot_be_read_is_unknown_never_a_pass(tree: Path) -> None:
+    shutil.rmtree(tree / "cache" / "ensembl")
+    found = check_alleles(tree, [MODULE], tree / "cache", offline)
+    assert [f.kind for f in found] == [Kind.NO_RECORD] * 3
+
+
+def test_the_command_passes_on_cached_records(tree: Path) -> None:
+    result = CliRunner().invoke(app, ["check", "alleles", MODULE, "--root", str(tree)],
+                                env={"CURATION_CACHE": str(tree / "cache")})
+    assert result.exit_code == 0, result.output
+
+
+def test_a_module_that_does_not_exist_is_input_missing(tree: Path) -> None:
+    found = check_alleles(tree, ["no_such_module"], tree / "cache", offline)
+    assert [f.kind for f in found] == [Kind.NO_MODULE]
