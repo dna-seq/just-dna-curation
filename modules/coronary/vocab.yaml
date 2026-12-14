@@ -117,3 +117,7 @@ seed_text_fixes:
     from: "people in the study population carry this combination."
     to: "people in the study population are estimated to carry this combination, from its allele frequencies."
     reason: "the share is a Hardy-Weinberg estimate from the anchor's reported allele frequency, not a count of genotypes (Codex review 15)"
+
+study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
+  - {pmid: "36474045", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-36474045#q1]}   # Aragam 2022: "Beta estimates are per-allele estimates for the effect allele"
+  - {pmid: "26343387", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-26343387#q5]}   # CARDIoGRAMplusC4D 2015: additive association results

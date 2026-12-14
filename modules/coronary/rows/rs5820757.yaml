@@ -18,6 +18,7 @@ effect:
   effect_allele: GA
   effect_size: 1.0485329534470487
   effect_measure: OR
+  effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
   effect_model: per_allele
   oriented_from: G
   direction: risk

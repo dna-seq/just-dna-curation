@@ -44,3 +44,6 @@ flags:
   - "also_in:"            # the variant is in another just-dna module; value: the module
   - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
   - small_study           # the source study had fewer than 3,000 participants (REQUIREMENTS: B at most until replicated)
+
+study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
+  - {pmid: "35710621", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-35710621#q7]}   # logistic regression under an additive genetic model

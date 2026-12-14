@@ -16,6 +16,7 @@ effect:
   effect_allele: T
   effect_size: 1.05
   effect_measure: OR
+  effect_unit: "odds ratio per copy of the effect allele (pmid-35710621#q7)"
   effect_model: per_allele
   direction: higher
   weight_scale: none

@@ -16,6 +16,7 @@ effect:
   effect_allele: T
   effect_size: 0.60
   effect_measure: OR
+  effect_unit: "odds ratio for carriers of the effect allele against non-carriers (pmid-24941081#q1, pmid-24941081#q3)"
   effect_model: carrier
   direction: protective
   weight_scale: log_odds_capped
