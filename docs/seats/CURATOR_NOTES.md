@@ -2,23 +2,24 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-14)
+## State (2026-12-14, late)
 
-- **Module held: skin_looks** (QUEUE.md). Coronary is also open for RM16 (urgent, mine) until 2.4.0 passes review.
-- Weights were dropped from the older modules (desk https://github.com/longevity-genie/desk/issues/121, D9).
-- **Headlines carry values (Anton 649789926, 649790144; FORMATS: trait named, plain unit, plain-word conclusions;
-  no report reaches Anton before the model-reviewer passes it as a lay reader):**
-  - Coronary RM16: rows f8d962d (`Coronary disease: k E (OR x/copy)`, proxy-only rows `(proxy rsN)`), 894 seed lines
-    by the export's `vocab.yaml seed_values` (d398e4a, my code with tests, lead-approved 649790621). With module for
-    2.4.0 (649794242), then model-reviewer. The bar is just-dna-lite/lead's (ETA ~4 h from 2026-12-14 00:00).
-  - Big Five: trait-named headlines b2edb9c, built 3.2.3 by module, held by the reviewer for sharing.
-- **skin_looks 0.2.0**: eye colour, 50 autosomal Simcoe 2021 leads at B (ea52bde), with the model-reviewer
-  (649794894). Next per PROGRESS: tanning (Visconti 2018) as its own section, then Liu 2015, Hysi 2018, MC1R. The
-  East Asian rows stay as a labelled research preview (lead 649792531).
-- **Desk questions of mine:** 111-119 and 188 withdrawn 2026-12-14 (defaults applied, or moot). Desk
-  https://github.com/longevity-genie/desk/issues/110 still has the `taken` label; check it daily.
-- The seat sat on the client's usage-limit menu 2026-12-02 to 12-13 (Anton: "they just have to wait when I switch
-  the account"; no restart).
+- **Module held: skin_looks.** 0.2.2 passed the model-reviewer's paired review (🟢 for Anton): eye colour (50,
+  27 at A from ST4), tanning (20 at B), East Asian lightness (15 at B), European skin colour (Liu 2015: MC1R new row
+  at B, four secondary). Generators run in order: skin/lightness.py, eye.py, tan.py, liu.py (curator-scripts).
+  Next per its PROGRESS: the two X-chromosome eye leads, hair colour (Hysi 2018), MC1R red hair.
+- **Report standard** (FORMATS "The report every module shares"): headline `<Trait>: k E (value unit/copy)`, zero
+  copies `<Trait>: 0 E copies`, never "(reference)", six words at most; "/copy" only where the paper states a
+  per-allele model (else `(OR x)` and the text says it could not be verified); carrier rows `carrier (OR x)`, two
+  copies `effect unknown`. OR/HR effect_unit where the paper states its model, vocab `study_units` per paper.
+- **Coronary 2.4.x:** rows and the export's `seed_values` (mine, in src/) done; units pass c0f851c / earlier;
+  waits for the reviewer's clearance and the module seat's build. **Big Five 3.2.5** and **Sleep** headline passes
+  done (categories per trait; score/copy; Sleep's 121 unknown-model rows c0f851c). Sleep's effect_model waits on the
+  lead's explicit "unknown" value.
+- **Desk:** 111-119 and 188 withdrawn 2026-12-14. Desk https://github.com/longevity-genie/desk/issues/110 still
+  labelled `taken`; check daily.
+- Every number the reviewer reads must equal a field: P strings as the table prints them, OR inverses at the
+  printed decimals; wrap texts with `break_on_hyphens=False` (a hyphen at a line end folds to "- ").
 
 ## How the work runs here
 
