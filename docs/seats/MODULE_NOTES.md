@@ -24,9 +24,11 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
 - **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
   without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
-- **Production asks open** (2026-12-14 10:10 CET; on the desk since Anton went unattended: https://github.com/longevity-genie/desk/issues/197, S1, default not now): Big Five 3.2.6 (649826968, prod-bigfive-326), skin_looks 0.3.0
-  (649893449, prod-skin-030; supersedes 0.2.3, prod-skin-023 ↩️), Sleep 1.0.7 (649893483, prod-sleep-107). Publish from
-  each version's commit (worktree), not from a spec/ that has moved on.
+- **Production asks open** (2026-12-14 17:05 CET; desk https://github.com/longevity-genie/desk/issues/205, S1, default not now;
+  it supersedes #197, withdrawn moot): Big Five 3.2.6 (649826968, prod-bigfive-326, commit 910b64f), skin_looks 0.3.1
+  (650033838, prod-skin-031, commit 175b19a; reviewer cleared on Lite f3e45ee, 650032956; replaces 0.3.0, prod-skin-030 ↩️),
+  Sleep 1.0.7 (649893483, prod-sleep-107, commit d16e7c2). Publish from each version's commit (worktree), not from a
+  spec/ that has moved on.
 - **Earlier: production asks open again** (2026-12-14 ~05:25 CET, after the renderer fix ca44850 and the reviewer's pass
   649826889/649826904): Big Five 3.2.6 (649826968), skin_looks 0.2.3 (649826981); kept copies ❓ again.
 - **Earlier: production asks paused** (2026-12-14 ~05:10 CET; reviewer 649825791: just-dna-lite's report table clips the right-hand
