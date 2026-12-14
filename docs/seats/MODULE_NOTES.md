@@ -11,7 +11,10 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
-- **No production ask open** (2026-12-14 01:30 CET): sleep 1.0.4 paused too (lead 649799430: the report lacks the shared
+- **Production ask open: Big Five 3.2.5** (2026-12-14 02:30 CET; reviewer passed 649811703): ask 649811947, kept
+  prod-bigfive-325, desk https://github.com/longevity-genie/desk/issues/192 (S1, default not now). On his word: publish
+  spec/ to prod (target="prod"), receipt, keep ✅/↩️, tell writer and reviser.
+- **Earlier: no production ask open** (2026-12-14 01:30 CET): sleep 1.0.4 paused too (lead 649799430: the report lacks the shared
   columns of docs/FORMATS.md "The report every module shares"); prod-sleep-104 ↩️; desk 187 withdrawn (moot). Each module
   is asked again, as a new question, once its re-run report passes the reviewer.
 - **Never run two genome jobs at once**: they share each genome's output folder, and the reports race (2026-12-14: Sleep
