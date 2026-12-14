@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified Skin 0.2.3 and Big Five 3.2.6 findings, bar alignment and four downloaded reports.
+
 - Recorded the production report review scope and separate checks for combined phenotypes, drug and ClinVar reports.
 
 - Verified eight refreshed reports against the four test registry versions and checked bar labels on every displayed result.
