@@ -624,6 +624,9 @@ def headline_allele_problems(headline: str, row: dict) -> list[str]:
 
 # a failure since 2026-12-14, once every module stood at zero (ROADMAP RM16)
 PER_COPY_KIND = Kind.RULE
+PMID_IN_TEXT = re.compile(r"\bPMID[\s:#-]*(\d{6,9})\b", re.I)
+ANALYSIS_NAMED = re.compile(r"\bmarginal\b|\bunconditional\b|\bjoint\b", re.I)  # the text says which numbers are which
+CONDITIONAL = re.compile(r"\bconditional|\bCOJO\b|\bconditioned on\b", re.I)
 # a unit that says the model is not known ("per copy not stated", "dosage model unknown") states none (model-reviewer 649825273)
 NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported|assumed|unconfirmed)\b|\?", re.I)
 PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
@@ -663,6 +666,35 @@ def _row_scale(row: dict, vocab: Vocab) -> str | None:
 
 
 NO_PREVIOUS_TIER = "none"  # previous_tier on a re-tiered row whose seed lines carry no tier: flag
+
+
+def study_text_flags(own: str, text: str, has_numbers: bool) -> list[str]:
+    """What a study's design or test text makes worth a reviewer's look: another paper's PMID in it, or a conditional
+    analysis named while numbers are given and the text does not say which analysis each comes from."""
+    flags = []
+    others = sorted(set(PMID_IN_TEXT.findall(text)) - {own})
+    if others:  # flagged for review, not failed: a design text may rightly name a source cohort's paper
+        flags.append(f"names PMID {', '.join(others)}, not this study's own paper ({own or 'no PMID'}): check which paper each number is from")
+    if CONDITIONAL.search(text) and not ANALYSIS_NAMED.search(text) and has_numbers:
+        flags.append("names a conditional analysis: check the effect size and P come from the same analysis (marginal or conditional)")
+    return flags
+
+
+def seed_study_flags(module_dir: Path, module: str, curated: set[str]) -> list[Finding]:
+    """The same review flags on the frozen seed's study lines the export keeps (an rsid with a row replaces its own)."""
+    path = module_dir / "seed" / "studies.csv"
+    if not path.is_file():
+        return []
+    out = []
+    with path.open(newline="", encoding="utf-8") as f:
+        for i, line in enumerate(csv.DictReader(f), start=2):
+            if line.get("rsid") in curated:
+                continue
+            text = " ".join(line.get(k) or "" for k in ("statistical_test", "study_design"))
+            numbers = bool(line.get("effect_size") or line.get("p_value_num") or line.get("p_value"))
+            for detail in study_text_flags(line.get("pmid") or "", text, numbers):
+                out.append(Finding(Kind.UNVERIFIED, module, path, f"line {i} {line.get('rsid', '')}", detail))
+    return out
 
 
 def seed_tiers(module_dir: Path) -> dict[str, str] | None:
@@ -960,6 +992,10 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             if printed is not None and not math.isclose(printed, p, rel_tol=0.01):
                 c.add(Kind.RULE, f"{where}p_value_num",
                       f"{p:g}, but p_value {s['p_value']!r} reads as {printed:g}: the strict compile refuses this")
+        text = " ".join(str(s.get(k) or "") for k in ("statistical_test", "study_design"))
+        own = str(s.get("note", ""))[5:] if str(s.get("note", "")).startswith("pmid-") else ""
+        for detail in study_text_flags(own, text, s.get("effect_size") is not None or p is not None):
+            c.add(Kind.UNVERIFIED, f"{where}statistical_test", detail)
         if p is not None and label in SIGNIFICANCE:
             want = expected_significance(p, vocab)
             if want is None:
@@ -1042,6 +1078,7 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                     kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None
                     if kind is not None:  # only a failure: a resolved vocabulary cite is no checked row
                         findings.append(Finding(kind, module, vocab_path, f"{i}.cites", cite))
+        findings += seed_study_flags(folder, module, {p.stem for p in rows})
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)

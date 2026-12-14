@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate check rows` flags for review (a warning) a study, row or kept seed line, whose design or test text names another paper's PMID, or names a conditional analysis without saying which of its numbers are marginal or conditional (model-reviewer 649941540): coronary's 220 GCTA-COJO seed lines flagged; test break-checked.
 - Reviewed three panel disagreements in Longevity. Separate the choice of baseline from evidence for a signed finding.
 
 - Checked Skin 0.3.1 local ancestry marks against study codes. Flagged the remaining Coronary summary contradiction.

@@ -682,3 +682,31 @@ def test_a_legacy_row_without_an_effect_takes_the_model_of_the_study_its_text_pr
     assert not any(f.kind is PER_COPY_KIND and f.where == "genotypes[1].conclusion"
                    for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, rsid))
     write(row_path(tree, rsid), row)
+
+
+def test_a_study_naming_another_paper_or_an_unlabelled_conditional_analysis_is_flagged_for_review(tree: Path) -> None:
+    """model-reviewer, 2026-12-14: production coronary cited other papers in its study design text (46 rows), and
+    Aragam's COJO lines give an OR and a P without saying which analysis each is from. Both are review flags."""
+    row = read(row_path(tree))
+    i = next(i for i, s in enumerate(row["studies"]) if str(s.get("note", "")).startswith("pmid-"))
+    own = row["studies"][i]["note"][5:]
+    where = f"studies[{i}].statistical_test"
+
+    def flags() -> list[str]:
+        return [f.detail for f in check_rows(tree, [MODULE])
+                if f.path == row_path(tree) and f.where == where and f.kind is Kind.UNVERIFIED]
+
+    def test_text(text: str):
+        def change(d: dict) -> None:
+            d["studies"][i]["statistical_test"] = text
+        return change
+
+    mutate(tree, test_text(f"Table 2 (PMID {own})"))
+    assert flags() == []
+    mutate(tree, test_text("Table 2 [PMID 29263402]"))
+    assert any("names PMID 29263402" in d for d in flags())
+    mutate(tree, test_text("GCTA-COJO conditionally independent signal"))
+    assert any("conditional analysis" in d for d in flags())
+    mutate(tree, test_text("GCTA-COJO: joint OR and P from the conditional model; marginal values in Table 2"))
+    assert not any("conditional analysis" in d for d in flags())
+    write(row_path(tree), row)
