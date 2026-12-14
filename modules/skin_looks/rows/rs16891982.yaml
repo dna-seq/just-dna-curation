@@ -9,7 +9,8 @@ verdict_reason: >-
   pmid-33692100#q55): Z -7.019, P 2.228e-12, same sign, below the paper's corrected threshold 1.04e-3: tier A, no weight.
   The pair G/C is in the GRCh38 record (Ensembl, C/A/G). The gene is the paper's nearest gene, a label, not a causal claim.
   Also a tanning lead (Visconti 2018, pmid-29739929#q9); displayed as eye colour, whose discovery P is smaller; the tanning
-  study is kept and never counts as replication.
+  study is kept and never counts as replication. Also a skin colour lead in Europeans (Liu 2015, pmid-25963972#q10); kept
+  as secondary evidence under the trait with the smaller P (model-reviewer 649804986), never as replication.
 tier:
   value: A
   cites:
@@ -39,6 +40,9 @@ genotypes:
     (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
     the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
     to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
+    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour was measured
+    from photographs, each copy of the C version went with darker skin (saturation +0.018 per copy on a 0 to 1 scale, P =
+    4.1e-9).
 - genotype: C/G
   state: neutral
   phenotype: 'Eye colour: 1 G (−0.654 points/copy)'
@@ -50,7 +54,9 @@ genotypes:
     Europeans found the same direction (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot
     near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
     eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with 0.40 times
-    the odds of tanning poorly (P = 2e-176).
+    the odds of tanning poorly (P = 2e-176). The same spot is also linked to skin colour in Europeans. In a Dutch study of
+    5,857 adults whose skin colour was measured from photographs, each copy of the C version went with darker skin (saturation
+    +0.018 per copy on a 0 to 1 scale, P = 4.1e-9).
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: 0 G copies'
@@ -62,6 +68,9 @@ genotypes:
     (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
     the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
     to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
+    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour was measured
+    from photographs, each copy of the C version went with darker skin (saturation +0.018 per copy on a 0 to 1 scale, P =
+    4.1e-9).
 studies:
 - note: pmid-33692100
   quote: q20
@@ -118,5 +127,26 @@ studies:
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-25963972
+  quote: q10
+  role: other
+  trait: skin_colour
+  population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
+  ancestry:
+  - EUR
+  p_value: '4.1e-9'
+  p_value_num: 4.05594609731062e-09
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.01804
+  effect_measure: beta
+  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1 (pmid-25963972#q1)
+  study_design: gwas
+  statistical_test: >-
+    univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0031
+  sample_size: 5857
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:tanning
+- token: locus_overlap:skin_colour

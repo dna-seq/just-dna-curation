@@ -9,7 +9,8 @@ verdict_reason: >-
   cohorts (55,382 people; pmid-29739929#q3, q4). Its replication P alone does not show the same direction (a signed Z-score
   whose per-SNP sign is in Supplementary Table 9, not read): tier B until it is, no weight (model-reviewer 649796400). The
   other allele, G, is from 1000 Genomes Europeans (the record lists A/C/G); the table prints the effect allele only. The gene
-  is the paper's (HERC2/OCA2), a label, not a causal claim.
+  is the paper's (HERC2/OCA2), a label, not a causal claim. Also a skin colour lead in Europeans (Liu 2015, pmid-25963972#q9);
+  kept as secondary evidence under the trait with the smaller P (model-reviewer 649804986), never as replication.
 tier:
   value: B
   cites:
@@ -36,7 +37,9 @@ genotypes:
     poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48), though which
     way each of them pointed is in a table not read here. The less common version at this spot is on about 22 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
+    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour
+    was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083 per copy on a 0 to
+    1 scale, P = 6.3e-11).
 - genotype: A/G
   state: neutral
   phenotype: 'Tanning response: 1 A (OR 0.74/copy)'
@@ -47,7 +50,9 @@ genotypes:
     above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48),
     though which way each of them pointed is in a table not read here. The less common version at this spot is on about 22
     % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection
-    matters whatever your result.
+    matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults
+    whose skin colour was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083
+    per copy on a 0 to 1 scale, P = 6.3e-11).
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -58,7 +63,9 @@ genotypes:
     poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48), though which
     way each of them pointed is in a table not read here. The less common version at this spot is on about 22 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
+    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour
+    was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083 per copy on a 0 to
+    1 scale, P = 6.3e-11).
 studies:
 - note: pmid-29739929
   quote: q22
@@ -95,3 +102,25 @@ studies:
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-25963972
+  quote: q9
+  role: other
+  trait: skin_colour
+  population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
+  ancestry:
+  - EUR
+  p_value: '6.3e-11'
+  p_value_num: 6.29819001453385e-11
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.00832
+  effect_measure: beta
+  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1 (pmid-25963972#q1)
+  study_design: gwas
+  statistical_test: >-
+    univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0013
+  sample_size: 5857
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:skin_colour
