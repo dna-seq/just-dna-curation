@@ -14,7 +14,7 @@ clearance. Sign only the study endpoint under the supported model. A baseline is
 Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
 Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
 Index passed. Row check retained 20 unverified warnings. Recheck all ten items on the Lite pair.
-Lite 8bb9ea7 changes the template. Its checker still passes the previous wording “For 1, no study names its ancestry.” with a European evidence cell. Recheck the new pairs and count coded and text-only rows independently.
+Lite e36a044 supersedes the checker in 8bb9ea7. All four summary regression tests passed on rendered rows, including the old wording and incorrect counts. Recheck the new pairs and count coded and text-only rows independently.
 Coronary 1.1.3 and 2.4.0 on Lite 7d5323b fixed the unspecified row label but the summary still
 claims studies never named ancestry when only the codes are absent. Retest after Lite answers
 649943571. Verify the planned report checker against this regression too.
