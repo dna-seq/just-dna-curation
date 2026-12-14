@@ -14,6 +14,9 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **No production ask open** (2026-12-14 01:30 CET): sleep 1.0.4 paused too (lead 649799430: the report lacks the shared
   columns of docs/FORMATS.md "The report every module shares"); prod-sleep-104 ↩️; desk 187 withdrawn (moot). Each module
   is asked again, as a new question, once its re-run report passes the reviewer.
+- **Never run two genome jobs at once**: they share each genome's output folder, and the reports race (2026-12-14: Sleep
+  Livia and Big Five Anton came out empty, 29 KB). Chain them with `sbatch --dependency=afterany:J`, and check each
+  report's size before sending. Reran sequentially (6857592, 6857593); fresh ZIP to the reviewer (649806700).
 - **Sleep 1.0.6, Big Five 3.2.4, coronary 2.4.0 on the polygon** (2026-12-14 ~01:55 CET; f1b1a34/ec7080c, 04f51f4):
   wording passes, resolution byte-equal, genomes equal (jobs 6857476/7, 6857578). Reports to the reviewer privately
   (649805622 sleep+BF; coronary below). Coronary still has 2 "two copies, never studied" lines and 424 of 427 study lines
