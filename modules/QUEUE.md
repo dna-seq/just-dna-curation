@@ -22,5 +22,12 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 14 | lipidmetabolism | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 | 15 | thrombophilia | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 | 16 | vo2max | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
+| 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
+| 18 | longevitymap | | not assessed: just-dna-seq/longevitymap 1.2.3 (528 variants) |
+| 19 | cognitive_intelligence | | not assessed: antonkulaga/cognitive_intelligence 2.0.4 (32 variants) |
+| 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
+| 21 | bodybuilding | | not assessed: antonkulaga/bodybuilding 1.0.4 (13 variants) |
+| 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
+| 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
