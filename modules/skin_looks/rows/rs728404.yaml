@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Skin lightness: 2 C (-0.178 SD/copy)'
+  phenotype: 'Skin darker: 2 C (-0.178 SD/copy)'
   conclusion: >-
     At this spot near the OCA2 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
     living in South Korea, each copy of the C version went with a skin lightness score -0.178 standard deviations (SD, a measure
@@ -38,7 +38,7 @@ genotypes:
     copy (P = 0.0071). These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/T
   state: neutral
-  phenotype: 'Skin lightness: 1 C (-0.178 SD/copy)'
+  phenotype: 'Skin darker: 1 C (-0.178 SD/copy)'
   conclusion: >-
     At this spot near the OCA2 gene you carry one copy of the C version and one of the T version. In a study of 48,433 people
     of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness score -0.178 standard
