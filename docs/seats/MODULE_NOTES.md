@@ -11,6 +11,9 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **No production ask open** (2026-12-14 01:30 CET): sleep 1.0.4 paused too (lead 649799430: the report lacks the shared
+  columns of docs/FORMATS.md "The report every module shares"); prod-sleep-104 ↩️; desk 187 withdrawn (moot). Each module
+  is asked again, as a new question, once its re-run report passes the reviewer.
 - **skin_looks 0.2.0 on the polygon** (2026-12-14 01:20 CET; spec e3186e4, receipt 4a43d10; eye colour 49, tanning 18,
   skin lightness 15): genome job 6857125 all equal (79, 80); reports zipped to the reviewer privately (649799913), with the
   note that the skin lightness headlines lack the trait name. Lite asked to queue it (649799927).
