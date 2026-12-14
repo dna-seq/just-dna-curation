@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.4
+# Sleep, rhythm and quirks, version 1.0.6
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -14,7 +14,10 @@ every heterozygote headline and gives each line its trait as `category`, by whic
 was the first published version (test registry); 1.0.3 says that rs113851554's insomnia link largely reflects
 restless legs, with a small residual (Zimmerman 2026, PMID 42186847), and is built with just-dna 0.11. 1.0.4 gives
 real values in every label and conclusion: the effect allele, its copy count and the study's per-copy value, and the
-anchor's P, in place of "in between" headlines.
+anchor's P, in place of "in between" headlines. 1.0.5 is the test registry's own format-0.11 recompile of
+1.0.4, content unchanged. 1.0.6 names the trait and a plain unit in every headline (`Napping: 1 A (+0.021
+points/copy)`, `Insomnia: 1 G (OR 1.05/copy)`), a genotype with no copy of the effect allele reads `0 A copies`, and each
+study line carries its effect unit; same variants, values and tiers.
 
 ## What it holds
 

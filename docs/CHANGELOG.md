@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Sleep 1.0.6 and Big Five 3.2.4 built strict (module seat), wording only, same variants and values: sleep from 31b649d (every headline names its trait and a plain unit, zero copies the count only; 1.0.5 is the registry's own recompile of 1.0.4), digest sha256:89479a2c342234aedc93fdf31bc07ba53cd177544a29fc074bcd8aacffe8154e; Big Five from 8181dc8 (each row's category is its trait), digest sha256:1939f29bb77ffb0b6f60bf021e396e251d537523a02404acf6578881a3c9968c. Resolution byte-equal for both; both genomes checked (jobs 6857476, 6857477), every conclusion equal to its spec.
 - Verified Skin 0.2.1 report labels and explanations for suppressed effects. Lightness remains a research preview.
 
 - Zero-copy headlines give the count only (`Coronary disease: 0 T copies`), in `seed_values` and in every curated module's rows (skin_looks, Sleep, Big Five, coronary); Big Five's categories name the trait (model-reviewer 649800287, 649800899).
