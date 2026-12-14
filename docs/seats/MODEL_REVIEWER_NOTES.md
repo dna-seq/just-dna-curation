@@ -9,6 +9,10 @@ The shared layout is in use. Big Five and Skin reopened after the collapsed dire
 Whenever the [standard](../FORMATS.md) changes, reopen every existing report pair.
 Done when both private HTMLs for each candidate show Gene, Your genotype, Phenotype,
 Finding, Bar and Evidence in order, or REQUIREMENTS explains a specific exception.
+Inspect the rendered bar itself with details closed and no hover (Anton, 649813340).
+Both ends must say what the direction means in the measured trait, e.g. − bluer and
++ browner for eye colour. Check the centre represents no change. A headline alone
+cannot clear this. Lite screenshot requested (649813721). Production asks paused.
 Read the collapsed row alone. Can a reader tell what increases or decreases without decoding a sign or opening details? Verify the wording against the measured endpoint. Check actual row values across groups, read status, effect allele, comparator, units,
 carrier versus additive wording, population, distinct papers and agreement. Expand rows
 to check conclusion first and technical details separate. Record version and gaps in each topic.

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Added a separate review of visible effect bar labels with details closed.
+
 - Reopened Skin and Big Five review and added a check for plain direction in collapsed findings across four modules.
 
 - Cleared Skin 0.2.2 for assessment of four areas and verified both Polygon reports after download.
