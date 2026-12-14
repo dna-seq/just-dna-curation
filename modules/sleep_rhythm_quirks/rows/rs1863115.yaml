@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Less steady reactions: 2 A (+0.0166 SD/copy)"
+  phenotype: "Unsteadier reactions: 2 A (+0.0166 SD/copy)"
   conclusion: >-
     At this spot in the LRRC37A2 and ARL17A region you carry two copies of the A version. In a study of about 404,000
     people, each copy of the A version went with slightly more variable reaction times on a simple computer task than
@@ -40,7 +40,7 @@ genotypes:
     any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: "Less steady reactions: 1 A (+0.0166 SD/copy)"
+  phenotype: "Unsteadier reactions: 1 A (+0.0166 SD/copy)"
   conclusion: >-
     At this spot in the LRRC37A2 and ARL17A region you carry one copy of the A version and one of the C version. In a
     study of about 404,000 people, each copy of the A version went with slightly more variable reaction times on a
