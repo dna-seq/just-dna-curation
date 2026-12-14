@@ -39,7 +39,8 @@ genotypes:
     itself is the best guide to your eye colour. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the A version went with a score -0.253 standard deviations compared with the G version (P = 2.2e-19;
-    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
+    a minus lighter.
 - genotype: A/G
   state: neutral
   phenotype: 'Eyes browner: 1 G (+0.684 points/copy)'
@@ -53,8 +54,8 @@ genotypes:
     of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked to hair colour. In
     a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour,
     coded from blond (lowest) to black (highest), the A version went with a score -0.253 standard deviations compared with
-    the G version (P = 2.2e-19; the paper does not say whether this is per copy, and we could not verify it); a plus means
-    darker hair, a minus lighter.
+    the G version (P = 2.2e-19; the paper does not say how it depends on the number of copies, and we could not verify that);
+    a plus means darker hair, a minus lighter.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: 0 G copies'
@@ -68,7 +69,8 @@ genotypes:
     itself is the best guide to your eye colour. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the A version went with a score -0.253 standard deviations compared with the G version (P = 2.2e-19;
-    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
+    a minus lighter.
 studies:
 - note: pmid-33692100
   quote: q45

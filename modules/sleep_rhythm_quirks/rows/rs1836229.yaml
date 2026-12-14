@@ -32,7 +32,7 @@ genotypes:
   conclusion: >-
     At this spot near the PTPRD gene you carry two copies of the A version. In a study of about 481,000 people (10,257
     with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the G version
-    (odds ratio 1.09; the paper does not say whether this is per copy, and we could not verify it). P = 3.7e-8. The G
+    (odds ratio 1.09; the paper does not say how it depends on the number of copies, and we could not verify that). P = 3.7e-8. The G
     version is the less common one (on about 48 % of chromosomes in the study's participants). Restless legs syndrome
     is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
     spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
@@ -42,7 +42,7 @@ genotypes:
   conclusion: >-
     At this spot near the PTPRD gene you carry one copy of the A version and one of the G version. In a study of about
     481,000 people (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome
-    than the G version (odds ratio 1.09; the paper does not say whether this is per copy, and we could not verify it).
+    than the G version (odds ratio 1.09; the paper does not say how it depends on the number of copies, and we could not verify that).
     P = 3.7e-8. The G version is the less common one (on about 48 % of chromosomes in the study's participants).
     Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it
     worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are
@@ -53,7 +53,7 @@ genotypes:
   conclusion: >-
     At this spot near the PTPRD gene you carry two copies of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the G version
-    (odds ratio 1.09; the paper does not say whether this is per copy, and we could not verify it). P = 3.7e-8. The G
+    (odds ratio 1.09; the paper does not say how it depends on the number of copies, and we could not verify that). P = 3.7e-8. The G
     version is the less common one (on about 48 % of chromosomes in the study's participants). Restless legs syndrome
     is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
     spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.

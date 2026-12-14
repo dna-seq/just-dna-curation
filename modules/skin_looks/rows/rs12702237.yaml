@@ -30,9 +30,9 @@ genotypes:
     At this spot near the TNS3 gene you carry two copies of the T version. In a study of 277,276 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
     T version went with a score +0.025 standard deviations compared with the C version (P = 9.7e-17; the paper does not say
-    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
-    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
-    Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this spot does.
+    how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The
+    paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
+    in 27,865 other Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this spot does.
 - genotype: C/T
   state: neutral
   phenotype: 'Darker hair: 1 T (+0.025 SD)'
@@ -40,9 +40,10 @@ genotypes:
     At this spot near the TNS3 gene you carry one copy of the T version and one of the C version. In a study of 277,276 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the T version went with a score +0.025 standard deviations compared with the C version (P = 9.7e-17;
-    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
-    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this spot does.
+    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
+    a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
+    hair. A replication in 27,865 other Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this
+    spot does.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
@@ -50,9 +51,9 @@ genotypes:
     At this spot near the TNS3 gene you carry two copies of the C version. In a study of 277,276 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
     T version went with a score +0.025 standard deviations compared with the C version (P = 9.7e-17; the paper does not say
-    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
-    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
-    Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this spot does.
+    how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The
+    paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
+    in 27,865 other Europeans was inconclusive (P = 0.72). Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-29662168
   quote: q67

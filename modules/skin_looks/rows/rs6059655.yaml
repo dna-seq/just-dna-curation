@@ -43,8 +43,8 @@ genotypes:
     to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
-    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether this is per copy,
-    and we could not verify it); a plus means darker hair, a minus lighter.
+    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
+    of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans worse: 1 A (OR 1.69/copy)'
@@ -60,8 +60,8 @@ genotypes:
     per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P
     = 3.3e-6). The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
     UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether
-    this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it
+    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -77,8 +77,8 @@ genotypes:
     to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
-    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether this is per copy,
-    and we could not verify it); a plus means darker hair, a minus lighter.
+    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
+    of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-29739929
   quote: q24

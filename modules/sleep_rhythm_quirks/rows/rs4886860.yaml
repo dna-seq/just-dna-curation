@@ -30,7 +30,7 @@ genotypes:
   conclusion: >-
     At this spot near the PML gene you carry two copies of the C version. In a study of about 238,000 people, the G
     version went with higher odds of frequent insomnia symptoms than the C version (odds ratio 1.05; the paper does
-    not say whether this is per copy, and we could not verify it). Its P value, 6.1e-12, is from the study's main
+    not say how it depends on the number of copies, and we could not verify that). Its P value, 6.1e-12, is from the study's main
     (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The G version
     is the less common one (on about 23 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
     habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
@@ -41,7 +41,7 @@ genotypes:
   conclusion: >-
     At this spot near the PML gene you carry one copy of the G version and one of the C version. In a study of about
     238,000 people, the G version went with higher odds of frequent insomnia symptoms than the C version (odds ratio
-    1.05; the paper does not say whether this is per copy, and we could not verify it). Its P value, 6.1e-12, is from
+    1.05; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 6.1e-12, is from
     the study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated
     participants. The G version is the less common one (on about 23 % of chromosomes in the UK Biobank participants).
     Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result
@@ -53,7 +53,7 @@ genotypes:
   conclusion: >-
     At this spot near the PML gene you carry two copies of the G version. In a study of about 238,000 people, the G
     version went with higher odds of frequent insomnia symptoms than the C version (odds ratio 1.05; the paper does
-    not say whether this is per copy, and we could not verify it). Its P value, 6.1e-12, is from the study's main
+    not say how it depends on the number of copies, and we could not verify that). Its P value, 6.1e-12, is from the study's main
     (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The G version
     is the less common one (on about 23 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
     habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about

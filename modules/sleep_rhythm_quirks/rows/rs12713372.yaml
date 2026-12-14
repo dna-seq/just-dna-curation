@@ -30,7 +30,7 @@ genotypes:
   conclusion: >-
     At this spot near the VRK2 gene you carry two copies of the C version. In a study of about 453,000 people, the C
     version went with higher odds of any insomnia symptoms than the T version (odds ratio 1.03; the paper does not say
-    whether this is per copy, and we could not verify it). Its P value, 8.5e-9, is from the study's main (mixed-model)
+    how it depends on the number of copies, and we could not verify that). Its P value, 8.5e-9, is from the study's main (mixed-model)
     analysis; the odds ratio is from a separate logistic model of unrelated participants. The T version is the less
     common one (on about 43 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits,
     stress, health and surroundings than by any single DNA spot, and this result says nothing useful about your sleep
@@ -41,7 +41,7 @@ genotypes:
   conclusion: >-
     At this spot near the VRK2 gene you carry one copy of the C version and one of the T version. In a study of about
     453,000 people, the C version went with higher odds of any insomnia symptoms than the T version (odds ratio 1.03;
-    the paper does not say whether this is per copy, and we could not verify it). Its P value, 8.5e-9, is from the
+    the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 8.5e-9, is from the
     study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants.
     The T version is the less common one (on about 43 % of chromosomes in the UK Biobank participants). Sleep is
     shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result says
@@ -53,7 +53,7 @@ genotypes:
   conclusion: >-
     At this spot near the VRK2 gene you carry two copies of the T version. In a study of about 453,000 people, the C
     version went with higher odds of any insomnia symptoms than the T version (odds ratio 1.03; the paper does not say
-    whether this is per copy, and we could not verify it). Its P value, 8.5e-9, is from the study's main (mixed-model)
+    how it depends on the number of copies, and we could not verify that). Its P value, 8.5e-9, is from the study's main (mixed-model)
     analysis; the odds ratio is from a separate logistic model of unrelated participants. The T version is the less
     common one (on about 43 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by habits,
     stress, health and surroundings than by any single DNA spot, and this result says nothing useful about your sleep

@@ -41,8 +41,8 @@ genotypes:
     versions the other way round from the study, and no direction is given for you. Your eye colour itself is the best guide
     to your eye colour. The same spot is also linked to hair colour. In a study of 281,197 people of European ancestry (23andMe
     and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say whether
-    this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it
+    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 - genotype: A/T
   state: neutral
   phenotype: 'Eye colour: strand unresolved'
@@ -57,7 +57,8 @@ genotypes:
     colour itself is the best guide to your eye colour. The same spot is also linked to hair colour. In a study of 281,197
     people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the A version went with a score -0.181 standard deviations compared with the T version (P below 1e-100;
-    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
+    a minus lighter.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: strand unresolved'
@@ -71,8 +72,8 @@ genotypes:
     versions the other way round from the study, and no direction is given for you. Your eye colour itself is the best guide
     to your eye colour. The same spot is also linked to hair colour. In a study of 281,197 people of European ancestry (23andMe
     and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say whether
-    this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it
+    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 flags:
 - token: strand_unconfirmed
 - token: locus_overlap:hair_colour

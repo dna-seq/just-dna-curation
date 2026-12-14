@@ -44,8 +44,8 @@ genotypes:
     same people were rated darker on a three-step skin darkness scale (P = 4.5e-77). The same spot is also linked to hair
     colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair
     colour, coded from blond (lowest) to black (highest), the A version went with a score +0.499 standard deviations compared
-    with the G version (P below 1e-100; the paper does not say whether this is per copy, and we could not verify it); a plus
-    means darker hair, a minus lighter.
+    with the G version (P below 1e-100; the paper does not say how it depends on the number of copies, and we could not verify
+    that); a plus means darker hair, a minus lighter.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans better: 1 A (OR 0.74/copy)'
@@ -61,8 +61,8 @@ genotypes:
     and the same people were rated darker on a three-step skin darkness scale (P = 4.5e-77). The same spot is also linked
     to hair colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural
     adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score +0.499 standard deviations
-    compared with the G version (P below 1e-100; the paper does not say whether this is per copy, and we could not verify
-    it); a plus means darker hair, a minus lighter.
+    compared with the G version (P below 1e-100; the paper does not say how it depends on the number of copies, and we could
+    not verify that); a plus means darker hair, a minus lighter.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -78,8 +78,8 @@ genotypes:
     same people were rated darker on a three-step skin darkness scale (P = 4.5e-77). The same spot is also linked to hair
     colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair
     colour, coded from blond (lowest) to black (highest), the A version went with a score +0.499 standard deviations compared
-    with the G version (P below 1e-100; the paper does not say whether this is per copy, and we could not verify it); a plus
-    means darker hair, a minus lighter.
+    with the G version (P below 1e-100; the paper does not say how it depends on the number of copies, and we could not verify
+    that); a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-29739929
   quote: q22

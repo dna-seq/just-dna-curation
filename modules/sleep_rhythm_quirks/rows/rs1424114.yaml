@@ -31,7 +31,7 @@ genotypes:
     At this spot near the SNTB2 gene you carry two copies of the C version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 671,000), the C version went with higher odds of being
     left-handed rather than right-handed than the T version (odds ratio 1.0193 in 23andMe's participants; the paper
-    does not say whether this is per copy, and we could not verify it). Its P value, 4.2e-8, is from the
+    does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.2e-8, is from the
     meta-analysis; the odds ratio is from 23andMe's participants alone. The T version is the less common one (on about
     35 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA spot, and
     this result says nothing useful about you on its own.
@@ -42,7 +42,7 @@ genotypes:
     At this spot near the SNTB2 gene you carry one copy of the C version and one of the T version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 671,000), the C version went with higher
     odds of being left-handed rather than right-handed than the T version (odds ratio 1.0193 in 23andMe's
-    participants; the paper does not say whether this is per copy, and we could not verify it). Its P value, 4.2e-8,
+    participants; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.2e-8,
     is from the meta-analysis; the odds ratio is from 23andMe's participants alone. The T version is the less common
     one (on about 35 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA
     spot, and this result says nothing useful about you on its own.
@@ -53,7 +53,7 @@ genotypes:
     At this spot near the SNTB2 gene you carry two copies of the T version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 671,000), the C version went with higher odds of being
     left-handed rather than right-handed than the T version (odds ratio 1.0193 in 23andMe's participants; the paper
-    does not say whether this is per copy, and we could not verify it). Its P value, 4.2e-8, is from the
+    does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.2e-8, is from the
     meta-analysis; the odds ratio is from 23andMe's participants alone. The T version is the less common one (on about
     35 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA spot, and
     this result says nothing useful about you on its own.
