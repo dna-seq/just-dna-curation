@@ -3,6 +3,8 @@
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Pending report checks · 14 December
 
+Lite f3e45ee passed both targeted tests and selected the correct units for all six affected Skin genotype rows from 175b19a. Recheck both regenerated pairs. The Longevity tier legend is planned for the merge and remains unverified.
+
 [Longevity panel review](https://github.com/dna-seq/longevity-loci/issues/10) · [Rule accepted](https://github.com/dna-seq/longevity-loci/issues/10#issuecomment-7698541631).
 [Lite 3.0.1](https://github.com/dna-seq/just-dna-lite/pull/43) at 4354afa compared with the parent of 3dc1618.
 513 rows, unchanged states and directions, 57 changed conclusions. All 114 tier D rows omit both effect fields.
