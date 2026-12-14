@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Reviewed three panel disagreements in Longevity. Separate the choice of baseline from evidence for a signed finding.
+
 - Checked Skin 0.3.1 local ancestry marks against study codes. Flagged the remaining Coronary summary contradiction.
 - Recorded the reviewer retrospective, the limits of manifest checks and regression cases for the standing checklist.
 - MODEL_REVIEWER.md: a ten-point report checklist, one line per miss that reached Anton today, each with its incident and whether code enforces it (Anton, 649941270).

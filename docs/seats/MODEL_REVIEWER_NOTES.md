@@ -3,6 +3,13 @@
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Pending report checks · 14 December
 
+[Longevity panel review](https://github.com/dna-seq/longevity-loci/issues/10) · Done when the lead has a reproducible rule for all three splits.
+Choose a quality-checked panel matched to the study population, then use sample size for comparable panels.
+At rs9275160 A/G is defensible for the named gnomAD comparison only. The reported 174 heterozygotes versus
+217.5 expected under random pairing in 503 calls merits a source check. Recheck all three splits before
+clearance. Sign only the study endpoint under the supported model. A baseline is never evidence of no effect.
+
+
 Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
 Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
 Index passed. Row check retained 20 unverified warnings. Recheck all ten items on the Lite pair.
