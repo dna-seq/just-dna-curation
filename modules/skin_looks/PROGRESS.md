@@ -12,16 +12,18 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
-- **Open, from the model-reviewer (2026-12-14, 649796400, 649796159), in this order:**
-  1. Eye colour: Anton uploaded Tables S1-S9 (649796018; in $CURATION_CACHE/manual/ beside the PDF): tier from ST4,
-     A where the VisiGen replication is P < 1.04e-3 (0.05/48) with the same sign, B otherwise; inconclusive and
-     missing kept apart (rs141318671, rs348613 untested). Reconcile ST4's signs (48 concordant?) with the text's 47.
-  2. Tanning: tier B until same-direction replication is read (Visconti Supplementary Table 9), not P alone;
-     headline `Tanning response: k E (OR x/copy)`; the two inconsistent CIs (SLC45A2, TYR) out of reader claims.
-  3. Shared variants: one row each, both studies, the secondary trait flagged `locus_overlap:`, displayed trait by
-     the smaller discovery P (compared by exponent, no float underflow): eye colour for rs1126809 and rs16891982,
-     tanning for rs12203592; the other trait never counts as replication.
-- Tanning (Visconti 2018, PMID 29739929), 2026-12-14: 17 of Table 1's 20 replicated loci written, tier A (five
+- Done 2026-12-14 (the model-reviewer's three asks, 649796400, 649796159):
+  1. Eye colour tiers from ST4 (Tables S1-S9, Anton's upload 649796018; corpus/pmid-33692100.md second reading): 27 at
+     A (VisiGen P < 1.04e-3, the paper's corrected threshold, same sign), 21 inconclusive at B, 2 untested at B
+     (rs141318671, rs348613), each text saying which. ST4's signs agree for all 48 tested leads where the text says 47;
+     recorded in the note, unexplained by the paper.
+  2. Tanning at B: Table 1 gives the replication P only; the Supplementary Information, Supplementary Data 2 and 3
+     (fetched 2026-12-14) give no per-cohort direction, so tier A waits. Headline `Tanning response: k E (OR x/copy)`;
+     the two Table 1 intervals that do not contain their OR (SLC45A2, TYR) are left out of every field.
+  3. Shared variants: rs1126809 and rs16891982 shown as eye colour with the tanning study and `locus_overlap:tanning`;
+     rs12203592 shown as tanning with the eye colour studies and `locus_overlap:eye_colour`; the other trait never
+     counts as replication. Run eye.py, then tan.py.
+- Tanning (Visconti 2018, PMID 29739929), 2026-12-14: Table 1's 20 replicated loci written (17 first, at A, now all at B, above; five
   independent European cohorts, 55,382 people; the curator's skin/tan.py; corpus/pmid-29739929.md). Headline `Poor
   tanning: k E (OR x/copy)`, OR for a low tan response. The other allele from the GRCh38 record (1000 Genomes EUR where
   multi-allelic). Held: rs1126809 (TYR), rs16891982 (SLC45A2), rs12203592 (IRF4) are eye colour rows too; which trait

@@ -5,9 +5,9 @@ trait: eye_colour
 verdict: added
 verdict_reason: >-
   The lead SNP of region 50 in Simcoe 2021's Table 1 (pmid-33692100#q54): reference (effect) allele G, beta -0.062 on the
-  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 3.33 × 10−14, N 147875. Its replication in VisiGen is in table
-  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair G/C is in the GRCh38 record (Ensembl,
-  C/A/G/T). The gene is the paper's nearest gene, a label, not a causal claim.
+  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 3.33 × 10−14, N 147875. VisiGen replication (ST4, pmid-33692100#q105,
+  pmid-33692100#q55): Z -1.224, P 0.2208, same sign, above the corrected threshold: inconclusive, tier B, no weight. The pair
+  G/C is in the GRCh38 record (Ensembl, C/A/G/T). The gene is the paper's nearest gene, a label, not a causal claim.
 tier:
   value: B
   cites:
@@ -31,10 +31,11 @@ genotypes:
     At this spot near the WNT7B gene you carry two copies of the G version. In a study of 147,875 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
     -0.062 points compared with the C version (P = 3.3e-14); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 55 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: G and C read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction is given for
-    you. Your eye colour itself is the best guide to your eye colour.
+    The G version is on about 55 % of chromosomes in that study. A replication in 35,501 other Europeans pointed the same
+    way but did not reach the study's own bar for confirmation (P = 0.22); inconclusive. Most of the difference between blue
+    and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: G and
+    C read the same on either DNA strand, so your file may name these two versions the other way round from the study, and
+    no direction is given for you. Your eye colour itself is the best guide to your eye colour.
 - genotype: C/G
   state: neutral
   phenotype: 'Eye colour: strand unresolved'
@@ -42,10 +43,11 @@ genotypes:
     At this spot near the WNT7B gene you carry one copy of the G version and one of the C version. In a study of 147,875 people
     of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version
     went with a score -0.062 points compared with the C version (P = 3.3e-14); on that scale a plus means browner eyes and
-    a minus bluer eyes. The G version is on about 55 % of chromosomes in that study. Most of the difference between blue and
-    brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: G and C read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study, and no direction
-    is given for you. Your eye colour itself is the best guide to your eye colour.
+    a minus bluer eyes. The G version is on about 55 % of chromosomes in that study. A replication in 35,501 other Europeans
+    pointed the same way but did not reach the study's own bar for confirmation (P = 0.22); inconclusive. Most of the difference
+    between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution:
+    G and C read the same on either DNA strand, so your file may name these two versions the other way round from the study,
+    and no direction is given for you. Your eye colour itself is the best guide to your eye colour.
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: strand unresolved'
@@ -53,10 +55,11 @@ genotypes:
     At this spot near the WNT7B gene you carry two copies of the C version. In a study of 147,875 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
     -0.062 points compared with the C version (P = 3.3e-14); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 55 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: G and C read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction is given for
-    you. Your eye colour itself is the best guide to your eye colour.
+    The G version is on about 55 % of chromosomes in that study. A replication in 35,501 other Europeans pointed the same
+    way but did not reach the study's own bar for confirmation (P = 0.22); inconclusive. Most of the difference between blue
+    and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: G and
+    C read the same on either DNA strand, so your file may name these two versions the other way round from the study, and
+    no direction is given for you. Your eye colour itself is the best guide to your eye colour.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -76,5 +79,22 @@ studies:
   study_design: gwas
   statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.0081
   sample_size: 147875
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-33692100
+  quote: q105
+  role: replication
+  trait: eye_colour
+  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.2208'
+  p_value_num: 0.2208
+  stat_significance: not_significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: Z-score meta-analysis of nine cohorts, Z -1.224 for the same reference allele; table ST4
+  sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

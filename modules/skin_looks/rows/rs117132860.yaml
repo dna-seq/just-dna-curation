@@ -5,16 +5,15 @@ trait: tanning
 verdict: added
 verdict_reason: >-
   A replicated locus of Visconti 2018 for ease of tanning, Table 1 (pmid-29739929#q12): effect allele A, OR 1.30 (1.23 to
-  1.36 as printed), discovery P 7.63 × 10−23 in 121,296 UK Biobank participants, replication P 2.93 × 10−4 in five independent
-  European cohorts (55,382 people; pmid-29739929#q3, q4): tier A, no weight. The replication meta-analysis is a signed Z-score,
-  and the paper reports these 20 as confirmed; the per-cohort directions are in its Supplementary Table 9, not read. The other
-  allele, G, is from 1000 Genomes Europeans (the record lists G/A/C/T); the table prints the effect allele only. The gene
-  is the paper's (AHR/AGR3), a label, not a causal claim.
+  1.36), discovery P 7.63 × 10−23 in 121,296 UK Biobank participants, replication P 2.93 × 10−4 in five independent European
+  cohorts (55,382 people; pmid-29739929#q3, q4). Its replication P alone does not show the same direction (a signed Z-score
+  whose per-SNP sign is in Supplementary Table 9, not read): tier B until it is, no weight (model-reviewer 649796400). The
+  other allele, G, is from 1000 Genomes Europeans (the record lists G/A/C/T); the table prints the effect allele only. The
+  gene is the paper's (AHR/AGR3), a label, not a causal claim.
 tier:
-  value: A
+  value: B
   cites:
   - pmid-29739929#q12
-  - pmid-29739929#q3
 effect:
   effect_allele: A
   effect_size: 1.3
@@ -29,34 +28,37 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Poor tanning: 2 A (OR 1.30/copy)'
+  phenotype: 'Tanning response: 2 A (OR 1.30/copy)'
   conclusion: >-
     At this spot near the AHR gene you carry two copies of the A version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the A version went with 1.30 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 7.6e-23); above 1 means
-    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029). The less
-    common version at this spot is on about 3 % of chromosomes in that study. How your own skin reacts to the sun tells you
-    more than this spot does; sun protection matters whatever your result.
+    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029), though
+    which way each of them pointed is in a table not read here. The less common version at this spot is on about 3 % of chromosomes
+    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
+    your result.
 - genotype: A/G
   state: neutral
-  phenotype: 'Poor tanning: 1 A (OR 1.30/copy)'
+  phenotype: 'Tanning response: 1 A (OR 1.30/copy)'
   conclusion: >-
     At this spot near the AHR gene you carry one copy of the A version and one of the G version. In a study of 121,296 people
     of European ancestry in the UK Biobank, each copy of the A version went with 1.30 times the odds of tanning poorly (never
     tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 7.6e-23);
-    above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029).
-    The less common version at this spot is on about 3 % of chromosomes in that study. How your own skin reacts to the sun
-    tells you more than this spot does; sun protection matters whatever your result.
+    above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029),
+    though which way each of them pointed is in a table not read here. The less common version at this spot is on about 3
+    % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection
+    matters whatever your result.
 - genotype: G/G
   state: neutral
-  phenotype: 'Poor tanning: 0 A (reference)'
+  phenotype: 'Tanning response: 0 A (reference)'
   conclusion: >-
     At this spot near the AHR gene you carry two copies of the G version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the A version went with 1.30 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 7.6e-23); above 1 means
-    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029). The less
-    common version at this spot is on about 3 % of chromosomes in that study. How your own skin reacts to the sun tells you
-    more than this spot does; sun protection matters whatever your result.
+    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 0.00029), though
+    which way each of them pointed is in a table not read here. The less common version at this spot is on about 3 % of chromosomes
+    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
+    your result.
 studies:
 - note: pmid-29739929
   quote: q12

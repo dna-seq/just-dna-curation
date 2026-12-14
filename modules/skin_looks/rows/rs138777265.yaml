@@ -5,13 +5,15 @@ trait: eye_colour
 verdict: added
 verdict_reason: >-
   The lead SNP of region 37 in Simcoe 2021's Table 1 (pmid-33692100#q41): reference (effect) allele C, beta -0.109 on the
-  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 6.21 × 10−10, N 157483. Its replication in VisiGen is in table
-  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair C/A is in the GRCh38 record (Ensembl,
-  A/C). The gene is the paper's nearest gene, a label, not a causal claim.
+  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 6.21 × 10−10, N 157483. VisiGen replication (ST4, pmid-33692100#q92,
+  pmid-33692100#q55): Z -3.417, P 0.0006329, same sign, below the paper's corrected threshold 1.04e-3: tier A, no weight.
+  The pair C/A is in the GRCh38 record (Ensembl, A/C). The gene is the paper's nearest gene, a label, not a causal claim.
 tier:
-  value: B
+  value: A
   cites:
   - pmid-33692100#q41
+  - pmid-33692100#q92
+  - pmid-33692100#q55
 effect:
   effect_allele: C
   effect_size: -0.109
@@ -31,9 +33,9 @@ genotypes:
     At this spot near the ZFP36L1 gene you carry two copies of the C version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the C version went with a score
     -0.109 points compared with the A version (P = 6.2e-10); on that scale a plus means browner eyes and a minus bluer eyes.
-    The C version is on about 5 % of chromosomes in that study. Most of the difference between blue and brown eyes comes from
-    one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide
-    to your eye colour.
+    The C version is on about 5 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
+    (P = 0.00063). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: A/C
   state: neutral
   phenotype: 'Eye colour: 1 C (−0.109 points/copy)'
@@ -41,9 +43,10 @@ genotypes:
     At this spot near the ZFP36L1 gene you carry one copy of the C version and one of the A version. In a study of 157,483
     people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
     C version went with a score -0.109 points compared with the A version (P = 6.2e-10); on that scale a plus means browner
-    eyes and a minus bluer eyes. The C version is on about 5 % of chromosomes in that study. Most of the difference between
-    blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye
-    colour itself is the best guide to your eye colour.
+    eyes and a minus bluer eyes. The C version is on about 5 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction (P = 0.00063). Most of the difference between blue and brown eyes comes from one spot
+    near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: 0 C (reference)'
@@ -51,9 +54,9 @@ genotypes:
     At this spot near the ZFP36L1 gene you carry two copies of the A version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the C version went with a score
     -0.109 points compared with the A version (P = 6.2e-10); on that scale a plus means browner eyes and a minus bluer eyes.
-    The C version is on about 5 % of chromosomes in that study. Most of the difference between blue and brown eyes comes from
-    one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide
-    to your eye colour.
+    The C version is on about 5 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
+    (P = 0.00063). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
 studies:
 - note: pmid-33692100
   quote: q41
@@ -71,5 +74,22 @@ studies:
   study_design: gwas
   statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.0176
   sample_size: 157483
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-33692100
+  quote: q92
+  role: replication
+  trait: eye_colour
+  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.0006329'
+  p_value_num: 0.0006329
+  stat_significance: not_significant
+  effect_allele: C
+  study_design: gwas_meta_analysis
+  statistical_test: Z-score meta-analysis of nine cohorts, Z -3.417 for the same reference allele; table ST4
+  sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

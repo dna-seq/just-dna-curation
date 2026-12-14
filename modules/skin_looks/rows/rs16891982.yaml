@@ -5,13 +5,17 @@ trait: eye_colour
 verdict: added
 verdict_reason: >-
   The lead SNP of region 16 in Simcoe 2021's Table 1 (pmid-33692100#q20): reference (effect) allele G, beta -0.654 on the
-  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 1.97 × 10−255, N 157483. Its replication in VisiGen is in table
-  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair G/C is in the GRCh38 record (Ensembl,
-  C/A/G). The gene is the paper's nearest gene, a label, not a causal claim.
+  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 1.97 × 10−255, N 157483. VisiGen replication (ST4, pmid-33692100#q71,
+  pmid-33692100#q55): Z -7.019, P 2.228e-12, same sign, below the paper's corrected threshold 1.04e-3: tier A, no weight.
+  The pair G/C is in the GRCh38 record (Ensembl, C/A/G). The gene is the paper's nearest gene, a label, not a causal claim.
+  Also a tanning lead (Visconti 2018, pmid-29739929#q9); displayed as eye colour, whose discovery P is smaller; the tanning
+  study is kept and never counts as replication.
 tier:
-  value: B
+  value: A
   cites:
   - pmid-33692100#q20
+  - pmid-33692100#q71
+  - pmid-33692100#q55
 effect:
   effect_allele: G
   effect_size: -0.654
@@ -31,9 +35,10 @@ genotypes:
     At this spot near the SLC45A2 gene you carry two copies of the G version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
     -0.654 points compared with the C version (P = 2e-255); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 96 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best
-    guide to your eye colour.
+    The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
+    (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
+    to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
 - genotype: C/G
   state: neutral
   phenotype: 'Eye colour: 1 G (−0.654 points/copy)'
@@ -41,9 +46,11 @@ genotypes:
     At this spot near the SLC45A2 gene you carry one copy of the G version and one of the C version. In a study of 157,483
     people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
     G version went with a score -0.654 points compared with the C version (P = 2e-255); on that scale a plus means browner
-    eyes and a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. Most of the difference between
-    blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye
-    colour itself is the best guide to your eye colour.
+    eyes and a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot
+    near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with 0.40 times
+    the odds of tanning poorly (P = 2e-176).
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: 0 G (reference)'
@@ -51,9 +58,10 @@ genotypes:
     At this spot near the SLC45A2 gene you carry two copies of the C version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
     -0.654 points compared with the C version (P = 2e-255); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 96 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best
-    guide to your eye colour.
+    The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
+    (P = 2.2e-12). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
+    to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
 studies:
 - note: pmid-33692100
   quote: q20
@@ -73,3 +81,42 @@ studies:
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-33692100
+  quote: q71
+  role: replication
+  trait: eye_colour
+  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '2.228e-12'
+  p_value_num: 2.228e-12
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas_meta_analysis
+  statistical_test: Z-score meta-analysis of nine cohorts, Z -7.019 for the same reference allele; table ST4
+  sample_size: 35501
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29739929
+  quote: q9
+  role: other
+  trait: tanning
+  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.02 × 10−176
+  p_value_num: 2.02e-176
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.4
+  effect_measure: OR
+  study_design: gwas
+  statistical_test: >-
+    logistic regression, low against high tan response; Table 1 (its printed interval does not contain the OR, so it is left
+    out)
+  sample_size: 121296
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:tanning

@@ -5,10 +5,10 @@ trait: eye_colour
 verdict: added
 verdict_reason: >-
   The lead SNP of region 13 in Simcoe 2021's Table 1 (pmid-33692100#q17): reference (effect) allele G, beta -0.318 on the
-  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 2.09 × 10−8, N 157483. Its replication in VisiGen is in table
-  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair G/A is in the GRCh38 record (Ensembl,
-  G/A). The gene is the paper's nearest gene, a label, not a causal claim (the paper names none here: IGFBP7 is the nearest
-  protein-coding gene on GRCh38, about 1.4 Mb away, by Ensembl).
+  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 2.09 × 10−8, N 157483. Not tested in the VisiGen replication
+  (ST4, pmid-33692100#q68): tier B, no weight. The pair G/A is in the GRCh38 record (Ensembl, G/A). The gene is the paper's
+  nearest gene, a label, not a causal claim (the paper names none here: IGFBP7 is the nearest protein-coding gene on GRCh38,
+  about 1.4 Mb away, by Ensembl).
 tier:
   value: B
   cites:
@@ -33,8 +33,9 @@ genotypes:
     of the G version. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue)
     to 6 (dark brown), each copy of the G version went with a score -0.318 points compared with the A version (P = 2.1e-8);
     on that scale a plus means browner eyes and a minus bluer eyes. The G version is on about 99 % of chromosomes in that
-    study. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the
-    score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    study. The study's replication in 35,501 other Europeans did not test this spot (follow-up missing). Most of the difference
+    between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your
+    eye colour itself is the best guide to your eye colour.
 - genotype: A/G
   state: neutral
   phenotype: 'Eye colour: 1 G (−0.318 points/copy)'
@@ -43,8 +44,9 @@ genotypes:
     of the G version and one of the A version. In a study of 157,483 people of European ancestry who rated their own eye colour
     on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score -0.318 points compared with the
     A version (P = 2.1e-8); on that scale a plus means browner eyes and a minus bluer eyes. The G version is on about 99 %
-    of chromosomes in that study. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene;
-    this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    of chromosomes in that study. The study's replication in 35,501 other Europeans did not test this spot (follow-up missing).
+    Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by
+    a fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: 0 G (reference)'
@@ -53,8 +55,9 @@ genotypes:
     of the A version. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue)
     to 6 (dark brown), each copy of the G version went with a score -0.318 points compared with the A version (P = 2.1e-8);
     on that scale a plus means browner eyes and a minus bluer eyes. The G version is on about 99 % of chromosomes in that
-    study. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the
-    score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    study. The study's replication in 35,501 other Europeans did not test this spot (follow-up missing). Most of the difference
+    between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your
+    eye colour itself is the best guide to your eye colour.
 studies:
 - note: pmid-33692100
   quote: q17

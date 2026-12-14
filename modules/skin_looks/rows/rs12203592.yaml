@@ -1,60 +1,103 @@
 rsid: rs12203592
 gene: IRF4
-group: eye_colour_lead
-trait: eye_colour
+group: tanning_lead
+trait: tanning
 verdict: added
 verdict_reason: >-
-  The lead SNP of region 20 in Simcoe 2021's Table 1 (pmid-33692100#q24): reference (effect) allele T, beta -0.385 on the
-  0 (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 1.61 × 10−321, N 157483. Its replication in VisiGen is in table
-  ST4 only, not reached (pmid-33692100#q3 gives the summary): tier B, no weight. The pair T/C is in the GRCh38 record (Ensembl,
-  C/G/T). The gene is the paper's nearest gene, a label, not a causal claim.
+  A replicated locus of Visconti 2018 for ease of tanning, Table 1 (pmid-29739929#q11): effect allele T, OR 1.74 (1.69 to
+  1.76), discovery P 1.05 × 10−581 in 121,296 UK Biobank participants, replication P 4.40 × 10−157 in five independent European
+  cohorts (55,382 people; pmid-29739929#q3, q4). Its replication P alone does not show the same direction (a signed Z-score
+  whose per-SNP sign is in Supplementary Table 9, not read): tier B until it is, no weight (model-reviewer 649796400). The
+  other allele, C, is from 1000 Genomes Europeans (the record lists C/G/T); the table prints the effect allele only. The gene
+  is the paper's (IRF4), a label, not a causal claim. Also an eye colour lead (Simcoe 2021, pmid-33692100); displayed as tanning,
+  whose discovery P is smaller; the eye colour study is kept and never counts as replication.
 tier:
   value: B
   cites:
-  - pmid-33692100#q24
+  - pmid-29739929#q11
 effect:
   effect_allele: T
-  effect_size: -0.385
-  effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy (pmid-33692100#q1)
+  effect_size: 1.74
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele for a low tan response (pmid-29739929#q1, q2)
   effect_model: per_allele
-  direction: lower
+  direction: higher
   weight_scale: none
   cites:
-  - pmid-33692100#q24
-  - pmid-33692100#q1
+  - pmid-29739929#q11
+  - pmid-29739929#q2
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Eye colour: 2 T (−0.385 points/copy)'
+  phenotype: 'Tanning response: 2 T (OR 1.74/copy)'
   conclusion: >-
-    At this spot near the IRF4 gene you carry two copies of the T version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    -0.385 points compared with the C version (P = 1.6e-321); on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 17 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best
-    guide to your eye colour.
+    At this spot near the IRF4 gene you carry two copies of the T version. In a study of 121,296 people of European ancestry
+    in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never tanning and only
+    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
+    prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
+    the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The less common version at
+    this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
+    spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
+    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
 - genotype: C/T
   state: neutral
-  phenotype: 'Eye colour: 1 T (−0.385 points/copy)'
+  phenotype: 'Tanning response: 1 T (OR 1.74/copy)'
   conclusion: >-
-    At this spot near the IRF4 gene you carry one copy of the T version and one of the C version. In a study of 157,483 people
-    of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version
-    went with a score -0.385 points compared with the C version (P = 1.6e-321); on that scale a plus means browner eyes and
-    a minus bluer eyes. The T version is on about 17 % of chromosomes in that study. Most of the difference between blue and
-    brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself
-    is the best guide to your eye colour.
+    At this spot near the IRF4 gene you carry one copy of the T version and one of the C version. In a study of 121,296 people
+    of European ancestry in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never
+    tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below
+    1e-300; the paper prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of
+    55,382 people confirmed the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The
+    less common version at this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells
+    you more than this spot does; sun protection matters whatever your result. The same spot is also linked to eye colour:
+    in another study each copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
 - genotype: C/C
   state: neutral
-  phenotype: 'Eye colour: 0 T (reference)'
+  phenotype: 'Tanning response: 0 T (reference)'
   conclusion: >-
-    At this spot near the IRF4 gene you carry two copies of the C version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    -0.385 points compared with the C version (P = 1.6e-321); on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 17 % of chromosomes in that study. Most of the difference between blue and brown eyes comes
-    from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best
-    guide to your eye colour.
+    At this spot near the IRF4 gene you carry two copies of the C version. In a study of 121,296 people of European ancestry
+    in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never tanning and only
+    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
+    prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
+    the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The less common version at
+    this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
+    spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
+    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
 studies:
+- note: pmid-29739929
+  quote: q11
+  role: anchor
+  trait: tanning
+  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.05 × 10−581
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.74
+  effect_measure: OR
+  ci: 1.69 to 1.76
+  study_design: gwas
+  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  sample_size: 121296
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29739929
+  quote: q11
+  role: replication
+  trait: tanning
+  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: 4.40 × 10−157
+  p_value_num: 4.4e-157
+  stat_significance: significant
+  study_design: gwas_meta_analysis
+  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  sample_size: 55382
+  sample_unit: individuals
+  curator: claude-opus-5-5
 - note: pmid-33692100
   quote: q24
   role: anchor
@@ -73,3 +116,22 @@ studies:
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-33692100
+  quote: q75
+  role: replication
+  trait: eye_colour
+  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '3.692e-17'
+  p_value_num: 3.692e-17
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: Z-score meta-analysis of nine cohorts, Z -8.422 for the same reference allele; table ST4
+  sample_size: 35501
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:eye_colour
