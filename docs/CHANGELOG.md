@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- ROADMAP: RM17 (our validation checks, V1–V4) and RM18 (export-written headlines, `check alleles`) done and removed; docs/VALIDATION.md says what remains and whose it is.
 - Reviewed Longevity Map 3.0.1 against 3.0.0 and checked four disputed baselines against the cited panel counts. Both report reviews remain open.
 
 - `curate check alleles` (RM18, curator): each row's alleles against the GRCh38 record and 1000 Genomes Europeans: an allele the record lacks, an effect allele printed on the reverse strand, an A/T or C/G pair at 0.4 to 0.6 without `strand_unconfirmed`; an unreadable record is unknown (`no_record`). Records fetched 200 at a time and kept under `$CURATION_CACHE/ensembl/`.

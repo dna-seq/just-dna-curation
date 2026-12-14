@@ -46,3 +46,9 @@ p-values more than a factor of 10 apart: the Catalog often records another analy
 sample), `direction_differs` (a fault until shown otherwise; exit 1), and the unknowns, never counted either way:
 `not_listed`, `no_size`, `catalog_allele_unknown`, `allele_unmatched`, `no_pmid`. A study reporting only a Z takes its
 sign for the allele it names. `modules/<name>/validation.csv` keeps every comparison.
+
+## Where it stands (2026-12-14)
+
+V1 to V4 run here (`curate check quotes`, `curate check rows`, `curate validate`), with `curate check alleles` against the
+GRCh38 record and 1000 Genomes Europeans. V5 to V8 are just-dna-lite's (its RM17, `pipelines validate-module`; V5 handed
+over by the module seat). The sized human audit and the blind second extraction wait for Anton's yes.
