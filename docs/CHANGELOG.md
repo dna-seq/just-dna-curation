@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Recorded the report renderer revision and which candidate report pairs still used the older layout.
+
 - Headlines say the direction (Anton 649813209): `seed_values` takes optional `higher` and `lower` (two words each); coronary reads `Higher odds: 2 T (OR 1.08/copy)`, Big Five `Higher neuroticism`, Sleep `More napping` and `Higher odds` with the endpoint in the category (handedness split into left-handedness and ambidexterity), skin `Eyes bluer` and `Tans worse`.
 - Keep links to the last shared reports visible while module reviews reopen.
 
