@@ -16,7 +16,7 @@ effect:
   effect_allele: T
   effect_size: 4.72
   effect_measure: OR
-  effect_model: per_allele
+  effect_model: unknown
   direction: higher
   weight_scale: none
   cites:

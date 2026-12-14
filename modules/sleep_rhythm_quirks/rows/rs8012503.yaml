@@ -20,7 +20,7 @@ effect:
   effect_allele: C
   effect_size: 1.03065
   effect_measure: OR
-  effect_model: per_allele
+  effect_model: unknown
   direction: higher
   weight_scale: none
   cites:

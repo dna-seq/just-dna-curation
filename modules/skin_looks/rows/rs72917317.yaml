@@ -19,7 +19,7 @@ effect:
   effect_measure: beta
   effect_unit: >-
     SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
-  effect_model: per_allele
+  effect_model: unknown
   direction: higher
   weight_scale: none
   cites:
