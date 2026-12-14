@@ -247,7 +247,7 @@ machine and this project that reading the code does not reveal.
   copy, the gene), never a word grade ("slightly", "moderately"); the risk-to-protection picture is a bar in just-dna-lite's report.
 - The person, 2026-12-14: "come up with some icon/colors/bold formating on per module basis so I will see for each module
   what is the state, what is next, if there are reports for me and Livia to assess": the lead keeps one post per module in
-  `#just-dna-curation > module status` (`watchdog.py keep lead board-<slot> ...`; status posts only, talk goes elsewhere; moved there from "module board" 2026-12-14), 🟢 his turn / 🟡 seats working /
+  `#just-dna-curation > module status` (`watchdog.py keep lead board-<slot> '#just-dna-curation>module board' FILE`: the kit still files the posts under their first topic, and an edit by id reaches them where they now are; status posts only, talk goes elsewhere; moved there from "module board" 2026-12-14), 🟢 his turn / 🟡 seats working /
   🔴 blocked, with links to both genomes' reports and the open ask, edited in place whenever a module's state moves.
   Its sources are `docs/seats/board/STATUS_<SLOT>.md`, one per kept post, the keep NAME `board-<slot>` with the slot lower-cased; posts run in
   QUEUE.md priority order, so a slot's name is its position, not its module (STATUS_SLEEP holds #1 coronary,
