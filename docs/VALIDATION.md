@@ -19,7 +19,7 @@ module reports it with their numbers.
 | V4 | Recall of each anchor paper's variants the Catalog lists (what the module left out, and why) | EBI's curators | as V3 | `curate validate` | runs: Sleep 298/316; Big Five and coronary low because their anchors' Catalog entries span traits and loci the modules hold as seed lines, not rows (to read per paper) |
 | V5 | Direction replicated in an independent cohort's public summary statistics (FinnGen R12, Pan-UK Biobank) | another cohort | GWAS-based traits those cohorts measured | the module seat's script, to move into code shared with just-dna-lite | running |
 | V6 | Direction against the weight of the same variant in PGS Catalog scores for the same trait (just-dna-lite's processed copy) | the score's authors; often the same GWAS, so it checks transcription, not biology | traits with a published score | just-dna-lite (proposed) | proposed |
-| V7 | Known-answer genomes: synthetic genotypes planted, the report must come out exactly as expected | the pipeline's own expectation | every module | just-dna-lite (proposed) | proposed |
+| V7 | Known-answer genomes: synthetic genotypes planted, the report must come out exactly as expected | the pipeline's own expectation | every module | just-dna-lite `pipelines validate-module` | runs (just-dna-lite b97230f) |
 | V8 | Prediction of a trait DNA predicts well (eye colour by IrisPlex inputs) on openly phenotyped genomes (PGP) | self-reported phenotypes | skin_looks eye and hair colour only | proposed | waits for eye colour and the PGP download |
 
 Kept apart, and reported as such: a sized human audit (about 50 random rows, one geneticist, blinded) and a blind second
