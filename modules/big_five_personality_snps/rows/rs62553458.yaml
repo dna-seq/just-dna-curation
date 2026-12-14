@@ -41,7 +41,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing · 0 A (reference)"
+  phenotype: "Wellbeing · 0 A (comparator)"
   conclusion: >-
     At this spot near the JKAMPP1 gene you carry two copies of the G version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the G version went with higher positive-affect scores

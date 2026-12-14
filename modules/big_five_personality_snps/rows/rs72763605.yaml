@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Agreeableness · 0 T (reference)"
+  phenotype: "Agreeableness · 0 T (+0.0153 each)"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 14 % of chromosomes in people of European
     ancestry). In a study of about 568,000 people, each copy of the T version went with an agreeableness score +0.0153

@@ -17,7 +17,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Mood instability · 0 T (reference)"
+  phenotype: "Mood instability · 0 T (comparator)"
   conclusion: >-
     At this spot near the WNT3 gene you carry two copies of the C version. In an earlier study of about 371,000 people,
     the C version went with a lower chance of answering yes to the questionnaire item on mood swings than the T version,

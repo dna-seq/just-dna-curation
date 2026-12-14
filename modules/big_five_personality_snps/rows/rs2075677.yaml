@@ -19,7 +19,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing · 0 G (reference)"
+  phenotype: "Wellbeing · 0 G (comparator)"
   conclusion: >-
     At this spot near the CSE1L gene you carry two copies of the A version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the A version went with lower positive-affect scores

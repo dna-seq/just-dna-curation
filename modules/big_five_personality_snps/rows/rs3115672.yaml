@@ -21,7 +21,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 T (reference)"
+  phenotype: "Neuroticism · 0 T (comparator)"
   conclusion: >-
     At this spot near the MSH5 gene you carry two copies of the C version. In an earlier study of about 432,000 people,
     the C version went with higher neuroticism scores than the T version, on average. P = 2.4e-8. The study reports the

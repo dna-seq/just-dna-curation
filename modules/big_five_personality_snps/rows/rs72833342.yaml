@@ -19,7 +19,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Loneliness · 0 T (reference)"
+  phenotype: "Loneliness · 0 T (comparator)"
   conclusion: >-
     At this spot near the DPYSL3 gene you carry two copies of the G version. In an earlier study of UK Biobank
     participants (a participation-weighted effective sample size of 100,928, not a count of people), the G version went with slightly higher reported loneliness than the T version, on average. P =

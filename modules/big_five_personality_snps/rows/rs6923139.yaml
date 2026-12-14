@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Wellbeing · 0 T (reference)"
+  phenotype: "Wellbeing · 0 T (comparator)"
   conclusion: >-
     At this spot near the H4C8 gene you carry two copies of the C version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the C version went with higher positive-affect scores

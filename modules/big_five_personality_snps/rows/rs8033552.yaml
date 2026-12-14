@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Neuroticism · 0 G (reference)"
+  phenotype: "Neuroticism · 0 G (-0.0137 each)"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 17 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the G version went with a neuroticism score -0.0137

@@ -17,7 +17,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Neuroticism · 0 C (reference)"
+  phenotype: "Neuroticism · 0 C (comparator)"
   conclusion: >-
     At this spot near the PPP1R3B-DT gene you carry two copies of the A version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the A version went with lower neuroticism scores than

@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 T (reference)"
+  phenotype: "Neuroticism · 0 T (comparator)"
   conclusion: >-
     At this spot near the MTMR9 gene you carry two copies of the G version. In an earlier study of about 453,000 people,
     the G version went with higher neuroticism scores than the T version, on average. P = 4.9e-22. The study reports the
