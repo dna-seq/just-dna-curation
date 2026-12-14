@@ -12,6 +12,14 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
+- Next: hair colour, Hysi 2018 (PMID 29662168; full text cached 2026-12-14). Plan with the model-reviewer
+  (649821989): one row per Supplementary Table 2 lead, meta-analysis beta per copy on the coded blond-to-black scale
+  (red's place not stated), headline `Darker hair` / `Lighter hair`; tier A where the VisiGen replication (27,865,
+  independent) passes P < 0.05/123 with the same sign, else B; overlaps secondary. Before rows: fetch Table S2
+  (Europe PMC timed out 2026-12-14) and read the publisher correction (PMID 31150021). Then Morgan 2018 for MC1R red
+  hair; the two X-chromosome eye leads wait on how a man's single copy is shown.
+- Headlines say the direction in all skin traits (Anton 649813209): `Eyes bluer` / `Eyes browner`, `Tans worse` /
+  `Tans better`, `Skin lighter` / `Skin darker`, `Lower photo saturation` (Liu); accepted by the reviewer (649821318).
 - Skin colour in Europeans, Liu 2015 (PMID 25963972), 2026-12-14, option (a) (model-reviewer 649804986; the
   curator's skin/liu.py, run after eye.py and tan.py): MC1R rs4268748 the one new row, tier B (all three cohorts were
   discovery; NCDS gives P only), effect the Rotterdam photo saturation per copy (Table S2), lower = lighter, read from
