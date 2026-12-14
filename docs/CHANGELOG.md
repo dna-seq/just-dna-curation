@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified and indexed 48 refreshed production reports across 24 modules. Recorded missing findings and effect bars.
 - Flagged ambiguous placement of the coronary proxy estimate in two FURIN conclusions for curator review.
 
 - `curate check rows`: for a legacy row, the odds ratios printed in any of its texts identify the study whose model counts, so a conclusion saying "each copy" may leave the number to its headline; coronary's per-copy warnings 83 → 4.

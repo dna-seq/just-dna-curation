@@ -22,7 +22,12 @@ and source revisions. All 4,611 findings and conclusions match. All 1,497 displa
 row bars have endpoint labels. Skin passed Chromium alignment checks. These reruns
 retain superseded wording and stay private. Check the incoming Sleep 1.0.7 and Coronary 2.4.1 builds
 again as they arrive. Keep separate the 24 production modules requested in 649821939,
-awaiting the 48 replacements on ca44850 after the first pass used 4eeb5f2 (649826699).
+now [available as 48 verified downloads](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210).
+All 24 registry digests checked. Lite ca44850 matched the earlier run’s manifest rows and modules.
+All 266 visible variant tables fit at three desktop widths. The eight combined-trait reports also fit.
+No effect bars appeared. Coronary, lipids, longevity, thrombophilia, VO₂ max and Superhuman
+lack a separate Finding column. Drug response uses grouped sections. Await Lite clarification
+(649852629) and the board link. This verifies delivery and layout only.
 Check combined phenotype and drug sections on their own terms. For sparse ClinVar
 reports distinguish zero matches from unavailable calls and failed annotation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record
