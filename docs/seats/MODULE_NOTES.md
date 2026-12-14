@@ -187,6 +187,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   (`uv run pipelines validate-module` resolves to the root package's `pipelines`, which lacks it; told just-dna-lite/lead).
   Exit 1 on any disagreement. 2026-12-14: skin_looks 0.3.1 582/582, 0.3.0 564/564, sleep 1.0.7 1155/1155,
   Big Five 3.2.6 4704/4704, 0 disagreeing, 0 unknown, none not assessed.
+- **V6 (direction against PGS Catalog scores, just-dna-lite b012b9f)**: same command with `--checks v6`. 2026-12-15 on the
+  held three: skin 0.3.1 5/13 (3 tanning sites opposite by trait coding: our rows are odds of tanning poorly, the scores
+  ease of tanning), sleep 1.0.7 20/28 (all 8 against one genome-wide insomnia score), Big Five 3.2.6 1049/1064 (clumped
+  30/30; 15 against genome-wide neuroticism scores). Sent to reviewer and curator (650149304); asks unchanged.
 
 ## Modules
 
