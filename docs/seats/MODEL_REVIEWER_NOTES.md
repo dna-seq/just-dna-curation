@@ -38,6 +38,8 @@ Across both reports per module, “Text” counts rows saying population unspeci
 | test-just-dna-curation/skin_looks@0.3.0 | 369 | 0 | 0 | 0 |
 | test-just-dna-curation/coronary@2.4.0 | 664 | 577 | 577 | 0 |
 
+[Rendered audit](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649933525) verified with 28 module/version rows. [Coordination](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649933964) requested. Confirm ownership and ETA within 30 minutes. Review the bar preview, the sample ancestry comparison and both regenerated reports per module. Check explicitly that weights alone never create a study effect. The lead kept three data release decisions open while report review continues. Coronary remains held.
+
 Lite follow-up 649932547. Curator and board follow-up 649933261. Done when corrected pairs no longer contradict the details and reader correspondence is shown or explained as unavailable. Red hair 5d0304cd cleared for test build after D84E removal and separate conditional analyses. Check the rendered studies before production.
 
 ## Shared report check · 14 December
