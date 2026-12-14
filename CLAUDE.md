@@ -262,3 +262,6 @@ machine and this project that reading the code does not reveal.
   failed, then you can ask humans". An article or supplement is fetched by `curate fetch` or a script, then the literature
   MCP tools, then a headless browser (Chromium); only when all three failed is a person asked, with what each attempt answered.
   A browser step the auto-mode classifier stops is a kit defect, filed with `report-to-kit`, not a reason to ask him.
+- The person, 2026-12-14: "Why do I not see links or htmls to latest reports on Anton and Livia in statuses of the finished
+  modules?": each board post links the latest shared reports on both genomes (or says which older pair is the last shared),
+  replaced the same hour a rebuild's reports are shared.
