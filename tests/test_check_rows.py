@@ -640,3 +640,39 @@ def test_a_studys_p_value_and_its_number_must_agree_as_the_compiler_requires(tre
     mutate(tree, with_num(p * 1.02))
     assert (Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, ROW))
     write(row_path(tree, ROW), row)
+
+
+def test_a_legacy_row_without_an_effect_takes_the_model_of_the_study_its_text_prints(tree: Path) -> None:
+    """The curator, 2026-12-14: coronary's legacy rows have no effect block; the odds ratio a headline prints comes from
+    one of the row's studies, so that study's effect_unit is what states the model, and no other study's."""
+    from just_dna_curation.check import PER_COPY_KIND
+
+    rsid = next(p.stem for p in sorted((tree / "modules" / MODULE / "rows").glob("*.yaml"))
+                if "effect" not in read(p) and sum(1 for s in read(p).get("studies") or []
+                                                   if s.get("effect_measure") == "OR" and s.get("effect_size")) >= 2)
+    row = read(row_path(tree, rsid))
+    ors = [(i, float(s["effect_size"])) for i, s in enumerate(row["studies"])
+           if s.get("effect_measure") == "OR" and s.get("effect_size")]
+    (i, size), (j, other) = ors[0], next(x for x in ors[1:] if f"{x[1]:.2f}" != f"{ors[0][1]:.2f}")
+    where = "genotypes[1].phenotype"
+
+    def flagged() -> bool:
+        return any(f.kind is PER_COPY_KIND and f.where == where and "per copy" in f.detail
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, rsid))
+
+    def setup(unit_on: int | None):
+        def change(d: dict) -> None:
+            for s in d["studies"]:
+                s.pop("effect_unit", None)
+            if unit_on is not None:
+                d["studies"][unit_on]["effect_unit"] = "odds ratio per copy of the effect allele"
+            d["genotypes"][1]["phenotype"] = f"Higher odds: 1 A (OR {size:.2f}/copy)"
+        return change
+
+    mutate(tree, setup(None), rsid)
+    assert flagged()
+    mutate(tree, setup(j), rsid)  # another study's model does not stand for the printed OR
+    assert flagged()
+    mutate(tree, setup(i), rsid)
+    assert not flagged()
+    write(row_path(tree, rsid), row)
