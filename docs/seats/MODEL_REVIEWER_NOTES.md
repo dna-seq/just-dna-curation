@@ -1,7 +1,7 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-The shared layout is in use. Big Five 3.2.6 and Skin 0.2.3 passed direction checks but clip the right edge on desktop. Lite fix requested (649825745). Check every visible result table for horizontal overflow and verify the last control is fully visible at desktop widths before sharing replacements.
+The shared layout is in use. Big Five 3.2.6 and Skin 0.2.3 passed direction checks but clip the right edge on desktop. Lite fix requested (649825745). Check every visible result table for horizontal overflow and verify the last control is fully visible in Chromium at 1366, 1500 and 1920 px before sharing replacements.
 **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
