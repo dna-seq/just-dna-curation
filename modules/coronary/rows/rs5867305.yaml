@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: CA/CA
     state: neutral
-    phenotype: "Coronary disease: 0 C (OR 1.034/copy)"
+    phenotype: "Coronary disease: 0 C copies"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the SKP2 gene, which this module takes as the baseline chance of coronary artery disease (narrowing

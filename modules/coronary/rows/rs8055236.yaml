@@ -36,7 +36,7 @@ genotypes:
       more. This is not a diagnosis.
   - genotype: T/T
     state: neutral
-    phenotype: "Coronary disease: 0 G (OR 1.039/copy)"
+    phenotype: "Coronary disease: 0 G copies"
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the less common T version at this spot in the CDH13 gene. An estimated 3 in 100 people
       of European ancestry carry this combination. You have no copy of the G version that one 2007 study linked to

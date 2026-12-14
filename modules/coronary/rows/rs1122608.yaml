@@ -45,7 +45,7 @@ genotypes:
       smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: T/T
     state: neutral
-    phenotype: "Coronary disease: 0 G (OR 1.08/copy)"
+    phenotype: "Coronary disease: 0 G copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this
       combination. You have no copy of the G version linked to slightly higher odds of coronary artery disease here.

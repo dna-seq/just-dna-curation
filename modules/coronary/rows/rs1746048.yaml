@@ -46,7 +46,7 @@ genotypes:
       more. This is not a diagnosis.
   - genotype: T/T
     state: protective
-    phenotype: "Coronary disease: 0 C (OR 1.09/copy)"
+    phenotype: "Coronary disease: 0 C copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the CXCL12 gene. An estimated 2 in 100
       people of European ancestry carry this combination. Each copy of C was linked to slightly higher odds of

@@ -37,7 +37,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: "Coronary disease: 0 T (OR 1.08/copy)"
+    phenotype: "Coronary disease: 0 T copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the CXCL12 gene. An estimated 2 in 100
       people of European ancestry carry this combination. You have no copy of the T version linked to slightly higher

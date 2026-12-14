@@ -44,7 +44,7 @@ genotypes:
       diagnosis.
   - genotype: A/A
     state: neutral
-    phenotype: "Coronary disease: 0 G (OR 1.12/copy)"
+    phenotype: "Coronary disease: 0 G copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2
       genes. About 1 in 100 people of European ancestry carry this combination, by an estimate. You have no copy of

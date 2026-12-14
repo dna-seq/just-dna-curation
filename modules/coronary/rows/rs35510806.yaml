@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: "Coronary disease: 0 TA (OR 0.967/copy)"
+    phenotype: "Coronary disease: 0 TA copies"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the CENPW gene, which this module takes as the baseline chance of coronary artery disease (narrowing

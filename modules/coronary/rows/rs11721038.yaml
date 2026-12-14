@@ -26,7 +26,7 @@ effect:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: "Coronary disease: 0 C (OR 0.956/copy)"
+    phenotype: "Coronary disease: 0 C copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the more common version at
       this spot near the MECOM gene, which this module takes as the baseline chance of coronary artery disease

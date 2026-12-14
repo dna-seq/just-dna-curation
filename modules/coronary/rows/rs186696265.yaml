@@ -23,7 +23,7 @@ effect:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: "Coronary disease: 0 T (OR 1.677/copy)"
+    phenotype: "Coronary disease: 0 T copies"
     conclusion: >-
       Well established, larger effect (research grade): You carry two copies of the common version at this spot near the PLG gene, the result about 97 in 100 people
       have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on blood

@@ -46,7 +46,7 @@ genotypes:
       and diabetes matter far more. This is not a diagnosis.
   - genotype: G/G
     state: protective
-    phenotype: "Coronary disease: 0 A (OR 1.11/copy)"
+    phenotype: "Coronary disease: 0 A copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes. An estimated 5
       in 100 people of European ancestry carry this combination. Each copy of G was linked to lower LDL ("bad")

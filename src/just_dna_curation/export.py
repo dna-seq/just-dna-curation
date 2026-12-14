@@ -645,7 +645,7 @@ def _same_effect(study: tuple[str, float, float] | None, e: str, x: float) -> bo
 
 def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str, float, float] | None,
                  out: Export) -> list[str]:
-    """A kept seed line's headline as `<prefix>: k E (OR x/copy)` and, after its conclusion's first sentence, the
+    """A kept seed line's headline as `<prefix>: k E (OR x/copy)` (`<prefix>: 0 E copies` with no copy) and, after its conclusion's first sentence, the
     odds ratio per copy, and the p-value of its rsid's seed study where that study gives the same effect, from the line's own effect and its rsid's seed study (vocab.yaml
     seed_values). A line without an odds ratio and its allele keeps its words and is counted."""
     get = {k: line[header.index(k)] for k in ("rsid", "genotype", "effect_allele", "effect_size", "effect_measure")}
@@ -659,7 +659,8 @@ def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str,
         return line
     k = get["genotype"].split("/").count(e)
     line = list(line)
-    line[header.index("phenotype")] = f"{sv['prefix']}: {k} {e} (OR {_fmt_or(x)}/copy)"
+    line[header.index("phenotype")] = (f"{sv['prefix']}: 0 {e} copies" if k == 0 else  # the estimate stays in the text
+                                       f"{sv['prefix']}: {k} {e} (OR {_fmt_or(x)}/copy)")
     ci = header.index("conclusion")
     text = line[ci]
     p = f" (P = {_fmt_p(study[2])})" if _same_effect(study, e, x) else ""

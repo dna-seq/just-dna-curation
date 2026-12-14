@@ -38,7 +38,8 @@ evidence. The shape:
   lacks `from`).
 - `seed_values` (optional): `{prefix, outcome, reason}`, the finding in at most two words (`Coronary disease`), the
   outcome as the text names it, and why. The export heads each kept seed line with an odds ratio and its allele
-  `<prefix>: k E (OR x/copy)`, k the allele's copies in the genotype, x to three decimals, and adds after its
+  `<prefix>: k E (OR x/copy)`, k the allele's copies in the genotype (`<prefix>: 0 E copies` for none, the estimate
+  then only in the text), x to three decimals, and adds after its
   conclusion's first sentence `In the study, each copy of E went with x times the odds of <outcome> (P = p).`, the
   P from its rsid's seed study where that study gives the same effect (the same allele and OR, or the other allele and
   its reciprocal). It runs after `seed_text_fixes`. A line without an odds ratio and its allele keeps its words and is

@@ -607,9 +607,12 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
             continue
         x = float(b["effect_size"])
         k = b["genotype"].split("/").count(e)
-        assert a["phenotype"].startswith(f"Coronary disease: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
-        printed = float(a["phenotype"].split("(OR ")[1].split("/")[0])
-        assert abs(printed - x) <= 0.0005 + 1e-12
+        if k == 0:
+            assert a["phenotype"] == f"Coronary disease: 0 {e} copies"
+        else:
+            assert a["phenotype"].startswith(f"Coronary disease: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
+            printed = float(a["phenotype"].split("(OR ")[1].split("/")[0])
+            assert abs(printed - x) <= 0.0005 + 1e-12
         assert len(a["phenotype"].split()) <= 6
         added = a["conclusion"].replace(b["conclusion"][: b["conclusion"].find(". ") + 1], "", 1)
         assert added.startswith(f" In the study, each copy of {e} went with ")

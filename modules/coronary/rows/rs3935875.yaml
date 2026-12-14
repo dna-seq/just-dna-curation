@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: G/G
     state: neutral
-    phenotype: "Coronary disease: 0 A (OR 0.968/copy)"
+    phenotype: "Coronary disease: 0 A copies"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at
       this spot near the GPSM1 gene, which this module takes as the baseline chance of coronary artery disease

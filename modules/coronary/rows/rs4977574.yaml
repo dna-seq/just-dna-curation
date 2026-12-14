@@ -22,7 +22,7 @@ tier:
 genotypes:
   - genotype: A/A
     state: neutral
-    phenotype: "Coronary disease: 0 G (OR 1.192/copy)"
+    phenotype: "Coronary disease: 0 G copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, the region most studied
       for coronary artery disease; an estimated 26 in 100 people of European ancestry carry this combination. It is the

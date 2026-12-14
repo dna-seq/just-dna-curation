@@ -20,7 +20,7 @@ tier:
 genotypes:
   - genotype: G/G
     state: neutral
-    phenotype: "Coronary disease: 0 C (OR 1.24/copy)"
+    phenotype: "Coronary disease: 0 C copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot near the CDKN2B-AS1 gene, the region most studied for
       coronary artery disease; an estimated 28 in 100 people of European ancestry carry this combination. It carries no raised risk here: the other combinations are compared with it. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,

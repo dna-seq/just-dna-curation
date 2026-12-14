@@ -24,7 +24,7 @@ effect:
 genotypes:
   - genotype: TATTTA/TATTTA
     state: neutral
-    phenotype: "Coronary disease: 0 T (OR 0.945/copy)"
+    phenotype: "Coronary disease: 0 T copies"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the C1S gene, which this module takes as the baseline chance of coronary artery disease (narrowing

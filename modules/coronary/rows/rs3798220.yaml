@@ -16,7 +16,7 @@ tier:
 genotypes:
   - genotype: T/T
     state: neutral
-    phenotype: "Coronary disease: 0 C (OR 1.54/copy)"
+    phenotype: "Coronary disease: 0 C copies"
     conclusion: >-
       Well established, larger effect (research grade): You carry two copies of the common version of this LPA spot, the result about 96 in 100 people of European
       ancestry have. It does not raise your lipoprotein(a), a blood fat linked to heart disease, though other LPA

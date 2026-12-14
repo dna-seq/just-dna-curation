@@ -25,7 +25,7 @@ effect:
 genotypes:
   - genotype: A/A
     state: neutral
-    phenotype: "Coronary disease: 0 AC (OR 1.035/copy)"
+    phenotype: "Coronary disease: 0 AC copies"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this spot
       near the FNDC3B gene, which this module takes as the baseline chance of coronary artery disease

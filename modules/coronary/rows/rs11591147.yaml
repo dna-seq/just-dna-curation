@@ -19,7 +19,7 @@ previous_tier: A
 genotypes:
   - genotype: G/G
     state: neutral
-    phenotype: "Coronary disease: 0 T (OR 0.778/copy)"
+    phenotype: "Coronary disease: 0 T copies"
     conclusion: >-
       Genome-wide in one large study, moderate effect (research grade): You carry two copies of the common version of this PCSK9 spot, the result about 97 in 100 people of European
       ancestry have, with the usual chance of coronary artery disease. Your overall heart risk depends far more on
