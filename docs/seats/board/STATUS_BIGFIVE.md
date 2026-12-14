@@ -1,5 +1,5 @@
-🟡 **#2 Big Five personality · 3.2.5** (cleared for build; headlines e.g. `Neuroticism · 1 G (+0.0103 score/copy)`)
-📊 **coverage:** 5 of 5 traits ✅ · 1,568 variants, from the largest GWAS (Lo et al.) plus earlier studies
-🧪 3.2.1 on the test registry has bare numbers in headlines; 3.2.3 names the trait (`Neuroticism · 1 G (−0.0169 each)`), model-reviewer ✅
-📄 no reports to assess yet; skip 3.2.1's
-➡️ module seat builds 3.2.5 → both genomes, shared columns → model-reviewer → your go
+🟢 **#2 Big Five personality · 3.2.5** (reviewed; your go asked)
+📊 **coverage:** 5 of 5 traits ✅ · 1,568 variants
+📄 **Assess:** both reports in the Big Five topic (model-reviewer's 🟢 post, 649811541)
+❓ **Your go:** production, and under which namespace? (649811947, copied to human decisions)
+➡️ headlines get the direction word next (as skin's do now); on your go the module seat publishes
