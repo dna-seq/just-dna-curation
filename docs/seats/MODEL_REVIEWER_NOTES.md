@@ -3,7 +3,8 @@
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Pending report checks · 14 December
 
-[Longevity panel review](https://github.com/dna-seq/longevity-loci/issues/10) · Done when the lead has a reproducible rule for all three splits.
+[Longevity panel review](https://github.com/dna-seq/longevity-loci/issues/10) · [Rule accepted](https://github.com/dna-seq/longevity-loci/issues/10#issuecomment-7698541631).
+Review 3.0.1 when posted to [Lite](https://github.com/dna-seq/just-dna-lite/pull/43). Verify rows 9, 103 and 159 and both reports before clearance.
 Choose a quality-checked panel matched to the study population, then use sample size for comparable panels.
 At rs9275160 A/G is defensible for the named gnomAD comparison only. The reported 174 heterozygotes versus
 217.5 expected under random pairing in 503 calls merits a source check. Recheck all three splits before
