@@ -50,7 +50,7 @@ genotypes:
     more than this spot does; sun protection matters whatever your result.
 - genotype: G/G
   state: neutral
-  phenotype: 'Tanning response: 0 A (OR 1.69/copy)'
+  phenotype: 'Tanning response: 0 A copies'
   conclusion: >-
     At this spot near the RALY gene you carry two copies of the G version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never tanning and only

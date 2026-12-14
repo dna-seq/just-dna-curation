@@ -30,35 +30,37 @@ genotypes:
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
     At this spot near the BCKDHB gene you carry two copies of the T version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the T version went with a skin lightness score +0.038 standard deviations per copy
-    compared with the A version (P = 3.7e-8). Lightness was measured from photographs of sun-exposed skin; in the study population
-    a higher score means lighter skin. The T version is on about 44 % of chromosomes in that study. In the study's replication
-    group (4,992 people) the result was inconclusive (+0.0288 per copy, P = 0.15). Caution: T and A read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, so no direction is given for
-    you. These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    living in South Korea, each copy of the T version went with a skin lightness score +0.038 standard deviations (SD, a measure
+    of how much lightness varied in the study group) per copy compared with the A version (P = 3.7e-8). Lightness was measured
+    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The T version is on about
+    44 % of chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0288
+    per copy, P = 0.15). Caution: T and A read the same on either DNA strand, so your file may name these two versions the
+    other way round from the study, so no direction is given for you. These results come from people of East Asian ancestry
+    and cannot predict your own skin tone.
 - genotype: A/T
   state: neutral
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
     At this spot near the BCKDHB gene you carry one copy of the T version and one of the A version. In a study of 48,433 people
     of East Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score +0.038 standard
-    deviations per copy compared with the A version (P = 3.7e-8). Lightness was measured from photographs of sun-exposed skin;
-    in the study population a higher score means lighter skin. The T version is on about 44 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the result was inconclusive (+0.0288 per copy, P = 0.15). Caution: T and
-    A read the same on either DNA strand, so your file may name these two versions the other way round from the study, so
-    no direction is given for you. These results come from people of East Asian ancestry and cannot predict your own skin
-    tone.
+    deviations (SD, a measure of how much lightness varied in the study group) per copy compared with the A version (P = 3.7e-8).
+    Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means lighter skin.
+    The T version is on about 44 % of chromosomes in that study. In the study's replication group (4,992 people) the result
+    was inconclusive (+0.0288 per copy, P = 0.15). Caution: T and A read the same on either DNA strand, so your file may name
+    these two versions the other way round from the study, so no direction is given for you. These results come from people
+    of East Asian ancestry and cannot predict your own skin tone.
 - genotype: A/A
   state: neutral
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
     At this spot near the BCKDHB gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the T version went with a skin lightness score +0.038 standard deviations per copy
-    compared with the A version (P = 3.7e-8). Lightness was measured from photographs of sun-exposed skin; in the study population
-    a higher score means lighter skin. The T version is on about 44 % of chromosomes in that study. In the study's replication
-    group (4,992 people) the result was inconclusive (+0.0288 per copy, P = 0.15). Caution: T and A read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, so no direction is given for
-    you. These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    living in South Korea, each copy of the T version went with a skin lightness score +0.038 standard deviations (SD, a measure
+    of how much lightness varied in the study group) per copy compared with the A version (P = 3.7e-8). Lightness was measured
+    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The T version is on about
+    44 % of chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0288
+    per copy, P = 0.15). Caution: T and A read the same on either DNA strand, so your file may name these two versions the
+    other way round from the study, so no direction is given for you. These results come from people of East Asian ancestry
+    and cannot predict your own skin tone.
 flags:
 - token: strand_unconfirmed
 studies:

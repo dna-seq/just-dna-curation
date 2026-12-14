@@ -49,7 +49,7 @@ genotypes:
     a fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: A/A
   state: neutral
-  phenotype: 'Eye colour: 0 G (−0.318 points/copy)'
+  phenotype: 'Eye colour: 0 G copies'
   conclusion: >-
     At this spot in a region without genes; the nearest, IGFBP7, is about 1.4 million DNA letters away you carry two copies
     of the A version. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue)

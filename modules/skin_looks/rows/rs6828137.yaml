@@ -48,7 +48,7 @@ genotypes:
     eye colour itself is the best guide to your eye colour.
 - genotype: G/G
   state: neutral
-  phenotype: 'Eye colour: 0 T (−0.041 points/copy)'
+  phenotype: 'Eye colour: 0 T copies'
   conclusion: >-
     At this spot near the TIGD2 gene you carry two copies of the G version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score

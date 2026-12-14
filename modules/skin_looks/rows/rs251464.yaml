@@ -50,7 +50,7 @@ genotypes:
     sun protection matters whatever your result.
 - genotype: G/G
   state: neutral
-  phenotype: 'Tanning response: 0 C (OR 0.94/copy)'
+  phenotype: 'Tanning response: 0 C copies'
   conclusion: >-
     At this spot near the PPARGC1B gene you carry two copies of the G version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the C version went with 0.94 times the odds of tanning poorly (never tanning and only
