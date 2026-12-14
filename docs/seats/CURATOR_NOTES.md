@@ -4,10 +4,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-14, late)
 
-- **Module held: skin_looks.** 0.2.2 passed the model-reviewer's paired review (🟢 for Anton): eye colour (50,
-  27 at A from ST4), tanning (20 at B), East Asian lightness (15 at B), European skin colour (Liu 2015: MC1R new row
-  at B, four secondary). Generators run in order: skin/lightness.py, eye.py, tan.py, liu.py (curator-scripts).
-  Next per its PROGRESS: the two X-chromosome eye leads, hair colour (Hysi 2018), MC1R red hair.
+- **Module held: skin_looks.** 0.2.3 passed (🟢 for Anton). Hair colour (Hysi 2018, 107 rows) is with the
+  model-reviewer for 0.3.0. Generators in order: skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py.
+  Waiting on the lead: an explicit effect_model `unknown` (asked 649825097), then set it on the hair colour rows and
+  Sleep's 121 unknown-model rows. Next per PROGRESS: MC1R red hair (Morgan 2018); X leads wait on male ploidy.
 - **Report standard** (FORMATS "The report every module shares"): headline `<Trait>: k E (value unit/copy)`, zero
   copies `<Trait>: 0 E copies`, never "(reference)", six words at most; "/copy" only where the paper states a
   per-allele model (else `(OR x)` and the text says it could not be verified); carrier rows `carrier (OR x)`, two
