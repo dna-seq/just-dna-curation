@@ -37,9 +37,9 @@ genotypes:
     poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48), though which
     way each of them pointed is in a table not read here. The less common version at this spot is on about 22 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour
-    was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083 per copy on a 0 to
-    1 scale, P = 6.3e-11).
+    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of
+    the A version went with higher photo saturation of the skin (+0.0083 per copy on a 0 to 1 scale, P = 6.3e-11), and the
+    same people were rated darker on a three-step skin darkness scale (P = 4.5e-77).
 - genotype: A/G
   state: neutral
   phenotype: 'Tanning response: 1 A (OR 0.74/copy)'
@@ -50,9 +50,9 @@ genotypes:
     above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48),
     though which way each of them pointed is in a table not read here. The less common version at this spot is on about 22
     % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection
-    matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults
-    whose skin colour was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083
-    per copy on a 0 to 1 scale, P = 6.3e-11).
+    matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults,
+    each copy of the A version went with higher photo saturation of the skin (+0.0083 per copy on a 0 to 1 scale, P = 6.3e-11),
+    and the same people were rated darker on a three-step skin darkness scale (P = 4.5e-77).
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -63,9 +63,9 @@ genotypes:
     poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 3e-48), though which
     way each of them pointed is in a table not read here. The less common version at this spot is on about 22 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour
-    was measured from photographs, each copy of the A version went with darker skin (saturation +0.0083 per copy on a 0 to
-    1 scale, P = 6.3e-11).
+    your result. The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of
+    the A version went with higher photo saturation of the skin (+0.0083 per copy on a 0 to 1 scale, P = 6.3e-11), and the
+    same people were rated darker on a three-step skin darkness scale (P = 4.5e-77).
 studies:
 - note: pmid-29739929
   quote: q22
@@ -119,6 +119,25 @@ studies:
   study_design: gwas
   statistical_test: >-
     univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0013
+  sample_size: 5857
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-25963972
+  quote: q9
+  role: other
+  trait: skin_colour
+  population: Liu 2015, Rotterdam Study, perceived skin darkness
+  ancestry:
+  - EUR
+  p_value: '4.5e-77'
+  p_value_num: 4.48036330763027e-77
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.2101
+  effect_measure: beta
+  effect_unit: 3-level perceived skin darkness per copy of A1
+  study_design: gwas
+  statistical_test: univariate, Table S2; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -38,8 +38,8 @@ genotypes:
     the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less common version at this
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
-    study of 5,857 adults whose skin colour was measured from photographs, each copy of the A version went with lighter skin
-    (saturation -0.013 per copy on a 0 to 1 scale, P = 4.9e-13).
+    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6).
 - genotype: A/G
   state: neutral
   phenotype: 'Tanning response: 1 A (OR 1.69/copy)'
@@ -51,8 +51,9 @@ genotypes:
     55,382 people confirmed the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less
     common version at this spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you
     more than this spot does; sun protection matters whatever your result. The same spot is also linked to skin colour in
-    Europeans. In a Dutch study of 5,857 adults whose skin colour was measured from photographs, each copy of the A version
-    went with lighter skin (saturation -0.013 per copy on a 0 to 1 scale, P = 4.9e-13).
+    Europeans. In a Dutch study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013
+    per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P
+    = 3.3e-6).
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -64,8 +65,8 @@ genotypes:
     the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less common version at this
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
-    study of 5,857 adults whose skin colour was measured from photographs, each copy of the A version went with lighter skin
-    (saturation -0.013 per copy on a 0 to 1 scale, P = 4.9e-13).
+    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6).
 studies:
 - note: pmid-29739929
   quote: q24
@@ -118,6 +119,25 @@ studies:
   study_design: gwas
   statistical_test: >-
     univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0018
+  sample_size: 5857
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-25963972
+  quote: q12
+  role: other
+  trait: skin_colour
+  population: Liu 2015, Rotterdam Study, perceived skin darkness
+  ancestry:
+  - EUR
+  p_value: '3.3e-6'
+  p_value_num: 3.34494949044696e-06
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: -0.0759
+  effect_measure: beta
+  effect_unit: 3-level perceived skin darkness per copy of A1
+  study_design: gwas
+  statistical_test: univariate, Table S2; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5

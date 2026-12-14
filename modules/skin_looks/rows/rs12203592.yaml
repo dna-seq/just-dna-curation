@@ -41,8 +41,9 @@ genotypes:
     this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
     copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
-    also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour was measured from photographs,
-    each copy of the T version went with lighter skin (saturation -0.01 per copy on a 0 to 1 scale, P = 2.6e-9).
+    also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
+    photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
+    a three-step skin darkness scale (P = 0.0007).
 - genotype: C/T
   state: neutral
   phenotype: 'Tanning response: 1 T (OR 1.74/copy)'
@@ -55,9 +56,9 @@ genotypes:
     less common version at this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells
     you more than this spot does; sun protection matters whatever your result. The same spot is also linked to eye colour:
     in another study each copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
-    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour was measured
-    from photographs, each copy of the T version went with lighter skin (saturation -0.01 per copy on a 0 to 1 scale, P =
-    2.6e-9).
+    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version
+    went with lower photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were
+    rated lighter on a three-step skin darkness scale (P = 0.0007).
 - genotype: C/C
   state: neutral
   phenotype: 'Tanning response: 0 T copies'
@@ -70,8 +71,9 @@ genotypes:
     this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
     copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
-    also linked to skin colour in Europeans. In a Dutch study of 5,857 adults whose skin colour was measured from photographs,
-    each copy of the T version went with lighter skin (saturation -0.01 per copy on a 0 to 1 scale, P = 2.6e-9).
+    also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
+    photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
+    a three-step skin darkness scale (P = 0.0007).
 studies:
 - note: pmid-29739929
   quote: q11
@@ -159,6 +161,25 @@ studies:
   study_design: gwas
   statistical_test: >-
     univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0017
+  sample_size: 5857
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-25963972
+  quote: q8
+  role: other
+  trait: skin_colour
+  population: Liu 2015, Rotterdam Study, perceived skin darkness
+  ancestry:
+  - EUR
+  p_value: '0.0007'
+  p_value_num: 0.000697869920040086
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: -0.0519
+  effect_measure: beta
+  effect_unit: 3-level perceived skin darkness per copy of A1
+  study_design: gwas
+  statistical_test: univariate, Table S2; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
