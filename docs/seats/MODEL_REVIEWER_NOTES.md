@@ -10,6 +10,8 @@ Forward report bugs to Lite once per issue and collect further evidence in that 
 
 ## Shared report check · 14 December
 
+Coronary follow-up (649829997). Check both rs17514846 carrier conclusions on the next build. The proxy odds ratio belongs with coronary odds, separate from the laboratory observation about FURIN expression. Four-module row check at 9d85fd10 showed 78 unverified warnings and no per-copy warning.
+
 Skin 0.3.0 and Sleep 1.0.7 local review (649828559). All 1,103 findings and conclusions match the candidate specs. All 442 primary results with unknown dosage show rounded study estimates without multiplication or a bar. Keep these versions because the existing caveat explicitly describes the uncertainty. Carry the wording change into the next release. Await current Lite manifests and desktop checks before sharing.
 
 ### Report refresh requested in 649821856

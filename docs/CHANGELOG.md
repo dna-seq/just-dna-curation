@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Flagged ambiguous placement of the coronary proxy estimate in two FURIN conclusions for curator review.
+
 - `curate check rows`: for a legacy row, the odds ratios printed in any of its texts identify the study whose model counts, so a conclusion saying "each copy" may leave the number to its headline; coronary's per-copy warnings 83 → 4.
 - Checked Skin 0.3.0 and Sleep 1.0.7 local reports against the candidate specs, including estimates with unknown dosage.
 
