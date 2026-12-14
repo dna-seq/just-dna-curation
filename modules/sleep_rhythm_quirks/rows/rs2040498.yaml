@@ -1,6 +1,6 @@
 rsid: rs2040498
 gene: ANKIB1
-group: handedness_lead
+group: ambidexterity_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Ambidexterity: 2 A (OR 1.0589)"
+  phenotype: "Higher odds: 2 A (OR 1.0589)"
   conclusion: >-
     At this spot near the ANKIB1 gene you carry two copies of the A version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 147,000), the A version went with higher odds of reporting
@@ -36,7 +36,7 @@ genotypes:
     useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: "Ambidexterity: 1 A (OR 1.0589)"
+  phenotype: "Higher odds: 1 A (OR 1.0589)"
   conclusion: >-
     At this spot near the ANKIB1 gene you carry one copy of the A version and one of the T version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 147,000), the A version went with higher

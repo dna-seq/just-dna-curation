@@ -38,7 +38,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Insomnia: 1 G (OR 1.04)"
+  phenotype: "Higher odds: 1 G (OR 1.04)"
   conclusion: >-
     At this spot in the LIN28B gene you carry one copy of the G version and one of the A version. In a study of about
     238,000 people, the G version went with higher odds of frequent insomnia symptoms than the A version (odds ratio
@@ -50,7 +50,7 @@ genotypes:
     assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Insomnia: 2 G (OR 1.04)"
+  phenotype: "Higher odds: 2 G (OR 1.04)"
   conclusion: >-
     At this spot in the LIN28B gene you carry two copies of the G version. In a study of about 238,000 people, the G
     version went with higher odds of frequent insomnia symptoms than the A version (odds ratio 1.04; the paper does

@@ -1,6 +1,6 @@
 rsid: rs9581731
 gene: WASF3
-group: handedness_lead
+group: left_handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
@@ -37,7 +37,7 @@ genotypes:
     this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: "Left-handedness: 1 T (OR 0.9793)"
+  phenotype: "Lower odds: 1 T (OR 0.9793)"
   conclusion: >-
     At this spot near the WASF3 gene you carry one copy of the C version and one of the T version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 670,000), the C version went with higher
@@ -48,7 +48,7 @@ genotypes:
     spot, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Left-handedness: 2 T (OR 0.9793)"
+  phenotype: "Lower odds: 2 T (OR 0.9793)"
   conclusion: >-
     At this spot near the WASF3 gene you carry two copies of the T version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 670,000), the C version went with higher odds of being

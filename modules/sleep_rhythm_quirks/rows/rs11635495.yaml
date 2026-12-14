@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Insomnia: 2 C (OR 1.04)"
+  phenotype: "Higher odds: 2 C (OR 1.04)"
   conclusion: >-
     At this spot near the C15orf61 gene you carry two copies of the C version. In a study of about 238,000 people, the
     C version went with higher odds of frequent insomnia symptoms than the T version (odds ratio 1.04; the paper does
@@ -39,7 +39,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: "Insomnia: 1 C (OR 1.04)"
+  phenotype: "Higher odds: 1 C (OR 1.04)"
   conclusion: >-
     At this spot near the C15orf61 gene you carry one copy of the C version and one of the T version. In a study of
     about 238,000 people, the C version went with higher odds of frequent insomnia symptoms than the T version (odds

@@ -24,7 +24,8 @@ groups:   # one per trait, so the export's category names the trait and a report
   restless_legs_lead: {method: gwas-lead, category: "Restless legs", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
   walking_pace_lead: {method: gwas-lead, category: "Walking pace", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
   beat_synchronization_lead: {method: gwas-lead, category: "Beat synchronization", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  handedness_lead: {method: gwas-lead, category: "Handedness", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  left_handedness_lead: {method: gwas-lead, category: "Left-handedness", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 2"}
+  ambidexterity_lead: {method: gwas-lead, category: "Ambidexterity", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 12"}
   reaction_time_variability_lead: {method: gwas-lead, category: "Reaction time variability", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it; no value implied
@@ -33,7 +34,7 @@ orientation: "as the source table prints its effect allele; direction says wheth
 weight_scales:
   none:
     compute: none
-    groups: [napping_lead, insomnia_lead, restless_legs_lead, walking_pace_lead, beat_synchronization_lead, handedness_lead, reaction_time_variability_lead]
+    groups: [napping_lead, insomnia_lead, restless_legs_lead, walking_pace_lead, beat_synchronization_lead, left_handedness_lead, ambidexterity_lead, reaction_time_variability_lead]
 
 significance:
   significant: 5.0e-8

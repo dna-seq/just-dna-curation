@@ -42,7 +42,7 @@ genotypes:
     will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/T
   state: neutral
-  phenotype: "Restless legs: 1 T (OR 1.89)"
+  phenotype: "Higher odds: 1 T (OR 1.89)"
   conclusion: >-
     At this spot near the MEIS1 gene you carry one copy of the T version and one of the G version. In a study of about
     481,000 people (10,257 with restless legs syndrome), the T version went with higher odds of restless legs syndrome
@@ -54,7 +54,7 @@ genotypes:
     whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: "Restless legs: 2 T (OR 1.89)"
+  phenotype: "Higher odds: 2 T (OR 1.89)"
   conclusion: >-
     At this spot near the MEIS1 gene you carry two copies of the T version. In a study of about 481,000 people (10,257
     with restless legs syndrome), the T version went with higher odds of restless legs syndrome than the G version

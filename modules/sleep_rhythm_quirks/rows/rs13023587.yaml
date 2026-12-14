@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Napping: 2 C (+0.0074 points/copy)"
+  phenotype: "More napping: 2 C (+0.0074 points/copy)"
   conclusion: >-
     At this spot in the region near the FSHR, STON1-GTF2A1L genes you carry two copies of the C version. In a study of
     about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the G
@@ -40,7 +40,7 @@ genotypes:
     any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: "Napping: 1 C (+0.0074 points/copy)"
+  phenotype: "More napping: 1 C (+0.0074 points/copy)"
   conclusion: >-
     At this spot in the region near the FSHR, STON1-GTF2A1L genes you carry one copy of the C version and one of the G
     version. In a study of about 453,000 people, each copy of the C version went with very slightly more frequent

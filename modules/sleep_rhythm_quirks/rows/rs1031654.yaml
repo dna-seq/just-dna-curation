@@ -39,7 +39,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/C
   state: neutral
-  phenotype: "Insomnia: 1 C (OR 1.05)"
+  phenotype: "Higher odds: 1 C (OR 1.05)"
   conclusion: >-
     At this spot near the OLFM4 gene you carry one copy of the C version and one of the A version. In a study of about
     238,000 people, the C version went with higher odds of frequent insomnia symptoms than the A version (odds ratio
@@ -51,7 +51,7 @@ genotypes:
     assess.
 - genotype: C/C
   state: neutral
-  phenotype: "Insomnia: 2 C (OR 1.05)"
+  phenotype: "Higher odds: 2 C (OR 1.05)"
   conclusion: >-
     At this spot near the OLFM4 gene you carry two copies of the C version. In a study of about 238,000 people, the C
     version went with higher odds of frequent insomnia symptoms than the A version (odds ratio 1.05; the paper does

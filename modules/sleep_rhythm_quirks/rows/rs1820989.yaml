@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Restless legs: 2 A (OR 1.12)"
+  phenotype: "Higher odds: 2 A (OR 1.12)"
   conclusion: >-
     At this spot, whose nearest gene is C1D, you carry two copies of the A version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the C
@@ -40,7 +40,7 @@ genotypes:
     to assess.
 - genotype: A/C
   state: neutral
-  phenotype: "Restless legs: 1 A (OR 1.12)"
+  phenotype: "Higher odds: 1 A (OR 1.12)"
   conclusion: >-
     At this spot, whose nearest gene is C1D, you carry one copy of the A version and one of the C version. In a study
     of about 481,000 people (10,257 with restless legs syndrome), the A version went with higher odds of restless legs

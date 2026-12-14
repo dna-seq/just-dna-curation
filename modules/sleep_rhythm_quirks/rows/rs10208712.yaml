@@ -39,7 +39,7 @@ genotypes:
     to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Restless legs: 1 G (OR 0.91)"
+  phenotype: "Lower odds: 1 G (OR 0.91)"
   conclusion: >-
     At this spot, whose nearest gene is DCDC2C, you carry one copy of the A version and one of the G version. In a
     study of about 481,000 people (10,257 with restless legs syndrome), the A version went with higher odds of
@@ -50,7 +50,7 @@ genotypes:
     troublesome symptoms are for a doctor to assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Restless legs: 2 G (OR 0.91)"
+  phenotype: "Lower odds: 2 G (OR 0.91)"
   conclusion: >-
     At this spot, whose nearest gene is DCDC2C, you carry two copies of the G version. In a study of about 481,000
     people (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome than
