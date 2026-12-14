@@ -14,11 +14,11 @@ The curator's order of work for this module, and why that order.
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
 - Red hair, Morgan 2018 (PMID 30531825), 2026-12-14 (the curator's skin/red.py, run last after hysi.py): the MC1R
   variants of Table 2 (marginal, unconditioned OR) that are conditional signals in Supplementary Table 1 (the selection,
-  its conditional P) with the OR on the same side of 1 (model-reviewer 649882362, 649882910): 7 new rows, tier B,
+  its own conditional OR and P, a separate study) with the OR on the same side of 1 (model-reviewer 649882362, 649882910, 649892676): 6 new rows, tier B,
   `Red hair association: 1 T copy`, the OR only in the text as the study's comparison, effect_model unknown, no
   percentages or combined prediction. rs1805007 (R151C) is already a tier A hair colour row: Morgan added there as
   secondary evidence (`locus_overlap:red_hair`), the hair colour row kept primary since both P are censored bounds,
-  flagged for review. Held: V60L rs1805005 (marginal 0.32 against conditional 3.255), I182Hfs rs555179612 (TC against
+  flagged for review. Held: D84E rs1805006 (Table 2 prints A, Supplementary Table 1 T, strand unresolved), V60L rs1805005 (marginal 0.32 against conditional 3.255), I182Hfs rs555179612 (TC against
   the record's C/CC), and the Table 2 variants that are no conditional lead (rs3212379, S83P, V92M, T95M, R163Q, and
   D294H rs1805009, deferred). The non-MC1R red hair loci (POMC, MSX2, ...) wait for the next pass.
 - Hair colour, Hysi 2018 (PMID 29662168), 2026-12-14 (the curator's skin/hysi_check.py, then hysi.py, run last after

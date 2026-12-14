@@ -4,15 +4,15 @@ group: red_hair_lead
 trait: red_hair
 verdict: added
 verdict_reason: >-
-  MC1R R213W, Strong-R in Morgan 2018 Table 2 (pmid-30531825#q11, legend pmid-30531825#q2): allele T, unconditioned OR 2.07
-  for red against black or brown hair (pmid-30531825#q1); a conditional signal in Supplementary Table 1 (pmid-30531825#q19,
+  MC1R R213W, Strong-R in Morgan 2018 Table 2 (pmid-30531825#q10, legend pmid-30531825#q2): allele T, unconditioned OR 2.07
+  for red against black or brown hair (pmid-30531825#q1); a conditional signal in Supplementary Table 1 (pmid-30531825#q17,
   pmid-30531825#q4) with the OR on the same side of 1. UK Biobank only, no independent replication in the paper: tier B (model-reviewer
   649882362), no weight. The pair T/C is in the GRCh38 record (C/G/T). The dosage model is not stated for the red hair analysis.
 tier:
   value: B
   cites:
-  - pmid-30531825#q11
-  - pmid-30531825#q19
+  - pmid-30531825#q10
+  - pmid-30531825#q17
 effect:
   effect_allele: T
   effect_size: 2.07
@@ -23,7 +23,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-30531825#q11
+  - pmid-30531825#q10
   - pmid-30531825#q2
 genotypes:
 - genotype: T/T
@@ -59,8 +59,26 @@ genotypes:
     here, or no copy here, cannot tell you whether you have red hair. Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-30531825
-  quote: q11
+  quote: q10
   role: anchor
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  effect_allele: T
+  effect_size: 2.07
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
+  study_design: gwas
+  statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30531825
+  quote: q17
+  role: other
   trait: red_hair
   population: Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
@@ -69,14 +87,15 @@ studies:
   p_value_num: 5.79e-50
   stat_significance: significant
   effect_allele: T
-  effect_size: 2.07
+  effect_size: 32.03
   effect_measure: OR
   effect_unit: >-
-    odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
+    odds ratio for red against black or brown hair, conditional on the preceding chromosome 16 signals; dosage model unknown
+    (pmid-30531825#q4)
   study_design: gwas
   statistical_test: >-
-    red against black plus brown hair GWAS; OR from Table 2 (initial), P from Supplementary Table 1 (conditional; 2.25E-308
-    there is the floor)
+    serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89986303, GRCh37; 2.25E-308
+    is the table's floor)
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5

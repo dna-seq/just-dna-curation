@@ -5,14 +5,14 @@ trait: red_hair
 verdict: added
 verdict_reason: >-
   MC1R R160W, Strong-R in Morgan 2018 Table 2 (pmid-30531825#q6, legend pmid-30531825#q2): allele T, unconditioned OR 4.16
-  for red against black or brown hair (pmid-30531825#q1); a conditional signal in Supplementary Table 1 (pmid-30531825#q14,
+  for red against black or brown hair (pmid-30531825#q1); a conditional signal in Supplementary Table 1 (pmid-30531825#q13,
   pmid-30531825#q4) with the OR on the same side of 1. UK Biobank only, no independent replication in the paper: tier B (model-reviewer
   649882362), no weight. The pair T/C is in the GRCh38 record (C/T). The dosage model is not stated for the red hair analysis.
 tier:
   value: B
   cites:
   - pmid-30531825#q6
-  - pmid-30531825#q14
+  - pmid-30531825#q13
 effect:
   effect_allele: T
   effect_size: 4.16
@@ -65,17 +65,36 @@ studies:
   population: Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
-  p_value: <1e-300
-  stat_significance: significant
+  stat_significance: unknown
   effect_allele: T
   effect_size: 4.16
   effect_measure: OR
   effect_unit: >-
     odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
   study_design: gwas
+  statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30531825
+  quote: q13
+  role: other
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  p_value: <1e-300
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 12.84
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for red against black or brown hair, conditional on the preceding chromosome 16 signals; dosage model unknown
+    (pmid-30531825#q4)
+  study_design: gwas
   statistical_test: >-
-    red against black plus brown hair GWAS; OR from Table 2 (initial), P from Supplementary Table 1 (conditional; 2.25E-308
-    there is the floor)
+    serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89986144, GRCh37; 2.25E-308
+    is the table's floor)
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5

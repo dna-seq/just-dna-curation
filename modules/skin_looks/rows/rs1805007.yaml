@@ -110,17 +110,14 @@ studies:
   population: Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
-  p_value: <1e-300
-  stat_significance: significant
+  stat_significance: unknown
   effect_allele: T
   effect_size: 10.98
   effect_measure: OR
   effect_unit: >-
     odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
   study_design: gwas
-  statistical_test: >-
-    red against black plus brown hair GWAS; OR from Table 2 (initial), P from Supplementary Table 1 (conditional; 2.25E-308
-    there is the floor)
+  statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
