@@ -303,6 +303,12 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `quote_absent` (the study cites no quote). It lets a module's README say why the enricher's literature pass,
   which searches only an abstract or a body text, finds fewer quotes than were authored (dna-seq/just-dna-compiler#53).
 
+`vocab.yaml` may state, per paper, the unit its effects are in: `study_units`, a list of `{pmid, unit, cites}`, the unit
+naming what it is per ("odds ratio per copy of the effect allele") and `cites` the quotes of that paper that state the
+model (`curate check rows` resolves them). The export writes it on every study line of that paper, seed or row, that has no
+`effect_unit`, each counted (`study line without effect_unit: its paper's unit`). A paper not listed keeps its lines as they
+are: an unknown model stays unknown.
+
 An anchor study whose effect allele and effect size are the row's effect, and which states no `effect_unit` of its own,
 is written with the row's `effect_unit`, so `studies.csv` says the unit and the per-copy model; each such line is counted
 (`anchor study without effect_unit`). A study with another estimate keeps its own unit or none.

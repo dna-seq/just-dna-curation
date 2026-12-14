@@ -204,6 +204,7 @@ class Vocab:
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
     seed_text_fixes: list[dict] = field(default_factory=list)  # {field, from, to, reason[, rsids]}, in order
     seed_values: dict | None = None  # {prefix, outcome, reason}: kept seed lines' headline and a sentence from their effect
+    study_units: dict[str, str] = field(default_factory=dict)  # pmid -> the unit its paper states for its effects
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -337,6 +338,26 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         elif len(seed_values["prefix"].split()) > 2:
             rule("seed_values.prefix", "at most two words (the finding), so the headline stays within six")
             seed_values = None
+    study_units: dict[str, str] = {}
+    raw_units = raw.get("study_units") or []
+    if not isinstance(raw_units, list):
+        rule("study_units", "a list of {pmid, unit, cites}")
+        raw_units = []
+    for i, su in enumerate(raw_units):
+        where = f"study_units[{i}]"
+        if not isinstance(su, dict) or set(su) != {"pmid", "unit", "cites"}:
+            rule(where, "a map of pmid, unit and cites, nothing else")
+        elif not re.fullmatch(r"\d+", str(su["pmid"])):
+            rule(f"{where}.pmid", f"{su['pmid']!r} is not a PubMed id")
+        elif not isinstance(su["unit"], str) or "per" not in su["unit"]:
+            rule(f"{where}.unit", "the unit as the paper states it, naming what it is per (e.g. per copy of the effect allele)")
+        elif not isinstance(su["cites"], list) or not su["cites"] or not all(
+                isinstance(c, str) and re.fullmatch(rf"pmid-{su['pmid']}#q\d+", c) for c in su["cites"]):
+            rule(f"{where}.cites", f"the quotes of pmid-{su['pmid']} that state the model, as pmid-{su['pmid']}#qN")
+        elif str(su["pmid"]) in study_units:
+            rule(f"{where}.pmid", "named twice")
+        else:
+            study_units[str(su["pmid"])] = su["unit"]
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -395,7 +416,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
-        seed_text_fixes=fixes, seed_values=seed_values,
+        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units,
     )
     return vocab, bad
 
@@ -942,6 +963,13 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
         findings += vocab_findings
         if vocab is None:
             continue
+        if vocab.study_units:  # each study unit rests on quotes of its paper that the corpus holds
+            raw_units = (yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {}).get("study_units") or []
+            for i, su in enumerate(raw_units):
+                for cite in su.get("cites") or []:
+                    key, _, qid = cite.partition("#")
+                    kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else Kind.OK
+                    findings.append(Finding(kind, module, vocab_path, f"study_units[{i}].cites", cite))
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)

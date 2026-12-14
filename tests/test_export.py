@@ -8,6 +8,7 @@ import csv
 import io
 import math
 import shutil
+from collections import Counter
 from pathlib import Path
 
 import pytest
@@ -697,3 +698,31 @@ def test_an_anchor_study_without_a_unit_carries_the_rows_unit_when_it_is_the_row
     result = export_module(tree, module)
     line = next(r for r in table(result.studies) if r["rsid"] == row["rsid"] and r["pmid"] == anchor_pmid)
     assert line["effect_unit"] == ""
+
+
+def test_a_papers_stated_unit_fills_every_study_line_of_that_paper_without_one(tree: Path) -> None:
+    """model-reviewer, 2026-12-14: coronary 2.4.0 printed 241 per-copy findings while no study line said "per copy".
+    vocab.yaml `study_units` states a paper's unit with the quotes it rests on; the export writes it on each line of that
+    paper lacking one, counted, and `curate check rows` holds the quotes against the corpus."""
+    from just_dna_curation.check import Kind, check_rows, load_note
+
+    seed_studies = table((folder(tree) / "seed" / "studies.csv").read_text(newline=""))
+    pmid = Counter(r["pmid"] for r in seed_studies if not r["effect_unit"]).most_common(1)[0][0]
+    note = load_note(tree / "corpus" / f"pmid-{pmid}.md")
+    qid = sorted(note.quotes)[0]
+    unit = "odds ratio per copy of the effect allele"
+    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "unit": unit, "cites": [f"pmid-{pmid}#{qid}"]}]))
+    result = export_module(tree, MODULE)
+    lines = [r for r in table(result.studies) if r["pmid"] == pmid]
+    without_before = sum(1 for r in seed_studies if r["pmid"] == pmid and not r["effect_unit"])
+    assert lines and all(r["effect_unit"] for r in lines)
+    filled = dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.UNIT_FROM_VOCAB)
+    assert filled is not None and filled >= without_before
+    others = [r for r in table(result.studies) if r["pmid"] != pmid]
+    assert not any(r["effect_unit"] == unit for r in others if not any(
+        s["pmid"] == r["pmid"] and s["rsid"] == r["rsid"] and s["effect_unit"] == unit for s in seed_studies))
+
+    # a quote the note does not hold fails the check
+    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "unit": unit, "cites": [f"pmid-{pmid}#q9999"]}]))
+    kinds = {f.kind for f in check_rows(tree, [MODULE]) if f.where == "study_units[0].cites"}
+    assert kinds == {Kind.NO_QUOTE}
