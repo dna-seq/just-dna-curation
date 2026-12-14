@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified both corrected report links and production questions on the status board and checked the Skin hair colour export.
 - `curate check rows`: a doubt word (not stated, unknown, assumed, …) voids a per-copy model only in the clause that names it, so Big Five's "…per copy…; the scale is not stated" stays per copy (6,240 false warnings gone); test added.
 - Cleared the Skin and Big Five desktop layout hold after checking all 52 tables at three widths and verifying replacement downloads.
 - `effect_model: unknown` for a paper that states no dosage model (skin's 106 hair-colour rows, model-reviewer 649825800); with it, no text may say per copy. Test break-checked.

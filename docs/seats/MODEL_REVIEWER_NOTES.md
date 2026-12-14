@@ -4,7 +4,7 @@
 Skin 0.2.3 and Big Five 3.2.6 cleared for production decisions. Lite ca44850 fixes
 the clipping reproduced on 4eeb5f2. All 52 visible tables fit at 1366, 1500 and
 1920 px in Chromium. Details opened in each report. All 3,213 findings match
-and the replacement downloads match byte for byte. Verify the lead’s board links.
+and the replacement downloads match byte for byte. Verified both green board entries link to the corrected reports and reopened production decisions.
 Forward report bugs to Lite once per issue and collect further evidence in that thread.
 **Lipids** offers the clearest next upgrade.
 
@@ -86,7 +86,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Skin 0.2.3 reviewed | Lite ca44850. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826889) verified after download. | Production decision pending. Hair has 106 unknown dosage models. Verify the next export and keep the three disputed or duplicate signals out. |
+| skin_looks | Skin 0.2.3 reviewed | Lite ca44850. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826889) verified after download. | Production decision pending. Hair has 106 unknown dosage models. Export checked. All 113 hair study units say dosage unknown, both disputed variants are absent and one RAD51B remains. Await Skin 0.3.0 and Sleep 1.0.7 report pairs. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
