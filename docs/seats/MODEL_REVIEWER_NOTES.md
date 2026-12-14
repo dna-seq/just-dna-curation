@@ -4,12 +4,14 @@
 ## Pending report checks · 14 December
 
 [Longevity panel review](https://github.com/dna-seq/longevity-loci/issues/10) · [Rule accepted](https://github.com/dna-seq/longevity-loci/issues/10#issuecomment-7698541631).
-Review 3.0.1 when posted to [Lite](https://github.com/dna-seq/just-dna-lite/pull/43). Verify rows 9, 103 and 159 and both reports before clearance.
-Choose a quality-checked panel matched to the study population, then use sample size for comparable panels.
-At rs9275160 A/G is defensible for the named gnomAD comparison only. The reported 174 heterozygotes versus
-217.5 expected under random pairing in 503 calls merits a source check. Recheck all three splits before
-clearance. Sign only the study endpoint under the supported model. A baseline is never evidence of no effect.
-
+[Lite 3.0.1](https://github.com/dna-seq/just-dna-lite/pull/43) at 4354afa compared with the parent of 3dc1618.
+513 rows, unchanged states and directions, 57 changed conclusions. All 114 tier D rows omit both effect fields.
+Six marker loci distinguish marker evidence from lifespan. Of 697 study lines only rs9536314 PMID 29890178 changed.
+[Panel notes](https://github.com/dna-seq/longevity-loci/issues/10#issuecomment-7699802468) support rs2758603 C/T and rs9275160 A/G by larger panel,
+rs1043943 C/C by study population and rs1049053 T/T after excluding the discrepant gnomAD record.
+At rs1049053 the remaining panel has 108 C/T versus 186.9 expected under random pairing. Cause unknown.
+Live Ensembl timed out for both HLA sites. Recheck both renders, including inferred calls, before clearance.
+A panel baseline does not justify a personal lifespan claim. Check the two “slightly longer” summaries at rs1049053.
 
 Skin 0.3.1 spec 175b19a, Polygon sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
 Both local files checked. All 381 ancestry marks agree with 409 source lines given the displayed inference.
