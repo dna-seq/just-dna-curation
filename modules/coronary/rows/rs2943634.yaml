@@ -38,7 +38,7 @@ genotypes:
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: A/C
     state: neutral
-    phenotype: "Higher odds: 1 C (OR 1.05/copy)"
+    phenotype: "Higher odds: 1 C (proxy rs952227)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, linked to slightly lower odds of coronary artery disease, and one of the
       C version, linked to slightly higher odds, at this spot near the IRS1 gene. An estimated 44 in 100 people of
@@ -48,7 +48,7 @@ genotypes:
       cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
     state: risk
-    phenotype: "Higher odds: 2 C (OR 1.05/copy)"
+    phenotype: "Higher odds: 2 C (proxy rs952227)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the common C version at this spot near the IRS1 gene. An estimated 43 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
@@ -73,6 +73,7 @@ studies:
     effect_allele: A
     effect_size: 0.9633624134760763
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele, for the proxy lead's allele (pmid-36474045#q1)"
     ci: "0.9535069139886431 to 0.9733197799439393"
     study_design: gwas_meta_analysis
     statistical_test: "the anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this row's A"

@@ -83,6 +83,7 @@ studies:
     effect_allele: T
     effect_size: 1.0622383153006862
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele, for the proxy lead's allele (pmid-36474045#q1)"
     ci: "1.051834113610887 to 1.0727454299987265"
     study_design: gwas_meta_analysis
     statistical_test: "the anchor's lead rs7183988 (T higher-risk), r2 0.89 with this row's variant in Europeans; its T pairs with this row's A"

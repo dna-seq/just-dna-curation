@@ -62,6 +62,7 @@ studies:
     effect_allele: G
     effect_size: 1.191741878
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
     ci: "1.176791468 to 1.206882224"
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 9, the combined (both sexes) estimate"

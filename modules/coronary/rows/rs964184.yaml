@@ -62,6 +62,7 @@ studies:
     effect_allele: C
     effect_size: 0.9434018001334233
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
     ci: "0.930665547790076 to 0.9563123493808934"
     study_design: gwas_meta_analysis
     statistical_test: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"

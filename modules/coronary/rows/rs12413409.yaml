@@ -68,6 +68,7 @@ studies:
     effect_allele: G
     effect_size: 1.12
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
     ci: "1.08 to 1.16"
     study_design: gwas_meta_analysis
     statistical_test: "Table 2, combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4"

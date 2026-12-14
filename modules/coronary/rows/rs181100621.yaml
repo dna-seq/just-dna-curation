@@ -16,7 +16,7 @@ tier:
 genotypes:
   - genotype: A/A
     state: risk
-    phenotype: "Higher odds: 2 A (OR 2.208/copy)"
+    phenotype: "Higher odds: 2 A (OR 2.208)"
     conclusion: >-
       Weak evidence (research grade): You carry two copies of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary
@@ -24,7 +24,7 @@ genotypes:
       Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: A/G
     state: risk
-    phenotype: "Higher odds: 1 A (OR 2.208/copy)"
+    phenotype: "Higher odds: 1 A (OR 2.208)"
     conclusion: >-
       Weak evidence (research grade): You carry one copy of the rare A version at this spot near the PKN2-AS1 gene, found mainly in people of East
       Asian ancestry. In one Korean study of people with high blood pressure, A was linked to higher odds of coronary

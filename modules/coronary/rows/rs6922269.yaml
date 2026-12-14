@@ -116,6 +116,7 @@ studies:
     effect_allele: A
     effect_size: 1.0255285108034984
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
     ci: "1.0150517349612742 to 1.036113421855257"
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn"

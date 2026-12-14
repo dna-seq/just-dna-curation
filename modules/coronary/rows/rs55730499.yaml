@@ -75,6 +75,7 @@ studies:
     effect_allele: T
     effect_size: 1.37
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-26343387#q5)"
     ci: "1.31 to 1.44"
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 5, coronary artery disease columns, per effect allele"

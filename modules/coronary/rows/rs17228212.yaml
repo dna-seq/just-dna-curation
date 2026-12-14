@@ -159,6 +159,7 @@ studies:
     effect_allele: C
     effect_size: 1.014
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
     ci: "0.983 to 1.046"
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 5, fixed effects, per risk allele"

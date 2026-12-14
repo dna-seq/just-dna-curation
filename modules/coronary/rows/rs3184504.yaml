@@ -119,6 +119,7 @@ studies:
     effect_allele: T
     effect_size: 1.07
     effect_measure: OR
+    effect_unit: "odds ratio per copy of the effect allele (pmid-26343387#q5)"
     ci: "1.04 to 1.09"
     study_design: gwas_meta_analysis
     statistical_test: "Supplementary Table 2, additive, per effect allele; rs3184504 is the paper's own lead at SH2B3"
