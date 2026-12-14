@@ -257,3 +257,8 @@ machine and this project that reading the code does not reveal.
   the model-reviewer has read its collapsed view and first expanded row as a non-specialist and passed it; every headline
   names the trait and a plain unit; conclusions in plain words; a module whose evidence does not fit a typical reader is a
   research preview and is not sent to him.
+- The person, 2026-12-14, after seats asked him to download a supplement they had tried only with curl: "in ALL cases after
+  failure to download programmatically or through MCP-s a headless browser attempt must be carried out and only if it also
+  failed, then you can ask humans". An article or supplement is fetched by `curate fetch` or a script, then the literature
+  MCP tools, then a headless browser (Chromium); only when all three failed is a person asked, with what each attempt answered.
+  A browser step the auto-mode classifier stops is a kit defect, filed with `report-to-kit`, not a reason to ask him.

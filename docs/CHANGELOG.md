@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- CLAUDE.md §8: fetching an article or supplement goes script → literature MCP → headless browser before any person is asked (Anton, 649795483).
 - Held Skin 0.2.0 after paired report review for wording, effect model and layout fixes.
 
 - Reopened Sleep report review and recorded the shared column and wording checks for all four report pairs.
