@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified Big Five 3.2.5 local reports against the published digest and revised score labels.
+
 - Big Five 3.2.5 built strict (module seat) from 696270f: measured headlines say 'score/copy'; wording only; resolution byte-equal; digest sha256:a03227293a265a7007e135590485589db100e02c7af8a9c33024a0eee2f183ee.
 - `study_units` entries name their measure; the export writes a paper's unit only on its lines of that measure, never on a beta or a line with no measure (model-reviewer 649807867); test picks a paper mixing measures, break-checked.
 - docs/FORMATS.md: an OR or HR carries `effect_unit` too, naming its model (per copy or carriers), on the row's effect and each study; until now only a beta needed one, so no OR line said "per copy" (module seat 649807074: coronary 399, Sleep 333 OR/HR lines without a unit).

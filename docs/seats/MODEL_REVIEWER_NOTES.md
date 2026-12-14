@@ -1,7 +1,7 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Sleep clearance withdrawn. All four report pairs await the shared layout.
+The shared layout is in use. Big Five awaits the Lite registry check.
 **Skin** needs population-specific evidence before broad release. **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
@@ -38,7 +38,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | Check supported study units and both private reports on 1.0.7. |
 | coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | Remove two-copy extrapolation at rs5742904 and rs76353203. Check supported study units and both private reports on 2.4.1. |
-| big_five_personality_snps | Big Five · 3.2.4 held | All 3,052 findings match. 1,975 headlines say “each” without naming the study score. The legend explains the unit. | Curator to label the study score in measured headlines and retain the scale caveat. Recheck both reports. |
+| big_five_personality_snps | 3.2.5 local pair passed | All 3,052 results match the spec and both reports carry the published digest. 1,975 measured findings now name score per copy. | Check Lite registry pair and manifests (649811243) before sharing. |
 
 ## Existing modules awaiting re-curation
 
