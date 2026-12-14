@@ -1,4 +1,4 @@
-# Skin and looks, version 0.2.0
+# Skin and looks, version 0.2.1
 
 A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -8,6 +8,13 @@ person's own colouring.** Not a diagnosis.
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
 in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+
+## What changed in 0.2.1
+
+Wording only, same variants, values and tiers as 0.2.0. Every headline names its trait and scale (`Skin lightness: 1 A
+(+0.0612 SD/copy)`, `Eye colour: 1 T (−2.605 points/copy)`); a genotype with no copy of the effect allele reads `0 T
+copies`, its study estimate in the expanded text only. Each study line carries its effect unit, so a report can say the
+effect is per copy of the allele. The lightness texts say that a higher score meant lighter skin in the study population.
 
 ## What changed in 0.2.0
 

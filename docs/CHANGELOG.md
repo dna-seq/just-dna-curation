@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- skin_looks 0.2.1 built strict (module seat) from ddca4d3 with the export at 20cb0d5: headlines name trait and scale, zero copies read '0 E copies', each anchor study line carries its effect unit; same variants and values as 0.2.0, resolution byte-equal; digest sha256:27d6e24fca548d6d099e42cbf27eaa5e218f5aff360f194f9d61966eb72ced08.
 - The board lists all 24 modules on the main registry with what happens to each; seven of Anton's and just-dna-seq's curated ones queued for assessment (QUEUE #17-23), after Anton (649802805).
 - `curate export`: an anchor study without its own effect_unit, whose allele and size are the row's effect, is written with the row's unit (skin_looks: 82 of 165 study lines now say "per copy"), counted; test break-checked (module seat, 649800683).
 - CLAUDE.md §8: fetching an article or supplement goes script → literature MCP → headless browser before any person is asked (Anton, 649795483).
