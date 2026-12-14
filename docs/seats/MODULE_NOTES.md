@@ -18,7 +18,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **skin_looks 0.3.0 and Sleep 1.0.7 on the polygon** (2026-12-14 04:27 CET; d16e7c2): hair colour 106 (60 A); Sleep
   direction words + unknown models; genomes 6859888 → 6859889 equal (skin 184/185, sleep 364/370); local reports to the
   reviewer. Coronary 2.4.1 still waits for the seed model check.
-- **Production asks open again** (2026-12-14 ~05:25 CET, after the renderer fix ca44850 and the reviewer's pass
+- **Production asks open** (2026-12-14 10:10 CET): Big Five 3.2.6 (649826968, prod-bigfive-326), skin_looks 0.3.0
+  (649893449, prod-skin-030; supersedes 0.2.3, prod-skin-023 ↩️), Sleep 1.0.7 (649893483, prod-sleep-107). Publish from
+  each version's commit (worktree), not from a spec/ that has moved on.
+- **Earlier: production asks open again** (2026-12-14 ~05:25 CET, after the renderer fix ca44850 and the reviewer's pass
   649826889/649826904): Big Five 3.2.6 (649826968), skin_looks 0.2.3 (649826981); kept copies ❓ again.
 - **Earlier: production asks paused** (2026-12-14 ~05:10 CET; reviewer 649825791: just-dna-lite's report table clips the right-hand
   columns, Anton 649825590). Kept copies ↩️ paused; re-ask once the repaired pair passes. Earlier: asks opened: Big Five 3.2.6 (649825182, kept
