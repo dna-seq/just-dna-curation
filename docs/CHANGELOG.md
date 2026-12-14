@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-15
+
+- Compared ten production score disagreements with Big Five 3.2.6. None of the 30 genotype rows carries a numeric effect. Direction review remains separate.
+
 ## 2026-12-14
 
 - Cleared the corrected Skin 0.3.1 report pair and verified the Longevity 3.0.1 tier D labels on Lite f3e45ee. Production decisions remain separate.

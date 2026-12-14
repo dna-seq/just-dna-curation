@@ -1,6 +1,10 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+## Production score disagreements · 15 December
+
+[Lite comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/650108847). Big Five 3.2.6 omits effect sizes on all 30 genotype rows for the ten flagged variants. This leaves their directions outside the numeric test. rs10960067 corrects the seed allele, rs1400867 withholds interpretation and rs10737693, rs2160515 and rs2269426 previously carried Z statistics as betas. For rs238150 the curated T/C and positive T direction match corpus/pmid-35589828.md q3. Compare the three scores' alleles, coding and weighting method before recommending a change. Check the four risk/impulsivity variants with the production owner, outside this queue. Close when the conflicting scores are accounted for or residual uncertainty is explicit.
+
 ## Pending report checks · 14 December
 
 Lite f3e45ee regenerated both pairs. Longevity 3.0.1 passes the requested render fixes. All 72 tier D labels now identify the evidence tier, 328 conclusions match, 702 automated checks passed. Seven bars on four loci use population estimates from parental lifespan. The tier legend awaits merge. Keep inferred signs separate from direct calls.
