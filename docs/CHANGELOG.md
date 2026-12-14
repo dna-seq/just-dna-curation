@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Reviewed red hair selection criteria and flagged the risk of presenting study odds as a one-copy estimate.
+
 - `curate check rows`: a text saying per copy without a per-copy model on the row now fails (it warned until every module stood at zero, curator 9d85fd1); 117 tests pass.
 - Verified the production board links all 24 report pairs and identifies remaining display gaps.
 
