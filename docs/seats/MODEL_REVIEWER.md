@@ -115,6 +115,32 @@ Agreed on 2026-12-13 (D18). While registry runs are delayed, use the same checks
 for local previews. Label the local digest and version and keep the published review pending.
 If HTML exceeds the upload limit, zip the unchanged pair and verify the downloaded archive.
 
+### Every report, every time: the checks you once missed
+
+Run these on each rendered pair before it reaches Anton (Anton, 2026-12-14: "so reviewer will not remember many of
+the things it must review and will not repeat mistakes it did"). Each line is a miss that reached his screen.
+Where a check is in code, run the code and paste its result; tracked: your readiness post lists each line with
+its outcome.
+
+1. **Collapsed view first, as a non-specialist.** Each finding names the trait, the direction in words and a
+   plain unit; no "slightly", "normal", "reference" (coronary's word grades, 2026-12-13; skin's bare numbers).
+2. **The counted allele is the bold one.** The Finding counts copies of the effect allele, not the other
+   (Big Five 3.2.0, 1,749 rows). Enforced for rows by `curate check rows`.
+3. **"Per copy" only with a stated per-copy model.** Enforced for rows by `curate check rows`; in the report,
+   no tooltip contradicts a finding (coronary 241, Sleep 240 rows).
+4. **The Evidence cell agrees with the expanded studies:** population, paper count, agreement. "Population
+   not specified" over a study table that names one is a failure (production, 2,212 rows; Anton's screenshot).
+5. **The reader's ancestry mark** (✓ / ⚠ / ?) is there once just-dna-lite renders it, and matches the studies'
+   codes.
+6. **Bars:** both ends labelled with the row closed, the sign beside its word, no bar without a measured
+   per-copy size (Anton, eye colour, 2026-12-14).
+7. **Width:** every table fits at 1366, 1500 and 1920 px in Chromium, nothing clipped (Big Five 3.2.6).
+8. **Every column of the shared standard** in docs/FORMATS.md, Phenotype included, or the module's
+   REQUIREMENTS.md says why not (Sleep without Phenotype).
+9. **Labels you post are what they count.** A column in your own audit says what it measures ("Wrong-paper
+   citations", not "Citation"; Anton read it as zero citations).
+10. **The board link:** once a pair is shared, mention the lead so the board's link moves the same hour.
+
 ## Feedback and reset
 
 Give the curator actionable tasks in the module topic, mentioning the holder from QUEUE.md
