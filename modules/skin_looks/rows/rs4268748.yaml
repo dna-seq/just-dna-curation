@@ -73,7 +73,7 @@ studies:
   population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
   ancestry:
   - EUR
-  p_value: '3.3e-15'
+  p_value: '3.27840502044115e-15'
   p_value_num: 3.27840502044115e-15
   stat_significance: significant
   effect_allele: C
@@ -93,7 +93,7 @@ studies:
   population: Liu 2015, Rotterdam Study, perceived skin darkness
   ancestry:
   - EUR
-  p_value: '1.7e-7'
+  p_value: '1.68830285847737e-07'
   p_value_num: 1.68830285847737e-07
   stat_significance: suggestive
   effect_allele: C
@@ -112,7 +112,7 @@ studies:
   population: Liu 2015, Australian BTNS, perceived skin darkness
   ancestry:
   - EUR
-  p_value: '2.8e-10'
+  p_value: '2.844e-10'
   p_value_num: 2.844e-10
   stat_significance: significant
   effect_allele: C
@@ -131,7 +131,7 @@ studies:
   population: Liu 2015, TwinsUK, Fitzpatrick sun sensitivity
   ancestry:
   - EUR
-  p_value: '3.6e-16'
+  p_value: '3.62e-16'
   p_value_num: 3.62e-16
   stat_significance: significant
   effect_allele: C

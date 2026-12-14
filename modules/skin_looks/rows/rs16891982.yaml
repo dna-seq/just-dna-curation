@@ -134,7 +134,7 @@ studies:
   population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
   ancestry:
   - EUR
-  p_value: '4.1e-9'
+  p_value: '4.05594609731062e-09'
   p_value_num: 4.05594609731062e-09
   stat_significance: significant
   effect_allele: C
@@ -154,7 +154,7 @@ studies:
   population: Liu 2015, Rotterdam Study, perceived skin darkness
   ancestry:
   - EUR
-  p_value: '6.3e-8'
+  p_value: '6.28059127389823e-08'
   p_value_num: 6.28059127389823e-08
   stat_significance: suggestive
   effect_allele: C
