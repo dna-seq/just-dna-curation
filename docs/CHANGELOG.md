@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Cleared the corrected Skin 0.3.1 report pair and verified the Longevity 3.0.1 tier D labels on Lite f3e45ee. Production decisions remain separate.
+
 - Checked both Skin and Longevity Map Polygon report pairs. Sent two contradictory Skin tooltips and 72 unclear Longevity tier D labels to Lite.
 
 - Verified corrected ancestry summaries in four Coronary reports. The candidate still has 241 per-copy claims that conflict with their tooltips.
