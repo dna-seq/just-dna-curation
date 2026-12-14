@@ -14,6 +14,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **No production ask open** (2026-12-14 01:30 CET): sleep 1.0.4 paused too (lead 649799430: the report lacks the shared
   columns of docs/FORMATS.md "The report every module shares"); prod-sleep-104 ↩️; desk 187 withdrawn (moot). Each module
   is asked again, as a new question, once its re-run report passes the reviewer.
+- **Sleep 1.0.6, Big Five 3.2.4, coronary 2.4.0 on the polygon** (2026-12-14 ~01:55 CET; f1b1a34/ec7080c, 04f51f4):
+  wording passes, resolution byte-equal, genomes equal (jobs 6857476/7, 6857578). Reports to the reviewer privately
+  (649805622 sleep+BF; coronary below). Coronary still has 2 "two copies, never studied" lines and 424 of 427 study lines
+  without a unit (seed studies): flagged to the reviewer.
 - **skin_looks 0.2.1 on the polygon** (2026-12-14 01:41 CET; spec 9294332, receipt a77adaa): headline wording + study
   units (export 20cb0d5); genomes job 6857287 equal (79, 80); reports to the reviewer privately (649804068); Lite told
   0.2.1 replaces 0.2.0 (649804094). Next builds, each after the curator's pass and the reviewer's gate: Sleep (31b649d
