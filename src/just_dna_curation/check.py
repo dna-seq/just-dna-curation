@@ -23,6 +23,7 @@ from pathlib import Path
 
 import yaml
 from just_dna_format.base import genotype_allele_ok
+from just_dna_format.normalize import parse_p_value
 
 
 class Kind(StrEnum):
@@ -594,6 +595,20 @@ def headline_allele_problems(headline: str, row: dict) -> list[str]:
             for m in COPIES_IN_HEADLINE.finditer(headline) if m.group(1) != allele]
 
 
+# a warning until the curator's unit pass leaves Sleep and coronary clean, then a failure (ROADMAP RM16)
+PER_COPY_KIND = Kind.UNVERIFIED
+PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
+
+
+def _states_per_copy(row: dict) -> bool:
+    """Whether the row's effect, or its anchor study, states an additive model in its unit: what a text saying "per copy"
+    or "each copy" rests on (model-reviewer, 2026-12-14: per-copy labels beside papers that state no model)."""
+    effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
+    anchor = next((s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") == "anchor"), {})
+    units = [str(x.get("effect_unit") or "") for x in (effect, anchor)]
+    return any(re.search(r"per (copy|allele|additional)|per-allele|additive", u, re.I) for u in units)
+
+
 def _row_scale(row: dict, vocab: Vocab) -> str | None:
     effect = row.get("effect")
     if isinstance(effect, dict) and isinstance(effect.get("weight_scale"), str):
@@ -769,6 +784,9 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                 if isinstance(text, str):
                     for detail in text_number_problems(text, row):
                         c.add(Kind.RULE, f"{where}{field}", detail)
+                    if PER_COPY_CLAIM.search(text) and not _states_per_copy(row):
+                        c.add(PER_COPY_KIND, f"{where}{field}", "says per copy, but the row's effect states no per-copy model "
+                              "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
             if "weight" in g:
                 if unweighted:
                     c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")
@@ -892,6 +910,11 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
         if "p_value_num" in s and (p is None or not math.isfinite(p) or not 0 <= p <= 1):
             c.add(Kind.RULE, f"{where}p_value_num", f"{s['p_value_num']!r} is not a p-value")
             p = None
+        if p is not None and "p_value" in s:  # the compiler's own rule (p_value_encodings_disagree): within 1 %
+            printed = parse_p_value(str(s["p_value"]))
+            if printed is not None and not math.isclose(printed, p, rel_tol=0.01):
+                c.add(Kind.RULE, f"{where}p_value_num",
+                      f"{p:g}, but p_value {s['p_value']!r} reads as {printed:g}: the strict compile refuses this")
         if p is not None and label in SIGNIFICANCE:
             want = expected_significance(p, vocab)
             if want is None:
@@ -970,8 +993,9 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
             for i, su in enumerate(raw_units):
                 for cite in su.get("cites") or []:
                     key, _, qid = cite.partition("#")
-                    kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else Kind.OK
-                    findings.append(Finding(kind, module, vocab_path, f"study_units[{i}].cites", cite))
+                    kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None
+                    if kind is not None:  # only a failure: a resolved vocabulary cite is no checked row
+                        findings.append(Finding(kind, module, vocab_path, f"study_units[{i}].cites", cite))
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)

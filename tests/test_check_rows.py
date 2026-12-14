@@ -345,9 +345,9 @@ def test_significance_label_agrees_with_p_by_the_module_bounds(tree: Path) -> No
 @pytest.mark.parametrize(("bound", "label"), [("significant", "suggestive"), ("suggestive", "not_significant")])
 def test_a_p_value_at_a_bound_is_not_below_it(tree: Path, bound: str, label: str) -> None:
     p = getattr(vocab_of(tree), bound)
-    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p, stat_significance=label))
+    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p, p_value=f"{p:g}", stat_significance=label))
     assert not failing(check_rows(tree, [MODULE]), row_path(tree))
-    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p * 0.999, stat_significance=label))
+    mutate(tree, lambda r: r["studies"][0].update(p_value_num=p * 0.999, p_value=f"{p * 0.999:g}", stat_significance=label))
     assert (Kind.RULE, "studies[0].stat_significance") in failing(check_rows(tree, [MODULE]), row_path(tree))
 
 
@@ -562,3 +562,55 @@ def test_a_headline_counts_copies_of_the_rows_effect_allele_only(tree: Path, rsi
         mutate(tree, lambda d, h=headline: d["genotypes"][0].__setitem__("phenotype", h), rsid)
         assert ((Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, rsid))) is fails, headline
         write(row_path(tree, rsid), row)
+
+
+def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) -> None:
+    """model-reviewer, 2026-12-14: Sleep and coronary printed "/copy" beside papers that state no additive model.
+    A headline or conclusion saying per copy fails unless the row's effect (or its anchor) names a per-copy unit."""
+    from just_dna_curation.check import PER_COPY_KIND
+
+    def flagged() -> bool:
+        return any(f.kind is PER_COPY_KIND and f.where == where and "per copy" in f.detail
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, ROW))
+
+    row = read(row_path(tree, ROW))  # a carrier row: its unit says carriers against non-carriers, not per copy
+    where = "genotypes[0].phenotype"
+
+    def headline(text: str):
+        def change(d: dict) -> None:
+            d["genotypes"][0]["phenotype"] = text
+        return change
+
+    mutate(tree, headline("Coronary disease: carrier (OR 7.00)"))
+    assert not flagged()
+    for text in ("Coronary disease: 1 A (OR 7.00/copy)", "Coronary disease: 1 A (OR 7.00 each)"):
+        mutate(tree, headline(text))
+        assert flagged(), text
+    write(row_path(tree, ROW), row)
+
+    def per_copy_unit(d: dict) -> None:
+        d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele (pmid-9603795#q2)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+    mutate(tree, per_copy_unit)
+    assert not flagged()
+    write(row_path(tree, ROW), row)
+
+
+def test_a_studys_p_value_and_its_number_must_agree_as_the_compiler_requires(tree: Path) -> None:
+    """The strict compile refused skin_looks 0.2.2 on "2.8e-10" beside 2.844e-10 (module seat, 2026-12-14): the check
+    holds p_value against p_value_num within 1 %, as just-dna-compiler does, so it fails here first."""
+    row = read(row_path(tree, ROW))
+    i = next(i for i, s in enumerate(row["studies"]) if s.get("p_value_num") is not None and s.get("p_value"))
+    where = f"studies[{i}].p_value_num"
+    p = float(row["studies"][i]["p_value_num"])
+
+    def with_num(value: float):
+        def change(d: dict) -> None:
+            d["studies"][i]["p_value_num"] = value
+        return change
+
+    mutate(tree, with_num(p * 1.005))
+    assert (Kind.RULE, where) not in failing(check_rows(tree, [MODULE]), row_path(tree, ROW))
+    mutate(tree, with_num(p * 1.02))
+    assert (Kind.RULE, where) in failing(check_rows(tree, [MODULE]), row_path(tree, ROW))
+    write(row_path(tree, ROW), row)

@@ -100,7 +100,7 @@ def test_two_runs_write_the_same_bytes(tree: Path, tmp_path: Path) -> None:
 
 def test_rows_replace_their_rsid_in_place_and_leave_every_other_seed_line(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_units off
     result = export_module(tree, MODULE)
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     out, before = table(result.variants), seed(tree)
@@ -195,7 +195,7 @@ def test_a_scale_with_a_formula_and_no_compute_refuses_the_module(tree: Path, tm
 
 def test_a_dropped_row_removes_its_rsid_and_its_studies(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_units off
     mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="an LD proxy of a kept lead"))
     result = export_module(tree, MODULE)
     assert FDB not in {r["rsid"] for r in table(result.variants)}
@@ -437,7 +437,7 @@ def test_an_added_row_is_written_after_the_seed_and_counted_once(tree: Path) -> 
 def test_a_weightless_vocabulary_blanks_the_seed_lines_weights_too(tree: Path) -> None:
     """Every scale compute: none: a seed line with no row keeps no hand weight, the rest of it unchanged."""
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
-    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None)))  # kept seed lines compared with the seed: its own fixes off and seed_values
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None)))  # kept seed lines compared with the seed: its own fixes, seed_values and study_units off
     before = table(export_module(tree, MODULE).variants)
 
     def weightless(v: dict) -> None:
