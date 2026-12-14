@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- docs/FORMATS.md: the report every module shares, its six collapsed columns (Phenotype among them) and its words, coronary 2.4.0 the prototype; the model-reviewer audits every module's report against it (Anton, 649799192).
 - Cleared Skin 0.2.0 for build after checking ST4, six extreme P values and all 246 exported genotype keys.
 - Identified 117 Coronary variants whose odds ratios would round to 1 under the proposed display precision and requested a renderer correction.
 

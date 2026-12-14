@@ -140,6 +140,29 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
 
 A cite is `<note key>#<quote id>`: `pmid-36474045#q3`.
 
+## The report every module shares: columns and words
+
+Every module's report reads the same way, coronary 2.4.0's being the prototype (Anton, 2026-12-14: "after we came to some
+standards it is obvious you should review existing reports in modules to see that our common lexicon and columns are
+everywhere, with exception with modules that are very specific and do not fit the schema"). A module that cannot fit
+says which column it leaves out and why, in its `REQUIREMENTS.md`; no other may leave one out.
+
+The collapsed row, in this order (what the row's fields give; just-dna-lite renders it):
+
+| Column | Says | From |
+|---|---|---|
+| Gene | the gene the spot sits in or near | `gene` |
+| Your genotype | the two alleles, and how they were read: read directly / inferred / no call / not covered | the genome |
+| Phenotype | the trait the result is about, in plain words ("Restless legs", "Coronary disease", "Eye colour") | the row's `trait`, else the module's single trait |
+| Finding | the headline: copies of the effect allele and the study's value per copy ("2 T (OR 1.08 each)") | `genotypes[].phenotype` |
+| Bar | green (protective) through grey (no effect) to red (risk), length from copies × the study's per-copy effect; none without a measured size | the effect |
+| Evidence | population; number of papers; one of: single source / same direction / independently replicated / inconclusive / conflicting / unknown | `studies` |
+
+The words, everywhere: **effect allele** (the allele the study counted), **comparator** (the allele or group it was
+compared with), **per copy** / **carriers vs non-carriers** for the model, **reference** only for the genome sequence.
+A headline never uses "normal", "safe", "baseline risk", "slightly" or "moderately". The expanded row opens with the
+conclusion in plain words; database fields (method, priority, ontology term, ref and alt alleles) sit under "technical details".
+
 ## A note: `corpus/<key>.md`
 
 One per article, shared by every module; the key is `pmid-<PMID>`, or `doi-<DOI>` with `/` written as `_` for an
