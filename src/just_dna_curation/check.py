@@ -604,7 +604,7 @@ def headline_allele_problems(headline: str, row: dict) -> list[str]:
 # a warning until the curator's unit pass leaves Sleep and coronary clean, then a failure (ROADMAP RM16)
 PER_COPY_KIND = Kind.UNVERIFIED
 # a unit that says the model is not known ("per copy not stated", "dosage model unknown") states none (model-reviewer 649825273)
-NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported)\b", re.I)
+NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported|assumed|unconfirmed)\b|\?", re.I)
 PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
 
 

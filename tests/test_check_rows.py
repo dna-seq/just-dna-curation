@@ -593,6 +593,8 @@ def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) ->
         d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
     mutate(tree, negated_unit)
     assert flagged(), "a unit saying per copy is not stated states no per-copy model"
+    mutate(tree, lambda d: d["effect"].__setitem__("effect_unit", "odds ratio per copy of the effect allele (assumed)"))
+    assert flagged(), "an assumed model is not a stated one (just-dna-lite's guard, ca44850)"
     write(row_path(tree, ROW), row)
 
     def unknown_model(d: dict) -> None:
