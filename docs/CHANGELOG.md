@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate export`: an anchor study without its own effect_unit, whose allele and size are the row's effect, is written with the row's unit (skin_looks: 82 of 165 study lines now say "per copy"), counted; test break-checked (module seat, 649800683).
 - CLAUDE.md §8: fetching an article or supplement goes script → literature MCP → headless browser before any person is asked (Anton, 649795483).
 - Held Skin 0.2.0 after paired report review for wording, effect model and layout fixes.
 

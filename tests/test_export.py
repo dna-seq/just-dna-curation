@@ -651,3 +651,46 @@ def test_seed_values_keep_the_words_of_a_line_without_an_odds_ratio_and_count_it
     assert line["phenotype"] == target["phenotype"] and line["conclusion"] == target["conclusion"]
     reasons = {r: d for r, _, d in result.by_reason()}
     assert reasons[Gap.SEED_VALUES_NONE] == [target["rsid"]]
+
+
+def _module_tree(tmp_path: Path, module: str) -> Path:
+    for d in sorted((REPO / "modules").iterdir()):
+        if (d / "seed").is_dir():
+            shutil.copytree(d / "seed", tmp_path / "modules" / d.name / "seed")
+    m = tmp_path / "modules" / module
+    shutil.copytree(REPO / "modules" / module / "rows", m / "rows")
+    shutil.copy(REPO / "modules" / module / "vocab.yaml", m / "vocab.yaml")
+    (m / "spec").mkdir()
+    shutil.copy(REPO / "modules" / module / "spec" / "module_spec.yaml", m / "spec" / "module_spec.yaml")
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    return tmp_path
+
+
+def test_an_anchor_study_without_a_unit_carries_the_rows_unit_when_it_is_the_rows_estimate(tmp_path: Path) -> None:
+    """The module seat, 2026-12-14: skin_looks' 165 study lines carried no effect_unit, so the report could not say
+    "per copy". An anchor study whose effect allele and size are the row's effect gets the row's unit, counted."""
+    module = "skin_looks"
+    tree = _module_tree(tmp_path, module)
+    rows = {p.stem: read_yaml(p) for p in sorted((tree / "modules" / module / "rows").glob("*.yaml"))}
+    eligible = {k: r for k, r in rows.items() if any(
+        s.get("role") == "anchor" and not s.get("effect_unit") and (r.get("effect") or {}).get("effect_unit")
+        and s.get("effect_allele") == r["effect"].get("effect_allele") and s.get("effect_size") is not None
+        and float(s["effect_size"]) == float(r["effect"].get("effect_size") or "nan") for s in r.get("studies") or [])}
+    assert eligible, "the fixture needs a row this rule applies to"
+    rsid, row = next(iter(eligible.items()))
+    anchor_pmid = next(s["note"] for s in row["studies"] if s.get("role") == "anchor").removeprefix("pmid-")
+    result = export_module(tree, module)
+    line = next(r for r in table(result.studies) if r["rsid"] == row["rsid"] and r["pmid"] == anchor_pmid)
+    assert line["effect_unit"] == row["effect"]["effect_unit"]
+    carried = dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.UNIT_CARRIED)
+    assert carried is not None and carried >= len(eligible)
+
+    # another estimate (a different size) is not the row's: its line stays without a unit
+    path = tree / "modules" / module / "rows" / f"{rsid}.yaml"
+    for s in row["studies"]:
+        if s.get("role") == "anchor":
+            s["effect_size"] = float(s["effect_size"]) * 2
+    write_yaml(path, row)
+    result = export_module(tree, module)
+    line = next(r for r in table(result.studies) if r["rsid"] == row["rsid"] and r["pmid"] == anchor_pmid)
+    assert line["effect_unit"] == ""

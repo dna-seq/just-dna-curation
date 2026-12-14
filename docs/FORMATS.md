@@ -302,6 +302,10 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `quote_absent` (the study cites no quote). It lets a module's README say why the enricher's literature pass,
   which searches only an abstract or a body text, finds fewer quotes than were authored (dna-seq/just-dna-compiler#53).
 
+An anchor study whose effect allele and effect size are the row's effect, and which states no `effect_unit` of its own,
+is written with the row's `effect_unit`, so `studies.csv` says the unit and the per-copy model; each such line is counted
+(`anchor study without effect_unit`). A study with another estimate keeps its own unit or none.
+
 ## The joint index: `index/variants.csv`, `index/studies.csv`
 
 Every module's variants and every article cited, so a curator or the scout sees what another module already holds,

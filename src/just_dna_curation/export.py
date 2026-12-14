@@ -67,6 +67,7 @@ class Gap(StrEnum):
     TEXT_FIX_RSID_UNUSED = "scoped seed text fix that changed no kept seed line of a listed rsid (curated, not in the seed, or its text lacks `from`)"
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
+    UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
 
 
 @dataclass
@@ -331,6 +332,21 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
     return sorted(lines, key=lambda x: x["genotype"])
 
 
+def _study_unit(row: dict, s: dict, out) -> str | None:
+    """The study's own effect_unit; an anchor study with none gets the row's, when the row's effect is that study's
+    estimate (the same effect allele and effect size), so a reader of studies.csv learns the unit and the per-copy model
+    (the module seat, 2026-12-14: skin's 165 study lines carried no unit). Counted, never silent."""
+    if s.get("effect_unit") is not None:
+        return s["effect_unit"]
+    effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
+    unit = effect.get("effect_unit")
+    if (unit is None or s.get("role") != "anchor" or s.get("effect_allele") != effect.get("effect_allele")
+            or _number(s.get("effect_size")) is None or _number(s.get("effect_size")) != _number(effect.get("effect_size"))):
+        return None
+    out.gap(Gap.UNIT_CARRIED, row.get("rsid") or "")
+    return unit
+
+
 def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, str]]:
     """The row's studies as studies.csv lines, sorted by pmid, then every cell in the header's order."""
     out = ctx.out
@@ -356,7 +372,7 @@ def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, s
             "trait_efo_id": ctx.trait_ids[s.get("trait")], "statistical_test": s.get("statistical_test"),
             "provenance_quote": quote, "curator": s.get("curator"), "p_value_num": _number(s.get("p_value_num")),
             "sample_size": s.get("sample_size"), "sample_unit": s.get("sample_unit"), "n_cases": s.get("n_cases"),
-            "ancestry": s.get("ancestry"), "proxy_rsid": s.get("proxy_rsid"), "effect_unit": s.get("effect_unit"),
+            "ancestry": s.get("ancestry"), "proxy_rsid": s.get("proxy_rsid"), "effect_unit": _study_unit(row, s, out),
         }
         lines.append({k: cell(v) for k, v in values.items()})
     return sorted(lines, key=lambda x: (x["pmid"], tuple(x.get(c, "") for c in header)))
