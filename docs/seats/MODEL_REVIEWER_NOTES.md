@@ -1,16 +1,48 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Skin 0.3.0 and Sleep 1.0.7 cleared for production decisions alongside Big Five 3.2.6.
-Lite 97344a7 matched both receipts and all 1,103 findings. All 48 visible tables fit
-at 1366, 1500 and 1920 px. Details opened and visible bar endpoints aligned.
-Four downloads verified byte for byte. Check the board update requested in 649893283.
-Forward report bugs to Lite once per issue and collect further evidence in that thread.
-**Lipids** offers the clearest next upgrade.
+## Population and study recheck · 14 December
+
+Reopened all four report pairs under the new ancestry rule. The [production index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210) verifies files and layout only. Compare every collapsed Evidence cell with the expanded studies after each render. Check study identity, population, paper count, allele, direction, unit and reader ancestry availability. Do not mark coverage when a study only gives a sample size or location. Verify the reader-facing result, including mixed or unavailable ancestry.
+
+Across both reports per module, “Text” counts rows saying population unspecified with nonempty population text in details. “Names” is the subset matching a short list of group or geographic names. Neither establishes genetic ancestry. “Citation” flags study design text citing another PMID without the listed PMID. These are review flags, not independent associations. Drug sections and combined traits lack this study table and need separate checks. No paper count discrepancies found in comparable rows.
+
+| Registry module and version | Rows with studies | Text | Names | Citation |
+|---|---:|---:|---:|---:|
+| antonkulaga/aggression_anger_snps@2.0.4 | 47 | 47 | 47 | 0 |
+| antonkulaga/apoe_epsilon@1.1.3 | 0 | 0 | 0 | 0 |
+| antonkulaga/big_five_personality_snps@2.1.4 | 552 | 552 | 552 | 0 |
+| antonkulaga/blood_groups@0.1.3 | 0 | 0 | 0 | 0 |
+| antonkulaga/bodybuilding@1.0.4 | 23 | 23 | 19 | 0 |
+| antonkulaga/cognitive_intelligence@2.0.4 | 59 | 43 | 43 | 0 |
+| antonkulaga/fut2_secretor@1.1.3 | 0 | 0 | 0 | 0 |
+| antonkulaga/hfe_compound_het@1.1.3 | 0 | 0 | 0 | 0 |
+| antonkulaga/risk_impulsivity_snps@2.0.4 | 775 | 775 | 773 | 0 |
+| antonkulaga/smell@0.1.3 | 9 | 5 | 3 | 0 |
+| eric-mods/lactose_tolerance@1.0.5 | 4 | 4 | 4 | 0 |
+| just-dna-seq/cancer@2.0.2 | 8 | 0 | 0 | 0 |
+| just-dna-seq/cardio@2.0.2 | 10 | 0 | 0 | 0 |
+| just-dna-seq/coronary@1.1.3 | 54 | 54 | 48 | 46 |
+| just-dna-seq/lipidmetabolism@1.1.3 | 30 | 30 | 30 | 0 |
+| just-dna-seq/longevitymap@1.2.3 | 575 | 575 | 429 | 0 |
+| just-dna-seq/pathogenic@2.0.0 | 4 | 0 | 0 | 0 |
+| just-dna-seq/pharmgkb@1.0.3 | 0 | 0 | 0 | 0 |
+| just-dna-seq/superhuman@2.4.3 | 10 | 0 | 0 | 0 |
+| just-dna-seq/thrombophilia@1.1.3 | 16 | 16 | 10 | 0 |
+| just-dna-seq/vo2max@1.1.3 | 23 | 23 | 23 | 0 |
+| ksuha-dna/placebo_response_claude@1.0.4 | 6 | 6 | 0 | 0 |
+| ksuha-dna/placebo_response_research@2.0.4 | 6 | 6 | 0 | 0 |
+| winternewt/adhd_gwas_loci@1.0.3 | 53 | 53 | 53 | 0 |
+| test-just-dna-curation/big_five_personality_snps@3.2.6 | 3052 | 0 | 0 | 0 |
+| test-just-dna-curation/sleep_rhythm_quirks@1.0.7 | 734 | 0 | 0 | 0 |
+| test-just-dna-curation/skin_looks@0.3.0 | 369 | 0 | 0 | 0 |
+| test-just-dna-curation/coronary@2.4.0 | 664 | 577 | 577 | 0 |
+
+Lite follow-up 649932547. Curator and board follow-up 649933261. Done when corrected pairs no longer contradict the details and reader correspondence is shown or explained as unavailable. Red hair 5d0304cd cleared for test build after D84E removal and separate conditional analyses. Check the rendered studies before production.
 
 ## Shared report check · 14 December
 
-Red hair draft 8e28fb45 held (649892676). Recheck rs1805006 A versus T, the three
+Earlier red hair draft 8e28fb45 held (649892676). Recheck rs1805006 A versus T, the three
 position-only citations and separation of marginal odds ratios from conditional P values.
 Keep the single rs1805007 row. No genotype percentages.
 
