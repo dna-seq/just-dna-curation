@@ -23,8 +23,8 @@ and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent
 genotype with a copy of the effect allele on a row with a measured OR or beta fails when its headline prints no value
 (Anton, 649790144: "It was very obvious that short text is not informative").
 
-
 Also before 2.4.1: each coronary row carries its trait's EFO id (`trait_efo_id`), so that just-dna-lite's V6 check (PGS Catalog direction, b012b9f) can run on it. As of 2026-12-14, coronary is "not assessed" for lack of one.
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
