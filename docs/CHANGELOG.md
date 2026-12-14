@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate check rows`: a unit saying the model is not known ("per copy not stated", "dosage model unknown") no longer counts as a per-copy model (model-reviewer 649825273); test break-checked.
 - Verified Skin 0.2.3 and Big Five 3.2.6 findings, bar alignment and four downloaded reports.
 
 - Recorded the production report review scope and separate checks for combined phenotypes, drug and ClinVar reports.

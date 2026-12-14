@@ -603,6 +603,8 @@ def headline_allele_problems(headline: str, row: dict) -> list[str]:
 
 # a warning until the curator's unit pass leaves Sleep and coronary clean, then a failure (ROADMAP RM16)
 PER_COPY_KIND = Kind.UNVERIFIED
+# a unit that says the model is not known ("per copy not stated", "dosage model unknown") states none (model-reviewer 649825273)
+NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported)\b", re.I)
 PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
 
 
@@ -612,7 +614,8 @@ def _states_per_copy(row: dict) -> bool:
     effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
     anchor = next((s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") == "anchor"), {})
     units = [str(x.get("effect_unit") or "") for x in (effect, anchor)]
-    return any(re.search(r"per (copy|allele|additional)|per-allele|additive", u, re.I) for u in units)
+    return any(re.search(r"per (copy|allele|additional)|per-allele|additive", u, re.I)
+               and not NO_MODEL.search(u) for u in units)
 
 
 def _row_scale(row: dict, vocab: Vocab) -> str | None:
