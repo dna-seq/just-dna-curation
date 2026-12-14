@@ -100,3 +100,29 @@ def test_the_command_passes_on_cached_records(tree: Path) -> None:
 def test_a_module_that_does_not_exist_is_input_missing(tree: Path) -> None:
     found = check_alleles(tree, ["no_such_module"], tree / "cache", offline)
     assert [f.kind for f in found] == [Kind.NO_MODULE]
+
+
+INDELS = ("rs34229028", "rs35510806", "rs36002015", "rs5820757", "rs5867305", "rs72447384")  # coronary, VCF form
+
+
+def coronary(rs: str) -> dict:
+    return yaml.safe_load((REPO / "modules" / "coronary" / "rows" / f"{rs}.yaml").read_text())
+
+
+@pytest.mark.parametrize("rs", INDELS)
+def test_an_indel_in_vcf_form_matches_ensembls_trimmed_or_repeat_form(rs: str) -> None:
+    rec = record(rs, FIXTURES, offline)
+    row = coronary(rs)
+    gt = {a for g in row["genotypes"] for a in g["genotype"].split("/")}
+    assert len({len(a) for a in gt}) == 2 and not set(gt) <= set(rec["alleles"])  # the two forms really differ
+    assert rules(row_findings(row, rec, "coronary", Path(f"{rs}.yaml"))) == []
+
+
+def test_an_indel_of_another_inserted_sequence_fails() -> None:
+    rs = "rs5867305"  # record -/A: a one-base A insertion
+    rec = record(rs, FIXTURES, offline)
+    row = coronary(rs)
+    short = min((a for g in row["genotypes"] for a in g["genotype"].split("/")), key=len)
+    for g in row["genotypes"]:
+        g["genotype"] = "/".join(short + "G" if len(a) > len(short) else a for a in g["genotype"].split("/"))
+    assert rules(row_findings(row, rec, "coronary", Path(f"{rs}.yaml"))) == [(rs, "genotypes")]

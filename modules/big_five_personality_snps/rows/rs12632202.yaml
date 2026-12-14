@@ -60,6 +60,9 @@ genotypes:
     more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
 flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q325
 - token: analysis:EUR-like
   cites:
   - pmid-42686911#q130

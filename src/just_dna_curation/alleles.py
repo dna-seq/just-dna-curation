@@ -81,6 +81,41 @@ def _flags(row: dict) -> set[str]:
     return {str(f.get("token", "")) for f in row.get("flags") or [] if isinstance(f, dict)}
 
 
+def _trim_pair(a: str, b: str) -> frozenset[str]:
+    """Two alleles with their shared leading, then trailing, bases taken off, '-' for nothing left: the VCF form
+    (A/AC) and Ensembl's (-/C, or a repeat run) of one indel trim to the same pair."""
+    a, b = a.replace("-", ""), b.replace("-", "")
+    while a and b and a[0] == b[0]:
+        a, b = a[1:], b[1:]
+    while a and b and a[-1] == b[-1]:
+        a, b = a[:-1], b[:-1]
+    return frozenset({a or "-", b or "-"})
+
+
+def _is_indel(gt: list[str], record_alleles: list[str]) -> bool:
+    return len(set(gt)) == 2 and (len({len(x) for x in gt}) > 1 or "-" in gt) or (
+        len(set(gt)) == 2 and any(len(x) > 1 or x == "-" for x in record_alleles))
+
+
+def _indel_matches(gt: list[str], record_alleles: list[str]) -> bool:
+    """The row's pair, trimmed, equals some pair of the record's alleles, trimmed. Strand is not judged for an indel:
+    a repeat run reads the same either way often enough that a mismatch here means a different variant."""
+    want = _trim_pair(*sorted(set(gt)))
+    rec = sorted(set(record_alleles))
+    return any(_same_indel(_trim_pair(x, y), want) for i, x in enumerate(rec) for y in rec[i + 1:])
+
+
+def _same_indel(p: frozenset[str], q: frozenset[str]) -> bool:
+    """The same pair, or the same insertion within a repeat written at another offset: one inserted sequence a
+    rotation of the other (ATTTA and TAATT in ...ATTTAATT...)."""
+    if p == q:
+        return True
+    if "-" not in p or "-" not in q:
+        return False
+    (x,), (y,) = p - {"-"}, q - {"-"}
+    return len(x) == len(y) and y in x + x
+
+
 def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[Finding]:
     """The findings for one row, given its record (None: unknown)."""
     rsid = str(row.get("rsid", path.stem))
@@ -89,6 +124,12 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
     alleles = set(rec["alleles"])
     out = [Finding(Kind.ROW, module, path)]
     gt = sorted({a for g in row.get("genotypes") or [] for a in str(g.get("genotype", "")).split("/") if a})
+    if _is_indel(gt, rec["alleles"]):
+        if not _indel_matches(gt, rec["alleles"]):
+            out.append(Finding(Kind.RULE, module, path, "genotypes",
+                               f"indel {'/'.join(gt)} is in no pair of the record ({'/'.join(rec['alleles'])}), its shared "
+                               f"bases trimmed"))
+        return out
     for a in gt:
         if a not in alleles:
             where = "the reverse strand of" if a.translate(COMPLEMENT) in alleles and len(a) == 1 else "not in"

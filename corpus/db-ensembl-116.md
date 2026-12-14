@@ -810,3 +810,21 @@ matching frequency go together (T with A at MECOM, T with A at GNPDA2); the oppo
 > [q323] rest variation/human/rs12641981?pops=1, 1000GENOMES:phase_3:EUR: C 0.5815, T 0.4185
 
 > [q324] rest variation/human/rs10938398?pops=1, 1000GENOMES:phase_3:EUR: A 0.4205, G 0.5795
+
+## Reading 2026-12-14, record, big_five_personality_snps
+
+European frequencies of five C/G pairs that `curate check alleles` found between 0.4 and 0.6 without the strand flag.
+
+> [q325] rest variation/human/rs12632202?pops=1, 1000GENOMES:phase_3:EUR: C 0.4294, G 0.5706
+
+> [q326] rest variation/human/rs4902704?pops=1, 1000GENOMES:phase_3:EUR: C 0.5934, G 0.4066
+
+> [q327] rest variation/human/rs804372?pops=1, 1000GENOMES:phase_3:EUR: C 0.4105, G 0.5895
+
+> [q328] rest variation/human/rs923724?pops=1, 1000GENOMES:phase_3:EUR: C 0.5716, G 0.4284
+
+## Reading 2026-12-14, record, sleep_rhythm_quirks
+
+The European frequency of a C/G pair that `curate check alleles` found between 0.4 and 0.6 without the strand flag.
+
+> [q329] rest variation/human/rs112520848?pops=1, 1000GENOMES:phase_3:EUR: C 0.4215, G 0.5785

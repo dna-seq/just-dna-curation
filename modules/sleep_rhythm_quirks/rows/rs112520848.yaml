@@ -54,6 +54,10 @@ genotypes:
     step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
     about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
     and health than by any single DNA spot, and this result says nothing useful about you on its own.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q329
 studies:
 - note: pmid-33568662
   quote: q35

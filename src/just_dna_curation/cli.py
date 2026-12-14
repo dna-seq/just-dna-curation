@@ -256,7 +256,7 @@ def _report(findings: list[Finding], verbose: bool, root: Path) -> None:
             typer.echo(_line(f, root))
     unknown = Counter((f.module, _shown(f.path, root), f.kind.value) for f in findings if f.kind in UNKNOWN)
     for (module, path, kind), n in sorted(unknown.items()):
-        typer.echo(f"{kind:13} {module or '-':16} {path}  {n} quote(s) not checked")
+        typer.echo(f"{kind:13} {module or '-':16} {path}  {n} " + ("record(s) not read" if kind == Kind.NO_RECORD.value else "quote(s) not checked"))
     if not verbose:
         for kind, n in sorted(Counter(f.kind.value for f in findings if f.kind in WARNING).items()):
             typer.echo(f"warning {kind}: {n} (-v lists them)")
