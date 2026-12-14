@@ -1,6 +1,45 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+## Review record and retrospective · 14 December
+
+Use the ten checks in [the reviewer brief](MODEL_REVIEWER.md) for each pair. Record
+delivery, layout and interpretation separately. Include build, renderer revision, checks run,
+exceptions, owner and next step. Give each check an outcome of passed, failed or unknown.
+Explain inapplicable checks by report type. A verified download alone cannot clear a report.
+
+- Two placebo modules shared a filename prefix. Match namespace, module, version, digest,
+  renderer revision and sample identity before pairing files. Keep sample identifiers private.
+- A manifest copies the renderer’s summary. Compare the HTML independently with source studies.
+  Separate direct, inferred, missing, filtered and unsupported calls. Inspect contributing calls
+  and phase for combined traits and each drug section for drug reports.
+- Check the study estimate and P value belong to the same analysis. Keep marginal and adjusted
+  estimates separate. Verify claims about the commonest genotype against observed counts in
+  the named panel. A neutral comparator does not establish a null effect.
+- A missing ancestry code is not evidence that the study excluded a group. Distinguish an
+  unknown sample estimate from missing or partial study coverage.
+- Reproduce each defect on the affected build, then recheck both replacement reports. Report
+  flags separately from confirmed errors. Keep production and candidate links distinct.
+
+### Retrospective and automation ownership · 14 December
+
+I treated delivery and layout as enough for the production index. The subsequent check of
+56 files found 2,212 production rows with population text under an unspecified summary.
+Text can describe sample size alone. Read flagged cases before assigning ancestry. A column
+called “Citation” also made zero conflicts look like zero sources. Name what a check counts.
+
+I repeatedly rebuilt file lists and parsed HTML with temporary scripts. The first parser
+expected four study columns and failed on five. Prefer stable field names and a supported
+validator. Reject unrecognized tables explicitly and report how many were checked. Retain
+the failing case as a regression test with public module inputs and no personal reports.
+
+[Requested checks and owners](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649941540).
+These are proposals until tested. Lite owns HTML, manifest and browser checks. Curation owns
+study provenance checks. Compiler coverage is tracked in [the ancestry issue](https://github.com/dna-seq/just-dna-compiler/issues/56).
+Verify text-only, partial and missing ancestry against the original Coronary example, a mixed
+study citation against the original PubMed IDs, and mismatched analyses against the corrected
+red hair studies. Keep replication quality, claim strength and release scope with the reviewer.
+
 ## Independent Longevity Map review · 14 December
 
 [3.0.0 candidate](https://github.com/dna-seq/just-dna-lite/pull/43) at 77adcf5, Polygon signature db39484d. Both downloads from the state post matched Lite 97344a7. All 328 rendered findings and conclusions matched their genotype rows. Thirty tables fit at three desktop widths. The A and B significance screen covered 14 and 75 loci respectively. Independent replication was checked selectively. Six A loci describe biomarkers.
