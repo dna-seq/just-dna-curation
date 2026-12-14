@@ -122,8 +122,10 @@ the things it must review and will not repeat mistakes it did"). Each line is a 
 Where a check is in code, run the code and paste its result; tracked: your readiness post lists each line with
 its outcome.
 
-1. **Collapsed view first, as a non-specialist.** Each finding names the trait, the direction in words and a
-   plain unit; no "slightly", "normal", "reference" (coronary's word grades, 2026-12-13; skin's bare numbers).
+1. **Collapsed view first, as a non-specialist.** Each finding with a measured effect names the trait, the
+   direction in words and a plain unit; no "slightly", "normal", "reference" (coronary's word grades, 2026-12-13;
+   skin's bare numbers). A finding with nothing to measure says so plainly ("strand unresolved", "no call",
+   "effect unknown") and passes: never push a direction or unit the evidence doesn't give (your concern on f8ae8e2).
 2. **The counted allele is the bold one.** The Finding counts copies of the effect allele, not the other
    (Big Five 3.2.0, 1,749 rows). Enforced for rows by `curate check rows`.
 3. **"Per copy" only with a stated per-copy model.** Enforced for rows by `curate check rows`; in the report,
