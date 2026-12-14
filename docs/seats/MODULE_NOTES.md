@@ -13,9 +13,9 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 
 - **RM17 V5, direction replication (mine; lead 649794132)**: script and outputs in the build folder, replication/
   (replicate.py, uv --script; FinnGen R12 + Pan-UKB read remotely by tabix, hg38ToHg19 liftover). Sleep 1.0.4 posted
-  (649795792): RLS FinnGen 25/25, insomnia FinnGen 39/55, Pan-UKB 100 % (overlaps the source studies). Big Five 3.2.3 run
-  was in the background (big_five_3.2.3.summary): post its table in validation. Next: make it `curate replicate` with
-  tests (649795842); asked just-dna-lite/lead where it lives (default this repo).
+  (649795792): RLS FinnGen 25/25, insomnia FinnGen 39/55, Pan-UKB 100 % (overlaps the source studies). Big Five posted (649798553:
+  neuroticism 632/632, overlap). just-dna-lite/lead takes V5-V8 into `pipelines validate-module` (649797495); V5
+  handed over whole by hand.sh (20261214T001200Z-v5-handoff.md); await its "taken". Not my code to write now.
 - **Coronary 2.4.0**: the reviewer cleared it for build at b5a1360 (649795908). Keep reports private; no dosage bars on
   carrier sites; study-level effect_unit only for verified additive effects (649796687). Build after the curator's next
   hand-off, if one is pending.
