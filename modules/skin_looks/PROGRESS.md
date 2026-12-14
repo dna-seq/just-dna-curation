@@ -12,6 +12,13 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
+- Next: skin colour in Europeans, Liu 2015 (PMID 25963972; full text and Supplementary Tables S1-S9 cached
+  2026-12-14). Plan posted to the model-reviewer (649804893), waiting on its word: one row per genome-wide locus
+  lead, effect the Rotterdam Study's 3-level perceived darkness beta per copy (Table S2, univariate), tier A where the
+  Australian BTNS cohort has the same sign at P < 0.05, else B; NCDS replication gives P only. Three of the five leads
+  are already rows (SLC45A2 rs16891982 eye colour; IRF4 rs12203592 and ASIP rs6059655 tanning), so under the
+  smaller-P rule skin colour adds new rows only for HERC2 and MC1R (default), unless the reviewer chooses to display
+  skin colour there. Still open after it: the two X-chromosome eye leads, hair colour (Hysi 2018), MC1R red hair.
 - Done 2026-12-14 (the model-reviewer's three asks, 649796400, 649796159):
   1. Eye colour tiers from ST4 (Tables S1-S9, Anton's upload 649796018; corpus/pmid-33692100.md second reading): 27 at
      A (VisiGen P < 1.04e-3, the paper's corrected threshold, same sign), 21 inconclusive at B, 2 untested at B
