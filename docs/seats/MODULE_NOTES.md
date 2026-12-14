@@ -18,6 +18,12 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **skin_looks 0.3.0 and Sleep 1.0.7 on the polygon** (2026-12-14 04:27 CET; d16e7c2): hair colour 106 (60 A); Sleep
   direction words + unknown models; genomes 6859888 → 6859889 equal (skin 184/185, sleep 364/370); local reports to the
   reviewer. Coronary 2.4.1 still waits for the seed model check.
+- **skin_looks 0.3.1 on the polygon** (2026-12-14 13:10 CET; 175b19a, receipt b2525b1): red hair, 194 variants; built in a
+  worktree because the shared clone held the lead's uncommitted export code (build from a clean worktree whenever src/ is
+  dirty). Genome job 6864504 equal (190/191). The checker (scratch chk.py) reads the main clone's spec: point it at the spec
+  actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
+- **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
+  without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
 - **Production asks open** (2026-12-14 10:10 CET; on the desk since Anton went unattended: https://github.com/longevity-genie/desk/issues/197, S1, default not now): Big Five 3.2.6 (649826968, prod-bigfive-326), skin_looks 0.3.0
   (649893449, prod-skin-030; supersedes 0.2.3, prod-skin-023 ↩️), Sleep 1.0.7 (649893483, prod-sleep-107). Publish from
   each version's commit (worktree), not from a spec/ that has moved on.
