@@ -91,7 +91,8 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   - `effect_allele` (one allele as VCF writes it), oriented as the vocabulary's `orientation` says;
   - `effect_size`, `effect_measure` (`OR`, `HR`, `beta`), `effect_unit` (what one unit of a beta is; for an OR or HR,
     "odds ratio per copy of the effect allele", "hazard ratio per copy …" or the carrier form, as the paper states the model),
-    `effect_model` (`per_allele`, or `carrier` for an OR of carriers against non-carriers);
+    `effect_model` (`per_allele`, `carrier` for an OR of carriers against non-carriers, or `unknown` where the paper
+    states no dosage model; a text then never says per copy);
   - `oriented_from`, only where the anchor study printed the other allele: that allele, the size then inverted
     (an OR becomes 1/OR, a beta changes sign), the study's own entry keeping what it printed;
   - `direction` from the vocabulary, `weight_scale` from the vocabulary, `cites`.

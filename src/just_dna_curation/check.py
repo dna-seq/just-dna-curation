@@ -435,7 +435,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
 
 VERDICTS = ("kept", "re-tiered", "dropped", "added")
 EFFECT_MEASURES = ("OR", "HR", "beta")
-EFFECT_MODELS = ("per_allele", "carrier")
+EFFECT_MODELS = ("per_allele", "carrier", "unknown")  # unknown: the paper states no dosage model (model-reviewer 649825800)
 STATES = ("risk", "protective", "neutral")
 QUOTE_ABSENT = ("not_found", "unchecked", "other_claim", "licence_unclear")
 ROLES = ("anchor", "replication", "null", "other")
@@ -614,6 +614,8 @@ def _states_per_copy(row: dict) -> bool:
     effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
     anchor = next((s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") == "anchor"), {})
     units = [str(x.get("effect_unit") or "") for x in (effect, anchor)]
+    if effect.get("effect_model") == "unknown":
+        return False
     return any(re.search(r"per (copy|allele|additional)|per-allele|additive", u, re.I)
                and not NO_MODEL.search(u) for u in units)
 

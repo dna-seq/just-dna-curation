@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `effect_model: unknown` for a paper that states no dosage model (skin's 106 hair-colour rows, model-reviewer 649825800); with it, no text may say per copy. Test break-checked.
 - Reopened Big Five and Skin after reproducing desktop clipping in the shared report layout.
 
 - `curate check rows`: a unit saying the model is not known ("per copy not stated", "dosage model unknown") no longer counts as a per-copy model (model-reviewer 649825273); test break-checked.
