@@ -106,6 +106,12 @@ def _get(url: str) -> bytes:
         return response.read()
 
 
+def _post_json(url: str, body: bytes) -> bytes:
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=300) as response:
+        return response.read()
+
+
 def pull_module_folder(root: Path, namespace: str, name: str, version: str | None, registry: str) -> Path:
     """Download a published module's artifact and reverse it into modules/<name>/spec/."""
     target = _module_dir(root, name)
@@ -326,7 +332,7 @@ def alleles_cmd(
     under $CURATION_CACHE/ensembl/): an allele not in the record, an effect allele printed on the reverse strand, an A/T or
     C/G pair at 0.4 to 0.6 without strand_unconfirmed. A record that cannot be read is unknown (exit 4), never a pass."""
     from .alleles import check_alleles
-    _report(sorted(_run(check_alleles, root, modules or None, _cache(), _get), key=Finding.sort_key), verbose, root)
+    _report(sorted(_run(check_alleles, root, modules or None, _cache(), _get, _post_json), key=Finding.sort_key), verbose, root)
 
 
 @app.command("index")
