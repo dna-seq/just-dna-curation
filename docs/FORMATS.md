@@ -113,7 +113,7 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   counted "two A" beside a bold G). `curate check rows` fails a headline counting another allele's copies, and holds every
   `P = …`, signed per-copy beta (`+0.015 per C copy`, or a bare signed value as one or two copies' worth) and `OR …` a
   headline or conclusion prints against the row's own studies and effect, at the precision printed; a number no field
-  carries fails the row. Frequencies, counts and sample sizes are not checked. A study's `p_value` and `p_value_num` agree within 1 %, as the strict compile requires. A text saying "per copy", "/copy" or "each copy" rests on a per-copy model the row states (its effect's or anchor's `effect_unit` naming per copy, per allele or additive); until Sleep's and coronary's unit pass is done this is a warning, then a failure (RM16).
+  carries fails the row. Frequencies, counts and sample sizes are not checked. A study's `p_value` and `p_value_num` agree within 1 %, as the strict compile requires. A text saying "per copy", "/copy" or "each copy" rests on a per-copy model the row states (its effect's or anchor's `effect_unit` naming per copy, per allele or additive); a failure since 2026-12-14, when every module stood at zero.
 - `flags`: one entry per token, `token` from the vocabulary and `cites` where the token is a claim about the
   evidence (`locus_overlap:`, `selection_on_same_data`). `also_in:` and `eur_only_evidence` are not written: the
   check computes both, the first from the other modules' rows, the second from the studies' `ancestry`.

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate check rows`: a text saying per copy without a per-copy model on the row now fails (it warned until every module stood at zero, curator 9d85fd1); 117 tests pass.
 - Verified the production board links all 24 report pairs and identifies remaining display gaps.
 
 - Traced six production reports’ missing findings to empty phenotype fields in 1,316 registry rows. The corresponding effect sizes and units are also empty.
