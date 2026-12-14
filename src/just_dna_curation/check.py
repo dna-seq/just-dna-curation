@@ -204,7 +204,7 @@ class Vocab:
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
     seed_text_fixes: list[dict] = field(default_factory=list)  # {field, from, to, reason[, rsids]}, in order
     seed_values: dict | None = None  # {prefix, outcome, reason}: kept seed lines' headline and a sentence from their effect
-    study_units: dict[str, str] = field(default_factory=dict)  # pmid -> the unit its paper states for its effects
+    study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -338,15 +338,17 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         elif len(seed_values["prefix"].split()) > 2:
             rule("seed_values.prefix", "at most two words (the finding), so the headline stays within six")
             seed_values = None
-    study_units: dict[str, str] = {}
+    study_units: dict[tuple[str, str], str] = {}
     raw_units = raw.get("study_units") or []
     if not isinstance(raw_units, list):
-        rule("study_units", "a list of {pmid, unit, cites}")
+        rule("study_units", "a list of {pmid, measure, unit, cites}")
         raw_units = []
     for i, su in enumerate(raw_units):
         where = f"study_units[{i}]"
-        if not isinstance(su, dict) or set(su) != {"pmid", "unit", "cites"}:
-            rule(where, "a map of pmid, unit and cites, nothing else")
+        if not isinstance(su, dict) or set(su) != {"pmid", "measure", "unit", "cites"}:
+            rule(where, "a map of pmid, measure, unit and cites, nothing else")
+        elif su["measure"] not in ("OR", "HR", "beta"):
+            rule(f"{where}.measure", f"{su['measure']!r} is not OR, HR or beta: the unit goes only on lines of that measure")
         elif not re.fullmatch(r"\d+", str(su["pmid"])):
             rule(f"{where}.pmid", f"{su['pmid']!r} is not a PubMed id")
         elif not isinstance(su["unit"], str) or "per" not in su["unit"]:
@@ -354,10 +356,10 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         elif not isinstance(su["cites"], list) or not su["cites"] or not all(
                 isinstance(c, str) and re.fullmatch(rf"pmid-{su['pmid']}#q\d+", c) for c in su["cites"]):
             rule(f"{where}.cites", f"the quotes of pmid-{su['pmid']} that state the model, as pmid-{su['pmid']}#qN")
-        elif str(su["pmid"]) in study_units:
-            rule(f"{where}.pmid", "named twice")
+        elif (str(su["pmid"]), su["measure"]) in study_units:
+            rule(f"{where}.pmid", "this paper and measure named twice")
         else:
-            study_units[str(su["pmid"])] = su["unit"]
+            study_units[(str(su["pmid"]), su["measure"])] = su["unit"]
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:

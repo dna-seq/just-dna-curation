@@ -706,16 +706,20 @@ def test_a_papers_stated_unit_fills_every_study_line_of_that_paper_without_one(t
     paper lacking one, counted, and `curate check rows` holds the quotes against the corpus."""
     from just_dna_curation.check import Kind, check_rows, load_note
 
-    seed_studies = table((folder(tree) / "seed" / "studies.csv").read_text(newline=""))
-    pmid = Counter(r["pmid"] for r in seed_studies if not r["effect_unit"]).most_common(1)[0][0]
+    seed_studies = table(export_module(tree, MODULE).studies)  # every line, seed and rows, before any study_units
+    mixed = {r["pmid"] for r in seed_studies if r["effect_measure"] != "OR" and not r["effect_unit"]}
+    pmid = Counter(r["pmid"] for r in seed_studies if not r["effect_unit"] and r["effect_measure"] == "OR"
+                   and r["pmid"] in mixed).most_common(1)[0][0]  # a paper with OR lines and lines of another measure
     note = load_note(tree / "corpus" / f"pmid-{pmid}.md")
     qid = sorted(note.quotes)[0]
     unit = "odds ratio per copy of the effect allele"
-    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "unit": unit, "cites": [f"pmid-{pmid}#{qid}"]}]))
+    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "measure": "OR", "unit": unit, "cites": [f"pmid-{pmid}#{qid}"]}]))
     result = export_module(tree, MODULE)
     lines = [r for r in table(result.studies) if r["pmid"] == pmid]
-    without_before = sum(1 for r in seed_studies if r["pmid"] == pmid and not r["effect_unit"])
-    assert lines and all(r["effect_unit"] for r in lines)
+    without_before = sum(1 for r in seed_studies if r["pmid"] == pmid and not r["effect_unit"] and r["effect_measure"] == "OR")
+    assert lines and all(r["effect_unit"] for r in lines if r["effect_measure"] == "OR")
+    # a line of another measure, or of none, gets nothing from an OR entry
+    assert all(r["effect_unit"] != unit for r in lines if r["effect_measure"] != "OR")
     filled = dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.UNIT_FROM_VOCAB)
     assert filled is not None and filled >= without_before
     others = [r for r in table(result.studies) if r["pmid"] != pmid]
@@ -723,6 +727,6 @@ def test_a_papers_stated_unit_fills_every_study_line_of_that_paper_without_one(t
         s["pmid"] == r["pmid"] and s["rsid"] == r["rsid"] and s["effect_unit"] == unit for s in seed_studies))
 
     # a quote the note does not hold fails the check
-    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "unit": unit, "cites": [f"pmid-{pmid}#q9999"]}]))
+    mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "measure": "OR", "unit": unit, "cites": [f"pmid-{pmid}#q9999"]}]))
     kinds = {f.kind for f in check_rows(tree, [MODULE]) if f.where == "study_units[0].cites"}
     assert kinds == {Kind.NO_QUOTE}

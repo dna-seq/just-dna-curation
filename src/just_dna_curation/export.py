@@ -67,7 +67,7 @@ class Gap(StrEnum):
     TEXT_FIX_RSID_UNUSED = "scoped seed text fix that changed no kept seed line of a listed rsid (curated, not in the seed, or its text lacks `from`)"
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
-    UNIT_FROM_VOCAB = "study line without effect_unit: its paper's unit from vocab.yaml study_units written on it"
+    UNIT_FROM_VOCAB = "study line without effect_unit: its paper's unit for its measure from vocab.yaml study_units written on it"
     UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
 
 
@@ -593,9 +593,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         s_lines += built_s[r]
 
     if ctx is not None and ctx.vocab.study_units and "effect_unit" in s_header and "pmid" in s_header:
-        ui, pi = s_header.index("effect_unit"), s_header.index("pmid")
-        for line in s_lines:
-            unit = ctx.vocab.study_units.get(line[pi])
+        ui, pi, mi = s_header.index("effect_unit"), s_header.index("pmid"), s_header.index("effect_measure")
+        for line in s_lines:  # only a line of the stated measure: a beta, or a line with no measure, keeps none
+            unit = ctx.vocab.study_units.get((line[pi], line[mi]))
             if unit and not line[ui]:
                 line[ui] = unit
                 out.gap(Gap.UNIT_FROM_VOCAB, line[pi])
