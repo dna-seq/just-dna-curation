@@ -88,7 +88,8 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   seed or the seed lacks the rsid).
 - `effect`, required unless the row's scale is `legacy` or its tier is neutral:
   - `effect_allele` (one allele as VCF writes it), oriented as the vocabulary's `orientation` says;
-  - `effect_size`, `effect_measure` (`OR`, `HR`, `beta`), `effect_unit` (what one unit of a beta is),
+  - `effect_size`, `effect_measure` (`OR`, `HR`, `beta`), `effect_unit` (what one unit of a beta is; for an OR or HR,
+    "odds ratio per copy of the effect allele", "hazard ratio per copy …" or the carrier form, as the paper states the model),
     `effect_model` (`per_allele`, or `carrier` for an OR of carriers against non-carriers);
   - `oriented_from`, only where the anchor study printed the other allele: that allele, the size then inverted
     (an OR becomes 1/OR, a beta changes sign), the study's own entry keeping what it printed;
@@ -134,7 +135,8 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
     the anchor's);
   - as the study prints them, each optional where it prints none: `p_value` (as written), `p_value_num`,
     `stat_significance` (just-dna-format's `significant`, `suggestive`, `not_significant`, `unknown`),
-    `effect_allele`, `effect_size`, `effect_measure`, `effect_unit`, `ci` (the interval as printed),
+    `effect_allele`, `effect_size`, `effect_measure`, `effect_unit` (for every measure, an OR or HR too: the report says
+    "per copy" only where it does, model-reviewer 649806322), `ci` (the interval as printed),
     `study_design`, `statistical_test`, `proxy_rsid` (the variant the study reported, where the row's rsid is its
     proxy), `sample_size`, `sample_unit`, `n_cases`;
   - `curator`, who located the quote: a name or a model id.

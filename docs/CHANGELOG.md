@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- docs/FORMATS.md: an OR or HR carries `effect_unit` too, naming its model (per copy or carriers), on the row's effect and each study; until now only a beta needed one, so no OR line said "per copy" (module seat 649807074: coronary 399, Sleep 333 OR/HR lines without a unit).
 - vocab.yaml `study_units`: a paper's stated effect unit, with the quotes it rests on (resolved by `curate check rows`), written by the export on every study line of that paper lacking one, seed lines included; tests break-checked (model-reviewer 649806030: coronary's 241 per-copy findings with no unit).
 - Verified corrected study unit tooltips on both Sleep and Coronary report pairs.
 
