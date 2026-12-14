@@ -37,7 +37,7 @@ These judgments do not measure demand or clinical importance.
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
 | sleep_rhythm_quirks | Reopened · 1.0.4 | All 734 displayed results match, but section headings hid the missing Phenotype column. | Verify seven traits including Restless legs on individual rows and check scale labels. |
-| coronary | Build cleared · 2.4.0 | All 628 nonzero per-copy results matched. All six carrier headlines now avoid dosage claims. | Review both reports privately. Check rs5742904 and rs76353203 for absent dosage bars and describe the two-copy effect as unknown. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
+| coronary | 2.4.0 held | All 664 private results matched. Both carrier sites omit dosage bars. | Curator to remove two-copy extrapolation at rs5742904 and rs76353203. Lead and Lite to resolve 241 contradictory per-copy tooltips (649806030, 649806060). Recheck both reports. |
 | big_five_personality_snps | 3.2.3 · layout pending | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | Both local reports matched all 3,052 results against Polygon 4637e2df. Hold for visible population, scale and evidence before sharing. |
 
 ## Existing modules awaiting re-curation
