@@ -28,7 +28,8 @@ Keep one reviewer post per module topic. Lead with the status icon, bold title a
 Use ⚪ for planned, 🟡 for work underway, 🔴 for blocked and 🟢 for a reader decision or assessment.
 Show priority and predecessor from the queue, link to the lead’s board entry, then give 📄 report
 availability, evidence and ➡️ next steps as bullets. Distinguish previews from registry reports.
-Tell the lead when a report is posted or cleared.
+Keep direct links to the last shared pair through rebuilds. Mark superseded files as archives.
+Send the lead a clickable report link and verify the central board reflects the review status.
 
 These are recommendations. The curator's queue order stands. Near-term promise weighs
 how clearly a reader can use the result, distinct coverage, evidence already in hand and

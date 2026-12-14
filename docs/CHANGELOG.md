@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Keep links to the last shared reports visible while module reviews reopen.
+
 - `curate check rows`: a study's p_value and p_value_num must agree within 1 % (the compiler refused skin 0.2.2 on four such lines); a text saying per copy without a per-copy model on the row is a warning for now (121 Sleep and 19 coronary rows), a failure once RM16's unit pass is done. Tests break-checked; vocab cites report failures only.
 - Added a separate review of visible effect bar labels with details closed.
 
