@@ -675,4 +675,10 @@ def test_a_legacy_row_without_an_effect_takes_the_model_of_the_study_its_text_pr
     assert flagged()
     mutate(tree, setup(i), rsid)
     assert not flagged()
+
+    def conclusion_only(d: dict) -> None:  # the number in the headline, "each copy" in the conclusion
+        d["genotypes"][1]["conclusion"] = "Each copy raised the odds a little in the study."
+    mutate(tree, conclusion_only, rsid)
+    assert not any(f.kind is PER_COPY_KIND and f.where == "genotypes[1].conclusion"
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, rsid))
     write(row_path(tree, rsid), row)

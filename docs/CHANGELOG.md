@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- `curate check rows`: for a legacy row, the odds ratios printed in any of its texts identify the study whose model counts, so a conclusion saying "each copy" may leave the number to its headline; coronary's per-copy warnings 83 → 4.
 - Checked Skin 0.3.0 and Sleep 1.0.7 local reports against the candidate specs, including estimates with unknown dosage.
 
 - `curate check rows`: a legacy row with no effect block takes its per-copy model from the study whose odds ratio its text prints (curator 649827808); test on a real coronary legacy row, break-checked.

@@ -615,7 +615,11 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
     anchor = next((s for s in row.get("studies") or [] if isinstance(s, dict) and s.get("role") == "anchor"), {})
     units = [str(x.get("effect_unit") or "") for x in (effect, anchor)]
     if not effect:  # a legacy row with no effect: the study whose odds ratio the text prints (curator, 649827808)
-        printed = [m.group(1) for m in OR_IN_TEXT.finditer(text)]
+        # the odds ratios the row's own texts print, any genotype: a conclusion saying "each copy" may leave the number
+        # to its headline
+        texts = [text] + [str(g.get(f) or "") for g in row.get("genotypes") or [] if isinstance(g, dict)
+                          for f in ("phenotype", "conclusion")]
+        printed = [m.group(1) for t in texts for m in OR_IN_TEXT.finditer(t)]
         for s in row.get("studies") or []:
             size = _number(s.get("effect_size")) if isinstance(s, dict) and s.get("effect_measure") in ("OR", "HR") else None
             if size and any(_agrees(float(o), 0, v, len(o.split(".")[1])) for o in printed for v in (size, 1 / size)):
