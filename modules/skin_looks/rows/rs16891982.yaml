@@ -10,7 +10,9 @@ verdict_reason: >-
   The pair G/C is in the GRCh38 record (Ensembl, C/A/G). The gene is the paper's nearest gene, a label, not a causal claim.
   Also a tanning lead (Visconti 2018, pmid-29739929#q9); displayed as eye colour, whose discovery P is smaller; the tanning
   study is kept and never counts as replication. Also a skin colour lead in Europeans (Liu 2015, pmid-25963972#q10); kept
-  as secondary evidence under the trait with the smaller P (model-reviewer 649804986), never as replication.
+  as secondary evidence under the trait with the smaller P (model-reviewer 649804986), never as replication. Also a hair colour
+  lead (Hysi 2018, pmid-29662168#q44); kept as secondary evidence under the trait with the smaller or not smaller P, never
+  as replication.
 tier:
   value: A
   cites:
@@ -42,7 +44,11 @@ genotypes:
     to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
     The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the C version
     went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale, P = 4.1e-9), and the same people were
-    rated darker on a three-step skin darkness scale (P = 6.3e-8).
+    rated darker on a three-step skin darkness scale (P = 6.3e-8). The same spot is also linked to hair colour. In a study
+    of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
+    blond (lowest) to black (highest), the C version went with a score +0.436 standard deviations compared with the G version
+    (P below 1e-100; the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair,
+    a minus lighter.
 - genotype: C/G
   state: neutral
   phenotype: 'Eyes bluer: 1 G (−0.654 points/copy)'
@@ -56,7 +62,11 @@ genotypes:
     eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with 0.40 times
     the odds of tanning poorly (P = 2e-176). The same spot is also linked to skin colour in Europeans. In a Dutch study of
     5,857 adults, each copy of the C version went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale,
-    P = 4.1e-9), and the same people were rated darker on a three-step skin darkness scale (P = 6.3e-8).
+    P = 4.1e-9), and the same people were rated darker on a three-step skin darkness scale (P = 6.3e-8). The same spot is
+    also linked to hair colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their
+    natural adult hair colour, coded from blond (lowest) to black (highest), the C version went with a score +0.436 standard
+    deviations compared with the G version (P below 1e-100; the paper does not say whether this is per copy, and we could
+    not verify it); a plus means darker hair, a minus lighter.
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: 0 G copies'
@@ -70,7 +80,11 @@ genotypes:
     to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly (P = 2e-176).
     The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the C version
     went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale, P = 4.1e-9), and the same people were
-    rated darker on a three-step skin darkness scale (P = 6.3e-8).
+    rated darker on a three-step skin darkness scale (P = 6.3e-8). The same spot is also linked to hair colour. In a study
+    of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
+    blond (lowest) to black (highest), the C version went with a score +0.436 standard deviations compared with the G version
+    (P below 1e-100; the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair,
+    a minus lighter.
 studies:
 - note: pmid-33692100
   quote: q20
@@ -166,6 +180,26 @@ studies:
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q44
+  role: other
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: <E-100
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.436
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 283410
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:tanning
 - token: locus_overlap:skin_colour
+- token: locus_overlap:hair_colour

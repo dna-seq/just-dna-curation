@@ -1,65 +1,106 @@
 rsid: rs72917317
 gene: TPCN2
-group: tanning_lead
-trait: tanning
+group: hair_colour_lead
+trait: hair_colour
 verdict: added
 verdict_reason: >-
-  A replicated locus of Visconti 2018 for ease of tanning, Table 1 (pmid-29739929#q17): effect allele G, OR 1.18 (1.14 to
-  1.21), discovery P 1.02 × 10−29 in 121,296 UK Biobank participants, replication P 1.31 × 10−8 in five independent European
-  cohorts (55,382 people; pmid-29739929#q3, q4). Its replication P alone does not show the same direction (a signed Z-score
-  whose per-SNP sign is in Supplementary Table 9, not read): tier B until it is, no weight (model-reviewer 649796400). The
-  other allele, T, is from the GRCh38 record; the table prints the effect allele only. The gene is the paper's (TPCN2), a
-  label, not a causal claim.
+  A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q97): allele T, beta 0.176 SD, meta-analysis P
+  <E-100; VisiGen Z 10.35, P 4.07E-25 (pmid-29662168#q4): same sign, P < 0.05, tier A (also below Bonferroni 0.0004), no weight.
+  The gene is the paper's nearest gene, a label. Also a tanning lead (Visconti 2018) with a larger P; shown as hair colour,
+  the tanning study kept, never as replication.
 tier:
-  value: B
+  value: A
   cites:
-  - pmid-29739929#q17
+  - pmid-29662168#q97
+  - pmid-29662168#q4
 effect:
-  effect_allele: G
-  effect_size: 1.18
-  effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response (pmid-29739929#q1, q2)
+  effect_allele: T
+  effect_size: 0.176
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
-  - pmid-29739929#q17
-  - pmid-29739929#q2
+  - pmid-29662168#q97
+  - pmid-29662168#q3
 genotypes:
-- genotype: G/G
-  state: neutral
-  phenotype: 'Tans worse: 2 G (OR 1.18/copy)'
-  conclusion: >-
-    At this spot near the TPCN2 gene you carry two copies of the G version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the G version went with 1.18 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 1e-29); above 1 means poorer
-    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 1.3e-8), though which way
-    each of them pointed is in a table not read here. The less common version at this spot is on about 10 % of chromosomes
-    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
-- genotype: G/T
-  state: neutral
-  phenotype: 'Tans worse: 1 G (OR 1.18/copy)'
-  conclusion: >-
-    At this spot near the TPCN2 gene you carry one copy of the G version and one of the T version. In a study of 121,296 people
-    of European ancestry in the UK Biobank, each copy of the G version went with 1.18 times the odds of tanning poorly (never
-    tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 1e-29);
-    above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 1.3e-8),
-    though which way each of them pointed is in a table not read here. The less common version at this spot is on about 10
-    % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection
-    matters whatever your result.
 - genotype: T/T
   state: neutral
-  phenotype: 'Tanning response: 0 G copies'
+  phenotype: 'Darker hair: 2 T (+0.176 SD)'
   conclusion: >-
-    At this spot near the TPCN2 gene you carry two copies of the T version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the G version went with 1.18 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 1e-29); above 1 means poorer
-    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 1.3e-8), though which way
-    each of them pointed is in a table not read here. The less common version at this spot is on about 10 % of chromosomes
-    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
+    At this spot near the TPCN2 gene you carry two copies of the T version. In a study of 278,274 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100; the paper does not
+    say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places
+    red hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's strict bar for many tests). Your own
+    hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is kept with this
+    result.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Darker hair: 1 T (+0.176 SD)'
+  conclusion: >-
+    At this spot near the TPCN2 gene you carry one copy of the T version and one of the G version. In a study of 278,274 people
+    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
+    to black (highest), the T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100;
+    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
+    in 27,865 other Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's strict bar for many
+    tests). Your own hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is
+    kept with this result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Hair colour: 0 T copies'
+  conclusion: >-
+    At this spot near the TPCN2 gene you carry two copies of the G version. In a study of 278,274 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100; the paper does not
+    say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places
+    red hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's strict bar for many tests). Your own
+    hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is kept with this
+    result.
+flags:
+- token: locus_overlap:tanning
 studies:
+- note: pmid-29662168
+  quote: q97
+  role: anchor
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: <E-100
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.176
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 278274
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q97
+  role: replication
+  trait: hair_colour
+  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '4.07E-25'
+  p_value_num: 4.07e-25
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 10.35 for the same allele, Supplementary Table 2
+  sample_size: 27865
+  sample_unit: individuals
+  curator: claude-opus-5-5
 - note: pmid-29739929
   quote: q17
   role: anchor

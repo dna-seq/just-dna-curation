@@ -1,0 +1,93 @@
+rsid: rs2595041
+gene: SARAF
+group: hair_colour_lead
+trait: hair_colour
+verdict: added
+verdict_reason: >-
+  A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q74): allele T, beta 0.017 SD, meta-analysis P
+  6.57E-10; VisiGen Z 1.68, P 0.09 (pmid-29662168#q4): tier B, no weight. The gene is the paper's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-29662168#q74
+effect:
+  effect_allele: T
+  effect_size: 0.017
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-29662168#q74
+  - pmid-29662168#q3
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Darker hair: 2 T (+0.017 SD)'
+  conclusion: >-
+    At this spot near the SARAF gene you carry two copies of the T version. In a study of 283,410 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    T version went with a score +0.017 standard deviations compared with the C version (P = 6.6e-10; the paper does not say
+    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
+    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans was inconclusive (P = 0.09). Your own hair colour tells you more than this spot does.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Darker hair: 1 T (+0.017 SD)'
+  conclusion: >-
+    At this spot near the SARAF gene you carry one copy of the T version and one of the C version. In a study of 283,410 people
+    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
+    to black (highest), the T version went with a score +0.017 standard deviations compared with the C version (P = 6.6e-10;
+    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
+    in 27,865 other Europeans was inconclusive (P = 0.09). Your own hair colour tells you more than this spot does.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Hair colour: 0 T copies'
+  conclusion: >-
+    At this spot near the SARAF gene you carry two copies of the C version. In a study of 283,410 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    T version went with a score +0.017 standard deviations compared with the C version (P = 6.6e-10; the paper does not say
+    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
+    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans was inconclusive (P = 0.09). Your own hair colour tells you more than this spot does.
+studies:
+- note: pmid-29662168
+  quote: q74
+  role: anchor
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: '6.57E-10'
+  p_value_num: 6.57e-10
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.017
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 283410
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q74
+  role: replication
+  trait: hair_colour
+  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.09'
+  p_value_num: 0.09
+  stat_significance: not_significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z 1.68 for the same allele, Supplementary Table 2
+  sample_size: 27865
+  sample_unit: individuals
+  curator: claude-opus-5-5

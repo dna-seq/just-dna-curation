@@ -7,7 +7,9 @@ verdict_reason: >-
   The lead SNP of region 33 in Simcoe 2021's Table 1 (pmid-33692100#q37): reference (effect) allele C, beta 0.082 on the 0
   (blue) to 6 (dark brown) scale (pmid-33692100#q1, q2), P 5.03 × 10−27, N 157483. VisiGen replication (ST4, pmid-33692100#q88,
   pmid-33692100#q55): Z 4.848, P 1.247e-06, same sign, below the paper's corrected threshold 1.04e-3: tier A, no weight. The
-  pair C/A is in the GRCh38 record (Ensembl, A/C). The gene is the paper's nearest gene, a label, not a causal claim.
+  pair C/A is in the GRCh38 record (Ensembl, A/C). The gene is the paper's nearest gene, a label, not a causal claim. Also
+  a hair colour lead (Hysi 2018, pmid-29662168#q101); kept as secondary evidence under the trait with the smaller or not smaller
+  P, never as replication.
 tier:
   value: A
   cites:
@@ -35,7 +37,11 @@ genotypes:
     +0.082 points compared with the A version (P = 5e-27); on that scale a plus means browner eyes and a minus bluer eyes.
     The C version is on about 57 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
     (P = 1.2e-6). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
+    to hair colour. In a study of 278,511 people of European ancestry (23andMe and UK Biobank) who reported their natural
+    adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score -0.023 standard deviations
+    compared with the C version (P = 2.3e-17; the paper does not say whether this is per copy, and we could not verify it);
+    a plus means darker hair, a minus lighter.
 - genotype: A/C
   state: neutral
   phenotype: 'Eyes browner: 1 C (+0.082 points/copy)'
@@ -46,6 +52,10 @@ genotypes:
     minus bluer eyes. The C version is on about 57 % of chromosomes in that study. A replication in 35,501 other Europeans
     found the same direction (P = 1.2e-6). Most of the difference between blue and brown eyes comes from one spot near the
     HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    The same spot is also linked to hair colour. In a study of 278,511 people of European ancestry (23andMe and UK Biobank)
+    who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a
+    score -0.023 standard deviations compared with the C version (P = 2.3e-17; the paper does not say whether this is per
+    copy, and we could not verify it); a plus means darker hair, a minus lighter.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: 0 C copies'
@@ -55,7 +65,11 @@ genotypes:
     +0.082 points compared with the A version (P = 5e-27); on that scale a plus means browner eyes and a minus bluer eyes.
     The C version is on about 57 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
     (P = 1.2e-6). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
+    to hair colour. In a study of 278,511 people of European ancestry (23andMe and UK Biobank) who reported their natural
+    adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score -0.023 standard deviations
+    compared with the C version (P = 2.3e-17; the paper does not say whether this is per copy, and we could not verify it);
+    a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-33692100
   quote: q37
@@ -92,3 +106,25 @@ studies:
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q101
+  role: other
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.29E-17'
+  p_value_num: 2.29e-17
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.023
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 278511
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:hair_colour

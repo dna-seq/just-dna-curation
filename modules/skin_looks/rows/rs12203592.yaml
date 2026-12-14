@@ -12,7 +12,8 @@ verdict_reason: >-
   is the paper's (IRF4), a label, not a causal claim. Also an eye colour lead (Simcoe 2021, pmid-33692100); displayed as tanning,
   whose discovery P is smaller; the eye colour study is kept and never counts as replication. Also a skin colour lead in Europeans
   (Liu 2015, pmid-25963972#q8); kept as secondary evidence under the trait with the smaller P (model-reviewer 649804986),
-  never as replication.
+  never as replication. Also a hair colour lead (Hysi 2018, pmid-29662168#q55); kept as secondary evidence under the trait
+  with the smaller or not smaller P, never as replication.
 tier:
   value: B
   cites:
@@ -43,7 +44,10 @@ genotypes:
     copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
     also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
     photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
-    a three-step skin darkness scale (P = 0.0007).
+    a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study of 283,410 people
+    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
+    to black (highest), the T version went with a score +0.375 standard deviations compared with the C version (P below 1e-100;
+    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
 - genotype: C/T
   state: neutral
   phenotype: 'Tans worse: 1 T (OR 1.74/copy)'
@@ -58,7 +62,11 @@ genotypes:
     in another study each copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
     The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version
     went with lower photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were
-    rated lighter on a three-step skin darkness scale (P = 0.0007).
+    rated lighter on a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study
+    of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
+    blond (lowest) to black (highest), the T version went with a score +0.375 standard deviations compared with the C version
+    (P below 1e-100; the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair,
+    a minus lighter.
 - genotype: C/C
   state: neutral
   phenotype: 'Tanning response: 0 T copies'
@@ -73,7 +81,10 @@ genotypes:
     copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
     also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
     photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
-    a three-step skin darkness scale (P = 0.0007).
+    a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study of 283,410 people
+    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
+    to black (highest), the T version went with a score +0.375 standard deviations compared with the C version (P below 1e-100;
+    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-29739929
   quote: q11
@@ -183,6 +194,26 @@ studies:
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q55
+  role: other
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: <E-100
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.375
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 283410
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:eye_colour
 - token: locus_overlap:skin_colour
+- token: locus_overlap:hair_colour

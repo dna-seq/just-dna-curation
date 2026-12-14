@@ -1,0 +1,98 @@
+rsid: rs9847240
+gene: DIRC2
+group: hair_colour_lead
+trait: hair_colour
+verdict: added
+verdict_reason: >-
+  A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q32): allele A, beta -0.03 SD, meta-analysis P
+  1.19E-26; VisiGen Z -4.38, P 1.17E-05 (pmid-29662168#q4): same sign, P < 0.05, tier A (also below Bonferroni 0.0004), no
+  weight. The gene is the paper's nearest gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-29662168#q32
+  - pmid-29662168#q4
+effect:
+  effect_allele: A
+  effect_size: -0.03
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-29662168#q32
+  - pmid-29662168#q3
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Lighter hair: 2 A (−0.03 SD)'
+  conclusion: >-
+    At this spot near the DIRC2 gene you carry two copies of the A version. In a study of 283,410 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    A version went with a score -0.03 standard deviations compared with the G version (P = 1.2e-26; the paper does not say
+    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
+    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans found the same direction (P = 1.2e-5, strong enough to pass the study's strict bar for many tests). Your own
+    hair colour tells you more than this spot does.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Lighter hair: 1 A (−0.03 SD)'
+  conclusion: >-
+    At this spot near the DIRC2 gene you carry one copy of the A version and one of the G version. In a study of 283,410 people
+    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
+    to black (highest), the A version went with a score -0.03 standard deviations compared with the G version (P = 1.2e-26;
+    the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
+    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
+    in 27,865 other Europeans found the same direction (P = 1.2e-5, strong enough to pass the study's strict bar for many
+    tests). Your own hair colour tells you more than this spot does.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Hair colour: 0 A copies'
+  conclusion: >-
+    At this spot near the DIRC2 gene you carry two copies of the G version. In a study of 283,410 people of European ancestry
+    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    A version went with a score -0.03 standard deviations compared with the G version (P = 1.2e-26; the paper does not say
+    whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
+    hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
+    Europeans found the same direction (P = 1.2e-5, strong enough to pass the study's strict bar for many tests). Your own
+    hair colour tells you more than this spot does.
+studies:
+- note: pmid-29662168
+  quote: q32
+  role: anchor
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.19E-26'
+  p_value_num: 1.19e-26
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.03
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 283410
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q32
+  role: replication
+  trait: hair_colour
+  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '1.17E-05'
+  p_value_num: 1.17e-05
+  stat_significance: not_significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: meta-analysis Z -4.38 for the same allele, Supplementary Table 2
+  sample_size: 27865
+  sample_unit: individuals
+  curator: claude-opus-5-5

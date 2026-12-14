@@ -10,7 +10,8 @@ verdict_reason: >-
   whose per-SNP sign is in Supplementary Table 9, not read): tier B until it is, no weight (model-reviewer 649796400). The
   other allele, G, is from the GRCh38 record; the table prints the effect allele only. The gene is the paper's (RALY/ASIP),
   a label, not a causal claim. Also a skin colour lead in Europeans (Liu 2015, pmid-25963972#q12); kept as secondary evidence
-  under the trait with the smaller P (model-reviewer 649804986), never as replication.
+  under the trait with the smaller P (model-reviewer 649804986), never as replication. Also a hair colour lead (Hysi 2018,
+  pmid-29662168#q123); kept as secondary evidence under the trait with the smaller or not smaller P, never as replication.
 tier:
   value: B
   cites:
@@ -39,7 +40,11 @@ genotypes:
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
     study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6).
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
+    same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
+    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether this is per copy,
+    and we could not verify it); a plus means darker hair, a minus lighter.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans worse: 1 A (OR 1.69/copy)'
@@ -53,7 +58,10 @@ genotypes:
     more than this spot does; sun protection matters whatever your result. The same spot is also linked to skin colour in
     Europeans. In a Dutch study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013
     per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P
-    = 3.3e-6).
+    = 3.3e-6). The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
+    UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
+    went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether
+    this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -66,7 +74,11 @@ genotypes:
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
     study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6).
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
+    same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
+    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say whether this is per copy,
+    and we could not verify it); a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-29739929
   quote: q24
@@ -141,5 +153,25 @@ studies:
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-29662168
+  quote: q123
+  role: other
+  trait: hair_colour
+  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: <E-100
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.182
+  effect_measure: beta
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  sample_size: 282464
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:skin_colour
+- token: locus_overlap:hair_colour
