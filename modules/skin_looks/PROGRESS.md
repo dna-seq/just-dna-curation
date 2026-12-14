@@ -12,6 +12,13 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
+- Next: red hair, Morgan 2018 (PMID 30531825; full text and Supplementary Information cached 2026-12-14). Plan with
+  the model-reviewer (649882009): one row per Table 2 MC1R variant (16; unconditioned OR for red against black plus
+  brown hair, Strong-R / Weak-r), headline `Red hair odds: 1 T (OR 10.98)` without "/copy" (the paper calls the model
+  additive only for blonde); texts say one copy rarely gives red hair and red hair usually needs two variant copies at
+  MC1R, which the report shows spot by spot; homozygote penetrance only where the text gives it (V60L, V92M under 1 %,
+  D294H over 90 %; Supplementary Table 2 is a figure, not text). Tier B unless the reviewer counts the earlier
+  independent MC1R literature for A.
 - Hair colour, Hysi 2018 (PMID 29662168), 2026-12-14 (the curator's skin/hysi_check.py, then hysi.py, run last after
   lightness, eye, tan, liu): Supplementary Table 2 from Nature's supplement (MOESM3), 127 rows. Out: the X lead
   (rs1266744, deferred), the indel rs142402773, the significant VisiGen reversal rs13082190 (CHL1, held for triage).
