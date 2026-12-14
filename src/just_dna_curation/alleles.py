@@ -92,9 +92,10 @@ def _trim_pair(a: str, b: str) -> frozenset[str]:
     return frozenset({a or "-", b or "-"})
 
 
-def _is_indel(gt: list[str], record_alleles: list[str]) -> bool:
-    return len(set(gt)) == 2 and (len({len(x) for x in gt}) > 1 or "-" in gt) or (
-        len(set(gt)) == 2 and any(len(x) > 1 or x == "-" for x in record_alleles))
+def _is_indel(gt: list[str]) -> bool:
+    """The row's own pair names an indel (a base string longer than one, or '-'). Judged on the row alone: a SNP row at
+    a site whose record also holds an indel allele keeps its strand and palindrome checks."""
+    return len(set(gt)) == 2 and any(len(x) > 1 or x == "-" for x in gt)
 
 
 def _indel_matches(gt: list[str], record_alleles: list[str]) -> bool:
@@ -124,7 +125,7 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
     alleles = set(rec["alleles"])
     out = [Finding(Kind.ROW, module, path)]
     gt = sorted({a for g in row.get("genotypes") or [] for a in str(g.get("genotype", "")).split("/") if a})
-    if _is_indel(gt, rec["alleles"]):
+    if _is_indel(gt):
         if not _indel_matches(gt, rec["alleles"]):
             out.append(Finding(Kind.RULE, module, path, "genotypes",
                                f"indel {'/'.join(gt)} is in no pair of the record ({'/'.join(rec['alleles'])}), its shared "

@@ -126,3 +126,11 @@ def test_an_indel_of_another_inserted_sequence_fails() -> None:
     for g in row["genotypes"]:
         g["genotype"] = "/".join(short + "G" if len(a) > len(short) else a for a in g["genotype"].split("/"))
     assert rules(row_findings(row, rec, "coronary", Path(f"{rs}.yaml"))) == [(rs, "genotypes")]
+
+
+def test_a_snp_row_keeps_its_palindrome_check_where_the_record_also_holds_an_indel(tree: Path) -> None:
+    row = load(tree, PALINDROME)
+    row["flags"] = [f for f in row["flags"] if f["token"] != "strand_unconfirmed"]
+    rec = record(PALINDROME, tree / "cache", offline)
+    rec = {**rec, "alleles": [*rec["alleles"], rec["alleles"][0] + "T"]}  # a multi-allelic site with an insertion
+    assert rules(row_findings(row, rec, MODULE, Path("p.yaml"))) == [("p", "flags")]
