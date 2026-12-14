@@ -616,8 +616,11 @@ def _states_per_copy(row: dict) -> bool:
     units = [str(x.get("effect_unit") or "") for x in (effect, anchor)]
     if effect.get("effect_model") == "unknown":
         return False
-    return any(re.search(r"per (copy|allele|additional)|per-allele|additive", u, re.I)
-               and not NO_MODEL.search(u) for u in units)
+    # the doubt must sit in the clause that names the model: "…per copy of the effect allele; the scale is not stated"
+    # states a per-copy model, "…; per copy not stated" does not
+    clauses = [c for u in units for c in re.split(r"[;,]", u)]
+    return any(re.search(r"per (copy|allele|additional)|per-allele|additive", c, re.I)
+               and not NO_MODEL.search(c) for c in clauses)
 
 
 def _row_scale(row: dict, vocab: Vocab) -> str | None:

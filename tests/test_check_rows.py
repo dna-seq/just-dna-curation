@@ -606,6 +606,14 @@ def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) ->
     assert (Kind.VOCAB, "effect.effect_model") not in failing(check_rows(tree, [MODULE]), row_path(tree, ROW))
     write(row_path(tree, ROW), row)
 
+    def doubt_elsewhere(d: dict) -> None:  # Big Five's unit: the doubt is about the scale, not the model
+        d["effect"]["effect_model"] = "per_allele"
+        d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele; the scale is not stated (pmid-9603795#q2)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+    mutate(tree, doubt_elsewhere)
+    assert not flagged(), "a doubt in another clause leaves the per-copy model stated"
+    write(row_path(tree, ROW), row)
+
     def per_copy_unit(d: dict) -> None:
         d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele (pmid-9603795#q2)"
         d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
