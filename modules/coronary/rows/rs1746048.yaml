@@ -27,7 +27,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: risk
-    phenotype: "Coronary disease: 2 C (OR 1.09/copy)"
+    phenotype: "Higher odds: 2 C (OR 1.09/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common C version at this spot near the CXCL12 gene. An estimated 73 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
@@ -36,7 +36,7 @@ genotypes:
       matter far more. This is not a diagnosis.
   - genotype: C/T
     state: protective
-    phenotype: "Coronary disease: 1 C (OR 1.09/copy)"
+    phenotype: "Higher odds: 1 C (OR 1.09/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the less common T version and one of the common C version at this spot near the CXCL12
       gene. An estimated 25 in 100 people of European ancestry carry this combination. Each copy of C was linked to

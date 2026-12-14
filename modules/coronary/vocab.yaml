@@ -51,6 +51,8 @@ flags:
   - legacy_corrected      # a legacy cell the 2026 audit corrected (README corrections table)
 seed_values:
   prefix: "Coronary disease"
+  higher: "Higher odds"   # the direction in the headline (Anton 649813209, model-reviewer 649813791)
+  lower: "Lower odds"
   outcome: "coronary artery disease"
   reason: "headlines gave word grades with no value (Anton 649789926, model-reviewer 649790398): each kept seed line now heads with the OR per copy of its effect allele and states it, with the study's P, in its text"
 

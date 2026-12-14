@@ -36,7 +36,8 @@ evidence. The shape:
   text is its own and never touched. An optional `rsids` (a non-empty list) scopes the fix to those variants' kept
   seed lines; each listed rsid it changed nothing for is reported, with why (curated, not in the seed, or its text
   lacks `from`).
-- `seed_values` (optional): `{prefix, outcome, reason}`, the finding in at most two words (`Coronary disease`), the
+- `seed_values` (optional): `{prefix, outcome, reason}`, and optionally both `higher` and `lower` (at most two words
+  each, the direction a headline opens with for an OR above or below 1, in place of `prefix`), the finding in at most two words (`Coronary disease`), the
   outcome as the text names it, and why. The export heads each kept seed line with an odds ratio and its allele
   `<prefix>: k E (OR x/copy)`, k the allele's copies in the genotype (`<prefix>: 0 E copies` for none, the estimate
   then only in the text), x to three decimals, and adds after its

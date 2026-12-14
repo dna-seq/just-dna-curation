@@ -27,7 +27,7 @@ genotypes:
       diabetes and family history. This is not a diagnosis.
   - genotype: C/G
     state: risk
-    phenotype: "Coronary disease: 1 C (OR 1.24/copy)"
+    phenotype: "Higher odds: 1 C (OR 1.24/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as about half of people of
       European ancestry do. In seven case-control studies each copy of C went with about 29 % higher odds of coronary
@@ -35,7 +35,7 @@ genotypes:
       finding, not two. Here you are compared with people who carry G/G; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
     state: risk
-    phenotype: "Coronary disease: 2 C (OR 1.24/copy)"
+    phenotype: "Higher odds: 2 C (OR 1.24/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the C version at this 9p21 spot near the CDKN2B-AS1 gene, as an estimated 22 in 100
       people of European ancestry do. In seven case-control studies each copy of C went with about 29 % higher odds of

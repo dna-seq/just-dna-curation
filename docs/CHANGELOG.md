@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Headlines say the direction (Anton 649813209): `seed_values` takes optional `higher` and `lower` (two words each); coronary reads `Higher odds: 2 T (OR 1.08/copy)`, Big Five `Higher neuroticism`, Sleep `More napping` and `Higher odds` with the endpoint in the category (handedness split into left-handedness and ambidexterity), skin `Eyes bluer` and `Tans worse`.
 - Keep links to the last shared reports visible while module reviews reopen.
 
 - `curate check rows`: a study's p_value and p_value_num must agree within 1 % (the compiler refused skin 0.2.2 on four such lines); a text saying per copy without a per-copy model on the row is a warning for now (121 Sleep and 19 coronary rows), a failure once RM16's unit pass is done. Tests break-checked; vocab cites report failures only.

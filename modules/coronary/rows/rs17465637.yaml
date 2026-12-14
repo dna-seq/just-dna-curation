@@ -33,7 +33,7 @@ genotypes:
       diabetes and family history. This is not a diagnosis.
   - genotype: A/C
     state: risk
-    phenotype: "Coronary disease: 1 C (OR 1.14/copy)"
+    phenotype: "Higher odds: 1 C (OR 1.14/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the common C version at this spot in the MIA3 gene. An estimated 39 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
@@ -41,7 +41,7 @@ genotypes:
       pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
   - genotype: C/C
     state: risk
-    phenotype: "Coronary disease: 2 C (OR 1.14/copy)"
+    phenotype: "Higher odds: 2 C (OR 1.14/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the common C version at this spot in the MIA3 gene. An estimated 54 in 100 people of
       European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery

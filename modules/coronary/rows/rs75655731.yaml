@@ -37,7 +37,7 @@ genotypes:
       matter far more. This is not a diagnosis.
   - genotype: C/G
     state: protective
-    phenotype: "Coronary disease: 1 C (OR 0.918/copy)"
+    phenotype: "Lower odds: 1 C (OR 0.918/copy)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry one copy of the less common C version
       at a spot near the LINC00599 gene. Each copy of C was linked to about 8 % lower odds of coronary artery disease
@@ -47,7 +47,7 @@ genotypes:
       smoking, diabetes and family history matter far more. This is not a diagnosis.
   - genotype: C/C
     state: protective
-    phenotype: "Coronary disease: 2 C (OR 0.918/copy)"
+    phenotype: "Lower odds: 2 C (OR 0.918/copy)"
     conclusion: >-
       Genome-wide in one large study, small effect (research grade): You carry two copies of the less common C version
       at a spot near the LINC00599 gene. Each copy of C was linked to about 8 % lower odds of coronary artery disease

@@ -586,7 +586,8 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
     mutate_vocab(tree, lambda v: (v.pop("seed_values", None), v.update(seed_text_fixes=[])))
     before = table(export_module(tree, MODULE).variants)
     mutate_vocab(tree, lambda v: v.update(seed_values={"prefix": "Coronary disease", "outcome": "coronary artery disease",
-                                                        "reason": "test"}))
+                                                        "reason": "test", "higher": "Higher odds",
+                                                        "lower": "Lower odds"}))
     result = export_module(tree, MODULE)
     after = table(result.variants)
     studies = {}
@@ -611,7 +612,8 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
         if k == 0:
             assert a["phenotype"] == f"Coronary disease: 0 {e} copies"
         else:
-            assert a["phenotype"].startswith(f"Coronary disease: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
+            lead = {"higher": "Higher odds", "lower": "Lower odds"}["higher" if x > 1 else "lower"]
+            assert a["phenotype"].startswith(f"{lead}: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
             printed = float(a["phenotype"].split("(OR ")[1].split("/")[0])
             assert abs(printed - x) <= 0.0005 + 1e-12
         assert len(a["phenotype"].split()) <= 6
@@ -630,7 +632,9 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
     reasons = {r: n for r, n, _ in result.by_reason()}
     assert reasons.get(Gap.SEED_VALUES_NONE, 0) == none
     for bad in ({"prefix": "Coronary"}, {"prefix": "Three word finding", "outcome": "x", "reason": "x"},
-                {"prefix": "C", "outcome": "", "reason": "x"}):
+                {"prefix": "C", "outcome": "", "reason": "x"},
+                {"prefix": "C", "outcome": "x", "reason": "x", "higher": "Higher odds"},
+                {"prefix": "C", "outcome": "x", "reason": "x", "higher": "Much higher odds", "lower": "Lower"}):
         mutate_vocab(tree, lambda v: v.update(seed_values=bad))
         with pytest.raises(Refused):  # a malformed seed_values fails the vocabulary
             export_module(tree, MODULE)

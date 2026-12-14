@@ -668,7 +668,7 @@ def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str,
     k = get["genotype"].split("/").count(e)
     line = list(line)
     line[header.index("phenotype")] = (f"{sv['prefix']}: 0 {e} copies" if k == 0 else  # the estimate stays in the text
-                                       f"{sv['prefix']}: {k} {e} (OR {_fmt_or(x)}/copy)")
+                                       f"{sv.get('higher' if x > 1 else 'lower', sv['prefix'])}: {k} {e} (OR {_fmt_or(x)}/copy)")
     ci = header.index("conclusion")
     text = line[ci]
     p = f" (P = {_fmt_p(study[2])})" if _same_effect(study, e, x) else ""

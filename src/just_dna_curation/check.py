@@ -204,7 +204,7 @@ class Vocab:
     flags_valued: set[str]  # each without its trailing ':'
     priorities: dict[str, str] = field(default_factory=dict)  # tier -> the priority its tier entry names
     seed_text_fixes: list[dict] = field(default_factory=list)  # {field, from, to, reason[, rsids]}, in order
-    seed_values: dict | None = None  # {prefix, outcome, reason}: kept seed lines' headline and a sentence from their effect
+    seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
 
     def legacy(self, scale: str) -> bool:
@@ -332,9 +332,15 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             fixes.append({k: fx[k] for k in ("field", "from", "to", "reason", "rsids") if k in fx})
     seed_values = raw.get("seed_values")
     if seed_values is not None:
-        if not isinstance(seed_values, dict) or set(seed_values) != {"prefix", "outcome", "reason"} \
+        keys = set(seed_values) if isinstance(seed_values, dict) else set()
+        if not isinstance(seed_values, dict) or keys not in ({"prefix", "outcome", "reason"},
+                                                             {"prefix", "outcome", "reason", "higher", "lower"}) \
                 or not all(isinstance(v, str) and v.strip() for v in seed_values.values()):
-            rule("seed_values", "a map of prefix, outcome and reason, each a non-empty text, nothing else")
+            rule("seed_values", "a map of prefix, outcome and reason (and optionally both higher and lower), each a "
+                                "non-empty text, nothing else")
+            seed_values = None
+        elif "higher" in keys and max(len(seed_values["higher"].split()), len(seed_values["lower"].split())) > 2:
+            rule("seed_values.higher", "higher and lower at most two words each, so the headline stays within six")
             seed_values = None
         elif len(seed_values["prefix"].split()) > 2:
             rule("seed_values.prefix", "at most two words (the finding), so the headline stays within six")

@@ -34,7 +34,7 @@ genotypes:
       almost everyone has; it tells you nothing about your other inherited or lifestyle risks for heart disease.
   - genotype: C/T
     state: risk
-    phenotype: "Coronary disease: carrier (OR 7.00)"
+    phenotype: "Higher odds: carrier (OR 7.00)"
     conclusion: >-
       Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
       study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers and were several times

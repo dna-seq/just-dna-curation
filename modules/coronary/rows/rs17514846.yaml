@@ -26,7 +26,7 @@ tier:
 genotypes:
   - genotype: C/C
     state: neutral
-    phenotype: "Coronary disease: 0 A (proxy rs7183988)"
+    phenotype: "Coronary disease: 0 A copies"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the C version at this spot in the FURIN gene. An estimated 29 in 100 people of European
       ancestry carry this combination. You have no copy of the A version linked to slightly higher odds of coronary
@@ -34,7 +34,7 @@ genotypes:
       and family history. This is not a diagnosis.
   - genotype: A/C
     state: risk
-    phenotype: "Coronary disease: 1 A (proxy rs7183988)"
+    phenotype: "Higher odds: 1 A (proxy rs7183988)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the A version and one of the C version at this spot in the FURIN gene. An estimated 50 in
       100 people of European ancestry carry this combination. Each copy of A was linked to slightly higher odds of
@@ -44,7 +44,7 @@ genotypes:
       more. This is not a diagnosis.
   - genotype: A/A
     state: risk
-    phenotype: "Coronary disease: 2 A (proxy rs7183988)"
+    phenotype: "Higher odds: 2 A (proxy rs7183988)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the A version at this spot in the FURIN gene. An estimated 21 in 100 people of European
       ancestry carry this combination. Each copy of A was linked to slightly higher odds of coronary artery disease,

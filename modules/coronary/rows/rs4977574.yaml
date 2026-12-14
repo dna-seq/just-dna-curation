@@ -30,7 +30,7 @@ genotypes:
       diabetes and family history. This is not a diagnosis.
   - genotype: A/G
     state: risk
-    phenotype: "Coronary disease: 1 G (OR 1.192/copy)"
+    phenotype: "Higher odds: 1 G (OR 1.192/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In
       a study of over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports the same signal through
@@ -38,7 +38,7 @@ genotypes:
       matter far more. This is not a diagnosis.
   - genotype: G/G
     state: risk
-    phenotype: "Coronary disease: 2 G (OR 1.192/copy)"
+    phenotype: "Higher odds: 2 G (OR 1.192/copy)"
     conclusion: >-
       Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100
       people of European ancestry do. In a study of over 600,000 people each copy of G went with about 19 % higher odds

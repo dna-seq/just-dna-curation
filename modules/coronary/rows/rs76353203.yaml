@@ -30,7 +30,7 @@ genotypes:
       inherited or lifestyle risks for heart disease.
   - genotype: C/T
     state: protective
-    phenotype: "Coronary disease: carrier (OR 0.60, pooled)"
+    phenotype: "Lower odds: carrier (OR 0.60)"
     conclusion: >-
       Well established, larger effect (research grade): You carry one copy of the APOC3 R19X change, which switches off one copy of a gene that slows the clearing of
       blood fats. In a study of about 111,000 people, carriers of this or one of three similar rare changes had about
