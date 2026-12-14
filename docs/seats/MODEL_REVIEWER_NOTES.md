@@ -5,9 +5,9 @@
 
 Reopened all four report pairs under the new ancestry rule. The [production index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210) verifies files and layout only. Compare every collapsed Evidence cell with the expanded studies after each render. Check study identity, population, paper count, allele, direction, unit and reader ancestry availability. Do not mark coverage when a study only gives a sample size or location. Verify the reader-facing result, including mixed or unavailable ancestry.
 
-Across both reports per module, “Text” counts rows saying population unspecified with nonempty population text in details. “Names” is the subset matching a short list of group or geographic names. Neither establishes genetic ancestry. “Citation” flags study design text citing another PMID without the listed PMID. These are review flags, not independent associations. Drug sections and combined traits lack this study table and need separate checks. No paper count discrepancies found in comparable rows.
+Across both reports per module, The text column counts rows saying population unspecified with nonempty population text in details. The group or location column is the subset matching a short list of group or geographic names. Neither establishes genetic ancestry. “Wrong-paper citations” counts rows flagged for study design text citing another PMID without the listed PMID. These are review flags, not independent associations. Drug sections and combined traits lack this study table and need separate checks. No paper count discrepancies found in comparable rows.
 
-| Registry module and version | Rows with studies | Text | Names | Citation |
+| Registry module and version | Rows with studies | Unspecified despite text | Group or location term | Wrong-paper citations (flagged rows) |
 |---|---:|---:|---:|---:|
 | antonkulaga/aggression_anger_snps@2.0.4 | 47 | 47 | 47 | 0 |
 | antonkulaga/apoe_epsilon@1.1.3 | 0 | 0 | 0 | 0 |
