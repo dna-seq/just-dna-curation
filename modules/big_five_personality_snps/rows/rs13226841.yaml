@@ -23,7 +23,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 T copies"
+  phenotype: "Neuroticism: 0 T copies"
   conclusion: >-
     At this spot near the GRM8 gene you carry two copies of the C version. In an earlier study of about 449,000 people,
     the C version went with higher neuroticism scores than the T version, on average. P = 1.9e-13. The study reports the
@@ -33,7 +33,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: "Neuroticism · 1 T (lower)"
+  phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot near the GRM8 gene you carry one copy of the C version and one of the T version. In an earlier study of
     about 449,000 people, each C copy went with higher neuroticism scores than a T copy, on average. P = 1.9e-13. The
@@ -43,7 +43,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Neuroticism · 2 T (lower)"
+  phenotype: "Lower neuroticism: 2 T"
   conclusion: >-
     At this spot near the GRM8 gene you carry two copies of the T version. In an earlier study of about 449,000 people,
     the T version went with lower neuroticism scores than the C version, on average. P = 1.9e-13. The study reports the

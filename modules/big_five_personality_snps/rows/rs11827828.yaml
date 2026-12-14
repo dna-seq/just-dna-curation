@@ -17,7 +17,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing · 2 A (lower)"
+  phenotype: "Lower wellbeing: 2 A"
   conclusion: >-
     At this spot near the SIK3 gene you carry two copies of the A version. In an earlier study of about 562,000 people
     of European ancestry, the A version went with slightly lower subjective wellbeing scores than the G version, on
@@ -27,7 +27,7 @@ genotypes:
     spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Wellbeing · 1 A (lower)"
+  phenotype: "Lower wellbeing: 1 A"
   conclusion: >-
     At this spot near the SIK3 gene you carry one copy of the A version and one of the G version. In an earlier study of
     about 562,000 people of European ancestry, each A copy went with slightly lower subjective wellbeing scores than a G
@@ -38,7 +38,7 @@ genotypes:
     assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing · 0 A copies"
+  phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
     At this spot near the SIK3 gene you carry two copies of the G version. In an earlier study of about 562,000 people
     of European ancestry, the G version went with slightly higher subjective wellbeing scores than the A version, on

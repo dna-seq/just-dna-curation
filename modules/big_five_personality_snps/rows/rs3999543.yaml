@@ -19,7 +19,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Worry · 2 A (higher)"
+  phenotype: "Higher worry: 2 A"
   conclusion: >-
     At this spot near the H2BC9 gene you carry two copies of the A version. In an earlier study of about 354,000 people,
     the A version went with a higher chance of answering yes to the questionnaire item on worrying too long after an
@@ -30,7 +30,7 @@ genotypes:
     Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Worry · 1 A (higher)"
+  phenotype: "Higher worry: 1 A"
   conclusion: >-
     At this spot near the H2BC9 gene you carry one copy of the A version and one of the G version. In an earlier study
     of about 354,000 people, each A copy went with a higher chance of answering yes to the questionnaire item on
@@ -41,7 +41,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Worry · 0 A copies"
+  phenotype: "Worry: 0 A copies"
   conclusion: >-
     At this spot near the H2BC9 gene you carry two copies of the G version. In an earlier study of about 354,000 people,
     the G version went with a lower chance of answering yes to the questionnaire item on worrying too long after an

@@ -22,7 +22,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Neuroticism · 2 A (higher)"
+  phenotype: "Higher neuroticism: 2 A"
   conclusion: >-
     At this spot near the DRD2 gene you carry two copies of the A version. In an earlier study of about 449,000 people,
     the A version went with higher neuroticism scores than the G version, on average. P = 3.8e-16. The study reports the
@@ -32,7 +32,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Neuroticism · 1 A (higher)"
+  phenotype: "Higher neuroticism: 1 A"
   conclusion: >-
     At this spot near the DRD2 gene you carry one copy of the A version and one of the G version. In an earlier study of
     about 449,000 people, each A copy went with higher neuroticism scores than a G copy, on average. P = 3.8e-16. The
@@ -42,7 +42,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 A copies"
+  phenotype: "Neuroticism: 0 A copies"
   conclusion: >-
     At this spot near the DRD2 gene you carry two copies of the G version. In an earlier study of about 449,000 people,
     the G version went with lower neuroticism scores than the A version, on average. P = 3.8e-16. The study reports the

@@ -17,7 +17,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing · 2 A (lower)"
+  phenotype: "Lower wellbeing: 2 A"
   conclusion: >-
     At this spot near the JKAMPP1 gene you carry two copies of the A version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the A version went with lower positive-affect scores
@@ -29,7 +29,7 @@ genotypes:
     assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Wellbeing · 1 A (lower)"
+  phenotype: "Lower wellbeing: 1 A"
   conclusion: >-
     At this spot near the JKAMPP1 gene you carry one copy of the G version and one of the A version. In an earlier study
     of the well-being spectrum (2.4 million observations from overlapping samples), each G copy went with a higher
@@ -41,7 +41,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing · 0 A copies"
+  phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
     At this spot near the JKAMPP1 gene you carry two copies of the G version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the G version went with higher positive-affect scores
