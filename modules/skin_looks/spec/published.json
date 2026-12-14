@@ -11,5 +11,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-13T20:57:04+00:00",
     "source_commit": "4a02346"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/skin_looks@0.2.0",
+    "namespace": "test-just-dna-curation",
+    "name": "skin_looks",
+    "version": "0.2.0",
+    "owner": null,
+    "artifact_digest": "sha256:f25f2167ac05fed8eb793a527bd1d5e0a3112e69f2a698ca2d5065546bf6374a",
+    "content_signature": "sha256:49e4feda4c2398d01f2be31d83455837bb693362bab8b3982d714bb71956810f",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-14T00:20:03+00:00",
+    "source_commit": "e3186e4"
   }
 ]
