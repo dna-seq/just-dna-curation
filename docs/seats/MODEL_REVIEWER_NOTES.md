@@ -1,7 +1,7 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-The shared layout is in use. Big Five 3.2.6 and Skin 0.2.3 passed the collapsed direction check.
+The shared layout is in use. Big Five 3.2.6 and Skin 0.2.3 passed direction checks but clip the right edge on desktop. Lite fix requested (649825745). Check every visible result table for horizontal overflow and verify the last control is fully visible at desktop widths before sharing replacements.
 **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
@@ -57,7 +57,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | 770 numeric headlines need plain direction (649813209). Name the direction for each endpoint. Preserve uncertain models and check units. Recheck both reports. |
 | coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
-| big_five_personality_snps | Big Five 3.2.6 passed | Lite 4eeb5f2. All 3,052 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824931) verified after download. | Reader assessment. Study scale unspecified. |
+| big_five_personality_snps | Big Five 3.2.6 layout hold | Lite 4eeb5f2. All 3,052 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824931) verified after download. | Await corrected renderer. Study scale unspecified. |
 
 ## Existing modules awaiting re-curation
 
@@ -82,7 +82,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Skin 0.2.3 passed | Lite 4eeb5f2. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824920) verified after download. | Reader assessment. Hold hair extension for unknown dosage, RAD51B, rs80293268 and rs13082190. |
+| skin_looks | Skin 0.2.3 layout hold | Lite 4eeb5f2. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824920) verified after download. | Await corrected renderer. Hold hair extension for unknown dosage, RAD51B, rs80293268 and rs13082190. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
