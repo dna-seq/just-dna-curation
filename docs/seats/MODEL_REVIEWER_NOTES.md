@@ -3,6 +3,8 @@
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Production score disagreements · 15 December
 
+[Candidate comparison](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650149304) does not justify pausing any of the three requests. Skin has five contrasts against moderate or deep tanning scores versus low response, plus three against PGS002350 and PGS002716 with polarity unknown. Keep the published endpoint. Ask Lite to check all 13 comparisons for outcome coding before counting agreement. Sleep has eight conflicts against one genome-wide score. Big Five has 15 against six genome-wide scores. Repeated sites rs1296025 C and rs7462014 A both match the negative signs in pmid-42686911 q139 and q377. Do not equate score weights with marginal effects. These counts exclude unassessed effects.
+
 [Lite comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/650108847). Big Five 3.2.6 omits effect sizes on all 30 genotype rows for the ten flagged variants. This leaves their directions outside the numeric test. rs10960067 corrects the seed allele, rs1400867 withholds interpretation and rs10737693, rs2160515 and rs2269426 previously carried Z statistics as betas. For rs238150 the curated T/C and positive T direction match corpus/pmid-35589828.md q3. Compare the three scores' alleles, coding and weighting method before recommending a change. Check the four risk/impulsivity variants with the production owner, outside this queue. Close when the conflicting scores are accounted for or residual uncertainty is explicit.
 
 ## Pending report checks · 14 December
