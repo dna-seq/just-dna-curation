@@ -29,7 +29,7 @@ No effect bars appeared. Coronary, lipids, longevity, thrombophilia, VO₂ max a
 lack a separate Finding column. Drug response uses grouped sections. Registry annotations and weights verified across all 1,316 rows in those six modules.
 None has a populated phenotype, effect size or unit. Prioritize source-backed findings.
 Lite confirms the other modules lack paired size and per-copy unit too (649867645).
-Check the board link and corrected scope when the lead responds.
+Verified the [production board](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649802961) links the index and lists the six missing Finding columns and the absence of production bars.
 Check combined phenotype and drug sections on their own terms. For sparse ClinVar
 reports distinguish zero matches from unavailable calls and failed annotation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record

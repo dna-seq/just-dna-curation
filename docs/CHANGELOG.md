@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified the production board links all 24 report pairs and identifies remaining display gaps.
+
 - Traced six production reports’ missing findings to empty phenotype fields in 1,316 registry rows. The corresponding effect sizes and units are also empty.
 - Verified and indexed 48 refreshed production reports across 24 modules. Recorded missing findings and effect bars.
 - Flagged ambiguous placement of the coronary proxy estimate in two FURIN conclusions for curator review.
