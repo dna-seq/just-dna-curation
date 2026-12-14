@@ -6,6 +6,7 @@ Newest first.
 
 - MODEL_REVIEWER.md: a ten-point report checklist, one line per miss that reached Anton today, each with its incident and whether code enforces it (Anton, 649941270).
 - vocab.yaml `study_ancestry`: a paper's population, matched on the study line's text, gets its ancestry codes with the quotes behind them; the export writes them on every uncoded line it matches, seed lines included (curator 649936373: 298 of coronary's 303 uncoded lines). Tests break-checked.
+- skin_looks 0.3.1 built strict (module seat) from 5d0304c, in a clean worktree: red hair (Morgan 2018, 6 MC1R variants at B); 194 variants, resolution re-derived (194 resolved, the 188 old sites unchanged), reference allele and rsID 194/194; genome job 6864504, every conclusion equal to its spec (190, 191); digest sha256:f68d503edfa56fac8651793fd7425a12db04d261b9a2db1f385c6683d214041a.
 - Reviewed Longevity Map 3.0.0 independently. Observed genotype counts challenged one of eight changed comparators.
 - Clarified that the citation audit counts rows flagged for conflicting paper references.
 

@@ -3,7 +3,7 @@ module:
   name: skin_looks
   title: Skin and looks
   description: Common DNA variants associated with how skin and eyes look, each from the largest genome-wide
-    study of the trait. This version holds eye colour (Simcoe 2021, about 157,000 Europeans), hair colour (Hysi 2018), tanning response
+    study of the trait. This version holds eye colour (Simcoe 2021, about 157,000 Europeans), hair colour (Hysi 2018), red hair (Morgan 2018), tanning response
     (Visconti 2018, five European cohorts), skin colour in Europeans (Liu 2015) and skin lightness in East
     Asians (Kim 2024). Each row shows direction
     and evidence tier only; no per-variant weights. Every effect but the strongest eye colour spots is small, and
@@ -12,7 +12,7 @@ module:
   icon: sun
   color: '#f2711c'
   icon_set: fomantic
-  version: 0.3.0
+  version: 0.3.1
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of the source GWAS, read from its own tables
