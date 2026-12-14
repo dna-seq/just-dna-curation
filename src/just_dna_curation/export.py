@@ -68,6 +68,7 @@ class Gap(StrEnum):
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
     UNIT_FROM_VOCAB = "study line without effect_unit: its paper's unit for its measure from vocab.yaml study_units written on it"
+    ANCESTRY_FROM_VOCAB = "study line without ancestry: its paper's codes for that population from vocab.yaml study_ancestry written on it"
     UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
 
 
@@ -599,6 +600,17 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             if unit and not line[ui]:
                 line[ui] = unit
                 out.gap(Gap.UNIT_FROM_VOCAB, line[pi])
+    if ctx is not None and ctx.vocab.study_ancestry and {"ancestry", "pmid", "population"} <= set(s_header):
+        ai, pi, oi = s_header.index("ancestry"), s_header.index("pmid"), s_header.index("population")
+        for line in s_lines:  # an entry names the line's population whole, or its part before the first ';' or ':'
+            if line[ai]:
+                continue
+            pop = line[oi].strip()
+            heads = {pop, pop.split(";")[0].strip(), pop.split(":")[0].strip()}
+            codes = next((c for p, text, c in ctx.vocab.study_ancestry if p == line[pi] and text in heads), None)
+            if codes:
+                line[ai] = cell(codes)
+                out.gap(Gap.ANCESTRY_FROM_VOCAB, line[pi])
     bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
     if bad_rows:
         raise Refused(bad_rows)

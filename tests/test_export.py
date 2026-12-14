@@ -734,3 +734,36 @@ def test_a_papers_stated_unit_fills_every_study_line_of_that_paper_without_one(t
     mutate_vocab(tree, lambda v: v.__setitem__("study_units", [{"pmid": int(pmid), "measure": "OR", "unit": unit, "cites": [f"pmid-{pmid}#q9999"]}]))
     kinds = {f.kind for f in check_rows(tree, [MODULE]) if f.where == "study_units[0].cites"}
     assert kinds == {Kind.NO_QUOTE}
+
+
+def test_a_papers_population_gets_its_ancestry_codes_on_every_uncoded_line_of_it(tree: Path) -> None:
+    """model-reviewer and curator, 2026-12-14: coronary's seed study lines carry population text but no ancestry code,
+    so the report said "Population not specified". vocab.yaml `study_ancestry` names a paper and its population text
+    (whole, or before the first ';' or ':') with the codes and the quotes; the export writes them on each uncoded line
+    it matches, counted; another population of the same paper keeps none; a missing quote fails the check."""
+    from just_dna_curation.check import Kind, check_rows, load_note
+
+    mutate_vocab(tree, lambda v: v.pop("study_ancestry", None))
+    before = table(export_module(tree, MODULE).studies)
+    uncoded = [r for r in before if not r["ancestry"] and r["population"]]
+    by_paper = Counter(r["pmid"] for r in uncoded)
+    pmid = next(p for p, _ in by_paper.most_common()
+                if len({r["population"].split(";")[0].split(":")[0] for r in uncoded if r["pmid"] == p}) >= 2) \
+        if any(len({r["population"].split(";")[0].split(":")[0] for r in uncoded if r["pmid"] == p}) >= 2 for p in by_paper) \
+        else by_paper.most_common(1)[0][0]
+    head = next(r["population"] for r in uncoded if r["pmid"] == pmid).split(";")[0].strip()
+    qid = sorted(load_note(tree / "corpus" / f"pmid-{pmid}.md").quotes)[0]
+    entry = {"pmid": int(pmid), "population": head, "ancestry": ["EUR"], "cites": [f"pmid-{pmid}#{qid}"]}
+    mutate_vocab(tree, lambda v: v.__setitem__("study_ancestry", [entry]))
+    result = export_module(tree, MODULE)
+    after = table(result.studies)
+    matched = [r for r in after if r["pmid"] == pmid and r["population"].split(";")[0].strip() == head]
+    assert matched and all(r["ancestry"] for r in matched)
+    others = [r for r in after if r["pmid"] == pmid and r["population"].split(";")[0].strip() != head
+              and r["population"].split(":")[0].strip() != head]
+    assert all(r["ancestry"] == next((b["ancestry"] for b in before if b["rsid"] == r["rsid"] and b["pmid"] == pmid
+                                      and b["population"] == r["population"]), r["ancestry"]) for r in others)
+    assert dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.ANCESTRY_FROM_VOCAB, 0) >= 1
+
+    mutate_vocab(tree, lambda v: v.__setitem__("study_ancestry", [{**entry, "cites": [f"pmid-{pmid}#q9999"]}]))
+    assert {f.kind for f in check_rows(tree, [MODULE]) if f.where == "study_ancestry[0].cites"} == {Kind.NO_QUOTE}

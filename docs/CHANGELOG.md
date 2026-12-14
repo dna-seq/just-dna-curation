@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- vocab.yaml `study_ancestry`: a paper's population, matched on the study line's text, gets its ancestry codes with the quotes behind them; the export writes them on every uncoded line it matches, seed lines included (curator 649936373: 298 of coronary's 303 uncoded lines). Tests break-checked.
 - Reviewed Longevity Map 3.0.0 independently. Observed genotype counts challenged one of eight changed comparators.
 - Clarified that the citation audit counts rows flagged for conflicting paper references.
 

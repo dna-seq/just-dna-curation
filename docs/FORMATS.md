@@ -313,6 +313,12 @@ model (`curate check rows` resolves them). The export writes it on every study l
 has no `effect_unit` (a line of another measure or of none keeps none; a paper mixing models states its units on the rows), each counted (`study line without effect_unit: its paper's unit`). A paper not listed keeps its lines as they
 are: an unknown model stays unknown.
 
+`vocab.yaml` may also state a paper's population codes: `study_ancestry`, a list of `{pmid, population, ancestry,
+cites}`, `population` the study line's population text whole or its part before the first ';' or ':', `ancestry` the
+codes (AFR, AMR, EAS, EUR, SAS) and `cites` the quotes of that paper that state them (`curate check rows` resolves them).
+The export writes the codes on each line of that paper and population with no `ancestry`, counted (`study line without
+ancestry`); a population no entry names keeps none, so an unknown ancestry stays unknown.
+
 An anchor study whose effect allele and effect size are the row's effect, and which states no `effect_unit` of its own,
 is written with the row's `effect_unit`, so `studies.csv` says the unit and the per-copy model; each such line is counted
 (`anchor study without effect_unit`). A study with another estimate keeps its own unit or none.
