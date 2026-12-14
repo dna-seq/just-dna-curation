@@ -1,8 +1,24 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Sleep awaits approval. Coronary needs revised headlines. Big Five awaits the revised layout.
+Sleep clearance withdrawn. All four report pairs await the shared layout.
 **Skin** needs population-specific evidence before broad release. **Lipids** offers the clearest next upgrade.
+
+## Shared report check · 14 December
+
+Whenever the [standard](../FORMATS.md) changes, reopen every existing report pair.
+Done when both private HTMLs for each candidate show Gene, Your genotype, Phenotype,
+Finding, Bar and Evidence in order, or REQUIREMENTS explains a specific exception.
+Check actual row values across groups, read status, effect allele, comparator, units,
+carrier versus additive wording, population, distinct papers and agreement. Expand rows
+to check conclusion first and technical details separate. Record version and gaps in each topic.
+
+Both genomes checked across 4,479 collapsed rows. Sleep 1.0.4 lacks Phenotype, Bar and
+Evidence. Lite 5428797 on Skin 0.1.0, Coronary 2.3.8 and Big Five 3.2.3 lacks Phenotype,
+puts Effect first and omits explicit single-source labels. All split Finding across Result
+and copy count. Coronary alone used “slightly” or “moderately” (280 occurrences).
+Await fresh pairs including Skin 0.2.0 and Coronary 2.4.0 from Lite. Check the secretary’s
+topic merges after Zulip rejected both Sleep moves on age grounds (649799502).
 
 Keep one reviewer post per module topic. Lead with the status icon, bold title and version.
 Use ⚪ for planned, 🟡 for work underway, 🔴 for blocked and 🟢 for a reader decision or assessment.
@@ -20,7 +36,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Reviewer cleared · 1.0.4 · d9edf79f | Both Polygon reports passed. All 734 displayed results match. Two unsupported calls are identified in each report. Trait headings give context. Add scale labels for 251 numeric results in the next update. | [Production decision pending](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649747778). |
+| sleep_rhythm_quirks | Reopened · 1.0.4 | All 734 displayed results match, but section headings hid the missing Phenotype column. | Verify seven traits including Restless legs on individual rows and check scale labels. |
 | coronary | Build cleared · 2.4.0 | All 628 nonzero per-copy results matched. All six carrier headlines now avoid dosage claims. | Review both reports privately. Check rs5742904 and rs76353203 for absent dosage bars and describe the two-copy effect as unknown. [Visual proposal](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649790138). |
 | big_five_personality_snps | 3.2.3 · layout pending | All 4,704 revised headlines passed. Checked 2,496 measured effects, 1,556 references, 616 directions and 36 unverified labels. | Both local reports matched all 3,052 results against Polygon 4637e2df. Hold for visible population, scale and evidence before sharing. |
 
