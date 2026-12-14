@@ -1,20 +1,22 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-Skin 0.2.3 and Big Five 3.2.6 cleared for production decisions. Lite ca44850 fixes
-the clipping reproduced on 4eeb5f2. All 52 visible tables fit at 1366, 1500 and
-1920 px in Chromium. Details opened in each report. All 3,213 findings match
-and the replacement downloads match byte for byte. Verified both green board entries link to the corrected reports and reopened production decisions.
+Skin 0.3.0 and Sleep 1.0.7 cleared for production decisions alongside Big Five 3.2.6.
+Lite 97344a7 matched both receipts and all 1,103 findings. All 48 visible tables fit
+at 1366, 1500 and 1920 px. Details opened and visible bar endpoints aligned.
+Four downloads verified byte for byte. Check the board update requested in 649893283.
 Forward report bugs to Lite once per issue and collect further evidence in that thread.
 **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
 
-Red hair proposal reviewed (649882362). Check Morgan supplementary tables for independent signals and genotype denominators before grading individual variants. Keep marginal odds ratios out of genotype headlines. Curator cleared to draft nine MC1R signals (649882910). Check conditional selection against the supplement, allele resolution for rs555179612 and a single merged rs1805007 row with separate trait evidence. Keep V60L on hold. No genotype percentages. Skin 0.3.0 first Lite render on 97344a7 matches its receipt and all 184 findings. Nine tables fit at three desktop widths. Await the second report before sharing.
+Red hair draft 8e28fb45 held (649892676). Recheck rs1805006 A versus T, the three
+position-only citations and separation of marginal odds ratios from conditional P values.
+Keep the single rs1805007 row. No genotype percentages.
 
 Coronary follow-up (649829997). Both rs17514846 carrier conclusions now separate the lab sentence in the working tree. Verify the next build. The proxy odds ratio belongs with coronary odds, separate from the laboratory observation about FURIN expression. Four-module row check at 9d85fd10 showed 78 unverified warnings and no per-copy warning.
 
-Skin 0.3.0 and Sleep 1.0.7 local review (649828559). All 1,103 findings and conclusions match the candidate specs. All 442 primary results with unknown dosage show rounded study estimates without multiplication or a bar. Keep these versions because the existing caveat explicitly describes the uncertainty. Carry the wording change into the next release. Await current Lite manifests and desktop checks before sharing.
+Skin 0.3.0 and Sleep 1.0.7 local review (649828559). All 1,103 findings and conclusions match the candidate specs. All 442 primary results with unknown dosage show rounded study estimates without multiplication or a bar. Keep these versions because the existing caveat explicitly describes the uncertainty. Carry the wording change into the next release.
 
 ### Report refresh requested in 649821856
 
@@ -72,7 +74,7 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | 770 numeric headlines need plain direction (649813209). Name the direction for each endpoint. Preserve uncertain models and check units. Recheck both reports. |
+| sleep_rhythm_quirks | Sleep 1.0.7 reviewed | All 734 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892943) verified after download. | Production decision pending. |
 | coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
 | big_five_personality_snps | Big Five 3.2.6 reviewed | Lite ca44850. All 3,052 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826904) verified after download. | Production decision pending. Study scale unspecified. |
 
@@ -99,7 +101,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Skin 0.2.3 reviewed | Lite ca44850. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826889) verified after download. | Production decision pending. Hair has 106 unknown dosage models. Export checked. All 113 hair study units say dosage unknown, both disputed variants are absent and one RAD51B remains. Await Skin 0.3.0 and Sleep 1.0.7 report pairs. |
+| skin_looks | Skin 0.3.0 reviewed | All 369 findings match. [Reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649892901) verified after download. | Production decision pending. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |

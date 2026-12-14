@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Cleared Skin 0.3.0 and Sleep 1.0.7 reports for production decisions. Held the separate red hair draft for allele and statistical checks.
 - Narrowed the red hair draft to nine candidate signals, including one existing hair colour row.
 
 - Reviewed red hair selection criteria and flagged the risk of presenting study odds as a one-copy estimate.
