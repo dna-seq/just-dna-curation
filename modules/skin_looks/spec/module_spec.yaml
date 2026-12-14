@@ -2,15 +2,16 @@ schema_version: '1.0'
 module:
   name: skin_looks
   title: Skin and looks
-  description: Common DNA variants associated with how skin looks. This first version holds skin lightness
-    only, the 15 lead variants of the largest genome-wide study of it in East Asian participants (Kim 2024).
-    Each row shows direction and evidence tier only; no per-variant weights. Every effect is small, and these
-    results cannot predict a person's skin tone. Not a diagnosis.
+  description: Common DNA variants associated with how skin and eyes look, each from the largest genome-wide
+    study of the trait. This version holds eye colour (Simcoe 2021, about 157,000 Europeans), tanning response
+    (Visconti 2018, five European cohorts) and skin lightness in East Asians (Kim 2024). Each row shows direction
+    and evidence tier only; no per-variant weights. Every effect but the strongest eye colour spots is small, and
+    no result here predicts a person's own colouring. Not a diagnosis.
   report_title: Skin and looks
   icon: sun
   color: '#f2711c'
   icon_set: fomantic
-  version: 0.1.0
+  version: 0.2.0
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of the source GWAS, read from its own tables
@@ -18,8 +19,9 @@ genome_build: GRCh38
 license: CC-BY-4.0
 weighting:
   scale: 'none: no per-variant weights; every genotype''s weight is empty. Each row shows the direction
-    of its trait association and its evidence tier (flag tier:B).'
+    of its trait association and its evidence tier (flag tier:A or B).'
   method: 'Tier A: a lead of the source GWAS that replicated in an independent sample, same allele and
-    direction; B: a lead of the source GWAS, genome-wide significant there only. All rows of this version
-    are B: the study does not say plainly that its replication group is separate from discovery.'
-  note: Do not sum anything here into a score. Every effect is small.
+    direction (eye colour: Simcoe 2021''s per-SNP replication, table ST4, at the paper''s corrected threshold);
+    B: a lead of the source GWAS, genome-wide significant there only, or with a replication that was
+    inconclusive or not reported per variant.'
+  note: Do not sum anything here into a score. Each trait is separate.

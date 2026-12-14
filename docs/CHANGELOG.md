@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- skin_looks 0.2.0 built strict (module seat) from 6d4aae9: eye colour (Simcoe 2021, 49 variants, 26 at A from ST4) and tanning response (Visconti 2018, 18 at B) join the East Asian skin lightness pilot; 82 variants, resolution re-derived (82 resolved, the 15 old sites unchanged), reference allele and rsID currency checked for all 82; `curate check quotes` located 165; digest sha256:f25f2167ac05fed8eb793a527bd1d5e0a3112e69f2a698ca2d5065546bf6374a. README names Simcoe's CC BY-NC terms.
 - docs/FORMATS.md: the report every module shares, its six collapsed columns (Phenotype among them) and its words, coronary 2.4.0 the prototype; the model-reviewer audits every module's report against it (Anton, 649799192).
 - Cleared Skin 0.2.0 for build after checking ST4, six extreme P values and all 246 exported genotype keys.
 - Identified 117 Coronary variants whose odds ratios would round to 1 under the proposed display precision and requested a renderer correction.

@@ -1,2 +1,4 @@
 pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+29739929,10.1038/s41467-018-04086-y,PMC5940788,true,true,cc by,false,true,true,38,0,fulltext,true,retrieved,true,10.1038/s41467-018-04086-y,pubmed,resolved,2026-12-14T00:14:37Z
+33692100,10.1126/sciadv.abd1239,PMC7946369,true,true,cc by-nc,false,false,true,98,1,fulltext,true,retrieved,true,10.1126/sciadv.abd1239,pubmed,resolved,2026-12-14T00:14:37Z
 38849341,10.1038/s41467-024-49031-4,PMC11161515,true,true,cc by,false,true,true,29,0,fulltext,true,retrieved,true,10.1038/s41467-024-49031-4,pubmed,resolved,2026-12-13T19:05:10Z

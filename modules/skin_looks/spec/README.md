@@ -1,27 +1,38 @@
-# Skin and looks, version 0.1.0
+# Skin and looks, version 0.2.0
 
-A curiosity module about how skin looks. **This first version holds skin lightness only**: the 15 lead variants of
-the largest genome-wide study of it, Kim 2024 (PMID 38849341), 48,433 people of East Asian ancestry in South Korea,
-with lightness (L*) measured from photographs of sun-exposed skin. Each row says whether a person's version of a spot
-went, on average, with slightly lighter or darker skin in that study, and how strong the evidence is. **Every effect is
-small, and these East Asian study results cannot predict a person's own skin tone.** Not a diagnosis.
+A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
+average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
+few eye colour spots (HERC2/OCA2) have large effects; every other effect is small, and no result here predicts a
+person's own colouring.** Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
-its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. A new module: no earlier
-version, no seed. Eye colour (Simcoe 2021) waits for its supplement, which gives the direction of its colour scale
-(https://github.com/longevity-genie/desk/issues/188); the other traits the requirements list come in later versions.
+its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
+in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+
+## What changed in 0.2.0
+
+Two European sections join the East Asian skin lightness pilot of 0.1.0: eye colour and tanning response.
 
 ## What it holds
 
-| Trait | Source study | Variants | Tier B |
-|---|---|---:|---:|
-| skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 | 15 | 15 |
+| Trait | Source study | Variants | Tier A | Tier B |
+|---|---|---:|---:|---:|
+| eye colour | Simcoe 2021, PMID 33692100, Table 1 (about 157,000 Europeans, 23andMe) | 49 | 26 | 23 |
+| tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 18 | | 18 |
+| skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
+| all | | 82 | 26 | 56 |
 
-All 15 are tier **B**, a lead of the source study, genome-wide significant there (P < 5e-8). The study's own
-replication group (4,992 people) is given in each text, but the paper does not say plainly that it is separate from
-discovery, so none is A yet. Each text gives the effect allele, its per-copy value (a beta in standard deviations of
-the study's inverse-normal transformed L*, positive meaning lighter), P, the allele's frequency in the study, and the
-replication result; one replication is inconclusive and one is missing, and their texts say so.
+- **Eye colour** is on the paper's own scale, self-rated from 0 (blue) to 6 (dark brown): a negative number per copy
+  means bluer, a positive one browner. Tier A: replicated in the paper's own independent sample (VisiGen, its table
+  ST4, at its corrected threshold P < 1.04e-3, same sign); the other leads are B, each text saying whether their
+  replication was inconclusive or not tested.
+- **Tanning response** gives the odds ratio per copy for a poor tanning response, the study's outcome. All are B:
+  the paper reports a combined replication P but no per-variant direction in each cohort.
+- **Skin lightness** is the 0.1.0 pilot, unchanged: East Asian participants only, so it says little to a European
+  reader.
+- Three variants sit in two traits (TYR rs1126809 and SLC45A2 rs16891982 shown as eye colour, IRF4 rs12203592 shown as
+  tanning); each row carries the other trait's study and a `locus_overlap:` flag. The other trait never counts as
+  replication.
 
 ## No weights
 
@@ -30,24 +41,29 @@ small effects into a number would read as a prediction it is not.
 
 ## Reading the rows
 
-- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (3 variants): a genotype file
-  may name the two versions the other way round, so their texts make no directional personal claim.
+- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record confirms carries `strand_unconfirmed` (8
+  variants): a genotype file may name the two versions the other way round, so their texts make no directional personal
+  claim.
 - The gene named is the paper's label for the spot, never a causal claim.
-- Ancestry: East Asian participants only; transfer to other populations is not established.
+- Ancestry: eye colour and tanning come from European participants, skin lightness from East Asian ones; transfer to
+  other populations is not established.
 
 ## Quotes, and what checked them
 
-Each study row quotes its line of the paper's Table 1 or Supplementary Data 4. `curate check quotes` located all 35
-in the cached article (`../quote_sources.csv`). The enricher's literature pass (strict, full text) found none of them:
-a table row it retrieves is laid out otherwise. That is the reach of the pass, not wrong quotes.
+Each study row quotes its line of the source paper's table (Table 1, ST4 or Supplementary Data 4). `curate check
+quotes` located them in the cached articles and supplements (`../quote_sources.csv`). The enricher's literature pass
+reads the articles' text, not their supplements, so it finds few of them; that is the reach of the pass, not wrong
+quotes.
 
-Licence: the source is CC BY (Nature Communications); the module declares CC-BY-4.0.
+Licences: Kim 2024 and Visconti 2018 are CC BY (Nature Communications); Simcoe 2021 (Science Advances) is CC BY-NC,
+which forbids commercial reuse of its text. The module declares CC-BY-4.0 for its own work, as Big Five does beside its
+CC BY-NC-ND anchor; the eye colour rows quote Simcoe's table lines, whose own non-commercial terms still apply.
 
 ## Files
 
 | Table | What it holds |
 |---|---|
-| `variants.csv` | 15 variants x 3 genotypes (45 lines) |
+| `variants.csv` | 82 variants x 3 genotypes (246 lines) |
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
