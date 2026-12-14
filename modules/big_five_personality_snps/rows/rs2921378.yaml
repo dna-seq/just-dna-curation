@@ -1,6 +1,6 @@
 rsid: rs2921378
 gene: ERI1
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -45,7 +45,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 C (comparator)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot near the ERI1 gene you carry two copies of the G version. In an earlier study of about 453,000 people,
     the G version went with lower neuroticism scores than the C version, on average. P = 2.8e-29. The study reports the

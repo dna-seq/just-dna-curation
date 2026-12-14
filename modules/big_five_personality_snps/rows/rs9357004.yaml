@@ -1,6 +1,6 @@
 rsid: rs9357004
 gene: SLC17A1
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Openness · 0 T (-0.0167 each)"
+  phenotype: "Openness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the slightly more common one in people of European ancestry. The
     less common T version (on about 48 % of chromosomes in people of European ancestry) went with an openness score

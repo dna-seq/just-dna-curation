@@ -1,6 +1,6 @@
 rsid: rs11783418
 gene: XKR6
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -38,7 +38,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 A (comparator)"
+  phenotype: "Neuroticism · 0 A copies"
   conclusion: >-
     At this spot near the XKR6 gene you carry two copies of the G version. In an earlier study of about 453,000 people,
     the G version went with lower neuroticism scores than the A version, on average. P = 7.7e-28. The study reports the

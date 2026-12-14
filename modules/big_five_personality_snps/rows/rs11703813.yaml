@@ -1,6 +1,6 @@
 rsid: rs11703813
 gene: CCDC134
-group: anchor_lead
+group: neuroticism_anchor_lead
 trait: neuroticism
 verdict: added
 verdict_reason: >-
@@ -51,7 +51,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Neuroticism · 0 C (+0.014 each)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the less common T version (on about 16 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the C version went with a neuroticism score +0.014

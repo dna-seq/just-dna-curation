@@ -1,6 +1,6 @@
 rsid: rs2696589
 gene: KANSL1
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 T (comparator)"
+  phenotype: "Neuroticism · 0 T copies"
   conclusion: >-
     At this spot near the KANSL1 gene you carry two copies of the C version. In an earlier study of about 389,000
     people, the C version went with lower neuroticism scores than the T version, on average. P = 3.3e-25. The study

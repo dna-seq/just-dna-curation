@@ -1,6 +1,6 @@
 rsid: rs11039409
 gene: NUP160
-group: affective_legacy
+group: mood_instability_affective_legacy
 trait: mood_instability
 verdict: re-tiered
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     assessment.
 - genotype: C/C
   state: neutral
-  phenotype: "Mood instability · 0 A (comparator)"
+  phenotype: "Mood instability · 0 A copies"
   conclusion: >-
     At this spot near the NUP160 gene you carry two copies of the C version. In an earlier study of about 368,000
     people, the C version went with a higher chance of answering yes to the questionnaire item on mood swings than the A

@@ -1,6 +1,6 @@
 rsid: rs11607529
 gene: BMAL1
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -50,7 +50,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Extraversion · 0 C (-0.0186 each)"
+  phenotype: "Extraversion · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the T version, the slightly more common one in people of European ancestry. The
     less common C version (on about 47 % of chromosomes in people of European ancestry) went with an extraversion score

@@ -1,6 +1,6 @@
 rsid: rs923724
 gene: ANKS1B
-group: anchor_lead
+group: conscientiousness_anchor_lead
 trait: conscientiousness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Conscientiousness · 0 G (+0.0186 each)"
+  phenotype: "Conscientiousness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less
     common G version (on about 39 % of chromosomes in people of European ancestry) went with a conscientiousness score

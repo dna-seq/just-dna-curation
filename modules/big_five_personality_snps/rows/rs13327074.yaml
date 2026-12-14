@@ -1,6 +1,6 @@
 rsid: rs13327074
 gene: CADM2
-group: anchor_lead
+group: conscientiousness_anchor_lead
 trait: conscientiousness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Conscientiousness · 0 T (+0.0175 each)"
+  phenotype: "Conscientiousness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 14 % of chromosomes in people of European
     ancestry). In a study of about 608,000 people, each copy of the T version went with a conscientiousness score

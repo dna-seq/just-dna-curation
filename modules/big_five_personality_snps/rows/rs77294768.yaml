@@ -1,6 +1,6 @@
 rsid: rs77294768
 gene: CAMTA1
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Openness · 0 G (+0.0188 each)"
+  phenotype: "Openness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 9 % of chromosomes in people of European
     ancestry). In a study of about 568,000 people, each copy of the G version went with an openness score +0.0188 per

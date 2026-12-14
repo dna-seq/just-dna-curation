@@ -1,6 +1,6 @@
 rsid: rs10750486
 gene: NTM
-group: affective_legacy
+group: worry_affective_legacy
 trait: worry
 verdict: re-tiered
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Worry · 0 A (comparator)"
+  phenotype: "Worry · 0 A copies"
   conclusion: >-
     At this spot near the NTM gene you carry two copies of the G version. In an earlier study of about 360,000 people,
     the G version went with a lower chance of answering yes to the questionnaire item on being a worrier than the A

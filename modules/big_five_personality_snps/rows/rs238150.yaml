@@ -1,6 +1,6 @@
 rsid: rs238150
 gene: DDX27
-group: affective_legacy
+group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Wellbeing · 0 T (comparator)"
+  phenotype: "Wellbeing · 0 T copies"
   conclusion: >-
     At this spot near the DDX27 gene you carry two copies of the C version. In an earlier study of about 553,000 people
     of European ancestry, the C version went with slightly lower subjective wellbeing scores than the T version, on

@@ -1,6 +1,6 @@
 rsid: rs11039216
 gene: SPI1
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -20,7 +20,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 T (comparator)"
+  phenotype: "Neuroticism · 0 T copies"
   conclusion: >-
     At this spot near the SPI1 gene you carry two copies of the C version. In an earlier study of about 429,000 people,
     the C version went with lower neuroticism scores than the T version, on average. P = 1.7e-11. The study reports the

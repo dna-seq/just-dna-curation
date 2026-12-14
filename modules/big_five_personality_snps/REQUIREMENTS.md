@@ -95,7 +95,9 @@ No tier S: no common variant here has an effect that matters on its own.
    the module's core, and keep the old mood-related variants as a separate group, marked with the lowest evidence level
    that their own earlier studies support. Nothing users saw before vanishes." The 74 rows for worry, mood instability,
    wellbeing and loneliness are group `affective_legacy`, category "Related mood traits (earlier studies)"; the rest are category "Big
-   Five personality".
+   Five personality". Since 2026-12-14 (model-reviewer 649800899: the report's Phenotype column reads the category) each
+   group is split by trait, so the category names the trait ("Neuroticism"; "Worry (earlier studies)" for the related
+   mood traits, which keeps them apart).
 2. **Size: every anchor lead (about 1,260 variants, 3,800 genotype rows) or a subset?** Default: every lead, as the
    lipid module keeps every GLGC index variant; the report orders by tier. Against it: a large module of tiny
    effects, which Anton has warned can confuse users.

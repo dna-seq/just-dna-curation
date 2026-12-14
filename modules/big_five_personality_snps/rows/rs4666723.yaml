@@ -1,6 +1,6 @@
 rsid: rs4666723
 gene: LINC01934
-group: anchor_lead
+group: conscientiousness_anchor_lead
 trait: conscientiousness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Conscientiousness · 0 T (+0.0129 each)"
+  phenotype: "Conscientiousness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the A version, the more common one in people of European ancestry. The less
     common T version (on about 24 % of chromosomes in people of European ancestry) went with a conscientiousness score

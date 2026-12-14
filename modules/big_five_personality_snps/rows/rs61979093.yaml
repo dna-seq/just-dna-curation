@@ -1,6 +1,6 @@
 rsid: rs61979093
 gene: LINC02327
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -50,7 +50,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Extraversion · 0 G (+0.0104 each)"
+  phenotype: "Extraversion · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the less common T version (on about 33 % of chromosomes in people of European
     ancestry). In a study of about 663,000 people, each copy of the G version went with an extraversion score +0.0104

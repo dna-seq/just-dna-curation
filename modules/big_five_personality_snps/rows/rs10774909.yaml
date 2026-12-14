@@ -1,6 +1,6 @@
 rsid: rs10774909
 gene: NOS1
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -41,7 +41,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 C (comparator)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot near the NOS1 gene you carry two copies of the G version. In an earlier study of about 448,000 people,
     the G version went with higher neuroticism scores than the C version, on average. P = 5.2e-10. The study reports the

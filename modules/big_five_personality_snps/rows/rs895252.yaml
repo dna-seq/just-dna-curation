@@ -1,6 +1,6 @@
 rsid: rs895252
 gene: ERI1
-group: anchor_lead
+group: neuroticism_anchor_lead
 trait: neuroticism
 verdict: added
 verdict_reason: >-
@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 G (-0.0183 each)"
+  phenotype: "Neuroticism · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less
     common G version (on about 9 % of chromosomes in people of European ancestry) went with a neuroticism score -0.0183

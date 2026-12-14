@@ -1,6 +1,6 @@
 rsid: rs8023720
 gene: SPESP1
-group: anchor_lead
+group: agreeableness_anchor_lead
 trait: agreeableness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Agreeableness · 0 G (-0.0148 each)"
+  phenotype: "Agreeableness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less
     common G version (on about 20 % of chromosomes in people of European ancestry) went with an agreeableness score

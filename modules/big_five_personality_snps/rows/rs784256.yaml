@@ -1,6 +1,6 @@
 rsid: rs784256
 gene: TCF4
-group: affective_legacy
+group: mood_instability_affective_legacy
 trait: mood_instability
 verdict: re-tiered
 verdict_reason: >-
@@ -40,7 +40,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Mood instability · 0 A (comparator)"
+  phenotype: "Mood instability · 0 A copies"
   conclusion: >-
     At this spot near the TCF4 gene you carry two copies of the G version. In an earlier study of about 369,000 people,
     the G version went with a lower chance of answering yes to the questionnaire item on mood swings than the A version,

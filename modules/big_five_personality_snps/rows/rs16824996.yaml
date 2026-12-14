@@ -1,6 +1,6 @@
 rsid: rs16824996
 gene: LSAMP
-group: anchor_lead
+group: neuroticism_anchor_lead
 trait: neuroticism
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism · 0 T (-0.0121 each)"
+  phenotype: "Neuroticism · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 14 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the T version went with a neuroticism score -0.0121

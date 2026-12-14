@@ -1,6 +1,6 @@
 rsid: rs13151317
 gene: SH3D19
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Openness · 0 C (-0.0118 each)"
+  phenotype: "Openness · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 43 % of chromosomes in people of European
     ancestry). In a study of about 568,000 people, each copy of the C version went with an openness score -0.0118 per

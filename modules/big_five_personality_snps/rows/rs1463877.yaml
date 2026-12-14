@@ -1,6 +1,6 @@
 rsid: rs1463877
 gene: PITPNM2
-group: anchor_lead
+group: agreeableness_anchor_lead
 trait: agreeableness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Agreeableness · 0 T (+0.0129 each)"
+  phenotype: "Agreeableness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less
     common T version (on about 22 % of chromosomes in people of European ancestry) went with an agreeableness score

@@ -1,6 +1,6 @@
 rsid: rs10864074
 gene: PROX1-AS1
-group: anchor_lead
+group: neuroticism_anchor_lead
 trait: neuroticism
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Neuroticism · 0 C (-0.0112 each)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 14 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the C version went with a neuroticism score -0.0112

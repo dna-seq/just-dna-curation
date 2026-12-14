@@ -1,6 +1,6 @@
 rsid: rs2718168
 gene: CNOT4
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Openness · 0 G (-0.0106 each)"
+  phenotype: "Openness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the C version, the more common one in people of European ancestry. The less
     common G version (on about 39 % of chromosomes in people of European ancestry) went with an openness score -0.0106

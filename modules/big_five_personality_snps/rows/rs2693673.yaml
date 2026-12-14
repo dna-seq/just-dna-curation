@@ -1,6 +1,6 @@
 rsid: rs2693673
 gene: BCL11B
-group: anchor_lead
+group: agreeableness_anchor_lead
 trait: agreeableness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Agreeableness · 0 T (-0.0133 each)"
+  phenotype: "Agreeableness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 41 % of chromosomes in people of European
     ancestry). In a study of about 568,000 people, each copy of the T version went with an agreeableness score -0.0133

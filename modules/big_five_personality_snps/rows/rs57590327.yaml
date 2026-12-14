@@ -1,6 +1,6 @@
 rsid: rs57590327
 gene: GBE1
-group: legacy
+group: extraversion_legacy
 trait: extraversion
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Extraversion · 0 T (comparator)"
+  phenotype: "Extraversion · 0 T copies"
   conclusion: >-
     At this spot near the GBE1 gene you carry two copies of the G version. In an earlier study of about 123,000 people
     of European ancestry, the G version went with slightly lower extraversion scores than the T version, on average. P =

@@ -1,6 +1,6 @@
 rsid: rs1354087
 gene: TACR3
-group: anchor_lead
+group: neuroticism_anchor_lead
 trait: neuroticism
 verdict: added
 verdict_reason: >-
@@ -51,7 +51,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 C (+0.0122 each)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 20 % of chromosomes in people of European
     ancestry). In a study of about 1.1 million people, each copy of the C version went with a neuroticism score +0.0122

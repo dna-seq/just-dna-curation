@@ -1,6 +1,6 @@
 rsid: rs7169763
 gene: GABRG3
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Openness · 0 G (+0.0131 each)"
+  phenotype: "Openness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the A version, the slightly more common one in people of European ancestry. The
     less common G version (on about 49 % of chromosomes in people of European ancestry) went with an openness score

@@ -1,6 +1,6 @@
 rsid: rs11669573
 gene: LINC01837
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Extraversion · 0 T (+0.0108 each)"
+  phenotype: "Extraversion · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the slightly less common C version (on about 47 % of chromosomes in people of
     European ancestry). In a study of about 619,000 people, each copy of the T version went with an extraversion score

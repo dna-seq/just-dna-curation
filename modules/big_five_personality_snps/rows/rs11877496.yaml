@@ -1,6 +1,6 @@
 rsid: rs11877496
 gene: DCC
-group: affective_legacy
+group: mood_instability_affective_legacy
 trait: mood_instability
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Mood instability · 0 T (comparator)"
+  phenotype: "Mood instability · 0 T copies"
   conclusion: >-
     At this spot near the DCC gene you carry two copies of the C version. In an earlier study of about 369,000 people,
     the C version went with a lower chance of answering yes to the questionnaire item on mood swings than the T version,

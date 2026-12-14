@@ -1,6 +1,6 @@
 rsid: rs10044639
 gene: WDR70
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Extraversion · 0 T (+0.0423 each)"
+  phenotype: "Extraversion · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 28 % of chromosomes in people of European
     ancestry). In a study of about 43,000 people whose genomes are African-like, each copy of the T version went with an

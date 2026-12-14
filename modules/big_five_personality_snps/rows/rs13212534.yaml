@@ -1,6 +1,6 @@
 rsid: rs13212534
 gene: TRIM38
-group: affective_legacy
+group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
@@ -42,7 +42,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing · 0 A (comparator)"
+  phenotype: "Wellbeing · 0 A copies"
   conclusion: >-
     At this spot near the TRIM38 gene you carry two copies of the G version. In an earlier study of the well-being
     spectrum (2.4 million observations from overlapping samples), the G version went with higher positive-affect scores

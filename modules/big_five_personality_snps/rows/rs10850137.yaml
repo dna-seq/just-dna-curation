@@ -1,6 +1,6 @@
 rsid: rs10850137
 gene: MYO1H
-group: legacy
+group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
@@ -49,7 +49,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism · 0 C (comparator)"
+  phenotype: "Neuroticism · 0 C copies"
   conclusion: >-
     At this spot near the MYO1H gene you carry two copies of the G version. In an earlier study of about 429,000 people,
     the G version went with higher neuroticism scores than the C version, on average. P = 1.5e-12. The study reports the

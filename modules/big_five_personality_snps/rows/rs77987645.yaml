@@ -1,6 +1,6 @@
 rsid: rs77987645
 gene: YWHAE
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -50,7 +50,7 @@ genotypes:
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Openness · 0 C (+0.0239 each)"
+  phenotype: "Openness · 0 C copies"
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 8 % of chromosomes in people of European
     ancestry). In a study of about 568,000 people, each copy of the C version went with an openness score +0.0239 per

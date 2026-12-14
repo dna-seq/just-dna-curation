@@ -1,6 +1,6 @@
 rsid: rs13213152
 gene: ZSCAN12
-group: affective_legacy
+group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing · 0 G (comparator)"
+  phenotype: "Wellbeing · 0 G copies"
   conclusion: >-
     At this spot near the ZSCAN12 gene you carry two copies of the A version. In an earlier study of the well-being
     spectrum (about 2.4 million observations from overlapping samples, not a count of people), the A version went with higher well-being scores than the G version, on average. P = 6.5e-21. In that

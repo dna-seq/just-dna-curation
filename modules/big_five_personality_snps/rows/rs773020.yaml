@@ -1,6 +1,6 @@
 rsid: rs773020
 gene: OSTF1
-group: affective_legacy
+group: loneliness_affective_legacy
 trait: loneliness
 verdict: re-tiered
 verdict_reason: >-
@@ -20,7 +20,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Loneliness · 0 G (comparator)"
+  phenotype: "Loneliness · 0 G copies"
   conclusion: >-
     At this spot near the OSTF1 gene you carry two copies of the A version. In an earlier study of about 452,000 UK
     Biobank participants, the A version went with slightly higher reported loneliness than the G version, on average. P

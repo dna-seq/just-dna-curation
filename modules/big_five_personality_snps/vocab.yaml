@@ -21,10 +21,19 @@ tiers:
   - {name: U, priority: low, holds: "source table unverified: its earlier study's own table could not be reached; the GWAS Catalog record is cited, no direction shown (model-reviewer 649641312, D14)"}
 neutral_tiers: [A, B, C, D, U]   # no per-variant weights in this module (REQUIREMENTS, Decision 3): every genotype weighs 0
 
-groups:
-  anchor_lead: {method: gwas-lead, category: "Big Five personality", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
-  legacy:      {method: gwas-catalog-2.1.2, category: "Big Five personality", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
-  affective_legacy: {method: gwas-catalog-2.1.2, category: "Related mood traits (earlier studies)", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08): worry, mood instability, wellbeing, loneliness; a separate group by D14"}
+groups:   # one per trait and source, so the export's category names the trait (model-reviewer 649800899); related mood traits keep "(earlier studies)"
+  agreeableness_anchor_lead: {method: gwas-lead, category: "Agreeableness", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  conscientiousness_anchor_lead: {method: gwas-lead, category: "Conscientiousness", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  extraversion_anchor_lead: {method: gwas-lead, category: "Extraversion", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  extraversion_legacy: {method: gwas-catalog-2.1.2, category: "Extraversion", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+  loneliness_affective_legacy: {method: gwas-catalog-2.1.2, category: "Loneliness (earlier studies)", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  mood_instability_affective_legacy: {method: gwas-catalog-2.1.2, category: "Mood instability (earlier studies)", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  neuroticism_anchor_lead: {method: gwas-lead, category: "Neuroticism", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  neuroticism_legacy: {method: gwas-catalog-2.1.2, category: "Neuroticism", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+  openness_anchor_lead: {method: gwas-lead, category: "Openness", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
+  personality_unspecified_legacy: {method: gwas-catalog-2.1.2, category: "Personality, trait not named", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
+  wellbeing_affective_legacy: {method: gwas-catalog-2.1.2, category: "Wellbeing (earlier studies)", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  worry_affective_legacy: {method: gwas-catalog-2.1.2, category: "Worry (earlier studies)", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
 
 directions: [higher, lower, unknown]   # on the trait's score; no value implied
 orientation: "as the anchor table prints its effect allele; direction says whether that allele goes with higher or lower scores"
@@ -32,7 +41,7 @@ orientation: "as the anchor table prints its effect allele; direction says wheth
 weight_scales:
   none:
     compute: none   # scale none: no weight is computed or written (the export needs to accept this; asked of the lead)
-    groups: [anchor_lead, legacy, affective_legacy]
+    groups: [agreeableness_anchor_lead, conscientiousness_anchor_lead, extraversion_anchor_lead, extraversion_legacy, loneliness_affective_legacy, mood_instability_affective_legacy, neuroticism_anchor_lead, neuroticism_legacy, openness_anchor_lead, personality_unspecified_legacy, wellbeing_affective_legacy, worry_affective_legacy]
 
 significance:
   significant: 5.0e-8

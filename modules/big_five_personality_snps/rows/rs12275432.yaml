@@ -1,6 +1,6 @@
 rsid: rs12275432
 gene: DLG2
-group: anchor_lead
+group: openness_anchor_lead
 trait: openness
 verdict: added
 verdict_reason: >-
@@ -51,7 +51,7 @@ genotypes:
     DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
-  phenotype: "Openness · 0 A (+0.0408 each)"
+  phenotype: "Openness · 0 A copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 19 % of chromosomes in people of European
     ancestry). In a study of about 43,000 people whose genomes are African-like, each copy of the A version went with an

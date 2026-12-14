@@ -1,6 +1,6 @@
 rsid: rs76952862
 gene: PDZD8
-group: anchor_lead
+group: conscientiousness_anchor_lead
 trait: conscientiousness
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Conscientiousness · 0 G (+0.0263 each)"
+  phenotype: "Conscientiousness · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 6 % of chromosomes in people of European
     ancestry). In a study of about 608,000 people, each copy of the G version went with a conscientiousness score

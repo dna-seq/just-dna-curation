@@ -1,6 +1,6 @@
 rsid: rs10765762
 gene: FAM76B
-group: affective_legacy
+group: worry_affective_legacy
 trait: worry
 verdict: re-tiered
 verdict_reason: >-
@@ -18,7 +18,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Worry · 0 T (comparator)"
+  phenotype: "Worry · 0 T copies"
   conclusion: >-
     At this spot near the FAM76B gene you carry two copies of the C version. In an earlier study of about 364,000
     people, the C version went with a higher chance of answering yes to the questionnaire item on being a worrier than

@@ -1,6 +1,6 @@
 rsid: rs1441237
 gene: CNGB3
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Extraversion · 0 G (+0.0118 each)"
+  phenotype: "Extraversion · 0 G copies"
   conclusion: >-
     At this spot you carry two copies of the less common A version (on about 24 % of chromosomes in people of European
     ancestry). In a study of about 619,000 people, each copy of the G version went with an extraversion score +0.0118

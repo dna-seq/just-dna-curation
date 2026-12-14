@@ -1,6 +1,6 @@
 rsid: rs11688767
 gene: CCDC85A
-group: anchor_lead
+group: conscientiousness_anchor_lead
 trait: conscientiousness
 verdict: added
 verdict_reason: >-
@@ -56,7 +56,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Conscientiousness · 0 A (+0.0104 each)"
+  phenotype: "Conscientiousness · 0 A copies"
   conclusion: >-
     At this spot you carry two copies of the slightly less common T version (on about 47 % of chromosomes in people of
     European ancestry). In a study of about 608,000 people, each copy of the A version went with a conscientiousness

@@ -1,6 +1,6 @@
 rsid: rs12971383
 gene: TSHZ3-AS1
-group: anchor_lead
+group: extraversion_anchor_lead
 trait: extraversion
 verdict: added
 verdict_reason: >-
@@ -51,7 +51,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
-  phenotype: "Extraversion · 0 A (-0.019 each)"
+  phenotype: "Extraversion · 0 A copies"
   conclusion: >-
     At this spot you carry two copies of the less common C version (on about 12 % of chromosomes in people of European
     ancestry). In a study of about 0.6 million people, each copy of the A version went with an extraversion score -0.019

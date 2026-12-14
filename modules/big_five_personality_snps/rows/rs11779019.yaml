@@ -1,6 +1,6 @@
 rsid: rs11779019
 gene: PPP1R3B-DT
-group: anchor_lead
+group: agreeableness_anchor_lead
 trait: agreeableness
 verdict: added
 verdict_reason: >-
@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Agreeableness · 0 T (-0.0148 each)"
+  phenotype: "Agreeableness · 0 T copies"
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 17 % of chromosomes in people of European
     ancestry). In a study of about 0.6 million people, each copy of the T version went with an agreeableness score
