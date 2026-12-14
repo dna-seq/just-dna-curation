@@ -10,7 +10,7 @@ Forward report bugs to Lite once per issue and collect further evidence in that 
 
 ## Shared report check · 14 December
 
-Coronary follow-up (649829997). Check both rs17514846 carrier conclusions on the next build. The proxy odds ratio belongs with coronary odds, separate from the laboratory observation about FURIN expression. Four-module row check at 9d85fd10 showed 78 unverified warnings and no per-copy warning.
+Coronary follow-up (649829997). Both rs17514846 carrier conclusions now separate the lab sentence in the working tree. Verify the next build. The proxy odds ratio belongs with coronary odds, separate from the laboratory observation about FURIN expression. Four-module row check at 9d85fd10 showed 78 unverified warnings and no per-copy warning.
 
 Skin 0.3.0 and Sleep 1.0.7 local review (649828559). All 1,103 findings and conclusions match the candidate specs. All 442 primary results with unknown dosage show rounded study estimates without multiplication or a bar. Keep these versions because the existing caveat explicitly describes the uncertainty. Carry the wording change into the next release. Await current Lite manifests and desktop checks before sharing.
 
@@ -26,8 +26,10 @@ now [available as 48 verified downloads](https://longevity-genie.zulipchat.com/#
 All 24 registry digests checked. Lite ca44850 matched the earlier run’s manifest rows and modules.
 All 266 visible variant tables fit at three desktop widths. The eight combined-trait reports also fit.
 No effect bars appeared. Coronary, lipids, longevity, thrombophilia, VO₂ max and Superhuman
-lack a separate Finding column. Drug response uses grouped sections. Await Lite clarification
-(649852629) and the board link. This verifies delivery and layout only.
+lack a separate Finding column. Drug response uses grouped sections. Registry annotations and weights verified across all 1,316 rows in those six modules.
+None has a populated phenotype, effect size or unit. Prioritize source-backed findings.
+Lite confirms the other modules lack paired size and per-copy unit too (649867645).
+Check the board link and corrected scope when the lead responds.
 Check combined phenotype and drug sections on their own terms. For sparse ClinVar
 reports distinguish zero matches from unavailable calls and failed annotation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record
