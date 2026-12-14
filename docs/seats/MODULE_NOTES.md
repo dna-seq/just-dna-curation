@@ -15,7 +15,11 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   words; genome jobs 6859250 → 6859251 (sequential) all equal; local reports to the reviewer (649823089); Lite asked for the
   official pair with the labelled bar (649823105). Sleep 1.0.7 waits for explicit unknown models on 121 rows; coronary 2.4.1
   for the seed model check (reviewer 649821318).
-- **No production ask open (again)** (2026-12-14 ~03:45 CET): Big Five 3.2.5 withdrawn (desk 192 moot, prod-bigfive-325
+- **Production asks open** (2026-12-14 ~04:00 CET, Anton present, chat only): Big Five 3.2.6 (649825182, kept
+  prod-bigfive-326), skin_looks 0.2.3 (649825200, kept prod-skin-023). Options 1 new ns just-dna-curation / 2 his / 3 not
+  now (default). On his word: publish spec/ at that version's commit to prod, receipt, keep ✅/↩️, tell writer and reviser.
+  Note: spec/ has moved on (skin 0.3.0 draft); publish from the committed version (git worktree at 910b64f).
+- **Earlier: no production ask open (again)** (2026-12-14 ~03:45 CET): Big Five 3.2.5 withdrawn (desk 192 moot, prod-bigfive-325
   ↩️) when the reviewer reopened all four for direction words in headlines (649813488, after Anton 649813209). Next builds:
   skin 0.2.3, Big Five 3.2.6, sleep 1.0.7, coronary 2.4.1, each on the curator's commit and the reviewer's clearance.
 - **Earlier, Big Five 3.2.5 ask** (2026-12-14 02:30 CET; reviewer passed 649811703): ask 649811947, kept
