@@ -17,7 +17,7 @@ The curator's order of work for this module, and why that order.
   (rs1266744, deferred), the indel rs142402773, the significant VisiGen reversal rs13082190 (CHL1, held for triage).
   One lead per 1 Mb cluster across gene names, the smaller P kept (model-reviewer 649824475): omitted rs10051152,
   rs10139386 (RAD51B's second, deferred), rs10818214, rs12706959, rs271205, rs61881798, rs6698338, rs72656294,
-  rs7672648, rs7681907. 114 clusters: 107 hair colour rows (61 A by VisiGen same sign P < 0.05, Bonferroni noted; 46 B,
+  rs7672648, rs7681907. 114 clusters: 106 hair colour rows (60 A by VisiGen same sign P < 0.05, Bonferroni noted; 46 B,
   seven nonsignificant reversals said inconclusive), 7 overlaps keep their trait with Hysi secondary, TPCN2 rs72917317
   shown as hair colour keeping tanning. The printed letter is the beta's allele (the KITLG check, the note); six letters
   on the reverse strand complemented from the GRCh38 record; no frequency stated; the model not stated as per copy, so

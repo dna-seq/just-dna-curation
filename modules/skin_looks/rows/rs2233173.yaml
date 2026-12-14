@@ -17,7 +17,7 @@ effect:
   effect_size: 0.041
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -73,7 +73,7 @@ studies:
   effect_size: 0.041
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); per copy not stated (pmid-29662168#q3, pmid-29662168#q1)
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
   study_design: gwas_meta_analysis
   statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 283162
