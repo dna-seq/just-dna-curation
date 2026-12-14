@@ -15,7 +15,9 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   words; genome jobs 6859250 → 6859251 (sequential) all equal; local reports to the reviewer (649823089); Lite asked for the
   official pair with the labelled bar (649823105). Sleep 1.0.7 waits for explicit unknown models on 121 rows; coronary 2.4.1
   for the seed model check (reviewer 649821318).
-- **Production asks paused** (2026-12-14 ~05:10 CET; reviewer 649825791: just-dna-lite's report table clips the right-hand
+- **Production asks open again** (2026-12-14 ~05:25 CET, after the renderer fix ca44850 and the reviewer's pass
+  649826889/649826904): Big Five 3.2.6 (649826968), skin_looks 0.2.3 (649826981); kept copies ❓ again.
+- **Earlier: production asks paused** (2026-12-14 ~05:10 CET; reviewer 649825791: just-dna-lite's report table clips the right-hand
   columns, Anton 649825590). Kept copies ↩️ paused; re-ask once the repaired pair passes. Earlier: asks opened: Big Five 3.2.6 (649825182, kept
   prod-bigfive-326), skin_looks 0.2.3 (649825200, kept prod-skin-023). Options 1 new ns just-dna-curation / 2 his / 3 not
   now (default). On his word: publish spec/ at that version's commit to prod, receipt, keep ✅/↩️, tell writer and reviser.
