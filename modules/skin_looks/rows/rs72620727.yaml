@@ -28,34 +28,34 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'C copies: 2 (+0.101 each)'
+  phenotype: 'Skin lightness: 2 C (+0.101 SD/copy)'
   conclusion: >-
     At this spot near the KITLG gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the C version went with a skin lightness score +0.101 per copy compared with the A
-    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
-    of sun-exposed skin; positive means lighter; P = 1.2e-46). The C version is on about 38 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave +0.057 per copy (P = 0.008). These results come
-    from people of East Asian ancestry and cannot predict your own skin tone.
+    living in South Korea, each copy of the C version went with a skin lightness score +0.101 standard deviations per copy
+    compared with the A version (P = 1.2e-46). Lightness was measured from photographs of sun-exposed skin; in the study population
+    a higher score means lighter skin. The C version is on about 38 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the same comparison gave +0.057 per copy (P = 0.008). These results come from people of East Asian
+    ancestry and cannot predict your own skin tone.
 - genotype: A/C
   state: neutral
-  phenotype: 'C copies: 1 (+0.101 each)'
+  phenotype: 'Skin lightness: 1 C (+0.101 SD/copy)'
   conclusion: >-
     At this spot near the KITLG gene you carry one copy of the C version and one of the A version. In a study of 48,433 people
-    of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.101 per copy
-    compared with the A version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
-    measured from photographs of sun-exposed skin; positive means lighter; P = 1.2e-46). The C version is on about 38 % of
-    chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave +0.057 per copy (P
-    = 0.008). These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.101 standard
+    deviations per copy compared with the A version (P = 1.2e-46). Lightness was measured from photographs of sun-exposed
+    skin; in the study population a higher score means lighter skin. The C version is on about 38 % of chromosomes in that
+    study. In the study's replication group (4,992 people) the same comparison gave +0.057 per copy (P = 0.008). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: A/A
   state: neutral
-  phenotype: 'C copies: 0 (reference)'
+  phenotype: 'Skin lightness: 0 C (+0.101 SD/copy)'
   conclusion: >-
     At this spot near the KITLG gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the C version went with a skin lightness score +0.101 per copy compared with the A
-    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
-    of sun-exposed skin; positive means lighter; P = 1.2e-46). The C version is on about 38 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the same comparison gave +0.057 per copy (P = 0.008). These results come
-    from people of East Asian ancestry and cannot predict your own skin tone.
+    living in South Korea, each copy of the C version went with a skin lightness score +0.101 standard deviations per copy
+    compared with the A version (P = 1.2e-46). Lightness was measured from photographs of sun-exposed skin; in the study population
+    a higher score means lighter skin. The C version is on about 38 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the same comparison gave +0.057 per copy (P = 0.008). These results come from people of East Asian
+    ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q16

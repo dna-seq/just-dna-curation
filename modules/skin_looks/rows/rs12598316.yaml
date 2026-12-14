@@ -28,34 +28,34 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'A copies: 2 (+0.059 each)'
+  phenotype: 'Skin lightness: 2 A (+0.059 SD/copy)'
   conclusion: >-
     At this spot near the SPIRE2 gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
-    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
-    of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
-    In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results
-    come from people of East Asian ancestry and cannot predict your own skin tone.
+    living in South Korea, each copy of the A version went with a skin lightness score +0.059 standard deviations per copy
+    compared with the C version (P = 5.1e-9). Lightness was measured from photographs of sun-exposed skin; in the study population
+    a higher score means lighter skin. The A version is on about 13 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results come from people of East
+    Asian ancestry and cannot predict your own skin tone.
 - genotype: A/C
   state: neutral
-  phenotype: 'A copies: 1 (+0.059 each)'
+  phenotype: 'Skin lightness: 1 A (+0.059 SD/copy)'
   conclusion: >-
     At this spot near the SPIRE2 gene you carry one copy of the A version and one of the C version. In a study of 48,433 people
-    of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy
-    compared with the C version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*,
-    measured from photographs of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of
-    chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy,
-    P = 0.92). These results come from people of East Asian ancestry and cannot predict your own skin tone.
-- genotype: C/C
-  state: neutral
-  phenotype: 'A copies: 0 (reference)'
-  conclusion: >-
-    At this spot near the SPIRE2 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the A version went with a skin lightness score +0.059 per copy compared with the C
-    version (in standard deviations of the study's adjusted, inverse-normal transformed lightness, L*, measured from photographs
-    of sun-exposed skin; positive means lighter; P = 5.1e-9). The A version is on about 13 % of chromosomes in that study.
+    of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.059 standard
+    deviations per copy compared with the C version (P = 5.1e-9). Lightness was measured from photographs of sun-exposed skin;
+    in the study population a higher score means lighter skin. The A version is on about 13 % of chromosomes in that study.
     In the study's replication group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results
     come from people of East Asian ancestry and cannot predict your own skin tone.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Skin lightness: 0 A (+0.059 SD/copy)'
+  conclusion: >-
+    At this spot near the SPIRE2 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
+    living in South Korea, each copy of the A version went with a skin lightness score +0.059 standard deviations per copy
+    compared with the C version (P = 5.1e-9). Lightness was measured from photographs of sun-exposed skin; in the study population
+    a higher score means lighter skin. The A version is on about 13 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the result was inconclusive (-0.0029 per copy, P = 0.92). These results come from people of East
+    Asian ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q19
