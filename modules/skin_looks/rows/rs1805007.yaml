@@ -6,7 +6,9 @@ verdict: added
 verdict_reason: >-
   A lead of Hysi 2018 for hair colour, Supplementary Table 2 (pmid-29662168#q116): allele T, beta -0.356 SD, meta-analysis
   P <E-100; VisiGen Z -14.39, P 6.17E-47 (pmid-29662168#q4): same sign, P < 0.05, tier A (also below Bonferroni 0.0004), no
-  weight. The gene is the paper's nearest gene, a label.
+  weight. The gene is the paper's nearest gene, a label. Also an MC1R red hair variant (Morgan 2018, pmid-30531825#q5, tier
+  B there); the hair colour row stays primary, since both studies give P only as below a bound and the two cannot be ranked;
+  flagged for review.
 tier:
   value: A
   cites:
@@ -35,7 +37,9 @@ genotypes:
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
     in 27,865 other Europeans found the same direction (P = 6.2e-47, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    tests). Your own hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank
+    the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
+    MC1R variants.
 - genotype: C/T
   state: neutral
   phenotype: 'Lighter hair: 1 T (−0.356 SD)'
@@ -46,7 +50,9 @@ genotypes:
     the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
     a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
     hair. A replication in 27,865 other Europeans found the same direction (P = 6.2e-47, strong enough to pass the study's
-    strict bar for many tests). Your own hair colour tells you more than this spot does.
+    strict bar for many tests). Your own hair colour tells you more than this spot does. The same spot is also linked to red
+    hair: in UK Biobank the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before
+    adjusting for other MC1R variants.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
@@ -57,7 +63,9 @@ genotypes:
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
     in 27,865 other Europeans found the same direction (P = 6.2e-47, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    tests). Your own hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank
+    the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
+    MC1R variants.
 studies:
 - note: pmid-29662168
   quote: q116
@@ -95,3 +103,26 @@ studies:
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-30531825
+  quote: q5
+  role: other
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  p_value: <1e-300
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 10.98
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
+  study_design: gwas
+  statistical_test: >-
+    red against black plus brown hair GWAS; OR from Table 2 (initial), P from Supplementary Table 1 (conditional; 2.25E-308
+    there is the floor)
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:red_hair

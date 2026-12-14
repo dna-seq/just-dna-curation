@@ -12,13 +12,15 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
-- Next: red hair, Morgan 2018 (PMID 30531825; full text and Supplementary Information cached 2026-12-14). Plan with
-  the model-reviewer (649882009): one row per Table 2 MC1R variant (16; unconditioned OR for red against black plus
-  brown hair, Strong-R / Weak-r), headline `Red hair odds: 1 T (OR 10.98)` without "/copy" (the paper calls the model
-  additive only for blonde); texts say one copy rarely gives red hair and red hair usually needs two variant copies at
-  MC1R, which the report shows spot by spot; homozygote penetrance only where the text gives it (V60L, V92M under 1 %,
-  D294H over 90 %; Supplementary Table 2 is a figure, not text). Tier B unless the reviewer counts the earlier
-  independent MC1R literature for A.
+- Red hair, Morgan 2018 (PMID 30531825), 2026-12-14 (the curator's skin/red.py, run last after hysi.py): the MC1R
+  variants of Table 2 (marginal, unconditioned OR) that are conditional signals in Supplementary Table 1 (the selection,
+  its conditional P) with the OR on the same side of 1 (model-reviewer 649882362, 649882910): 7 new rows, tier B,
+  `Red hair association: 1 T copy`, the OR only in the text as the study's comparison, effect_model unknown, no
+  percentages or combined prediction. rs1805007 (R151C) is already a tier A hair colour row: Morgan added there as
+  secondary evidence (`locus_overlap:red_hair`), the hair colour row kept primary since both P are censored bounds,
+  flagged for review. Held: V60L rs1805005 (marginal 0.32 against conditional 3.255), I182Hfs rs555179612 (TC against
+  the record's C/CC), and the Table 2 variants that are no conditional lead (rs3212379, S83P, V92M, T95M, R163Q, and
+  D294H rs1805009, deferred). The non-MC1R red hair loci (POMC, MSX2, ...) wait for the next pass.
 - Hair colour, Hysi 2018 (PMID 29662168), 2026-12-14 (the curator's skin/hysi_check.py, then hysi.py, run last after
   lightness, eye, tan, liu): Supplementary Table 2 from Nature's supplement (MOESM3), 127 rows. Out: the X lead
   (rs1266744, deferred), the indel rs142402773, the significant VisiGen reversal rs13082190 (CHL1, held for triage).
