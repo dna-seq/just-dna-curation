@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Verified corrected study unit tooltips on both Sleep and Coronary report pairs.
+
 - Checked replacement Sleep and Big Five pairs and recorded remaining tooltip and score wording issues.
 
 - Held Coronary 2.4.0 for inconsistent study units and unsupported two-copy wording.

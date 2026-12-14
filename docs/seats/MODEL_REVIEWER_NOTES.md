@@ -36,8 +36,8 @@ These judgments do not measure demand or clinical importance.
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match, including seven trait groups. 240 per-copy findings contradict missing-model tooltips. | Lite to correct tooltips and lead to check units. Recheck both reports. |
-| coronary | 2.4.0 held | All 664 private results matched. Both carrier sites omit dosage bars. | Curator to remove two-copy extrapolation at rs5742904 and rs76353203. Lead and Lite to resolve 241 contradictory per-copy tooltips (649806030, 649806060). Recheck both reports. |
+| sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | Check supported study units and both private reports on 1.0.7. |
+| coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | Remove two-copy extrapolation at rs5742904 and rs76353203. Check supported study units and both private reports on 2.4.1. |
 | big_five_personality_snps | Big Five · 3.2.4 held | All 3,052 findings match. 1,975 headlines say “each” without naming the study score. The legend explains the unit. | Curator to label the study score in measured headlines and retain the scale caveat. Recheck both reports. |
 
 ## Existing modules awaiting re-curation
