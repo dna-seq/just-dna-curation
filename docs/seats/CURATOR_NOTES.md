@@ -4,10 +4,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-14, late)
 
-- **Module held: skin_looks.** 0.2.3 passed (🟢 for Anton). Hair colour (Hysi 2018, 107 rows) is with the
-  model-reviewer for 0.3.0. Generators in order: skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py.
-  Waiting on the lead: an explicit effect_model `unknown` (asked 649825097), then set it on the hair colour rows and
-  Sleep's 121 unknown-model rows. Next per PROGRESS: MC1R red hair (Morgan 2018); X leads wait on male ploidy.
+- **Module held: skin_looks.** 0.2.3 🟢 (production ask with Anton). Hair colour (Hysi 2018, 106 rows,
+  effect_model unknown) ready for 0.3.0. Generators in order: skin/lightness.py, eye.py, tan.py, liu.py,
+  hysi_check.py, hysi.py. Next per PROGRESS: MC1R red hair (Morgan 2018); X leads wait on male ploidy.
+- **Open (lead 649827185, my plan 649827962):** coronary's 24 legacy rows with per-copy wording and no effect block.
+  Stated-model papers (Aragam q1, CARDIoGRAMplusC4D 2015 q5, Schunkert 2008 q2) get effect_unit on the headline study
+  (the lead's check to read it); CARDIoGRAM 2011 (11 rows) per allele by default (main text line "per allele (Table 2)"
+  and supplement "OR = per allele odds ratio", quotes to add to corpus/pmid-21378990.md); rs181100621 and rs2943634
+  lose "/copy" (rs2943634 to its Aragam proxy). Sleep and skin per-copy warnings are 0 (5d4562d).
 - **Report standard** (FORMATS "The report every module shares"): headline `<Trait>: k E (value unit/copy)`, zero
   copies `<Trait>: 0 E copies`, never "(reference)", six words at most; "/copy" only where the paper states a
   per-allele model (else `(OR x)` and the text says it could not be verified); carrier rows `carrier (OR x)`, two
