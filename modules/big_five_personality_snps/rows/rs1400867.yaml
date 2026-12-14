@@ -4,61 +4,92 @@ group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005325, Turley 2018) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q6)
-  is cited for that provenance. The study's own table could not be reached (Turley 2018 Supplementary Tables: served by no
-  source (Europe PMC lists none, PMC 404), the main text names none of them), so its result, allele and direction are unverified:
-  tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair
-  A/G is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005325, Turley 2018) with no tier and a beta of 0.0168 for
+  A; the Catalog record (db-gwas-catalog-2026-12-08#q6) is kept for that provenance. Turley 2018 Supplementary Table 14,
+  reached 2026-12-15 from the publisher (pmid-29292387#q2), prints the same: MTAG subjective well-being, effect allele A, other
+  G, frequency 0.1267, beta 0.0168, P 1.258e-09, N 388538; the pair A/G and the frequency match the GRCh38 record (Ensembl
+  116, European A 0.119). The same table's neuroticism panel gives A beta -0.025 (pmid-29292387#q3), the matching direction.
+  MTAG borrows strength from the neuroticism and depressive symptoms GWAS, so the result is not well-being alone. It is not a
+  lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10). Tier C
+  (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related affective trait), no weight; it was tier U
+  while the table could not be reached.
 previous_tier: none
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q6
+  - pmid-29292387#q2
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Higher wellbeing: 2 A"
   conclusion: >-
-    At this spot near the VWC2L gene you carry two copies of the A version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
+    At this spot near the VWC2L gene you carry two copies of the A version. In an earlier study of about 389,000
+    people of European ancestry (Turley 2018), the A version went with higher subjective wellbeing scores than the G
+    version, on average. P = 1.3e-9. That analysis also drew on studies of neuroticism and depressive symptoms. In
+    that study the A version made up about 13 % of the versions at this spot and the G version the rest. The newest
     and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
     wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Higher wellbeing: 1 A"
   conclusion: >-
-    At this spot near the VWC2L gene you carry one copy of the A version and one of the G version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European
-    ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no direction
-    is given here. The newest and largest personality study (about 1.1 million people) does not list it among its lead
-    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the VWC2L gene you carry one copy of the A version and one of the G version. In an earlier
+    study of about 389,000 people of European ancestry (Turley 2018), each A copy went with higher subjective
+    wellbeing scores than a G copy, on average. P = 1.3e-9. That analysis also drew on studies of neuroticism and
+    depressive symptoms. In that study the A version made up about 13 % of the versions at this spot and the G
+    version the rest. The newest and largest personality study (about 1.1 million people) does not list it among its
+    lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
-    At this spot near the VWC2L gene you carry two copies of the G version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
+    At this spot near the VWC2L gene you carry two copies of the G version. In an earlier study of about 389,000
+    people of European ancestry (Turley 2018), the G version went with lower subjective wellbeing scores than the A
+    version, on average. P = 1.3e-9. That analysis also drew on studies of neuroticism and depressive symptoms. In
+    that study the A version made up about 13 % of the versions at this spot and the G version the rest. The newest
     and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
     wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
     result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
-- token: source_table_missing:turley2018_supplement
 studies:
 - note: pmid-29292387
-  quote_absent: unchecked
-  role: other
+  quote: q2
+  role: anchor
   trait: wellbeing
-  population: Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
+  population: >-
+    Turley 2018 MTAG of subjective well-being with neuroticism and depressive symptoms, people of European ancestry
   ancestry:
   - EUR
-  stat_significance: unknown
-  study_design: gwas
+  p_value: '1.25769883397e-09'
+  p_value_num: 1.25769883397e-09
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
   statistical_test: >-
-    not read: Turley 2018 Supplementary Tables: served by no source (Europe PMC lists none, PMC 404), the main text names
-    none of them
+    MTAG, Supplementary Table 14 Panel C (subjective well-being): beta 0.0168324221705 for A (effect/other A/G), effect-allele
+    frequency 0.1267
+  sample_size: 388538
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29292387
+  quote: q3
+  role: other
+  trait: neuroticism
+  population: >-
+    Turley 2018 MTAG of neuroticism with subjective well-being and depressive symptoms, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '4.59236648709e-09'
+  p_value_num: 4.59236648709e-09
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    MTAG, Supplementary Table 14 Panel B (neuroticism): beta -0.0249642799297 for A (effect/other A/G)
+  sample_size: 165002
+  sample_unit: individuals
   curator: claude-opus-5-5

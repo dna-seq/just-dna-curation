@@ -145,3 +145,7 @@ The curator's order of work for this module, and why that order.
    the app's wording, reported to just-dna-lite by the module seat.
 
 ## Done
+- 2026-12-15, from just-dna-lite's V6 run against the PGS Catalog: rs1400867 moved from U to C, its source table now read
+  (Turley 2018 Supplementary Table 14, A raises subjective well-being, the seed's allele confirmed). The strand caution of 11
+  rows at sites with all four bases no longer says a non-palindromic pair "reads the same on either strand": it says the
+  site also carries the other strand's pair.
