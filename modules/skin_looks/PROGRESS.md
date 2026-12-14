@@ -13,12 +13,15 @@ The curator's order of work for this module, and why that order.
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
 - Hair colour, Hysi 2018 (PMID 29662168), 2026-12-14 (the curator's skin/hysi_check.py, then hysi.py, run last after
-  lightness, eye, tan, liu): Supplementary Table 2 from Nature's supplement (MOESM3). 127 rows: X deferred, indel
-  rs142402773 out, one lead per gene listed twice (smaller P; RAD51B's two kept, 697 kb apart) = 118 leads; 111 new rows
-  (64 A by VisiGen same sign P < 0.05, Bonferroni noted; 47 B), TPCN2 rs72917317 shown as hair colour (keeping
-  tanning), 7 overlaps keep their trait with Hysi secondary. The printed letter is the beta's allele (six on the reverse
-  strand, complemented); no frequency stated; the discovery model is not stated as per copy, so headlines read
-  `Darker hair: 1 T (+0.197 SD)`. The correction (PMID 31150021) concerns the author list (model-reviewer 649822439).
+  lightness, eye, tan, liu): Supplementary Table 2 from Nature's supplement (MOESM3), 127 rows. Out: the X lead
+  (rs1266744, deferred), the indel rs142402773, the significant VisiGen reversal rs13082190 (CHL1, held for triage).
+  One lead per 1 Mb cluster across gene names, the smaller P kept (model-reviewer 649824475): omitted rs10051152,
+  rs10139386 (RAD51B's second, deferred), rs10818214, rs12706959, rs271205, rs61881798, rs6698338, rs72656294,
+  rs7672648, rs7681907. 114 clusters: 107 hair colour rows (61 A by VisiGen same sign P < 0.05, Bonferroni noted; 46 B,
+  seven nonsignificant reversals said inconclusive), 7 overlaps keep their trait with Hysi secondary, TPCN2 rs72917317
+  shown as hair colour keeping tanning. The printed letter is the beta's allele (the KITLG check, the note); six letters
+  on the reverse strand complemented from the GRCh38 record; no frequency stated; the model not stated as per copy, so
+  `Darker hair: 1 T (+0.197 SD)`; rs80293268 direction only. The correction (PMID 31150021) concerns the author list.
   Next: MC1R red hair (Morgan 2018); the X-chromosome leads (eye, hair) wait on how a man's single copy is shown.
 - Headlines say the direction in all skin traits (Anton 649813209): `Eyes bluer` / `Eyes browner`, `Tans worse` /
   `Tans better`, `Skin lighter` / `Skin darker`, `Lower photo saturation` (Liu); accepted by the reviewer (649821318).

@@ -32,7 +32,7 @@ genotypes:
     A version went with a score +0.028 standard deviations compared with the G version (P = 7.7e-10; the paper does not say
     whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
     hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
-    Europeans pointed the other way (P = 0.18). Your own hair colour tells you more than this spot does.
+    Europeans was inconclusive (P = 0.18). Your own hair colour tells you more than this spot does.
 - genotype: A/G
   state: neutral
   phenotype: 'Darker hair: 1 A (+0.028 SD)'
@@ -42,7 +42,7 @@ genotypes:
     to black (highest), the A version went with a score +0.028 standard deviations compared with the G version (P = 7.7e-10;
     the paper does not say whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans pointed the other way (P = 0.18). Your own hair colour tells you more than this spot does.
+    in 27,865 other Europeans was inconclusive (P = 0.18). Your own hair colour tells you more than this spot does.
 - genotype: G/G
   state: neutral
   phenotype: 'Hair colour: 0 A copies'
@@ -52,7 +52,7 @@ genotypes:
     A version went with a score +0.028 standard deviations compared with the G version (P = 7.7e-10; the paper does not say
     whether this is per copy, and we could not verify it); a plus means darker hair, a minus lighter. The paper places red
     hair somewhere on that scale without saying where, so this result is not about red hair. A replication in 27,865 other
-    Europeans pointed the other way (P = 0.18). Your own hair colour tells you more than this spot does.
+    Europeans was inconclusive (P = 0.18). Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-29662168
   quote: q58
