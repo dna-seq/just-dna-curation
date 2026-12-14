@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.6
+# Sleep, rhythm and quirks, version 1.0.7
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -17,7 +17,10 @@ real values in every label and conclusion: the effect allele, its copy count and
 anchor's P, in place of "in between" headlines. 1.0.5 is the test registry's own format-0.11 recompile of
 1.0.4, content unchanged. 1.0.6 names the trait and a plain unit in every headline (`Napping: 1 A (+0.021
 points/copy)`, `Insomnia: 1 G (OR 1.05/copy)`), a genotype with no copy of the effect allele reads `0 A copies`, and each
-study line carries its effect unit; same variants, values and tiers.
+study line carries its effect unit; same variants, values and tiers. 1.0.7 says the direction in every headline (`Higher odds: 1 G (OR 1.05)`,
+`Lower odds`, `More napping`), with the endpoint in the category; handedness is split into left-handedness and
+ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
+and makes no per-copy claim; same variants and values.
 
 ## What it holds
 

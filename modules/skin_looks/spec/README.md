@@ -1,4 +1,4 @@
-# Skin and looks, version 0.2.3
+# Skin and looks, version 0.3.0
 
 A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -8,6 +8,14 @@ person's own colouring.** Not a diagnosis.
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
 in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+
+## What changed in 0.3.0
+
+Hair colour joins (Hysi 2018, PMID 29662168, European participants; its Table S2 gives each lead's replication in VisiGen): 106
+variants, one lead per 1 Mb cluster, 60 at tier A (replicated at the paper's Bonferroni threshold, P < 0.0004, same direction) and
+46 at B. The paper codes hair colour on a scale from blond (lowest) to black (highest) and does not state a per-copy
+model, so these rows say so ("dosage model unknown") and show the study's value as reported, with no per-copy bar. TPCN2
+rs72917317 moves from tanning to hair colour, its tanning study kept. 188 variants.
 
 ## What changed in 0.2.3
 
@@ -38,10 +46,11 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 | Trait | Source study | Variants | Tier A | Tier B |
 |---|---|---:|---:|---:|
 | eye colour | Simcoe 2021, PMID 33692100, Table 1 (about 157,000 Europeans, 23andMe) | 49 | 26 | 23 |
-| tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 18 | | 18 |
+| hair colour | Hysi 2018, PMID 29662168, Table S2 (Europeans) | 106 | 60 | 46 |
+| tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 17 | | 17 |
 | skin colour (European) | Liu 2015, PMID 25963972, Table 1 | 1 | | 1 |
 | skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
-| all | | 83 | 26 | 57 |
+| all | | 188 | 86 | 102 |
 
 - **Eye colour** is on the paper's own scale, self-rated from 0 (blue) to 6 (dark brown): a negative number per copy
   means bluer, a positive one browner. Tier A: replicated in the paper's own independent sample (VisiGen, its table
@@ -78,13 +87,15 @@ quotes.
 
 Licences: Kim 2024 and Visconti 2018 are CC BY (Nature Communications); Simcoe 2021 (Science Advances) is CC BY-NC,
 which forbids commercial reuse of its text. The module declares CC-BY-4.0 for its own work, as Big Five does beside its
-CC BY-NC-ND anchor; the eye colour rows quote Simcoe's table lines, whose own non-commercial terms still apply.
+CC BY-NC-ND anchor; the eye colour rows quote Simcoe's table lines, whose own non-commercial terms still apply. Hysi 2018 (Nature Genetics) records no
+licence: it is not open access, and the hair colour rows quote lines of its supplementary Table S2, whose publisher's
+terms apply to that text.
 
 ## Files
 
 | Table | What it holds |
 |---|---|
-| `variants.csv` | 83 variants x 3 genotypes (249 lines) |
+| `variants.csv` | 188 variants x 3 genotypes (564 lines) |
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
