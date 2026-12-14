@@ -45,12 +45,13 @@ class Kind(StrEnum):
     NOT_FOUND = "not_found"  # the cached text is there and the quote is not in it
     NO_TEXT = "no_text"  # no cached text for the note: unknown, not checked
     SHALLOW_TEXT = "shallow_text"  # not in the cached text, which its sidecar says is only the abstract: unknown
+    NO_RECORD = "no_record"  # the variant's GRCh38 record could not be read (check alleles): unknown, not checked
 
 
 FAILING = frozenset({Kind.MALFORMED, Kind.MISNAMED, Kind.MISSING, Kind.RULE, Kind.VOCAB, Kind.NO_NOTE,
                      Kind.NO_QUOTE, Kind.NOT_FOUND})
 INPUT_MISSING = frozenset({Kind.NO_MODULE, Kind.NO_VOCAB})
-UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT})
+UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD})
 WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED})
 INFO = frozenset({Kind.COMPUTED})
 PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED})
@@ -207,6 +208,7 @@ class Vocab:
     seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
     study_ancestry: list[tuple[str, str, list[str]]] = field(default_factory=list)  # (pmid, population, codes)
+    headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -368,6 +370,19 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"{where}.pmid", "this paper and measure named twice")
         else:
             study_units[(str(su["pmid"]), su["measure"])] = su["unit"]
+    headline: dict[str, dict] = {}
+    raw_head = raw.get("headline") or {}
+    if not isinstance(raw_head, dict):
+        rule("headline", "a map of trait to {name, unit, higher, lower}")
+        raw_head = {}
+    for trait, h in raw_head.items():
+        where = f"headline.{trait}"
+        if not isinstance(h, dict) or not {"name", "higher", "lower"} <= set(h) or set(h) - {"name", "unit", "higher", "lower"}:
+            rule(where, "a map of name, higher, lower and optionally unit, nothing else")
+        elif not all(isinstance(h[k], str) and h[k].strip() for k in h):
+            rule(where, "each a non-empty text")
+        else:
+            headline[str(trait)] = {k: h[k].strip() for k in h}
     study_ancestry: list[tuple[str, str, list[str]]] = []
     raw_anc = raw.get("study_ancestry") or []
     if not isinstance(raw_anc, list):
@@ -446,7 +461,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
-        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry,
+        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, headline=headline,
     )
     return vocab, bad
 
@@ -657,6 +672,14 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
                and not NO_MODEL.search(c) for c in clauses)
 
 
+def genotype_headline(row: dict, g: dict, vocab: Vocab) -> str | None:
+    """The headline the export writes for a genotype the row gives none (just_dna_curation.headline)."""
+    from just_dna_curation.headline import generated_headline
+    if not vocab.headline or not isinstance(g.get("genotype"), str):
+        return None
+    return generated_headline(row, g["genotype"], vocab.headline, _states_per_copy(row))
+
+
 def _row_scale(row: dict, vocab: Vocab) -> str | None:
     effect = row.get("effect")
     if isinstance(effect, dict) and isinstance(effect.get("weight_scale"), str):
@@ -850,7 +873,9 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             c.closed(state, STATES, f"{where}state")
             if neutral and state is not None and state != "neutral":
                 c.add(Kind.RULE, f"{where}state", f"tier {tier_value} is neutral: every genotype is neutral, not {state}")
-            phenotype = c.need(g, "phenotype", where)
+            phenotype = g.get("phenotype") or genotype_headline(row, g, vocab)
+            if not phenotype:
+                phenotype = c.need(g, "phenotype", where)  # no headline the vocabulary can write: the row must give one
             if isinstance(phenotype, str) and len(phenotype.split()) > 6:
                 c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
             if isinstance(phenotype, str):

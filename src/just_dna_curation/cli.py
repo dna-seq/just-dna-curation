@@ -316,6 +316,19 @@ def quotes_cmd(
     _report(sorted(early + found, key=Finding.sort_key), verbose, root)
 
 
+@check_app.command("alleles")
+def alleles_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a vocabulary or a row when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings too."),
+) -> None:
+    """Each row's alleles against the variant's GRCh38 record and its 1000 Genomes European frequencies (Ensembl, kept
+    under $CURATION_CACHE/ensembl/): an allele not in the record, an effect allele printed on the reverse strand, an A/T or
+    C/G pair at 0.4 to 0.6 without strand_unconfirmed. A record that cannot be read is unknown (exit 4), never a pass."""
+    from .alleles import check_alleles
+    _report(sorted(_run(check_alleles, root, modules or None, _cache(), _get), key=Finding.sort_key), verbose, root)
+
+
 @app.command("index")
 def index_cmd(
     check: bool = typer.Option(False, "--check", help="Write nothing; exit 1 when the committed index is stale."),
@@ -373,3 +386,33 @@ def validate_cmd(
         raise typer.Exit(3)
     if failed:
         raise typer.Exit(1)
+
+
+@app.command("headlines")
+def headlines_cmd(
+    module: str = typer.Argument(..., help="The module whose written headlines to compare with the generated ones."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List every headline that differs."),
+) -> None:
+    """Each genotype's written `phenotype` against the headline the export would write from the row's fields and the
+    vocabulary's `headline` map (docs/FORMATS.md): the same (the written one can go), different (an override, or a
+    stale text), or none generated (the row must keep its own). Reads only; changes nothing."""
+    from just_dna_curation.check import genotype_headline, load_vocab, _load_row
+
+    folder = root / "modules" / module
+    vocab, _ = load_vocab(folder / "vocab.yaml", module)
+    if vocab is None or not vocab.headline:
+        typer.echo(f"{module}: vocab.yaml has no usable headline map", err=True)
+        raise typer.Exit(2)
+    counts: Counter = Counter()
+    for path in sorted((folder / "rows").glob("*.yaml")):
+        row = _load_row(path)
+        if not isinstance(row, dict):
+            continue
+        for g in row.get("genotypes") or []:
+            written, made = g.get("phenotype"), genotype_headline(row, g, vocab)
+            kind = "none generated" if made is None else "same" if written == made else "not written" if not written else "different"
+            counts[kind] += 1
+            if verbose and kind == "different":
+                typer.echo(f"{path.stem} {g.get('genotype')}: written {written!r}, generated {made!r}")
+    typer.echo(f"{module}: " + ", ".join(f"{k} {counts[k]}" for k in ("same", "different", "none generated", "not written")))

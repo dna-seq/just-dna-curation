@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Headlines written by the export from a row's fields and vocab `headline` (RM18, part 1): the per-copy beta, OR, zero-copy and unknown-model forms; a written phenotype overrides; `curate headlines` compares them. On Big Five it reproduces all 2,528 measured headlines, the minus sign aside. Tests on real rows, break-checked; 124 pass.
 - `curate check rows` flags for review (a warning) a study, row or kept seed line, whose design or test text names another paper's PMID, or names a conditional analysis without saying which of its numbers are marginal or conditional (model-reviewer 649941540): coronary's 220 GCTA-COJO seed lines flagged; test break-checked.
 - Reviewed three panel disagreements in Longevity. Separate the choice of baseline from evidence for a signed finding.
 

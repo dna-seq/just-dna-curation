@@ -163,6 +163,13 @@ The collapsed row, in this order (what the row's fields give; just-dna-lite rend
 | Bar | green (protective) through grey (no effect) to red (risk), length from copies × the study's per-copy effect; none without a measured size | the effect |
 | Evidence | population; number of papers; one of: single source / same direction / independently replicated / inconclusive / conflicting / unknown | `studies` |
 
+**Headlines the export writes.** `vocab.yaml` `headline` maps each trait to `{name, unit, higher, lower}` (unit only for
+a beta). For a genotype whose row gives no `phenotype`, the export writes it from the effect: `<higher|lower>: k E (±b
+unit/copy)` for a beta, `<higher|lower>: k E (OR x/copy)` for an OR or HR, `<name>: 0 E copies` for none, "/copy" only
+where the row states a per-copy model; a carrier model, no effect or an unmapped trait writes nothing, so the row keeps its
+own. A written `phenotype` overrides. `curate headlines MODULE [-v]` compares each written headline with the generated one
+(same, different, none generated), so the same ones can be dropped.
+
 The words, everywhere: **effect allele** (the allele the study counted), **comparator** (the allele or group it was
 compared with), **per copy** / **carriers vs non-carriers** for the model, **reference** only for the genome sequence.
 A headline never uses "normal", "safe", "baseline risk", "slightly" or "moderately". Several populations are never "universal": a text names them and says whether the direction agreed ("same direction in European and East Asian studies"), each with its own value where the papers give one, since the size, the tagging of the causal variant and the allele frequencies differ between ancestries (Anton, 2026-12-14). The report marks whether the evidence includes the reader's inferred ancestry, from each study's `ancestry`. The expanded row opens with the

@@ -25,7 +25,7 @@ from just_dna_compiler.compiler.load import load_csv_rows
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
-    FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, check_scales, _load_row, _number, _row_scale,
+    FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
     check_rows, load_corpus, load_vocab,
 )
 from just_dna_curation.seed import SEED_TABLES
@@ -329,7 +329,7 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
         else:
             weight = genotype_weight(scale, w, g["genotype"].split("/").count(allele))
         values = {**shared, "genotype": g["genotype"], "weight": weight, "state": g["state"],
-                  "direction": g["state"], "phenotype": g["phenotype"], "conclusion": " ".join(str(g["conclusion"]).split())}
+                  "direction": g["state"], "phenotype": g.get("phenotype") or genotype_headline(row, g, ctx.vocab), "conclusion": " ".join(str(g["conclusion"]).split())}
         lines.append({k: cell(v) for k, v in values.items()})
     return sorted(lines, key=lambda x: x["genotype"])
 
