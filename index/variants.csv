@@ -466,6 +466,7 @@ rs1104168,big_five_personality_snps,no,,yes,added,B
 rs1106612,big_five_personality_snps,no,,yes,added,B
 rs1107850,lipidmetabolism,yes,B,no,,
 rs1109254,big_five_personality_snps,no,,yes,added,B
+rs1110400,skin_looks,no,,yes,added,B
 rs1121985,lipidmetabolism,yes,B,no,,
 rs1122608,coronary,yes,A,yes,kept,A
 rs1123428,big_five_personality_snps,no,,yes,added,A
@@ -696,7 +697,9 @@ rs1801253,lipidmetabolism,yes,A,no,,
 rs1801689,lipidmetabolism,yes,A,no,,
 rs1801690,thrombophilia,yes,B,no,,
 rs1804193,vo2max,yes,C,no,,
+rs1805006,skin_looks,no,,yes,added,B
 rs1805007,skin_looks,no,,yes,added,A
+rs1805008,skin_looks,no,,yes,added,B
 rs1805081,thrombophilia,yes,B,no,,
 rs1806153,big_five_personality_snps,no,,yes,added,A
 rs1807214,coronary,yes,A,no,,
@@ -2430,6 +2433,7 @@ rs11502903,sleep_rhythm_quirks,no,,yes,added,B
 rs11505922,big_five_personality_snps,no,,yes,added,A
 rs11509880,big_five_personality_snps,yes,,yes,re-tiered,C
 rs11523031,coronary,yes,A,no,,
+rs11547464,skin_looks,no,,yes,added,B
 rs11548200,sleep_rhythm_quirks,no,,yes,added,B
 rs11556924,coronary,yes,A,no,,
 rs11561324,big_five_personality_snps,no,,yes,added,B
@@ -3839,11 +3843,14 @@ rs199469494,thrombophilia,yes,S,no,,
 rs199469503,thrombophilia,yes,S,no,,
 rs199469504,thrombophilia,yes,S,no,,
 rs199638275,big_five_personality_snps,no,,yes,added,B
+rs200000734,skin_looks,no,,yes,added,B
 rs200376184,lipidmetabolism,yes,B,no,,
 rs200489612,lipidmetabolism,yes,A,no,,
 rs200916102,vo2max,yes,C,no,,
 rs201136395,vo2max,yes,C,no,,
+rs201326893,skin_looks,no,,yes,added,B
 rs201907715,thrombophilia,yes,S,no,,
+rs368507952,skin_looks,no,,yes,added,B
 rs376942435,sleep_rhythm_quirks,no,,yes,added,B
 rs387906674,thrombophilia,yes,S,no,,
 rs483352856,thrombophilia,yes,S,no,,
