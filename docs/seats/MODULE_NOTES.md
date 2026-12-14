@@ -180,6 +180,12 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   curator (rs7692387 aspirin advice, PCSK9 overclaim, legacy rows beside Tier A leads, two tier meanings, typos); just-dna-lite's reviser asked (644584694). Polygon publish waits on Anton
   (644583027: no polygon token here; A his token for `test-jds-rebuild`, default, or B a new account and namespace).
 
+- **Known-answer check (V7) before each polygon publish** (just-dna-lite b97230f): in just-dna-lite's clone,
+  `uv run --no-sync python -c "import sys; from just_dna_pipelines.cli import main; sys.argv=['pipelines']+sys.argv[1:]; main()" validate-module <compiled dir>... --json <out>`
+  (`uv run pipelines validate-module` resolves to the root package's `pipelines`, which lacks it; told just-dna-lite/lead).
+  Exit 1 on any disagreement. 2026-12-14: skin_looks 0.3.1 582/582, 0.3.0 564/564, sleep 1.0.7 1155/1155,
+  Big Five 3.2.6 4704/4704, 0 disagreeing, 0 unknown, none not assessed.
+
 ## Modules
 
 **coronary 2.1.0, in progress** (rebuilt 2026-11-29 at the curator's pause): five rows over the seed (rs5742904,
