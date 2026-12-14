@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Reviewed Longevity Map 3.0.0 independently. Observed genotype counts challenged one of eight changed comparators.
 - Clarified that the citation audit counts rows flagged for conflicting paper references.
 
 - Linked the per-module evidence audit and separated data release decisions from pending report checks.

@@ -1,6 +1,12 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+## Independent Longevity Map review · 14 December
+
+[3.0.0 candidate](https://github.com/dna-seq/just-dna-lite/pull/43) at 77adcf5, Polygon signature db39484d. Both downloads from the state post matched Lite 97344a7. All 328 rendered findings and conclusions matched their genotype rows. Thirty tables fit at three desktop widths. The A and B significance screen covered 14 and 75 loci respectively. Independent replication was checked selectively. Six A loci describe biomarkers.
+
+[Review](https://longevity-genie.zulipchat.com/#narrow/channel/655732/near/649936950) and [observed genotype counts](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/649937147) sent to the lead for tracking. Release held. Recheck the named comparator panel at all eight changed loci, especially rs9275160. Remove personal lifespan predictions from 14 comparator texts. Explain grades and keep unsupported estimates in study details. Check inferred genotypes separately. Verify units against the specific estimate before adding bars, especially rs12924886 where the log hazard and years differ.
+
 ## Population and study recheck · 14 December
 
 Reopened all four report pairs under the new ancestry rule. The [production index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210) verifies files and layout only. Compare every collapsed Evidence cell with the expanded studies after each render. Check study identity, population, paper count, allele, direction, unit and reader ancestry availability. Do not mark coverage when a study only gives a sample size or location. Verify the reader-facing result, including mixed or unavailable ancestry.
