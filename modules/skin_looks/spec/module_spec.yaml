@@ -4,14 +4,15 @@ module:
   title: Skin and looks
   description: Common DNA variants associated with how skin and eyes look, each from the largest genome-wide
     study of the trait. This version holds eye colour (Simcoe 2021, about 157,000 Europeans), tanning response
-    (Visconti 2018, five European cohorts) and skin lightness in East Asians (Kim 2024). Each row shows direction
+    (Visconti 2018, five European cohorts), skin colour in Europeans (Liu 2015) and skin lightness in East
+    Asians (Kim 2024). Each row shows direction
     and evidence tier only; no per-variant weights. Every effect but the strongest eye colour spots is small, and
     no result here predicts a person's own colouring. Not a diagnosis.
   report_title: Skin and looks
   icon: sun
   color: '#f2711c'
   icon_set: fomantic
-  version: 0.2.1
+  version: 0.2.2
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of the source GWAS, read from its own tables

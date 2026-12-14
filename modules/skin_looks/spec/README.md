@@ -1,4 +1,4 @@
-# Skin and looks, version 0.2.1
+# Skin and looks, version 0.2.2
 
 A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -8,6 +8,13 @@ person's own colouring.** Not a diagnosis.
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
 in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+
+## What changed in 0.2.2
+
+Skin colour in Europeans joins (Liu 2015, PMID 25963972): its one new lead (MC1R) is a row of its own, at tier B, and
+four of its leads that are already rows here (eye colour or tanning) carry Liu 2015 as a secondary study, never counted as
+replication. Its texts report the paper's two measured outcomes apart: the photo saturation of the skin and the
+perceived darkness as rated. 83 variants.
 
 ## What changed in 0.2.1
 
@@ -26,8 +33,9 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 |---|---|---:|---:|---:|
 | eye colour | Simcoe 2021, PMID 33692100, Table 1 (about 157,000 Europeans, 23andMe) | 49 | 26 | 23 |
 | tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 18 | | 18 |
+| skin colour (European) | Liu 2015, PMID 25963972, Table 1 | 1 | | 1 |
 | skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
-| all | | 82 | 26 | 56 |
+| all | | 83 | 26 | 57 |
 
 - **Eye colour** is on the paper's own scale, self-rated from 0 (blue) to 6 (dark brown): a negative number per copy
   means bluer, a positive one browner. Tier A: replicated in the paper's own independent sample (VisiGen, its table
@@ -70,7 +78,7 @@ CC BY-NC-ND anchor; the eye colour rows quote Simcoe's table lines, whose own no
 
 | Table | What it holds |
 |---|---|
-| `variants.csv` | 82 variants x 3 genotypes (246 lines) |
+| `variants.csv` | 83 variants x 3 genotypes (249 lines) |
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 

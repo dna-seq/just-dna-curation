@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- skin_looks 0.2.2 built strict (module seat) from 591d515: skin colour in Europeans (Liu 2015, one new MC1R row at B, four secondary studies on existing rows, its two outcomes said apart); 83 variants, resolution re-derived (83 resolved, the 82 old sites unchanged), reference allele and rsID 83/83; digest sha256:c329c8f2690379e91a500d528eed7dc45febb41d3ac117460b824c5e39b8700e.
 - Verified Big Five 3.2.5 local reports against the published digest and revised score labels.
 
 - Big Five 3.2.5 built strict (module seat) from 696270f: measured headlines say 'score/copy'; wording only; resolution byte-equal; digest sha256:a03227293a265a7007e135590485589db100e02c7af8a9c33024a0eee2f183ee.
