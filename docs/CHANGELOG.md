@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-14
 
+- Cleared the Skin and Big Five desktop layout hold after checking all 52 tables at three widths and verifying replacement downloads.
 - `effect_model: unknown` for a paper that states no dosage model (skin's 106 hair-colour rows, model-reviewer 649825800); with it, no text may say per copy. Test break-checked.
 - Reopened Big Five and Skin after reproducing desktop clipping in the shared report layout.
 

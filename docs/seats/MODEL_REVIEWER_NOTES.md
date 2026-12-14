@@ -1,7 +1,11 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
-The shared layout is in use. Big Five 3.2.6 and Skin 0.2.3 passed direction checks but clip the right edge on desktop. Lite fix requested (649825745). Check every visible result table for horizontal overflow and verify the last control is fully visible in Chromium at 1366, 1500 and 1920 px before sharing replacements.
+Skin 0.2.3 and Big Five 3.2.6 cleared for production decisions. Lite ca44850 fixes
+the clipping reproduced on 4eeb5f2. All 52 visible tables fit at 1366, 1500 and
+1920 px in Chromium. Details opened in each report. All 3,213 findings match
+and the replacement downloads match byte for byte. Verify the lead’s board links.
+Forward report bugs to Lite once per issue and collect further evidence in that thread.
 **Lipids** offers the clearest next upgrade.
 
 ## Shared report check · 14 December
@@ -12,9 +16,9 @@ Lite main 4eeb5f2 verified. Reruns received (649822382) for Skin 0.2.2, Sleep 1.
 Coronary 2.4.0 and Big Five 3.2.5. Eight private reports match their published digests
 and source revisions. All 4,611 findings and conclusions match. All 1,497 displayed
 row bars have endpoint labels. Skin passed Chromium alignment checks. These reruns
-retain superseded wording and stay private. Check the incoming Skin 0.2.3, Big Five 3.2.6, Sleep 1.0.7 and Coronary 2.4.1 builds
+retain superseded wording and stay private. Check the incoming Sleep 1.0.7 and Coronary 2.4.1 builds
 again as they arrive. Keep separate the 24 production modules requested in 649821939,
-confirmed by Lite in 649822719 with an estimate of 60–90 minutes for 48 reports.
+awaiting the 48 replacements on ca44850 after the first pass used 4eeb5f2 (649826699).
 Check combined phenotype and drug sections on their own terms. For sparse ClinVar
 reports distinguish zero matches from unavailable calls and failed annotation. Done when each available pair matches its registry
 digest and current renderer, passes review and is linked from module status. Record
@@ -57,7 +61,7 @@ These judgments do not measure demand or clinical importance.
 |---|---|---|---|
 | sleep_rhythm_quirks | Sleep rhythm quirks · 1.0.6 held | All 734 findings match. Lite dea0fa6 corrected 240 contradictory tooltips. | 770 numeric headlines need plain direction (649813209). Name the direction for each endpoint. Preserve uncertain models and check units. Recheck both reports. |
 | coronary | 2.4.0 held | All 664 findings match. Lite dea0fa6 corrected 241 contradictory tooltips. Both carrier sites omit dosage bars. | 666 numeric headlines need plain direction (649813209). Name higher or lower disease odds. Recheck carrier wording and units. Recheck both reports. |
-| big_five_personality_snps | Big Five 3.2.6 layout hold | Lite 4eeb5f2. All 3,052 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824931) verified after download. | Await corrected renderer. Study scale unspecified. |
+| big_five_personality_snps | Big Five 3.2.6 reviewed | Lite ca44850. All 3,052 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826904) verified after download. | Production decision pending. Study scale unspecified. |
 
 ## Existing modules awaiting re-curation
 
@@ -82,7 +86,7 @@ then build only the supported subset. Revisit deferred ideas when evidence or sc
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| skin_looks | Skin 0.2.3 layout hold | Lite 4eeb5f2. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649824920) verified after download. | Await corrected renderer. Hold hair extension for unknown dosage, RAD51B, rs80293268 and rs13082190. |
+| skin_looks | Skin 0.2.3 reviewed | Lite ca44850. All 161 results match. [Report post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649826889) verified after download. | Production decision pending. Hair has 106 unknown dosage models. Verify the next export and keep the three disputed or duplicate signals out. |
 | eyes_ears | Next · focused eye section possible | Eight-trait draft, nine queued entries including two glaucoma studies. | Curator to check cohort overlap and distinguish glaucoma from corneal measurements. Avoid inferring repeat status from the TCF4 tag. Start with a coherent eye section. Defer hearing and balance unless each can stand on its own. |
 | gut_liver_teeth | Narrow · strong sourcing, diffuse topic | Fifteen-trait draft. Two IBS studies queued. The bilirubin follow-up correction (PMID 34608296) revises locus counts. | Curator to compare IBS definitions and samples and require direct evidence beyond MTAG. Start with bowel symptoms and explain how stool frequency differs. Defer unrelated liver and dental findings. |
 | bones_joints_pain | Next · concrete everyday question | Twelve-trait draft. Boer erratum PMID 34822786 changes osteoarthritis effect estimates. | Curator to start with osteoarthritis and back pain. Use corrected Boer values. Compare Stanaway records with Suri self-reports before counting replication. Keep joint disease distinct from reported pain. Defer migraine and frailty. |
