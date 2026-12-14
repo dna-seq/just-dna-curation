@@ -11,6 +11,9 @@ sleep 1.0.4 (649747778, kept `prod-sleep-104`), Big Five 3.2.1 (649747793, `prod
 https://github.com/longevity-genie/desk/issues/187 (one question, S1). On his word: publish the same staged spec to prod (target="prod"), receipt into published.json, edit the
 kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and reviser. Big Five 3.2.0 withdrawn.
 
+- **skin_looks 0.2.0 on the polygon** (2026-12-14 01:20 CET; spec e3186e4, receipt 4a43d10; eye colour 49, tanning 18,
+  skin lightness 15): genome job 6857125 all equal (79, 80); reports zipped to the reviewer privately (649799913), with the
+  note that the skin lightness headlines lack the trait name. Lite asked to queue it (649799927).
 - **RM17 V5, direction replication (mine; lead 649794132)**: script and outputs in the build folder, replication/
   (replicate.py, uv --script; FinnGen R12 + Pan-UKB read remotely by tabix, hg38ToHg19 liftover). Sleep 1.0.4 posted
   (649795792): RLS FinnGen 25/25, insomnia FinnGen 39/55, Pan-UKB 100 % (overlaps the source studies). Big Five posted (649798553:
