@@ -10,6 +10,8 @@ Forward report bugs to Lite once per issue and collect further evidence in that 
 
 ## Shared report check · 14 December
 
+Skin 0.3.0 and Sleep 1.0.7 local review (649828559). All 1,103 findings and conclusions match the candidate specs. All 442 primary results with unknown dosage show rounded study estimates without multiplication or a bar. Keep these versions because the existing caveat explicitly describes the uncertainty. Carry the wording change into the next release. Await current Lite manifests and desktop checks before sharing.
+
 ### Report refresh requested in 649821856
 
 Lite main 4eeb5f2 verified. Reruns received (649822382) for Skin 0.2.2, Sleep 1.0.6,

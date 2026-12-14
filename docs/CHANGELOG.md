@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-14
 
+- Checked Skin 0.3.0 and Sleep 1.0.7 local reports against the candidate specs, including estimates with unknown dosage.
+
 - `curate check rows`: a legacy row with no effect block takes its per-copy model from the study whose odds ratio its text prints (curator 649827808); test on a real coronary legacy row, break-checked.
 - skin_looks 0.3.0 (hair colour, Hysi 2018: 106 variants, 60 at A; 188 in all) and Sleep 1.0.7 (direction words, explicit unknown dosage model on 121 rows) built strict (module seat) from 24586d7; skin resolution re-derived (188 resolved, the 83 old sites unchanged, reference allele and rsID 188/188), Sleep's byte-equal; digests sha256:db07607c40917ffe5eb08f58be7bd97e4eb470d73ee327516a8031728ad05756 and sha256:9fc22d4872073403ff98b9759f279becfb730530c5629931238f434df3518515.
 - Verified both corrected report links and production questions on the status board and checked the Skin hair colour export.
