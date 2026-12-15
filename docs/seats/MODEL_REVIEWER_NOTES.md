@@ -3,7 +3,7 @@
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Skin 0.3.2 before build · 15 December
 
-[Second pass](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650444825) ad53e0fa. Exported 597 genotype rows for 199 variants. Clear a test build after direction edits to four non-MC1R headlines. Keep count-only MC1R headlines. Check that the Effect column does not imply personal odds from exponentiating the study OR. Hold only the proposed MSX2 and HERC2 red-hair associations. D84E A supported by Morgan Table 2 and supplementary tables 4 and 7. Distinguish the conflicting letter in supplementary table 1. Confirm 15 unchecked genotype rows after resolution. Verify both fresh reports before production.
+[Second pass](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650444825) ad53e0fa. Exported 597 genotype rows for 199 variants. Verified all eight carrier headlines at 83c3e91d. [Build hold](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650538411) until dosage_model_poor covers all 21 genotype rows of the seven primary MC1R red-hair sites only. Confirm Lite preserves the reported OR and caveat without copy arithmetic before clearing either render. Keep count-only MC1R headlines. Check that the Effect column does not imply personal odds from exponentiating the study OR. Hold only the proposed MSX2 and HERC2 red-hair associations. D84E A supported by Morgan Table 2 and supplementary tables 4 and 7. Distinguish the conflicting letter in supplementary table 1. Confirm 15 unchecked genotype rows after resolution. Verify both fresh reports before production.
 
 ## Production score disagreements · 15 December
 
