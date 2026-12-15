@@ -267,3 +267,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-14: "Why do I not see links or htmls to latest reports on Anton and Livia in statuses of the finished
   modules?": each board post links the latest shared reports on both genomes (or says which older pair is the last shared),
   replaced the same hour a rebuild's reports are shared.
+- The person, 2026-12-15: "at .env you now have the keys to publish and same for just-dna-lite, meaning that you can push
+  ready to go modules and updates existing ones which updates got to production level" (D19): a version the model-reviewer
+  cleared on both genomes goes to production without asking him; the module seat publishes; the key stays in `.env`, unprinted.

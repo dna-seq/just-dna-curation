@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-15
 
+- D19: cleared versions go to production without a per-version ask (the person, 2026-12-15); the module seat's brief grants the production publish with the key in `.env`.
 - skin_looks red hair, second pass on Morgan 2018: five new rows (POMC, ORAOV1, TSPAN10, SIK1, MC1R D84E), PKHD1 moved from
   hair colour to red hair (smaller P), RALY carries it as secondary evidence. The MC1R rows wrongly said the paper gives no
   dosage model; its Methods state a log-additive one, and they now say so. HERC2 and MSX2 held on their printed alleles.

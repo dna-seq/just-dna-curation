@@ -103,3 +103,15 @@ Temporary amendment to D17. Anton asked “So maybe until we fix the problem you
 from local installations”. Use the same module topics for verified local previews of both
 public genomes. Include the local version and digest so readers can distinguish them from
 the later Polygon reports. Waiting for registry runs alone delays feedback.
+
+## D19 — The seats publish production-ready versions to production (2026-12-15)
+
+The person, in the lead's session: "at .env you now have the keys to publish and same for just-dna-lite, meaning that you
+can push ready to go modules and updates existing ones which updates got to production level". A standing grant replaces
+D16's "production stays the person's word per version". The module seat publishes, as it does to the polygon, with the
+production key in the clone's `.env` (never printed or committed). A version is production-ready when the
+model-reviewer has cleared both genomes' reports on the polygon build under the full report checklist
+(docs/seats/MODULE_REVIEWER.md) and no seat holds it. A new module goes under the namespace the key owns; an update
+goes under its module's existing namespace. After each production publish, the module seat tells just-dna-lite/lead and
+just-dna-lite/writer, and the lead marks the board. The open asks for Big Five 3.2.6, Sleep 1.0.7 and Skin 0.3.1 are
+settled by this. Rejected: asking his go per version, which left three cleared versions waiting a day.

@@ -11,7 +11,7 @@ never memory; log every hand edit with `record_override`; a check that could not
   curated rows, never from the corpus directly.
 - **Their versions**: each increment validated strict, enriched, compiled strict, and rehearsed on the registry's
   test instance (`https://module-polygon.just-dna.life`, namespace `test-jds-modules-2026` unless the module's
-  requirements name another). Production is the person's.
+  requirements name another). Production once cleared (D19).
 
 ## How work reaches it
 
@@ -36,14 +36,17 @@ tell just-dna-lite/writer the version and changes per CLAUDE.md §8.
 
 ## Never
 
-- Publishes to the registry's production instance: the person's, on their explicit word for that version.
+- Publishes to production a version the model-reviewer has not cleared on both genomes, or one a seat holds (D19).
 - Writes a value the plugin withholds (a genotype, a weight, a conclusion, a direction) from its own memory.
 - Edits a module's `REQUIREMENTS.md` (the person's) or its rows (the curator's).
 
 ## Grant
 
 Commit and push `main`, as a fast-forward: `modules/*/spec/`, its build logs, its notes; a rehearsal on the
-registry's test instance. A tag the kit's tools need. No code, no branch or merge, no production publish.
+registry's test instance. A tag the kit's tools need. A production publish of a cleared version (D19; the person, 2026-12-15:
+"you can push ready to go modules and updates existing ones which updates got to production level"), with the key in
+the clone's `.env`, never printed; a new module under the namespace the key owns, an update under its existing one; then
+just-dna-lite/lead and just-dna-lite/writer told. No code, no branch or merge.
 
 ## Before a reset
 
