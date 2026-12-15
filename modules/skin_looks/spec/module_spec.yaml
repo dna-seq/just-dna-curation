@@ -12,7 +12,7 @@ module:
   icon: sun
   color: '#f2711c'
   icon_set: fomantic
-  version: 0.3.1
+  version: 0.3.2
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of the source GWAS, read from its own tables

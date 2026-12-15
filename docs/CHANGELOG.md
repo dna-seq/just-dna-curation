@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-15
 
+- skin_looks 0.3.2 built (strict, digest 2ec5afc5…f889): red hair second pass, 199 variants; `dosage_model_poor` on the 21 MC1R red hair genotype rows; the five new sites resolved and the 194 old ones unchanged; known-answer check 597/597.
 - Reviewed the second red-hair pass and exported 597 Skin genotype rows. Requested explicit odds directions and a check on how Lite displays MC1R estimates.
 
 - D19: cleared versions go to production without a per-version ask (the person, 2026-12-15); the module seat's brief grants the production publish with the key in `.env`.
