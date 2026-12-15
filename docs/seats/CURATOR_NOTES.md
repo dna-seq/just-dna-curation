@@ -2,16 +2,17 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-14, late)
+## State (2026-12-15)
 
-- **Module held: skin_looks.** 0.2.3 🟢 (production ask with Anton). Hair colour (Hysi 2018, 106 rows,
-  effect_model unknown) ready for 0.3.0. Generators in order: skin/lightness.py, eye.py, tan.py, liu.py,
-  hysi_check.py, hysi.py. Next per PROGRESS: MC1R red hair (Morgan 2018); X leads wait on male ploidy.
-- **Open (lead 649827185, my plan 649827962):** coronary's 24 legacy rows with per-copy wording and no effect block.
-  Stated-model papers (Aragam q1, CARDIoGRAMplusC4D 2015 q5, Schunkert 2008 q2) get effect_unit on the headline study
-  (the lead's check to read it); CARDIoGRAM 2011 (11 rows) per allele by default (main text line "per allele (Table 2)"
-  and supplement "OR = per allele odds ratio", quotes to add to corpus/pmid-21378990.md); rs181100621 and rs2943634
-  lose "/copy" (rs2943634 to its Aragam proxy). Sleep and skin per-copy warnings are 0 (5d4562d).
+- **Module held: skin_looks**, 199 rows. Red hair's second pass (Morgan 2018, ad53e0fa) waits for the model-reviewer
+  (asked in 650444825, taken 650445035), then the module seat's rebuild. Asked there, with defaults: MC1R headlines
+  stay without a value; MSX2 rs6876712 and HERC2 rs1129038 stay held. Generators in order: skin/lightness.py, eye.py,
+  tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py. X-chromosome leads wait on how a man's single copy is shown.
+- **Coronary** (not held): the 24 legacy rows' units are done (e2ee354c, 9d85fd10), the 220 Aragam seed lines labelled
+  marginal (997d3dd4). Waiting for a holder: the scout's 20 Aragam leads in no module (9ef567ff). The rs5742904 cohort
+  papers were read 2026-11-30.
+- **Code goes to the lead:** the grant covers no code and no branch push. A fix is committed on a local branch in a
+  worktree and the lead lands it from the same clone.
 - **Report standard** (FORMATS "The report every module shares"): headline `<Trait>: k E (value unit/copy)`, zero
   copies `<Trait>: 0 E copies`, never "(reference)", six words at most; "/copy" only where the paper states a
   per-allele model (else `(OR x)` and the text says it could not be verified); carrier rows `carrier (OR x)`, two
@@ -45,6 +46,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## Lessons that still hold
 
+- Before writing "the paper does not say", search its Methods and supplement for the thing itself (additive, dosage,
+  per allele): Morgan 2018's red hair model was stated and missed. Hysi 2018 checked again 2026-12-15: not stated for
+  its discovery analyses, so its rows stand.
+- A table's allele letter is checked against the minor allele's frequency in a matching population, not only against
+  the record's pair: Morgan's Supplementary Table 1 mixes strands.
+- Before taking an item from a task list, grep PROGRESS for it: it may be done.
 - Read a module's Decisions before any drop or re-tier, not only its evidence section.
 - Before calling a paper unreachable or a tier unsupported, grep the cache and the corpus for it.
 - Compare seed alleles with Ensembl's before reading the evidence (a seed pair can sit on the wrong strand).
