@@ -710,3 +710,23 @@ def test_a_study_naming_another_paper_or_an_unlabelled_conditional_analysis_is_f
     mutate(tree, test_text("GCTA-COJO: joint OR and P from the conditional model; marginal values in Table 2"))
     assert not any("conditional analysis" in d for d in flags())
     write(row_path(tree), row)
+
+
+def test_a_seed_study_line_labelled_by_a_vocabulary_text_fix_is_not_flagged(tree: Path) -> None:
+    """The coronary seed's Aragam lines name GCTA-COJO without saying which analysis their OR and P are from; a
+    statistical_test fix in vocab.yaml that names the analysis clears the flag, as the export writes the line."""
+    def cojo() -> set[str]:
+        return {f.where for f in check_rows(tree, [MODULE])
+                if f.kind is Kind.UNVERIFIED and "conditional analysis" in f.detail and f.path.name == "studies.csv"}
+
+    shutil.copytree(REPO / "modules" / MODULE / "seed", tree / "modules" / MODULE / "seed")
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[f for f in v.get("seed_text_fixes") or []
+                                                           if f["field"] != "statistical_test"]))
+    flagged = cojo()
+    assert flagged
+    one = sorted(flagged)[0].split()[-1]
+    fix = {"field": "statistical_test", "from": "GCTA-COJO", "to": "GCTA-COJO (marginal estimate)", "reason": "test"}
+    mutate_vocab(tree, lambda v: v["seed_text_fixes"].append({**fix, "rsids": [one]}))
+    assert cojo() == {w for w in flagged if w.split()[-1] != one}
+    mutate_vocab(tree, lambda v: v["seed_text_fixes"].__setitem__(-1, fix))
+    assert cojo() == set()

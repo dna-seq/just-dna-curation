@@ -31,8 +31,9 @@ evidence. The shape:
 - `tiers`: the ladder, best first, each with one line saying when it holds (copied from the requirements). A tier
   may name its `priority` (`high`, `medium`, `low`), which the export writes on its lines over the seed's convention.
 - `seed_text_fixes` (optional): a list of `{field, from, to, reason}`, a literal replacement the export makes in the
-  prose of the seed lines it keeps (no row), `field` one of `conclusion`, `phenotype`, `negatives`, applied in order;
-  `reason` says why the seed's text is wrong. For a template fault across many uncurated seed lines; a curated row's
+  prose of the seed lines it keeps (no row), `field` one of `conclusion`, `phenotype`, `negatives` (variants.csv) or
+  `statistical_test` (studies.csv), applied in order; `reason` says why the seed's text is wrong. `curate check rows`
+  reads a kept seed study line's test text as the export writes it, after these fixes. For a template fault across many uncurated seed lines; a curated row's
   text is its own and never touched. An optional `rsids` (a non-empty list) scopes the fix to those variants' kept
   seed lines; each listed rsid it changed nothing for is reported, with why (curated, not in the seed, or its text
   lacks `from`).

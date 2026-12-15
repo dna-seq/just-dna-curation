@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-15
 
+- `seed_text_fixes` reach studies.csv's `statistical_test` too, and `check rows` reads a kept seed study line after them. The coronary
+  vocabulary (the curator) labels Aragam 2022's 220 kept seed lines as the marginal estimate, each checked against Supplementary
+  Table 3's two sets of estimates (219 marginal, none joint; rs527052 is Table 10's, its table corrected): the conditional-analysis
+  review flag goes from 220 to 0.
+
 - Checked all 16 opposing FinnGen insomnia estimates against Sleep 1.0.7. No allele mismatch found. Each reported 95% interval includes zero.
 
 - Reviewed revised tanning score counts against the published outcome groups. Single-category scores cannot directly verify the pooled comparison.

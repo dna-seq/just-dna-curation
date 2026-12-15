@@ -57,6 +57,15 @@ seed_values:
   reason: "headlines gave word grades with no value (Anton 649789926, model-reviewer 649790398): each kept seed line now heads with the OR per copy of its effect allele and states it, with the study's P, in its text"
 
 seed_text_fixes:
+  - field: statistical_test
+    from: "single-variant inverse-variance fixed-effect meta-analysis estimate"
+    to: "single-variant (marginal, not the GCTA-COJO joint) inverse-variance fixed-effect meta-analysis estimate"
+    reason: "the table gives marginal and joint estimates (pmid-36474045#q65, q66, q67); every kept line carries the marginal OR and P, checked line by line against the table (curator, 2026-12-15)"
+  - field: statistical_test
+    from: "Supplementary Table 3:"
+    to: "Supplementary Table 10:"
+    reason: "rs527052 is not in Supplementary Table 3; its OR and P are Supplementary Table 10's marginal estimate (pmid-36474045#q41, q68)"
+    rsids: [rs527052]
   - field: conclusion
     from: "Single-study signal, small effect (research grade):"
     to: "Genome-wide in one large study, small effect (research grade):"

@@ -767,3 +767,28 @@ def test_a_papers_population_gets_its_ancestry_codes_on_every_uncoded_line_of_it
 
     mutate_vocab(tree, lambda v: v.__setitem__("study_ancestry", [{**entry, "cites": [f"pmid-{pmid}#q9999"]}]))
     assert {f.kind for f in check_rows(tree, [MODULE]) if f.where == "study_ancestry[0].cites"} == {Kind.NO_QUOTE}
+
+
+def test_a_statistical_test_fix_rewrites_the_kept_seed_study_lines_only(tree: Path) -> None:
+    """seed_text_fixes on statistical_test: a study column, so the fix rewrites the kept seed lines of studies.csv, never
+    a curated row's study, and leaves every other cell as the seed wrote it."""
+    curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
+    mutate_vocab(tree, lambda v: (v.update(seed_text_fixes=[]), v.pop("seed_values", None), v.pop("study_units", None), v.pop("study_ancestry", None)))
+    before = table(export_module(tree, MODULE).studies)
+    kept = [s for s in before if s["rsid"] not in curated and s["statistical_test"]]
+    words = kept[0]["statistical_test"].split(";")[0]  # a phrase a kept seed study line holds
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "statistical_test", "from": words, "to": "LABELLED", "reason": "test"}]))
+    result = export_module(tree, MODULE)
+    after = table(result.studies)
+    assert len(after) == len(before)
+    for b, a in zip(before, after):
+        want = b["statistical_test"].replace(words, "LABELLED") if b["rsid"] not in curated else b["statistical_test"]
+        assert a == {**b, "statistical_test": want}
+    assert result.counts["seed text fixes applied"] == sum(words in s["statistical_test"] for s in kept) > 0
+    assert Gap.TEXT_FIX_UNUSED not in {r for r, _, _ in result.by_reason()}
+    # scoped: only the listed rsid's lines change, and the variants are untouched
+    one = kept[0]["rsid"]
+    mutate_vocab(tree, lambda v: v.update(seed_text_fixes=[{"field": "statistical_test", "from": words, "to": "LABELLED",
+                                                             "reason": "test", "rsids": [one]}]))
+    after = table(export_module(tree, MODULE).studies)
+    assert {a["rsid"] for b, a in zip(before, after) if a != b} == {one}

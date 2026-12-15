@@ -282,7 +282,7 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
 
 
 PRIORITIES = ("high", "medium", "low")
-TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives")  # the seed's prose columns a text fix may touch  # the published seeds' values of variants.csv's priority
+TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives", "statistical_test")  # the seed's prose columns a text fix may touch (statistical_test: studies.csv)  # the published seeds' values of variants.csv's priority
 
 
 def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
@@ -703,8 +703,9 @@ def study_text_flags(own: str, text: str, has_numbers: bool) -> list[str]:
     return flags
 
 
-def seed_study_flags(module_dir: Path, module: str, curated: set[str]) -> list[Finding]:
-    """The same review flags on the frozen seed's study lines the export keeps (an rsid with a row replaces its own)."""
+def seed_study_flags(module_dir: Path, module: str, curated: set[str], fixes: list[dict] | None = None) -> list[Finding]:
+    """The same review flags on the frozen seed's study lines the export keeps (an rsid with a row replaces its own),
+    read as the export writes them: after the vocabulary's statistical_test text fixes."""
     path = module_dir / "seed" / "studies.csv"
     if not path.is_file():
         return []
@@ -713,7 +714,11 @@ def seed_study_flags(module_dir: Path, module: str, curated: set[str]) -> list[F
         for i, line in enumerate(csv.DictReader(f), start=2):
             if line.get("rsid") in curated:
                 continue
-            text = " ".join(line.get(k) or "" for k in ("statistical_test", "study_design"))
+            test = line.get("statistical_test") or ""
+            for fx in fixes or []:
+                if fx["field"] == "statistical_test" and ("rsids" not in fx or line.get("rsid") in fx["rsids"]):
+                    test = test.replace(fx["from"], fx["to"])
+            text = " ".join([test, line.get("study_design") or ""])
             numbers = bool(line.get("effect_size") or line.get("p_value_num") or line.get("p_value"))
             for detail in study_text_flags(line.get("pmid") or "", text, numbers):
                 out.append(Finding(Kind.UNVERIFIED, module, path, f"line {i} {line.get('rsid', '')}", detail))
@@ -1103,7 +1108,7 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                     kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None
                     if kind is not None:  # only a failure: a resolved vocabulary cite is no checked row
                         findings.append(Finding(kind, module, vocab_path, f"{i}.cites", cite))
-        findings += seed_study_flags(folder, module, {p.stem for p in rows})
+        findings += seed_study_flags(folder, module, {p.stem for p in rows}, vocab.seed_text_fixes)
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)

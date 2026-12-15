@@ -570,15 +570,6 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     for r in sorted(set(built_v) - placed, key=rsid_key):
         v_lines += built_v[r]
         out.counts["added"] += 1
-    for n, fx in enumerate(fixes):
-        if used[n]:
-            out.counts["seed text fixes applied"] += used[n]
-        else:
-            out.gap(Gap.TEXT_FIX_UNUSED, f"{fx['field']}: {fx['from'][:60]}")
-        for r in fx.get("rsids", []) if used[n] else []:
-            if (n, r) not in hit:
-                why = "curated" if r in rows else "not in the seed" if not any(x[ri] == r for x in v_seed) else "text lacks it"
-                out.gap(Gap.TEXT_FIX_RSID_UNUSED, f"{r} ({why}): {fx['field']}: {fx['from'][:60]}")
     # studies: the same, a curated rsid's studies at the place of its first seed study
     s_lines: list[list[str]] = []
     placed_s: set[str] = set()
@@ -586,12 +577,29 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     for line in s_seed:
         r = line[si]
         if r not in rows:
+            for n, fx in enumerate(fixes):  # a fix of a study column (statistical_test) rewrites the kept seed study lines
+                fi = s_header.index(fx["field"]) if fx["field"] in s_header and fx["field"] not in v_header else None
+                if fi is None or ("rsids" in fx and r not in fx["rsids"]):
+                    continue
+                if fx["from"] in line[fi]:
+                    line = [*line[:fi], line[fi].replace(fx["from"], fx["to"]), *line[fi + 1:]]
+                    used[n] += 1
+                    hit.add((n, r))
             s_lines.append(line)
         elif r not in placed_s:
             placed_s.add(r)
             s_lines += built_s.get(r, [])
     for r in sorted(set(built_s) - placed_s, key=rsid_key):
         s_lines += built_s[r]
+    for n, fx in enumerate(fixes):
+        if used[n]:
+            out.counts["seed text fixes applied"] += used[n]
+        else:
+            out.gap(Gap.TEXT_FIX_UNUSED, f"{fx['field']}: {fx['from'][:60]}")
+        for r in fx.get("rsids", []) if used[n] else []:
+            if (n, r) not in hit:
+                why = "curated" if r in rows else "not in the seed" if not any(x[ri] == r for x in v_seed) and not any(x[si] == r for x in s_seed) else "text lacks it"
+                out.gap(Gap.TEXT_FIX_RSID_UNUSED, f"{r} ({why}): {fx['field']}: {fx['from'][:60]}")
 
     if ctx is not None and ctx.vocab.study_units and "effect_unit" in s_header and "pmid" in s_header:
         ui, pi, mi = s_header.index("effect_unit"), s_header.index("pmid"), s_header.index("effect_measure")
