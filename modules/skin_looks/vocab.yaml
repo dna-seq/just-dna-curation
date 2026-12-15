@@ -42,4 +42,5 @@ flags:
   - "locus_overlap:"      # the variant is a lead for another of the module's traits; value: that trait
   - "also_in:"            # the variant is in another just-dna module; value: the module
   - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+  - dosage_model_poor     # a per-copy (log-additive) estimate the trait does not follow copy by copy: shown as reported, no two-copy arithmetic
   - small_study           # the source study had fewer than 3,000 participants (C at most until replicated)

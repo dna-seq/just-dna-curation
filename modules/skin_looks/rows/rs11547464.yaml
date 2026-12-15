@@ -103,3 +103,8 @@ studies:
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
+flags:
+- token: dosage_model_poor
+  cites:
+  - pmid-30531825#q19
+  - pmid-30531825#q3
