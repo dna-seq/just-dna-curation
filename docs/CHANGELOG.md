@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-15
 
+- Checked all 16 opposing FinnGen insomnia estimates against Sleep 1.0.7. No allele mismatch found. Each reported 95% interval includes zero.
+
 - Reviewed revised tanning score counts against the published outcome groups. Single-category scores cannot directly verify the pooled comparison.
 
 - Checked the production score table. Three happiness scores name the opposite outcome and two lifestyle scores share the wellbeing identifier. No allele reversal recommended.
