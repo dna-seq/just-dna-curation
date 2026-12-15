@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-15
 
+- Reviewed revised tanning score counts against the published outcome groups. Single-category scores cannot directly verify the pooled comparison.
+
 - Checked the production score table. Three happiness scores name the opposite outcome and two lifestyle scores share the wellbeing identifier. No allele reversal recommended.
 
 - Triaged Skin, Sleep and Big Five candidate score disagreements. Three tanning comparisons still need outcome coding before their signs can be compared.
