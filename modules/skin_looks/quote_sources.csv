@@ -15,6 +15,8 @@ rs478882,29662168,pmid-29662168,q78,supplement,located,pmid-29662168.supp-MOESM3
 rs586936,29662168,pmid-29662168,q31,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs622330,33692100,pmid-33692100,q104,supplement,located,pmid-33692100.supp-tables.txt
 rs622330,33692100,pmid-33692100,q53,full_text,located,pmid-33692100.txt
+rs638640,30531825,pmid-30531825,q26,supplement,located,pmid-30531825.supp-MOESM1.txt
+rs672948,30531825,pmid-30531825,q29,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs702488,38849341,pmid-38849341,q21,supplement,located,pmid-38849341.supp-41467_2024_49031_MOESM4_ESM.txt
 rs702488,38849341,pmid-38849341,q6,supplement,located,pmid-38849341.txt
 rs703978,29662168,pmid-29662168,q89,supplement,located,pmid-29662168.supp-MOESM3.txt
@@ -52,6 +54,8 @@ rs1426654,33692100,pmid-33692100,q96,supplement,located,pmid-33692100.supp-table
 rs1436502,29662168,pmid-29662168,q41,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs1504212,29662168,pmid-29662168,q45,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs1531903,29662168,pmid-29662168,q92,supplement,located,pmid-29662168.supp-MOESM3.txt
+rs1805006,30531825,pmid-30531825,q32,supplement,located,pmid-30531825.txt
+rs1805006,30531825,pmid-30531825,q33,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs1805007,29662168,pmid-29662168,q116,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs1805007,30531825,pmid-30531825,q5,supplement,located,pmid-30531825.txt
 rs1805008,30531825,pmid-30531825,q13,supplement,located,pmid-30531825.supp-MOESM1.txt
@@ -102,6 +106,7 @@ rs4952542,29662168,pmid-29662168,q19,supplement,located,pmid-29662168.supp-MOESM
 rs6059655,25963972,pmid-25963972,q12,supplement,located,pmid-25963972.supp-MOESM5.txt
 rs6059655,29662168,pmid-29662168,q123,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs6059655,29739929,pmid-29739929,q24,full_text,located,pmid-29739929.txt
+rs6059655,30531825,pmid-30531825,q28,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs6128521,29662168,pmid-29662168,q126,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs6420484,33692100,pmid-33692100,q100,supplement,located,pmid-33692100.supp-tables.txt
 rs6420484,33692100,pmid-33692100,q49,full_text,located,pmid-33692100.txt
@@ -135,11 +140,13 @@ rs9347258,29662168,pmid-29662168,q63,supplement,located,pmid-29662168.supp-MOESM
 rs9361843,38849341,pmid-38849341,q24,supplement,located,pmid-38849341.supp-41467_2024_49031_MOESM4_ESM.txt
 rs9361843,38849341,pmid-38849341,q9,supplement,located,pmid-38849341.txt
 rs9463733,29662168,pmid-29662168,q59,supplement,located,pmid-29662168.supp-MOESM3.txt
+rs9463733,30531825,pmid-30531825,q25,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs9492790,29662168,pmid-29662168,q60,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs9561570,29739929,pmid-29739929,q19,full_text,located,pmid-29739929.txt
 rs9603422,29662168,pmid-29662168,q105,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs9632885,29662168,pmid-29662168,q82,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs9645690,29662168,pmid-29662168,q96,supplement,located,pmid-29662168.supp-MOESM3.txt
+rs9747347,30531825,pmid-30531825,q27,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs9818780,29739929,pmid-29739929,q8,full_text,located,pmid-29739929.txt
 rs9821691,29662168,pmid-29662168,q30,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs9823839,29662168,pmid-29662168,q29,supplement,located,pmid-29662168.supp-MOESM3.txt
@@ -255,6 +262,7 @@ rs74409360,33692100,pmid-33692100,q13,full_text,located,pmid-33692100.txt
 rs74409360,33692100,pmid-33692100,q64,supplement,located,pmid-33692100.supp-tables.txt
 rs74653330,38849341,pmid-38849341,q18,supplement,located,pmid-38849341.txt
 rs74653330,38849341,pmid-38849341,q33,supplement,located,pmid-38849341.supp-41467_2024_49031_MOESM4_ESM.txt
+rs76645364,30531825,pmid-30531825,q24,supplement,located,pmid-30531825.supp-MOESM1.txt
 rs77310623,38849341,pmid-38849341,q13,supplement,located,pmid-38849341.txt
 rs78992409,29662168,pmid-29662168,q24,supplement,located,pmid-29662168.supp-MOESM3.txt
 rs79361800,29662168,pmid-29662168,q5,supplement,located,pmid-29662168.supp-MOESM3.txt
