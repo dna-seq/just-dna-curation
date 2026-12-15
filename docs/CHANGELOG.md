@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-15
 
+- Checked the production score table. Three happiness scores name the opposite outcome and two lifestyle scores share the wellbeing identifier. No allele reversal recommended.
+
 - Triaged Skin, Sleep and Big Five candidate score disagreements. Three tanning comparisons still need outcome coding before their signs can be compared.
 
 - Compared ten production score disagreements with Big Five 3.2.6. None of the 30 genotype rows carries a numeric effect. Direction review remains separate.
