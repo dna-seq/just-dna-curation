@@ -12,6 +12,14 @@ The curator's order of work for this module, and why that order.
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
+- Red hair, second pass on Morgan 2018, 2026-12-15 (the curator's skin/red2.py, run after red.py). Its Methods fit a
+  (log) additive model to every hair colour (corpus/pmid-30531825.md q19), so the first pass's "dosage model unknown" was
+  wrong: the MC1R rows now say the OR is per copy; their headline without a value is the reviewer's to revisit. D84E
+  rs1805006 resolved to A (Supplementary Tables 4 and 7) and added. Of the eight loci outside chromosome 16: new rows
+  POMC rs76645364, ORAOV1 rs638640, TSPAN10 rs9747347, SIK1 rs672948 (A/T, strand unconfirmed); PKHD1 rs9463733 moved
+  from hair colour (A) to red hair (B), the smaller P; RALY rs6059655 carries it as secondary evidence. Held: HERC2
+  rs1129038 (printed A is the minor allele on neither strand) and MSX2 rs6876712 (printed T fits the reverse strand
+  only). Still held from the first pass: V60L rs1805005, I182Hfs rs555179612, D294H rs1805009. All at B: UK Biobank only.
 - Red hair, Morgan 2018 (PMID 30531825), 2026-12-14 (the curator's skin/red.py, run last after hysi.py): the MC1R
   variants of Table 2 (marginal, unconditioned OR) that are conditional signals in Supplementary Table 1 (the selection,
   its own conditional OR and P, a separate study) with the OR on the same side of 1 (model-reviewer 649882362, 649882910, 649892676): 6 new rows, tier B,
@@ -20,7 +28,7 @@ The curator's order of work for this module, and why that order.
   secondary evidence (`locus_overlap:red_hair`), the hair colour row kept primary since both P are censored bounds,
   flagged for review. Held: D84E rs1805006 (Table 2 prints A, Supplementary Table 1 T, strand unresolved), V60L rs1805005 (marginal 0.32 against conditional 3.255), I182Hfs rs555179612 (TC against
   the record's C/CC), and the Table 2 variants that are no conditional lead (rs3212379, S83P, V92M, T95M, R163Q, and
-  D294H rs1805009, deferred). The non-MC1R red hair loci (POMC, MSX2, ...) wait for the next pass.
+  D294H rs1805009, deferred). D84E and the non-MC1R loci: the second pass, above.
 - Hair colour, Hysi 2018 (PMID 29662168), 2026-12-14 (the curator's skin/hysi_check.py, then hysi.py, run last after
   lightness, eye, tan, liu): Supplementary Table 2 from Nature's supplement (MOESM3), 127 rows. Out: the X lead
   (rs1266744, deferred), the indel rs142402773, the significant VisiGen reversal rs13082190 (CHL1, held for triage).

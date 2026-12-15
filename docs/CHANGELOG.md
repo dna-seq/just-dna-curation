@@ -4,6 +4,10 @@ Newest first.
 
 ## 2026-12-15
 
+- skin_looks red hair, second pass on Morgan 2018: five new rows (POMC, ORAOV1, TSPAN10, SIK1, MC1R D84E), PKHD1 moved from
+  hair colour to red hair (smaller P), RALY carries it as secondary evidence. The MC1R rows wrongly said the paper gives no
+  dosage model; its Methods state a log-additive one, and they now say so. HERC2 and MSX2 held on their printed alleles.
+
 - `seed_text_fixes` reach studies.csv's `statistical_test` too, and `check rows` reads a kept seed study line after them. The coronary
   vocabulary (the curator) labels Aragam 2022's 220 kept seed lines as the marginal estimate, each checked against Supplementary
   Table 3's two sets of estimates (219 marginal, none joint; rs527052 is Table 10's, its table corrected): the conditional-analysis

@@ -12,6 +12,8 @@ verdict_reason: >-
   a label, not a causal claim. Also a skin colour lead in Europeans (Liu 2015, pmid-25963972#q12); kept as secondary evidence
   under the trait with the smaller P (model-reviewer 649804986), never as replication. Also a hair colour lead (Hysi 2018,
   pmid-29662168#q123); kept as secondary evidence under the trait with the smaller or not smaller P, never as replication.
+  Also a red hair lead (Morgan 2018, pmid-30531825#q28); the tanning row stays primary, since Morgan prints its P only as
+  a floor (2.25E-308) and the two cannot be ranked.
 tier:
   value: B
   cites:
@@ -44,7 +46,10 @@ genotypes:
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
     -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
-    of copies, and we could not verify that); a plus means darker hair, a minus lighter.
+    of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot is also linked to red
+    hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the
+    A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most red hair comes
+    from the MC1R gene, not from here.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans worse: 1 A (OR 1.69/copy)'
@@ -61,7 +66,10 @@ genotypes:
     = 3.3e-6). The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
     UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
     went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it
-    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
+    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot
+    is also linked to red hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair,
+    each copy of the A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most
+    red hair comes from the MC1R gene, not from here.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
@@ -78,7 +86,10 @@ genotypes:
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
     -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
-    of copies, and we could not verify that); a plus means darker hair, a minus lighter.
+    of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot is also linked to red
+    hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the
+    A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most red hair comes
+    from the MC1R gene, not from here.
 studies:
 - note: pmid-29739929
   quote: q24
@@ -172,6 +183,26 @@ studies:
   sample_size: 282464
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-30531825
+  quote: q28
+  role: other
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  p_value: <1e-300
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.879
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  study_design: gwas
+  statistical_test: >-
+    logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:skin_colour
 - token: locus_overlap:hair_colour
+- token: locus_overlap:red_hair

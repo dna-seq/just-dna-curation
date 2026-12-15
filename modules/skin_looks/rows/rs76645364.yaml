@@ -1,0 +1,77 @@
+rsid: rs76645364
+gene: POMC
+group: red_hair_lead
+trait: red_hair
+verdict: added
+verdict_reason: >-
+  One of eight genome-wide red hair loci outside the MC1R region in Morgan 2018 (pmid-30531825#q21), Supplementary Table 1
+  (pmid-30531825#q24, header pmid-30531825#q23): minor allele G, frequency 0.1836, OR 0.905 per copy (log-additive, pmid-30531825#q19),
+  P 1.17E-10. UK Biobank only, no independent replication in the paper: tier B, no weight. The pair G/A is in the GRCh38 record
+  and G is the minor allele in 1000 Genomes British samples at a similar frequency. The gene is the paper's locus name, a
+  label, not a causal claim. The text calls this variant rs276645354 (pmid-30531825#q22), unknown to Ensembl; the table's
+  rsid maps to the table's position.
+tier:
+  value: B
+  cites:
+  - pmid-30531825#q24
+effect:
+  effect_allele: G
+  effect_size: 0.905
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-30531825#q24
+  - pmid-30531825#q19
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Red hair: 2 G (OR 0.905/copy)'
+  conclusion: >-
+    At this spot near the POMC gene you carry two copies of the G version. In UK Biobank, comparing 15,731 people with red
+    hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the odds of red hair compared
+    with the A version (P = 1.2e-10); above 1 means red hair was more common, below 1 less common. The study did not check
+    this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts the odds only
+    a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more than this spot does.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Red hair: 1 G (OR 0.905/copy)'
+  conclusion: >-
+    At this spot near the POMC gene you carry one copy of the G version and one of the A version. In UK Biobank, comparing
+    15,731 people with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times
+    the odds of red hair compared with the A version (P = 1.2e-10); above 1 means red hair was more common, below 1 less common.
+    The study did not check this link in a second group of people. Most red hair comes from variants in the MC1R gene; this
+    spot shifts the odds only a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more
+    than this spot does.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Red hair: 0 G copies'
+  conclusion: >-
+    At this spot near the POMC gene you carry two copies of the A version. In UK Biobank, comparing 15,731 people with red
+    hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the odds of red hair compared
+    with the A version (P = 1.2e-10); above 1 means red hair was more common, below 1 less common. The study did not check
+    this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts the odds only
+    a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more than this spot does.
+studies:
+- note: pmid-30531825
+  quote: q24
+  role: anchor
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  p_value: '1.17E-10'
+  p_value_num: 1.17e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.905
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  study_design: gwas
+  statistical_test: >-
+    logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5

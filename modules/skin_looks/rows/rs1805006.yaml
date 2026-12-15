@@ -1,0 +1,106 @@
+rsid: rs1805006
+gene: MC1R
+group: red_hair_lead
+trait: red_hair
+verdict: added
+verdict_reason: >-
+  MC1R D84E, Strong-R in Morgan 2018 Table 2 (pmid-30531825#q32, legend pmid-30531825#q2): allele A, unconditioned OR 2.97
+  for red against black or brown hair (pmid-30531825#q1); a conditional signal in Supplementary Table 1 (pmid-30531825#q33,
+  pmid-30531825#q4) with the OR on the same side of 1. UK Biobank only, no independent replication in the paper: tier B (model-reviewer
+  649882362), no weight. The pair A/C is in the GRCh38 record (C/A/G). The Methods state a (log) additive model (pmid-30531825#q19),
+  so the OR is per copy. Supplementary Table 1 prints T; Table 2 and Supplementary Tables 4 and 7 (pmid-30531825#q34, pmid-30531825#q35)
+  print A at the same position and frequency, and the record has C/A: the allele is A.
+tier:
+  value: B
+  cites:
+  - pmid-30531825#q32
+  - pmid-30531825#q33
+effect:
+  effect_allele: A
+  effect_size: 2.97
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model, pmid-30531825#q19
+    (pmid-30531825#q2)
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-30531825#q32
+  - pmid-30531825#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Red hair association: 2 A copies'
+  conclusion: >-
+    At this spot in the MC1R gene (D84E, a strong ("R") red hair variant) you carry two copies of the A version. In UK Biobank,
+    comparing 15,731 people with red hair against 283,920 with black or brown hair, the A version went with an odds ratio
+    of 2.97 for red hair (the study's comparison before adjusting for other MC1R variants; per copy, in a model that treats
+    every copy alike, which suits red hair poorly). Red hair usually needs two MC1R variant copies, the same or different
+    ones, and most people with two still do not have red hair. This report shows each MC1R spot on its own and does not combine
+    them, so a result here, or no copy here, cannot tell you whether you have red hair. Your own hair colour tells you more
+    than this spot does.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Red hair association: 1 A copy'
+  conclusion: >-
+    At this spot in the MC1R gene (D84E, a strong ("R") red hair variant) you carry one copy of the A version and one of the
+    C version. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, the A version
+    went with an odds ratio of 2.97 for red hair (the study's comparison before adjusting for other MC1R variants; per copy,
+    in a model that treats every copy alike, which suits red hair poorly). Red hair usually needs two MC1R variant copies,
+    the same or different ones, and most people with two still do not have red hair. This report shows each MC1R spot on its
+    own and does not combine them, so a result here, or no copy here, cannot tell you whether you have red hair. Your own
+    hair colour tells you more than this spot does.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Red hair: 0 A copies'
+  conclusion: >-
+    At this spot in the MC1R gene (D84E, a strong ("R") red hair variant) you carry two copies of the C version. In UK Biobank,
+    comparing 15,731 people with red hair against 283,920 with black or brown hair, the A version went with an odds ratio
+    of 2.97 for red hair (the study's comparison before adjusting for other MC1R variants; per copy, in a model that treats
+    every copy alike, which suits red hair poorly). Red hair usually needs two MC1R variant copies, the same or different
+    ones, and most people with two still do not have red hair. This report shows each MC1R spot on its own and does not combine
+    them, so a result here, or no copy here, cannot tell you whether you have red hair. Your own hair colour tells you more
+    than this spot does.
+studies:
+- note: pmid-30531825
+  quote: q32
+  role: anchor
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  effect_allele: A
+  effect_size: 2.97
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model, pmid-30531825#q19
+    (pmid-30531825#q2)
+  study_design: gwas
+  statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30531825
+  quote: q33
+  role: other
+  trait: red_hair
+  population: Morgan 2018, UK Biobank participants of white British ancestry
+  ancestry:
+  - EUR
+  p_value: <1e-300
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 22.55
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for red against black or brown hair, conditional on the preceding chromosome
+    16 signals; log-additive model, pmid-30531825#q19 (pmid-30531825#q4)
+  study_design: gwas
+  statistical_test: >-
+    serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89985918, GRCh37; 2.25E-308
+    is the table's floor)
+  sample_size: 299651
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -115,7 +115,8 @@ studies:
   effect_size: 10.98
   effect_measure: OR
   effect_unit: >-
-    odds ratio for red against black or brown hair, unconditioned; dosage model unknown (pmid-30531825#q2)
+    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model, pmid-30531825#q19
+    (pmid-30531825#q2)
   study_design: gwas
   statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
   sample_size: 299651
