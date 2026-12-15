@@ -1,6 +1,10 @@
 # Module release readiness
 
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
+## Skin 0.3.2 before build · 15 December
+
+[Second pass](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650444825) ad53e0fa. Exported 597 genotype rows for 199 variants. Clear a test build after direction edits to four non-MC1R headlines. Keep count-only MC1R headlines. Check that the Effect column does not imply personal odds from exponentiating the study OR. Hold only the proposed MSX2 and HERC2 red-hair associations. D84E A supported by Morgan Table 2 and supplementary tables 4 and 7. Distinguish the conflicting letter in supplementary table 1. Confirm 15 unchecked genotype rows after resolution. Verify both fresh reports before production.
+
 ## Production score disagreements · 15 December
 
 [Revised comparison](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/650155598) supersedes raw counts below. Skin 0.3.1 has eight resolved single-category contrasts and five unresolved rows. None directly tests Visconti’s pooled low versus high outcome (pmid-29739929 q1). Keep all 13 visible and exclude both apparent matches and mismatches from exact agreement. The eight patterns are consistent with the grouping. Big Five 3.2.6 has 1005/1018 reported matches. Its production predecessor has 243/273. Happiness and all 110 risk comparisons lack resolved coding. No reversal. Pan-UKB overlaps discovery. [Lite follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/650167375) confirms the Skin split. Checked all 16 opposite FinnGen R12 F5_INSOMNIA comparisons against Sleep 1.0.7 allele pairs, effect alleles and odds ratios. All match the module inputs. Each reported beta ± 1.96 SE includes zero. Of 55 available, 39 signs agree (one-sided binomial p 0.00133 assuming independent signs), seven of those nominally significant. One missing. Keep source directions, avoid claims of individual replication. Raw FinnGen extraction and independence were not reverified.
