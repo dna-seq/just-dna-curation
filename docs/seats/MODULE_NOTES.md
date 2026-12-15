@@ -24,12 +24,12 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
 - **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
   without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
-- **Production (D19, 2026-12-15 evening): the seat publishes cleared versions.** Key in `.env`, imported into the
-  plugin's saved accounts by its own `import_env_tokens` (never printed): production account just-dna-seq, owns only
-  just-dna-seq. Sleep 1.0.7 (new to prod, worktree .worktrees/prod-sleep at d16e7c2): publish refused by the auto-mode
-  classifier, kit https://github.com/winternewt/agent-seat-blueprints/issues/1290; waits on Anton allowing it. Big Five 3.2.6:
-  its prod home is antonkulaga/big_five_personality_snps 2.1.4, not this key's; asked the lead which way (650459676).
-  Skin 0.3.1 held: wrong per-copy statement on six MC1R rows (ad53e0fa); reviewer asked (650445318); 0.3.2 preferred.
+- **In production, on the person's word in this session (2026-12-16 ~00:45 CET, "publish everything but coronary to
+  prod", "for skin it must be 0.3.2"):** under just-dna-seq: sleep_rhythm_quirks 1.0.7 (d16e7c2), big_five_personality_snps
+  3.2.6 (910b64f; a new module beside antonkulaga's 2.1.4, the only namespace the key owns), skin_looks 0.3.2 (94c70dfb,
+  digest 2ec5afc5…f889; polygon rehearsal 0.3.2 the same minute, same digest). Skin 0.3.2 genome check: 195/195 on both
+  genomes match the spec, 7 dosage_model_poor rows present each; reports not yet read by the model-reviewer. Key in `.env`
+  (plugin accounts, never printed). Coronary held (units, clearance).
 - **Production asks open** (2026-12-14 17:05 CET; desk https://github.com/longevity-genie/desk/issues/205, S1, default not now;
   it supersedes #197, withdrawn moot): Big Five 3.2.6 (649826968, prod-bigfive-326, commit 910b64f), skin_looks 0.3.1
   (650033838, prod-skin-031, commit 175b19a; reviewer cleared on Lite f3e45ee, 650032956; replaces 0.3.0, prod-skin-030 ↩️),

@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-16
+
+- First production releases, under just-dna-seq on the person's word: sleep_rhythm_quirks 1.0.7, big_five_personality_snps 3.2.6, skin_looks 0.3.2 (also rehearsed on the polygon); receipts in each published.json.
+
 ## 2026-12-15
 
 - skin_looks 0.3.2 built (strict, digest 2ec5afc5…f889): red hair second pass, 199 variants; `dosage_model_poor` on the 21 MC1R red hair genotype rows; the five new sites resolved and the 194 old ones unchanged; known-answer check 597/597.
