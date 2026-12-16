@@ -10,7 +10,7 @@ The curator's order of work for this module, and why that order.
 - Held: glaucoma's four X-chromosome loci (rs12846405, rs66819623, rs17146835, rs12013156), until a man's single copy can be shown (men were coded 0 or 2).
 - Held: two glaucoma indels, rs200621439 (study frequency 0.32, Ensembl 0.125: maybe another variant) and rs59101260 (a run of 18 A with 17 recorded lengths, often misread).
 - Held: keratoconus region 33 (20q13.31): Table 1 prints a chromosome 21 rs number for it, Supplementary Data 4 gives 20:55336460 (GRCh37); a row once its rs number and effect are sure.
-- Wanted from the scout: a heritability figure for open-angle glaucoma and for keratoconus; neither source prints one for glaucoma.
+- Wanted from the scout: a heritability figure for keratoconus (glaucoma's came in b5c1a4a4).
 
 ## Done
 
