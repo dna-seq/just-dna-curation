@@ -19,7 +19,12 @@ The curator's order of work for this module, and why that order.
   only Fig. 3B's axis labels. Table 1's 23 loci (19 known, 4 novel), all tier B: one meta-analysis of EstBB, FinnGen
   and Lifelines (34,422 cases), no separate replication, the known loci's earlier GWAS not shown independent. No
   dosage model stated: `Acne risk: 1 C (OR 1.17)`, never per copy. rs12321 (C/G, 0.58 in 1000 Genomes) strand
-  unconfirmed. Next: hand eczema (Rosenberg 2024), then melanoma.
+  unconfirmed.
+- Hand eczema, Rosenberg 2024 (PMID 38924601, Contact Dermatitis, CC BY-NC-ND), 2026-12-16: abstract only. One locus,
+  20q13.33, discovery 2,879 cases in Lifelines, replicated in a separate Lifelines sample (1,188 cases); the lead variant
+  is not in the abstract. Full text refused to curl (Wiley and the Groningen repository), to the literature tools (not
+  in PMC), and to headless Chromium (Cloudflare's challenge page, 403); the GWAS Catalog's REST answered errors. Retry
+  the Catalog, then ask a person for the PDF. Next meanwhile: melanoma.
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk
