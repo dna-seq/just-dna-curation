@@ -270,3 +270,5 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-15: "at .env you now have the keys to publish and same for just-dna-lite, meaning that you can push
   ready to go modules and updates existing ones which updates got to production level" (D19): a version the model-reviewer
   cleared on both genomes goes to production without asking him; the module seat publishes; the key stays in `.env`, unprinted.
+- The person, 2026-12-16, asked why modules were not curated in parallel, then: "we have the credits so please continue on
+  curation". The 2026-11-29 one-module-at-a-time rule (credits) no longer binds: seats curate several modules at once.
