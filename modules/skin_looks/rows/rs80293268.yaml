@@ -1,0 +1,78 @@
+rsid: rs80293268
+gene: ERRFI1-(SLC45A1)
+group: acne_lead
+trait: acne
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Teder-Laving 2023 for acne, Table 1 (pmid-36922633#q8, legend q5): risk allele C, OR
+  1.17 (1.13 to 1.21), P 2.10 × 10−17 in 34,422 cases and 364,991 controls of three European cohorts (q3). No separate replication
+  sample, and the known loci confirm earlier GWAS whose independence from these cohorts is not shown (q6): tier B, no weight.
+  The dosage model is not stated (q4), so no text says per copy. The gene region is the paper's (ERRFI1-(SLC45A1)), a label,
+  not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-36922633#q8
+  - pmid-36922633#q3
+effect:
+  effect_allele: C
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36922633#q8
+  - pmid-36922633#q5
+  - pmid-36922633#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Acne risk: 2 C (OR 1.17)'
+  conclusion: >-
+    At this spot near the ERRFI1 gene you carry two copies of the C version. In three European studies together (34,422 people
+    with acne and 364,991 without), the C version went with 1.17 times the odds of acne against the G version (P = 2.1e-17);
+    the study does not state how two copies compare with one. The less common version here, C, is on about 8 % of chromosomes
+    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
+    not a DNA file, assesses acne.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Acne risk: 1 C (OR 1.17)'
+  conclusion: >-
+    At this spot near the ERRFI1 gene you carry one copy of the C version and one of the G version. In three European studies
+    together (34,422 people with acne and 364,991 without), the C version went with 1.17 times the odds of acne against the
+    G version (P = 2.1e-17); the study does not state how two copies compare with one. The less common version here, C, is
+    on about 8 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age matter
+    far more, and a doctor, not a DNA file, assesses acne.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Acne: 0 C copies'
+  conclusion: >-
+    At this spot near the ERRFI1 gene you carry two copies of the G version. In three European studies together (34,422 people
+    with acne and 364,991 without), the C version went with 1.17 times the odds of acne against the G version (P = 2.1e-17);
+    the study does not state how two copies compare with one. The less common version here, C, is on about 8 % of chromosomes
+    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
+    not a DNA file, assesses acne.
+studies:
+- note: pmid-36922633
+  quote: q8
+  role: anchor
+  trait: acne
+  population: 'Teder-Laving 2023 meta-analysis: Estonian Biobank, FinnGen, Lifelines'
+  ancestry:
+  - EUR
+  p_value: 2.10 × 10−17
+  p_value_num: 2.1e-17
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  ci: 1.13 to 1.21
+  study_design: gwas_meta_analysis
+  statistical_test: mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
+  sample_size: 399413
+  sample_unit: individuals
+  n_cases: 34422
+  curator: claude-opus-5-5

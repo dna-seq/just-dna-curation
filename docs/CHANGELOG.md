@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- skin_looks: acne, 23 rows from Teder-Laving 2023's Table 1, all tier B, the odds ratio never said per copy.
 - thrombophilia 3.0.0 built (strict, digest 8ea4b053…f836): 222 variants, 666 genotype rows, no per-variant weights; V7 666/666. Warnings: rs1572088853 spelled both as insertion and deletion at one position (the row follows the deletion, ClinVar c.771del); one ClinVar release superseded; GBMI quoted under CC BY-NC-ND; no closure recorded.
 - thrombophilia: every seed variant curated (223: 205 kept, 17 re-tiered, 1 dropped). The 72 deficiency variants at S from their ClinVar records (all still P or P/LP with two or more stars, db-clinvar-2026-12-16) with the gene-level odds ratios they carry (antithrombin 14.0, protein C 6.5, protein S 14.01 for damaging changes and 1.977 for missense), each saying a single change may carry less; ABO rs2519093 (B) and F5 rs4524 (C) from Heit 2011; F11 rs2036914 dropped, its risk allele not named in anything readable. The export now writes spec/ from the rows.
 - lactose_tolerance taken in from production (eric-mods 1.0.5) and curated: six rows, the four lactase persistence

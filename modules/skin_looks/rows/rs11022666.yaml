@@ -1,0 +1,78 @@
+rsid: rs11022666
+gene: RASSF10-ARNTL
+group: acne_lead
+trait: acne
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Teder-Laving 2023 for acne, Table 1 (pmid-36922633#q19, legend q5): risk allele T, OR
+  1.08 (1.06 to 1.10), P 3.19 × 10−15 in 34,422 cases and 364,991 controls of three European cohorts (q3). No separate replication
+  sample, and the known loci confirm earlier GWAS whose independence from these cohorts is not shown (q6): tier B, no weight.
+  The dosage model is not stated (q4), so no text says per copy. The gene region is the paper's (RASSF10-ARNTL), a label,
+  not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-36922633#q19
+  - pmid-36922633#q3
+effect:
+  effect_allele: T
+  effect_size: 1.08
+  effect_measure: OR
+  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36922633#q19
+  - pmid-36922633#q5
+  - pmid-36922633#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Acne risk: 2 T (OR 1.08)'
+  conclusion: >-
+    At this spot near the RASSF10 gene you carry two copies of the T version. In three European studies together (34,422 people
+    with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C version (P = 3.2e-15);
+    the study does not state how two copies compare with one. The less common version here, T, is on about 35 % of chromosomes
+    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
+    not a DNA file, assesses acne.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Acne risk: 1 T (OR 1.08)'
+  conclusion: >-
+    At this spot near the RASSF10 gene you carry one copy of the T version and one of the C version. In three European studies
+    together (34,422 people with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the
+    C version (P = 3.2e-15); the study does not state how two copies compare with one. The less common version here, T, is
+    on about 35 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age matter
+    far more, and a doctor, not a DNA file, assesses acne.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Acne: 0 T copies'
+  conclusion: >-
+    At this spot near the RASSF10 gene you carry two copies of the C version. In three European studies together (34,422 people
+    with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C version (P = 3.2e-15);
+    the study does not state how two copies compare with one. The less common version here, T, is on about 35 % of chromosomes
+    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
+    not a DNA file, assesses acne.
+studies:
+- note: pmid-36922633
+  quote: q19
+  role: anchor
+  trait: acne
+  population: 'Teder-Laving 2023 meta-analysis: Estonian Biobank, FinnGen, Lifelines'
+  ancestry:
+  - EUR
+  p_value: 3.19 × 10−15
+  p_value_num: 3.19e-15
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.08
+  effect_measure: OR
+  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  ci: 1.06 to 1.10
+  study_design: gwas_meta_analysis
+  statistical_test: mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
+  sample_size: 399413
+  sample_unit: individuals
+  n_cases: 34422
+  curator: claude-opus-5-5

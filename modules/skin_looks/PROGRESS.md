@@ -14,7 +14,12 @@ The curator's order of work for this module, and why that order.
   logistic regressions on allele dosage, Supplementary Methods). 23andMe Europeans (2.9 million, not a discovery cohort,
   Supplementary Data 2) replicate all 81 on the same side of 1: 77 at A; 4 at B where the table marks a 23andMe
   imputation batch effect (rs61816766, rs67766926, rs35570272, rs629326). Headline `Higher eczema odds: k E (×x/copy)`.
-  Not taken: the 44 secondary signals (P < 1e-5) and Table 3's multi-ancestry loci. Next: acne (its correction first).
+  Not taken: the 44 secondary signals (P < 1e-5) and Table 3's multi-ancestry loci.
+- Acne, Teder-Laving 2023 (PMID 36922633), 2026-12-16 (the curator's skin/ac.py): its correction (PMID 37076744) changes
+  only Fig. 3B's axis labels. Table 1's 23 loci (19 known, 4 novel), all tier B: one meta-analysis of EstBB, FinnGen
+  and Lifelines (34,422 cases), no separate replication, the known loci's earlier GWAS not shown independent. No
+  dosage model stated: `Acne risk: 1 C (OR 1.17)`, never per copy. rs12321 (C/G, 0.58 in 1000 Genomes) strand
+  unconfirmed. Next: hand eczema (Rosenberg 2024), then melanoma.
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk
