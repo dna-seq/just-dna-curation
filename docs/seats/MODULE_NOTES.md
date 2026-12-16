@@ -24,6 +24,12 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
 - **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
   without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
+- **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
+  is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
+  ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release
+  (D13): S rows (F5 Leiden rs6025, F2 G20210A, ABO non-O, F5 rs4524, PROCR rs867186), the 8 legacy rows read against
+  their studies (MTHFR rs1801133 to neutral first: both Lite readers flagged it), Ghouse 2023 Suppl. Table 2 leads;
+  then the 72 deficiency variants and the 48 Thibord loci. Production update of just-dna-seq/thrombophilia 1.1.3.
 - **In production, on the person's word in this session (2026-12-16 ~00:45 CET, "publish everything but coronary to
   prod", "for skin it must be 0.3.2"):** under just-dna-seq: sleep_rhythm_quirks 1.0.7 (d16e7c2), big_five_personality_snps
   3.2.6 (910b64f; a new module beside antonkulaga's 2.1.4, the only namespace the key owns), skin_looks 0.3.2 (94c70dfb,

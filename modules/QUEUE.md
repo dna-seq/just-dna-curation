@@ -20,7 +20,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 12 | metabolism_kidneys | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
-| 15 | thrombophilia | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
+| 15 | thrombophilia | module | curating (taken 2026-12-16 on Anton's word: after coronary's units, then vo2max, then lipidmetabolism); first release: the S rows, the 8 legacy rows read (MTHFR first), the Ghouse 2023 leads; deficiency variants and Thibord loci follow; prod 1.1.3 under just-dna-seq |
 | 16 | vo2max | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | not assessed: just-dna-seq/longevitymap 1.2.3 (528 variants) |
