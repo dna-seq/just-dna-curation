@@ -1,10 +1,22 @@
-# Coronary Artery Disease (coronary) — version 2.4.0
+# Coronary Artery Disease (coronary) — version 2.4.1
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
 linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
+
+## What changed in 2.4.1 (whole-genome scores)
+
+The module now names three published polygenic scores for coronary artery disease, which add up about a million or more
+spots each: PGS003725 (GPS_Mult, Patel 2023, tested in five ancestry groups), PGS000018 (metaGRS_CAD, Inouye 2018, tested mostly
+in Europeans) and PGS005296 (Jorda 2025, tested once in Europeans). A score is shown only when at least half of its spots can be
+read from the file. It places a person within a reference group and is for research only: it is not a chance of getting the
+disease. The single spots are still never summed.
+
+Headlines now say "Higher odds" with the odds ratio per copy. Study lines carry the unit, the ancestry and whether an effect
+is a one-variant estimate. No variants, tiers or effect sizes changed. APOB rs5742904 T/T, two copies of the rare version,
+no longer says "risk", as no study measured it.
 
 ## What changed in 2.4.0 (headlines as numbers)
 

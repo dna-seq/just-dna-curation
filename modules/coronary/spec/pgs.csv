@@ -1,0 +1,4 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
+PGS003725,MONDO_0005010,GPS_Mult (Patel 2023); tuned in Europeans and tested in five ancestry groups; 1296172 variants,coronary_artery_disease,multi,UK Biobank,0.5,research_only
+PGS000018,MONDO_0005010,metaGRS_CAD (Inouye 2018); tested mostly in Europeans; 1745179 variants,coronary_artery_disease,EUR,UK Biobank,0.5,research_only
+PGS005296,MONDO_0005010,Jorda single-trait CAD score (2025); tested once in Europeans; 1042395 variants,coronary_artery_disease,EUR,Montreal Heart Institute,0.5,research_only

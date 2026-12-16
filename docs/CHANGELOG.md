@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- coronary 2.4.1: three published CAD polygenic scores in `spec/pgs.csv` (PGS003725, PGS000018, PGS005296; match floor 0.5, research only), the rows and study units re-exported; alleles checked on all 342 variants, seed lines included; built strictly (V7 1,026 of 1,026).
 - lipidmetabolism 3.0.0 built strictly (V7 3,183 of 3,183), run on both genomes with every finding equal to its source row, and on the test registry; with the model-reviewer.
 - lipidmetabolism: the other 46 variants curated, so all 1,062 have a row (one dropped, rs1528662: its alleles do not fit the record). PCSK9, APOC3 and LPA carry their published heart-disease ratios; the 21 Lp(a) effects are one-variant regressions, not conditional as the seed said; two old candidates show no effect. Rows, quotes and alleles all pass.
 - lactose_tolerance: the heritability value 1 dropped, since its source computes none (`check rows` passes again and the module exports); its PROGRESS holds the sentence for the description. skin_looks: no wrinkles section, the default after an unanswered ask.
