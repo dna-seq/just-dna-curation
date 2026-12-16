@@ -1,0 +1,70 @@
+rsid: rs768704768
+gene: SERPINC1
+group: deficiency
+verdict: kept
+tier:
+  value: S
+  cites:
+  - db-clinvar-2026-12-16#q56
+  - pmid-29452444#q1
+effect:
+  effect_allele: A
+  effect_size: 14.0
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
+    variant's own)
+  effect_model: carrier
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-29452444#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 0 A copies'
+  conclusion: At this spot in the SERPINC1 gene (antithrombin, one of the body's natural brakes on clotting) you do not carry
+    the change NM_000488.4(SERPINC1):c.133C>T (p.Arg45Trp), which ClinVar classes as disease-causing. You carry two copies
+    of the usual G version.
+- genotype: A/G
+  state: risk
+  phenotype: 'Clot odds: 1 A (OR 14.0)'
+  conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry one copy of NM_000488.4(SERPINC1):c.133C>T (p.Arg45Trp)
+    (ClinVar VCV001330272, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition:
+    Antithrombin III deficiency). In a review of 19 studies, people with antithrombin deficiency had about 14 times the odds
+    of a first clot in the veins of people without it (odds ratio 14.0, with a wide range, 5.5 to 29.0); the review says the
+    different kinds of deficiency could not be told apart, and a single change may carry less risk than that. Most carriers
+    never have a clot; the risk adds to age, surgery, long immobility, pregnancy, oestrogen-containing pills and cancer. A
+    clotting blood test confirms a deficiency; if you carry this, it is worth telling a doctor, especially before surgery,
+    pregnancy or oestrogen-containing medicine. Not a diagnosis.'
+- genotype: A/A
+  state: risk
+  phenotype: 'Clot odds: 2 A (OR 14.0)'
+  conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry two copies of NM_000488.4(SERPINC1):c.133C>T (p.Arg45Trp)
+    (ClinVar VCV001330272, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition:
+    Antithrombin III deficiency). The odds ratio below was measured in people carrying one copy; two copies were not studied
+    there and can mean a severe deficiency, so this needs a doctor and a clotting blood test. In a review of 19 studies, people
+    with antithrombin deficiency had about 14 times the odds of a first clot in the veins of people without it (odds ratio
+    14.0, with a wide range, 5.5 to 29.0); the review says the different kinds of deficiency could not be told apart, and
+    a single change may carry less risk than that. Most carriers never have a clot; the risk adds to age, surgery, long immobility,
+    pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it is
+    worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
+clinvar:
+  accession: VCV001330272
+  classification: Pathogenic/Likely pathogenic
+  stars: 2
+  snapshot: '2026-12-16'
+  cites:
+  - db-clinvar-2026-12-16#q56
+studies:
+- note: pmid-29452444
+  quote: q1
+  role: anchor
+  population: Bayesian meta-analysis of 19 studies of antithrombin deficiency and a first VTE
+  effect_allele: A
+  effect_size: 14.0
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
+    variant's own)
+  study_design: meta_analysis
+  statistical_test: gene-level carrier estimate (abstract), not this variant's own
+  curator: claude-opus-5-5

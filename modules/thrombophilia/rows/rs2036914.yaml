@@ -1,0 +1,20 @@
+rsid: rs2036914
+gene: F11
+group: legacy
+verdict: dropped
+verdict_reason: 'Its effect allele cannot be established from what could be read: LETS/MEGA gives OR 1.33 for risk against
+  non-risk homozygotes without naming the risk allele (pmid-19583818#q1), and the other cited papers are abstracts that name
+  none either (REQUIREMENTS: dropped when the effect allele cannot be established). The F11 signal stays in the module through
+  Ghouse 2023''s lead rs2289252.'
+tier:
+  value: C
+  cites:
+  - pmid-19583818#q1
+studies:
+- note: pmid-19583818
+  quote: q1
+  role: other
+  population: LETS (443 DVT cases, 453 controls) and MEGA (2,712 DVT cases, 4,634 controls)
+  study_design: case_control
+  statistical_test: logistic regression, risk vs non-risk homozygotes (abstract)
+  curator: claude-opus-5-5

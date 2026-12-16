@@ -1,0 +1,76 @@
+rsid: rs2519093
+gene: ABO
+group: legacy
+verdict: re-tiered
+verdict_reason: 'Heit 2011 Table 3 (pmid-21463476#q4): OR 1.68 per copy of the minor allele, printed A on the gene''s strand,
+  the forward strand''s T (pmid-21463476#q3 shows the convention on factor V Leiden), P 8.08e-16 in 2,927 people. Genome-wide
+  significant, but in one candidate-gene study: tier B, down from the seed''s S (its effect is below 1.5 per copy). Carries
+  the ABO signal with rs8176719 and Ghouse 2023''s lead rs635634.'
+tier:
+  value: B
+  previous_tier: S
+  cites:
+  - pmid-21463476#q4
+effect:
+  effect_allele: T
+  effect_size: 1.68
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-21463476#q1
+  - pmid-21463476#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Clot odds: 0 T copies'
+  conclusion: 'At this spot near the ABO gene you carry two copies of the C version. In a study of 2,927 people of European
+    ancestry (people who had had a clot in the veins and matched people who had not), each copy of the T version went with
+    1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the A1 blood group; the authors
+    found its effect was not explained by the O versus non-O blood type alone. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Clot odds: 1 T (OR 1.68/copy)'
+  conclusion: 'At this spot near the ABO gene you carry one copy of the T version and one of the C version. In a study of
+    2,927 people of European ancestry (people who had had a clot in the veins and matched people who had not), each copy of
+    the T version went with 1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the
+    A1 blood group; the authors found its effect was not explained by the O versus non-O blood type alone. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: 2 T (OR 1.68/copy)'
+  conclusion: 'At this spot near the ABO gene you carry two copies of the T version. In a study of 2,927 people of European
+    ancestry (people who had had a clot in the veins and matched people who had not), each copy of the T version went with
+    1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the A1 blood group; the authors
+    found its effect was not explained by the O versus non-O blood type alone. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+flags:
+- token: locus_overlap:rs8176719
+  cites:
+  - pmid-21463476#q4
+studies:
+- note: pmid-21463476
+  quote: q4
+  role: anchor
+  population: 'Heit 2011: 2,927 people of European ancestry (VTE cases and age- and sex-matched controls)'
+  ancestry:
+  - EUR
+  p_value: '8.08E-16'
+  p_value_num: 8.08e-16
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.68
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.48–1.91
+  study_design: case_control
+  statistical_test: PLINK, additive model (pmid-21463476#q1); Table 3, minor allele A on the gene strand
+  sample_size: 2907
+  sample_unit: individuals
+  curator: claude-opus-5-5
