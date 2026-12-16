@@ -118,6 +118,9 @@ def _same_indel(p: frozenset[str], q: frozenset[str]) -> bool:
     return len(x) == len(y) and y in x + x
 
 
+COMMON = 0.01  # a European allele frequency above which a row must list the allele
+
+
 def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[Finding]:
     """The findings for one row, given its record (None: unknown)."""
     rsid = str(row.get("rsid", path.stem))
@@ -136,6 +139,11 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
         if a not in alleles:
             where = "the reverse strand of" if a.translate(COMPLEMENT) in alleles and len(a) == 1 else "not in"
             out.append(Finding(Kind.RULE, module, path, "genotypes", f"allele {a} is {where} the record ({'/'.join(rec['alleles'])})"))
+    common = sorted(a for a, f in (rec.get("eur") or {}).items() if f > COMMON and len(a) == 1 and a not in gt)
+    if gt and common:  # a European genome carrying it gets no result from this row (module seat, 47f03588)
+        out.append(Finding(Kind.RULE, module, path, "genotypes",
+                           f"{', '.join(f'{a} at {rec['eur'][a]:.2f}' for a in common)} in 1000 Genomes Europeans is in no "
+                           f"genotype of the row ({'/'.join(gt)})"))
     e = _effect_allele(row)
     if e is not None and e not in alleles:
         if len(e) == 1 and e.translate(COMPLEMENT) in alleles:

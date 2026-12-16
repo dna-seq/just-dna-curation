@@ -148,3 +148,14 @@ def test_the_seed_check_reads_every_seed_variant_no_row_replaces() -> None:
     ambiguous = {l["rsid"] for l in csv.DictReader((d / "seed" / "variants.csv").open())
                  if "strand_ambiguous" in (l.get("flags") or "").split("|")} - curated
     assert {r["rsid"] for r, _ in got if {"token": "strand_unconfirmed"} in r["flags"]} == ambiguous
+
+
+@pytest.mark.parametrize("freq, fails", [(0.3, True), (0.011, True), (0.01, False), (0.0, False)])
+def test_a_common_european_allele_the_row_lacks_fails(tree: Path, freq: float, fails: bool) -> None:
+    """Module seat, 47f03588: a row listing an alternate allele Europeans don't carry gives most people no result."""
+    row = load(tree, CLEAN)
+    rec = record(CLEAN, tree / "cache", offline)
+    gt = {a for g in row["genotypes"] for a in g["genotype"].split("/")}
+    other = next(a for a in "ACGT" if a not in gt)
+    rec = {"alleles": sorted({*rec["alleles"], other}), "eur": {**rec["eur"], other: freq}}
+    assert rules(row_findings(row, rec, MODULE, Path(f"{CLEAN}.yaml"))) == ([(CLEAN, "genotypes")] if fails else [])
