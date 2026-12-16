@@ -13,8 +13,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   shown.
 - **Module held: lactose_tolerance**, six rows (d4fb3f7f), with the model-reviewer (650591789), then the module seat
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
-- **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma and corneal thickness written, 203 rows (eyes/first.py,
-  cct.py); keratoconus next. Its PROGRESS holds the order and what is held.
+- **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
+  (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held.
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
 - **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to

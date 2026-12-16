@@ -1,0 +1,90 @@
+rsid: rs12515400
+gene: ITGA2
+group: keratoconus_lead
+trait: keratoconus
+verdict: added
+verdict_reason: >-
+  The lead of a genome-wide significant region of Hardcastle 2021 for keratoconus, Table 1, 5q11.2 (pmid-33649486#q13): T
+  against C, log odds ratio 0.217 (SE 0.025), P 3.16E−18, 4,669 cases and 116,547 controls; OR exp(0.217) = 1.24, computed;
+  written here for the less common C, 0.80. Replication: discovery log odds 0.243, P 1.5e-12; European replication 0.24, P
+  1.25e-05; South Asian 0.16, P 0.003; African 0.108, P 0.31: tier A. Frequency: 1000 Genomes Europeans, Ensembl's record.
+  No weight. Gene: the nearest the paper names for the region, a label.
+tier:
+  value: A
+  cites:
+  - pmid-33649486#q45
+  - pmid-33649486#q54
+  - pmid-33649486#q5
+effect:
+  effect_allele: C
+  effect_size: 0.8
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
+  effect_model: per_allele
+  oriented_from: T
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33649486#q13
+  - pmid-33649486#q2
+  - pmid-33649486#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower keratoconus odds: 2 C (×0.80/copy)'
+  conclusion: >-
+    At this spot near the ITGA2 gene you carry two copies of the C version. In keratoconus the cornea, the clear front of
+    the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a study of 4,669 people
+    with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version went with 0.80
+    times the odds of keratoconus (P = 3.2e-18); above 1 means higher odds, below 1 lower. Separate groups of people showed
+    the same direction. The C version is the less common one in Europeans, on about 40 % of chromosomes. Keratoconus is uncommon,
+    so even raised odds leave most carriers without it. This is not a diagnosis: an eye specialist finds it by scanning the
+    shape of the cornea.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Lower keratoconus odds: 1 C (×0.80/copy)'
+  conclusion: >-
+    At this spot near the ITGA2 gene you carry one copy of the C version and one of the T version. In keratoconus the cornea,
+    the clear front of the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a
+    study of 4,669 people with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version
+    went with 0.80 times the odds of keratoconus (P = 3.2e-18); above 1 means higher odds, below 1 lower. Separate groups
+    of people showed the same direction. The C version is the less common one in Europeans, on about 40 % of chromosomes.
+    Keratoconus is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis: an eye specialist
+    finds it by scanning the shape of the cornea.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Keratoconus odds: 0 C copies'
+  conclusion: >-
+    At this spot near the ITGA2 gene you carry two copies of the T version. In keratoconus the cornea, the clear front of
+    the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a study of 4,669 people
+    with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version went with 0.80
+    times the odds of keratoconus (P = 3.2e-18); above 1 means higher odds, below 1 lower. Separate groups of people showed
+    the same direction. The C version is the less common one in Europeans, on about 40 % of chromosomes. Keratoconus is uncommon,
+    so even raised odds leave most carriers without it. This is not a diagnosis: an eye specialist finds it by scanning the
+    shape of the cornea.
+studies:
+- note: pmid-33649486
+  quote: q13
+  role: anchor
+  trait: keratoconus
+  population: 'Hardcastle 2021 final meta-analysis: European, South Asian and African ancestry'
+  ancestry:
+  - AFR
+  - EUR
+  - SAS
+  p_value: 3.16E−18
+  p_value_num: 3.16e-18
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.242
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Firth or logistic regression on allele dosage per cohort, fixed-effect inverse-variance meta-analysis; Table 1
+  sample_size: 121216
+  sample_unit: individuals
+  n_cases: 4669
+  curator: claude-opus-5-5

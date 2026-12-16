@@ -1,11 +1,12 @@
 # Eyes and ears: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-12-13) and the model-reviewer's
 # plan review (649633018). Trait ids searched in OLS4 with the plugin's search_trait_terms, 2026-12-16. A trait joins the list
-# with its first row: keratoconus next, corneal biomechanics, ears and balance later.
+# with its first row: corneal biomechanics, ears and balance later.
 
 traits:
   fuchs_dystrophy: MONDO_0005321   # Fuchs' endothelial dystrophy (MONDO; EFO_0003946 is obsolete); Gorman 2024
   glaucoma: MONDO_0005338          # open-angle glaucoma (MONDO; EFO_0004190 is obsolete, replaced by it); Gharahkhani 2021
   corneal_thickness: EFO_0005213   # central corneal thickness (EFO); Choquet 2020, micrometres
+  keratoconus: MONDO_0015486       # keratoconus (MONDO; EFO_0004223 is obsolete); Hardcastle 2021
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 for a condition), robustly replicated: genome-wide significant in two or more independent samples, same allele and direction"}
@@ -19,6 +20,7 @@ groups:   # one per trait, so the export's category names it
   fuchs_lead: {method: gwas-lead, category: "Fuchs corneal dystrophy", source: "Gorman 2024, PMID 38582945, Table 2"}
   glaucoma_lead: {method: gwas-lead, category: "Glaucoma (open-angle)", source: "Gharahkhani 2021, PMID 33627673, Supplementary Data 4"}
   corneal_thickness_lead: {method: gwas-lead, category: "Corneal thickness", source: "Choquet 2020, PMID 32528159, Supplementary Data 4"}
+  keratoconus_lead: {method: gwas-lead, category: "Keratoconus", source: "Hardcastle 2021, PMID 33649486, Table 1"}
 
 directions: [higher, lower, unknown]   # the odds of the condition, or a thicker or thinner cornea
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one); direction says whether it goes with higher or lower odds of the condition"
@@ -26,7 +28,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead]
+    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead]
 
 significance:
   significant: 5.0e-8
