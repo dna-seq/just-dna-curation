@@ -6,7 +6,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 
 | Priority | Module | Holder | State |
 |---|---|---|---|
-| 1 | coronary | module | 2.4.1 on the test registry (2026-12-16, ebaa4710): three polygenic scores added; just-dna-lite/lead renders both genomes (650783835), then the model-reviewer, then production |
+| 1 | coronary | module | 2.4.1 on the test registry (2026-12-16, ebaa4710): three polygenic scores added, both genomes rendered, with the model-reviewer; PGS003725 shows no percentile until just-prs has a reference distribution for it; production after the pass |
 | 2 | big_five_personality_snps | | 3.2.6 on the test registry (2026-12-14, direction words in headlines): headlines name the trait (curator b2edb9c, model-reviewer cleared 649791245); 1,568 variants in two sections (D14), tiers A/B/C/U, real per-copy values; 3.2.1 on the test registry, withdrawn from production |
 | 3 | sleep_rhythm_quirks | | published to the test registry as test-just-dna-curation/sleep_rhythm_quirks 1.0.4 (2026-12-13), 385 rows, seven traits, real per-copy values, reviewed on two open genomes; production waits on Anton (desk 187) |
 | 4 | skin_looks | curator | curating (taken 2026-12-13): eye colour pilot first, per its PROGRESS; requirements drafted 2026-12-13, Anton reads after, defaults in force; new; spec: 0.3.0 built strict 2026-12-14 (hair colour added, 188 variants); 0.2.3 production ask open; (eye colour 49, tanning 18, skin colour Europe 1, skin lightness East Asia 15; model-reviewer cleared 649808952); 0.1.0 a research preview on the polygon |

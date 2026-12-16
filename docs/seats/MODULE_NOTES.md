@@ -37,7 +37,8 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **lipidmetabolism 3.0.0** (2026-12-16 16:05 CET): 1,062 rows (one dropped), digest 961882ca, test registry, reports with the
   model-reviewer (650759775). Generators scratchpad lip/gen.py and lip/hand.py. Graham includes MVP, deCODE and UKB: no tier A.
 - **coronary 2.4.1** (2026-12-16 17:10 CET, ebaa4710): digest df0d859e, test registry, pgs.csv with three scores; all 342 variants' alleles
-  clean. just-dna-lite/lead asked to render both genomes with the scores; then the model-reviewer, then production.
+  clean. both genomes rendered by just-dna-lite, with the model-reviewer; PGS003725 has no reference distribution in
+  just-prs, so it shows as not assessed (asked just-dna-lite/lead for one).
 - **On the desk** (2026-12-16 evening, unattended): https://github.com/longevity-genie/desk/issues/223 (history, default leave), /224 (reports
   before review, default wait), /225 (Anton withdraws Big Five 2.1.4 himself). The model-reviewer seat is down; the lead asked him to start it.
 - **lactose_tolerance 2.0.0** (2026-12-16 17:20 CET, 1ecfada8): digest 7b27805d, test registry, with the model-reviewer; production would be a
