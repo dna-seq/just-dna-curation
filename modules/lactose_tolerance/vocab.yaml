@@ -1,0 +1,28 @@
+# Lactose tolerance's vocabulary (docs/FORMATS.md), from REQUIREMENTS.md draft 1 (2026-12-16).
+
+trait_efo_id: MONDO_0006065   # lactose intolerance adult type (MONDO); OLS4 searched 2026-12-16
+
+tiers:
+  - {name: S, priority: high, holds: "a functional persistence variant associated with measured lactase persistence in two or more independent samples, its in-vitro effect shown"}
+  - {name: A, priority: high, holds: "associated with measured persistence in one population sample at a corrected threshold, with in-vitro evidence"}
+  - {name: B, priority: medium, holds: "associated before correction only, or a marker linked to a functional variant"}
+  - {name: C, priority: low, holds: "in-vitro or frequency evidence only"}
+neutral_tiers: []   # states as the published module had them: a persistence version protective, none neutral
+
+groups:
+  lp_variant: {method: literature-review, category: "Lactase persistence", source: "the lactase enhancer's functional variants (Liebert 2017, PMID 29063188) and the studies that tested each"}
+
+directions: [higher, lower, unknown]
+orientation: "the derived (persistence) allele, on GRCh38's forward strand; the papers number the gene's strand"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [lp_variant]
+
+significance:   # candidate-variant studies, not GWAS: the papers' own corrected thresholds are near 1e-3
+  significant: 1.0e-3
+  suggestive: 0.05
+
+flags:
+  - "also_in:"

@@ -1,0 +1,46 @@
+rsid: rs182549
+gene: MCM6
+group: lp_variant
+verdict: kept
+verdict_reason: >-
+  -22018*A on the gene's strand (forward T), a marker 8 kb from the European persistence variant, associated with the trait
+  in 229 of 236 people (pmid-11788828#q2): it stands in for rs4988235 in Europeans and says nothing of its own. Tier B. Weights
+  dropped (Decision 2).
+tier:
+  value: B
+  cites:
+  - pmid-11788828#q2
+genotypes:
+- genotype: T/T
+  state: protective
+  phenotype: 'Lactase marker: 2 T copies'
+  conclusion: >-
+    You carry two copies of the T version of a marker that travels with the European lactase persistence variant (rs4988235)
+    in people of European descent: in the discovery study it matched lactase status in 229 of 236 people. It is a stand-in;
+    the rs4988235 result in this module is the one that counts. Whether milk upsets you also depends on how much lactose you
+    take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: C/T
+  state: protective
+  phenotype: 'Lactase marker: 1 T copy'
+  conclusion: >-
+    You carry one copy of the T version of a marker that travels with the European lactase persistence variant (rs4988235):
+    in the discovery study it matched lactase status in 229 of 236 people. One copy of the persistence version is enough.
+    The rs4988235 result in this module is the one that counts. Whether milk upsets you also depends on how much lactose you
+    take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lactase marker: 0 T copies'
+  conclusion: >-
+    You carry no copy of the T version of a marker that travels with the European lactase persistence variant. The rs4988235
+    result in this module is the one that counts. Whether milk upsets you also depends on how much lactose you take, your
+    gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+studies:
+- note: pmid-11788828
+  quote: q2
+  role: anchor
+  population: Finnish families and 236 people from four populations
+  ancestry:
+  - EUR
+  study_design: family_association
+  statistical_test: association with biochemically verified lactase status, 229 of 236
+  curator: claude-opus-5-5

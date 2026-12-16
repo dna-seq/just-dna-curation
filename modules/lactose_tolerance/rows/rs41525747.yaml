@@ -1,0 +1,71 @@
+rsid: rs41525747
+gene: MCM6
+group: lp_variant
+verdict: added
+verdict_reason: >-
+  -13907*G on the gene's strand (forward C). Ethiopia: 44 digester against 2 nondigester copies, Fisher P 1.91e-16 (pmid-23993196#q3,
+  pmid-23993196#q1); Tishkoff 2007: not significant after correction (meta P 0.001), its derived haplotype raising LCT promoter
+  expression in vitro (pmid-17159977#q3). One sample at a corrected threshold: tier A. No weight (Decision 2).
+tier:
+  value: A
+  cites:
+  - pmid-23993196#q3
+  - pmid-23993196#q1
+  - pmid-17159977#q3
+genotypes:
+- genotype: C/C
+  state: protective
+  phenotype: 'Lactase persistence: 2 C (East African)'
+  conclusion: >-
+    You carry two copies of the C version (written -13907*G on the gene's own strand), a variant that keeps the lactase enzyme
+    working into adulthood and is found mainly in people with East African ancestry. One copy is enough. In 356 Ethiopians
+    given a lactose tolerance test, 44 copies of this version were in people who digested lactose and 2 in people who did
+    not (P = 1.91e-16). Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
+    conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: C/G
+  state: protective
+  phenotype: 'Lactase persistence: 1 C (East African)'
+  conclusion: >-
+    You carry one copy of the C version (written -13907*G on the gene's own strand), a variant that keeps the lactase enzyme
+    working into adulthood and is found mainly in people with East African ancestry. One copy is enough. In 356 Ethiopians
+    given a lactose tolerance test, 44 copies of this version were in people who digested lactose and 2 in people who did
+    not (P = 1.91e-16). Whether milk upsets you also depends on how much lactose you take, your gut bacteria and other gut
+    conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Lactase persistence: 0 C copies'
+  conclusion: >-
+    You carry no copy of the C version (written -13907*G on the gene's own strand), a lactase persistence variant found mainly
+    in people with East African ancestry. Most people of other ancestries carry none; the rs4988235 result in this module
+    covers the European variant. Whether milk upsets you also depends on how much lactose you take, your gut bacteria and
+    other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+studies:
+- note: pmid-23993196
+  quote: q3
+  role: anchor
+  population: Ethiopian volunteers with a breath-hydrogen lactose tolerance test
+  ancestry:
+  - AFR
+  p_value: '1.91e-16'
+  p_value_num: 1.91e-16
+  stat_significance: significant
+  study_design: candidate_gene
+  statistical_test: Fisher exact test, allele counts in lactose digesters against nondigesters; Table 1
+  sample_size: 356
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-17159977
+  quote: q2
+  role: replication
+  population: Tanzanians, Kenyans and Sudanese
+  ancestry:
+  - AFR
+  independent_of_anchor: true
+  p_value: '0.001'
+  p_value_num: 0.001
+  stat_significance: suggestive
+  study_design: candidate_gene
+  statistical_test: meta-analysis of combined P over subpopulations, not significant after Bonferroni correction
+  sample_size: 470
+  sample_unit: individuals
+  curator: claude-opus-5-5

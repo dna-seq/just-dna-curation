@@ -1,0 +1,73 @@
+rsid: rs4988235
+gene: MCM6
+group: lp_variant
+verdict: kept
+verdict_reason: >-
+  The European lactase persistence variant, -13910*T on the gene's strand (forward A). It associates completely with measured
+  lactase status in Finnish families and 236 people from four populations (pmid-11788828#q1); the T region raises lactase
+  promoter activity 2.8-fold against 2.2-fold in vitro (pmid-12915462#q2); in 603 Danes a tolerance test read intolerant in
+  58 % of C/C, 5 % of C/T, 7 % of T/T (pmid-39425916#q2). Tier S. The published weights are dropped: the module weighs nothing
+  (REQUIREMENTS, Decision 2).
+tier:
+  value: S
+  cites:
+  - pmid-11788828#q1
+  - pmid-12915462#q2
+  - pmid-39425916#q2
+genotypes:
+- genotype: A/A
+  state: protective
+  phenotype: 'Lactase persistence: 2 A (7% intolerant)'
+  conclusion: >-
+    You carry two copies of the A version (written T on the gene's own strand, "-13910*T"), the variant that keeps the lactase
+    enzyme working into adulthood in people of European descent. One copy is enough. In 603 people tested in Danish health
+    care, 7 % of those with two copies still tested lactose intolerant. Whether milk upsets you also depends on how much lactose
+    you take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: A/G
+  state: protective
+  phenotype: 'Lactase persistence: 1 A (5% intolerant)'
+  conclusion: >-
+    You carry one copy of the A version (written T on the gene's own strand, "-13910*T"), the variant that keeps the lactase
+    enzyme working into adulthood in people of European descent. One copy is enough: in 603 people tested in Danish health
+    care, 5 % of those with one copy tested lactose intolerant. Whether milk upsets you also depends on how much lactose you
+    take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Lactase persistence: 0 A (58% intolerant)'
+  conclusion: >-
+    You carry no copy of the A version (written T on the gene's own strand), the European variant that keeps the lactase enzyme
+    working into adulthood. Most adults in the world, and people with this result, make less lactase after childhood. In 603
+    people tested in Danish health care, 58 % of those with no copy tested lactose intolerant, so 42 % did not. If your ancestry
+    is African, Arabian or Middle Eastern, another variant of this module may keep your lactase on instead. Whether milk upsets
+    you also depends on how much lactose you take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses
+    lactose intolerance.
+studies:
+- note: pmid-11788828
+  quote: q1
+  role: anchor
+  population: Finnish families and 236 people from four populations
+  ancestry:
+  - EUR
+  study_design: family_association
+  statistical_test: linkage disequilibrium and association with biochemically verified lactase status
+  curator: claude-opus-5-5
+- note: pmid-12915462
+  quote: q2
+  role: other
+  population: Caco-2 cells (in vitro)
+  ancestry: []
+  study_design: functional_assay
+  statistical_test: luciferase reporter assay of the LCT promoter
+  curator: claude-opus-5-5
+- note: pmid-39425916
+  quote: q2
+  role: replication
+  population: Danish health care patients with a genetic test and a lactose tolerance test
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  study_design: diagnostic_concordance
+  statistical_test: agreement of genotype with a lactose tolerance test (glucose rise > 1.4 mmol/L)
+  sample_size: 603
+  sample_unit: individuals
+  curator: claude-opus-5-5

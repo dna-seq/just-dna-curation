@@ -47,5 +47,6 @@ rs869051967, rs145946881), each from the study that tested it against measured l
 1. **States.** Default: a persistence version (one or two copies) is `protective` against lactose intolerance and none
    is `neutral` for rs4988235 and the functional variants, as the published module had them; rs182549, a linked
    marker, says it only stands in for rs4988235. Against it: "protective" may read as health advice.
-2. **Weights.** Default: kept as published for rs4988235 and rs182549 (0 to 1.2), none for the new variants until the
-   module seat says how a dominant trait sums. Against it: the new variants weigh nothing in a total.
+2. **Weights.** Default: none for any variant (`scale: none`, the new-module default): the trait is one dominant
+   switch, where a sum of variants means nothing, and the report shows each variant's state. The published weights of
+   rs4988235 and rs182549 (0 to 1.2) are dropped. Against it: a reader of the old module loses its total.

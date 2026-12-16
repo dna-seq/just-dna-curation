@@ -18,4 +18,11 @@ The curator's order of work for this module, and why that order.
 - Then: REQUIREMENTS.md draft (the trait is close to single-gene and dominant: one persistence allele suffices; the
   genotype predicts the enzyme, not symptoms), vocab, rows, review.
 
+- 2026-12-16, six rows (the curator's lactose/lt.py; vocab, notes): rs4988235 S (Enattah 2002, Olds 2003, Khan 2024's
+  58 / 5 / 7 % intolerant by genotype in the headline), rs182549 B (a marker), rs41380347 -13915*G S (Jones 2013
+  Ethiopia P 9.63e-24, Imtiaz 2007 Saudi biopsies, Enattah 2008 in vitro), rs41525747 -13907*G A (Jones P 1.91e-16),
+  rs869051967 -14009*G A (Jones P 0.00008), rs145946881 -14010*C A (Tishkoff 2007 meta P 2.9e-7; Jones too rare, P 0.076).
+  No weights (Decision 2's default changed: a dominant single switch has no meaningful sum). Waits for the
+  model-reviewer, then the module seat. Heritability for the description: the scout's scout/heritability.csv.
+
 ## Done
