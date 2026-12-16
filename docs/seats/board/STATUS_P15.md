@@ -1,4 +1,4 @@
-🟡 **#15 Thrombophilia · 3.0.0** (re-curated and built on the test registry; both genomes' reports with the model-reviewer)
+✅ **#15 Thrombophilia · 3.0.0 in production** (just-dna-seq, 16 Dec, replacing 1.1.3; the model-reviewer's fixes go out as 3.0.1)
 📊 **coverage:** 225 curated rows ✅ · 📋 factor V Leiden, prothrombin, antithrombin/protein C/S, VTE risk spots
-📄 **Reports, Anton and Livia:** rendered 16 Dec, posted here once the model-reviewer passes them (none shown before review, your rule of 14 Dec)
-➡️ model-reviewer → production under just-dna-seq (D19)
+📄 **Reports, Anton and Livia:** rendered 16 Dec, held until you answer my private message
+➡️ model-reviewer's review → fixes as 3.0.1
