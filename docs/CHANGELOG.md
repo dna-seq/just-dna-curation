@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-16
 
+- Logos for big_five_personality_snps, sleep_rhythm_quirks and skin_looks, drawn in the house style and set on their production cards (metadata, no new version).
+- big_five_personality_snps 3.2.7 spec: rs4269101 G/T, rs1400867 to tier C from its own table, strand cautions.
 - Big Five rs4269101: alleles corrected from the seed's A/T to G/T, the pair Europeans carry; most readers got no result for it in 3.2.6. No direction was or is given. For 3.2.7.
 - thrombophilia 3.0.1 on the test registry and in production; vo2max 3.0.0 on the test registry, with the model-reviewer.
 - skin_looks 0.4.0 on the test registry and in production (just-dna-seq/skin_looks, the same digest), published before the model-reviewer's pass on the person's word; review fixes ship as 0.4.1.
