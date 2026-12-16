@@ -4,11 +4,16 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Facial wrinkles, Hamer 2018 (PMID 29555444), read 2026-12-16 (corpus/pmid-29555444.md): one genome-wide spot,
+  rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). No row
+  yet: whether a wrinkles section rests on one such spot, or waits for a larger study, is asked of the model-reviewer and
+  the scout. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. Meanwhile: atopic dermatitis
+  (Budu-Aggrey 2023, PMID 37794016).
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk
   https://github.com/longevity-genie/desk/issues/188 withdrawn: Anton uploaded the supplement (649792830), but per-SNP
-  replication (table ST4) is a separate file not among it, so tier A waits for ST4. Open: tier S for the HERC2 spot
+  replication (table ST4) is a separate file not among it, so tier A waited for ST4 (read 2026-12-14, the Done list below). Open: tier S for the HERC2 spot
   (rs1129038, -2.605 per T) needs a source giving its predictive OR; the two X-chromosome leads (rs78542430,
   rs5957354) wait until the display for men's single copy is settled. Next for 0.2.0: tanning (Visconti 2018), its own
   section, then Liu 2015 skin colour in Europeans (scale and replication checked first), hair colour (Hysi 2018), MC1R.
