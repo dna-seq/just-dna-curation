@@ -24,17 +24,15 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
 - **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
   without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
-- **VO2max, started 2026-12-16 ~06:40 CET (paused at the 7-day quota hold, 89 %):** cached Cai 2023 (pmid-37400433 full
-  text; its Supplementary Data, MOESM4 xlsx, as pmid-37400433.supp-41467_2023_38234_MOESM4_ESM.txt: 160 variants, beta per
-  allele in ml O2/min/kg FFM, BOLT-LMM additive, N 69,416 EUR; 14 at p<5e-8), ACTN3 (40845214 abstract, 38609671 full),
-  PPARGC1A (41574190, 31938000 full), review 42931598. No vocab.yaml yet. Plan: vocab (traits fitness, training_response;
-  headline unit ml O2/min/kg FFM; flags selection_on_same_data, weak_evidence per Anton "flag stuff with weak one"),
-  14 leads B, 123 heart-rate-informed C + selection_on_same_data, ACTN3/PPARGC1A from the meta-analyses, 13 legacy
-  training-response rows read against HERITAGE; generator like thr/gen_ghouse.py.
-- **Thrombophilia 3.0.0, 2026-12-16 ~06:25 CET:** all 223 seed variants curated (222 + rs2036914 dropped); built strict
-  (digest 8ea4b053…f836, c0b2dfd4), V7 666/666; local genomes 200/200 each.
-  On the test registry (receipt c01dc398). Reports sent privately to model-reviewer (650608951); Lite asked for the
-  official pair. Production (update just-dna-seq/thrombophilia 1.1.3) once the reviewer passes both. Next: vo2max.
+- **State 2026-12-16 11:10 CET.** In production under just-dna-seq: skin_looks 0.4.0 (47f03588), thrombophilia 3.0.1
+  (47f03588), both ahead of review on Anton's word (D19 amended 013a3b7e): the reviewer's fixes ship as +0.0.1. vo2max 3.0.0
+  (digest 46a95027…c41f) on the test registry, reports with the model-reviewer (650669159); production only after the pass.
+  Never write a genome's result in a tracked file: this repository is public.
+- **Wrong alternate alleles in seeds:** `check alleles` passes an allele the record holds but Europeans do not carry. After
+  every genome run, read chk.py's misses: each is a candidate. Scan: EUR frequency above 0.01 not among the row's alleles.
+  Coronary's 295 uncached variants are unchecked: run `check alleles coronary` before 2.4.1. Big Five rs4269101 is the curator's (3.2.7).
+- **Next:** bodybuilding (13 variants; share the ACTN3/PPARGC1A notes), then lipidmetabolism; coronary 2.4.1 with pgs.csv
+  (floor 0.5) and lactose_tolerance once cleared. Row generators are in the scratchpad (vo2/gen.py, thr/*.py), uncommitted.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
   is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
   ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release

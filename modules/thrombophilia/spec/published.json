@@ -24,5 +24,31 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-16T09:45:48+00:00",
     "source_commit": "c0b2dfd4"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/thrombophilia@3.0.1",
+    "namespace": "test-just-dna-curation",
+    "name": "thrombophilia",
+    "version": "3.0.1",
+    "owner": null,
+    "artifact_digest": "sha256:b8dbb76aa42fa7774478c64e1f993c66b96cd93861116b859078e0bf74d3b1c9",
+    "content_signature": "sha256:f07a8fef6c9bb30f222b7b8e8f9e8ce2709970c803b267710d825db09e3b046f",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-16T10:03:36+00:00",
+    "source_commit": "47f03588"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/thrombophilia@3.0.1",
+    "namespace": "just-dna-seq",
+    "name": "thrombophilia",
+    "version": "3.0.1",
+    "owner": null,
+    "artifact_digest": "sha256:b8dbb76aa42fa7774478c64e1f993c66b96cd93861116b859078e0bf74d3b1c9",
+    "content_signature": "sha256:f07a8fef6c9bb30f222b7b8e8f9e8ce2709970c803b267710d825db09e3b046f",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-16T10:04:09+00:00",
+    "source_commit": "47f03588"
   }
 ]

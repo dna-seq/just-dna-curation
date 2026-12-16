@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- thrombophilia 3.0.1 on the test registry and in production; vo2max 3.0.0 on the test registry, with the model-reviewer.
 - skin_looks 0.4.0 on the test registry and in production (just-dna-seq/skin_looks, the same digest), published before the model-reviewer's pass on the person's word; review fixes ship as 0.4.1.
 - thrombophilia 3.0.1 (digest b8dbb76a…b1c9) and vo2max 3.0.0 (digest 46a95027…c41f) built, V7 clean.
 - Wrong alternate alleles inherited from the seeds, found on the genomes and then by a scan against the 1000 Genomes European frequencies (an allele the record holds but Europeans do not carry, which `check alleles` passes): vo2max rs884736 and rs1956197 now C/T, thrombophilia rs11130326 now C/G (strand_unconfirmed, as is rs2030291): thrombophilia 3.0.1. Big Five rs4269101 (A/T, yet G and T are the common ones) is the curator's.
