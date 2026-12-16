@@ -3,12 +3,12 @@ gene: OPRL1
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1097): LDL -0.0136 SD per copy of C, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1105): LDL -0.0136 SD per copy of C, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q1097
+  - pmid-34887591#q1105
 effect:
   effect_allele: T
   effect_size: 0.0136
@@ -19,7 +19,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q1097
+  - pmid-34887591#q1105
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -50,7 +50,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q1097
+  quote: q1105
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

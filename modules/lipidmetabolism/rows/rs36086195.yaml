@@ -3,12 +3,12 @@ gene: ARHGEF19
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q12): LDL -0.0141 SD per copy of C, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q20): LDL -0.0141 SD per copy of C, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q12
+  - pmid-34887591#q20
 effect:
   effect_allele: T
   effect_size: 0.0141
@@ -19,7 +19,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q12
+  - pmid-34887591#q20
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -50,7 +50,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q12
+  quote: q20
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

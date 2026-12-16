@@ -1,0 +1,50 @@
+rsid: rs708272
+gene: CETP
+group: legacy
+trait: hdl
+verdict: re-tiered
+verdict_reason: 'CETP TaqIB: an old candidate variant. The paper the seed cites for its P value does not name it in the text
+  read, and Graham 2021 does not list it as a lead. The gene''s signal is carried by this module''s own leads. The seed''s
+  hand-set weights had no traceable source: C, flagged weak_evidence.'
+tier:
+  value: C
+  cites:
+  - pmid-34503513#q1
+  previous_tier: B
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Blood fats: no figure traced'
+  conclusion: At this spot near the CETP gene you carry two copies of the G version. This is CETP TaqIB, a spot studied since
+    the 1990s in small groups. The source given for it earlier does not print it, and the largest study of blood fats does
+    not list it among its separate signals, so we show no effect. Stronger spots near the same gene are in this report on
+    their own. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Blood fats: no figure traced'
+  conclusion: At this spot near the CETP gene you carry one copy of the A version and one of the G version. This is CETP TaqIB,
+    a spot studied since the 1990s in small groups. The source given for it earlier does not print it, and the largest study
+    of blood fats does not list it among its separate signals, so we show no effect. Stronger spots near the same gene are
+    in this report on their own. A routine blood test shows your actual level, and that number, not this result, is what a
+    doctor acts on.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Blood fats: no figure traced'
+  conclusion: At this spot near the CETP gene you carry two copies of the A version. This is CETP TaqIB, a spot studied since
+    the 1990s in small groups. The source given for it earlier does not print it, and the largest study of blood fats does
+    not list it among its separate signals, so we show no effect. Stronger spots near the same gene are in this report on
+    their own. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-34503513
+  quote_absent: not_found
+  role: other
+  trait: hdl
+  population: 'Harshfield 2021: over 5,000 South Asians, lipid metabolites'
+  ancestry:
+  - SAS
+  stat_significance: unknown
+  study_design: gwas
+  statistical_test: the text read does not name this variant
+  curator: claude-opus-5-5

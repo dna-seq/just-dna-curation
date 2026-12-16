@@ -1,0 +1,85 @@
+rsid: rs268
+gene: LPL
+group: legacy
+trait: triglycerides
+verdict: re-tiered
+verdict_reason: 'LPL N318S: UK Biobank triglycerides 0.2466 SD for G, P 6.42e-166 (pmid-33462484#q28). One study read: B.'
+tier:
+  value: B
+  cites: &id001
+  - pmid-33462484#q28
+  - pmid-33462484#q1
+  previous_tier: A
+effect:
+  effect_allele: G
+  effect_size: 0.2466
+  effect_measure: beta
+  effect_unit: standard deviations of triglycerides
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Triglycerides: 0 G copies'
+  conclusion: At this spot near the LPL gene you carry two copies of the A version. The G version changes one building block
+    of lipoprotein lipase, the enzyme that clears fat from the blood. In UK Biobank it went with higher triglycerides (+0.2466
+    standard deviations, P = 6.42e-166) and lower HDL cholesterol (-0.2972 standard deviations). About 2 % of chromosomes
+    carry it. Food, weight, alcohol and medicines move triglycerides a lot. A routine blood test shows your actual level,
+    and that number, not this result, is what a doctor acts on.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 G (+0.2466 SD)'
+  conclusion: At this spot near the LPL gene you carry one copy of the G version and one of the A version. The G version changes
+    one building block of lipoprotein lipase, the enzyme that clears fat from the blood. In UK Biobank it went with higher
+    triglycerides (+0.2466 standard deviations, P = 6.42e-166) and lower HDL cholesterol (-0.2972 standard deviations). About
+    2 % of chromosomes carry it. Food, weight, alcohol and medicines move triglycerides a lot. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 G (+0.2466 SD)'
+  conclusion: At this spot near the LPL gene you carry two copies of the G version. The G version changes one building block
+    of lipoprotein lipase, the enzyme that clears fat from the blood. In UK Biobank it went with higher triglycerides (+0.2466
+    standard deviations, P = 6.42e-166) and lower HDL cholesterol (-0.2972 standard deviations). About 2 % of chromosomes
+    carry it. Food, weight, alcohol and medicines move triglycerides a lot. A routine blood test shows your actual level,
+    and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-33462484
+  quote: q28
+  role: anchor
+  trait: triglycerides
+  population: UK Biobank, White British, other White, South Asian and African participants combined
+  ancestry:
+  - EUR
+  - SAS
+  - AFR
+  p_value: '6.42e-166'
+  p_value_num: 6.42e-166
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.2466
+  effect_measure: beta
+  effect_unit: standard deviations of the level
+  study_design: gwas
+  statistical_test: linear regression, one variant at a time; SE 0.009; the table prints P as 6.42e-166
+  curator: claude-opus-5-5
+- note: pmid-33462484
+  quote: q29
+  role: other
+  trait: hdl
+  population: UK Biobank, White British, other White, South Asian and African participants combined
+  ancestry:
+  - EUR
+  - SAS
+  - AFR
+  p_value: '6.56e-220'
+  p_value_num: 6.56e-220
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.2972
+  effect_measure: beta
+  effect_unit: standard deviations of the level
+  study_design: gwas
+  statistical_test: linear regression, one variant at a time; SE 0.0094; the table prints P as 6.56e-220
+  curator: claude-opus-5-5

@@ -1,0 +1,86 @@
+rsid: rs11591147
+gene: PCSK9
+group: functional
+trait: ldl
+verdict: re-tiered
+verdict_reason: 'PCSK9 R46L: UK Biobank LDL -0.4782 SD for T (pmid-33462484#q27), just short of the 0.5 SD of tier S; a meta-analysis
+  gives 0.5 mmol/L lower LDL and coronary OR 0.77 per T (pmid-29020353#q1). B: no independent genome-wide replication read.'
+tier:
+  value: B
+  cites: &id001
+  - pmid-33462484#q27
+  - pmid-33462484#q1
+  - pmid-29020353#q1
+  previous_tier: A
+effect:
+  effect_allele: G
+  effect_size: 0.4782
+  effect_measure: beta
+  effect_unit: standard deviations of LDL cholesterol
+  effect_model: unknown
+  oriented_from: T
+  direction: higher
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL: 0 G copies'
+  conclusion: 'At this spot near the PCSK9 gene you carry two copies of the T version. This is PCSK9 R46L. The T version keeps
+    LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782 standard deviations).
+    In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds of coronary heart disease
+    (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
+    test shows your actual level, and that number, not this result, is what a doctor acts on.'
+- genotype: G/T
+  state: neutral
+  phenotype: 'Higher LDL: 1 G (+0.4782 SD)'
+  conclusion: 'At this spot near the PCSK9 gene you carry one copy of the G version and one of the T version. This is PCSK9
+    R46L. The T version keeps LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782
+    standard deviations). In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds
+    of coronary heart disease (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not
+    a warning. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher LDL: 2 G (+0.4782 SD)'
+  conclusion: 'At this spot near the PCSK9 gene you carry two copies of the G version. This is PCSK9 R46L. The T version keeps
+    LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782 standard deviations).
+    In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds of coronary heart disease
+    (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
+    test shows your actual level, and that number, not this result, is what a doctor acts on.'
+studies:
+- note: pmid-33462484
+  quote: q27
+  role: anchor
+  trait: ldl
+  population: UK Biobank, White British, other White, South Asian and African participants combined
+  ancestry:
+  - EUR
+  - SAS
+  - AFR
+  p_value: < 1e-300
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.4782
+  effect_measure: beta
+  effect_unit: standard deviations of the level
+  study_design: gwas
+  statistical_test: linear regression, one variant at a time; SE 0.0092; the table prints P as 0
+  curator: claude-opus-5-5
+- note: pmid-29020353
+  quote: q1
+  role: anchor
+  trait: coronary
+  population: Meta-analysis, coronary disease, European ancestry
+  ancestry:
+  - EUR
+  p_value: 7 × 10−6
+  p_value_num: 7.0e-06
+  stat_significance: suggestive
+  effect_allele: T
+  effect_size: 0.77
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the T allele
+  ci: 0.69–0.87
+  study_design: meta_analysis
+  statistical_test: per T allele
+  curator: claude-opus-5-5

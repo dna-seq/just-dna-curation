@@ -1,0 +1,83 @@
+rsid: rs3798220
+gene: LPA
+group: functional
+trait: coronary
+verdict: kept
+verdict_reason: 'Clarke 2009 (pmid-20032323#q1): coronary OR 1.92 for C, confirmed in three more populations (pmid-20032323#q3):
+  S. The abstract states no dosage model.'
+tier:
+  value: S
+  cites: &id001
+  - pmid-20032323#q1
+  - pmid-20032323#q3
+effect:
+  effect_allele: C
+  effect_size: 1.92
+  effect_measure: OR
+  effect_unit: odds ratio per carrier or copy, not stated which
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Heart disease: 0 C copies'
+  conclusion: At this spot near the LPA gene you carry two copies of the T version. You do not carry the C version, one of
+    the two best-known LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease.
+    Your Lp(a) can still be high for other reasons, and one blood test in a lifetime shows it.
+- genotype: C/T
+  state: risk
+  phenotype: 'Heart disease: 1 C (OR 1.92)'
+  conclusion: At this spot near the LPA gene you carry one copy of the C version and one of the T version. The C version is
+    one of the two best-known LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease.
+    In a study of 3,145 people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92
+    times the odds of coronary disease (OR 1.92; the study's summary does not say how it splits between one copy and two).
+    In UK Biobank, it went with a higher Lp(a) level (+0.6843 standard deviations). The extra risk came through the Lp(a)
+    level, so the useful step is to have your Lp(a) measured once and to show the number to a doctor. This is not a diagnosis.
+- genotype: C/C
+  state: risk
+  phenotype: 'Heart disease: 2 C (OR 1.92)'
+  conclusion: At this spot near the LPA gene you carry two copies of the C version. The C version is one of the two best-known
+    LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease. In a study of 3,145
+    people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92 times the odds of coronary
+    disease (OR 1.92; the study's summary does not say how it splits between one copy and two). In UK Biobank, it went with
+    a higher Lp(a) level (+0.6843 standard deviations). The extra risk came through the Lp(a) level, so the useful step is
+    to have your Lp(a) measured once and to show the number to a doctor. This is not a diagnosis.
+flags:
+- token: overlapping_signal
+studies:
+- note: pmid-20032323
+  quote: q1
+  role: anchor
+  trait: coronary
+  population: 'Clarke 2009: 3,145 people with coronary disease and 3,352 without; confirmed in 4,846 and 4,594 more'
+  stat_significance: unknown
+  effect_allele: C
+  effect_size: 1.92
+  effect_measure: OR
+  ci: 1.48 to 2.49
+  study_design: case_control
+  statistical_test: 48,742 SNPs in 2,100 candidate genes (abstract)
+  sample_size: 6497
+  sample_unit: individuals
+  n_cases: 3145
+  curator: claude-opus-5-5
+- note: pmid-33462484
+  quote: q26
+  role: other
+  trait: lpa
+  population: UK Biobank, White British, other White, South Asian and African participants combined
+  ancestry:
+  - EUR
+  - SAS
+  - AFR
+  p_value: < 1e-300
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.6843
+  effect_measure: beta
+  effect_unit: standard deviations of the level
+  study_design: gwas
+  statistical_test: linear regression, one variant at a time; SE 0.015; the table prints P as 0
+  curator: claude-opus-5-5

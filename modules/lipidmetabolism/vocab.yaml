@@ -20,7 +20,7 @@ neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0;
 
 groups:
   lipid_index: {method: gwas-lead, category: "Blood fats", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
-  lpa_conditional: {method: gwas-conditional, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
+  lpa_spot: {method: gwas-lead, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
   functional: {method: published-or, category: "Strong single changes", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
   legacy: {method: expert-curated, category: "Older candidate variants", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
 
@@ -30,7 +30,7 @@ orientation: "trait-raising: the allele that goes with a higher level of the fat
 weight_scales:
   none:
     compute: none
-    groups: [lipid_index, lpa_conditional, functional, legacy]
+    groups: [lipid_index, lpa_spot, functional, legacy]
 
 headline:
   ldl: {name: "LDL", unit: "SD", higher: "Higher LDL", lower: "Lower LDL"}
@@ -43,7 +43,8 @@ significance:
   suggestive: 0.05
 
 flags:
-  - conditional               # an Lp(a) effect estimated together with the other LPA variants: never read alone
+  - overlapping_signal        # the LPA spots lie close together and share signal: their effects must not be added up (the draft's
+                              # "conditional" was wrong: the paper's tables give one-variant regressions)
   - weak_evidence             # below the genome-wide bar, or conflicting studies
   - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
   - "also_in:"                # computed by the check

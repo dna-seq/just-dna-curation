@@ -3,12 +3,12 @@ gene: FRK
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q420): LDL 0.0169 SD per copy of T, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q428): LDL 0.0169 SD per copy of T, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q420
+  - pmid-34887591#q428
 effect:
   effect_allele: T
   effect_size: 0.0169
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q420
+  - pmid-34887591#q428
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -47,9 +47,11 @@ genotypes:
     the "bad" cholesterol (+0.0169 standard deviations per T copy, P = 1.2e-38). The T version was on about 61 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+flags:
+- token: strand_unconfirmed
 studies:
 - note: pmid-34887591
-  quote: q420
+  quote: q428
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

@@ -1,0 +1,64 @@
+rsid: rs67608943
+gene: PCSK9
+group: functional
+trait: coronary
+verdict: kept
+verdict_reason: 'ARIC (pmid-16554528#q4): the two PCSK9 nonsense mutations together, HR 0.11 for coronary disease and LDL
+  28 % lower. S by effect size; the interval is wide and the estimate is not this variant''s own.'
+tier:
+  value: S
+  cites: &id001
+  - pmid-16554528#q4
+effect:
+  effect_allele: G
+  effect_size: 0.11
+  effect_measure: HR
+  effect_unit: hazard ratio per carrier of a PCSK9 nonsense mutation, against non-carriers (both mutations together)
+  effect_model: carrier
+  direction: lower
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Heart disease: 0 G copies'
+  conclusion: At this spot near the PCSK9 gene you carry two copies of the C version. You do not carry PCSK9 Y142X, a rare
+    change that keeps LDL cholesterol low. It is found almost only in people of African ancestry, so this is the usual result.
+- genotype: C/G
+  state: protective
+  phenotype: 'Heart disease: 1 G (HR 0.11)'
+  conclusion: At this spot near the PCSK9 gene you carry one copy of the G version and one of the C version. This is PCSK9
+    Y142X, a change that switches off one copy of the gene and keeps LDL cholesterol low for life. In a study that followed
+    3,363 Black Americans for 15 years, people with one of the two such changes had LDL 28 % lower and far fewer heart attacks
+    (hazard ratio 0.11, with a wide range, 0.02 to 0.81, P = 0.03). The change is found almost only in people of African ancestry.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: G/G
+  state: protective
+  phenotype: 'Heart disease: 2 G (HR 0.11)'
+  conclusion: At this spot near the PCSK9 gene you carry two copies of the G version. This is PCSK9 Y142X, a change that switches
+    off one copy of the gene and keeps LDL cholesterol low for life. In a study that followed 3,363 Black Americans for 15
+    years, people with one of the two such changes had LDL 28 % lower and far fewer heart attacks (hazard ratio 0.11, with
+    a wide range, 0.02 to 0.81, P = 0.03). The change is found almost only in people of African ancestry. A routine blood
+    test shows your actual level, and that number, not this result, is what a doctor acts on. Two copies were not studied
+    apart.
+studies:
+- note: pmid-16554528
+  quote: q4
+  role: anchor
+  trait: coronary
+  population: 'ARIC: 3,363 Black participants followed for 15 years, 2.6 % with a nonsense mutation'
+  ancestry:
+  - AFR
+  p_value: '0.03'
+  p_value_num: 0.03
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 0.11
+  effect_measure: HR
+  effect_unit: hazard ratio per carrier of a PCSK9 nonsense mutation, against non-carriers (both mutations together)
+  ci: 0.02 to 0.81
+  study_design: cohort
+  statistical_test: carriers of either mutation against non-carriers (abstract)
+  sample_size: 3363
+  sample_unit: individuals
+  curator: claude-opus-5-5

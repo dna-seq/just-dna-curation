@@ -15,7 +15,7 @@ pmid-14996674,14996674,,,,,thrombophilia,rs6025
 pmid-15099278,15099278,,Familial segregation of venous thromboembolism.,abstract,,,
 pmid-15114531,15114531,,,,,lactose_tolerance,rs182549|rs4988235
 pmid-16424345,16424345,,,,,thrombophilia,rs1799889
-pmid-16554528,16554528,,"Sequence variations in PCSK9, low LDL, and protection against coronary heart disease.",abstract,coronary,lipidmetabolism,rs11591147|rs28362286|rs67608943
+pmid-16554528,16554528,,"Sequence variations in PCSK9, low LDL, and protection against coronary heart disease.",abstract,coronary|lipidmetabolism,lipidmetabolism,rs11591147|rs28362286|rs67608943
 pmid-16651467,16651467,,,,,lipidmetabolism,rs268
 pmid-16741292,16741292,,,,,lipidmetabolism,rs268
 pmid-17159977,17159977,,Convergent adaptation of human lactase persistence in Africa and Europe.,full_text,lactose_tolerance,,rs41380347|rs41525747|rs145946881
@@ -25,7 +25,7 @@ pmid-17554300,17554300,,"Genome-wide association study of 14,000 cases of seven 
 pmid-17634449,17634449,,Genomewide association analysis of coronary artery disease.,full_text,coronary,coronary,rs501120|rs599839|rs1333049|rs2943634|rs6725887|rs6922269|rs17228212|rs17465637
 pmid-17911653,17911653,,The T/G 13915 variant upstream of the lactase gene (LCT) is the founder allele of lactase persistence in an urban Saudi population.,abstract,lactose_tolerance,,rs41380347
 pmid-18179885,18179885,,Independent introduction of two lactase-persistence alleles into human populations reflects different history of adaptation to milk culture.,abstract,,,
-pmid-18193044,18193044,,,,,coronary|lipidmetabolism,rs328|rs11591147
+pmid-18193044,18193044,,"Six new loci associated with blood low-density lipoprotein cholesterol, high-density lipoprotein cholesterol or triglycerides in humans.",full_text,lipidmetabolism,coronary|lipidmetabolism,rs328|rs11591147
 pmid-18262040,18262040,,LDL-cholesterol concentrations: a genome-wide association study.,full_text,,coronary,rs599839
 pmid-18362232,18362232,,Repeated replication and a prospective meta-analysis of the association between chromosome 9p21.3 and coronary artery disease.,abstract,coronary,coronary,rs1333049|rs4977574
 pmid-18560005,18560005,,,,,lipidmetabolism,rs708272
@@ -34,8 +34,8 @@ pmid-18775538,18775538,,"Polymorphism in the apolipoprotein(a) gene, plasma lipo
 pmid-18979498,18979498,,,,,coronary,rs1333049
 pmid-19034520,19034520,,,,,lactose_tolerance,rs182549|rs4988235
 pmid-19057464,19057464,,,,,lipidmetabolism,rs5128
-pmid-19060906,19060906,,Common variants at 30 loci contribute to polygenic dyslipidemia.,abstract,,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000
-pmid-19060911,19060911,,,,,lipidmetabolism,rs6756629
+pmid-19060906,19060906,,Common variants at 30 loci contribute to polygenic dyslipidemia.,full_text,lipidmetabolism,coronary|lipidmetabolism,rs7679|rs471364|rs964184|rs2650000|rs2967605|rs6544713
+pmid-19060911,19060911,,Loci influencing lipid levels and coronary heart disease risk in 16 European population cohorts.,full_text,lipidmetabolism,lipidmetabolism,rs6756629
 pmid-19148283,19148283,,,,,lipidmetabolism,rs328
 pmid-19164808,19164808,,Large scale association analysis of novel genetic loci for coronary artery disease.,full_text,coronary,coronary,rs501120|rs2943634|rs6922269|rs17228212
 pmid-19171343,19171343,,,,,coronary,rs1333049
@@ -52,7 +52,7 @@ pmid-19965587,19965587,,,,,lipidmetabolism,rs7679
 pmid-20017983,20017983,,Evaluation of population impact of candidate polymorphisms for coronary heart disease in the Framingham Heart Study Offspring Cohort.,full_text,coronary,coronary,rs688034|rs2943634|rs8055236|rs17228212|rs17672135
 pmid-20031564,20031564,,,,,lipidmetabolism,rs708272
 pmid-20031606,20031606,,,,,coronary,rs1333049
-pmid-20032323,20032323,,Genetic variants associated with Lp(a) lipoprotein level and coronary disease.,abstract,coronary,coronary|lipidmetabolism,rs3798220|rs10455872
+pmid-20032323,20032323,,Genetic variants associated with Lp(a) lipoprotein level and coronary disease.,abstract,coronary|lipidmetabolism,coronary|lipidmetabolism,rs3798220|rs10455872
 pmid-20098575,20098575,,Genetics and cardiovascular disease: Design and development of a DNA biobank.,abstract,,coronary,rs501120
 pmid-20406466,20406466,,,,,lipidmetabolism,rs7412
 pmid-20429872,20429872,,,,,lipidmetabolism,rs268|rs7412|rs429358
@@ -99,7 +99,7 @@ pmid-24571688,24571688,,Association of apolipoprotein E polymorphism with maxima
 pmid-24573017,24573017,,,,,coronary,rs1333049
 pmid-24776095,24776095,,LPA rs10455872 polymorphism is associated with coronary lesions in Brazilian patients submitted to coronary angiography.,full_text,coronary,,rs55730499
 pmid-24916648,24916648,,,,,coronary,rs4977574
-pmid-24941081,24941081,,"Loss-of-function mutations in APOC3, triglycerides, and coronary disease.",full_text,coronary,coronary|lipidmetabolism,rs76353203|rs138326449|rs140621530|rs147210663
+pmid-24941081,24941081,,"Loss-of-function mutations in APOC3, triglycerides, and coronary disease.",full_text,coronary|lipidmetabolism,coronary|lipidmetabolism,rs76353203|rs138326449|rs140621530|rs147210663
 pmid-25091233,25091233,,,,,thrombophilia,rs2036914
 pmid-25350695,25350695,,,,,lipidmetabolism,rs12740374
 pmid-25435667,25435667,,THE GSTP1 c.313A>G POLYMORPHISM MODULATES THE CARDIORESPIRATORY RESPONSE TO AEROBIC TRAINING.,full_text,vo2max,vo2max,rs1695
@@ -123,14 +123,14 @@ pmid-27918536,27918536,,Genome-wide analyses for personality traits identify six
 pmid-28035729,28035729,,,,,lipidmetabolism,rs2650000
 pmid-28270201,28270201,,,,,lipidmetabolism,rs7412
 pmid-28373160,28373160,,,,,thrombophilia,rs6025
-pmid-28506971,28506971,,,,,lipidmetabolism,rs5742907
+pmid-28506971,28506971,,Protein-Truncating Variants at the Cholesteryl Ester Transfer Protein Gene and Risk for Coronary Heart Disease.,full_text,lipidmetabolism,lipidmetabolism,rs5742907
 pmid-28577571,28577571,,,,,lipidmetabolism,rs12740374
 pmid-28614256,28614256,,Association between chemokine CXC ligand 12 gene polymorphism (rs1746048) and coronary heart disease: A MOOSE-compliant meta-analysis.,full_text,coronary,coronary,rs1746048
 pmid-28710368,28710368,,Genome-Wide Linkage Analysis of Large Multiple Multigenerational Families Identifies Novel Genetic Loci for Coronary Artery Disease.,full_text,,coronary,rs6725887
 pmid-28714974,28714974,,Genetic analysis in UK Biobank links insulin resistance and transendothelial migration pathways to coronary artery disease.,full_text,,,
 pmid-28714975,28714975,,Association analyses based on false discovery rate implicate new loci for coronary artery disease.,abstract,,coronary,rs964184|rs11591147
 pmid-28886342,28886342,,A Genome-wide Association Study of Dupuytren Disease Reveals 17 Additional Variants Implicated in Fibrosis.,full_text,,,
-pmid-29020353,29020353,,,,,lipidmetabolism,rs11591147
+pmid-29020353,29020353,,Differential effects of PCSK9 variants on risk of coronary disease and ischaemic stroke.,full_text,lipidmetabolism,lipidmetabolism,rs11591147
 pmid-29063188,29063188,,World-wide distributions of lactase persistence alleles and the complex effects of recombination and selection.,full_text,,,
 pmid-29187730,29187730,,"Genome-wide analysis in UK Biobank identifies four loci associated with mood instability and genetic correlation with major depressive disorder, anxiety disorder and schizophrenia.",full_text,big_five_personality_snps,big_five_personality_snps,rs7829975|rs10959826
 pmid-29212778,29212778,,,,,coronary,rs515135
@@ -203,7 +203,7 @@ pmid-33144568,33144568,,Expanding the genetic architecture of nicotine dependenc
 pmid-33154357,33154357,,Genome-wide meta-analysis of brain volume identifies genomic loci and genes shared with intelligence.,full_text,,,
 pmid-33239738,33239738,,Large genome-wide association study identifies three novel risk variants for restless legs syndrome.,full_text,sleep_rhythm_quirks,,rs340561|rs365032|rs868036|rs996064|rs1820989|rs1836229|rs1848460|rs10068599|rs10188680|rs10208712|rs10769894|rs10952927|rs12046503|rs12450895|rs12962305|rs17636328|rs35987657|rs45544231|rs58127855|rs61192259|rs62535767|rs80319144|rs111652004|rs112716420|rs113851554
 pmid-33321069,33321069,,Genetic Predisposition to Coronary Artery Disease in Type 2 Diabetes Mellitus.,full_text,,coronary,rs599839|rs1122608|rs1333049
-pmid-33462484,33462484,,,,,lipidmetabolism,rs3798220|rs4708871|rs6919346|rs6926458|rs41264848|rs41267809|rs41267819|rs41272078|rs41272112|rs41272114|rs62441895|rs73596816|rs74334585|rs74617384|rs75234242|rs76144756|rs77009508|rs117935574|rs140306630|rs142720914|rs143431368|rs200376184
+pmid-33462484,33462484,,Genetics of 35 blood and urine biomarkers in the UK Biobank.,supplement,lipidmetabolism,lipidmetabolism,rs268|rs3798220|rs4708871|rs6919346|rs6926458|rs11591147|rs41264848|rs41267809|rs41267819|rs41272078|rs41272112|rs41272114|rs62441895|rs73596816|rs74334585|rs74617384|rs75234242|rs76144756|rs77009508|rs117935574|rs140306630|rs142720914|rs143431368|rs147210663|rs200376184
 pmid-33495597,33495597,,Common genetic variants and modifiable risk factors underpin hypertrophic cardiomyopathy susceptibility and expressivity.,full_text,,,
 pmid-33510174,33510174,,Genome-wide meta-analysis of muscle weakness identifies 15 susceptibility loci in older men and women.,full_text,,,
 pmid-33512453,33512453,,,,,thrombophilia,rs2519093
@@ -223,7 +223,7 @@ pmid-34301922,34301922,,Identification of 22 susceptibility loci associated with
 pmid-34431594,34431594,,A genome-wide association study of the frailty index highlights brain pathways in ageing.,full_text,,,
 pmid-34456681,34456681,,Genome-Wide Meta-Analysis Identifies Two Novel Risk Loci for Epilepsy.,full_text,,,
 pmid-34493870,34493870,,"A genome-wide association study with 1,126,563 individuals identifies new risk loci for Alzheimer's disease.",full_text,,,
-pmid-34503513,34503513,,,,,lipidmetabolism,rs5128|rs708272
+pmid-34503513,34503513,,Genome-wide analysis of blood lipid metabolites in over 5000 South Asians reveals biological insights at cardiometabolic disease loci.,full_text,lipidmetabolism,lipidmetabolism,rs5128|rs708272
 pmid-34506852,34506852,,A genome-wide association meta-analysis identifies new eosinophilic esophagitis loci.,full_text,,,
 pmid-34548093,34548093,,,,,lipidmetabolism,rs76353203|rs138326449|rs140621530|rs147210663
 pmid-34620984,34620984,,A genome-wide meta-analysis uncovers six sequence variants conferring risk of vertigo.,full_text,,,

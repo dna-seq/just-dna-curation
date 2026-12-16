@@ -3,12 +3,12 @@ gene: GRIK4
 group: lipid_index
 trait: triglycerides
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q703): logTG 0.1647 SD per copy of C, genome-wide significant
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q711): logTG 0.1647 SD per copy of C, genome-wide significant
   in the paper''s ancestry-aware test (MR-MEGA, pvalue_GC in the quoted row), not in the averaged METAL effect. B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q703
+  - pmid-34887591#q711
 effect:
   effect_allele: C
   effect_size: 0.1647
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q703
+  - pmid-34887591#q711
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -54,7 +54,7 @@ genotypes:
     not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q703
+  quote: q711
   role: anchor
   trait: triglycerides
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

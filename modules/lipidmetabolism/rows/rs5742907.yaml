@@ -1,0 +1,67 @@
+rsid: rs5742907
+gene: CETP
+group: functional
+trait: coronary
+verdict: re-tiered
+verdict_reason: 'Nomura 2017 (pmid-28506971#q3): coronary OR 0.70, P 5.1e-3, for carriers of any CETP truncating variant,
+  this Japanese one included (pmid-28506971#q1). Short of genome-wide: C.'
+tier:
+  value: C
+  cites: &id001
+  - pmid-28506971#q3
+  - pmid-28506971#q1
+  previous_tier: A
+effect:
+  effect_allele: A
+  effect_size: 0.7
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of a CETP protein-truncating variant, against non-carriers (all such variants together)
+  effect_model: carrier
+  direction: lower
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Heart disease: 0 A copies'
+  conclusion: At this spot near the CETP gene you carry two copies of the G version. The A version is a change that switches
+    off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of any such CETP change had
+    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70, P = 5.1×10-3). The figure
+    is for all such changes together; the link with heart disease is suggestive, not firmly proven. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Heart disease: 1 A (OR 0.70)'
+  conclusion: At this spot near the CETP gene you carry one copy of the A version and one of the G version. The A version
+    is a change that switches off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of
+    any such CETP change had HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70,
+    P = 5.1×10-3). The figure is for all such changes together; the link with heart disease is suggestive, not firmly proven.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Heart disease: 2 A (OR 0.70)'
+  conclusion: At this spot near the CETP gene you carry two copies of the A version. The A version is a change that switches
+    off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of any such CETP change had
+    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70, P = 5.1×10-3). The figure
+    is for all such changes together; the link with heart disease is suggestive, not firmly proven. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-28506971
+  quote: q3
+  role: anchor
+  trait: coronary
+  population: 'Carriers of CETP protein-truncating variants: 12 case-control studies by sequencing and 3 Japanese ones genotyped
+    for this variant'
+  p_value: 5.1×10-3
+  p_value_num: 0.0051
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 0.7
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of a CETP protein-truncating variant, against non-carriers (all such variants together)
+  ci: 0.54-0.90
+  study_design: meta_analysis
+  statistical_test: carriers against non-carriers, summary odds ratio
+  curator: claude-opus-5-5

@@ -3,12 +3,12 @@ gene: CYRIA
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q111): LDL -0.0046 SD per copy of G, genome-wide significant
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q119): LDL -0.0046 SD per copy of G, genome-wide significant
   in the paper''s ancestry-aware test (MR-MEGA, pvalue_GC in the quoted row), not in the averaged METAL effect. B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q111
+  - pmid-34887591#q119
 effect:
   effect_allele: C
   effect_size: 0.0046
@@ -19,7 +19,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q111
+  - pmid-34887591#q119
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -55,7 +55,7 @@ genotypes:
     not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q111
+  quote: q119
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

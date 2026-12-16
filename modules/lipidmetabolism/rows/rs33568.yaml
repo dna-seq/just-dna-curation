@@ -3,12 +3,12 @@ gene: DCP2
 group: lipid_index
 trait: triglycerides
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q339): logTG 0.0087 SD per copy of G, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q347): logTG 0.0087 SD per copy of G, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q339
+  - pmid-34887591#q347
 effect:
   effect_allele: G
   effect_size: 0.0087
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q339
+  - pmid-34887591#q347
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -49,7 +49,7 @@ genotypes:
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q339
+  quote: q347
   role: anchor
   trait: triglycerides
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

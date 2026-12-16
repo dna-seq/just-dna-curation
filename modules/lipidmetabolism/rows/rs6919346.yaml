@@ -1,0 +1,71 @@
+rsid: rs6919346
+gene: LPA
+group: lpa_spot
+trait: lpa
+verdict: re-tiered
+verdict_reason: 'Sinnott-Armstrong 2021 (pmid-33462484#q12): 0.3606 SD for C. Genome-wide significant in one study: B. The
+  seed called the effect conditional on the other LPA variants; the paper''s caption describes a one-variant regression.'
+tier:
+  value: B
+  cites: &id001
+  - pmid-33462484#q12
+  - pmid-33462484#q1
+  previous_tier: A
+effect:
+  effect_allele: C
+  effect_size: 0.3606
+  effect_measure: beta
+  effect_unit: standard deviations of lipoprotein(a)
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Lp(a): 0 C copies'
+  conclusion: At this spot near the LPA gene you carry two copies of the T version. Lipoprotein(a), or Lp(a), is a blood fat
+    set almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the C version went
+    with a higher Lp(a) level than the T version (+0.3606 standard deviations, a P value too small for the study's table to
+    print). The less common version here, C, is on about 17 % of chromosomes. The spots in this gene lie close together and
+    overlap, so their effects must not be added up. Diet hardly changes Lp(a), and one blood test in a lifetime shows your
+    actual level; that number, not this result, is what a doctor acts on.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher Lp(a): 1 C (+0.3606 SD)'
+  conclusion: At this spot near the LPA gene you carry one copy of the C version and one of the T version. Lipoprotein(a),
+    or Lp(a), is a blood fat set almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank,
+    the C version went with a higher Lp(a) level than the T version (+0.3606 standard deviations, a P value too small for
+    the study's table to print). The less common version here, C, is on about 17 % of chromosomes. The spots in this gene
+    lie close together and overlap, so their effects must not be added up. Diet hardly changes Lp(a), and one blood test in
+    a lifetime shows your actual level; that number, not this result, is what a doctor acts on.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher Lp(a): 2 C (+0.3606 SD)'
+  conclusion: At this spot near the LPA gene you carry two copies of the C version. Lipoprotein(a), or Lp(a), is a blood fat
+    set almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the C version went
+    with a higher Lp(a) level than the T version (+0.3606 standard deviations, a P value too small for the study's table to
+    print). The less common version here, C, is on about 17 % of chromosomes. The spots in this gene lie close together and
+    overlap, so their effects must not be added up. Diet hardly changes Lp(a), and one blood test in a lifetime shows your
+    actual level; that number, not this result, is what a doctor acts on.
+flags:
+- token: overlapping_signal
+studies:
+- note: pmid-33462484
+  quote: q12
+  role: anchor
+  trait: lpa
+  population: UK Biobank, White British, other White, South Asian and African participants combined
+  ancestry:
+  - EUR
+  - SAS
+  - AFR
+  p_value: < 1e-300
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.3606
+  effect_measure: beta
+  effect_unit: standard deviations of the level
+  study_design: gwas
+  statistical_test: linear regression, one variant at a time; SE 0.0037; the table prints P as 0
+  curator: claude-opus-5-5

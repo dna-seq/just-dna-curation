@@ -3,12 +3,12 @@ gene: BMPR2
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q182): LDL 0.0224 SD per copy of TGGCTCACGCCTGTA, genome-wide
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q190): LDL 0.0224 SD per copy of TGGCTCACGCCTGTA, genome-wide
   significant. B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q182
+  - pmid-34887591#q190
 effect:
   effect_allele: TGGCTCACGCCTGTA
   effect_size: 0.0224
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q182
+  - pmid-34887591#q190
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -51,7 +51,7 @@ genotypes:
     not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q182
+  quote: q190
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

@@ -1,0 +1,66 @@
+rsid: rs6756629
+gene: ABCG8
+group: legacy
+trait: ldl
+verdict: re-tiered
+verdict_reason: 'Aulchenko 2009 (pmid-19060911#q1): 0.157 SD per copy of G, P 2.6E-10. Genome-wide significant in this GWAS,
+  not a separate lead of Graham 2021: B. The seed''s hand-set weights are gone.'
+tier:
+  value: B
+  cites: &id001
+  - pmid-19060911#q1
+  previous_tier: A
+effect:
+  effect_allele: G
+  effect_size: 0.157
+  effect_measure: beta
+  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites: *id001
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'LDL: 0 G copies'
+  conclusion: At this spot near the ABCG8 gene you carry two copies of the A version. In a genetic study of blood fats in
+    up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard deviations per G copy,
+    P = 2.6E-10). The G version was on about 92 % of chromosomes in that study. One spot moves the level only a little; food,
+    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
+    not this result, is what a doctor acts on.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher LDL: 1 G (+0.157 SD/copy)'
+  conclusion: At this spot near the ABCG8 gene you carry one copy of the G version and one of the A version. In a genetic
+    study of blood fats in up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard
+    deviations per G copy, P = 2.6E-10). The G version was on about 92 % of chromosomes in that study. One spot moves the
+    level only a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual
+    level, and that number, not this result, is what a doctor acts on.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher LDL: 2 G (+0.157 SD/copy)'
+  conclusion: At this spot near the ABCG8 gene you carry two copies of the G version. In a genetic study of blood fats in
+    up to 22,562 people, each copy of the G version went with higher LDL cholesterol (+0.157 standard deviations per G copy,
+    P = 2.6E-10). The G version was on about 92 % of chromosomes in that study. One spot moves the level only a little; food,
+    weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
+    not this result, is what a doctor acts on.
+studies:
+- note: pmid-19060911
+  quote: q1
+  role: anchor
+  trait: ldl
+  population: 'Aulchenko 2009: 16 European population cohorts'
+  ancestry:
+  - EUR
+  p_value: '2.6E-10'
+  p_value_num: 2.6e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.157
+  effect_measure: beta
+  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: additive model; effect in standard deviations
+  sample_size: 22562
+  sample_unit: individuals
+  curator: claude-opus-5-5

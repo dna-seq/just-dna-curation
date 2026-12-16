@@ -3,12 +3,12 @@ gene: TULP1
 group: lipid_index
 trait: ldl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q396): LDL 0.0154 SD per copy of T, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q404): LDL 0.0154 SD per copy of T, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q396
+  - pmid-34887591#q404
 effect:
   effect_allele: T
   effect_size: 0.0154
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q396
+  - pmid-34887591#q404
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -51,7 +51,7 @@ genotypes:
     not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q396
+  quote: q404
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
@@ -74,7 +74,7 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-34887591
-  quote: q395
+  quote: q403
   role: other
   trait: hdl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

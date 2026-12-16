@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- lipidmetabolism: the other 46 variants curated, so all 1,062 have a row (one dropped, rs1528662: its alleles do not fit the record). PCSK9, APOC3 and LPA carry their published heart-disease ratios; the 21 Lp(a) effects are one-variant regressions, not conditional as the seed said; two old candidates show no effect. Rows, quotes and alleles all pass.
 - lactose_tolerance: the heritability value 1 dropped, since its source computes none (`check rows` passes again and the module exports); its PROGRESS holds the sentence for the description. skin_looks: no wrinkles section, the default after an unanswered ask.
 - lipidmetabolism: its vocabulary and the 1,016 index variants read from Graham 2021's Supplementary Table 5 (378 LDL-C, 426 triglycerides, 212 HDL-C, now a reported trait), tier B: the study holds the Million Veteran Program and deCODE, so the scout's candidates are no independent replication. 54 effects corrected to the table's; two variants whose effect differs by ancestry show none.
 - bodybuilding 2.0.0 (digest 34f5690a…50bd) and big_five_personality_snps 3.2.7 (digest 4a6e0539…feac) built strict, V7 clean, run on both genomes without a mismatch, on the test registry and with the model-reviewer.

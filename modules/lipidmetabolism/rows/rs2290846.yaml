@@ -3,13 +3,13 @@ gene: LRBA
 group: lipid_index
 trait: hdl
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q313): HDL 0.0102 SD per copy of G, genome-wide significant.
-  The seed scored it on LDL-C or triglycerides from a source not traced; the table lists it for HDL-C only, so it is reported
-  for HDL-C. B.'
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q321): HDL 0.0102 SD per copy of G, genome-wide significant.
+  The seed scored it on LDL-C or triglycerides from the study''s full summary statistics (GCST90239655, GCST90239661), not
+  read here; the table of leads lists it for HDL-C only, so it is reported for HDL-C. B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q313
+  - pmid-34887591#q321
 effect:
   effect_allele: G
   effect_size: 0.0102
@@ -19,7 +19,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q313
+  - pmid-34887591#q321
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -52,7 +52,7 @@ genotypes:
     acts on.
 studies:
 - note: pmid-34887591
-  quote: q313
+  quote: q321
   role: anchor
   trait: hdl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

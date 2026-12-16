@@ -3,13 +3,13 @@ gene: MAFB
 group: lipid_index
 trait: ldl
 verdict: re-tiered
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1076): LDL -0.1302 SD per copy of G, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1084): LDL -0.1302 SD per copy of G, genome-wide significant.
   No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q1076
+  - pmid-34887591#q1084
   previous_tier: A
 effect:
   effect_allele: C
@@ -21,7 +21,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q1076
+  - pmid-34887591#q1084
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -54,7 +54,7 @@ genotypes:
     not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q1076
+  quote: q1084
   role: anchor
   trait: ldl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
@@ -77,7 +77,7 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-34887591
-  quote: q1077
+  quote: q1085
   role: other
   trait: triglycerides
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

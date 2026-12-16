@@ -3,12 +3,12 @@ gene: GAREM1
 group: lipid_index
 trait: triglycerides
 verdict: kept
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q978): logTG 0.1901 SD per copy of C, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q986): logTG 0.1901 SD per copy of C, genome-wide significant.
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q978
+  - pmid-34887591#q986
 effect:
   effect_allele: C
   effect_size: 0.1901
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q978
+  - pmid-34887591#q986
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -51,7 +51,7 @@ genotypes:
     this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q978
+  quote: q986
   role: anchor
   trait: triglycerides
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
@@ -74,7 +74,7 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-34887591
-  quote: q977
+  quote: q985
   role: other
   trait: hdl
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry

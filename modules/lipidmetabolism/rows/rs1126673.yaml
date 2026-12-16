@@ -3,13 +3,13 @@ gene: ADH4
 group: lipid_index
 trait: triglycerides
 verdict: re-tiered
-verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q292): logTG -0.0139 SD per copy of C, genome-wide significant.
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q300): logTG -0.0139 SD per copy of C, genome-wide significant.
   No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
   B.'
 tier:
   value: B
   cites:
-  - pmid-34887591#q292
+  - pmid-34887591#q300
   previous_tier: A
 effect:
   effect_allele: T
@@ -21,7 +21,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-34887591#q292
+  - pmid-34887591#q300
   - pmid-34887591#q3
   - pmid-34887591#q4
 genotypes:
@@ -52,7 +52,7 @@ genotypes:
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
 - note: pmid-34887591
-  quote: q292
+  quote: q300
   role: anchor
   trait: triglycerides
   population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
