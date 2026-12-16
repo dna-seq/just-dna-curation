@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-16
 
+- thrombophilia 3.0.0 in production as just-dna-seq/thrombophilia (update of 1.1.3), same digest as the polygon rehearsal, before the model-reviewer's pass on the person's word (D19 amended); review fixes ship as 3.0.1.
+- vo2max 3.0.0 built (strict, digest 3fa206dd…bb27), V7 456/456.
 - vo2max: all 152 seed variants curated by the module seat (Anton: weak evidence flagged, not dropped). 14 Cai 2023 leads at B with their per-copy betas; 123 resting-heart-rate variants at C, flagged weak_evidence and selection_on_same_data; HERITAGE read in full (headless browser): ACSL1 rs6552828 to D, failed in three cohorts; six rows name no direction; ACTN3 (D) and PPARGC1A (C) as athlete status. Spec 3.0.0, no weights.
 - skin_looks: melanoma, 45 rows from Landi 2020 (tier B, written for the less common allele), its study added to 8 pigmentation rows.
 - skin_looks: hand eczema, one row (rs6011058, tier B) from Rosenberg 2024's public summary statistics.
