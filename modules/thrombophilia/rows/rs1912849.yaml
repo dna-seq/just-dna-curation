@@ -1,0 +1,56 @@
+rsid: rs1912849
+gene: CALCRL
+group: merged_locus
+verdict: kept
+tier:
+  value: B
+  cites:
+  - db-gwas-catalog-2026-12-08#q43
+effect:
+  effect_allele: A
+  effect_size: 1.041
+  effect_measure: OR
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - db-gwas-catalog-2026-12-08#q43
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: 0 A copies'
+  conclusion: 'At this spot near the CALCRL gene you carry two copies of the T version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
+    went with higher odds of a clot than the T version (odds ratio 1.041, as the GWAS Catalog records it; the paper''s own
+    table does not print this variant; the paper does not say how it depends on the number of copies). Its P value is 2e-12.
+    The A version is on about 63 % of chromosomes in that study. The effect is small: age, weight, surgery, long immobility,
+    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+- genotype: A/T
+  state: neutral
+  phenotype: 'Clot odds: 1 A (OR 1.041)'
+  conclusion: 'At this spot near the CALCRL gene you carry one copy of the A version and one of the T version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
+    30 studies), the A version went with higher odds of a clot than the T version (odds ratio 1.041, as the GWAS Catalog records
+    it; the paper''s own table does not print this variant; the paper does not say how it depends on the number of copies).
+    Its P value is 2e-12. The A version is on about 63 % of chromosomes in that study. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: 2 A (OR 1.041)'
+  conclusion: 'At this spot near the CALCRL gene you carry two copies of the A version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
+    went with higher odds of a clot than the T version (odds ratio 1.041, as the GWAS Catalog records it; the paper''s own
+    table does not print this variant; the paper does not say how it depends on the number of copies). Its P value is 2e-12.
+    The A version is on about 63 % of chromosomes in that study. The effect is small: age, weight, surgery, long immobility,
+    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+studies:
+- note: pmid-36154123
+  quote_absent: not_found
+  role: anchor
+  population: 81,669 VTE cases (71,771 European, 7,482 African, 1,720 Hispanic, 507 East Asian, 189 South Asian ancestry)
+    and 1,426,717 controls; combined discovery+replication cross-ancestry meta-analysis
+  stat_significance: unknown
+  study_design: gwas_meta_analysis
+  statistical_test: not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305 (db-gwas-catalog-2026-12-08#q43)
+  curator: claude-opus-5-5

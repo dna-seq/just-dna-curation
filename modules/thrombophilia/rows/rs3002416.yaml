@@ -1,0 +1,78 @@
+rsid: rs3002416
+gene: MIR1587
+group: merged_locus
+verdict: kept
+tier:
+  value: B
+  cites:
+  - pmid-36154123#q29
+effect:
+  effect_allele: C
+  effect_size: 1.053
+  effect_measure: OR
+  effect_model: unknown
+  oriented_from: T
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36154123#q29
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: 0 C copies'
+  conclusion: 'At this spot near the MIR1587 gene you carry two copies of the T version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
+    went with higher odds of a clot than the T version (odds ratio 1.053, as the study reports it; the paper does not say
+    how it depends on the number of copies). Its P value is 2.20E-18. It replicated in a separate sample (odds ratio 0.93,
+    P = 2.23E-23). The C version is on about 64 % of chromosomes in that study. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Clot odds: 1 C (OR 1.053)'
+  conclusion: 'At this spot near the MIR1587 gene you carry one copy of the C version and one of the T version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
+    30 studies), the C version went with higher odds of a clot than the T version (odds ratio 1.053, as the study reports
+    it; the paper does not say how it depends on the number of copies). Its P value is 2.20E-18. It replicated in a separate
+    sample (odds ratio 0.93, P = 2.23E-23). The C version is on about 64 % of chromosomes in that study. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: C/C
+  state: neutral
+  phenotype: 'Clot odds: 2 C (OR 1.053)'
+  conclusion: 'At this spot near the MIR1587 gene you carry two copies of the C version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
+    went with higher odds of a clot than the T version (odds ratio 1.053, as the study reports it; the paper does not say
+    how it depends on the number of copies). Its P value is 2.20E-18. It replicated in a separate sample (odds ratio 0.93,
+    P = 2.23E-23). The C version is on about 64 % of chromosomes in that study. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+studies:
+- note: pmid-36154123
+  quote: q29
+  role: anchor
+  population: 'Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries'
+  p_value: '2.20E-18'
+  p_value_num: 2.2e-18
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.95
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)
+  n_cases: 81669
+  curator: claude-opus-5-5
+- note: pmid-36154123
+  quote: q29
+  role: replication
+  independent_of_anchor: true
+  population: 'Thibord 2022 replication: Million Veteran Program and FinnGen samples outside the discovery'
+  p_value: '2.23E-23'
+  p_value_num: 2.23e-23
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.93
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: replication, Table 1
+  curator: claude-opus-5-5

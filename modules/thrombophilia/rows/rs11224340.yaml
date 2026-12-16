@@ -1,0 +1,63 @@
+rsid: rs11224340
+gene: ARHGAP4
+group: gbmi_novel
+verdict: kept
+tier:
+  value: B
+  cites:
+  - pmid-40554366#q4
+effect:
+  effect_allele: G
+  effect_size: 1.09
+  effect_measure: OR
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40554366#q4
+  - pmid-40554366#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: 0 G copies'
+  conclusion: At this spot near the ARHGAP4 gene you carry two copies of the A version. In a genetic study of blood clots
+    in the veins across nine biobanks (27,987 people who had a clot and 1,035,290 who had not, of several ancestries), the
+    G version went with higher odds of a clot than the A version (odds ratio 1.09, as the study reports it; the paper does
+    not say how it depends on the number of copies). Its P value is 3 × 10–8. The G version is the common one (about 90 %
+    of chromosomes in the study). The effect is small next to age, weight, surgery, long immobility, cancer, pregnancy and
+    hormones, it has not yet been confirmed in another study, and this result says nothing useful about you on its own.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Clot odds: 1 G (OR 1.09)'
+  conclusion: At this spot near the ARHGAP4 gene you carry one copy of the G version and one of the A version. In a genetic
+    study of blood clots in the veins across nine biobanks (27,987 people who had a clot and 1,035,290 who had not, of several
+    ancestries), the G version went with higher odds of a clot than the A version (odds ratio 1.09, as the study reports it;
+    the paper does not say how it depends on the number of copies). Its P value is 3 × 10–8. The G version is the common one
+    (about 90 % of chromosomes in the study). The effect is small next to age, weight, surgery, long immobility, cancer, pregnancy
+    and hormones, it has not yet been confirmed in another study, and this result says nothing useful about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 2 G (OR 1.09)'
+  conclusion: At this spot near the ARHGAP4 gene you carry two copies of the G version. In a genetic study of blood clots
+    in the veins across nine biobanks (27,987 people who had a clot and 1,035,290 who had not, of several ancestries), the
+    G version went with higher odds of a clot than the A version (odds ratio 1.09, as the study reports it; the paper does
+    not say how it depends on the number of copies). Its P value is 3 × 10–8. The G version is the common one (about 90 %
+    of chromosomes in the study). The effect is small next to age, weight, surgery, long immobility, cancer, pregnancy and
+    hormones, it has not yet been confirmed in another study, and this result says nothing useful about you on its own.
+studies:
+- note: pmid-40554366
+  quote: q4
+  role: anchor
+  population: 'GBMI VTE meta-analysis: 27,987 cases and 1,035,290 controls from 9 biobanks, several ancestries'
+  p_value: 3 × 10–8
+  p_value_num: 3.0e-08
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.09
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: inverse variance-weighted multi-ancestry meta-analysis (pmid-40554366#q1), Table 1
+  sample_size: 1063277
+  sample_unit: individuals
+  n_cases: 27987
+  curator: claude-opus-5-5

@@ -1,0 +1,78 @@
+rsid: rs62054822
+gene: MAPT-AS1
+group: merged_locus
+verdict: kept
+tier:
+  value: B
+  cites:
+  - pmid-36154123#q14
+effect:
+  effect_allele: G
+  effect_size: 1.053
+  effect_measure: OR
+  effect_model: unknown
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36154123#q14
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: 0 G copies'
+  conclusion: 'At this spot near the MAPT-AS1 gene you carry two copies of the A version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the G version
+    went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports it; the paper does not say
+    how it depends on the number of copies). Its P value is 6.39E-09. It replicated in a separate sample (odds ratio 0.95,
+    P = 7.11E-19). The G version is on about 20 % of chromosomes in that study. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Clot odds: 1 G (OR 1.053)'
+  conclusion: 'At this spot near the MAPT-AS1 gene you carry one copy of the G version and one of the A version. In a large
+    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
+    30 studies), the G version went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports
+    it; the paper does not say how it depends on the number of copies). Its P value is 6.39E-09. It replicated in a separate
+    sample (odds ratio 0.95, P = 7.11E-19). The G version is on about 20 % of chromosomes in that study. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 2 G (OR 1.053)'
+  conclusion: 'At this spot near the MAPT-AS1 gene you carry two copies of the G version. In a large genetic study of blood
+    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the G version
+    went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports it; the paper does not say
+    how it depends on the number of copies). Its P value is 6.39E-09. It replicated in a separate sample (odds ratio 0.95,
+    P = 7.11E-19). The G version is on about 20 % of chromosomes in that study. The effect is small: age, weight, surgery,
+    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
+    own.'
+studies:
+- note: pmid-36154123
+  quote: q14
+  role: anchor
+  population: 'Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries'
+  p_value: '6.39E-09'
+  p_value_num: 6.39e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.95
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)
+  n_cases: 81669
+  curator: claude-opus-5-5
+- note: pmid-36154123
+  quote: q14
+  role: replication
+  independent_of_anchor: true
+  population: 'Thibord 2022 replication: Million Veteran Program and FinnGen samples outside the discovery'
+  p_value: '7.11E-19'
+  p_value_num: 7.11e-19
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.95
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: replication, Table 1
+  curator: claude-opus-5-5
