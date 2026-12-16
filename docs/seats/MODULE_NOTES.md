@@ -24,13 +24,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   actually built. Reviewer has the local pair (649943021). If 0.3.1 passes, its ask replaces 0.3.0's.
 - **Coronary 2.4.1 open items** (649937375): 101 of 399 OR/HR study lines without a unit (Tcheandjieu 2022 56, …), 25
   without a measure; seed ancestry via vocab study_ancestry (lead 51dfca5). Build after the curator's units and clearance.
-- **Thrombophilia, state 2026-12-16 ~02:30 CET:** 98 of 223 variants curated (2dd1660d, a7a4280f): 90 Ghouse leads (B),
-  F5 Leiden and F2 G20210A (S, Simone 2013 genotype-class ORs, risk state), ABO rs8176719 and PROCR rs867186 (A, He 2024
-  per copy + FinnGen), MTHFR/SERPINE1/ITGB3/FGB neutral. Left, all with the old word-grade seed text that must not ship:
-  72 deficiency variants (gene ORs read: antithrombin 14.0 pmid-29452444, protein C 6.5 DNA-confirmed pmid-7742536,
-  PROS1 FIS-1.0 14.01 pmid-40029645; each needs its ClinVar record at a dated snapshot, a db- note), 48 Thibord loci
-  (pmid-36154123, full text cached; its tables), 2 GBMI loci (pmid-40554366), rs4524 (Lindström 2019, abstract only:
-  its supplement). Generators in my scratchpad (thr/gen_ghouse.py, hand2-4.py); not committed.
+- **Thrombophilia 3.0.0, 2026-12-16 ~06:25 CET:** all 223 seed variants curated (222 + rs2036914 dropped); built strict
+  (digest 8ea4b053…f836, c0b2dfd4), V7 666/666; local genomes 200/200 each; Livia's genome has F5 Leiden C/T (risk).
+  On the test registry (receipt c01dc398). Reports sent privately to model-reviewer (650608951); Lite asked for the
+  official pair. Production (update just-dna-seq/thrombophilia 1.1.3) once the reviewer passes both. Next: vo2max.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
   is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
   ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release
