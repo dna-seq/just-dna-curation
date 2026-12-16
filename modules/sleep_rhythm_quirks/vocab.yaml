@@ -48,3 +48,13 @@ flags:
 
 study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
   - {pmid: "35710621", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-35710621#q7]}   # logistic regression under an additive genetic model
+
+heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "daytime napping", kind: "twin", value: "0.65", cites: ["pmid-33568662#q241"], note: "a twin study cited by the napping GWAS"}
+  - {trait: "daytime napping", kind: "snp", value: "0.119", cites: ["pmid-33568662#q242"]}
+  - {trait: "insomnia symptoms", kind: "family", value: "0.22–0.25", cites: ["pmid-30804566#q184"], note: "family studies cited by the insomnia GWAS"}
+  - {trait: "insomnia symptoms", kind: "snp", value: "0.167", cites: ["pmid-30804566#q185"], note: "an earlier UK Biobank estimate cited by the GWAS"}
+  - {trait: "walking pace", kind: "snp", value: "0.132", cites: ["pmid-33128006#q83"], note: "8.9% once body mass index is accounted for"}
+  - {trait: "musical beat synchronization", kind: "snp", value: "0.13–0.16", cites: ["pmid-35710621#q149"], note: "liability scale, by assumed prevalence"}
+  - {trait: "reaction time variability", kind: "twin", value: "0.28–0.50", cites: ["pmid-37864076#q10"]}
+  - {trait: "reaction time variability", kind: "snp", value: "0.03", cites: ["pmid-37864076#q11"], note: "very low: a DNA result says very little"}

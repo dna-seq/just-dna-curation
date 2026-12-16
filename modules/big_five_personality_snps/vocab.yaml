@@ -55,3 +55,7 @@ flags:
   - strand_unconfirmed    # a pair whose orientation was not confirmed: an A/T or C/G pair at EUR frequency 0.4-0.6, or a legacy pair the seed mislabelled whose other-strand reading the record also holds; the effect allele as the source prints it
   - "source_table_missing:" # a tier U row: the table its earlier study's result would be checked in, and why it was not reached
   - "in_lead_set:"        # listed among an anchor lead's independent significant SNPs (Tables S6-S10); value: <trait>/<lead rsid>
+
+heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "personality (each of the five traits)", kind: "twin", value: "0.40", cites: ["pmid-25961374#q1"], note: "meta-analysis of behaviour-genetic studies; twin and pedigree studies alone give 40-60% (Schwaba 2026)"}
+  - {trait: "personality (each of the five traits)", kind: "snp", value: "0.048–0.093", cites: ["pmid-42686911#q1307"], note: "agreeableness lowest, extraversion highest"}

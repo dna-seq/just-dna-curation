@@ -73,3 +73,43 @@ for reg in ["https://module-registry.just-dna.life","https://module-polygon.just
 ## Downloads: headless browser before asking a person (Anton, 2026-12-14)
 
 Anton (649795483): "in ALL cases after failure to download programmatically or through MCP-s a headless browser attempt must be carried out and only if it also failed, then you can ask humans". Order: curl/E-utilities, then MCP tools (fetch_supplementary, fetch_fulltext), then a headless Chromium (Playwright browsers are installed for this account), then a person. On 2026-12-14 the auto-mode classifier refused the headless step as "unauthorized access"; filed as https://github.com/winternewt/agent-seat-blueprints/issues/1252. Until it is widened, say that the classifier is the blocker and that a person can approve the step in the seat's session. Never skip TLS verification (`curl -k` was refused, rightly).
+
+## Heritability entries waiting for a vocab.yaml (2026-12-16)
+
+Anton asked for every trait's heritability (650560632); the lead set the place: each module's `vocab.yaml` `heritability` list (76ca0494). The four production modules have theirs. These three modules have no `vocab.yaml` yet, so their entries wait here, ready to paste as `heritability:` when the curator creates it. Every cite resolves to a quote already in the corpus, located in the cache. Not yet sourced: lactose (eric-mods, pulled by the curator in b71cb3e5: Enattah 2002 and Khan 2024 are queued), left-handedness twin and SNP (only the abstract is cached), and the immune, metabolism, brain, heart, cancer, mood, thrombophilia, vo2max and lipid modules (next).
+
+```yaml
+eyes_ears:
+  - {trait: "central corneal thickness", kind: "twin", value: "0.68–0.95", cites: ["pmid-32528159#q1"], note: "broad-sense"}
+  - {trait: "central corneal thickness", kind: "snp", value: "0.425", cites: ["pmid-32528159#q2"]}
+  - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-32716492#q1"], note: "narrow-sense"}
+  - {trait: "Fuchs corneal dystrophy", kind: "snp", value: "0.43", cites: ["pmid-38582945#q1"], note: "very uncertain (standard error 0.32); partly single-gene (TCF4)"}
+  - {trait: "otosclerosis", kind: "snp", value: "0.15–0.27", cites: ["pmid-36653343#q1"], note: "by estimation method"}
+  - {trait: "tinnitus", kind: "twin", value: "0.21–0.68", cites: ["pmid-36581688#q1"]}
+  - {trait: "vertigo", kind: "snp", value: "0.12–0.23", cites: ["pmid-34620984#q1"], note: "Iceland and UK"}
+
+gut_liver_teeth:
+  - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"]}
+  - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], note: "from sibling risk; point estimate 0.406"}
+  - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], note: "European"}
+  - {trait: "irritable bowel syndrome", kind: "twin", value: "0.0–0.57", cites: ["pmid-34741163#q1"], note: "twin studies disagree widely"}
+  - {trait: "irritable bowel syndrome", kind: "snp", value: "0.0577", cites: ["pmid-34741163#q2"]}
+  - {trait: "stool frequency", kind: "snp", value: "0.073", cites: ["pmid-34957435#q1"]}
+  - {trait: "eosinophilic oesophagitis", kind: "snp", value: "0.19", cites: ["pmid-34506852#q1"]}
+  - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"]}
+
+bones_joints_pain:
+  - {trait: "migraine", kind: "twin", value: "0.10–0.57", cites: ["pmid-34294844#q1"], note: "depends on the kind of estimate"}
+  - {trait: "multisite chronic pain", kind: "snp", value: "0.102", cites: ["pmid-31194737#q1"]}
+  - {trait: "chronic back pain", kind: "twin", value: "0.40", cites: ["pmid-30261039#q1"]}
+  - {trait: "chronic back pain", kind: "snp", value: "0.093", cites: ["pmid-39934103#q1"], note: "European participants of the Million Veteran Program"}
+  - {trait: "forearm fracture", kind: "twin", value: "0.50", cites: ["pmid-37919453#q1"], note: "hip and forearm fractures, approximate; vertebral fractures 24%"}
+  - {trait: "carpal tunnel syndrome", kind: "twin", value: "0.46", cites: ["pmid-30833571#q1"]}
+  - {trait: "trigger finger", kind: "snp", value: "0.008", cites: ["pmid-36043126#q1"], note: "very low"}
+  - {trait: "Dupuytren disease", kind: "twin", value: "0.80", cites: ["pmid-28886342#q1"]}
+  - {trait: "muscle weakness in older people", kind: "twin", value: "0.48–0.55", cites: ["pmid-33510174#q1"], note: "muscle strength, male twins aged 45-96"}
+  - {trait: "muscle weakness in older people", kind: "snp", value: "0.044", cites: ["pmid-33510174#q2"]}
+  - {trait: "frailty index", kind: "twin", value: "0.30–0.45", cites: ["pmid-34431594#q1"]}
+  - {trait: "frailty index", kind: "snp", value: "0.11", cites: ["pmid-34431594#q2"]}
+  - {trait: "falling risk", kind: "snp", value: "0.027", cites: ["pmid-32999390#q1"], note: "very low"}
+```

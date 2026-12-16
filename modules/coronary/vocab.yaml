@@ -154,3 +154,7 @@ study_ancestry:   # the seed study lines' ancestry codes, from the papers (model
   - {pmid: "36474045", population: "European ancestry primary meta-analysis combined with Biobank Japan (East Asian)", ancestry: [EUR, EAS], cites: [pmid-36474045#q26]}
   - {pmid: "35915156", population: "Multi-population", ancestry: [EUR, AFR, AMR, EAS], cites: [pmid-35915156#q1, pmid-35915156#q2]}   # Hispanic as AMR, the nearest of the five codes
   - {pmid: "35915156", population: "European ancestry", ancestry: [EUR], cites: [pmid-35915156#q1]}
+
+heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "coronary artery disease", kind: "twin", value: "0.40–0.60", cites: ["pmid-35915156#q8"], note: "fatal coronary disease"}
+  - {trait: "coronary artery disease", kind: "snp", value: "0.30–0.363", cites: ["pmid-35915156#q9"], note: "liability scale, across four ancestry groups in the Million Veteran Program"}
