@@ -1,0 +1,68 @@
+rsid: rs7905967
+gene: MLLT10
+group: anchor_lead
+verdict: kept
+tier:
+  value: B
+  cites:
+  - pmid-36658437#q50
+effect:
+  effect_allele: T
+  effect_size: 1.036
+  effect_measure: OR
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36658437#q50
+  - pmid-36658437#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 0 T copies'
+  conclusion: 'At this spot near the MLLT10 gene you carry two copies of the G version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the G
+    version (odds ratio 1.036, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 4.62e-09. The T version is on about 30 % of chromosomes in the study''s participants. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: G/T
+  state: neutral
+  phenotype: 'Clot odds: 1 T (OR 1.036)'
+  conclusion: 'At this spot near the MLLT10 gene you carry one copy of the T version and one of the G version. In the largest
+    genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of
+    a clot than the G version (odds ratio 1.036, as the study reports it; the paper does not say how it depends on the number
+    of copies). Its P value is 4.62e-09. The T version is on about 30 % of chromosomes in the study''s participants. The effect
+    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
+    nothing useful about you on its own.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: 2 T (OR 1.036)'
+  conclusion: 'At this spot near the MLLT10 gene you carry two copies of the T version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the G
+    version (odds ratio 1.036, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 4.62e-09. The T version is on about 30 % of chromosomes in the study''s participants. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+studies:
+- note: pmid-36658437
+  quote: q50
+  role: anchor
+  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+    FinnGen, Million Veteran Program, UK Biobank)'
+  p_value: '4.62e-09'
+  p_value_num: 4.62e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.0362
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); beta 0.0356 (SE
+    0.0061) for T, OR = exp(beta); Supplementary Table 2
+  sample_size: 1500861
+  sample_unit: individuals
+  n_cases: 81190
+  curator: claude-opus-5-5

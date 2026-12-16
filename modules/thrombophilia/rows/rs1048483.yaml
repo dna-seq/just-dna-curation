@@ -1,0 +1,72 @@
+rsid: rs1048483
+gene: SMG6
+group: anchor_lead
+verdict: re-tiered
+verdict_reason: A lead of Ghouse 2023 (Supplementary Table 2, pmid-36658437#q81; beta 0.0506 for T, P 6.6e-21). The seed tiered
+  it A; no replication in an independent sample has been read yet (Klarin 2019 and Thibord 2022 share cohorts with it), so
+  B until one is.
+tier:
+  value: B
+  cites:
+  - pmid-36658437#q81
+  previous_tier: A
+effect:
+  effect_allele: T
+  effect_size: 1.052
+  effect_measure: OR
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36658437#q81
+  - pmid-36658437#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Clot odds: 0 T copies'
+  conclusion: 'At this spot near the SMG6 gene you carry two copies of the C version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the C
+    version (odds ratio 1.052, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 6.6e-21. The T version is on about 48 % of chromosomes in the study''s participants. The effect is small: age,
+    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Clot odds: 1 T (OR 1.052)'
+  conclusion: 'At this spot near the SMG6 gene you carry one copy of the T version and one of the C version. In the largest
+    genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of
+    a clot than the C version (odds ratio 1.052, as the study reports it; the paper does not say how it depends on the number
+    of copies). Its P value is 6.6e-21. The T version is on about 48 % of chromosomes in the study''s participants. The effect
+    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
+    nothing useful about you on its own.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: 2 T (OR 1.052)'
+  conclusion: 'At this spot near the SMG6 gene you carry two copies of the T version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the C
+    version (odds ratio 1.052, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 6.6e-21. The T version is on about 48 % of chromosomes in the study''s participants. The effect is small: age,
+    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+studies:
+- note: pmid-36658437
+  quote: q81
+  role: anchor
+  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+    FinnGen, Million Veteran Program, UK Biobank)'
+  p_value: '6.6e-21'
+  p_value_num: 6.6e-21
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.0519
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); beta 0.0506 (SE
+    0.0054) for T, OR = exp(beta); Supplementary Table 2
+  sample_size: 1500861
+  sample_unit: individuals
+  n_cases: 81190
+  curator: claude-opus-5-5

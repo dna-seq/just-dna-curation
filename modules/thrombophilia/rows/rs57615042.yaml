@@ -1,0 +1,69 @@
+rsid: rs57615042
+gene: TGFB2
+group: anchor_lead
+verdict: kept
+tier:
+  value: B
+  cites:
+  - pmid-36658437#q14
+effect:
+  effect_allele: G
+  effect_size: 1.057
+  effect_measure: OR
+  effect_model: unknown
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36658437#q14
+  - pmid-36658437#q3
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: 0 G copies'
+  conclusion: 'At this spot near the TGFB2 gene you carry two copies of the A version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the G version went with higher odds of a clot than the A
+    version (odds ratio 1.057, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 1.99e-11. The G version is on about 12 % of chromosomes in the study''s participants. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Clot odds: 1 G (OR 1.057)'
+  conclusion: 'At this spot near the TGFB2 gene you carry one copy of the G version and one of the A version. In the largest
+    genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the G version went with higher odds of
+    a clot than the A version (odds ratio 1.057, as the study reports it; the paper does not say how it depends on the number
+    of copies). Its P value is 1.99e-11. The G version is on about 12 % of chromosomes in the study''s participants. The effect
+    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
+    nothing useful about you on its own.'
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 2 G (OR 1.057)'
+  conclusion: 'At this spot near the TGFB2 gene you carry two copies of the G version. In the largest genetic study of blood
+    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
+    Iceland, the United States, Finland and the United Kingdom), the G version went with higher odds of a clot than the A
+    version (odds ratio 1.057, as the study reports it; the paper does not say how it depends on the number of copies). Its
+    P value is 1.99e-11. The G version is on about 12 % of chromosomes in the study''s participants. The effect is small:
+    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
+    about you on its own.'
+studies:
+- note: pmid-36658437
+  quote: q14
+  role: anchor
+  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+    FinnGen, Million Veteran Program, UK Biobank)'
+  p_value: '1.99e-11'
+  p_value_num: 1.99e-11
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.9463
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); beta -0.0552
+    (SE 0.0082) for A, OR = exp(beta); Supplementary Table 2
+  sample_size: 1500861
+  sample_unit: individuals
+  n_cases: 81190
+  curator: claude-opus-5-5

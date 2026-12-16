@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- thrombophilia: first curated rows, by the module seat on Anton's word. Its vocabulary (no per-variant weights, the new-module default; the draft's log-odds and legacy scales kept as the seed's record), the Ghouse 2023 note from its Supplementary Tables 1 and 2, and the 90 Ghouse leads (tier B; 13 the seed had at A wait for an independent replication to be read; effects as reported, no dosage model stated).
 - skin_looks: atopic dermatitis, 81 rows from Budu-Aggrey 2023 (77 at A by the 23andMe replication, 4 at B); the
   facial wrinkles source (Hamer 2018) read, no row yet; `dosage_model_poor` on the seven MC1R red hair rows.
 - `curate export` writes each `effect_unit` without the cites a row keeps in it, which the report printed to the reader ("… per copy of the effect allele (pmid-42686911#q1)"): 1,259 Big Five, 364 Sleep and 220 Skin study lines on today's rows; the rows keep their cites. Test over every cited unit in the repository, break-checked. The three modules published today carry the cites in their units until their next version.
