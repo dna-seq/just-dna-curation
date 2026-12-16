@@ -139,8 +139,10 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
         if a not in alleles:
             where = "the reverse strand of" if a.translate(COMPLEMENT) in alleles and len(a) == 1 else "not in"
             out.append(Finding(Kind.RULE, module, path, "genotypes", f"allele {a} is {where} the record ({'/'.join(rec['alleles'])})"))
-    common = sorted(a for a, f in (rec.get("eur") or {}).items() if f > COMMON and len(a) == 1 and a not in gt)
-    if gt and common:  # a European genome carrying it gets no result from this row (module seat, 47f03588)
+    eur = {a: f for a, f in (rec.get("eur") or {}).items() if len(a) == 1}
+    top = sorted(eur, key=lambda a: (-eur[a], a))[:2]  # a third allele no study tested rightly gets no result
+    common = sorted(a for a in top if eur[a] > COMMON and a not in gt)
+    if gt and common:  # a European genome carrying it gets no result from this row (module seat, 47f03588, 650672557)
         out.append(Finding(Kind.RULE, module, path, "genotypes",
                            f"{', '.join(f'{a} at {rec['eur'][a]:.2f}' for a in common)} in 1000 Genomes Europeans is in no "
                            f"genotype of the row ({'/'.join(gt)})"))

@@ -150,9 +150,10 @@ def test_the_seed_check_reads_every_seed_variant_no_row_replaces() -> None:
     assert {r["rsid"] for r, _ in got if {"token": "strand_unconfirmed"} in r["flags"]} == ambiguous
 
 
-@pytest.mark.parametrize("freq, fails", [(0.3, True), (0.011, True), (0.01, False), (0.0, False)])
+@pytest.mark.parametrize("freq, fails", [(0.9, True), (0.011, False), (0.0, False)])
 def test_a_common_european_allele_the_row_lacks_fails(tree: Path, freq: float, fails: bool) -> None:
-    """Module seat, 47f03588: a row listing an alternate allele Europeans don't carry gives most people no result."""
+    """Module seat, 47f03588: a row listing an alternate allele Europeans don't carry gives most people no result. Only
+    one of the two commonest alleles counts: a rare third one no study tested rightly gets none (650672557)."""
     row = load(tree, CLEAN)
     rec = record(CLEAN, tree / "cache", offline)
     gt = {a for g in row["genotypes"] for a in g["genotype"].split("/")}
