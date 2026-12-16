@@ -331,6 +331,10 @@ An anchor study whose effect allele and effect size are the row's effect, and wh
 is written with the row's `effect_unit`, so `studies.csv` says the unit and the per-copy model; each such line is counted
 (`anchor study without effect_unit`). A study with another estimate keeps its own unit or none.
 
+A row may name the quotes its unit rests on inside its `effect_unit` ("… per copy of the effect allele (pmid-X#q3)"). The
+report prints the unit to the reader, so the export writes it without them: a parenthesis holding only cites goes whole,
+a cite among other words goes alone, and each line is counted (`effect_unit naming its cites`). The row keeps them.
+
 ## The joint index: `index/variants.csv`, `index/studies.csv`
 
 Every module's variants and every article cited, so a curator or the scout sees what another module already holds,

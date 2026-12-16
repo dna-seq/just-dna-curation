@@ -17,7 +17,7 @@ from typer.testing import CliRunner
 
 from weighted import weighted
 from just_dna_curation.cli import app
-from just_dna_curation.export import CURATOR, Gap, InputMissing, Refused, export_module, rsid_key
+from just_dna_curation.export import CURATOR, Gap, InputMissing, Refused, export_module, rsid_key, unit_without_cites
 
 REPO = Path(__file__).resolve().parent.parent
 MODULE = "coronary"
@@ -689,7 +689,7 @@ def test_an_anchor_study_without_a_unit_carries_the_rows_unit_when_it_is_the_row
     anchor_pmid = next(s["note"] for s in row["studies"] if s.get("role") == "anchor").removeprefix("pmid-")
     result = export_module(tree, module)
     line = next(r for r in table(result.studies) if r["rsid"] == row["rsid"] and r["pmid"] == anchor_pmid)
-    assert line["effect_unit"] == row["effect"]["effect_unit"]
+    assert line["effect_unit"] == unit_without_cites(row["effect"]["effect_unit"])  # the unit as the report prints it
     carried = dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.UNIT_CARRIED)
     assert carried is not None and carried >= len(eligible)
 
@@ -792,3 +792,21 @@ def test_a_statistical_test_fix_rewrites_the_kept_seed_study_lines_only(tree: Pa
                                                              "reason": "test", "rsids": [one]}]))
     after = table(export_module(tree, MODULE).studies)
     assert {a["rsid"] for b, a in zip(before, after) if a != b} == {one}
+
+
+def test_an_effect_unit_is_written_without_the_cites_a_row_keeps_in_it() -> None:
+    """Every effect_unit of the repository's rows that names a cite: the written unit names none, and keeps every other
+    word of the row's unit, in order."""
+    import re
+    from just_dna_curation.export import UNIT_CITE, unit_without_cites
+
+    units = {str(s.get("effect_unit")) for p in sorted(REPO.glob("modules/*/rows/*.yaml"))
+             for s in [*(yaml.safe_load(p.read_text()).get("studies") or []), yaml.safe_load(p.read_text()).get("effect") or {}]
+             if isinstance(s, dict) and UNIT_CITE.search(str(s.get("effect_unit") or ""))}
+    assert units
+    words = lambda t: [w for w in re.findall(r"[^\s(),;]+", t) if not UNIT_CITE.fullmatch(w)]
+    for unit in units:
+        out = unit_without_cites(unit)
+        assert not UNIT_CITE.search(out) and words(out) == words(unit), (unit, out)
+    assert unit_without_cites("odds ratio per copy") == "odds ratio per copy"
+    assert unit_without_cites("") == ""

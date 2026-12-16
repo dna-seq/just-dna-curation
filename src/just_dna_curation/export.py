@@ -45,6 +45,20 @@ QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "fil
 POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
 
 
+UNIT_CITE = re.compile(r"(?:pmid|doi|db)-[^#\s,;()]+#q\d+")
+
+
+def unit_without_cites(unit: str) -> str:
+    """An effect_unit with the cites a row keeps beside it taken out: a parenthesis holding only cites goes whole, a
+    cite inside other words goes alone; the report prints the unit to the reader, and the study line carries its own
+    note and quote."""
+    if not UNIT_CITE.search(unit):
+        return unit
+    out = re.sub(r"\s*\((?:\s*(?:pmid|doi|db)-[^#\s,;()]+#q\d+\s*[,;]?)+\)", "", unit)
+    out = re.sub(r"[,;]?\s*" + UNIT_CITE.pattern, "", out)
+    return re.sub(r"\s{2,}", " ", out).strip(" ,;")
+
+
 class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
@@ -68,6 +82,7 @@ class Gap(StrEnum):
     ALLELES_UNCHECKED = "genotype alleles unchecked: the rsid is not in spec/resolution.csv (or the file is missing)"
     ALSO_IN_SEED = "also_in kept from the seed for a module outside this repository"
     UNIT_FROM_VOCAB = "study line without effect_unit: its paper's unit for its measure from vocab.yaml study_units written on it"
+    UNIT_CITE_STRIPPED = "effect_unit naming its cites: the cites left in the row, the unit written without them (the report prints it)"
     ANCESTRY_FROM_VOCAB = "study line without ancestry: its paper's codes for that population from vocab.yaml study_ancestry written on it"
     UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
 
@@ -619,6 +634,13 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             if codes:
                 line[ai] = cell(codes)
                 out.gap(Gap.ANCESTRY_FROM_VOCAB, line[pi])
+    if "effect_unit" in s_header:
+        ui = s_header.index("effect_unit")
+        for line in s_lines:
+            unit = unit_without_cites(line[ui])
+            if unit != line[ui]:
+                line[ui] = unit
+                out.gap(Gap.UNIT_CITE_STRIPPED, line[s_header.index("rsid")] if "rsid" in s_header else "")
     bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
     if bad_rows:
         raise Refused(bad_rows)
