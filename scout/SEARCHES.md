@@ -38,6 +38,7 @@ First sweep, 2026-11-30, from mid-2022 (after the anchor Graham 2021):
 | 2026-11-30 | (lipid OR "LDL cholesterol" OR triglycerides OR "lipoprotein(a)") AND (genome-wide[Title] OR GWAS[Title]) AND (multi-ancestry OR "million" OR loci[Title]), 2022-06 to 2026 | PubMed | 97 | 2 | first 20 read; the anchor's author correction and one Qatari LDL locus queued; no new GLGC-scale lipid GWAS |
 | 2026-11-30 | (PCSK9 OR APOC3 OR ANGPTL3 OR LPA OR CETP) AND (loss-of-function OR carriers) AND (cohort OR biobank) AND (LDL OR triglyceride OR "lipoprotein(a)" OR coronary), 2022-2026 | PubMed | 83 | 4 | first 8 read; Lacaze 2022, Trudsø 2023, Bourgault 2025, Gobeil 2024 queued |
 | 2026-12-13 | both 2026-11-30 queries rerun, PubMed entry date 2026-11-30 to 2026-12-13 | PubMed | 0 | 0 | nothing new |
+| 2026-12-16 | (lipid* OR cholesterol OR triglyceride*)[ti] AND GWAS[ti] AND (MVP OR Biobank Japan OR East Asian OR African), 2017-2026, not MR; (lipid levels OR blood lipids OR plasma lipids)[ti] AND (exome* OR sequenc* OR rare variant*)[ti], 2019-2026; Genetics of blood lipids AND Million Veteran Program[ti]; two Lp(a) title searches | PubMed E-utilities | 2 + 12 + 1 + 3 | 5 | the lead's ask (650654987), sources ahead of curation; Koyama 2026 (1.16 million) the main find; no new Lp(a) GWAS beyond Sinnott-Armstrong 2021 |
 
 ## thrombophilia
 
