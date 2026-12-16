@@ -1,0 +1,92 @@
+rsid: rs8192678
+gene: PPARGC1A
+group: candidate_gene
+trait: athlete_status
+verdict: re-tiered
+verdict_reason: 'The newest meta-analysis finds opposite directions: two C copies commoner in White power athletes (pmid-41574190#q2,
+  OR 1.30) and rarer in Asian ones (pmid-41574190#q3, OR 0.69). The seed''s fibre-type study is 214 people, women only (pmid-32867330#q2).
+  Conflicting: D, flagged weak_evidence.'
+tier:
+  value: D
+  cites:
+  - pmid-41574190#q2
+  - pmid-41574190#q3
+  previous_tier: none
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Power athletes: studies disagree'
+  conclusion: At this spot in the PPARGC1A gene you carry two copies of the T version. This is PPARGC1A Gly482Ser. In a meta-analysis
+    of 21 studies, people with two C copies were commoner among White power athletes than among other people (OR 1.30), but
+    rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect. A study of muscle fibres
+    in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review of 204 studies says this
+    kind of evidence is not enough to pick talent or plan training.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Power athletes: studies disagree'
+  conclusion: At this spot in the PPARGC1A gene you carry one copy of the C version and one of the T version. This is PPARGC1A
+    Gly482Ser. In a meta-analysis of 21 studies, people with two C copies were commoner among White power athletes than among
+    other people (OR 1.30), but rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect.
+    A study of muscle fibres in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review
+    of 204 studies says this kind of evidence is not enough to pick talent or plan training.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Power athletes: studies disagree'
+  conclusion: At this spot in the PPARGC1A gene you carry two copies of the C version. This is PPARGC1A Gly482Ser. In a meta-analysis
+    of 21 studies, people with two C copies were commoner among White power athletes than among other people (OR 1.30), but
+    rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect. A study of muscle fibres
+    in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review of 204 studies says this
+    kind of evidence is not enough to pick talent or plan training.
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-41574190
+  quote: q2
+  role: anchor
+  trait: athlete_status
+  population: 'Meta-analysis of 21 studies: White power athletes'
+  ancestry:
+  - EUR
+  p_value: < 0.001
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 1.3
+  effect_measure: OR
+  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  ci: 1.17–1.44
+  study_design: meta_analysis
+  statistical_test: Gly/Gly frequency, power athletes against controls
+  curator: claude-opus-5-5
+- note: pmid-41574190
+  quote: q3
+  role: other
+  trait: athlete_status
+  population: 'The same meta-analysis: Asian power athletes'
+  ancestry:
+  - EAS
+  p_value: '0.007'
+  p_value_num: 0.007
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 0.69
+  effect_measure: OR
+  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  ci: 0.53–0.90
+  study_design: meta_analysis
+  statistical_test: Gly/Gly frequency, power athletes against controls
+  curator: claude-opus-5-5
+- note: pmid-32867330
+  quote: q2
+  role: other
+  trait: athlete_status
+  population: 214 healthy Japanese people, muscle fibre types (not athlete status); the link in women only
+  ancestry:
+  - EAS
+  p_value: '0.042'
+  p_value_num: 0.042
+  stat_significance: suggestive
+  study_design: association study
+  statistical_test: fibre-type proportion, A/A (here T/T) against the others
+  sample_size: 214
+  sample_unit: individuals
+  curator: claude-opus-5-5

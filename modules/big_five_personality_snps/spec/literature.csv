@@ -5,7 +5,7 @@ pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistri
 27918536,10.1038/ng.3736,PMC5278898,true,false,,,,,4,4,fulltext,true,retrieved,true,10.1038/ng.3736,pubmed,resolved,2026-12-13T06:33:02Z
 29187730,10.1038/s41398-017-0012-7,PMC5802589,true,true,cc by,false,true,true,1,1,fulltext,true,retrieved,true,10.1038/s41398-017-0012-7,pubmed,resolved,2026-12-12T23:37:03Z
 29255261,10.1038/s41588-017-0013-8,PMC5985926,true,false,,,,,172,0,fulltext,true,retrieved,true,10.1038/s41588-017-0013-8,pubmed,resolved,2026-12-12T23:37:03Z
-29292387,10.1038/s41588-017-0009-4,PMC5805593,true,true,,,,,0,,,true,,true,,pubmed,resolved,2026-12-12T23:37:03Z
+29292387,10.1038/s41588-017-0009-4,PMC5805593,true,true,,,,,2,0,fulltext,true,retrieved,true,10.1038/s41588-017-0009-4,pubmed,resolved,2026-12-16T10:38:25Z
 29500382,10.1038/s41467-018-03242-8,PMC5834468,true,true,cc by,false,true,true,418,0,fulltext,true,retrieved,true,10.1038/s41467-018-03242-8,pubmed,resolved,2026-12-12T23:37:03Z
 29942085,10.1038/s41588-018-0151-7,,true,false,,,,,302,0,abstract,,absent,true,10.1038/s41588-018-0151-7,pubmed,resolved,2026-12-13T06:33:02Z
 29970889,10.1038/s41467-018-04930-1,PMC6030100,true,true,cc by,false,true,true,1,0,fulltext,true,retrieved,true,10.1038/s41467-018-04930-1,pubmed,resolved,2026-12-13T06:33:02Z

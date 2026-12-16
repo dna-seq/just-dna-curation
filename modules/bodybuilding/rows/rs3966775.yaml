@@ -1,0 +1,71 @@
+rsid: rs3966775
+gene: HEY2
+group: lean_mass_lead
+trait: lean_mass
+verdict: added
+verdict_reason: 'Pei 2020 Supplementary Data 2 (pmid-33097823#q100): beta 0.0199 for A, P 6.653e-26, genome-wide significant
+  in men and in women (Tier 1). One biobank, no separate sample: B. Not in the seed; added by the module''s extension (REQUIREMENTS).'
+tier:
+  value: B
+  cites:
+  - pmid-33097823#q100
+  - pmid-33097823#q3
+effect:
+  effect_allele: A
+  effect_size: 0.0199
+  effect_measure: beta
+  effect_unit: standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33097823#q100
+  - pmid-33097823#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lean mass: 0 A copies'
+  conclusion: At this spot near the HEY2 gene you carry two copies of the C version. In a study of 450,243 UK Biobank participants
+    of White background, each copy of the A version went with slightly more lean mass in the arms and legs, for the same fat
+    mass (+0.0199 standard deviations per A copy, P = 6.653e-26), in men and in women alike. The A version is on about 53
+    % of chromosomes in that study. The study did not take out body height, so part of this may be about being taller. All
+    1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter far more,
+    and this result says nothing useful about you on its own.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Lean mass: 1 A (+0.0199 SD/copy)'
+  conclusion: At this spot near the HEY2 gene you carry one copy of the A version and one of the C version. In a study of
+    450,243 UK Biobank participants of White background, each copy of the A version went with slightly more lean mass in the
+    arms and legs, for the same fat mass (+0.0199 standard deviations per A copy, P = 6.653e-26), in men and in women alike.
+    The A version is on about 53 % of chromosomes in that study. The study did not take out body height, so part of this may
+    be about being taller. All 1,059 spots it found explain about 15 % of the differences between people; training, food,
+    age and sex matter far more, and this result says nothing useful about you on its own.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Lean mass: 2 A (+0.0199 SD/copy)'
+  conclusion: At this spot near the HEY2 gene you carry two copies of the A version. In a study of 450,243 UK Biobank participants
+    of White background, each copy of the A version went with slightly more lean mass in the arms and legs, for the same fat
+    mass (+0.0199 standard deviations per A copy, P = 6.653e-26), in men and in women alike. The A version is on about 53
+    % of chromosomes in that study. The study did not take out body height, so part of this may be about being taller. All
+    1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter far more,
+    and this result says nothing useful about you on its own.
+studies:
+- note: pmid-33097823
+  quote: q100
+  role: anchor
+  trait: lean_mass
+  population: 'Pei 2020, UK Biobank: 205,513 men and 244,730 women of White background'
+  ancestry:
+  - EUR
+  p_value: '6.653e-26'
+  p_value_num: 6.653e-26
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0199
+  effect_measure: beta
+  effect_unit: standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: BOLT-LMM, additive, men and women combined; SE 0.0019; Supplementary Data 2
+  sample_size: 450243
+  sample_unit: individuals
+  curator: claude-opus-5-5

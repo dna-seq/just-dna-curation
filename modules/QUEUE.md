@@ -26,7 +26,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 18 | longevitymap | | not assessed: just-dna-seq/longevitymap 1.2.3 (528 variants) |
 | 19 | cognitive_intelligence | | not assessed: antonkulaga/cognitive_intelligence 2.0.4 (32 variants) |
 | 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
-| 21 | bodybuilding | module | curating next (2026-12-16, lead 650656810): all 13 variants need re-curation, rs1044299 needs strand_unconfirmed |
+| 21 | bodybuilding | module | 2.0.0 building (2026-12-16): 13 old variants re-read, 231 lean-mass leads added, 244 in all; then both genomes, the test registry, the model-reviewer |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 

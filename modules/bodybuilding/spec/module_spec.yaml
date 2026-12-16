@@ -1,17 +1,15 @@
 schema_version: '1.0'
 module:
   name: bodybuilding
-  title: Bodybuilding genetics — lean mass, strength & fibre-type variants
-  description: Common variants associated with appendicular lean mass, hand-grip strength,
-    and muscle fibre-type composition relevant to bodybuilding and strength sports.
-    GWAS-scale loci carry per-allele effect sizes from UK Biobank; three classic candidate
-    genes (ACTN3, PPARGC1A, ADRB2) are expressed as categorical fibre-type and adrenergic
-    markers. Research/informational only.
-  report_title: Bodybuilding genetics — variant findings
+  title: Muscle and strength
+  description: DNA spots linked to lean mass of the arms and legs, to grip strength and to being a power athlete.
+    Every effect is tiny; training, food, age and sex matter far more. Not a talent test, not a training plan, not
+    a diagnosis.
+  report_title: Muscle and strength
   icon: heartbeat
   color: '#e03997'
   icon_set: fomantic
-  version: 1.0.4
+  version: 2.0.0
 defaults:
   curator: ai-module-creator
   method: literature-review
@@ -23,3 +21,17 @@ authorship:
   - ai
   - agent
   at: '2026-08-19'
+- who: claude-opus-5-5
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-12-16'
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty and every row is neutral.'
+  method: 'Tier A: genome-wide significant and seen again in a separate sample (SLC39A8 rs13107325). B: genome-wide
+    significant in one study (lean mass: in men and in women of UK Biobank; grip strength). C: a candidate gene
+    with supporting meta-analyses (ACTN3). D: conflicting studies (PPARGC1A, ADRB2). Flag weak_evidence marks the
+    candidate genes.'
+  note: Do not sum anything here into a score. Lean mass, grip strength, grip relative to body weight and athlete
+    status are separate traits.

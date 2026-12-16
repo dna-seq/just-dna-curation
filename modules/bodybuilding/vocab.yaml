@@ -1,0 +1,47 @@
+# Bodybuilding genetics: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1) by the module seat, 2026-12-16.
+
+traits:
+  lean_mass: EFO_0004980           # appendicular lean mass
+  grip_strength: EFO_0006941       # grip strength measurement
+  relative_grip_strength: EFO_0006941   # the same, divided by body weight
+  athlete_status: null             # being a power athlete; no EFO term searched for yet
+
+tiers:
+  - {name: A, priority: high, holds: "genome-wide significant, and the same allele and direction in a separate sample"}
+  - {name: B, priority: medium, holds: "genome-wide significant in one study"}
+  - {name: C, priority: low, holds: "a candidate gene with a supporting meta-analysis that does not hold in every population"}
+  - {name: D, priority: low, holds: "contradicted, conflicting or null"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0
+
+groups:
+  lean_mass_lead: {method: gwas-lead, category: "Lean mass", source: "Pei 2020, PMID 33097823, Supplementary Data 2, Tier 1 primary leads"}
+  grip_lead: {method: gwas-lead, category: "Grip strength", source: "Tikkanen 2018, PMID 29691431, and Schoeler 2025, PMID 40374629"}
+  candidate_gene: {method: literature-curated, category: "Power athletes (weak evidence)", source: "ACTN3, PPARGC1A and ADRB2, meta-analyses and reviews"}
+
+directions: [higher, lower, unknown]   # on the trait
+orientation: "trait-raising: the allele that goes with more lean mass, a stronger grip or power athlete status"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [lean_mass_lead, grip_lead, candidate_gene]
+
+headline:
+  lean_mass: {name: "Lean mass", unit: "SD", higher: "Lean mass", lower: "Lean mass"}
+  grip_strength: {name: "Grip strength", unit: "SD", higher: "Stronger grip", lower: "Weaker grip"}
+  relative_grip_strength: {name: "Grip strength", unit: "kg/kg", higher: "Stronger grip", lower: "Weaker grip"}
+
+significance:
+  significant: 5.0e-8
+  suggestive: 0.05
+
+flags:
+  - weak_evidence             # below the genome-wide bar, or a candidate gene with conflicting studies
+  - "also_in:"                # computed by the check
+  - "locus_overlap:"
+  - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
+
+heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
+  - {trait: "lean mass of arms and legs", kind: "snp", value: "0.486", cites: ["pmid-33097823#q5"], note: "women; 0.476 in men"}
+  - {trait: "grip strength relative to body weight", kind: "snp", value: "0.13", cites: ["pmid-29691431#q4"]}
+  - {trait: "grip strength", kind: "family", value: "0.56", cites: ["pmid-29691431#q5"], note: "family studies cited by the GWAS"}

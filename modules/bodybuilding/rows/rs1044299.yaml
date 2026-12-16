@@ -1,0 +1,66 @@
+rsid: rs1044299
+gene: PAPPA2
+group: grip_lead
+trait: grip_strength
+verdict: re-tiered
+verdict_reason: 'Schoeler 2025 Supplementary Data 3 (pmid-40374629#q4): beta -0.0147345 for C. Genome-wide significant in
+  one study: B. The seed listed C/G; the paper and the GRCh38 record give C/T, so the genotypes are corrected.'
+tier:
+  value: B
+  cites:
+  - pmid-40374629#q4
+  previous_tier: none
+effect:
+  effect_allele: T
+  effect_size: 0.0147345
+  effect_measure: beta
+  effect_unit: standard deviations of grip strength, per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: C
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40374629#q4
+  - pmid-40374629#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Grip strength: 0 T copies'
+  conclusion: At this spot near the PAPPA2 gene you carry two copies of the C version. In a study of 404,112 UK Biobank participants,
+    each copy of the T version went with a very slightly stronger hand grip (+0.0147 standard deviations per T copy, P = 1.2e-24).
+    The T version is on about 55 % of chromosomes in that study. Training, age, sex and body size matter far more, and this
+    result says nothing useful about you on its own.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Stronger grip: 1 T (+0.0147 SD/copy)'
+  conclusion: At this spot near the PAPPA2 gene you carry one copy of the T version and one of the C version. In a study of
+    404,112 UK Biobank participants, each copy of the T version went with a very slightly stronger hand grip (+0.0147 standard
+    deviations per T copy, P = 1.2e-24). The T version is on about 55 % of chromosomes in that study. Training, age, sex and
+    body size matter far more, and this result says nothing useful about you on its own.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Stronger grip: 2 T (+0.0147 SD/copy)'
+  conclusion: At this spot near the PAPPA2 gene you carry two copies of the T version. In a study of 404,112 UK Biobank participants,
+    each copy of the T version went with a very slightly stronger hand grip (+0.0147 standard deviations per T copy, P = 1.2e-24).
+    The T version is on about 55 % of chromosomes in that study. Training, age, sex and body size matter far more, and this
+    result says nothing useful about you on its own.
+studies:
+- note: pmid-40374629
+  quote: q4
+  role: anchor
+  trait: grip_strength
+  population: 'Schoeler 2025, UK Biobank: hand grip strength at baseline, 404,112 people'
+  ancestry:
+  - EUR
+  p_value: '1.15318769596852e-24'
+  p_value_num: 1.15318769596852e-24
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.0147345
+  effect_measure: beta
+  effect_unit: standard deviations of grip strength, per copy of the effect allele
+  study_design: gwas
+  statistical_test: REGENIE; SE 0.00143716; Supplementary Data 3
+  sample_size: 404112
+  sample_unit: individuals
+  curator: claude-opus-5-5

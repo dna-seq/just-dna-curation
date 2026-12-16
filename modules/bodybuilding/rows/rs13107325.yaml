@@ -1,0 +1,110 @@
+rsid: rs13107325
+gene: SLC39A8
+group: grip_lead
+trait: relative_grip_strength
+verdict: re-tiered
+verdict_reason: 'Tikkanen 2018 Table S1 (pmid-29691431#q6): T lowers grip relative to body weight, -0.006 in discovery (P
+  4.4e-23) and -0.005 in a separate third of UK Biobank (P 2.0e-10): A. Schoeler 2025 agrees for absolute grip (pmid-40374629#q5).
+  The seed had the right value but cited 29313844, which does not print this variant.'
+tier:
+  value: A
+  cites:
+  - pmid-29691431#q6
+  previous_tier: none
+effect:
+  effect_allele: C
+  effect_size: 0.006
+  effect_measure: beta
+  effect_unit: kg of grip per kg of body weight, per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: T
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-29691431#q6
+  - pmid-29691431#q2
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Grip strength: 0 C copies'
+  conclusion: At this spot in the SLC39A8 gene you carry two copies of the T version. In a study of 334,925 UK Biobank participants,
+    each copy of the C version went with a slightly stronger grip for a person's weight (+0.006 kg of grip per kg of body
+    weight per C copy, P = 4.4e-23), and the same was seen in a separate third of the participants (P = 2.0e-10). For someone
+    of 80 kg that is about half a kilogram of grip per copy. The C version is the common one, on about 92 % of chromosomes.
+    Training, age, sex and body size matter far more, and this result says nothing useful about you on its own.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Stronger grip: 1 C (+0.006 kg/kg/copy)'
+  conclusion: At this spot in the SLC39A8 gene you carry one copy of the C version and one of the T version. In a study of
+    334,925 UK Biobank participants, each copy of the C version went with a slightly stronger grip for a person's weight (+0.006
+    kg of grip per kg of body weight per C copy, P = 4.4e-23), and the same was seen in a separate third of the participants
+    (P = 2.0e-10). For someone of 80 kg that is about half a kilogram of grip per copy. The C version is the common one, on
+    about 92 % of chromosomes. Training, age, sex and body size matter far more, and this result says nothing useful about
+    you on its own.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Stronger grip: 2 C (+0.006 kg/kg/copy)'
+  conclusion: At this spot in the SLC39A8 gene you carry two copies of the C version. In a study of 334,925 UK Biobank participants,
+    each copy of the C version went with a slightly stronger grip for a person's weight (+0.006 kg of grip per kg of body
+    weight per C copy, P = 4.4e-23), and the same was seen in a separate third of the participants (P = 2.0e-10). For someone
+    of 80 kg that is about half a kilogram of grip per copy. The C version is the common one, on about 92 % of chromosomes.
+    Training, age, sex and body size matter far more, and this result says nothing useful about you on its own.
+studies:
+- note: pmid-29691431
+  quote: q6
+  role: anchor
+  trait: relative_grip_strength
+  population: Tikkanen 2018, UK Biobank discovery sample
+  ancestry:
+  - EUR
+  p_value: '4.4e-23'
+  p_value_num: 4.4e-23
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.006
+  effect_measure: beta
+  effect_unit: kg of grip per kg of body weight, per copy of the effect allele
+  study_design: gwas
+  statistical_test: linear regression, additive (pmid-29691431#q2)
+  sample_size: 223315
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-29691431
+  quote: q6
+  role: replication
+  trait: relative_grip_strength
+  population: Tikkanen 2018, UK Biobank replication sample (the other third)
+  ancestry:
+  - EUR
+  p_value: '2.0e-10'
+  p_value_num: 2.0e-10
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.005
+  effect_measure: beta
+  effect_unit: kg of grip per kg of body weight, per copy of the effect allele
+  study_design: gwas
+  statistical_test: linear regression, additive (pmid-29691431#q2)
+  sample_size: 111610
+  sample_unit: individuals
+  curator: claude-opus-5-5
+  independent_of_anchor: true
+- note: pmid-40374629
+  quote: q5
+  role: other
+  trait: grip_strength
+  population: 'Schoeler 2025, UK Biobank: hand grip strength at baseline, 404,112 people'
+  ancestry:
+  - EUR
+  p_value: '1.04111810762334e-20'
+  p_value_num: 1.04111810762334e-20
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0253772
+  effect_measure: beta
+  effect_unit: standard deviations of grip strength, per copy of the effect allele
+  study_design: gwas
+  statistical_test: REGENIE; SE 0.00271944; Supplementary Data 3
+  sample_size: 404112
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,77 @@
+rsid: rs1815739
+gene: ACTN3
+group: candidate_gene
+trait: athlete_status
+verdict: re-tiered
+verdict_reason: 'Two meta-analyses agree that the C version (R) is commoner in power athletes (pmid-40845214#q3; pmid-38609671#q3).
+  Athlete status, not measured strength: C, flagged weak_evidence. The seed called T/T a risk; not working alpha-actinin-3
+  is harmless.'
+tier:
+  value: C
+  cites:
+  - pmid-38609671#q3
+  - pmid-40845214#q3
+  previous_tier: none
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Power athletes: 0 C copies'
+  conclusion: 'At this spot in the ACTN3 gene you carry two copies of the T version. This is the best-known "sports gene"
+    spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis of 25 studies
+    (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28, P = 0.00001
+    or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes with other
+    people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick talent
+    or plan training.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Power athletes: 1 C (OR 1.28)'
+  conclusion: 'At this spot in the ACTN3 gene you carry one copy of the C version and one of the T version. This is the best-known
+    "sports gene" spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis
+    of 25 studies (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28,
+    P = 0.00001 or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes
+    with other people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick
+    talent or plan training.'
+- genotype: C/C
+  state: neutral
+  phenotype: 'Power athletes: 2 C (OR 1.28)'
+  conclusion: 'At this spot in the ACTN3 gene you carry two copies of the C version. This is the best-known "sports gene"
+    spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis of 25 studies
+    (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28, P = 0.00001
+    or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes with other
+    people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick talent
+    or plan training.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-38609671
+  quote: q3
+  role: anchor
+  trait: athlete_status
+  population: 'Meta-analysis of 25 studies, 14,541 participants: power athletes against controls'
+  p_value: '0.00001'
+  p_value_num: 1.0e-05
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 1.28
+  effect_measure: OR
+  effect_unit: odds ratio per R allele (C), allele frequency in athletes against controls
+  ci: 1.19–1.38
+  study_design: meta_analysis
+  statistical_test: R allele against X allele; the paper prints p < 0.00001
+  sample_size: 14541
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-40845214
+  quote: q3
+  role: replication
+  independent_of_anchor: false
+  trait: athlete_status
+  population: 'Meta-analysis of 90 articles: power athletes'
+  stat_significance: unknown
+  effect_allele: T
+  effect_size: 0.71
+  effect_measure: OR
+  ci: 0.65-0.79
+  study_design: meta_analysis
+  statistical_test: power athletes against controls (abstract)
+  curator: claude-opus-5-5
