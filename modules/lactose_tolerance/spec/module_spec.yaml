@@ -2,13 +2,31 @@ schema_version: '1.0'
 module:
   name: lactose_tolerance
   title: Lactose Tolerance & Lactase Persistence
-  description: MCM6/LCT lactase persistence variants affecting adult lactose digestion
+  description: Whether your DNA keeps the milk-sugar enzyme lactase working in adults, read from the European variant and four
+    African and Arabian ones. Strongly inherited. It predicts the enzyme, not how milk makes you feel. Not a diagnosis.
   report_title: Lactose Tolerance
   icon: leaf
   color: '#a5673f'
   icon_set: fomantic
-  version: 1.0.5
+  version: 2.0.0
 defaults:
   curator: ai-module-creator
   method: literature-review
 genome_build: GRCh38
+authorship:
+- who: ai-module-creator
+  role: created
+  kind:
+  - ai
+  - agent
+- who: claude-opus-5-5
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-12-16'
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty.'
+  method: 'Tier S: a working persistence variant linked to measured lactase persistence in two or more independent samples,
+    with a laboratory effect. A: in one sample at a corrected threshold. B: a marker that travels with a working variant.'
+  note: Lactase persistence is dominant, so one copy of one persistence version is enough. Adding variants up means nothing.

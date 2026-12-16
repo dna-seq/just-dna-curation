@@ -1,0 +1,13 @@
+rsid,pmid,note,quote,depth,result,file
+rs182549,11788828,pmid-11788828,q2,abstract,located,pmid-11788828.txt
+rs4988235,11788828,pmid-11788828,q1,abstract,located,pmid-11788828.txt
+rs4988235,12915462,pmid-12915462,q2,abstract,located,pmid-12915462.txt
+rs4988235,39425916,pmid-39425916,q2,abstract,located,pmid-39425916.txt
+rs41380347,17159977,pmid-17159977,q2,full_text,located,pmid-17159977.txt
+rs41380347,17911653,pmid-17911653,q1,abstract,located,pmid-17911653.txt
+rs41380347,23993196,pmid-23993196,q3,full_text,located,pmid-23993196.txt
+rs41525747,17159977,pmid-17159977,q2,full_text,located,pmid-17159977.txt
+rs41525747,23993196,pmid-23993196,q3,full_text,located,pmid-23993196.txt
+rs145946881,17159977,pmid-17159977,q2,full_text,located,pmid-17159977.txt
+rs145946881,23993196,pmid-23993196,q4,full_text,located,pmid-23993196.txt
+rs869051967,23993196,pmid-23993196,q3,full_text,located,pmid-23993196.txt

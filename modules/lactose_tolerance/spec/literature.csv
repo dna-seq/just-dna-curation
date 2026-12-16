@@ -1,0 +1,7 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+11788828,10.1038/ng826,,true,false,,,,,2,2,abstract,,absent,true,10.1038/ng826,pubmed,resolved,2026-12-16T16:16:51Z
+12915462,10.1093/hmg/ddg244,,true,false,,,,,1,1,abstract,,absent,true,10.1093/hmg/ddg244,pubmed,resolved,2026-12-16T16:16:51Z
+17159977,10.1038/ng1946,PMC2672153,true,false,,,,,3,3,fulltext,true,retrieved,true,10.1038/ng1946,pubmed,resolved,2026-12-16T16:16:51Z
+17911653,10.1136/jmg.2007.051631,PMC2597971,true,false,,,,,1,0,abstract,,absent,true,10.1136/jmg.2007.051631,pubmed,resolved,2026-12-16T16:16:51Z
+23993196,10.1016/j.ajhg.2013.07.008,PMC3769926,true,false,cc by,false,true,true,4,0,abstract,true,absent,true,10.1016/j.ajhg.2013.07.008,pubmed,resolved,2026-12-16T16:16:51Z
+39425916,10.1080/00365513.2024.2417273,,true,false,cc by-nc-nd,false,false,true,1,1,abstract,,absent,true,10.1080/00365513.2024.2417273,pubmed,resolved,2026-12-16T16:16:51Z

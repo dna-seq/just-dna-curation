@@ -1,0 +1,41 @@
+# Lactose tolerance and lactase persistence (version 2.0.0)
+
+Babies digest milk sugar with the enzyme lactase. Most adults in the world lose most of that enzyme after childhood. In some
+populations one DNA change, in a switch near the lactase gene, keeps it working. This module reads whether you carry one.
+
+**One copy is enough.** One persistence version gives about the same enzyme as two.
+
+**The enzyme is not the symptoms.** Gut bacteria, the amount of lactose and other gut conditions matter too. In a Danish study
+of 603 people, 58 % of those without the European version tested lactose intolerant, so 42 % did not. A doctor, not a DNA file,
+diagnoses lactose intolerance.
+
+## How heritable is it
+
+Whether the enzyme stays active in adults is strongly inherited: in a Hungarian study all 52 pairs of identical twins matched
+(PMID 6432676). No study read gives a percentage. Symptoms depend on more than this gene.
+
+## What is in it
+
+| Variant | Found mainly in | Tier | Source |
+|---|---|---|---|
+| rs4988235 (-13910*T) | people of European descent | S | Enattah 2002, Olds 2003, Khan 2024 |
+| rs41380347 (-13915*G) | Arabia, also Ethiopia | S | Jones 2013, Imtiaz 2007, Enattah 2008 |
+| rs41525747 (-13907*G) | East Africa | A | Jones 2013, Tishkoff 2007 |
+| rs869051967 (-14009*G) | East Africa | A | Jones 2013 |
+| rs145946881 (-14010*C) | East Africa | A | Tishkoff 2007 |
+| rs182549 (-22018*A) | people of European descent | B | Enattah 2002; a marker that stands in for rs4988235 |
+
+The papers name the letters on the gene's own strand. The results here use the letters a genome file shows.
+
+## What changed in 2.0.0
+
+- Four persistence variants from Africa and Arabia added; 1.0.5 had only the European one and its marker.
+- Every claim rests on a verbatim quote of its paper, and the texts are in plain words.
+- The hand-set weights are gone: one dominant switch has no meaningful sum.
+
+## Limits
+
+Someone with none of these versions may still keep the enzyme through one not tested here. A genome file that lists only
+differences from the reference may not show the spots where you match it.
+
+Made with AI help; no human has reviewed the rows.
