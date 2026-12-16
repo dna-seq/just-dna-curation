@@ -113,3 +113,64 @@ bones_joints_pain:
   - {trait: "frailty index", kind: "snp", value: "0.11", cites: ["pmid-34431594#q2"]}
   - {trait: "falling risk", kind: "snp", value: "0.027", cites: ["pmid-32999390#q1"], note: "very low"}
 ```
+
+### Batch 2, same rule (2026-12-16): modules with no vocab.yaml yet
+
+Waiting on Europe PMC (down, 503/500 on 2026-12-16), values seen in the PMC copy but not yet quoted: epilepsy (34456681), Creutzfeldt-Jakob (32949544), atrial fibrillation (36653681), hypertrophic cardiomyopathy (33495597), fibromuscular dysplasia (34654805), PTSD (34865855). Before writing any entry, check that its value is printed in the quote it cites: `curate check quotes` passes a fragment cut at a decimal point (seven were, fixed in a99f0634).
+
+```yaml
+immune_inflammation:
+  - {trait: "rheumatoid arthritis", kind: "snp", value: "0.14", cites: ["pmid-36333501#q1"], note: "European; non-HLA common variants only"}
+  - {trait: "systemic lupus erythematosus", kind: "twin", value: "0.43–0.66", cites: ["pmid-33536424#q1"], note: "across populations"}
+  - {trait: "IgA nephropathy", kind: "snp", value: "0.23", cites: ["pmid-37337107#q1"]}
+
+metabolism_kidneys:
+  - {trait: "type 2 diabetes", kind: "snp", value: "0.19", cites: ["pmid-32541925#q1"], note: "liability scale"}
+  - {trait: "kidney stones", kind: "twin", value: "0.46–0.57", cites: ["pmid-37980427#q1"]}
+  - {trait: "kidney stones", kind: "snp", value: "0.193", cites: ["pmid-37980427#q2"], note: "liability scale, 15% prevalence assumed"}
+  - {trait: "thyroid-stimulating hormone level", kind: "twin", value: "0.65", cites: ["pmid-32769997#q1"], note: "an upper value from twin studies"}
+  - {trait: "mitochondrial DNA copy number", kind: "snp", value: "0.052", cites: ["pmid-30704525#q1"], note: "not different from zero (standard error 0.079)"}
+
+brain_ageing:
+  - {trait: "brain volume", kind: "snp", value: "0.353", cites: ["pmid-33154357#q1"]}
+  - {trait: "Alzheimer's disease", kind: "twin", value: "0.60–0.80", cites: ["pmid-34493870#q1"], note: "late-onset Alzheimer's"}
+  - {trait: "Alzheimer's disease", kind: "snp", value: "0.031", cites: ["pmid-34493870#q2"], note: "liability scale"}
+  - {trait: "Lewy body dementia", kind: "snp", value: "0.1081", cites: ["pmid-33589841#q1"], note: "liability explained by common variants"}
+
+heart_vessels:
+  - {trait: "resting heart rate", kind: "twin", value: "0.23–0.70", cites: ["pmid-37532724#q1"]}
+  - {trait: "resting heart rate", kind: "snp", value: "0.10", cites: ["pmid-37532724#q2"]}
+  - {trait: "heart rate variability", kind: "twin", value: "0.14–0.71", cites: ["pmid-37803156#q1"], note: "twin and family studies"}
+  - {trait: "heart rate variability", kind: "snp", value: "0.0786–0.0945", cites: ["pmid-37803156#q2"], note: "two measures"}
+  - {trait: "left ventricular wall thickness", kind: "snp", value: "0.17–0.28", cites: ["pmid-38036550#q1"], note: "by wall region"}
+
+cancer_risk:
+  - {trait: "testicular cancer", kind: "family", value: "0.37–0.49", cites: ["pmid-34301922#q1"], note: "family studies"}
+  - {trait: "lung cancer", kind: "snp", value: "0.031–0.054", cites: ["pmid-39366959#q1"], note: "observed scale; 3.1% after accounting for smoking"}
+
+mood_mind_habits:
+  - {trait: "bipolar disorder", kind: "twin", value: "0.60–0.85", cites: ["pmid-34002096#q1"], note: "twin and family studies"}
+  - {trait: "bipolar disorder", kind: "snp", value: "0.186", cites: ["pmid-34002096#q2"], note: "liability scale, 2% prevalence"}
+  - {trait: "anxiety and stress-related disorders", kind: "snp", value: "0.28", cites: ["pmid-31116379#q1"]}
+  - {trait: "autism", kind: "twin", value: "0.50–0.80", cites: ["pmid-32747698#q1"], note: "twin and family studies, approximate"}
+  - {trait: "autism", kind: "snp", value: "0.117", cites: ["pmid-32747698#q2"], note: "liability scale"}
+  - {trait: "dyslexia", kind: "twin", value: "0.40–0.80", cites: ["pmid-36266505#q1"], note: "reading ability as a continuum"}
+  - {trait: "dyslexia", kind: "snp", value: "0.152–0.189", cites: ["pmid-36266505#q2"], note: "by assumed prevalence"}
+  - {trait: "Tourette's syndrome", kind: "snp", value: "0.21", cites: ["pmid-30818990#q1"], note: "liability scale"}
+  - {trait: "problematic alcohol use", kind: "twin", value: "0.50", cites: ["pmid-38062264#q1"], note: "alcohol use disorder, approximate"}
+  - {trait: "problematic alcohol use", kind: "snp", value: "0.056–0.10", cites: ["pmid-38062264#q2"]}
+  - {trait: "addiction (shared liability)", kind: "twin", value: "0.50–0.60", cites: ["pmid-37250466#q1"], note: "single substance disorders, approximate"}
+  - {trait: "nicotine dependence", kind: "twin", value: "0.70", cites: ["pmid-33144568#q1"], note: "an upper value, the step from smoking to dependence"}
+  - {trait: "nicotine dependence", kind: "snp", value: "0.086", cites: ["pmid-33144568#q2"]}
+  - {trait: "cannabis use disorder", kind: "twin", value: "0.50–0.70", cites: ["pmid-33096046#q1"]}
+  - {trait: "physical activity", kind: "snp", value: "0.05", cites: ["pmid-29899525#q1"], note: "self-reported; 11-14% when measured by a wrist sensor"}
+  - {trait: "age at first birth", kind: "snp", value: "0.10–0.22", cites: ["pmid-34211149#q1"], note: "varies by birth cohort"}
+
+bodybuilding:
+  - {trait: "muscle strength", kind: "twin", value: "0.48–0.56", cites: ["pmid-27882617#q1"], note: "meta-analysis; point estimate 52%, the range is its 95% interval"}
+
+lipidmetabolism:
+  - {trait: "LDL cholesterol", kind: "twin", value: "0.655", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
+  - {trait: "total cholesterol", kind: "twin", value: "0.614", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
+  - {trait: "HDL cholesterol", kind: "twin", value: "0.266", cites: ["pmid-30498476#q2"], note: "Chinese adult twins"}
+```

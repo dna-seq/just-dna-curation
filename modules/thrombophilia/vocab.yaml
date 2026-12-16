@@ -40,3 +40,6 @@ flags:
   - x_linked                  # on the X chromosome
   - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
   - dosage_model_poor         # the study's estimate is not per copy: the report shows the value as reported
+
+heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "venous thromboembolism", kind: "family", value: "0.52", cites: ["pmid-15099278#q1"], note: "family study without known cancer"}
