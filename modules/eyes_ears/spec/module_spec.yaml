@@ -2,7 +2,26 @@ schema_version: '1.0'
 module:
   name: eyes_ears
   title: Eyes and ears
+  description: DNA spots linked to glaucoma, Fuchs dystrophy, keratoconus and the thickness of the cornea. Two spots have a
+    large effect, the rest small ones. Ears come in a later version. An eye check, not DNA, finds these conditions.
   report_title: Eyes and ears
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  icon: eye
+  color: '#00b5ad'
+  icon_set: fomantic
   version: 0.1.0
+defaults:
+  curator: just-dna-seq
+  method: gwas-lead
 genome_build: GRCh38
+authorship:
+- who: claude-opus-5-5
+  role: created
+  kind:
+  - ai
+  - agent
+  at: '2026-12-16'
+weighting:
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Only the two tier S spots carry a risk state.'
+  method: 'Every row is a genome-wide significant lead of its trait''s study. Tier S: odds at least doubled and replicated
+    (TCF4 for Fuchs dystrophy, MYOC for glaucoma). A: replicated in an independent sample. B: no such replication.'
+  note: Do not sum anything here into a score. The four traits are separate, and a thinner cornea is not itself a disease.
