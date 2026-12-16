@@ -34,12 +34,11 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **On the test registry, with the model-reviewer (2026-12-16 ~12:10 CET):** bodybuilding 2.0.0 (34f5690a…50bd, 244 variants; goes to
   production as a new just-dna-seq/bodybuilding, the old one is antonkulaga's) and Big Five 3.2.7 (4a6e0539…feac). Both need the pass:
   Anton's "publish first" covers skin_looks and thrombophilia only. Logos drawn by scratchpad logo/mk.py, in each spec/.
-- **lipidmetabolism, started 2026-12-16 ~12:30 CET.** Graham 2021 (pmid-34887591) ST.5 cached; generator scratchpad lip/gen.py. Seed
-  against ST.5 (1,016 index variants): 750 equal, 54 with another beta (the table wins), 212 in the table for HDL-C only, so HDL-C
-  becomes a reported trait. Graham includes MVP and deCODE: Klarin 2018 and Snaebjarnarson 2023 are not independent, so tier B, not A.
-  After the block: 10 published-OR rows, 21 Lp(a) conditional rows (33462484), 15 legacy rows.
-- **Next:** lipidmetabolism (1,062 seed variants); coronary 2.4.1 with pgs.csv (floor 0.5; `check alleles --seed coronary` did not
-  finish in 400 s, run it in the background) and lactose_tolerance once cleared.
+- **lipidmetabolism 3.0.0** (2026-12-16 16:05 CET): 1,062 rows (one dropped), digest 961882ca, test registry, reports with the
+  model-reviewer (650759775). Generators scratchpad lip/gen.py and lip/hand.py. Graham includes MVP, deCODE and UKB: no tier A.
+- **Next:** coronary 2.4.1 with pgs.csv (match_rate_floor 0.5, training_ancestry, research_tier: just-dna-lite 63d9fce reads them;
+  tell just-dna-lite/lead when the test build is up); `check alleles --seed coronary` first, in the background. Then lactose_tolerance
+  once cleared, and production of vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0, lipidmetabolism 3.0.0 as each passes.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
   is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
   ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release
