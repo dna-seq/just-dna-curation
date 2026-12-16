@@ -1,0 +1,84 @@
+rsid: rs6787621
+gene: LPP
+group: glaucoma_lead
+trait: glaucoma
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gharahkhani 2021 for open-angle glaucoma, Supplementary Data 4 (pmid-33627673#q41): T
+  against G, OR 0.92626 per copy, P 2.947e-14, 34,179 cases and 349,321 controls of three ancestries (European alone: OR 0.936505,
+  P 9.379e-06); shown as 0.93. 23andMe, separate: beta -0.0685 for T, P 6.48e-17, same direction: tier A. No weight. Gene:
+  the first named one of the paper's nearest genes ("LPP"), a label.
+tier:
+  value: A
+  cites:
+  - pmid-33627673#q41
+  - pmid-33627673#q3
+effect:
+  effect_allele: T
+  effect_size: 0.93
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33627673#q41
+  - pmid-33627673#q2
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Lower glaucoma odds: 2 T (×0.93/copy)'
+  conclusion: >-
+    At this spot near the LPP gene you carry two copies of the T version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, each copy of the T version went with 0.93 times the odds of glaucoma (P = 2.9e-14); above 1 means higher odds,
+    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The T version is the less common
+    one in Europeans, on about 30 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Lower glaucoma odds: 1 T (×0.93/copy)'
+  conclusion: >-
+    At this spot near the LPP gene you carry one copy of the T version and one of the G version. Open-angle glaucoma slowly
+    damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European,
+    Asian and African ancestry, each copy of the T version went with 0.93 times the odds of glaucoma (P = 2.9e-14); above
+    1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The T version
+    is the less common one in Europeans, on about 30 % of chromosomes. This is not a diagnosis: age, family history and eye
+    pressure count more than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your
+    result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Glaucoma odds: 0 T copies'
+  conclusion: >-
+    At this spot near the LPP gene you carry two copies of the G version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, each copy of the T version went with 0.93 times the odds of glaucoma (P = 2.9e-14); above 1 means higher odds,
+    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The T version is the less common
+    one in Europeans, on about 30 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
+studies:
+- note: pmid-33627673
+  quote: q41
+  role: anchor
+  trait: glaucoma
+  population: 'Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry'
+  ancestry:
+  - AFR
+  - EAS
+  - EUR
+  p_value: '2.947e-14'
+  p_value_num: 2.947e-14
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.92626
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4
+  sample_size: 383500
+  sample_unit: individuals
+  n_cases: 34179
+  curator: claude-opus-5-5

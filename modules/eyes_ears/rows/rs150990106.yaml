@@ -1,0 +1,80 @@
+rsid: rs150990106
+gene: LAMB1
+group: fuchs_lead
+trait: fuchs_dystrophy
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gorman 2024 for Fuchs dystrophy, Table 2 (pmid-38582945#q15): A against G, frequency
+  0.02, OR 1.75 (1.45-2.10), P 4.33 × 10−9. By cohort (Supplementary Data 3, pmid-38582945#q27): MVP European OR 1.70, P 1.8e-7;
+  Afshari 2017, external, OR 1.99, P 0.0027. Genome-wide significant in neither European cohort alone: tier B. No weight.
+  Gene: the paper's predicted causal gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-38582945#q27
+  - pmid-38582945#q4
+effect:
+  effect_allele: A
+  effect_size: 1.75
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38582945#q15
+  - pmid-38582945#q3
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 2 A (×1.75)'
+  conclusion: >-
+    At this spot near the LAMB1 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version
+    went with 1.75 times the odds of the disease against the G version (P = 4.3e-9); above 1 means higher odds, below 1 lower.
+    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The A version
+    is the less common one, on about 2 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 1 A (×1.75)'
+  conclusion: >-
+    At this spot near the LAMB1 gene you carry one copy of the A version and one of the G version. Fuchs dystrophy slowly
+    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909
+    without, the A version went with 1.75 times the odds of the disease against the G version (P = 4.3e-9); above 1 means
+    higher odds, below 1 lower. It reached the genome-wide threshold only when two studies were combined, so it still needs
+    confirming. The A version is the less common one, on about 2 % of chromosomes. The study gives no separate figure for
+    two copies. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fuchs dystrophy odds: 0 A copies'
+  conclusion: >-
+    At this spot near the LAMB1 gene you carry two copies of the G version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version
+    went with 1.75 times the odds of the disease against the G version (P = 4.3e-9); above 1 means higher odds, below 1 lower.
+    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The A version
+    is the less common one, on about 2 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+studies:
+- note: pmid-38582945
+  quote: q15
+  role: anchor
+  trait: fuchs_dystrophy
+  population: Million Veteran Program (European ancestry) and Afshari 2017 (European)
+  ancestry:
+  - EUR
+  p_value: 4.33 × 10−9
+  p_value_num: 4.33e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.75
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  ci: 1.45-2.10
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+  sample_size: 258564
+  sample_unit: individuals
+  n_cases: 3655
+  curator: claude-opus-5-5

@@ -1,0 +1,81 @@
+rsid: rs9303111
+gene: HS3ST3B1
+group: fuchs_lead
+trait: fuchs_dystrophy
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gorman 2024 for Fuchs dystrophy, Table 2 (pmid-38582945#q18): C against A, frequency
+  0.32, OR 0.81 (0.76-0.85), P 1.17 × 10−13. By cohort (Supplementary Data 3, pmid-38582945#q30): MVP European OR 0.83, P
+  1.4e-7; Afshari 2017, external, OR 0.75, P 3.7e-7. Genome-wide significant in neither European cohort alone: tier B. No
+  weight. Gene: the paper's predicted causal gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-38582945#q30
+  - pmid-38582945#q4
+effect:
+  effect_allele: C
+  effect_size: 0.81
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_model: unknown
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-38582945#q18
+  - pmid-38582945#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower Fuchs odds: 2 C (×0.81)'
+  conclusion: >-
+    At this spot near the HS3ST3B1 gene you carry two copies of the C version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the C version
+    went with 0.81 times the odds of the disease against the A version (P = 1.2e-13); above 1 means higher odds, below 1 lower.
+    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The C version
+    is the less common one, on about 32 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Lower Fuchs odds: 1 C (×0.81)'
+  conclusion: >-
+    At this spot near the HS3ST3B1 gene you carry one copy of the C version and one of the A version. Fuchs dystrophy slowly
+    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794
+    without, the C version went with 0.81 times the odds of the disease against the A version (P = 1.2e-13); above 1 means
+    higher odds, below 1 lower. It reached the genome-wide threshold only when two studies were combined, so it still needs
+    confirming. The C version is the less common one, on about 32 % of chromosomes. The study gives no separate figure for
+    two copies. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Fuchs dystrophy odds: 0 C copies'
+  conclusion: >-
+    At this spot near the HS3ST3B1 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the C version
+    went with 0.81 times the odds of the disease against the A version (P = 1.2e-13); above 1 means higher odds, below 1 lower.
+    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The C version
+    is the less common one, on about 32 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+studies:
+- note: pmid-38582945
+  quote: q18
+  role: anchor
+  trait: fuchs_dystrophy
+  population: Million Veteran Program (European, African ancestry) and Afshari 2017 (European)
+  ancestry:
+  - EUR
+  - AFR
+  p_value: 1.17 × 10−13
+  p_value_num: 1.17e-13
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.81
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  ci: 0.76-0.85
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+  sample_size: 337764
+  sample_unit: individuals
+  n_cases: 3970
+  curator: claude-opus-5-5

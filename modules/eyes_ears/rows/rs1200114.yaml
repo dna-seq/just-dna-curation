@@ -1,0 +1,82 @@
+rsid: rs1200114
+gene: ATP1B1
+group: fuchs_lead
+trait: fuchs_dystrophy
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gorman 2024 for Fuchs dystrophy, Table 2 (pmid-38582945#q22): A against G, frequency
+  0.66, OR 0.73 (0.69-0.77), P 5.38 × 10−34; written here for the less common G, OR 1/0.73 = 1.37. By cohort (Supplementary
+  Data 3, pmid-38582945#q34): MVP European OR 0.74, P 1.3e-22; Afshari 2017, external, OR 0.70, P 8e-13. Genome-wide significant
+  in MVP European alone and replicated in Afshari: tier A. No weight. Gene: the paper's predicted causal gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-38582945#q34
+  - pmid-38582945#q4
+effect:
+  effect_allele: G
+  effect_size: 1.37
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_model: unknown
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38582945#q22
+  - pmid-38582945#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 2 G (×1.37)'
+  conclusion: >-
+    At this spot near the ATP1B1 gene you carry two copies of the G version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the G version
+    went with 1.37 times the odds of the disease against the A version (P = 5.4e-34); above 1 means higher odds, below 1 lower.
+    An independent study of 1,404 people with the disease found the same direction. The G version is the less common one,
+    on about 34 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 1 G (×1.37)'
+  conclusion: >-
+    At this spot near the ATP1B1 gene you carry one copy of the G version and one of the A version. Fuchs dystrophy slowly
+    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794
+    without, the G version went with 1.37 times the odds of the disease against the A version (P = 5.4e-34); above 1 means
+    higher odds, below 1 lower. An independent study of 1,404 people with the disease found the same direction. The G version
+    is the less common one, on about 34 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Fuchs dystrophy odds: 0 G copies'
+  conclusion: >-
+    At this spot near the ATP1B1 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the G version
+    went with 1.37 times the odds of the disease against the A version (P = 5.4e-34); above 1 means higher odds, below 1 lower.
+    An independent study of 1,404 people with the disease found the same direction. The G version is the less common one,
+    on about 34 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
+studies:
+- note: pmid-38582945
+  quote: q22
+  role: anchor
+  trait: fuchs_dystrophy
+  population: Million Veteran Program (European, African ancestry) and Afshari 2017 (European)
+  ancestry:
+  - EUR
+  - AFR
+  p_value: 5.38 × 10−34
+  p_value_num: 5.38e-34
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.73
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  ci: 0.69-0.77
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+  sample_size: 337764
+  sample_unit: individuals
+  n_cases: 3970
+  curator: claude-opus-5-5

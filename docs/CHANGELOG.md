@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- eyes_ears: its vocabulary and first 203 rows, Fuchs corneal dystrophy (Gorman 2024, 12 loci), open-angle glaucoma (Gharahkhani 2021, 121 loci, two further indels held) and corneal thickness (Choquet 2020, 70 loci, in micrometres); two strong variants, TCF4 and MYOC, at tier S. The plan review's amendments are in its requirements.
 - lactose_tolerance 2.0.0: description, heritability and readme written, built strictly (V7 18 of 18); four African and Arabian persistence variants beside the European one.
 - coronary 2.4.1: three published CAD polygenic scores in `spec/pgs.csv` (PGS003725, PGS000018, PGS005296; match floor 0.5, research only), the rows and study units re-exported; alleles checked on all 342 variants, seed lines included; built strictly (V7 1,026 of 1,026).
 - lipidmetabolism 3.0.0 built strictly (V7 3,183 of 3,183), run on both genomes with every finding equal to its source row, and on the test registry; with the model-reviewer.

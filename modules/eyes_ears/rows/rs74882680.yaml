@@ -1,0 +1,80 @@
+rsid: rs74882680
+gene: THSD7A
+group: fuchs_lead
+trait: fuchs_dystrophy
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gorman 2024 for Fuchs dystrophy, Table 2 (pmid-38582945#q14): G against A, frequency
+  0.02, OR 1.72 (1.48-2.00), P 2.78 × 10−12. By cohort (Supplementary Data 3, pmid-38582945#q26): MVP European OR 1.80, P
+  9.5e-12; Afshari 2017, external, OR 1.45, P 0.025. Genome-wide significant in MVP European alone and replicated in Afshari:
+  tier A. No weight. Gene: the paper's predicted causal gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-38582945#q26
+  - pmid-38582945#q4
+effect:
+  effect_allele: G
+  effect_size: 1.72
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38582945#q14
+  - pmid-38582945#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 2 G (×1.72)'
+  conclusion: >-
+    At this spot near the THSD7A gene you carry two copies of the G version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the G version
+    went with 1.72 times the odds of the disease against the A version (P = 2.8e-12); above 1 means higher odds, below 1 lower.
+    An independent study of 1,404 people with the disease found the same direction. The G version is the less common one,
+    on about 2 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher Fuchs odds: 1 G (×1.72)'
+  conclusion: >-
+    At this spot near the THSD7A gene you carry one copy of the G version and one of the A version. Fuchs dystrophy slowly
+    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909
+    without, the G version went with 1.72 times the odds of the disease against the A version (P = 2.8e-12); above 1 means
+    higher odds, below 1 lower. An independent study of 1,404 people with the disease found the same direction. The G version
+    is the less common one, on about 2 % of chromosomes. The study gives no separate figure for two copies. This is not a
+    diagnosis: an eye specialist finds the disease by examining the cornea.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Fuchs dystrophy odds: 0 G copies'
+  conclusion: >-
+    At this spot near the THSD7A gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the
+    clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the G version
+    went with 1.72 times the odds of the disease against the A version (P = 2.8e-12); above 1 means higher odds, below 1 lower.
+    An independent study of 1,404 people with the disease found the same direction. The G version is the less common one,
+    on about 2 % of chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
+studies:
+- note: pmid-38582945
+  quote: q14
+  role: anchor
+  trait: fuchs_dystrophy
+  population: Million Veteran Program (European ancestry) and Afshari 2017 (European)
+  ancestry:
+  - EUR
+  p_value: 2.78 × 10−12
+  p_value_num: 2.78e-12
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.72
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  ci: 1.48-2.00
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+  sample_size: 258564
+  sample_unit: individuals
+  n_cases: 3655
+  curator: claude-opus-5-5

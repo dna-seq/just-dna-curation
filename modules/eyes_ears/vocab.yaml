@@ -1,0 +1,43 @@
+# Eyes and ears: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-12-13) and the model-reviewer's
+# plan review (649633018). Trait ids searched in OLS4 with the plugin's search_trait_terms, 2026-12-16. A trait joins the list
+# with its first row: keratoconus next, corneal biomechanics, ears and balance later.
+
+traits:
+  fuchs_dystrophy: MONDO_0005321   # Fuchs' endothelial dystrophy (MONDO; EFO_0003946 is obsolete); Gorman 2024
+  glaucoma: MONDO_0005338          # open-angle glaucoma (MONDO; EFO_0004190 is obsolete, replaced by it); Gharahkhani 2021
+  corneal_thickness: EFO_0005213   # central corneal thickness (EFO); Choquet 2020, micrometres
+
+tiers:
+  - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 for a condition), robustly replicated: genome-wide significant in two or more independent samples, same allele and direction"}
+  - {name: A, priority: high, holds: "a lead of the source GWAS that replicated: in a sample independent of the one it was found in (P < 0.05, same allele and direction); waits while independence is unknown"}
+  - {name: B, priority: medium, holds: "a lead of the source GWAS (P < 5e-8) with no such replication: none was run, or it did not reach P < 0.05 (the row says which)"}
+  - {name: C, priority: low, holds: "not genome-wide significant for the trait: research queue, not released"}
+  - {name: D, priority: low, holds: "contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 3); S rows name the raised odds, still unweighted
+
+groups:   # one per trait, so the export's category names it
+  fuchs_lead: {method: gwas-lead, category: "Fuchs corneal dystrophy", source: "Gorman 2024, PMID 38582945, Table 2"}
+  glaucoma_lead: {method: gwas-lead, category: "Glaucoma (open-angle)", source: "Gharahkhani 2021, PMID 33627673, Supplementary Data 4"}
+  corneal_thickness_lead: {method: gwas-lead, category: "Corneal thickness", source: "Choquet 2020, PMID 32528159, Supplementary Data 4"}
+
+directions: [higher, lower, unknown]   # the odds of the condition, or a thicker or thinner cornea
+orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one); direction says whether it goes with higher or lower odds of the condition"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the variant is a lead for another of the module's traits; value: that trait
+  - "also_in:"            # the variant is in another just-dna module; value: the module
+  - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+
+heritability:   # how heritable each reported trait is (the scout, 2026-12-16; Anton: 'If it is low heritable the user must know')
+  - {trait: "Fuchs corneal dystrophy", kind: "snp", value: "0.43", cites: ["pmid-38582945#q1"], note: "very uncertain (standard error 0.32); partly single-gene (TCF4)"}
+  - {trait: "central corneal thickness", kind: "twin", value: "0.68–0.95", cites: ["pmid-32528159#q1"], note: "broad-sense"}
+  - {trait: "central corneal thickness", kind: "snp", value: "0.425", cites: ["pmid-32528159#q2"]}

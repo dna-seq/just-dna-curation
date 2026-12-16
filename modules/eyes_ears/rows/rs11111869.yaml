@@ -1,0 +1,85 @@
+rsid: rs11111869
+gene: GLT8D2
+group: corneal_thickness_lead
+trait: corneal_thickness
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Choquet 2020 for central corneal thickness, Supplementary Data 4 (pmid-32528159#q60):
+  G against A, beta -3.18 µm (SE 0.31), P 4.6 x 10-25, 44,039 people; effect allele by Supplementary Data 6, where G is A1
+  at frequency 0.8283 (pmid-32528159#q130); written here for the less common A, so the sign is turned. GERA alone: -3.02 (0.49),
+  P 5.4 x 10-10; IGGC alone: -3.29 (0.40), P 1.2 x 10-16: tier A. No weight. Gene: the paper's locus name ("GLT8D2"), a label.
+tier:
+  value: A
+  cites:
+  - pmid-32528159#q60
+  - pmid-32528159#q7
+effect:
+  effect_allele: A
+  effect_size: 3.18
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
+  effect_model: per_allele
+  oriented_from: G
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32528159#q60
+  - pmid-32528159#q130
+  - pmid-32528159#q4
+  - pmid-32528159#q6
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Thicker cornea: 2 A (+3.18 µm/copy)'
+  conclusion: >-
+    At this spot near the GLT8D2 gene you carry two copies of the A version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the A version
+    went with a cornea 3.18 micrometres thicker (P = 4.6e-25). Both groups of people in the study showed it, one of them strongly
+    enough alone. The A version is the less common one, on about 17 % of chromosomes in White Americans. One spot moves the
+    thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a
+    diagnosis: an eye specialist measures the thickness directly.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Thicker cornea: 1 A (+3.18 µm/copy)'
+  conclusion: >-
+    At this spot near the GLT8D2 gene you carry one copy of the A version and one of the G version. The cornea is the clear
+    front of the eye, about 550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries,
+    each copy of the A version went with a cornea 3.18 micrometres thicker (P = 4.6e-25). Both groups of people in the study
+    showed it, one of them strongly enough alone. The A version is the less common one, on about 17 % of chromosomes in White
+    Americans. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus,
+    but this is not a diagnosis: an eye specialist measures the thickness directly.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Corneal thickness: 0 A copies'
+  conclusion: >-
+    At this spot near the GLT8D2 gene you carry two copies of the G version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the A version
+    went with a cornea 3.18 micrometres thicker (P = 4.6e-25). Both groups of people in the study showed it, one of them strongly
+    enough alone. The A version is the less common one, on about 17 % of chromosomes in White Americans. One spot moves the
+    thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a
+    diagnosis: an eye specialist measures the thickness directly.
+studies:
+- note: pmid-32528159
+  quote: q60
+  role: anchor
+  trait: corneal_thickness
+  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  p_value: 4.6 x 10-25
+  p_value_num: 4.6e-25
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -3.18
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression on additive dosage per study, fixed-effect meta-analysis; Supplementary Data 4
+  sample_size: 44039
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,85 @@
+rsid: rs1893261
+gene: TLCD5
+group: glaucoma_lead
+trait: glaucoma
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gharahkhani 2021 for open-angle glaucoma, Supplementary Data 4 (pmid-33627673#q91): A
+  against G, OR 1.08904 per copy, P 4.339e-20, 34,179 cases and 349,321 controls of three ancestries (European alone: OR 1.08915,
+  P 9.834e-11); shown as 1.09. 23andMe, separate: beta 0.0758 for A, P 1.05e-24, same direction: tier A. The samples differ
+  (heterogeneity P 0.04386). No weight. Gene: the first named one of the paper's nearest genes ("TLCD5/ARHGEF12/TMEM136"),
+  a label.
+tier:
+  value: A
+  cites:
+  - pmid-33627673#q91
+  - pmid-33627673#q3
+effect:
+  effect_allele: A
+  effect_size: 1.09
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33627673#q91
+  - pmid-33627673#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher glaucoma odds: 2 A (×1.09/copy)'
+  conclusion: >-
+    At this spot near the TLCD5 gene you carry two copies of the A version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, each copy of the A version went with 1.09 times the odds of glaucoma (P = 4.3e-20); above 1 means higher odds,
+    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common
+    one in Europeans, on about 38 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher glaucoma odds: 1 A (×1.09/copy)'
+  conclusion: >-
+    At this spot near the TLCD5 gene you carry one copy of the A version and one of the G version. Open-angle glaucoma slowly
+    damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European,
+    Asian and African ancestry, each copy of the A version went with 1.09 times the odds of glaucoma (P = 4.3e-20); above
+    1 means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version
+    is the less common one in Europeans, on about 38 % of chromosomes. This is not a diagnosis: age, family history and eye
+    pressure count more than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your
+    result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Glaucoma odds: 0 A copies'
+  conclusion: >-
+    At this spot near the TLCD5 gene you carry two copies of the G version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, each copy of the A version went with 1.09 times the odds of glaucoma (P = 4.3e-20); above 1 means higher odds,
+    below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common
+    one in Europeans, on about 38 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
+studies:
+- note: pmid-33627673
+  quote: q91
+  role: anchor
+  trait: glaucoma
+  population: 'Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry'
+  ancestry:
+  - AFR
+  - EAS
+  - EUR
+  p_value: '4.339e-20'
+  p_value_num: 4.339e-20
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.08904
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4
+  sample_size: 383500
+  sample_unit: individuals
+  n_cases: 34179
+  curator: claude-opus-5-5

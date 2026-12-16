@@ -1,0 +1,85 @@
+rsid: rs4785955
+gene: LOC100507501
+group: corneal_thickness_lead
+trait: corneal_thickness
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Choquet 2020 for central corneal thickness, Supplementary Data 4 (pmid-32528159#q72):
+  G against T, beta 1.79 µm (SE 0.30), P 3.3 x 10-9, 44,039 people; effect allele by Supplementary Data 6, where G is A1 at
+  frequency 0.7427 (pmid-32528159#q142); written here for the less common T, so the sign is turned. GERA alone: 1.57 (0.45),
+  P 0.00049; IGGC alone: 1.98 (0.41), P 1.4 x 10-6: tier B. No weight. Gene: the paper's locus name ("LOC100507501"), a label.
+tier:
+  value: B
+  cites:
+  - pmid-32528159#q72
+  - pmid-32528159#q7
+effect:
+  effect_allele: T
+  effect_size: -1.79
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
+  effect_model: per_allele
+  oriented_from: G
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-32528159#q72
+  - pmid-32528159#q142
+  - pmid-32528159#q4
+  - pmid-32528159#q6
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Thinner cornea: 2 T (−1.79 µm/copy)'
+  conclusion: >-
+    At this spot near the LOC100507501 gene you carry two copies of the T version. The cornea is the clear front of the eye,
+    about 550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the T
+    version went with a cornea 1.79 micrometres thinner (P = 3.3e-9). It was strong enough only when two groups of people
+    were combined, so it still needs confirming. The T version is the less common one, on about 26 % of chromosomes in White
+    Americans. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus,
+    but this is not a diagnosis: an eye specialist measures the thickness directly.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Thinner cornea: 1 T (−1.79 µm/copy)'
+  conclusion: >-
+    At this spot near the LOC100507501 gene you carry one copy of the T version and one of the G version. The cornea is the
+    clear front of the eye, about 550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries,
+    each copy of the T version went with a cornea 1.79 micrometres thinner (P = 3.3e-9). It was strong enough only when two
+    groups of people were combined, so it still needs confirming. The T version is the less common one, on about 26 % of chromosomes
+    in White Americans. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma
+    and keratoconus, but this is not a diagnosis: an eye specialist measures the thickness directly.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Corneal thickness: 0 T copies'
+  conclusion: >-
+    At this spot near the LOC100507501 gene you carry two copies of the G version. The cornea is the clear front of the eye,
+    about 550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the T
+    version went with a cornea 1.79 micrometres thinner (P = 3.3e-9). It was strong enough only when two groups of people
+    were combined, so it still needs confirming. The T version is the less common one, on about 26 % of chromosomes in White
+    Americans. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus,
+    but this is not a diagnosis: an eye specialist measures the thickness directly.
+studies:
+- note: pmid-32528159
+  quote: q72
+  role: anchor
+  trait: corneal_thickness
+  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  p_value: 3.3 x 10-9
+  p_value_num: 3.3e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.79
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression on additive dosage per study, fixed-effect meta-analysis; Supplementary Data 4
+  sample_size: 44039
+  sample_unit: individuals
+  curator: claude-opus-5-5

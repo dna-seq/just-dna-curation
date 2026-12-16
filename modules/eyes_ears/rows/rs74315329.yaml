@@ -1,0 +1,92 @@
+rsid: rs74315329
+gene: MYOC
+group: glaucoma_lead
+trait: glaucoma
+verdict: added
+verdict_reason: >-
+  A genome-wide significant locus of Gharahkhani 2021 for open-angle glaucoma, Supplementary Data 4 (pmid-33627673#q20): A
+  against G, OR 5.46957, P 3.761e-52, 34,179 cases and 349,321 controls of three ancestries (European alone: OR 8.24082, P
+  4.62e-33); shown as 5.47. 23andMe, separate: beta 1.1 for A, P 1.07e-42, same direction: genome-wide significant in European,
+  UK Biobank and 23andMe samples, each alone, and OR above 2: tier S. The samples differ (heterogeneity P 0.002587). No weight.
+  Gene: the first named one of the paper's nearest genes ("MYOC"), a label.
+tier:
+  value: S
+  cites:
+  - pmid-33627673#q20
+  - pmid-33627673#q3
+  - pmid-33627673#q6
+effect:
+  effect_allele: A
+  effect_size: 5.47
+  effect_measure: OR
+  effect_unit: odds ratio of primary open-angle glaucoma for the effect allele
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33627673#q20
+  - pmid-33627673#q2
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Higher glaucoma odds: 2 A (×5.47)'
+  conclusion: >-
+    At this spot near the MYOC gene you carry two copies of the A version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, the A version went with 5.47 times the odds of glaucoma (P = 3.8e-52); above 1 means higher odds, below 1 lower.
+    A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common one in Europeans,
+    on about 0.3 % of chromosomes. This is a known disease variant that cuts the MYOC protein short, and one of the strongest
+    single effects on glaucoma. The figure differs between groups, from about 3 to 8 times the odds, and carrying it does
+    not mean you will get glaucoma. The study gives no separate figure for two copies. Since you carry it, book an eye examination
+    with pressure and optic nerve checks, tell the eye doctor about this result, and have it confirmed by a clinical test.
+    This is not a diagnosis: an eye pressure and optic nerve check finds glaucoma early whatever your result.
+- genotype: A/G
+  state: risk
+  phenotype: 'Higher glaucoma odds: 1 A (×5.47)'
+  conclusion: >-
+    At this spot near the MYOC gene you carry one copy of the A version and one of the G version. Open-angle glaucoma slowly
+    damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European,
+    Asian and African ancestry, the A version went with 5.47 times the odds of glaucoma (P = 3.8e-52); above 1 means higher
+    odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less
+    common one in Europeans, on about 0.3 % of chromosomes. This is a known disease variant that cuts the MYOC protein short,
+    and one of the strongest single effects on glaucoma. The figure differs between groups, from about 3 to 8 times the odds,
+    and carrying it does not mean you will get glaucoma. The study gives no separate figure for two copies. Since you carry
+    it, book an eye examination with pressure and optic nerve checks, tell the eye doctor about this result, and have it confirmed
+    by a clinical test. This is not a diagnosis: an eye pressure and optic nerve check finds glaucoma early whatever your
+    result.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Glaucoma odds: 0 A copies'
+  conclusion: >-
+    At this spot near the MYOC gene you carry two copies of the G version. Open-angle glaucoma slowly damages the nerve of
+    the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and African
+    ancestry, the A version went with 5.47 times the odds of glaucoma (P = 3.8e-52); above 1 means higher odds, below 1 lower.
+    A separate group of 43,254 people with glaucoma showed the same direction. The A version is the less common one in Europeans,
+    on about 0.3 % of chromosomes. This is a known disease variant that cuts the MYOC protein short, and one of the strongest
+    single effects on glaucoma. The figure differs between groups, from about 3 to 8 times the odds, and carrying it does
+    not mean you will get glaucoma. The study gives no separate figure for two copies. This is not a diagnosis: an eye pressure
+    and optic nerve check finds glaucoma early whatever your result.
+studies:
+- note: pmid-33627673
+  quote: q20
+  role: anchor
+  trait: glaucoma
+  population: 'Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry'
+  ancestry:
+  - AFR
+  - EAS
+  - EUR
+  p_value: '3.761e-52'
+  p_value_num: 3.761e-52
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 5.46957
+  effect_measure: OR
+  effect_unit: odds ratio of primary open-angle glaucoma for the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4
+  sample_size: 383500
+  sample_unit: individuals
+  n_cases: 34179
+  curator: claude-opus-5-5

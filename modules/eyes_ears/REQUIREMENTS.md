@@ -4,6 +4,17 @@ Draft 1, 2026-12-13, by the curator, from the scout's module plan (`scout/MODULE
 queue's entries for this module, 2026-11-30). Anton reads and corrects it; he is not asked to write it. What it lists
 under "Decisions" is the author's; each carries the default the work follows until he says otherwise.
 
+**Amended 2026-12-16** by the model-reviewer's plan review (649633018, accepted); where the text below differs, this holds:
+
+- First release: glaucoma and the cornea (Fuchs dystrophy, corneal thickness, keratoconus). Corneal biomechanics, ears and
+  balance come later, each only if it stands on its own.
+- A variant's displayed trait follows the release question, never the smaller P across traits, and no tier passes from one
+  trait to another.
+- Only direct genome-wide leads are released; tier C and multi-trait-only findings stay in a research queue. Tier D needs
+  convincing contrary evidence. Tier A waits while a replication sample's independence is unknown.
+- Rows are written for the less common allele, as skin_looks' melanoma ones are.
+- The TCF4 spot is reported as a marker; no text infers the repeat's length.
+
 ## What the module reports
 
 Where the reader's DNA sits on traits and common conditions of the eye and the ear, each from the largest genome-wide
