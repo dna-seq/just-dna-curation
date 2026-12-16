@@ -36,9 +36,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   Anton's "publish first" covers skin_looks and thrombophilia only. Logos drawn by scratchpad logo/mk.py, in each spec/.
 - **lipidmetabolism 3.0.0** (2026-12-16 16:05 CET): 1,062 rows (one dropped), digest 961882ca, test registry, reports with the
   model-reviewer (650759775). Generators scratchpad lip/gen.py and lip/hand.py. Graham includes MVP, deCODE and UKB: no tier A.
-- **Next:** coronary 2.4.1 with pgs.csv (match_rate_floor 0.5, training_ancestry, research_tier: just-dna-lite 63d9fce reads them;
-  tell just-dna-lite/lead when the test build is up); `check alleles --seed coronary` first, in the background. Then lactose_tolerance
-  once cleared, and production of vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0, lipidmetabolism 3.0.0 as each passes.
+- **coronary 2.4.1** (2026-12-16 17:10 CET, ebaa4710): digest df0d859e, test registry, pgs.csv with three scores; all 342 variants' alleles
+  clean. just-dna-lite/lead asked to render both genomes with the scores; then the model-reviewer, then production.
+- **Next:** lactose_tolerance once the reviewer clears it, and production of vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0,
+  lipidmetabolism 3.0.0 and coronary 2.4.1 as each passes; review fixes to skin (0.4.1) and thrombophilia (3.0.2) at once.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
   is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
   ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release
