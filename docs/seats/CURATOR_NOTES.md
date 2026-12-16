@@ -4,14 +4,17 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-16)
 
-- **Module held: skin_looks**, 280 rows; 0.3.2 (red hair, `dosage_model_poor` on the seven MC1R red hair rows,
-  d47de440) is in production under just-dna-seq. Atopic dermatitis (Budu-Aggrey 2023, 81 rows, 77 A / 4 B, 87c9f06d)
-  waits for the model-reviewer (asked 650560629, after coronary). Wrinkles: no row; Hamer 2018 has one unreplicated
-  spot, the scout found nothing larger (bf5493ed); default (b), no section, asked in skin_looks with a reply-by of
-  2026-12-16 12:00 CET; the alternative is Liu 2016's MC1R facial-age result (PMID 27133870), unread. Next: acne
-  (Teder-Laving 2024 with its correction PMID 37076744), then hand eczema, melanoma. Generators in order:
-  skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py, ad.py. Held: MSX2 rs6876712,
-  HERC2 rs1129038, V60L, I182Hfs, D294H; X-chromosome leads wait on how a man's single copy is shown.
+- **Module held: skin_looks**, 349 rows, 0.4.0 in production with its 150 newest rows unreviewed (Anton: publish, then fix
+  as +0.0.1): eczema 87c9f06d, acne d704772e, hand eczema f605e232, melanoma 6a619923 (three choices asked, 650659574).
+  The model-reviewer's findings go out as 0.4.1; tell the module seat. Wrinkles: no section (default, 2026-12-16).
+  Hand eczema's tier A waits for Rosenberg 2024's full text (every route refused). Generators:
+  skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py, ad.py, ac.py, he.py, mel.py.
+  Held: MSX2 rs6876712, HERC2 rs1129038, V60L, I182Hfs, D294H; X-chromosome leads wait on how a man's single copy is
+  shown.
+- **Module held: lactose_tolerance**, six rows (d4fb3f7f), with the model-reviewer (650591789), then the module seat
+  builds. No heritability figure: the sentence for its description is in its PROGRESS.
+- **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
+- **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
 - **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
   effect.cites (9ef44ade); trait_efo_id already on every export line; the module seat wrote study_units (5ca046db).
   Next: the model-reviewer, then the module seat's 2.4.1. The scout's 20 Aragam leads still wait for a holder.

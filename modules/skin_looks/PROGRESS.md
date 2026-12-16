@@ -5,10 +5,11 @@ The curator's order of work for this module, and why that order.
 ## Next
 
 - Facial wrinkles, Hamer 2018 (PMID 29555444), read 2026-12-16 (corpus/pmid-29555444.md): one genome-wide spot,
-  rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). No row
-  yet: whether a wrinkles section rests on one such spot, or waits for a larger study, is asked of the model-reviewer and
-  the scout. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. The scout (bf5493ed) found no
-  larger GWAS; Liu 2016's replicated MC1R facial-age result (PMID 27133870) is the one alternative, not yet read.
+  rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). **Decided
+  2026-12-16: no wrinkles section**, the default asked of the model-reviewer (650557217), who had not answered by the
+  12:00 CET reply-by; an objection reopens it. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. The scout (bf5493ed) found no
+  larger GWAS; Liu 2016's replicated MC1R facial-age result (PMID 27133870) is the one alternative, not read: the lead to reopen
+  the section with.
 - Atopic dermatitis, Budu-Aggrey 2023 (PMID 37794016), 2026-12-16 (the curator's skin/ad.py;
   corpus/pmid-37794016.md): the 81 European loci of Tables 1 and 2, its own section. Odds ratio per copy (within-cohort
   logistic regressions on allele dosage, Supplementary Methods). 23andMe Europeans (2.9 million, not a discovery cohort,

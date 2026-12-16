@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- lactose_tolerance: the heritability value 1 dropped, since its source computes none (`check rows` passes again and the module exports); its PROGRESS holds the sentence for the description. skin_looks: no wrinkles section, the default after an unanswered ask.
 - lipidmetabolism: its vocabulary and the 1,016 index variants read from Graham 2021's Supplementary Table 5 (378 LDL-C, 426 triglycerides, 212 HDL-C, now a reported trait), tier B: the study holds the Million Veteran Program and deCODE, so the scout's candidates are no independent replication. 54 effects corrected to the table's; two variants whose effect differs by ancestry show none.
 - bodybuilding 2.0.0 (digest 34f5690a…50bd) and big_five_personality_snps 3.2.7 (digest 4a6e0539…feac) built strict, V7 clean, run on both genomes without a mismatch, on the test registry and with the model-reviewer.
 - bodybuilding 2.0.0 curated by the module seat: the 13 old variants re-read (rs1044299 is C/T, not C/G; rs13107325 and rs11642015 re-cited to Tikkanen 2018; ACTN3 C, PPARGC1A and ADRB2 D as conflicting) and 231 lean-mass leads of Pei 2020 added (genome-wide significant in both sexes); draft requirements for Anton; no weights; a logo.

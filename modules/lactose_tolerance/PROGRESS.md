@@ -23,6 +23,9 @@ The curator's order of work for this module, and why that order.
   Ethiopia P 9.63e-24, Imtiaz 2007 Saudi biopsies, Enattah 2008 in vitro), rs41525747 -13907*G A (Jones P 1.91e-16),
   rs869051967 -14009*G A (Jones P 0.00008), rs145946881 -14010*C A (Tishkoff 2007 meta P 2.9e-7; Jones too rare, P 0.076).
   No weights (Decision 2's default changed: a dominant single switch has no meaningful sum). Waits for the
-  model-reviewer, then the module seat. Heritability for the description: the scout's scout/heritability.csv.
+  model-reviewer, then the module seat. Heritability has no
+  figure: no study read computes one, so the vocabulary has no entry. For the description, in place of "not known":
+  "Whether the enzyme stays active in adults is strongly inherited: in a Hungarian study all 52 pairs of identical twins
+  matched (PMID 6432676). Symptoms depend on more than this gene."
 
 ## Done
