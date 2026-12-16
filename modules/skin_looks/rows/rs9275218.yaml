@@ -1,0 +1,112 @@
+rsid: rs9275218
+gene: HLA-DRA
+group: atopic_dermatitis_lead
+trait: atopic_dermatitis
+verdict: added
+verdict_reason: >-
+  A European lead of Budu-Aggrey 2023 for atopic dermatitis, Table 1 (pmid-37794016#q37, legend q3, q4): effect allele G,
+  OR 1.06 (1.04 to 1.08), P 5.36E−10 in 60,653 cases and 804,329 controls (q1); 23andMe European replication OR 1.01, P 1.0E−04
+  (2,904,664 people, not a discovery cohort: q10, q11; q2). Same direction in an independent sample: tier A, no weight (Decision
+  4). The gene is the paper's top-ranked one, a label, not a causal claim.
+tier:
+  value: A
+  cites:
+  - pmid-37794016#q37
+  - pmid-37794016#q2
+  - pmid-37794016#q10
+effect:
+  effect_allele: G
+  effect_size: 1.06
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
+    logistic regressions on allele dosage
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37794016#q37
+  - pmid-37794016#q1
+  - pmid-37794016#q3
+  - pmid-37794016#q8
+  - pmid-37794016#q9
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher eczema odds: 2 G (×1.06/copy)'
+  conclusion: >-
+    At this spot near the HLA-DRA gene you carry two copies of the G version. In 40 European studies together (60,653 people
+    who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not), each copy of the G
+    version went with 1.06 times the odds of having had it (P = 5.4e-10); above 1 means higher odds, below 1 lower. A separate
+    23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 1.01 per copy, P = 0.0001).
+    The less common version here, G, is on about 34 % of chromosomes in Europeans. The effect of one spot is small, and most
+    eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care
+    matters far more than this spot.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Higher eczema odds: 1 G (×1.06/copy)'
+  conclusion: >-
+    At this spot near the HLA-DRA gene you carry one copy of the G version and one of the C version. In 40 European studies
+    together (60,653 people who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not),
+    each copy of the G version went with 1.06 times the odds of having had it (P = 5.4e-10); above 1 means higher odds, below
+    1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 1.01
+    per copy, P = 0.0001). The less common version here, G, is on about 34 % of chromosomes in Europeans. The effect of one
+    spot is small, and most eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses
+    eczema, and good skin care matters far more than this spot.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Eczema odds: 0 G copies'
+  conclusion: >-
+    At this spot near the HLA-DRA gene you carry two copies of the C version. In 40 European studies together (60,653 people
+    who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not), each copy of the G
+    version went with 1.06 times the odds of having had it (P = 5.4e-10); above 1 means higher odds, below 1 lower. A separate
+    23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 1.01 per copy, P = 0.0001).
+    The less common version here, G, is on about 34 % of chromosomes in Europeans. The effect of one spot is small, and most
+    eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care
+    matters far more than this spot.
+studies:
+- note: pmid-37794016
+  quote: q37
+  role: anchor
+  trait: atopic_dermatitis
+  population: Budu-Aggrey 2023 European discovery, 40 cohorts
+  ancestry:
+  - EUR
+  p_value: 5.36E−10
+  p_value_num: 5.36e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.06
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
+    logistic regressions on allele dosage
+  ci: 1.04 to 1.08
+  study_design: gwas_meta_analysis
+  statistical_test: fixed-effect meta-analysis (GWAMA) of within-cohort logistic regressions on allele dosage; Table 1
+  sample_size: 864982
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-37794016
+  quote: q37
+  role: replication
+  trait: atopic_dermatitis
+  population: 23andMe research participants of European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: 1.0E−04
+  p_value_num: 0.0001
+  stat_significance: not_significant
+  effect_allele: G
+  effect_size: 1.01
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
+    logistic regressions on allele dosage
+  ci: 1.01 to 1.02
+  study_design: gwas
+  statistical_test: logistic regression, additive model, likelihood ratio test; replicated at Bonferroni P < 6e-4
+  sample_size: 2904664
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -7,8 +7,14 @@ The curator's order of work for this module, and why that order.
 - Facial wrinkles, Hamer 2018 (PMID 29555444), read 2026-12-16 (corpus/pmid-29555444.md): one genome-wide spot,
   rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). No row
   yet: whether a wrinkles section rests on one such spot, or waits for a larger study, is asked of the model-reviewer and
-  the scout. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. Meanwhile: atopic dermatitis
-  (Budu-Aggrey 2023, PMID 37794016).
+  the scout. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. The scout (bf5493ed) found no
+  larger GWAS; Liu 2016's replicated MC1R facial-age result (PMID 27133870) is the one alternative, not yet read.
+- Atopic dermatitis, Budu-Aggrey 2023 (PMID 37794016), 2026-12-16 (the curator's skin/ad.py;
+  corpus/pmid-37794016.md): the 81 European loci of Tables 1 and 2, its own section. Odds ratio per copy (within-cohort
+  logistic regressions on allele dosage, Supplementary Methods). 23andMe Europeans (2.9 million, not a discovery cohort,
+  Supplementary Data 2) replicate all 81 on the same side of 1: 77 at A; 4 at B where the table marks a 23andMe
+  imputation batch effect (rs61816766, rs67766926, rs35570272, rs629326). Headline `Higher eczema odds: k E (×x/copy)`.
+  Not taken: the 44 secondary signals (P < 1e-5) and Table 3's multi-ancestry loci. Next: acne (its correction first).
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk
