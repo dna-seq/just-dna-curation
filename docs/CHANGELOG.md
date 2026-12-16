@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- bodybuilding 2.0.0 (digest 34f5690a…50bd) and big_five_personality_snps 3.2.7 (digest 4a6e0539…feac) built strict, V7 clean, run on both genomes without a mismatch, on the test registry and with the model-reviewer.
 - bodybuilding 2.0.0 curated by the module seat: the 13 old variants re-read (rs1044299 is C/T, not C/G; rs13107325 and rs11642015 re-cited to Tikkanen 2018; ACTN3 C, PPARGC1A and ADRB2 D as conflicting) and 231 lean-mass leads of Pei 2020 added (genome-wide significant in both sexes); draft requirements for Anton; no weights; a logo.
 - Logos for big_five_personality_snps, sleep_rhythm_quirks and skin_looks, drawn in the house style and set on their production cards (metadata, no new version).
 - big_five_personality_snps 3.2.7 spec: rs4269101 G/T, rs1400867 to tier C from its own table, strand cautions.

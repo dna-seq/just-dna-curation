@@ -105,5 +105,18 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-15T23:44:55+00:00",
     "source_commit": "910b64f"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/big_five_personality_snps@3.2.7",
+    "namespace": "test-just-dna-curation",
+    "name": "big_five_personality_snps",
+    "version": "3.2.7",
+    "owner": null,
+    "artifact_digest": "sha256:4a6e0539dc61ef659a3822b053332085aa03dcae74192cde50f0f490e471feac",
+    "content_signature": "sha256:336f84afc369a08b4cd0e50e80dad8feca9a98b7f439a29cf187a64d773e3b79",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-16T11:03:30+00:00",
+    "source_commit": "0b6e5ee9"
   }
 ]

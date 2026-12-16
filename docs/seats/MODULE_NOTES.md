@@ -31,8 +31,11 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **Wrong alternate alleles in seeds:** `check alleles` passes an allele the record holds but Europeans do not carry. After
   every genome run, read chk.py's misses: each is a candidate. Scan: EUR frequency above 0.01 not among the row's alleles.
   Coronary's 295 uncached variants are unchecked: run `check alleles coronary` before 2.4.1. Big Five rs4269101 is the curator's (3.2.7).
-- **Next:** bodybuilding (13 variants; share the ACTN3/PPARGC1A notes), then lipidmetabolism; coronary 2.4.1 with pgs.csv
-  (floor 0.5) and lactose_tolerance once cleared. Row generators are in the scratchpad (vo2/gen.py, thr/*.py), uncommitted.
+- **On the test registry, with the model-reviewer (2026-12-16 ~12:10 CET):** bodybuilding 2.0.0 (34f5690a…50bd, 244 variants; goes to
+  production as a new just-dna-seq/bodybuilding, the old one is antonkulaga's) and Big Five 3.2.7 (4a6e0539…feac). Both need the pass:
+  Anton's "publish first" covers skin_looks and thrombophilia only. Logos drawn by scratchpad logo/mk.py, in each spec/.
+- **Next:** lipidmetabolism (1,062 seed variants); coronary 2.4.1 with pgs.csv (floor 0.5; `check alleles --seed coronary` did not
+  finish in 400 s, run it in the background) and lactose_tolerance once cleared.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
   is the curator's) and coronary to production once 2.4.1 is cleared; then I curate thrombophilia myself, then vo2max
   ("if not much evidence then we can just flag stuff with weak one"), then lipidmetabolism. Thrombophilia's first release
