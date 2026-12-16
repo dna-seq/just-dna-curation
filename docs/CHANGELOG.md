@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- Big Five rs4269101: alleles corrected from the seed's A/T to G/T, the pair Europeans carry; most readers got no result for it in 3.2.6. No direction was or is given. For 3.2.7.
 - thrombophilia 3.0.1 on the test registry and in production; vo2max 3.0.0 on the test registry, with the model-reviewer.
 - skin_looks 0.4.0 on the test registry and in production (just-dna-seq/skin_looks, the same digest), published before the model-reviewer's pass on the person's word; review fixes ship as 0.4.1.
 - thrombophilia 3.0.1 (digest b8dbb76a…b1c9) and vo2max 3.0.0 (digest 46a95027…c41f) built, V7 clean.

@@ -8,30 +8,31 @@ verdict_reason: >-
   is cited for that provenance. The study's own table could not be reached (Kim 2022 cross-ancestry loci table: the main text
   is cached as the abstract only (no PMC copy); its Supplementary Tables 1-18 list the European loci, not these), so its result,
   allele and direction are unverified: tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same
-  text for every genotype. The seed pair A/T is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown,
-  not a lack of support. The seed's A/T pair is kept as the record holds it; both open genomes carry T/G or T/C here, and
-  no effect for G is inferred from A/T.
+  text for every genotype. Not D: an unreachable table is
+  unknown, not a lack of support. The pair is G/T, corrected 2026-12-16 from the seed's A/T (the module seat, 47f03588): 1000
+  Genomes Europeans carry G (0.69) and T (0.31) and no A, and the Catalog's effect allele T has frequency 0.325
+  (db-gwas-catalog-2026-12-08#q9), so the A/T row gave most readers no result. No strand question is left for G/T.
 previous_tier: none
 tier:
   value: U
   cites:
   - db-gwas-catalog-2026-12-08#q9
 genotypes:
-- genotype: A/A
+- genotype: G/G
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the SATB1-AS1 gene you carry two copies of the A version. Source table unverified: the GWAS
+    At this spot near the SATB1-AS1 gene you carry two copies of the G version. Source table unverified: the GWAS
     Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and European ancestry) as
     reporting this spot, but we could not reach the study's own table to check its result, so no direction is given
     here. The newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
     Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and
     this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
-- genotype: A/T
+- genotype: G/T
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the SATB1-AS1 gene you carry one copy of the A version and one of the T version. Source table
+    At this spot near the SATB1-AS1 gene you carry one copy of the G version and one of the T version. Source table
     unverified: the GWAS Catalog records an earlier study of wellbeing (Kim 2022, about 674,000 people of Korean and
     European ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
     direction is given here. The newest and largest personality study (about 1.1 million people) does not list it among
@@ -51,7 +52,6 @@ genotypes:
 flags:
 - token: legacy_affective
 - token: source_table_missing:kim2022_crossancestry_table
-- token: strand_unconfirmed
 studies:
 - note: pmid-35589828
   quote_absent: unchecked
