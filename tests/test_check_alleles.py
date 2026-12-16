@@ -134,3 +134,17 @@ def test_a_snp_row_keeps_its_palindrome_check_where_the_record_also_holds_an_ind
     rec = record(PALINDROME, tree / "cache", offline)
     rec = {**rec, "alleles": [*rec["alleles"], rec["alleles"][0] + "T"]}  # a multi-allelic site with an insertion
     assert rules(row_findings(row, rec, MODULE, Path("p.yaml"))) == [("p", "flags")]
+
+
+def test_the_seed_check_reads_every_seed_variant_no_row_replaces() -> None:
+    from just_dna_curation.alleles import seed_rows
+    import csv
+    d = REPO / "modules" / "coronary"
+    curated = {p.stem for p in (d / "rows").glob("*.yaml")}
+    seed = {l["rsid"] for l in csv.DictReader((d / "seed" / "variants.csv").open()) if l["rsid"].startswith("rs")}
+    got = seed_rows(d, curated)
+    assert {r["rsid"] for r, _ in got} == seed - curated and curated & seed
+    assert all(r["genotypes"] for r, _ in got)
+    ambiguous = {l["rsid"] for l in csv.DictReader((d / "seed" / "variants.csv").open())
+                 if "strand_ambiguous" in (l.get("flags") or "").split("|")} - curated
+    assert {r["rsid"] for r, _ in got if {"token": "strand_unconfirmed"} in r["flags"]} == ambiguous

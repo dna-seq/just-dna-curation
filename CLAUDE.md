@@ -145,7 +145,7 @@ verdicts only.
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
-- `uv run curate check alleles [MODULE ...]`: each row's alleles against the variant's GRCh38 record and its 1000 Genomes
+- `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes
   European frequencies (Ensembl, kept under `$CURATION_CACHE/ensembl/`); a record not read is unknown (exit 4).
 - `uv run curate fetch PMID ...`: an article's full text from Europe PMC, else PMC's copy at NCBI, else its abstract, into
   `$CURATION_CACHE` (exit 3: unreachable, retry).

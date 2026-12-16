@@ -327,12 +327,13 @@ def alleles_cmd(
     modules: list[str] = typer.Argument(None, help="Modules to check; every module with a vocabulary or a row when none."),
     root: Path = typer.Option(Path("."), help="The repository root."),
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings too."),
+    seed: bool = typer.Option(False, "--seed", help="Also the frozen seed's variants that no row replaces."),
 ) -> None:
     """Each row's alleles against the variant's GRCh38 record and its 1000 Genomes European frequencies (Ensembl, kept
     under $CURATION_CACHE/ensembl/): an allele not in the record, an effect allele printed on the reverse strand, an A/T or
     C/G pair at 0.4 to 0.6 without strand_unconfirmed. A record that cannot be read is unknown (exit 4), never a pass."""
     from .alleles import check_alleles
-    _report(sorted(_run(check_alleles, root, modules or None, _cache(), _get, _post_json), key=Finding.sort_key), verbose, root)
+    _report(sorted(_run(check_alleles, root, modules or None, _cache(), _get, _post_json, seed), key=Finding.sort_key), verbose, root)
 
 
 @app.command("index")

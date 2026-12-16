@@ -1,0 +1,7 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+12879365,10.1086/377590,PMC1180686,true,false,,,,,0,,,,,true,10.1086/377590,pubmed,resolved,2026-08-20T00:01:16Z
+29313844,10.1038/ncomms16015,PMC5510175,true,true,cc by,false,true,true,0,,,,,true,10.1038/ncomms16015,pubmed,resolved,2026-08-20T00:01:16Z
+32867330,10.3390/genes11091012,PMC7563119,true,true,cc by,false,true,true,0,,,,,true,10.3390/genes11091012,pubmed,resolved,2026-08-20T00:01:16Z
+33097823,10.1038/s42003-020-01334-0,PMC7585446,true,true,cc by,false,true,true,0,,,,,true,10.1038/s42003-020-01334-0,pubmed,resolved,2026-08-20T00:01:16Z
+37372415,10.3390/genes14061235,PMC10298527,true,true,cc by,false,true,true,0,,,,,true,10.3390/genes14061235,pubmed,resolved,2026-08-20T00:01:16Z
+40374629,10.1038/s41467-025-59383-0,PMC12081661,true,true,cc by,false,true,true,0,,,,,true,10.1038/s41467-025-59383-0,pubmed,resolved,2026-08-20T00:01:16Z

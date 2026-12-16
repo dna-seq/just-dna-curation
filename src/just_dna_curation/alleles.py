@@ -9,6 +9,7 @@ trimmed, at <cache>/ensembl/<rsid>.json."""
 
 from __future__ import annotations
 
+import csv
 import json
 import urllib.error
 from pathlib import Path
@@ -152,15 +153,43 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
     return out
 
 
+def seed_rows(module_dir: Path, curated: set[str]) -> list[tuple[dict, Path]]:
+    """The frozen seed's variants no row replaces, each as the fields the check reads: its genotypes, its effect allele,
+    and its flags (the seed's `strand_ambiguous` read as `strand_unconfirmed`). The path names the seed line's rsid."""
+    path = module_dir / "seed" / "variants.csv"
+    if not path.is_file():
+        return []
+    by: dict[str, dict] = {}
+    with path.open(newline="", encoding="utf-8") as f:
+        for line in csv.DictReader(f):
+            rsid = line.get("rsid") or ""
+            if not rsid.startswith("rs") or rsid in curated:
+                continue
+            row = by.setdefault(rsid, {"rsid": rsid, "genotypes": [], "flags": [], "effect": {}})
+            if line.get("genotype"):
+                row["genotypes"].append({"genotype": line["genotype"]})
+            if line.get("effect_allele") and not row["effect"]:
+                row["effect"] = {"effect_allele": line["effect_allele"]}
+            for token in (line.get("flags") or "").split("|"):
+                token = "strand_unconfirmed" if token == "strand_ambiguous" else token
+                if token and {"token": token} not in row["flags"]:
+                    row["flags"].append({"token": token})
+    return [(by[r], path.with_name(f"variants.csv#{r}")) for r in sorted(by)]
+
+
 def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Callable[[str], bytes],
-                  post: Callable[[str, bytes], bytes] | None = None) -> list[Finding]:
-    """Every row of the named modules (every module with a vocabulary or a row when none is named)."""
+                  post: Callable[[str, bytes], bytes] | None = None, seed: bool = False) -> list[Finding]:
+    """Every row of the named modules (every module with a vocabulary or a row when none is named); with `seed`, also
+    every variant of the frozen seed that no row replaces."""
     modules_dir = root / "modules"
     if not modules_dir.is_dir():
         raise FileNotFoundError(f"no modules directory: {modules_dir}")
     findings: list[Finding] = []
     names = sorted(set(modules)) if modules else module_names(root)
-    prefetch([p.stem for n in names for p in (modules_dir / n / "rows").glob("*.yaml")], cache, post)
+    seeds = {n: seed_rows(modules_dir / n, {p.stem for p in (modules_dir / n / "rows").glob("*.yaml")})
+             for n in names if seed and (modules_dir / n).is_dir()}
+    prefetch([p.stem for n in names for p in (modules_dir / n / "rows").glob("*.yaml")]
+             + [r["rsid"] for rows in seeds.values() for r, _ in rows], cache, post)
     for name in names:
         d = modules_dir / name
         if not d.is_dir():
@@ -169,4 +198,6 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
         for path in sorted((d / "rows").glob("*.yaml")):
             row = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
             findings += row_findings(row, record(str(row.get("rsid", path.stem)), cache, get), name, path)
+        for row, path in seeds.get(name, []):
+            findings += row_findings(row, record(row["rsid"], cache, get), name, path)
     return findings

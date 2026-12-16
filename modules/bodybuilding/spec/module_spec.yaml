@@ -1,0 +1,25 @@
+schema_version: '1.0'
+module:
+  name: bodybuilding
+  title: Bodybuilding genetics — lean mass, strength & fibre-type variants
+  description: Common variants associated with appendicular lean mass, hand-grip strength,
+    and muscle fibre-type composition relevant to bodybuilding and strength sports.
+    GWAS-scale loci carry per-allele effect sizes from UK Biobank; three classic candidate
+    genes (ACTN3, PPARGC1A, ADRB2) are expressed as categorical fibre-type and adrenergic
+    markers. Research/informational only.
+  report_title: Bodybuilding genetics — variant findings
+  icon: heartbeat
+  color: '#e03997'
+  icon_set: fomantic
+  version: 1.0.4
+defaults:
+  curator: ai-module-creator
+  method: literature-review
+genome_build: GRCh38
+authorship:
+- who: ai-module-creator
+  role: created
+  kind:
+  - ai
+  - agent
+  at: '2026-08-19'
