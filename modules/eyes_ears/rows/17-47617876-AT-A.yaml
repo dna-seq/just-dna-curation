@@ -1,9 +1,9 @@
-rsid: rs67114322
 gene: NPEPPS
 group: glaucoma_lead
 trait: glaucoma
 verdict: added
 verdict_reason: >-
+  Named by its position: dbSNP files insertions and deletions together under rs67114322, and this is the deletion of one letter.
   A genome-wide significant locus of Gharahkhani 2021 for open-angle glaucoma, Supplementary Data 4 (pmid-33627673#q119):
   A against AT, OR 0.938568 per copy, P 9.237e-09, 34,179 cases and 349,321 controls of three ancestries (European alone:
   OR 0.946769, P 0.008999); written here for the less common AT, OR 1/0.938568 = 1.07. 23andMe, separate: beta -0.0363 for

@@ -1,9 +1,9 @@
-rsid: rs35740987
 gene: GTF2E2
 group: glaucoma_lead
 trait: glaucoma
 verdict: added
 verdict_reason: >-
+  Named by its position: dbSNP files insertions and deletions together under rs35740987, and this is the deletion of one letter.
   A genome-wide significant locus of Gharahkhani 2021 for open-angle glaucoma, Supplementary Data 4 (pmid-33627673#q70): CA
   against C, OR 1.06812 per copy, P 2.98e-09, 34,179 cases and 349,321 controls of three ancestries (European alone: OR 1.07584,
   P 5.359e-05); written here for the less common C, OR 1/1.06812 = 0.94. 23andMe, separate: beta 0.0445 for CA, P 7.43e-10,
