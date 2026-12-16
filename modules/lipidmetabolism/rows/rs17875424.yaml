@@ -1,0 +1,73 @@
+rsid: rs17875424
+gene: ADRB1
+group: lipid_index
+trait: ldl
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q642): LDL 0.0148 SD per copy of TAA, genome-wide significant.
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q642
+effect:
+  effect_allele: TAA
+  effect_size: 0.0148
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q642
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL: 0 TAA copies'
+  conclusion: At this spot near the ADRB1 gene you carry two copies of the T version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the TAA version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.0148 standard deviations per TAA copy, P = 1.7e-11). The TAA version was on about 89 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: T/TAA
+  state: neutral
+  phenotype: 'Higher LDL: 1 TAA (+0.0148 SD/copy)'
+  conclusion: At this spot near the ADRB1 gene you carry one copy of the TAA version and one of the T version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the TAA version went
+    with higher LDL cholesterol, the "bad" cholesterol (+0.0148 standard deviations per TAA copy, P = 1.7e-11). The TAA version
+    was on about 89 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
+    many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
+    a doctor acts on.
+- genotype: TAA/TAA
+  state: neutral
+  phenotype: 'Higher LDL: 2 TAA (+0.0148 SD/copy)'
+  conclusion: At this spot near the ADRB1 gene you carry two copies of the TAA version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the TAA version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.0148 standard deviations per TAA copy, P = 1.7e-11). The TAA version was on about 89 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q642
+  role: anchor
+  trait: ldl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '1.7e-11'
+  p_value_num: 1.7e-11
+  stat_significance: significant
+  effect_allele: TAA
+  effect_size: 0.0148
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 10.76; SE 0.0022; Supplementary Table 5
+  sample_size: 1343970
+  sample_unit: individuals
+  curator: claude-opus-5-5

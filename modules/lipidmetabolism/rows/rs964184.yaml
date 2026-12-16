@@ -1,0 +1,122 @@
+rsid: rs964184
+gene: ZPR1
+group: lipid_index
+trait: triglycerides
+verdict: re-tiered
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q696): logTG 0.225 SD per copy of G, genome-wide significant.
+  No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q696
+  previous_tier: A
+effect:
+  effect_allele: G
+  effect_size: 0.225
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q696
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Triglycerides: 0 G copies'
+  conclusion: At this spot near the ZPR1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
+    blood fat (+0.2250 standard deviations per G copy, P = 8.8e-3807). The same version went with higher LDL cholesterol (+0.0405).
+    The same version went with lower HDL cholesterol (-0.0975). The G version was on about 16 % of chromosomes in that study.
+    This is a strong effect for a single spot, and other spots, food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 G (+0.2250 SD/copy)'
+  conclusion: At this spot near the ZPR1 gene you carry one copy of the G version and one of the C version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
+    with higher triglycerides, a blood fat (+0.2250 standard deviations per G copy, P = 8.8e-3807). The same version went
+    with higher LDL cholesterol (+0.0405). The same version went with lower HDL cholesterol (-0.0975). The G version was on
+    about 16 % of chromosomes in that study. This is a strong effect for a single spot, and other spots, food, weight, medicines
+    and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
+    is what a doctor acts on.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 G (+0.2250 SD/copy)'
+  conclusion: At this spot near the ZPR1 gene you carry two copies of the G version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
+    blood fat (+0.2250 standard deviations per G copy, P = 8.8e-3807). The same version went with higher LDL cholesterol (+0.0405).
+    The same version went with lower HDL cholesterol (-0.0975). The G version was on about 16 % of chromosomes in that study.
+    This is a strong effect for a single spot, and other spots, food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q696
+  role: anchor
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '8.8e-3807'
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.225
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 3806.05; SE 0.0017; Supplementary Table 5
+  sample_size: 1505300
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-34887591
+  quote: q694
+  role: other
+  trait: ldl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '1.9e-125'
+  p_value_num: 1.9e-125
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.0405
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 124.72; SE 0.0017; Supplementary Table 5
+  sample_size: 1476620
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-34887591
+  quote: q695
+  role: other
+  trait: hdl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '7.4e-717'
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0975
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 716.13; SE 0.0017; Supplementary Table 5
+  sample_size: 1529790
+  sample_unit: individuals
+  curator: claude-opus-5-5

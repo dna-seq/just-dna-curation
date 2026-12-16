@@ -1,0 +1,50 @@
+# Lipid metabolism: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-11-29) by the module seat,
+# 2026-12-16, on Anton's word ("then I am ok with lipids"). Departures from the draft, recorded here: no per-variant weights
+# (the new-module default since 2026-11-30); HDL cholesterol is a reported trait, because Graham 2021's table lists 212 of the
+# seed's variants for HDL only and every lipid test reports it.
+
+traits:
+  ldl: EFO_0004611                 # low density lipoprotein cholesterol measurement
+  triglycerides: EFO_0004530       # triglyceride measurement
+  hdl: EFO_0004612                 # high density lipoprotein cholesterol measurement
+  lpa: EFO_0006925                 # lipoprotein A measurement
+  coronary: MONDO_0005010          # coronary artery disorder, for the published carrier odds ratios
+
+tiers:
+  - {name: S, priority: high, holds: "moves a lipid by at least 0.5 SD, or changes coronary risk at least 1.5-fold (or to 0.67 or less), robustly supported"}
+  - {name: A, priority: high, holds: "genome-wide significant in the anchor GWAS and in at least one further publication with an independent sample, same allele and direction"}
+  - {name: B, priority: medium, holds: "genome-wide significant in the anchor GWAS only"}
+  - {name: C, priority: low, holds: "not genome-wide significant for a lipid trait"}
+  - {name: D, priority: low, holds: "contradicted, or null in a large GWAS or meta-analysis"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0; S rows may say risk or protective, still unweighted
+
+groups:
+  lipid_index: {method: gwas-lead, category: "Blood fats", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  lpa_conditional: {method: gwas-conditional, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
+  functional: {method: published-or, category: "Strong single changes", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
+  legacy: {method: expert-curated, category: "Older candidate variants", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
+
+directions: [higher, lower, unknown]   # on the trait
+orientation: "trait-raising: the allele that goes with a higher level of the fat, or with higher odds of coronary disease"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [lipid_index, lpa_conditional, functional, legacy]
+
+headline:
+  ldl: {name: "LDL", unit: "SD", higher: "Higher LDL", lower: "Lower LDL"}
+  triglycerides: {name: "Triglycerides", unit: "SD", higher: "Higher triglycerides", lower: "Lower triglycerides"}
+  hdl: {name: "HDL", unit: "SD", higher: "Higher HDL", lower: "Lower HDL"}
+  lpa: {name: "Lipoprotein(a)", unit: "SD", higher: "Higher Lp(a)", lower: "Lower Lp(a)"}
+
+significance:
+  significant: 5.0e-8
+  suggestive: 0.05
+
+flags:
+  - conditional               # an Lp(a) effect estimated together with the other LPA variants: never read alone
+  - weak_evidence             # below the genome-wide bar, or conflicting studies
+  - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
+  - "also_in:"                # computed by the check
+  - "locus_overlap:"

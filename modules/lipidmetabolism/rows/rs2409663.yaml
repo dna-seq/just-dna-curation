@@ -1,0 +1,73 @@
+rsid: rs2409663
+gene: PINX1
+group: lipid_index
+trait: ldl
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q512): LDL 0.0097 SD per copy of G, genome-wide significant.
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q512
+effect:
+  effect_allele: G
+  effect_size: 0.0097
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q512
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL: 0 G copies'
+  conclusion: At this spot near the PINX1 gene you carry two copies of the T version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.0097 standard deviations per G copy, P = 8.6e-14). The G version was on about 43 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Higher LDL: 1 G (+0.0097 SD/copy)'
+  conclusion: At this spot near the PINX1 gene you carry one copy of the G version and one of the T version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
+    with higher LDL cholesterol, the "bad" cholesterol (+0.0097 standard deviations per G copy, P = 8.6e-14). The G version
+    was on about 43 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
+    many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
+    a doctor acts on.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher LDL: 2 G (+0.0097 SD/copy)'
+  conclusion: At this spot near the PINX1 gene you carry two copies of the G version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.0097 standard deviations per G copy, P = 8.6e-14). The G version was on about 43 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q512
+  role: anchor
+  trait: ldl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '8.6e-14'
+  p_value_num: 8.6e-14
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.0097
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 13.07; SE 0.0013; Supplementary Table 5
+  sample_size: 1482560
+  sample_unit: individuals
+  curator: claude-opus-5-5

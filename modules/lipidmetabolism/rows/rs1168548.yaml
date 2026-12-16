@@ -1,0 +1,78 @@
+rsid: rs1168548
+gene: CLEC14A
+group: lipid_index
+trait: triglycerides
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q803): logTG 0.0068 SD per copy of T, genome-wide significant
+  in the paper''s ancestry-aware test (MR-MEGA, pvalue_GC in the quoted row), not in the averaged METAL effect. B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q803
+effect:
+  effect_allele: T
+  effect_size: 0.0068
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q803
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Triglycerides: 0 T copies'
+  conclusion: At this spot near the CLEC14A gene you carry two copies of the A version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
+    a blood fat (+0.0068 standard deviations per T copy, P = 1.2e-6). The T version was on about 66 % of chromosomes in that
+    study. The study's main test, which lets the effect differ between ancestry groups, passed the strict genome-wide bar;
+    averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food, weight,
+    medicines and the many other spots count together. A routine blood test shows your actual level, and that number, not
+    this result, is what a doctor acts on.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 T (+0.0068 SD/copy)'
+  conclusion: At this spot near the CLEC14A gene you carry one copy of the T version and one of the A version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
+    with higher triglycerides, a blood fat (+0.0068 standard deviations per T copy, P = 1.2e-6). The T version was on about
+    66 % of chromosomes in that study. The study's main test, which lets the effect differ between ancestry groups, passed
+    the strict genome-wide bar; averaged over all groups, as shown here, the link is less certain. One spot moves the level
+    only a little; food, weight, medicines and the many other spots count together. A routine blood test shows your actual
+    level, and that number, not this result, is what a doctor acts on.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 T (+0.0068 SD/copy)'
+  conclusion: At this spot near the CLEC14A gene you carry two copies of the T version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
+    a blood fat (+0.0068 standard deviations per T copy, P = 1.2e-6). The T version was on about 66 % of chromosomes in that
+    study. The study's main test, which lets the effect differ between ancestry groups, passed the strict genome-wide bar;
+    averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food, weight,
+    medicines and the many other spots count together. A routine blood test shows your actual level, and that number, not
+    this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q803
+  role: anchor
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '1.2e-6'
+  p_value_num: 1.2e-06
+  stat_significance: suggestive
+  effect_allele: T
+  effect_size: 0.0068
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 5.92; SE 0.0014; Supplementary Table 5
+  sample_size: 1496610
+  sample_unit: individuals
+  curator: claude-opus-5-5

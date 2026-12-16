@@ -1,0 +1,101 @@
+rsid: rs6054
+gene: FGB
+group: lipid_index
+trait: ldl
+verdict: re-tiered
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q318): LDL -0.1246 SD per copy of C, genome-wide significant.
+  No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q318
+  previous_tier: A
+effect:
+  effect_allele: T
+  effect_size: 0.1246
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: C
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q318
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'LDL: 0 T copies'
+  conclusion: At this spot near the FGB gene you carry two copies of the C version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.1246 standard deviations per T copy, P = 8.6e-31). The same version went with higher triglycerides
+    (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
+    number, not this result, is what a doctor acts on.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher LDL: 1 T (+0.1246 SD/copy)'
+  conclusion: At this spot near the FGB gene you carry one copy of the T version and one of the C version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
+    with higher LDL cholesterol, the "bad" cholesterol (+0.1246 standard deviations per T copy, P = 8.6e-31). The same version
+    went with higher triglycerides (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot
+    moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood test shows
+    your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher LDL: 2 T (+0.1246 SD/copy)'
+  conclusion: At this spot near the FGB gene you carry two copies of the T version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.1246 standard deviations per T copy, P = 8.6e-31). The same version went with higher triglycerides
+    (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
+    number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q318
+  role: anchor
+  trait: ldl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '8.6e-31'
+  p_value_num: 8.6e-31
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.1246
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 30.07; SE 0.0108; Supplementary Table 5
+  sample_size: 1305710
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-34887591
+  quote: q317
+  role: other
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '2.2e-27'
+  p_value_num: 2.2e-27
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.116
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 26.66; SE 0.0107; Supplementary Table 5
+  sample_size: 1311150
+  sample_unit: individuals
+  curator: claude-opus-5-5

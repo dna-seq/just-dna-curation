@@ -1,0 +1,74 @@
+rsid: rs17689024
+gene: MAFTRR
+group: lipid_index
+trait: triglycerides
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q889): logTG -0.0109 SD per copy of G, genome-wide significant.
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q889
+effect:
+  effect_allele: C
+  effect_size: 0.0109
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  oriented_from: G
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q889
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Triglycerides: 0 C copies'
+  conclusion: At this spot near the MAFTRR gene you carry two copies of the G version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides,
+    a blood fat (+0.0109 standard deviations per C copy, P = 5.1e-17). The C version was on about 30 % of chromosomes in that
+    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
+    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 C (+0.0109 SD/copy)'
+  conclusion: At this spot near the MAFTRR gene you carry one copy of the C version and one of the G version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
+    with higher triglycerides, a blood fat (+0.0109 standard deviations per C copy, P = 5.1e-17). The C version was on about
+    30 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
+    spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
+    acts on.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 C (+0.0109 SD/copy)'
+  conclusion: At this spot near the MAFTRR gene you carry two copies of the C version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides,
+    a blood fat (+0.0109 standard deviations per C copy, P = 5.1e-17). The C version was on about 30 % of chromosomes in that
+    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
+    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q889
+  role: anchor
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '5.1e-17'
+  p_value_num: 5.1e-17
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0109
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 16.29; SE 0.0013; Supplementary Table 5
+  sample_size: 1511660
+  sample_unit: individuals
+  curator: claude-opus-5-5

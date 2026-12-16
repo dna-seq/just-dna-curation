@@ -1,0 +1,100 @@
+rsid: rs150090666
+gene: PDE3B
+group: lipid_index
+trait: triglycerides
+verdict: re-tiered
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q660): logTG 0.3025 SD per copy of C, genome-wide significant.
+  No replication independent of Graham 2021 was read (its cohorts include the Million Veteran Program, deCODE and UK Biobank):
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q660
+  previous_tier: A
+effect:
+  effect_allele: C
+  effect_size: 0.3025
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q660
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Triglycerides: 0 C copies'
+  conclusion: At this spot near the PDE3B gene you carry two copies of the T version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides, a
+    blood fat (+0.3025 standard deviations per C copy, P = 5.8e-34). The same version went with lower HDL cholesterol (-0.3422).
+    The C version was on about over 99 % of chromosomes in that study. This is a strong effect for a single spot, and other
+    spots, food, weight, medicines and the many other spots count together. A routine blood test shows your actual level,
+    and that number, not this result, is what a doctor acts on.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 C (+0.3025 SD/copy)'
+  conclusion: At this spot near the PDE3B gene you carry one copy of the C version and one of the T version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
+    with higher triglycerides, a blood fat (+0.3025 standard deviations per C copy, P = 5.8e-34). The same version went with
+    lower HDL cholesterol (-0.3422). The C version was on about over 99 % of chromosomes in that study. This is a strong effect
+    for a single spot, and other spots, food, weight, medicines and the many other spots count together. A routine blood test
+    shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 C (+0.3025 SD/copy)'
+  conclusion: At this spot near the PDE3B gene you carry two copies of the C version. In the largest study of blood fats (Graham
+    2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides, a
+    blood fat (+0.3025 standard deviations per C copy, P = 5.8e-34). The same version went with lower HDL cholesterol (-0.3422).
+    The C version was on about over 99 % of chromosomes in that study. This is a strong effect for a single spot, and other
+    spots, food, weight, medicines and the many other spots count together. A routine blood test shows your actual level,
+    and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q660
+  role: anchor
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '5.8e-34'
+  p_value_num: 5.8e-34
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.3025
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 33.23; SE 0.0249; Supplementary Table 5
+  sample_size: 1082540
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-34887591
+  quote: q659
+  role: other
+  trait: hdl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '5.6e-43'
+  p_value_num: 5.6e-43
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.3422
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 42.25; SE 0.0249; Supplementary Table 5
+  sample_size: 1072410
+  sample_unit: individuals
+  curator: claude-opus-5-5

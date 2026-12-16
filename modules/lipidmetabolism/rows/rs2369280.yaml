@@ -1,0 +1,73 @@
+rsid: rs2369280
+gene: CCDC77
+group: lipid_index
+trait: triglycerides
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q709): logTG 0.0093 SD per copy of G, genome-wide significant.
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q709
+effect:
+  effect_allele: G
+  effect_size: 0.0093
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q709
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Triglycerides: 0 G copies'
+  conclusion: At this spot near the CCDC77 gene you carry two copies of the T version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
+    a blood fat (+0.0093 standard deviations per G copy, P = 5.6e-10). The G version was on about 28 % of chromosomes in that
+    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
+    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Higher triglycerides: 1 G (+0.0093 SD/copy)'
+  conclusion: At this spot near the CCDC77 gene you carry one copy of the G version and one of the T version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
+    with higher triglycerides, a blood fat (+0.0093 standard deviations per G copy, P = 5.6e-10). The G version was on about
+    28 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
+    spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
+    acts on.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher triglycerides: 2 G (+0.0093 SD/copy)'
+  conclusion: At this spot near the CCDC77 gene you carry two copies of the G version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
+    a blood fat (+0.0093 standard deviations per G copy, P = 5.6e-10). The G version was on about 28 % of chromosomes in that
+    study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
+    blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q709
+  role: anchor
+  trait: triglycerides
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '5.6e-10'
+  p_value_num: 5.6e-10
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.0093
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 9.25; SE 0.0015; Supplementary Table 5
+  sample_size: 1488400
+  sample_unit: individuals
+  curator: claude-opus-5-5

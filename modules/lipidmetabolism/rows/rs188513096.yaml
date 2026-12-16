@@ -1,0 +1,73 @@
+rsid: rs188513096
+gene: OR51A5P
+group: lipid_index
+trait: ldl
+verdict: kept
+verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q653): LDL 0.1919 SD per copy of T, genome-wide significant.
+  B.'
+tier:
+  value: B
+  cites:
+  - pmid-34887591#q653
+effect:
+  effect_allele: T
+  effect_size: 0.1919
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34887591#q653
+  - pmid-34887591#q3
+  - pmid-34887591#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'LDL: 0 T copies'
+  conclusion: At this spot near the OR51A5P gene you carry two copies of the A version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.1919 standard deviations per T copy, P = 3.3e-14). The T version was on about over 99 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Higher LDL: 1 T (+0.1919 SD/copy)'
+  conclusion: At this spot near the OR51A5P gene you carry one copy of the T version and one of the A version. In the largest
+    study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
+    with higher LDL cholesterol, the "bad" cholesterol (+0.1919 standard deviations per T copy, P = 3.3e-14). The T version
+    was on about over 99 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and
+    the many other spots count together. A routine blood test shows your actual level, and that number, not this result, is
+    what a doctor acts on.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher LDL: 2 T (+0.1919 SD/copy)'
+  conclusion: At this spot near the OR51A5P gene you carry two copies of the T version. In the largest study of blood fats
+    (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
+    the "bad" cholesterol (+0.1919 standard deviations per T copy, P = 3.3e-14). The T version was on about over 99 % of chromosomes
+    in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
+    A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+studies:
+- note: pmid-34887591
+  quote: q653
+  role: anchor
+  trait: ldl
+  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - AMR
+  - SAS
+  p_value: '3.3e-14'
+  p_value_num: 3.3e-14
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.1919
+  effect_measure: beta
+  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  study_design: gwas_meta_analysis
+  statistical_test: METAL fixed effects, -log10 P 13.48; SE 0.0253; Supplementary Table 5
+  sample_size: 994403
+  sample_unit: individuals
+  curator: claude-opus-5-5
