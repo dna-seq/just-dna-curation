@@ -32,7 +32,7 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   14 leads B, 123 heart-rate-informed C + selection_on_same_data, ACTN3/PPARGC1A from the meta-analyses, 13 legacy
   training-response rows read against HERITAGE; generator like thr/gen_ghouse.py.
 - **Thrombophilia 3.0.0, 2026-12-16 ~06:25 CET:** all 223 seed variants curated (222 + rs2036914 dropped); built strict
-  (digest 8ea4b053…f836, c0b2dfd4), V7 666/666; local genomes 200/200 each; Livia's genome has F5 Leiden C/T (risk).
+  (digest 8ea4b053…f836, c0b2dfd4), V7 666/666; local genomes 200/200 each.
   On the test registry (receipt c01dc398). Reports sent privately to model-reviewer (650608951); Lite asked for the
   official pair. Production (update just-dna-seq/thrombophilia 1.1.3) once the reviewer passes both. Next: vo2max.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
