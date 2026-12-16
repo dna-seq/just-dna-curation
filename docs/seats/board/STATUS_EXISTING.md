@@ -8,7 +8,7 @@
 🟡 **Being replaced by our curation:**
 • just-dna-seq/coronary 1.1.3 → our 2.4.1: units fixed, polygenic scores added, next to review (#1)
 • just-dna-seq/vo2max 1.1.3 → our 3.0.0: on the test registry, with the model-reviewer (#16)
-• eric-mods/lactose_tolerance 1.0.5 → our curated copy: six rows (four non-European variants), with the model-reviewer
+• eric-mods/lactose_tolerance 1.0.5 → our 2.0.0: on the test registry (16 Dec) with what the trait is and how heritable, run on both genomes, with the model-reviewer
 
 ⚪ **Queued for re-curation (real values, shared headlines):**
 • antonkulaga/bodybuilding 1.0.4 (being re-curated by the module seat) · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
