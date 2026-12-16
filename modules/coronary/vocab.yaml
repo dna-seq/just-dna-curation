@@ -132,6 +132,22 @@ seed_text_fixes:
 study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
   - {pmid: "36474045", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-36474045#q1]}   # Aragam 2022: "Beta estimates are per-allele estimates for the effect allele"
   - {pmid: "26343387", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-26343387#q5]}   # CARDIoGRAMplusC4D 2015: additive association results
+  - {pmid: "35915156", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-35915156#q7]}   # Tcheandjieu 2022 (MVP): additive genetic effect
+  - {pmid: "19164808", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-19164808#q11]}   # additive model, genotype coded 0, 1, 2
+  - {pmid: "22042884", measure: HR, unit: "hazard ratio per copy of the effect allele", cites: [pmid-22042884#q9]}   # PAGE 2011: Cox, additive mode of inheritance
+  - {pmid: "19955471", measure: HR, unit: "hazard ratio per copy of the effect allele", cites: [pmid-19955471#q2]}   # ARIC 2010: Cox, additive genetic model
+  - {pmid: "17634449", measure: OR, unit: "odds ratio per copy of the risk allele", cites: [pmid-17634449#q16]}   # Samani 2007: pooled odds ratios for the risk allele, risk per copy
+  - {pmid: "32858814", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-32858814#q3]}   # PSRC1: additive model
+  - {pmid: "22207032", measure: HR, unit: "hazard ratio per copy of the effect allele", cites: [pmid-22207032#q2]}   # EPIC-Potsdam: additive
+  - {pmid: "33632238", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-33632238#q4]}   # modelled per copy of the minor allele
+  - {pmid: "22216278", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-22216278#q6]}   # adjusted additive model
+  - {pmid: "30278588", measure: OR, unit: "allelic odds ratio per effect allele, against the other allele", cites: [pmid-30278588#q4]}   # meta-analysis, allelic model
+  - {pmid: "18775538", measure: HR, unit: "hazard ratio per carrier of the effect allele, against non-carriers", cites: [pmid-18775538#q6]}   # WHS: carriers vs non-carriers
+  - {pmid: "16554528", measure: HR, unit: "hazard ratio per carrier of the variant, against non-carriers", cites: [pmid-16554528#q3]}   # Cohen 2006: PCSK9 variant carriers
+  - {pmid: "20579540", measure: OR, unit: "odds ratio per carrier of the effect allele, against non-carriers", cites: [pmid-20579540#q4]}   # PCSK9 46L carriers
+  - {pmid: "19380133", measure: OR, unit: "odds ratio per carrier of the effect allele, against non-carriers", cites: [pmid-19380133#q3]}   # rare-allele carriers vs common homozygotes
+  - {pmid: "21059979", measure: OR, unit: "odds ratio per carrier of the variant, against non-carriers", cites: [pmid-21059979#q5]}   # APOB R3500Q carriers
+  - {pmid: "21264445", measure: OR, unit: "odds ratio per carrier of one copy of the effect allele, against no copy", cites: [pmid-21264445#q2]}   # heterozygotes; two copies 1.37
 
 study_ancestry:   # the seed study lines' ancestry codes, from the papers (model-reviewer 649933261, lead 51dfca52); Iran, Lebanon, the review 19956433 and abstract-only 20032323 stay uncoded
   - {pmid: "36474045", population: "European ancestry", ancestry: [EUR], cites: [pmid-36474045#q64]}

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- coronary units: `study_units` for 16 more papers, each from the paper's own model sentence quoted in its corpus note (additive per copy: Tcheandjieu 2022, 19164808, 22042884, 19955471, Samani 2007 and five more; carriers against non-carriers for five, one copy against none for one); study lines with an OR or HR but no unit 101 → 20. Left unknown: papers mixing models by locus or genotype (21378990, WTCCC 17554300, 21804106, 20017983) and ones stating none (20032323, 26436499, 24776095, 27664493, 28614256).
 - First production releases, under just-dna-seq on the person's word: sleep_rhythm_quirks 1.0.7, big_five_personality_snps 3.2.6, skin_looks 0.3.2 (also rehearsed on the polygon); receipts in each published.json.
 
 ## 2026-12-15
