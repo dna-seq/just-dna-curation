@@ -2,13 +2,13 @@ rsid: rs2289252
 gene: F11
 group: anchor_lead
 verdict: re-tiered
-verdict_reason: A lead of Ghouse 2023 (Supplementary Table 2, pmid-36658437#q31; beta 0.1623 for T, P 3.54e-196). The seed
+verdict_reason: A lead of Ghouse 2023 (Supplementary Table 2, pmid-36658437#q32; beta 0.1623 for T, P 3.54e-196). The seed
   tiered it A; no replication in an independent sample has been read yet (Klarin 2019 and Thibord 2022 share cohorts with
   it), so B until one is.
 tier:
   value: B
   cites:
-  - pmid-36658437#q31
+  - pmid-36658437#q32
   previous_tier: A
 effect:
   effect_allele: T
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-36658437#q31
+  - pmid-36658437#q32
   - pmid-36658437#q3
 genotypes:
 - genotype: C/C
@@ -53,7 +53,7 @@ genotypes:
     about you on its own.'
 studies:
 - note: pmid-36658437
-  quote: q31
+  quote: q32
   role: anchor
   population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
     FinnGen, Million Veteran Program, UK Biobank)'

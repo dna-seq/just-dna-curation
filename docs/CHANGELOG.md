@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- thrombophilia: the hand-read rows. Factor V Leiden and prothrombin G20210A at tier S with their genotype-class odds ratios (Simone 2013: one copy 4.22 and 2.79, two copies 11.45 and 6.74; risk state, still unweighted); ABO rs8176719 and PROCR rs867186 at A, per copy from He 2024 with FinnGen replication; the four candidate-gene rows (MTHFR C677T, SERPINE1 4G/5G, ITGB3 PlA2, FGB -455) neutral, their texts saying what the studies found: MTHFR null in the 31-study individual-data pool, the others studied for arterial disease or null for VTE.
 - thrombophilia: first curated rows, by the module seat on Anton's word. Its vocabulary (no per-variant weights, the new-module default; the draft's log-odds and legacy scales kept as the seed's record), the Ghouse 2023 note from its Supplementary Tables 1 and 2, and the 90 Ghouse leads (tier B; 13 the seed had at A wait for an independent replication to be read; effects as reported, no dosage model stated).
 - skin_looks: atopic dermatitis, 81 rows from Budu-Aggrey 2023 (77 at A by the 23andMe replication, 4 at B); the
   facial wrinkles source (Hamer 2018) read, no row yet; `dosage_model_poor` on the seven MC1R red hair rows.

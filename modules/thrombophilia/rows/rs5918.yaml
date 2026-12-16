@@ -1,0 +1,51 @@
+rsid: rs5918
+gene: ITGB3
+group: legacy
+verdict: kept
+verdict_reason: 'Tier D as the seed had it, its weights gone: its studies are coronary (pmid-8598867#q2, 71 cases) or a 24-person
+  laboratory study of thrombin generation, not venous thromboembolism.'
+tier:
+  value: D
+  cites:
+  - pmid-8598867#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: 'At this spot in the ITGB3 gene you carry two copies of the C version. This is the ITGB3 PlA2 spot (Leu33Pro).
+    It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study of 71 patients and
+    68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with a wide range, 1.2
+    to 6.4). The largest genetic study of clots in the veins (Ghouse 2023, 81,190 cases) did not list it among its 93 risk
+    spots. We show no clot effect for it. It is not a diagnosis.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: 'At this spot in the ITGB3 gene you carry one copy of the C version and one of the T version. This is the ITGB3
+    PlA2 spot (Leu33Pro). It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study
+    of 71 patients and 68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with
+    a wide range, 1.2 to 6.4). The largest genetic study of clots in the veins (Ghouse 2023, 81,190 cases) did not list it
+    among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: 'At this spot in the ITGB3 gene you carry two copies of the T version. This is the ITGB3 PlA2 spot (Leu33Pro).
+    It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study of 71 patients and
+    68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with a wide range, 1.2
+    to 6.4). The largest genetic study of clots in the veins (Ghouse 2023, 81,190 cases) did not list it among its 93 risk
+    spots. We show no clot effect for it. It is not a diagnosis.'
+studies:
+- note: pmid-8598867
+  quote: q2
+  role: other
+  population: 'Weiss 1996: 71 patients with myocardial infarction or unstable angina, 68 controls (a coronary outcome)'
+  stat_significance: significant
+  effect_size: 2.8
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of PlA2, against non-carriers
+  ci: 1.2 to 6.4
+  study_design: case_control
+  statistical_test: case-control comparison (abstract)
+  sample_size: 139
+  sample_unit: individuals
+  n_cases: 71
+  curator: claude-opus-5-5

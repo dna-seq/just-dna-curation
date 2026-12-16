@@ -11,7 +11,7 @@ tiers:
   - {name: B, priority: medium, holds: "genome-wide significant in the anchor GWAS only"}
   - {name: C, priority: low, holds: "not genome-wide significant for VTE"}
   - {name: D, priority: low, holds: "contradicted, or null in a large GWAS or meta-analysis"}
-neutral_tiers: [S, A, B, C, D]   # no per-variant weights: every genotype weighs 0
+neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0; S rows may say risk (factor V Leiden, prothrombin, the deficiencies), still unweighted
 
 groups:
   anchor_lead: {method: gwas-lead, category: "Venous thromboembolism", source: "Ghouse 2023, PMID 36658437, Supplementary Table 2 (93 loci)"}

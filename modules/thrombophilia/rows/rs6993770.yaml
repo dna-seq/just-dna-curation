@@ -2,13 +2,13 @@ rsid: rs6993770
 gene: ZFPM2
 group: anchor_lead
 verdict: re-tiered
-verdict_reason: A lead of Ghouse 2023 (Supplementary Table 2, pmid-36658437#q46; beta 0.0701 for A, P 8.31e-30). The seed
+verdict_reason: A lead of Ghouse 2023 (Supplementary Table 2, pmid-36658437#q47; beta 0.0701 for A, P 8.31e-30). The seed
   tiered it A; no replication in an independent sample has been read yet (Klarin 2019 and Thibord 2022 share cohorts with
   it), so B until one is.
 tier:
   value: B
   cites:
-  - pmid-36658437#q46
+  - pmid-36658437#q47
   previous_tier: A
 effect:
   effect_allele: A
@@ -18,7 +18,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-36658437#q46
+  - pmid-36658437#q47
   - pmid-36658437#q3
 genotypes:
 - genotype: T/T
@@ -53,7 +53,7 @@ genotypes:
     about you on its own.'
 studies:
 - note: pmid-36658437
-  quote: q46
+  quote: q47
   role: anchor
   population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
     FinnGen, Million Veteran Program, UK Biobank)'

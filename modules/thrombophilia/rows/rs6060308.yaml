@@ -5,7 +5,7 @@ verdict: kept
 tier:
   value: B
   cites:
-  - pmid-36658437#q91
+  - pmid-36658437#q93
 effect:
   effect_allele: A
   effect_size: 1.101
@@ -14,7 +14,7 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-36658437#q91
+  - pmid-36658437#q93
   - pmid-36658437#q3
 genotypes:
 - genotype: G/G
@@ -49,7 +49,7 @@ genotypes:
     about you on its own.'
 studies:
 - note: pmid-36658437
-  quote: q91
+  quote: q93
   role: anchor
   population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
     FinnGen, Million Veteran Program, UK Biobank)'

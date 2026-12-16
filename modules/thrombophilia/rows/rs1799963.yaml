@@ -1,0 +1,98 @@
+rsid: rs1799963
+gene: F2
+group: functional
+verdict: kept
+tier:
+  value: S
+  cites:
+  - pmid-23900608#q2
+  - pmid-36658437#q55
+effect:
+  effect_allele: A
+  effect_size: 2.79
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of one copy (heterozygotes), against non-carriers
+  effect_model: carrier
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-23900608#q1
+  - pmid-23900608#q2
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 0 A copies'
+  conclusion: 'At this spot in the F2 (prothrombin) gene you carry two copies of the usual G version and not the prothrombin
+    G20210A change (the A version), the second commonest inherited raiser of the odds of a blood clot in the veins. Your clot
+    risk is set by everything else: age, weight, surgery, immobility, pregnancy, hormones, cancer and the many small DNA effects
+    in this report.'
+- genotype: A/G
+  state: risk
+  phenotype: 'Clot odds: 1 A (OR 2.79)'
+  conclusion: 'At this spot in the F2 (prothrombin) gene you carry one copy of prothrombin G20210A (the A version). In a pooled
+    analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with one copy had nearly
+    three times the odds of a first clot of people with none (odds ratio 2.79). The effect was stronger in women using oral
+    contraceptives. In the largest genetic study of these clots (Ghouse 2023, 81,190 cases) the A version was among the strongest
+    signals (P = 2.58e-97). Most people who carry it never have a clot: it adds to the risk from age, surgery, long immobility,
+    pregnancy, oestrogen-containing pills and cancer. A clotting blood test, not a DNA file, confirms it; if you carry it,
+    it is worth telling a doctor before surgery, pregnancy or starting oestrogen-containing medicine. Not a diagnosis.'
+- genotype: A/A
+  state: risk
+  phenotype: 'Clot odds: 2 A (OR 6.74)'
+  conclusion: 'At this spot in the F2 (prothrombin) gene you carry two copies of prothrombin G20210A (the A version). In a
+    pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with two copies
+    had nearly seven times the odds of a first clot of people with none (odds ratio 6.74; few people carry two copies, so
+    the estimate is loose: 2.19 to 20.72). The effect was stronger in women using oral contraceptives. Most people who carry
+    it never have a clot: it adds to the risk from age, surgery, long immobility, pregnancy, oestrogen-containing pills and
+    cancer. A clotting blood test, not a DNA file, confirms it; if you carry it, it is worth telling a doctor before surgery,
+    pregnancy or starting oestrogen-containing medicine. Not a diagnosis.'
+studies:
+- note: pmid-23900608
+  quote: q2
+  role: anchor
+  population: 'Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239
+    cases and 21,521 controls'
+  effect_allele: A
+  effect_size: 2.79
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of one copy (heterozygotes), against non-carriers
+  study_design: meta_analysis
+  statistical_test: random-effects pooled analysis of individual data (pmid-23900608#q1)
+  sample_size: 32760
+  sample_unit: individuals
+  n_cases: 11239
+  curator: claude-opus-5-5
+- note: pmid-23900608
+  quote: q2
+  role: other
+  population: 'Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239
+    cases and 21,521 controls'
+  effect_allele: A
+  effect_size: 6.74
+  effect_measure: OR
+  effect_unit: odds ratio per carrier of two copies (homozygotes), against non-carriers
+  study_design: meta_analysis
+  statistical_test: random-effects pooled analysis of individual data (pmid-23900608#q1)
+  sample_size: 32760
+  sample_unit: individuals
+  n_cases: 11239
+  curator: claude-opus-5-5
+- note: pmid-36658437
+  quote: q55
+  role: replication
+  independent_of_anchor: unknown
+  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+    FinnGen, Million Veteran Program, UK Biobank)'
+  p_value: '2.58e-97'
+  p_value_num: 2.58e-97
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.7044
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); Supplementary
+    Table 2
+  sample_size: 1500861
+  sample_unit: individuals
+  n_cases: 81190
+  curator: claude-opus-5-5

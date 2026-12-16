@@ -1,0 +1,87 @@
+rsid: rs867186
+gene: PROCR
+group: functional
+verdict: kept
+verdict_reason: 'He 2024 (pmid-38561338#q5): OR 1.15 per copy of G in UK Biobank exomes, replicated in FinnGen (OR 1.13, P
+  1.08e-13), a separate Finnish sample printed in the same paper; tier A as the seed had it.'
+tier:
+  value: A
+  cites:
+  - pmid-38561338#q5
+effect:
+  effect_allele: G
+  effect_size: 1.15
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38561338#q1
+  - pmid-38561338#q3
+  - pmid-38561338#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: 0 G copies'
+  conclusion: 'At this spot in the PROCR gene you carry two copies of the A version. In a study of 349,038 UK Biobank participants
+    (14,723 who had had a clot in the veins), each copy of the G version went with 1.15 times the odds of a clot (odds ratio
+    1.15 per copy, P = 1.87 × 10−12), and the same direction held in Finland''s FinnGen. The G version changes one building
+    block (p.S219G) of the protein the PROCR gene makes. The G version was on about 9 % of chromosomes in that study. The
+    effect is modest: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result
+    is not a diagnosis.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Clot odds: 1 G (OR 1.15/copy)'
+  conclusion: 'At this spot in the PROCR gene you carry one copy of the G version and one of the A version. In a study of
+    349,038 UK Biobank participants (14,723 who had had a clot in the veins), each copy of the G version went with 1.15 times
+    the odds of a clot (odds ratio 1.15 per copy, P = 1.87 × 10−12), and the same direction held in Finland''s FinnGen. The
+    G version changes one building block (p.S219G) of the protein the PROCR gene makes. The G version was on about 9 % of
+    chromosomes in that study. The effect is modest: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result is not a diagnosis.'
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: 2 G (OR 1.15/copy)'
+  conclusion: 'At this spot in the PROCR gene you carry two copies of the G version. In a study of 349,038 UK Biobank participants
+    (14,723 who had had a clot in the veins), each copy of the G version went with 1.15 times the odds of a clot (odds ratio
+    1.15 per copy, P = 1.87 × 10−12), and the same direction held in Finland''s FinnGen. The G version changes one building
+    block (p.S219G) of the protein the PROCR gene makes. The G version was on about 9 % of chromosomes in that study. The
+    effect is modest: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result
+    is not a diagnosis.'
+studies:
+- note: pmid-38561338
+  quote: q5
+  role: anchor
+  population: 'He 2024, UK Biobank exomes: 14,723 VTE cases and 334,315 controls, unrelated White British'
+  ancestry:
+  - EUR
+  p_value: 1.87 × 10−12
+  p_value_num: 1.87e-12
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.15
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.11–1.20
+  study_design: exome_association
+  statistical_test: logistic regression, additive model, PLINK2 (pmid-38561338#q1); Table 2
+  sample_size: 349038
+  sample_unit: individuals
+  n_cases: 14723
+  curator: claude-opus-5-5
+- note: pmid-38561338
+  quote: q5
+  role: replication
+  independent_of_anchor: true
+  population: FinnGen, VTE (Table 2's FinnGen columns)
+  ancestry:
+  - EUR
+  p_value: 1.08 × 10−13
+  p_value_num: 1.08e-13
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.13
+  effect_measure: OR
+  study_design: gwas
+  statistical_test: FinnGen VTE estimate as Table 2 prints it
+  curator: claude-opus-5-5

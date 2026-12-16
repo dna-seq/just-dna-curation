@@ -1,0 +1,43 @@
+rsid: rs1799889
+gene: SERPINE1
+group: legacy
+verdict: kept
+verdict_reason: 'Tier D as the seed had it, its weights gone: the 48-study VTE meta-analysis finds no overall association
+  (pmid-31948344#q1); the seed''s other studies are coronary, pre-eclampsia or myocardial infarction results, not venous.'
+tier:
+  value: D
+  cites:
+  - pmid-31948344#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: At this spot in the SERPINE1 gene you carry two copies of the A version. This is the SERPINE1 (PAI-1) 4G/5G
+    spot, once tested as a clotting risk. A meta-analysis of 48 studies (14,806 participants) found no association with clots
+    in the veins overall, only in some subgroups, and the largest genetic study of these clots (Ghouse 2023, 81,190 cases)
+    did not list it among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: At this spot in the SERPINE1 gene you carry one copy of the A version and one of the G version. This is the
+    SERPINE1 (PAI-1) 4G/5G spot, once tested as a clotting risk. A meta-analysis of 48 studies (14,806 participants) found
+    no association with clots in the veins overall, only in some subgroups, and the largest genetic study of these clots (Ghouse
+    2023, 81,190 cases) did not list it among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Clot odds: no clear effect'
+  conclusion: At this spot in the SERPINE1 gene you carry two copies of the G version. This is the SERPINE1 (PAI-1) 4G/5G
+    spot, once tested as a clotting risk. A meta-analysis of 48 studies (14,806 participants) found no association with clots
+    in the veins overall, only in some subgroups, and the largest genetic study of these clots (Ghouse 2023, 81,190 cases)
+    did not list it among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.
+studies:
+- note: pmid-31948344
+  quote: q1
+  role: 'null'
+  population: Meta-analysis of 48 case-control studies of PAI-1 rs1799889 and VTE, 14,806 participants
+  stat_significance: not_significant
+  study_design: meta_analysis
+  statistical_test: pooled odds ratios (abstract only; no estimate printed)
+  sample_size: 14806
+  sample_unit: individuals
+  curator: claude-opus-5-5
