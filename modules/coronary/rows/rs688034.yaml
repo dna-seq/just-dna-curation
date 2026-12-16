@@ -3,105 +3,114 @@ gene: SEZ6L
 group: legacy
 verdict: re-tiered
 verdict_reason: >-
-  Re-tiered from C to D, its weights set to 0 and every genotype neutral (the seed's were T/T -0.7, others 0), as the
-  requirements set a row null in a large meta-analysis: CARDIoGRAM 2011's Supplementary Table 5 gives C, OR 1.009 (0.979 to 1.040), P 0.56 in 84,005 people
-  (pmid-21378990#q28, header q20, q21). What follows is the earlier reading, kept for the record.
-  Tier C stands on what could be read: the variant is not genome-wide significant for coronary disease in anything
-  read. Its source, the WTCCC 2007 scan, is now read in full: Table 4 gives risk allele T, OR 1.11 (0.98 to 1.25)
-  for one copy and 1.62 (1.34 to 1.95) for two, genotypic P 3.8e-6, trend P 6.9e-6 (pmid-17554300#q8, header q2),
-  short of genome-wide significance; the one-copy interval crosses 1, which the seed's text did not say. The Framingham Offspring cohort found no association (P 0.50, 137 events,
-  pmid-20017983#q3), too small to count as a contradiction. A second-model review reports a null in CARDIoGRAM 2011's
-  supplementary tables (84,005 participants, OR 1.009, P 0.56); that supplement is not reachable from here
-  (2026-11-30), and if it reads so the row goes to D with its weights at 0 (REQUIREMENTS, tier D). Until then
-  Borysova's hand-set weights (0, 0, -0.7) are kept as the requirements keep legacy weights; the conclusions are
-  rewritten to say how weak and unconfirmed the evidence is. Genotype shares are estimated from 1000 Genomes allele
-  frequencies (db-ensembl-116#q232).
+  Re-tiered from C to D, its weights set to 0 and every genotype neutral (the seed's were T/T -0.7, others 0), as the requirements
+  set a row null in a large meta-analysis: CARDIoGRAM 2011's Supplementary Table 5 gives C, OR 1.009 (0.979 to 1.040), P 0.56
+  in 84,005 people (pmid-21378990#q28, header q20, q21). What follows is the earlier reading, kept for the record. Tier C
+  stands on what could be read: the variant is not genome-wide significant for coronary disease in anything read. Its source,
+  the WTCCC 2007 scan, is now read in full: Table 4 gives risk allele T, OR 1.11 (0.98 to 1.25) for one copy and 1.62 (1.34
+  to 1.95) for two, genotypic P 3.8e-6, trend P 6.9e-6 (pmid-17554300#q8, header q2), short of genome-wide significance; the
+  one-copy interval crosses 1, which the seed's text did not say. The Framingham Offspring cohort found no association (P
+  0.50, 137 events, pmid-20017983#q3), too small to count as a contradiction. A second-model review reports a null in CARDIoGRAM
+  2011's supplementary tables (84,005 participants, OR 1.009, P 0.56); that supplement is not reachable from here (2026-11-30),
+  and if it reads so the row goes to D with its weights at 0 (REQUIREMENTS, tier D). Until then Borysova's hand-set weights
+  (0, 0, -0.7) are kept as the requirements keep legacy weights; the conclusions are rewritten to say how weak and unconfirmed
+  the evidence is. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q232).
 previous_tier: C
 tier:
   value: D
-  cites: [pmid-21378990#q28, pmid-17554300#q8, pmid-20017983#q3]
+  cites:
+  - pmid-21378990#q28
+  - pmid-17554300#q8
+  - pmid-20017983#q3
 genotypes:
-  - genotype: C/C
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.009)"
-    conclusion: >-
-      Not confirmed (research grade): You carry C/C at this spot near the SEZ6L gene. About 48 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
-      link for each copy, so no effect is confirmed for this spot.
-      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
-  - genotype: C/T
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.009)"
-    conclusion: >-
-      Not confirmed (research grade): You carry C/T at this spot near the SEZ6L gene. About 43 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
-      link for each copy, so no effect is confirmed for this spot.
-      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
-  - genotype: T/T
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.009)"
-    conclusion: >-
-      Not confirmed (research grade): You carry T/T at this spot near the SEZ6L gene. About 9 in 100 people of European ancestry carry this combination, by an estimate. Although
-      an early genome scan linked two copies of T to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear
-      link for each copy, so no effect is confirmed for this spot.
-      Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.009)'
+  conclusion: >-
+    Not confirmed (research grade): You carry C/C at this spot near the SEZ6L gene. About 48 in 100 people of European ancestry
+    carry this combination, by an estimate. Although an early genome scan linked two copies of T to higher odds of coronary
+    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
+    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.009)'
+  conclusion: >-
+    Not confirmed (research grade): You carry C/T at this spot near the SEZ6L gene. About 43 in 100 people of European ancestry
+    carry this combination, by an estimate. Although an early genome scan linked two copies of T to higher odds of coronary
+    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
+    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.009)'
+  conclusion: >-
+    Not confirmed (research grade): You carry T/T at this spot near the SEZ6L gene. About 9 in 100 people of European ancestry
+    carry this combination, by an estimate. Although an early genome scan linked two copies of T to higher odds of coronary
+    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
+    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
 flags: []
 studies:
-  - note: pmid-21378990
-    quote: q28
-    role: "null"
-    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 84,005 people for this variant"
-    ancestry: [EUR]
-    p_value: "5.62E-01"
-    p_value_num: 0.562
-    stat_significance: not_significant
-    effect_allele: C
-    effect_size: 1.009
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
-    ci: "0.979 to 1.040"
-    study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
-    sample_size: 84005
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-17554300
-    quote: q8
-    role: other
-    population: "1,926 coronary artery disease cases and 2,938 controls, UK (as the seed records it)"
-    ancestry: [EUR]
-    p_value: "3.75 × 10-06"
-    p_value_num: 3.75e-6
-    stat_significance: suggestive
-    effect_allele: T
-    effect_size: 1.62
-    effect_measure: OR
-    ci: "1.34 to 1.95"
-    study_design: gwas
-    statistical_test: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's P; trend P 6.90e-6"
-    sample_size: 4864
-    sample_unit: individuals
-    n_cases: 1926
-    curator: claude-opus-5-5
-  - note: pmid-20017983
-    quote: q3
-    role: "null"
-    population: "Framingham Heart Study Offspring Cohort, USA, 137 incident coronary events"
-    ancestry: [EUR]
-    p_value: "0.4971"
-    p_value_num: 0.4971
-    stat_significance: not_significant
-    effect_size: 1.10
-    effect_measure: HR
-    ci: "0.84, 1.43"
-    study_design: prospective_cohort
-    statistical_test: "unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
-    n_cases: 137
-    curator: claude-opus-5-5
-  - note: pmid-19956433
-    quote_absent: unchecked
-    role: other
-    population: "a review; no sample of its own"
-    stat_significance: unknown
-    study_design: review
-    curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q28
+  role: 'null'
+  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 84,005 people for this variant
+  ancestry:
+  - EUR
+  p_value: '5.62E-01'
+  p_value_num: 0.562
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 1.009
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 0.979 to 1.040
+  study_design: gwas_meta_analysis
+  statistical_test: Supplementary Table 5, fixed effects, per risk allele as the table names it
+  sample_size: 84005
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-17554300
+  quote: q8
+  role: other
+  population: 1,926 coronary artery disease cases and 2,938 controls, UK (as the seed records it)
+  ancestry:
+  - EUR
+  p_value: 3.75 × 10-06
+  p_value_num: 3.75e-06
+  stat_significance: suggestive
+  effect_allele: T
+  effect_size: 1.62
+  effect_measure: OR
+  ci: 1.34 to 1.95
+  study_design: gwas
+  statistical_test: >-
+    Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's
+    P; trend P 6.90e-6
+  sample_size: 4864
+  sample_unit: individuals
+  n_cases: 1926
+  curator: claude-opus-5-5
+- note: pmid-20017983
+  quote: q3
+  role: 'null'
+  population: Framingham Heart Study Offspring Cohort, USA, 137 incident coronary events
+  ancestry:
+  - EUR
+  p_value: '0.4971'
+  p_value_num: 0.4971
+  stat_significance: not_significant
+  effect_size: 1.1
+  effect_measure: HR
+  ci: 0.84, 1.43
+  study_design: prospective_cohort
+  statistical_test: >-
+    unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk
+    allele with MAF 0.33, an allele the row does not rely on
+  n_cases: 137
+  curator: claude-opus-5-5
+- note: pmid-19956433
+  quote_absent: unchecked
+  role: other
+  population: a review; no sample of its own
+  stat_significance: unknown
+  study_design: review
+  curator: claude-opus-5-5

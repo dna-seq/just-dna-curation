@@ -3,142 +3,157 @@ gene: CDKN2B-AS1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands. The anchor reports rs4977574 itself: G, OR 1.19 per copy (1.18 to 1.21), P 3.0e-163 in 618,861
-  participants of its sex-stratified analysis (pmid-36474045#q13, q14, q15); and its 9p21 lead rs2891168 is in complete
-  linkage with it (r2 1.00 in 1000 Genomes Europeans and East Asians, db-ensembl-116#q165, q166), G higher-risk there
-  too (pmid-36474045#q11, q12), the two variants' G alleles equally frequent (db-ensembl-116#q228, q234). The further
-  genome-wide significant publication reports this variant directly: CARDIoGRAM 2011 gives G an OR of 1.29 (1.23 to
-  1.36) per copy, P 1.35e-22, in 84,256 people (pmid-21378990#q8, header q4); its samples' independence of the anchor
-  is unknown, which counts by the requirements' default (Decision 3). The same signal was earlier genome-wide
-  significant through rs1333049 (Schunkert 2008, P 6.0e-10, pmid-18362232#q3). In Asian populations G is the risk allele too (allelic OR 1.18, P 0.010, pmid-30278588#q2,
-  q3). Flagged `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights (-1.3 one
-  copy, -1.54 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the seed's
-  European figures (1.3 and 1.54, attributed to PMID 17478681) are not in that paper's abstract, which names no SNP
-  (pmid-17478681#q1). Genotype shares in the texts are estimated from 1000 Genomes allele frequencies
-  (db-ensembl-116#q228).
+  Tier A stands. The anchor reports rs4977574 itself: G, OR 1.19 per copy (1.18 to 1.21), P 3.0e-163 in 618,861 participants
+  of its sex-stratified analysis (pmid-36474045#q13, q14, q15); and its 9p21 lead rs2891168 is in complete linkage with it
+  (r2 1.00 in 1000 Genomes Europeans and East Asians, db-ensembl-116#q165, q166), G higher-risk there too (pmid-36474045#q11,
+  q12), the two variants' G alleles equally frequent (db-ensembl-116#q228, q234). The further genome-wide significant publication
+  reports this variant directly: CARDIoGRAM 2011 gives G an OR of 1.29 (1.23 to 1.36) per copy, P 1.35e-22, in 84,256 people
+  (pmid-21378990#q8, header q4); its samples' independence of the anchor is unknown, which counts by the requirements' default
+  (Decision 3). The same signal was earlier genome-wide significant through rs1333049 (Schunkert 2008, P 6.0e-10, pmid-18362232#q3).
+  In Asian populations G is the risk allele too (allelic OR 1.18, P 0.010, pmid-30278588#q2, q3). Flagged `locus_overlap:rs2891168`
+  and kept beside the lead (Decision 2). Borysova's hand-set weights (-1.3 one copy, -1.54 two) are kept as the requirements
+  keep legacy weights. The conclusions are rewritten: the seed's European figures (1.3 and 1.54, attributed to PMID 17478681)
+  are not in that paper's abstract, which names no SNP (pmid-17478681#q1). Genotype shares in the texts are estimated from
+  1000 Genomes allele frequencies (db-ensembl-116#q228).
 tier:
   value: A
-  cites: [pmid-36474045#q15, pmid-21378990#q8]
+  cites:
+  - pmid-36474045#q15
+  - pmid-21378990#q8
 genotypes:
-  - genotype: A/A
-    state: neutral
-    phenotype: "Coronary disease: 0 G copies"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, the region most studied
-      for coronary artery disease; an estimated 26 in 100 people of European ancestry carry this combination. It is the
-      lower-risk version here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
-      diabetes and family history. This is not a diagnosis.
-  - genotype: A/G
-    state: risk
-    phenotype: "Higher odds: 1 G (OR 1.192/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In
-      a study of over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports the same signal through
-      rs2891168 and rs1333049, so they are one finding, not three. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
-      matter far more. This is not a diagnosis.
-  - genotype: G/G
-    state: risk
-    phenotype: "Higher odds: 2 G (OR 1.192/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100
-      people of European ancestry do. In a study of over 600,000 people each copy of G went with about 19 % higher odds
-      of coronary artery disease, about 1.4 times the odds for two copies if the copies add up, and Asian studies found the same
-      direction. This module also reports the same signal through rs2891168 and rs1333049, so they are one finding,
-      not three. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Coronary disease: 0 G copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the A version at this 9p21 spot in the CDKN2B-AS1
+    (ANRIL) gene, the region most studied for coronary artery disease; an estimated 26 in 100 people of European ancestry
+    carry this combination. It is the lower-risk version here. Your overall heart risk depends far more on blood pressure,
+    cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: 'Higher odds: 1 G (OR 1.192/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1
+    (ANRIL) gene, as about half of people of European ancestry do. In a study of over 600,000 people each copy of G went with
+    about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports
+    the same signal through rs2891168 and rs1333049, so they are one finding, not three. Here you are compared with people
+    who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the
+    same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: risk
+  phenotype: 'Higher odds: 2 G (OR 1.192/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1
+    (ANRIL) gene, as an estimated 24 in 100 people of European ancestry do. In a study of over 600,000 people each copy of
+    G went with about 19 % higher odds of coronary artery disease, about 1.4 times the odds for two copies if the copies add
+    up, and Asian studies found the same direction. This module also reports the same signal through rs2891168 and rs1333049,
+    so they are one finding, not three. Here you are compared with people who carry A/A; that row is compared with its most
+    common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking
+    and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs2891168
   cites:
   - db-ensembl-116#q165
   - pmid-36474045#q11
 studies:
-  - note: pmid-36474045
-    quote: q15
-    role: anchor
-    population: "Aragam 2022, sex-stratified meta-analysis, 618,861 participants of 32 studies; mostly European ancestry"
-    ancestry: [EUR]
-    p_value: "2.96e-163"
-    p_value_num: 2.96e-163
-    stat_significance: significant
-    effect_allele: G
-    effect_size: 1.191741878
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
-    ci: "1.176791468 to 1.206882224"
-    study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 9, the combined (both sexes) estimate"
-    sample_size: 618861
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-36474045
-    quote: q12
-    role: other
-    population: "Aragam 2022 meta-analysis, 1,192,790 participants in this signal's analysis; mostly European ancestry"
-    ancestry: [EUR]
-    proxy_rsid: rs2891168
-    p_value: "4.99003e-278"
-    p_value_num: 4.99003e-278
-    stat_significance: significant
-    effect_allele: A
-    effect_size: 0.8400633275886263
-    effect_measure: OR
-    study_design: gwas_meta_analysis
-    statistical_test: "the anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G"
-    sample_size: 1192790
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-30278588
-    quote: q2
-    role: other
-    population: "Six case-control studies, 12,005 people, Asian (mostly Chinese)"
-    ancestry: [EAS]
-    p_value: ".010"
-    p_value_num: 0.010
-    stat_significance: suggestive
-    effect_allele: G
-    effect_size: 1.18
-    effect_measure: OR
-    ci: "1.04–1.34"
-    study_design: meta_analysis
-    statistical_test: "random-effects meta-analysis, allelic model"
-    sample_size: 12005
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-17478681
-    quote: q1
-    role: other
-    population: "six samples, more than 23,000 participants, four Caucasian populations"
-    ancestry: [EUR]
-    stat_significance: unknown
-    study_design: gwas
-    statistical_test: "the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show"
-    curator: claude-opus-5-5
-  - note: pmid-21378990
-    quote: q8
-    role: replication
-    population: "CARDIoGRAM 2011, European ancestry; 84,256 people for this variant"
-    ancestry: [EUR]
-    independent_of_anchor: unknown
-    p_value: "1.35·10−22"
-    p_value_num: 1.35e-22
-    stat_significance: significant
-    effect_allele: G
-    effect_size: 1.29
-    effect_measure: OR
-    ci: "1.23 to 1.36"
-    study_design: gwas_meta_analysis
-    statistical_test: "Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column"
-    sample_size: 84256
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-18362232
-    quote: q3
-    role: other
-    population: "Schunkert 2008 meta-analysis of the 9p21 signal, European ancestry"
-    ancestry: [EUR]
-    proxy_rsid: rs1333049
-    p_value: "P=6.04x10(-10)"
-    p_value_num: 6.04e-10
-    stat_significance: significant
-    study_design: meta_analysis
-    statistical_test: "the same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's replication"
-    curator: claude-opus-5-5
+- note: pmid-36474045
+  quote: q15
+  role: anchor
+  population: >-
+    Aragam 2022, sex-stratified meta-analysis, 618,861 participants of 32 studies; mostly European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.96e-163'
+  p_value_num: 2.96e-163
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.191741878
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.176791468 to 1.206882224
+  study_design: gwas_meta_analysis
+  statistical_test: Supplementary Table 9, the combined (both sexes) estimate
+  sample_size: 618861
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-36474045
+  quote: q12
+  role: other
+  population: >-
+    Aragam 2022 meta-analysis, 1,192,790 participants in this signal's analysis; mostly European ancestry
+  ancestry:
+  - EUR
+  proxy_rsid: rs2891168
+  p_value: '4.99003e-278'
+  p_value_num: 4.99003e-278
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.8400633275886263
+  effect_measure: OR
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    the anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G
+  sample_size: 1192790
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-30278588
+  quote: q2
+  role: other
+  population: Six case-control studies, 12,005 people, Asian (mostly Chinese)
+  ancestry:
+  - EAS
+  p_value: '.010'
+  p_value_num: 0.01
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 1.18
+  effect_measure: OR
+  ci: 1.04–1.34
+  study_design: meta_analysis
+  statistical_test: random-effects meta-analysis, allelic model
+  sample_size: 12005
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-17478681
+  quote: q1
+  role: other
+  population: six samples, more than 23,000 participants, four Caucasian populations
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  study_design: gwas
+  statistical_test: the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show
+  curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q8
+  role: replication
+  population: CARDIoGRAM 2011, European ancestry; 84,256 people for this variant
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: 1.35·10−22
+  p_value_num: 1.35e-22
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.29
+  effect_measure: OR
+  ci: 1.23 to 1.36
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column
+  sample_size: 84256
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-18362232
+  quote: q3
+  role: other
+  population: Schunkert 2008 meta-analysis of the 9p21 signal, European ancestry
+  ancestry:
+  - EUR
+  proxy_rsid: rs1333049
+  p_value: P=6.04x10(-10)
+  p_value_num: 6.04e-10
+  stat_significance: significant
+  study_design: meta_analysis
+  statistical_test: >-
+    the same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's replication
+  curator: claude-opus-5-5

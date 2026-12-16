@@ -3,145 +3,164 @@ gene: SORT1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands. The legacy row's direction is confirmed: A is the higher-risk allele and G the lower-risk one.
-  CARDIoGRAM 2011 gives A an OR of 1.11 (1.08 to 1.15) per copy, P 2.89e-10, in 83,873 people (pmid-21378990#q5,
-  header q4): the further genome-wide significant publication. Its samples feed the later consortia, so its
-  independence of the anchor is unknown, which counts by the requirements' default (Decision 3). Linsel-Nitschke 2010
-  agrees: each copy of G went with a 13 % decrease of CAD risk, P 2.2e-9, in a meta-analysis pooled with earlier
-  genome-wide studies (pmid-19660754#q1); the abstract does not say whether the 13 % is an odds ratio. The anchor's
-  significance is for its SORT1/CELSR2 lead rs12740374 (T lower-risk, OR 0.909, P 1.4e-57, pmid-36474045#q16, q17): r2
-  0.94 and D' 0.99 in 1000 Genomes Europeans (db-ensembl-116#q169). The pairing of this row's G with the lead's T
-  follows from those numbers. G is 0.22 and T 0.21 in Europeans (db-ensembl-116#q236, q238). If G sat with the lead's
-  common G instead, r2 could be at most about 0.08, not 0.94. Smaller independent samples agree in direction. In a
-  Mexican study G had OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography patients, carriers of the
-  rare allele had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the lead
-  (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep legacy weights. The
-  conclusions are rewritten. The seed's OR 1.29 (1.18 to 1.40) is the reference OR CARDIoGRAM's table gives for the
-  locus's first report (pmid-21378990#q5), Samani 2007's combined analysis by its PMID in the seed; the seed's
-  "adjusted p=0.0006" beside it is not in any text read here. The seed's "1.4x" and "1.3x" are dropped. Genotype
-  shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q236).
+  Tier A stands. The legacy row's direction is confirmed: A is the higher-risk allele and G the lower-risk one. CARDIoGRAM
+  2011 gives A an OR of 1.11 (1.08 to 1.15) per copy, P 2.89e-10, in 83,873 people (pmid-21378990#q5, header q4): the further
+  genome-wide significant publication. Its samples feed the later consortia, so its independence of the anchor is unknown,
+  which counts by the requirements' default (Decision 3). Linsel-Nitschke 2010 agrees: each copy of G went with a 13 % decrease
+  of CAD risk, P 2.2e-9, in a meta-analysis pooled with earlier genome-wide studies (pmid-19660754#q1); the abstract does
+  not say whether the 13 % is an odds ratio. The anchor's significance is for its SORT1/CELSR2 lead rs12740374 (T lower-risk,
+  OR 0.909, P 1.4e-57, pmid-36474045#q16, q17): r2 0.94 and D' 0.99 in 1000 Genomes Europeans (db-ensembl-116#q169). The pairing
+  of this row's G with the lead's T follows from those numbers. G is 0.22 and T 0.21 in Europeans (db-ensembl-116#q236, q238).
+  If G sat with the lead's common G instead, r2 could be at most about 0.08, not 0.94. Smaller independent samples agree in
+  direction. In a Mexican study G had OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography patients, carriers
+  of the rare allele had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the lead
+  (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep legacy weights. The conclusions
+  are rewritten. The seed's OR 1.29 (1.18 to 1.40) is the reference OR CARDIoGRAM's table gives for the locus's first report
+  (pmid-21378990#q5), Samani 2007's combined analysis by its PMID in the seed; the seed's "adjusted p=0.0006" beside it is
+  not in any text read here. The seed's "1.4x" and "1.3x" are dropped. Genotype shares are estimated from 1000 Genomes allele
+  frequencies (db-ensembl-116#q236).
 tier:
   value: A
-  cites: [pmid-21378990#q5, pmid-36474045#q17, db-ensembl-116#q169]
+  cites:
+  - pmid-21378990#q5
+  - pmid-36474045#q17
+  - db-ensembl-116#q169
 genotypes:
-  - genotype: A/A
-    state: risk
-    phenotype: "Higher odds: 2 A (OR 1.11/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the common A version at this spot near the PSRC1 and SORT1 genes. An estimated 61 in
-      100 people of European ancestry carry this combination. Each copy of A was linked to about 10 % higher odds of
-      coronary artery disease in large studies of European ancestry, and the other version, G, to lower LDL ("bad")
-      cholesterol in the blood. This module also reports the same
-      signal through rs12740374, so the two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
-      diabetes matter far more. This is not a diagnosis.
-  - genotype: A/G
-    state: risk
-    phenotype: "Higher odds: 1 A (OR 1.11/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry one copy of the common A version and one of the less common G version at this spot near the PSRC1
-      and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination. Each copy of A was
-      linked to about 10 % higher odds of coronary artery disease in large studies of European ancestry, and G to
-      lower LDL ("bad") cholesterol in the blood. This module also reports
-      the same signal through rs12740374, so the two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so the lines can point different ways for the same person. Blood pressure, cholesterol, smoking
-      and diabetes matter far more. This is not a diagnosis.
-  - genotype: G/G
-    state: protective
-    phenotype: "Coronary disease: 0 A copies"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the less common G version at this spot near the PSRC1 and SORT1 genes. An estimated 5
-      in 100 people of European ancestry carry this combination. Each copy of G was linked to lower LDL ("bad")
-      cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of European
-      ancestry, and a Mexican study found the same direction. This
-      module also reports the same signal through rs12740374, so the two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so the lines can point different ways for the same person. Blood pressure,
-      cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: A/A
+  state: risk
+  phenotype: 'Higher odds: 2 A (OR 1.11/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the common A version at this spot near the PSRC1
+    and SORT1 genes. An estimated 61 in 100 people of European ancestry carry this combination. Each copy of A was linked
+    to about 10 % higher odds of coronary artery disease in large studies of European ancestry, and the other version, G,
+    to lower LDL ("bad") cholesterol in the blood. This module also reports the same signal through rs12740374, so the two
+    are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so the lines
+    can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This
+    is not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: 'Higher odds: 1 A (OR 1.11/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the common A version and one of the less common
+    G version at this spot near the PSRC1 and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination.
+    Each copy of A was linked to about 10 % higher odds of coronary artery disease in large studies of European ancestry,
+    and G to lower LDL ("bad") cholesterol in the blood. This module also reports the same signal through rs12740374, so the
+    two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so the lines
+    can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This
+    is not a diagnosis.
+- genotype: G/G
+  state: protective
+  phenotype: 'Coronary disease: 0 A copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the less common G version at this spot near the
+    PSRC1 and SORT1 genes. An estimated 5 in 100 people of European ancestry carry this combination. Each copy of G was linked
+    to lower LDL ("bad") cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of
+    European ancestry, and a Mexican study found the same direction. This module also reports the same signal through rs12740374,
+    so the two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so
+    the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
+    This is not a diagnosis.
 flags:
 - token: locus_overlap:rs12740374
   cites:
   - db-ensembl-116#q169
   - pmid-36474045#q16
 studies:
-  - note: pmid-21378990
-    quote: q5
-    role: replication
-    population: "CARDIoGRAM 2011, European ancestry; 83,873 people for this variant"
-    ancestry: [EUR]
-    independent_of_anchor: unknown
-    p_value: "2.89·10−10"
-    p_value_num: 2.89e-10
-    stat_significance: significant
-    effect_allele: A
-    effect_size: 1.11
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
-    ci: "1.08 to 1.15"
-    study_design: gwas_meta_analysis
-    statistical_test: "Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column"
-    sample_size: 83873
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-19660754
-    quote: q1
-    role: other
-    population: "Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of coronary artery disease; European"
-    ancestry: [EUR]
-    p_value: "2.18 x 10(-9)"
-    p_value_num: 2.18e-9
-    stat_significance: significant
-    effect_allele: G
-    study_design: meta_analysis
-    statistical_test: "pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract"
-    curator: claude-opus-5-5
-  - note: pmid-36474045
-    quote: q17
-    role: other
-    population: "Aragam 2022 meta-analysis, 1,185,600 participants in this signal's analysis; mostly European ancestry"
-    ancestry: [EUR]
-    proxy_rsid: rs12740374
-    p_value: "1.35628e-57"
-    p_value_num: 1.35628e-57
-    stat_significance: significant
-    effect_allele: T
-    effect_size: 0.9089335407170557
-    effect_measure: OR
-    ci: "0.8983615126118826 to 0.9196299817414015"
-    study_design: gwas_meta_analysis
-    statistical_test: "the anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this row's G"
-    sample_size: 1185600
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-32858814
-    quote: q2
-    role: replication
-    population: "394 coronary artery disease cases and 513 controls, Mexico City"
-    ancestry: [AMR]
-    independent_of_anchor: true
-    p_value: "0.009"
-    p_value_num: 0.009
-    stat_significance: suggestive
-    effect_allele: G
-    effect_size: 0.72
-    effect_measure: OR
-    ci: "0.56 to 0.92"
-    study_design: case_control
-    statistical_test: "Table 3, additive model, adjusted for age, sex and BMI"
-    sample_size: 907
-    sample_unit: individuals
-    n_cases: 394
-    curator: claude-opus-5-5
-  - note: pmid-19380133
-    quote: q1
-    role: other
-    population: "1,610 consecutive patients undergoing coronary angiography, Austria; stenosis of 50 % or more"
-    ancestry: [EUR]
-    p_value: "0.019"
-    p_value_num: 0.019
-    stat_significance: suggestive
-    effect_allele: G
-    effect_size: 0.78
-    effect_measure: OR
-    ci: "0.63 to 0.96"
-    study_design: case_control
-    statistical_test: "carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common homozygotes; not significant after adjusting for LDL cholesterol (q2)"
-    sample_size: 1610
-    sample_unit: individuals
-    curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q5
+  role: replication
+  population: CARDIoGRAM 2011, European ancestry; 83,873 people for this variant
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: 2.89·10−10
+  p_value_num: 2.89e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.08 to 1.15
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column
+  sample_size: 83873
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-19660754
+  quote: q1
+  role: other
+  population: >-
+    Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of coronary artery
+    disease; European
+  ancestry:
+  - EUR
+  p_value: 2.18 x 10(-9)
+  p_value_num: 2.18e-09
+  stat_significance: significant
+  effect_allele: G
+  study_design: meta_analysis
+  statistical_test: >-
+    pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its
+    own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract
+  curator: claude-opus-5-5
+- note: pmid-36474045
+  quote: q17
+  role: other
+  population: >-
+    Aragam 2022 meta-analysis, 1,185,600 participants in this signal's analysis; mostly European ancestry
+  ancestry:
+  - EUR
+  proxy_rsid: rs12740374
+  p_value: '1.35628e-57'
+  p_value_num: 1.35628e-57
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.9089335407170557
+  effect_measure: OR
+  ci: 0.8983615126118826 to 0.9196299817414015
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    the anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this row's
+    G
+  sample_size: 1185600
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-32858814
+  quote: q2
+  role: replication
+  population: 394 coronary artery disease cases and 513 controls, Mexico City
+  ancestry:
+  - AMR
+  independent_of_anchor: true
+  p_value: '0.009'
+  p_value_num: 0.009
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 0.72
+  effect_measure: OR
+  ci: 0.56 to 0.92
+  study_design: case_control
+  statistical_test: Table 3, additive model, adjusted for age, sex and BMI
+  sample_size: 907
+  sample_unit: individuals
+  n_cases: 394
+  curator: claude-opus-5-5
+- note: pmid-19380133
+  quote: q1
+  role: other
+  population: 1,610 consecutive patients undergoing coronary angiography, Austria; stenosis of 50 % or more
+  ancestry:
+  - EUR
+  p_value: '0.019'
+  p_value_num: 0.019
+  stat_significance: suggestive
+  effect_allele: G
+  effect_size: 0.78
+  effect_measure: OR
+  ci: 0.63 to 0.96
+  study_design: case_control
+  statistical_test: >-
+    carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common homozygotes;
+    not significant after adjusting for LDL cholesterol (q2)
+  sample_size: 1610
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -3,87 +3,94 @@ gene: APOB
 group: rare_functional
 verdict: kept
 verdict_reason: >-
-  The seed's effect stands as the one study it cites prints it (carrier OR 7.0 for ischaemic heart disease, q2).
-  Tier S kept on the size of the effect and the variant's settled mechanism (familial defective apoB-100, q4), but
-  its event estimate is one 1998 study read at abstract depth, about seven carriers in the general population,
-  interval 2.2 to 22, P = 0.003 (suggestive by this module's bounds). An independent sample replicates the effect on
-  coronary atherosclerosis: in the Old Order Amish the variant's association with coronary calcium had P < 10^-6 in
-  each of two samples (pmid-21059979#q3), and carriers had 4.41-fold odds of detectable calcium (q4, an abstract
-  figure with no P of its own). Benn 2016 and Beheshti 2018 pool R3527Q with three
-  LDLR mutations; Khera 2016 and Trinder 2020 report familial hypercholesterolaemia variants of three genes pooled;
-  none gives a figure for R3527Q alone (read 2026-11-30). The effect allele T is the rebuild's resolution of R3527Q on GRCh38 (spec/resolution.csv);
-  the abstract prints no allele letters. No homozygote was observed; the two-copy weight is the rebuild's extrapolation, capped.
+  The seed's effect stands as the one study it cites prints it (carrier OR 7.0 for ischaemic heart disease, q2). Tier S kept
+  on the size of the effect and the variant's settled mechanism (familial defective apoB-100, q4), but its event estimate
+  is one 1998 study read at abstract depth, about seven carriers in the general population, interval 2.2 to 22, P = 0.003
+  (suggestive by this module's bounds). An independent sample replicates the effect on coronary atherosclerosis: in the Old
+  Order Amish the variant's association with coronary calcium had P < 10^-6 in each of two samples (pmid-21059979#q3), and
+  carriers had 4.41-fold odds of detectable calcium (q4, an abstract figure with no P of its own). Benn 2016 and Beheshti
+  2018 pool R3527Q with three LDLR mutations; Khera 2016 and Trinder 2020 report familial hypercholesterolaemia variants of
+  three genes pooled; none gives a figure for R3527Q alone (read 2026-11-30). The effect allele T is the rebuild's resolution
+  of R3527Q on GRCh38 (spec/resolution.csv); the abstract prints no allele letters. No homozygote was observed; the two-copy
+  weight is the rebuild's extrapolation, capped.
 tier:
   value: S
-  cites: [pmid-9603795#q2, pmid-9603795#q4]
+  cites:
+  - pmid-9603795#q2
+  - pmid-9603795#q4
 effect:
   effect_allele: T
   effect_size: 7.0
   effect_measure: OR
-  effect_unit: "odds ratio for carriers of the effect allele against non-carriers (pmid-9603795#q2)"
+  effect_unit: odds ratio for carriers of the effect allele against non-carriers
   effect_model: carrier
   direction: risk
   weight_scale: log_odds_capped
-  cites: [pmid-9603795#q2]
+  cites:
+  - pmid-9603795#q2
 genotypes:
-  - genotype: C/C
-    state: neutral
-    phenotype: "Coronary disease: non-carrier (comparator)"
-    conclusion: >-
-      Rare change, larger effect (research grade): You do not carry the APOB R3527Q change that causes familial defective apolipoprotein B-100. This is the result
-      almost everyone has; it tells you nothing about your other inherited or lifestyle risks for heart disease.
-  - genotype: C/T
-    state: risk
-    phenotype: "Higher odds: carrier (OR 7.00)"
-    conclusion: >-
-      Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective apolipoprotein B-100. In a Danish
-      study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers and were several times
-      more common among people with heart disease than in the general population. The study was small, so the exact
-      size of the risk is uncertain, but the cholesterol effect is large. A standard blood cholesterol test shows
-      your actual LDL level, and a doctor can tell you what it means for you; about 1 in 1,000 people carry this
-      change.
-  - genotype: T/T
-    state: neutral
-    phenotype: "Coronary disease: two copies, effect unknown"
-    conclusion: >-
-      Effect unknown (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective
-      apolipoprotein B-100. Two copies are very rare, and the study behind this result saw none, so it could not
-      estimate their effect. In that study, people with one copy had strongly raised cholesterol and were several
-      times more common among people with heart disease. A standard blood cholesterol test shows your actual LDL
-      level; please discuss this result with a doctor.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Coronary disease: non-carrier (comparator)'
+  conclusion: >-
+    Rare change, larger effect (research grade): You do not carry the APOB R3527Q change that causes familial defective apolipoprotein
+    B-100. This is the result almost everyone has; it tells you nothing about your other inherited or lifestyle risks for
+    heart disease.
+- genotype: C/T
+  state: risk
+  phenotype: 'Higher odds: carrier (OR 7.00)'
+  conclusion: >-
+    Rare change, larger effect (research grade): You carry one copy of the APOB R3527Q change, which causes familial defective
+    apolipoprotein B-100. In a Danish study, carriers had cholesterol about 100 mg/dl (2.6 mmol/l) higher than non-carriers
+    and were several times more common among people with heart disease than in the general population. The study was small,
+    so the exact size of the risk is uncertain, but the cholesterol effect is large. A standard blood cholesterol test shows
+    your actual LDL level, and a doctor can tell you what it means for you; about 1 in 1,000 people carry this change.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Coronary disease: two copies, effect unknown'
+  conclusion: >-
+    Effect unknown (research grade): You carry two copies of the APOB R3527Q change, which causes familial defective apolipoprotein
+    B-100. Two copies are very rare, and the study behind this result saw none, so it could not estimate their effect. In
+    that study, people with one copy had strongly raised cholesterol and were several times more common among people with
+    heart disease. A standard blood cholesterol test shows your actual LDL level; please discuss this result with a doctor.
 flags: []
 studies:
-  - note: pmid-9603795
-    quote: q2
-    role: anchor
-    population: "Danish general population (9,255) and 948 patients with ischemic heart disease, Denmark"
-    ancestry: [EUR]
-    p_value: "0.003"
-    p_value_num: 0.003
-    stat_significance: suggestive
-    effect_allele: T
-    effect_size: 7.0
-    effect_measure: OR
-    ci: "2.2 to 22"
-    study_design: case_control
-    statistical_test: "heterozygote odds ratio, ischemic heart disease patients against the general population"
-    sample_size: 10203
-    sample_unit: individuals
-    n_cases: 948
-    curator: claude-opus-5-5
-  - note: pmid-21059979
-    quote: q4
-    role: replication
-    population: "Old Order Amish, Lancaster County, USA: 1,504 people in two samples, coronary calcium scanned in 1,018"
-    ancestry: [EUR]
-    independent_of_anchor: true
-    stat_significance: unknown
-    effect_allele: T
-    effect_size: 4.41
-    effect_measure: OR
-    ci: "2.69-7.21"
-    study_design: family_based_cohort
-    statistical_test: "carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own (the variant's association with calcium: P < 10^-6 in each sample)"
-    sample_size: 1018
-    sample_unit: individuals
-    curator: claude-opus-5-5
+- note: pmid-9603795
+  quote: q2
+  role: anchor
+  population: Danish general population (9,255) and 948 patients with ischemic heart disease, Denmark
+  ancestry:
+  - EUR
+  p_value: '0.003'
+  p_value_num: 0.003
+  stat_significance: suggestive
+  effect_allele: T
+  effect_size: 7.0
+  effect_measure: OR
+  ci: 2.2 to 22
+  study_design: case_control
+  statistical_test: heterozygote odds ratio, ischemic heart disease patients against the general population
+  sample_size: 10203
+  sample_unit: individuals
+  n_cases: 948
+  curator: claude-opus-5-5
+- note: pmid-21059979
+  quote: q4
+  role: replication
+  population: >-
+    Old Order Amish, Lancaster County, USA: 1,504 people in two samples, coronary calcium scanned in 1,018
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  stat_significance: unknown
+  effect_allele: T
+  effect_size: 4.41
+  effect_measure: OR
+  ci: 2.69-7.21
+  study_design: family_based_cohort
+  statistical_test: >-
+    carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own
+    (the variant's association with calcium: P < 10^-6 in each sample)
+  sample_size: 1018
+  sample_unit: individuals
+  curator: claude-opus-5-5

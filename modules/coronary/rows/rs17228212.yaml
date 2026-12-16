@@ -3,166 +3,180 @@ gene: SMAD3
 group: legacy
 verdict: re-tiered
 verdict_reason: >-
-  Re-tiered from C to D, its weights set to 0 and every genotype neutral, as the requirements set a D row whose
-  evidence is null (the seed's weights were C/T -0.55 and C/C -1.1, with C the risk allele). The WTCCC scan with the
-  German MI Family Study first reported the locus, below 1.3e-6 combined, short of genome-wide significance
-  (pmid-17634449#q3). Its replication in nine European studies, 11,550 cases and 11,205 controls, failed: "The 15q22.33
-  locus did not replicate" (pmid-19164808#q3), and its Table 2 gives C, the 2007 risk allele, an OR of 1.00 (0.95 to
-  1.04), P 0.893 (q10, header q5): an effect of the size first reported, 1.21 (1.13 to 1.30) combined, P 1.98e-7
-  (pmid-17634449#q14, header q11, q12), lies outside that interval. In US women of the PAGE study the coded T had HR
-  0.97 (0.94 to 1.00), P 0.09 (pmid-22042884#q6). CARDIoGRAM 2011 found C null too, OR 1.014 (0.983 to 1.046), P 0.38 in 84,169 people
-  (pmid-21378990#q25). The 2015 CARDIoGRAMplusC4D meta-analysis, about 185,000 people, found
-  what it calls a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly independent of this variant
-  (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is not flagged as
-  duplicating the anchor-era SMAD3 signal. Small studies found no significant association: Framingham, P 0.78 in 137 events
-  (pmid-20017983#q5), and an Iranian case-control study, no significant association (pmid-35768776#q1). The
-  Cardiovascular Biomarker Genetics Collaboration's OR 1.11 does not say which allele it counts (pmid-21804106#q1)
-  and is given no weight. Null in a large replication and short of genome-wide significance in a far larger meta-analysis, the variant
-  meets tier D's "null in a large GWAS or meta-analysis". The seed's SMAD3 function sentence is dropped with the
-  claimed effect. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q294).
+  Re-tiered from C to D, its weights set to 0 and every genotype neutral, as the requirements set a D row whose evidence is
+  null (the seed's weights were C/T -0.55 and C/C -1.1, with C the risk allele). The WTCCC scan with the German MI Family
+  Study first reported the locus, below 1.3e-6 combined, short of genome-wide significance (pmid-17634449#q3). Its replication
+  in nine European studies, 11,550 cases and 11,205 controls, failed: "The 15q22.33 locus did not replicate" (pmid-19164808#q3),
+  and its Table 2 gives C, the 2007 risk allele, an OR of 1.00 (0.95 to 1.04), P 0.893 (q10, header q5): an effect of the
+  size first reported, 1.21 (1.13 to 1.30) combined, P 1.98e-7 (pmid-17634449#q14, header q11, q12), lies outside that interval.
+  In US women of the PAGE study the coded T had HR 0.97 (0.94 to 1.00), P 0.09 (pmid-22042884#q6). CARDIoGRAM 2011 found C
+  null too, OR 1.014 (0.983 to 1.046), P 0.38 in 84,169 people (pmid-21378990#q25). The 2015 CARDIoGRAMplusC4D meta-analysis,
+  about 185,000 people, found what it calls a modest association, P 0.009, and a different SMAD3 lead, rs56062135, nearly
+  independent of this variant (pmid-26343387#q10); r2 0.11 in 1000 Genomes Europeans (db-ensembl-116#q292), so this row is
+  not flagged as duplicating the anchor-era SMAD3 signal. Small studies found no significant association: Framingham, P 0.78
+  in 137 events (pmid-20017983#q5), and an Iranian case-control study, no significant association (pmid-35768776#q1). The
+  Cardiovascular Biomarker Genetics Collaboration's OR 1.11 does not say which allele it counts (pmid-21804106#q1) and is
+  given no weight. Null in a large replication and short of genome-wide significance in a far larger meta-analysis, the variant
+  meets tier D's "null in a large GWAS or meta-analysis". The seed's SMAD3 function sentence is dropped with the claimed effect.
+  Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q294).
 previous_tier: C
 tier:
   value: D
-  cites: [pmid-19164808#q10, pmid-26343387#q10]
+  cites:
+  - pmid-19164808#q10
+  - pmid-26343387#q10
 genotypes:
-  - genotype: C/C
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.014)"
-    conclusion: >-
-      Not confirmed (research grade): You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8 in 100 people of European
-      ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
-      follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
-      the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
-      not a diagnosis.
-  - genotype: C/T
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.014)"
-    conclusion: >-
-      Not confirmed (research grade): You carry one copy of the C version and one of the T version at this spot near the SMAD3 gene. An estimated 41
-      in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease
-      in 2007, but a large follow-up study did not confirm it, and a much larger later study found only a weak
-      result that fell short of the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history
-      are what matter. This is not a diagnosis.
-  - genotype: T/T
-    state: neutral
-    phenotype: "Coronary disease: not confirmed (OR 1.014)"
-    conclusion: >-
-      Not confirmed (research grade): You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50 in 100 people of European
-      ancestry carry this combination. This spot was first linked to coronary artery disease in 2007, but a large
-      follow-up study did not confirm it, and a much larger later study found only a weak result that fell short of
-      the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is
-      not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.014)'
+  conclusion: >-
+    Not confirmed (research grade): You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8
+    in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease in 2007,
+    but a large follow-up study did not confirm it, and a much larger later study found only a weak result that fell short
+    of the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol,
+    smoking, diabetes and family history are what matter. This is not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.014)'
+  conclusion: >-
+    Not confirmed (research grade): You carry one copy of the C version and one of the T version at this spot near the SMAD3
+    gene. An estimated 41 in 100 people of European ancestry carry this combination. This spot was first linked to coronary
+    artery disease in 2007, but a large follow-up study did not confirm it, and a much larger later study found only a weak
+    result that fell short of the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood
+    pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Coronary disease: not confirmed (OR 1.014)'
+  conclusion: >-
+    Not confirmed (research grade): You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50
+    in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease in 2007,
+    but a large follow-up study did not confirm it, and a much larger later study found only a weak result that fell short
+    of the usual bar for a genetic finding. No effect on coronary disease is confirmed for it. Blood pressure, cholesterol,
+    smoking, diabetes and family history are what matter. This is not a diagnosis.
 flags: []
 studies:
-  - note: pmid-19164808
-    quote: q10
-    role: "null"
-    population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
-    ancestry: [EUR]
-    p_value: "0.893"
-    p_value_num: 0.893
-    stat_significance: not_significant
-    effect_allele: C
-    effect_size: 1.00
-    effect_measure: OR
-    ci: "0.95 to 1.04"
-    study_design: case_control
-    statistical_test: "Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521"
-    sample_size: 22755
-    sample_unit: individuals
-    n_cases: 11550
-    curator: claude-opus-5-5
-  - note: pmid-26343387
-    quote: q10
-    role: other
-    population: "CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), about 185,000 people; mostly European, with South and East Asian samples"
-    ancestry: [EUR, SAS, EAS]
-    p_value: "P = 0.009"
-    p_value_num: 0.009
-    stat_significance: suggestive
-    study_design: gwas_meta_analysis
-    statistical_test: "main text; no allele or OR given for rs17228212"
-    curator: claude-opus-5-5
-  - note: pmid-17634449
-    quote: q14
-    role: other
-    population: "WTCCC, UK, with the German MI Family Study"
-    ancestry: [EUR]
-    p_value: "1.98×10−7"
-    p_value_num: 1.98e-7
-    stat_significance: suggestive
-    effect_allele: C
-    effect_size: 1.21
-    effect_measure: OR
-    ci: "1.13 to 1.30"
-    study_design: gwas
-    statistical_test: "Table 3, combined analysis, per risk allele C; WTCCC 1.19, German 1.26"
-    curator: claude-opus-5-5
-  - note: pmid-20017983
-    quote: q5
-    role: "null"
-    population: "Framingham, 137 incident coronary heart disease events"
-    ancestry: [EUR]
-    p_value: "0.7781"
-    p_value_num: 0.7781
-    stat_significance: not_significant
-    study_design: cohort
-    statistical_test: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
-    n_cases: 137
-    curator: claude-opus-5-5
-  - note: pmid-35768776
-    quote: q1
-    role: "null"
-    population: "Small Iranian case-control study"
-    stat_significance: not_significant
-    study_design: candidate_gene_case_control
-    statistical_test: "no significant association; figures in split table cells, not quoted"
-    curator: claude-opus-5-5
-  - note: pmid-21804106
-    quote: q1
-    role: other
-    population: "Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European"
-    ancestry: [EUR]
-    stat_significance: unknown
-    effect_size: 1.11
-    effect_measure: OR
-    ci: "1.05 to 1.17"
-    study_design: meta_analysis
-    statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
-    curator: claude-opus-5-5
-  - note: pmid-22042884
-    quote: q6
-    role: "null"
-    population: "PAGE, WHI white participants, 4,003 events among 12,404"
-    ancestry: [EUR]
-    p_value: "0.09"
-    p_value_num: 0.09
-    stat_significance: not_significant
-    effect_allele: T
-    effect_size: 0.97
-    effect_measure: HR
-    ci: "0.94 to 1.00"
-    study_design: cohort
-    statistical_test: "Table 3, Cox, coded allele T"
-    sample_size: 12404
-    sample_unit: individuals
-    n_cases: 4003
-    curator: claude-opus-5-5
-  - note: pmid-21378990
-    quote: q25
-    role: "null"
-    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 84,169 people for this variant"
-    ancestry: [EUR]
-    p_value: "3.82E-01"
-    p_value_num: 0.382
-    stat_significance: not_significant
-    effect_allele: C
-    effect_size: 1.014
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
-    ci: "0.983 to 1.046"
-    study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
-    sample_size: 84169
-    sample_unit: individuals
-    curator: claude-opus-5-5
+- note: pmid-19164808
+  quote: q10
+  role: 'null'
+  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  ancestry:
+  - EUR
+  p_value: '0.893'
+  p_value_num: 0.893
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 1.0
+  effect_measure: OR
+  ci: 0.95 to 1.04
+  study_design: case_control
+  statistical_test: >-
+    Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521
+  sample_size: 22755
+  sample_unit: individuals
+  n_cases: 11550
+  curator: claude-opus-5-5
+- note: pmid-26343387
+  quote: q10
+  role: other
+  population: >-
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), about 185,000 people; mostly European, with South and East Asian samples
+  ancestry:
+  - EUR
+  - SAS
+  - EAS
+  p_value: P = 0.009
+  p_value_num: 0.009
+  stat_significance: suggestive
+  study_design: gwas_meta_analysis
+  statistical_test: main text; no allele or OR given for rs17228212
+  curator: claude-opus-5-5
+- note: pmid-17634449
+  quote: q14
+  role: other
+  population: WTCCC, UK, with the German MI Family Study
+  ancestry:
+  - EUR
+  p_value: 1.98×10−7
+  p_value_num: 1.98e-07
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 1.21
+  effect_measure: OR
+  ci: 1.13 to 1.30
+  study_design: gwas
+  statistical_test: Table 3, combined analysis, per risk allele C; WTCCC 1.19, German 1.26
+  curator: claude-opus-5-5
+- note: pmid-20017983
+  quote: q5
+  role: 'null'
+  population: Framingham, 137 incident coronary heart disease events
+  ancestry:
+  - EUR
+  p_value: '0.7781'
+  p_value_num: 0.7781
+  stat_significance: not_significant
+  study_design: cohort
+  statistical_test: >-
+    Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C
+  n_cases: 137
+  curator: claude-opus-5-5
+- note: pmid-35768776
+  quote: q1
+  role: 'null'
+  population: Small Iranian case-control study
+  stat_significance: not_significant
+  study_design: candidate_gene_case_control
+  statistical_test: no significant association; figures in split table cells, not quoted
+  curator: claude-opus-5-5
+- note: pmid-21804106
+  quote: q1
+  role: other
+  population: Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  effect_size: 1.11
+  effect_measure: OR
+  ci: 1.05 to 1.17
+  study_design: meta_analysis
+  statistical_test: >-
+    fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+  curator: claude-opus-5-5
+- note: pmid-22042884
+  quote: q6
+  role: 'null'
+  population: PAGE, WHI white participants, 4,003 events among 12,404
+  ancestry:
+  - EUR
+  p_value: '0.09'
+  p_value_num: 0.09
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: 0.97
+  effect_measure: HR
+  ci: 0.94 to 1.00
+  study_design: cohort
+  statistical_test: Table 3, Cox, coded allele T
+  sample_size: 12404
+  sample_unit: individuals
+  n_cases: 4003
+  curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q25
+  role: 'null'
+  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 84,169 people for this variant
+  ancestry:
+  - EUR
+  p_value: '3.82E-01'
+  p_value_num: 0.382
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 1.014
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 0.983 to 1.046
+  study_design: gwas_meta_analysis
+  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  sample_size: 84169
+  sample_unit: individuals
+  curator: claude-opus-5-5

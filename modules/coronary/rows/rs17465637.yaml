@@ -3,119 +3,133 @@ gene: MIA3
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands, and C is the higher-risk allele. CARDIoGRAM 2011 gives C an OR of 1.14 (1.09 to 1.20) per copy, P
-  1.36e-8, in 25,197 people (pmid-21378990#q6, header q4). That is the further genome-wide significant publication;
-  its samples feed the later consortia, so its independence of the anchor is unknown, which counts by the requirements'
-  default (Decision 3). A first pass of this row re-tiered it to B, having missed that table in the cached text; the
-  Codex review caught it. The anchor's significance is for its MIA3 lead rs17163363 (T higher-risk, OR 1.072, P
-  4.9e-36, pmid-36474045#q18, q19): r2 1.00 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q157). At r2 1 the
-  alleles pair one to one, and the frequencies say which pair. This row's A and the lead's C are both 0.2624 in
-  Europeans (db-ensembl-116#q240, q242), so this row's C goes with the lead's higher-risk T. Smaller studies agree. In a
-  German myocardial infarction study, carriers of one C had OR 1.17 and of two OR 1.37 against A/A (pmid-21264445#q1).
-  WTCCC with the German MI Family Study found the locus below P 1.3e-6 combined (pmid-17634449#q3). Flagged
-  `locus_overlap:rs17163363` and kept beside the lead (Decision 2). Borysova's hand-set weights (0, -0.8, -1.2) are
-  kept, as the requirements keep legacy weights. The conclusions are rewritten: the seed's "x1,3" is replaced by the
-  cited ORs and its "increases increases" typo is gone. Three cited studies are given no weight. The Cardiovascular
-  Biomarker Genetics Collaboration's OR 1.10 does not say which allele it counts (pmid-21804106#q1, q4). A New Zealand
-  outcome study names no allele (pmid-21984477#q1). A small Iranian study found no significant association
-  (pmid-35768776#q1). Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q240).
+  Tier A stands, and C is the higher-risk allele. CARDIoGRAM 2011 gives C an OR of 1.14 (1.09 to 1.20) per copy, P 1.36e-8,
+  in 25,197 people (pmid-21378990#q6, header q4). That is the further genome-wide significant publication; its samples feed
+  the later consortia, so its independence of the anchor is unknown, which counts by the requirements' default (Decision 3).
+  A first pass of this row re-tiered it to B, having missed that table in the cached text; the Codex review caught it. The
+  anchor's significance is for its MIA3 lead rs17163363 (T higher-risk, OR 1.072, P 4.9e-36, pmid-36474045#q18, q19): r2 1.00
+  and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q157). At r2 1 the alleles pair one to one, and the frequencies say
+  which pair. This row's A and the lead's C are both 0.2624 in Europeans (db-ensembl-116#q240, q242), so this row's C goes
+  with the lead's higher-risk T. Smaller studies agree. In a German myocardial infarction study, carriers of one C had OR
+  1.17 and of two OR 1.37 against A/A (pmid-21264445#q1). WTCCC with the German MI Family Study found the locus below P 1.3e-6
+  combined (pmid-17634449#q3). Flagged `locus_overlap:rs17163363` and kept beside the lead (Decision 2). Borysova's hand-set
+  weights (0, -0.8, -1.2) are kept, as the requirements keep legacy weights. The conclusions are rewritten: the seed's "x1,3"
+  is replaced by the cited ORs and its "increases increases" typo is gone. Three cited studies are given no weight. The Cardiovascular
+  Biomarker Genetics Collaboration's OR 1.10 does not say which allele it counts (pmid-21804106#q1, q4). A New Zealand outcome
+  study names no allele (pmid-21984477#q1). A small Iranian study found no significant association (pmid-35768776#q1). Genotype
+  shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q240).
 tier:
   value: A
-  cites: [pmid-21378990#q6, pmid-36474045#q19, db-ensembl-116#q157]
+  cites:
+  - pmid-21378990#q6
+  - pmid-36474045#q19
+  - db-ensembl-116#q157
 genotypes:
-  - genotype: A/A
-    state: neutral
-    phenotype: "Coronary disease: 0 C copies"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the MIA3 gene. An estimated 7 in 100 people of
-      European ancestry carry this combination. You have no copy of the C version linked to slightly higher odds of
-      coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
-      diabetes and family history. This is not a diagnosis.
-  - genotype: A/C
-    state: risk
-    phenotype: "Higher odds: 1 C (OR 1.14/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry one copy of the common C version at this spot in the MIA3 gene. An estimated 39 in 100 people of
-      European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
-      disease, about 7 to 14 % per copy in large studies of European ancestry. This module also reports the same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood
-      pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
-  - genotype: C/C
-    state: risk
-    phenotype: "Higher odds: 2 C (OR 1.14/copy)"
-    conclusion: >-
-      Well established, small effect (research grade): You carry two copies of the common C version at this spot in the MIA3 gene. An estimated 54 in 100 people of
-      European ancestry carry this combination. Each copy of C was linked to slightly higher odds of coronary artery
-      disease, about 7 to 14 % per copy in large studies of European ancestry. In a German study, people with two
-      copies had about 1.4 times the odds of a heart attack of people with none. This module also reports the
-      same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
-      diabetes matter far more. This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Coronary disease: 0 C copies'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the
+    MIA3 gene. An estimated 7 in 100 people of European ancestry carry this combination. You have no copy of the C version
+    linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure,
+    cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+- genotype: A/C
+  state: risk
+  phenotype: 'Higher odds: 1 C (OR 1.14/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry one copy of the common C version at this spot in the MIA3 gene.
+    An estimated 39 in 100 people of European ancestry carry this combination. Each copy of C was linked to slightly higher
+    odds of coronary artery disease, about 7 to 14 % per copy in large studies of European ancestry. This module also reports
+    the same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A;
+    that row is compared with its most common combination, so the two lines can point different ways for the same person.
+    Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: C/C
+  state: risk
+  phenotype: 'Higher odds: 2 C (OR 1.14/copy)'
+  conclusion: >-
+    Well established, small effect (research grade): You carry two copies of the common C version at this spot in the MIA3
+    gene. An estimated 54 in 100 people of European ancestry carry this combination. Each copy of C was linked to slightly
+    higher odds of coronary artery disease, about 7 to 14 % per copy in large studies of European ancestry. In a German study,
+    people with two copies had about 1.4 times the odds of a heart attack of people with none. This module also reports the
+    same signal through rs17163363, so the two are one finding, not two. Here you are compared with people who carry A/A;
+    that row is compared with its most common combination, so the two lines can point different ways for the same person.
+    Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs17163363
   cites:
   - db-ensembl-116#q157
   - pmid-36474045#q18
 studies:
-  - note: pmid-36474045
-    quote: q19
-    role: other
-    population: "Aragam 2022 meta-analysis, 1,107,030 participants in this signal's analysis; mostly European ancestry"
-    ancestry: [EUR]
-    proxy_rsid: rs17163363
-    p_value: "4.87443e-36"
-    p_value_num: 4.87443e-36
-    stat_significance: significant
-    effect_allele: T
-    effect_size: 1.071692420174761
-    effect_measure: OR
-    ci: "1.0601513986076028 to 1.0833590796262715"
-    study_design: gwas_meta_analysis
-    statistical_test: "the anchor's lead rs17163363 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's C"
-    sample_size: 1107030
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-21378990
-    quote: q6
-    role: replication
-    population: "CARDIoGRAM 2011, European ancestry; 25,197 people for this variant"
-    ancestry: [EUR]
-    independent_of_anchor: unknown
-    p_value: "1.36·10−08"
-    p_value_num: 1.36e-8
-    stat_significance: significant
-    effect_allele: C
-    effect_size: 1.14
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-21378990#q30, pmid-21378990#q31)"
-    ci: "1.09 to 1.20"
-    study_design: gwas_meta_analysis
-    statistical_test: "Table 1, per risk allele; the reference study's OR 1.20 in the last column"
-    sample_size: 25197
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-21264445
-    quote: q1
-    role: replication
-    population: "German case-control study of myocardial infarction; sample size not in the abstract"
-    ancestry: [EUR]
-    independent_of_anchor: unknown
-    stat_significance: unknown
-    effect_allele: C
-    effect_size: 1.17
-    effect_measure: OR
-    ci: "1.04 to 1.32"
-    study_design: case_control
-    statistical_test: "carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract"
-    curator: claude-opus-5-5
-  - note: pmid-17634449
-    quote: q3
-    role: other
-    population: "WTCCC, 1,926 cases and 2,938 controls, UK; German MI Family Study, 875 cases and 1,644 controls"
-    ancestry: [EUR]
-    p_value: "P<1.3x10(-6)"
-    stat_significance: suggestive
-    study_design: gwas
-    statistical_test: "combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele"
-    sample_size: 7383
-    sample_unit: individuals
-    n_cases: 2801
-    curator: claude-opus-5-5
+- note: pmid-36474045
+  quote: q19
+  role: other
+  population: >-
+    Aragam 2022 meta-analysis, 1,107,030 participants in this signal's analysis; mostly European ancestry
+  ancestry:
+  - EUR
+  proxy_rsid: rs17163363
+  p_value: '4.87443e-36'
+  p_value_num: 4.87443e-36
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.071692420174761
+  effect_measure: OR
+  ci: 1.0601513986076028 to 1.0833590796262715
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    the anchor's lead rs17163363 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's
+    C
+  sample_size: 1107030
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q6
+  role: replication
+  population: CARDIoGRAM 2011, European ancestry; 25,197 people for this variant
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  p_value: 1.36·10−08
+  p_value_num: 1.36e-08
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.14
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.09 to 1.20
+  study_design: gwas_meta_analysis
+  statistical_test: Table 1, per risk allele; the reference study's OR 1.20 in the last column
+  sample_size: 25197
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21264445
+  quote: q1
+  role: replication
+  population: German case-control study of myocardial infarction; sample size not in the abstract
+  ancestry:
+  - EUR
+  independent_of_anchor: unknown
+  stat_significance: unknown
+  effect_allele: C
+  effect_size: 1.17
+  effect_measure: OR
+  ci: 1.04 to 1.32
+  study_design: case_control
+  statistical_test: >-
+    carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract
+  curator: claude-opus-5-5
+- note: pmid-17634449
+  quote: q3
+  role: other
+  population: WTCCC, 1,926 cases and 2,938 controls, UK; German MI Family Study, 875 cases and 1,644 controls
+  ancestry:
+  - EUR
+  p_value: P<1.3x10(-6)
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: >-
+    combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele
+  sample_size: 7383
+  sample_unit: individuals
+  n_cases: 2801
+  curator: claude-opus-5-5

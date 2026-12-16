@@ -3,182 +3,198 @@ gene: MTHFD1L
 group: legacy
 verdict: re-tiered
 verdict_reason: >-
-  Re-tiered from B to C, and A is the higher-risk allele in the European-ancestry studies. Tier B needs genome-wide
-  significance in the anchor for this variant, and the anchor does not show it: rs6922269 is not in its tables. Its
-  genome-wide lead in the region, rs17080093 near PLEKHG1 (P 2.4e-8, pmid-36474045#q46), cannot tag this variant
-  strongly, the two variants' European frequencies (A 0.2654 against T 0.0795) capping their r2 at about 0.24; whether
-  they reflect one underlying signal is not settled. Its MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42;
-  Ensembl gives no linkage value, db-ensembl-116#q302). The variant's own evidence, all with A as the risk allele: the
-  WTCCC scan, A OR 1.17 for one copy and 1.65 for two, trend P 6.3e-6 (pmid-17554300#q5, header q2); per copy 1.23
-  (1.13 to 1.35) there and 1.24 (1.09 to 1.41), P 0.001, in the German MI Family Study (pmid-17634449#q8, q9, header
-  q5), combined P 2.90e-8 by the Results (q15); a nine-study European replication of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after
-  correction (pmid-19164808#q8, header q5); and the US PAGE study's women, HR 1.11 (1.07 to 1.15) per A, P 5.1e-10 in
-  3,995 events (pmid-22042884#q4, header q3); and CARDIoGRAM 2011, OR 1.063 (1.031 to 1.095), P 7.4e-5 in 83,946 people
-  (pmid-21378990#q24). Two of these analyses pass the genome-wide threshold, Samani 2007's combined P 2.90e-8 and PAGE's
-  5.1e-10. The tier ladder's C reads "not genome-wide significant for CAD", which they contradict; C is kept as the
-  closest tier for a variant genome-wide significant in earlier analyses but not shown so in the anchor, a far larger
-  study, since B and A both need the
-  anchor (raised on the desk with #119). In a Lebanese cohort A went the other way, adjusted OR 0.69 (0.53 to 0.88)
-  per copy for heart attack, P 0.0035 (pmid-22216278#q4, q2), and stayed protective for CAD after Bonferroni
-  correction (q3). The Cardiovascular Biomarker Genetics Collaboration's OR 1.10 does not say which allele it counts
-  in the text read (pmid-21804106#q1). Borysova's hand-set weights (0, -0.7, -1.1) are kept, as the requirements keep
-  legacy weights at tier C. The conclusions are rewritten: the seed's "1.2x" and "1.6x" are close to WTCCC's
-  genotype ORs but uncited there. Genotype shares are estimated from 1000 Genomes allele frequencies
+  Re-tiered from B to C, and A is the higher-risk allele in the European-ancestry studies. Tier B needs genome-wide significance
+  in the anchor for this variant, and the anchor does not show it: rs6922269 is not in its tables. Its genome-wide lead in
+  the region, rs17080093 near PLEKHG1 (P 2.4e-8, pmid-36474045#q46), cannot tag this variant strongly, the two variants' European
+  frequencies (A 0.2654 against T 0.0795) capping their r2 at about 0.24; whether they reflect one underlying signal is not
+  settled. Its MTHFD1L variant rs803463 reaches only P 1.5e-6 (q41, q42; Ensembl gives no linkage value, db-ensembl-116#q302).
+  The variant's own evidence, all with A as the risk allele: the WTCCC scan, A OR 1.17 for one copy and 1.65 for two, trend
+  P 6.3e-6 (pmid-17554300#q5, header q2); per copy 1.23 (1.13 to 1.35) there and 1.24 (1.09 to 1.41), P 0.001, in the German
+  MI Family Study (pmid-17634449#q8, q9, header q5), combined P 2.90e-8 by the Results (q15); a nine-study European replication
+  of 11,550 cases, OR 1.05 (1.01 to 1.10), P 0.020, not significant after correction (pmid-19164808#q8, header q5); and the
+  US PAGE study's women, HR 1.11 (1.07 to 1.15) per A, P 5.1e-10 in 3,995 events (pmid-22042884#q4, header q3); and CARDIoGRAM
+  2011, OR 1.063 (1.031 to 1.095), P 7.4e-5 in 83,946 people (pmid-21378990#q24). Two of these analyses pass the genome-wide
+  threshold, Samani 2007's combined P 2.90e-8 and PAGE's 5.1e-10. The tier ladder's C reads "not genome-wide significant for
+  CAD", which they contradict; C is kept as the closest tier for a variant genome-wide significant in earlier analyses but
+  not shown so in the anchor, a far larger study, since B and A both need the anchor (raised on the desk with #119). In a
+  Lebanese cohort A went the other way, adjusted OR 0.69 (0.53 to 0.88) per copy for heart attack, P 0.0035 (pmid-22216278#q4,
+  q2), and stayed protective for CAD after Bonferroni correction (q3). The Cardiovascular Biomarker Genetics Collaboration's
+  OR 1.10 does not say which allele it counts in the text read (pmid-21804106#q1). Borysova's hand-set weights (0, -0.7, -1.1)
+  are kept, as the requirements keep legacy weights at tier C. The conclusions are rewritten: the seed's "1.2x" and "1.6x"
+  are close to WTCCC's genotype ORs but uncited there. Genotype shares are estimated from 1000 Genomes allele frequencies
   (db-ensembl-116#q304).
 previous_tier: B
 tier:
   value: C
-  cites: [pmid-22042884#q4, pmid-17634449#q8, pmid-19164808#q8]
+  cites:
+  - pmid-22042884#q4
+  - pmid-17634449#q8
+  - pmid-19164808#q8
 genotypes:
-  - genotype: A/A
-    state: risk
-    phenotype: "Higher odds: 2 A (OR 1.026/copy)"
-    conclusion: >-
-      Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7 in 100 people of European
-      ancestry carry this combination. A was linked to higher odds of coronary artery disease in a 2007 study, and a
-      US cohort analysis later found this spot strongly linked to heart disease, but other large studies did not
-      confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and diabetes matter far more.
-      This is not a diagnosis.
-  - genotype: A/G
-    state: risk
-    phenotype: "Higher odds: 1 A (OR 1.026/copy)"
-    conclusion: >-
-      Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L gene. An estimated 39
-      in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery
-      disease in a 2007 study, and a US cohort analysis later found this spot strongly linked to heart disease, but
-      other large studies did not confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol, smoking and
-      diabetes matter far more. This is not a diagnosis.
-  - genotype: G/G
-    state: neutral
-    phenotype: "Coronary disease: 0 A copies"
-    conclusion: >-
-      Weak evidence (research grade): You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated 54 in 100 people of
-      European ancestry carry this combination. You have no copy of the A version that a 2007 study linked to higher
-      odds of coronary artery disease, a link later studies have confirmed only in part. Your overall heart risk depends far more
-      on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+- genotype: A/A
+  state: risk
+  phenotype: 'Higher odds: 2 A (OR 1.026/copy)'
+  conclusion: >-
+    Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7
+    in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery disease in a
+    2007 study, and a US cohort analysis later found this spot strongly linked to heart disease, but other large studies did
+    not confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure, cholesterol,
+    smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: A/G
+  state: risk
+  phenotype: 'Higher odds: 1 A (OR 1.026/copy)'
+  conclusion: >-
+    Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L
+    gene. An estimated 39 in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary
+    artery disease in a 2007 study, and a US cohort analysis later found this spot strongly linked to heart disease, but other
+    large studies did not confirm it and one study in Lebanon found the opposite. Treat this as weak evidence. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Coronary disease: 0 A copies'
+  conclusion: >-
+    Weak evidence (research grade): You carry two copies of the common G version at this spot in the MTHFD1L gene. An estimated
+    54 in 100 people of European ancestry carry this combination. You have no copy of the A version that a 2007 study linked
+    to higher odds of coronary artery disease, a link later studies have confirmed only in part. Your overall heart risk depends
+    far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
 flags: []
 studies:
-  - note: pmid-17634449
-    quote: q8
-    role: other
-    population: "WTCCC, UK; replicated in the German MI Family Study (q9)"
-    ancestry: [EUR]
-    p_value: "6.33×10−6"
-    p_value_num: 6.33e-6
-    stat_significance: suggestive
-    effect_allele: A
-    effect_size: 1.23
-    effect_measure: OR
-    ci: "1.13 to 1.35"
-    study_design: gwas
-    statistical_test: "Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001"
-    curator: claude-opus-5-5
-  - note: pmid-19164808
-    quote: q8
-    role: other
-    population: "Nine European case-control studies, 11,550 cases and 11,205 controls"
-    ancestry: [EUR]
-    p_value: "1.96×10−2"
-    p_value_num: 0.0196
-    stat_significance: suggestive
-    effect_allele: A
-    effect_size: 1.05
-    effect_measure: OR
-    ci: "1.01 to 1.10"
-    study_design: case_control
-    statistical_test: "Table 2, pooled, CAD, per risk allele A; corrected P 0.255"
-    sample_size: 22755
-    sample_unit: individuals
-    n_cases: 11550
-    curator: claude-opus-5-5
-  - note: pmid-22216278
-    quote: q4
-    role: other
-    population: "Lebanese catheterisation cohort, about 2,000 patients"
-    p_value: "p=0.0035"
-    p_value_num: 0.0035
-    stat_significance: suggestive
-    effect_allele: A
-    effect_size: 0.69
-    effect_measure: OR
-    ci: "0.53 to 0.88"
-    study_design: cross_sectional
-    statistical_test: "Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract rounds to 0.68); a retrospective cross-sectional design (q5); the opposite direction"
-    curator: claude-opus-5-5
-  - note: pmid-36474045
-    quote: q42
-    role: other
-    population: "Aragam 2022 meta-analysis, 1,205,520 participants for rs803463, a different MTHFD1L variant; mostly European ancestry"
-    ancestry: [EUR]
-    p_value: "1.49736e-06"
-    p_value_num: 1.49736e-6
-    stat_significance: suggestive
-    effect_allele: A
-    effect_size: 1.0255285108034984
-    effect_measure: OR
-    effect_unit: "odds ratio per copy of the effect allele (pmid-36474045#q1)"
-    ci: "1.0150517349612742 to 1.036113421855257"
-    study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn"
-    sample_size: 1205520
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-21804106
-    quote: q1
-    role: other
-    population: "Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European"
-    ancestry: [EUR]
-    stat_significance: unknown
-    effect_size: 1.10
-    effect_measure: OR
-    ci: "1.03 to 1.16"
-    study_design: meta_analysis
-    statistical_test: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
-    curator: claude-opus-5-5
-  - note: pmid-22042884
-    quote: q4
-    role: other
-    population: "PAGE, WHI white participants, 3,995 incident coronary events among 12,394"
-    ancestry: [EUR]
-    p_value: "5.1 ×10−10"
-    p_value_num: 5.1e-10
-    stat_significance: significant
-    effect_allele: A
-    effect_size: 1.11
-    effect_measure: HR
-    ci: "1.07 to 1.15"
-    study_design: cohort
-    statistical_test: "Table 3, Cox, coded allele A"
-    sample_size: 12394
-    sample_unit: individuals
-    n_cases: 3995
-    curator: claude-opus-5-5
-  - note: pmid-21378990
-    quote: q24
-    role: other
-    population: "CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant (it pools WTCCC and the German MI Family Study)"
-    ancestry: [EUR]
-    p_value: "7.38E-05"
-    p_value_num: 7.38e-05
-    stat_significance: suggestive
-    effect_allele: A
-    effect_size: 1.063
-    effect_measure: OR
-    ci: "1.031 to 1.095"
-    study_design: gwas_meta_analysis
-    statistical_test: "Supplementary Table 5, fixed effects, per risk allele"
-    sample_size: 83946
-    sample_unit: individuals
-    curator: claude-opus-5-5
-  - note: pmid-17634449
-    quote: q15
-    role: other
-    population: "WTCCC with the German MI Family Study, combined"
-    ancestry: [EUR]
-    p_value: "2.90×10−8"
-    p_value_num: 2.9e-8
-    stat_significance: significant
-    effect_allele: A
-    study_design: gwas
-    statistical_test: "combined analysis of the two studies, as the Results state; no combined OR printed"
-    curator: claude-opus-5-5
+- note: pmid-17634449
+  quote: q8
+  role: other
+  population: WTCCC, UK; replicated in the German MI Family Study (q9)
+  ancestry:
+  - EUR
+  p_value: 6.33×10−6
+  p_value_num: 6.33e-06
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 1.23
+  effect_measure: OR
+  ci: 1.13 to 1.35
+  study_design: gwas
+  statistical_test: Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001
+  curator: claude-opus-5-5
+- note: pmid-19164808
+  quote: q8
+  role: other
+  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  ancestry:
+  - EUR
+  p_value: 1.96×10−2
+  p_value_num: 0.0196
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  ci: 1.01 to 1.10
+  study_design: case_control
+  statistical_test: Table 2, pooled, CAD, per risk allele A; corrected P 0.255
+  sample_size: 22755
+  sample_unit: individuals
+  n_cases: 11550
+  curator: claude-opus-5-5
+- note: pmid-22216278
+  quote: q4
+  role: other
+  population: Lebanese catheterisation cohort, about 2,000 patients
+  p_value: p=0.0035
+  p_value_num: 0.0035
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 0.69
+  effect_measure: OR
+  ci: 0.53 to 0.88
+  study_design: cross_sectional
+  statistical_test: >-
+    Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract rounds
+    to 0.68); a retrospective cross-sectional design (q5); the opposite direction
+  curator: claude-opus-5-5
+- note: pmid-36474045
+  quote: q42
+  role: other
+  population: >-
+    Aragam 2022 meta-analysis, 1,205,520 participants for rs803463, a different MTHFD1L variant; mostly European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.49736e-06'
+  p_value_num: 1.49736e-06
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 1.0255285108034984
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  ci: 1.0150517349612742 to 1.036113421855257
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at
+    MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn
+  sample_size: 1205520
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21804106
+  quote: q1
+  role: other
+  population: Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
+  ancestry:
+  - EUR
+  stat_significance: unknown
+  effect_size: 1.1
+  effect_measure: OR
+  ci: 1.03 to 1.16
+  study_design: meta_analysis
+  statistical_test: >-
+    fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+  curator: claude-opus-5-5
+- note: pmid-22042884
+  quote: q4
+  role: other
+  population: PAGE, WHI white participants, 3,995 incident coronary events among 12,394
+  ancestry:
+  - EUR
+  p_value: 5.1 ×10−10
+  p_value_num: 5.1e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: HR
+  ci: 1.07 to 1.15
+  study_design: cohort
+  statistical_test: Table 3, Cox, coded allele A
+  sample_size: 12394
+  sample_unit: individuals
+  n_cases: 3995
+  curator: claude-opus-5-5
+- note: pmid-21378990
+  quote: q24
+  role: other
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant (it pools WTCCC and the German MI Family
+    Study)
+  ancestry:
+  - EUR
+  p_value: '7.38E-05'
+  p_value_num: 7.38e-05
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 1.063
+  effect_measure: OR
+  ci: 1.031 to 1.095
+  study_design: gwas_meta_analysis
+  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  sample_size: 83946
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-17634449
+  quote: q15
+  role: other
+  population: WTCCC with the German MI Family Study, combined
+  ancestry:
+  - EUR
+  p_value: 2.90×10−8
+  p_value_num: 2.9e-08
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas
+  statistical_test: combined analysis of the two studies, as the Results state; no combined OR printed
+  curator: claude-opus-5-5
