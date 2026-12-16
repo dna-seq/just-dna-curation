@@ -38,6 +38,8 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   model-reviewer (650759775). Generators scratchpad lip/gen.py and lip/hand.py. Graham includes MVP, deCODE and UKB: no tier A.
 - **coronary 2.4.1** (2026-12-16 17:10 CET, ebaa4710): digest df0d859e, test registry, pgs.csv with three scores; all 342 variants' alleles
   clean. just-dna-lite/lead asked to render both genomes with the scores; then the model-reviewer, then production.
+- **On the desk** (2026-12-16 evening, unattended): https://github.com/longevity-genie/desk/issues/223 (history, default leave), /224 (reports
+  before review, default wait), /225 (Anton withdraws Big Five 2.1.4 himself). The model-reviewer seat is down; the lead asked him to start it.
 - **Next:** lactose_tolerance once the reviewer clears it, and production of vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0,
   lipidmetabolism 3.0.0 and coronary 2.4.1 as each passes; review fixes to skin (0.4.1) and thrombophilia (3.0.2) at once.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
