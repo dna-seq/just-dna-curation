@@ -208,6 +208,7 @@ class Vocab:
     seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
     study_ancestry: list[tuple[str, str, list[str]]] = field(default_factory=list)  # (pmid, population, codes)
+    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | snp), value, cites[, note]}
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
 
     def legacy(self, scale: str) -> bool:
@@ -282,6 +283,7 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
 
 
 PRIORITIES = ("high", "medium", "low")
+HERITABILITY_KINDS = ("twin", "family", "snp")  # twin or family studies: all genetic variation; snp: what common variants explain
 TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives", "statistical_test")  # the seed's prose columns a text fix may touch (statistical_test: studies.csv)  # the published seeds' values of variants.csv's priority
 
 
@@ -403,6 +405,25 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"{where}.cites", f"the quotes of pmid-{sa['pmid']} that state the population, as pmid-{sa['pmid']}#qN")
         else:
             study_ancestry.append((str(sa["pmid"]), sa["population"].strip(), list(sa["ancestry"])))
+    heritability: list[dict] = []
+    raw_h = raw.get("heritability") or []
+    if not isinstance(raw_h, list):
+        rule("heritability", "a list of {trait, kind, value, cites[, note]}")
+        raw_h = []
+    for i, h in enumerate(raw_h):
+        where = f"heritability[{i}]"
+        if not isinstance(h, dict) or not {"trait", "kind", "value", "cites"} <= set(h) or set(h) - {"trait", "kind", "value", "cites", "note"}:
+            rule(where, "a map of trait, kind, value, cites and optionally note, nothing else")
+        elif not isinstance(h["trait"], str) or not h["trait"].strip():
+            rule(f"{where}.trait", "the trait as the report names it")
+        elif h["kind"] not in HERITABILITY_KINDS:
+            rule(f"{where}.kind", f"one of {', '.join(HERITABILITY_KINDS)}")
+        elif not re.fullmatch(r"0?\.\d+(?:[–-]0?\.\d+)?|[01]", str(h["value"]).strip()):
+            rule(f"{where}.value", f"{h['value']!r}: a share of variance from 0 to 1, or a range of two (0.3–0.5)")
+        elif not isinstance(h["cites"], list) or not h["cites"] or not all(isinstance(c, str) and CITE.match(c) for c in h["cites"]):
+            rule(f"{where}.cites", "the quotes that state the value, as pmid-N#qN")
+        else:
+            heritability.append({k: h[k] for k in h})
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -461,7 +482,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
-        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, headline=headline,
+        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability, headline=headline,
     )
     return vocab, bad
 
@@ -1099,10 +1120,11 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
         findings += vocab_findings
         if vocab is None:
             continue
-        if vocab.study_units or vocab.study_ancestry:  # each rests on quotes of its paper that the corpus holds
+        if vocab.study_units or vocab.study_ancestry or vocab.heritability:  # each rests on quotes the corpus holds
             raw_vocab = yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {}
             for i, su in [(f"study_units[{k}]", x) for k, x in enumerate(raw_vocab.get("study_units") or [])] + \
-                         [(f"study_ancestry[{k}]", x) for k, x in enumerate(raw_vocab.get("study_ancestry") or [])]:
+                         [(f"study_ancestry[{k}]", x) for k, x in enumerate(raw_vocab.get("study_ancestry") or [])] + \
+                         [(f"heritability[{k}]", x) for k, x in enumerate(raw_vocab.get("heritability") or [])]:
                 for cite in su.get("cites") or []:
                     key, _, qid = cite.partition("#")
                     kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None

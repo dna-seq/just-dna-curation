@@ -730,3 +730,20 @@ def test_a_seed_study_line_labelled_by_a_vocabulary_text_fix_is_not_flagged(tree
     assert cojo() == {w for w in flagged if w.split()[-1] != one}
     mutate_vocab(tree, lambda v: v["seed_text_fixes"].__setitem__(-1, fix))
     assert cojo() == set()
+
+
+def test_a_heritability_entry_is_read_when_whole_and_refused_otherwise(tmp_path: Path) -> None:
+    """vocab.yaml `heritability` (Anton, 2026-12-16: the user must know how heritable each trait is): a trait, a kind,
+    a share from 0 to 1 or a range, and the quotes stating it; anything else is a rule failure."""
+    from just_dna_curation.check import load_vocab
+    vocab = yaml.safe_load((REPO / "modules" / "coronary" / "vocab.yaml").read_text())
+    good = {"trait": "coronary artery disease", "kind": "twin", "value": "0.40–0.60", "cites": ["pmid-25985137#q1"]}
+    bad = [{**good, "kind": "guess"}, {**good, "value": "high"}, {**good, "value": "1.4"}, {**good, "cites": []},
+           {k: v for k, v in good.items() if k != "trait"}, {**good, "extra": 1}]
+    vocab["heritability"] = [good, *bad]
+    path = tmp_path / "vocab.yaml"
+    path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    loaded, findings = load_vocab(path, "coronary")
+    assert loaded is not None and loaded.heritability == [good]
+    assert sorted({f.where.split(".")[0] for f in findings if f.kind is Kind.RULE}) == \
+        [f"heritability[{i}]" for i in range(1, len(bad) + 1)]
