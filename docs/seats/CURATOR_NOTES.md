@@ -2,29 +2,31 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-15)
+## State (2026-12-16)
 
-- **Module held: skin_looks**, 199 rows. Red hair's second pass (Morgan 2018, ad53e0fa) waits for the model-reviewer
-  (asked in 650444825, taken 650445035), then the module seat's rebuild. Asked there, with defaults: MC1R headlines
-  stay without a value; MSX2 rs6876712 and HERC2 rs1129038 stay held. Generators in order: skin/lightness.py, eye.py,
-  tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py. X-chromosome leads wait on how a man's single copy is shown.
-- **Coronary** (not held): the 24 legacy rows' units are done (e2ee354c, 9d85fd10), the 220 Aragam seed lines labelled
-  marginal (997d3dd4). Waiting for a holder: the scout's 20 Aragam leads in no module (9ef567ff). The rs5742904 cohort
-  papers were read 2026-11-30.
+- **Module held: skin_looks**, 280 rows; 0.3.2 (red hair, `dosage_model_poor` on the seven MC1R red hair rows,
+  d47de440) is in production under just-dna-seq. Atopic dermatitis (Budu-Aggrey 2023, 81 rows, 77 A / 4 B, 87c9f06d)
+  waits for the model-reviewer (asked 650560629, after coronary). Wrinkles: no row; Hamer 2018 has one unreplicated
+  spot, the scout found nothing larger (bf5493ed); default (b), no section, asked in skin_looks with a reply-by of
+  2026-12-16 12:00 CET; the alternative is Liu 2016's MC1R facial-age result (PMID 27133870), unread. Next: acne
+  (Teder-Laving 2024 with its correction PMID 37076744), then hand eczema, melanoma. Generators in order:
+  skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py, ad.py. Held: MSX2 rs6876712,
+  HERC2 rs1129038, V60L, I182Hfs, D294H; X-chromosome leads wait on how a man's single copy is shown.
+- **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
+  effect.cites (9ef44ade); trait_efo_id already on every export line; the module seat wrote study_units (5ca046db).
+  Next: the model-reviewer, then the module seat's 2.4.1. The scout's 20 Aragam leads still wait for a holder.
+- **Unit cites:** the export strips them (lead d4d90ca6); leave Big Five's and Sleep's rows as they are (the lead).
+  The curator's unit_cites.py did coronary and skin_looks only.
 - **Code goes to the lead:** the grant covers no code and no branch push. A fix is committed on a local branch in a
   worktree and the lead lands it from the same clone.
-- **Report standard** (FORMATS "The report every module shares"): headline `<Trait>: k E (value unit/copy)`, zero
-  copies `<Trait>: 0 E copies`, never "(reference)", six words at most; "/copy" only where the paper states a
-  per-allele model (else `(OR x)` and the text says it could not be verified); carrier rows `carrier (OR x)`, two
-  copies `effect unknown`. OR/HR effect_unit where the paper states its model, vocab `study_units` per paper.
-- **Coronary 2.4.x:** rows and the export's `seed_values` (mine, in src/) done; units pass c0f851c / earlier;
-  waits for the reviewer's clearance and the module seat's build. **Big Five 3.2.5** and **Sleep** headline passes
-  done (categories per trait; score/copy; Sleep's 121 unknown-model rows c0f851c). Sleep's effect_model waits on the
-  lead's explicit "unknown" value.
-- **Desk:** 111-119 and 188 withdrawn 2026-12-14. Desk https://github.com/longevity-genie/desk/issues/110 still
-  labelled `taken`; check daily.
+- **Report standard** (FORMATS "The report every module shares"): headline at most six words, the checker's limit, so
+  odds read `Higher eczema odds: 1 C (×1.66/copy)`; zero copies `<Trait>: 0 E copies`; "/copy" only where the paper
+  states a per-allele model; carrier rows `carrier (OR x)`.
+- **Desk:** https://github.com/longevity-genie/desk/issues/110 closed 2026-12-12 (D14); nothing of mine open there.
 - Every number the reviewer reads must equal a field: P strings as the table prints them, OR inverses at the
   printed decimals; wrap texts with `break_on_hyphens=False` (a hyphen at a line end folds to "- ").
+- Hand-fetched texts go in the cache as `<key>.txt` with a `.source.json` naming where they came from; supplements as
+  `<key>.supp-<name>.txt` (pmid-37794016's methods and cohort table); raw files under `manual/<paper>/`.
 
 ## How the work runs here
 
