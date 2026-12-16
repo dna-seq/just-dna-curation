@@ -1130,6 +1130,16 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                     kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None
                     if kind is not None:  # only a failure: a resolved vocabulary cite is no checked row
                         findings.append(Finding(kind, module, vocab_path, f"{i}.cites", cite))
+            for k, h in enumerate(vocab.heritability):  # each value printed in a quote it cites (scout, 650677176)
+                texts = [notes[c.partition("#")[0]].quotes[c.partition("#")[2]].text for c in h["cites"]
+                         if c.partition("#")[0] in notes and c.partition("#")[2] in notes[c.partition("#")[0]].quotes]
+                printed = {float(x) for t in texts for x in re.findall(r"\d*\.\d+|\d+", t)}
+                for part in re.split(r"[–-]", str(h["value"]).strip()):
+                    v = float(part)
+                    if texts and not any(math.isclose(v, x, abs_tol=1e-9) or math.isclose(v * 100, x, abs_tol=1e-9)
+                                         for x in printed):
+                        findings.append(Finding(Kind.RULE, module, vocab_path, f"heritability[{k}].value",
+                                                f"{part} is printed in none of its quotes ({', '.join(h['cites'])})"))
         findings += seed_study_flags(folder, module, {p.stem for p in rows}, vocab.seed_text_fixes)
         seed = seed_tiers(folder)
         for path in rows:

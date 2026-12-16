@@ -747,3 +747,19 @@ def test_a_heritability_entry_is_read_when_whole_and_refused_otherwise(tmp_path:
     assert loaded is not None and loaded.heritability == [good]
     assert sorted({f.where.split(".")[0] for f in findings if f.kind is Kind.RULE}) == \
         [f"heritability[{i}]" for i in range(1, len(bad) + 1)]
+
+
+def test_a_heritability_value_must_be_printed_in_a_quote_it_cites(tree: Path) -> None:
+    """The scout, 650677176: quotes cut at a decimal point ("h2 = 0.") passed check quotes, being verbatim. The value
+    of each entry is found among the numbers of its quotes, as a share or a percentage; changed, it fails."""
+    sleep = "sleep_rhythm_quirks"
+    shutil.copytree(REPO / "modules" / sleep / "rows", tree / "modules" / sleep / "rows")
+    path = tree / "modules" / sleep / "vocab.yaml"
+    shutil.copy(REPO / "modules" / sleep / "vocab.yaml", path)
+    where = lambda: sorted(f.where for f in check_rows(tree, [sleep]) if f.where.startswith("heritability"))
+    assert where() == []
+    vocab = yaml.safe_load(path.read_text())
+    entry = vocab["heritability"][0]
+    entry["value"] = f"{float(entry['value']) + 0.01:.2f}"
+    path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    assert where() == ["heritability[0].value"]

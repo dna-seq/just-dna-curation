@@ -331,7 +331,7 @@ ancestry`); a population no entry names keeps none, so an unknown ancestry stays
 she should know"; "If it is low heritable the user must know"): `heritability`, a list of `{trait, kind, value, cites,
 note}`, `kind` `twin` or `family` (how much of the variation between people is genetic at all) or `snp` (how much common
 variants explain), `value` a share from 0 to 1 or a range (`0.30–0.50`), `cites` the quotes stating it (resolved by
-`curate check rows`), `note` optional plain words (the population, or what the value leaves out). A trait may have one
+`curate check rows`, which also fails a value printed in none of its quotes, as a share or a percentage), `note` optional plain words (the population, or what the value leaves out). A trait may have one
 entry of each kind. The module seat writes them into the module's description in plain words; a trait with no entry says
 its heritability is not known.
 
