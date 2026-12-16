@@ -80,10 +80,8 @@ Anton asked for every trait's heritability (650560632); the lead set the place: 
 
 ```yaml
 eyes_ears:
-  - {trait: "central corneal thickness", kind: "twin", value: "0.68–0.95", cites: ["pmid-32528159#q1"], note: "broad-sense"}
-  - {trait: "central corneal thickness", kind: "snp", value: "0.425", cites: ["pmid-32528159#q2"]}
   - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-32716492#q1"], note: "narrow-sense"}
-  - {trait: "Fuchs corneal dystrophy", kind: "snp", value: "0.43", cites: ["pmid-38582945#q1"], note: "very uncertain (standard error 0.32); partly single-gene (TCF4)"}
+  - {trait: "corneal hysteresis", kind: "family", value: "0.40", cites: ["pmid-31229521#q2"], note: "pooled in a systematic review, 95% interval 0.29–0.51; one twin study gives 0.77"}
   - {trait: "otosclerosis", kind: "snp", value: "0.15–0.27", cites: ["pmid-36653343#q1"], note: "by estimation method"}
   - {trait: "tinnitus", kind: "twin", value: "0.21–0.68", cites: ["pmid-36581688#q1"]}
   - {trait: "vertigo", kind: "snp", value: "0.12–0.23", cites: ["pmid-34620984#q1"], note: "Iceland and UK"}
