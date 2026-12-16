@@ -1,0 +1,85 @@
+rsid: rs6011058
+gene: ZGPAT
+group: hand_eczema_lead
+trait: hand_eczema
+verdict: added
+verdict_reason: >-
+  The one genome-wide locus of Rosenberg 2024 for hand eczema, 20q13.33 (pmid-38924601#q3). Lead and figures from the study's
+  summary statistics (pmid-38924601#q6, q7): T against C, beta 0.2, P 2.957e-11, 19,128 people; OR 1.22 (1.15 to 1.30) is
+  exp(beta), SAIGE's case-control beta being a log odds (q4, q5). The abstract says it replicated in a separate Lifelines
+  sample (q2) but gives no figure or direction: tier B until the full text is read, no weight. The gene is the GWAS Catalog's
+  mapped one, a label, not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-38924601#q3
+  - pmid-38924601#q7
+  - pmid-38924601#q2
+effect:
+  effect_allele: T
+  effect_size: 1.22
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics; the paper's
+    dosage model was not read
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38924601#q7
+  - pmid-38924601#q6
+  - pmid-38924601#q4
+  - pmid-38924601#q5
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Hand eczema: 2 T (OR 1.22)'
+  conclusion: >-
+    At this spot near the ZGPAT gene you carry two copies of the T version. In a Dutch study of 2,879 people with hand eczema
+    and 16,249 without, the T version went with 1.22 times the odds of hand eczema against the C version (P = 3e-11; the odds
+    are computed from the study's published data). The authors report that the link held in a second group of 7,619 people,
+    without figures we could read. The T version is the more common one, on about 66 % of chromosomes there. Wet work, detergents
+    and allergies matter far more for hand eczema than this spot, and a doctor, not a DNA file, diagnoses it.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Hand eczema: 1 T (OR 1.22)'
+  conclusion: >-
+    At this spot near the ZGPAT gene you carry one copy of the T version and one of the C version. In a Dutch study of 2,879
+    people with hand eczema and 16,249 without, the T version went with 1.22 times the odds of hand eczema against the C version
+    (P = 3e-11; the odds are computed from the study's published data). The authors report that the link held in a second
+    group of 7,619 people, without figures we could read. The T version is the more common one, on about 66 % of chromosomes
+    there. Wet work, detergents and allergies matter far more for hand eczema than this spot, and a doctor, not a DNA file,
+    diagnoses it.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Hand eczema: 0 T copies'
+  conclusion: >-
+    At this spot near the ZGPAT gene you carry two copies of the C version. In a Dutch study of 2,879 people with hand eczema
+    and 16,249 without, the T version went with 1.22 times the odds of hand eczema against the C version (P = 3e-11; the odds
+    are computed from the study's published data). The authors report that the link held in a second group of 7,619 people,
+    without figures we could read. The T version is the more common one, on about 66 % of chromosomes there. Wet work, detergents
+    and allergies matter far more for hand eczema than this spot, and a doctor, not a DNA file, diagnoses it.
+studies:
+- note: pmid-38924601
+  quote: q7
+  role: anchor
+  trait: hand_eczema
+  population: Rosenberg 2024 discovery, Dutch Lifelines participants
+  ancestry:
+  - EUR
+  p_value: '2.957e-11'
+  p_value_num: 2.957e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.22
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics; the paper's
+    dosage model was not read
+  study_design: gwas
+  statistical_test: >-
+    SAIGE logistic mixed model, age and sex adjusted; OR computed as exp(beta), beta 0.2, standard error 0.0301
+  sample_size: 19128
+  sample_unit: individuals
+  n_cases: 2879
+  curator: claude-opus-5-5
