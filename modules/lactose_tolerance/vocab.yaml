@@ -26,3 +26,6 @@ significance:   # candidate-variant studies, not GWAS: the papers' own corrected
 
 flags:
   - "also_in:"
+
+heritability:   # how heritable each reported trait is (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "lactase persistence", kind: "twin", value: "1", cites: ["pmid-6432676#q1"], note: "not a computed estimate: all 52 identical twin pairs matched for lactase status, as single-gene inheritance predicts (Hungarian adults, breath test); the enzyme, not the symptoms, which the genotype predicts only partly"}
