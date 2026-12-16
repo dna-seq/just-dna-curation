@@ -15,7 +15,7 @@
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
-• just-dna-seq/longevitymap 1.2.3 (528, needs source review) · just-dna-seq/superhuman 2.4.3 (needs source review) · antonkulaga/smell 0.1.3
+• just-dna-seq/longevitymap 1.2.3 (528, needs source review; 📄 [reports on Anton and Livia, 14 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649852832), a re-render in today's layout asked of just-dna-lite) · just-dna-seq/superhuman 2.4.3 (needs source review) · antonkulaga/smell 0.1.3
 • winternewt/adhd_gwas_loci 1.0.3 (27) · ksuha-dna/placebo_response_claude 1.0.4 / placebo_response_research 2.0.4 (3 each)
 
 ⚙️ **Rule-based, not curated row by row** (report columns only): apoe_epsilon, blood_groups, fut2_secretor, hfe_compound_het, pharmgkb, and just-dna-seq/cancer, cardio, pathogenic (ClinVar-scale)
