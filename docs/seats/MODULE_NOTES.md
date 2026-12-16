@@ -43,6 +43,8 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   before review, default wait), /225 (Anton withdraws Big Five 2.1.4 himself). The model-reviewer seat is down; the lead asked him to start it.
 - **lactose_tolerance 2.0.0** (2026-12-16 17:20 CET, 1ecfada8): digest 7b27805d, test registry, with the model-reviewer; production would be a
   new just-dna-seq module beside eric-mods 1.0.5.
+- **eyes_ears 0.1.0** (2026-12-16 21:00 CET, ab063418): digest 508bd650, test registry, with the model-reviewer. An indel whose rs number holds
+  both an insertion and a deletion fails the strict build: name the row `<chrom>-<start>-<ref>-<alt>.yaml`, no rsid.
 - **Next:** production of lactose_tolerance 2.0.0, vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0,
   lipidmetabolism 3.0.0 and coronary 2.4.1 as each passes; review fixes to skin (0.4.1) and thrombophilia (3.0.2) at once.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row

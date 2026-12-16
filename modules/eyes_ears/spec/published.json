@@ -1,0 +1,15 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/eyes_ears@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "eyes_ears",
+    "version": "0.1.0",
+    "owner": null,
+    "artifact_digest": "sha256:508bd65080a9c687472572e4bd59eb09ef8bbffef0c282564c79b9cd9d5e359a",
+    "content_signature": "sha256:ec8de0dde3ce69e38d3befefe13c48346904341a688ef33fe5f62c53e0bb3244",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-16T19:57:39+00:00",
+    "source_commit": "ab063418"
+  }
+]
