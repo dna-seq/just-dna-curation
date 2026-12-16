@@ -3926,6 +3926,7 @@ rs66778572,coronary,yes,A,no,,
 rs66899205,big_five_personality_snps,no,,yes,added,A
 rs67023896,big_five_personality_snps,no,,yes,added,A
 rs67057051,lipidmetabolism,yes,B,yes,kept,B
+rs67114322,eyes_ears,no,,yes,added,A
 rs67261871,lipidmetabolism,yes,A,yes,re-tiered,B
 rs67264739,sleep_rhythm_quirks,no,,yes,added,B
 rs67361341,big_five_personality_snps,no,,yes,added,B
@@ -4544,7 +4545,6 @@ rs1241365457,thrombophilia,yes,S,yes,kept,S
 rs1301351856,thrombophilia,yes,S,yes,kept,S
 rs1321566264,thrombophilia,yes,S,yes,kept,S
 rs1333329860,thrombophilia,yes,S,yes,kept,S
-rs1348518145,eyes_ears,no,,yes,added,A
 rs1434042239,thrombophilia,yes,S,yes,kept,S
 rs1449772752,thrombophilia,yes,S,yes,kept,S
 rs1456533664,thrombophilia,yes,S,yes,kept,S

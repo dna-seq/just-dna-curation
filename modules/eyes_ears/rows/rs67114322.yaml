@@ -1,4 +1,4 @@
-rsid: rs1348518145
+rsid: rs67114322
 gene: NPEPPS
 group: glaucoma_lead
 trait: glaucoma
@@ -8,6 +8,9 @@ verdict_reason: >-
   A against AT, OR 0.938568 per copy, P 9.237e-09, 34,179 cases and 349,321 controls of three ancestries (European alone:
   OR 0.946769, P 0.008999); written here for the less common AT, OR 1/0.938568 = 1.07. 23andMe, separate: beta -0.0363 for
   A, P 3.26e-07, same direction: tier A. No weight. Gene: the first named one of the paper's nearest genes ("NPEPPS"), a label.
+  The paper prints rs1348518145, which dbSNP has merged into rs67114322. The letters: at this run of 10 T the table's A has
+  frequency 0.5258 in 1000 Genomes Europeans, exactly Ensembl's for the run of 9 (0.5258), and the run of 10, the reference,
+  has the rest (0.4742); so A is one T fewer and AT the reference.
 tier:
   value: A
   cites:
