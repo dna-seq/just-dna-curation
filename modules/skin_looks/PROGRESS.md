@@ -25,7 +25,14 @@ The curator's order of work for this module, and why that order.
   the study's public summary statistics (GCST90429795, discovery): T, beta 0.2, P 2.957e-11, OR 1.22 computed as
   exp(beta) (SAIGE, case-control) and said so. The abstract says it replicated, without figures: A waits for the full
   text. The requirements' FLG rs61816761 is the paper's atopic dermatitis signal, not a hand eczema one: no row. Next:
-  melanoma (Liyanage 2022, abstract only so far; the plan review wants direct melanoma evidence, not MTAG-only loci).
+  melanoma.
+- Melanoma, Landi 2020 (PMID 32341527), 2026-12-16 (the curator's skin/mel.py): the direct melanoma GWAS (36,760 cases) in
+  place of the requirements' Liyanage 2022 (PMID 34813871), a multi-trait analysis built on it; the plan review wants
+  direct evidence. 54 loci: 45 new rows, all tier B (no separate replication sample); 8 variants shown for hair, eye or
+  tanning keep their trait and gain the study and `locus_overlap:melanoma`, with no melanoma sentence in their text (asked
+  of the model-reviewer); rs12523094 out (P 1.74e-6 by random effects). Odds ratio per copy, stated. Rows are written for
+  the less common allele (`oriented_from`, 1/OR), so MITF rs149617956 reads `Higher melanoma odds: 1 A (×2.56/copy)`
+  rather than "lower" for nearly everyone. Next: wrinkles (default: no section).
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk

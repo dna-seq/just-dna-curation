@@ -118,5 +118,29 @@ studies:
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
+- note: pmid-32341527
+  quote: q19
+  role: other
+  trait: melanoma
+  population: >-
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+  ancestry:
+  - EUR
+  p_value: 4.78 × 10−37
+  p_value_num: 4.78e-37
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.83
+  effect_measure: OR
+  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: additive logistic regression per study, random-effects meta-analysis; Table 1
+  sample_size: 411948
+  sample_unit: individuals
+  n_cases: 36760
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:tanning
+- token: locus_overlap:melanoma
+  cites:
+  - pmid-32341527#q19

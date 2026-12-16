@@ -1,0 +1,76 @@
+rsid: rs7778378
+gene: MKLN1
+group: melanoma_lead
+trait: melanoma
+verdict: added
+verdict_reason: >-
+  A locus of Landi 2020's melanoma GWAS, Table 2 (pmid-32341527#q40): the table prints C against T, frequency 0.248, OR 0.93
+  per copy, P 8.93 × 10−9, 36,760 cases and 375,188 controls (q1, q2). No separate replication sample: tier B, no weight.
+  Gene: the paper prints "MKLN1" (the note says where the label differs), a label, not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-32341527#q40
+  - pmid-32341527#q5
+effect:
+  effect_allele: C
+  effect_size: 0.93
+  effect_measure: OR
+  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-32341527#q40
+  - pmid-32341527#q2
+  - pmid-32341527#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower melanoma odds: 2 C (×0.93/copy)'
+  conclusion: >-
+    At this spot near the MKLN1 gene you carry two copies of the C version. In a study of 36,760 people with melanoma, a skin
+    cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.93 times the odds of
+    melanoma (P = 8.9e-9); above 1 means higher odds, below 1 lower. The C version is the less common one, on about 25 % of
+    chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the sun
+    and show a new or changing mole to a doctor, whatever your result.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Lower melanoma odds: 1 C (×0.93/copy)'
+  conclusion: >-
+    At this spot near the MKLN1 gene you carry one copy of the C version and one of the T version. In a study of 36,760 people
+    with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.93
+    times the odds of melanoma (P = 8.9e-9); above 1 means higher odds, below 1 lower. The C version is the less common one,
+    on about 25 % of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your
+    skin from the sun and show a new or changing mole to a doctor, whatever your result.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Melanoma odds: 0 C copies'
+  conclusion: >-
+    At this spot near the MKLN1 gene you carry two copies of the T version. In a study of 36,760 people with melanoma, a skin
+    cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.93 times the odds of
+    melanoma (P = 8.9e-9); above 1 means higher odds, below 1 lower. The C version is the less common one, on about 25 % of
+    chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the sun
+    and show a new or changing mole to a doctor, whatever your result.
+studies:
+- note: pmid-32341527
+  quote: q40
+  role: anchor
+  trait: melanoma
+  population: >-
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+  ancestry:
+  - EUR
+  p_value: 8.93 × 10−9
+  p_value_num: 8.93e-09
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.93
+  effect_measure: OR
+  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: additive logistic regression per study, fixed-effects meta-analysis; Table 2
+  sample_size: 411948
+  sample_unit: individuals
+  n_cases: 36760
+  curator: claude-opus-5-5

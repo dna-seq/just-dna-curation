@@ -1,0 +1,78 @@
+rsid: rs2695237
+gene: PARP1
+group: melanoma_lead
+trait: melanoma
+verdict: added
+verdict_reason: >-
+  A locus of Landi 2020's melanoma GWAS, Table 1 (pmid-32341527#q8): the table prints T against C, frequency 0.628, OR 1.10
+  per copy, P 1.53 × 10−18, 36,760 cases and 375,188 controls (q1, q2); written here for the less common C, OR 1/1.10 = 0.91.
+  No separate replication sample: tier B, no weight. Gene: the paper prints "PARP1" (the note says where the label differs),
+  a label, not a causal claim.
+tier:
+  value: B
+  cites:
+  - pmid-32341527#q8
+  - pmid-32341527#q5
+effect:
+  effect_allele: C
+  effect_size: 0.91
+  effect_measure: OR
+  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  oriented_from: T
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-32341527#q8
+  - pmid-32341527#q2
+  - pmid-32341527#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower melanoma odds: 2 C (×0.91/copy)'
+  conclusion: >-
+    At this spot near the PARP1 gene you carry two copies of the C version. In a study of 36,760 people with melanoma, a skin
+    cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.91 times the odds of
+    melanoma (P = 1.5e-18); above 1 means higher odds, below 1 lower. The C version is the less common one, on about 37 %
+    of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the
+    sun and show a new or changing mole to a doctor, whatever your result.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Lower melanoma odds: 1 C (×0.91/copy)'
+  conclusion: >-
+    At this spot near the PARP1 gene you carry one copy of the C version and one of the T version. In a study of 36,760 people
+    with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.91
+    times the odds of melanoma (P = 1.5e-18); above 1 means higher odds, below 1 lower. The C version is the less common one,
+    on about 37 % of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your
+    skin from the sun and show a new or changing mole to a doctor, whatever your result.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Melanoma odds: 0 C copies'
+  conclusion: >-
+    At this spot near the PARP1 gene you carry two copies of the T version. In a study of 36,760 people with melanoma, a skin
+    cancer, and 375,188 without, mostly of European ancestry, each copy of the C version went with 0.91 times the odds of
+    melanoma (P = 1.5e-18); above 1 means higher odds, below 1 lower. The C version is the less common one, on about 37 %
+    of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the
+    sun and show a new or changing mole to a doctor, whatever your result.
+studies:
+- note: pmid-32341527
+  quote: q8
+  role: anchor
+  trait: melanoma
+  population: >-
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+  ancestry:
+  - EUR
+  p_value: 1.53 × 10−18
+  p_value_num: 1.53e-18
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.1
+  effect_measure: OR
+  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: additive logistic regression per study, fixed-effects meta-analysis; Table 1
+  sample_size: 411948
+  sample_unit: individuals
+  n_cases: 36760
+  curator: claude-opus-5-5

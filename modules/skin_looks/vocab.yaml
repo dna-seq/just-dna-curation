@@ -9,6 +9,7 @@ traits:
   red_hair: HP_0002297           # red hair (HPO); Morgan 2018, red against black or brown hair
   tanning: EFO_0004279              # suntan (EFO); Visconti 2018, low against high tan response
   eye_colour: EFO_0003949           # eye color (EFO); Simcoe 2021, self-rated 0 (blue) to 6 (dark brown)
+  melanoma: MONDO_0005012           # cutaneous melanoma (MONDO; EFO_0000389 is obsolete, replaced by it); Landi 2020
   hand_eczema: EFO_0022959          # hand eczema (EFO, as the GWAS Catalog labels it); Rosenberg 2024
   acne: MONDO_0011438               # acne (MONDO; EFO_0003894 is obsolete, replaced by it); Teder-Laving 2023
   atopic_dermatitis: MONDO_0004980  # atopic eczema (MONDO; EFO_0000274 is obsolete, replaced by it); Budu-Aggrey 2023, ever had it
@@ -28,17 +29,18 @@ groups:   # one per trait, so the export's category names it
   hair_colour_lead: {method: gwas-lead, category: "Hair colour", source: "Hysi 2018, PMID 29662168, Supplementary Table 2"}
   red_hair_lead: {method: gwas-lead, category: "Red hair", source: "Morgan 2018, PMID 30531825, Table 2 and Supplementary Table 1"}
   tanning_lead: {method: gwas-lead, category: "Tanning (European)", source: "Visconti 2018, PMID 29739929, Table 1"}
+  melanoma_lead: {method: gwas-lead, category: "Melanoma", source: "Landi 2020, PMID 32341527, Tables 1 and 2"}
   hand_eczema_lead: {method: gwas-lead, category: "Hand eczema", source: "Rosenberg 2024, PMID 38924601, summary statistics GCST90429795"}
   acne_lead: {method: gwas-lead, category: "Acne", source: "Teder-Laving 2023, PMID 36922633, Table 1"}
   atopic_dermatitis_lead: {method: gwas-lead, category: "Atopic dermatitis (eczema)", source: "Budu-Aggrey 2023, PMID 37794016, Tables 1 and 2"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it
-orientation: "as the source table prints its effect allele (A1); direction says whether that allele goes with more or less of the trait"
+orientation: "as the source table prints its effect allele (A1), melanoma for the less common allele (oriented_from names the printed one); direction says whether that allele goes with more or less of the trait"
 
 weight_scales:
   none:
     compute: none
-    groups: [skin_lightness_lead, eye_colour_lead, tanning_lead, skin_colour_eur_lead, hair_colour_lead, red_hair_lead, atopic_dermatitis_lead, acne_lead, hand_eczema_lead]
+    groups: [skin_lightness_lead, eye_colour_lead, tanning_lead, skin_colour_eur_lead, hair_colour_lead, red_hair_lead, atopic_dermatitis_lead, acne_lead, hand_eczema_lead, melanoma_lead]
 
 significance:
   significant: 5.0e-8

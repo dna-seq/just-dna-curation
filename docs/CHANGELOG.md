@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-16
 
+- skin_looks: melanoma, 45 rows from Landi 2020 (tier B, written for the less common allele), its study added to 8 pigmentation rows.
 - skin_looks: hand eczema, one row (rs6011058, tier B) from Rosenberg 2024's public summary statistics.
 - skin_looks: acne, 23 rows from Teder-Laving 2023's Table 1, all tier B, the odds ratio never said per copy.
 - thrombophilia 3.0.0 built (strict, digest 8ea4b053…f836): 222 variants, 666 genotype rows, no per-variant weights; V7 666/666. Warnings: rs1572088853 spelled both as insertion and deletion at one position (the row follows the deletion, ClinVar c.771del); one ClinVar release superseded; GBMI quoted under CC BY-NC-ND; no closure recorded.
