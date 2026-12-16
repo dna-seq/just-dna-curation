@@ -34,6 +34,10 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **On the test registry, with the model-reviewer (2026-12-16 ~12:10 CET):** bodybuilding 2.0.0 (34f5690a…50bd, 244 variants; goes to
   production as a new just-dna-seq/bodybuilding, the old one is antonkulaga's) and Big Five 3.2.7 (4a6e0539…feac). Both need the pass:
   Anton's "publish first" covers skin_looks and thrombophilia only. Logos drawn by scratchpad logo/mk.py, in each spec/.
+- **lipidmetabolism, started 2026-12-16 ~12:30 CET.** Graham 2021 (pmid-34887591) ST.5 cached; generator scratchpad lip/gen.py. Seed
+  against ST.5 (1,016 index variants): 750 equal, 54 with another beta (the table wins), 212 in the table for HDL-C only, so HDL-C
+  becomes a reported trait. Graham includes MVP and deCODE: Klarin 2018 and Snaebjarnarson 2023 are not independent, so tier B, not A.
+  After the block: 10 published-OR rows, 21 Lp(a) conditional rows (33462484), 15 legacy rows.
 - **Next:** lipidmetabolism (1,062 seed variants); coronary 2.4.1 with pgs.csv (floor 0.5; `check alleles --seed coronary` did not
   finish in 400 s, run it in the background) and lactose_tolerance once cleared.
 - **Anton's order, 2026-12-16 ~01:00 CET (in my session):** coronary units (done 5ca046db, 101 → 20; the rest per row
