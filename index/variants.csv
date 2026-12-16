@@ -3992,6 +3992,7 @@ rs80060612,big_five_personality_snps,no,,yes,added,A
 rs80163246,sleep_rhythm_quirks,no,,yes,added,A
 rs80194536,big_five_personality_snps,no,,yes,added,B
 rs80215559,lipidmetabolism,yes,A,no,,
+rs80252129,bodybuilding,no,,yes,added,B
 rs80260527,big_five_personality_snps,no,,yes,added,A
 rs80270689,big_five_personality_snps,no,,yes,added,B
 rs80279740,big_five_personality_snps,no,,yes,added,A
@@ -4045,7 +4046,6 @@ rs113565903,lipidmetabolism,yes,B,no,,
 rs113649734,big_five_personality_snps,no,,yes,added,A
 rs113657606,big_five_personality_snps,no,,yes,added,B
 rs113760175,lipidmetabolism,yes,B,no,,
-rs113802315,bodybuilding,no,,yes,added,B
 rs113825410,sleep_rhythm_quirks,no,,yes,added,B
 rs113851554,sleep_rhythm_quirks,no,,yes,added,B
 rs113886122,lipidmetabolism,yes,B,no,,

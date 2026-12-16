@@ -1,10 +1,11 @@
-rsid: rs113802315
+rsid: rs80252129
 gene: KLRG1
 group: lean_mass_lead
 trait: lean_mass
 verdict: added
 verdict_reason: 'Pei 2020 Supplementary Data 2 (pmid-33097823#q158): beta 0.0188 for A, P 4.779e-23, genome-wide significant
-  in men and in women (Tier 1). One biobank, no separate sample: B. Not in the seed; added by the module''s extension (REQUIREMENTS).'
+  in men and in women (Tier 1). One biobank, no separate sample: B. Not in the seed; added by the module''s extension (REQUIREMENTS).
+  The paper prints rs113802315, which dbSNP has merged into rs80252129; the place and the alleles are the same.'
 tier:
   value: B
   cites:
