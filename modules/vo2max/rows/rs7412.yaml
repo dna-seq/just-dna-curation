@@ -1,0 +1,95 @@
+rsid: rs7412
+gene: APOE
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'Two small training studies by APOE type (pmid-14767871#q1, pmid-24571688#q1), and a heart-rate-informed variant
+  of Cai 2023 (pmid-37400433#q145: beta 0.126 per copy of C, P 0.044). The seed''s weights by single genotype are supported
+  by neither training study: C, flagged weak_evidence.'
+tier:
+  value: C
+  cites:
+  - pmid-14767871#q1
+  - pmid-24571688#q1
+  - pmid-37400433#q145
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the APOE gene you carry two copies of the C version. APOE type is read from two spots together,
+    this one and rs429358. In a six-month training study of 120 people, those with the common E3/E3 type raised their VO2max
+    by 5 %, and those with E2/E3 or E3/E4 by 13 %; a study of 360 Chinese young adults also found larger gains in E2/E3 and
+    E3/E4. This is weak evidence: both studies were small, and one spot alone does not give the type. For fitness itself,
+    the C version went with slightly higher fitness in 69,416 UK Biobank participants (+0.126, in ml of oxygen per minute
+    per kg of fat-free mass, P = 0.044), which is barely more than chance. Training works for almost everyone; this result
+    is no reason to train more or less, and it says nothing useful about you on its own.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the APOE gene you carry one copy of the C version and one of the T version. APOE type is
+    read from two spots together, this one and rs429358. In a six-month training study of 120 people, those with the common
+    E3/E3 type raised their VO2max by 5 %, and those with E2/E3 or E3/E4 by 13 %; a study of 360 Chinese young adults also
+    found larger gains in E2/E3 and E3/E4. This is weak evidence: both studies were small, and one spot alone does not give
+    the type. For fitness itself, the C version went with slightly higher fitness in 69,416 UK Biobank participants (+0.126,
+    in ml of oxygen per minute per kg of fat-free mass, P = 0.044), which is barely more than chance. Training works for almost
+    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the APOE gene you carry two copies of the T version. APOE type is read from two spots together,
+    this one and rs429358. In a six-month training study of 120 people, those with the common E3/E3 type raised their VO2max
+    by 5 %, and those with E2/E3 or E3/E4 by 13 %; a study of 360 Chinese young adults also found larger gains in E2/E3 and
+    E3/E4. This is weak evidence: both studies were small, and one spot alone does not give the type. For fitness itself,
+    the C version went with slightly higher fitness in 69,416 UK Biobank participants (+0.126, in ml of oxygen per minute
+    per kg of fat-free mass, P = 0.044), which is barely more than chance. Training works for almost everyone; this result
+    is no reason to train more or less, and it says nothing useful about you on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-14767871
+  quote: q1
+  role: anchor
+  trait: training_response
+  population: 120 adults, 40 of each APOE type E2/3, E3/3 and E3/4, six months of training
+  p_value: < .01
+  stat_significance: suggestive
+  study_design: training study
+  statistical_test: gain in VO2max by APOE type (abstract)
+  sample_size: 120
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-24571688
+  quote: q1
+  role: replication
+  independent_of_anchor: true
+  trait: training_response
+  population: 360 Chinese young adults, exercise training
+  ancestry:
+  - EAS
+  p_value: '0.03'
+  p_value_num: 0.03
+  stat_significance: suggestive
+  study_design: training study
+  statistical_test: gain in VO2max, E2/E3 carriers, men and women apart (the women's P)
+  sample_size: 360
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-37400433
+  quote: q145
+  role: anchor
+  trait: fitness
+  population: 'Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry'
+  ancestry:
+  - EUR
+  p_value: '0.044'
+  p_value_num: 0.044
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 0.126
+  effect_measure: beta
+  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  study_design: gwas
+  statistical_test: BOLT-LMM, additive model (pmid-37400433#q1); SE 0.064; Supplementary Data
+  sample_size: 69416
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -1,0 +1,72 @@
+rsid: rs17602729
+gene: AMPD1
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'Two training studies, the same direction: smaller gains with A (C34T''s T) in 915 heart patients (pmid-21967077#q2,
+  P 0.04 for the relative gain, 0.11 for the absolute) and in 6 homozygotes of HERITAGE (pmid-12783984#q2). Far from genome-wide:
+  C, flagged weak_evidence.'
+tier:
+  value: C
+  cites:
+  - pmid-21967077#q2
+  - pmid-12783984#q2
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Training gain: 24.8% on average'
+  conclusion: 'At this spot near the AMPD1 gene you carry two copies of the G version. In a study of 915 heart patients who
+    trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on average, against
+    24.8 % in people with none (P = 0.04); measured in absolute terms the difference was not significant. In the HERITAGE
+    training study, the 6 people with two A copies also gained less. This is weak evidence: small groups and a small difference.
+    Training works for almost everyone; this result is no reason to train more or less, and it says nothing useful about you
+    on its own.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Training gain: 22.4% on average'
+  conclusion: 'At this spot near the AMPD1 gene you carry one copy of the A version and one of the G version. In a study of
+    915 heart patients who trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4
+    % on average, against 24.8 % in people with none (P = 0.04); measured in absolute terms the difference was not significant.
+    In the HERITAGE training study, the 6 people with two A copies also gained less. This is weak evidence: small groups and
+    a small difference. Training works for almost everyone; this result is no reason to train more or less, and it says nothing
+    useful about you on its own.'
+- genotype: A/A
+  state: neutral
+  phenotype: 'Training gain: 22.4% on average'
+  conclusion: 'At this spot near the AMPD1 gene you carry two copies of the A version. In a study of 915 heart patients who
+    trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on average, against
+    24.8 % in people with none (P = 0.04); measured in absolute terms the difference was not significant. In the HERITAGE
+    training study, the 6 people with two A copies also gained less. This is weak evidence: small groups and a small difference.
+    Training works for almost everyone; this result is no reason to train more or less, and it says nothing useful about you
+    on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21967077
+  quote: q2
+  role: anchor
+  trait: training_response
+  population: 'CAREGENE: 915 patients with coronary artery disease, three months of training'
+  p_value: '0.04'
+  p_value_num: 0.04
+  stat_significance: suggestive
+  study_design: training study
+  statistical_test: relative change in peak VO2, CC against CT + TT
+  sample_size: 915
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-12783984
+  quote: q2
+  role: replication
+  independent_of_anchor: true
+  trait: training_response
+  population: 'HERITAGE Whites: 400 CC, 97 CT, 6 TT; 20 weeks of training'
+  ancestry:
+  - EUR
+  p_value: < 0.01
+  stat_significance: suggestive
+  study_design: training study
+  statistical_test: maximal VO2 gain, TT against the others
+  sample_size: 503
+  sample_unit: individuals
+  curator: claude-opus-5-5

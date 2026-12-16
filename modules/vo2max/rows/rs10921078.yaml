@@ -1,0 +1,70 @@
+rsid: rs10921078
+gene: RGS18
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'HERITAGE P 7.17e-5; its stand-in rs17581162 showed the same pattern in HERITAGE Blacks (pmid-21183627#q7):
+  C, flagged weak_evidence. The paper gives the direction without a size.'
+tier:
+  value: C
+  cites:
+  - pmid-21183627#q7
+  - pmid-21183627#q14
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the RGS18 gene you carry two copies of the G version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 7.17 × 10−5, short of the strict genome-wide bar). People with two copies of the common version, G, gained less
+    than the others, and a neighbouring spot that travels with this one showed the same in 247 Black participants; the paper
+    gives no size in its text. This is weak evidence: both groups were small. Training works for almost everyone; this result
+    is no reason to train more or less, and it says nothing useful about you on its own.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the RGS18 gene you carry one copy of the A version and one of the G version. In the HERITAGE
+    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
+    their fitness (VO2max) rose (P = 7.17 × 10−5, short of the strict genome-wide bar). People with two copies of the common
+    version, G, gained less than the others, and a neighbouring spot that travels with this one showed the same in 247 Black
+    participants; the paper gives no size in its text. This is weak evidence: both groups were small. Training works for almost
+    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.'
+- genotype: A/A
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the RGS18 gene you carry two copies of the A version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 7.17 × 10−5, short of the strict genome-wide bar). People with two copies of the common version, G, gained less
+    than the others, and a neighbouring spot that travels with this one showed the same in 247 Black participants; the paper
+    gives no size in its text. This is weak evidence: both groups were small. Training works for almost everyone; this result
+    is no reason to train more or less, and it says nothing useful about you on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21183627
+  quote: q14
+  role: anchor
+  trait: training_response
+  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  ancestry:
+  - EUR
+  p_value: 7.17 × 10−5
+  p_value_num: 7.17e-05
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  sample_size: 473
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21183627
+  quote: q7
+  role: replication
+  trait: training_response
+  independent_of_anchor: true
+  population: HERITAGE Blacks, 247 adults, tested at the stand-in variant rs17581162
+  study_design: replication cohort
+  statistical_test: gain in VO2max by genotype
+  sample_size: 247
+  sample_unit: individuals
+  curator: claude-opus-5-5
+  proxy_rsid: rs17581162

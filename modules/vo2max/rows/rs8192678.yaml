@@ -1,0 +1,88 @@
+rsid: rs8192678
+gene: PPARGC1A
+group: candidate_gene
+trait: athlete_status
+verdict: kept
+verdict_reason: 'The newest meta-analysis (pmid-41574190#q2, 21 studies): two C copies commoner in White endurance athletes,
+  OR 1.19; not in Asian ones (pmid-41574190#q3). An older one agrees for White athletes (pmid-31938000#q1). Athlete status,
+  not measured fitness, and not genome-wide: C, flagged weak_evidence.'
+tier:
+  value: C
+  cites:
+  - pmid-41574190#q2
+  - pmid-41574190#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Endurance athletes: 2 C (OR 1.19)'
+  conclusion: 'At this spot near the PPARGC1A gene you carry two copies of the C version. This is PPARGC1A Gly482Ser; C gives
+    Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies were somewhat
+    commoner among White endurance athletes than among other people (OR 1.19), and no different among Asian ones (OR 0.92).
+    This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold across populations.
+    A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Endurance athletes: 1 C'
+  conclusion: 'At this spot near the PPARGC1A gene you carry one copy of the C version and one of the T version. This is PPARGC1A
+    Gly482Ser; C gives Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies
+    were somewhat commoner among White endurance athletes than among other people (OR 1.19), and no different among Asian
+    ones (OR 0.92). This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold
+    across populations. A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+- genotype: T/T
+  state: neutral
+  phenotype: 'Endurance athletes: 0 C copies'
+  conclusion: 'At this spot near the PPARGC1A gene you carry two copies of the T version. This is PPARGC1A Gly482Ser; C gives
+    Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies were somewhat
+    commoner among White endurance athletes than among other people (OR 1.19), and no different among Asian ones (OR 0.92).
+    This is weak evidence: it compares athletes with other people, did not measure fitness, and does not hold across populations.
+    A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-41574190
+  quote: q2
+  role: anchor
+  trait: athlete_status
+  population: 'Meta-analysis of 21 studies, 5,795 athletes and 9,048 controls: White endurance athletes'
+  ancestry:
+  - EUR
+  p_value: < 0.001
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 1.19
+  effect_measure: OR
+  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  ci: 1.08–1.31
+  study_design: meta_analysis
+  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  curator: claude-opus-5-5
+- note: pmid-41574190
+  quote: q3
+  role: 'null'
+  trait: athlete_status
+  population: 'The same meta-analysis: Asian endurance athletes'
+  ancestry:
+  - EAS
+  p_value: '0.523'
+  p_value_num: 0.523
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 0.92
+  effect_measure: OR
+  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  ci: 0.71–1.19
+  study_design: meta_analysis
+  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  curator: claude-opus-5-5
+- note: pmid-31938000
+  quote: q1
+  role: replication
+  independent_of_anchor: false
+  trait: athlete_status
+  population: 'An earlier meta-analysis of 10 studies: White endurance athletes'
+  ancestry:
+  - EUR
+  stat_significance: suggestive
+  study_design: meta_analysis
+  statistical_test: Gly/Gly and Gly allele frequency (conclusions)
+  curator: claude-opus-5-5

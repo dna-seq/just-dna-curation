@@ -1,0 +1,70 @@
+rsid: rs6552828
+gene: ACSL1
+group: training_response
+trait: training_response
+verdict: re-tiered
+verdict_reason: 'The strongest spot of the HERITAGE training GWAS (pmid-21183627#q3, P 1.31e-6), and not associated in any
+  of its three replication cohorts (pmid-21183627#q4): D. The seed gave A/A a weight of -1.'
+tier:
+  value: D
+  cites:
+  - pmid-21183627#q3
+  - pmid-21183627#q4
+  previous_tier: C
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Training gain: not confirmed'
+  conclusion: At this spot near the ACSL1 gene you carry two copies of the A version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.31 × 10−6, short of the strict genome-wide bar). People with two A copies gained 125 ml of oxygen per minute
+    less than people with two G copies. But the link did not appear in any of the three further groups the authors tested,
+    so we show no effect for it. Training works for almost everyone; this result is no reason to train more or less, and it
+    says nothing useful about you on its own.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Training gain: not confirmed'
+  conclusion: At this spot near the ACSL1 gene you carry one copy of the A version and one of the G version. In the HERITAGE
+    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
+    their fitness (VO2max) rose (P = 1.31 × 10−6, short of the strict genome-wide bar). People with two A copies gained 125
+    ml of oxygen per minute less than people with two G copies. But the link did not appear in any of the three further groups
+    the authors tested, so we show no effect for it. Training works for almost everyone; this result is no reason to train
+    more or less, and it says nothing useful about you on its own.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Training gain: not confirmed'
+  conclusion: At this spot near the ACSL1 gene you carry two copies of the G version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.31 × 10−6, short of the strict genome-wide bar). People with two A copies gained 125 ml of oxygen per minute
+    less than people with two G copies. But the link did not appear in any of the three further groups the authors tested,
+    so we show no effect for it. Training works for almost everyone; this result is no reason to train more or less, and it
+    says nothing useful about you on its own.
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21183627
+  quote: q18
+  role: anchor
+  trait: training_response
+  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  ancestry:
+  - EUR
+  p_value: 1.31 × 10−6
+  p_value_num: 1.31e-06
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  sample_size: 473
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21183627
+  quote: q4
+  role: 'null'
+  trait: training_response
+  population: HERITAGE Blacks (247), DREW (112) and STRRIDE (183)
+  study_design: replication cohort
+  statistical_test: gain in VO2max by genotype
+  sample_size: 542
+  sample_unit: individuals
+  curator: claude-opus-5-5
+  stat_significance: not_significant

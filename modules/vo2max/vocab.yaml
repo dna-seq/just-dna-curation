@@ -1,0 +1,50 @@
+# VO2max / athletic performance: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-11-29) by the
+# module seat, 2026-12-16, on Anton's word ("then on Vo2max (if not much evidence then we can just flag stuff with weak
+# one)"). Departures from the draft, recorded here: no per-variant weights (the new-module default since 2026-11-30;
+# the draft's sd, log-odds and legacy scales stay the seed's record); a third trait, athlete_status, since the two
+# candidate genes' meta-analyses compare athletes with other people and measure no VO2max; a row whose direction the
+# source gives only in a figure is kept and flagged weak_evidence, not dropped.
+
+traits:
+  fitness: EFO_0004887             # maximal oxygen uptake measurement, as the seed had it: estimated VO2max, untrained level
+  training_response: null          # gain in VO2max after a training programme; no EFO term searched for yet
+  athlete_status: null             # being an endurance or power athlete; no EFO term searched for yet
+
+tiers:
+  - {name: S, priority: high, holds: "an effect that matters on its own (>= 0.5 SD, or OR >= 1.5 or <= 0.67), robustly supported (none in this module)"}
+  - {name: A, priority: high, holds: "genome-wide significant for fitness in the anchor GWAS and in at least one further publication, same allele and direction"}
+  - {name: B, priority: medium, holds: "genome-wide significant for fitness in the anchor GWAS only"}
+  - {name: C, priority: low, holds: "not genome-wide significant for fitness: the heart-rate-informed loci, the training-response rows, a candidate gene with a supporting meta-analysis"}
+  - {name: D, priority: low, holds: "contradicted, or null in a meta-analysis or in every replication cohort"}
+neutral_tiers: [S, A, B, C, D]   # no per-variant weights: every genotype weighs 0
+
+groups:
+  fitness_lead: {method: gwas-lead, category: "Fitness level", source: "Cai 2023, PMID 37400433: 14 genome-wide significant leads"}
+  heart_rate_informed: {method: gwas-derived, category: "Fitness level (weak evidence)", source: "Cai 2023, the resting-heart-rate variants of its 160-variant instrument"}
+  candidate_gene: {method: literature-curated, category: "Athlete status", source: "ACTN3 and PPARGC1A, their newest meta-analyses"}
+  training_response: {method: literature-curated, category: "Response to training (weak evidence)", source: "HERITAGE and smaller training studies"}
+
+directions: [higher, lower, unknown]   # on the trait
+orientation: "fitness-raising: the allele that goes with more fitness, a larger gain from training, or athlete status"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [fitness_lead, heart_rate_informed, candidate_gene, training_response]
+
+headline:
+  fitness: {name: "Fitness", unit: "ml/min/kg", higher: "Higher fitness", lower: "Lower fitness"}
+
+significance:
+  significant: 5.0e-8
+  suggestive: 0.05
+
+flags:
+  - weak_evidence             # Anton, 2026-12-16: weak evidence is flagged, not dropped; not genome-wide significant, or one small study
+  - selection_on_same_data    # chosen in the same people that gave the effect, which is then too large
+  - "also_in:"                # computed by the check
+  - "locus_overlap:"          # the signal is carried by another row too; value: that row's rsid
+  - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
+
+heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
+  - {trait: "gain in VO2max from training", kind: "family", value: "0.47", cites: ["pmid-21183627#q1"], note: "HERITAGE families, 20 weeks of standardized training"}

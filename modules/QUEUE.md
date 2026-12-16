@@ -21,12 +21,12 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 14 | lipidmetabolism | | ready (requirements drafted db59942); spec valid strict (2026-11-29) |
 | 15 | thrombophilia | | 3.0.0 on the test registry (2026-12-16, all 223 seed variants read, no weights); reports with model-reviewer privately; production as an update of just-dna-seq/thrombophilia 1.1.3 once both pass |
-| 16 | vo2max | module | curating (taken 2026-12-16 on Anton's word; weak evidence flagged, not dropped); anchor Cai 2023 and its supplement cached |
+| 16 | vo2max | module | 3.0.0 building (2026-12-16): all 152 seed variants curated, weak evidence flagged; then both genomes, the test registry, the model-reviewer |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | not assessed: just-dna-seq/longevitymap 1.2.3 (528 variants) |
 | 19 | cognitive_intelligence | | not assessed: antonkulaga/cognitive_intelligence 2.0.4 (32 variants) |
 | 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
-| 21 | bodybuilding | | not assessed: antonkulaga/bodybuilding 1.0.4 (13 variants) |
+| 21 | bodybuilding | module | not assessed: antonkulaga/bodybuilding 1.0.4 (13 variants); next after vo2max (lead 650656810): all 13 variants need re-curation, rs1044299 needs strand_unconfirmed |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 

@@ -1,0 +1,58 @@
+rsid: rs4952535
+gene: FLJ44450
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'HERITAGE P 1.01 × 10−4 only (pmid-21183627#q16); the text reports no replication for it and no direction:
+  C, flagged weak_evidence. The seed''s weights asserted a direction without a source.'
+tier:
+  value: C
+  cites:
+  - pmid-21183627#q16
+  - pmid-21183627#q11
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the FLJ44450 gene you carry two copies of the G version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.01 × 10−4, short of the strict genome-wide bar). This is weak evidence: one small group, no confirmation reported,
+    and the paper does not say which version goes with the larger gain. The authors themselves warn that some of these links
+    may be chance. Training works for almost everyone; this result is no reason to train more or less, and it says nothing
+    useful about you on its own.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the FLJ44450 gene you carry one copy of the A version and one of the G version. In the HERITAGE
+    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
+    their fitness (VO2max) rose (P = 1.01 × 10−4, short of the strict genome-wide bar). This is weak evidence: one small group,
+    no confirmation reported, and the paper does not say which version goes with the larger gain. The authors themselves warn
+    that some of these links may be chance. Training works for almost everyone; this result is no reason to train more or
+    less, and it says nothing useful about you on its own.'
+- genotype: A/A
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the FLJ44450 gene you carry two copies of the A version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.01 × 10−4, short of the strict genome-wide bar). This is weak evidence: one small group, no confirmation reported,
+    and the paper does not say which version goes with the larger gain. The authors themselves warn that some of these links
+    may be chance. Training works for almost everyone; this result is no reason to train more or less, and it says nothing
+    useful about you on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21183627
+  quote: q16
+  role: anchor
+  trait: training_response
+  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  ancestry:
+  - EUR
+  p_value: 1.01 × 10−4
+  p_value_num: 0.000101
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  sample_size: 473
+  sample_unit: individuals
+  curator: claude-opus-5-5

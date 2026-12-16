@@ -1,0 +1,72 @@
+rsid: rs1956197
+gene: DAAM1
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'HERITAGE P 1.43 × 10−5, a partial replication (pmid-21183627#q8): C, flagged weak_evidence. The paper shows
+  which version goes with the larger gain only in a figure, not read; the seed''s weights asserted a direction without a source.'
+tier:
+  value: C
+  cites:
+  - pmid-21183627#q19
+  - pmid-21183627#q8
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the DAAM1 gene you carry two copies of the C version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.43 × 10−5, short of the strict genome-wide bar). In a replication test, the same pattern was seen in a second
+    group of 112 people (P = 0.0193). This is weak evidence: the groups were small, and the paper shows which version goes
+    with the larger gain only in a figure, so we name none. Training works for almost everyone; this result is no reason to
+    train more or less, and it says nothing useful about you on its own.'
+- genotype: C/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the DAAM1 gene you carry one copy of the C version and one of the G version. In the HERITAGE
+    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
+    their fitness (VO2max) rose (P = 1.43 × 10−5, short of the strict genome-wide bar). In a replication test, the same pattern
+    was seen in a second group of 112 people (P = 0.0193). This is weak evidence: the groups were small, and the paper shows
+    which version goes with the larger gain only in a figure, so we name none. Training works for almost everyone; this result
+    is no reason to train more or less, and it says nothing useful about you on its own.'
+- genotype: G/G
+  state: neutral
+  phenotype: 'Training gain: weak link'
+  conclusion: 'At this spot near the DAAM1 gene you carry two copies of the G version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 1.43 × 10−5, short of the strict genome-wide bar). In a replication test, the same pattern was seen in a second
+    group of 112 people (P = 0.0193). This is weak evidence: the groups were small, and the paper shows which version goes
+    with the larger gain only in a figure, so we name none. Training works for almost everyone; this result is no reason to
+    train more or less, and it says nothing useful about you on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21183627
+  quote: q19
+  role: anchor
+  trait: training_response
+  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  ancestry:
+  - EUR
+  p_value: 1.43 × 10−5
+  p_value_num: 1.43e-05
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  sample_size: 473
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21183627
+  quote: q8
+  role: replication
+  trait: training_response
+  independent_of_anchor: true
+  population: 'DREW: 112 sedentary White women with obesity'
+  study_design: replication cohort
+  statistical_test: gain in VO2max by genotype
+  sample_size: 112
+  sample_unit: individuals
+  curator: claude-opus-5-5
+  p_value: '0.0193'
+  p_value_num: 0.0193
+  stat_significance: suggestive

@@ -1,0 +1,78 @@
+rsid: rs2422276
+gene: SERTAD2
+group: heart_rate_informed
+trait: fitness
+verdict: kept
+verdict_reason: 'Cai 2023 Supplementary Data (pmid-37400433#q69): beta 0.106 per copy of A, P 0.0033. A resting-heart-rate
+  variant kept for its fitness effect in the same sample (pmid-37400433#q5): C, flagged weak_evidence and selection_on_same_data.'
+tier:
+  value: C
+  cites:
+  - pmid-37400433#q69
+effect:
+  effect_allele: A
+  effect_size: 0.106
+  effect_measure: beta
+  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37400433#q69
+  - pmid-37400433#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fitness: 0 A copies'
+  conclusion: 'At this spot near the SERTAD2 gene you carry two copies of the G version. In a study of 69,416 UK Biobank participants
+    of European ancestry who did a cycling test, each copy of the A version went with slightly higher fitness (+0.106 per
+    A copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.0033); the average was about 43 in men and 40 in women.
+    The A version is on about 55 % of chromosomes in that study. This is weak evidence: the spot was first found through resting
+    heart rate, its link with fitness did not pass the strict genome-wide bar, and it was picked in the same people who gave
+    the number, so the number is probably too high. All 160 spots together explained about 1 % of the differences in fitness
+    between people in a second study: training, age and body composition matter far more.'
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher fitness: 1 A (+0.106 ml/min/kg/copy)'
+  conclusion: 'At this spot near the SERTAD2 gene you carry one copy of the A version and one of the G version. In a study
+    of 69,416 UK Biobank participants of European ancestry who did a cycling test, each copy of the A version went with slightly
+    higher fitness (+0.106 per A copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.0033); the average was about
+    43 in men and 40 in women. The A version is on about 55 % of chromosomes in that study. This is weak evidence: the spot
+    was first found through resting heart rate, its link with fitness did not pass the strict genome-wide bar, and it was
+    picked in the same people who gave the number, so the number is probably too high. All 160 spots together explained about
+    1 % of the differences in fitness between people in a second study: training, age and body composition matter far more.'
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher fitness: 2 A (+0.106 ml/min/kg/copy)'
+  conclusion: 'At this spot near the SERTAD2 gene you carry two copies of the A version. In a study of 69,416 UK Biobank participants
+    of European ancestry who did a cycling test, each copy of the A version went with slightly higher fitness (+0.106 per
+    A copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.0033); the average was about 43 in men and 40 in women.
+    The A version is on about 55 % of chromosomes in that study. This is weak evidence: the spot was first found through resting
+    heart rate, its link with fitness did not pass the strict genome-wide bar, and it was picked in the same people who gave
+    the number, so the number is probably too high. All 160 spots together explained about 1 % of the differences in fitness
+    between people in a second study: training, age and body composition matter far more.'
+flags:
+- token: weak_evidence
+- token: selection_on_same_data
+  cites:
+  - pmid-37400433#q5
+studies:
+- note: pmid-37400433
+  quote: q69
+  role: anchor
+  trait: fitness
+  population: 'Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry'
+  ancestry:
+  - EUR
+  p_value: '0.0033'
+  p_value_num: 0.0033
+  stat_significance: suggestive
+  effect_allele: A
+  effect_size: 0.106
+  effect_measure: beta
+  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  study_design: gwas
+  statistical_test: BOLT-LMM, additive model (pmid-37400433#q1); SE 0.035; Supplementary Data
+  sample_size: 69416
+  sample_unit: individuals
+  curator: claude-opus-5-5

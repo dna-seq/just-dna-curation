@@ -1,0 +1,70 @@
+rsid: rs11715829
+gene: ZIC4
+group: training_response
+trait: training_response
+verdict: kept
+verdict_reason: 'HERITAGE P 8.68e-6, the same direction in STRRIDE (pmid-21183627#q5): not genome-wide significant, small
+  cohorts: C, flagged weak_evidence. The text names the common-allele homozygotes as the lower gainers; its minor allele G
+  is the forward strand''s C (frequency 0.08).'
+tier:
+  value: C
+  cites:
+  - pmid-21183627#q5
+  - pmid-21183627#q15
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Training gain: about 30% less'
+  conclusion: 'At this spot near the ZIC4 gene you carry two copies of the T version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 8.68 × 10−6, short of the strict genome-wide bar). People with two T copies, the common type, gained about 30
+    % less than people with at least one C copy, and the same was seen in a second group of 183 people (STRRIDE). This is
+    weak evidence: both groups were small. Training works for almost everyone; this result is no reason to train more or less,
+    and it says nothing useful about you on its own.'
+- genotype: C/T
+  state: neutral
+  phenotype: 'Training gain: the larger-gain group'
+  conclusion: 'At this spot near the ZIC4 gene you carry one copy of the C version and one of the T version. In the HERITAGE
+    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
+    their fitness (VO2max) rose (P = 8.68 × 10−6, short of the strict genome-wide bar). People with two T copies, the common
+    type, gained about 30 % less than people with at least one C copy, and the same was seen in a second group of 183 people
+    (STRRIDE). This is weak evidence: both groups were small. Training works for almost everyone; this result is no reason
+    to train more or less, and it says nothing useful about you on its own.'
+- genotype: C/C
+  state: neutral
+  phenotype: 'Training gain: the larger-gain group'
+  conclusion: 'At this spot near the ZIC4 gene you carry two copies of the C version. In the HERITAGE study, 473 previously
+    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
+    rose (P = 8.68 × 10−6, short of the strict genome-wide bar). People with two T copies, the common type, gained about 30
+    % less than people with at least one C copy, and the same was seen in a second group of 183 people (STRRIDE). This is
+    weak evidence: both groups were small. Training works for almost everyone; this result is no reason to train more or less,
+    and it says nothing useful about you on its own.'
+flags:
+- token: weak_evidence
+studies:
+- note: pmid-21183627
+  quote: q15
+  role: anchor
+  trait: training_response
+  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  ancestry:
+  - EUR
+  p_value: 8.68 × 10−6
+  p_value_num: 8.68e-06
+  stat_significance: suggestive
+  study_design: gwas
+  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  sample_size: 473
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-21183627
+  quote: q5
+  role: replication
+  trait: training_response
+  independent_of_anchor: true
+  population: 'STRRIDE: 183 sedentary, overweight adults with abnormal blood lipids'
+  study_design: replication cohort
+  statistical_test: gain in VO2max by genotype
+  sample_size: 183
+  sample_unit: individuals
+  curator: claude-opus-5-5
