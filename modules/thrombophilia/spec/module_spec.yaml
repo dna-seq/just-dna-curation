@@ -2,12 +2,14 @@ schema_version: '1.0'
 module:
   name: thrombophilia
   title: Thrombophilia
-  description: Inherited blood-clotting risk, from Factor V Leiden to deficiency genes
+  description: 'DNA changes that alter the odds of a blood clot in a vein: factor V Leiden, prothrombin G20210A,
+    rare antithrombin, protein C and protein S deficiencies, and the common risk spots of the largest clot studies.
+    Not a diagnosis.'
   report_title: Thrombophilia Risk
   icon: droplets
   color: '#9f3a38'
   icon_set: fomantic
-  version: 2.0.1
+  version: 3.0.0
 defaults:
   curator: just-dna-seq
   method: expert-curated
@@ -24,35 +26,21 @@ authorship:
   - ai
   - agent
   at: '2026-11-03'
+- who: claude-opus-5-5
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-12-16'
 weighting:
-  scale: 'Mixed, by row origin. Rows with curator=just-dna-seq / method=expert-curated
-    (Tier C, 24 rows, 8 rsIDs) keep Olga Borysova''s original curator-set scale (roughly
-    -2..0, not derived from a formula). All rows with curator=ai-agent:module-rebuild-2026
-    use weight = -ln(OR_genotype) for venous thromboembolism, additive per allele,
-    oriented on the risk-increasing allele (the study''s per-allele OR is inverted
-    where its effect allele lowered risk, so every OR used is >1): one copy of the
-    risk allele = -ln(OR_allele), two copies = -2*ln(OR_allele), homozygous for the
-    lower-risk allele = 0.0 (state neutral); rounded to 3 dp. Negative = higher VTE
-    risk, positive = lower risk (protective). Tier-B rare deficiency variants use
-    a published gene-level carrier OR and are capped to [-3, 3].'
-  method: 'Tier A (method=gwas-lead-2026): every independent genome-wide-significant
-    (p<5e-8) lead variant from Ghouse et al. 2023 Nat Genet (PMID 36658437; 81,190
-    cases / 1,419,671 controls; 93 loci; per-allele log-OR from Supplementary Table
-    2), plus every locus genome-wide significant in Thibord et al. 2022 Circulation
-    (PMID 36154123; GWAS Catalog GCST90797305 cross-ancestry combined, GCST90244158
-    European, GCST90244159 African, GCST90244160 Hispanic) whose lead lies more than
-    500 kb from every retained Ghouse lead (one smallest-p variant per 500-kb cluster),
-    plus the GBMI 2025 Blood Adv novel loci (PMID 40554366, Table 1) with an expressible
-    SNV and a consistent direction. Tier B (method=functional-variant-2026 / clinvar-plp-2026):
-    F5 rs4524 (PMID 31420334), ABO non-O rs8176719 and PROCR rs867186 (PMID 38561338),
-    and SERPINC1/PROC/PROS1 variants that ClinVar classifies Pathogenic or Pathogenic/Likely
-    pathogenic with >=2 review stars and a single resolvable allele (SERPINC1 OR 14.0,
-    PMID 29452444; PROC OR 6.5, PMID 7742536; PROS1 loss-of-function OR 14.01 and
-    other PROS1 OR 1.977, PMID 40029645). Tier C: legacy rows kept verbatim.'
-  note: 'Not comparable with other modules'' weights. Weights are not a calibrated
-    polygenic score: several loci are represented by more than one row (ABO: rs2519093
-    legacy, rs635634 Tier A, rs8176719 Tier B; F11: rs2036914 legacy, rs2289252 Tier
-    A; PROCR: rs6060308 Tier A, rs867186 Tier B; fibrinogen: rs1800790 legacy FGB,
-    rs2066864 Tier A FGG), so a summed net weight double-counts those signals. Legacy
-    rows are on a different, larger scale than the formula rows. Tier-B rare-variant
-    ORs are gene-level carrier estimates, not variant-specific.'
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Factor V Leiden, prothrombin G20210A
+    and the ClinVar deficiency variants say risk for their carriers; every other row is neutral and shows the direction
+    and size of its association.'
+  method: 'Tier S: an effect that matters on its own (factor V Leiden and prothrombin G20210A with their genotype-class
+    odds ratios, Simone 2013; SERPINC1, PROC and PROS1 changes ClinVar classes Pathogenic or Pathogenic/Likely pathogenic
+    with two or more stars, read 2026-12-16, each with its gene-level carrier odds ratio). A: genome-wide significant
+    and replicated in an independent sample (ABO rs8176719, PROCR rs867186). B: genome-wide significant in one study
+    (the 90 Ghouse 2023 leads, the 48 Thibord 2022 loci, 2 GBMI loci, ABO rs2519093). C, D: not genome-wide significant
+    for VTE, or null or contradicted (MTHFR, SERPINE1, ITGB3, FGB, F5 rs4524): neutral.'
+  note: Do not sum anything here into a score. A deficiency row gives the gene-level risk of carriers; a single
+    change may carry less.
