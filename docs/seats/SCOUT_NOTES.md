@@ -116,7 +116,7 @@ bones_joints_pain:
 
 ### Batch 2, same rule (2026-12-16): modules with no vocab.yaml yet
 
-Waiting on Europe PMC (down, 503/500 on 2026-12-16), values seen in the PMC copy but not yet quoted: epilepsy (34456681), Creutzfeldt-Jakob (32949544), atrial fibrillation (36653681), hypertrophic cardiomyopathy (33495597), fibromuscular dysplasia (34654805), PTSD (34865855). Before writing any entry, check that its value is printed in the quote it cites: `curate check quotes` passes a fragment cut at a decimal point (seven were, fixed in a99f0634).
+Before writing any entry, check that its value is printed in the quote it cites: `curate check quotes` passes a fragment cut at a decimal point (seven were, fixed in a99f0634); `curate check rows` fails such a value once the module has a vocab.yaml (230d7544). A twin concordance is not a heritability: lactase's entry was dropped for that.
 
 ```yaml
 immune_inflammation:
@@ -132,12 +132,18 @@ metabolism_kidneys:
   - {trait: "mitochondrial DNA copy number", kind: "snp", value: "0.052", cites: ["pmid-30704525#q1"], note: "not different from zero (standard error 0.079)"}
 
 brain_ageing:
+  - {trait: "epilepsy", kind: "twin", value: "0.80", cites: ["pmid-34456681#q1"], note: "approximate"}
+  - {trait: "epilepsy", kind: "snp", value: "0.092–0.321", cites: ["pmid-34456681#q2"], note: "32.1% generalised, 9.2% focal"}
+  - {trait: "Creutzfeldt-Jakob disease", kind: "snp", value: "0.24–0.26", cites: ["pmid-32949544#q1"], note: "sporadic form, by two models"}
   - {trait: "brain volume", kind: "snp", value: "0.353", cites: ["pmid-33154357#q1"]}
   - {trait: "Alzheimer's disease", kind: "twin", value: "0.60–0.80", cites: ["pmid-34493870#q1"], note: "late-onset Alzheimer's"}
   - {trait: "Alzheimer's disease", kind: "snp", value: "0.031", cites: ["pmid-34493870#q2"], note: "liability scale"}
   - {trait: "Lewy body dementia", kind: "snp", value: "0.1081", cites: ["pmid-33589841#q1"], note: "liability explained by common variants"}
 
 heart_vessels:
+  - {trait: "atrial fibrillation", kind: "snp", value: "0.117", cites: ["pmid-36653681#q1"], note: "liability scale, Japanese study; 0.061 on the observed scale"}
+  - {trait: "hypertrophic cardiomyopathy", kind: "snp", value: "0.16–0.34", cites: ["pmid-33495597#q1"], note: "0.34 without and 0.16 with a known disease gene"}
+  - {trait: "fibromuscular dysplasia", kind: "snp", value: "0.43", cites: ["pmid-34654805#q1"], note: "3% prevalence assumed; standard error 0.14"}
   - {trait: "resting heart rate", kind: "twin", value: "0.23–0.70", cites: ["pmid-37532724#q1"]}
   - {trait: "resting heart rate", kind: "snp", value: "0.10", cites: ["pmid-37532724#q2"]}
   - {trait: "heart rate variability", kind: "twin", value: "0.14–0.71", cites: ["pmid-37803156#q1"], note: "twin and family studies"}
@@ -149,6 +155,7 @@ cancer_risk:
   - {trait: "lung cancer", kind: "snp", value: "0.031–0.054", cites: ["pmid-39366959#q1"], note: "observed scale; 3.1% after accounting for smoking"}
 
 mood_mind_habits:
+  - {trait: "post-traumatic stress disorder", kind: "snp", value: "0.0547", cites: ["pmid-34865855#q1"], note: "symptom scores"}
   - {trait: "bipolar disorder", kind: "twin", value: "0.60–0.85", cites: ["pmid-34002096#q1"], note: "twin and family studies"}
   - {trait: "bipolar disorder", kind: "snp", value: "0.186", cites: ["pmid-34002096#q2"], note: "liability scale, 2% prevalence"}
   - {trait: "anxiety and stress-related disorders", kind: "snp", value: "0.28", cites: ["pmid-31116379#q1"]}
@@ -168,9 +175,4 @@ mood_mind_habits:
 
 bodybuilding:
   - {trait: "muscle strength", kind: "twin", value: "0.48–0.56", cites: ["pmid-27882617#q1"], note: "meta-analysis; point estimate 52%, the range is its 95% interval"}
-
-lipidmetabolism:
-  - {trait: "LDL cholesterol", kind: "twin", value: "0.655", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
-  - {trait: "total cholesterol", kind: "twin", value: "0.614", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
-  - {trait: "HDL cholesterol", kind: "twin", value: "0.266", cites: ["pmid-30498476#q2"], note: "Chinese adult twins"}
 ```

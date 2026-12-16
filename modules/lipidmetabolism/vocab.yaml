@@ -48,3 +48,8 @@ flags:
   - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
   - "also_in:"                # computed by the check
   - "locus_overlap:"
+
+heritability:   # how heritable each reported trait is (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
+  - {trait: "LDL cholesterol", kind: "twin", value: "0.655", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
+  - {trait: "total cholesterol", kind: "twin", value: "0.614", cites: ["pmid-30498476#q1"], note: "Chinese adult twins"}
+  - {trait: "HDL cholesterol", kind: "twin", value: "0.266", cites: ["pmid-30498476#q2"], note: "Chinese adult twins"}
