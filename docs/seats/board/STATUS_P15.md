@@ -1,5 +1,4 @@
-⚪ **#15 Thrombophilia** (planned; old 2.0 version exists, not yet re-curated)
-📊 **coverage:** old version, 0 re-curated · 📋 factor V Leiden, prothrombin, antithrombin/protein C/S, VTE risk spots
-📝 requirements drafted 2026-11-29 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/thrombophilia/REQUIREMENTS.md)); defaults in force
-➡️ to do: curator re-curates the old rows with real values (as Sleep and Big Five) → model-reviewer → new build → both genomes → your go
-⏳ starts after #14 is done
+🟡 **#15 Thrombophilia · 3.0.0** (re-curated and built on the test registry; both genomes' reports with the model-reviewer)
+📊 **coverage:** 225 curated rows ✅ · 📋 factor V Leiden, prothrombin, antithrombin/protein C/S, VTE risk spots
+📄 **Reports, Anton and Livia:** rendered 16 Dec, posted here once the model-reviewer passes them (none shown before review, your rule of 14 Dec)
+➡️ model-reviewer → production under just-dna-seq (D19)

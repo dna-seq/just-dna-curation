@@ -1,5 +1,3 @@
-⚪ **#16 VO2max / athletic performance** (planned; old 2.0 version exists, not yet re-curated)
-📊 **coverage:** old version, 0 re-curated · 📋 cardiorespiratory fitness and its response to training (all effects small)
-📝 requirements drafted 2026-11-29 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/vo2max/REQUIREMENTS.md)); defaults in force
-➡️ to do: curator re-curates the old rows with real values (as Sleep and Big Five) → model-reviewer → new build → both genomes → your go
-⏳ starts after #15 is done
+🟡 **#16 VO2max / athletic performance** (being re-curated by the module seat, on your word of 15 Dec)
+📊 **coverage:** 154 rows curated so far · 📋 baseline fitness kept apart from response to training; contested candidate genes (ACTN3, PPARGC1A, COL1A1, COL5A1) against the newer meta-analyses; weak evidence flagged, not dropped
+➡️ rows → model-reviewer → build → both genomes → production (D19) · then bodybuilding (all 13 variants need re-curation), then lipid metabolism
