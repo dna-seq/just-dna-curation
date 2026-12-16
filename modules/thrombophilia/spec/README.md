@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.0)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.1)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,12 @@ spots of the largest genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.1
+
+- NEK4 rs11130326 listed C and T, but the two common versions are C and G, so many people got no result. It now reads C/G.
+- That variant and rs2030291 (A/T) carry `strand_unconfirmed`: the two letters of each pair look alike from the other DNA
+  strand, so the direction is less certain, and their texts say so.
 
 ## What changed in 3.0.0
 

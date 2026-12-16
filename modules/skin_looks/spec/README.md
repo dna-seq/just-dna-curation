@@ -1,13 +1,27 @@
-# Skin and looks, version 0.3.2
+# Skin and looks, version 0.4.0
 
-A curiosity module about how skin and eyes look. Each row says whether a person's version of a DNA spot went, on
+A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
 few eye colour spots (HERC2/OCA2) have large effects; every other effect is small, and no result here predicts a
 person's own colouring.** Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
-its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Hair colour, skin colour
-in Europeans, wrinkles and the skin conditions the requirements list come in later versions.
+its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
+
+## What changed in 0.4.0
+
+Skin conditions join, 150 new variants, 349 in all. Published before the model-reviewer's pass on these rows; fixes follow as
+0.4.1 and later.
+
+- **Atopic dermatitis (eczema):** 81 variants of Budu-Aggrey 2023 (PMID 37794016), 77 at tier A, the same direction found in
+  23andMe. Odds ratios per copy.
+- **Acne:** 23 variants of Teder-Laving 2023 (PMID 36922633), tier B. The paper states no dosage model, so no "per copy".
+- **Hand eczema:** one variant of Rosenberg 2024 (PMID 38924601), tier B, its odds computed from the published data.
+- **Melanoma:** 45 new variants of Landi 2020 (PMID 32341527), tier B, odds ratios per copy; eight more variants already here
+  gain it as a second study. MITF rs149617956 is rare and stronger than the rest (2.56 per copy): its text tells carriers to
+  ask a doctor about regular skin checks.
+
+These rows say whether the odds are higher or lower. They never say that a person has or will get a condition.
 
 ## What changed in 0.3.2
 
@@ -67,7 +81,11 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 | tanning response | Visconti 2018, PMID 29739929, Table 1 (five European cohorts, 55,382 people) | 17 | | 17 |
 | skin colour (European) | Liu 2015, PMID 25963972, Table 1 | 1 | | 1 |
 | skin lightness (East Asian) | Kim 2024, PMID 38849341, Table 1 (48,433 people) | 15 | | 15 |
-| all | | 199 | 85 | 114 |
+| atopic dermatitis (eczema) | Budu-Aggrey 2023, PMID 37794016 | 81 | 77 | 4 |
+| acne | Teder-Laving 2023, PMID 36922633 | 23 | | 23 |
+| hand eczema | Rosenberg 2024, PMID 38924601 | 1 | | 1 |
+| melanoma | Landi 2020, PMID 32341527, Table 2 | 45 | | 45 |
+| all | | 349 | 162 | 187 |
 
 - **Eye colour** is on the paper's own scale, self-rated from 0 (blue) to 6 (dark brown): a negative number per copy
   means bluer, a positive one browner. Tier A: replicated in the paper's own independent sample (VisiGen, its table

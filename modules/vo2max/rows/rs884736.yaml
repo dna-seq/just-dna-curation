@@ -4,7 +4,8 @@ group: training_response
 trait: training_response
 verdict: kept
 verdict_reason: 'HERITAGE P 1.49 × 10−4, a partial replication (pmid-21183627#q6): C, flagged weak_evidence. The paper shows
-  which version goes with the larger gain only in a figure, not read; the seed''s weights asserted a direction without a source.'
+  which version goes with the larger gain only in a figure, not read; the seed''s weights asserted a direction without a source.
+  The seed listed T/A; Ensembl gives C and T as the two versions Europeans carry (0.53 and 0.47), so the genotypes are corrected.'
 tier:
   value: C
   cites:
@@ -20,19 +21,19 @@ genotypes:
     participants of the study (P = 0.032). This is weak evidence: the groups were small, and the paper shows which version
     goes with the larger gain only in a figure, so we name none. Training works for almost everyone; this result is no reason
     to train more or less, and it says nothing useful about you on its own.'
-- genotype: A/T
+- genotype: C/T
   state: neutral
   phenotype: 'Training gain: weak link'
-  conclusion: 'At this spot near the CAMTA1 gene you carry one copy of the A version and one of the T version. In the HERITAGE
+  conclusion: 'At this spot near the CAMTA1 gene you carry one copy of the C version and one of the T version. In the HERITAGE
     study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
     their fitness (VO2max) rose (P = 1.49 × 10−4, short of the strict genome-wide bar). In a replication test, the same pattern
     was seen in 247 Black participants of the study (P = 0.032). This is weak evidence: the groups were small, and the paper
     shows which version goes with the larger gain only in a figure, so we name none. Training works for almost everyone; this
     result is no reason to train more or less, and it says nothing useful about you on its own.'
-- genotype: A/A
+- genotype: C/C
   state: neutral
   phenotype: 'Training gain: weak link'
-  conclusion: 'At this spot near the CAMTA1 gene you carry two copies of the A version. In the HERITAGE study, 473 previously
+  conclusion: 'At this spot near the CAMTA1 gene you carry two copies of the C version. In the HERITAGE study, 473 previously
     inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
     rose (P = 1.49 × 10−4, short of the strict genome-wide bar). In a replication test, the same pattern was seen in 247 Black
     participants of the study (P = 0.032). This is weak evidence: the groups were small, and the paper shows which version

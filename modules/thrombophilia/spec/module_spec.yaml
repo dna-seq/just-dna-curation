@@ -2,14 +2,13 @@ schema_version: '1.0'
 module:
   name: thrombophilia
   title: Thrombophilia
-  description: 'DNA changes that alter the odds of a blood clot in a vein: factor V Leiden, prothrombin G20210A,
-    rare antithrombin, protein C and protein S deficiencies, and the common risk spots of the largest clot studies.
-    Not a diagnosis.'
+  description: 'DNA changes that alter the odds of a blood clot in a vein: factor V Leiden, prothrombin G20210A, rare antithrombin,
+    protein C and protein S deficiencies, and the common risk spots of the largest clot studies. Not a diagnosis.'
   report_title: Thrombophilia Risk
   icon: droplets
   color: '#9f3a38'
   icon_set: fomantic
-  version: 3.0.0
+  version: 3.0.1
 defaults:
   curator: just-dna-seq
   method: expert-curated
@@ -33,14 +32,13 @@ authorship:
   - agent
   at: '2026-12-16'
 weighting:
-  scale: 'none: no per-variant weights; every genotype''s weight is empty. Factor V Leiden, prothrombin G20210A
-    and the ClinVar deficiency variants say risk for their carriers; every other row is neutral and shows the direction
-    and size of its association.'
-  method: 'Tier S: an effect that matters on its own (factor V Leiden and prothrombin G20210A with their genotype-class
-    odds ratios, Simone 2013; SERPINC1, PROC and PROS1 changes ClinVar classes Pathogenic or Pathogenic/Likely pathogenic
-    with two or more stars, read 2026-12-16, each with its gene-level carrier odds ratio). A: genome-wide significant
-    and replicated in an independent sample (ABO rs8176719, PROCR rs867186). B: genome-wide significant in one study
-    (the 90 Ghouse 2023 leads, the 48 Thibord 2022 loci, 2 GBMI loci, ABO rs2519093). C, D: not genome-wide significant
-    for VTE, or null or contradicted (MTHFR, SERPINE1, ITGB3, FGB, F5 rs4524): neutral.'
-  note: Do not sum anything here into a score. A deficiency row gives the gene-level risk of carriers; a single
-    change may carry less.
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Factor V Leiden, prothrombin G20210A and the ClinVar
+    deficiency variants say risk for their carriers; every other row is neutral and shows the direction and size of its association.'
+  method: 'Tier S: an effect that matters on its own (factor V Leiden and prothrombin G20210A with their genotype-class odds
+    ratios, Simone 2013; SERPINC1, PROC and PROS1 changes ClinVar classes Pathogenic or Pathogenic/Likely pathogenic with
+    two or more stars, read 2026-12-16, each with its gene-level carrier odds ratio). A: genome-wide significant and replicated
+    in an independent sample (ABO rs8176719, PROCR rs867186). B: genome-wide significant in one study (the 90 Ghouse 2023
+    leads, the 48 Thibord 2022 loci, 2 GBMI loci, ABO rs2519093). C, D: not genome-wide significant for VTE, or null or contradicted
+    (MTHFR, SERPINE1, ITGB3, FGB, F5 rs4524): neutral.'
+  note: Do not sum anything here into a score. A deficiency row gives the gene-level risk of carriers; a single change may
+    carry less.

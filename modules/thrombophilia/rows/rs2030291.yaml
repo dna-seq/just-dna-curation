@@ -24,8 +24,9 @@ genotypes:
     in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the T version
     went with higher odds of a clot than the A version (odds ratio 1.033, as the study reports it; the paper does not say
     how it depends on the number of copies). Its P value is 8.19E-09. The T version is on about 39 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+    study. A and T look alike when DNA is read from the other strand, so which of the two the study meant could not be fully
+    confirmed. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.'
 - genotype: A/T
   state: neutral
   phenotype: 'Clot odds: 1 T (OR 1.033)'
@@ -33,8 +34,9 @@ genotypes:
     study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies),
     the T version went with higher odds of a clot than the A version (odds ratio 1.033, as the study reports it; the paper
     does not say how it depends on the number of copies). Its P value is 8.19E-09. The T version is on about 39 % of chromosomes
-    in that study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
-    and this result says nothing useful about you on its own.'
+    in that study. A and T look alike when DNA is read from the other strand, so which of the two the study meant could not
+    be fully confirmed. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter
+    far more, and this result says nothing useful about you on its own.'
 - genotype: T/T
   state: neutral
   phenotype: 'Clot odds: 2 T (OR 1.033)'
@@ -42,8 +44,11 @@ genotypes:
     in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the T version
     went with higher odds of a clot than the A version (odds ratio 1.033, as the study reports it; the paper does not say
     how it depends on the number of copies). Its P value is 8.19E-09. The T version is on about 39 % of chromosomes in that
-    study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and
-    this result says nothing useful about you on its own.'
+    study. A and T look alike when DNA is read from the other strand, so which of the two the study meant could not be fully
+    confirmed. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.'
+flags:
+- token: strand_unconfirmed
 studies:
 - note: pmid-36154123
   quote: q6

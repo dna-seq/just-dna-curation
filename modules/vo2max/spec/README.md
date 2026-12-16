@@ -24,6 +24,8 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
   in all three groups that tested it again.
 - **Six training-response rows name no better version.** The old module gave them hand-set weights; the paper shows the
   direction only in figures, or not at all.
+- **Two wrong alleles fixed.** CAMTA1 rs884736 and DAAM1 rs1956197 listed a version Europeans do not carry, so most people
+  got no result for them. They now read C/T.
 - **The two APOE rows** follow the studies, which compared APOE types and not single spots.
 - **ACTN3 and PPARGC1A** are labelled athlete status: their studies compare athletes with other people and measured no
   fitness. ACTN3 shows no link with endurance.
