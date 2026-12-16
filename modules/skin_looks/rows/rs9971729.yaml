@@ -20,13 +20,15 @@ effect:
   effect_allele: C
   effect_size: 0.082
   effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy (pmid-33692100#q1)
+  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-33692100#q37
   - pmid-33692100#q1
+  - pmid-29662168#q3
+  - pmid-29662168#q1
 genotypes:
 - genotype: C/C
   state: neutral
@@ -119,8 +121,7 @@ studies:
   effect_allele: A
   effect_size: -0.023
   effect_measure: beta
-  effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
+  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
   statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 278511

@@ -17,7 +17,7 @@ effect:
   effect_allele: C
   effect_size: 1.078
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -67,7 +67,7 @@ studies:
   effect_allele: C
   effect_size: 1.078
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
     logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1

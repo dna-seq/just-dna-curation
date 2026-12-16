@@ -19,14 +19,15 @@ effect:
   effect_size: 1.14
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model, pmid-30531825#q19
-    (pmid-30531825#q2)
+    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-30531825#q11
   - pmid-30531825#q2
+  - pmid-30531825#q19
+  - pmid-30531825#q4
 genotypes:
 - genotype: C/C
   state: neutral
@@ -74,8 +75,7 @@ studies:
   effect_size: 1.14
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model, pmid-30531825#q19
-    (pmid-30531825#q2)
+    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
   study_design: gwas
   statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
   sample_size: 299651
@@ -96,7 +96,7 @@ studies:
   effect_measure: OR
   effect_unit: >-
     odds ratio per copy of the effect allele for red against black or brown hair, conditional on the preceding chromosome
-    16 signals; log-additive model, pmid-30531825#q19 (pmid-30531825#q4)
+    16 signals; log-additive model
   study_design: gwas
   statistical_test: >-
     serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89986130, GRCh37; 2.25E-308

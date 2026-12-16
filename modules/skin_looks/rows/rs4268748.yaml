@@ -19,13 +19,14 @@ effect:
   effect_allele: C
   effect_size: -0.00864
   effect_measure: beta
-  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1 (pmid-25963972#q1)
+  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1
   effect_model: per_allele
   direction: lower
   weight_scale: none
   cites:
   - pmid-25963972#q11
   - pmid-25963972#q3
+  - pmid-25963972#q1
 genotypes:
 - genotype: C/C
   state: neutral
@@ -79,7 +80,7 @@ studies:
   effect_allele: C
   effect_size: -0.00864
   effect_measure: beta
-  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1 (pmid-25963972#q1)
+  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
     univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0011

@@ -16,8 +16,7 @@ effect:
   effect_allele: T
   effect_size: 0.038
   effect_measure: beta
-  effect_unit: >-
-    standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1 (pmid-38849341#q2)
+  effect_unit: standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
   effect_model: per_allele
   direction: higher
   weight_scale: none

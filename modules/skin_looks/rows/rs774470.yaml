@@ -16,14 +16,14 @@ effect:
   effect_allele: T
   effect_size: 0.038
   effect_measure: beta
-  effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
+  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   effect_model: unknown
   direction: higher
   weight_scale: none
   cites:
   - pmid-29662168#q76
   - pmid-29662168#q3
+  - pmid-29662168#q1
 genotypes:
 - genotype: T/T
   state: neutral
@@ -70,8 +70,7 @@ studies:
   effect_allele: T
   effect_size: 0.038
   effect_measure: beta
-  effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
+  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
   statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 283248

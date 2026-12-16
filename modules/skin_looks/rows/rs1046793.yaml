@@ -18,13 +18,14 @@ effect:
   effect_allele: C
   effect_size: 0.93
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response (pmid-29739929#q1, q2)
+  effect_unit: odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: lower
   weight_scale: none
   cites:
   - pmid-29739929#q20
   - pmid-29739929#q2
+  - pmid-29739929#q1
 genotypes:
 - genotype: C/C
   state: neutral

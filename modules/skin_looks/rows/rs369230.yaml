@@ -18,13 +18,14 @@ effect:
   effect_allele: G
   effect_size: 1.6
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response (pmid-29739929#q1, q2)
+  effect_unit: odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
   - pmid-29739929#q23
   - pmid-29739929#q2
+  - pmid-29739929#q1
 genotypes:
 - genotype: G/G
   state: neutral

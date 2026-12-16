@@ -18,13 +18,15 @@ effect:
   effect_allele: G
   effect_size: 0.8683
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
   effect_model: per_allele
   direction: lower
   weight_scale: none
   cites:
   - pmid-30531825#q25
   - pmid-30531825#q19
+  - pmid-29662168#q3
+  - pmid-29662168#q1
 genotypes:
 - genotype: G/G
   state: neutral
@@ -76,7 +78,7 @@ studies:
   effect_allele: G
   effect_size: 0.8683
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair (pmid-30531825#q19)
+  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
     logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
@@ -96,8 +98,7 @@ studies:
   effect_allele: A
   effect_size: -0.016
   effect_measure: beta
-  effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown (pmid-29662168#q3, pmid-29662168#q1)
+  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
   statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 273443

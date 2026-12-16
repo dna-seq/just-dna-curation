@@ -16,7 +16,7 @@ effect:
   effect_allele: G
   effect_size: 0.078
   effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy (pmid-33692100#q1)
+  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
   effect_model: per_allele
   direction: higher
   weight_scale: none
