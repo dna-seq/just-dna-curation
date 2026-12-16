@@ -272,3 +272,5 @@ machine and this project that reading the code does not reveal.
   cleared on both genomes goes to production without asking him; the module seat publishes; the key stays in `.env`, unprinted.
 - The person, 2026-12-16, asked why modules were not curated in parallel, then: "we have the credits so please continue on
   curation". The 2026-11-29 one-module-at-a-time rule (credits) no longer binds: seats curate several modules at once.
+- The person, 2026-12-16: "I think for skin and thrombophilia just publish asap, then when reviwer will make changes
+  release +0.0.1 version" (D19 amended): publish first, review after, fixes as a patch version.

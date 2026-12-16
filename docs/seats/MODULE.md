@@ -36,7 +36,7 @@ tell just-dna-lite/writer the version and changes per CLAUDE.md §8.
 
 ## Never
 
-- Publishes to production a version the model-reviewer has not cleared on both genomes, or one a seat holds (D19).
+- Publishes to production a version the model-reviewer has not cleared on both genomes, or one a seat holds (D19); for skin_looks and thrombophilia, publish first and ship the review's changes as +0.0.1 (D19 amended 2026-12-16).
 - Writes a value the plugin withholds (a genotype, a weight, a conclusion, a direction) from its own memory.
 - Edits a module's `REQUIREMENTS.md` (the person's) or its rows (the curator's).
 

@@ -115,3 +115,6 @@ model-reviewer has cleared both genomes' reports on the polygon build under the 
 goes under its module's existing namespace. After each production publish, the module seat tells just-dna-lite/lead and
 just-dna-lite/writer, and the lead marks the board. The open asks for Big Five 3.2.6, Sleep 1.0.7 and Skin 0.3.1 are
 settled by this. Rejected: asking his go per version, which left three cleared versions waiting a day.
+Amended 2026-12-16, the person: "I think for skin and thrombophilia just publish asap, then when reviwer will make changes
+release +0.0.1 version". For those two modules the production publish no longer waits for the model-reviewer; the
+review runs after, and its changes go out as the next patch version.
