@@ -1,5 +1,27 @@
 # Module release readiness
 
+## 18 December 2026 · Five pairs cleared
+
+Checked collapsed findings, first expanded rows and layout in Chromium at 1366, 1500 and 1920 px. Compared both reports with their source text and manifests. Verified all five production registry digests against the reviewed builds and downloaded the four shared pairs from Zulip to check their bytes. This is report review. It does not repeat the underlying literature review.
+
+- Skin and looks 0.4.0 (47f03588, sha256:8d7f8cb08c182f637981b552d85673d8012d953933d7069d1d3c6a5efca98829, Lite 353d870). 677 matched, 1796 checks. [Both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852636)
+- Thrombophilia 3.0.1 (47f03588, sha256:b8dbb76aa42fa7774478c64e1f993c66b96cd93861116b859078e0bf74d3b1c9, Lite 353d870). 402 matched, 1222 checks. Reports kept private.
+- VO₂max 3.0.0 (47f03588, sha256:46a95027c3fa30233d8ddcf6b0d131ecb6abc81b21cf545d13900470e00bc41f, Lite 353d870). 285 matched, 851 checks. [Both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852711)
+- Big Five 3.2.7 (75932cdc, sha256:4a6e0539dc61ef659a3822b053332085aa03dcae74192cde50f0f490e471feac, Lite 560346b). 3054 matched, 8782 checks. [Both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852787)
+- Muscle and strength 2.0.0 (0b6e5ee9, sha256:34f5690a376cd22a1b248a9f0addac76165821c892e46c86d83b5bb71b8050bd, Lite 560346b). 467 matched, 1435 checks. [Both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955)
+
+Skin 0.4.0 supersedes the earlier hold. The 14 displayed MC1R rows across both reports respect dosage_model_poor. Thrombophilia keeps carrier estimates unscaled. Only rs8176719 and rs2519093 use per-allele bars.
+
+### Next reviews
+
+- Coronary 2.4.1 awaits replacement reports. Verify the withdrawn PGS000018 reference and quarantined PGS003725 cannot produce percentiles.
+- [Eyes and ears](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651853695) needs a rebuild. Two of 238 study rows lack identifiers. Confirm GTF2E2 and NPEPPS show their evidence and consistent dosage text on both reports. Curator accepted the export fix with the lead.
+- Lipids 3.0.0, gut 0.1.0 and lactose 2.0.0 await Lite reports with manifests. Preview text matched 2075, 497 and 12 findings respectively. Check carrier labels and overlapping effects in lipids, scope in gut and direct versus inferred results in lactose. Both lactose previews lack direct calls. Verify a direct example separately.
+- Lite was asked to review empty Cardio and Cancer summaries and hold Superhuman. Zero checked results cannot support reassurance.
+- Recheck the inbox after any daemon change. [Watcher failure](https://github.com/winternewt/agent-seat-blueprints/issues/1221) interrupted delivery for about 70 hours. The secretary reached this thread after recovery. Future automatic recovery remains unverified.
+
+## Historical reviews
+
 14 December 2026 · Review of all 16 modules in [the queue](../../modules/QUEUE.md).
 ## Skin 0.3.2 before build · 15 December
 

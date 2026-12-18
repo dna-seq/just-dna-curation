@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- Reviewed ten reports across five modules and verified the production digests. [Review notes](seats/MODEL_REVIEWER_NOTES.md) link the shared pairs and track five outstanding reviews, including two missing study links in Eyes and ears.
 - In production under just-dna-seq after the model-reviewer's pass on both genomes: vo2max 3.0.0 (46a95027…c41f), big_five_personality_snps 3.2.7 (4a6e0539…feac) and bodybuilding 2.0.0 (34f5690a…50bd), each the reviewed test build, published from the commit it was built at.
 - The model-reviewer seat runs on Codex: `client = "codex"` in its seat table, so the kit wakes it through the Codex app-server (its 70-hour silence followed a daemon restart; Anton, via the seat, 651852351).
 - gut_liver_teeth: inguinal hernia, 71 rows from Fadista 2022, 29 confirmed in four follow-up groups.
