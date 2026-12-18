@@ -11,10 +11,15 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py, ad.py, ac.py, he.py, mel.py.
   Held: MSX2 rs6876712, HERC2 rs1129038, V60L, I182Hfs, D294H; X-chromosome leads wait on how a man's single copy is
   shown.
+  Reviewer's follow-up for the next skin patch (651854884, 2026-12-18; none delays 0.4.0): prefer direct Landi melanoma
+  evidence; for an exact biallelic reversal check the contrast and swap the interval ends too; the eight shared loci keep
+  their original rows, with a melanoma cross-reference in the health section; no screening advice from one site; eczema keeps
+  77 A and four batch-affected B; acne B with no per-copy wording; hand eczema B keeps "about" and names the summary-statistics
+  estimate; wrinkles wait for a measured endpoint with units and replication.
 - **Module held: lactose_tolerance**, six rows (d4fb3f7f), with the model-reviewer (650591789), then the module seat
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
 - **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
-  (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held.
+  (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held. 0.1.0 held by the model-reviewer (651853695): export fixed by the lead (829f33e2), the failed-replication wording done (ff26df1b); the module seat rebuilds 0.1.1.
 - **Module held: gut_liver_teeth** (taken 2026-12-18): 385 rows at a8317820: liver iron, haemorrhoids, diverticular disease,
   fatty liver, gallstones, IBS, inguinal hernia (gut/iron.py, hem.py, div.py, fl.py, gal.py, ibs.py, her.py, in that order;
   each later script adds its study to an earlier trait's row instead of overwriting it). The module seat built 0.1.0 from
