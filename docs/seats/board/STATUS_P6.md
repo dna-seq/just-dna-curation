@@ -1,5 +1,4 @@
-⚪ **#6 Gut, liver and teeth** (planned, no version yet)
-📊 **coverage:** 0 of 15 planned traits · 📋 haemorrhoids, diverticular disease, IBS, Barrett's, gallstones, fatty liver, Gilbert's, liver iron, caries
-📝 requirements drafted 2026-12-13 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/gut_liver_teeth/REQUIREMENTS.md)); defaults in force until you correct them
-➡️ to do: scout finds the largest study per trait → curator writes rows with real values → model-reviewer → module seat builds 0.1.0 → both genomes → your go
-⏳ starts after #5 is done (one module curated at a time)
+🟡 **#6 Gut, liver and teeth · 0.1.0 on the test registry** (18 Dec, new module)
+📊 **coverage:** 253 genome-wide leads in 0.1.0 (haemorrhoids, diverticular disease, liver iron and more); gallstones 56, IBS 5 and inguinal hernia 71 written since, for 0.2.0
+📄 **Reports, Anton and Livia:** rendered on both genomes, with the model-reviewer (not reviewed yet)
+➡️ model-reviewer → production as a new just-dna-seq module (D19) · curator goes on through the planned traits
