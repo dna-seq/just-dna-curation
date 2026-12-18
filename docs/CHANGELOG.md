@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- eyes_ears: the five glaucoma rows whose 23andMe replication failed (beta near zero, P 0.44 to 0.90) now say the separate group "did not confirm it: the link was not seen there" instead of "did not clearly show it" (model-reviewer, 651853695). The three keratoconus rows replicated in the same direction at P near 0.06 keep the softer wording.
 - `curate export`: a row named by its position (no rsid) keys its study lines by chrom, start and ref, as its variant lines already were; eyes_ears 0.1.0's two position-only deletions had exported studies with every key blank (model-reviewer, 651853695).
 - Reviewed ten reports across five modules and verified the production digests. [Review notes](seats/MODEL_REVIEWER_NOTES.md) link the shared pairs and track five outstanding reviews, including two missing study links in Eyes and ears.
 - In production under just-dna-seq after the model-reviewer's pass on both genomes: vo2max 3.0.0 (46a95027…c41f), big_five_personality_snps 3.2.7 (4a6e0539…feac) and bodybuilding 2.0.0 (34f5690a…50bd), each the reviewed test build, published from the commit it was built at.
