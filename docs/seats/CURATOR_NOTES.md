@@ -15,7 +15,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   evidence; for an exact biallelic reversal check the contrast and swap the interval ends too; the eight shared loci keep
   their original rows, with a melanoma cross-reference in the health section; no screening advice from one site; eczema keeps
   77 A and four batch-affected B; acne B with no per-copy wording; hand eczema B keeps "about" and names the summary-statistics
-  estimate; wrinkles wait for a measured endpoint with units and replication.
+  estimate; wrinkles wait for a measured endpoint with units and replication. Done 2026-12-18: no screening advice from one site
+  (MITF), hand eczema names the summary-statistics estimate; already held: acne has no per-copy wording, eczema 77 A and 4 B.
+  Still open: Landi melanoma evidence first, the melanoma cross-reference for the eight shared loci, the reversed-interval rule.
 - **Module held: lactose_tolerance**, six rows (d4fb3f7f), with the model-reviewer (650591789), then the module seat
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
 - **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
