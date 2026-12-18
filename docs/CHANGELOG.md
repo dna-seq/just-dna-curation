@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: inguinal hernia, 71 rows from Fadista 2022, 29 confirmed in four follow-up groups.
 - gut_liver_teeth 0.1.0 built (strict, V7 756/756, digest a1efa7a0…10f1) from the 253 rows at 51ad2565: haemorrhoids, diverticular disease, MRI liver fat and liver iron; a README, a logo and the module description. Gallstones and the later traits go in the next version.
 - gut_liver_teeth: irritable bowel syndrome, 5 rows from Eijsbouts 2021, all confirmed in 23andMe.
 - gut_liver_teeth: gallstones, 56 rows from Fairfield 2022 (ABCG8 D19H top tier, 28 confirmed in FinnGen).

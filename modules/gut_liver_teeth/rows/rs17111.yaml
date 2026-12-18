@@ -77,3 +77,26 @@ studies:
   sample_unit: individuals
   n_cases: 78399
   curator: claude-opus-5-5
+- note: pmid-35680855
+  quote: q65
+  role: other
+  trait: inguinal_hernia
+  population: UK Biobank (British ancestry), FinnGen, Estonian Biobank and two Danish cohorts
+  ancestry:
+  - EUR
+  p_value: '6.984e-18'
+  p_value_num: 6.984e-18
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.939
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: SAIGE and GCTA-COJO per group, METAL meta-analysis; Supplementary Data 3
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:inguinal_hernia
+  cites:
+  - pmid-35680855#q65

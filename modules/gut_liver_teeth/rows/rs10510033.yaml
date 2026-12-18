@@ -1,0 +1,85 @@
+rsid: rs10510033
+gene: EMX2
+group: hernia_lead
+trait: inguinal_hernia
+verdict: added
+verdict_reason: >-
+  A lead of Fadista 2022 for inguinal hernia, Supplementary Data 3, meta ING all (pmid-35680855#q55): Allele1 A against C,
+  frequency 0.874, Effect -0.1128 (log odds), P 1.252e-22 (UK Biobank with four follow-up groups); OR exp(-0.1128) = 0.893;
+  written here for the less common C, 1.12. UK Biobank alone: p 5.81e-11; follow-up groups combined: P 3.392e-13: tier A (genome-wide
+  in UK Biobank, follow-up under 3.76e-4 with the same sign, pmid-35680855#q3). No weight. Gene: the nearest protein-coding
+  gene in Ensembl GRCh37, a label (227223 letters away).
+tier:
+  value: A
+  cites:
+  - pmid-35680855#q55
+  - pmid-35680855#q3
+effect:
+  effect_allele: C
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+  effect_model: unknown
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35680855#q55
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher hernia odds: 2 C (×1.12)'
+  conclusion: >-
+    At this spot near the EMX2 gene you carry two copies of the C version. An inguinal hernia is a bulge in the groin where
+    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
+    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
+    inguinal hernia, all of European ancestry, the C version went with 1.12 times the odds of inguinal hernia against the
+    A version (P = 1.3e-22); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
+    one. It was found in UK Biobank and confirmed in the four other groups together. The C version is the less common one,
+    on about 13 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
+    This is not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Higher hernia odds: 1 C (×1.12)'
+  conclusion: >-
+    At this spot near the EMX2 gene you carry one copy of the C version and one of the A version. An inguinal hernia is a
+    bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor
+    assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000
+    more people with inguinal hernia, all of European ancestry, the C version went with 1.12 times the odds of inguinal hernia
+    against the A version (P = 1.3e-22); above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. It was found in UK Biobank and confirmed in the four other groups together. The C version is the less
+    common one, on about 13 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
+    one spot. This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Hernia odds: 0 C copies'
+  conclusion: >-
+    At this spot near the EMX2 gene you carry two copies of the A version. An inguinal hernia is a bulge in the groin where
+    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
+    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
+    inguinal hernia, all of European ancestry, the C version went with 1.12 times the odds of inguinal hernia against the
+    A version (P = 1.3e-22); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
+    one. It was found in UK Biobank and confirmed in the four other groups together. The C version is the less common one,
+    on about 13 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
+    This is not a diagnosis.
+studies:
+- note: pmid-35680855
+  quote: q55
+  role: anchor
+  trait: inguinal_hernia
+  population: UK Biobank (British ancestry), FinnGen, Estonian Biobank and two Danish cohorts
+  ancestry:
+  - EUR
+  p_value: '1.252e-22'
+  p_value_num: 1.252e-22
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.893
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: SAIGE and GCTA-COJO per group, METAL meta-analysis; Supplementary Data 3
+  sample_unit: individuals
+  curator: claude-opus-5-5

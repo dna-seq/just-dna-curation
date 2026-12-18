@@ -1,0 +1,84 @@
+rsid: rs4140413
+gene: WT1
+group: hernia_lead
+trait: inguinal_hernia
+verdict: added
+verdict_reason: >-
+  A lead of Fadista 2022 for inguinal hernia, Supplementary Data 3, meta ING all (pmid-35680855#q58): Allele1 T against G,
+  frequency 0.339, Effect -0.1044 (log odds), P 8.697e-41 (UK Biobank with four follow-up groups); OR exp(-0.1044) = 0.901.
+  UK Biobank alone: p 4.57e-31; follow-up groups combined: P 1.628e-19: tier A (genome-wide in UK Biobank, follow-up under
+  3.76e-4 with the same sign, pmid-35680855#q3). No weight. Gene: the nearest protein-coding gene in Ensembl GRCh37, a label
+  (2052 letters away).
+tier:
+  value: A
+  cites:
+  - pmid-35680855#q58
+  - pmid-35680855#q3
+effect:
+  effect_allele: T
+  effect_size: 0.9
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+  effect_model: unknown
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-35680855#q58
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Lower hernia odds: 2 T (×0.90)'
+  conclusion: >-
+    At this spot near the WT1 gene you carry two copies of the T version. An inguinal hernia is a bulge in the groin where
+    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
+    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
+    inguinal hernia, all of European ancestry, the T version went with 0.90 times the odds of inguinal hernia against the
+    G version (P = 8.7e-41); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
+    one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less common one,
+    on about 34 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
+    This is not a diagnosis.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Lower hernia odds: 1 T (×0.90)'
+  conclusion: >-
+    At this spot near the WT1 gene you carry one copy of the T version and one of the G version. An inguinal hernia is a bulge
+    in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses
+    it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more
+    people with inguinal hernia, all of European ancestry, the T version went with 0.90 times the odds of inguinal hernia
+    against the G version (P = 8.7e-41); above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less
+    common one, on about 34 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
+    one spot. This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Hernia odds: 0 T copies'
+  conclusion: >-
+    At this spot near the WT1 gene you carry two copies of the G version. An inguinal hernia is a bulge in the groin where
+    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
+    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
+    inguinal hernia, all of European ancestry, the T version went with 0.90 times the odds of inguinal hernia against the
+    G version (P = 8.7e-41); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
+    one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less common one,
+    on about 34 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
+    This is not a diagnosis.
+studies:
+- note: pmid-35680855
+  quote: q58
+  role: anchor
+  trait: inguinal_hernia
+  population: UK Biobank (British ancestry), FinnGen, Estonian Biobank and two Danish cohorts
+  ancestry:
+  - EUR
+  p_value: '8.697e-41'
+  p_value_num: 8.697e-41
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.901
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: SAIGE and GCTA-COJO per group, METAL meta-analysis; Supplementary Data 3
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -6,8 +6,15 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: hernias, PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
+- Next: PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
 ## Done
+
+- 2026-12-18, inguinal hernia, Fadista 2022 (the curator's gut/her.py; corpus/pmid-35680855.md): 71 rows from Supplementary Data 3's
+  84 variants genome-wide in the meta-analysis of UK Biobank with FinnGen, Estonia and two Danish cohorts; 29 A (genome-wide in UK
+  Biobank alone and the four follow-up groups together under the paper's strict 3.76e-4, same sign), 42 B. CRISPLD2 rs17111 keeps
+  its diverticular row, gaining this study and a flag. Held: the X variant, 11 insertions or deletions, and the two UK Biobank leads not
+  genome-wide in the meta-analysis. Umbilical, femoral, ventral and diaphragmatic hernia had no follow-up: no rows yet. Genes are the
+  nearest protein-coding gene in Ensembl GRCh37 (the supplement names none).
 
 - 2026-12-18, irritable bowel syndrome, Eijsbouts 2021 (the curator's gut/ibs.py; corpus/pmid-34741163.md): 5 rows from Table 2's six
   loci, all A (replicated in 23andMe at P < 0.0083, same direction). BAG6 rs2736155 (G/C at 0.48) carries strand_unconfirmed. No dosage

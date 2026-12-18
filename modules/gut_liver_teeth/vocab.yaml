@@ -9,6 +9,7 @@ traits:
   fatty_liver: MONDO_0013209   # metabolic dysfunction-associated steatotic liver disease, formerly NAFLD (MONDO; EFO_0003095 is obsolete, replaced by it); Chen 2023
   gallstones: MONDO_0005346   # gallstones (MONDO; EFO_0004210 is obsolete, replaced by it); Fairfield 2022
   ibs: MONDO_0005052   # irritable bowel syndrome (MONDO; EFO_0000555 is obsolete, replaced by it); Eijsbouts 2021
+  inguinal_hernia: HP_0000023   # inguinal hernia (HP; MONDO_0000746 is obsolete with no successor); Fadista 2022
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
@@ -25,6 +26,7 @@ groups:   # one per trait, so the export's category names it
   fatty_liver_lead: {method: gwas-lead, category: "Fatty liver", source: "Chen 2023, PMID 37709864, Table 1 and Supplementary Table 3"}
   gallstones_lead: {method: gwas-lead, category: "Gallstones", source: "Fairfield 2022, PMID 34651315, Table 1"}
   ibs_lead: {method: gwas-lead, category: "Irritable bowel syndrome", source: "Eijsbouts 2021, PMID 34741163, Table 2"}
+  hernia_lead: {method: gwas-lead, category: "Inguinal hernia", source: "Fadista 2022, PMID 35680855, Supplementary Data 3"}
 
 directions: [higher, lower, unknown]   # more or less of a measure, higher or lower odds of a condition
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one)"
@@ -32,7 +34,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead]
 
 significance:
   significant: 5.0e-8
