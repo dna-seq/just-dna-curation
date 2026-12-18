@@ -6,7 +6,7 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: diverticular disease (Wu 2023, PMID 37492107), then gallstones (Fairfield 2022: only the abstract was fetched; supplement or publisher next).
+- Next: gallstones (Fairfield 2022: only the abstract was fetched; supplement or publisher next).
 ## Done
 
 - 2026-12-18, liver iron, Wilman 2019 (the curator's gut/iron.py; corpus/pmid-31226389.md): 3 rows, all A (replicated in IMI
@@ -15,3 +15,10 @@ The curator's order of work for this module, and why that order.
 - 2026-12-18, haemorrhoids, Zheng 2021 (the curator's gut/hem.py; corpus/pmid-33888516.md): the 100 autosomal loci of online
   Supplementary Table S2, all B (five discovery cohorts, no separate replication; each row says in how many the direction
   agreed). Per copy, from the supplementary methods (additive models). Printed odds ratios 0.87 to 1.12. Held: the two X loci.
+- 2026-12-18, diverticular disease, Wu 2023 (the curator's gut/div.py, run after hem.py; corpus/pmid-37492107.md): 133 rows from
+  Table S6, 2 A (P < 0.05, same sign, in both UK Biobank's South Asian and African participants), 131 B; ACHE rs4556017 is
+  also a haemorrhoid lead and keeps that row, gaining this study and a flag. Odds ratios are exp of the printed b (the text
+  gives them as 1.02 to 1.17); no dosage model is stated, so never per copy. Held: 8 leads significant only conditionally
+  (own P above 5e-8; the plan review's direct-leads rule), 4 indels coded I or D, 4 printed without an rs number, the X lead.
+  Supplements came from PMC's open data store (pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<version>/mmcN.xlsx), where the
+  literature tools found no host.

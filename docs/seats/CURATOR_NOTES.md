@@ -15,8 +15,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
 - **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
   (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held.
-- **Module held: gut_liver_teeth** (taken 2026-12-18): liver iron and haemorrhoids written, 103 rows (gut/iron.py, hem.py);
-  diverticular disease next. Its
+- **Module held: gut_liver_teeth** (taken 2026-12-18): liver iron, haemorrhoids and diverticular disease written, 236 rows
+  (gut/iron.py, hem.py, div.py, in that order); gallstones next. Its
   PROGRESS holds the order.
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
@@ -33,6 +33,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Desk:** https://github.com/longevity-genie/desk/issues/110 closed 2026-12-12 (D14); nothing of mine open there.
 - Every number the reviewer reads must equal a field: P strings as the table prints them, OR inverses at the
   printed decimals; wrap texts with `break_on_hyphens=False` (a hyphen at a line end folds to "- ").
+- A supplement the literature tools list without a URL is often in PMC's open data store:
+  `https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<version>/` (list it with `?list-type=2&prefix=`); BMJ's are at
+  `gut.bmj.com/content/<journal>/<vol>/<issue>/<page>/DC<n>/embed/inline-supplementary-material-<n>.<ext>`.
 - Hand-fetched texts go in the cache as `<key>.txt` with a `.source.json` naming where they came from; supplements as
   `<key>.supp-<name>.txt` (pmid-37794016's methods and cohort table); raw files under `manual/<paper>/`.
 

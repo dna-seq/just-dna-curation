@@ -1,0 +1,81 @@
+rsid: rs10910384
+gene: COA6
+group: diverticular_lead
+trait: diverticular_disease
+verdict: added
+verdict_reason: >-
+  Lead 7 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q13): risk allele C against A, frequency 0.180, b 0.1064
+  (se 0.007), P 1.959e-52, 78,399 cases and 645,973 controls; OR exp(0.1064) = 1.112, computed (the text gives these leads
+  ORs of 1.02 to 1.17, pmid-37492107#q4). South Asian: P 0.000646463 (pmid-37492107#q146); African: P 1.42015e-06 (pmid-37492107#q273):
+  tier A. No weight. Gene: Table S19's nearest gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-37492107#q13
+  - pmid-37492107#q146
+  - pmid-37492107#q273
+effect:
+  effect_allele: C
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37492107#q13
+  - pmid-37492107#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher diverticular odds: 2 C (×1.11)'
+  conclusion: >-
+    At this spot near the COA6 gene you carry two copies of the C version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of people of South
+    Asian and of African ancestry both showed the same direction. The C version is the less common one, on about 18 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Higher diverticular odds: 1 C (×1.11)'
+  conclusion: >-
+    At this spot near the COA6 gene you carry one copy of the C version and one of the A version. In diverticular disease
+    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
+    without, of European ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52);
+    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of
+    people of South Asian and of African ancestry both showed the same direction. The C version is the less common one, on
+    about 18 % of chromosomes in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Diverticular odds: 0 C copies'
+  conclusion: >-
+    At this spot near the COA6 gene you carry two copies of the A version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of people of South
+    Asian and of African ancestry both showed the same direction. The C version is the less common one, on about 18 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37492107
+  quote: q13
+  role: anchor
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.959e-52'
+  p_value_num: 1.959e-52
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.112
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 724372
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5

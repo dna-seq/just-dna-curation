@@ -1,0 +1,80 @@
+rsid: rs140933931
+gene: KCNH2
+group: diverticular_lead
+trait: diverticular_disease
+verdict: added
+verdict_reason: >-
+  Lead 69 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q67): risk allele G against T, frequency 0.975, b 0.1063
+  (se 0.0176), P 1.55e-09, 78,399 cases and 645,973 controls; OR exp(0.1063) = 1.112, computed (the text gives these leads
+  ORs of 1.02 to 1.17, pmid-37492107#q4); written here for the less common T, 0.90. South Asian: not available; African: not
+  available: tier B. No weight. Gene: Table S19's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-37492107#q67
+effect:
+  effect_allele: T
+  effect_size: 0.9
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  effect_model: unknown
+  oriented_from: G
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-37492107#q67
+  - pmid-37492107#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Lower diverticular odds: 2 T (×0.90)'
+  conclusion: >-
+    At this spot near the KCNH2 gene you carry two copies of the T version. In diverticular disease small pouches form in
+    the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the T version went with 0.90 times the odds of the disease against the G version (P = 1.6e-9); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The T version is the less common one, on about 3 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Lower diverticular odds: 1 T (×0.90)'
+  conclusion: >-
+    At this spot near the KCNH2 gene you carry one copy of the T version and one of the G version. In diverticular disease
+    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
+    without, of European ancestry, the T version went with 0.90 times the odds of the disease against the G version (P = 1.6e-9);
+    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed
+    in a separate group of people, so it is less certain. The T version is the less common one, on about 3 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Diverticular odds: 0 T copies'
+  conclusion: >-
+    At this spot near the KCNH2 gene you carry two copies of the G version. In diverticular disease small pouches form in
+    the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the T version went with 0.90 times the odds of the disease against the G version (P = 1.6e-9); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The T version is the less common one, on about 3 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37492107
+  quote: q67
+  role: anchor
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '1.55e-09'
+  p_value_num: 1.55e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.112
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 724372
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5

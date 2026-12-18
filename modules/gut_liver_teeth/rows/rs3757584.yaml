@@ -1,0 +1,79 @@
+rsid: rs3757584
+gene: ELN
+group: diverticular_lead
+trait: diverticular_disease
+verdict: added
+verdict_reason: >-
+  Lead 62 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q60): risk allele A against C, frequency 0.067, b 0.1204
+  (se 0.0106), P 7.27e-30, 78,399 cases and 645,973 controls; OR exp(0.1204) = 1.128, computed (the text gives these leads
+  ORs of 1.02 to 1.17, pmid-37492107#q4). South Asian: P 0.220852 (pmid-37492107#q192); African: P 0.130863 (pmid-37492107#q319):
+  tier B. No weight. Gene: Table S19's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-37492107#q60
+effect:
+  effect_allele: A
+  effect_size: 1.13
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37492107#q60
+  - pmid-37492107#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher diverticular odds: 2 A (×1.13)'
+  conclusion: >-
+    At this spot near the ELN gene you carry two copies of the A version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the A version went with 1.13 times the odds of the disease against the C version (P = 7.3e-30); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The A version is the less common one, on about 7 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Higher diverticular odds: 1 A (×1.13)'
+  conclusion: >-
+    At this spot near the ELN gene you carry one copy of the A version and one of the C version. In diverticular disease small
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without,
+    of European ancestry, the A version went with 1.13 times the odds of the disease against the C version (P = 7.3e-30);
+    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed
+    in a separate group of people, so it is less certain. The A version is the less common one, on about 7 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Diverticular odds: 0 A copies'
+  conclusion: >-
+    At this spot near the ELN gene you carry two copies of the C version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the A version went with 1.13 times the odds of the disease against the C version (P = 7.3e-30); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The A version is the less common one, on about 7 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37492107
+  quote: q60
+  role: anchor
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '7.27e-30'
+  p_value_num: 7.27e-30
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.128
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 724372
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5

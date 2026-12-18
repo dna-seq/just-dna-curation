@@ -5,6 +5,7 @@
 traits:
   liver_iron: OBA_2045440   # hepatic iron amount (OBA; EFO_0010056 "liver iron measurement" is obsolete); Wilman 2019, MRI
   haemorrhoids: MONDO_0004872   # hemorrhoid (MONDO; EFO_0009552 is obsolete, replaced by it); Zheng 2021
+  diverticular_disease: EFO_0009959   # diverticular disease (EFO); Wu 2023
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
@@ -17,6 +18,7 @@ neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 2
 groups:   # one per trait, so the export's category names it
   liver_iron_lead: {method: gwas-lead, category: "Liver iron", source: "Wilman 2019, PMID 31226389, Table 2"}
   haemorrhoids_lead: {method: gwas-lead, category: "Haemorrhoids", source: "Zheng 2021, PMID 33888516, Supplementary Table S2"}
+  diverticular_lead: {method: gwas-lead, category: "Diverticular disease", source: "Wu 2023, PMID 37492107, Table S6"}
 
 directions: [higher, lower, unknown]   # more or less of a measure, higher or lower odds of a condition
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one)"
@@ -24,7 +26,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead]
 
 significance:
   significant: 5.0e-8
@@ -38,3 +40,5 @@ flags:
 heritability:   # how heritable each reported trait is (the scout, 2026-12-16; Anton: 'If it is low heritable the user must know')
   - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"]}
   - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"]}
+  - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], note: "from sibling risk; point estimate 0.406"}
+  - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], note: "European"}

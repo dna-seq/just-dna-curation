@@ -1,0 +1,79 @@
+rsid: rs10104189
+gene: HAS2
+group: diverticular_lead
+trait: diverticular_disease
+verdict: added
+verdict_reason: >-
+  Lead 74 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q72): risk allele G against T, frequency 0.245, b 0.0421
+  (se 0.0063), P 2.656e-11, 78,399 cases and 645,973 controls; OR exp(0.0421) = 1.043, computed (the text gives these leads
+  ORs of 1.02 to 1.17, pmid-37492107#q4). South Asian: P 0.513434 (pmid-37492107#q202); African: P 0.436915 (pmid-37492107#q329):
+  tier B. No weight. Gene: Table S19's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-37492107#q72
+effect:
+  effect_allele: G
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37492107#q72
+  - pmid-37492107#q4
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Higher diverticular odds: 2 G (×1.04)'
+  conclusion: >-
+    At this spot near the HAS2 gene you carry two copies of the G version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the G version went with 1.04 times the odds of the disease against the T version (P = 2.7e-11); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The G version is the less common one, on about 25 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Higher diverticular odds: 1 G (×1.04)'
+  conclusion: >-
+    At this spot near the HAS2 gene you carry one copy of the G version and one of the T version. In diverticular disease
+    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
+    without, of European ancestry, the G version went with 1.04 times the odds of the disease against the T version (P = 2.7e-11);
+    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed
+    in a separate group of people, so it is less certain. The G version is the less common one, on about 25 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Diverticular odds: 0 G copies'
+  conclusion: >-
+    At this spot near the HAS2 gene you carry two copies of the T version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the G version went with 1.04 times the odds of the disease against the T version (P = 2.7e-11); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The G version is the less common one, on about 25 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37492107
+  quote: q72
+  role: anchor
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '2.656e-11'
+  p_value_num: 2.656e-11
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.043
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 724372
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5

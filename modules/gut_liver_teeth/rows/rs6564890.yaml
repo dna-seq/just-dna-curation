@@ -1,0 +1,80 @@
+rsid: rs6564890
+gene: CMIP
+group: diverticular_lead
+trait: diverticular_disease
+verdict: added
+verdict_reason: >-
+  Lead 120 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q113): risk allele T against C, frequency 0.550, b
+  0.0373 (se 0.0057), P 8.298e-11, 78,399 cases and 645,973 controls; OR exp(0.0373) = 1.038, computed (the text gives these
+  leads ORs of 1.02 to 1.17, pmid-37492107#q4); written here for the less common C, 0.96. South Asian: P 0.127044 (pmid-37492107#q241);
+  African: P 0.998494 (pmid-37492107#q367): tier B. No weight. Gene: Table S19's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-37492107#q113
+effect:
+  effect_allele: C
+  effect_size: 0.96
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  effect_model: unknown
+  oriented_from: T
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-37492107#q113
+  - pmid-37492107#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower diverticular odds: 2 C (×0.96)'
+  conclusion: >-
+    At this spot near the CMIP gene you carry two copies of the C version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the C version went with 0.96 times the odds of the disease against the T version (P = 8.3e-11); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The C version is the less common one, on about 45 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Lower diverticular odds: 1 C (×0.96)'
+  conclusion: >-
+    At this spot near the CMIP gene you carry one copy of the C version and one of the T version. In diverticular disease
+    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
+    without, of European ancestry, the C version went with 0.96 times the odds of the disease against the T version (P = 8.3e-11);
+    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed
+    in a separate group of people, so it is less certain. The C version is the less common one, on about 45 % of chromosomes
+    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Diverticular odds: 0 C copies'
+  conclusion: >-
+    At this spot near the CMIP gene you carry two copies of the T version. In diverticular disease small pouches form in the
+    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
+    ancestry, the C version went with 0.96 times the odds of the disease against the T version (P = 8.3e-11); above 1 means
+    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The C version is the less common one, on about 45 % of chromosomes in that study.
+    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37492107
+  quote: q113
+  role: anchor
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '8.298e-11'
+  p_value_num: 8.298e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.038
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 651548
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5

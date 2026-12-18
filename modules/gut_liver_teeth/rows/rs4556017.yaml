@@ -79,3 +79,28 @@ studies:
   sample_unit: individuals
   n_cases: 218920
   curator: claude-opus-5-5
+- note: pmid-37492107
+  quote: q64
+  role: other
+  trait: diverticular_disease
+  population: UK Biobank, FinnGen and BioVU, European ancestry
+  ancestry:
+  - EUR
+  p_value: '5.261e-09'
+  p_value_num: 5.261e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.048
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  sample_size: 651548
+  sample_unit: individuals
+  n_cases: 78399
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:diverticular_disease
+  cites:
+  - pmid-37492107#q64
