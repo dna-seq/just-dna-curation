@@ -1,5 +1,4 @@
-⚪ **#5 Eyes and ears** (planned, no version yet)
-📊 **coverage:** 0 of 8 planned traits · 📋 glaucoma, cornea (thickness, keratoconus, Fuchs), otosclerosis, tinnitus, vertigo
-📝 requirements drafted 2026-12-13 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/eyes_ears/REQUIREMENTS.md)); defaults in force until you correct them
-➡️ to do: scout finds the largest study per trait → curator writes rows with real values → model-reviewer → module seat builds 0.1.0 → both genomes → your go
-⏳ starts after #4 is done (one module curated at a time)
+🟡 **#5 Eyes and ears · 0.1.0 on the test registry** (16 Dec, new module)
+📊 **coverage:** 237 rows: open-angle glaucoma 121, corneal thickness 70, keratoconus 34, Fuchs corneal dystrophy 12 · 📋 ears (otosclerosis, tinnitus, vertigo) still to come
+📄 **Reports, Anton and Livia:** rendered on both genomes, with the model-reviewer (not reviewed yet)
+➡️ model-reviewer → production as a new just-dna-seq module (D19) · curator adds the ear traits next
