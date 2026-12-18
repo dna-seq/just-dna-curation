@@ -40,6 +40,7 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
   clean. both genomes rendered by just-dna-lite, with the model-reviewer; PGS003725 shows as not assessed: just-prs
   quarantined its reference distribution, wrongly for genomes scored with restoration; just-dna-lite/correspondence files it there (650791944).
   2026-12-16 17:17 UTC just-prs quarantined PGS000018 too (all five superpopulations); only PGS005296 gets a percentile now; the reports with the reviewer predate it (just-dna-lite/lead, 651794921).
+- **Production 2026-12-18 ~21:48 CET** (reviewer passed, 651853392): vo2max 3.0.0, big_five 3.2.7, bodybuilding 2.0.0 (d6c51918). Skin 0.4.0 and thrombophilia 3.0.1 passed too: no patch needed. Still with the reviewer: lipidmetabolism 3.0.0, coronary 2.4.1, lactose 2.0.0, eyes_ears 0.1.0, gut_liver_teeth 0.1.0.
 - **gut_liver_teeth 0.1.0** (2026-12-18): test registry, digest a1efa7a0…10f1, from rows at 51ad2565 (253); built in .worktrees/glt to keep the curator's uncommitted rows out; genomes 246/246, 251/251; reports to the model-reviewer (651831365). 0.2.0 takes gallstones, IBS, hernia.
 - **On the desk** (2026-12-16 evening, unattended): https://github.com/longevity-genie/desk/issues/223 (history, default leave), /224 (reports
   before review, default wait), /225 (Anton withdraws Big Five 2.1.4 himself). The model-reviewer seat is down; the lead asked him to start it.
