@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- Cleared [Gut, liver and teeth 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651858068) on both genomes. Four reviews still await revised reports. The corrected Eyes and ears export linked all 238 studies.
 - lipidmetabolism 3.0.1 (test registry, V7 3183/3183, digest 031b7c22…d78a), after the model-reviewer's read: the 1,016 Graham leads split into LDL cholesterol, triglycerides and HDL cholesterol groups; the nine carrier-study heart-disease rows headline "Coronary: N X (carriers|study OR …)" at every genotype; the Lp(a) do-not-add warning opens the description and README.
 - lactose_tolerance 2.0.0: the description and README say that a spot missing from a genome file is inferred as the reference version, not read (the model-reviewer: both genomes had no direct reads). Data unchanged (digest 7b27805d); the test registry's readme amended in place.
 - eyes_ears: four glaucoma rows whose 23andMe replication failed (P 0.44 to 0.90) now say the separate group "did not confirm it: the link was not seen there" instead of "did not clearly show it" (model-reviewer, 651853695). The fifth glaucoma row (GJA1/HSF2, same direction, P 0.053) and the three keratoconus rows (same direction, P near 0.06) keep the softer wording.

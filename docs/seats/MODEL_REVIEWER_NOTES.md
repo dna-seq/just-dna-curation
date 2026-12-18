@@ -12,11 +12,16 @@ Checked collapsed findings, first expanded rows and layout in Chromium at 1366, 
 
 Skin 0.4.0 supersedes the earlier hold. The 14 displayed MC1R rows across both reports respect dosage_model_poor. Thrombophilia keeps carrier estimates unscaled. Only rs8176719 and rs2519093 use per-allele bars.
 
-### Next reviews
+### 18 December · Second batch, Lite 19f8208
 
-- Coronary 2.4.1 awaits replacement reports. Verify the withdrawn PGS000018 reference and quarantined PGS003725 cannot produce percentiles.
-- [Eyes and ears](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651853695) needs a rebuild. Two of 238 study rows lack identifiers. Confirm GTF2E2 and NPEPPS show their evidence and consistent dosage text on both reports. Curator accepted the export fix with the lead.
-- Lipids 3.0.0, gut 0.1.0 and lactose 2.0.0 await Lite reports with manifests. Preview text matched 2075, 497 and 12 findings respectively. Check carrier labels and overlapping effects in lipids, scope in gut and direct versus inferred results in lactose. Both lactose previews lack direct calls. Verify a direct example separately.
+Checked the Polygon registry against both run manifests and the findings against the spec at each source commit. All eight HTML reports fit in Chromium at 1366, 1500 and 1920 px. First rows expanded, including after opening the inferred section in lactose. Bold copy counts matched. Automated counts below cover Lite checks on both reports. A separate tooltip check found a contradiction those checks missed.
+
+- gut_liver_teeth 0.1.0 (87972585, sha256:a1efa7a05715e5b93ae503b2350f93300d002ba98ac6232567e2c2fe489b10f1). 497 findings matched, 1280 checks passed. [Both reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651858068) cleared and downloaded byte-for-byte. Four traits covered. Add the scope to the rendered subtitle in a follow-up. Module and lead notified for production.
+- coronary 2.4.1 (ebaa4710, sha256:df0d859e57bf759f69bca9e1df929b0ec6df0e05aceeb90acc2429b7bd7a5259). 664 findings matched, 1960 checks passed. Both withdrawn references are unassessed. Hold until Lite resolves the rs11721038 OR per copy versus “as reported” tooltip. Check inverted allele and proxy selection, then both renders.
+- lipidmetabolism 3.0.0 (1240cd04, sha256:961882cac527baea9f3c747e33c6c498232c04f7699f2e915bcac3e49f00d26b). 2075 findings matched, 6196 checks passed. Hold for 3.0.1. Check all nine carrier or study labels including zero copies, overlap warning and grouping. The concurrent working tree had already moved beyond the reviewed build.
+- lactose_tolerance 2.0.0 (1ecfada8, sha256:7b27805d610ed3ae3f0e6d76847454ef48068df8f6dc9fb13c4a2fadeada8bc7). 12 findings matched, 26 checks passed. Both runs were entirely inferred. Hold for the Lite summary fix and a separate direct-call check. Verify the actual rendered description because Lite currently shows the module identifier.
+
+- Eyes and ears 0.1.0 remains held. A fresh export after 829f33e2 linked 238 of 238 studies including GTF2E2 and NPEPPS. No article cache for that export, so quotes were not checked. Verify the links, tooltips and revised replication wording on both 0.1.1 reports.
 - Lite was asked to review empty Cardio and Cancer summaries and hold Superhuman. Zero checked results cannot support reassurance.
 - Recheck the inbox after any daemon change. [Watcher failure](https://github.com/winternewt/agent-seat-blueprints/issues/1221) interrupted delivery for about 70 hours. The secretary reached this thread after recovery. Future automatic recovery remains unverified.
 
