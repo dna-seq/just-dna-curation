@@ -1,0 +1,87 @@
+rsid: rs137687
+gene: SYNGR1
+group: pbc_lead
+trait: pbc
+verdict: added
+verdict_reason: >-
+  The European lead of Cordell 2021 at 22q13.1 for primary biliary cholangitis, Supplementary Table 1 (pmid-34033851#q42):
+  A1 A against G, Beta -0.217763 (lnOR), P 2.37433e-23, five European panels, 8,021 cases and 16,489 controls (pmid-34033851#q4);
+  OR exp(-0.217763) = 0.804 per copy (pmid-34033851#q1). Asian panels, same variant: not tested: tier B. Frequency: 1000 Genomes
+  Europeans, Ensembl's record. No weight. Gene: the paper's most plausible candidate gene, a label; first reported by Mells
+  et al (2011).
+tier:
+  value: B
+  cites:
+  - pmid-34033851#q42
+effect:
+  effect_allele: A
+  effect_size: 0.8
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-34033851#q42
+  - pmid-34033851#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Lower PBC odds: 2 A (×0.80/copy)'
+  conclusion: >-
+    At this spot near the SYNGR1 gene you carry two copies of the A version. Primary biliary cholangitis (PBC) is a rare,
+    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
+    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the A version went
+    with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been tested at this
+    variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The
+    A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most
+    carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find
+    it.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Lower PBC odds: 1 A (×0.80/copy)'
+  conclusion: >-
+    At this spot near the SYNGR1 gene you carry one copy of the A version and one of the G version. Primary biliary cholangitis
+    (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most people
+    with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the
+    A version went with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been
+    tested at this variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot
+    to PBC. The A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds
+    leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody
+    test find it.
+- genotype: G/G
+  state: neutral
+  phenotype: 'PBC odds: 0 A copies'
+  conclusion: >-
+    At this spot near the SYNGR1 gene you carry two copies of the G version. Primary biliary cholangitis (PBC) is a rare,
+    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
+    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the A version went
+    with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been tested at this
+    variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The
+    A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most
+    carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find
+    it.
+studies:
+- note: pmid-34033851
+  quote: q42
+  role: anchor
+  trait: pbc
+  population: 'Five European panels (Canadian-UK, Italian, US, WTCCC3): 8,021 cases and 16,489 controls'
+  ancestry:
+  - EUR
+  p_value: '2.37433e-23'
+  p_value_num: 2.37433e-23
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.804
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1
+  sample_size: 24510
+  n_cases: 8021
+  sample_unit: individuals
+  curator: claude-opus-5-5

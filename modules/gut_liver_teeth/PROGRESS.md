@@ -6,8 +6,15 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
+- Next: Barrett's, caries, stool frequency, EoE, cirrhosis.
 ## Done
+
+- 2026-12-18, primary biliary cholangitis, Cordell 2021 (the curator's gut/pbc.py; corpus/pmid-34033851.md): 38 rows, the European lead at
+  each of the 46 loci where the five European panels (8,021 cases) reached P < 5e-8, OR per copy (genotype coded 0, 1, 2). 8 A (the same
+  variant in the Japanese and Chinese panels, same direction, P < 0.00217, the paper's own bar), 30 B; 1 palindromic rows carry
+  strand_unconfirmed. Held: 7 insertions or deletions and the 17q21.31 lead with no rs number; the 10 loci genome-wide only with the
+  Asian panels have no row. The corrigendum (PMID 34895949) republishes the article with its consortium author lists; no result changed.
+  Supplementary Table 1 came from PMC's open-data copy (mmc5.xlsx). Genes are the paper's most plausible candidate gene.
 
 - 2026-12-18, inguinal hernia, Fadista 2022 (the curator's gut/her.py; corpus/pmid-35680855.md): 71 rows from Supplementary Data 3's
   84 variants genome-wide in the meta-analysis of UK Biobank with FinnGen, Estonia and two Danish cohorts; 29 A (genome-wide in UK

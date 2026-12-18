@@ -1,0 +1,88 @@
+rsid: rs7774434
+gene: HLA
+group: pbc_lead
+trait: pbc
+verdict: added
+verdict_reason: >-
+  The European lead of Cordell 2021 at 6p21.32 for primary biliary cholangitis, Supplementary Table 1 (pmid-34033851#q21):
+  A1 C against T, Beta 0.470454 (lnOR), P 3.684e-104, five European panels, 8,021 cases and 16,489 controls (pmid-34033851#q4);
+  OR exp(0.470454) = 1.601 per copy (pmid-34033851#q1). Asian panels, same variant: Beta +0.4329 for C, P 7.78e-27: tier A
+  (same direction under the paper's bar P < 0.00217, pmid-34033851#q3). Frequency: 1000 Genomes Europeans, Ensembl's record.
+  No weight. Gene: the paper's most plausible candidate gene, a label; first reported by Many.
+tier:
+  value: A
+  cites:
+  - pmid-34033851#q21
+  - pmid-34033851#q3
+effect:
+  effect_allele: C
+  effect_size: 1.6
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34033851#q21
+  - pmid-34033851#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher PBC odds: 2 C (×1.60/copy)'
+  conclusion: >-
+    At this spot near the HLA gene you carry two copies of the C version. Primary biliary cholangitis (PBC) is a rare, slowly
+    progressing liver disease in which the immune system damages the small bile ducts; most people with it are women over
+    40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the C version went with
+    1.60 times the odds of PBC (P = 3.7e-104); above 1 means higher odds, below 1 lower. The same version went the same way
+    in a separate group of 2,495 people with it and 4,283 without, from Japan and China. Earlier studies had already linked
+    this spot to PBC. The C version is the less common one in Europeans, on about 43 % of chromosomes. PBC is rare, so even
+    higher odds leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase)
+    and an antibody test find it.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher PBC odds: 1 C (×1.60/copy)'
+  conclusion: >-
+    At this spot near the HLA gene you carry one copy of the C version and one of the T version. Primary biliary cholangitis
+    (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most people
+    with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the
+    C version went with 1.60 times the odds of PBC (P = 3.7e-104); above 1 means higher odds, below 1 lower. The same version
+    went the same way in a separate group of 2,495 people with it and 4,283 without, from Japan and China. Earlier studies
+    had already linked this spot to PBC. The C version is the less common one in Europeans, on about 43 % of chromosomes.
+    PBC is rare, so even higher odds leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline
+    phosphatase) and an antibody test find it.
+- genotype: T/T
+  state: neutral
+  phenotype: 'PBC odds: 0 C copies'
+  conclusion: >-
+    At this spot near the HLA gene you carry two copies of the T version. Primary biliary cholangitis (PBC) is a rare, slowly
+    progressing liver disease in which the immune system damages the small bile ducts; most people with it are women over
+    40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the C version went with
+    1.60 times the odds of PBC (P = 3.7e-104); above 1 means higher odds, below 1 lower. The same version went the same way
+    in a separate group of 2,495 people with it and 4,283 without, from Japan and China. Earlier studies had already linked
+    this spot to PBC. The C version is the less common one in Europeans, on about 43 % of chromosomes. PBC is rare, so even
+    higher odds leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase)
+    and an antibody test find it.
+studies:
+- note: pmid-34033851
+  quote: q21
+  role: anchor
+  trait: pbc
+  population: 'Five European panels (Canadian-UK, Italian, US, WTCCC3): 8,021 cases and 16,489 controls'
+  ancestry:
+  - EUR
+  p_value: '3.684e-104'
+  p_value_num: 3.684e-104
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.601
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1
+  sample_size: 24510
+  n_cases: 8021
+  sample_unit: individuals
+  curator: claude-opus-5-5

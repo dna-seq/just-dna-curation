@@ -1,0 +1,85 @@
+rsid: rs867436
+gene: TNFSF14
+group: pbc_lead
+trait: pbc
+verdict: added
+verdict_reason: >-
+  The European lead of Cordell 2021 at 1p36.32 for primary biliary cholangitis, Supplementary Table 1 (pmid-34033851#q5):
+  A1 T against C, Beta 0.134167 (lnOR), P 2.98569391432579e-09, five European panels, 8,021 cases and 16,489 controls (pmid-34033851#q4);
+  OR exp(0.134167) = 1.144 per copy (pmid-34033851#q1). Asian panels, same variant: not tested: tier B. Frequency: 1000 Genomes
+  Europeans, Ensembl's record. No weight. Gene: the paper's most plausible candidate gene, a label; first reported by Hirschfield
+  et al (2010).
+tier:
+  value: B
+  cites:
+  - pmid-34033851#q5
+effect:
+  effect_allele: T
+  effect_size: 1.14
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34033851#q5
+  - pmid-34033851#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher PBC odds: 2 T (×1.14/copy)'
+  conclusion: >-
+    At this spot near the TNFSF14 gene you carry two copies of the T version. Primary biliary cholangitis (PBC) is a rare,
+    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
+    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the T version went
+    with 1.14 times the odds of PBC (P = 3e-9); above 1 means higher odds, below 1 lower. It has not been tested at this variant
+    in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The T version
+    is the less common one in Europeans, on about 33 % of chromosomes. PBC is rare, so even higher odds leave most carriers
+    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher PBC odds: 1 T (×1.14/copy)'
+  conclusion: >-
+    At this spot near the TNFSF14 gene you carry one copy of the T version and one of the C version. Primary biliary cholangitis
+    (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most people
+    with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the
+    T version went with 1.14 times the odds of PBC (P = 3e-9); above 1 means higher odds, below 1 lower. It has not been tested
+    at this variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot to
+    PBC. The T version is the less common one in Europeans, on about 33 % of chromosomes. PBC is rare, so even higher odds
+    leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody
+    test find it.
+- genotype: C/C
+  state: neutral
+  phenotype: 'PBC odds: 0 T copies'
+  conclusion: >-
+    At this spot near the TNFSF14 gene you carry two copies of the C version. Primary biliary cholangitis (PBC) is a rare,
+    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
+    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the T version went
+    with 1.14 times the odds of PBC (P = 3e-9); above 1 means higher odds, below 1 lower. It has not been tested at this variant
+    in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The T version
+    is the less common one in Europeans, on about 33 % of chromosomes. PBC is rare, so even higher odds leave most carriers
+    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
+studies:
+- note: pmid-34033851
+  quote: q5
+  role: anchor
+  trait: pbc
+  population: 'Five European panels (Canadian-UK, Italian, US, WTCCC3): 8,021 cases and 16,489 controls'
+  ancestry:
+  - EUR
+  p_value: '2.98569391432579e-09'
+  p_value_num: 2.98569391432579e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.144
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1
+  sample_size: 24510
+  n_cases: 8021
+  sample_unit: individuals
+  curator: claude-opus-5-5

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: primary biliary cholangitis, 38 rows from Cordell 2021, 8 confirmed in the Japanese and Chinese panels.
 - Verified the replacement Eyes and ears and Lipids builds on Polygon. The [review notes](seats/MODEL_REVIEWER_NOTES.md) distinguish the corrected source rows from the pending report checks.
 - eyes_ears 0.1.1 (test registry, V7 711/711, digest 0d5089f2…3973): re-exported with the lead's export fix (829f33e2), so the two position-named deletions' study lines carry chrom, start and ref (all 238 keyed); the curator's replication wording (ff26df1b). 0.1.0 is held.
 - Cleared [Gut, liver and teeth 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651858068) on both genomes. Four reviews still await revised reports. The corrected Eyes and ears export linked all 238 studies.
