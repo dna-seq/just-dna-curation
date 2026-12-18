@@ -1,0 +1,90 @@
+rsid: rs79953491
+gene: COBLL1
+group: fatty_liver_lead
+trait: fatty_liver
+verdict: added
+verdict_reason: >-
+  A lead of Chen 2023 (GOLDPlus) for fatty liver, Table 1 (pmid-37709864#q19): A against G at 2:165555539, Z 5.95, P 2.71×10−9,
+  about 690,000 people of several ancestries (pmid-37709864#q1). Effect from Supplementary Table 3 (pmid-37709864#q36): UK
+  Biobank MRI liver fat, A frequency 0.880, beta 0.053 SD per allele, P 3.25e-07; written here for the less common G, sign
+  turned. Every dataset was in the discovery meta-analysis; no separate replication: tier B. No weight. Gene: Table 1's first.
+tier:
+  value: B
+  cites:
+  - pmid-37709864#q19
+effect:
+  effect_allele: G
+  effect_size: -0.05
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
+    SAIGE additive model
+  effect_model: per_allele
+  oriented_from: A
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-37709864#q36
+  - pmid-37709864#q3
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Liver fat: 2 G (−0.05 SD/copy)'
+  conclusion: >-
+    At this spot near the COBLL1 gene you carry two copies of the G version. In fatty liver, fat builds up in the liver; it
+    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
+    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 2.7e-9).
+    In 43,293 UK Biobank participants with a liver MRI, each copy of the G version went with 0.05 standard deviations less
+    liver fat; a standard deviation is the usual spread between people. It has not been confirmed in a separate group of people,
+    so it is less certain. The G version is the less common one, on about 12 % of chromosomes in UK Biobank. Weight, alcohol,
+    diet and exercise matter far more than one spot. This is not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Liver fat: 1 G (−0.05 SD/copy)'
+  conclusion: >-
+    At this spot near the COBLL1 gene you carry one copy of the G version and one of the A version. In fatty liver, fat builds
+    up in the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of
+    several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with
+    fatty liver (P = 2.7e-9). In 43,293 UK Biobank participants with a liver MRI, each copy of the G version went with 0.05
+    standard deviations less liver fat; a standard deviation is the usual spread between people. It has not been confirmed
+    in a separate group of people, so it is less certain. The G version is the less common one, on about 12 % of chromosomes
+    in UK Biobank. Weight, alcohol, diet and exercise matter far more than one spot. This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Liver fat: 0 G copies'
+  conclusion: >-
+    At this spot near the COBLL1 gene you carry two copies of the A version. In fatty liver, fat builds up in the liver; it
+    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
+    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 2.7e-9).
+    In 43,293 UK Biobank participants with a liver MRI, each copy of the G version went with 0.05 standard deviations less
+    liver fat; a standard deviation is the usual spread between people. It has not been confirmed in a separate group of people,
+    so it is less certain. The G version is the less common one, on about 12 % of chromosomes in UK Biobank. Weight, alcohol,
+    diet and exercise matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-37709864
+  quote: q19
+  role: anchor
+  trait: fatty_liver
+  population: GOLD (CT), UK Biobank (MRI, diagnosis codes), eMERGE and FinnGen; several ancestries
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  - EAS
+  p_value: 2.71×10−9
+  p_value_num: 2.71e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.052670904803
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
+    SAIGE additive model
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    sample size and direction meta-analysis (METAL), Z and P, Table 1; beta from UK Biobank MRI liver fat, Supplementary Table
+    3
+  sample_size: 691479
+  sample_unit: individuals
+  n_cases: 3584
+  curator: claude-opus-5-5

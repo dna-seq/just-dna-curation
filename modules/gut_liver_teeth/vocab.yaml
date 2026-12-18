@@ -6,6 +6,7 @@ traits:
   liver_iron: OBA_2045440   # hepatic iron amount (OBA; EFO_0010056 "liver iron measurement" is obsolete); Wilman 2019, MRI
   haemorrhoids: MONDO_0004872   # hemorrhoid (MONDO; EFO_0009552 is obsolete, replaced by it); Zheng 2021
   diverticular_disease: EFO_0009959   # diverticular disease (EFO); Wu 2023
+  fatty_liver: MONDO_0013209   # metabolic dysfunction-associated steatotic liver disease, formerly NAFLD (MONDO; EFO_0003095 is obsolete, replaced by it); Chen 2023
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
@@ -19,6 +20,7 @@ groups:   # one per trait, so the export's category names it
   liver_iron_lead: {method: gwas-lead, category: "Liver iron", source: "Wilman 2019, PMID 31226389, Table 2"}
   haemorrhoids_lead: {method: gwas-lead, category: "Haemorrhoids", source: "Zheng 2021, PMID 33888516, Supplementary Table S2"}
   diverticular_lead: {method: gwas-lead, category: "Diverticular disease", source: "Wu 2023, PMID 37492107, Table S6"}
+  fatty_liver_lead: {method: gwas-lead, category: "Fatty liver", source: "Chen 2023, PMID 37709864, Table 1 and Supplementary Table 3"}
 
 directions: [higher, lower, unknown]   # more or less of a measure, higher or lower odds of a condition
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one)"
@@ -26,7 +28,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead]
 
 significance:
   significant: 5.0e-8

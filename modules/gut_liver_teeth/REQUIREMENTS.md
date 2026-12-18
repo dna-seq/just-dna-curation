@@ -19,7 +19,7 @@ from the largest genome-wide study of that trait the scout found. Sections, one 
 | gullet | Barrett's oesophagus | Schröder 2023, PMID 35882562 |
 | gullet | eosinophilic oesophagitis | Chang 2022, PMID 34506852 |
 | liver | gallstones | Fairfield 2022, PMID 34651315 |
-| liver | fatty liver (NAFLD) | Miao 2022, PMID 35047847 |
+| liver | fatty liver (NAFLD) | Chen 2023, PMID 37709864 (Decision 6); Miao 2022, PMID 35047847, research queue |
 | liver | alcohol-related cirrhosis | Schwantes-An 2021, PMID 32853455 |
 | liver | primary biliary cholangitis | Cordell 2021, PMID 34033851 (with its corrigendum, PMID 34895949) |
 | liver | bilirubin (Gilbert's) | Coltell 2019, PMID 30621171 (Decision 3) |
@@ -110,3 +110,6 @@ Each has a default the curator follows now; none blocks work.
 5. **HFE C282Y.** It is also the main haemochromatosis variant, a treatable condition. Default: reported here for liver
    iron at its tier, its two-copy text saying that a doctor can test iron levels. Against it: a reader may take a
    curiosity module's line for a screening result.
+6. **Fatty liver's source.** Miao 2022's 28,396 cases were imputed from blood tests and body measures (liver enzymes,
+   lipids, BMI), so its leads mix fatty liver with those traits. Default: rows from Chen 2023, 17 leads in imaged or
+   diagnosed fatty liver; Miao's leads wait in the research queue. Against it: about 75 of Miao's leads are missing.

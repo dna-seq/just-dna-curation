@@ -9,6 +9,14 @@ The curator's order of work for this module, and why that order.
 - Next: gallstones (Fairfield 2022: only the abstract was fetched; supplement or publisher next).
 ## Done
 
+- 2026-12-18, fatty liver, Chen 2023 (the curator's gut/fl.py; corpus/pmid-37709864.md): the 17 multi-ancestry leads of Table 1
+  (CT, MRI and diagnosis-code fatty liver, about 690,000 people), all B: every dataset was in the discovery meta-analysis.
+  Table 1 prints only Z, so the effect is Supplementary Table 3's UK Biobank MRI liver fat beta (SD per copy, additive).
+  Ten genes the paper calls previously reported say so in their text; whether those earlier samples are independent is not
+  checked (an A upgrade waits on that). MBOAT7 rs626283 (C/G at 0.44) carries strand_unconfirmed. PPP1R3B rs4841132,
+  removed by the authors, has no row. Miao 2022 (the REQUIREMENTS source) is held for the research queue: its cases were
+  imputed from blood tests and body measures, not diagnosed (REQUIREMENTS, Decision 6).
+
 - 2026-12-18, liver iron, Wilman 2019 (the curator's gut/iron.py; corpus/pmid-31226389.md): 3 rows, all A (replicated in IMI
   DIRECT): HFE C282Y rs1800562 (+0.41 SD per copy, under the 0.5 SD bar for S), HFE H63D rs1799945, TMPRSS6 rs855791 (also
   a lipidmetabolism seed variant). Two copies of C282Y: the text says a doctor can test iron levels (Decision 5).

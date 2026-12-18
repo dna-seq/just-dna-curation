@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: fatty liver, 17 rows from Chen 2023 (imaged or diagnosed cases), all tier B; Miao 2022 held for imputed cases.
 - gut_liver_teeth: diverticular disease, 133 rows from Wu 2023 (2 replicated in both non-European samples).
 - gut_liver_teeth: haemorrhoids, 100 rows from Zheng 2021's online Table S2, all tier B (no separate replication).
 - gut_liver_teeth: its vocabulary and first 3 rows, liver iron (Wilman 2019, HFE C282Y and H63D, TMPRSS6), all replicated.
