@@ -11,5 +11,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-16T11:03:09+00:00",
     "source_commit": "0b6e5ee9"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/bodybuilding@2.0.0",
+    "namespace": "just-dna-seq",
+    "name": "bodybuilding",
+    "version": "2.0.0",
+    "owner": null,
+    "artifact_digest": "sha256:34f5690a376cd22a1b248a9f0addac76165821c892e46c86d83b5bb71b8050bd",
+    "content_signature": "sha256:b69c25994a2d6be995c30a459537456ba7e3702e261b22b5ecb7a32b59bc326d",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-18T20:47:59+00:00",
+    "source_commit": "0b6e5ee9"
   }
 ]

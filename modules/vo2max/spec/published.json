@@ -11,5 +11,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-16T10:03:45+00:00",
     "source_commit": "47f03588"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/vo2max@3.0.0",
+    "namespace": "just-dna-seq",
+    "name": "vo2max",
+    "version": "3.0.0",
+    "owner": null,
+    "artifact_digest": "sha256:46a95027c3fa30233d8ddcf6b0d131ecb6abc81b21cf545d13900470e00bc41f",
+    "content_signature": "sha256:aaece2b86789893f8ac6af7eaea0d0315d85fc4b8f117d391ec3698bad93d76f",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-18T20:47:10+00:00",
+    "source_commit": "47f03588"
   }
 ]
