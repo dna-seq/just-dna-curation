@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: eosinophilic oesophagitis, 10 rows from Chang 2022; its five low-frequency loci to the research queue.
 - gut_liver_teeth: stool frequency, 12 rows from Bonfiglio 2021 (1 replicated in Díaz-Muñoz 2026's East Asian cohort); two haemorrhoids rows gain the study.
 - gut_liver_teeth: tooth decay, 2 rows from Shungin 2019 (the loci genome-wide for dentist-counted decay alone); 45 proxy-only loci to the research queue (REQUIREMENTS Decision 7).
 - gut_liver_teeth: Barrett's oesophagus, 17 rows from Schröder 2023 (all B: no independent replication).

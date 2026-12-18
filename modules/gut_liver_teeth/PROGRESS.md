@@ -6,9 +6,14 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: EoE, cirrhosis.
-- Research queue: Shungin 2019's 45 caries loci genome-wide only with the dentures proxy (Decision 7).
+- Next: cirrhosis.
+- Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression). Shungin 2019's 45 caries loci genome-wide only with the dentures proxy (Decision 7).
 ## Done
+
+- 2026-12-18, eosinophilic oesophagitis, Chang 2022 (the curator's gut/eoe.py; corpus/pmid-34506852.md): 10 rows, Table II's common
+  loci (four European cohorts, 1,930 cases), OR per copy (additive), all B (no independent replication; the earlier EoE GWAS share these
+  cohorts). TSLP rs1438673 is written for T, the less common allele in the controls. The five low-frequency loci (MAF below 1%, OR 4 to 7)
+  were only nominal under exact logistic regression: tier C, research queue. Sex-specific loci: subgroup results, no rows.
 
 - 2026-12-18, stool frequency, Bonfiglio 2021 (the curator's gut/sto.py; corpus/pmid-34957435.md, pmid-41558814.md): Table 1's 14 leads
   (UK Biobank and four European cohorts, 167,875 people; inverse-normal transformed, beta in SD; the dosage model is not stated, so never

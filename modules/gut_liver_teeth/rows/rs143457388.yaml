@@ -1,0 +1,82 @@
+rsid: rs143457388
+gene: CAPN14
+group: eoe_lead
+trait: eoe
+verdict: added
+verdict_reason: >-
+  A known locus of Chang 2022 for eosinophilic oesophagitis, Table II (pmid-34506852#q8): A1 A (the minor allele, pmid-34506852#q6)
+  against T, frequency 0.081 in cases and 0.047 in controls (pmid-34506852#q7), OR 1.77 per copy, P 2.69e-16; four European
+  cohorts (pmid-34506852#q3), additive model (pmid-34506852#q2). Tier B: no independent replication; the earlier EoE GWAS
+  share these cohorts. No weight. Gene: the paper's, a label.
+tier:
+  value: B
+  cites:
+  - pmid-34506852#q8
+effect:
+  effect_allele: A
+  effect_size: 1.77
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on dosage
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34506852#q8
+  - pmid-34506852#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher EoE odds: 2 A (×1.77/copy)'
+  conclusion: >-
+    At this spot near the CAPN14 gene you carry two copies of the A version. Eosinophilic oesophagitis (EoE) is an allergic
+    inflammation of the gullet that can make swallowing hard or food stick; it often comes with other allergies. In a study
+    of 1,930 people with it and 13,634 without, of European ancestry, each copy of the A version went with 1.77 times the
+    odds of EoE (P = 2.7e-16); above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of
+    people, so it is less certain. Earlier studies had already linked this spot to EoE. The A version is the less common one,
+    on about 4.7 % of chromosomes in the people without EoE. EoE is uncommon, so even higher odds leave most carriers without
+    it. This is not a diagnosis: trouble swallowing or food sticking is a reason to see a doctor.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Higher EoE odds: 1 A (×1.77/copy)'
+  conclusion: >-
+    At this spot near the CAPN14 gene you carry one copy of the A version and one of the T version. Eosinophilic oesophagitis
+    (EoE) is an allergic inflammation of the gullet that can make swallowing hard or food stick; it often comes with other
+    allergies. In a study of 1,930 people with it and 13,634 without, of European ancestry, each copy of the A version went
+    with 1.77 times the odds of EoE (P = 2.7e-16); above 1 means higher odds, below 1 lower. It has not been confirmed in
+    a separate group of people, so it is less certain. Earlier studies had already linked this spot to EoE. The A version
+    is the less common one, on about 4.7 % of chromosomes in the people without EoE. EoE is uncommon, so even higher odds
+    leave most carriers without it. This is not a diagnosis: trouble swallowing or food sticking is a reason to see a doctor.
+- genotype: T/T
+  state: neutral
+  phenotype: 'EoE odds: 0 A copies'
+  conclusion: >-
+    At this spot near the CAPN14 gene you carry two copies of the T version. Eosinophilic oesophagitis (EoE) is an allergic
+    inflammation of the gullet that can make swallowing hard or food stick; it often comes with other allergies. In a study
+    of 1,930 people with it and 13,634 without, of European ancestry, each copy of the A version went with 1.77 times the
+    odds of EoE (P = 2.7e-16); above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of
+    people, so it is less certain. Earlier studies had already linked this spot to EoE. The A version is the less common one,
+    on about 4.7 % of chromosomes in the people without EoE. EoE is uncommon, so even higher odds leave most carriers without
+    it. This is not a diagnosis: trouble swallowing or food sticking is a reason to see a doctor.
+studies:
+- note: pmid-34506852
+  quote: q8
+  role: anchor
+  trait: eoe
+  population: 'Four cohorts of European ancestry (CHOP-1, CHOP-2, CHOP-3, eMERGE): 1,930 cases and 13,634 controls'
+  ancestry:
+  - EUR
+  p_value: '2.69e-16'
+  p_value_num: 2.69e-16
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.77
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on dosage
+  study_design: gwas_meta_analysis
+  statistical_test: logistic regression, additive model on dosage, meta-analysis of four cohorts; Table II
+  sample_size: 15564
+  n_cases: 1930
+  sample_unit: individuals
+  curator: claude-opus-5-5
