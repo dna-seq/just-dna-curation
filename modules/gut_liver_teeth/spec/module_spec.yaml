@@ -2,8 +2,8 @@ schema_version: '1.0'
 module:
   name: gut_liver_teeth
   title: Gut, liver and teeth
-  description: DNA spots linked to haemorrhoids, diverticular disease, liver fat and liver iron. Every effect is small, and
-    diet, weight and alcohol matter far more. Gallstones and teeth come in a later version. A doctor, not DNA, diagnoses these.
+  description: 'This version: haemorrhoids, diverticular disease, liver fat and liver iron; teeth come later. Every effect
+    is small, and diet, weight and alcohol matter far more. A doctor, not DNA, diagnoses these.'
   report_title: Gut, liver and teeth
   icon: heartbeat
   color: '#a0462c'
