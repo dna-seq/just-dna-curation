@@ -20,10 +20,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
 - **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
   (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held. 0.1.0 held by the model-reviewer (651853695): export fixed by the lead (829f33e2), the failed-replication wording done (ff26df1b); the module seat rebuilds 0.1.1.
-- **Module held: gut_liver_teeth** (taken 2026-12-18): 464 rows at b925b182: liver iron, haemorrhoids, diverticular disease,
-  fatty liver, gallstones, IBS, inguinal hernia, PBC, Barrett's, tooth decay, stool frequency, EoE (gut/iron.py, hem.py, div.py,
-  fl.py, gal.py, ibs.py, her.py, pbc.py, bar.py, car.py, sto.py, eoe.py, in that order; each later script adds its study to an earlier trait's row instead of overwriting
-  it). 0.1.0 (the first 253 rows) is in production (60765dce). Next: cirrhosis, then hand 0.2.0 to the module seat. Decisions 6 (fatty liver's
+- **Module held: gut_liver_teeth** (taken 2026-12-18): 468 rows at 05e9666b, every first-release trait: liver iron, haemorrhoids,
+  diverticular disease, fatty liver, gallstones, IBS, inguinal hernia, PBC, Barrett's, tooth decay, stool frequency, EoE, alcohol-related
+  cirrhosis (gut/iron.py, hem.py, div.py, fl.py, gal.py, ibs.py, her.py, pbc.py, bar.py, car.py, sto.py, eoe.py, cir.py, in that order; each later script adds its study to an earlier trait's row instead of overwriting
+  it). 0.1.0 (the first 253 rows) is in production (60765dce). The module seat was asked to build the next version (651872898). Later: bilirubin, dental maturation, the research queue. Decisions 6 (fatty liver's
   source) and 7 (tooth decay: dentist-counted loci only) wait in human decisions with their defaults applied (keep names
   gut-fatty-liver-source, gut-caries-evidence). Its PROGRESS holds the order.
   Only `<key>.txt` and `<key>.supp-*.txt` are read by check quotes: a publisher full text read in a browser replaces the
