@@ -118,3 +118,11 @@ settled by this. Rejected: asking his go per version, which left three cleared v
 Amended 2026-12-16, the person: "I think for skin and thrombophilia just publish asap, then when reviwer will make changes
 release +0.0.1 version". For those two modules the production publish no longer waits for the model-reviewer; the
 review runs after, and its changes go out as the next patch version.
+
+## D20 — Explain a phenotype or disease above its table (2026-12-18)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895612) on “Hand eczema · 1 variant” said
+“Not everyboody know what Hand eczema is, we must provide short description for phenotypes and diseases”.
+He added “I think it is relevant for most of the modules, so we have to review them”.
+Give readers a short explanation where they encounter the trait. A heading and count alone assume
+they already know the condition. A module summary alone leaves individual traits unexplained.

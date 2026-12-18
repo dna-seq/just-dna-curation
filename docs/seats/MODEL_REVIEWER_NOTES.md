@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 18 December · Trait introductions (D20)
+
+[Audit and Hand eczema preview](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651896321). Scanned 77 available HTML reports spanning 38 module versions, including earlier builds. The 137 grouped variant headings covered 70 distinct version and heading pairs in 12 versions. The next element was a bar key (61), a table (55) or an empty message (21). None introduced the trait. This count excludes score tables. Among 26 versions without these headings, seven showed a generic module identifier in at least one overview. Recheck current renders before requesting new prose for an older version.
+
+The Skin spec passed ModuleSpecConfig validation under just-dna-format 0.11.0. Adding module.category_descriptions to an in-memory copy failed with extra_forbidden. The manifest Display model carries one description. Lite calls variant_table directly after the group title. [Format request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651896794), [curation request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651896456) and [Lite request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651896502) await confirmation by 23:23 UTC.
+
+Done when the authored wording survives compilation and reverse, then appears once above the table in both reports. Start with Skin, Eyes and Gut. Read the definition, measured trait and main limitation without expanding a row. Check single-row, multiple-row, inferred-only and empty sections. Keep evidence group labels distinct from disease definitions.
+
 ## 18 December · Registry scope and report readability
 
 The [90-entry inventory](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022) includes all 61 Polygon and 29 production listings at the time checked. Polygon had 52 distinct names, 36 absent from production by exact name. Aliases, earlier versions and duplicated panels need comparison before they become new modules. The earlier 24-module production pass missed this sweep. Repeat both inventories on the next portfolio review.
