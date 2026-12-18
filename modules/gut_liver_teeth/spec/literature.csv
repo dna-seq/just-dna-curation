@@ -1,0 +1,5 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+31226389,10.1016/j.jhep.2019.05.032,PMC6694204,true,true,cc by,false,true,true,6,6,fulltext,true,retrieved,true,10.1016/j.jhep.2019.05.032,pubmed,resolved,2026-12-18T18:24:51Z
+33888516,10.1136/gutjnl-2020-323868,PMC8292596,true,true,cc by-nc,false,false,true,100,0,fulltext,true,retrieved,true,10.1136/gutjnl-2020-323868,pubmed,resolved,2026-12-18T18:24:51Z
+37492107,10.1016/j.xgen.2023.100326,PMC10363821,true,true,cc by-nc-nd,false,false,true,134,0,fulltext,true,retrieved,true,10.1016/j.xgen.2023.100326,pubmed,resolved,2026-12-18T18:24:51Z
+37709864,10.1038/s41588-023-01497-6,PMC10918428,true,false,,,,,17,0,abstract,true,absent,true,10.1038/s41588-023-01497-6,pubmed,resolved,2026-12-18T18:24:51Z
