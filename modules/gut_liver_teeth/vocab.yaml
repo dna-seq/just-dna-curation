@@ -62,3 +62,7 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"]}
   - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], note: "from sibling risk; point estimate 0.406"}
   - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], note: "European"}
+  - {trait: "irritable bowel syndrome", kind: "twin", value: "0.0–0.57", cites: ["pmid-34741163#q1"], note: "twin studies disagree widely"}
+  - {trait: "irritable bowel syndrome", kind: "snp", value: "0.0577", cites: ["pmid-34741163#q2"]}
+  - {trait: "stool frequency", kind: "snp", value: "0.073", cites: ["pmid-34957435#q1"]}
+  - {trait: "eosinophilic oesophagitis", kind: "snp", value: "0.19", cites: ["pmid-34506852#q1"]}
