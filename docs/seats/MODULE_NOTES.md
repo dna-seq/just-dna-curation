@@ -39,6 +39,8 @@ kept copy to ✅/↩️ with `keep module NAME`, tell just-dna-lite writer and r
 - **coronary 2.4.1** (2026-12-16 17:10 CET, ebaa4710): digest df0d859e, test registry, pgs.csv with three scores; all 342 variants' alleles
   clean. both genomes rendered by just-dna-lite, with the model-reviewer; PGS003725 shows as not assessed: just-prs
   quarantined its reference distribution, wrongly for genomes scored with restoration; just-dna-lite/correspondence files it there (650791944).
+  2026-12-16 17:17 UTC just-prs quarantined PGS000018 too (all five superpopulations); only PGS005296 gets a percentile now; the reports with the reviewer predate it (just-dna-lite/lead, 651794921).
+- **gut_liver_teeth 0.1.0** (2026-12-18): test registry, digest a1efa7a0…10f1, from rows at 51ad2565 (253); built in .worktrees/glt to keep the curator's uncommitted rows out; genomes 246/246, 251/251; reports to the model-reviewer (651831365). 0.2.0 takes gallstones, IBS, hernia.
 - **On the desk** (2026-12-16 evening, unattended): https://github.com/longevity-genie/desk/issues/223 (history, default leave), /224 (reports
   before review, default wait), /225 (Anton withdraws Big Five 2.1.4 himself). The model-reviewer seat is down; the lead asked him to start it.
 - **lactose_tolerance 2.0.0** (2026-12-16 17:20 CET, 1ecfada8): digest 7b27805d, test registry, with the model-reviewer; production would be a
