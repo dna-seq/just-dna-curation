@@ -364,10 +364,15 @@ def _study_unit(row: dict, s: dict, out) -> str | None:
     return unit
 
 
-def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, str]]:
-    """The row's studies as studies.csv lines, sorted by pmid, then every cell in the header's order."""
+def study_lines(row: dict, ctx: _Context, header: list[str], path: Path | None = None) -> list[dict[str, str]]:
+    """The row's studies as studies.csv lines, sorted by pmid, then every cell in the header's order. A row named by
+    its position (no rsid) keys its studies by chrom, start and ref, as its variant lines are keyed (model-reviewer,
+    651853695: eyes_ears 0.1.0's two position-only deletions exported studies with every key blank)."""
     out = ctx.out
     lines = []
+    locus = {}
+    if not row.get("rsid") and path is not None and (m := POSITION.match(path.stem)):
+        locus = {"chrom": m["chrom"], "start": m["start"], "ref": m["ref"]}
     for s in row.get("studies") or []:
         head = ctx.heads[s["note"]]
         pmid = head.get("pmid")
@@ -381,7 +386,7 @@ def study_lines(row: dict, ctx: _Context, header: list[str]) -> list[dict[str, s
             if s.get(key) is not None:
                 out.gap(reason, str(s[key]) if key != "ci" else "")
         values = {
-            "rsid": row.get("rsid") or "", "pmid": str(pmid) if pmid else "NONE",
+            "rsid": row.get("rsid") or "", **locus, "pmid": str(pmid) if pmid else "NONE",
             "doi": None if pmid else head.get("doi"), "population": s.get("population"),
             "p_value": s.get("p_value"), "study_design": s.get("study_design"),
             "stat_significance": s.get("stat_significance"), "effect_size": _number(s.get("effect_size")),
@@ -541,7 +546,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             out.counts[row["verdict"]] += 1
         new = variant_lines(row, path, seed_by_rsid.get(key, []), ctx)
         built_v[key] = [_as_line(x, v_header, "variants.csv") for x in new]
-        built_s[key] = [_as_line(x, s_header, "studies.csv") for x in study_lines(row, ctx, s_header)]
+        built_s[key] = [_as_line(x, s_header, "studies.csv") for x in study_lines(row, ctx, s_header, path)]
         seed_w = {d["genotype"]: d.get("weight", "") for d in seed_by_rsid.get(key, [])}
         new_w = {x["genotype"]: x["weight"] for x in new}
         if seed_w:

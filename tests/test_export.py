@@ -810,3 +810,18 @@ def test_an_effect_unit_is_written_without_the_cites_a_row_keeps_in_it() -> None
         assert not UNIT_CITE.search(out) and words(out) == words(unit), (unit, out)
     assert unit_without_cites("odds ratio per copy") == "odds ratio per copy"
     assert unit_without_cites("") == ""
+
+
+def test_every_study_line_of_a_position_named_row_carries_its_locus() -> None:
+    """Model-reviewer, 651853695: eyes_ears 0.1.0's two position-only deletions exported their studies with rsid, chrom,
+    start and ref all blank, so the report could not join them to their variant. Every study line has a key, and a
+    row named by its position keys its studies by the locus its file name gives."""
+    import re
+    repo = Path(__file__).resolve().parent.parent
+    rows = sorted((repo / "modules" / "eyes_ears" / "rows").glob("*.yaml"))
+    named = [p.stem for p in rows if not re.match(r"^rs\d+$", p.stem)]
+    assert named  # the module holds position-named rows
+    studies = table(export_module(repo, "eyes_ears").studies)
+    assert all(s["rsid"] or (s["chrom"] and s["start"] and s["ref"]) for s in studies)
+    keyed = {f"{s['chrom']}-{s['start']}-{s['ref']}" for s in studies if not s["rsid"]}
+    assert {n.rsplit("-", 1)[0].removeprefix("chr") for n in named} <= keyed
