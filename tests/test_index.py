@@ -26,8 +26,12 @@ def table(text: str) -> list[dict]:
 
 
 def real_rows(root: Path) -> dict[tuple[str, str], dict]:
-    return {(p.parent.parent.name, yaml.safe_load(p.read_text())["rsid"]): yaml.safe_load(p.read_text())
-            for p in sorted((root / "modules").glob("*/rows/*.yaml"))}
+    """Keyed as the index keys them: the row's rsid, else (a row named by its position) its file name."""
+    out = {}
+    for p in sorted((root / "modules").glob("*/rows/*.yaml")):
+        row = yaml.safe_load(p.read_text())
+        out[(p.parent.parent.name, row["rsid"] if isinstance(row.get("rsid"), str) else p.stem)] = row
+    return out
 
 
 def test_every_seed_variant_and_every_row_is_listed_once_per_module(tree: Path) -> None:

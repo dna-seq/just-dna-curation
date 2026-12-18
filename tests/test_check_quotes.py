@@ -7,6 +7,7 @@ from __future__ import annotations
 import os
 import re
 import shutil
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -141,7 +142,8 @@ def test_a_supplement_quote_is_looked_for_in_the_supplement(tree: Path) -> None:
     key = path.stem
     sentence = "Table S9 row: the variant and its odds ratio as printed in the supplement."
     text = path.read_text().replace("depth: abstract", "depth: supplement").replace("depth: full_text", "depth: supplement")
-    path.write_text(text + f"\n## Reading 2026-11-30, supplement, {MODULE}\n\n> [q90] {sentence}\n")
+    # dated today: readings go oldest first, and the note may hold a reading of any earlier day
+    path.write_text(text + f"\n## Reading {date.today().isoformat()}, supplement, {MODULE}\n\n> [q90] {sentence}\n")
     found = check_quotes(tree / "corpus", tree / "cache", {key})
     assert (path.name, "q90") in by_kind(found, Kind.NO_TEXT)  # not in the article, and no supplement cached
     (tree / "cache" / f"{key}.supp-other.txt").write_text("another table\n")
