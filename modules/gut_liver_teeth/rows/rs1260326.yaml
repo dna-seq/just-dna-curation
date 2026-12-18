@@ -91,3 +91,27 @@ studies:
   sample_unit: individuals
   n_cases: 3584
   curator: claude-opus-5-5
+- note: pmid-34651315
+  quote: q39
+  role: other
+  trait: gallstones
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 6.80 × 10−18
+  p_value_num: 6.8e-18
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.08
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  study_design: gwas
+  statistical_test: logistic regression with batch as a random effect; Table 1
+  sample_size: 377000
+  sample_unit: individuals
+  n_cases: 28627
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:gallstones
+  cites:
+  - pmid-34651315#q39

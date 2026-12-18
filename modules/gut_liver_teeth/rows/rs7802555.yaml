@@ -1,0 +1,77 @@
+rsid: rs7802555
+gene: ABCB4
+group: gallstones_lead
+trait: gallstones
+verdict: added
+verdict_reason: >-
+  A lead of Fairfield 2022 for gallstones (Established loci), Table 1 (pmid-34651315#q44): effect allele C against A; UK Biobank
+  OR 0.85 (0.83‐0.88), P 1.37 × 10−34; FinnGen: OR 0.83 (0.81‐0.84), P 4.03 × 10−22; meta-analysis OR 0.85 (0.84‐0.85), P
+  8.59 × 10−49. The row's OR is the UK Biobank one (1000 Genomes European frequency of C: 0.139). UK Biobank genome-wide and
+  FinnGen under 0.00091, same direction: tier A. Gene: the table's nearest gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-34651315#q44
+  - pmid-34651315#q6
+effect:
+  effect_allele: C
+  effect_size: 0.85
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-34651315#q44
+  - pmid-34651315#q2
+  - pmid-34651315#q3
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Lower gallstone odds: 2 C (×0.85)'
+  conclusion: >-
+    At this spot near the ABCB4 gene you carry two copies of the C version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
+    of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means higher odds, below 1 lower.
+    A separate Finnish group of 15,012 people with gallstones showed the same. The C version is the less common one, on about
+    14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Lower gallstone odds: 1 C (×0.85)'
+  conclusion: >-
+    At this spot near the ABCB4 gene you carry one copy of the C version and one of the A version. Gallstones are hard lumps
+    that form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without,
+    of European ancestry, each copy of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means
+    higher odds, below 1 lower. A separate Finnish group of 15,012 people with gallstones showed the same. The C version is
+    the less common one, on about 14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot.
+    This is not a diagnosis.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Gallstone odds: 0 C copies'
+  conclusion: >-
+    At this spot near the ABCB4 gene you carry two copies of the A version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
+    of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means higher odds, below 1 lower.
+    A separate Finnish group of 15,012 people with gallstones showed the same. The C version is the less common one, on about
+    14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-34651315
+  quote: q44
+  role: anchor
+  trait: gallstones
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.37 × 10−34
+  p_value_num: 1.37e-34
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.85
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  study_design: gwas
+  statistical_test: logistic regression with batch as a random effect; Table 1
+  sample_size: 377000
+  sample_unit: individuals
+  n_cases: 28627
+  curator: claude-opus-5-5

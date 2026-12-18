@@ -6,8 +6,16 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: gallstones (Fairfield 2022: only the abstract was fetched; supplement or publisher next).
+- Next: IBS (Eijsbouts 2021 cached; the MTAG rule), then hernias, PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
 ## Done
+
+- 2026-12-18, gallstones, Fairfield 2022 (the curator's gut/gal.py, run after fl.py; corpus/pmid-34651315.md): 56 rows from
+  Table 1's 75 loci, 1 S (ABCG8 D19H rs11887534, OR 2.01 per copy, 2.29 in FinnGen), 28 A (genome-wide in UK Biobank and under
+  the paper's replication threshold, P 0.00091, in FinnGen, same direction), 27 B (20 of them genome-wide only in the meta-analysis,
+  which used FinnGen). GCKR rs1260326 keeps its fatty liver row, gaining this study and a flag. SERPINA1 rs28929474 (the Z form)
+  says two copies cause alpha-1 antitrypsin deficiency. Held: 2 without an rs number, 6 insertions or deletions, 6 with no 1000
+  Genomes European frequency, 4 rare variants seen in UK Biobank only. The paper prints no allele frequencies, so rows read the
+  1000 Genomes European one. The published article (CC BY) was read with headless Chromium after curl got 403 from the publisher.
 
 - 2026-12-18, fatty liver, Chen 2023 (the curator's gut/fl.py; corpus/pmid-37709864.md): the 17 multi-ancestry leads of Table 1
   (CT, MRI and diagnosis-code fatty liver, about 690,000 people), all B: every dataset was in the discovery meta-analysis.

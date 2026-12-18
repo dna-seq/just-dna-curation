@@ -1,0 +1,76 @@
+rsid: rs55939540
+gene: MUC5AC
+group: gallstones_lead
+trait: gallstones
+verdict: added
+verdict_reason: >-
+  A lead of Fairfield 2022 for gallstones (Novel loci from meta‐analysis), Table 1 (pmid-34651315#q32): effect allele A against
+  G; UK Biobank OR 1.11 (1.07‐1.16), P 7.04 × 10−07; FinnGen: OR 1.15 (1.11‐1.19), P 4.83 × 10−05; meta-analysis OR 1.12 (1.10‐1.15),
+  P 1.11 × 10−09. The row's OR is the meta-analysis one (1000 Genomes European frequency of A: 0.051). genome-wide only in
+  the meta-analysis, which used FinnGen: tier B. Gene: the table's nearest gene, a label.
+tier:
+  value: B
+  cites:
+  - pmid-34651315#q32
+effect:
+  effect_allele: A
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34651315#q32
+  - pmid-34651315#q2
+  - pmid-34651315#q3
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher gallstone odds: 2 A (×1.12)'
+  conclusion: >-
+    At this spot near the MUC5AC gene you carry two copies of the A version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798 without, of European ancestry, each copy
+    of the A version went with 1.12 times the odds of gallstones (P = 1.1e-9); above 1 means higher odds, below 1 lower. It
+    has not been confirmed in a separate group of people, so it is less certain. The A version is the less common one, on
+    about 5 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher gallstone odds: 1 A (×1.12)'
+  conclusion: >-
+    At this spot near the MUC5AC gene you carry one copy of the A version and one of the G version. Gallstones are hard lumps
+    that form in the gallbladder from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798 without,
+    of European ancestry, each copy of the A version went with 1.12 times the odds of gallstones (P = 1.1e-9); above 1 means
+    higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less certain. The A version
+    is the less common one, on about 5 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot.
+    This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Gallstone odds: 0 A copies'
+  conclusion: >-
+    At this spot near the MUC5AC gene you carry two copies of the G version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798 without, of European ancestry, each copy
+    of the A version went with 1.12 times the odds of gallstones (P = 1.1e-9); above 1 means higher odds, below 1 lower. It
+    has not been confirmed in a separate group of people, so it is less certain. The A version is the less common one, on
+    about 5 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-34651315
+  quote: q32
+  role: anchor
+  trait: gallstones
+  population: UK Biobank and FinnGen, European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.11 × 10−09
+  p_value_num: 1.11e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  study_design: gwas_meta_analysis
+  statistical_test: inverse-variance fixed-effects meta-analysis; Table 1
+  sample_size: 550437
+  sample_unit: individuals
+  n_cases: 43639
+  curator: claude-opus-5-5

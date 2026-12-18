@@ -1,0 +1,77 @@
+rsid: rs3802548
+gene: MARCHF8
+group: gallstones_lead
+trait: gallstones
+verdict: added
+verdict_reason: >-
+  A lead of Fairfield 2022 for gallstones (Established loci), Table 1 (pmid-34651315#q50): effect allele A against T; UK Biobank
+  OR 1.12 (1.1‐1.14), P 2.02 × 10−29; FinnGen: OR 1.10 (1.08‐1.12), P 1.06 × 10−10; meta-analysis OR 1.11 (1.10‐1.12), P 1.59
+  × 10−35. The row's OR is the UK Biobank one (1000 Genomes European frequency of A: 0.270). UK Biobank genome-wide and FinnGen
+  under 0.00091, same direction: tier A. Gene: the table's nearest gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-34651315#q50
+  - pmid-34651315#q6
+effect:
+  effect_allele: A
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34651315#q50
+  - pmid-34651315#q2
+  - pmid-34651315#q3
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher gallstone odds: 2 A (×1.12)'
+  conclusion: >-
+    At this spot near the MARCHF8 gene you carry two copies of the A version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
+    of the A version went with 1.12 times the odds of gallstones (P = 2e-29); above 1 means higher odds, below 1 lower. A
+    separate Finnish group of 15,012 people with gallstones showed the same. The A version is the less common one, on about
+    27 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Higher gallstone odds: 1 A (×1.12)'
+  conclusion: >-
+    At this spot near the MARCHF8 gene you carry one copy of the A version and one of the T version. Gallstones are hard lumps
+    that form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without,
+    of European ancestry, each copy of the A version went with 1.12 times the odds of gallstones (P = 2e-29); above 1 means
+    higher odds, below 1 lower. A separate Finnish group of 15,012 people with gallstones showed the same. The A version is
+    the less common one, on about 27 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot.
+    This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Gallstone odds: 0 A copies'
+  conclusion: >-
+    At this spot near the MARCHF8 gene you carry two copies of the T version. Gallstones are hard lumps that form in the gallbladder
+    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
+    of the A version went with 1.12 times the odds of gallstones (P = 2e-29); above 1 means higher odds, below 1 lower. A
+    separate Finnish group of 15,012 people with gallstones showed the same. The A version is the less common one, on about
+    27 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+studies:
+- note: pmid-34651315
+  quote: q50
+  role: anchor
+  trait: gallstones
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.02 × 10−29
+  p_value_num: 2.02e-29
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  study_design: gwas
+  statistical_test: logistic regression with batch as a random effect; Table 1
+  sample_size: 377000
+  sample_unit: individuals
+  n_cases: 28627
+  curator: claude-opus-5-5
