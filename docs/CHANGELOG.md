@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- [Statin review](seats/MODEL_REVIEWER_NOTES.md) flagged a gene-wide conclusion based on one site in the Polygon candidate.
 - Reviewed the two local Gut, liver and teeth 0.2.0 previews against the exported spec. The official Polygon reports remain pending.
 - [Trait introduction audit](seats/MODEL_REVIEWER_NOTES.md) found 70 unexplained sections across 12 module versions. Recorded the reader requirement in D20 and sent the format and display gaps to their owners.
 - [Registry review](seats/MODEL_REVIEWER_NOTES.md) now includes all 61 Polygon and 29 production listings. Flagged two overlapping statin panels and sent Lite examples of ambiguous study effects.

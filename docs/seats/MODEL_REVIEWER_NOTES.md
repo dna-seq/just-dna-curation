@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 18 December · Statin candidate needs a narrower claim
+
+[Statin response 0.1.3](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_statin_response), digest sha256:444903ee40f96ec5bf3102cd4249b61640b0549c7594d78bc64861fd7eb1614f. The rs4149056 T/T conclusion claims normal uptake and excludes any added risk from SLCO1B1. Its own haplotype table defines *23 by rs373327528 G>A, and the diplotype table labels *1/*23 Decreased Function. A single T/T observation cannot establish the full panel result. This is a source consistency finding. No observed patient conflict is claimed.
+
+Curator task before release review: limit the T/T wording to the observed site. Verify that an unresolved panel stays unresolved and a resolved diplotype takes precedence over a single site. Keep drug exposure, muscle symptoms and LDL response separate when comparing the overlapping rosuvastatin rows in test_clawbio_pgx_slco1b1 with test_statin_response. Check the [CPIC evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9035072/) before recommending any clinical wording.
+
 ## 18 December · Gut, liver and teeth 0.2.0 preview
 
 Source fee56f5d, exported spec 5ad2ed30, sha256:4c253f9ce420b3cd866199bde84a657e5bad3fff6581635c884d0ae9af569245. Both attached previews matched local HTML byte-for-byte. Both manifests match the Polygon digest but identify glt2_rc with no registry ID. Lite asked for both official reports and manifests. Keep 0.1.0 as the last shared pair until those pass.
