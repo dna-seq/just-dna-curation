@@ -1,0 +1,92 @@
+rsid: rs7187365
+gene: FOXF1
+group: barretts_lead
+trait: barretts
+verdict: added
+verdict_reason: >-
+  A lead of Schröder 2023 for Barrett's oesophagus and oesophageal adenocarcinoma together, Table 1 (pmid-35882562#q20): T
+  against C, no frequency printed (a conditional signal; 1000 Genomes Europeans used), beta 0.116 per copy, P 1.19e-9, six
+  European cohorts (pmid-35882562#q2); OR exp(0.116) = 1.123 per copy, additive (pmid-35882562#q1). Tier B: all six cohorts
+  are in the discovery meta-analysis, no independent replication; heterogeneity P 0.04, not genome-wide under random effects
+  (pmid-35882562#q3). The displayed trait is Barrett's oesophagus, the release question; the paper analysed both together
+  for their genetic correlation of 0.93 (pmid-35882562#q4). No weight. Gene: the paper's mapped or nearest gene, a label (32
+  kb away).
+tier:
+  value: B
+  cites:
+  - pmid-35882562#q20
+effect:
+  effect_allele: T
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35882562#q20
+  - pmid-35882562#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Higher Barrett''s odds: 2 T (×1.12/copy)'
+  conclusion: >-
+    At this spot near the FOXF1 gene you carry two copies of the T version. Barrett's oesophagus is a change in the lining
+    of the lower gullet, usually after years of acid reflux; a small share of people with it later develop a cancer of the
+    gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476 without, all of European
+    ancestry, each copy of the T version went with 1.12 times the odds of having one of them (P = 1.2e-9); above 1 means higher
+    odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less certain. Its effect differed
+    between the six groups, and under a stricter way of combining them it no longer reached the usual bar, so it is less certain
+    still. The T version is the less common one, on about 18 % of chromosomes in Europeans. Reflux, smoking, weight, age and
+    being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble swallowing is a
+    reason to see a doctor, who can check the gullet with a camera.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher Barrett''s odds: 1 T (×1.12/copy)'
+  conclusion: >-
+    At this spot near the FOXF1 gene you carry one copy of the T version and one of the C version. Barrett's oesophagus is
+    a change in the lining of the lower gullet, usually after years of acid reflux; a small share of people with it later
+    develop a cancer of the gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476
+    without, all of European ancestry, each copy of the T version went with 1.12 times the odds of having one of them (P =
+    1.2e-9); above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less
+    certain. Its effect differed between the six groups, and under a stricter way of combining them it no longer reached the
+    usual bar, so it is less certain still. The T version is the less common one, on about 18 % of chromosomes in Europeans.
+    Reflux, smoking, weight, age and being male matter far more than one spot. This is not a diagnosis: long-standing heartburn
+    or trouble swallowing is a reason to see a doctor, who can check the gullet with a camera.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Barrett''s odds: 0 T copies'
+  conclusion: >-
+    At this spot near the FOXF1 gene you carry two copies of the C version. Barrett's oesophagus is a change in the lining
+    of the lower gullet, usually after years of acid reflux; a small share of people with it later develop a cancer of the
+    gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476 without, all of European
+    ancestry, each copy of the T version went with 1.12 times the odds of having one of them (P = 1.2e-9); above 1 means higher
+    odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less certain. Its effect differed
+    between the six groups, and under a stricter way of combining them it no longer reached the usual bar, so it is less certain
+    still. The T version is the less common one, on about 18 % of chromosomes in Europeans. Reflux, smoking, weight, age and
+    being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble swallowing is a
+    reason to see a doctor, who can check the gullet with a camera.
+studies:
+- note: pmid-35882562
+  quote: q20
+  role: anchor
+  trait: barretts
+  population: >-
+    Six cohorts of European origin (BEACON, Cambridge, Oxford, Bonn V1 and V2, UK Biobank): 16,790 cases and 32,476 controls
+  ancestry:
+  - EUR
+  p_value: '1.19e-9'
+  p_value_num: 1.19e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.123
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
+  study_design: gwas_meta_analysis
+  statistical_test: SNPTEST additive model on dosages per cohort, meta-analysis; Table 1
+  sample_size: 49266
+  n_cases: 16790
+  sample_unit: individuals
+  curator: claude-opus-5-5

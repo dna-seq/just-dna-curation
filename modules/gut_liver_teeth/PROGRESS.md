@@ -6,8 +6,15 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: Barrett's, caries, stool frequency, EoE, cirrhosis.
+- Next: caries, stool frequency, EoE, cirrhosis.
 ## Done
+
+- 2026-12-18, Barrett's oesophagus, Schröder 2023 (the curator's gut/bar.py; corpus/pmid-35882562.md): 17 rows from Table 1's 24 loci of
+  the combined Barrett's and oesophageal adenocarcinoma meta-analysis (six European cohorts, 16,790 cases), OR per copy (additive). All B:
+  every cohort is in the discovery and four in the earlier GWAS, so no independent replication; the three heterogeneous loci say they
+  were not genome-wide under random effects. TBX5 rs1247942 (C/G at 0.40) carries strand_unconfirmed. Held: 7 insertions or deletions,
+  the Barrett's-only lead rs42202 (its alleles are only in the supplement, not read) and the two adenocarcinoma-only leads. Not open
+  access: read in headless Chromium on the university's access, Table 1 from the page's table markup.
 
 - 2026-12-18, primary biliary cholangitis, Cordell 2021 (the curator's gut/pbc.py; corpus/pmid-34033851.md): 38 rows, the European lead at
   each of the 46 loci where the five European panels (8,021 cases) reached P < 5e-8, OR per copy (genotype coded 0, 1, 2). 8 A (the same
