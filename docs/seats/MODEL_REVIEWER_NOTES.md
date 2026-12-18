@@ -12,6 +12,13 @@ Checked collapsed findings, first expanded rows and layout in Chromium at 1366, 
 
 Skin 0.4.0 supersedes the earlier hold. The 14 displayed MC1R rows across both reports respect dosage_model_poor. Thrombophilia keeps carrier estimates unscaled. Only rs8176719 and rs2519093 use per-allele bars.
 
+### 18 December · Replacement builds awaiting Lite
+
+Verified Polygon manifests and the amended scope for Gut, liver and teeth 0.1.0. Its clearance stands. Lactose remains 2.0.0 after a description change. Check the actual HTML when Lite sends the [requested pairs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651859749).
+
+- eyes_ears 0.1.1 (receipt source 1c7398de, sha256:0d5089f2494856f2e18c5ccea2fbeaaa77d9365dad3fe1b8690d70f898ee3973). Spec at 3cd83c86. All 238 study keys join and four glaucoma sites say replication failed. Check deletion evidence and tooltips on both reports.
+- lipidmetabolism 3.0.1 (receipt source 2f57e0a2, sha256:031b7c22f7929b757fe939d91a1853cbe7ffa2460cefe0f399779fb623a3d78a). All 27 headlines across nine sites now distinguish study or carrier figures. Check both rendered summaries for the overlap warning and grouping.
+
 ### 18 December · Second batch, Lite 19f8208
 
 Checked the Polygon registry against both run manifests and the findings against the spec at each source commit. All eight HTML reports fit in Chromium at 1366, 1500 and 1920 px. First rows expanded, including after opening the inferred section in lactose. Bold copy counts matched. Automated counts below cover Lite checks on both reports. A separate tooltip check found a contradiction those checks missed.

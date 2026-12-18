@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- Verified the replacement Eyes and ears and Lipids builds on Polygon. The [review notes](seats/MODEL_REVIEWER_NOTES.md) distinguish the corrected source rows from the pending report checks.
 - eyes_ears 0.1.1 (test registry, V7 711/711, digest 0d5089f2…3973): re-exported with the lead's export fix (829f33e2), so the two position-named deletions' study lines carry chrom, start and ref (all 238 keyed); the curator's replication wording (ff26df1b). 0.1.0 is held.
 - Cleared [Gut, liver and teeth 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651858068) on both genomes. Four reviews still await revised reports. The corrected Eyes and ears export linked all 238 studies.
 - lipidmetabolism 3.0.1 (test registry, V7 3183/3183, digest 031b7c22…d78a), after the model-reviewer's read: the 1,016 Graham leads split into LDL cholesterol, triglycerides and HDL cholesterol groups; the nine carrier-study heart-disease rows headline "Coronary: N X (carriers|study OR …)" at every genotype; the Lp(a) do-not-add warning opens the description and README.
