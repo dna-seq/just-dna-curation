@@ -77,3 +77,30 @@ studies:
   sample_unit: individuals
   n_cases: 28627
   curator: claude-opus-5-5
+- note: pmid-32853455
+  quote: q7
+  role: other
+  trait: alcohol_cirrhosis
+  population: >-
+    GenomALC, UK Biobank and Buch et al. 2015, heavy drinkers of European ancestry: 2,071 cases and 10,444 controls
+  ancestry:
+  - EUR
+  p_value: '1.99e-8'
+  p_value_num: 1.99e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.9
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per cohort,
+    meta-analysis
+  study_design: gwas_meta_analysis
+  statistical_test: logistic regression per cohort, METAL meta-analysis with genomic control; Table 1
+  sample_size: 12515
+  n_cases: 2071
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:alcohol_cirrhosis
+  cites:
+  - pmid-32853455#q7

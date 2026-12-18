@@ -1181,6 +1181,7 @@ rs2290846,lipidmetabolism,yes,B,yes,kept,B
 rs2292318,lipidmetabolism,yes,B,yes,kept,B
 rs2292553,gut_liver_teeth,no,,yes,added,B
 rs2293370,gut_liver_teeth,no,,yes,added,A
+rs2294915,gut_liver_teeth,no,,yes,added,B
 rs2295027,lipidmetabolism,yes,B,yes,kept,B
 rs2296580,sleep_rhythm_quirks,no,,yes,added,B
 rs2297359,lipidmetabolism,yes,B,yes,kept,B
@@ -2832,12 +2833,14 @@ rs10257273,sleep_rhythm_quirks,no,,yes,added,A
 rs10264718,lipidmetabolism,yes,B,yes,kept,B
 rs10280045,sleep_rhythm_quirks,no,,yes,added,A
 rs10283100,bodybuilding,no,,yes,added,B
+rs10401969,gut_liver_teeth,no,,yes,added,B
 rs10409243,lipidmetabolism,yes,B,yes,kept,B
 rs10409772,lipidmetabolism,yes,A,yes,re-tiered,B
 rs10410487,coronary,yes,B,no,,
 rs10422256,coronary,yes,B,no,,
 rs10422861,lipidmetabolism,yes,A,yes,re-tiered,B
 rs10430737,eyes_ears,no,,yes,added,A
+rs10433937,gut_liver_teeth,no,,yes,added,B
 rs10434863,big_five_personality_snps,no,,yes,added,B
 rs10439278,big_five_personality_snps,no,,yes,added,B
 rs10444329,eyes_ears,no,,yes,added,A
@@ -3106,6 +3109,7 @@ rs11130229,big_five_personality_snps,no,,yes,added,B
 rs11130306,big_five_personality_snps,yes,,yes,re-tiered,C
 rs11130326,thrombophilia,yes,B,yes,kept,B
 rs11130474,bodybuilding,no,,yes,added,B
+rs11134977,gut_liver_teeth,no,,yes,added,B
 rs11135150,big_five_personality_snps,no,,yes,added,B
 rs11140810,big_five_personality_snps,no,,yes,added,B
 rs11145948,eyes_ears,no,,yes,added,A

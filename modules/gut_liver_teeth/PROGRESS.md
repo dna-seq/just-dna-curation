@@ -6,9 +6,15 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: cirrhosis.
+- Next: the first release's traits are all written; the module seat builds the next version. Later: bilirubin (a larger study), dental maturation (Decision 4), the research queue.
 - Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression). Shungin 2019's 45 caries loci genome-wide only with the dentures proxy (Decision 7).
 ## Done
+
+- 2026-12-18, alcohol-related cirrhosis, Schwantes-An 2021 (the curator's gut/cir.py; corpus/pmid-32853455.md): 4 rows, Table 1's meta-analysis
+  leads (GenomALC, UK Biobank, Buch et al.; 2,071 cases, 10,444 heavy-drinking controls), OR per copy, all B (every sample in the meta-analysis;
+  Whitfield 2022 tests only risk scores). SERPINA1 rs28929474 keeps its gallstones row, gaining this study and a flag. PNPLA3 rs2294915 and
+  SUGP1/TM6SF2 rs10401969 mark the fatty-liver signals of rs738408 and rs58542926 but are this trait's own rows. Not open access at the
+  publisher: read from the accepted manuscript on HAL (the Nottingham copy is behind a Cloudflare check).
 
 - 2026-12-18, eosinophilic oesophagitis, Chang 2022 (the curator's gut/eoe.py; corpus/pmid-34506852.md): 10 rows, Table II's common
   loci (four European cohorts, 1,930 cases), OR per copy (additive), all B (no independent replication; the earlier EoE GWAS share these
