@@ -1,0 +1,37 @@
+# Gut, liver and teeth: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-12-13) and the model-reviewer's
+# plan review (649633018). Trait ids searched in OLS4 with the plugin's search_trait_terms, 2026-12-18. A trait joins the list
+# with its first row: liver iron first, then haemorrhoids, diverticular disease, gallstones and the rest.
+
+traits:
+  liver_iron: OBA_2045440   # hepatic iron amount (OBA; EFO_0010056 "liver iron measurement" is obsolete); Wilman 2019, MRI
+
+tiers:
+  - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
+  - {name: A, priority: high, holds: "a lead of the source GWAS that replicated: in a sample independent of the one it was found in (P < 0.05, same allele and direction); waits while independence is unknown"}
+  - {name: B, priority: medium, holds: "a lead of the source GWAS (P < 5e-8) with no such replication: none was run, or it did not reach P < 0.05 (the row says which)"}
+  - {name: C, priority: low, holds: "not genome-wide significant for the trait (a suggestive lead, a multi-trait locus, a small study's hit): research queue, not released"}
+  - {name: D, priority: low, holds: "contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 2)
+
+groups:   # one per trait, so the export's category names it
+  liver_iron_lead: {method: gwas-lead, category: "Liver iron", source: "Wilman 2019, PMID 31226389, Table 2"}
+
+directions: [higher, lower, unknown]   # more or less of a measure, higher or lower odds of a condition
+orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one)"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [liver_iron_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the variant is a lead for another of the module's traits; value: that trait
+  - "also_in:"            # the variant is in another just-dna module; value: the module
+  - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+
+heritability:   # how heritable each reported trait is (the scout, 2026-12-16; Anton: 'If it is low heritable the user must know')
+  - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"]}

@@ -170,7 +170,7 @@ pmid-30944368,30944368,,,,,lipidmetabolism,rs328
 pmid-31116379,31116379,,Genetic Variants Associated With Anxiety and Stress-Related Disorders: A Genome-Wide Association Study and Mouse-Model Study.,abstract,,,
 pmid-31168069,31168069,,"The genomic basis of mood instability: identification of 46 loci in 363,705 UK Biobank participants, genetic correlation with psychiatric disorders, and association with gene expression and function.",full_text,big_five_personality_snps,big_five_personality_snps,rs613872|rs7818437|rs28655666|rs56116032|rs56403421
 pmid-31194737,31194737,,Genome-wide association study of multisite chronic pain in UK Biobank.,full_text,,,
-pmid-31226389,31226389,,Genetic studies of abdominal MRI data identify genes regulating hepcidin as major determinants of liver iron concentration.,full_text,,,
+pmid-31226389,31226389,,Genetic studies of abdominal MRI data identify genes regulating hepcidin as major determinants of liver iron concentration.,full_text,gut_liver_teeth,,rs855791|rs1799945|rs1800562
 pmid-31228190,31228190,,Genetic variation at the coronary artery disease risk locus GUCY1A3 modifies cardiovascular disease prevention effects of aspirin.,abstract,,coronary,rs7692387|rs12413409
 pmid-31229521,31229521,,Heritability of glaucoma and glaucoma-related endophenotypes: Systematic review and meta-analysis.,abstract,,,
 pmid-31354890,31354890,,Polymorphisms -455G/A and -148C/T and Fibrinogen Plasmatic Level as Risk Markers of Coronary Disease and Major Adverse Cardiovascular Events.,full_text,thrombophilia,thrombophilia,rs1800790

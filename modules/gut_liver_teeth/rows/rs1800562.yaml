@@ -1,0 +1,102 @@
+rsid: rs1800562
+gene: HFE
+group: liver_iron_lead
+trait: liver_iron
+verdict: added
+verdict_reason: >-
+  C282Y, a lead of Wilman 2019 for MRI liver iron, Table 2 (pmid-31226389#q8): A against G, frequency 0.08, beta 0.41 SD per
+  allele (SE 0.03), P 5.2 × 10−42, UK Biobank, 8,289 people. IMI DIRECT, separate: beta 0.35, P 5 × 10−5: tier A (pmid-31226389#q3).
+  Under 0.5 SD, so not S. No weight. Gene: the paper's.
+tier:
+  value: A
+  cites:
+  - pmid-31226389#q8
+  - pmid-31226389#q3
+effect:
+  effect_allele: A
+  effect_size: 0.41
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-31226389#q8
+  - pmid-31226389#q2
+  - pmid-31226389#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Liver iron: 2 A (+0.41 SD/copy)'
+  conclusion: >-
+    At this spot in the HFE gene (C282Y) you carry two copies of the A version. The liver stores the body's spare iron. In
+    8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.41 standard
+    deviations more liver iron (P = 5.2e-42); a standard deviation is the usual spread between people. A separate group of
+    1,513 people showed the same. The A version is on about 8 % of chromosomes in that study. The two HFE versions in this
+    module, C282Y and H63D, account for about 85 % of the inherited form of haemochromatosis. Two copies of this version,
+    C282Y, is the commonest genetic cause of haemochromatosis, a treatable build-up of iron; with two copies, ask a doctor
+    whether to test your iron levels, which a blood test does. This is not a diagnosis: diet, blood loss, alcohol and weight
+    matter too.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Liver iron: 1 A (+0.41 SD/copy)'
+  conclusion: >-
+    At this spot in the HFE gene (C282Y) you carry one copy of the A version and one of the G version. The liver stores the
+    body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version
+    went with 0.41 standard deviations more liver iron (P = 5.2e-42); a standard deviation is the usual spread between people.
+    A separate group of 1,513 people showed the same. The A version is on about 8 % of chromosomes in that study. The two
+    HFE versions in this module, C282Y and H63D, account for about 85 % of the inherited form of haemochromatosis. This is
+    not a diagnosis: diet, blood loss, alcohol and weight matter too.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Liver iron: 0 A copies'
+  conclusion: >-
+    At this spot in the HFE gene (C282Y) you carry two copies of the G version. The liver stores the body's spare iron. In
+    8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.41 standard
+    deviations more liver iron (P = 5.2e-42); a standard deviation is the usual spread between people. A separate group of
+    1,513 people showed the same. The A version is on about 8 % of chromosomes in that study. The two HFE versions in this
+    module, C282Y and H63D, account for about 85 % of the inherited form of haemochromatosis. This is not a diagnosis: diet,
+    blood loss, alcohol and weight matter too.
+studies:
+- note: pmid-31226389
+  quote: q8
+  role: anchor
+  trait: liver_iron
+  population: UK Biobank imaging participants of European ancestry
+  ancestry:
+  - EUR
+  p_value: 5.2 × 10−42
+  p_value_num: 5.2e-42
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.41
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+  study_design: gwas
+  statistical_test: linear mixed model (GEMMA) on inverse-normal log liver iron; Table 2
+  sample_size: 8289
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-31226389
+  quote: q8
+  role: replication
+  trait: liver_iron
+  population: IMI DIRECT (European)
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: 5 × 10−5
+  p_value_num: 5.0e-05
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 0.35
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+  study_design: replication
+  statistical_test: linear regression on inverse-normal residuals; Table 2
+  sample_size: 1513
+  sample_unit: individuals
+  curator: claude-opus-5-5

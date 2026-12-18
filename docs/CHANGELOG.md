@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-18
+
+- gut_liver_teeth: its vocabulary and first 3 rows, liver iron (Wilman 2019, HFE C282Y and H63D, TMPRSS6), all replicated.
+
 ## 2026-12-16
 
 - eyes_ears 0.1.0: description, readme, logo and the first strict build (V7 711 of 711). Two one-letter deletions (rs67114322, rs35740987) are named by position, since their numbers hold insertions too.
