@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth 0.2.0 (test registry, V7 1401/1401, digest 4c253f9c…9245): 468 rows, nine traits added to 0.1.0's four (gallstones, IBS, inguinal hernia, primary biliary cholangitis, Barrett's oesophagus, eosinophilic oesophagitis, stool frequency, alcohol-related cirrhosis, tooth decay); README and description for thirteen traits.
 - gut_liver_teeth: alcohol-related cirrhosis, 4 rows from Schwantes-An 2021; the module's first-release traits are all written (468 rows).
 - gut_liver_teeth: eosinophilic oesophagitis, 10 rows from Chang 2022; its five low-frequency loci to the research queue.
 - gut_liver_teeth: stool frequency, 12 rows from Bonfiglio 2021 (1 replicated in Díaz-Muñoz 2026's East Asian cohort); two haemorrhoids rows gain the study.

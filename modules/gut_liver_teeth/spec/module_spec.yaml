@@ -2,13 +2,14 @@ schema_version: '1.0'
 module:
   name: gut_liver_teeth
   title: Gut, liver and teeth
-  description: 'This version: haemorrhoids, diverticular disease, liver fat and liver iron; teeth come later. Every effect
-    is small, and diet, weight and alcohol matter far more. A doctor, not DNA, diagnoses these.'
+  description: 'Thirteen traits of the gut, gullet, liver and teeth, from haemorrhoids and gallstones to liver fat and tooth
+    decay. Every effect but a few is small, and diet, weight, alcohol and dental care matter far more. A doctor or dentist,
+    not DNA, diagnoses these.'
   report_title: Gut, liver and teeth
   icon: heartbeat
   color: '#a0462c'
   icon_set: fomantic
-  version: 0.1.0
+  version: 0.2.0
 defaults:
   curator: just-dna-seq
   method: gwas-lead
@@ -22,7 +23,7 @@ authorship:
   at: '2026-12-18'
 weighting:
   scale: 'none: no per-variant weights; every genotype''s weight is empty and every state neutral.'
-  method: 'Every row is a genome-wide significant lead of its trait''s study. A: replicated in an independent sample (same
-    allele and direction, P < 0.05). B: no such replication.'
-  note: Do not sum anything here into a score. The four traits are separate, and none of the effects is large enough to read
-    on its own.
+  method: 'Every row is a genome-wide significant lead of its trait''s study. S: odds at least doubled and replicated (ABCG8
+    for gallstones). A: replicated in an independent sample (same allele and direction, P < 0.05). B: no such replication.'
+  note: Do not sum anything here into a score. The thirteen traits are separate, and only a handful of effects is large
+    enough to read on its own.
