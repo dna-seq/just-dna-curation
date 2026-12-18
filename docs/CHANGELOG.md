@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: tooth decay, 2 rows from Shungin 2019 (the loci genome-wide for dentist-counted decay alone); 45 proxy-only loci to the research queue (REQUIREMENTS Decision 7).
 - gut_liver_teeth: Barrett's oesophagus, 17 rows from Schröder 2023 (all B: no independent replication).
 - gut_liver_teeth 0.1.0 in production under just-dna-seq (a1efa7a0…10f1, the reviewed build) after the model-reviewer passed both genomes' reports.
 - gut_liver_teeth: primary biliary cholangitis, 38 rows from Cordell 2021, 8 confirmed in the Japanese and Chinese panels.

@@ -113,3 +113,8 @@ Each has a default the curator follows now; none blocks work.
 6. **Fatty liver's source.** Miao 2022's 28,396 cases were imputed from blood tests and body measures (liver enzymes,
    lipids, BMI), so its leads mix fatty liver with those traits. Default: rows from Chen 2023, 17 leads in imaged or
    diagnosed fatty liver; Miao's leads wait in the research queue. Against it: about 75 of Miao's leads are missing.
+7. **Tooth decay's evidence.** Shungin 2019's 47 loci come from combining dentist-counted decay (DMFS, 26,792 people) with
+   UK Biobank's self-reported dentures, a proxy that also reflects gum disease. Default: rows only where DMFS alone is
+   genome-wide (2 loci, tier B), the other 45 tier C in the research queue, as "a multi-trait locus not genome-wide for the
+   trait alone" (tier C above). Against it: the teeth section holds two rows, and 45 published loci, WNT10A among them, are
+   left out.

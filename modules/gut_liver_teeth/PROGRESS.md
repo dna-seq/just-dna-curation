@@ -6,8 +6,13 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: caries, stool frequency, EoE, cirrhosis.
+- Next: stool frequency, EoE, cirrhosis.
+- Research queue: Shungin 2019's 45 caries loci genome-wide only with the dentures proxy (Decision 7).
 ## Done
+
+- 2026-12-18, tooth decay, Shungin 2019 (the curator's gut/car.py; corpus/pmid-31235808.md): 2 rows, C5orf66 rs1122171 and CA12
+  rs72748935, the only two of Supplementary Data 3's 47 loci genome-wide for dentist-counted decay (DMFS) alone; beta in SD per copy,
+  tier B. The other 45 are genome-wide only with UK Biobank's self-reported dentures: tier C, research queue (Decision 7).
 
 - 2026-12-18, Barrett's oesophagus, Schröder 2023 (the curator's gut/bar.py; corpus/pmid-35882562.md): 17 rows from Table 1's 24 loci of
   the combined Barrett's and oesophageal adenocarcinoma meta-analysis (six European cohorts, 16,790 cases), OR per copy (additive). All B:
