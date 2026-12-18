@@ -13,6 +13,7 @@ traits:
   pbc: MONDO_0005388   # primary biliary cholangitis (MONDO; EFO_1001486 is obsolete, replaced by it); Cordell 2021
   barretts: MONDO_0013662   # Barrett esophagus (MONDO; EFO_0000280 is obsolete, replaced by it); Schröder 2023
   caries: MONDO_0005276   # dental caries (MONDO; EFO_0003819 is obsolete, replaced by it); Shungin 2019
+  stool_frequency: OBA_2045221   # bowel opening frequency (OBA; EFO_0600084 is obsolete, replaced by it); Bonfiglio 2021
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
@@ -33,6 +34,7 @@ groups:   # one per trait, so the export's category names it
   pbc_lead: {method: gwas-lead, category: "Primary biliary cholangitis", source: "Cordell 2021, PMID 34033851, Supplementary Table 1"}
   barretts_lead: {method: gwas-lead, category: "Barrett's oesophagus", source: "Schröder 2023, PMID 35882562, Table 1"}
   caries_lead: {method: gwas-lead, category: "Tooth decay", source: "Shungin 2019, PMID 31235808, Supplementary Data 3"}
+  stool_lead: {method: gwas-lead, category: "Stool frequency", source: "Bonfiglio 2021, PMID 34957435, Table 1"}
 
 directions: [higher, lower, unknown]   # more or less of a measure, higher or lower odds of a condition
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one)"
@@ -40,7 +42,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead, stool_lead]
 
 significance:
   significant: 5.0e-8

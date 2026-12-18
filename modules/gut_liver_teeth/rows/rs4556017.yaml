@@ -100,7 +100,33 @@ studies:
   sample_unit: individuals
   n_cases: 78399
   curator: claude-opus-5-5
+- note: pmid-34957435
+  quote: q11
+  role: other
+  trait: stool_frequency
+  population: >-
+    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project, TwinsUK): 167,875
+    people
+  ancestry:
+  - EUR
+  p_value: '1.00e-09'
+  p_value_num: 1.0e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.024
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
+    allele; linear mixed model, the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1
+  sample_size: 167875
+  sample_unit: individuals
+  curator: claude-opus-5-5
 flags:
 - token: locus_overlap:diverticular_disease
   cites:
   - pmid-37492107#q64
+- token: locus_overlap:stool_frequency
+  cites:
+  - pmid-34957435#q11

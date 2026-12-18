@@ -1,0 +1,105 @@
+rsid: rs11240503
+gene: CDK18
+group: stool_lead
+trait: stool_frequency
+verdict: added
+verdict_reason: >-
+  A lead of Bonfiglio 2021 for stool frequency, Table 1 (pmid-34957435#q6): A against G, EAF 0.3, beta 0.018, P 7.80e-09,
+  167,875 people of European descent (pmid-34957435#q3); trait inverse-normal transformed, so beta in SD (pmid-34957435#q2);
+  positive beta, more frequent (pmid-34957435#q5). Replicated for the same variant in Díaz-Muñoz 2026's East Asian cohort,
+  beta 0.027 for A, P 4.4E−03 (pmid-41558814#q2; 100,640 people, independent of the European cohorts, pmid-41558814#q1): tier
+  A. No weight. Gene: the paper's nearest gene, a label.
+tier:
+  value: A
+  cites:
+  - pmid-34957435#q6
+  - pmid-41558814#q2
+effect:
+  effect_allele: A
+  effect_size: 0.018
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
+    allele; linear mixed model, the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34957435#q6
+  - pmid-34957435#q2
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Stool frequency: 2 A (+0.018 SD)'
+  conclusion: >-
+    At this spot near the CDK18 gene you carry two copies of the A version. In 167,875 people of European ancestry who reported
+    how often they open their bowels, the A version went with 0.018 standard deviations more bowel movements a day (P = 7.8e-9).
+    The study does not state how two copies compare with one. The effect is very small. The same version went the same way
+    in a separate group of 100,640 people in East Asia. The A version is the less common one, on about 30 % of chromosomes
+    in these groups. Diet, fibre, fluids, activity and medicines matter far more than one spot. A lasting change in bowel
+    habit is a reason to see a doctor.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Stool frequency: 1 A (+0.018 SD)'
+  conclusion: >-
+    At this spot near the CDK18 gene you carry one copy of the A version and one of the G version. In 167,875 people of European
+    ancestry who reported how often they open their bowels, the A version went with 0.018 standard deviations more bowel movements
+    a day (P = 7.8e-9). The study does not state how two copies compare with one. The effect is very small. The same version
+    went the same way in a separate group of 100,640 people in East Asia. The A version is the less common one, on about 30
+    % of chromosomes in these groups. Diet, fibre, fluids, activity and medicines matter far more than one spot. A lasting
+    change in bowel habit is a reason to see a doctor.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Stool frequency: 0 A copies'
+  conclusion: >-
+    At this spot near the CDK18 gene you carry two copies of the G version. In 167,875 people of European ancestry who reported
+    how often they open their bowels, the A version went with 0.018 standard deviations more bowel movements a day (P = 7.8e-9).
+    The study does not state how two copies compare with one. The effect is very small. The same version went the same way
+    in a separate group of 100,640 people in East Asia. The A version is the less common one, on about 30 % of chromosomes
+    in these groups. Diet, fibre, fluids, activity and medicines matter far more than one spot. A lasting change in bowel
+    habit is a reason to see a doctor.
+studies:
+- note: pmid-34957435
+  quote: q6
+  role: anchor
+  trait: stool_frequency
+  population: >-
+    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project, TwinsUK): 167,875
+    people
+  ancestry:
+  - EUR
+  p_value: '7.80e-09'
+  p_value_num: 7.8e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.018
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
+    allele; linear mixed model, the dosage model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1
+  sample_size: 167875
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-41558814
+  quote: q2
+  role: replication
+  trait: stool_frequency
+  population: 'East Asian biobank of Díaz-Muñoz 2026: 100,640 people'
+  ancestry:
+  - EAS
+  p_value: '4.4e-03'
+  p_value_num: 0.0044
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 0.027
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
+    allele; linear mixed model, the dosage model is not stated
+  study_design: gwas
+  statistical_test: East Asian GWAS column of the multiancestry meta-analysis; Table 1
+  sample_size: 100640
+  sample_unit: individuals
+  curator: claude-opus-5-5
