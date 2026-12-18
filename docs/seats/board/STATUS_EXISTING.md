@@ -8,7 +8,7 @@
 🟡 **Being replaced by our curation:**
 • just-dna-seq/coronary 1.1.3 → our 2.4.1: units fixed, polygenic scores added, next to review (#1)
 • just-dna-seq/vo2max 1.1.3 → our 3.0.0: on the test registry, with the model-reviewer (#16)
-• eric-mods/lactose_tolerance 1.0.5 → our 2.0.0: on the test registry (16 Dec) with what the trait is and how heritable, run on both genomes, with the model-reviewer
+• eric-mods/lactose_tolerance 1.0.5 → our 2.0.0: held by the model-reviewer (18 Dec): the reports must say up front that every result is inferred, and use trait words, not risk counts
 
 ⚪ **Queued for re-curation (real values, shared headlines):**
 • antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955) · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
