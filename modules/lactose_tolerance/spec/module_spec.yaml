@@ -3,7 +3,8 @@ module:
   name: lactose_tolerance
   title: Lactose Tolerance & Lactase Persistence
   description: Whether your DNA keeps the milk-sugar enzyme lactase working in adults, read from the European variant and four
-    African and Arabian ones. Strongly inherited. It predicts the enzyme, not how milk makes you feel. Not a diagnosis.
+    African and Arabian ones. Strongly inherited. It predicts the enzyme, not how milk makes you feel. Where your genome file
+    does not list a spot, the result is inferred as the reference version, not read. Not a diagnosis.
   report_title: Lactose Tolerance
   icon: leaf
   color: '#a5673f'

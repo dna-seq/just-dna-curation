@@ -27,6 +27,11 @@ Whether the enzyme stays active in adults is strongly inherited: in a Hungarian 
 
 The papers name the letters on the gene's own strand. The results here use the letters a genome file shows.
 
+## Read or inferred
+
+Many genome files list only the spots where a person differs from the reference genome. Where yours does not list one of
+these spots, the result is inferred as the reference version, not read from your DNA.
+
 ## What changed in 2.0.0
 
 - Four persistence variants from Africa and Arabia added; 1.0.5 had only the European one and its marker.
