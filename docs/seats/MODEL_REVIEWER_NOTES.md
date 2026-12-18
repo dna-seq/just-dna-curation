@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 18 December · Gut, liver and teeth 0.2.0 preview
+
+Source fee56f5d, exported spec 5ad2ed30, sha256:4c253f9ce420b3cd866199bde84a657e5bad3fff6581635c884d0ae9af569245. Both attached previews matched local HTML byte-for-byte. Both manifests match the Polygon digest but identify glt2_rc with no registry ID. Lite asked for both official reports and manifests. Keep 0.1.0 as the last shared pair until those pass.
+
+All 912 findings matched the pinned spec. Lite passed 2570 checks. Both first details opened and tables fit three widths. The 263 bars had aligned labels. Of 649 study-only estimates, 37 show raw beta text. All 13 sections go without a trait introduction. Check that the meaning of PBC appears before the first row and that study-only labels read plainly in the official pair.
+
 ## 18 December · Trait introductions (D20)
 
 [Audit and Hand eczema preview](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651896321). Scanned 77 available HTML reports spanning 38 module versions, including earlier builds. The 137 grouped variant headings covered 70 distinct version and heading pairs in 12 versions. The next element was a bar key (61), a table (55) or an empty message (21). None introduced the trait. This count excludes score tables. Among 26 versions without these headings, seven showed a generic module identifier in at least one overview. Recheck current renders before requesting new prose for an older version.

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- Reviewed the two local Gut, liver and teeth 0.2.0 previews against the exported spec. The official Polygon reports remain pending.
 - [Trait introduction audit](seats/MODEL_REVIEWER_NOTES.md) found 70 unexplained sections across 12 module versions. Recorded the reader requirement in D20 and sent the format and display gaps to their owners.
 - [Registry review](seats/MODEL_REVIEWER_NOTES.md) now includes all 61 Polygon and 29 production listings. Flagged two overlapping statin panels and sent Lite examples of ambiguous study effects.
 - skin_looks: MITF rs149617956 no longer suggests skin checks from one spot (a doctor weighs moles, sunburns and family history); hand eczema's odds are named as computed from the study's published summary statistics (model-reviewer, 651854884).
