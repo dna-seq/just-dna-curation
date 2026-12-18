@@ -15,7 +15,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   builds. No heritability figure: the sentence for its description is in its PROGRESS.
 - **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
   (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held.
-- **Module held: gut_liver_teeth** (taken 2026-12-18): liver iron written, 3 rows (gut/iron.py); haemorrhoids next. Its
+- **Module held: gut_liver_teeth** (taken 2026-12-18): liver iron and haemorrhoids written, 103 rows (gut/iron.py, hem.py);
+  diverticular disease next. Its
   PROGRESS holds the order.
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.

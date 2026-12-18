@@ -1,0 +1,81 @@
+rsid: rs58579887
+gene: PLEC
+group: haemorrhoids_lead
+trait: haemorrhoids
+verdict: added
+verdict_reason: >-
+  Locus 63 of Zheng 2021 for haemorrhoidal disease, Supplementary Table S2 (pmid-33888516#q68): C against T, frequency 0.4046,
+  OR 1.03 (1.02-1.04) per copy, P 1.666e-11, 218,920 cases and 725,213 controls. Direction by cohort (23andMe, UK Biobank,
+  Estonia, Michigan, GERA): +++-?. No separate replication: tier B. No weight. Gene: the table's nearest gene ("PLEC (+20)"),
+  a label.
+tier:
+  value: B
+  cites:
+  - pmid-33888516#q68
+  - pmid-33888516#q2
+effect:
+  effect_allele: C
+  effect_size: 1.03
+  effect_measure: OR
+  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33888516#q68
+  - pmid-33888516#q3
+  - pmid-33888516#q4
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Higher haemorrhoid odds: 2 C (×1.03/copy)'
+  conclusion: >-
+    At this spot near the PLEC gene you carry two copies of the C version. In a study of 218,920 people with haemorrhoids
+    and 725,213 without, of European ancestry, each copy of the C version went with 1.03 times the odds of haemorrhoids (P
+    = 1.7e-11); above 1 means higher odds, below 1 lower. The direction agreed in 3 of the 4 groups of people it was tested
+    in, but it has not been checked in a separate study, so it is less certain. The C version is the less common one, on about
+    40 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
+    far more. This is not a diagnosis.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Higher haemorrhoid odds: 1 C (×1.03/copy)'
+  conclusion: >-
+    At this spot near the PLEC gene you carry one copy of the C version and one of the T version. In a study of 218,920 people
+    with haemorrhoids and 725,213 without, of European ancestry, each copy of the C version went with 1.03 times the odds
+    of haemorrhoids (P = 1.7e-11); above 1 means higher odds, below 1 lower. The direction agreed in 3 of the 4 groups of
+    people it was tested in, but it has not been checked in a separate study, so it is less certain. The C version is the
+    less common one, on about 40 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation,
+    pregnancy and weight matter far more. This is not a diagnosis.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Haemorrhoid odds: 0 C copies'
+  conclusion: >-
+    At this spot near the PLEC gene you carry two copies of the T version. In a study of 218,920 people with haemorrhoids
+    and 725,213 without, of European ancestry, each copy of the C version went with 1.03 times the odds of haemorrhoids (P
+    = 1.7e-11); above 1 means higher odds, below 1 lower. The direction agreed in 3 of the 4 groups of people it was tested
+    in, but it has not been checked in a separate study, so it is less certain. The C version is the less common one, on about
+    40 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
+    far more. This is not a diagnosis.
+studies:
+- note: pmid-33888516
+  quote: q68
+  role: anchor
+  trait: haemorrhoids
+  population: 23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
+  ancestry:
+  - EUR
+  p_value: '1.666e-11'
+  p_value_num: 1.666e-11
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.03
+  effect_measure: OR
+  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  ci: 1.02-1.04
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2
+  sample_size: 944133
+  sample_unit: individuals
+  n_cases: 218920
+  curator: claude-opus-5-5

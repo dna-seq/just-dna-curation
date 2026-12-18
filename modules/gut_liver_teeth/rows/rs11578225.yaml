@@ -1,0 +1,81 @@
+rsid: rs11578225
+gene: SLC44A3
+group: haemorrhoids_lead
+trait: haemorrhoids
+verdict: added
+verdict_reason: >-
+  Locus 2 of Zheng 2021 for haemorrhoidal disease, Supplementary Table S2 (pmid-33888516#q7): A against G, frequency 0.2141,
+  OR 0.97 (0.96-0.98) per copy, P 6.361e-13, 218,920 cases and 725,213 controls. Direction by cohort (23andMe, UK Biobank,
+  Estonia, Michigan, GERA): ----+. No separate replication: tier B. No weight. Gene: the table's nearest gene ("SLC44A3 (+3)"),
+  a label.
+tier:
+  value: B
+  cites:
+  - pmid-33888516#q7
+  - pmid-33888516#q2
+effect:
+  effect_allele: A
+  effect_size: 0.97
+  effect_measure: OR
+  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-33888516#q7
+  - pmid-33888516#q3
+  - pmid-33888516#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Lower haemorrhoid odds: 2 A (×0.97/copy)'
+  conclusion: >-
+    At this spot near the SLC44A3 gene you carry two copies of the A version. In a study of 218,920 people with haemorrhoids
+    and 725,213 without, of European ancestry, each copy of the A version went with 0.97 times the odds of haemorrhoids (P
+    = 6.4e-13); above 1 means higher odds, below 1 lower. The direction agreed in 4 of the 5 groups of people it was tested
+    in, but it has not been checked in a separate study, so it is less certain. The A version is the less common one, on about
+    21 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
+    far more. This is not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Lower haemorrhoid odds: 1 A (×0.97/copy)'
+  conclusion: >-
+    At this spot near the SLC44A3 gene you carry one copy of the A version and one of the G version. In a study of 218,920
+    people with haemorrhoids and 725,213 without, of European ancestry, each copy of the A version went with 0.97 times the
+    odds of haemorrhoids (P = 6.4e-13); above 1 means higher odds, below 1 lower. The direction agreed in 4 of the 5 groups
+    of people it was tested in, but it has not been checked in a separate study, so it is less certain. The A version is the
+    less common one, on about 21 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation,
+    pregnancy and weight matter far more. This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Haemorrhoid odds: 0 A copies'
+  conclusion: >-
+    At this spot near the SLC44A3 gene you carry two copies of the G version. In a study of 218,920 people with haemorrhoids
+    and 725,213 without, of European ancestry, each copy of the A version went with 0.97 times the odds of haemorrhoids (P
+    = 6.4e-13); above 1 means higher odds, below 1 lower. The direction agreed in 4 of the 5 groups of people it was tested
+    in, but it has not been checked in a separate study, so it is less certain. The A version is the less common one, on about
+    21 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
+    far more. This is not a diagnosis.
+studies:
+- note: pmid-33888516
+  quote: q7
+  role: anchor
+  trait: haemorrhoids
+  population: 23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
+  ancestry:
+  - EUR
+  p_value: '6.361e-13'
+  p_value_num: 6.361e-13
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.97
+  effect_measure: OR
+  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  ci: 0.96-0.98
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2
+  sample_size: 944133
+  sample_unit: individuals
+  n_cases: 218920
+  curator: claude-opus-5-5
