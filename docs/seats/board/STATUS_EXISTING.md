@@ -11,7 +11,7 @@
 • eric-mods/lactose_tolerance 1.0.5 → our 2.0.0: on the test registry (16 Dec) with what the trait is and how heritable, run on both genomes, with the model-reviewer
 
 ⚪ **Queued for re-curation (real values, shared headlines):**
-• antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): review passed 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955), going to production · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
+• antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955) · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
