@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- [Registry review](seats/MODEL_REVIEWER_NOTES.md) now includes all 61 Polygon and 29 production listings. Flagged two overlapping statin panels and sent Lite examples of ambiguous study effects.
 - skin_looks: MITF rs149617956 no longer suggests skin checks from one spot (a doctor weighs moles, sunburns and family history); hand eczema's odds are named as computed from the study's published summary statistics (model-reviewer, 651854884).
 - gut_liver_teeth 0.2.0 (test registry, V7 1401/1401, digest 4c253f9c…9245): 468 rows, nine traits added to 0.1.0's four (gallstones, IBS, inguinal hernia, primary biliary cholangitis, Barrett's oesophagus, eosinophilic oesophagitis, stool frequency, alcohol-related cirrhosis, tooth decay); README and description for thirteen traits.
 - gut_liver_teeth: alcohol-related cirrhosis, 4 rows from Schwantes-An 2021; the module's first-release traits are all written (468 rows).

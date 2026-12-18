@@ -1,5 +1,17 @@
 # Module release readiness
 
+## 18 December · Registry scope and report readability
+
+The [90-entry inventory](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022) includes all 61 Polygon and 29 production listings at the time checked. Polygon had 52 distinct names, 36 absent from production by exact name. Aliases, earlier versions and duplicated panels need comparison before they become new modules. The earlier 24-module production pass missed this sweep. Repeat both inventories on the next portfolio review.
+
+First planning priority is the two test-sheep statin packages at 0.1.3. Verified the registry file hashes. test_statin_response has nine individual sites and SLCO1B1 and CYP2C9 diplotype tables. test_clawbio_pgx_slco1b1 has one site in its drug table, rs4149056, also present in the first module. [Requested joint review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895190) with production PharmGKB. Verify callable coverage, uncertainty and drug-specific evidence against the [CPIC guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9035072/). Neither package has release clearance.
+
+[Study graphic](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651894089) and [plain wording](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895104) are proposals sent to Lite. Gut 0.1.0 had 363 study-only estimates and 134 bars across both reviewed reports. Unknown dosage rules out a personal per-copy bar. Review how a study estimate reads on its own. Check unresolved strand, inferred and zero-copy examples separately. Skin rs7405453 and rs2835660 both display a coefficient of −0.064, with different units and different interpretation limits.
+
+### Revised local reports awaiting Lite confirmation
+
+Checked both local reports per build generated 21:38–21:43 UTC. The digest and pinned findings matched. Ten first details opened and all layouts fit three desktop widths. Coronary 2.4.1 (664 findings, 2222 checks) corrected the MECOM tooltip. Both withdrawn scores stay unassessed. Eyes 0.1.1 (465, 1619) links both deletion studies. Lipids 3.0.1 (2075, 7043) shows the overlap warning. Lactose 2.0.0 (12, 26) now says all results inferred, direct-call examples outstanding. Gut 0.1.0 (497, 1385) is verified in production. Review 0.2.0 separately. Confirm the final report set with Lite before using these local copies in place of its delivery.
+
 ## 18 December 2026 · Five pairs cleared
 
 Checked collapsed findings, first expanded rows and layout in Chromium at 1366, 1500 and 1920 px. Compared both reports with their source text and manifests. Verified all five production registry digests against the reviewed builds and downloaded the four shared pairs from Zulip to check their bytes. This is report review. It does not repeat the underlying literature review.
