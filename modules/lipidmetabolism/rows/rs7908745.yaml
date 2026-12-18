@@ -1,6 +1,6 @@
 rsid: rs7908745
 gene: MARCHF8
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q615): LDL 0.0097 SD per copy of G, genome-wide significant.

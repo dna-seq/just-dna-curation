@@ -1,6 +1,6 @@
 rsid: rs2022003
 gene: SPTA1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q78): LDL 0.0106 SD per copy of T, genome-wide significant.

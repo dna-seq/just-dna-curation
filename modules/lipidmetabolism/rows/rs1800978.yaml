@@ -1,6 +1,6 @@
 rsid: rs1800978
 gene: ABCA1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q595): logTG -0.0248 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs77542162
 gene: ABCA6
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q963): LDL 0.1832 SD per copy of G, genome-wide significant.

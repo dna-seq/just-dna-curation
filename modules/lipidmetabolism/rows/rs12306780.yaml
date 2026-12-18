@@ -1,6 +1,6 @@
 rsid: rs12306780
 gene: GALNT4
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q755): LDL 0.0101 SD per copy of T, genome-wide significant.

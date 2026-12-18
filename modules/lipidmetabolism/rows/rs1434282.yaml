@@ -1,6 +1,6 @@
 rsid: rs1434282
 gene: LINC01221
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q89): LDL -0.0099 SD per copy of C, genome-wide significant.

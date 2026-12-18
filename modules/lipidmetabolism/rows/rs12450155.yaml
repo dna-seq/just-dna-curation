@@ -1,6 +1,6 @@
 rsid: rs12450155
 gene: HELZ
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q955): LDL 0.0123 SD per copy of C, genome-wide significant.

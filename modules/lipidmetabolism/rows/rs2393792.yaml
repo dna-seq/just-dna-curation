@@ -1,6 +1,6 @@
 rsid: rs2393792
 gene: HNF1A-AS1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q773): HDL 0.0144 SD per copy of G, genome-wide significant.

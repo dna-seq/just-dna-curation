@@ -1,6 +1,6 @@
 rsid: rs11046481
 gene: ETNK1-DT
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q727): logTG -0.0155 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs3893464
 gene: POLR1HASP
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q388): LDL -0.0147 SD per copy of G, genome-wide significant.

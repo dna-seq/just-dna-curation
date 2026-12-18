@@ -1,6 +1,6 @@
 rsid: rs12106385
 gene: NRIP1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1106): LDL 0.0255 SD per copy of T, genome-wide significant.

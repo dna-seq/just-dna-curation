@@ -1,6 +1,6 @@
 rsid: rs1014283
 gene: ABCB4
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q489): LDL 0.0137 SD per copy of C, genome-wide significant.

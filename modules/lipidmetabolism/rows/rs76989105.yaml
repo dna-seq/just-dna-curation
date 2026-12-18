@@ -1,6 +1,6 @@
 rsid: rs76989105
 gene: ZNF404
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1045): LDL 0.0755 SD per copy of G, genome-wide significant.

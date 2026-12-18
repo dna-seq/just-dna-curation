@@ -1,6 +1,6 @@
 rsid: rs2156552
 gene: ACAA2
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q991): HDL 0.075 SD per copy of T, genome-wide significant.

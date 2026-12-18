@@ -1,6 +1,6 @@
 rsid: rs1528662
 gene: SPON1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: dropped
 verdict_reason: 'The table gives T and G at 3 % and 97 %; Ensembl gives C 0.78, G 0.21 and T 0.01 in Europeans, so which versions

@@ -1,6 +1,6 @@
 rsid: rs2362529
 gene: CHLSN
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q458): LDL -0.0212 SD per copy of C, genome-wide significant.

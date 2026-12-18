@@ -1,6 +1,6 @@
 rsid: rs73243877
 gene: SMIM20
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q276): logTG 0.0216 SD per copy of G, genome-wide significant.

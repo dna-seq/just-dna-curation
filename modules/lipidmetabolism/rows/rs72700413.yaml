@@ -1,6 +1,6 @@
 rsid: rs72700413
 gene: DENND4C
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q578): LDL -0.0327 SD per copy of G, genome-wide significant.

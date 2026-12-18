@@ -1,6 +1,6 @@
 rsid: rs1171615
 gene: SLC16A9
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q621): logTG -0.0153 SD per copy of C, genome-wide significant.

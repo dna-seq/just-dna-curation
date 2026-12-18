@@ -1,6 +1,6 @@
 rsid: rs62271373
 gene: TSC22D2
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q252): logTG -0.0351 SD per copy of T, genome-wide significant.

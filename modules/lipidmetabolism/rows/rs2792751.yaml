@@ -1,6 +1,6 @@
 rsid: rs2792751
 gene: GPAM
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q648): LDL -0.0253 SD per copy of C, genome-wide significant.

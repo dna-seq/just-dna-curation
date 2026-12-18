@@ -1,4 +1,6 @@
-# Lipid metabolism (version 3.0.0)
+# Lipid metabolism (version 3.0.1)
+
+**Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
 This module reads places in your DNA linked to the fats in your blood: LDL cholesterol, HDL cholesterol, triglycerides and
 lipoprotein(a), or Lp(a). Nearly every place moves a level only a little. A routine blood test, and one Lp(a) test in a
@@ -8,6 +10,16 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 
 In a study of Chinese adult twins, genes accounted for about 66 % of the differences in LDL cholesterol and 27 % of those in
 HDL cholesterol.
+
+## What changed in 3.0.1
+
+After the model-reviewer read the report on two genomes:
+
+- **Grouped by trait.** The 1,016 blood-fat spots are now listed under LDL cholesterol, triglycerides and HDL cholesterol,
+  not one block.
+- **Carrier figures say so.** The PCSK9, APOC3 and CETP results give the study's figure for carriers, labelled "carriers",
+  also when you carry no copy; the two LPA heart-disease results are labelled "study".
+- **The Lp(a) warning comes first**, in the module's description and at the top of this page.
 
 ## What changed in 3.0.0
 

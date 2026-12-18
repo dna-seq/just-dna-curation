@@ -1,6 +1,6 @@
 rsid: rs8025212
 gene: MGA
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q837): logTG -0.011 SD per copy of G, genome-wide significant.

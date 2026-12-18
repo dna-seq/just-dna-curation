@@ -1,6 +1,6 @@
 rsid: rs2737700
 gene: SACS
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q787): logTG -0.0109 SD per copy of G, genome-wide significant.

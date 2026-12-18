@@ -1,6 +1,6 @@
 rsid: rs17875424
 gene: ADRB1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q650): LDL 0.0148 SD per copy of TAA, genome-wide significant.

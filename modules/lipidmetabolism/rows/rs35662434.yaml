@@ -1,6 +1,6 @@
 rsid: rs35662434
 gene: TMPRSS11E
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q280): HDL 0.0149 SD per copy of G, genome-wide significant.

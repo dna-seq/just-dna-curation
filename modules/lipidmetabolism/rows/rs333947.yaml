@@ -1,6 +1,6 @@
 rsid: rs333947
 gene: CSF1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q69): HDL 0.0278 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs3796276
 gene: TFG
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q232): LDL -0.0086 SD per copy of G, genome-wide significant.

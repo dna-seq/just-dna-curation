@@ -1,6 +1,6 @@
 rsid: rs72735627
 gene: DNAJC17
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q836): logTG 0.0207 SD per copy of C, genome-wide significant.

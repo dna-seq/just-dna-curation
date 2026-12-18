@@ -1,6 +1,6 @@
 rsid: rs9697210
 gene: PKN3
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q603): LDL 0.0293 SD per copy of G, genome-wide significant.

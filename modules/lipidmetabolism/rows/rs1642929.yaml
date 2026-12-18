@@ -1,6 +1,6 @@
 rsid: rs1642929
 gene: TCF12
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q846): HDL -0.0102 SD per copy of T, genome-wide significant.

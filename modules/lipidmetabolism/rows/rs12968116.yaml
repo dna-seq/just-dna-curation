@@ -1,6 +1,6 @@
 rsid: rs12968116
 gene: ATP8B1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q992): LDL -0.0138 SD per copy of C, genome-wide significant.

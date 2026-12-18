@@ -1,6 +1,6 @@
 rsid: rs2297359
 gene: IGF2R
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q446): LDL 0.0662 SD per copy of C, genome-wide significant.

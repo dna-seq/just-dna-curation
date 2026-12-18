@@ -1,6 +1,6 @@
 rsid: rs569975937
 gene: KLF2-DT
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1027): LDL -0.1237 SD per copy of C, genome-wide significant

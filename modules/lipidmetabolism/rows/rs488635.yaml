@@ -1,6 +1,6 @@
 rsid: rs488635
 gene: HCAR1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q777): logTG -0.0145 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs2207794
 gene: NFIA
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q48): LDL 0.0098 SD per copy of C, genome-wide significant.

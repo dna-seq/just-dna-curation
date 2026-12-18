@@ -1,6 +1,6 @@
 rsid: rs6869704
 gene: CSNK1G3
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q351): LDL -0.0161 SD per copy of C, genome-wide significant.

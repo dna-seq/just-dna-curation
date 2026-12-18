@@ -1,6 +1,6 @@
 rsid: rs12624640
 gene: ITCH
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1080): HDL 0.017 SD per copy of G, genome-wide significant.

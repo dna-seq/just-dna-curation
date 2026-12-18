@@ -1,6 +1,6 @@
 rsid: rs61886339
 gene: PLCE1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q641): LDL -0.0101 SD per copy of C, genome-wide significant.

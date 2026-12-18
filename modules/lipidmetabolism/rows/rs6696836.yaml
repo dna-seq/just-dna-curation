@@ -1,6 +1,6 @@
 rsid: rs6696836
 gene: NCDN
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q34): logTG 0.017 SD per copy of C, genome-wide significant.

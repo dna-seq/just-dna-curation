@@ -1,6 +1,6 @@
 rsid: rs4805881
 gene: PEPD
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1035): HDL 0.018 SD per copy of C, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs10184004
 gene: COBLL1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q181): LDL 0.01 SD per copy of C, genome-wide significant.

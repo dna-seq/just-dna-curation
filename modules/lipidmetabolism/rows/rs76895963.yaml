@@ -1,6 +1,6 @@
 rsid: rs76895963
 gene: CCND2
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q719): logTG -0.1021 SD per copy of G, genome-wide significant.

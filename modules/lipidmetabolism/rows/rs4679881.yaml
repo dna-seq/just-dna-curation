@@ -1,6 +1,6 @@
 rsid: rs4679881
 gene: IFT80
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q257): LDL -0.0128 SD per copy of C, genome-wide significant.

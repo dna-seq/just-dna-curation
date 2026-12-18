@@ -1,6 +1,6 @@
 rsid: rs4480845
 gene: HIC1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q911): LDL -0.0093 SD per copy of C, genome-wide significant.

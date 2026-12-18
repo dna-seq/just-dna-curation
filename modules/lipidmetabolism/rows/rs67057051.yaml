@@ -1,6 +1,6 @@
 rsid: rs67057051
 gene: ZFPM2
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q552): logTG 0.0109 SD per copy of C, genome-wide significant.

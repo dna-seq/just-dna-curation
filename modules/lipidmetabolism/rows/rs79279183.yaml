@@ -1,6 +1,6 @@
 rsid: rs79279183
 gene: RN7SL140P
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q122): LDL -0.0183 SD per copy of C, genome-wide significant.

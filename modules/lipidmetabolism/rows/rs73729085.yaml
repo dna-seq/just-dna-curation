@@ -1,6 +1,6 @@
 rsid: rs73729085
 gene: CREB3L2
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q502): LDL -0.0755 SD per copy of G, genome-wide significant.

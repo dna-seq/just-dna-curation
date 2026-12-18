@@ -1,6 +1,6 @@
 rsid: rs4721060
 gene: TMEM106B
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q463): HDL 0.0113 SD per copy of G, genome-wide significant.

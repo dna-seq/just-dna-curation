@@ -1,6 +1,6 @@
 rsid: rs34025997
 gene: DENND4C
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q577): HDL -0.0169 SD per copy of G, genome-wide significant.

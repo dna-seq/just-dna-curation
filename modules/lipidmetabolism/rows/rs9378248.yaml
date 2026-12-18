@@ -1,6 +1,6 @@
 rsid: rs9378248
 gene: HLA-B
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q393): logTG -0.0241 SD per copy of G, genome-wide significant.

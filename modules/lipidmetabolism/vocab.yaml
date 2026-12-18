@@ -19,7 +19,9 @@ tiers:
 neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0; S rows may say risk or protective, still unweighted
 
 groups:
-  lipid_index: {method: gwas-lead, category: "Blood fats", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  ldl_index: {method: gwas-lead, category: "LDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  tg_index: {method: gwas-lead, category: "Triglycerides", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  hdl_index: {method: gwas-lead, category: "HDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
   lpa_spot: {method: gwas-lead, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
   functional: {method: published-or, category: "Strong single changes", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
   legacy: {method: expert-curated, category: "Older candidate variants", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
@@ -30,7 +32,7 @@ orientation: "trait-raising: the allele that goes with a higher level of the fat
 weight_scales:
   none:
     compute: none
-    groups: [lipid_index, lpa_spot, functional, legacy]
+    groups: [ldl_index, tg_index, hdl_index, lpa_spot, functional, legacy]
 
 headline:
   ldl: {name: "LDL", unit: "SD", higher: "Higher LDL", lower: "Lower LDL"}

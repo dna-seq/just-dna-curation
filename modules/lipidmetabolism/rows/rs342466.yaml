@@ -1,6 +1,6 @@
 rsid: rs342466
 gene: AFF1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q297): logTG -0.027 SD per copy of C, genome-wide significant.

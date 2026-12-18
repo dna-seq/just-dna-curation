@@ -1,6 +1,6 @@
 rsid: rs8126001
 gene: OPRL1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1104): logTG 0.0158 SD per copy of C, genome-wide significant.

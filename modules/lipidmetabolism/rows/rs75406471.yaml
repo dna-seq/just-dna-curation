@@ -1,6 +1,6 @@
 rsid: rs75406471
 gene: AKR1C4
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q609): HDL 0.0136 SD per copy of G, genome-wide significant.

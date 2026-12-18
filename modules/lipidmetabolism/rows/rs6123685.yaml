@@ -1,6 +1,6 @@
 rsid: rs6123685
 gene: BMP7
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1100): HDL -0.0128 SD per copy of G, genome-wide significant.

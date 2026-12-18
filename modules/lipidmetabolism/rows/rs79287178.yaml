@@ -1,6 +1,6 @@
 rsid: rs79287178
 gene: LINC02068
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q261): logTG -0.06 SD per copy of G, genome-wide significant.

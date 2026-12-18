@@ -1,6 +1,6 @@
 rsid: rs1412234
 gene: LINGO2
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q580): HDL -0.0118 SD per copy of C, genome-wide significant.

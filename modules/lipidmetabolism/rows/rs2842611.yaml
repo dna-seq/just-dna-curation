@@ -1,6 +1,6 @@
 rsid: rs2842611
 gene: SNX14
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q417): HDL -0.0087 SD per copy of G, genome-wide significant.

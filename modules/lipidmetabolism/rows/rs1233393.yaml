@@ -1,6 +1,6 @@
 rsid: rs1233393
 gene: GABBR1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q386): logTG -0.0209 SD per copy of G, genome-wide significant.

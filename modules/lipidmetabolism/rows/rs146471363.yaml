@@ -1,6 +1,6 @@
 rsid: rs146471363
 gene: TRMU
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1140): LDL 0.0824 SD per copy of G, genome-wide significant.

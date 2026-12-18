@@ -1,6 +1,6 @@
 rsid: rs9834743
 gene: MITF
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q228): LDL 0.0122 SD per copy of G, genome-wide significant.

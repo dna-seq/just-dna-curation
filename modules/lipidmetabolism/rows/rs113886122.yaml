@@ -1,6 +1,6 @@
 rsid: rs113886122
 gene: RCN3
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1058): logTG 0.0189 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs1711171
 gene: PCCB
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q246): LDL 0.0121 SD per copy of C, genome-wide significant.

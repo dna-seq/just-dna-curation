@@ -1,6 +1,6 @@
 rsid: rs62079603
 gene: CCDC200
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q937): logTG 0.0129 SD per copy of G, genome-wide significant.

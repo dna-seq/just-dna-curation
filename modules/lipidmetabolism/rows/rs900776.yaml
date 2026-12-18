@@ -1,6 +1,6 @@
 rsid: rs900776
 gene: DMTN
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q531): LDL -0.0198 SD per copy of C, genome-wide significant.

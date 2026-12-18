@@ -1,6 +1,6 @@
 rsid: rs138358301
 gene: SLC25A30
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q792): logTG 0.0686 SD per copy of G, genome-wide significant.

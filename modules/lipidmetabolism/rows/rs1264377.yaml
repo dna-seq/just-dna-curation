@@ -1,6 +1,6 @@
 rsid: rs1264377
 gene: HCG20
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q390): HDL 0.0147 SD per copy of G, genome-wide significant.

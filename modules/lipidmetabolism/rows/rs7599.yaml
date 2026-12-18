@@ -1,6 +1,6 @@
 rsid: rs7599
 gene: TMEM147
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1037): LDL -0.0092 SD per copy of G, genome-wide significant.

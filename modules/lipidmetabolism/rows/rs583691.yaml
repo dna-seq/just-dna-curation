@@ -1,6 +1,6 @@
 rsid: rs583691
 gene: PTGER3
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q56): logTG -0.0089 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs6478851
 gene: TBC1D13
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q604): HDL 0.01 SD per copy of G, genome-wide significant.

@@ -2,13 +2,15 @@ schema_version: '1.0'
 module:
   name: lipidmetabolism
   title: Lipid Metabolism
-  description: DNA spots linked to LDL and HDL cholesterol, triglycerides and lipoprotein(a), with the strong PCSK9, APOC3
-    and LPA changes. Most spots move a level only a little. A blood test shows your actual level. Not a diagnosis.
+  description: 'Read first: the Lp(a) spots lie close together in one gene and share one signal, so never add their effects
+    up. DNA spots linked to LDL and HDL cholesterol, triglycerides and lipoprotein(a), grouped by trait, with the strong
+    PCSK9, APOC3 and LPA changes, whose figures are for the study''s carriers. Most spots move a level only a little. A blood
+    test shows your actual level. Not a diagnosis.'
   report_title: Lipid Metabolism
   icon: droplets
   color: '#fbbd08'
   icon_set: fomantic
-  version: 3.0.0
+  version: 3.0.1
 defaults:
   curator: just-dna-seq
   method: expert-curated

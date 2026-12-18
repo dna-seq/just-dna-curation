@@ -1,6 +1,6 @@
 rsid: rs35282906
 gene: HLA-DQB1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q398): LDL -0.0429 SD per copy of T, genome-wide significant.

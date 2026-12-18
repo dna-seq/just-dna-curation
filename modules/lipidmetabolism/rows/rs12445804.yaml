@@ -1,6 +1,6 @@
 rsid: rs12445804
 gene: LITAF
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q874): LDL -0.0293 SD per copy of G, genome-wide significant.

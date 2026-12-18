@@ -1,6 +1,6 @@
 rsid: rs6066149
 gene: EYA2
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1094): HDL -0.0119 SD per copy of G, genome-wide significant.

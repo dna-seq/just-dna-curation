@@ -1,6 +1,6 @@
 rsid: rs547856250
 gene: AGBL4
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q39): LDL 0.1356 SD per copy of G, genome-wide significant.

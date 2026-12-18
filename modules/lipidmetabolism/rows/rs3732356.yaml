@@ -1,6 +1,6 @@
 rsid: rs3732356
 gene: NR1I2
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q233): HDL 0.0273 SD per copy of G, genome-wide significant.

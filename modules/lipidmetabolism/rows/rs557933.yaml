@@ -1,6 +1,6 @@
 rsid: rs557933
 gene: IRF2BP2
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q111): LDL 0.0391 SD per copy of C, genome-wide significant.

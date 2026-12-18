@@ -1,6 +1,6 @@
 rsid: rs267733
 gene: ANXA9
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q73): LDL -0.0195 SD per copy of G, genome-wide significant.

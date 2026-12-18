@@ -1,6 +1,6 @@
 rsid: rs11089629
 gene: UBE2L3
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1119): HDL -0.0343 SD per copy of G, genome-wide significant.

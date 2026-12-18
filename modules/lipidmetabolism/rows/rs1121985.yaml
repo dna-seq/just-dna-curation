@@ -1,6 +1,6 @@
 rsid: rs1121985
 gene: MAF
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q896): LDL 0.009 SD per copy of C, genome-wide significant.

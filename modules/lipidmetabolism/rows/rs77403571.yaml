@@ -1,6 +1,6 @@
 rsid: rs77403571
 gene: MAPK8IP1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q674): HDL -0.035 SD per copy of G, genome-wide significant.

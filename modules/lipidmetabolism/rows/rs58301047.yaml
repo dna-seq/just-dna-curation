@@ -1,6 +1,6 @@
 rsid: rs58301047
 gene: GPIHBP1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q561): HDL -0.0256 SD per copy of G, genome-wide significant.

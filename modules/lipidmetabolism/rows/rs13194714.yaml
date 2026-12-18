@@ -1,6 +1,6 @@
 rsid: rs13194714
 gene: FRK
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q428): LDL 0.0169 SD per copy of T, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs7316678
 gene: KRT78
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q742): LDL -0.0097 SD per copy of C, genome-wide significant.

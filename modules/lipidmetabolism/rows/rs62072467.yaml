@@ -1,6 +1,6 @@
 rsid: rs62072467
 gene: ALKBH5
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q923): LDL -0.0133 SD per copy of C, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs77303550
 gene: DHODH
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q893): LDL 0.0435 SD per copy of C, genome-wide significant.

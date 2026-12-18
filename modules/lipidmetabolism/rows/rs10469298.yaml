@@ -1,6 +1,6 @@
 rsid: rs10469298
 gene: FCGRT
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1057): HDL 0.0111 SD per copy of G, genome-wide significant.

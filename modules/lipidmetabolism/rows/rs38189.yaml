@@ -1,6 +1,6 @@
 rsid: rs38189
 gene: CRPPA
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q464): HDL 0.0088 SD per copy of T, genome-wide significant.

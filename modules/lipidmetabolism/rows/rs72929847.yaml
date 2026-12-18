@@ -1,6 +1,6 @@
 rsid: rs72929847
 gene: NFIA
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q47): logTG 0.021 SD per copy of G, genome-wide significant.

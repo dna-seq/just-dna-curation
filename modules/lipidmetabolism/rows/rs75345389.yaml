@@ -1,6 +1,6 @@
 rsid: rs75345389
 gene: COL4A2
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q801): logTG -0.0101 SD per copy of C, genome-wide significant.

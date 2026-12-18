@@ -1,6 +1,6 @@
 rsid: rs115942176
 gene: NXPH1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q462): LDL -0.1261 SD per copy of C, genome-wide significant

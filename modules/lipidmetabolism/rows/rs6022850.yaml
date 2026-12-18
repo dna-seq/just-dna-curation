@@ -1,6 +1,6 @@
 rsid: rs6022850
 gene: BCAS1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1099): LDL -0.0102 SD per copy of C, genome-wide significant.

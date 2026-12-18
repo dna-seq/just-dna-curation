@@ -1,6 +1,6 @@
 rsid: rs938075289
 gene: GC
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q284): LDL 0.3237 SD per copy of C, genome-wide significant.

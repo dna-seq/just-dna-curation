@@ -1,6 +1,6 @@
 rsid: rs4820946
 gene: PLA2G3
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1124): LDL 0.0101 SD per copy of C, genome-wide significant.

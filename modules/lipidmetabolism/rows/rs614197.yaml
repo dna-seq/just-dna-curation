@@ -1,6 +1,6 @@
 rsid: rs614197
 gene: MSRA-DT
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q517): HDL 0.0134 SD per copy of G, genome-wide significant.

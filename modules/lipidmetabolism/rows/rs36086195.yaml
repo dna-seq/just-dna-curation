@@ -1,6 +1,6 @@
 rsid: rs36086195
 gene: ARHGEF19
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q20): LDL -0.0141 SD per copy of C, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs3739020
 gene: MCM6
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q174): HDL 0.014 SD per copy of G, genome-wide significant.

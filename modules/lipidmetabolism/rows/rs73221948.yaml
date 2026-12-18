@@ -1,6 +1,6 @@
 rsid: rs73221948
 gene: CDCA2
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q533): HDL 0.013 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs7808613
 gene: INHBA
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q478): LDL 0.0113 SD per copy of G, genome-wide significant.

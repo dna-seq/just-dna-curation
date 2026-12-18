@@ -1,6 +1,6 @@
 rsid: rs75265117
 gene: COBLL1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q182): HDL 0.0427 SD per copy of G, genome-wide significant.

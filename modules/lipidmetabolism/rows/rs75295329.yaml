@@ -1,6 +1,6 @@
 rsid: rs75295329
 gene: CCDC63
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q768): HDL 0.0651 SD per copy of G, genome-wide significant.

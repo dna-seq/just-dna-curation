@@ -1,6 +1,6 @@
 rsid: rs41272086
 gene: LPA
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q450): logTG -0.0378 SD per copy of G, genome-wide significant.

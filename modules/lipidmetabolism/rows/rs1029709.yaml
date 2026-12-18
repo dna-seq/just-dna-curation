@@ -1,6 +1,6 @@
 rsid: rs1029709
 gene: ZFP28-DT
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1064): LDL -0.0128 SD per copy of C, genome-wide significant.

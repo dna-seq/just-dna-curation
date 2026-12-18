@@ -1,6 +1,6 @@
 rsid: rs2394931
 gene: OIT3
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q628): HDL 0.016 SD per copy of G, genome-wide significant.

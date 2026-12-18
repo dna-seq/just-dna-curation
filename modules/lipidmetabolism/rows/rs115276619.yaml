@@ -1,6 +1,6 @@
 rsid: rs115276619
 gene: NIBAN1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q87): logTG 0.0502 SD per copy of T, genome-wide significant.

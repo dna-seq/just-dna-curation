@@ -1,6 +1,6 @@
 rsid: rs2305398
 gene: CAND2
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q209): LDL -0.0085 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs35657082
 gene: VN1R11P
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q384): LDL -0.0325 SD per copy of T, genome-wide significant.

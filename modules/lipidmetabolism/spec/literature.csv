@@ -29,7 +29,7 @@ pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistri
 27608031,10.3390/ijerph13090882,PMC5036715,true,true,cc by,false,true,true,0,,,,,true,10.3390/ijerph13090882,pubmed,resolved,2026-11-04T08:23:09Z
 28035729,10.1002/jgm.2941,PMC6681139,true,true,cc by-nc-nd,false,false,true,0,,,,,true,10.1002/jgm.2941,pubmed,resolved,2026-11-04T08:23:09Z
 28270201,10.1186/s13073-017-0414-4,PMC5339960,true,true,cc by,false,true,true,0,,,,,true,10.1186/s13073-017-0414-4,pubmed,resolved,2026-11-04T08:23:09Z
-28506971,10.1161/CIRCRESAHA.117.311145,PMC5523940,true,false,,,,,1,0,abstract,true,unreachable,true,10.1161/CIRCRESAHA.117.311145,pubmed,resolved,2026-12-16T14:38:02Z
+28506971,10.1161/CIRCRESAHA.117.311145,PMC5523940,true,false,,,,,1,0,fulltext,true,retrieved,true,10.1161/CIRCRESAHA.117.311145,pubmed,resolved,2026-12-18T20:55:48Z
 28577571,10.1186/s12944-017-0488-4,PMC5457620,true,true,cc by,false,true,true,0,,,,,true,10.1186/s12944-017-0488-4,pubmed,resolved,2026-11-04T08:23:09Z
 29020353,10.1093/eurheartj/ehx373,PMC5837489,true,true,cc by,false,true,true,1,0,fulltext,true,retrieved,true,10.1093/eurheartj/ehx373,pubmed,resolved,2026-12-16T14:38:02Z
 29507422,10.1038/s41588-018-0064-5,PMC5942247,true,true,,,,,0,,,,,true,10.1038/s41588-018-0064-5,pubmed,resolved,2026-11-04T08:23:09Z
@@ -43,4 +43,4 @@ pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistri
 34156559,10.1186/s43141-021-00193-4,PMC8218108,true,true,cc by,false,true,true,0,,,,,true,10.1186/s43141-021-00193-4,pubmed,resolved,2026-11-04T08:23:09Z
 34503513,10.1186/s12916-021-02087-1,PMC8431908,true,true,cc by,false,true,true,0,,,true,,true,10.1186/s12916-021-02087-1,pubmed,resolved,2026-12-16T14:38:02Z
 34548093,10.1186/s12944-021-01531-8,PMC8456544,true,true,cc by,false,true,true,0,,,,,true,10.1186/s12944-021-01531-8,pubmed,resolved,2026-11-04T08:23:09Z
-34887591,10.1038/s41586-021-04064-3,PMC8730582,true,false,,,,,1136,0,abstract,true,unreachable,true,10.1038/s41586-021-04064-3,pubmed,resolved,2026-12-16T14:38:02Z
+34887591,10.1038/s41586-021-04064-3,PMC8730582,true,false,,,,,1136,0,fulltext,true,retrieved,true,10.1038/s41586-021-04064-3,pubmed,resolved,2026-12-18T20:55:48Z

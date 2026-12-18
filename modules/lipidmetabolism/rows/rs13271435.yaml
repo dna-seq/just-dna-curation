@@ -1,6 +1,6 @@
 rsid: rs13271435
 gene: CSMD1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q508): logTG 0.0094 SD per copy of G, genome-wide significant.

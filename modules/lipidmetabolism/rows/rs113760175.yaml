@@ -1,6 +1,6 @@
 rsid: rs113760175
 gene: CASC15
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q381): LDL 0.021 SD per copy of G, genome-wide significant.

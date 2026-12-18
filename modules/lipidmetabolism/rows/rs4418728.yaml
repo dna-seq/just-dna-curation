@@ -1,6 +1,6 @@
 rsid: rs4418728
 gene: CYP26A1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q638): logTG 0.0294 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs2090034
 gene: RN7SL140P
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q124): HDL 0.0137 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs72823013
 gene: ADRB1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q649): HDL -0.0312 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs75054794
 gene: COG2
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q108): logTG 0.0224 SD per copy of G, genome-wide significant.

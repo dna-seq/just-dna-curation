@@ -1,6 +1,6 @@
 rsid: rs10891789
 gene: CADM1
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q699): logTG -0.0032 SD per copy of C, genome-wide significant

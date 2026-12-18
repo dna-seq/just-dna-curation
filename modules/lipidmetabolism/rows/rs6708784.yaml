@@ -1,6 +1,6 @@
 rsid: rs6708784
 gene: BCL2L11
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q163): logTG -0.0126 SD per copy of G, genome-wide significant.

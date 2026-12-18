@@ -1,6 +1,6 @@
 rsid: rs10171847
 gene: RPL31
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q161): LDL -0.0123 SD per copy of G, genome-wide significant.

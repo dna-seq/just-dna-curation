@@ -1,6 +1,6 @@
 rsid: rs10827239
 gene: NRP1
-group: lipid_index
+group: hdl_index
 trait: hdl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q612): HDL -0.023 SD per copy of G, genome-wide significant.

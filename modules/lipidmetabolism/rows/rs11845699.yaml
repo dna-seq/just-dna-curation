@@ -1,6 +1,6 @@
 rsid: rs11845699
 gene: HEATR5A
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q809): LDL 0.0196 SD per copy of G, genome-wide significant.

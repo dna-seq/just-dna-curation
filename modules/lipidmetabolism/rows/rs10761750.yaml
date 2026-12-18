@@ -1,6 +1,6 @@
 rsid: rs10761750
 gene: JMJD1C
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q624): LDL -0.0146 SD per copy of G, genome-wide significant.

@@ -1,6 +1,6 @@
 rsid: rs6682862
 gene: CRYZL2P-SEC16B
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q82): LDL 0.0121 SD per copy of G, genome-wide significant.

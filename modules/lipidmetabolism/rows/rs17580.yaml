@@ -1,6 +1,6 @@
 rsid: rs17580
 gene: SERPINA1
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: re-tiered
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q827): LDL -0.0495 SD per copy of T, genome-wide significant.

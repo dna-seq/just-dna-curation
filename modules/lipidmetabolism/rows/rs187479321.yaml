@@ -1,6 +1,6 @@
 rsid: rs187479321
 gene: UGT2B25P
-group: lipid_index
+group: ldl_index
 trait: ldl
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q283): LDL -0.084 SD per copy of G, genome-wide significant.

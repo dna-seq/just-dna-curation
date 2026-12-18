@@ -1,6 +1,6 @@
 rsid: rs35045014
 gene: BEND3
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q423): logTG -0.0123 SD per copy of C, genome-wide significant.

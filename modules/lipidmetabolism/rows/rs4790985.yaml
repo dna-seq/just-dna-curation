@@ -1,6 +1,6 @@
 rsid: rs4790985
 gene: PSMD12
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q956): logTG -0.009 SD per copy of G, genome-wide significant.

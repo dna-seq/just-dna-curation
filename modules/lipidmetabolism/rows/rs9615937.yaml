@@ -1,6 +1,6 @@
 rsid: rs9615937
 gene: TTC38
-group: lipid_index
+group: tg_index
 trait: triglycerides
 verdict: kept
 verdict_reason: 'Graham 2021 Supplementary Table 5 (pmid-34887591#q1139): logTG -0.0243 SD per copy of G, genome-wide significant.
