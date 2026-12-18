@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.1.0)
+# Eyes and ears (version 0.1.1)
 
 This module reads places in your DNA linked to three eye conditions and to the thickness of the cornea, the clear front of the
 eye. The ear and balance traits come in a later version.
@@ -34,6 +34,13 @@ All other effects are small. Nothing is summed into a score.
 | Open-angle glaucoma | 17 to 81 % across family studies |
 | Fuchs dystrophy | about 43 %, very uncertain |
 | Keratoconus | no figure read yet |
+
+## What changed in 0.1.1
+
+- The two spots named by position (GTF2E2 and NPEPPS, both one-letter deletions) now carry their study's evidence; in 0.1.0
+  their study lines had lost the spot's position.
+- Four glaucoma rows say plainly that a separate group did not confirm the link; four more, where it fell just short, say it
+  did not clearly show it.
 
 ## Limits
 

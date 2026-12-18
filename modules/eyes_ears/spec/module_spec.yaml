@@ -8,7 +8,7 @@ module:
   icon: eye
   color: '#00b5ad'
   icon_set: fomantic
-  version: 0.1.0
+  version: 0.1.1
 defaults:
   curator: just-dna-seq
   method: gwas-lead
