@@ -76,6 +76,7 @@ cmd = "sh kit:drivers/git/watch-remote.sh --path modules/"
 pool = "~/.config/agent-seat-blueprints/zulip/pool"
 
 [seat.model-reviewer]
+client = "codex"
 wake_from = "just-dna-curation/module just-dna-curation/curator just-dna-curation/lead just-dna-lite/lead */secretary"
 wake_people = "just-dna-curation"
 
