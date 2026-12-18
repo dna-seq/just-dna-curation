@@ -6,8 +6,12 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: IBS (Eijsbouts 2021 cached; the MTAG rule), then hernias, PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
+- Next: hernias, PBC, Barrett's, caries, stool frequency, EoE, cirrhosis.
 ## Done
+
+- 2026-12-18, irritable bowel syndrome, Eijsbouts 2021 (the curator's gut/ibs.py; corpus/pmid-34741163.md): 5 rows from Table 2's six
+  loci, all A (replicated in 23andMe at P < 0.0083, same direction). BAG6 rs2736155 (G/C at 0.48) carries strand_unconfirmed. No dosage
+  model stated, so never per copy. Held: rs5803650 (CT/C). Alemany 2023's multi-trait loci are in the research queue (plan review).
 
 - 2026-12-18, gallstones, Fairfield 2022 (the curator's gut/gal.py, run after fl.py; corpus/pmid-34651315.md): 56 rows from
   Table 1's 75 loci, 1 S (ABCG8 D19H rs11887534, OR 2.01 per copy, 2.29 in FinnGen), 28 A (genome-wide in UK Biobank and under

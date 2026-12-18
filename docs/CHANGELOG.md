@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth: irritable bowel syndrome, 5 rows from Eijsbouts 2021, all confirmed in 23andMe.
 - gut_liver_teeth: gallstones, 56 rows from Fairfield 2022 (ABCG8 D19H top tier, 28 confirmed in FinnGen).
 - gut_liver_teeth: fatty liver, 17 rows from Chen 2023 (imaged or diagnosed cases), all tier B; Miao 2022 held for imputed cases.
 - gut_liver_teeth: diverticular disease, 133 rows from Wu 2023 (2 replicated in both non-European samples).

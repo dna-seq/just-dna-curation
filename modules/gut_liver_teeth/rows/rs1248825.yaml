@@ -1,0 +1,101 @@
+rsid: rs1248825
+gene: CADM2
+group: ibs_lead
+trait: ibs
+verdict: added
+verdict_reason: >-
+  A lead of Eijsbouts 2021 for IBS, Table 2 (pmid-34741163#q7): alleles C/A, the second (A) the risk allele, frequency 0.33
+  (UK Biobank), OR 1.05 (1.03–1.07), discovery P 1.20 × 10−9. 23andMe replication, independent: P 4.90 × 10−8, same direction
+  (pmid-34741163#q4): tier A. No weight. Gene: the table's mapped gene.
+tier:
+  value: A
+  cites:
+  - pmid-34741163#q7
+  - pmid-34741163#q4
+effect:
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the dosage
+    model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34741163#q7
+  - pmid-34741163#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher IBS odds: 2 A (×1.05)'
+  conclusion: >-
+    At this spot near the CADM2 gene you carry two copies of the A version. Irritable bowel syndrome (IBS) is a common long-lasting
+    bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European
+    ancestry, the A version went with 1.05 times the odds of IBS against the C version (P = 1.2e-9); above 1 means higher
+    odds, below 1 lower. The study does not state how two copies compare with one. A separate group of 205,252 people with
+    IBS (23andMe) showed the same. The A version is the less common one, on about 33 % of chromosomes in UK Biobank. Stress,
+    diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor diagnoses IBS after
+    ruling out other causes.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Higher IBS odds: 1 A (×1.05)'
+  conclusion: >-
+    At this spot near the CADM2 gene you carry one copy of the A version and one of the C version. Irritable bowel syndrome
+    (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with
+    IBS and 433,201 without, of European ancestry, the A version went with 1.05 times the odds of IBS against the C version
+    (P = 1.2e-9); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. A separate
+    group of 205,252 people with IBS (23andMe) showed the same. The A version is the less common one, on about 33 % of chromosomes
+    in UK Biobank. Stress, diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor
+    diagnoses IBS after ruling out other causes.
+- genotype: C/C
+  state: neutral
+  phenotype: 'IBS odds: 0 A copies'
+  conclusion: >-
+    At this spot near the CADM2 gene you carry two copies of the C version. Irritable bowel syndrome (IBS) is a common long-lasting
+    bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European
+    ancestry, the A version went with 1.05 times the odds of IBS against the C version (P = 1.2e-9); above 1 means higher
+    odds, below 1 lower. The study does not state how two copies compare with one. A separate group of 205,252 people with
+    IBS (23andMe) showed the same. The A version is the less common one, on about 33 % of chromosomes in UK Biobank. Stress,
+    diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor diagnoses IBS after
+    ruling out other causes.
+studies:
+- note: pmid-34741163
+  quote: q7
+  role: anchor
+  trait: ibs
+  population: UK Biobank and Bellygenes, European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.20 × 10−9
+  p_value_num: 1.2e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the dosage
+    model is not stated
+  study_design: gwas_meta_analysis
+  statistical_test: BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2
+  sample_size: 486601
+  sample_unit: individuals
+  n_cases: 53400
+  curator: claude-opus-5-5
+- note: pmid-34741163
+  quote: q7
+  role: replication
+  trait: ibs
+  population: 23andMe research participants, European ancestry
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: 4.90 × 10−8
+  p_value_num: 4.9e-08
+  stat_significance: significant
+  study_design: replication
+  statistical_test: 23andMe association test; Table 2
+  sample_size: 1589307
+  sample_unit: individuals
+  n_cases: 205252
+  curator: claude-opus-5-5
