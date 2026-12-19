@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- eyes_ears 0.1.2 in production (just-dna-seq, digest 058a8f5b, same as the polygon), the model-reviewer having passed both official reports (652193402).
 - eyes_ears: glaucoma gains two loci from Lo Faro 2024's worldwide biobank study, tier B in their own section: RPL37A rs12476634 (found in people of African or Hispanic American ancestry) and INTU rs1355927; three novel loci that fell below genome-wide significance in its larger analysis stay in the research queue.
 
 - eyes_ears 0.1.2 README: a "What each trait is" entry for "Corneal thickness, second signals near known spots" (effect on top of the neighbour's, not to be added); amended in place on the polygon, digest unchanged (model-reviewer 652177141).
