@@ -1,4 +1,6 @@
 pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+19414484,10.1093/hmg/ddp202,PMC2701336,true,false,,,,,1,0,abstract,true,absent,true,10.1093/hmg/ddp202,pubmed,resolved,2026-12-19T04:53:54Z
+30621171,10.3390/nu11010090,PMC6356696,true,true,cc by,false,true,true,1,0,fulltext,true,retrieved,true,10.3390/nu11010090,pubmed,resolved,2026-12-19T04:53:54Z
 31226389,10.1016/j.jhep.2019.05.032,PMC6694204,true,true,cc by,false,true,true,6,6,fulltext,true,retrieved,true,10.1016/j.jhep.2019.05.032,pubmed,resolved,2026-12-18T18:24:51Z
 31235808,10.1038/s41467-019-10630-1,PMC6591304,true,true,cc by,false,true,true,84,0,fulltext,true,retrieved,true,10.1038/s41467-019-10630-1,pubmed,resolved,2026-12-19T01:19:34Z
 32853455,10.1002/hep.31535,,true,false,,,,,5,0,abstract,,absent,true,10.1002/hep.31535,pubmed,resolved,2026-12-18T21:46:41Z

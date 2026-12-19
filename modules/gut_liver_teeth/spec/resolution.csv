@@ -438,6 +438,7 @@ rs6608476,rs6608476,X,116050678,A,"C,G,T",GRCh38,0,"ga4gh:VA.mhv2p4aKRk6rnYd8PvZ
 rs6679356,rs6679356,1,67354511,C,"A,T",GRCh38,0,"ga4gh:VA.fDEwG-qs3Lvt_0jyptNF89LPyZ_mkmAy,ga4gh:VA.EJ6WaOlGlJqcBI9TEquZLwaROEesEzAq",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs6721145,rs6721145,2,55956407,A,G,GRCh38,0,ga4gh:VA.KGpR4bzX84H1jyQTSHLr7bAehXOGYt4G,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs6723226,rs6723226,2,32624140,A,"C,G,T",GRCh38,0,"ga4gh:VA.o1BC0XRr1BUjbtwOILkordnTETru1t38,ga4gh:VA.nlSD-rAlwbjvwaNQj94bNL59gNAW2FiA,ga4gh:VA.wYQzxfsIkdU03n2qRhqzMf225jryQdQh",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
+rs6742078,rs6742078,2,233763993,G,T,GRCh38,0,ga4gh:VA.DwJTYwZGuSfSp4jTI_QxrM0MCupRCxtL,2.0,,cache,ensembl,resolved,,,live,clinvar,same_event,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs67459979,rs67459979,2,19026106,T,G,GRCh38,0,ga4gh:VA.-VP2FDIFB1oxICdrDt1E9mB-LS1bncjf,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs6749170,rs6749170,2,24888093,A,G,GRCh38,0,ga4gh:VA.eHDl0yE7eof1D94FctnXQCUH4i5N6t3A,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs676996,rs676996,9,133270647,G,"A,T",GRCh38,0,"ga4gh:VA.qe3Zwd30ruvO7oRbpx5tmF3DWGHpq5ra,ga4gh:VA.Rd-s_JgmHhUDOpTAX-SSkWDAA9to1-cH",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,

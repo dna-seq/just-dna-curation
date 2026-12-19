@@ -1,6 +1,6 @@
-# Gut, liver and teeth (version 0.3.1)
+# Gut, liver and teeth (version 0.3.2)
 
-This module reads places in your DNA linked to thirteen traits of the gut, the gullet, the liver and the teeth: common
+This module reads places in your DNA linked to fourteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
 
 Nothing here is a diagnosis. Almost every effect is small: diet, body weight, alcohol, smoking, age and dental care matter far
@@ -23,6 +23,7 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 | Liver | Liver fat estimated from blood tests, lower confidence | 82 | C 82 | Miao 2022 (PMID 35047847) |
 | Liver | Alcohol-related cirrhosis | 4 | B 4 | Schwantes-An 2021 (PMID 32853455) |
 | Liver | Liver iron | 3 | A 3 | Wilman 2019 (PMID 31226389) |
+| Liver | Bilirubin (Gilbert's syndrome) | 1 | A 1 | Coltell 2019 (PMID 30621171), Johnson 2009 (PMID 19414484) |
 | Teeth | Tooth decay | 2 | B 2 | Shungin 2019 (PMID 31235808) |
 | Teeth | Tooth decay or dentures (self-reported), lower confidence | 41 | C 41 | Shungin 2019 (PMID 31235808) |
 
@@ -76,6 +77,11 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   cirrhosis (2,071) with heavy drinkers who did not (10,444). Without heavy drinking these spots say little.
 - **Liver iron:** the amount of iron stored in the liver, measured by a magnetic resonance imaging (MRI) scan in 8,289 people. Too much iron over
   years can harm the liver; a blood test of iron and ferritin checks it.
+- **Bilirubin (Gilbert's syndrome):** bilirubin is the yellow pigment left when old red blood cells are broken down; the
+  liver clears it with the enzyme UGT1A1 makes. One spot in that gene, measured in 430 people in Spain and confirmed in
+  9,464 in the USA, the Netherlands and Iceland. Two copies of its T version are the usual inherited basis of Gilbert's
+  syndrome, a common and harmless tendency to higher bilirubin. Fasting, illness, alcohol and some medicines change
+  bilirubin too.
 
 **Teeth**
 
@@ -92,6 +98,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **RHOG rs147702004, eosinophilic oesophagitis:** 1.95 times the odds per copy, in one study not yet confirmed elsewhere.
 - **HFE rs1800562 (C282Y), liver iron:** 0.41 standard deviations more liver iron per copy. Two copies are the commonest
   cause of hereditary iron overload; a blood test of iron and ferritin checks it.
+- **UGT1A1 rs6742078, bilirubin:** one copy of T goes with about 27 % more bilirubin, two copies with about 61 % more,
+  in 9,464 people. Two copies are the usual basis of Gilbert's syndrome, which is harmless.
 - **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
 - **The rest:** each spot changes the odds by less than about 1.6 times per copy, most by under 1.2 times.
 
@@ -112,10 +120,17 @@ Nothing is summed into a score.
 | Tooth decay | about 9 % (decay counted together with denture use) |
 | Gallstones | about 29 % from one family study (symptomatic gallstones) |
 | Fatty liver | about 52 % in one twin study of MRI liver fat (31 to 73 %) |
+| Bilirubin | about 49 % from one family study, much of it at the UGT1A1 gene |
 | Primary biliary cholangitis, alcohol-related cirrhosis | no figure read yet |
 
-The share explained by common DNA spots is low for every trait here: most of the differences between people come from
-something other than these spots. The family and twin figures are higher because they count all inherited influences.
+Where a share from common DNA spots is known, it is low: most of the differences between people come from something
+other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
+the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.2
+
+- **Bilirubin (Gilbert's syndrome)**, a fourteenth trait: UGT1A1 rs6742078, tier A, its headline in mg/dL of blood
+  bilirubin per copy.
 
 ## What changed in 0.3.1
 
