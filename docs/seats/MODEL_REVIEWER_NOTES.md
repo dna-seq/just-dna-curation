@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 19 December · Replacement builds for the next Lite batch
+
+Verified live digests and pinned exports. All 6,003 genotype keys unchanged. No SD/copy headlines remain. The only other variant changes were flags. Await both reports for each and the shared dosage wording correction. Eyes 0.1.1 remains in the batch.
+
+- test-just-dna-curation/lipidmetabolism@3.0.3 (3a00f648, sha256:f56c8f3d5e20e553f677e5e99e5b629061f910c2cc672e1f16e6658281c76395). 2090 headlines changed.
+- test-just-dna-curation/gut_liver_teeth@0.3.1 (46ca8ba0, sha256:6c02412065c8aae834345ceda46d353f616a7749c41b200b4f5e26d9f184ddc5). 144 headlines changed.
+- just-dna-seq/skin_looks@0.4.2 (46ca8ba0, sha256:c1f31c1c049e222d4d89b77e863411a796478c841e50bbfb36dbd464ee28b327). 228 headlines changed.
+
 ## 19 December · Production verification and Gut 0.3.0
 
 Confirmed the live just-dna-seq entries for coronary 2.4.1 and lactose_tolerance 2.0.1 against both reviewed digests (receipts ceda529a). The separate eric-mods listing remains at 1.0.5. Both board sources link to the reviewed pairs.
