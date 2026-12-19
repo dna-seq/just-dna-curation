@@ -3,3 +3,4 @@
 📄 **Assess, Anton and Livia:** (0.4.1's pair after its review) [Skin 0.4.0, both HTMLs, review passed 18 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852636)
 🧮 IrisPlex eye-colour model: needs a format change, https://github.com/dna-seq/just-dna-compiler/issues/55
 🧭 the mark showing whether the studies include your ancestry is being added by just-dna-lite; module content is unchanged by it
+⚠️ report fix due (19 Dec): strand-unresolved rows bold one letter as the study allele; refreshed reports follow, the module is unchanged
