@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Gut 0.2.0 official pair and lactose synthetic controls
+
+Verified both official Gut manifests against Polygon 4c253f9c and both reports against the pinned export. All 912 findings matched and 2570 automated checks passed. The 13 introductions and plain wording for 37 raw beta results remain pending. Tables fit at three desktop widths and the first details opened.
+
+Lactose 2.0.0 synthetic A/A, A/G and G/G controls each showed one direct rs4988235 call and five inferred results. All 18 findings matched and 45 checks passed. These controls do not establish direct-call performance in either original file. The 7%, 5% and 58% observations agree with [Khan et al.](https://pubmed.ncbi.nlm.nih.gov/39425916/) after strand conversion. Preserve all three and [identify the study in the closed finding](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651930039). No dose trend or personal probability follows from those percentages.
+
 ## 19 December · Official Lite b6521ee reports
 
 All eight official HTML files and eight manifests delivered by Lite were byte-identical to the local reports and manifests reviewed on 18 December. The recorded findings and layout checks apply. No further provenance hold for these four pairs.
