@@ -75,3 +75,4 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "tooth decay", kind: "snp", value: "0.085", cites: ["pmid-31235808#q8"], note: "decayed or filled tooth surfaces combined with denture use"}
   - {trait: "gallstones", kind: "family", value: "0.29", cites: ["pmid-12035041#q1"], note: "symptomatic gallstones, one family study"}
   - {trait: "fatty liver", kind: "twin", value: "0.52", cites: ["pmid-26299412#q1"], note: "liver fat measured by MRI; 95% interval 0.31–0.73"}
+  - {trait: "blood bilirubin", kind: "family", value: "0.49", cites: ["pmid-12618960#q1"], note: "Framingham families; much of it sits at the UGT1A1 gene"}
