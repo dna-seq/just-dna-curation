@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Statin 0.2.1 remains held after the five reports
+
+[Status](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651963950). Verified 71882b4 and 68288a6d in all five manifests. All 42 single-site rows matched and 111 checks passed. Three introductions, desktop widths and first expanded rows passed. No prescribing commands or false absence of guidelines. Resolved, missing and partial controls showed the expected distinctions.
+
+For a wholly assumed panel, the summary now separates unconfirmed calls but the combined h4 still states Normal Function. The following text assigns a diplotype and usual risk for five drugs. The local explanation prompt lists assumptions but repeats the same claims. No prompt sent. REQUIREMENTS.md lines 36–37 require unknown. Lite asked for unknown in summary and heading, no personal interpretation or unqualified prompt, then five rerenders. Keep the same module build.
+
 ## 19 December · Strand highlighting correction supersedes the Eyes report pass
 
 [Release status](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651961403). Lite 71882b4 pairs for Lipid 3.0.3, Gut 0.3.1 and Skin 0.4.2 matched all 3,902 findings with 13,648 automated passes. No SD/copy headlines or previous study OR conflicts. Gut shows 15 introductions and two separate proxy groups. Skin shows ten introductions and retains poor-fit warnings. Checked closed and expanded views and three desktop widths.

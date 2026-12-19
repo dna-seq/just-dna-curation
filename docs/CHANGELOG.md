@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Statin 0.2.1 passed the drug wording review. Release remains held because the report labels a wholly assumed panel as normal in the expanded view.
 - Report review found 83 strand-unresolved findings with misleading allele highlighting across four pairs, including the previously cleared Eyes reports. Requested corrected HTML from Lite.
 - statin_response 0.2.1 (test registry, V7 27/27, digest 68288a6d…dc5d): the curator's drug-named diplotype interpretations (a56f95e7) in place of CPIC's prescriber commands, after the model-reviewer's hold on 0.2.0.
 - statin_response: the 3,705 drug lines of spec/diplotypes.csv no longer carry CPIC's prescriber commands as the reader's conclusion; each names its statin, says what the SLCO1B1 result means for it, and sends the reader to the prescriber (model-reviewer's hold of 0.2.0, 651955319).
