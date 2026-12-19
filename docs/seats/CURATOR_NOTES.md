@@ -31,16 +31,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   gut-fatty-liver-source, gut-caries-evidence). Its PROGRESS holds the order.
   Only `<key>.txt` and `<key>.supp-*.txt` are read by check quotes: a publisher full text read in a browser replaces the
   abstract as `<key>.txt` (the abstract kept under manual/).
-- **Promised 2026-12-19, in this order:** (1) statin_response (QUEUE 24, the lead's 651926504): first findings posted (651929003);
-  bring test-sheep/test_statin_response in as modules/statin_response, REQUIREMENTS with three outcome groups (muscle symptoms,
-  rosuvastatin exposure, LDL response), guideline vs exploratory, one star-allele caller and no combined score, rs4149056 T/T
-  limited to its site, an incomplete panel unknown; acceptance cases (resolved, partial coverage, missing call) to just-dna-lite.
-  The SLCO1B1 panel's 36 combinations are all inside statin_response (model-reviewer 651929406). (2) Miao 2022's fatty liver leads
-  as a lower-confidence group (D21). (3) Plain-words headlines where a row shows a bare coefficient (SD or beta), module by module,
-  coefficient kept in the study details (Anton via the lead, 651926835; model-reviewer's skin preview 651895104).
-  Not mine: trait introductions (the module seat, in each README; no vocab copy). Lipid 3.0.1's three strand rows: someone's
-  uncommitted edits in the shared clone already fix them; asked the module seat (651930266).
-  The note helper (gut/common.py) now keeps other seats' sections and every quote id.
+- **State 2026-12-19 ~02:30 CET:** statin_response rows done (b1196e06, corrections 860a60a1; CYP2C9/fluvastatin deferred from
+  v1, 2d9..): the module seat builds; acceptance cases (resolved, partial, missing SLCO1B1 call) go with just-dna-lite at the build.
+  gut_liver_teeth 591 rows (3809d435): both D21 lower-confidence groups in (caries_proxy 41, fatty_liver_proxy 82); module seat asked
+  for the next build (651941235). Plain-words headlines for SD/beta rows: about 1,550 rows in five modules, a shared-format change;
+  put to the lead with a choice (651941674), waiting; regenerate skin and gut the day FORMATS/headline.py change.
+  Generators: gut/car.py and gut/mia.py hold the proxy groups; statin/stat.py the statin rows (titles from source.json, never typed).
+  Not mine: trait introductions (module seat, README), lipid strand rows (module seat, 3.0.2).
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
 - **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
