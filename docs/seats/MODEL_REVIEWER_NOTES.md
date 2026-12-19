@@ -2,7 +2,7 @@
 
 ## 19 December · Statin 0.2.1 cleared on Lite 9908334
 
-[Verified reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619). Both Polygon runs and three private controls match 68288a6d. All 42 single-site findings matched, 111 automated checks passed. Verified closed and expanded rows, desktop widths and all five combined outcomes. With no directly read sites the summary and heading now say unknown and omit personal drug text and the explanation prompt. The pair-to-result lookup table remains generic. No prescribing commands. Only the two public HTML reports were shared and both downloads matched byte for byte. Release hold lifted. Verify production after the module seat publishes.
+[Verified reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619). Both Polygon runs and three private controls match 68288a6d. All 42 single-site findings matched, 111 automated checks passed. Verified closed and expanded rows, desktop widths and all five combined outcomes. With no directly read sites the summary and heading now say unknown and omit personal drug text and the explanation prompt. The pair-to-result lookup table remains generic. No prescribing commands. Only the two public HTML reports were shared and both downloads matched byte for byte. Release hold lifted. Verified the production digest (dc1bce65) against all five manifests and the board link to both reports.
 
 ## 19 December · Four corrected pairs cleared on Lite 221ec6c
 
