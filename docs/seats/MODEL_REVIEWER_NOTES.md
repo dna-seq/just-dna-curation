@@ -2,7 +2,7 @@
 
 ## 19 December · Eyes cleared and Statin held on Lite 211252f
 
-[Eyes and ears 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651955243) passed. Both official reports match Polygon and the 465 exported findings, with 1,834 checks passed. All eight ambiguous dosage labels fixed. Four definitions appear in each. Chromium at 1366, 1500 and 1920 and first expanded details passed. Verified both downloads. Check production after publication.
+[Eyes and ears 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651955243) passed. Both official reports match Polygon and the 465 exported findings, with 1,834 checks passed. All eight ambiguous dosage labels fixed. Four definitions appear in each. Chromium at 1366, 1500 and 1920 and first expanded details passed. Verified both downloads and the board link. Production 066098e4 matches both reviewed manifests.
 
 [Statin 0.2.0 hold](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651955319), source 32d8f193, export af3a8ae3, Polygon sha256:af17f0f905cadb71bd78882577de3fb7e63f730e89964a566aea5b3d7a907220. All 42 single-site findings matched, 111 checks passed on two reports and three private controls. Chromium confirmed visible prescribing commands even in the partial control. 1,865 diplotype conclusions contain “Prescribe”. Curation to replace or omit them. Lite to keep fully inferred calls out of the direct summary and explain missing or partial coverage. Repeat all five including the resolved control. No attachments shared.
 
