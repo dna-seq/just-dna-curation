@@ -26,7 +26,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Module held: gut_liver_teeth** (taken 2026-12-18): 468 rows at 05e9666b, every first-release trait: liver iron, haemorrhoids,
   diverticular disease, fatty liver, gallstones, IBS, inguinal hernia, PBC, Barrett's, tooth decay, stool frequency, EoE, alcohol-related
   cirrhosis (gut/iron.py, hem.py, div.py, fl.py, gal.py, ibs.py, her.py, pbc.py, bar.py, car.py, sto.py, eoe.py, cir.py, in that order; each later script adds its study to an earlier trait's row instead of overwriting
-  it). 0.1.0 (the first 253 rows) is in production (60765dce). The module seat was asked to build the next version (651872898). Later: bilirubin, dental maturation, the research queue. Decisions 6 (fatty liver's
+  it). 0.1.0 (the first 253 rows) is in production (60765dce). The module seat was asked to build the next version (651872898). Bilirubin (gut/bil.py, 49b2de35) and dental maturation (gut/den.py, b2de3481) written 2026-12-19, both in 0.3.2; left: the research queue (Chang 2022's five low-frequency EoE loci, nominal only). Decisions 6 (fatty liver's
   source) and 7 (tooth decay: dentist-counted loci only) wait in human decisions with their defaults applied (keep names
   gut-fatty-liver-source, gut-caries-evidence). Its PROGRESS holds the order.
   Only `<key>.txt` and `<key>.supp-*.txt` are read by check quotes: a publisher full text read in a browser replaces the
