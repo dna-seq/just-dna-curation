@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- statin_response 0.2.1 (test registry, V7 27/27, digest 68288a6d…dc5d): the curator's drug-named diplotype interpretations (a56f95e7) in place of CPIC's prescriber commands, after the model-reviewer's hold on 0.2.0.
 - statin_response: the 3,705 drug lines of spec/diplotypes.csv no longer carry CPIC's prescriber commands as the reader's conclusion; each names its statin, says what the SLCO1B1 result means for it, and sends the reader to the prescriber (model-reviewer's hold of 0.2.0, 651955319).
 - Eyes and ears 0.1.1 passed report review. Statin response 0.2.0 held for inferred results in the direct summary and prescribing commands in patient text.
 - eyes_ears 0.1.1 in production as the new just-dna-seq/eyes_ears (0d5089f2…3973), the reviewed build, after the model-reviewer passed both genomes' reports.

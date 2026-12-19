@@ -1,4 +1,4 @@
-# Statin response genetics (version 0.2.0)
+# Statin response genetics (version 0.2.1)
 
 How inherited differences change what a statin does: how much of the drug reaches the blood, how likely muscle symptoms
 are, and how far LDL cholesterol falls.
@@ -37,8 +37,8 @@ G: a gene and statin the CPIC guideline (PMID 35152405) acts on. E: an explorato
 N: well tested, no clear difference.
 
 Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 118 haplotype definitions, 47
-allele functions and 4,446 diplotypes with CPIC's function phenotype and its recommendation for simvastatin, atorvastatin,
-pravastatin, pitavastatin and lovastatin. The site rows for rs4149056 and rs59502379 speak only for their one site and
+allele functions and 4,446 diplotypes with CPIC's function phenotype and, for simvastatin, atorvastatin, pravastatin,
+pitavastatin and lovastatin, what each result means for that statin. The site rows for rs4149056 and rs59502379 speak only for their one site and
 defer to the full SLCO1B1 result where the genome file gives one.
 
 - **APOE:** each of the two rows counts only the letter at its own site. One site cannot tell the APOE type (e2, e3, e4);
@@ -46,6 +46,12 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.2.1
+
+- The 3,705 SLCO1B1 diplotype lines for the five statins no longer carry CPIC's instructions to prescribers. Each names its
+  statin and says what the result means for blood levels and muscle risk, and that the guideline gives the prescriber
+  specific advice. No line tells the reader to start, stop or change a statin.
 
 ## What changed in 0.2.0
 
