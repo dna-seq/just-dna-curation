@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Trait definition review
+
+Verified all 27 entries against the published README sections for Gut 0.2.0 (7833c44f, Polygon), Eyes 0.1.1 (2a1506b0, Polygon) and Skin 0.4.0 (01f64195, production). These are README entries only. Test HTML placement separately. Five titles differ from the exported categories, including Fatty liver versus Liver fat (MRI). Use exact category keys for lookup.
+
+[Requested a correction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651926302) to Hand eczema. [Rosenberg 2024](https://pubmed.ncbi.nlm.nih.gov/38924601/) reports replication in a separate sample. The abstract lacks a replication estimate. Check both the current registry description and the forthcoming patch before closing this. The statin review is now in the curator queue (b13dd027).
+
 ## 18 December · Statin candidate needs a narrower claim
 
 [Statin response 0.1.3](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_statin_response), digest sha256:444903ee40f96ec5bf3102cd4249b61640b0549c7594d78bc64861fd7eb1614f. The rs4149056 T/T conclusion claims normal uptake and excludes any added risk from SLCO1B1. Its own haplotype table defines *23 by rs373327528 G>A, and the diplotype table labels *1/*23 Decreased Function. A single T/T observation cannot establish the full panel result. This is a source consistency finding. No observed patient conflict is claimed.

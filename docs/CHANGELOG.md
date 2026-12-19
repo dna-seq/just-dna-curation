@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-19
+
+- Verified 27 trait introductions in three registry READMEs. [Review notes](seats/MODEL_REVIEWER_NOTES.md) flag the hand eczema replication wording for correction.
+
 ## 2026-12-18
 
 - READMEs of eyes_ears 0.1.1 and skin_looks 0.4.0 gain "What each trait is" (Anton: section titles need a short plain description); amended in place on the test registry and, for skin_looks, on production (outside the digest). A per-section field waits on just-dna-compiler: format 0.11 refuses one.
