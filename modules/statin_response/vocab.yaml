@@ -30,3 +30,6 @@ significance:
 
 flags:
   - "also_in:"
+
+heritability:   # how heritable each reported trait is (scout, 2026-12-19, Anton: "If it is low heritable the user must know"); muscle symptoms and statin blood levels: none found, unknown
+  - {trait: "LDL lowering on a statin", kind: "family", value: "0.117", cites: ["pmid-30354326#q1"], note: "first-degree relatives who both took a statin; uncertain (standard error 0.086, not significant)"}
