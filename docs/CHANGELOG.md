@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- gut_liver_teeth: bilirubin (Gilbert's syndrome) joins as its 14th trait, one row: UGT1A1 rs6742078, tier A (Coltell 2019, 430 people, replicated in Johnson 2009, 9,464 people); the source's other loci left out (Decision 3).
 - statin_response 0.2.1: README gains "How heritable is it" (LDL lowering on a statin about 12 % in relatives, not significant; muscle symptoms and blood levels: no figure), from the scout's 9b27ce85; amended in place on production and the polygon, no version spent, digest unchanged.
 - statin_response 0.2.1 in production as the new just-dna-seq/statin_response (68288a6d…dc5d), the reviewed build, after the model-reviewer passed both genomes and the three synthetic SLCO1B1 cases.
 - Cleared Statin response 0.2.1 after both reports and three controls passed. The summary and expanded result now agree when no gene positions were read.

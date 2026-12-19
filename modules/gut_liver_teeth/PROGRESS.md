@@ -6,10 +6,13 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: the first release's traits are all written; the module seat builds the next version. Later: bilirubin (a larger study), dental maturation (Decision 4), the research queue.
+- Next: dental maturation (Decision 4), then the research queue; the module seat builds the next version with bilirubin.
 - Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression).
 ## Done
 
+- 2026-12-19, bilirubin (Decision 3; gut/bil.py): one row, UGT1A1 rs6742078, tier A: Coltell 2019's UGT1A1 signal (beta 0.148 mg/dL per T, additive), named
+  in both studies, replicated in Johnson 2009 (9,464 people, P < 5.0 × 10−324). Johnson's full text read from PMC's page (Europe PMC answered 500). Not S: no effect
+  in SD. Coltell's other loci left out (430 people).
 - 2026-12-19, liver fat estimated from blood tests, lower confidence (D21; the curator's gut/mia.py): 82 tier C rows in group
   fatty_liver_proxy from Miao 2022's Table S3 (BOLT-LMM on imputed NAFLD status; BETA read as percentage points of the chance of being
   classed a case; no dosage model stated); rs11727676 keeps its diverticular row and gains the study. Held: 10 insertions, deletions or
