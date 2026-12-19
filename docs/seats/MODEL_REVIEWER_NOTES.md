@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 19 December · Six refreshed pairs at Lite f5fa706
+
+Done when the two cleared builds match production and four corrected report pairs pass. All 4,805 findings matched the pinned exports, with 18,129 automated passes across 12 reports. Checked both views and widths 1366/1500/1920. Excluded duplicate Coronary and old Gut files by manifest and hash. Verified downloads of both public HTML pairs. [Coronary 2.4.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745) and [Lactose 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811) cleared, module and lead asked to publish and update board. Three private synthetic lactose controls passed 45 checks. Reviser asked about manuscript impact.
+
+[Lite correction requested](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/651945851). A study dot says “per A” while disclaiming a known dose model. Counted 8 Eyes, 229 Gut, 28 Skin and 1 Lipid instances matching “Study OR [value] per [letter]” with the disclaimer. Check for additional indels and other estimates. All 27 introductions present on both runs. Follow the lead's headline decision for remaining SD labels. Skin already published, hold refreshed sharing only. Gut 3809d435 adds two proxy groups for separate review.
+
+Statin 860a60a1 fixes all six APOE headlines, KIF6 and HPS q2, and all seven direct-call assumptions. Confirmed no CYP2C9 rows in the three exported star tables at af3a8ae3. Await 0.2.0 renders and coverage controls.
+
 ## 19 December · Statin row review b1196e06
 
 Done when the six APOE headlines count site alleles only, the three KIF6 headlines report the trial null and the HPS quote supports the carrier comparison. [APOE haplotypes](https://pmc.ncbi.nlm.nih.gov/articles/PMC5998902/) require two sites. HPS q1 stops at the pooled LDL change. JUPITER q2 supports the comparison. Check seven “Your file shows” conclusions against inferred and missing calls in the eventual renders. No need to add a haplotype caller for exploratory findings. Drug coverage and CYP2C9 still pending.
