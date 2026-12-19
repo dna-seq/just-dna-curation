@@ -86,15 +86,6 @@ eyes_ears:
   - {trait: "tinnitus", kind: "twin", value: "0.21–0.68", cites: ["pmid-36581688#q1"]}
   - {trait: "vertigo", kind: "snp", value: "0.12–0.23", cites: ["pmid-34620984#q1"], note: "Iceland and UK"}
 
-gut_liver_teeth:
-  - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"]}
-  - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], note: "from sibling risk; point estimate 0.406"}
-  - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], note: "European"}
-  - {trait: "irritable bowel syndrome", kind: "twin", value: "0.0–0.57", cites: ["pmid-34741163#q1"], note: "twin studies disagree widely"}
-  - {trait: "irritable bowel syndrome", kind: "snp", value: "0.0577", cites: ["pmid-34741163#q2"]}
-  - {trait: "stool frequency", kind: "snp", value: "0.073", cites: ["pmid-34957435#q1"]}
-  - {trait: "eosinophilic oesophagitis", kind: "snp", value: "0.19", cites: ["pmid-34506852#q1"]}
-  - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"]}
 
 bones_joints_pain:
   - {trait: "migraine", kind: "twin", value: "0.10–0.57", cites: ["pmid-34294844#q1"], note: "depends on the kind of estimate"}
