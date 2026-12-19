@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Strand highlighting correction supersedes the Eyes report pass
+
+[Release status](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651961403). Lite 71882b4 pairs for Lipid 3.0.3, Gut 0.3.1 and Skin 0.4.2 matched all 3,902 findings with 13,648 automated passes. No SD/copy headlines or previous study OR conflicts. Gut shows 15 introductions and two separate proxy groups. Skin shows ten introductions and retains poor-fit warnings. Checked closed and expanded views and three desktop widths.
+
+The manifest and report agree even when both assume an effect allele on a strand-unconfirmed row. I missed this on Eyes 0.1.1 at 211252f. Always join against the pinned variants.csv strand_unconfirmed flag independently. Affected rows across pairs with strong.effect-allele and its study-allele tooltip: Eyes 15/20, Skin 24/31, Lipid 5/6, Gut 39/50. No personal bars there. Requested Lite suppress marks and counts, add a regression check and privately rerender all four. Done when zero flagged findings suggest a matched personal allele. Hold Lipid and Gut. Replace Eyes attachments and review Skin after publication.
+
 ## 19 December · Statin 0.2.1 pending both reports and three private controls
 
 Verified Polygon sha256:68288a6d8c7bc3156148dcb491cef69d90c4b5f63770788433c3b60ee928dc5d (source a56f95e7, receipt ab656fc6). All 3,705 drug conclusions name the drug, no prescribing commands, no other diplotype fields changed. Lite 71882b4 passed the five targeted summary tests. Verify fully inferred, ambiguous and missing coverage in the rendered summaries and check combined results for commands before lifting the hold.
