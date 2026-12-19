@@ -6,15 +6,15 @@
 ✅ **Replaced in production (16 Dec):** antonkulaga/big_five_personality_snps 2.1.4 → just-dna-seq 3.2.6 (the old one is withdrawn once you run the command in 650560870 with your key) · just-dna-seq/thrombophilia 1.1.3 → 3.0.1 · new: just-dna-seq sleep_rhythm_quirks 1.0.7, skin_looks 0.4.0 · just-dna-seq/longevitymap 1.2.3 → 3.0.1, re-curated (📄 [reports on Anton and Livia](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650741836), model-reviewer checked 14 Dec; the evidence-tier legend still open)
 
 🟡 **Being replaced by our curation:**
-• just-dna-seq/coronary 1.1.3 → our 2.4.1: review passed 19 Dec but for its description, now fixed; refreshed pair rendering (#1)
+• just-dna-seq/coronary 1.1.3 → our 2.4.1: 🟢 review passed 19 Dec, production next (#1)
 • just-dna-seq/vo2max 1.1.3 → our 3.0.0: on the test registry, with the model-reviewer (#16)
-• eric-mods/lactose_tolerance 1.0.5 → our 2.0.1: headlines now give the study's share tested intolerant (5%, 7%, 58%); three synthetic test reports passed; both genomes rendering for the model-reviewer
+• eric-mods/lactose_tolerance 1.0.5 → our 2.0.1: 🟢 review passed 19 Dec, production next (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811)); headlines give the study's share tested intolerant (5%, 7%, 58%)
 
 ⚪ **Queued for re-curation (real values, shared headlines):**
 • antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955) · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
 
 🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
-• Statin response 0.1.3 + the SLCO1B1 panel → one curated module (#24): rows re-curated 19 Dec in three separate groups (muscle symptoms, rosuvastatin levels, LDL response), guideline evidence apart from research; one site's T/T no longer clears the gene; next the module seat builds it
+• Statin response 0.1.3 + the SLCO1B1 panel → one curated module (#24): rows re-curated 19 Dec in three separate groups (muscle symptoms, rosuvastatin levels, LDL response), guideline evidence apart from research; one site's T/T no longer clears the gene; 0.2.0 on the test registry, rendering on both genomes for the model-reviewer
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
