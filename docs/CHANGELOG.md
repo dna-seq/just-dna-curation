@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Cleared Statin response 0.2.1 after both reports and three controls passed. The summary and expanded result now agree when no gene positions were read.
 - In production under just-dna-seq after the model-reviewer passed both genomes' corrected reports: gut_liver_teeth 0.3.1 (6c024120…ddc5, 13 traits, 591 variants) and lipidmetabolism 3.0.3 (f56c8f3d…6395, replacing 1.1.3), each the reviewed build.
 - Cleared corrected Eyes, Skin, Gut and Lipid reports. All 107 strand-unresolved findings now omit personal allele marks and counts. Verified all eight attachments.
 - Statin 0.2.1 passed the drug wording review. Release remains held because the report labels a wholly assumed panel as normal in the expanded view.

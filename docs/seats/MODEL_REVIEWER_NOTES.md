@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Statin 0.2.1 cleared on Lite 9908334
+
+[Verified reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619). Both Polygon runs and three private controls match 68288a6d. All 42 single-site findings matched, 111 automated checks passed. Verified closed and expanded rows, desktop widths and all five combined outcomes. With no directly read sites the summary and heading now say unknown and omit personal drug text and the explanation prompt. The pair-to-result lookup table remains generic. No prescribing commands. Only the two public HTML reports were shared and both downloads matched byte for byte. Release hold lifted. Verify production after the module seat publishes.
+
 ## 19 December · Four corrected pairs cleared on Lite 221ec6c
 
 Rechecked pinned strand flags against both generations. The old reports highlighted alleles on 83 of 107 unresolved findings. The new reports highlight none and show no personal copy counts or bars there. All 4,367 findings matched, 15,482 automated checks passed, and the closed views, first expanded rows and three desktop widths passed. Verified live build digests and downloaded all eight shared files byte for byte.
