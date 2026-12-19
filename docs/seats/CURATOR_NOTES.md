@@ -38,6 +38,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   put to the lead with a choice (651941674), waiting; regenerate skin and gut the day FORMATS/headline.py change.
   Generators: gut/car.py and gut/mia.py hold the proxy groups; statin/stat.py the statin rows (titles from source.json, never typed).
   Not mine: trait introductions (module seat, README), lipid strand rows (module seat, 3.0.2).
+- **Production 2026-12-19 ~03:00 UTC:** statin_response 0.2.1 (new module, dc1bce65), gut_liver_teeth 0.3.1 and
+  lipidmetabolism 3.0.3 (658bf68a), eyes_ears 0.1.1, skin_looks 0.4.2: all passed on both genomes. Further review findings ship
+  as +0.0.1. Open: Anton's pick on headline numbers (https://github.com/longevity-genie/desk/issues/227).
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
 - **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
