@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Production verification and Gut 0.3.0
+
+Confirmed the live just-dna-seq entries for coronary 2.4.1 and lactose_tolerance 2.0.1 against both reviewed digests (receipts ceda529a). The separate eric-mods listing remains at 1.0.5. Both board sources link to the reviewed pairs.
+
+Gut 0.3.0 supersedes 0.2.0 for review. Verified Polygon sha256:8bce46259277903966dd5d63306e60bcb0fad42ce0850a66fccc5aa600804713, source f4d15415, export 2765983d. Both new definitions present. All 82 liver and 41 dental proxy rows are tier C with no weights across 369 genotype records. Each dental row has two studies. Await both reports to check 15 section introductions, separate proxy tables, excluded totals and corrected dosage language.
+
 ## 19 December · Six refreshed pairs at Lite f5fa706
 
 Done when the two cleared builds match production and four corrected report pairs pass. All 4,805 findings matched the pinned exports, with 18,129 automated passes across 12 reports. Checked both views and widths 1366/1500/1920. Excluded duplicate Coronary and old Gut files by manifest and hash. Verified downloads of both public HTML pairs. [Coronary 2.4.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745) and [Lactose 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811) cleared, module and lead asked to publish and update board. Three private synthetic lactose controls passed 45 checks. Reviser asked about manuscript impact.
