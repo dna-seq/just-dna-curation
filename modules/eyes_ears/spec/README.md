@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.1.1)
+# Eyes and ears (version 0.1.2)
 
 This module reads places in your DNA linked to three eye conditions and to the thickness of the cornea, the clear front of the
 eye. The ear and balance traits come in a later version.
@@ -11,11 +11,12 @@ check finds glaucoma early whatever your DNA says.
 | Trait | Variants | Tiers | Source |
 |---|---|---|---|
 | Open-angle glaucoma | 121 | S 1, A 113, B 7 | Gharahkhani 2021 (PMID 33627673) |
-| Corneal thickness | 70 | A 36, B 34 | Choquet 2020 (PMID 32528159) |
+| Corneal thickness | 86 | A 36, B 50 | Choquet 2020 (PMID 32528159) |
 | Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
 
-Every variant is a genome-wide significant lead of its study. S: the odds at least double, and other samples confirm it. A:
+Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
+conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
 confirmed in an independent sample. B: not confirmed that way, and the text says so.
 
 ## What each trait is
@@ -27,7 +28,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
 - **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study
   measured it in 44,039 people of several ancestries. A thin cornea is not a disease, but it goes with keratoconus and
-  affects eye pressure readings.
+  affects eye pressure readings. Its 16 second signals sit near known spots and count only once the nearby one is allowed
+  for; they have their own section, all tier B.
 - **Keratoconus:** the cornea thins and bulges into a cone, blurring sight, usually from the teens. The study compared
   4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
   it from a scan of the cornea.
@@ -51,6 +53,12 @@ All other effects are small. Nothing is summed into a score.
 | Open-angle glaucoma | 17 to 81 % across family studies |
 | Fuchs dystrophy | about 43 %, very uncertain |
 | Keratoconus | no figure read yet |
+
+## What changed in 0.1.2
+
+- Corneal thickness gains 16 second signals from the study's conditional analysis (Supplementary Data 5), in a section of
+  their own, "Corneal thickness, second signals near known spots". The largest, near WNT10A, goes with a cornea about 13
+  micrometres thinner per copy of its less common version, about 2 % of a typical half-millimetre cornea.
 
 ## What changed in 0.1.1
 

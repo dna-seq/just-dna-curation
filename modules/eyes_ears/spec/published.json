@@ -37,5 +37,18 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-19T01:53:52+00:00",
     "source_commit": "3cd83c86"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/eyes_ears@0.1.2",
+    "namespace": "test-just-dna-curation",
+    "name": "eyes_ears",
+    "version": "0.1.2",
+    "owner": null,
+    "artifact_digest": "sha256:058a8f5bb2382209eb6c1a2058aefb2d85cada39a095653493651cd3a64988c4",
+    "content_signature": "sha256:7f7189390920a695467166999e24e60f11db56d04c23d99726d8c41ce3d748d6",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-19T06:50:57+00:00",
+    "source_commit": "3242addb"
   }
 ]
