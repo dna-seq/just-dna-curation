@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Gut 0.3.3 verified on Polygon
+
+Source bcce7589, receipt cf264477, sha256:c8f6182055bae6890bf291f7034e1c0649369c23a347d5a958333ffc2cefafaf. The live README matches the export. Both passages and three downloaded Blood bilirubin genotypes pass the marker wording check. The annotations hash matches. All 1,785 exported genotype records match by rsID, genotype, category, phenotype and conclusion. The 1,788 annotations include both A:AT and AT:A keys for rs5784791. Check at most one finding per genome and verify the full official pair before clearing. Version 0.3.1 remains live.
+
 ## 19 December · Gut 0.3.2 held
 
 [Correction requested](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652022815). Polygon sha256:b47fbff6b4065f133ec0af6fb30f936e4325984c2190c76845e2ba1d9da5699d, source b2de3481, export 2940863e, README cd2f7011. The two local glt3_rc previews at 772e7c69 matched the local run files byte for byte and the digest, but have no registry ID and predate the final heritability text. All 1,158 findings matched, 3,990 checks passed, 18 introductions, 52 unresolved findings without allele marks. Checked first rows and desktop widths. The [dental study table](https://research-information.bris.ac.uk/ws/files/351621186/Main_text_revision_19.09.22_1_.pdf) supports the tier split and effect orientations.
