@@ -31,13 +31,16 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   gut-fatty-liver-source, gut-caries-evidence). Its PROGRESS holds the order.
   Only `<key>.txt` and `<key>.supp-*.txt` are read by check quotes: a publisher full text read in a browser replaces the
   abstract as `<key>.txt` (the abstract kept under manual/).
-- **Promised 2026-12-19 (Anton present):** (1) gut trait introductions: an `intro` text per group in gut_liver_teeth's vocab.yaml
-  (plain definition, what was studied, key limit; D20), then skin and eyes (651896456); the format has no field yet, the module seat
-  and the lead decide how they reach the report. (2) Miao 2022's fatty liver leads as a lower-confidence group (D21). (3) statin_response
-  (QUEUE 24): first findings posted (651929003); next bring test-sheep/test_statin_response in as modules/statin_response, REQUIREMENTS
-  with three outcome groups (muscle symptoms, rosuvastatin exposure, LDL response), guideline vs exploratory, rs4149056 T/T limited to
-  its site, the star-allele call first, an incomplete panel unknown; ask just-dna-lite how an incomplete panel renders. The note helper
-  (gut/common.py) now keeps other seats' sections and every quote id (it had dropped the scout's heritability reading, caught by check rows).
+- **Promised 2026-12-19, in this order:** (1) statin_response (QUEUE 24, the lead's 651926504): first findings posted (651929003);
+  bring test-sheep/test_statin_response in as modules/statin_response, REQUIREMENTS with three outcome groups (muscle symptoms,
+  rosuvastatin exposure, LDL response), guideline vs exploratory, one star-allele caller and no combined score, rs4149056 T/T
+  limited to its site, an incomplete panel unknown; acceptance cases (resolved, partial coverage, missing call) to just-dna-lite.
+  The SLCO1B1 panel's 36 combinations are all inside statin_response (model-reviewer 651929406). (2) Miao 2022's fatty liver leads
+  as a lower-confidence group (D21). (3) Plain-words headlines where a row shows a bare coefficient (SD or beta), module by module,
+  coefficient kept in the study details (Anton via the lead, 651926835; model-reviewer's skin preview 651895104).
+  Not mine: trait introductions (the module seat, in each README; no vocab copy). Lipid 3.0.1's three strand rows: someone's
+  uncommitted edits in the shared clone already fix them; asked the module seat (651930266).
+  The note helper (gut/common.py) now keeps other seats' sections and every quote id.
 - **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
 - **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
 - **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
