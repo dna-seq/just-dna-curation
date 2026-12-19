@@ -23,8 +23,8 @@ groups:
   tg_index: {method: gwas-lead, category: "Triglycerides", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
   hdl_index: {method: gwas-lead, category: "HDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
   lpa_spot: {method: gwas-lead, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
-  functional: {method: published-or, category: "Strong single changes", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
-  legacy: {method: expert-curated, category: "Older candidate variants", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
+  functional: {method: published-or, category: "Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
+  legacy: {method: expert-curated, category: "Blood lipids: older findings kept from earlier versions, lower confidence", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
 
 directions: [higher, lower, unknown]   # on the trait
 orientation: "trait-raising: the allele that goes with a higher level of the fat, or with higher odds of coronary disease"
