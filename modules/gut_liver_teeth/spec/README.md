@@ -128,7 +128,8 @@ Nothing is summed into a score.
 | Gallstones | about 29 % from one family study (symptomatic gallstones) |
 | Fatty liver | about 52 % in one twin study of MRI liver fat (31 to 73 %) |
 | Bilirubin | about 49 % from one family study, much of it at the UGT1A1 gene |
-| Primary biliary cholangitis, alcohol-related cirrhosis, tooth development | no figure read yet |
+| Tooth development in children | none published for development seen on X-rays; 71 to 96 % in one twin study of when the first baby teeth come through; about 25 % from common DNA spots for the number of baby teeth in infancy |
+| Primary biliary cholangitis, alcohol-related cirrhosis | no figure read yet |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
