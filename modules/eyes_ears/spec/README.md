@@ -18,6 +18,23 @@ check finds glaucoma early whatever your DNA says.
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and other samples confirm it. A:
 confirmed in an independent sample. B: not confirmed that way, and the text says so.
 
+## What each trait is
+
+Each entry says what the trait is, what the study measured, and the main limit. The report lists one section per trait.
+
+- **Open-angle glaucoma:** slow damage to the optic nerve, often with raised pressure in the eye, that narrows side vision
+  without pain until late. The study combined 21 studies, 34,179 people with glaucoma and 349,321 without, of European,
+  Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
+- **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study
+  measured it in 44,039 people of several ancestries. A thin cornea is not a disease, but it goes with keratoconus and
+  affects eye pressure readings.
+- **Keratoconus:** the cornea thins and bulges into a cone, blurring sight, usually from the teens. The study compared
+  4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
+  it from a scan of the cornea.
+- **Fuchs corneal dystrophy:** the inner cell layer of the cornea slowly fails, so the cornea swells and sight clouds, mostly
+  after middle age. The study compared 3,970 people with it with 333,794 without, mostly in the Million Veteran Program.
+  The TCF4 spot here marks, but does not measure, the DNA repeat thought to cause most cases.
+
 ## The two large effects
 
 - **MYOC rs74315329, glaucoma:** 5.47 times the odds with the rare version.
