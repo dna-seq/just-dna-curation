@@ -8,8 +8,12 @@ The curator's order of work for this module, and why that order.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
 - Next: the first release's traits are all written; the module seat builds the next version. Later: bilirubin (a larger study), dental maturation (Decision 4), the research queue.
 - Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression).
-- Next, D21: Miao 2022's fatty liver leads as a lower-confidence group.
 ## Done
+
+- 2026-12-19, liver fat estimated from blood tests, lower confidence (D21; the curator's gut/mia.py): 82 tier C rows in group
+  fatty_liver_proxy from Miao 2022's Table S3 (BOLT-LMM on imputed NAFLD status; BETA read as percentage points of the chance of being
+  classed a case; no dosage model stated); rs11727676 keeps its diverticular row and gains the study. Held: 10 insertions, deletions or
+  leads with no rs number, and rs1926736 (Ensembl record not read).
 
 - 2026-12-19, tooth decay or dentures, lower confidence (D21, Anton): 41 tier C rows in group caries_proxy from Shungin 2019's
   combined analysis, each with its DMFS-alone result as a second study; 3 insertions or deletions and the X variant held.

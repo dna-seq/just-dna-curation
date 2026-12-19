@@ -78,3 +78,31 @@ studies:
   sample_unit: individuals
   n_cases: 78399
   curator: claude-opus-5-5
+- note: pmid-35047847
+  quote: q21
+  role: other
+  trait: fatty_liver
+  population: >-
+    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and body-measure
+    score
+  ancestry:
+  - EUR
+  p_value: '2.8e-10'
+  p_value_num: 2.8e-10
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.9787
+  effect_measure: beta
+  effect_unit: >-
+    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
+    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3
+  sample_size: 137048
+  n_cases: 28396
+  sample_unit: individuals
+  curator: claude-opus-5-5
+flags:
+- token: locus_overlap:fatty_liver
+  cites:
+  - pmid-35047847#q21

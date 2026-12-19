@@ -30,6 +30,7 @@ groups:   # one per trait, so the export's category names it
   haemorrhoids_lead: {method: gwas-lead, category: "Haemorrhoids", source: "Zheng 2021, PMID 33888516, Supplementary Table S2"}
   diverticular_lead: {method: gwas-lead, category: "Diverticular disease", source: "Wu 2023, PMID 37492107, Table S6"}
   fatty_liver_lead: {method: gwas-lead, category: "Fatty liver", source: "Chen 2023, PMID 37709864, Table 1 and Supplementary Table 3"}
+  fatty_liver_proxy: {method: gwas-lead, category: "Liver fat estimated from blood tests, lower confidence", source: "Miao 2022, PMID 35047847, Table S3"}
   gallstones_lead: {method: gwas-lead, category: "Gallstones", source: "Fairfield 2022, PMID 34651315, Table 1"}
   ibs_lead: {method: gwas-lead, category: "Irritable bowel syndrome", source: "Eijsbouts 2021, PMID 34741163, Table 2"}
   hernia_lead: {method: gwas-lead, category: "Inguinal hernia", source: "Fadista 2022, PMID 35680855, Supplementary Data 3"}
@@ -47,7 +48,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead, caries_proxy, stool_lead, eoe_lead, cirrhosis_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, fatty_liver_proxy, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead, caries_proxy, stool_lead, eoe_lead, cirrhosis_lead]
 
 significance:
   significant: 5.0e-8

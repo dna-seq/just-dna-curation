@@ -1,0 +1,85 @@
+rsid: rs10108430
+gene: NDUFAF6
+group: fatty_liver_proxy
+trait: fatty_liver
+verdict: added
+verdict_reason: >-
+  A lead of Miao 2022's GWAS of fatty liver estimated from blood tests, Table S3 (pmid-35047847#q46): ALLELE1 C against T,
+  BETA 0.00513533, P 1.7e-08; 28,396 imputed cases and 108,652 controls (pmid-35047847#q1); BOLT-LMM, a linear model on the
+  0/1 status (pmid-35047847#q2), so BETA x 100 is percentage points. Tier C: the cases are estimated, not imaged (REQUIREMENTS
+  Decision 6, D21); shown in its own lower-confidence group. Frequency: 1000 Genomes Europeans. No weight. Gene: the table's,
+  a label.
+tier:
+  value: C
+  cites:
+  - pmid-35047847#q46
+  - pmid-35047847#q1
+effect:
+  effect_allele: C
+  effect_size: 0.51
+  effect_measure: beta
+  effect_unit: >-
+    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
+    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35047847#q46
+  - pmid-35047847#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Liver-fat estimate: 2 C (+0.51 pts)'
+  conclusion: >-
+    At this spot near the NDUFAF6 gene you carry two copies of the C version. This finding is lower confidence: in UK Biobank,
+    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
+    so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went with a 0.51 percentage point
+    higher chance of being classed that way (P = 1.7e-8); the study does not state how two copies compare with one. The C
+    version is the less common one in Europeans, on about 48 % of chromosomes. Weight, diet and alcohol matter far more than
+    one spot. A scan or a doctor's check shows liver fat; this result does not.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Liver-fat estimate: 1 C (+0.51 pts)'
+  conclusion: >-
+    At this spot near the NDUFAF6 gene you carry one copy of the C version and one of the T version. This finding is lower
+    confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and body
+    measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went
+    with a 0.51 percentage point higher chance of being classed that way (P = 1.7e-8); the study does not state how two copies
+    compare with one. The C version is the less common one in Europeans, on about 48 % of chromosomes. Weight, diet and alcohol
+    matter far more than one spot. A scan or a doctor's check shows liver fat; this result does not.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Liver-fat estimate: 0 C copies'
+  conclusion: >-
+    At this spot near the NDUFAF6 gene you carry two copies of the T version. This finding is lower confidence: in UK Biobank,
+    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
+    so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went with a 0.51 percentage point
+    higher chance of being classed that way (P = 1.7e-8); the study does not state how two copies compare with one. The C
+    version is the less common one in Europeans, on about 48 % of chromosomes. Weight, diet and alcohol matter far more than
+    one spot. A scan or a doctor's check shows liver fat; this result does not.
+studies:
+- note: pmid-35047847
+  quote: q46
+  role: anchor
+  trait: fatty_liver
+  population: >-
+    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and body-measure
+    score
+  ancestry:
+  - EUR
+  p_value: '1.7e-08'
+  p_value_num: 1.7e-08
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.5135
+  effect_measure: beta
+  effect_unit: >-
+    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
+    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+  study_design: gwas
+  statistical_test: BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3
+  sample_size: 137048
+  n_cases: 28396
+  sample_unit: individuals
+  curator: claude-opus-5-5
