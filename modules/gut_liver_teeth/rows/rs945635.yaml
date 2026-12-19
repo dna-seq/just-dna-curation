@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'PBC: strand unresolved'
+  phenotype: 'Biliary cholangitis: strand unresolved'
   conclusion: >-
     At this spot near the FCRL3 gene you carry two copies of the G version. Primary biliary cholangitis (PBC) is a rare, slowly
     progressing liver disease in which the immune system damages the small bile ducts; most people with it are women over
@@ -40,7 +40,7 @@ genotypes:
     without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
 - genotype: C/G
   state: neutral
-  phenotype: 'PBC: strand unresolved'
+  phenotype: 'Biliary cholangitis: strand unresolved'
   conclusion: >-
     At this spot near the FCRL3 gene you carry one copy of the G version and one of the C version. Primary biliary cholangitis
     (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most people
@@ -53,7 +53,7 @@ genotypes:
     antibody test find it.
 - genotype: C/C
   state: neutral
-  phenotype: 'PBC: strand unresolved'
+  phenotype: 'Biliary cholangitis: strand unresolved'
   conclusion: >-
     At this spot near the FCRL3 gene you carry two copies of the C version. Primary biliary cholangitis (PBC) is a rare, slowly
     progressing liver disease in which the immune system damages the small bile ducts; most people with it are women over
