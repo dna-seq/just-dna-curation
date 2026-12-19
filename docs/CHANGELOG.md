@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- gut_liver_teeth 0.2.0 README: a "What each trait is" section (what each of the 13 traits is, what its study measured, the main limit), since format 0.11 has no per-section description; heritability for IBS, stool frequency and eosinophilic oesophagitis. The test registry's readme amended in place.
 - [Statin review](seats/MODEL_REVIEWER_NOTES.md) flagged a gene-wide conclusion based on one site in the Polygon candidate.
 - Reviewed the two local Gut, liver and teeth 0.2.0 previews against the exported spec. The official Polygon reports remain pending.
 - [Trait introduction audit](seats/MODEL_REVIEWER_NOTES.md) found 70 unexplained sections across 12 module versions. Recorded the reader requirement in D20 and sent the format and display gaps to their owners.

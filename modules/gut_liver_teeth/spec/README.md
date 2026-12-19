@@ -27,6 +27,54 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and another group confirms it.
 A: confirmed in an independent sample, same version and direction. B: not confirmed that way, and the text says so.
 
+## What each trait is
+
+Each entry says what the trait is, what the study measured, and the main limit. The report lists one section per trait.
+
+**Gut**
+
+- **Diverticular disease:** small pouches in the wall of the large bowel that can become inflamed. The study compared 78,399
+  people with the disease with 645,973 without, in UK Biobank, FinnGen and BioVU. Pouches are common with age, and most
+  people never have symptoms.
+- **Haemorrhoids:** swollen veins in and around the back passage that can bleed or itch. The study pooled five large groups,
+  23andMe and UK Biobank among them. Mild ones are very common and often never recorded.
+- **Inguinal hernia:** tissue pushing through a weak spot in the belly wall near the groin, far more common in men. The study
+  used UK Biobank and groups in Finland, Estonia and Denmark. A doctor assesses a hernia.
+- **Stool frequency:** how many times a day a person opens their bowels, as they reported it themselves. Each spot shifts this
+  by a tiny fraction; diet, fluids and medicines matter far more.
+- **Irritable bowel syndrome (IBS):** a long-lasting bowel complaint, belly pain with diarrhoea, constipation or both, with no
+  visible damage. The study compared 53,400 people with IBS, by symptom questionnaire, their own report of a diagnosis or
+  health records, with 433,201 without.
+  Its causes are not well understood, and genes explain little of it.
+
+**Gullet**
+
+- **Barrett's oesophagus:** the lining of the lower gullet changes after years of acid reflux. The study compared 16,790
+  people with it with 32,476 without. It slightly raises the chance of gullet cancer, so doctors may
+  watch it with repeat camera tests.
+- **Eosinophilic oesophagitis:** an allergic inflammation of the gullet that makes swallowing hard, often in children and
+  young adults. The study compared 1,930 diagnosed people with 13,634 without; it is small, and its findings are not yet
+  confirmed elsewhere.
+
+**Liver and gallbladder**
+
+- **Gallstones:** hard lumps that form in the gallbladder from bile; many cause no symptoms. The study compared 28,627 people
+  with gallstones in UK Biobank with 348,373 without, and checked the leads in FinnGen.
+- **Primary biliary cholangitis (PBC):** a rare long-term condition in which the body's own immune system slowly damages the
+  small bile ducts in the liver; it mostly affects women. The study compared 8,021 diagnosed people with 16,489 without.
+  Even with risk versions, very few people develop it.
+- **Liver fat (MRI):** the share of the liver that is fat, measured by an MRI scan in UK Biobank. It is a measure, not a
+  diagnosis of fatty liver disease.
+- **Alcohol-related cirrhosis:** scarring of the liver from heavy drinking. The study compared heavy drinkers who developed
+  cirrhosis (2,071) with heavy drinkers who did not (10,444). Without heavy drinking these spots say little.
+- **Liver iron (MRI):** the amount of iron stored in the liver, measured by an MRI scan in 8,289 people. Too much iron over
+  years can harm the liver; a blood test of iron and ferritin checks it.
+
+**Teeth**
+
+- **Tooth decay:** the number of decayed, missing and filled tooth surfaces a dentist counted, in 26,792 people. Brushing,
+  fluoride, sugar and dental visits matter far more than these spots.
+
 ## The largest effects
 
 - **ABCG8 rs11887534 (D19H), gallstones:** 2.01 times the odds per copy in UK Biobank, 2.29 in FinnGen.
@@ -46,7 +94,10 @@ Nothing is summed into a score.
 | Haemorrhoids | about 5 % |
 | Liver iron | about 7 % |
 | Diverticular disease | about 11 % (36 to 46 % from family studies) |
-| The other ten traits | no figure read yet |
+| Irritable bowel syndrome | about 6 % (0 to 57 % in twin studies, which disagree widely) |
+| Stool frequency | about 7 % |
+| Eosinophilic oesophagitis | about 19 % |
+| The other seven traits | no figure read yet |
 
 Where a figure is known it is low: most of the differences between people come from something other than these DNA spots.
 
