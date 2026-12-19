@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.2)
+# Gut, liver and teeth (version 0.3.3)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -135,7 +135,9 @@ Where a share from common DNA spots is known, it is low: most of the differences
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
 
-## What changed in 0.3.2
+## What changed in 0.3.3
+
+0.3.2 was held in review and never released; 0.3.3 carries its additions with the bilirubin marker worded as a marker.
 
 - **Blood bilirubin**: UGT1A1 rs6742078, tier A, a marker that often travels with the change linked to Gilbert's
   syndrome; its headline in mg/dL of blood bilirubin per copy.
