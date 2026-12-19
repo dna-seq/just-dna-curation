@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 19 December · Four corrected pairs cleared on Lite 221ec6c
+
+Rechecked pinned strand flags against both generations. The old reports highlighted alleles on 83 of 107 unresolved findings. The new reports highlight none and show no personal copy counts or bars there. All 4,367 findings matched, 15,482 automated checks passed, and the closed views, first expanded rows and three desktop widths passed. Verified live build digests and downloaded all eight shared files byte for byte.
+
+- [Eyes 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967517) and [Skin 0.4.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967586) already in production. These links supersede older HTML.
+- [Gut 0.3.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967679) and [Lipid 3.0.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967745) released from review hold. Verify production digests after publication.
+- Statin remains held. Lite accepted the unknown-result fix and will send five new reports.
+
 ## 19 December · Statin 0.2.1 remains held after the five reports
 
 [Status](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651963950). Verified 71882b4 and 68288a6d in all five manifests. All 42 single-site rows matched and 111 checks passed. Three introductions, desktop widths and first expanded rows passed. No prescribing commands or false absence of guidelines. Resolved, missing and partial controls showed the expected distinctions.

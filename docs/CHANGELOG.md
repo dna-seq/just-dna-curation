@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Cleared corrected Eyes, Skin, Gut and Lipid reports. All 107 strand-unresolved findings now omit personal allele marks and counts. Verified all eight attachments.
 - Statin 0.2.1 passed the drug wording review. Release remains held because the report labels a wholly assumed panel as normal in the expanded view.
 - Report review found 83 strand-unresolved findings with misleading allele highlighting across four pairs, including the previously cleared Eyes reports. Requested corrected HTML from Lite.
 - statin_response 0.2.1 (test registry, V7 27/27, digest 68288a6d…dc5d): the curator's drug-named diplotype interpretations (a56f95e7) in place of CPIC's prescriber commands, after the model-reviewer's hold on 0.2.0.
