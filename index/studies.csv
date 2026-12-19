@@ -6,6 +6,7 @@ pmid-10477778,10477778,,,,,thrombophilia,rs6025
 pmid-10666427,10666427,,,,,thrombophilia,rs6025
 pmid-11723016,11723016,,,,,thrombophilia,rs5918
 pmid-11788828,11788828,,Identification of a variant associated with adult-type hypolactasia.,abstract,lactose_tolerance,lactose_tolerance,rs182549|rs4988235
+pmid-12035041,12035041,,Gallstones: genetics versus environment.,abstract,,,
 pmid-12783984,12783984,,Associations between cardiorespiratory responses to exercise and the C34T AMPD1 gene polymorphism in the HERITAGE Family Study.,abstract,vo2max,vo2max,rs17602729
 pmid-12879365,12879365,,,,,bodybuilding,rs1815739
 pmid-12914565,12914565,,,,,lactose_tolerance,rs182549
@@ -106,6 +107,7 @@ pmid-25435667,25435667,,THE GSTP1 c.313A>G POLYMORPHISM MODULATES THE CARDIORESP
 pmid-25628389,25628389,,SH2B3 Is a Genetic Determinant of Cardiac Inflammation and Fibrosis.,abstract,,,
 pmid-25961374,25961374,,Heritability of personality: A meta-analysis of behavior genetic studies.,full_text,,,
 pmid-25963972,25963972,,Genetics of skin color variation in Europeans: genome-wide association studies with functional follow-up.,supplement,skin_looks,,rs4268748|rs6059655|rs12203592|rs12913832|rs16891982
+pmid-26299412,26299412,,Heritability of Hepatic Fibrosis and Steatosis Based on a Prospective Twin Study.,full_text,,,
 pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs501120|rs964184|rs1122608|rs3184504|rs11206510|rs17228212|rs17514846|rs55730499
 pmid-26436499,26436499,,Male-specific association of the APC rs383830 T allele with the risk of coronary heart disease.,abstract,coronary,coronary,rs383830
 pmid-26629186,26629186,,,,,lipidmetabolism,rs676210
@@ -173,7 +175,7 @@ pmid-31194737,31194737,,Genome-wide association study of multisite chronic pain 
 pmid-31226389,31226389,,Genetic studies of abdominal MRI data identify genes regulating hepcidin as major determinants of liver iron concentration.,full_text,gut_liver_teeth,,rs855791|rs1799945|rs1800562
 pmid-31228190,31228190,,Genetic variation at the coronary artery disease risk locus GUCY1A3 modifies cardiovascular disease prevention effects of aspirin.,abstract,,coronary,rs7692387|rs12413409
 pmid-31229521,31229521,,Heritability of glaucoma and glaucoma-related endophenotypes: Systematic review and meta-analysis.,abstract,,,
-pmid-31235808,31235808,,Genome-wide analysis of dental caries and periodontitis combining clinical and self-reported data.,supplement,gut_liver_teeth,,rs1122171|rs72748935
+pmid-31235808,31235808,,Genome-wide analysis of dental caries and periodontitis combining clinical and self-reported data.,supplement,gut_liver_teeth,,rs263771|rs898797|rs1108343|rs1122171|rs1352724|rs1482698|rs1569414|rs2046850|rs2072693|rs2238651|rs2652452|rs3820640|rs3865314|rs4816017|rs4971099|rs6495046|rs7217268|rs7429279|rs7852129|rs7918807|rs8054556|rs9366651|rs9831002|rs9905793|rs10048146|rs10772314|rs10811723|rs10851907|rs10987008|rs11672900|rs11676272|rs28822480|rs34559440|rs55769264|rs57067187|rs61790808|rs62106258|rs72694438|rs72748935|rs80270335|rs121908120|rs149467613|rs185566659
 pmid-31354890,31354890,,Polymorphisms -455G/A and -148C/T and Fibrinogen Plasmatic Level as Risk Markers of Coronary Disease and Major Adverse Cardiovascular Events.,full_text,thrombophilia,thrombophilia,rs1800790
 pmid-31420334,31420334,,,,,thrombophilia,rs4524|rs2036914|rs2519093
 pmid-31518406,31518406,,Phenome-wide investigation of health outcomes associated with genetic predisposition to loneliness.,full_text,big_five_personality_snps,big_five_personality_snps,rs599550|rs773020|rs74338595

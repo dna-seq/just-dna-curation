@@ -21,7 +21,7 @@ tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele for a condition, or >= 0.5 SD for a measure), robustly replicated"}
   - {name: A, priority: high, holds: "a lead of the source GWAS that replicated: in a sample independent of the one it was found in (P < 0.05, same allele and direction); waits while independence is unknown"}
   - {name: B, priority: medium, holds: "a lead of the source GWAS (P < 5e-8) with no such replication: none was run, or it did not reach P < 0.05 (the row says which)"}
-  - {name: C, priority: low, holds: "not genome-wide significant for the trait (a suggestive lead, a multi-trait locus, a small study's hit): research queue, not released"}
+  - {name: C, priority: low, holds: "not genome-wide significant for the trait (a suggestive lead, a multi-trait locus, a small study's hit): research queue; shown only in a group of its own marked lower confidence (D21)"}
   - {name: D, priority: low, holds: "contradicted convincingly: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
 neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 2)
 
@@ -36,6 +36,7 @@ groups:   # one per trait, so the export's category names it
   pbc_lead: {method: gwas-lead, category: "Primary biliary cholangitis", source: "Cordell 2021, PMID 34033851, Supplementary Table 1"}
   barretts_lead: {method: gwas-lead, category: "Barrett's oesophagus", source: "Schröder 2023, PMID 35882562, Table 1"}
   caries_lead: {method: gwas-lead, category: "Tooth decay", source: "Shungin 2019, PMID 31235808, Supplementary Data 3"}
+  caries_proxy: {method: gwas-lead, category: "Tooth decay or dentures (self-reported), lower confidence", source: "Shungin 2019, PMID 31235808, Supplementary Data 3"}
   stool_lead: {method: gwas-lead, category: "Stool frequency", source: "Bonfiglio 2021, PMID 34957435, Table 1"}
   eoe_lead: {method: gwas-lead, category: "Eosinophilic oesophagitis", source: "Chang 2022, PMID 34506852, Table II"}
   cirrhosis_lead: {method: gwas-lead, category: "Alcohol-related cirrhosis", source: "Schwantes-An 2021, PMID 32853455, Table 1"}
@@ -46,7 +47,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead, stool_lead, eoe_lead, cirrhosis_lead]
+    groups: [liver_iron_lead, haemorrhoids_lead, diverticular_lead, fatty_liver_lead, gallstones_lead, ibs_lead, hernia_lead, pbc_lead, barretts_lead, caries_lead, caries_proxy, stool_lead, eoe_lead, cirrhosis_lead]
 
 significance:
   significant: 5.0e-8
@@ -69,3 +70,5 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "Barrett's oesophagus", kind: "snp", value: "0.174", cites: ["pmid-35882562#q22"], note: "liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma"}
   - {trait: "inguinal hernia", kind: "snp", value: "0.123", cites: ["pmid-35680855#q77"], note: "liability scale, LD score regression; the paper's other two methods give lower values"}
   - {trait: "tooth decay", kind: "snp", value: "0.085", cites: ["pmid-31235808#q8"], note: "decayed or filled tooth surfaces combined with denture use"}
+  - {trait: "gallstones", kind: "family", value: "0.29", cites: ["pmid-12035041#q1"], note: "symptomatic gallstones, one family study"}
+  - {trait: "fatty liver", kind: "twin", value: "0.52", cites: ["pmid-26299412#q1"], note: "liver fat measured by MRI; 95% interval 0.31–0.73"}

@@ -126,3 +126,13 @@ review runs after, and its changes go out as the next patch version.
 He added “I think it is relevant for most of the modules, so we have to review them”.
 Give readers a short explanation where they encounter the trait. A heading and count alone assume
 they already know the condition. A module summary alone leaves individual traits unexplained.
+
+## D21 — Lower-confidence findings in their own table (2026-12-19)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651893776), asked whether tooth decay should show only the loci
+found in dentist-counted decay: "why not just have a table that is marked as low confidence in report?" Findings that rest on a proxy
+(self-reported dentures for tooth decay; liver fat estimated from blood tests) are shown, as tier C rows in a group of their own whose
+title names what was measured and says lower confidence; the direct findings stay in the main table, and the proxy rows count in no
+total (the model-reviewer's condition, 651894551). Rejected: holding them in a research queue unseen (the default of gut_liver_teeth's
+Decision 7), which left 45 published loci out of the report. Amends the plan review's "C findings go to a research queue" for such groups.
+

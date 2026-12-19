@@ -1,0 +1,114 @@
+rsid: rs34559440
+gene: KCNJ2
+group: caries_proxy
+trait: caries
+verdict: added
+verdict_reason: >-
+  A lead of Shungin 2019's combined DMFS/dentures analysis, Supplementary Data 3 (pmid-31235808#q45): T frequency 0.68, combined
+  standardised beta -0.016(0.0028), P 1.14e-08 (pmid-31235808#q9); DMFS alone beta -0.0012(0.0093), P 0.89, not genome-wide;
+  dentures alone beta -0.036(0.006), P 2.6e-09; written here for the less common C. Tier C: genome-wide only with the dentures
+  proxy (REQUIREMENTS Decision 7), shown in its own lower-confidence table at Anton's word (2026-12-19). No weight. Gene:
+  the paper's locus name, the closest protein-coding gene, a label.
+tier:
+  value: C
+  cites:
+  - pmid-31235808#q45
+  - pmid-31235808#q9
+effect:
+  effect_allele: C
+  effect_size: 0.016
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of the combined score of DMFS and self-reported dentures (standardised regression coefficient) per
+    copy of the effect allele; z-score meta-analysis of additive models
+  effect_model: per_allele
+  oriented_from: T
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-31235808#q45
+  - pmid-31235808#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Decay/dentures: 2 C (+0.016 SD)'
+  conclusion: >-
+    At this spot near the KCNJ2 gene you carry two copies of the C version. This finding is lower confidence: it comes from
+    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
+    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the C version went
+    with 0.016 standard deviations more (P = 1.1e-8); decay counted by dentists alone did not reach the usual bar for this
+    spot (P = 0.89). It has not been confirmed in a separate group of people. The C version is the less common one, on about
+    32 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
+    spot. This is not a diagnosis: a dental check finds decay.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Decay/dentures: 1 C (+0.016 SD)'
+  conclusion: >-
+    At this spot near the KCNJ2 gene you carry one copy of the C version and one of the T version. This finding is lower confidence:
+    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants
+    said they wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the C version
+    went with 0.016 standard deviations more (P = 1.1e-8); decay counted by dentists alone did not reach the usual bar for
+    this spot (P = 0.89). It has not been confirmed in a separate group of people. The C version is the less common one, on
+    about 32 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than
+    one spot. This is not a diagnosis: a dental check finds decay.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Decay/dentures: 0 C copies'
+  conclusion: >-
+    At this spot near the KCNJ2 gene you carry two copies of the T version. This finding is lower confidence: it comes from
+    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
+    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the C version went
+    with 0.016 standard deviations more (P = 1.1e-8); decay counted by dentists alone did not reach the usual bar for this
+    spot (P = 0.89). It has not been confirmed in a separate group of people. The C version is the less common one, on about
+    32 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
+    spot. This is not a diagnosis: a dental check finds decay.
+studies:
+- note: pmid-31235808
+  quote: q45
+  role: anchor
+  trait: caries
+  population: >-
+    GLIDE (26,792 people examined by dentists) with UK Biobank (77,714 who reported dentures, 383,317 who did not)
+  ancestry:
+  - EUR
+  - AMR
+  p_value: '1.14e-08'
+  p_value_num: 1.14e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.016
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of the combined score of DMFS and self-reported dentures (standardised regression coefficient) per
+    copy of the effect allele; z-score meta-analysis of additive models
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    z-score meta-analysis weighted by effective sample size of DMFS (GLIDE) and dentures (UK Biobank); Supplementary Data
+    3
+  sample_size: 487822
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-31235808
+  quote: q45
+  role: other
+  trait: caries
+  population: >-
+    GLIDE consortium, nine studies with a dental examination (European ancestry and one Hispanic/Latino study): 26,792 participants
+  ancestry:
+  - EUR
+  - AMR
+  p_value: '0.89'
+  p_value_num: 0.89
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: -0.0012
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the effect
+    allele; linear regression, additive model
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3
+  sample_size: 26792
+  sample_unit: individuals
+  curator: claude-opus-5-5

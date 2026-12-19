@@ -118,3 +118,6 @@ Each has a default the curator follows now; none blocks work.
    genome-wide (2 loci, tier B), the other 45 tier C in the research queue, as "a multi-trait locus not genome-wide for the
    trait alone" (tier C above). Against it: the teeth section holds two rows, and 45 published loci, WNT10A among them, are
    left out.
+   Amended 2026-12-19 by Anton (D21 in docs/DECISIONS.md): the 45 are shown, 41 as tier C rows in their own group, "Tooth decay or
+   dentures (self-reported), lower confidence" (3 insertions or deletions and an X variant held); Miao 2022's fatty liver leads follow
+   the same way.

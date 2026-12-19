@@ -7,8 +7,12 @@ The curator's order of work for this module, and why that order.
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
 - Next: the first release's traits are all written; the module seat builds the next version. Later: bilirubin (a larger study), dental maturation (Decision 4), the research queue.
-- Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression). Shungin 2019's 45 caries loci genome-wide only with the dentures proxy (Decision 7).
+- Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression).
+- Next, D21: Miao 2022's fatty liver leads as a lower-confidence group.
 ## Done
+
+- 2026-12-19, tooth decay or dentures, lower confidence (D21, Anton): 41 tier C rows in group caries_proxy from Shungin 2019's
+  combined analysis, each with its DMFS-alone result as a second study; 3 insertions or deletions and the X variant held.
 
 - 2026-12-18, alcohol-related cirrhosis, Schwantes-An 2021 (the curator's gut/cir.py; corpus/pmid-32853455.md): 4 rows, Table 1's meta-analysis
   leads (GenomALC, UK Biobank, Buch et al.; 2,071 cases, 10,444 heavy-drinking controls), OR per copy, all B (every sample in the meta-analysis;
