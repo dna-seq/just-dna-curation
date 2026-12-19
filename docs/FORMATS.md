@@ -106,8 +106,10 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
   an effect's size, and a genotype is never paraphrased as "in between", "same" or "different" in place of the value
   (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?"). The headline names the trait in
-  plain words before the count, with a plain unit ("Skin lightness · 1 A (+0.06 SD each)", "Coronary disease: 2 T (OR
-  1.08/copy)"), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
+  plain words before the count, with a value a reader can picture ("Coronary disease: 2 T (OR 1.08/copy)", "LDL: 1 T
+  (+2.1 mg/dL each)"); a beta in standard deviations, in no unit or "as reported" gives the direction only ("Lighter
+  hair: 2 A"), its value in the study details and the report's bar (Anton, 2026-12-18: "beta -0.064 as reported ... is
+  read like jibberish for non expert"; https://github.com/longevity-genie/desk/issues/227, option 1 by default), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
   0.1.0's report: "the report is disgrace"). The named allele is the row's
   effect allele (its effect's, else its anchor study's), the one the report bolds: a headline counts its copies
   ("G copies: 1 (-0.0169 each)"), never the other allele's (the model-reviewer, 2026-12-13: Big Five 3.2.0's reports
@@ -166,7 +168,7 @@ The collapsed row, in this order (what the row's fields give; just-dna-lite rend
 
 **Headlines the export writes.** `vocab.yaml` `headline` maps each trait to `{name, unit, higher, lower}` (unit only for
 a beta). For a genotype whose row gives no `phenotype`, the export writes it from the effect: `<higher|lower>: k E (±b
-unit/copy)` for a beta, `<higher|lower>: k E (OR x/copy)` for an OR or HR, `<name>: 0 E copies` for none, "/copy" only
+unit/copy)` for a beta (`<higher|lower>: k E` where the unit is SD, none or "as reported"), `<higher|lower>: k E (OR x/copy)` for an OR or HR, `<name>: 0 E copies` for none, "/copy" only
 where the row states a per-copy model; a carrier model, no effect or an unmapped trait writes nothing, so the row keeps its
 own. A written `phenotype` overrides. `curate headlines MODULE [-v]` compares each written headline with the generated one
 (same, different, none generated), so the same ones can be dropped.

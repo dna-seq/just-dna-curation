@@ -4,6 +4,16 @@ passes in one day). docs/FORMATS.md, "The report every module shares", gives the
 from __future__ import annotations
 
 MINUS = "−"
+# A beta in one of these units is a coefficient a reader cannot picture: its headline gives the direction only, and the
+# value stays in the study details and the report's bar (Anton, 2026-12-18: "beta -0.064 as reported ... is read like
+# jibberish for non expert"; desk https://github.com/longevity-genie/desk/issues/227, option 1 by default).
+ABSTRACT_UNITS = frozenset({"", "sd", "sds", "standard deviation", "standard deviations", "z", "z-score", "log",
+                            "log odds", "as reported", "units", "inverse-normal"})
+
+
+def abstract_unit(unit: object) -> bool:
+    """The unit is missing or one no reader can picture (SD, z, log, "as reported")."""
+    return str(unit or "").strip().lower() in ABSTRACT_UNITS
 
 
 def _signed(value: float, digits: int = 3) -> str:
@@ -21,7 +31,8 @@ def generated_headline(row: dict, genotype: str, spec: dict[str, dict], per_copy
     vocabulary entry for its trait, a carrier model, or an effect allele the genotype cannot carry.
 
     `spec` is the vocabulary's `headline` map, trait -> {name, unit, higher, lower}; `per_copy` whether the row states
-    a per-copy model (check._states_per_copy), which alone earns "/copy"."""
+    a per-copy model (check._states_per_copy), which alone earns "/copy". A beta in an abstract unit (SD, none) gives
+    the direction and the count only."""
     effect = row.get("effect") if isinstance(row.get("effect"), dict) else None
     if not effect or effect.get("effect_model") == "carrier":
         return None
@@ -49,6 +60,8 @@ def generated_headline(row: dict, genotype: str, spec: dict[str, dict], per_copy
             return None
         word = entry["higher"] if size > 0 else entry["lower"]
         unit = entry.get("unit")
+        if abstract_unit(unit):
+            return f"{word}: {copies} {allele}"
         value = f"{_signed(size)}{' ' + unit if unit else ''}{suffix}"
     else:
         return None

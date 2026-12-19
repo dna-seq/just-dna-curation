@@ -99,3 +99,20 @@ def test_a_genotype_without_a_phenotype_is_exported_with_the_generated_one(tmp_p
     line = next(x for x in lines if x["rsid"] == data["rsid"] and x["genotype"] == target["genotype"])
     assert line["phenotype"] == generated_headline(data, target["genotype"], {"neuroticism": SPEC["neuroticism"]},
                                                    _states_per_copy(data))
+
+
+def test_a_beta_in_standard_deviations_or_no_unit_gives_the_direction_only() -> None:
+    """Anton, 2026-12-18: "beta -0.064 as reported ... is read like jibberish for non expert" (desk
+    https://github.com/longevity-genie/desk/issues/227): a coefficient no reader can picture leaves the headline; a unit
+    one can (a score, mg/dL) keeps its value."""
+    _, r = measured("big_five_personality_snps", "neuroticism")
+    e = r["effect"]
+    g = f"{e['effect_allele']}/{e['effect_allele']}"
+    size = float(e["effect_size"])
+    word = "Higher neuroticism" if size > 0 else "Lower neuroticism"
+    for unit in ("SD", "sd", None, "as reported"):
+        spec = {"neuroticism": {**SPEC["neuroticism"], "unit": unit}}
+        assert generated_headline(r, g, spec, True) == f"{word}: 2 {e['effect_allele']}", unit
+    for unit in ("score", "mg/dL"):
+        spec = {"neuroticism": {**SPEC["neuroticism"], "unit": unit}}
+        assert generated_headline(r, g, spec, True).endswith(f" {unit}/copy)"), unit
