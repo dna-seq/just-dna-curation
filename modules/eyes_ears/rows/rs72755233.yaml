@@ -1,0 +1,92 @@
+rsid: rs72755233
+gene: ADAMTS17
+group: corneal_thickness_joint
+trait: corneal_thickness
+verdict: added
+verdict_reason: >-
+  A further independent signal of Choquet 2020's conditional and joint analysis for central corneal thickness, Supplementary
+  Data 5 (pmid-32528159#q165): G against A, joint beta -5.2409 µm, P 2.432e-24 (random effects -5.2409, P 2.432e-24; I² 0
+  %), across 3 ancestry groups; A1 at frequency 0.8968 in GERA non-Hispanic whites (pmid-32528159#q181); written here for
+  the less common A, so the sign is turned. Genome-wide significant only in the combined analysis, with no replication sample:
+  tier B. No weight. Gene: the paper's locus name ("ADAMTS17"), a label.
+tier:
+  value: B
+  cites:
+  - pmid-32528159#q165
+  - pmid-32528159#q151
+effect:
+  effect_allele: A
+  effect_size: 5.24
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
+    of additive dosage effects
+  effect_model: per_allele
+  oriented_from: G
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32528159#q165
+  - pmid-32528159#q181
+  - pmid-32528159#q153
+  - pmid-32528159#q4
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Thicker cornea: 2 A (+5.24 µm/copy)'
+  conclusion: >-
+    At this spot near the ADAMTS17 gene you carry two copies of the A version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of 44,039
+    people of several ancestries, once that one was allowed for, each copy of the A version went with a cornea 5.24 micrometres
+    thicker (P = 2.4e-24). It was found only with all the groups of people combined, so it still needs confirming. The A version
+    is the less common one, on about 10 % of chromosomes in White Americans. One spot moves the thickness by far less than
+    people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a diagnosis: an eye specialist
+    measures the thickness directly.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Thicker cornea: 1 A (+5.24 µm/copy)'
+  conclusion: >-
+    At this spot near the ADAMTS17 gene you carry one copy of the A version and one of the G version. The cornea is the clear
+    front of the eye, about 550 micrometres (half a millimetre) thick. This region holds another signal, reported separately;
+    in a study of 44,039 people of several ancestries, once that one was allowed for, each copy of the A version went with
+    a cornea 5.24 micrometres thicker (P = 2.4e-24). It was found only with all the groups of people combined, so it still
+    needs confirming. The A version is the less common one, on about 10 % of chromosomes in White Americans. One spot moves
+    the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not
+    a diagnosis: an eye specialist measures the thickness directly.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Corneal thickness: 0 A copies'
+  conclusion: >-
+    At this spot near the ADAMTS17 gene you carry two copies of the G version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of 44,039
+    people of several ancestries, once that one was allowed for, each copy of the A version went with a cornea 5.24 micrometres
+    thicker (P = 2.4e-24). It was found only with all the groups of people combined, so it still needs confirming. The A version
+    is the less common one, on about 10 % of chromosomes in White Americans. One spot moves the thickness by far less than
+    people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a diagnosis: an eye specialist
+    measures the thickness directly.
+studies:
+- note: pmid-32528159
+  quote: q165
+  role: anchor
+  trait: corneal_thickness
+  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  p_value: '2.432e-24'
+  p_value_num: 2.432e-24
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -5.2409
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
+    of additive dosage effects
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5
+  sample_size: 44039
+  sample_unit: individuals
+  curator: claude-opus-5-5

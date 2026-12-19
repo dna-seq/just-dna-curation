@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-19
 
+- eyes_ears: corneal thickness gains 16 rows, the further independent signals of Choquet 2020's conditional and joint analysis (Supplementary Data 5), tier B in their own section, "Corneal thickness, second signals near known spots"; WNT10A rs121908120 among them (−12.83 µm per A). Six whose results differ between ancestry groups and two deletions whose letters differ from Ensembl's stay in the research queue.
+
 - gut_liver_teeth 0.3.3 on the polygon (c8f61820…afaf, V7 1782/1782): 0.3.2 held by the model-reviewer (652022815) because rs6742078 read as a Gilbert genotype; the section is now "Blood bilirubin", the curator's bcce7589 and the README say it is a marker that often travels with UGT1A1*28 and cannot confirm or rule out Gilbert's syndrome.
 - gut_liver_teeth: rs6742078 called a marker that often travels with UGT1A1*28 (r2 0.88, Johnson 2009), never a Gilbert's genotype; section label "Blood bilirubin" (model-reviewer 652022815).
 - Held Gut 0.3.2 for a correction distinguishing a bilirubin marker from the functional variant linked to Gilbert’s syndrome.

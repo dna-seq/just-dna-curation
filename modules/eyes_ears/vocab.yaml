@@ -21,6 +21,7 @@ groups:   # one per trait, so the export's category names it
   glaucoma_lead: {method: gwas-lead, category: "Glaucoma (open-angle)", source: "Gharahkhani 2021, PMID 33627673, Supplementary Data 4"}
   corneal_thickness_lead: {method: gwas-lead, category: "Corneal thickness", source: "Choquet 2020, PMID 32528159, Supplementary Data 4"}
   keratoconus_lead: {method: gwas-lead, category: "Keratoconus", source: "Hardcastle 2021, PMID 33649486, Table 1"}
+  corneal_thickness_joint: {method: gwas-conditional, category: "Corneal thickness, second signals near known spots", source: "Choquet 2020, PMID 32528159, Supplementary Data 5 (conditional and joint analysis)"}
 
 directions: [higher, lower, unknown]   # the odds of the condition, or a thicker or thinner cornea
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one); direction says whether it goes with higher or lower odds of the condition"
@@ -28,7 +29,7 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead]
+    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead, corneal_thickness_joint]
 
 significance:
   significant: 5.0e-8

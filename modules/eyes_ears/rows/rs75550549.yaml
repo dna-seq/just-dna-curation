@@ -1,0 +1,92 @@
+rsid: rs75550549
+gene: LTBP1
+group: corneal_thickness_joint
+trait: corneal_thickness
+verdict: added
+verdict_reason: >-
+  A further independent signal of Choquet 2020's conditional and joint analysis for central corneal thickness, Supplementary
+  Data 5 (pmid-32528159#q154): A against G, joint beta -3.8817 µm, P 6.07e-12 (random effects -3.8817, P 6.07e-12; I² 0 %),
+  across 3 ancestry groups; A1 at frequency 0.9248 in GERA non-Hispanic whites (pmid-32528159#q170); written here for the
+  less common G, so the sign is turned. Genome-wide significant only in the combined analysis, with no replication sample:
+  tier B. No weight. Gene: the paper's locus name ("LTBP1"), a label.
+tier:
+  value: B
+  cites:
+  - pmid-32528159#q154
+  - pmid-32528159#q151
+effect:
+  effect_allele: G
+  effect_size: 3.88
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
+    of additive dosage effects
+  effect_model: per_allele
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32528159#q154
+  - pmid-32528159#q170
+  - pmid-32528159#q153
+  - pmid-32528159#q4
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Thicker cornea: 2 G (+3.88 µm/copy)'
+  conclusion: >-
+    At this spot near the LTBP1 gene you carry two copies of the G version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of 44,039
+    people of several ancestries, once that one was allowed for, each copy of the G version went with a cornea 3.88 micrometres
+    thicker (P = 6.1e-12). It was found only with all the groups of people combined, so it still needs confirming. The G version
+    is the less common one, on about 8 % of chromosomes in White Americans. One spot moves the thickness by far less than
+    people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a diagnosis: an eye specialist
+    measures the thickness directly.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Thicker cornea: 1 G (+3.88 µm/copy)'
+  conclusion: >-
+    At this spot near the LTBP1 gene you carry one copy of the G version and one of the A version. The cornea is the clear
+    front of the eye, about 550 micrometres (half a millimetre) thick. This region holds another signal, reported separately;
+    in a study of 44,039 people of several ancestries, once that one was allowed for, each copy of the G version went with
+    a cornea 3.88 micrometres thicker (P = 6.1e-12). It was found only with all the groups of people combined, so it still
+    needs confirming. The G version is the less common one, on about 8 % of chromosomes in White Americans. One spot moves
+    the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not
+    a diagnosis: an eye specialist measures the thickness directly.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Corneal thickness: 0 G copies'
+  conclusion: >-
+    At this spot near the LTBP1 gene you carry two copies of the A version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of 44,039
+    people of several ancestries, once that one was allowed for, each copy of the G version went with a cornea 3.88 micrometres
+    thicker (P = 6.1e-12). It was found only with all the groups of people combined, so it still needs confirming. The G version
+    is the less common one, on about 8 % of chromosomes in White Americans. One spot moves the thickness by far less than
+    people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a diagnosis: an eye specialist
+    measures the thickness directly.
+studies:
+- note: pmid-32528159
+  quote: q154
+  role: anchor
+  trait: corneal_thickness
+  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  p_value: '6.07e-12'
+  p_value_num: 6.07e-12
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -3.8817
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
+    of additive dosage effects
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5
+  sample_size: 44039
+  sample_unit: individuals
+  curator: claude-opus-5-5
