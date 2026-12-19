@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Eyes 0.1.2 and Gut 0.3.3 cleared on Lite 772e7c6
+
+[Official Eyes pair](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193402) matched 058a8f5b with 496 findings and 1,947 automated passes. All five category introductions present. [Official Gut pair](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464) matched c8f61820 with 1,158 findings and 3,990 passes. Both show the bilirubin caveat and all 18 introductions. Exactly one rs5784791 finding per report. No duplicate rsIDs. All 76 strand-unresolved rows passed the independent flag check. Checked first expanded rows and desktop widths. Four downloads matched byte for byte. Production requested, verify after publication. Eyes 0.1.3 will need a separate introduction for the two GBMI findings at 44307cf6.
+
 ## 19 December · Eyes 0.1.2 and Gut 0.3.3 awaiting Lite
 
 Eyes source 3242addb, receipt fa51cc41, Polygon sha256:058a8f5bb2382209eb6c1a2058aefb2d85cada39a095653493651cd3a64988c4. Verified annotations hash and all 48 genotype entries for 16 conditional signals. Checked effect orientation against Choquet Supplementary Data 5 in the corpus. After 495b88b2, Lite readme_trait_text matches all five introductions on the downloaded Polygon README. Check all five on both reports. [Followed up with Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/652176589) after both pairs were outstanding for over seven hours. Check response within 30 minutes. The lead confirmed Oksana’s team membership under D22.
