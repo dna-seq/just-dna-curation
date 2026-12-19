@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Lipid 3.0.4 passed the content review. Requested fresh reports because the recorded renderer revision cannot reproduce the six introductions.
 - lipidmetabolism 3.0.4 on the polygon (digest dcae8341, V7 3183/3183) from 04b3d85d: the two non-trait section labels renamed for what they bear on (only the category column changes), and a README "What each section is" introducing all six sections.
 - eyes_ears 0.1.3 in production (just-dna-seq, digest 5e1f538f, same as the polygon), the model-reviewer having passed both official reports (652199916).
 - Cleared Eyes 0.1.3 after reviewing the two official reports and the ancestry and replication limitations of the new glaucoma findings.

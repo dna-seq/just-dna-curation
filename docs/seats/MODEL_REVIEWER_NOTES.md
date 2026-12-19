@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Lipid 3.0.4 awaiting accurate report provenance
+
+Source 04b3d85d, receipt 140402f3, Polygon sha256:dcae8341838fbbee4097a05eb96e02c5c486762fe7e63de6cde4db56ed979acb. All 3,183 annotations matched. Only 75 category cells changed. Both reports pass 7,262 checks, all 2,075 findings match, six introductions visible, no duplicate IDs, no unresolved marks, desktop widths and first expanded details pass. Both manifests say 429be2c. Ran the README lookup functions from both revisions against this export. The recorded revision found zero introductions and 83306d7 found six. Lite asked for a fresh pair from committed code. Verify then share and request publication. Keep 3.0.3 live.
+
 ## 19 December · Eyes 0.1.3 cleared on Lite c2b3365
 
 Source 44307cf6, receipt 0b716ecf, Polygon sha256:5e1f538fbe1f49037f96050305423c47e9ea418da861b164994e348bbc4acae0. Verified the annotations hash, six new genotype entries, both effects against Lo Faro Table 1 and six README matches. Keep tier B for reused biobanks. Check ancestry limits on rs12476634 and that neither new finding presents a numerical odds ratio or per-copy model. [Both official reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652199916) passed. All 500 findings matched and 1,961 automated checks passed. Verified ancestry, inference, six introductions, no per-copy estimate on either new locus, 24 unmarked strand-unresolved rows, desktop widths and expanded details. Both downloads verified. Suggested plainer wording for the study column. Verified production (9542e800) against both reviewed manifests and confirmed the board link.
