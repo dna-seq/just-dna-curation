@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.1.2)
+# Eyes and ears (version 0.1.3)
 
 This module reads places in your DNA linked to three eye conditions and to the thickness of the cornea, the clear front of the
 eye. The ear and balance traits come in a later version.
@@ -14,6 +14,7 @@ check finds glaucoma early whatever your DNA says.
 | Corneal thickness | 86 | A 36, B 50 | Choquet 2020 (PMID 32528159) |
 | Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
+| Glaucoma, further loci from biobanks worldwide | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 
 Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
 conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
@@ -26,6 +27,11 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Glaucoma (open-angle):** slow damage to the optic nerve, often with raised pressure in the eye, that narrows side vision
   without pain until late. The study combined 21 studies, 34,179 people with glaucoma and 349,321 without, of European,
   Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
+- **Glaucoma (open-angle), further loci from biobanks worldwide:** the same disease, from a second study that pooled
+  biobanks on several continents, up to 26,848 people with glaucoma and 1,460,599 without. It found two spots the first
+  study did not. Both held when more studies were added, but those shared the same biobanks, so neither is confirmed in a
+  separate group: tier B. The paper gives each effect on its own scale, not as odds, so no figure per copy is shown. The
+  RPL37A spot was seen almost only in people of African or Hispanic American ancestry and may not apply to others.
 - **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study
   measured it in 44,039 people of several ancestries. A thin cornea is not a disease, but it goes with keratoconus and
   affects eye pressure readings.
@@ -57,6 +63,10 @@ All other effects are small. Nothing is summed into a score.
 | Open-angle glaucoma | 17 to 81 % across family studies |
 | Fuchs dystrophy | about 43 %, very uncertain |
 | Keratoconus | no figure read yet |
+
+## What changed in 0.1.3
+
+- Two glaucoma spots from a worldwide biobank study (Lo Faro 2024), near RPL37A and INTU, in a section of their own, tier B.
 
 ## What changed in 0.1.2
 
