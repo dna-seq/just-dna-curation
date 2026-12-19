@@ -73,7 +73,7 @@ studies:
   effect_size: 1.54
   effect_measure: OR
   effect_unit: odds ratio per copy of the effect allele
-  ci: 1.36; 1.74
+  ci: 1.36 to 1.74
   study_design: gwas_replication
   sample_size: 32584
   sample_unit: individuals
@@ -90,7 +90,7 @@ studies:
   effect_allele: C
   effect_size: 2.21
   effect_measure: HR
-  ci: 1.39−3.52
+  ci: 1.39 to 3.52
   study_design: prospective_cohort_in_trial
   statistical_test: >-
     age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years
