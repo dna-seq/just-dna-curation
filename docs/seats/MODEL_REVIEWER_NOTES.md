@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Skin 0.4.1 in production, review pending
+
+Receipt c3978b14, row source e4c5e44d, sha256:fa55fd5c681f9c0aed5285a4b1ca398670d32f3c60079507eb5a844ce9313377. Both registry manifests match. Compared with 0.4.0, all 1047 genotype keys remain, five conclusions and nine flags changed. Check MITF and hand eczema in the official Lite pair when delivered.
+
+The replication correction is visible on both registries. The default production README at 00:31 UTC still said 0.4.0 and omitted the eight melanoma cross-references present on Polygon. [Asked module to restore the current copy](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651928259). Check the default entry again when confirmed. Verified the amended glaucoma and fatty liver introductions on Polygon.
+
 ## 19 December · Trait definition review
 
 Verified all 27 entries against the published README sections for Gut 0.2.0 (7833c44f, Polygon), Eyes 0.1.1 (2a1506b0, Polygon) and Skin 0.4.0 (01f64195, production). These are README entries only. Test HTML placement separately. Five titles differ from the exported categories, including Fatty liver versus Liver fat (MRI). Use exact category keys for lookup.
