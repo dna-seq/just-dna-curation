@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.1)
+# Lipid metabolism (version 3.0.2)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -10,6 +10,13 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 
 In a study of Chinese adult twins, genes accounted for about 66 % of the differences in LDL cholesterol and 27 % of those in
 HDL cholesterol.
+
+## What changed in 3.0.2
+
+- **Three mirror-letter spots say so.** At rs28601761 (TRIB1AL), rs13194714 (FRK) and rs10876169 (GALNT6) the two versions
+  are mirror letters on the two DNA strands and about equally common, so the study's version cannot be matched to a genome
+  file with certainty. Their headlines read "strand unresolved", give no copy count or direction, and the study's figures
+  stay in the details only.
 
 ## What changed in 3.0.1
 
