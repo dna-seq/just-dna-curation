@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Gut 0.3.2 held
+
+[Correction requested](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652022815). Polygon sha256:b47fbff6b4065f133ec0af6fb30f936e4325984c2190c76845e2ba1d9da5699d, source b2de3481, export 2940863e, README cd2f7011. The two local glt3_rc previews at 772e7c69 matched the local run files byte for byte and the digest, but have no registry ID and predate the final heritability text. All 1,158 findings matched, 3,990 checks passed, 18 introductions, 52 unresolved findings without allele marks. Checked first rows and desktop widths. The [dental study table](https://research-information.bris.ac.uk/ws/files/351621186/Main_text_revision_19.09.22_1_.pdf) supports the tier split and effect orientations.
+
+Keep the bilirubin association. [Johnson](https://pmc.ncbi.nlm.nih.gov/articles/PMC2701336/) reports incomplete linkage between rs6742078 and UGT1A1*28. Check all three genotype texts and both README passages for distinction between marker and cause. Await corrected build and two official reports. Keep 0.3.1 live.
+
 ## 19 December · Statin 0.2.1 cleared on Lite 9908334
 
 [Verified reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619). Both Polygon runs and three private controls match 68288a6d. All 42 single-site findings matched, 111 automated checks passed. Verified closed and expanded rows, desktop widths and all five combined outcomes. With no directly read sites the summary and heading now say unknown and omit personal drug text and the explanation prompt. The pair-to-result lookup table remains generic. No prescribing commands. Only the two public HTML reports were shared and both downloads matched byte for byte. Release hold lifted. Verified the production digest (dc1bce65) against all five manifests and the board link to both reports.
