@@ -20,6 +20,18 @@ Each entry says what the section is, where its evidence comes from, and the main
   (two spots), LPA, PCSK9 and KIF6. No guideline uses any of them, and for KIF6 large trials found no clear difference in
   benefit.
 
+## How heritable is it
+
+| Trait | How much runs in families |
+|---|---|
+| LDL lowering on a statin | about 12 % in one study of relatives who both took a statin; uncertain and not statistically significant |
+| Muscle symptoms on a statin | no figure found |
+| Statin blood levels | no figure found |
+
+For LDL lowering, most of the difference between people comes from other things: the statin and its dose, other
+medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single
+spots with larger effects, but no study has measured how much of either trait as a whole is inherited.
+
 ## What is in it
 
 | Variant | Gene | Section | Tier |

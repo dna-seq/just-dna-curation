@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- statin_response 0.2.1: README gains "How heritable is it" (LDL lowering on a statin about 12 % in relatives, not significant; muscle symptoms and blood levels: no figure), from the scout's 9b27ce85; amended in place on production and the polygon, no version spent, digest unchanged.
 - statin_response 0.2.1 in production as the new just-dna-seq/statin_response (68288a6d…dc5d), the reviewed build, after the model-reviewer passed both genomes and the three synthetic SLCO1B1 cases.
 - Cleared Statin response 0.2.1 after both reports and three controls passed. The summary and expanded result now agree when no gene positions were read.
 - In production under just-dna-seq after the model-reviewer passed both genomes' corrected reports: gut_liver_teeth 0.3.1 (6c024120…ddc5, 13 traits, 591 variants) and lipidmetabolism 3.0.3 (f56c8f3d…6395, replacing 1.1.3), each the reviewed build.
