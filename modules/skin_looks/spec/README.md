@@ -34,7 +34,8 @@ trait.
 - **Atopic dermatitis (eczema):** dry, itchy, inflamed skin that often starts in childhood and comes and goes, from about
   865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
 - **Hand eczema:** red, itchy, cracked skin on the hands, often from water, soap or chemicals at work. From 19,128 Dutch
-  Lifelines participants, 2,879 with it; a small study whose one finding is not yet confirmed.
+  Lifelines participants, 2,879 with it. The researchers report finding the link again in a separate group; the abstract
+  does not give the second group's effect size, so the row stays at tier B until those figures are checked.
 - **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
 

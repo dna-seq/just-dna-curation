@@ -22,7 +22,7 @@ confirmed in an independent sample. B: not confirmed that way, and the text says
 
 Each entry says what the trait is, what the study measured, and the main limit. The report lists one section per trait.
 
-- **Open-angle glaucoma:** slow damage to the optic nerve, often with raised pressure in the eye, that narrows side vision
+- **Glaucoma (open-angle):** slow damage to the optic nerve, often with raised pressure in the eye, that narrows side vision
   without pain until late. The study combined 21 studies, 34,179 people with glaucoma and 349,321 without, of European,
   Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
 - **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study

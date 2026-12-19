@@ -19,9 +19,9 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 | Gullet | Eosinophilic oesophagitis | 10 | B 10 | Chang 2022 (PMID 34506852) |
 | Liver | Gallstones | 56 | S 1, A 28, B 27 | Fairfield 2022 (PMID 34651315) |
 | Liver | Primary biliary cholangitis | 38 | A 8, B 30 | Cordell 2021 (PMID 34033851) |
-| Liver | Liver fat (MRI) | 17 | B 17 | Chen 2023 (PMID 37709864) |
+| Liver | Fatty liver | 17 | B 17 | Chen 2023 (PMID 37709864) |
 | Liver | Alcohol-related cirrhosis | 4 | B 4 | Schwantes-An 2021 (PMID 32853455) |
-| Liver | Liver iron (MRI) | 3 | A 3 | Wilman 2019 (PMID 31226389) |
+| Liver | Liver iron | 3 | A 3 | Wilman 2019 (PMID 31226389) |
 | Teeth | Tooth decay | 2 | B 2 | Shungin 2019 (PMID 31235808) |
 
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and another group confirms it.
@@ -63,11 +63,12 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Primary biliary cholangitis (PBC):** a rare long-term condition in which the body's own immune system slowly damages the
   small bile ducts in the liver; it mostly affects women. The study compared 8,021 diagnosed people with 16,489 without.
   Even with risk versions, very few people develop it.
-- **Liver fat (MRI):** the share of the liver that is fat, measured by an MRI scan in UK Biobank. It is a measure, not a
-  diagnosis of fatty liver disease.
+- **Fatty liver:** fat building up in the liver, the condition once called NAFLD and now MASLD. The 17 spots were found in
+  people with fatty liver seen on a CT or MRI scan or recorded as a diagnosis; the size given for each is how much more or
+  less liver fat went with it on an MRI scan in UK Biobank. That amount is a measure, not a diagnosis.
 - **Alcohol-related cirrhosis:** scarring of the liver from heavy drinking. The study compared heavy drinkers who developed
   cirrhosis (2,071) with heavy drinkers who did not (10,444). Without heavy drinking these spots say little.
-- **Liver iron (MRI):** the amount of iron stored in the liver, measured by an MRI scan in 8,289 people. Too much iron over
+- **Liver iron:** the amount of iron stored in the liver, measured by a magnetic resonance imaging (MRI) scan in 8,289 people. Too much iron over
   years can harm the liver; a blood test of iron and ferritin checks it.
 
 **Teeth**
@@ -82,7 +83,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **RHOG rs147702004, eosinophilic oesophagitis:** 1.95 times the odds per copy, in one study not yet confirmed elsewhere.
 - **HFE rs1800562 (C282Y), liver iron:** 0.41 standard deviations more liver iron per copy. Two copies are the commonest
   cause of hereditary iron overload; a blood test of iron and ferritin checks it.
-- **TM6SF2 and PNPLA3, liver fat:** 0.28 and 0.20 standard deviations more liver fat per copy.
+- **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
 - **The rest:** each spot changes the odds by less than about 1.6 times per copy, most by under 1.2 times.
 
 Nothing is summed into a score.
@@ -112,7 +113,7 @@ Where a figure is known it is low: most of the differences between people come f
 ## Limits
 
 - The studies were done almost entirely in people of European ancestry.
-- Liver fat here is the fat fraction on an MRI scan of people in UK Biobank, not a diagnosis of fatty liver disease.
+- For fatty liver, the size of each effect is the MRI liver fat in UK Biobank, not a diagnosis of fatty liver disease.
 - Fifteen spots have a letter pair that reads the same on both DNA strands, and are marked so.
 - Dental maturation in children, the bilirubin spot behind Gilbert's syndrome and other planned traits come later.
 
