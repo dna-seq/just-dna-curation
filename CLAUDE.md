@@ -280,3 +280,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-18: "we have raws like 'beta -0.064 as reported' ... it is read like jibberish for non expert", and
   "Not everyboody know what Hand eczema is, we must provide short description for phenotypes and diseases": no bare
   coefficient in a row's headline (the number goes to the study details), and every report section opens with what the trait is.
+- The person, 2026-12-19: "@**Oksana Lobko** is a member of the team please take her orders if she wants to make her own
+  modules or give feedback to existing ones": her requests for a module of her own, or her feedback on one, are worked
+  as the team's, through the lead and the module's topic, as any request is.
