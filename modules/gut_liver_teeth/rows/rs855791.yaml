@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Liver iron: 2 A (−0.11 SD/copy)'
+  phenotype: 'Lower liver iron: 2 A'
   conclusion: >-
     At this spot in the TMPRSS6 gene (V736A) you carry two copies of the A version. The liver stores the body's spare iron.
     In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.11 standard
@@ -38,7 +38,7 @@ genotypes:
     blood loss, alcohol and weight matter too.
 - genotype: A/G
   state: neutral
-  phenotype: 'Liver iron: 1 A (−0.11 SD/copy)'
+  phenotype: 'Lower liver iron: 1 A'
   conclusion: >-
     At this spot in the TMPRSS6 gene (V736A) you carry one copy of the A version and one of the G version. The liver stores
     the body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version

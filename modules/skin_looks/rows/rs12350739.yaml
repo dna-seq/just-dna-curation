@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lighter hair: 2 A (−0.038 SD)'
+  phenotype: 'Lighter hair: 2 A'
   conclusion: >-
     At this spot near the BNC2 gene you carry two copies of the A version. In a study of 278,120 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
@@ -38,7 +38,7 @@ genotypes:
     Your own hair colour tells you more than this spot does.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lighter hair: 1 A (−0.038 SD)'
+  phenotype: 'Lighter hair: 1 A'
   conclusion: >-
     At this spot near the BNC2 gene you carry one copy of the A version and one of the G version. In a study of 278,120 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)

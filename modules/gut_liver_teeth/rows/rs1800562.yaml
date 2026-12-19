@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Liver iron: 2 A (+0.41 SD/copy)'
+  phenotype: 'Higher liver iron: 2 A'
   conclusion: >-
     At this spot in the HFE gene (C282Y) you carry two copies of the A version. The liver stores the body's spare iron. In
     8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.41 standard
@@ -40,7 +40,7 @@ genotypes:
     matter too.
 - genotype: A/G
   state: neutral
-  phenotype: 'Liver iron: 1 A (+0.41 SD/copy)'
+  phenotype: 'Higher liver iron: 1 A'
   conclusion: >-
     At this spot in the HFE gene (C282Y) you carry one copy of the A version and one of the G version. The liver stores the
     body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version

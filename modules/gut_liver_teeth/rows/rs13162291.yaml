@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Stool frequency: 2 A (+0.020 SD)'
+  phenotype: 'More bowel movements: 2 A'
   conclusion: >-
     At this spot near the KIF4B gene you carry two copies of the A version. In 167,875 people of European ancestry who reported
     how often they open their bowels, the A version went with 0.020 standard deviations more bowel movements a day (P = 2.7e-8).
@@ -38,7 +38,7 @@ genotypes:
     to see a doctor.
 - genotype: A/G
   state: neutral
-  phenotype: 'Stool frequency: 1 A (+0.020 SD)'
+  phenotype: 'More bowel movements: 1 A'
   conclusion: >-
     At this spot near the KIF4B gene you carry one copy of the A version and one of the G version. In 167,875 people of European
     ancestry who reported how often they open their bowels, the A version went with 0.020 standard deviations more bowel movements

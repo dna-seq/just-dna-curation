@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Skin lighter: 2 C (+0.118 SD/copy)'
+  phenotype: 'Skin lighter: 2 C'
   conclusion: >-
     At this spot near the MC1R gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
     living in South Korea, each copy of the C version went with a skin lightness score +0.118 standard deviations (SD, a measure
@@ -37,7 +37,7 @@ genotypes:
     copy (P = 0.0089). These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/T
   state: neutral
-  phenotype: 'Skin lighter: 1 C (+0.118 SD/copy)'
+  phenotype: 'Skin lighter: 1 C'
   conclusion: >-
     At this spot near the MC1R gene you carry one copy of the C version and one of the T version. In a study of 48,433 people
     of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.118 standard

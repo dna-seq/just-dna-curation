@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Darker hair: 2 T (+0.015 SD)'
+  phenotype: 'Darker hair: 2 T'
   conclusion: >-
     At this spot near the PDE4D gene you carry two copies of the T version. In a study of 283,145 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
@@ -37,7 +37,7 @@ genotypes:
     in 27,865 other Europeans found the same direction (P = 0.009). Your own hair colour tells you more than this spot does.
 - genotype: G/T
   state: neutral
-  phenotype: 'Darker hair: 1 T (+0.015 SD)'
+  phenotype: 'Darker hair: 1 T'
   conclusion: >-
     At this spot near the PDE4D gene you carry one copy of the T version and one of the G version. In a study of 283,145 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)

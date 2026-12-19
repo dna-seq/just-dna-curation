@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Decay/dentures: 2 A (+0.016 SD)'
+  phenotype: 'More decay/dentures: 2 A'
   conclusion: >-
     At this spot near the LOC100499467 gene you carry two copies of the A version. This finding is lower confidence: it comes
     from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said
@@ -41,7 +41,7 @@ genotypes:
     one spot. This is not a diagnosis: a dental check finds decay.
 - genotype: A/G
   state: neutral
-  phenotype: 'Decay/dentures: 1 A (+0.016 SD)'
+  phenotype: 'More decay/dentures: 1 A'
   conclusion: >-
     At this spot near the LOC100499467 gene you carry one copy of the A version and one of the G version. This finding is
     lower confidence: it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000

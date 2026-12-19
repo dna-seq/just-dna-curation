@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Stool frequency: 2 C (+0.016 SD)'
+  phenotype: 'More bowel movements: 2 C'
   conclusion: >-
     At this spot about 501 thousand letters from the nearest gene, MED13L you carry two copies of the C version. In 167,875
     people of European ancestry who reported how often they open their bowels, the C version went with 0.016 standard deviations
@@ -40,7 +40,7 @@ genotypes:
     spot. A lasting change in bowel habit is a reason to see a doctor.
 - genotype: A/C
   state: neutral
-  phenotype: 'Stool frequency: 1 C (+0.016 SD)'
+  phenotype: 'More bowel movements: 1 C'
   conclusion: >-
     At this spot about 501 thousand letters from the nearest gene, MED13L you carry one copy of the C version and one of the
     A version. In 167,875 people of European ancestry who reported how often they open their bowels, the C version went with

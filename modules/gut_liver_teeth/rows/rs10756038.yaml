@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Liver fat: 2 A (−0.02 SD/copy)'
+  phenotype: 'Lower liver fat: 2 A'
   conclusion: >-
     At this spot near the PTPRD gene you carry two copies of the A version. In fatty liver, fat builds up in the liver; it
     is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
@@ -40,7 +40,7 @@ genotypes:
     diet and exercise matter far more than one spot. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Liver fat: 1 A (−0.02 SD/copy)'
+  phenotype: 'Lower liver fat: 1 A'
   conclusion: >-
     At this spot near the PTPRD gene you carry one copy of the A version and one of the G version. In fatty liver, fat builds
     up in the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of

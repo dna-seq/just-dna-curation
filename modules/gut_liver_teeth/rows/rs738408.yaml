@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Liver fat: 2 T (+0.20 SD/copy)'
+  phenotype: 'Higher liver fat: 2 T'
   conclusion: >-
     At this spot near the PNPLA3 gene you carry two copies of the T version. In fatty liver, fat builds up in the liver; it
     is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
@@ -41,7 +41,7 @@ genotypes:
     far more than one spot. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Liver fat: 1 T (+0.20 SD/copy)'
+  phenotype: 'Higher liver fat: 1 T'
   conclusion: >-
     At this spot near the PNPLA3 gene you carry one copy of the T version and one of the C version. In fatty liver, fat builds
     up in the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of

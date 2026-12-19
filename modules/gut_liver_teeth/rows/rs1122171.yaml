@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Fewer cavities: 2 C (−0.06 SD/copy)'
+  phenotype: 'Fewer cavities: 2 C'
   conclusion: >-
     At this spot near the C5orf66 gene you carry two copies of the C version. Dentists count tooth decay as decayed, missing
     and filled tooth surfaces. In 26,792 people examined by dentists, mostly of European ancestry, each copy of the C version
@@ -40,7 +40,7 @@ genotypes:
     diagnosis: a dental check finds decay.
 - genotype: C/T
   state: neutral
-  phenotype: 'Fewer cavities: 1 C (−0.06 SD/copy)'
+  phenotype: 'Fewer cavities: 1 C'
   conclusion: >-
     At this spot near the C5orf66 gene you carry one copy of the C version and one of the T version. Dentists count tooth
     decay as decayed, missing and filled tooth surfaces. In 26,792 people examined by dentists, mostly of European ancestry,

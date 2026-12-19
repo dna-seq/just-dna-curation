@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Stool frequency: 2 C (−0.016 SD)'
+  phenotype: 'Fewer bowel movements: 2 C'
   conclusion: >-
     At this spot near the EYA1 gene you carry two copies of the C version. In 167,875 people of European ancestry who reported
     how often they open their bowels, the C version went with 0.016 standard deviations fewer bowel movements a day (P = 1.3e-8).
@@ -38,7 +38,7 @@ genotypes:
     to see a doctor.
 - genotype: C/G
   state: neutral
-  phenotype: 'Stool frequency: 1 C (−0.016 SD)'
+  phenotype: 'Fewer bowel movements: 1 C'
   conclusion: >-
     At this spot near the EYA1 gene you carry one copy of the C version and one of the G version. In 167,875 people of European
     ancestry who reported how often they open their bowels, the C version went with 0.016 standard deviations fewer bowel
