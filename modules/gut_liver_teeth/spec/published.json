@@ -84,10 +84,10 @@
     "name": "gut_liver_teeth",
     "version": "0.3.2",
     "owner": null,
-    "artifact_digest": "sha256:0f7b5bb40019864f454d197e4dc19222fb20470a6e54a638ee5bd1a212aebbd4",
-    "content_signature": "sha256:3a8b669be3b8c4c6150817c59ee8c5d400ecfa237ae7600969b6ec401cf0a8df",
+    "artifact_digest": "sha256:b47fbff6b4065f133ec0af6fb30f936e4325984c2190c76845e2ba1d9da5699d",
+    "content_signature": "sha256:2db120604f83345b0cb361c37516909061d1ee2d7e258237a0f1ca75b059f597",
     "registry_url": "https://module-polygon.just-dna.life",
-    "published_at": "2026-12-19T05:00:47+00:00",
-    "source_commit": "49b2de35"
+    "published_at": "2026-12-19T05:12:07+00:00",
+    "source_commit": "b2de3481"
   }
 ]

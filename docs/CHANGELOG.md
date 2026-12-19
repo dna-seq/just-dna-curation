@@ -4,7 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
-- gut_liver_teeth 0.3.2 on the polygon (0f7b5bb4…bbd4, V7 1773/1773): bilirubin (Gilbert's syndrome) as a fourteenth trait, UGT1A1 rs6742078 tier A from the curator's 49b2de35; README says what bilirubin is and its heritability (about 49 %, one family study, the scout's 1d420f41). resolution.csv re-derived; it differs from 0.3.1's only by the new spot.
+- gut_liver_teeth 0.3.2 on the polygon, rebuilt before review (b47fbff6…699d, V7 1782/1782, replacing 0f7b5bb4): bilirubin (Gilbert's syndrome), UGT1A1 rs6742078 tier A (the curator's 49b2de35), and tooth development in children, IRX5 tier B plus IGF2BP3 and PAX9 in a lower-confidence section (b2de3481); README says what each is, that tooth development was measured in children, and bilirubin's heritability (about 49 %, one family study, the scout's 1d420f41). resolution.csv re-derived; it differs from 0.3.1's only by the four new spots.
 - gut_liver_teeth: dental maturation in children joins (Decision 4), Grgic 2023: IRX5 rs12444195 tier B (genome-wide on children's dental X-rays); IGF2BP3 and PAX9 tier C in their own lower-confidence group (genome-wide only jointly with infant tooth counts, D21).
 - gut_liver_teeth: bilirubin (Gilbert's syndrome) joins as its 14th trait, one row: UGT1A1 rs6742078, tier A (Coltell 2019, 430 people, replicated in Johnson 2009, 9,464 people); the source's other loci left out (Decision 3).
 - statin_response 0.2.1: README gains "How heritable is it" (LDL lowering on a statin about 12 % in relatives, not significant; muscle symptoms and blood levels: no figure), from the scout's 9b27ce85; amended in place on production and the polygon, no version spent, digest unchanged.

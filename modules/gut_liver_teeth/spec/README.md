@@ -1,6 +1,6 @@
 # Gut, liver and teeth (version 0.3.2)
 
-This module reads places in your DNA linked to fourteen traits of the gut, the gullet, the liver and the teeth: common
+This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
 
 Nothing here is a diagnosis. Almost every effect is small: diet, body weight, alcohol, smoking, age and dental care matter far
@@ -26,6 +26,8 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 | Liver | Bilirubin (Gilbert's syndrome) | 1 | A 1 | Coltell 2019 (PMID 30621171), Johnson 2009 (PMID 19414484) |
 | Teeth | Tooth decay | 2 | B 2 | Shungin 2019 (PMID 31235808) |
 | Teeth | Tooth decay or dentures (self-reported), lower confidence | 41 | C 41 | Shungin 2019 (PMID 31235808) |
+| Teeth | Tooth development in children | 1 | B 1 | Grgic 2023 (PMID 36437532) |
+| Teeth | Tooth development with baby-tooth counts, lower confidence | 2 | C 2 | Grgic 2023 (PMID 36437532) |
 
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and another group confirms it.
 A: confirmed in an independent sample, same version and direction. B: not confirmed that way, and the text says so.
@@ -90,6 +92,11 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Tooth decay or dentures (self-reported), lower confidence:** spots found only when dentist-counted decay was combined
   with UK Biobank participants saying whether they wear dentures (77,714 did, 383,317 did not). Dentures have many causes
   besides decay, such as gum disease and injury, so these spots are lower confidence and shown apart.
+- **Tooth development in children:** how far a child's teeth have formed for their age, scored on a dental X-ray in 2,793
+  children aged about 10 in Rotterdam. It was measured in children only and says nothing about adult teeth. The one spot
+  was not confirmed on its own in a second group of children, only through baby-tooth counts (next entry).
+- **Tooth development with baby-tooth counts, lower confidence:** spots that passed the genome-wide bar only when the
+  X-ray study was combined with counts of how many teeth infants had (in two other studies), so they are shown apart.
 
 ## The largest effects
 
@@ -121,7 +128,7 @@ Nothing is summed into a score.
 | Gallstones | about 29 % from one family study (symptomatic gallstones) |
 | Fatty liver | about 52 % in one twin study of MRI liver fat (31 to 73 %) |
 | Bilirubin | about 49 % from one family study, much of it at the UGT1A1 gene |
-| Primary biliary cholangitis, alcohol-related cirrhosis | no figure read yet |
+| Primary biliary cholangitis, alcohol-related cirrhosis, tooth development | no figure read yet |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
@@ -129,8 +136,9 @@ the exception: much of its inherited part sits at the one gene this module reads
 
 ## What changed in 0.3.2
 
-- **Bilirubin (Gilbert's syndrome)**, a fourteenth trait: UGT1A1 rs6742078, tier A, its headline in mg/dL of blood
-  bilirubin per copy.
+- **Bilirubin (Gilbert's syndrome)**: UGT1A1 rs6742078, tier A, its headline in mg/dL of blood bilirubin per copy.
+- **Tooth development in children** (IRX5, tier B) and a lower-confidence section of two spots found with baby-tooth
+  counts (IGF2BP3, PAX9, tier C), from Grgic 2023.
 
 ## What changed in 0.3.1
 
@@ -156,6 +164,6 @@ the exception: much of its inherited part sits at the one gene this module reads
 - The studies were done almost entirely in people of European ancestry.
 - For fatty liver, the size of each effect is the MRI liver fat in UK Biobank, not a diagnosis of fatty liver disease.
 - Fifteen spots have a letter pair that reads the same on both DNA strands, and are marked so.
-- Dental maturation in children, the bilirubin spot behind Gilbert's syndrome and other planned traits come later.
+- Tooth development was measured in children only, on dental X-rays; it says nothing about adult teeth.
 
 Made with AI help; no human has reviewed the rows.

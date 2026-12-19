@@ -13,6 +13,7 @@ pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistri
 35047847,10.1016/j.xhgg.2021.100056,PMC8756520,true,true,cc by,false,true,true,83,0,fulltext,true,retrieved,true,10.1016/j.xhgg.2021.100056,pubmed,resolved,2026-12-19T01:19:34Z
 35680855,10.1038/s41467-022-30921-4,PMC9184475,true,true,cc by,false,true,true,72,0,fulltext,true,retrieved,true,10.1038/s41467-022-30921-4,pubmed,resolved,2026-12-18T21:46:41Z
 35882562,10.1136/gutjnl-2021-326698,,true,false,,,,,17,0,abstract,,absent,true,10.1136/gutjnl-2021-326698,pubmed,resolved,2026-12-18T21:46:41Z
+36437532,10.1177/00220345221132268,PMC10083589,true,false,,,,,6,0,abstract,true,absent,true,10.1177/00220345221132268,pubmed,resolved,2026-12-19T05:09:44Z
 37492107,10.1016/j.xgen.2023.100326,PMC10363821,true,true,cc by-nc-nd,false,false,true,134,0,fulltext,true,retrieved,true,10.1016/j.xgen.2023.100326,pubmed,resolved,2026-12-18T18:24:51Z
 37709864,10.1038/s41588-023-01497-6,PMC10918428,true,false,,,,,17,0,abstract,true,absent,true,10.1038/s41588-023-01497-6,pubmed,resolved,2026-12-18T18:24:51Z
 41558814,10.1136/gutjnl-2025-337059,PMC13479210,true,true,cc by-nc,false,false,true,1,1,fulltext,true,retrieved,true,10.1136/gutjnl-2025-337059,pubmed,resolved,2026-12-19T01:42:04Z

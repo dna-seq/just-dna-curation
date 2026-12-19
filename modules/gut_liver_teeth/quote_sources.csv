@@ -288,6 +288,8 @@ rs6916318,35047847,pmid-35047847,q37,supplement,located,pmid-35047847.supp-table
 rs6936023,34651315,pmid-34651315,q9,full_text,located,pmid-34651315.txt
 rs6949391,37492107,pmid-37492107,q65,supplement,located,pmid-37492107.supp-mmc7.txt
 rs6964590,35680855,pmid-35680855,q42,supplement,located,pmid-35680855.supp-data3.txt
+rs6967145,36437532,pmid-36437532,q3,full_text,located,pmid-36437532.txt
+rs6967145,36437532,pmid-36437532,q5,full_text,located,pmid-36437532.txt
 rs6970537,37492107,pmid-37492107,q57,supplement,located,pmid-37492107.supp-mmc7.txt
 rs6994124,35047847,pmid-35047847,q45,supplement,located,pmid-35047847.supp-table3.txt
 rs7012637,34651315,pmid-34651315,q28,full_text,located,pmid-34651315.txt
@@ -297,6 +299,8 @@ rs7045553,35882562,pmid-35882562,q16,full_text,located,pmid-35882562.txt
 rs7097397,34033851,pmid-34033851,q26,supplement,located,pmid-34033851.supp-table1.txt
 rs7100159,37492107,pmid-37492107,q88,supplement,located,pmid-37492107.supp-mmc7.txt
 rs7106434,34741163,pmid-34741163,q10,full_text,located,pmid-34741163.txt
+rs7156439,36437532,pmid-36437532,q3,full_text,located,pmid-36437532.txt
+rs7156439,36437532,pmid-36437532,q5,full_text,located,pmid-36437532.txt
 rs7183672,33888516,pmid-33888516,q92,supplement,located,pmid-33888516.supp-table2.txt
 rs7187365,35882562,pmid-35882562,q20,full_text,located,pmid-35882562.txt
 rs7217268,31235808,pmid-31235808,q46,supplement,located,pmid-31235808.supp-data3.txt
@@ -455,6 +459,8 @@ rs12273363,34957435,pmid-34957435,q14,full_text,located,pmid-34957435.txt
 rs12359178,35047847,pmid-35047847,q52,supplement,located,pmid-35047847.supp-table3.txt
 rs12366182,35680855,pmid-35680855,q56,supplement,located,pmid-35680855.supp-data3.txt
 rs12419634,34033851,pmid-34033851,q28,supplement,located,pmid-34033851.supp-table1.txt
+rs12444195,36437532,pmid-36437532,q4,full_text,located,pmid-36437532.txt
+rs12444195,36437532,pmid-36437532,q5,full_text,located,pmid-36437532.txt
 rs12454712,35047847,pmid-35047847,q74,supplement,located,pmid-35047847.supp-table3.txt
 rs12531711,34033851,pmid-34033851,q25,supplement,located,pmid-34033851.supp-table1.txt
 rs12532734,34651315,pmid-34651315,q11,full_text,located,pmid-34651315.txt
