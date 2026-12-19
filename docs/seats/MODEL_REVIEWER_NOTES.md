@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Statin 0.2.1 pending both reports and three private controls
+
+Verified Polygon sha256:68288a6d8c7bc3156148dcb491cef69d90c4b5f63770788433c3b60ee928dc5d (source a56f95e7, receipt ab656fc6). All 3,705 drug conclusions name the drug, no prescribing commands, no other diplotype fields changed. Lite 71882b4 passed the five targeted summary tests. Verify fully inferred, ambiguous and missing coverage in the rendered summaries and check combined results for commands before lifting the hold.
+
 ## 19 December · Eyes cleared and Statin held on Lite 211252f
 
 [Eyes and ears 0.1.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651955243) passed. Both official reports match Polygon and the 465 exported findings, with 1,834 checks passed. All eight ambiguous dosage labels fixed. Four definitions appear in each. Chromium at 1366, 1500 and 1920 and first expanded details passed. Verified both downloads and the board link. Production 066098e4 matches both reviewed manifests.
