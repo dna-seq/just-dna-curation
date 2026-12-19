@@ -8,6 +8,33 @@ person's own colouring.** Not a diagnosis.
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
 
+## What each trait is
+
+Each entry says what the trait is, which study the rows come from, and the main limit. The report lists one section per
+trait.
+
+- **Skin colour (European):** how light or dark a person's skin is. From the Rotterdam Study, 5,857 Dutch adults. Sun
+  exposure changes skin colour far more than any spot here.
+- **Skin colour (East Asian):** how light a person's skin is, in 48,433 people of East Asian ancestry in South Korea. Its
+  findings may not carry over to people of other ancestries.
+- **Tanning (European):** how easily a person's skin tans in the sun, as they reported it, in about 121,000 UK Biobank
+  participants. Skin that tans poorly burns more easily; sun protection matters for everyone.
+- **Eye colour:** the colour of the iris, from blue to brown, as reported by about 157,000 people of European ancestry. A few
+  spots near HERC2 and OCA2 have large effects; together they still do not predict a person's own eye colour exactly.
+- **Hair colour:** from blonde to black, as reported by about 279,000 people of European ancestry in 23andMe and UK Biobank.
+  Hair often darkens with age.
+- **Red hair:** red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
+  from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red.
+- **Melanoma:** the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
+  meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
+  family history matter more than any spot; a doctor checks a changing mole.
+- **Atopic dermatitis (eczema):** dry, itchy, inflamed skin that often starts in childhood and comes and goes, from about
+  865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
+- **Hand eczema:** red, itchy, cracked skin on the hands, often from water, soap or chemicals at work. From 19,128 Dutch
+  Lifelines participants, 2,879 with it; a small study whose one finding is not yet confirmed.
+- **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
+  people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
+
 ## What changed in 0.4.0
 
 Skin conditions join, 150 new variants, 349 in all. Published before the model-reviewer's pass on these rows; fixes follow as

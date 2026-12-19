@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-18
 
+- READMEs of eyes_ears 0.1.1 and skin_looks 0.4.0 gain "What each trait is" (Anton: section titles need a short plain description); amended in place on the test registry and, for skin_looks, on production (outside the digest). A per-section field waits on just-dna-compiler: format 0.11 refuses one.
 - gut_liver_teeth 0.2.0 README: a "What each trait is" section (what each of the 13 traits is, what its study measured, the main limit), since format 0.11 has no per-section description; heritability for IBS, stool frequency and eosinophilic oesophagitis. The test registry's readme amended in place.
 - [Statin review](seats/MODEL_REVIEWER_NOTES.md) flagged a gene-wide conclusion based on one site in the Polygon candidate.
 - Reviewed the two local Gut, liver and teeth 0.2.0 previews against the exported spec. The official Polygon reports remain pending.
