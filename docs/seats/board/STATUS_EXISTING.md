@@ -13,7 +13,7 @@
 • antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955)
 
 🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
-• Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): 🟢 review passed 19 Dec on both genomes and three test cases (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response), CYP2C9 and combined advice deferred; production next by the module seat (D19)
+• Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): ✅ in production 19 Dec as the new just-dna-seq/statin_response (dc1bce65), the build reviewed on both genomes and three test cases (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response); next: CYP2C9 and combined advice, deferred
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
