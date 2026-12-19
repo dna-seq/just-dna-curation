@@ -1,8 +1,8 @@
 # Module release readiness
 
-## 19 December · Lipid 3.0.4 awaiting accurate report provenance
+## 19 December · Lipid 3.0.4 cleared on Lite 83306d7
 
-Source 04b3d85d, receipt 140402f3, Polygon sha256:dcae8341838fbbee4097a05eb96e02c5c486762fe7e63de6cde4db56ed979acb. All 3,183 annotations matched. Only 75 category cells changed. Both reports pass 7,262 checks, all 2,075 findings match, six introductions visible, no duplicate IDs, no unresolved marks, desktop widths and first expanded details pass. Both manifests say 429be2c. Ran the README lookup functions from both revisions against this export. The recorded revision found zero introductions and 83306d7 found six. Lite asked for a fresh pair from committed code. Verify then share and request publication. Keep 3.0.3 live.
+Source 04b3d85d, receipt 140402f3, Polygon sha256:dcae8341838fbbee4097a05eb96e02c5c486762fe7e63de6cde4db56ed979acb. All 3,183 annotations matched. Only 75 category cells changed. Both reports pass 7,262 checks, all 2,075 findings match, six introductions visible, no duplicate IDs, no unresolved marks, desktop widths and first expanded details pass. Both superseded manifests said 429be2c. Ran the README lookup functions from both revisions against this export. The recorded revision found zero introductions and 83306d7 found six. Lite supplied [replacement reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652212851) from 83306d7. Verified both manifests and repeated the checks above. Both shared HTML downloads matched byte for byte and the readiness link was verified. Production still 3.0.3 at review. Module, lead and reviser asked for confirmation within 30 minutes (16:36 UTC). Done when the production digest matches both manifests and the board points to this pair.
 
 ## 19 December · Eyes 0.1.3 cleared on Lite c2b3365
 
