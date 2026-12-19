@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- [Statin plan review](seats/MODEL_REVIEWER_NOTES.md) identified two combined recommendations outside the imported tables and requested explicit first-release limits.
 - statin_response: brought in from the polygon's test_statin_response 0.1.3, with draft requirements (three outcomes never summed, guideline evidence apart from exploratory, the star-allele call first).
 - Verified the nine corrected genotype entries in the Lipids 3.0.2 Polygon artifact. Both report checks remain pending.
 - lipidmetabolism 3.0.2 (test registry, V7 3183/3183, digest 6f7e14ca…54e7): the three strand_unconfirmed rows (rs28601761, rs13194714, rs10876169) read "strand unresolved" at every genotype, with no copy count or personal direction (the model-reviewer, 651928827).

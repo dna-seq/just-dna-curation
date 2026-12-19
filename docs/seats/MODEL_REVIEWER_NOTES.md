@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Statin plan 7627050e
+
+[Plan review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651931787). The frozen seed has 27 genotype records and 20 studies. All 2850 CYP2C9 diplotype rows lack a drug label and none names fluvastatin in the conclusion. The imported README explicitly excludes combined recommendations for fluvastatin and rosuvastatin. The first release can retain supported single-gene findings if these limits are clear. Check rs2231142 dose language against the module requirements. Keep KIF6 as a trial null with [HPS](https://pubmed.ncbi.nlm.nih.gov/21458191/) and [JUPITER](https://pubmed.ncbi.nlm.nih.gov/21493817/) distinct from the original claim. Check both actual reports and separately labelled controls for coverage states the two real files cannot demonstrate.
+
 ## 19 December · Lipid metabolism 3.0.2
 
 Receipt 8b7aea0f, source 880300d3, Polygon sha256:6f7e14ca8e38ea912368aceebece959b679eae9614737bff82462dd368cc54e7. Downloaded weights and annotations match the registry hashes. All nine affected genotypes have neutral state and direction, null weight and unresolved headlines. This supersedes 3.0.1. Check both Lite reports for personal allele highlighting and inferred calls. All nine source conclusions still say “your genome file shows”, which assumes direct observation. [Feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651930571).
