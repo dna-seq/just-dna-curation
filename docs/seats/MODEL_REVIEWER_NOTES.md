@@ -2,7 +2,7 @@
 
 ## 19 December · Eyes 0.1.2 and Gut 0.3.3 awaiting Lite
 
-Eyes source 3242addb, receipt fa51cc41, Polygon sha256:058a8f5bb2382209eb6c1a2058aefb2d85cada39a095653493651cd3a64988c4. Verified annotations hash and all 48 genotype entries for 16 conditional signals. Checked effect orientation against Choquet Supplementary Data 5 in the corpus. Lite readme_trait_text finds four of five introductions. [Requested exact section entry](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652177141). Check all five on both reports. [Followed up with Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/652176589) after both pairs were outstanding for over seven hours. Check response within 30 minutes. The lead confirmed Oksana’s team membership under D22.
+Eyes source 3242addb, receipt fa51cc41, Polygon sha256:058a8f5bb2382209eb6c1a2058aefb2d85cada39a095653493651cd3a64988c4. Verified annotations hash and all 48 genotype entries for 16 conditional signals. Checked effect orientation against Choquet Supplementary Data 5 in the corpus. After 495b88b2, Lite readme_trait_text matches all five introductions on the downloaded Polygon README. Check all five on both reports. [Followed up with Lite](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/652176589) after both pairs were outstanding for over seven hours. Check response within 30 minutes. The lead confirmed Oksana’s team membership under D22.
 
 ## 19 December · Gut 0.3.3 verified on Polygon
 
