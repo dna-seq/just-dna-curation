@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.3)
+# Lipid metabolism (version 3.0.4)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -10,6 +10,13 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 
 In a study of Chinese adult twins, genes accounted for about 66 % of the differences in LDL cholesterol and 27 % of those in
 HDL cholesterol.
+
+## What changed in 3.0.4
+
+- **Every section opens with what it is.** A new "What each section is" list describes all six report sections.
+- **Two sections renamed to say what they bear on.** "Strong single changes" is now "Heart disease and cholesterol: rare
+  strong changes (PCSK9, APOC3, LPA, CETP)"; "Older candidate variants" is now "Blood lipids: older findings kept from
+  earlier versions, lower confidence". The rows themselves are unchanged.
 
 ## What changed in 3.0.3
 
@@ -56,11 +63,31 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
 |---|---|---|---|
 | Blood-fat leads | B | 1,015 | Graham 2021 (PMID 34887591): 378 LDL, 425 triglycerides, 212 HDL |
 | Lp(a) spots in the LPA gene | S 4, B 17 | 21 | Sinnott-Armstrong 2021 (PMID 33462484), UK Biobank |
-| Strong single changes (PCSK9, APOC3, LPA, CETP) | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
-| Older candidate variants | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
+| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
+| Blood lipids: older findings kept from earlier versions, lower confidence | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
 
 Tier S: moves a lipid by at least 0.5 standard deviations, or changes the risk of coronary disease at least 1.5-fold. B:
 genome-wide significant in one study. C: weaker evidence.
+
+## What each section is
+
+The report lists one section per entry below.
+
+- **LDL cholesterol:** the cholesterol carried in LDL particles, often called "bad" cholesterol; a high level builds up in
+  artery walls and raises the risk of heart disease. Graham 2021 measured it in up to 1.65 million people of five ancestry
+  groups.
+- **Triglycerides:** the main kind of fat carried in the blood; a high level goes with heart disease, and a very high one
+  with inflammation of the pancreas. Same study.
+- **HDL cholesterol:** the cholesterol carried in HDL particles, which take it back to the liver; a low level goes with heart
+  disease. Same study.
+- **Lipoprotein(a):** Lp(a), a particle like LDL whose level is set mostly by the LPA gene and changes little over life; a
+  high level raises the risk of heart disease. One blood test measures it. The 21 spots here
+  share one signal: never add them up.
+- **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
+  Nine report the odds of heart disease, one LDL cholesterol. The PCSK9, APOC3 and CETP figures are for carriers of any
+  change of that kind in the gene, not for this one change alone.
+- **Blood lipids: older findings kept from earlier versions, lower confidence:** rows from the module's first, expert-curated
+  versions, each read again against its paper in 2.0. Most were found in one study (B) or rest on weaker evidence (C).
 
 ## Limits
 
