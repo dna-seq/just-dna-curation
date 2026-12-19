@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- The lead's headline rule (9cc87b4c; desk issue 227's default) built in: lipidmetabolism 3.0.3 (test, f56c8f3d), gut_liver_teeth 0.3.1 (test, 6c024120) and skin_looks 0.4.2 (test and production, c1f31c1c; skin publishes ahead of review, D19 amended). SD headlines give direction and count only.
 - gut_liver_teeth and skin_looks: 372 headlines that printed an SD coefficient now give direction and count only ("Lighter hair: 2 A", "Higher liver fat: 1 G"), the value staying in the study details, under the shared rule of 9cc87b4c (desk #227's default).
 - In production under just-dna-seq after the model-reviewer passed both genomes' reports: coronary 2.4.1 (df0d859e…5259) and lactose_tolerance 2.0.1 (b638c03e…a05c, a new module there), each the reviewed build.
 - gut_liver_teeth 0.3.0 (test registry, V7 1770/1770, digest 8bce4625…4713): 591 rows; the two lower-confidence sections Anton asked for (D21), liver fat estimated from blood tests (82) and tooth decay or dentures self-reported (41), tier C, each described in the README.

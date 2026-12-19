@@ -167,5 +167,31 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-19T00:27:19+00:00",
     "source_commit": "e4c5e44d"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/skin_looks@0.4.2",
+    "namespace": "test-just-dna-curation",
+    "name": "skin_looks",
+    "version": "0.4.2",
+    "owner": null,
+    "artifact_digest": "sha256:c1f31c1c049e222d4d89b77e863411a796478c841e50bbfb36dbd464ee28b327",
+    "content_signature": "sha256:41e60923373e50ad97e3f7fb3c122c1f608306c0d5dd057f6f752fdc49896263",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-19T01:44:36+00:00",
+    "source_commit": "3a00f648"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/skin_looks@0.4.2",
+    "namespace": "just-dna-seq",
+    "name": "skin_looks",
+    "version": "0.4.2",
+    "owner": null,
+    "artifact_digest": "sha256:c1f31c1c049e222d4d89b77e863411a796478c841e50bbfb36dbd464ee28b327",
+    "content_signature": "sha256:41e60923373e50ad97e3f7fb3c122c1f608306c0d5dd057f6f752fdc49896263",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-19T01:44:41+00:00",
+    "source_commit": "3a00f648"
   }
 ]

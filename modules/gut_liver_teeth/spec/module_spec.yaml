@@ -9,7 +9,7 @@ module:
   icon: heartbeat
   color: '#a0462c'
   icon_set: fomantic
-  version: 0.3.0
+  version: 0.3.1
 defaults:
   curator: just-dna-seq
   method: gwas-lead

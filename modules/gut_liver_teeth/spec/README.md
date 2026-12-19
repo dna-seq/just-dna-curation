@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.0)
+# Gut, liver and teeth (version 0.3.1)
 
 This module reads places in your DNA linked to thirteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -116,6 +116,12 @@ Nothing is summed into a score.
 
 The share explained by common DNA spots is low for every trait here: most of the differences between people come from
 something other than these spots. The family and twin figures are higher because they count all inherited influences.
+
+## What changed in 0.3.1
+
+- **Headlines give the direction, not a coefficient.** Where a study measured its trait in standard deviations or on its
+  own scale, the headline now says only which way and how many copies ("Lighter hair: 2 A"); the study's value stays in the
+  details and in the report's bar. Odds ratios stay in their headlines.
 
 ## What changed in 0.3.0
 

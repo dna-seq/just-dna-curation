@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.1
+# Skin and looks, version 0.4.2
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -38,6 +38,12 @@ trait.
   does not give the second group's effect size, so the row stays at tier B until those figures are checked.
 - **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
+
+## What changed in 0.4.2
+
+- **Headlines give the direction, not a coefficient.** Where a study measured its trait in standard deviations or on its
+  own scale, the headline now says only which way and how many copies ("Lighter hair: 2 A"); the study's value stays in the
+  details and in the report's bar. Odds ratios stay in their headlines.
 
 ## What changed in 0.4.1
 
