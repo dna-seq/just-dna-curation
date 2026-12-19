@@ -34,7 +34,7 @@ these spots, the result is inferred as the reference version, not read from your
 
 ## What changed in 2.0.1
 
-- The three rs4988235 headlines label their percentage as a study result ("study: 5% intolerant"), so it does not read as a
+- The three rs4988235 headlines label their percentage as a study result ("5% tested intolerant"), so it does not read as a
   personal chance. In the Danish study, 58 % of people with no copy, 5 % with one and 7 % with two tested intolerant.
 
 ## What changed in 2.0.0
