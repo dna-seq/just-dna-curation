@@ -162,6 +162,4 @@ mood_mind_habits:
   - {trait: "physical activity", kind: "snp", value: "0.05", cites: ["pmid-29899525#q1"], note: "self-reported; 11-14% when measured by a wrist sensor"}
   - {trait: "age at first birth", kind: "snp", value: "0.10–0.22", cites: ["pmid-34211149#q1"], note: "varies by birth cohort"}
 
-bodybuilding:
-  - {trait: "muscle strength", kind: "twin", value: "0.48–0.56", cites: ["pmid-27882617#q1"], note: "meta-analysis; point estimate 52%, the range is its 95% interval"}
 ```

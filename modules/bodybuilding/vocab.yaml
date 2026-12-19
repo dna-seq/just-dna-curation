@@ -44,4 +44,4 @@ flags:
 heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
   - {trait: "lean mass of arms and legs", kind: "snp", value: "0.486", cites: ["pmid-33097823#q5"], note: "women; 0.476 in men"}
   - {trait: "grip strength relative to body weight", kind: "snp", value: "0.13", cites: ["pmid-29691431#q4"]}
-  - {trait: "grip strength", kind: "family", value: "0.56", cites: ["pmid-29691431#q5"], note: "family studies cited by the GWAS"}
+  - {trait: "grip strength", kind: "family", value: "0.56", cites: ["pmid-27882617#q2"], note: "meta-analysis of studies of relatives, isometric grip subgroup (95% CI 0.46-0.67); lower at older ages; the figure the grip GWAS cites"}
