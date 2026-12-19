@@ -76,5 +76,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-19T15:30:16+00:00",
     "source_commit": "04b3d85d"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/lipidmetabolism@3.0.4",
+    "namespace": "just-dna-seq",
+    "name": "lipidmetabolism",
+    "version": "3.0.4",
+    "owner": null,
+    "artifact_digest": "sha256:dcae8341838fbbee4097a05eb96e02c5c486762fe7e63de6cde4db56ed979acb",
+    "content_signature": "sha256:1679e46635777ccf96a21e3f608294707d1577244d015db3492537bdc5cca197",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-19T16:07:00+00:00",
+    "source_commit": "140402f3"
   }
 ]

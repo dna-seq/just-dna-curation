@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- lipidmetabolism 3.0.4 in production (just-dna-seq, digest dcae8341, same as the polygon), the model-reviewer having passed both official reports (652212851).
 - Cleared Lipid 3.0.4 for publication after verifying both replacement reports from Lite 83306d7 and the two shared downloads.
 
 - Lipid 3.0.4 passed the content review. Requested fresh reports because the recorded renderer revision cannot reproduce the six introductions.
