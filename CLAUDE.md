@@ -274,3 +274,9 @@ machine and this project that reading the code does not reveal.
   curation". The 2026-11-29 one-module-at-a-time rule (credits) no longer binds: seats curate several modules at once.
 - The person, 2026-12-16: "I think for skin and thrombophilia just publish asap, then when reviwer will make changes
   release +0.0.1 version" (D19 amended): publish first, review after, fixes as a patch version.
+- The person, 2026-12-18: "when I asked you to check existing modules for further curation did you also add test and polygon
+  ones? I think you should have, as we have modules like statins or similar that are of high actionability": a review of
+  existing modules covers the test registry (Polygon) too, ranked by actionability.
+- The person, 2026-12-18: "we have raws like 'beta -0.064 as reported' ... it is read like jibberish for non expert", and
+  "Not everyboody know what Hand eczema is, we must provide short description for phenotypes and diseases": no bare
+  coefficient in a row's headline (the number goes to the study details), and every report section opens with what the trait is.
