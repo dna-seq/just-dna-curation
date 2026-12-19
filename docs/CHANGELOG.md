@@ -13,7 +13,6 @@ Newest first.
 
 ## 2026-12-18
 
-- lipidmetabolism 3.0.2 (test registry, V7 3183/3183, digest 6f7e14ca…54e7): the three strand_unconfirmed rows (rs28601761, rs13194714, rs10876169) read "strand unresolved" at every genotype, with no copy count or personal direction (the model-reviewer, 651928827).
 - skin_looks 0.4.1 in production under just-dna-seq (fa55fd5c…3377; V7 1047/1047), the model-reviewer's fixes to 0.4.0 as a patch (Anton, D19 amended): no screening advice from MITF alone, hand eczema's computed odds named, melanoma's eight pigment-section spots named, a description per trait.
 - READMEs of eyes_ears 0.1.1 and skin_looks 0.4.0 gain "What each trait is" (Anton: section titles need a short plain description); amended in place on the test registry and, for skin_looks, on production (outside the digest). A per-section field waits on just-dna-compiler: format 0.11 refuses one.
 - gut_liver_teeth 0.2.0 README: a "What each trait is" section (what each of the 13 traits is, what its study measured, the main limit), since format 0.11 has no per-section description; heritability for IBS, stool frequency and eosinophilic oesophagitis. The test registry's readme amended in place.
