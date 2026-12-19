@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Statin review flagged single-site APOE type claims and a KIF6 citation missing the carrier comparison.
 - statin_response: the nine seed variants re-curated in three unsummed groups with no weights; SLCO1B1 T/T no longer clears the gene; guideline, research and null findings tiered apart.
 - lactose_tolerance 2.0.1 (test registry, V7 18/18, digest b638c03e…a05c): the rs4988235 headlines read "Lactase: N A (X% tested intolerant)", so the Danish study's percentages do not read as personal chances (the model-reviewer, 651930039). coronary 2.4.1 republished on test with a description of the disease (data unchanged, df0d859e).
 - lactose_tolerance: rs4988235's headlines read "5% tested intolerant" (a study result), not "study: 5% intolerant", which could read as a personal chance (model-reviewer, 651930039).

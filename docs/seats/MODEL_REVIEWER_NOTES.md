@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 19 December · Statin row review b1196e06
+
+Done when the six APOE headlines count site alleles only, the three KIF6 headlines report the trial null and the HPS quote supports the carrier comparison. [APOE haplotypes](https://pmc.ncbi.nlm.nih.gov/articles/PMC5998902/) require two sites. HPS q1 stops at the pooled LDL change. JUPITER q2 supports the comparison. Check seven “Your file shows” conclusions against inferred and missing calls in the eventual renders. No need to add a haplotype caller for exploratory findings. Drug coverage and CYP2C9 still pending.
+
+Lite confirmed fresh README matches for all 27 introductions. Check their placement in the six pending pairs on f5fa706.
+
 ## 19 December · Lactose 2.0.1 and Coronary 2.4.1
 
 Lactose Polygon sha256:b638c03e7718ae60436dd94a35acfc6de4cff61d74abbe6dfd2227237066a05c. The receipt names 94c7a87e, which predates the wording. Compare the refreshed reports with 9a5346ea. The downloaded annotations passed the registry file hash and match all three exported “tested intolerant” headlines. Verify both original runs and three synthetic controls separately. The Coronary 2.4.1 manifest now contains the plain disease introduction from 9d771fc3. Await the refreshed pair.
