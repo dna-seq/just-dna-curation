@@ -34,7 +34,7 @@ genotypes:
     acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher HDL: 1 G (+0.0144 SD/copy)'
+  phenotype: 'Higher HDL: 1 G'
   conclusion: At this spot near the HNF1A-AS1 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0144 standard deviations per G copy, P = 3.6e-33).
@@ -43,7 +43,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher HDL: 2 G (+0.0144 SD/copy)'
+  phenotype: 'Higher HDL: 2 G'
   conclusion: At this spot near the HNF1A-AS1 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0144 standard deviations per G copy, P = 3.6e-33). The G version was on about

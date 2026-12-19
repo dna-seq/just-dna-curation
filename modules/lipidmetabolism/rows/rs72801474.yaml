@@ -35,7 +35,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher triglycerides: 1 G (+0.0301 SD/copy)'
+  phenotype: 'Higher triglycerides: 1 G'
   conclusion: At this spot near the HSPA4 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher triglycerides, a blood fat (+0.0301 standard deviations per G copy, P = 3.9e-39). The same version went with
@@ -44,7 +44,7 @@ genotypes:
     level, and that number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher triglycerides: 2 G (+0.0301 SD/copy)'
+  phenotype: 'Higher triglycerides: 2 G'
   conclusion: At this spot near the HSPA4 gene you carry two copies of the G version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
     blood fat (+0.0301 standard deviations per G copy, P = 3.9e-39). The same version went with lower HDL cholesterol (-0.0255).

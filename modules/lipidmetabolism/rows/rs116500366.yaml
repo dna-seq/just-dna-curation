@@ -37,7 +37,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher HDL: 1 A (+0.0152 SD/copy)'
+  phenotype: 'Higher HDL: 1 A'
   conclusion: At this spot, about 613 thousand letters from the nearest gene (TDRD15), you carry one copy of the A version
     and one of the G version. In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry
     groups), each copy of the A version went with higher HDL cholesterol, often called the "good" cholesterol (+0.0152 standard
@@ -48,7 +48,7 @@ genotypes:
     acts on.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher HDL: 2 A (+0.0152 SD/copy)'
+  phenotype: 'Higher HDL: 2 A'
   conclusion: At this spot, about 613 thousand letters from the nearest gene (TDRD15), you carry two copies of the A version.
     In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
     A version went with higher HDL cholesterol, often called the "good" cholesterol (+0.0152 standard deviations per A copy,

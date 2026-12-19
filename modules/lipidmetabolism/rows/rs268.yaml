@@ -30,7 +30,7 @@ genotypes:
     and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher triglycerides: 1 G (+0.2466 SD)'
+  phenotype: 'Higher triglycerides: 1 G'
   conclusion: At this spot near the LPL gene you carry one copy of the G version and one of the A version. The G version changes
     one building block of lipoprotein lipase, the enzyme that clears fat from the blood. In UK Biobank it went with higher
     triglycerides (+0.2466 standard deviations, P = 6.42e-166) and lower HDL cholesterol (-0.2972 standard deviations). About
@@ -38,7 +38,7 @@ genotypes:
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher triglycerides: 2 G (+0.2466 SD)'
+  phenotype: 'Higher triglycerides: 2 G'
   conclusion: At this spot near the LPL gene you carry two copies of the G version. The G version changes one building block
     of lipoprotein lipase, the enzyme that clears fat from the blood. In UK Biobank it went with higher triglycerides (+0.2466
     standard deviations, P = 6.42e-166) and lower HDL cholesterol (-0.2972 standard deviations). About 2 % of chromosomes

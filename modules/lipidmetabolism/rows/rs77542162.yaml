@@ -35,7 +35,7 @@ genotypes:
     not this result, is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher LDL: 1 G (+0.1832 SD/copy)'
+  phenotype: 'Higher LDL: 1 G'
   conclusion: At this spot near the ABCA6 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.1832 standard deviations per G copy, P = 6.6e-294). The same version
@@ -44,7 +44,7 @@ genotypes:
     actual level, and that number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher LDL: 2 G (+0.1832 SD/copy)'
+  phenotype: 'Higher LDL: 2 G'
   conclusion: At this spot near the ABCA6 gene you carry two copies of the G version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1832 standard deviations per G copy, P = 6.6e-294). The same version went with lower triglycerides

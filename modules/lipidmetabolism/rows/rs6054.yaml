@@ -36,7 +36,7 @@ genotypes:
     number, not this result, is what a doctor acts on.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher LDL: 1 T (+0.1246 SD/copy)'
+  phenotype: 'Higher LDL: 1 T'
   conclusion: At this spot near the FGB gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.1246 standard deviations per T copy, P = 8.6e-31). The same version
@@ -45,7 +45,7 @@ genotypes:
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher LDL: 2 T (+0.1246 SD/copy)'
+  phenotype: 'Higher LDL: 2 T'
   conclusion: At this spot near the FGB gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1246 standard deviations per T copy, P = 8.6e-31). The same version went with higher triglycerides

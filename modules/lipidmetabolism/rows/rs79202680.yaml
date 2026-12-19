@@ -34,7 +34,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: G/T
   state: neutral
-  phenotype: 'Higher triglycerides: 1 G (+0.1476 SD/copy)'
+  phenotype: 'Higher triglycerides: 1 G'
   conclusion: At this spot near the GLTPD2 gene you carry one copy of the G version and one of the T version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher triglycerides, a blood fat (+0.1476 standard deviations per G copy, P = 9.1e-62). The G version was on about
@@ -43,7 +43,7 @@ genotypes:
     acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher triglycerides: 2 G (+0.1476 SD/copy)'
+  phenotype: 'Higher triglycerides: 2 G'
   conclusion: At this spot near the GLTPD2 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
     a blood fat (+0.1476 standard deviations per G copy, P = 9.1e-62). The G version was on about over 99 % of chromosomes

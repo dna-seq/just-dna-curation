@@ -35,7 +35,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher triglycerides: 1 C (+0.0424 SD/copy)'
+  phenotype: 'Higher triglycerides: 1 C'
   conclusion: At this spot near the GALNT2 gene you carry one copy of the C version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher triglycerides, a blood fat (+0.0424 standard deviations per C copy, P = 2.5e-233). The same version went with
@@ -44,7 +44,7 @@ genotypes:
     level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher triglycerides: 2 C (+0.0424 SD/copy)'
+  phenotype: 'Higher triglycerides: 2 C'
   conclusion: At this spot near the GALNT2 gene you carry two copies of the C version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides,
     a blood fat (+0.0424 standard deviations per C copy, P = 2.5e-233). The same version went with lower HDL cholesterol (-0.0483).

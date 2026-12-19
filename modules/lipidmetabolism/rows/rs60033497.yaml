@@ -37,7 +37,7 @@ genotypes:
     acts on.
 - genotype: C/G
   state: neutral
-  phenotype: 'Higher HDL: 1 C (+0.0094 SD/copy)'
+  phenotype: 'Higher HDL: 1 C'
   conclusion: At this spot near the BEND3 gene you carry one copy of the C version and one of the G version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0094 standard deviations per C copy, P = 1.9e-11).
@@ -46,7 +46,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher HDL: 2 C (+0.0094 SD/copy)'
+  phenotype: 'Higher HDL: 2 C'
   conclusion: At this spot near the BEND3 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0094 standard deviations per C copy, P = 1.9e-11). The C version was on about

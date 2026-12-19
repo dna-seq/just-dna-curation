@@ -36,7 +36,7 @@ genotypes:
     acts on.
 - genotype: C/G
   state: neutral
-  phenotype: 'Higher HDL: 1 G (+0.0427 SD/copy)'
+  phenotype: 'Higher HDL: 1 G'
   conclusion: At this spot near the COBLL1 gene you carry one copy of the G version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0427 standard deviations per G copy, P = 3.9e-101).
@@ -45,7 +45,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher HDL: 2 G (+0.0427 SD/copy)'
+  phenotype: 'Higher HDL: 2 G'
   conclusion: At this spot near the COBLL1 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0427 standard deviations per G copy, P = 3.9e-101). The G version was on about

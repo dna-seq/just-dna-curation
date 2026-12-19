@@ -33,7 +33,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher Lp(a): 1 G (+0.0994 SD)'
+  phenotype: 'Higher Lp(a): 1 G'
   conclusion: At this spot near the LPA gene you carry one copy of the G version and one of the A version. Lipoprotein(a),
     or Lp(a), is a blood fat set almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank,
     the G version went with a higher Lp(a) level than the A version (+0.0994 standard deviations, P = 1.76e-40). The less
@@ -42,7 +42,7 @@ genotypes:
     number, not this result, is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher Lp(a): 2 G (+0.0994 SD)'
+  phenotype: 'Higher Lp(a): 2 G'
   conclusion: At this spot near the LPA gene you carry two copies of the G version. Lipoprotein(a), or Lp(a), is a blood fat
     set almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the G version went
     with a higher Lp(a) level than the A version (+0.0994 standard deviations, P = 1.76e-40). The less common version here,

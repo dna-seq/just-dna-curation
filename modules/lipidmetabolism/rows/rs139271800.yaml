@@ -36,7 +36,7 @@ genotypes:
     this result, is what a doctor acts on.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher triglycerides: 1 A (+0.1926 SD/copy)'
+  phenotype: 'Higher triglycerides: 1 A'
   conclusion: At this spot near the PLIN1 gene you carry one copy of the A version and one of the G version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher triglycerides, a blood fat (+0.1926 standard deviations per A copy, P = 8.5e-12). The same version went with
@@ -45,7 +45,7 @@ genotypes:
     actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher triglycerides: 2 A (+0.1926 SD/copy)'
+  phenotype: 'Higher triglycerides: 2 A'
   conclusion: At this spot near the PLIN1 gene you carry two copies of the A version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides, a
     blood fat (+0.1926 standard deviations per A copy, P = 8.5e-12). The same version went with lower HDL cholesterol (-0.1910).

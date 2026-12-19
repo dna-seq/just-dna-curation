@@ -35,7 +35,7 @@ genotypes:
     not this result, is what a doctor acts on.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher LDL: 1 C (+0.0896 SD/copy)'
+  phenotype: 'Higher LDL: 1 C'
   conclusion: At this spot near the APOH gene you carry one copy of the C version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.0896 standard deviations per C copy, P = 5.6e-101). The same version
@@ -44,7 +44,7 @@ genotypes:
     actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher LDL: 2 C (+0.0896 SD/copy)'
+  phenotype: 'Higher LDL: 2 C'
   conclusion: At this spot near the APOH gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.0896 standard deviations per C copy, P = 5.6e-101). The same version went with lower triglycerides

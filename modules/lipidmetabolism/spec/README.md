@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.2)
+# Lipid metabolism (version 3.0.3)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -10,6 +10,12 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 
 In a study of Chinese adult twins, genes accounted for about 66 % of the differences in LDL cholesterol and 27 % of those in
 HDL cholesterol.
+
+## What changed in 3.0.3
+
+- **Headlines give the direction, not a coefficient.** "Higher LDL: 1 T" replaces "Higher LDL: 1 T (+0.0169 SD/copy)" in
+  2,090 headlines: a change in standard deviations is hard to picture. The study's value stays in the details and in the
+  report's bar. Odds ratios for heart disease stay in their headlines.
 
 ## What changed in 3.0.2
 

@@ -31,7 +31,7 @@ genotypes:
     not this result, is what a doctor acts on.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher HDL: 1 C (+0.12 SD/copy)'
+  phenotype: 'Higher HDL: 1 C'
   conclusion: At this spot near the RAB11B gene you carry one copy of the C version and one of the T version. In a genetic
     study of blood fats in up to 35,151 people, each copy of the C version went with higher HDL cholesterol (+0.12 standard
     deviations per C copy, P = 1 × 10-8). The T version was on about 16 % of chromosomes in that study. One spot moves the
@@ -39,7 +39,7 @@ genotypes:
     level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher HDL: 2 C (+0.12 SD/copy)'
+  phenotype: 'Higher HDL: 2 C'
   conclusion: At this spot near the RAB11B gene you carry two copies of the C version. In a genetic study of blood fats in
     up to 35,151 people, each copy of the C version went with higher HDL cholesterol (+0.12 standard deviations per C copy,
     P = 1 × 10-8). The T version was on about 16 % of chromosomes in that study. One spot moves the level only a little; food,

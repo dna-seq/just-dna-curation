@@ -34,7 +34,7 @@ genotypes:
     level, and that number, not this result, is what a doctor acts on.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher LDL: 1 A (+0.4227 SD/copy)'
+  phenotype: 'Higher LDL: 1 A'
   conclusion: At this spot near the LINC00466 gene you carry one copy of the A version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.4227 standard deviations per A copy, P = 2.2e-12). The A version
@@ -43,7 +43,7 @@ genotypes:
     routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher LDL: 2 A (+0.4227 SD/copy)'
+  phenotype: 'Higher LDL: 2 A'
   conclusion: At this spot near the LINC00466 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.4227 standard deviations per A copy, P = 2.2e-12). The A version was on about over 99 % of chromosomes

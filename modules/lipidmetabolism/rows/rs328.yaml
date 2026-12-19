@@ -31,7 +31,7 @@ genotypes:
     not this result, is what a doctor acts on.
 - genotype: C/G
   state: neutral
-  phenotype: 'Higher triglycerides: 1 C (+0.19 SD/copy)'
+  phenotype: 'Higher triglycerides: 1 C'
   conclusion: At this spot near the LPL gene you carry one copy of the C version and one of the G version. In a genetic study
     of blood fats in up to 18,554 people, each copy of the C version went with higher triglycerides (+0.19 standard deviations
     per C copy, P = 2 × 10−28). The G version was on about 9 % of chromosomes in that study. One spot moves the level only
@@ -39,7 +39,7 @@ genotypes:
     that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher triglycerides: 2 C (+0.19 SD/copy)'
+  phenotype: 'Higher triglycerides: 2 C'
   conclusion: At this spot near the LPL gene you carry two copies of the C version. In a genetic study of blood fats in up
     to 18,554 people, each copy of the C version went with higher triglycerides (+0.19 standard deviations per C copy, P =
     2 × 10−28). The G version was on about 9 % of chromosomes in that study. One spot moves the level only a little; food,
