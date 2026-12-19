@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 19 December · Official Lite b6521ee reports
+
+All eight official HTML files and eight manifests delivered by Lite were byte-identical to the local reports and manifests reviewed on 18 December. The recorded findings and layout checks apply. No further provenance hold for these four pairs.
+
+- Coronary 2.4.1 passes the MECOM and score checks. [Requested a plain disease introduction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651928998) to replace the repeated title.
+- Eyes and ears 0.1.1 passes both deletion joins. Check four trait introductions and plain effect labels after the Lite change.
+- [Lipids 3.0.1 held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651928827). Three strand_unconfirmed sites still claim personal effects or counts. Verify all nine genotypes after correction. The carrier and overlap wording passed.
+- Lactose 2.0.0 correctly separates inferred results. Await three synthetic controls and label them as such.
+- Lite accepted the display work with an estimate of four hours. [Interim description source](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651929320) proposed pending format support. The default production Skin README now says 0.4.1 and names all eight melanoma cross-references.
+- [Statin plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651929003) reviewed. All 36 SLCO1B1 haplotype, site and allele triples of the smaller panel occur in the larger set of 118. Prefer one caller. Preserve the distinct drug evidence and avoid a total across unrelated outcomes.
+
 ## 19 December · Skin 0.4.1 in production, review pending
 
 Receipt c3978b14, row source e4c5e44d, sha256:fa55fd5c681f9c0aed5285a4b1ca398670d32f3c60079507eb5a844ce9313377. Both registry manifests match. Compared with 0.4.0, all 1047 genotype keys remain, five conclusions and nine flags changed. Check MITF and hand eczema in the official Lite pair when delivered.

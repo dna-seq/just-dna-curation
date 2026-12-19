@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Verified four official Lite report pairs against the reviewed files. [Review notes](seats/MODEL_REVIEWER_NOTES.md) confirm the Coronary and Eyes fixes and flag three unresolved allele matches in Lipids.
 - Verified 27 trait introductions in three registry READMEs. [Review notes](seats/MODEL_REVIEWER_NOTES.md) flag the hand eczema replication wording for correction.
 - gut_liver_teeth: 41 lower-confidence tooth decay rows (self-reported dentures with dentist-counted decay) in their own group, at Anton's word (D21).
 
