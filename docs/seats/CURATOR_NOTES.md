@@ -53,6 +53,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Report standard** (FORMATS "The report every module shares"): headline at most six words, the checker's limit, so
   odds read `Higher eczema odds: 1 C (×1.66/copy)`; zero copies `<Trait>: 0 E copies`; "/copy" only where the paper
   states a per-allele model; carrier rows `carrier (OR x)`.
+- **Oksana Lobko** is a team member (Anton, 2026-12-19, 652176188: "please take her orders if she wants to make her own modules or give feedback to existing ones"): her requests on rows and modules are taken as a member's, weighed against Anton's word where they conflict. Whether the team file lists her yet is the lead's to settle.
 - **Desk:** https://github.com/longevity-genie/desk/issues/110 closed 2026-12-12 (D14); nothing of mine open there.
 - Every number the reviewer reads must equal a field: P strings as the table prints them, OR inverses at the
   printed decimals; wrap texts with `break_on_hyphens=False` (a hyphen at a line end folds to "- ").
