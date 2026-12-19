@@ -13,6 +13,9 @@
 ⚪ **Queued for re-curation (real values, shared headlines):**
 • antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955) · just-dna-seq/lipidmetabolism 1.1.3 (#14, next)
 
+🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
+• Statin response 0.1.3 + the SLCO1B1 panel → one curated module (#24), curator next; first fix: one site's T/T must not clear the whole gene
+
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
 • just-dna-seq/superhuman 2.4.3 (needs source review) · antonkulaga/smell 0.1.3

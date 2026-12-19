@@ -29,5 +29,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 21 | bodybuilding | | 2.0.0 on the test registry (2026-12-16): 244 variants, 231 of them new; production as a new just-dna-seq/bodybuilding once the model-reviewer passes both reports |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
+| 24 | statin_response | curator | next for the curator, ahead of the queue order (Anton, 18 Dec: high-actionability modules on the test registry count too): test-sheep/test_statin_response 0.1.3 and clawbio_pgx_slco1b1 reviewed as one, guideline evidence (CPIC, PharmGKB) kept apart from exploratory LDL findings; first blocker: an rs4149056 T/T call must not clear the whole gene (model-reviewer 651898579) |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
