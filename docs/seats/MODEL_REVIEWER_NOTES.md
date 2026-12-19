@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Lipid metabolism 3.0.2
+
+Receipt 8b7aea0f, source 880300d3, Polygon sha256:6f7e14ca8e38ea912368aceebece959b679eae9614737bff82462dd368cc54e7. Downloaded weights and annotations match the registry hashes. All nine affected genotypes have neutral state and direction, null weight and unresolved headlines. This supersedes 3.0.1. Check both Lite reports for personal allele highlighting and inferred calls. All nine source conclusions still say “your genome file shows”, which assumes direct observation. [Feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651930571).
+
 ## 19 December · Gut 0.2.0 official pair and lactose synthetic controls
 
 Verified both official Gut manifests against Polygon 4c253f9c and both reports against the pinned export. All 912 findings matched and 2570 automated checks passed. The 13 introductions and plain wording for 37 raw beta results remain pending. Tables fit at three desktop widths and the first details opened.

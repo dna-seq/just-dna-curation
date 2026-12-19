@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Verified the nine corrected genotype entries in the Lipids 3.0.2 Polygon artifact. Both report checks remain pending.
 - lipidmetabolism 3.0.2 (test registry, V7 3183/3183, digest 6f7e14ca…54e7): the three strand_unconfirmed rows (rs28601761, rs13194714, rs10876169) read "strand unresolved" at every genotype, with no copy count or personal direction (the model-reviewer, 651928827).
 - gut_liver_teeth: primary biliary cholangitis headlines spell out the disease ("Biliary cholangitis odds: …") instead of "PBC" (model-reviewer, 651926788).
 - Verified the official Gut 0.2.0 pair and three labelled synthetic Lactose controls. The [review](seats/MODEL_REVIEWER_NOTES.md) separates study percentages from personal predictions.
