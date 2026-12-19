@@ -17,7 +17,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: protective
-  phenotype: 'Lactase persistence: 2 A (7% intolerant)'
+  phenotype: 'Lactase: 2 A (7% tested intolerant)'
   conclusion: >-
     You carry two copies of the A version (written T on the gene's own strand, "-13910*T"), the variant that keeps the lactase
     enzyme working into adulthood in people of European descent. One copy is enough. In 603 people tested in Danish health
@@ -25,7 +25,7 @@ genotypes:
     you take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
 - genotype: A/G
   state: protective
-  phenotype: 'Lactase persistence: 1 A (5% intolerant)'
+  phenotype: 'Lactase: 1 A (5% tested intolerant)'
   conclusion: >-
     You carry one copy of the A version (written T on the gene's own strand, "-13910*T"), the variant that keeps the lactase
     enzyme working into adulthood in people of European descent. One copy is enough: in 603 people tested in Danish health
@@ -33,7 +33,7 @@ genotypes:
     take, your gut bacteria and other gut conditions; a doctor, not a DNA file, diagnoses lactose intolerance.
 - genotype: G/G
   state: neutral
-  phenotype: 'Lactase persistence: 0 A (58% intolerant)'
+  phenotype: 'Lactase: 0 A (58% tested intolerant)'
   conclusion: >-
     You carry no copy of the A version (written T on the gene's own strand), the European variant that keeps the lactase enzyme
     working into adulthood. Most adults in the world, and people with this result, make less lactase after childhood. In 603

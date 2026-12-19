@@ -11,5 +11,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-16T16:20:41+00:00",
     "source_commit": "1ecfada8"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/lactose_tolerance@2.0.1",
+    "namespace": "test-just-dna-curation",
+    "name": "lactose_tolerance",
+    "version": "2.0.1",
+    "owner": null,
+    "artifact_digest": "sha256:b638c03e7718ae60436dd94a35acfc6de4cff61d74abbe6dfd2227237066a05c",
+    "content_signature": "sha256:188ca6e69f0c164d07c7d3048f8f7e0a2e32077556ddab8844a9a9508e151de5",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-19T00:44:36+00:00",
+    "source_commit": "94c7a87e"
   }
 ]

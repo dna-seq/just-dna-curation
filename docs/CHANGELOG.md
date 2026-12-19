@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-19
 
+- lactose_tolerance 2.0.1 (test registry, V7 18/18, digest b638c03e…a05c): the rs4988235 headlines read "Lactase: N A (study: X% intolerant)", so the Danish study's percentages do not read as personal chances (the model-reviewer, 651930039). coronary 2.4.1 republished on test with a description of the disease (data unchanged, df0d859e).
+- lactose_tolerance: rs4988235's headlines read "5% tested intolerant" (a study result), not "study: 5% intolerant", which could read as a personal chance (model-reviewer, 651930039).
 - [Statin plan review](seats/MODEL_REVIEWER_NOTES.md) identified two combined recommendations outside the imported tables and requested explicit first-release limits.
 - statin_response: brought in from the polygon's test_statin_response 0.1.3, with draft requirements (three outcomes never summed, guideline evidence apart from exploratory, the star-allele call first).
 - Verified the nine corrected genotype entries in the Lipids 3.0.2 Polygon artifact. Both report checks remain pending.

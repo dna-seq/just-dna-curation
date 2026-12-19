@@ -9,7 +9,7 @@ module:
   icon: leaf
   color: '#a5673f'
   icon_set: fomantic
-  version: 2.0.0
+  version: 2.0.1
 defaults:
   curator: ai-module-creator
   method: literature-review

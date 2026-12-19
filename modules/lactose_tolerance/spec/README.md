@@ -1,4 +1,4 @@
-# Lactose tolerance and lactase persistence (version 2.0.0)
+# Lactose tolerance and lactase persistence (version 2.0.1)
 
 Babies digest milk sugar with the enzyme lactase. Most adults in the world lose most of that enzyme after childhood. In some
 populations one DNA change, in a switch near the lactase gene, keeps it working. This module reads whether you carry one.
@@ -31,6 +31,11 @@ The papers name the letters on the gene's own strand. The results here use the l
 
 Many genome files list only the spots where a person differs from the reference genome. Where yours does not list one of
 these spots, the result is inferred as the reference version, not read from your DNA.
+
+## What changed in 2.0.1
+
+- The three rs4988235 headlines label their percentage as a study result ("study: 5% intolerant"), so it does not read as a
+  personal chance. In the Danish study, 58 % of people with no copy, 5 % with one and 7 % with two tested intolerant.
 
 ## What changed in 2.0.0
 
