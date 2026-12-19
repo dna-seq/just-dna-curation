@@ -28,8 +28,12 @@ Each entry says what the trait is, what the study measured, and the main limit. 
   Asian and African ancestry. A regular eye pressure and optic nerve check finds it early, whatever your DNA says.
 - **Corneal thickness:** how thick the cornea, the clear front window of the eye, is; about half a millimetre. The study
   measured it in 44,039 people of several ancestries. A thin cornea is not a disease, but it goes with keratoconus and
-  affects eye pressure readings. Its 16 second signals sit near known spots and count only once the nearby one is allowed
-  for; they have their own section, all tier B.
+  affects eye pressure readings.
+- **Corneal thickness, second signals near known spots:** the same trait, corneal thickness, from the same study of 44,039
+  people. Each of these 16 spots lies close to a spot listed under corneal thickness. The study first allowed for that
+  nearby spot, then found a further link here. So each figure is the extra effect on top of its neighbour's, measured with
+  the neighbour held fixed; it is not a separate effect to add to the neighbour's figure, and the spots here are not added
+  up. They were found only with all the groups of people combined and not confirmed in another sample, so all are tier B.
 - **Keratoconus:** the cornea thins and bulges into a cone, blurring sight, usually from the teens. The study compared
   4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
   it from a scan of the cornea.
