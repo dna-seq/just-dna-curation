@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.2.0)
+# Gut, liver and teeth (version 0.3.0)
 
 This module reads places in your DNA linked to thirteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -20,12 +20,15 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 | Liver | Gallstones | 56 | S 1, A 28, B 27 | Fairfield 2022 (PMID 34651315) |
 | Liver | Primary biliary cholangitis | 38 | A 8, B 30 | Cordell 2021 (PMID 34033851) |
 | Liver | Fatty liver | 17 | B 17 | Chen 2023 (PMID 37709864) |
+| Liver | Liver fat estimated from blood tests, lower confidence | 82 | C 82 | Miao 2022 (PMID 35047847) |
 | Liver | Alcohol-related cirrhosis | 4 | B 4 | Schwantes-An 2021 (PMID 32853455) |
 | Liver | Liver iron | 3 | A 3 | Wilman 2019 (PMID 31226389) |
 | Teeth | Tooth decay | 2 | B 2 | Shungin 2019 (PMID 31235808) |
+| Teeth | Tooth decay or dentures (self-reported), lower confidence | 41 | C 41 | Shungin 2019 (PMID 31235808) |
 
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and another group confirms it.
 A: confirmed in an independent sample, same version and direction. B: not confirmed that way, and the text says so.
+C: lower confidence, shown in a section of its own whose title says so, and never counted in any total.
 
 ## What each trait is
 
@@ -66,6 +69,9 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Fatty liver:** fat building up in the liver, the condition once called NAFLD and now MASLD. The 17 spots were found in
   people with fatty liver seen on a CT or MRI scan or recorded as a diagnosis; the size given for each is how much more or
   less liver fat went with it on an MRI scan in UK Biobank. That amount is a measure, not a diagnosis.
+- **Liver fat estimated from blood tests, lower confidence:** spots from a study in which nobody's liver was scanned:
+  28,396 UK Biobank participants were classed as having fatty liver, and 108,652 as not, from a score built on blood tests
+  and body measures. A score like that misclassifies many people, so these spots are lower confidence and shown apart.
 - **Alcohol-related cirrhosis:** scarring of the liver from heavy drinking. The study compared heavy drinkers who developed
   cirrhosis (2,071) with heavy drinkers who did not (10,444). Without heavy drinking these spots say little.
 - **Liver iron:** the amount of iron stored in the liver, measured by a magnetic resonance imaging (MRI) scan in 8,289 people. Too much iron over
@@ -75,6 +81,9 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 
 - **Tooth decay:** the number of decayed, missing and filled tooth surfaces a dentist counted, in 26,792 people. Brushing,
   fluoride, sugar and dental visits matter far more than these spots.
+- **Tooth decay or dentures (self-reported), lower confidence:** spots found only when dentist-counted decay was combined
+  with UK Biobank participants saying whether they wear dentures (77,714 did, 383,317 did not). Dentures have many causes
+  besides decay, such as gum disease and injury, so these spots are lower confidence and shown apart.
 
 ## The largest effects
 
@@ -108,13 +117,18 @@ Nothing is summed into a score.
 The share explained by common DNA spots is low for every trait here: most of the differences between people come from
 something other than these spots. The family and twin figures are higher because they count all inherited influences.
 
+## What changed in 0.3.0
+
+- Two lower-confidence sections, each apart and counted in no total: liver fat estimated from blood tests (82 spots, Miao
+  2022) and tooth decay or dentures as people reported them (41 spots, Shungin 2019).
+- Primary biliary cholangitis is spelled out in its headlines.
+
 ## What changed in 0.2.0
 
 - Nine traits added: gallstones, irritable bowel syndrome, inguinal hernia, primary biliary cholangitis, Barrett's
   oesophagus, eosinophilic oesophagitis, stool frequency, alcohol-related cirrhosis and tooth decay (215 variants).
 - Five spots that are leads for two of the module's traits carry both studies and say so.
-- Tooth decay shows only the two spots found where a dentist counted the decay; 45 found only through self-reported
-  dentures wait for later.
+- Tooth decay shows only the two spots found where a dentist counted the decay.
 
 ## Limits
 

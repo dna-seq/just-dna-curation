@@ -9,7 +9,7 @@ module:
   icon: heartbeat
   color: '#a0462c'
   icon_set: fomantic
-  version: 0.2.0
+  version: 0.3.0
 defaults:
   curator: just-dna-seq
   method: gwas-lead
@@ -24,6 +24,7 @@ authorship:
 weighting:
   scale: 'none: no per-variant weights; every genotype''s weight is empty and every state neutral.'
   method: 'Every row is a genome-wide significant lead of its trait''s study. S: odds at least doubled and replicated (ABCG8
-    for gallstones). A: replicated in an independent sample (same allele and direction, P < 0.05). B: no such replication.'
+    for gallstones). A: replicated in an independent sample (same allele and direction, P < 0.05). B: no such replication.
+    C: lower confidence (a case definition from blood tests or self-report), shown in its own section and counted in no total.'
   note: Do not sum anything here into a score. The thirteen traits are separate, and only a handful of effects is large
     enough to read on its own.

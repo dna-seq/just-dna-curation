@@ -37,5 +37,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-18T21:51:05+00:00",
     "source_commit": "fee56f5d"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/gut_liver_teeth@0.3.0",
+    "namespace": "test-just-dna-curation",
+    "name": "gut_liver_teeth",
+    "version": "0.3.0",
+    "owner": null,
+    "artifact_digest": "sha256:8bce46259277903966dd5d63306e60bcb0fad42ce0850a66fccc5aa600804713",
+    "content_signature": "sha256:9a845320b5d14d60510b2481992acfabb7e4ddff4b32082395f7a0148ab5fdea",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-19T01:24:37+00:00",
+    "source_commit": "f4d15415"
   }
 ]
