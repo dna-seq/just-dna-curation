@@ -6,10 +6,13 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: one module; IBS and stool frequency as separate outcomes, IBS needing direct support beyond MTAG; bilirubin held for a larger study; liver iron kept apart from disease claims; rs855791 is seed-only in lipidmetabolism; dental development later.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ (rows follow them).
-- Next: dental maturation (Decision 4), then the research queue; the module seat builds the next version with bilirubin.
+- Next: the research queue; every first-release trait and both deferred ones (bilirubin, dental maturation) are written.
 - Research queue: Chang 2022's five low-frequency EoE loci (nominal only under exact logistic regression).
 ## Done
 
+- 2026-12-19, dental maturation in children (Decision 4; gut/den.py): Grgic 2023's Table, three rows. IRX5 rs12444195 tier B (Generation R X-rays,
+  P 3.0e-8; the infant tooth-count cohorts agree, a proxy); IGF2BP3 rs6967145 (C/G, strand_unconfirmed) and PAX9 rs7156439 tier C, group dental_proxy
+  (D21). Dosage model not stated, never per copy. Full text read from PMC's page.
 - 2026-12-19, bilirubin (Decision 3; gut/bil.py): one row, UGT1A1 rs6742078, tier A: Coltell 2019's UGT1A1 signal (beta 0.148 mg/dL per T, additive), named
   in both studies, replicated in Johnson 2009 (9,464 people, P < 5.0 × 10−324). Johnson's full text read from PMC's page (Europe PMC answered 500). Not S: no effect
   in SD. Coltell's other loci left out (430 people).

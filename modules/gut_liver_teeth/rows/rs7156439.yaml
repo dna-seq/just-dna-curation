@@ -1,0 +1,109 @@
+rsid: rs7156439
+gene: PAX9
+group: dental_proxy
+trait: dental_maturation
+verdict: added
+verdict_reason: >-
+  Grgic 2023, the Table (pmid-36437532#q6): T frequency 0.62; Generation R beta -0.1, P 2.3 × 10−4 (pmid-36437532#q2; standardised
+  residuals, pmid-36437532#q1); number of teeth in ALSPAC + NFBC1966 beta -0.11, P 4.6 × 10−6; joint Fisher test P 1.9 × 10−8
+  (pmid-36437532#q3); written here for the less common C. Genome-wide only jointly with the infant tooth-count proxy, not
+  in the X-ray study alone: tier C, shown in its own lower-confidence group (D21). No weight. Gene: the Table's closest gene,
+  a label.
+tier:
+  value: C
+  cites:
+  - pmid-36437532#q6
+  - pmid-36437532#q3
+effect:
+  effect_allele: C
+  effect_size: 0.1
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for age, sex
+    and 20 principal components) for the effect allele; the dosage model is not stated
+  effect_model: unknown
+  oriented_from: T
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36437532#q6
+  - pmid-36437532#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Earlier tooth development: 2 C'
+  conclusion: >-
+    At this spot near the PAX9 gene you carry two copies of the C version. Dental development is how far a child's teeth have
+    formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached the usual bar only when the
+    X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children, a different measure.
+    In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations further along in
+    their development (P = 0.00023); a standard deviation is the usual spread between children. The study does not state how
+    two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was measured in children;
+    it says little about adult teeth, and the timing of tooth development varies widely and normally.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Earlier tooth development: 1 C'
+  conclusion: >-
+    At this spot near the PAX9 gene you carry one copy of the C version and one of the T version. Dental development is how
+    far a child's teeth have formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached
+    the usual bar only when the X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children,
+    a different measure. In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations
+    further along in their development (P = 0.00023); a standard deviation is the usual spread between children. The study
+    does not state how two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was
+    measured in children; it says little about adult teeth, and the timing of tooth development varies widely and normally.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Tooth development: 0 C copies'
+  conclusion: >-
+    At this spot near the PAX9 gene you carry two copies of the T version. Dental development is how far a child's teeth have
+    formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached the usual bar only when the
+    X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children, a different measure.
+    In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations further along in
+    their development (P = 0.00023); a standard deviation is the usual spread between children. The study does not state how
+    two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was measured in children;
+    it says little about adult teeth, and the timing of tooth development varies widely and normally.
+studies:
+- note: pmid-36437532
+  quote: q3
+  role: anchor
+  trait: dental_maturation
+  population: 'Generation R Study, Rotterdam: 2,793 children, mean age 9.8 years'
+  ancestry:
+  - EUR
+  p_value: 2.3 × 10−4
+  p_value_num: 0.00023
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: -0.1
+  effect_measure: beta
+  effect_unit: >-
+    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for age, sex
+    and 20 principal components) for the effect allele; the dosage model is not stated
+  study_design: gwas
+  statistical_test: linear regression on standardised residuals (mach2qtl); the Table
+  sample_size: 2793
+  sample_unit: individuals
+  curator: claude-opus-5-5
+- note: pmid-36437532
+  quote: q5
+  role: other
+  trait: dental_maturation
+  population: 'ALSPAC and NFBC1966, number of teeth in infants (a proxy): 12,012 children'
+  ancestry:
+  - EUR
+  p_value: 4.6 × 10−6
+  p_value_num: 4.6e-06
+  stat_significance: suggestive
+  effect_allele: T
+  effect_size: -0.11
+  effect_measure: beta
+  effect_unit: >-
+    number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), as published by Fatemifar 2013, for the effect
+    allele
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    published number-of-teeth meta-analysis (Fatemifar 2013) as read in the Table; joint Fisher test with Generation R, Z
+    -5.6, P 1.9 × 10−8
+  sample_size: 12012
+  sample_unit: individuals
+  curator: claude-opus-5-5
