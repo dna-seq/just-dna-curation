@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- statin_response: the 3,705 drug lines of spec/diplotypes.csv no longer carry CPIC's prescriber commands as the reader's conclusion; each names its statin, says what the SLCO1B1 result means for it, and sends the reader to the prescriber (model-reviewer's hold of 0.2.0, 651955319).
 - Eyes and ears 0.1.1 passed report review. Statin response 0.2.0 held for inferred results in the direct summary and prescribing commands in patient text.
 - eyes_ears 0.1.1 in production as the new just-dna-seq/eyes_ears (0d5089f2…3973), the reviewed build, after the model-reviewer passed both genomes' reports.
 - The lead's headline rule (9cc87b4c; desk issue 227's default) built in: lipidmetabolism 3.0.3 (test, f56c8f3d), gut_liver_teeth 0.3.1 (test, 6c024120) and skin_looks 0.4.2 (test and production, c1f31c1c; skin publishes ahead of review, D19 amended). SD headlines give direction and count only.
