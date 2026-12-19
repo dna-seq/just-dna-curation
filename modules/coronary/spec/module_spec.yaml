@@ -2,7 +2,10 @@ schema_version: '1.0'
 module:
   name: coronary
   title: Coronary
-  description: Coronary artery disease risk associations
+  description: 'Coronary artery disease is the narrowing of the heart''s own arteries by fatty plaque, which can cause chest
+    pain (angina) or a heart attack. This module shows DNA spots that went with slightly higher or lower odds of it in large
+    studies; each is an association, not a diagnosis. Blood pressure, cholesterol, smoking, diabetes and family history
+    matter far more.'
   report_title: Coronary Artery Disease
   icon: heart
   color: '#db2828'
