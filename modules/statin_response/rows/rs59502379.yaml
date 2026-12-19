@@ -38,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'SLCO1B1 c.1463G>C: not carried'
   conclusion: >-
-    Your file shows G/G at rs59502379: you do not carry the rare change c.1463G>C in SLCO1B1. SLCO1B1 has other, rarer changes
+    Your result at rs59502379 is G/G: you do not carry the rare change c.1463G>C in SLCO1B1. SLCO1B1 has other, rarer changes
     at other sites, so this one site does not show on its own how well the gene works; the full SLCO1B1 result in this report,
     read from all its sites, decides that.
 studies:

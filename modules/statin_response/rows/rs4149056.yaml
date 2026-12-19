@@ -40,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'SLCO1B1 c.521T>C: not carried'
   conclusion: >-
-    Your file shows T/T at rs4149056: you do not carry c.521T>C, the best-known change in SLCO1B1, the gene for a liver pump
+    Your result at rs4149056 is T/T: you do not carry c.521T>C, the best-known change in SLCO1B1, the gene for a liver pump
     that takes statins out of the blood. SLCO1B1 has other, rarer changes at other sites, so this one site does not show on
     its own how well the gene works; the full SLCO1B1 result in this report, read from all its sites, decides that.
 studies:

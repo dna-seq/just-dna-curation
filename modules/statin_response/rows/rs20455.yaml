@@ -5,38 +5,38 @@ trait: statin_ldl
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  KIF6 Trp719Arg: no clear difference in statin benefit in the Heart Protection Study (pmid-21458191#q1) or JUPITER (pmid-21493817#q2):
+  KIF6 Trp719Arg: trials found no clear difference in benefit: the Heart Protection Study (pmid-21458191#q2) or JUPITER (pmid-21493817#q2):
   tier N, a well-tested null. No weight.
 tier:
   value: N
   cites:
-  - pmid-21458191#q1
+  - pmid-21458191#q2
   - pmid-21493817#q2
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Statin benefit: KIF6 makes no difference'
+  phenotype: 'KIF6: trials found no clear difference'
   conclusion: >-
     You carry two copies of the 719Arg version of KIF6 (G at rs20455). KIF6 719Arg was once thought to change how much a statin
-    protects the heart. Large trials of simvastatin and rosuvastatin found no clear difference between carriers and non-carriers,
-    so this site does not bear on whether a statin works for you.
+    protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected
+    carriers and non-carriers alike, so this site does not bear on whether a statin works for you.
 - genotype: A/G
   state: neutral
-  phenotype: 'Statin benefit: KIF6 makes no difference'
+  phenotype: 'KIF6: trials found no clear difference'
   conclusion: >-
     You carry one copy of the 719Arg version of KIF6 (G at rs20455). KIF6 719Arg was once thought to change how much a statin
-    protects the heart. Large trials of simvastatin and rosuvastatin found no clear difference between carriers and non-carriers,
-    so this site does not bear on whether a statin works for you.
+    protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected
+    carriers and non-carriers alike, so this site does not bear on whether a statin works for you.
 - genotype: A/A
   state: neutral
-  phenotype: 'Statin benefit: KIF6 makes no difference'
+  phenotype: 'KIF6: trials found no clear difference'
   conclusion: >-
     You carry no copy of the 719Arg version of KIF6 (A/A at rs20455). KIF6 719Arg was once thought to change how much a statin
-    protects the heart. Large trials of simvastatin and rosuvastatin found no clear difference between carriers and non-carriers,
-    so this site does not bear on whether a statin works for you.
+    protects the heart. Trials found no clear difference in benefit: large trials of simvastatin and rosuvastatin protected
+    carriers and non-carriers alike, so this site does not bear on whether a statin works for you.
 studies:
 - note: pmid-21458191
-  quote: q1
+  quote: q2
   role: anchor
   trait: statin_ldl
   population: 18,348 Heart Protection Study participants randomised to simvastatin or placebo

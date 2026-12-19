@@ -31,7 +31,7 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'LDL lowering: no PCSK9 R46L'
-  conclusion: 'Your file shows G/G at rs11591147: you do not carry R46L, the change that partly switches off PCSK9.'
+  conclusion: 'Your result at rs11591147 is G/G: you do not carry R46L, the change that partly switches off PCSK9.'
 studies:
 - note: pmid-22331829
   quote: q1

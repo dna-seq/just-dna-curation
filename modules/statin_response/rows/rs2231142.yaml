@@ -34,7 +34,7 @@ genotypes:
   state: neutral
   phenotype: 'Rosuvastatin levels: no ABCG2 Q141K'
   conclusion: >-
-    Your file shows G/G at rs2231142: you do not carry Q141K, the change in ABCG2 that raises rosuvastatin levels. Rosuvastatin
+    Your result at rs2231142 is G/G: you do not carry Q141K, the change in ABCG2 that raises rosuvastatin levels. Rosuvastatin
     is cleared at the usual rate as far as this site goes.
 studies:
 - note: pmid-35152405

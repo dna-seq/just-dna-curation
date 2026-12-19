@@ -34,7 +34,7 @@ genotypes:
   state: neutral
   phenotype: 'LDL lowering: no LPA G'
   conclusion: >-
-    Your file shows A/A at rs10455872: no copy of the version that marks high lipoprotein(a) at this site. Other sites also
+    Your result at rs10455872 is A/A: no copy of the version that marks high lipoprotein(a) at this site. Other sites also
     set lipoprotein(a); a blood test measures it directly.
 studies:
 - note: pmid-25350695

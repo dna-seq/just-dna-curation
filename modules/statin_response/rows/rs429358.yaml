@@ -14,26 +14,26 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'LDL lowering: 2 APOE e4'
+  phenotype: 'LDL lowering: 2 C at rs429358'
   conclusion: >-
-    You carry two copies of the C version at rs429358, which marks the e4 type of APOE, a gene for carrying cholesterol in
-    the blood. In a meta-analysis of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people
-    with the common e3 type. The APOE type is read from two sites, this one and rs7412. This is a research finding: no guideline
-    uses it, and the size is small next to the dose and the statin chosen.
+    You carry two copies of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. A C here is
+    part of the e4 type only together with a C at rs7412; this site alone cannot tell the APOE type. If you do have e4: in
+    a meta-analysis of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people with the common
+    e3 type. This is a research finding: no guideline uses it, and the size is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: 'LDL lowering: 1 APOE e4'
+  phenotype: 'LDL lowering: 1 C at rs429358'
   conclusion: >-
-    You carry one copy of the C version at rs429358, which marks the e4 type of APOE, a gene for carrying cholesterol in the
-    blood. In a meta-analysis of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people
-    with the common e3 type. The APOE type is read from two sites, this one and rs7412. This is a research finding: no guideline
-    uses it, and the size is small next to the dose and the statin chosen.
+    You carry one copy of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. A C here is part
+    of the e4 type only together with a C at rs7412; this site alone cannot tell the APOE type. If you do have e4: in a meta-analysis
+    of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people with the common e3 type. This
+    is a research finding: no guideline uses it, and the size is small next to the dose and the statin chosen.
 - genotype: T/T
   state: neutral
-  phenotype: 'LDL lowering: no APOE e4'
+  phenotype: 'LDL lowering: 0 C at rs429358'
   conclusion: >-
-    Your file shows T/T at rs429358: no copy of the e4 type of APOE at this site. The APOE type is read from two sites, this
-    one and rs7412.
+    Your result at rs429358 is T/T: no C at this APOE site, so no e4 here. The APOE type is read from two sites, this one
+    and rs7412.
 studies:
 - note: pmid-41702864
   quote: q1
