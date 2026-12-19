@@ -732,6 +732,7 @@ rs1349028,sleep_rhythm_quirks,no,,yes,added,B
 rs1351442,big_five_personality_snps,no,,yes,added,B
 rs1352724,gut_liver_teeth,no,,yes,added,C
 rs1354087,big_five_personality_snps,no,,yes,added,A
+rs1355927,eyes_ears,no,,yes,added,B
 rs1358175,skin_looks,no,,yes,added,A
 rs1358394,big_five_personality_snps,no,,yes,added,B
 rs1358756,lipidmetabolism,yes,B,yes,kept,B
@@ -3571,6 +3572,7 @@ rs12465028,big_five_personality_snps,no,,yes,added,A
 rs12468394,lipidmetabolism,yes,B,yes,kept,B
 rs12473361,big_five_personality_snps,no,,yes,added,B
 rs12473635,skin_looks,no,,yes,added,B
+rs12476634,eyes_ears,no,,yes,added,B
 rs12477199,big_five_personality_snps,no,,yes,added,B
 rs12478156,big_five_personality_snps,no,,yes,added,A
 rs12478295,big_five_personality_snps,no,,yes,added,B

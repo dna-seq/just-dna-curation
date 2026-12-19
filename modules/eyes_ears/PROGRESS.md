@@ -6,7 +6,8 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: glaucoma and an explained cornea section, overlapping cohorts counted once; Fuchs: verify the TCF4 marker itself, never infer repeat status; biomechanics list and ear traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. Folded into REQUIREMENTS.md 2026-12-16.
-- Next: Lo Faro 2024 (PMID 38382466, cached): its ancestry-specific glaucoma loci, after checking its cohorts against Gharahkhani's. rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
+- Next: corneal biomechanics, ears and balance (later traits, each only if it stands on its own). rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
+- Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
 - Research queue, corneal thickness' conditional signals (Supplementary Data 5): six whose random-effects P is not under 5e-8, results differing between ancestry groups (COL5A1 rs3124932, TTC41P rs117789382 and rs117995094, CERS3 rs58671886, ZNF469 rs28687756, COL6A2 rs386819406); two deletions whose letters differ from Ensembl's (rs398052472: TG/T printed, TT/T in Ensembl; rs201319128: TA/T printed, A/- in Ensembl, no European frequency).
 - Held: glaucoma's four X-chromosome loci (rs12846405, rs66819623, rs17146835, rs12013156), until a man's single copy can be shown (men were coded 0 or 2).
@@ -15,6 +16,8 @@ The curator's order of work for this module, and why that order.
 - Heritability of keratoconus: none found (the scout, ec05d339); the description says it is not known.
 
 ## Done
+
+- 2026-12-19, 2 rows (eyes/lofaro.py): glaucoma, Lo Faro 2024 (corpus/pmid-38382466.md), the two GBMI novel loci that stayed genome-wide significant with IGGC and GGLAD added: LINC01280/RPL37A rs12476634 (African and Hispanic American ancestry) and INTU rs1355927, tier B in their own group. GBMI shares UK Biobank and Biobank Japan with Gharahkhani 2021, so neither replicates the other. The Beta's scale is not stated: no odds ratio, no per copy.
 
 - 2026-12-19, 16 rows (the curator's eyes/cojo.py, after cct.py): corneal thickness' further independent signals from Choquet 2020's conditional and joint analysis (Supplementary Data 5), all tier B in their own group, "Corneal thickness, second signals near known spots"; each beta is given the region's other signals; WNT10A rs121908120 (−12.83 µm per A) among them.
 
