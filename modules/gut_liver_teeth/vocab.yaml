@@ -43,7 +43,7 @@ groups:   # one per trait, so the export's category names it
   stool_lead: {method: gwas-lead, category: "Stool frequency", source: "Bonfiglio 2021, PMID 34957435, Table 1"}
   eoe_lead: {method: gwas-lead, category: "Eosinophilic oesophagitis", source: "Chang 2022, PMID 34506852, Table II"}
   cirrhosis_lead: {method: gwas-lead, category: "Alcohol-related cirrhosis", source: "Schwantes-An 2021, PMID 32853455, Table 1"}
-  bilirubin_lead: {method: gwas-lead, category: "Bilirubin (Gilbert's syndrome)", source: "Coltell 2019, PMID 30621171, Table 2; Johnson 2009, PMID 19414484"}
+  bilirubin_lead: {method: gwas-lead, category: "Blood bilirubin", source: "Coltell 2019, PMID 30621171, Table 2; Johnson 2009, PMID 19414484"}
   dental_lead: {method: gwas-lead, category: "Tooth development in children", source: "Grgic 2023, PMID 36437532, Table"}
   dental_proxy: {method: gwas-lead, category: "Tooth development with baby-tooth counts, lower confidence", source: "Grgic 2023, PMID 36437532, Table (joint test with number of teeth in infants)"}
 

@@ -9,7 +9,8 @@ verdict_reason: >-
   additive dosage model (pmid-30621171#q1); one of the cluster SNPs in high LD with the lead rs4148325 (pmid-30621171#q3),
   kept as the one both studies name. Replicated in Johnson 2009, 9,464 people independent of Coltell's (pmid-19414484#q3):
   T raises bilirubin, P < 5.0 × 10−324 (pmid-19414484#q2), one or two copies 27.0 and 61.3 % higher (pmid-19414484#q1): tier
-  A. Not S: neither paper gives the effect in standard deviations. No weight. Gene: the papers'.
+  A. A marker of UGT1A1*28 (r2 0.88 in 490 people, pmid-19414484#q4), not the change itself: the text never calls the genotype
+  Gilbert's syndrome. Not S: neither paper gives the effect in standard deviations. No weight. Gene: the papers'.
 tier:
   value: A
   cites:
@@ -38,10 +39,10 @@ genotypes:
     blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430 people in Spain, each T went
     with 0.148 mg/dL more bilirubin in the blood (P = 1.3e-23). In 9,464 people in the USA, the Netherlands and Iceland, one
     T went with about 27 % more bilirubin and two with about 61 % more, against none. The T version is on about 30 % of chromosomes
-    in Europeans. Two copies are the usual inherited basis of Gilbert's syndrome, a common and harmless tendency to higher
-    bilirubin; it can make the whites of the eyes look slightly yellow during fasting or illness, and is worth mentioning
-    to a doctor when a blood test shows raised bilirubin. Fasting, illness, alcohol and some medicines change bilirubin too;
-    this is not a diagnosis.
+    in Europeans. This marker often travels with UGT1A1*28, a change linked to Gilbert's syndrome, a common and harmless tendency
+    to higher bilirubin that can make the whites of the eyes look slightly yellow during fasting or illness. It cannot confirm
+    or rule out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting, illness, alcohol and some
+    medicines change bilirubin too; this is not a diagnosis.
 - genotype: G/T
   state: neutral
   phenotype: 'Higher bilirubin: 1 T (+0.148 mg/dL/copy)'
@@ -50,7 +51,9 @@ genotypes:
     pigment left when old red blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430 people
     in Spain, each T went with 0.148 mg/dL more bilirubin in the blood (P = 1.3e-23). In 9,464 people in the USA, the Netherlands
     and Iceland, one T went with about 27 % more bilirubin and two with about 61 % more, against none. The T version is on
-    about 30 % of chromosomes in Europeans. One copy raises bilirubin a little; Gilbert's syndrome usually needs two. Fasting,
+    about 30 % of chromosomes in Europeans. This marker often travels with UGT1A1*28, a change linked to Gilbert's syndrome,
+    a common and harmless tendency to higher bilirubin that can make the whites of the eyes look slightly yellow during fasting
+    or illness. It cannot confirm or rule out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting,
     illness, alcohol and some medicines change bilirubin too; this is not a diagnosis.
 - genotype: G/G
   state: neutral

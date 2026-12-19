@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- gut_liver_teeth: rs6742078 called a marker that often travels with UGT1A1*28 (r2 0.88, Johnson 2009), never a Gilbert's genotype; section label "Blood bilirubin" (model-reviewer 652022815).
 - Held Gut 0.3.2 for a correction distinguishing a bilirubin marker from the functional variant linked to Gilbert’s syndrome.
 - gut_liver_teeth 0.3.2 on the polygon, rebuilt before review (b47fbff6…699d, V7 1782/1782, replacing 0f7b5bb4): bilirubin (Gilbert's syndrome), UGT1A1 rs6742078 tier A (the curator's 49b2de35), and tooth development in children, IRX5 tier B plus IGF2BP3 and PAX9 in a lower-confidence section (b2de3481); README says what each is, that tooth development was measured in children, and bilirubin's heritability (about 49 %, one family study, the scout's 1d420f41). resolution.csv re-derived; it differs from 0.3.1's only by the four new spots.
 - gut_liver_teeth: dental maturation in children joins (Decision 4), Grgic 2023: IRX5 rs12444195 tier B (genome-wide on children's dental X-rays); IGF2BP3 and PAX9 tier C in their own lower-confidence group (genome-wide only jointly with infant tooth counts, D21).
