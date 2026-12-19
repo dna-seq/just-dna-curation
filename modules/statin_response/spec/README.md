@@ -1,85 +1,68 @@
-# Statin response genetics
+# Statin response genetics (version 0.2.0)
 
-How inherited differences change what a statin does: how much of the drug reaches the bloodstream,
-how likely muscle symptoms are, and how far LDL cholesterol falls.
+How inherited differences change what a statin does: how much of the drug reaches the blood, how likely muscle symptoms
+are, and how far LDL cholesterol falls.
 
-**Not medical advice.** Nothing here decides whether somebody should take a statin. Dose and
-drug interactions outweigh every variant in this module, and no statin should be started, stopped or
-changed on a genotype alone.
+**Not medical advice.** Nothing here decides whether somebody should take a statin. Dose, the choice of statin and other
+medicines outweigh every variant in this module, and no statin should be started, stopped or changed on a genotype alone.
+A doctor or pharmacist can order a guideline gene test where it matters.
 
-## Where this module came from
+## What each trait is
 
-A themed evidence bundle handed to the author on 2026-10-23 — a 44 kB handout, 46 triaged variants,
-42 star-allele rows, 72 quotes and 106 GWAS Catalog associations — plus the CPIC snapshot
-`cpic_snapshot_b0ffd4c6f010`. Origin matters for what happens next: the CPIC half follows CPIC's
-release cadence, the variant half follows the literature's, and the two go stale at different rates.
+Each entry says what the section is, where its evidence comes from, and the main limit.
 
-Written by an agent (`claude-opus-5`) in one session. Every claim here was re-derived from a source
-this session read; the bundle was treated as a set of leads, not as evidence. That was the right
-call twice — see *What the bundle got wrong* below.
+- **Muscle symptoms on a statin:** aches, weakness or, rarely, muscle damage while taking a statin. SLCO1B1 (two spots) is
+  in the CPIC prescribing guideline; LILRB5 is a research finding. The large early SLCO1B1 effects came from a high
+  simvastatin dose, and later studies on today's doses find much smaller ones.
+- **Statin blood levels:** how much rosuvastatin reaches the blood, read from ABCG2 rs2231142, which the CPIC guideline
+  uses for rosuvastatin only. A higher level raises the chance of side effects.
+- **LDL lowering on a statin, research findings:** how far LDL cholesterol fell on a statin in research studies, for APOE
+  (two spots), LPA, PCSK9 and KIF6. No guideline uses any of them, and for KIF6 large trials found no clear difference in
+  benefit.
 
-## The two layers, and why they are separate
+## What is in it
 
-**`diplotypes.csv` / `haplotypes.csv` / `allele_function.csv` — drafted from CPIC, carried verbatim.**
-7,296 diplotype rows: every SLCO1B1 and CYP2C9 allele pair CPIC publishes, with its function
-phenotype, and for SLCO1B1 the per-statin prescribing recommendation for simvastatin, atorvastatin,
-pravastatin, pitavastatin and lovastatin. No judgement of ours is in these rows.
-
-**`variants.csv` / `studies.csv` — authored here.** 27 rows over 9 loci, three genotypes each, with
-20 study rows behind them. This is where the reading lives: what a result means for a person, how
-large the effect is, and how much to lean on it.
-
-A variant appears in one layer or the other, not both. CYP2C9 `*2` and `*3` are in the CPIC layer as
-star alleles and are deliberately **not** repeated as variant rows — one claim, one home.
-
-## What the CPIC layer cannot say, and why
-
-Three gaps, all upstream and none of them hidden by a workaround:
-
-| Missing | Why |
-|---|---|
-| rosuvastatin × SLCO1B1 | CPIC keys that recommendation on SLCO1B1 **and** ABCG2 together. No authored table is keyed on two genes (upstream RM28), so no row can hold it. |
-| fluvastatin × CYP2C9 | Same shape: CPIC keys it on CYP2C9 **and** SLCO1B1. |
-| ABCG2 alleles entirely | CPIC names this gene's alleles as HGVS strings (`rs2231142 variant (T)`) rather than star alleles, which the haplotype tables refuse (upstream RM253). |
-
-The ABCG2 recommendation is therefore stated in the `rs2231142` variant rows instead, which is where
-a consumer will find it. The two multi-gene recommendations are stated nowhere in this module; a
-reader who needs them should read CPIC's guideline directly (PMID 35152405).
-
-368 of the 741 SLCO1B1 diplotypes are labelled `Indeterminate`. That is CPIC's own label for a pair
-containing an allele it has not characterised, and it is kept as published rather than cleaned up.
-
-## The nine authored loci
-
-| Variant | Gene | What it is about | Direction of the minor allele |
+| Variant | Gene | Section | Tier |
 |---|---|---|---|
-| rs4149056 | SLCO1B1 | muscle symptoms, drug exposure | risk — with a large caveat, below |
-| rs59502379 | SLCO1B1 | muscle symptoms in African ancestry | risk, suggestive |
-| rs2231142 | ABCG2 | rosuvastatin exposure **and** LDL lowering | both ways — flagged `pleiotropic` |
-| rs429358 | APOE | LDL response (ε4) | risk |
-| rs7412 | APOE | LDL response (ε2) | protective |
-| rs10455872 | LPA | *apparent* LDL response | risk, and partly a measurement artefact |
-| rs11591147 | PCSK9 | LDL response | protective |
-| rs20455 | KIF6 | cardiovascular benefit | **none** — a settled negative |
-| rs12975366 | LILRB5 | statin intolerance and myalgia | risk on the **reference** allele |
+| rs4149056 | SLCO1B1 | Muscle symptoms | G |
+| rs59502379 | SLCO1B1 | Muscle symptoms | G |
+| rs2231142 | ABCG2 | Statin blood levels (rosuvastatin) | G |
+| rs12975366 | LILRB5 | Muscle symptoms | E |
+| rs429358, rs7412 | APOE | LDL lowering | E |
+| rs10455872 | LPA | LDL lowering | E |
+| rs11591147 | PCSK9 | LDL lowering | E |
+| rs20455 | KIF6 | LDL lowering | N |
 
-Two of these are unusual enough to state plainly:
+G: a gene and statin the CPIC guideline (PMID 35152405) acts on. E: an exploratory finding with no guideline behind it.
+N: well tested, no clear difference.
 
-**KIF6 is carried in order to say nothing happens.** A commercial test was once sold on the claim
-that carriers benefit more from statins. Two large randomised trials found no difference. The rows
-exist so that a reader holding an old test report gets a settled negative rather than silence.
+Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 118 haplotype definitions, 47
+allele functions and 4,446 diplotypes with CPIC's function phenotype and its recommendation for simvastatin, atorvastatin,
+pravastatin, pitavastatin and lovastatin. The site rows for rs4149056 and rs59502379 speak only for their one site and
+defer to the full SLCO1B1 result where the genome file gives one.
 
-**LPA is a measurement artefact as much as biology.** Routine LDL assays count cholesterol inside
-Lp(a) particles, which statins do not lower, so carriers look like poor responders while the statin
-works normally on the LDL it can reach. The real finding is the Lp(a) level itself, which wants its
-own measurement and its own treatment.
+- **APOE:** each of the two rows counts only the letter at its own site. One site cannot tell the APOE type (e2, e3, e4);
+  the texts say what the studies found only conditionally ("If you do have e4: ...").
+- **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
+  statins do not lower.
+- **KIF6** is carried to give a settled negative to anyone holding an old test report.
 
-**rs4149056 is deliberately weighted below its headline numbers.** The 4.5-fold and 16.9-fold odds
-come from simvastatin 80 mg and severe muscle injury. A 2024 meta-epidemiological study
-(PMID 39488449) found the pooled association disappears once corrected for publication bias, and a
-2026 cohort on contemporary therapy (PMID 41910772) found nothing. Both are carried as study rows
-beside the landmark trial rather than left out, because the disagreement is the state of the
-evidence.
+## What changed in 0.2.0
+
+The first version curated in just-dna-curation, from test-sheep/test_statin_response 0.1.3.
+
+- Every variant row re-read and re-quoted; three separate sections; no weights and no total.
+- CYP2C9 left out of this version: its 2,850 diplotypes named no statin, and CPIC keys its fluvastatin advice on CYP2C9
+  and SLCO1B1 together, which no table here can hold.
+- No text tells anyone to change a statin.
+
+## What this module cannot say
+
+- **Two-gene recommendations:** CPIC bases rosuvastatin advice on SLCO1B1 and ABCG2 together, and fluvastatin advice on
+  CYP2C9 and SLCO1B1 together. No table here is keyed on two genes, so neither is stated; read the CPIC guideline.
+- **ABCG2 star alleles:** CPIC names this gene's alleles in a form the haplotype tables refuse, so ABCG2 is stated in its
+  variant rows instead.
+- 368 of the 741 SLCO1B1 diplotype pairs are labelled `Indeterminate` by CPIC itself and are kept as published.
 
 ## What the bundle got wrong
 
@@ -95,56 +78,4 @@ Checking rather than trusting changed two things:
    space, an artefact of the XML. Both would have failed the quote check. Every quote in
    `studies.csv` was copied from text retrieved in this session instead.
 
-## Weights
-
-Declared in `module_spec.yaml` under `weighting:`. Short version: −1.0 to +1.0, set by hand, negative
-means statin treatment is harder with this result. **Do not sum them** — the toxicity rows and the
-LDL-response rows are about different outcomes, and the total means nothing.
-
-## What is deliberately not here
-
-- **SORT1/CELSR2 (rs12740374, rs646776) and GATM (rs9806699).** Both are real loci in the statin
-  response literature. Neither was authored, because no source read in this session stated which
-  allele carries the effect, and a guessed direction looks exactly like a measured one.
-- **The research-tier variants in the bundle** — ABCB1, CETP, HMGCR, CLMN, CYP3A4/5, UGT1A1 and the
-  rest. They carry no directional claim strong enough to put in front of a reader.
-- **`trait_efo_id` on every row.** Mapping a free-text trait to an ontology term is inference, and
-  nothing in this session established the right terms. The consequence is visible rather than
-  hidden: the recorded `trait_currency` check reports *nothing to check*, because there is nothing
-  to ask OLS4 about.
-- **`clin_sig` on every row.** These are drug-response variants, not clinical-significance calls.
-  Two recorded checks (`clinical_significance`, `published_refutation`) therefore ran over zero
-  subjects. **A check that ran over nothing is not a check that passed.**
-
-## Resolution and identity
-
-`enrich --strict` resolved 130 subjects with zero reference mismatches and zero stale rsIDs. VRS
-allele identity covers 166 of 183 alleles (91%). The 17 without one, and the 13 `source="authored"`
-rows in `resolution.csv`, are two different situations:
-
-- **Six rows have no rsID at all** — CPIC gives a position and no rs-number for those defining
-  variants. Nothing can ever fill them.
-- **Seven rows carry a live rsID the Ensembl snapshot does not know** (`rs2492587526` and six
-  others, all recently minted). A newer Ensembl lane would fill these.
-
-Nothing in the sidecar distinguishes the two, which is filed upstream as format-tree `S127`. No
-diplotype in this module needs a VRS id for those seven, so the gap is recorded rather than chased.
-
-Two CYP2C9 deletion rows (`rs9332131`, `rs1304490498`) carry a CPIC coordinate that disagrees with
-Ensembl by 1 and 7 bases — an indel anchoring convention, not an error in either source. The
-compiler leaves them exactly as authored and declines to complete them from a locus the row
-disagrees with, which is the correct behaviour and is why the compile warns.
-
-One row was removed from the CPIC draft: CYP2C9 `*85`, which arrived with no function and no
-definition and which no diplotype names. The removal is logged in `logs/authoring.log` with its
-reason, and the removed bytes were captured and hash-verified first.
-
-## Licence
-
-The CPIC-derived tables are CC BY-SA 4.0 **plus a no-sale clause**: this module may not be sold.
-`licensing.csv` records that as `declared_use=non_commercial`, and the compiler enforces it. Article
-quotations in `studies.csv` are short excerpts under the terms of each article; the open-access ones
-are CC BY.
-
-Content derived from CPIC (https://cpicpgx.org), part of ClinPGx. Coordinates from Ensembl.
-Literature metadata from PubMed and Europe PMC.
+Made with AI help; no human has reviewed the rows.

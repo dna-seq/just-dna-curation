@@ -2,15 +2,16 @@ schema_version: '1.0'
 module:
   name: statin_response
   title: Statin response genetics
-  description: Inherited variants that change statin exposure, muscle side effects
-    and LDL lowering.
+  description: 'Inherited variants that change how much statin reaches the blood, how likely muscle symptoms are, and how
+    far LDL cholesterol falls, in three separate groups. The SLCO1B1 and ABCG2 results follow the CPIC prescribing guideline;
+    the LDL-lowering findings are research only. Nothing here decides whether to take or change a statin.'
   report_title: Your genes and statins
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.1.3
+  version: 0.2.0
 defaults:
-  curator: claude-opus-5
+  curator: just-dna-seq
   method: literature-review
 genome_build: GRCh38
 authorship:
@@ -20,19 +21,16 @@ authorship:
   - ai
   - agent
   at: '2026-10-25'
+- who: claude-opus-5-5
+  role: edited
+  kind:
+  - ai
+  - agent
+  at: '2026-12-19'
 license: CC-BY-SA-4.0
 weighting:
-  scale: -1.0 to +1.0, curator-set and ordinal. Negative is a result that makes statin
-    treatment harder - more side effects, or less LDL lowering for the same dose.
-    Positive is a result that makes it easier. Zero is a real answer and is used both
-    for the common result at a locus and for KIF6, where large trials found no difference
-    at all.
-  method: Set by hand from the cited literature. Magnitude reflects allele dose, how
-    well the finding replicates, and how much of it survives correction for publication
-    bias - not a published effect size. No GWAS beta or odds ratio was converted into
-    a weight; those sit beside the column in effect_size with their own units.
-  note: 'These weights are not comparable with another module''s, and summing them
-    across this module is not meaningful: the toxicity rows and the LDL-response rows
-    are about different outcomes. The SLCO1B1 rs4149056 weights are deliberately smaller
-    than its headline odds ratios suggest, because those came from simvastatin 80
-    mg and severe endpoints and shrink on contemporary prescribing.'
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. 0.1.3''s hand-set weights summed three different
+    outcomes and are gone.'
+  method: 'Tier G: a gene and statin the CPIC guideline (PMID 35152405) or a PharmGKB level 1A/1B annotation acts on. E: an
+    exploratory finding with no guideline behind it, shown in a group marked research findings. N: a well-tested null.'
+  note: Do not sum anything here. Muscle symptoms, blood levels and LDL lowering are separate outcomes.

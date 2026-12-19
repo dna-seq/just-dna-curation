@@ -1,0 +1,12 @@
+pmid,doi,pmcid,exists,is_open_access,license,share_alike,commercial_use,redistribution,quotes_authored,quotes_found,quote_source,supplementary_files,fulltext_status,doi_exists,doi_checked,source,status,fetched_at
+18650507,10.1056/NEJMoa0801936,,true,false,,,,,1,1,abstract,,absent,true,10.1056/NEJMoa0801936,pubmed,resolved,2026-12-19T01:12:32Z
+21458191,10.1016/j.jacc.2011.02.015,,true,false,,,,,1,1,abstract,,absent,true,10.1016/j.jacc.2011.02.015,pubmed,resolved,2026-12-19T01:12:32Z
+21493817,10.1161/CIRCGENETICS.110.959353,,true,false,,,,,1,1,abstract,,absent,true,10.1161/CIRCGENETICS.110.959353,pubmed,resolved,2026-12-19T01:12:32Z
+22331829,10.1161/CIRCGENETICS.111.961144,,true,false,,,,,3,3,abstract,,absent,true,10.1161/CIRCGENETICS.111.961144,pubmed,resolved,2026-12-19T01:12:32Z
+25350695,10.1038/ncomms6068,PMC4220464,true,true,cc by,false,true,true,1,1,fulltext,true,retrieved,true,10.1038/ncomms6068,pubmed,resolved,2026-12-19T01:12:32Z
+29020356,10.1093/eurheartj/ehx467,PMC5837247,true,true,cc by,false,true,true,1,1,fulltext,true,retrieved,true,10.1093/eurheartj/ehx467,pubmed,resolved,2026-12-19T01:12:32Z
+35152405,10.1002/cpt.2557,PMC9035072,true,false,,,,,3,3,fulltext,true,retrieved,true,10.1002/cpt.2557,pubmed,resolved,2026-12-19T01:12:32Z
+35942816,10.1111/bcp.15485,PMC10087178,true,true,cc by-nc,false,false,true,1,1,fulltext,true,retrieved,true,10.1111/bcp.15485,pubmed,resolved,2026-12-19T01:12:32Z
+39488449,10.1016/j.atherosclerosis.2024.118624,,true,false,cc by,false,true,true,1,1,abstract,,absent,true,10.1016/j.atherosclerosis.2024.118624,pubmed,resolved,2026-12-19T01:12:32Z
+40047317,10.1002/cpt.3624,PMC12087686,true,false,cc by-nc-nd,false,false,true,1,1,fulltext,true,retrieved,true,10.1002/cpt.3624,pubmed,resolved,2026-12-19T01:12:32Z
+41702864,10.1002/bcp.70493,PMC13122289,true,true,cc by,false,true,true,2,2,fulltext,true,retrieved,true,10.1002/bcp.70493,pubmed,resolved,2026-12-19T01:12:32Z

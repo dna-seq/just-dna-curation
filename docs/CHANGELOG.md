@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-19
 
+- statin_response 0.2.0 (test registry, V7 27/27, digest af17f0f9…7220): the curator's nine re-curated variants in three sections; CPIC's SLCO1B1 tables kept, CYP2C9's left out (no statin claim); weights gone from module_spec; a new README with what each section is.
+- Headlines the export writes from a beta in standard deviations, no unit or "as reported" give the direction and the count only ("Lighter hair: 2 A"); the value stays in the study details. Anton, 2026-12-18, on coefficients read as gibberish; desk https://github.com/longevity-genie/desk/issues/227, option 1 by default.
 - gut_liver_teeth: 82 lower-confidence rows for liver fat estimated from blood tests (Miao 2022) in their own group (D21).
 - Statin review flagged single-site APOE type claims and a KIF6 citation missing the carrier comparison.
 - statin_response: the nine seed variants re-curated in three unsummed groups with no weights; SLCO1B1 T/T no longer clears the gene; guideline, research and null findings tiered apart.
