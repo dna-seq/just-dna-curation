@@ -19,7 +19,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 13 | cancer_risk | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 14 | lipidmetabolism | | 3.0.3 in production (just-dna-seq, 19 Dec, 658bf68a), replacing 1.1.3; review passed on both genomes |
+| 14 | lipidmetabolism | | 3.0.4 in production (just-dna-seq, 19 Dec, a23c2f89), replacing 3.0.3; review passed on both genomes |
 | 15 | thrombophilia | | 3.0.1 in production (2026-12-16, just-dna-seq, ahead of review on Anton's word); review fixes follow as patches |
 | 16 | vo2max | | 3.0.0 on the test registry (2026-12-16), all 152 variants read, weak evidence flagged; production as an update of just-dna-seq/vo2max 1.1.3 once the model-reviewer passes both reports |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
