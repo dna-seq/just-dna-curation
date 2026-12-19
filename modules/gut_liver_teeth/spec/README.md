@@ -98,9 +98,15 @@ Nothing is summed into a score.
 | Irritable bowel syndrome | about 6 % (0 to 57 % in twin studies, which disagree widely) |
 | Stool frequency | about 7 % |
 | Eosinophilic oesophagitis | about 19 % |
-| The other seven traits | no figure read yet |
+| Barrett's oesophagus | about 17 % |
+| Inguinal hernia | about 12 % |
+| Tooth decay | about 9 % (decay counted together with denture use) |
+| Gallstones | about 29 % from one family study (symptomatic gallstones) |
+| Fatty liver | about 52 % in one twin study of MRI liver fat (31 to 73 %) |
+| Primary biliary cholangitis, alcohol-related cirrhosis | no figure read yet |
 
-Where a figure is known it is low: most of the differences between people come from something other than these DNA spots.
+The share explained by common DNA spots is low for every trait here: most of the differences between people come from
+something other than these spots. The family and twin figures are higher because they count all inherited influences.
 
 ## What changed in 0.2.0
 
