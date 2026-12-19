@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- In production under just-dna-seq after the model-reviewer passed both genomes' reports: coronary 2.4.1 (df0d859e…5259) and lactose_tolerance 2.0.1 (b638c03e…a05c, a new module there), each the reviewed build.
 - gut_liver_teeth 0.3.0 (test registry, V7 1770/1770, digest 8bce4625…4713): 591 rows; the two lower-confidence sections Anton asked for (D21), liver fat estimated from blood tests (82) and tooth decay or dentures self-reported (41), tier C, each described in the README.
 - Report review cleared Coronary 2.4.1 and Lactose 2.0.1. Four other pairs need corrected study labels where the dosage model is unknown.
 - statin_response 0.2.0 (test registry, V7 27/27, digest af17f0f9…7220): the curator's nine re-curated variants in three sections; CPIC's SLCO1B1 tables kept, CYP2C9's left out (no statin claim); weights gone from module_spec; a new README with what each section is.
