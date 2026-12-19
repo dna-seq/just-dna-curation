@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- eyes_ears 0.1.3 in production (just-dna-seq, digest 5e1f538f, same as the polygon), the model-reviewer having passed both official reports (652199916).
 - Cleared Eyes 0.1.3 after reviewing the two official reports and the ancestry and replication limitations of the new glaucoma findings.
 - eyes_ears 0.1.3 on the polygon (digest 5e1f538f, V7 765/765) from 44307cf6: two Lo Faro 2024 glaucoma loci (RPL37A, INTU), tier B, own section with its README introduction; resolution.csv gains only those two spots.
 - gut_liver_teeth 0.3.3 in production (just-dna-seq, digest c8f61820, same as the polygon), the model-reviewer having passed both official reports (652193464); production moves from 0.3.1.
