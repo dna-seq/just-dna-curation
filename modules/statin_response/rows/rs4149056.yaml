@@ -1,0 +1,89 @@
+rsid: rs4149056
+gene: SLCO1B1
+group: statin_muscle
+trait: statin_muscle
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  SLCO1B1 c.521T>C, the guideline's main SLCO1B1 variant (pmid-35152405#q1; tests should read it, rarer variants may matter,
+  pmid-35152405#q2): tier G. SEARCH, OR 4.5 per C copy on simvastatin 80 mg (pmid-18650507#q1); lost after publication-bias
+  correction (pmid-39488449#q1). T/T speaks only for this site (model-reviewer 651898579). No weight.
+tier:
+  value: G
+  cites:
+  - pmid-35152405#q1
+  - pmid-35152405#q2
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'SLCO1B1 c.521T>C: 2 copies'
+  conclusion: >-
+    You carry two copies of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
+    statins out of the blood; with this change less statin leaves the blood. Two copies usually mean poor SLCO1B1 function.
+    The clinical guideline for genes and statins (CPIC 2022) reads this change, with the rest of SLCO1B1, to sort people into
+    normal, decreased or poor function, and lets prescribers choose a statin and dose with it. In the original trial of simvastatin
+    80 mg a day, people with this change had several times the odds of muscle damage; that dose is rarely used now, and a
+    later meta-analysis lost the link after correcting for publication bias. Muscle aches on a statin have many causes. This
+    is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
+- genotype: C/T
+  state: neutral
+  phenotype: 'SLCO1B1 c.521T>C: 1 copy'
+  conclusion: >-
+    You carry one copy of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
+    statins out of the blood; with this change less statin leaves the blood. The clinical guideline for genes and statins
+    (CPIC 2022) reads this change, with the rest of SLCO1B1, to sort people into normal, decreased or poor function, and lets
+    prescribers choose a statin and dose with it. In the original trial of simvastatin 80 mg a day, people with this change
+    had several times the odds of muscle damage; that dose is rarely used now, and a later meta-analysis lost the link after
+    correcting for publication bias. Muscle aches on a statin have many causes. This is not advice about any medicine: do
+    not start, stop or change a statin on this result; a prescriber can weigh it.
+- genotype: T/T
+  state: neutral
+  phenotype: 'SLCO1B1 c.521T>C: not carried'
+  conclusion: >-
+    Your file shows T/T at rs4149056: you do not carry c.521T>C, the best-known change in SLCO1B1, the gene for a liver pump
+    that takes statins out of the blood. SLCO1B1 has other, rarer changes at other sites, so this one site does not show on
+    its own how well the gene works; the full SLCO1B1 result in this report, read from all its sites, decides that.
+studies:
+- note: pmid-35152405
+  quote: q1
+  role: anchor
+  trait: statin_muscle
+  population: clinical guideline; evidence reviewed across populations
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: guideline
+  statistical_test: CPIC guideline review
+  stat_significance: unknown
+  curator: claude-opus-5-5
+- note: pmid-18650507
+  quote: q1
+  role: other
+  trait: statin_muscle
+  population: 'SEARCH trial, simvastatin 80 mg a day: 85 myopathy cases and 90 controls'
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: genome-wide association, case-control
+  stat_significance: significant
+  curator: claude-opus-5-5
+  effect_allele: C
+  effect_size: 4.5
+  effect_measure: OR
+  effect_unit: odds ratio of myopathy per copy of the C allele
+  p_value: 4e-9
+  p_value_num: 4.0e-09
+- note: pmid-39488449
+  quote: q1
+  role: other
+  trait: statin_muscle
+  population: meta-analysis of cohort and case-control studies
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: meta_analysis
+  statistical_test: random-effects meta-analysis with publication-bias correction
+  stat_significance: unknown
+  curator: claude-opus-5-5

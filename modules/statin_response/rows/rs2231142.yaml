@@ -1,0 +1,75 @@
+rsid: rs2231142
+gene: ABCG2
+group: statin_exposure
+trait: statin_exposure
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  ABCG2 c.421C>A (Q141K; T on GRCh38's forward strand): the guideline's rosuvastatin gene (pmid-35152405#q4); the minor allele
+  cuts BCRP by 30 to 40% and raises rosuvastatin levels (pmid-35152405#q3): tier G. Rosuvastatin AUC (pmid-35942816#q1). The
+  seed's "equivalent of roughly double the dose" is removed (no treatment instructions, model-reviewer 651931877). No weight.
+tier:
+  value: G
+  cites:
+  - pmid-35152405#q3
+  - pmid-35152405#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Rosuvastatin levels: 2 ABCG2 Q141K'
+  conclusion: >-
+    You carry two copies of the T version at rs2231142, the change Q141K in ABCG2, a pump that clears rosuvastatin from the
+    body; the change leaves less of the pump, so rosuvastatin levels in the blood run higher. The clinical guideline for genes
+    and statins (CPIC 2022) takes this change into account for rosuvastatin only; it does not apply to other statins. This
+    is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Rosuvastatin levels: 1 ABCG2 Q141K'
+  conclusion: >-
+    You carry one copy of the T version at rs2231142, the change Q141K in ABCG2, a pump that clears rosuvastatin from the
+    body; the change leaves less of the pump, so rosuvastatin levels in the blood run somewhat higher. The clinical guideline
+    for genes and statins (CPIC 2022) takes this change into account for rosuvastatin only; it does not apply to other statins.
+    This is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Rosuvastatin levels: no ABCG2 Q141K'
+  conclusion: >-
+    Your file shows G/G at rs2231142: you do not carry Q141K, the change in ABCG2 that raises rosuvastatin levels. Rosuvastatin
+    is cleared at the usual rate as far as this site goes.
+studies:
+- note: pmid-35152405
+  quote: q3
+  role: anchor
+  trait: statin_exposure
+  population: clinical guideline; evidence reviewed across populations
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: guideline
+  statistical_test: CPIC guideline review
+  stat_significance: unknown
+  curator: claude-opus-5-5
+- note: pmid-35942816
+  quote: q1
+  role: other
+  trait: statin_exposure
+  population: 159 prospective participants plus 88 from earlier studies
+  ancestry:
+  - EUR
+  - EAS
+  study_design: pharmacokinetic
+  statistical_test: rosuvastatin AUC by genotype
+  stat_significance: unknown
+  curator: claude-opus-5-5
+- note: pmid-22331829
+  quote: q1
+  role: other
+  trait: statin_ldl
+  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: genome-wide association of LDL-C reduction
+  stat_significance: significant
+  curator: claude-opus-5-5

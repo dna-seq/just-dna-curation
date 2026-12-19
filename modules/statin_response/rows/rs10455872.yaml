@@ -1,0 +1,56 @@
+rsid: rs10455872
+gene: LPA
+group: statin_ldl
+trait: statin_ldl
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  LPA rs10455872 G (high lipoprotein(a)): 5.9% smaller LDL lowering per minor allele in the GIST meta-analysis (pmid-25350695#q1):
+  tier E. The routine LDL test also counts cholesterol in Lp(a) particles, which statins do not lower. No weight.
+tier:
+  value: E
+  cites:
+  - pmid-25350695#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'LDL lowering: 2 LPA G'
+  conclusion: >-
+    You carry two copies of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle
+    set mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
+    so the measured LDL fall looks smaller: in one large study about 5.9% smaller per copy. This is a research finding: no
+    guideline uses it, and the size is small next to the dose and the statin chosen. A lipoprotein(a) blood test measures
+    it directly.
+- genotype: A/G
+  state: neutral
+  phenotype: 'LDL lowering: 1 LPA G'
+  conclusion: >-
+    You carry one copy of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle set
+    mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
+    so the measured LDL fall looks smaller: in one large study about 5.9% smaller per copy. This is a research finding: no
+    guideline uses it, and the size is small next to the dose and the statin chosen. A lipoprotein(a) blood test measures
+    it directly.
+- genotype: A/A
+  state: neutral
+  phenotype: 'LDL lowering: no LPA G'
+  conclusion: >-
+    Your file shows A/A at rs10455872: no copy of the version that marks high lipoprotein(a) at this site. Other sites also
+    set lipoprotein(a); a blood test measures it directly.
+studies:
+- note: pmid-25350695
+  quote: q1
+  role: anchor
+  trait: statin_ldl
+  population: 18,596 European-ancestry statin users across six studies
+  ancestry:
+  - EUR
+  study_design: gwas_meta_analysis
+  statistical_test: GWAS meta-analysis of LDL-C response
+  stat_significance: significant
+  curator: claude-opus-5-5
+  effect_allele: G
+  effect_size: 0.041
+  effect_measure: beta
+  effect_unit: smaller LDL-C lowering per minor allele (5.9% per allele)
+  p_value: '1.95e-11'
+  p_value_num: 1.95e-11

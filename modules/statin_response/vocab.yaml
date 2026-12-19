@@ -1,0 +1,32 @@
+# Statin response's vocabulary (docs/FORMATS.md), from REQUIREMENTS.md draft 1 (2026-12-19). Three outcomes, never summed.
+
+traits:
+  statin_muscle: HP_0003326        # myalgia (HP); statin-associated muscle symptoms, the CPIC guideline's outcome
+  statin_exposure: EFO_0021896     # response to rosuvastatin (EFO): ABCG2 and rosuvastatin blood levels
+  statin_ldl: EFO_0004611          # low density lipoprotein cholesterol measurement (EFO): LDL change on a statin
+
+tiers:
+  - {name: G, priority: high, holds: "a gene and statin the CPIC guideline (PMID 35152405) or a PharmGKB level 1A/1B annotation acts on"}
+  - {name: E, priority: medium, holds: "an exploratory finding: a genome-wide or meta-analysis association with no guideline behind it; shown in a group marked research findings (D21)"}
+  - {name: N, priority: low, holds: "a well-tested null: large trials found no clear difference"}
+neutral_tiers: [G, E, N]   # no weights: the module's earlier weights summed three outcomes
+
+groups:
+  statin_muscle: {method: literature-review, category: "Muscle symptoms on a statin", source: "CPIC 2022 (PMID 35152405) for SLCO1B1; LILRB5 as research"}
+  statin_exposure: {method: literature-review, category: "Statin blood levels", source: "CPIC 2022: ABCG2 for rosuvastatin"}
+  statin_ldl: {method: literature-review, category: "LDL lowering on a statin, research findings", source: "meta-analyses and GWAS of LDL response; no guideline"}
+
+directions: [higher, lower, unknown]
+orientation: "the allele the guideline or study names as changing function or response"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [statin_muscle, statin_exposure, statin_ldl]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-3
+
+flags:
+  - "also_in:"

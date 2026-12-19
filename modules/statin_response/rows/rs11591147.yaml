@@ -1,0 +1,46 @@
+rsid: rs11591147
+gene: PCSK9
+group: statin_ldl
+trait: statin_ldl
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  PCSK9 R46L (T at rs11591147): an association with LDL-C reduction on rosuvastatin in JUPITER (pmid-22331829#q1): tier E.
+  No weight.
+tier:
+  value: E
+  cites:
+  - pmid-22331829#q1
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL lowering: 2 PCSK9 R46L'
+  conclusion: >-
+    You carry two copies of the T version at rs11591147, the change R46L in PCSK9, a gene that controls how many LDL receptors
+    the liver keeps. R46L partly switches PCSK9 off, so LDL cholesterol tends to run lower to begin with. In a large trial
+    of rosuvastatin the site was also linked with how much LDL fell on the statin. This is a research finding: no guideline
+    uses it, and the size is small next to the dose and the statin chosen.
+- genotype: G/T
+  state: neutral
+  phenotype: 'LDL lowering: 1 PCSK9 R46L'
+  conclusion: >-
+    You carry one copy of the T version at rs11591147, the change R46L in PCSK9, a gene that controls how many LDL receptors
+    the liver keeps. R46L partly switches PCSK9 off, so LDL cholesterol tends to run lower to begin with. In a large trial
+    of rosuvastatin the site was also linked with how much LDL fell on the statin. This is a research finding: no guideline
+    uses it, and the size is small next to the dose and the statin chosen.
+- genotype: G/G
+  state: neutral
+  phenotype: 'LDL lowering: no PCSK9 R46L'
+  conclusion: 'Your file shows G/G at rs11591147: you do not carry R46L, the change that partly switches off PCSK9.'
+studies:
+- note: pmid-22331829
+  quote: q1
+  role: anchor
+  trait: statin_ldl
+  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: genome-wide association of LDL-C reduction
+  stat_significance: unknown
+  curator: claude-opus-5-5

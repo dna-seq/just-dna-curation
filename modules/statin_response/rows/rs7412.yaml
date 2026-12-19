@@ -1,0 +1,65 @@
+rsid: rs7412
+gene: APOE
+group: statin_ldl
+trait: statin_ldl
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  APOE e2 (T at rs7412): more LDL lowering on statins in a meta-analysis of 52 studies (pmid-41702864#q2); genome-wide in
+  JUPITER (pmid-22331829#q1): tier E. No weight.
+tier:
+  value: E
+  cites:
+  - pmid-41702864#q2
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL lowering: 2 APOE e2'
+  conclusion: >-
+    You carry two copies of the T version at rs7412, which marks the e2 type of APOE, a gene for carrying cholesterol in the
+    blood. In a meta-analysis of 52 studies, people with e2 had a somewhat larger fall in LDL cholesterol on a statin than
+    people with the common e3 type. The APOE type is read from two sites, this one and rs429358. This is a research finding:
+    no guideline uses it, and the size is small next to the dose and the statin chosen.
+- genotype: C/T
+  state: neutral
+  phenotype: 'LDL lowering: 1 APOE e2'
+  conclusion: >-
+    You carry one copy of the T version at rs7412, which marks the e2 type of APOE, a gene for carrying cholesterol in the
+    blood. In a meta-analysis of 52 studies, people with e2 had a somewhat larger fall in LDL cholesterol on a statin than
+    people with the common e3 type. The APOE type is read from two sites, this one and rs429358. This is a research finding:
+    no guideline uses it, and the size is small next to the dose and the statin chosen.
+- genotype: C/C
+  state: neutral
+  phenotype: 'LDL lowering: no APOE e2'
+  conclusion: >-
+    Your file shows C/C at rs7412: no copy of the e2 type of APOE at this site. The APOE type is read from two sites, this
+    one and rs429358.
+studies:
+- note: pmid-41702864
+  quote: q2
+  role: anchor
+  trait: statin_ldl
+  population: 52 studies pooled; mixed ancestries
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  study_design: meta_analysis
+  statistical_test: meta-analysis of mean differences in percent LDL-C change
+  stat_significance: unknown
+  curator: claude-opus-5-5
+  effect_allele: T
+  effect_size: -2.98
+  effect_measure: beta
+  effect_unit: mean difference in percent LDL-C change, e2 carriers against e3
+- note: pmid-22331829
+  quote: q1
+  role: other
+  trait: statin_ldl
+  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  ancestry:
+  - EUR
+  study_design: gwas
+  statistical_test: genome-wide association of LDL-C reduction
+  stat_significance: significant
+  curator: claude-opus-5-5

@@ -1,0 +1,72 @@
+rsid: rs59502379
+gene: SLCO1B1
+group: statin_muscle
+trait: statin_muscle
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  SLCO1B1 c.1463G>C, a no-function SLCO1B1 version in the module's allele function table; the guideline asks that rarer SLCO1B1
+  variants be read too (pmid-35152405#q2): tier G. In Black participants, OR 2.85 for statin muscle symptoms (pmid-40047317#q1).
+  Speaks only for its site. No weight.
+tier:
+  value: G
+  cites:
+  - pmid-35152405#q2
+  - pmid-40047317#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'SLCO1B1 c.1463G>C: 2 copies'
+  conclusion: >-
+    You carry two copies of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
+    takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
+    The clinical guideline for genes and statins (CPIC 2022) reads SLCO1B1 from all its sites; with this change on both copies
+    the gene's function is expected to be poor. In one study of Black participants, carriers had about 2.85 times the odds
+    of muscle symptoms on a statin. This is not advice about any medicine: do not start, stop or change a statin on this result;
+    a prescriber can weigh it.
+- genotype: C/G
+  state: neutral
+  phenotype: 'SLCO1B1 c.1463G>C: 1 copy'
+  conclusion: >-
+    You carry one copy of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
+    takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
+    The clinical guideline for genes and statins (CPIC 2022) reads SLCO1B1 from all its sites; with one such copy the gene's
+    function is usually decreased. In one study of Black participants, carriers had about 2.85 times the odds of muscle symptoms
+    on a statin. This is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber
+    can weigh it.
+- genotype: G/G
+  state: neutral
+  phenotype: 'SLCO1B1 c.1463G>C: not carried'
+  conclusion: >-
+    Your file shows G/G at rs59502379: you do not carry the rare change c.1463G>C in SLCO1B1. SLCO1B1 has other, rarer changes
+    at other sites, so this one site does not show on its own how well the gene works; the full SLCO1B1 result in this report,
+    read from all its sites, decides that.
+studies:
+- note: pmid-35152405
+  quote: q2
+  role: anchor
+  trait: statin_muscle
+  population: clinical guideline; evidence reviewed across populations
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: guideline
+  statistical_test: CPIC guideline review
+  stat_significance: unknown
+  curator: claude-opus-5-5
+- note: pmid-40047317
+  quote: q1
+  role: other
+  trait: statin_muscle
+  population: Black participants of three health-record cohorts
+  ancestry:
+  - AFR
+  study_design: case_control
+  statistical_test: logistic regression
+  stat_significance: unknown
+  curator: claude-opus-5-5
+  effect_allele: C
+  effect_size: 2.85
+  effect_measure: OR
+  effect_unit: odds ratio of statin-associated muscle symptoms for carriers of the C allele

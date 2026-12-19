@@ -1,0 +1,50 @@
+rsid: rs12975366
+gene: LILRB5
+group: statin_muscle
+trait: statin_muscle
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  LILRB5 Asp247 homozygotes: higher odds of statin intolerance in GoDARTS, replicated (pmid-29020356#q2): tier E (no guideline).
+  No weight.
+tier:
+  value: E
+  cites:
+  - pmid-29020356#q2
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Statin muscle symptoms: LILRB5 2 Asp247'
+  conclusion: >-
+    You carry two copies of the Asp247 version of LILRB5 (T at rs12975366), an immune-cell gene; this is the common result
+    in most populations. In a Scottish study, confirmed in another group, people with two copies were more likely to stop
+    statins for side effects or to show raised muscle enzymes. This is a research finding: no guideline uses it, and the size
+    is small next to the dose and the statin chosen.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Statin muscle symptoms: LILRB5 1 Asp247'
+  conclusion: >-
+    You carry one copy of the Asp247 version of LILRB5 (T at rs12975366). The link with statin intolerance was found for two
+    copies, so this result is not the one linked to it.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Statin muscle symptoms: LILRB5 no Asp247'
+  conclusion: >-
+    You carry no copy of the Asp247 version of LILRB5 (C/C at rs12975366), the result furthest from the one linked to statin
+    intolerance.
+studies:
+- note: pmid-29020356
+  quote: q2
+  role: anchor
+  trait: statin_muscle
+  population: GoDARTS cohort, replicated in PREDICTION-ADR and JUPITER
+  ancestry:
+  - EUR
+  study_design: cohort
+  statistical_test: logistic regression of intolerance by genotype
+  stat_significance: unknown
+  curator: claude-opus-5-5
+  effect_allele: T
+  effect_size: 1.81
+  effect_measure: OR
+  effect_unit: odds ratio of statin intolerance for Asp247 homozygotes

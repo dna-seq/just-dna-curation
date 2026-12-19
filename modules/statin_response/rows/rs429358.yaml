@@ -1,0 +1,54 @@
+rsid: rs429358
+gene: APOE
+group: statin_ldl
+trait: statin_ldl
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  APOE e4 (C at rs429358): less LDL lowering on statins in a meta-analysis of 52 studies (pmid-41702864#q1): tier E. One site
+  of two that set the APOE type. No weight.
+tier:
+  value: E
+  cites:
+  - pmid-41702864#q1
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'LDL lowering: 2 APOE e4'
+  conclusion: >-
+    You carry two copies of the C version at rs429358, which marks the e4 type of APOE, a gene for carrying cholesterol in
+    the blood. In a meta-analysis of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people
+    with the common e3 type. The APOE type is read from two sites, this one and rs7412. This is a research finding: no guideline
+    uses it, and the size is small next to the dose and the statin chosen.
+- genotype: C/T
+  state: neutral
+  phenotype: 'LDL lowering: 1 APOE e4'
+  conclusion: >-
+    You carry one copy of the C version at rs429358, which marks the e4 type of APOE, a gene for carrying cholesterol in the
+    blood. In a meta-analysis of 52 studies, people with e4 had a smaller fall in LDL cholesterol on a statin than people
+    with the common e3 type. The APOE type is read from two sites, this one and rs7412. This is a research finding: no guideline
+    uses it, and the size is small next to the dose and the statin chosen.
+- genotype: T/T
+  state: neutral
+  phenotype: 'LDL lowering: no APOE e4'
+  conclusion: >-
+    Your file shows T/T at rs429358: no copy of the e4 type of APOE at this site. The APOE type is read from two sites, this
+    one and rs7412.
+studies:
+- note: pmid-41702864
+  quote: q1
+  role: anchor
+  trait: statin_ldl
+  population: 52 studies pooled; mixed ancestries
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  study_design: meta_analysis
+  statistical_test: meta-analysis of mean differences in percent LDL-C change
+  stat_significance: unknown
+  curator: claude-opus-5-5
+  effect_allele: C
+  effect_size: 10.04
+  effect_measure: beta
+  effect_unit: mean difference in percent LDL-C change, e4 carriers against e3

@@ -18,3 +18,9 @@ The curator's order of work for this module, and why that order.
   treatment instructions. Both real genomes reviewed once; missing-coverage cases as separately labelled synthetic controls.
 
 ## Done
+
+- 2026-12-19, all nine seed variants re-curated (the curator's statin/stat.py): three groups, no weights; tier G for SLCO1B1
+  rs4149056 and rs59502379 and ABCG2 rs2231142 (rosuvastatin only), E for APOE rs429358 and rs7412, LPA, PCSK9 and LILRB5, N for KIF6
+  ("no clear difference in the trials", HPS and JUPITER). rs4149056 T/T and rs59502379 G/G speak only for their site and defer to the
+  full SLCO1B1 result; ABCG2's dose comparison removed; no text tells anyone to change a statin. Still open: the CYP2C9/fluvastatin
+  mapping, drug coverage, the acceptance cases.
