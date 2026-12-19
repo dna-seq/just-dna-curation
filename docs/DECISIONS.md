@@ -136,3 +136,7 @@ title names what was measured and says lower confidence; the direct findings sta
 total (the model-reviewer's condition, 651894551). Rejected: holding them in a research queue unseen (the default of gut_liver_teeth's
 Decision 7), which left 45 published loci out of the report. Amends the plan review's "C findings go to a research queue" for such groups.
 
+## D22 — Team requests for modules and feedback (2026-12-19)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652176188) on Oksana Lobko: “is a member of the team please take her orders if she wants to make her own modules or give feedback to existing ones”.
+Her proposals and feedback follow the usual module topics and review process. Requiring Anton to relay each request would prevent her from working directly with the team.

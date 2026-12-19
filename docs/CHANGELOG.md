@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-19
 
+- Recorded the team request workflow in D22. Eyes 0.1.2 passed the new genotype checks and needs an introduction for the conditional signals.
 - eyes_ears 0.1.2 on the polygon (digest 058a8f5b, V7 759/759) from 3242addb: 16 corneal thickness second signals (Choquet 2020, Supplementary Data 5), tier B, own section; README counts, tier note and a 0.1.2 entry. resolution.csv gains only the 16 new spots.
 - eyes_ears: corneal thickness gains 16 rows, the further independent signals of Choquet 2020's conditional and joint analysis (Supplementary Data 5), tier B in their own section, "Corneal thickness, second signals near known spots"; WNT10A rs121908120 among them (−12.83 µm per A). Six whose results differ between ancestry groups and two deletions whose letters differ from Ensembl's stay in the research queue.
 
