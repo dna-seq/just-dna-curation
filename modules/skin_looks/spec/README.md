@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.0
+# Skin and looks, version 0.4.1
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -28,12 +28,24 @@ trait.
 - **Melanoma:** the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
   meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
   family history matter more than any spot; a doctor checks a changing mole.
+  Eight melanoma spots are shown under a pigment trait instead, each with its melanoma study: hair colour (TMEM38B
+  rs10739220, MC1R rs1805007, DSTYK rs2369633), eye colour (TYR rs1126809, SLC45A2 rs16891982) and tanning (AHR
+  rs117132860, HERC2 rs12913832, RALY rs6059655). Look there too.
 - **Atopic dermatitis (eczema):** dry, itchy, inflamed skin that often starts in childhood and comes and goes, from about
   865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
 - **Hand eczema:** red, itchy, cracked skin on the hands, often from water, soap or chemicals at work. From 19,128 Dutch
   Lifelines participants, 2,879 with it; a small study whose one finding is not yet confirmed.
 - **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
+
+## What changed in 0.4.1
+
+After the model-reviewer's read of 0.4.0 on two genomes:
+
+- **MITF rs149617956** no longer suggests skin checks from one spot: a doctor weighs moles, sunburns and family history.
+- **Hand eczema** says its odds are computed from the study's published summary statistics.
+- **Melanoma** names the eight spots shown under a pigment trait (above).
+- Each trait has a short description, under "What each trait is".
 
 ## What changed in 0.4.0
 
@@ -45,8 +57,8 @@ Skin conditions join, 150 new variants, 349 in all. Published before the model-r
 - **Acne:** 23 variants of Teder-Laving 2023 (PMID 36922633), tier B. The paper states no dosage model, so no "per copy".
 - **Hand eczema:** one variant of Rosenberg 2024 (PMID 38924601), tier B, its odds computed from the published data.
 - **Melanoma:** 45 new variants of Landi 2020 (PMID 32341527), tier B, odds ratios per copy; eight more variants already here
-  gain it as a second study. MITF rs149617956 is rare and stronger than the rest (2.56 per copy): its text tells carriers to
-  ask a doctor about regular skin checks.
+  gain it as a second study. MITF rs149617956 is rare and stronger than the rest (2.56 per copy): in 0.4.0 its text told carriers
+  to ask a doctor about regular skin checks (dropped in 0.4.1).
 
 These rows say whether the odds are higher or lower. They never say that a person has or will get a condition.
 
