@@ -19,6 +19,11 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
+- 2026-12-19, drug coverage: no row says "all statins"; SLCO1B1 rows speak of statins in general (CPIC covers SLCO1B1 for all
+  statins), ABCG2 rows of rosuvastatin only. CYP2C9 and fluvastatin deferred from v1 (the model-reviewer's option, 651931787): the
+  2,850 CYP2C9 diplotype lines name no drug, so a CYP2C9 result would read as statin advice it does not carry. The module seat
+  leaves CYP2C9's star-allele tables out of the v1 build, or ships them without any statin claim.
+
 - 2026-12-19, all nine seed variants re-curated (the curator's statin/stat.py): three groups, no weights; tier G for SLCO1B1
   rs4149056 and rs59502379 and ABCG2 rs2231142 (rosuvastatin only), E for APOE rs429358 and rs7412, LPA, PCSK9 and LILRB5, N for KIF6
   ("no clear difference in the trials", HPS and JUPITER). rs4149056 T/T and rs59502379 G/G speak only for their site and defer to the
