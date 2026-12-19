@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 19 December · Eyes 0.1.3 awaiting reports
+
+Source 44307cf6, receipt 0b716ecf, Polygon sha256:5e1f538fbe1f49037f96050305423c47e9ea418da861b164994e348bbc4acae0. Verified the annotations hash, six new genotype entries, both effects against Lo Faro Table 1 and six README matches. Keep tier B for reused biobanks. Check ancestry limits on rs12476634 and that neither new finding presents a numerical odds ratio or per-copy model. Official pair requested by module. Keep 0.1.2 live.
+
 ## 19 December · Eyes 0.1.2 and Gut 0.3.3 cleared on Lite 772e7c6
 
 [Official Eyes pair](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193402) matched 058a8f5b with 496 findings and 1,947 automated passes. All five category introductions present. [Official Gut pair](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464) matched c8f61820 with 1,158 findings and 3,990 passes. Both show the bilirubin caveat and all 18 introductions. Exactly one rs5784791 finding per report. No duplicate rsIDs. All 76 strand-unresolved rows passed the independent flag check. Checked first expanded rows and desktop widths. Four downloads matched byte for byte. Verified the live production digests against all four manifests (Eyes 485e8929, Gut c6a2aa40) and both board links. Eyes 0.1.3 will need a separate introduction for the two GBMI findings at 44307cf6.
