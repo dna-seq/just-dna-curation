@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- lipidmetabolism 3.0.6 on the polygon (digest f69d4403, V7 3183/3183) from 871f08dc: no OR or HR in any headline or conclusion; "Further spots for LDL, HDL and triglycerides" replaces the section named after earlier versions. Supersedes 3.0.5.
 - Verified the corrected Thrombophilia 3.0.2 introduction on Polygon and tested keyboard navigation in both early reports. Both still showed the previous introduction.
 
 - Verified both refreshed reports for all twelve production modules and their board links. Held Thrombophilia 3.0.2 for a correction to the SERPINE1 introduction and review of both reports.

@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.5)
+# Lipid metabolism (version 3.0.6)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -18,16 +18,21 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Blood lipids: older findings kept from earlier versions, lower confidence | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| Further spots for LDL, HDL and triglycerides | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | Triglycerides | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | LDL cholesterol | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
 | HDL cholesterol | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a) | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
 
+## What changed in 3.0.6
+
+- **Headlines say "× odds"**, never "OR".
+- **A section renamed by what it holds:** "Further spots for LDL, HDL and triglycerides". Its name had referred to earlier versions of this module.
+
 ## What changed in 3.0.5
 
-- **Two older rows name their lipid.** CETP rs708272 now reads "HDL cholesterol: no figure traced" and APOC3 rs5128
+- **Two rows name their lipid.** CETP rs708272 now reads "HDL cholesterol: no figure traced" and APOC3 rs5128
   "Triglycerides: no figure traced", where both said "Blood fats". They still show no effect: the cited source does not
   print either spot.
 
@@ -35,8 +40,8 @@ section holds rows of more than one trait, its row names each.
 
 - **Every section opens with what it is.** A new "What each section is" list describes all six report sections.
 - **Two sections renamed to say what they bear on.** "Strong single changes" is now "Heart disease and cholesterol: rare
-  strong changes (PCSK9, APOC3, LPA, CETP)"; "Older candidate variants" is now "Blood lipids: older findings kept from
-  earlier versions, lower confidence". The rows themselves are unchanged.
+  strong changes (PCSK9, APOC3, LPA, CETP)"; a second section was renamed too (its current name is in 3.0.6). The rows
+  themselves are unchanged.
 
 ## What changed in 3.0.3
 
@@ -84,7 +89,7 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
 | Blood-fat leads | B | 1,015 | Graham 2021 (PMID 34887591): 378 LDL, 425 triglycerides, 212 HDL |
 | Lp(a) spots in the LPA gene | S 4, B 17 | 21 | Sinnott-Armstrong 2021 (PMID 33462484), UK Biobank |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
-| Blood lipids: older findings kept from earlier versions, lower confidence | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
+| Further spots for LDL, HDL and triglycerides | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
 
 Tier S: moves a lipid by at least 0.5 standard deviations, or changes the risk of coronary disease at least 1.5-fold. B:
 genome-wide significant in one study. C: weaker evidence.
@@ -106,8 +111,8 @@ The report lists one section per entry below.
 - **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
   Nine report the odds of heart disease, one LDL cholesterol. The PCSK9, APOC3 and CETP figures are for carriers of any
   change of that kind in the gene, not for this one change alone.
-- **Blood lipids: older findings kept from earlier versions, lower confidence:** rows from the module's first, expert-curated
-  versions, each read again against its paper in 2.0. Most were found in one study (B) or rest on weaker evidence (C).
+- **Further spots for LDL, HDL and triglycerides:** 15 spots from smaller or single-gene studies: 6 for LDL cholesterol, 4 for HDL cholesterol and 5 for
+  triglycerides. Their evidence ranges from strong (APOE rs7412, tier S) to weak (C), and each row says which.
 
 ## Limits
 
