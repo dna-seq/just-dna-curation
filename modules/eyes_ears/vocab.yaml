@@ -7,6 +7,7 @@ traits:
   glaucoma: MONDO_0005338          # open-angle glaucoma (MONDO; EFO_0004190 is obsolete, replaced by it); Gharahkhani 2021
   corneal_thickness: EFO_0005213   # central corneal thickness (EFO); Choquet 2020, micrometres
   keratoconus: MONDO_0015486       # keratoconus (MONDO; EFO_0004223 is obsolete); Hardcastle 2021
+  otosclerosis: MONDO_0005349      # otosclerosis (MONDO; EFO_0004213 is obsolete, replaced by it); Ramo 2023
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 for a condition), robustly replicated: genome-wide significant in two or more independent samples, same allele and direction"}
@@ -23,6 +24,7 @@ groups:   # one per trait, so the export's category names it
   keratoconus_lead: {method: gwas-lead, category: "Keratoconus", source: "Hardcastle 2021, PMID 33649486, Table 1"}
   corneal_thickness_joint: {method: gwas-conditional, category: "Corneal thickness, second signals near known spots", source: "Choquet 2020, PMID 32528159, Supplementary Data 5 (conditional and joint analysis)"}
   glaucoma_gbmi: {method: gwas-lead, category: "Glaucoma (open-angle), further loci from biobanks worldwide", source: "Lo Faro 2024, PMID 38382466, Table 1"}
+  otosclerosis_lead: {method: gwas-lead, category: "Otosclerosis: a stiffened ear bone that dulls hearing", source: "Ramo 2023, PMID 36653343, Table 2"}
 
 directions: [higher, lower, unknown]   # the odds of the condition, or a thicker or thinner cornea
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one); direction says whether it goes with higher or lower odds of the condition"
@@ -30,7 +32,8 @@ orientation: "the less common allele in Europeans (effect.oriented_from names th
 weight_scales:
   none:
     compute: none
-    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead, corneal_thickness_joint, glaucoma_gbmi]
+    groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead, corneal_thickness_joint, glaucoma_gbmi,
+             otosclerosis_lead]
 
 significance:
   significant: 5.0e-8
@@ -46,5 +49,6 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "central corneal thickness", kind: "twin", value: "0.68–0.95", cites: ["pmid-32528159#q1"], groups: [corneal_thickness_lead, corneal_thickness_joint], note: "broad-sense"}
   - {trait: "central corneal thickness", kind: "snp", value: "0.425", cites: ["pmid-32528159#q2"], groups: [corneal_thickness_lead, corneal_thickness_joint]}
   - {trait: "open-angle glaucoma", kind: "family", value: "0.17–0.81", cites: ["pmid-31229521#q1"], groups: [glaucoma_lead, glaucoma_gbmi], note: "range across the studies in a systematic review; no pooled figure in its abstract"}
+  - {trait: "otosclerosis", kind: "snp", value: "0.15–0.27", cites: ["pmid-36653343#q1"], groups: [otosclerosis_lead], note: "the span across the three methods the study used: 0.15 by LDSC, 0.23 by LDAK-THIN, 0.27 by BLD-LDAK"}
 heritability_unknown:   # groups with no figure, and why (scout)
   keratoconus_lead: "no twin, family or common-variant estimate found for keratoconus"

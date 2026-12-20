@@ -6,7 +6,9 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: glaucoma and an explained cornea section, overlapping cohorts counted once; Fuchs: verify the TCF4 marker itself, never infer repeat status; biomechanics list and ear traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. Folded into REQUIREMENTS.md 2026-12-16.
-- Next: corneal biomechanics, ears and balance (later traits, each only if it stands on its own). rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
+- Next: tinnitus (Bhatt 2022, PMID 36581688) and vertigo (Skuladottir 2021, PMID 34620984), both fetched
+  2026-12-20; then corneal biomechanics. Otosclerosis is done (below). Each stands only if it stands on its own.
+  rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
 - Research queue, corneal thickness' conditional signals (Supplementary Data 5): six whose random-effects P is not under 5e-8, results differing between ancestry groups (COL5A1 rs3124932, TTC41P rs117789382 and rs117995094, CERS3 rs58671886, ZNF469 rs28687756, COL6A2 rs386819406); two deletions whose letters differ from Ensembl's (rs398052472: TG/T printed, TT/T in Ensembl; rs201319128: TA/T printed, A/- in Ensembl, no European frequency).
@@ -16,6 +18,27 @@ The curator's order of work for this module, and why that order.
 - Heritability of keratoconus: none found (the scout, ec05d339); the description says it is not known.
 
 ## Done
+
+- 2026-12-20, 27 rows (the curator's ear/oto.py): otosclerosis, Ramo 2023 (corpus/pmid-36653343.md), all 27
+  genome-wide significant leads of Table 2, tier B in their own group, "Otosclerosis: a stiffened ear bone that dulls
+  hearing". The first ear trait in the module. 3,504 cases and 861,198 controls in a fixed-effect meta-analysis of
+  FinnGen, the Estonian Biobank and UK Biobank; odds ratio per copy, as stated; positions GRCh38, the other two
+  cohorts lifted from GRCh37 by the authors. Every row is B for one reason: the three cohorts are the discovery and
+  there is no separate replication sample. The RELN locus had been reported in an earlier otosclerosis GWAS, but by a
+  different lead variant (rs3914132), so rs39375 is not replicated either, and its row says so.
+
+  **No row for rs753138805**, the MEPE frameshift Table 2 prints in italic: the legend says it was seen only in
+  FinnGen and was not part of the meta-analysis at all. It is quoted in the note so the exclusion can be checked.
+
+  Two leads the paper itself marks as resting on the Finnish cohort carry that in the reader's own words:
+  rs181831514 near MEPE (frequency 0.24 %, odds ratio 12.3, very rare outside Finland) and rs13192457 at SUPT3H (not
+  nominally significant in UK Biobank, absent from the Estonian cohort). Both are kept rather than dropped, with the
+  weakness stated where the reader meets it, not only in the row's reason.
+
+  Heritability: 0.15–0.27, the span across the three methods the paper used (LDSC, LDAK-THIN, BLD-LDAK). Half of
+  patients have a positive family history, which is not a heritability figure and is not reported as one.
+
+  All 27 pass `curate check rows` and `curate check alleles` against their GRCh38 records and European frequencies.
 
 - 2026-12-19, 2 rows (eyes/lofaro.py): glaucoma, Lo Faro 2024 (corpus/pmid-38382466.md), the two GBMI novel loci that stayed genome-wide significant with IGGC and GGLAD added: LINC01280/RPL37A rs12476634 (African and Hispanic American ancestry) and INTU rs1355927, tier B in their own group. GBMI shares UK Biobank and Biobank Japan with Gharahkhani 2021, so neither replicates the other. The Beta's scale is not stated: no odds ratio, no per copy.
 
