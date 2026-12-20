@@ -11,7 +11,7 @@ Lite b431851. Verified the reviewed digests and corrected READMEs on production,
 | [Muscle and strength 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432) | 467 | 1,867 | 3 |
 | [VO₂max 3.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042602) | 285 | 1,085 | 4 |
 
-Big Five remains open. Verified all 17 introductions added at fb98a5c6 with Lite describe_groups. The first Worry description applied to only 13 of 42 variants. The other 29 concern being a worrier. Verified ce349091 on Polygon corrects both questions, covers the range of wellbeing measures and removes the unsupported age claim for loneliness. Both 03:37 CET reports still use the old description. [Requested fresh reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/653042506) from Lite by 03:10 UTC. Check each description and share directly openable HTMLs.
+[Big Five 3.2.8 cleared](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653043736) on Lite b431851. The 03:39 CET pair supersedes both 03:37 reports. All ten headings, introductions and heritability labels match ce349091, including both Worry questions, the Wellbeing measures and Loneliness without an age assumption. All 3,054 findings matched, 10,829 automated checks passed. Verified direct-opening HTMLs against the originals by unpacked bytes and expanded DOM in Chromium. Checked widths, both downloads, the standing post and the module status link. Module asked to confirm production by 03:15 UTC. Verify the production digest and README before marking live.
 
 ## 20 December · Big Five 3.2.8 and section introductions
 

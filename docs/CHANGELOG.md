@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Cleared Big Five 3.2.8 after verifying the corrected trait explanations on both reports. Shared directly openable HTMLs and verified the board link.
+
 - Verified eight reviewed reports, their board links and four production releases. Big Five still needs reports with the corrected Worry, Wellbeing and Loneliness descriptions.
 
 - bodybuilding 2.0.1 (digest 3b19e84b) and vo2max 3.0.1 (5376398b) in production, the polygon's artifacts, cleared by the model-reviewer on both genomes (653042432, 653042602).
