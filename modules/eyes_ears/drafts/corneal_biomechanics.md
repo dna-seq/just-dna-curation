@@ -80,5 +80,13 @@ the model-reviewer's reading: a disease named anywhere near a spot attaches itse
 
 - The 81 shared spots **keep both measurements and are counted once** (the model-reviewer): one row
   carrying both numbers, not two rows and not one number dropped.
+- **On a shared row the replication label belongs to each measurement, not to the row.** 17 of the
+  81 differ between the two measures, reproduced here: rs11594610 is unsupported for cushioning and
+  nominally supported for stiffness, rs121908120 the other way round, and rs12493217 is nominal for
+  cushioning and survives correction for stiffness. A single label on such a row would be wrong for
+  one of its two numbers, so each number carries its own.
+- The eight untested associations are **seven sites**, because rs2980046 is untested for both
+  measures. Counting associations and counting sites gives different answers here, and the section
+  says which it means wherever it gives a number.
 - The heritability line the scout queued (1e927d77) goes in the section's opening once the group
   exists.
