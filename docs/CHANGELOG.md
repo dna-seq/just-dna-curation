@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the live Coronary, Sleep and Skin board links lead to the reviewed production report pairs.
 - Closed the clopidogrel wording review after verifying all three contexts in the example allele pair and the revised draft. Release review remains open.
 - Rechecked the clopidogrel draft against CPIC and flagged shared rapid and ultrarapid wording and two overly broad dose statements.
 - Verified all three production digests, 19 file hashes, READMEs and linked reviewer posts. Recorded why third-party report deliveries waited for a prompt.
