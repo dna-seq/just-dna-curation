@@ -94,6 +94,9 @@ def test_export_replaces_each_curated_pair_and_drug_and_keeps_every_other_seed_l
     def key(d: dict) -> tuple[str, ...]:
         return (d["gene"], *sorted((d["haplotype_a"], d["haplotype_b"])), d["drug"])
     curated = {key({**r["diplotype"], "drug": r["drug"]}): r for r in rows_of(tree).values()}
+    release = vocab.get("release_drugs")
+    genes = {d["gene"] for d in seed if release is None or d["drug"] in release}
+    seed = [d for d in seed if release is None or d["drug"] in release or (not d["drug"] and d["gene"] in genes)]
     kept = [d for d in seed if key(d) not in curated or not d["drug"]]
     assert [d for d in got if key(d) not in curated or not d["drug"]] == kept
     for k, r in curated.items():
@@ -190,3 +193,51 @@ def test_the_export_command_writes_a_panel_module(tree: Path) -> None:
     assert r.exit_code == 0, r.output
     assert "diplotypes.csv" in r.output and "variants.csv" not in r.output
     assert (tree / "out" / "diplotypes.csv").read_bytes() == export_module(tree, MODULE).diplotypes.encode()
+
+
+# ---- release_drugs: a seed of several panels, of which a release writes only the listed drugs' genes
+
+def merged_tree(tree: Path, release: list[str] | None) -> Path:
+    """The fixture's module re-seeded from the CYP2C19 and CYP2C9 panels merged, with `release_drugs` set."""
+    m = tree / "modules" / MODULE
+    shutil.rmtree(m / "seed")
+    for t in PANEL_TABLES:
+        parts = [(REPO / "modules" / MODULE / "panels" / g / t).read_bytes() for g in ("cyp2c19", "cyp2c9")]
+        (m / "spec" / t).write_bytes(parts[0] + parts[1].split(b"\n", 1)[1])
+    seed_module(m)
+    vocab = yaml.safe_load((m / "vocab.yaml").read_text())
+    vocab.pop("release_drugs", None)
+    if release is not None:
+        vocab["release_drugs"] = release
+    (m / "vocab.yaml").write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
+    return tree
+
+
+def test_a_release_writes_only_its_drugs_and_their_genes(tree: Path) -> None:
+    merged_tree(tree, ["clopidogrel"])
+    out = export_module(tree, MODULE)
+    seed = table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text())
+    got = table(out.diplotypes)
+    assert {d["drug"] for d in got} == {"clopidogrel", ""}
+    assert {d["gene"] for d in got} == {d["gene"] for d in seed if d["drug"] == "clopidogrel"} == {"CYP2C19"}
+    left = [d for d in seed if not (d["drug"] == "clopidogrel" or (not d["drug"] and d["gene"] == "CYP2C19"))]
+    assert left and sum(n for (g, _), n in out.gaps.items() if g.name == "NOT_RELEASED" and _.startswith("diplotypes.csv")) == len(left)
+    for t in PANEL_TABLES[1:]:
+        carried = table(out.carried[t].decode())
+        whole = table((tree / "modules" / MODULE / "seed" / t).read_text())
+        assert carried == [d for d in whole if d["gene"] == "CYP2C19"] and len(carried) < len(whole)
+
+
+def test_without_a_release_list_every_seed_line_is_written(tree: Path) -> None:
+    merged_tree(tree, None)
+    out = export_module(tree, MODULE)
+    for t in PANEL_TABLES[1:]:
+        assert out.carried[t] == (tree / "modules" / MODULE / "seed" / t).read_bytes()
+    assert {d["gene"] for d in table(out.diplotypes)} == {"CYP2C19", "CYP2C9"}
+
+
+def test_a_row_for_a_drug_outside_the_release_fails_and_is_refused(tree: Path) -> None:
+    merged_tree(tree, ["warfarin"])
+    assert any(w == "drug" and "release_drugs" in x for _, w, x in failing(tree))
+    with pytest.raises(Refused):
+        export_module(tree, MODULE)

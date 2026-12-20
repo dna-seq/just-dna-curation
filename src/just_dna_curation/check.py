@@ -214,6 +214,7 @@ class Vocab:
     phenotypes: dict[str, str] = field(default_factory=dict)  # a diplotype row's phenotype -> its `says` line
     clinical_contexts: dict[str, dict] = field(default_factory=dict)  # context key -> {exports, says}
     recommendation_strengths: list[str] = field(default_factory=list)  # the strengths a context entry may use
+    release_drugs: list[str] | None = None  # the drugs a panel module's export writes; None: every drug the seed has
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -547,6 +548,16 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                 if x not in RECOMMENDATION_STRENGTHS:
                     rule("recommendation_strengths", f"{x!r} is not one of {', '.join(RECOMMENDATION_STRENGTHS)}")
             strengths = [x for x in raw_rs if x in RECOMMENDATION_STRENGTHS]
+    release_drugs: list[str] | None = None
+    raw_rd = raw.get("release_drugs")
+    if raw_rd is not None:
+        if not isinstance(raw_rd, list) or not raw_rd or not all(isinstance(x, str) and x.strip() for x in raw_rd):
+            rule("release_drugs", "a list of the drugs this release exports, lower-cased")
+        else:
+            release_drugs = sorted({x.strip() for x in raw_rd})
+            for x in release_drugs:
+                if x != x.lower():
+                    rule("release_drugs", f"{x!r}: lower-cased, as a row's drug is")
     vocab = Vocab(
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
@@ -554,6 +565,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability,
         heritability_unknown=heritability_unknown, headline=headline,
         phenotypes=phenotypes, clinical_contexts=clinical_contexts, recommendation_strengths=strengths,
+        release_drugs=release_drugs,
     )
     return vocab, bad
 
@@ -636,6 +648,9 @@ def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, droppe
     drug = c.need(row, "drug", "")
     if drug is not None and (not isinstance(drug, str) or drug != drug.strip().lower()):
         c.add(Kind.RULE, "drug", f"{drug!r}: one medicine, lower-cased")
+    elif isinstance(drug, str) and vocab.release_drugs is not None and drug not in vocab.release_drugs and not dropped:
+        c.add(Kind.RULE, "drug", f"{drug} is not in vocab.yaml release_drugs ({', '.join(vocab.release_drugs)}): "
+                                 "the export would leave this row out")
     key = diplotype_key(row)
     if key is not None and len(names) == 2 and path.stem != diplotype_file_stem(*key):
         c.add(Kind.MISNAMED, "", f"holds {key[0]} {key[1]}/{key[2]} {key[3]}; the file is named {path.name}, "

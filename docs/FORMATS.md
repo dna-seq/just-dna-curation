@@ -55,6 +55,11 @@ evidence. The shape:
   `clinical_contexts` maps each context key to `exports` (the string the spec table carries) and `says` (the reader's
   words for why the drug is being considered); `recommendation_strengths` is the closed list a context entry may use,
   which includes `none` for a source that declines to advise.
+- `release_drugs`: only in a panel module, optional. The drugs this release exports, lower-cased. Without it every
+  seed line is written. With it, `curate export` writes the `diplotypes.csv` lines of those drugs, the drug-less
+  (phenotype) lines and the `haplotypes.csv` and `allele_function.csv` lines of the genes they use, and counts each
+  line it leaves out (`NOT_RELEASED`); a diplotype row for a drug the list lacks fails `curate check rows` and is
+  refused by the export. The seed holds every panel, frozen once; a later gene is a line added here, never a re-seed.
 - `directions`: the values a row's `direction` takes, and `orientation`, the allele a row's effect is written for
   (`risk-raising`, `fitness-raising`, `as anchor`), from the requirements.
 - `weight_scales`: a map from each scale's name to how a genotype's weight follows from the row's effect:

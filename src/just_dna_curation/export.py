@@ -63,6 +63,8 @@ def unit_without_cites(unit: str) -> str:
 class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
+    NOT_RELEASED = "seed line of a drug, or of a gene no released drug uses, that vocab.yaml release_drugs leaves out"
+
     STUDY_CI = "study ci: no 0.11 column (the interval stays in the row)"
     STUDY_ROLE = "study role: no 0.11 column (anchor, replication, null, other stay in the row)"
     STUDY_INDEPENDENT = "study independent_of_anchor: no 0.11 column"
@@ -689,15 +691,68 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         out.variants = out.studies = None
     if has_diplotypes:
         d_header, d_seed = read_table(folder / "seed" / "diplotypes.csv")
+        release = release_drugs(folder)
+        genes = None
+        if release is not None:
+            d_seed, genes = released_lines(d_header, d_seed, drows, release, out)
         out.diplotypes = diplotypes_table(d_header, d_seed, drows, ctx, out)
         errors = _validate_table(out.diplotypes, "diplotypes.csv", DiplotypeRow, build)
         if errors:
             raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
         for t in PANEL_TABLES[1:]:
             if (folder / "seed" / t).is_file():
-                out.carried[t] = (folder / "seed" / t).read_bytes()
+                raw_t = (folder / "seed" / t).read_bytes()
+                out.carried[t] = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
     out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
     return out
+
+
+def release_drugs(folder: Path) -> list[str] | None:
+    """vocab.yaml's release_drugs, lower-cased; None when the module has no vocabulary or the vocabulary no list."""
+    path = folder / "vocab.yaml"
+    if not path.is_file():
+        return None
+    rd = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("release_drugs")
+    return None if rd is None else sorted({str(x).strip().lower() for x in rd})
+
+
+def released_lines(header: list[str], seed: list[list[str]], drows: dict[str, tuple[Path, dict]], release: list[str],
+                   out: Export) -> tuple[list[list[str]], set[str]]:
+    """The seed's diplotypes.csv lines a release writes: each line of a listed drug, and each drug-less (phenotype)
+    line of a gene a listed drug uses; the genes those are. Each line left out is counted by drug, or by gene for a
+    phenotype line. A curated row of an unlisted drug is refused: `curate check rows` already fails it."""
+    stray = sorted(stem for stem, (_, r) in drows.items() if r["verdict"] != "dropped" and str(r["drug"]) not in release)
+    if stray:
+        raise Refused([f"{s}: its drug is not in vocab.yaml release_drugs ({', '.join(release)})" for s in stray])
+    gi, di = header.index("gene"), header.index("drug")
+    genes = {line[gi] for line in seed if line[di].strip().lower() in release}
+    genes |= {str(r["diplotype"]["gene"]) for _, r in drows.values() if r["verdict"] != "dropped"}
+    kept = []
+    for line in seed:
+        drug = line[di].strip().lower()
+        if drug in release or (not drug and line[gi] in genes):
+            kept.append(line)
+        else:
+            out.gap(Gap.NOT_RELEASED, f"diplotypes.csv {drug or line[gi] + ' phenotype'}")
+    return kept, genes
+
+
+def lines_of_genes(raw: bytes, genes: set[str], table: str, out: Export) -> bytes:
+    """A carried table's header and its lines whose gene column a released drug uses, each line's bytes as the seed
+    has them."""
+    text = raw.decode("utf-8")
+    lines = text.splitlines(keepends=True)
+    if not lines:
+        return raw
+    gi = next(csv.reader([lines[0]])).index("gene")
+    kept = [lines[0]]
+    for line in lines[1:]:
+        gene = next(csv.reader([line]))[gi]
+        if gene in genes:
+            kept.append(line)
+        else:
+            out.gap(Gap.NOT_RELEASED, f"{table} {gene}")
+    return "".join(kept).encode("utf-8")
 
 
 def diplotype_lines(row: dict, ctx: _Context) -> list[dict[str, str]]:

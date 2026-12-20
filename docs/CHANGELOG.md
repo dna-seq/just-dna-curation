@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-20
 
+- `release_drugs` in a panel module's vocab.yaml: the seed holds every panel once, and the export writes only the
+  listed drugs' diplotype lines and their genes' phenotype, haplotype and allele-function lines, counting what it left
+  out; a row for an unlisted drug fails the check and is refused. drug_response lists clopidogrel (its REQUIREMENTS
+  decision 1), so its seed may hold all twelve panels.
+
 - Verified the live Coronary, Sleep and Skin board links lead to the reviewed production report pairs.
 - Closed the clopidogrel wording review after verifying all three contexts in the example allele pair and the revised draft. Release review remains open.
 - Rechecked the clopidogrel draft against CPIC and flagged shared rapid and ultrarapid wording and two overly broad dose statements.

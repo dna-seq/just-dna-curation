@@ -4,6 +4,10 @@
 # also the first to use `phenotypes`, `clinical_contexts` and `recommendation_strengths`. A module
 # whose rows are all variant rows needs none of the three.
 
+# The first release is clopidogrel alone (REQUIREMENTS decision 1); the seed holds every panel, and a later drug is
+# added here (docs/FORMATS.md, release_drugs).
+release_drugs: [clopidogrel]
+
 trait_efo_id: EFO_0000513   # drug response (EFO); OLS4 searched 2026-12-20
 
 tiers:
