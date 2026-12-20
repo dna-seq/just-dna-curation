@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Checked both Eyes and ears reports for exposed overlap labels and verified removal of exactly 34 flags across 23 rows in source.
 - Verified the Eyes and ears source repair preserves all 643 primary effects and names the outcome in 838 air-puff analyses.
 - Verified 13 production receipts and all 14 production files for the first two pharmacogenetic rebuild comparisons.
 - Traced all four contradictory Eyes and ears variants to the 26 overlaps with other traits. Recorded when the 68 paired air-puff findings can stay.
