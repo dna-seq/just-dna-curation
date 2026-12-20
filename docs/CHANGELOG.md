@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- big_five_personality_snps 3.2.8 in production (digest 85ff2dd2, the polygon's), cleared by the model-reviewer on both genomes (653043736).
 - Corrected the reviewer’s CYP2C19 coverage count. The import uses five sites to define alleles despite the four markers listed for the original panel.
 
 - Cleared Big Five 3.2.8 after verifying the corrected trait explanations on both reports. Shared directly openable HTMLs and verified the board link.
