@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Replaced the Big Five archive links with HTML reports that open offline. The reviewer now checks that oversized reports unpack to the original bytes and retain working controls.
 - Made unclear table headings a release blocker in the reviewer checklist. Renamed sections must retain their introductions and heritability labels on both genomes.
 
 - Recorded D25 after checking 74 report groups for unclear headings. Verified that Lipid 3.0.5 changes only six phenotype cells on Polygon.

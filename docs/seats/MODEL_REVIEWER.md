@@ -113,7 +113,11 @@ record the message link in the topic’s readiness post. Keep raw genomes, other
 reports and individual findings out of chat. If a pair is pending, say which run is missing.
 Agreed on 2026-12-13 (D18). While registry runs are delayed, use the same checks and topics
 for local previews. Label the local digest and version and keep the published review pending.
-If HTML exceeds the upload limit, zip the unchanged pair and verify the downloaded archive.
+Agreed on 2026-12-20. Anton on zipped Big Five reports, “It is a headache to open”.
+For oversized reports prefer one self-contained HTML per person that opens offline and
+unpacks in the browser. Verify the unpacked bytes against the original, compare the rendered
+page and test expanded details. If this fails, share the unchanged compressed reports,
+explain the limitation and request directly openable HTML from Lite.
 
 ### Every report, every time: the checks you once missed
 
