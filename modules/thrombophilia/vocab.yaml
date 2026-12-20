@@ -19,7 +19,7 @@ groups:
   gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins, from biobanks worldwide", source: "PMID 40554366, Table 1"}
   functional: {method: functional, category: "The well-known inherited clotting changes", source: "factor V Leiden, prothrombin G20210A, F5 rs4524, ABO non-O, PROCR"}
   deficiency: {method: clinvar, category: "Rare faults in the body's own clot brakes", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
-  legacy: {method: expert-curated, category: "Markers from clotting test panels, no clear evidence for vein clots", source: "MTHFR C677T, SERPINE1 4G/5G, FGB -455G>A, ITGB3 Leu33Pro: kept so an old test report can be answered; the FGB and ITGB3 studies measured other outcomes, so this is absence of evidence for venous clots, not a measured null for every outcome"}
+  legacy: {method: expert-curated, category: "Still sold in clotting test panels, no proven effect on clots", source: "MTHFR C677T, SERPINE1 4G/5G, FGB -455G>A, ITGB3 Leu33Pro: kept so an old test report can be answered; the FGB and ITGB3 studies measured other outcomes, so this is absence of evidence for venous clots, not a measured null for every outcome"}
   smaller_effect: {method: expert-curated, category: "Blood clots in the veins, smaller or less certain effects", source: "ABO rs2519093, a measured association smaller than the leads'; F11 rs2036914 sits in this group but its verdict is dropped, so it does not export"}
 
 directions: [higher, lower, unknown]   # on the odds of venous thromboembolism
