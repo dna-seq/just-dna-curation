@@ -51,7 +51,13 @@ evidence. The shape:
 - `groups`: the seed's groups (coronary's anchor leads, merged novel loci, rare functional, legacy), each with the
   `method` and `category` its rows export with.
 - `phenotypes`, `clinical_contexts`, `recommendation_strengths`: only in a module with diplotype rows (below).
-  `phenotypes` maps each phenotype a pair may be given to a `says` line, the most a row may claim it means;
+  `phenotypes` maps each phenotype a pair may be given to a `says` line, the most a row may claim it means, and
+  optionally to the reader's own words for a line that names no drug: `headline` (at most six words, no acronym),
+  `conclusion` and `cites`. `curate export` writes those into the `conclusion_lay` and `conclusion_concise` columns of
+  every drug-less line of that phenotype and leaves `conclusion` as the panel wrote it — the detailed register and
+  what another tool reads stays the panel's, the reader's register becomes ours. A module that writes them writes them
+  for every phenotype its drug-less lines carry, or the export refuses: half a set is how a reader meets the bare
+  technical word anyway. Without them nothing changes.
   `clinical_contexts` maps each context key to `exports` (the string the spec table carries) and `says` (the reader's
   words for why the drug is being considered); `recommendation_strengths` is the closed list a context entry may use,
   which includes `none` for a source that declines to advise.

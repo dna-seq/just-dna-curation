@@ -8,6 +8,12 @@ Newest first.
 - Approved the four CYP2C9 gene explanations for encoding and verified the Lite display fix with a test panel. Actual CYP2C9 coverage remains to be checked.
 - Checked the 666 fluvastatin rows and flagged 71 that rely on missing seed haplotypes. Confirmed the wider osteoarthritis search and plan revision.
 - Tested the proposed Statin response text fields in Lite and reported that both loaded but neither reached the rendered example.
+- The reader's words for a diplotype line that names no drug, written once per phenotype in `vocab.yaml`
+  (`headline`, `conclusion`, `cites`) and applied by `curate export` to `conclusion_lay` and `conclusion_concise`,
+  leaving the panel's own text in `conclusion`. statin_response's CYP2C9 has 2,184 pairs whose phenotype cannot be
+  classified, and the alternatives were a reader meeting the bare word "Indeterminate" or 2,850 row files holding one
+  of four sentences (curator and module seat, 653227889 and 653228375). A phenotype left without them is refused.
+
 - Flagged a larger osteoarthritis study missed by the title search and separated any-site findings from joint-specific and replacement outcomes.
 - statin_response: CYP2C9's star-allele tables restored from the original pull (7627050e) and frozen into the seed with `curate seed --add`; 2,850 diplotype lines, 184 haplotype lines over 91 alleles and 88 sites, 93 allele-function lines. `requires_callable` True on every CYP2C9 haplotype line, so a genome file that read few of those sites cannot resolve to a confident allele. Not published: the fluvastatin rows are still in review.
 - Confirmed the manuscript record includes Eyes and ears 0.2.0 and Drug response 0.1.0.

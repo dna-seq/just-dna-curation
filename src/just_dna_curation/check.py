@@ -212,6 +212,8 @@ class Vocab:
     heritability_unknown: dict[str, str] = field(default_factory=dict)  # group -> why its heritability is not known
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
     phenotypes: dict[str, str] = field(default_factory=dict)  # a diplotype row's phenotype -> its `says` line
+    phenotype_text: dict[str, dict] = field(default_factory=dict)  # phenotype -> {headline, conclusion, cites}: the
+    # reader's words for a drug-less line, written once and applied by the export to every such line of that phenotype
     clinical_contexts: dict[str, dict] = field(default_factory=dict)  # context key -> {exports, says}
     recommendation_strengths: list[str] = field(default_factory=list)  # the strengths a context entry may use
     release_drugs: list[str] | None = None  # the drugs a panel module's export writes; None: every drug the seed has
@@ -511,6 +513,7 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         flags = []
     # a module with diplotype rows: the phenotypes a pair may be given, why the drug is considered, how firmly
     phenotypes: dict[str, str] = {}
+    phenotype_text: dict[str, dict] = {}
     raw_ph = raw.get("phenotypes")
     if raw_ph is not None:
         if not isinstance(raw_ph, dict) or not raw_ph:
@@ -520,8 +523,26 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                 says = v.get("says") if isinstance(v, dict) else None
                 if not isinstance(says, str) or not says.strip():
                     rule(f"phenotypes.{k}", "a map with says: the most a row may claim it means")
-                else:
-                    phenotypes[str(k)] = says
+                    continue
+                phenotypes[str(k)] = says
+                # the reader's words for a line that names no drug: written once here, not once per allele pair
+                written = {f: v.get(f) for f in ("headline", "conclusion") if f in v}
+                if not written:
+                    continue
+                missing = [f for f in ("headline", "conclusion") if not isinstance(written.get(f), str) or not written[f].strip()]
+                if missing:
+                    rule(f"phenotypes.{k}", f"{', '.join(missing)}: a phenotype that writes the reader's words writes "
+                                            "both a headline and a conclusion")
+                    continue
+                if len(written["headline"].split()) > 6:
+                    rule(f"phenotypes.{k}.headline", f"{len(written['headline'].split())} words; at most six")
+                if OR_ACRONYM.search(written["headline"]):
+                    rule(f"phenotypes.{k}.headline", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
+                cites = v.get("cites")
+                if not isinstance(cites, list) or not cites or not all(isinstance(c, str) and CITE.match(c) for c in cites):
+                    rule(f"phenotypes.{k}.cites", "required: the quotes the reader's words rest on, <note key>#<quote id>")
+                    continue
+                phenotype_text[str(k)] = {**written, "cites": list(cites)}
     clinical_contexts: dict[str, dict] = {}
     raw_cc = raw.get("clinical_contexts")
     if raw_cc is not None:
@@ -564,7 +585,8 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
         seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability,
         heritability_unknown=heritability_unknown, headline=headline,
-        phenotypes=phenotypes, clinical_contexts=clinical_contexts, recommendation_strengths=strengths,
+        phenotypes=phenotypes, phenotype_text=phenotype_text, clinical_contexts=clinical_contexts,
+        recommendation_strengths=strengths,
         release_drugs=release_drugs,
     )
     return vocab, bad
@@ -1336,11 +1358,13 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
         findings += vocab_findings
         if vocab is None:
             continue
-        if vocab.study_units or vocab.study_ancestry or vocab.heritability:  # each rests on quotes the corpus holds
+        if vocab.study_units or vocab.study_ancestry or vocab.heritability or vocab.phenotype_text:  # each rests on quotes the corpus holds
             raw_vocab = yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {}
             for i, su in [(f"study_units[{k}]", x) for k, x in enumerate(raw_vocab.get("study_units") or [])] + \
                          [(f"study_ancestry[{k}]", x) for k, x in enumerate(raw_vocab.get("study_ancestry") or [])] + \
-                         [(f"heritability[{k}]", x) for k, x in enumerate(raw_vocab.get("heritability") or [])]:
+                         [(f"heritability[{k}]", x) for k, x in enumerate(raw_vocab.get("heritability") or [])] + \
+                         [(f"phenotypes.{k}", x) for k, x in sorted((raw_vocab.get("phenotypes") or {}).items())
+                          if isinstance(x, dict) and "conclusion" in x]:
                 for cite in su.get("cites") or []:
                     key, _, qid = cite.partition("#")
                     kind = Kind.NO_NOTE if key not in notes else Kind.NO_QUOTE if qid not in notes[key].quotes else None

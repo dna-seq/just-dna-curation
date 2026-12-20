@@ -64,6 +64,7 @@ class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
     NOT_RELEASED = "seed line of a drug, or of a gene no released drug uses, that vocab.yaml release_drugs leaves out"
+    PHENOTYPE_TEXT = "drug-less seed line given the reader's words for its phenotype from vocab.yaml (the panel's own text stays in conclusion)"
 
     STUDY_CI = "study ci: no 0.11 column (the interval stays in the row)"
     STUDY_ROLE = "study role: no 0.11 column (anchor, replication, null, other stay in the row)"
@@ -809,8 +810,35 @@ def diplotypes_table(header: list[str], seed: list[list[str]], drows: dict[str, 
     for k in sorted(set(built) - placed):
         lines += built[k]
         out.counts["added"] += bool(built[k])
+    if ctx is not None and ctx.vocab.phenotype_text:
+        lay_text(header, lines, ctx, out)
     out.counts["diplotypes.csv lines"] = len(lines)
     return render(header, lines)
+
+
+def lay_text(header: list[str], lines: list[list[str]], ctx: _Context, out: Export) -> None:
+    """The reader's words for every line that names no drug, from the module vocabulary's `phenotypes`.
+
+    Such a line carries the panel's own text (`CYP2C9 *1/*2: Intermediate Metabolizer`): an internal pair code, and a
+    technical word where a reader needs a sentence. The panel's text stays in `conclusion`, which is the detailed
+    register and what another tool reads; the module's own words go into `conclusion_lay` and `conclusion_concise`,
+    which 0.11 defines as the same claim written for a lay reader and for a table cell. Nothing is overwritten.
+
+    A module that writes these words writes them for every phenotype its drug-less lines carry: a half-written set is
+    how a reader meets the bare word anyway, so a phenotype without them is refused."""
+    di, pi = header.index("drug"), header.index("phenotype")
+    lay, concise = header.index("conclusion_lay"), header.index("conclusion_concise")
+    missing = sorted({line[pi] for line in lines if not line[di].strip() and line[pi] not in ctx.vocab.phenotype_text})
+    if missing:
+        raise Refused([f"vocab.yaml phenotypes: {p!r} writes no conclusion for the reader, and {ctx.module}'s "
+                       "diplotypes.csv has a line of that phenotype naming no drug" for p in missing])
+    for line in lines:
+        if line[di].strip():
+            continue
+        text = ctx.vocab.phenotype_text[line[pi]]
+        line[lay] = " ".join(text["conclusion"].split())
+        line[concise] = " ".join(text["headline"].split())
+        out.gap(Gap.PHENOTYPE_TEXT, line[pi])
 
 
 def _fmt_or(x: float) -> str:

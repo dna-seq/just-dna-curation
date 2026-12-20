@@ -241,3 +241,84 @@ def test_a_row_for_a_drug_outside_the_release_fails_and_is_refused(tree: Path) -
     assert any(w == "drug" and "release_drugs" in x for _, w, x in failing(tree))
     with pytest.raises(Refused):
         export_module(tree, MODULE)
+
+
+# ---- the reader's words for a line that names no drug, written once per phenotype in vocab.yaml
+
+LAY = {"headline": "Clopidogrel: no tested change", "conclusion": "This result names the two versions of CYP2C19 you "
+       "carry. The test reads five places in the gene, so it cannot rule out a change it does not look for.",
+       "cites": ["pmid-35034351#q11"]}
+
+
+def with_phenotype_text(tree: Path, which: list[str] | None = None) -> dict:
+    """The module's vocabulary with the reader's words on each phenotype named (every one by default)."""
+    p = tree / "modules" / MODULE / "vocab.yaml"
+    v = yaml.safe_load(p.read_text())
+    for name, entry in v["phenotypes"].items():  # start from none written, so a caller names exactly what it wants
+        v["phenotypes"][name] = {k: x for k, x in entry.items() if k not in LAY}
+    for name in which if which is not None else list(v["phenotypes"]):
+        v["phenotypes"][name] = {**v["phenotypes"][name], **LAY}
+    p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+    return v
+
+
+def test_a_drug_less_line_takes_the_readers_words_and_keeps_the_panels(tree: Path) -> None:
+    with_phenotype_text(tree)
+    out = export_module(tree, MODULE)
+    seed = {(d["gene"], d["haplotype_a"], d["haplotype_b"]): d
+            for d in table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text()) if not d["drug"]}
+    assert seed
+    got = [d for d in table(out.diplotypes) if not d["drug"]]
+    assert got
+    for d in got:
+        panel = seed[(d["gene"], d["haplotype_a"], d["haplotype_b"])]
+        assert d["conclusion"] == panel["conclusion"]  # the panel's own text, untouched
+        assert d["conclusion_lay"] == " ".join(LAY["conclusion"].split())
+        assert d["conclusion_concise"] == LAY["headline"]
+    assert sum(n for (g, _), n in out.gaps.items() if g.name == "PHENOTYPE_TEXT") == len(got)
+    for d in table(out.diplotypes):  # a line that names a drug keeps the row's own words
+        if d["drug"]:
+            assert d["conclusion_lay"] != " ".join(LAY["conclusion"].split())
+
+
+def test_a_phenotype_without_the_words_is_refused_rather_than_half_written(tree: Path) -> None:
+    v = yaml.safe_load((tree / "modules" / MODULE / "vocab.yaml").read_text())
+    short = [n for n in v["phenotypes"]][:1]
+    with_phenotype_text(tree, short)  # one phenotype written, the rest left bare
+    seen = {d["phenotype"] for d in table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text()) if not d["drug"]}
+    if seen - set(short):
+        with pytest.raises(Refused, match="writes no conclusion for the reader"):
+            export_module(tree, MODULE)
+
+
+def test_without_the_words_nothing_changes(tree: Path) -> None:
+    before = export_module(tree, MODULE).diplotypes
+    assert "conclusion_lay" in before.splitlines()[0]
+    assert all(not d["conclusion_lay"] for d in table(before) if not d["drug"])
+
+
+@pytest.mark.parametrize("change,where", [
+    ({"headline": "Clopidogrel: no tested change was found in this gene"}, "headline"),
+    ({"headline": "OR 1.0 for this pair"}, "headline"),
+    ({"cites": []}, "cites"),
+    ({"conclusion": ""}, ""),
+])
+def test_bad_readers_words_fail_the_check(tree: Path, change: dict, where: str) -> None:
+    p = tree / "modules" / MODULE / "vocab.yaml"
+    with_phenotype_text(tree)
+    v = yaml.safe_load(p.read_text())
+    name = next(iter(v["phenotypes"]))
+    v["phenotypes"][name] = {**v["phenotypes"][name], **change}
+    p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+    bad = [(w, d) for _, w, d in failing(tree) if w.startswith(f"phenotypes.{name}")]
+    assert bad and all(w.endswith(where) for w, _ in bad)
+
+
+def test_an_unresolvable_cite_on_the_readers_words_fails(tree: Path) -> None:
+    p = tree / "modules" / MODULE / "vocab.yaml"
+    with_phenotype_text(tree)
+    v = yaml.safe_load(p.read_text())
+    name = next(iter(v["phenotypes"]))
+    v["phenotypes"][name] = {**v["phenotypes"][name], "cites": ["pmid-35034351#q999"]}
+    p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+    assert any(w == f"phenotypes.{name}.cites" for _, w, _ in failing(tree))
