@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Recorded the secretary’s delivery trace and confirmed the tooling read mark on the follow-up. The repeated wake remains unexplained.
 - Confirmed the Statin report links on the board and verified delivery of the repeated-wake follow-up to tooling and the secretary.
 - `curate seed MODULE --add`: a seed that exists grows by the spec tables it lacks, and no table it already holds is
   rewritten. statin_response was seeded before the panel tables existed and cannot be seeded again, so a gene whose
