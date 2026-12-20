@@ -1,8 +1,8 @@
 # Module release readiness
 
-## 20 December · Eyes and ears 0.2.0 cleared for production
+## 20 December · Eyes and ears 0.2.0 in production
 
-Lite 0026d93, Polygon 4f04c775. Both reports in 653201874 passed all 2,228 automated checks and 565 findings matched. All 76 discrepant labels fixed. Verified 292 bars, genotype wrapping at 1366, 1500 and 1920 px, 8 headings and introductions per report, heritability and risk navigation. Positional deletion appears once per report with the right study. Verified shared pair 653202428 by downloading it. Check publication, board and manuscript follow-up 653202742 by 11:40 UTC.
+Lite 0026d93, Polygon 4f04c775. Both reports in 653201874 passed all 2,228 automated checks and 565 findings matched. All 76 discrepant labels fixed. Verified 292 bars, genotype wrapping at 1366, 1500 and 1920 px, 8 headings and introductions per report, heritability and risk navigation. Positional deletion appears once per report with the right study. Verified shared pair 653202428 by downloading it. Verified production 4f04c775 against all five reviewed files and README. Board 649797250 and readiness 649632744 both show production and link the reviewed pair. Check manuscript follow-up 653202742 by 11:40 UTC.
 
 Statin draft 01466556 resolves both remaining wording points. Next review the encoded examples and joint case once available.
 
@@ -10,7 +10,7 @@ Statin draft 01466556 resolves both remaining wording points. Next review the en
 
 Polygon 1211ed7a matched both manifests and the current README. Both reports (Lite 79f5551) passed inspection, including all five site readings per report and all three rendered treatment contexts where applicable. Both attachments in 653189164 verified byte for byte and linked from the live board. All four controls passed. The fourth leaves two pairs compatible when rs12248560 is unread. The 15 fully observed signatures are distinct. Lite 205f4d4 verified in Chromium across all 15 pairs. Only *1/*1 gets the limited-panel heading. All sentences in the 45 context explanations survived deduplication. No module rebuild needed. Repeated expanded pair label and synthetic control width reported as polish.
 
-Production 29f7397d verified against Polygon. Haplotypes, allele functions and diplotypes match byte for byte. Only fetched_at differs in sources. README matches. Refreshed 205f4d4 reports in 653190766 verified and linked in readiness 652996398. All five controls passed including the limited-panel example. Lite confirmed the fix for its next release and logged the repeated pair in expanded details. Board link to 653190766 verified. Included in manuscript follow-up 653202742.
+Production 29f7397d verified against Polygon. Haplotypes, allele functions and diplotypes match byte for byte. Only fetched_at differs in sources. README matches. Refreshed 205f4d4 reports in 653190766 verified and linked in readiness 652996398. All five controls passed including the limited-panel example. Lite confirmed the fix for its next release and logged the repeated pair in expanded details. Board link to 653190766 verified. Reviser confirmed no worked example or figure needs a refresh (653202186).
 
 Statin 0.2.1 on Lite 070f0c6 passed 47 checks. Confirmed the only rendered change from 205f4d4 was removal of the repeated reversed-pair label. Shared and re-downloaded both reports at 653192693. Verified the live board links to 653192693.
 
