@@ -85,7 +85,7 @@ Anton asked for every trait's heritability (650560632); the lead set the place: 
 
 ```yaml
 eyes_ears:
-  - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-32716492#q1"], note: "narrow-sense"}
+  - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-18439682#q1"], note: "264 twin pairs, 95% interval 0.70–0.82"}
   - {trait: "corneal hysteresis", kind: "family", value: "0.40", cites: ["pmid-31229521#q2"], note: "pooled in a systematic review, 95% interval 0.29–0.51; one twin study gives 0.77"}
   - {trait: "otosclerosis", kind: "snp", value: "0.15–0.27", cites: ["pmid-36653343#q1"], note: "by estimation method"}
   - {trait: "tinnitus", kind: "twin", value: "0.21–0.68", cites: ["pmid-36581688#q1"]}
