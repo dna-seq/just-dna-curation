@@ -4,7 +4,7 @@
 
 Checked a3377bc1. The 2,850 CYP2C9 mappings agree with seed activity sums. All 666 fluvastatin rows have the expected recommendation strength and anchor. The other 2,184 pairs have no drug advice. Seed haplotypes omit *6 and *25, affecting 149 mapped pairs including 71 with drug rows. Eighteen defined names lack mappings. Module confirmed both gaps. At most 595 drug rows have both names defined. Check 653231370 by 13:15 UTC for separate missing-definition and unpaired controls with observed sites, plus a matched positive control.
 
-Approved the four generic explanations in b3138079 for encoding. Lite 92afbf7 displayed the lay explanation and preserved details on the earlier scratch CYP2C19 panel. The concise field appeared when a second section enabled the opening summary. Its normal label still needs the test limitation in that view. Verify these on the actual compiled CYP2C9 module, including an indeterminate call without advice.
+Approved the four generic explanations in b3138079 for encoding. Revision 00946a27 added a false negative claim for *1/*9 and *9/*9. Both contain rs2256871 G and predict usual activity. Check 653232741 by 13:15 UTC. Verify the corrected text alongside a known indeterminate result and preserve drug-specific advice in the resolved case. Lite 92afbf7 displayed the lay explanation and preserved details on the earlier scratch CYP2C19 panel. The concise field appeared when a second section enabled the opening summary. Its normal label still needs the test limitation in that view. Verify these on the actual compiled CYP2C9 module, including an indeterminate call without advice.
 
 ## 20 December · Bones, joints and pain source review
 
