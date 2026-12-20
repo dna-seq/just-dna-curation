@@ -23,10 +23,14 @@ Two different things, never merged (model-reviewer 653037410):
   differs by indication, and the row says which it read. For clopidogrel, CPIC Table 2 (2022 guideline) gives its
   recommendation for **acute coronary syndrome OR percutaneous coronary intervention** — either one suffices, so acute
   coronary syndrome without an intervention and an elective intervention without acute coronary syndrome both fall under
-  it; requiring both would be wrong (model-reviewer 653038221). For ten other indications (eight other cardiovascular, two
-  neurovascular) CPIC gives **no recommendation**, and a row for those says exactly that rather than carrying the first
-  group's advice across; those ten stand unless a dated later source supersedes them. Each row names the guideline, its
-  indication and the date of the version read.
+  it; requiring both would be wrong (model-reviewer 653038221). The panel's clopidogrel table holds three clinical
+  contexts: that one, other cardiovascular use (neither acute coronary syndrome nor intervention) and neurovascular use.
+  **No recommendation belongs to an allele pair within a context, never to a whole indication** (model-reviewer 653038904):
+  ten imported diplotype-indication rows across the latter two contexts carry no recommendation (eight in other
+  cardiovascular use, two in neurovascular use), while those same two contexts carry twenty rows that do have one (seven
+  and thirteen). A row with no recommendation says exactly that, rather than carrying another row's advice across, and
+  those ten stand unless a dated later source supersedes them. Each row names the guideline, its clinical context and the
+  date of the version read.
 - **An association evidence level** is ClinPGx's (PharmGKB) rating of how well a genotype-drug association is supported
   (1A, 1B, 2A, 2B). It says the association is well evidenced; it is **not** prescribing advice. A level 1B annotation on
   its own never licenses a recommendation sentence in a row.
