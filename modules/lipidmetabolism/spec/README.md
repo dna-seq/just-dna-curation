@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.4)
+# Lipid metabolism (version 3.0.5)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,12 @@ section holds rows of more than one trait, its row names each.
 | HDL cholesterol | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a) | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
+
+## What changed in 3.0.5
+
+- **Two older rows name their lipid.** CETP rs708272 now reads "HDL cholesterol: no figure traced" and APOC3 rs5128
+  "Triglycerides: no figure traced", where both said "Blood fats". They still show no effect: the cited source does not
+  print either spot.
 
 ## What changed in 3.0.4
 

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- lipidmetabolism 3.0.5 on the polygon (digest ff5c2c35, V7 3183/3183) from 67e8fb40: rs708272 and rs5128 headings name HDL cholesterol and triglycerides; only those six genotype lines change.
 - Shared a Thrombophilia layout preview and recorded review checks for [higher-risk findings and summary navigation](https://github.com/dna-seq/just-dna-lite/issues/46). The template change is pending.
 
 - Restored the Thrombophilia 3.0.1 report links under D24. Verified both downloads, the readiness post and the module status board.
