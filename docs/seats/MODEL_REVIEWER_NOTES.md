@@ -2,6 +2,8 @@
 
 ## 20 December · Compiler 0.12 rebuilds
 
+Checked archived HTML for both genomes for 13 production versions, excluding Longevity Map 3.0.1. In nine modules 591 Flags cells contain at least one of locus_overlap, strand_unconfirmed, weak_evidence, selection_on_same_data, overlapping_signal, dosage_model_poor or ancestry_specific. VO2max accounts for 257. Module identifiers counted separately, including gut_liver_teeth in Statin. Asked Lite to translate warnings and display names. Check expanded details on every rebuilt pair, preserving all evidence limitations.
+
 Lead owns sequence (653332693), module builds. Review each new Polygon digest against production, then both fresh reports before clearance. All 13 local production receipts matched registry on 20 December. Longevity Map 3.0.1 is separate, source owner requested (653332806). First statin_response 0.2.1 (68288a6d, release receipt ab656fc6, avoid unreleased fluvastatin edits), then drug_response 0.1.0 (29f7397d). Verified all 10 and 4 production file hashes respectively. Compare 47 and 5 allele functions, 118 and 8 haplotype rows, 4,446 and 60 diplotype rows, and inspect any changed advice. Next Eyes and ears, then remaining queue per lead. Await upgraded build receipts and paired reports.
 
 ## 20 December · Osteoarthritis scope
