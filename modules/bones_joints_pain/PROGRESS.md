@@ -28,9 +28,27 @@ The curator's order of work for this module, and why that order.
   - Each row carries the effect allele and its frequency, odds ratio with its interval, P, case and control
     counts, consequence and between-cohort heterogeneity, so a row can say what it rests on.
 
-  So the row count is **not** 962, and it is not 731 either without a decision: the eleven phenotypes overlap,
-  and four of them are joint-replacement outcomes rather than the disease. What a section reports has to be
-  chosen before any row is written, and that choice is open (below).
+  So the row count is **not** 962, and it is not 731 either. **Settled 2026-12-20** (the lead 653330440, the
+  model-reviewer 653330530, on the curator's recommendation): three sections — osteoarthritis at any site, hip
+  and knee — and **one row per independent signal**, not per association and not per variant.
+
+  The grouping, with every figure reproduced from the cached table before it was written down:
+
+  - In scope: 472 associations over **428 distinct variants** and **292 independent signals** across 251 loci.
+    Deduplicating by variant alone would still double-count signals.
+  - A signal is `(Loci, Signal within loci)`. Its representative is the variant with the **lowest P among the
+    three included outcomes**; there are no ties. That keeps all **202** of the paper's in-scope index leads and
+    selects **90** representatives that are leads for our scope rather than the paper's, which the row says.
+  - Expected split before quality checks: **96 any site, 108 hip, 88 knee**.
+  - **331 of the 472 associations are on the chosen variant**; only those may appear on its row, and only with
+    the allele aligned. The other **141 name a different variant in the same signal** and go to the evidence log:
+    they are neither independent confirmations nor effects transferable to the lead. rs4671010, rs60558455 and
+    rs17566944 share a signal and report different outcomes, and all three odds ratios must never land on one row.
+  - **13 representatives have no rs number** and are named by coordinates; each needs its exact event checked, as
+    eyes_ears' ZNF438 row did.
+
+  The three replacement endpoints go to the research queue with the reason written down. `HIPKNEE` is a combined
+  disease endpoint rather than surgery, and is out of this scope for overlap, not for that reason.
 
 - **Sources and section rules, settled 2026-12-20 before any row** (the scout's per-trait sweep e53d4bd6, the
   lead's direction 653226651). Written down so the first curation pass does not decide them again.
