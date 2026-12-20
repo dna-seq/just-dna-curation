@@ -22,6 +22,11 @@ Working state of the scout seat.
 - Look the variant and the PMID up in `index/variants.csv` and `index/studies.csv` (the lead, f84818b): a paper a
   module already cites is not queued again. The index covers this repository's modules only; for a new module, the
   registries' modules still need the download check below.
+- **A trait sweep searches title and abstract, never title only** (the lead, 2026-12-20, 653228177): a title-only
+  GWAS filter missed Hatzikotoulas 2025 (Nature, 489,975 osteoarthritis cases, titled "Translational genomics…").
+  Search `trait[tiab] AND (genome-wide association OR GWAS)[tiab] AND (loci OR cases)[tiab]`, drop Mendelian
+  randomisation titles, read 40 by relevance. A study sharing a cohort (UK Biobank most often) with the source is
+  never its replication; post per-trait findings, the replication question answered.
 
 ## Module ideas (asked by the maintainer, 2026-11-29)
 
