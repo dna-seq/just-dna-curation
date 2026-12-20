@@ -100,5 +100,10 @@ comparison above and the drafted row text — all of which are independent of th
   across three clinical contexts. Nothing had to be derived; the panel states it.
 - 2026-12-20: the pharmgkb overlap run drug by drug against the downloaded table, not by gene name alone. The first
   release is clear of it; five same-drug same-gene pairs are named above for the releases that reach them.
+- 2026-12-20: the CPIC clopidogrel guideline read in full and noted (corpus/pmid-35034351.md, 15 quotes, all located
+  verbatim). It settles the three indications, confirms the panel's forty-five lines are faithful to its two tables,
+  and gives the guideline's own sentences for the ten rows that carry no recommendation — the guideline declined,
+  rather than this module failing to find its advice. It also states why a reduced result means less effect and not
+  more, and that raising the dose is not an answer to one.
 - 2026-12-20: the format gap found and filed to the lead — the rows cannot be written until the row format can key on
   an allele pair.
