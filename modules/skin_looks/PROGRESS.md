@@ -8,8 +8,20 @@ The curator's order of work for this module, and why that order.
   rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). **Decided
   2026-12-16: no wrinkles section**, the default asked of the model-reviewer (650557217), who had not answered by the
   12:00 CET reply-by; an objection reopens it. Oh Kim 2021 (PMID 35349426, Korean) is abstract-only and not open access. The scout (bf5493ed) found no
-  larger GWAS; Liu 2016's replicated MC1R facial-age result (PMID 27133870) is the one alternative, not read: the lead to reopen
-  the section with.
+  larger GWAS; Liu 2016's replicated MC1R facial-age result (PMID 27133870) was the one alternative. **Read
+  2026-12-20 (corpus/pmid-27133870.md), and it does not reopen the section: it is not a wrinkles result.** The paper ran
+  two scans, one on perceived facial age and one on wrinkling; only perceived facial age gave a signal, and wrinkling
+  then appears as the sun-damage covariate that signal survives. So the wrinkles decision stands on its own evidence,
+  and nothing is now waiting to reopen it.
+
+  What the paper does hold is a perceived-facial-age claim, and it is **held, not dropped**, for two reasons that are
+  both outside this module's reach today. Its replicated marker is a compound-heterozygosity construct over four
+  functional MC1R variants, not a single variant: the row format cannot key a claim on a pair of gene versions yet
+  (the same blocker as drug_response, RM27). And the four variants are not named in the abstract, which is all that
+  could be fetched — `curate fetch` and the literature tools return the abstract, curl on the publisher PDF gives 403,
+  headless Chromium meets a Cloudflare challenge, and no repository copy exists; its open access is bronze, free to
+  read with no reuse grant. When the allele-pair format lands, this needs the full text before any row, and asking a
+  person for it is the next fetch step.
 - Atopic dermatitis, Budu-Aggrey 2023 (PMID 37794016), 2026-12-16 (the curator's skin/ad.py;
   corpus/pmid-37794016.md): the 81 European loci of Tables 1 and 2, its own section. Odds ratio per copy (within-cohort
   logistic regressions on allele dosage, Supplementary Methods). 23andMe Europeans (2.9 million, not a discovery cohort,
@@ -33,7 +45,7 @@ The curator's order of work for this module, and why that order.
   tanning keep their trait and gain the study and `locus_overlap:melanoma`, with no melanoma sentence in their text (asked
   of the model-reviewer); rs12523094 out (P 1.74e-6 by random effects). Odds ratio per copy, stated. Rows are written for
   the less common allele (`oriented_from`, 1/OR), so MITF rs149617956 reads `Higher melanoma odds: 1 A (×2.56/copy)`
-  rather than "lower" for nearly everyone. Next: wrinkles (default: no section).
+  rather than "lower" for nearly everyone. Next: wrinkles (default: no section; settled 2026-12-20, see above).
 - Eye colour (Simcoe 2021, PMID 33692100), 2026-12-14: the 50 autosomal Table 1 leads written, tier B (the
   curator's skin/eye.py; corpus/pmid-33692100.md). The scale is the paper's own Methods: self-rated 0 (blue) to 6
   (dark brown), positive beta browner (q1); headline `Browner eyes: k E (b points/copy)`. Desk
