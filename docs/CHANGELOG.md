@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified all four Lite warning translations. Decoding the two Big Five reports corrects the seven-pattern count from 591 to 763 affected cells across ten modules.
 - Verified two warning translations in Lite and traced the remaining two to 51 archived report cells across three modules.
 - Identified four missing warning translations in Lite’s first report fix and supplied their meanings to the renderer owner.
 - Found raw evidence and overlap codes in 591 report cells across nine modules and requested a shared rendering fix.
