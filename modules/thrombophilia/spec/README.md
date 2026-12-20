@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.1)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.2)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,12 @@ spots of the largest genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.2
+
+- **Headlines say "× odds"**, never "OR": Livia's factor V Leiden line reads "Blood clots: 1 T, 4.22× odds".
+- **Every section name says what its rows are.** "Older candidate variants" is gone: the four panel markers with no proven effect have
+  their own section, and the ABO spot with a smaller effect has another. Each section has a short introduction above.
 
 ## What changed in 3.0.1
 
@@ -41,22 +47,42 @@ claim resting on a verbatim quote of the paper or the database record it came fr
 
 ## What is in it
 
-| Group | Tier | Variants | Source |
+| Report section | Variants | Tier | Source |
 |---|---|---|---|
-| Factor V Leiden, prothrombin G20210A | S | 2 | Simone 2013 (PMID 23900608); Ghouse 2023 |
-| Antithrombin, protein C, protein S changes | S | 72 | ClinVar, read 2026-12-16; PMIDs 29452444, 7742536, 40029645 |
-| ABO rs8176719, PROCR rs867186 | A | 2 | He 2024 (PMID 38561338), replicated in FinnGen |
-| Ghouse 2023 leads | B | 90 | PMID 36658437, Supplementary Table 2 |
-| Thibord 2022 loci away from every Ghouse lead | B | 48 | PMID 36154123, Tables 1 and 2; GWAS Catalog |
-| GBMI 2025 novel loci | B | 2 | PMID 40554366, Table 1 |
-| ABO rs2519093 | B | 1 | Heit 2011 (PMID 21463476) |
-| F5 rs4524, FGB rs1800790 | C | 2 | Heit 2011; arterial studies |
-| MTHFR, SERPINE1, ITGB3 | D | 3 | Simone 2013; PMIDs 31948344, 8598867 |
-| **total** | | **222** | |
+| The well-known inherited clotting changes | 5 | S, A, C | Simone 2013 (PMID 23900608); He 2024 (PMID 38561338); Heit 2011 |
+| Rare faults in the body's own clot brakes | 72 | S | ClinVar, read 2026-12-16; PMIDs 29452444, 7742536, 40029645 |
+| Blood clots in the veins (leg and lung clots) | 90 | B | Ghouse 2023 (PMID 36658437), Supplementary Table 2 |
+| Blood clots in the veins, from a second large study | 48 | B | Thibord 2022 (PMID 36154123); GWAS Catalog |
+| Blood clots in the veins, from biobanks worldwide | 2 | B | PMID 40554366, Table 1 |
+| Blood clots in the veins, smaller or less certain effects | 1 | B | Heit 2011 (PMID 21463476) |
+| Still sold in clotting test panels, no proven effect on clots | 4 | D | Simone 2013; PMIDs 31948344, 8598867 |
 
 Tiers: S, an effect that matters on its own; A, genome-wide significant and replicated in an independent
 sample; B, genome-wide significant in one study; C, not genome-wide significant for these clots; D, null or
 contradicted.
+
+## What each section is
+
+The report lists one section per entry below.
+
+- **The well-known inherited clotting changes:** factor V Leiden and prothrombin G20210A, the two classic inherited
+  clotting changes, with three other spots of the same kind (ABO non-O blood group, PROCR, F5 rs4524). One copy of factor V
+  Leiden goes with about 4.22 times the odds of a clot in a vein. A clotting blood test confirms them.
+- **Rare faults in the body's own clot brakes:** rare changes in the genes for antithrombin, protein C and protein S, the
+  proteins that stop blood clotting too much. Each is listed in ClinVar as disease-causing. A blood test of these proteins
+  confirms a deficiency.
+- **Blood clots in the veins (leg and lung clots):** common spots from the largest genetic study of clots in the leg veins
+  and lungs (Ghouse 2023). Each changes the odds by a few percent.
+- **Blood clots in the veins, from a second large study:** common spots from a second large study (Thibord 2022), away from
+  every spot in the section above.
+- **Blood clots in the veins, from biobanks worldwide:** two further spots from a study pooling biobanks on several
+  continents.
+- **Blood clots in the veins, smaller or less certain effects:** a spot near the ABO blood-group gene with a measured but
+  smaller or less certain effect.
+- **Still sold in clotting test panels, no proven effect on clots:** MTHFR C677T, SERPINE1 4G/5G, FGB -455 and ITGB3 PlA2, still
+  sold in commercial clotting panels and printed on old test reports, often as a risk. No study has shown an effect on clots
+  in the veins: MTHFR's pooled result was not significant, and the others were studied for heart attack or stroke. They are
+  shown so a reader holding such a report sees that answer.
 
 ## How heritable is it
 
@@ -70,10 +96,13 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Inherited thrombophilia | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Older candidate variants | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Venous thromboembolism | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Clotting brake deficiency | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| The well-known inherited clotting changes | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Still sold in clotting test panels, no proven effect on clots | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Blood clots in the veins, smaller or less certain effects | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Blood clots in the veins (leg and lung clots) | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Blood clots in the veins, from a second large study | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Blood clots in the veins, from biobanks worldwide | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Rare faults in the body's own clot brakes | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 
 ## Read rows, not a sum
 
