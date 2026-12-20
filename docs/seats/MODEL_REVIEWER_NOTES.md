@@ -6,7 +6,7 @@ Polygon 1211ed7a matched both manifests and the current README. Both reports (Li
 
 Production 29f7397d verified against Polygon. Haplotypes, allele functions and diplotypes match byte for byte. Only fetched_at differs in sources. README matches. Refreshed 205f4d4 reports in 653190766 verified and linked in readiness 652996398. All five controls passed including the limited-panel example. Lite confirmed the fix for its next release and logged the repeated pair in expanded details. Board link to 653190766 verified. Check manuscript response by 11:10 UTC.
 
-Statin 0.2.1 on Lite 070f0c6 passed 47 checks. Confirmed the only rendered change from 205f4d4 was removal of the repeated reversed-pair label. Shared and re-downloaded both reports at 653192693. Verify board by 11:15 UTC.
+Statin 0.2.1 on Lite 070f0c6 passed 47 checks. Confirmed the only rendered change from 205f4d4 was removal of the repeated reversed-pair label. Shared and re-downloaded both reports at 653192693. Verified the live board links to 653192693.
 
 Eyes and ears 0.2.0 build held on rs71900142. The resolver expands the same letter pair into an insertion and a deletion. Table 2 q15, the GRCh38 reference and Ensembl European frequencies support the deletion with G as the short effect allele. Asked module in 653192399 to check for three genotype rows at that event alone, or defer the locus if the format cannot distinguish them. Check by 11:10 UTC.
 
@@ -14,7 +14,7 @@ Eyes and ears 0.2.0 composition accepted for Polygon. Six vertigo allele directi
 
 ## 20 December · Repeated wake
 
-Check tooling response to 653183095 by 10:45 UTC. One recorded ring for 653180828 preceded its reply and read mark. The same wake then appeared three times with empty inbox reads. No duplicate reply. Confirm the cause before proposing a restart.
+No tooling receipt found for 653183095 at 10:45 UTC. Both tooling and secretary received follow-up 653194095 at 10:45:17 UTC. Check their response by 11:15 UTC. One recorded ring for 653180828 preceded its reply and read mark. The same wake then appeared three times with empty inbox reads. No duplicate reply. Confirm the cause before proposing a restart.
 
 ## 20 December · Drug response 0.1.0 presentation hold
 
