@@ -51,10 +51,10 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Melanoma | 43 to 73 % (Nordic twins) | not yet found | High (genes overall; common spots not yet found) |
+| Melanoma | 43 to 73 % (Nordic twins; point estimate 58%, the range is its 95% interval) | not yet found | High (genes overall; common spots not yet found) |
 | Atopic dermatitis (eczema) | about 80 % (twins, approximate) | about 6 % | Low |
 | Acne | about 85 % (twins, an upper value from twin studies) | about 9 % (liability scale, 30% prevalence assumed) | Low |
-| Hair colour | 73 to 99 % (twins, Dutch twin families) | not yet found | High (genes overall; common spots not yet found) |
+| Hair colour | 73 to 99 % (twins, Dutch twin families; range across five hair colour comparisons) | not yet found | High (genes overall; common spots not yet found) |
 | Tanning (European) | not yet found | about 45 % (ease of tanning, UK Biobank, as cited by Visconti 2018) | Moderate |
 | Eye colour | not yet found | not yet found | Unknown: no twin or common-variant heritability found; the published 53% is what the lead variants explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |

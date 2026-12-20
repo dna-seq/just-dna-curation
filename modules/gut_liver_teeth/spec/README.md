@@ -127,20 +127,20 @@ section holds rows of more than one trait, its row names each.
 | Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
 | Haemorrhoids | not yet found | about 5 % | Low |
 | Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
-| Inguinal hernia | not yet found | about 12 % (liability scale, LD score regression) | Low to moderate |
-| Diverticular disease | 36 to 46 % (family studies, from sibling risk) | about 11 % (European) | Low to moderate |
+| Inguinal hernia | not yet found | about 12 % (liability scale, LD score regression; the paper's other two methods give lower values) | Low to moderate |
+| Diverticular disease | 36 to 46 % (family studies, from sibling risk; point estimate 0.406) | about 11 % (European) | Low to moderate |
 | Stool frequency | not yet found | about 7 % | Low |
 | Primary biliary cholangitis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for primary biliary cholangitis |
 | Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
-| Fatty liver | about 52 % (twins, liver fat measured by MRI) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Barrett's oesophagus | not yet found | about 17 % (liability scale, 1.6% lifetime risk assumed) | Low to moderate |
+| Fatty liver | about 52 % (twins, liver fat measured by MRI; 95% interval 0.31–0.73) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Barrett's oesophagus | not yet found | about 17 % (liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma) | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
 | Tooth decay | not yet found | not yet found | Unknown: the only common-variant figure counts decay together with dentures; none for decay alone |
 | Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
 | Alcohol-related cirrhosis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for alcohol-related cirrhosis |
-| Blood bilirubin | about 49 % (family studies, Framingham families) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure) | Low to moderate |
+| Blood bilirubin | about 49 % (family studies, Framingham families; much of it sits at the UGT1A1 gene) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays) | Low to moderate |
 | Tooth development in children | not yet found | not yet found | Unknown: no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something

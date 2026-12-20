@@ -22,7 +22,7 @@ section holds rows of more than one trait, its row names each.
 | Triglycerides | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | LDL cholesterol | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
 | HDL cholesterol | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
-| Lipoprotein(a) | about 94 % (women twins) | not yet found | High (genes overall; common spots not yet found) |
+| Lipoprotein(a) | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
 
 ## What changed in 3.0.4

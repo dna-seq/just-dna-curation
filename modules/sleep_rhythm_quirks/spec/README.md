@@ -64,9 +64,9 @@ section holds rows of more than one trait, its row names each.
 | Beat synchronization | not yet found | 13 to 16 % (liability scale, by assumed prevalence) | Low to moderate |
 | Walking pace | not yet found | about 13 % (8.9% once body mass index is accounted for) | Low to moderate |
 | Napping | about 65 % (twins, a twin study cited by the napping GWAS) | about 12 % | Low to moderate |
-| Restless legs | about 54 % (self-reported symptoms, UK adult twins) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Restless legs | about 54 % (self-reported symptoms, UK adult twins; 95% CI 0.44-0.63) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Reaction time variability | 28 to 50 % (twins) | about 3 % | Low |
-| Ambidexterity | not yet found | 12 to 15 % (liability scale, 1% prevalence) | Low to moderate |
+| Ambidexterity | not yet found | 12 to 15 % (liability scale, 1% prevalence; two methods) | Low to moderate |
 
 ## No weights
 

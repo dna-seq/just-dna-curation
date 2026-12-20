@@ -18,9 +18,9 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Lean mass | not yet found | about 49 % (women) | Moderate |
-| Grip strength | grip strength: about 56 % (family studies, meta-analysis of studies of relatives, isometric grip subgroup, 95% CI 0.46-0.67) | grip strength relative to body weight: about 13 % | Low to moderate |
-| Power athletes (weak evidence) | about 66 % (British women twins) | not yet found | High (genes overall; common spots not yet found) |
+| Lean mass | not yet found | about 49 % (women; 0.476 in men) | Moderate |
+| Grip strength | grip strength: about 56 % (family studies, meta-analysis of studies of relatives, isometric grip subgroup, 95% CI 0.46-0.67; lower at older ages; the figure the grip GWAS cites) | grip strength relative to body weight: about 13 % | Low to moderate |
+| Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
 
 ## What changed in 2.0.0
 

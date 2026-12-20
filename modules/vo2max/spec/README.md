@@ -20,9 +20,9 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Response to training (weak evidence) | about 47 % (family studies, HERITAGE families, 20 weeks of standardized training) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Fitness level | 59 to 72 % (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
-| Fitness level (weak evidence) | 59 to 72 % (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
-| Athlete status | about 66 % (British women twins) | not yet found | High (genes overall; common spots not yet found) |
+| Fitness level | 59 % for VO2max in ml per minute, 72 % for VO2max per kg of body weight (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
+| Fitness level (weak evidence) | 59 % for VO2max in ml per minute, 72 % for VO2max per kg of body weight (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
+| Athlete status | about 66 % (British women twins; competed at county or national level) | not yet found | High (genes overall; common spots not yet found) |
 
 ## What changed in 3.0.0
 

@@ -34,7 +34,7 @@ section holds rows of more than one trait, its row names each.
 |---|---|---|---|
 | Muscle symptoms on a statin | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for muscle symptoms on a statin |
 | Statin blood levels | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for statin blood levels |
-| LDL lowering on a statin, research findings | about 12 % (family studies, first-degree relatives who both took a statin, uncertain) | not yet found | Uncertain |
+| LDL lowering on a statin, research findings | about 12 % (family studies, first-degree relatives who both took a statin; uncertain, standard error 0.086, not significant) | not yet found | Uncertain |
 
 For LDL lowering, most of the difference between people comes from other things: the statin and its dose, other
 medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single
