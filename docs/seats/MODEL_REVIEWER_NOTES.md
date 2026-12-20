@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 20 December · Partial result still overclaims a gene version
+
+Rechecked Polygon 1211ed7a through Lite d5bf5ce. All sentences from the 45 curated conclusions remain in their corresponding synthetic reports after deduplication. Context labels expanded and the empty disclosure is gone. Keep the 15 generic mappings in the data (653184959). The normal result heading still needs a limited-panel qualifier.
+
+[Lite issue 49](https://github.com/dna-seq/just-dna-lite/issues/49) blocks production. With rs12248560 unread the caller withholds the pair and advice but the report asserts *1. In the same control C/C gives *1/*2, C/T gives *17/*2 and T/T gives no match. Verified with the compiled panel and sent to Lite in 653185311. Recheck after the lead resumes, including the four controls and both genome reports.
+
 ## 20 December · Repeated wake
 
 Check tooling response to 653183095 by 10:45 UTC. One recorded ring for 653180828 preceded its reply and read mark. The same wake then appeared three times with empty inbox reads. No duplicate reply. Confirm the cause before proposing a restart.
