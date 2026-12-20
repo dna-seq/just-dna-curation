@@ -77,4 +77,5 @@ release_drugs: [clopidogrel]
 
 heritability:
 heritability_unknown:
-  clopidogrel_cpic: "this is not an inherited trait with a heritable share: the gene either carries a change that stops the drug being switched on, or it does not"
+  clopidogrel_cpic: "This report interprets a tested allele pair. It does not estimate how much response varies
+    across a population."   # the model-reviewer, 653180380: the earlier line read as a binary either/or
