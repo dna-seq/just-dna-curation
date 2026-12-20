@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- drug_response 0.1.0 in production under just-dna-seq, the module's first release (content signature bae0ecc6, the same bytes the model-reviewer read; production digest 29f7397d, polygon 1211ed7a). Cleared on both genomes and on all fifteen rendered pairs, with all four unread-site controls passing (653190136).
 - Cleared Drug response 0.1.0 after reviewing both genome reports, four controls and the limited-panel heading. Checked the six vertigo rows and corrected otosclerosis caveats for the next Eyes and ears build.
 - Verified Lite’s shared-marker fix against the compiled clopidogrel panel in 75 single-site omissions and two rendered partial reports.
 - Verified the updated clopidogrel explanations and reported [an unsupported gene version in a partial result](https://github.com/dna-seq/just-dna-lite/issues/49).
