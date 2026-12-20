@@ -123,8 +123,15 @@ tells the two apart, so it is read before production and not after.
    established there is no phenotype and no clinical context's advice. A reader sees that the test could not finish,
    not a normal result.
 
-   The genotype matters here. A *fully observed* `A/A` at rs4244285 proves `*2/*2` without rs3758581 at all, so it is
-   a resolvable case and cannot test this ambiguity; it belongs under control 2.
+   The genotype matters here. A *fully observed* `A/A` at rs4244285 is a different case: both chromosomes then carry
+   `*2`'s defining variant, which is evidence about `*2`'s markers rather than certainty about the whole panel, and
+   it cannot test this ambiguity. Say it that way and not as "`*2/*2` is proved": the panel defines `*1` as `G` at
+   rs3758581, which a real `*2` chromosome also carries, so a resolver matching allele by allele sees `*2` and `*1`
+   on the same chromosome and may answer nothing at all (the model-reviewer, 653162237). That collision is in how
+   `*1` is expressed — as a defining variant rather than as the default when no other haplotype's variant is
+   present — not in the genotype, and the fix belongs to the panel.
+
+   Control 2, the unambiguous positive, therefore has **all five sites called**, so no haplotype rests on an absence.
 2. **Fully resolved.** All five sites called and the pair unambiguous. Expected: one diplotype, its phenotype, and the
    three clinical contexts' answers for it, each as its row writes them.
 3. **Partial panel, missing a site other than rs3758581**, so it tests something control 1 does not. Some sites
