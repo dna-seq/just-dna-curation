@@ -1,0 +1,90 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*1'
+  haplotype_b: '*1'
+gene: CYP2C19
+drug: clopidogrel
+group: clopidogrel_cpic
+trait: clopidogrel_response
+verdict: added
+verdict_reason: >-
+  The pair CPIC calls a normal metabolizer, from Table 2 and Table 3 of the 2022 guideline
+  (pmid-35034351#q10). The panel this module reads calls five CYP2C19 versions over five sites, so this result means
+  none of the four changes it looks for was found and the fifth site shows the common form; it is not a reading of
+  the whole gene, and the row says so (flag limited_panel). Compared against production just-dna-seq/pharmgkb 1.0.3
+  on drug, clinical context and claim: that module carries no CYP2C19 row at all, and its only clopidogrel rows are
+  six on CES1 rs71647871, the enzyme that disposes of the 85 % of the dose that never becomes active drug
+  (pmid-35034351#q2) — a different gene answering a different question, so this row repeats nothing there.
+tier:
+  value: S
+  cites:
+  - pmid-35034351#q10
+flags:
+- token: limited_panel
+  cites:
+  - pmid-35034351#q10
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-35034351#q10
+contexts:
+- clinical_context: acs_or_stent
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Clopidogrel switched on as usual
+  response: Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work. Your
+    file carries none of the four changes this test looks for, and the fifth place it reads shows the common form, so
+    clopidogrel is expected to be switched on at the usual rate and to work as it is meant to. For a heart attack or
+    unstable chest pain, or a stent or balloon opening of a heart artery — either one of those on its own — the 2022
+    CPIC guideline's advice is the ordinary 75 mg a day, and it calls that advice strong. This does not mean the gene
+    is normal: this test reads five places and can tell apart five versions of CYP2C19, and the guideline names others
+    it cannot see, including rare ones that switch the drug on poorly. A result of no tested change found is exactly
+    that.
+- clinical_context: other_cardiovascular
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Clopidogrel switched on as usual
+  response: Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work. Your
+    file carries none of the four changes this test looks for, and the fifth place it reads shows the common form, so
+    clopidogrel is expected to be switched on at the usual rate and to work as it is meant to. For another heart or
+    circulation reason, with neither a heart attack nor a procedure on a heart artery — narrowed leg arteries, say, or
+    a past heart attack with no procedure now — the 2022 CPIC guideline's advice is the ordinary 75 mg a day, and this
+    is the one result for which it calls that advice strong here as well. This does not mean the gene is normal: this
+    test reads five places and can tell apart five versions of CYP2C19, and the guideline names others it cannot see,
+    including rare ones that switch the drug on poorly. A result of no tested change found is exactly that.
+- clinical_context: stroke_or_neurovascular
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Clopidogrel switched on as usual
+  response: Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work. Your
+    file carries none of the four changes this test looks for, and the fifth place it reads shows the common form, so
+    clopidogrel is expected to be switched on at the usual rate and to work as it is meant to. After a stroke or
+    mini-stroke, or for a procedure on the arteries of the brain or neck, the 2022 CPIC guideline's advice is the
+    ordinary 75 mg a day, and it calls that advice strong. This does not mean the gene is normal: this test reads five
+    places and can tell apart five versions of CYP2C19, and the guideline names others it cannot see, including rare
+    ones that switch the drug on poorly. A result of no tested change found is exactly that.
+studies:
+- note: pmid-35034351
+  quote: q10
+  role: anchor
+  trait: clopidogrel_response
+  population: >-
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
+    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
+    stroke and transient ischaemic attack
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  - SAS
+  study_design: clinical_guideline
+  statistical_test: >-
+    CPIC's graded recommendation, Table 2 (cardiovascular) and Table 3 (neurovascular), 2022 update
+  curator: claude-opus-5

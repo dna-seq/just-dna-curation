@@ -1,0 +1,68 @@
+# Drug response's vocabulary (docs/FORMATS.md), from REQUIREMENTS.md (2026-12-20).
+#
+# This is the first module whose rows are keyed on an allele pair rather than a variant, so it is
+# also the first to use `phenotypes`, `clinical_contexts` and `recommendation_strengths`. A module
+# whose rows are all variant rows needs none of the three.
+
+trait_efo_id: EFO_0000513   # drug response (EFO); OLS4 searched 2026-12-20
+
+tiers:
+  - {name: S, priority: high, holds: "a prescribing recommendation in a current CPIC guideline, strength strong"}
+  - {name: A, priority: high, holds: "a prescribing recommendation in a current CPIC guideline, strength moderate or optional"}
+  - {name: B, priority: medium, holds: "a ClinPGx association at level 1A or 1B with no prescribing recommendation for this pair and context"}
+  - {name: C, priority: low, holds: "a ClinPGx association at level 2A or 2B, or a published finding with neither: research only"}
+neutral_tiers: []
+
+groups:
+  clopidogrel_cpic:
+    method: clinical-guideline
+    category: "Clopidogrel: how well your body switches it on"
+    source: "the CPIC guideline for CYP2C19 genotype and clopidogrel therapy, 2022 update (pmid-35034351)"
+
+directions: [higher, lower, unknown]
+orientation: "the allele pair written as the panel's own diplotypes.csv writes it, which orders the two as text and
+  so puts *17 before *2; the guideline's phenotype for that pair"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [clopidogrel_cpic]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"
+  - "limited_panel"        # the test reads some sites of the gene, so no result proves the gene unchanged
+
+# The phenotypes an allele pair may be given, and the plain words a row may use for each. The value
+# is what the export writes to `phenotype`; `says` is what the reader is told it means, and no row
+# may say more than that.
+phenotypes:
+  Normal Metabolizer:        {says: "switches this drug on at the usual rate"}
+  Rapid Metabolizer:         {says: "switches this drug on at least as fast as usual"}
+  Ultrarapid Metabolizer:    {says: "switches this drug on faster than usual"}
+  Intermediate Metabolizer:  {says: "switches this drug on less than usual"}
+  Poor Metabolizer:          {says: "switches this drug on much less than usual"}
+
+# Why the guideline is being read. A recommendation belongs to one of these and is never carried to
+# another (REQUIREMENTS, "What counts as evidence").
+clinical_contexts:
+  acs_or_stent:
+    exports: "CVI ACS PCI"
+    says: "a heart attack or unstable chest pain, or a stent or balloon opening of a heart artery — either one on its own"
+  other_cardiovascular:
+    exports: "CVI non-ACS non-PCI"
+    says: "another heart or circulation reason, with neither of those: narrowed leg arteries, or a past heart attack with no procedure now"
+  stroke_or_neurovascular:
+    exports: "NVI"
+    says: "a stroke or mini-stroke, or a procedure on the arteries of the brain or neck"
+
+# CPIC's own strengths, and `none` for a pair and context the guideline declines to advise on. `none`
+# is a finding of its own: the guideline declined, which a row says in those words.
+recommendation_strengths: [strong, moderate, optional, none]
+
+heritability:
+heritability_unknown:
+  clopidogrel_cpic: "this is not an inherited trait with a heritable share: the gene either carries a change that stops the drug being switched on, or it does not"

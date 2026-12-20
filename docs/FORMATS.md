@@ -50,6 +50,11 @@ evidence. The shape:
   otherwise).
 - `groups`: the seed's groups (coronary's anchor leads, merged novel loci, rare functional, legacy), each with the
   `method` and `category` its rows export with.
+- `phenotypes`, `clinical_contexts`, `recommendation_strengths`: only in a module with diplotype rows (below).
+  `phenotypes` maps each phenotype a pair may be given to a `says` line, the most a row may claim it means;
+  `clinical_contexts` maps each context key to `exports` (the string the spec table carries) and `says` (the reader's
+  words for why the drug is being considered); `recommendation_strengths` is the closed list a context entry may use,
+  which includes `none` for a source that declines to advise.
 - `directions`: the values a row's `direction` takes, and `orientation`, the allele a row's effect is written for
   (`risk-raising`, `fitness-raising`, `as anchor`), from the requirements.
 - `weight_scales`: a map from each scale's name to how a genotype's weight follows from the row's effect:
@@ -147,6 +152,64 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   - `curator`, who located the quote: a name or a model id.
 
 A cite is `<note key>#<quote id>`: `pmid-36474045#q3`.
+
+## A diplotype row: `modules/<name>/rows/<gene>_<a>_<b>_<drug>.yaml`
+
+A pharmacogenetic claim is keyed on a **pair** of gene versions and on **why the drug is being
+considered**, never on one site: CYP2C19 `*2/*17` is not the sum of two single-site readings, and the
+same pair gets different advice before a stent than after a stroke. A module whose evidence is shaped
+that way writes diplotype rows instead of variant rows; the two kinds may sit in one `rows/` folder,
+and every field below that a variant row also has means the same thing there.
+
+The file name is the gene, the two alleles without their star, and the drug, lower-cased:
+`cyp2c19_17_2_clopidogrel.yaml`. The two alleles are written in the order the module's spec
+`diplotypes.csv` writes them, which the module's `vocab.yaml` states under `orientation`.
+
+Instead of `rsid`:
+
+- `diplotype`: `gene`, `haplotype_a`, `haplotype_b` — the pair, exported straight to those three
+  columns. `gene` is repeated at the top level, as a variant row carries it.
+- `drug`: the medicine this row is about, lower-cased as the source names it. A diplotype row always
+  has one; a pair with no named drug is not a claim and gets no row.
+
+`group`, `trait`, `verdict`, `verdict_reason`, `tier` and `flags` are exactly a variant row's.
+`verdict_reason` carries the comparison against any production module that could answer the same
+question, per drug, clinical context and claim — a shared gene alone is not a repeated answer.
+
+Instead of `effect`, which a guideline does not give:
+
+- `phenotype_call`: `phenotype`, one of the module vocabulary's `phenotypes`, and `cites`. The
+  vocabulary's `says` line for that phenotype is the most a row may claim it means. There is no
+  effect size, no `effect_model` and no weight: a recommendation is not a measured effect, and a row
+  that has a measured one states it in `studies` as any row does.
+
+Instead of `genotypes`, one entry per clinical context — the reader meets exactly one of them, as
+they meet exactly one genotype of a variant row:
+
+- `contexts`: each with `clinical_context` (a key of the vocabulary's `clinical_contexts`),
+  `recommendation_strength` (from the vocabulary; `none` where the source declines to advise),
+  `state`, `phenotype` (the reader's headline, at most six words) and `conclusion`.
+  `response` is optional: the source's own sentence for what the body does, exported unaltered.
+
+**`none` is a finding, not a missing value.** Where a guideline publishes no recommendation for a
+pair in a context, the row says that the guideline declined and why, in the reader's words, and
+never carries another context's advice across. A context the module has not yet read gets no entry
+at all; the two are different answers and are never written the same way.
+
+**A limited panel never proves an unchanged gene.** Where the module's spec calls fewer versions than
+the gene has, every row carries the vocabulary's flag for it and every conclusion says that no tested
+change was found rather than that the gene is normal.
+
+`studies` is a variant row's, with two differences: `study_design` may be `clinical_guideline`, and
+a guideline entry usually carries no `p_value`, `effect_size` or `sample_size`, since it publishes
+none. A second entry with `role: other` is how a row cites the source declining to advise, or ruling
+something out.
+
+`curate export` writes one `diplotypes.csv` line per `contexts` entry: `gene`, `haplotype_a` and
+`haplotype_b` from `diplotype`; `phenotype` from `phenotype_call`; `drug` from the row; and
+`conclusion_concise`, `conclusion_lay`, `response`, `recommendation_strength` and `clinical_context`
+from the entry, the last through its vocabulary `exports` string. `category` comes from the row's
+group, as a variant row's does.
 
 ## The report every module shares: columns and words
 
