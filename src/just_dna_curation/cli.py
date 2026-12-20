@@ -21,7 +21,7 @@ from just_dna_curation.check import (
 )
 from just_dna_curation.export import QUOTE_SOURCES, InputMissing, Refused, export_module, write
 from just_dna_curation.fetch import Outcome, fetch
-from just_dna_curation.seed import SeedExists, seed_module
+from just_dna_curation.seed import SeedExists, add_to_seed, seed_module
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 check_app = typer.Typer(
@@ -166,14 +166,27 @@ def pull(
 def seed(
     module: str = typer.Argument(..., help="The module's name."),
     root: Path = typer.Option(Path("."), help="The repository root."),
+    add: bool = typer.Option(False, "--add", help="Add the spec tables the seed does not yet hold, leaving every "
+                             "table it does hold untouched (a module that grows a kind of table it lacked)."),
 ) -> None:
     """Freeze the module's spec/variants.csv and spec/studies.csv (and a panel's diplotypes.csv, haplotypes.csv,
     allele_function.csv) into modules/<m>/seed/, once: the input
-    `curate export` writes from. Exit 0 copied, 1 seed/ exists (nothing touched), 2 no module or no tables."""
+    `curate export` writes from. Exit 0 copied, 1 seed/ exists (nothing touched), 2 no module or no tables.
+
+    With --add, the seed grows instead: every spec table the seed lacks is copied in and every table it already
+    holds is left exactly as it is. Exit 0 added (the names), 2 no seed to add to, or nothing to add."""
     folder = root / "modules" / module
     if not folder.is_dir():
         typer.echo(f"no module folder: {folder}", err=True)
         raise typer.Exit(2)
+    if add:
+        try:
+            added = add_to_seed(folder)
+        except FileNotFoundError as e:
+            typer.echo(str(e), err=True)
+            raise typer.Exit(2) from e
+        typer.echo(f"added to {folder / 'seed'}: {', '.join(added)}")
+        return
     try:
         typer.echo(seed_module(folder))
     except SeedExists as e:

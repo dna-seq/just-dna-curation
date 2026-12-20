@@ -136,7 +136,9 @@ verdicts only.
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's
   `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`) frozen into `seed/`, once (exit 1 when it exists); the
-  input `curate export` writes from, never edited.
+  input `curate export` writes from, never edited. With `--add`, a seed that exists grows instead: every spec table
+  it lacks is copied in, every table it holds is left untouched (a module that gains a kind of table it did not have,
+  as statin_response gains a gene keyed on an allele pair).
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`

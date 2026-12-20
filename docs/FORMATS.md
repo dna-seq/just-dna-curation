@@ -226,6 +226,10 @@ from the vocabulary with its cites, each context from the vocabulary and written
 vocabulary, `state`, a headline of at most six words naming no OR or HR, and a `conclusion`. It does not read the
 conclusions for the `none` and limited-panel wording above: that is the reviewer's.
 
+A module seeded before it had panel tables grows its seed with `curate seed MODULE --add`, which copies in the spec
+tables the seed lacks and rewrites none of the tables it already holds; `curate seed` itself still refuses a seed that
+exists.
+
 A panel module's seed is its spec's `diplotypes.csv`, `haplotypes.csv` and `allele_function.csv` (with
 `variants.csv` and `studies.csv` when it has those too); `curate export` writes `diplotypes.csv` and carries the
 other two byte for byte, and writes no variant table for a module that has none. A diplotype row's `studies` stay

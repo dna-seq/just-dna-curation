@@ -18,6 +18,10 @@ class SeedExists(Exception):
     """The module already has a seed: it is copied once."""
 
 
+class SeedTableExists(Exception):
+    """A table the seed already holds: a seed grows, and what it holds is never rewritten."""
+
+
 def seed_tables(spec: Path) -> list[str]:
     """The tables a spec directory seeds: variants.csv and studies.csv together, and a panel's tables where it has
     diplotypes.csv. Raises FileNotFoundError when it has neither, or one of the variant pair without the other."""
@@ -29,6 +33,32 @@ def seed_tables(spec: Path) -> list[str]:
     if not pair and "diplotypes.csv" not in have:
         raise FileNotFoundError(f"{spec} lacks variants.csv and studies.csv, and diplotypes.csv: nothing to seed from")
     return [t for t in (*SEED_TABLES, *PANEL_TABLES) if t in have and (pair or t in PANEL_TABLES)]
+
+
+def add_to_seed(module_dir: Path) -> list[str]:
+    """The spec tables the seed does not yet hold, copied into it; the names added, in order.
+
+    A module whose evidence grows a kind of table it did not have (statin_response, seeded before the panel tables
+    existed, adding a gene whose claims are keyed on an allele pair) cannot be seeded again: `seed_module` refuses a
+    seed that exists, and that refusal is what makes a seed worth trusting. So a seed **grows**: a table it lacks is
+    copied in, a table it holds is never rewritten, and git says when each arrived.
+
+    Raises FileNotFoundError when there is no seed to add to (run `curate seed` first) or the spec has no table the
+    seed lacks, and SeedTableExists never — a table already there is simply not among the ones added."""
+    seed = module_dir / "seed"
+    if not seed.is_dir():
+        raise FileNotFoundError(f"{seed} does not exist: `curate seed` freezes a module's first tables")
+    have = {p.name for p in seed.iterdir()}
+    missing = [t for t in (*SEED_TABLES, *PANEL_TABLES) if (module_dir / "spec" / t).is_file() and t not in have]
+    pair = [t for t in SEED_TABLES if t in missing]
+    if len(pair) == 1:
+        other = next(t for t in SEED_TABLES if t != pair[0])
+        raise FileNotFoundError(f"{module_dir / 'spec'} would add {pair[0]} without {other}: the two are seeded together")
+    if not missing:
+        raise FileNotFoundError(f"{seed} already holds every table {module_dir / 'spec'} has: nothing to add")
+    for t in missing:
+        shutil.copyfile(module_dir / "spec" / t, seed / t)
+    return missing
 
 
 def seed_module(module_dir: Path) -> Path:

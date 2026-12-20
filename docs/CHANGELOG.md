@@ -5,6 +5,11 @@ Newest first.
 ## 2026-12-20
 
 - Confirmed the Statin report links on the board and verified delivery of the repeated-wake follow-up to tooling and the secretary.
+- `curate seed MODULE --add`: a seed that exists grows by the spec tables it lacks, and no table it already holds is
+  rewritten. statin_response was seeded before the panel tables existed and cannot be seeded again, so a gene whose
+  claims are keyed on an allele pair had no way in (module seat, 653193648); drug_response's seed was made after and
+  needed `release_drugs` instead.
+
 - Verified and shared the corrected Statin response reports. Flagged the two events at rs71900142 for a deletion-only check before Eyes and ears reaches Polygon.
 - Verified the production clopidogrel tables against Polygon. Only the source retrieval timestamp changed. Shared both updated reports and returned a remaining reversed-pair label to Lite for Statin response.
 - drug_response 0.1.0 in production under just-dna-seq, the module's first release (content signature bae0ecc6, the same bytes the model-reviewer read; production digest 29f7397d, polygon 1211ed7a). Cleared on both genomes and on all fifteen rendered pairs, with all four unread-site controls passing (653190136).

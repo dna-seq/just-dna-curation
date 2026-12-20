@@ -9,7 +9,7 @@ import pytest
 from typer.testing import CliRunner
 
 from just_dna_curation.cli import app
-from just_dna_curation.seed import SEED_TABLES
+from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -79,3 +79,63 @@ def test_a_new_module_gets_an_empty_seed_with_the_published_modules_headers(tmp_
         assert (target / "seed" / name).read_bytes() == ",".join(header).encode() + b"\r\n"
         published = (REPO / "modules" / "coronary" / "seed" / name).read_bytes().split(b"\r\n")[0].decode().split(",")
         assert [c for c in header if c in published] == published, name
+
+
+# ---- `curate seed --add`: a seed grows, and never rewrites what it holds
+
+PANEL = REPO / "modules" / "drug_response" / "panels" / "cyp2c19"
+
+
+def panel_into(tree: Path, *tables: str) -> None:
+    for t in tables:
+        shutil.copy(PANEL / t, tree / "modules" / "coronary" / "spec" / t)
+
+
+def seed_dir(tree: Path) -> Path:
+    return tree / "modules" / "coronary" / "seed"
+
+
+def test_add_copies_the_tables_the_seed_lacks_and_rewrites_none(tree: Path) -> None:
+    runner = CliRunner()
+    assert runner.invoke(app, ["seed", "coronary", "--root", str(tree)]).exit_code == 0
+    before = {p.name: p.read_bytes() for p in seed_dir(tree).iterdir()}
+    panel_into(tree, *PANEL_TABLES)
+    r = runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"])
+    assert r.exit_code == 0, r.output
+    assert all(t in r.output for t in PANEL_TABLES)
+    after = {p.name: p.read_bytes() for p in seed_dir(tree).iterdir()}
+    assert set(after) == set(before) | set(PANEL_TABLES)
+    assert {k: after[k] for k in before} == before  # every table already seeded is byte for byte what it was
+    for t in PANEL_TABLES:
+        assert after[t] == (PANEL / t).read_bytes()
+
+
+def test_add_leaves_a_changed_spec_table_alone(tree: Path) -> None:
+    runner = CliRunner()
+    runner.invoke(app, ["seed", "coronary", "--root", str(tree)])
+    frozen = (seed_dir(tree) / "variants.csv").read_bytes()
+    spec = tree / "modules" / "coronary" / "spec" / "variants.csv"
+    spec.write_bytes(spec.read_bytes() + b"\r\n")  # the spec moves on, as it does after an export
+    panel_into(tree, "diplotypes.csv")
+    assert runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"]).exit_code == 0
+    assert (seed_dir(tree) / "variants.csv").read_bytes() == frozen
+
+
+def test_add_without_a_seed_or_with_nothing_to_add_exits_2(tree: Path) -> None:
+    runner = CliRunner()
+    r = runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"])
+    assert r.exit_code == 2 and "does not exist" in r.output
+    runner.invoke(app, ["seed", "coronary", "--root", str(tree)])
+    r = runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"])
+    assert r.exit_code == 2 and "nothing to add" in r.output
+
+
+def test_add_refuses_half_a_variant_pair(tree: Path) -> None:
+    runner = CliRunner()
+    m = tree / "modules" / "coronary"
+    (m / "seed").mkdir()
+    shutil.copy(PANEL / "diplotypes.csv", m / "seed" / "diplotypes.csv")
+    (m / "spec" / "studies.csv").unlink()
+    r = runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"])
+    assert r.exit_code == 2 and "without studies.csv" in r.output
+    assert sorted(p.name for p in (m / "seed").iterdir()) == ["diplotypes.csv"]
