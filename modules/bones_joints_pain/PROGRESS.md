@@ -15,8 +15,22 @@ The curator's order of work for this module, and why that order.
     the study's own threshold is not an association by the study that found it, and goes to the research queue, as
     vertigo's two did in eyes_ears.
 
-  The per-variant tables are supplementary: the full text names only nine rs numbers. The literature plugin cannot
-  build a download pattern for this DOI suffix, so the supplement needs fetching another way before any row.
+  **The supplement is in hand and counted** (2026-12-20). The literature plugin could build no download pattern
+  for this DOI suffix, but Europe PMC's `supplementaryFiles` endpoint served it; Supplementary Tables 3, 4 and 22
+  are cached as `pmid-40205036.supp-tables.txt`, quotable line by line. Nothing from it is committed.
+
+  Supplementary Table 3 is the association table, and it makes the plan review's warning concrete:
+
+  - **962 associations, 731 distinct variants, 339 index signals.** The same signal is counted once per
+    phenotype it reaches.
+  - By phenotype: any site 175, hip 151, knee 146, total hip replacement 136, hip or knee 131, total joint
+    replacement 101, total knee replacement 92, hand 14, finger 7, thumb 5, spine 4.
+  - Each row carries the effect allele and its frequency, odds ratio with its interval, P, case and control
+    counts, consequence and between-cohort heterogeneity, so a row can say what it rests on.
+
+  So the row count is **not** 962, and it is not 731 either without a decision: the eleven phenotypes overlap,
+  and four of them are joint-replacement outcomes rather than the disease. What a section reports has to be
+  chosen before any row is written, and that choice is open (below).
 
 - **Sources and section rules, settled 2026-12-20 before any row** (the scout's per-trait sweep e53d4bd6, the
   lead's direction 653226651). Written down so the first curation pass does not decide them again.
