@@ -75,8 +75,8 @@ whoever prescribes it, and nothing here is a reason to change or stop a medicine
 Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene
 together are expected to clear it much more slowly than usual. Considerably more of the drug stays
 in the blood, which the guideline says may mean a higher chance of muscle aches and weakness. For
-adults, CPIC sets a stricter upper limit on the starting dose for this result than for the one
-above; your prescriber can consider another statin, or an additional medicine alongside, if more
+adults with this result, CPIC sets a stricter starting dose limit than for intermediate
+metabolizers; your prescriber can consider another statin, or an additional medicine alongside, if more
 treatment is needed. It calls this advice moderate. If your SLCO1B1 result also shows reduced
 function, the guideline's answer changes to a different medicine rather than a smaller dose of this
 one, so the two results are read together by whoever prescribes. This result applies only to
@@ -100,7 +100,7 @@ not fit here**, and neither does treating every unknown as missing data. This mo
 reader's file against the full list of versions CPIC publishes, and a result can fail to come out
 for four different reasons:
 
-1. the places that would have to be read were not covered by the file;
+1. your file does not give a reliable result at every position needed;
 2. the places that were read are consistent with more than one pair of versions;
 3. the pair is read, but it is not one the guideline lists;
 4. the pair is read and listed, but one of its versions has no agreed effect on the enzyme.
@@ -109,14 +109,17 @@ The reader's line is the same in all four and then says which it was:
 
 > We cannot predict how your body clears fluvastatin from this result.
 
-Then one of: *the places needed were not covered by your file*; *what was read fits more than one
-pair, so no single one can be named*; *the pair read is not one the guideline lists*; *one of the two
-versions has no agreed effect on the enzyme*.
+Then one of: *your file does not give a reliable result at every position needed*; *what was read
+fits more than one pair, so no single one can be named*; *the pair read is not one the guideline
+lists*; *one of the two versions has no agreed effect on the enzyme*.
 
-**Absence is never read as coverage.** A place the file does not mention is a place that was not
-read, not a place that matched the common version — the same rule as drug_response's first
-acceptance control. Only the markers the file actually supports are shown, and no drug advice is
-printed on a pair that was not established. A full catalogue is not the same as a complete answer.
+**A missing entry proves nothing on its own.** It is not evidence that the place matched the common
+version, and it is not evidence that the place went unsequenced either: both readings are
+inferences, and the row makes neither. A place is reported as read only where the file gives a
+reliable result there, and the sites a result was inferred from are kept distinct from the sites
+actually observed. Only the markers the file supports are shown, no drug advice is printed on a pair
+that was not established, and a full catalogue is not the same as a complete answer — the same rule
+as drug_response's first acceptance control.
 
 ## Four things no row may say
 
@@ -165,6 +168,7 @@ Recorded because each mistake is one a later curator could repeat.
   reduce a dose that is already under the cap.
 - **It had no indeterminate result**, though `*1/*7` produces one.
 - **It treated every unknown as missing data**, where three of the four reasons have nothing to do
-  with coverage.
+  with coverage; and then, correcting that, it still read a missing entry as proof that a place went
+  unread, which is an inference too.
 - **It promised usual blood levels** on a usual-rate result, with no mention of the kidney, liver
   and drug-interaction factors the guideline asks a prescriber to weigh.
