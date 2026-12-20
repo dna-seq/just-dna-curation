@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Reported a repeated reviewer wake to tooling after verifying that the original message had already been answered.
 - drug_response 0.1.0: the README's heritability row says what the report does instead of an either/or about the gene (model-reviewer 653180380), amended on the polygon with no version spent and the digest unchanged. The drug-less mapping lines and the clinical-setting codes stay in the data; their presentation is just-dna-lite's (653181268).
 - Reviewed the compiled clopidogrel panel and identified repeated technical labels in both drug reports. Checked the 27 otosclerosis signals and requested a correction to the Finnish cohort wording.
 
