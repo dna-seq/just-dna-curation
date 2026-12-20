@@ -1,0 +1,62 @@
+diplotype:
+  gene: CYP2C9
+  haplotype_a: '*9'
+  haplotype_b: '*9'
+gene: CYP2C9
+drug: fluvastatin
+group: cyp2c9_fluvastatin
+trait: fluvastatin_response
+verdict: kept
+verdict_reason: >-
+  The pair CPIC's Table 1 calls a normal metabolizer, whose fluvastatin recommendation is Table 4's first row
+  (pmid-35152405#q12). The phenotype is the pair's, read from the module's own CYP2C9 diplotype table, not derived
+  here and not a count of copies. CPIC's recommendation is a ceiling on the starting dose, so the row names it as a
+  limit and no reader text carries a figure in milligrams (pmid-35152405#q8). CYP2C9 acts on fluvastatin alone among
+  the statins (pmid-35152405#q7), which every genotype's text says. Compared against this module's SLCO1B1 rows and
+  against production just-dna-seq/pharmgkb on drug and claim: a different gene and a different drug, so nothing is
+  answered twice. No weight.
+tier:
+  value: G
+  cites:
+  - pmid-35152405#q12
+phenotype_call:
+  phenotype: Normal Metabolizer
+  cites:
+  - pmid-35152405#q12
+contexts:
+- clinical_context: general
+  recommendation_strength: strong
+  state: neutral
+  phenotype: Fluvastatin cleared at the usual rate
+  response: >-
+    Normal exposure
+  conclusion: >-
+    Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene together are
+    expected to clear it at the usual rate. For fluvastatin the 2022 CPIC guideline's advice is the starting dose
+    the prescriber would choose anyway, adjusted as the condition being treated requires, and it calls that advice
+    strong. How much of the drug ends up in your blood also depends on things this result does not read — your
+    kidneys and liver, and other medicines you take — so the guideline asks a prescriber to weigh those before
+    starting any statin. This result applies only to fluvastatin: CYP2C9 does not change how the body handles
+    simvastatin, atorvastatin, rosuvastatin, pravastatin, pitavastatin or lovastatin. Any change to what you take
+    is your prescriber's to make.
+studies:
+- note: pmid-35152405
+  quote: q12
+  role: anchor
+  trait: fluvastatin_response
+  population: >-
+    the guideline's evidence review for CYP2C9 and fluvastatin exposure, Table S3
+  study_design: clinical_guideline
+  statistical_test: >-
+    CPIC's graded recommendation, Table 4 (fluvastatin dosing by CYP2C9 phenotype in adults), 2022
+  curator: claude-opus-5
+- note: pmid-35152405
+  quote: q7
+  trait: fluvastatin_response
+  role: other
+  population: >-
+    people taking statins other than fluvastatin
+  study_design: clinical_guideline
+  statistical_test: >-
+    CPIC's statement that CYP2C9 does not affect the other statins' pharmacokinetics or pharmacodynamics, 2022
+  curator: claude-opus-5

@@ -4,6 +4,8 @@ traits:
   statin_muscle: HP_0003326        # myalgia (HP); statin-associated muscle symptoms, the CPIC guideline's outcome
   statin_exposure: EFO_0021896     # response to rosuvastatin (EFO): ABCG2 and rosuvastatin blood levels
   statin_ldl: EFO_0004611          # low density lipoprotein cholesterol measurement (EFO): LDL change on a statin
+  fluvastatin_response: GO_0036273 # response to statin drug (GO; EFO_0004678 is obsolete, replaced by it);
+                                   # CYP2C9 and fluvastatin. No term exists for fluvastatin alone (OLS4, 2026-12-20).
 
 tiers:
   - {name: G, priority: high, holds: "a gene and statin the CPIC guideline (PMID 35152405) or a PharmGKB level 1A/1B annotation acts on"}
@@ -15,6 +17,7 @@ groups:
   statin_muscle: {method: literature-review, category: "Muscle symptoms on a statin", source: "CPIC 2022 (PMID 35152405) for SLCO1B1; LILRB5 as research"}
   statin_exposure: {method: literature-review, category: "Statin blood levels", source: "CPIC 2022: ABCG2 for rosuvastatin"}
   statin_ldl: {method: literature-review, category: "LDL lowering on a statin, research findings", source: "meta-analyses and GWAS of LDL response; no guideline"}
+  cyp2c9_fluvastatin: {method: clinical-guideline, category: "Fluvastatin: how quickly your body clears it", source: "the CPIC guideline for SLCO1B1, ABCG2 and CYP2C9 and statins, 2022 (pmid-35152405), Table 4"}
 
 directions: [higher, lower, unknown]
 orientation: "the allele the guideline or study names as changing function or response"
@@ -36,3 +39,24 @@ heritability:   # how heritable each reported trait is (scout, 2026-12-19, Anton
 heritability_unknown:   # groups with no figure, and why (scout)
   statin_muscle: "no twin, family or common-variant estimate found for muscle symptoms on a statin"
   statin_exposure: "no twin, family or common-variant estimate found for statin blood levels"
+  cyp2c9_fluvastatin: "This report interprets a tested allele pair. It does not estimate how much response varies across a population."
+
+# The phenotypes an allele pair may be given, and the plain words a row may use for each. The value
+# is what the export writes to `phenotype`; `says` is what the reader is told it means, and no row
+# may say more than that. CPIC reads the two copies together as one predicted activity: a pair is
+# never described by counting its copies (*2/*2 is intermediate with neither copy common, and *1/*3
+# is intermediate though one copy is dead).
+phenotypes:
+  Normal Metabolizer:        {says: "clears fluvastatin at the usual rate"}
+  Intermediate Metabolizer:  {says: "clears fluvastatin more slowly than usual"}
+  Poor Metabolizer:          {says: "clears fluvastatin much more slowly than usual"}
+  Indeterminate:             {says: "does not come out to a clearance the guideline can predict"}
+
+# Fluvastatin's recommendation does not split by why the drug is being considered, so there is one
+# context, as the module's SLCO1B1 lines already use.
+clinical_contexts:
+  general:
+    exports: "general"
+    says: "any reason fluvastatin is being considered"
+
+recommendation_strengths: [strong, moderate, optional, none]

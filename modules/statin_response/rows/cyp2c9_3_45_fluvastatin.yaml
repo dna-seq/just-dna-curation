@@ -1,0 +1,65 @@
+diplotype:
+  gene: CYP2C9
+  haplotype_a: '*3'
+  haplotype_b: '*45'
+gene: CYP2C9
+drug: fluvastatin
+group: cyp2c9_fluvastatin
+trait: fluvastatin_response
+verdict: kept
+verdict_reason: >-
+  The pair CPIC's Table 1 calls a poor metabolizer, whose fluvastatin recommendation is Table 4's third row
+  (pmid-35152405#q14). The phenotype is the pair's, read from the module's own CYP2C9 diplotype table, not derived
+  here and not a count of copies. CPIC's recommendation is a ceiling on the starting dose, so the row names it as a
+  limit and no reader text carries a figure in milligrams (pmid-35152405#q8). CYP2C9 acts on fluvastatin alone among
+  the statins (pmid-35152405#q7), which every genotype's text says. Compared against this module's SLCO1B1 rows and
+  against production just-dna-seq/pharmgkb on drug and claim: a different gene and a different drug, so nothing is
+  answered twice. No weight.
+tier:
+  value: G
+  cites:
+  - pmid-35152405#q14
+phenotype_call:
+  phenotype: Poor Metabolizer
+  cites:
+  - pmid-35152405#q14
+contexts:
+- clinical_context: general
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Fluvastatin cleared much more slowly
+  response: >-
+    Increased fluvastatin exposure as compared to normal and intermediate metabolizer which may translate to
+    increased myopathy risk.
+  conclusion: >-
+    Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene together are
+    expected to clear it much more slowly than usual. Considerably more of the drug stays in the blood, which the
+    guideline says may mean a higher chance of muscle aches and weakness. For adults with this result, CPIC sets a
+    stricter starting dose limit than for intermediate metabolizers; your prescriber can consider another statin,
+    or an additional medicine alongside, if more treatment is needed. It calls this advice moderate. If your
+    SLCO1B1 result also shows reduced function, the guideline's answer changes to a different medicine rather than
+    a smaller dose of this one, so the two results are read together by whoever prescribes. This result applies
+    only to fluvastatin: CYP2C9 does not change how the body handles simvastatin, atorvastatin, rosuvastatin,
+    pravastatin, pitavastatin or lovastatin. Worth raising with whoever prescribes it, and nothing here is a
+    reason to change or stop a medicine on your own.
+studies:
+- note: pmid-35152405
+  quote: q14
+  role: anchor
+  trait: fluvastatin_response
+  population: >-
+    the guideline's evidence review for CYP2C9 and fluvastatin exposure, Table S3
+  study_design: clinical_guideline
+  statistical_test: >-
+    CPIC's graded recommendation, Table 4 (fluvastatin dosing by CYP2C9 phenotype in adults), 2022
+  curator: claude-opus-5
+- note: pmid-35152405
+  quote: q7
+  trait: fluvastatin_response
+  role: other
+  population: >-
+    people taking statins other than fluvastatin
+  study_design: clinical_guideline
+  statistical_test: >-
+    CPIC's statement that CYP2C9 does not affect the other statins' pharmacokinetics or pharmacodynamics, 2022
+  curator: claude-opus-5
