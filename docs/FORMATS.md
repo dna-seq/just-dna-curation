@@ -232,6 +232,14 @@ from the vocabulary with its cites, each context from the vocabulary and written
 vocabulary, `state`, a headline of at most six words naming no OR or HR, and a `conclusion`. It does not read the
 conclusions for the `none` and limited-panel wording above: that is the reviewer's.
 
+`curate check rows` also reads a panel against itself, from the module's files and with no build: every allele a
+`diplotypes.csv` pair names must be defined by a line of `haplotypes.csv`, or a reader carrying that pair can never
+be matched (a failure, with the number of lines naming it). It reports as information how many of each gene's alleles
+can be placed at all and how many pairs that reaches, and warns where a site a haplotype needs carries no reference
+base in `resolution.csv` — unknown rather than broken, since the base may be filled by a later enrichment, but the
+placeable count says what it costs if it is not: one unresolved site makes every allele that does not name that site
+unplaceable.
+
 A module seeded before it had panel tables grows its seed with `curate seed MODULE --add`, which copies in the spec
 tables the seed lacks and rewrites none of the tables it already holds; `curate seed` itself still refuses a seed that
 exists.

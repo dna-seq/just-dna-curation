@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-20
 
+- `curate check rows` checks a star-allele panel against its own files (RM29): an allele a pair names and no
+  haplotype line defines is a failure with its line count; a site with no reference base is a warning; and the check
+  reports how many alleles and pairs a gene can place at all. On statin_response it names all four undefined alleles
+  (SLCO1B1 `*48`, `*49`; CYP2C9 `*25`, `*6`) and prints "CYP2C9 placeable: 1 of 91 alleles, reaching 1 pair" — the
+  number that took an afternoon of builds to derive on 20 December.
+
 - Accepted the revised corneal opening and identified 17 shared sites where the two measurements need different replication labels.
 
 - Checked the corneal draft against all four discovery and replication tables. Sent the curator corrected effect sizes, source attribution and replication counts.

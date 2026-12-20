@@ -1,0 +1,101 @@
+"""`check_panel` (RM29): a star-allele panel checked against its own files, with no build. The fixture is the real
+CYP2C19 panel, copied into a temporary module and mutated per test; every expected value is read from the copy."""
+
+from __future__ import annotations
+
+import csv
+import shutil
+from pathlib import Path
+
+import pytest
+
+from just_dna_curation.check import Kind, check_panel
+
+REPO = Path(__file__).resolve().parent.parent
+PANEL = REPO / "modules" / "drug_response" / "panels" / "cyp2c19"
+MODULE = "panel_module"
+
+
+@pytest.fixture()
+def folder(tmp_path: Path) -> Path:
+    m = tmp_path / "modules" / MODULE
+    (m / "seed").mkdir(parents=True)
+    (m / "spec").mkdir()
+    for t in ("diplotypes.csv", "haplotypes.csv"):
+        shutil.copy(PANEL / t, m / "seed" / t)
+    shutil.copy(PANEL / "resolution.csv", m / "spec" / "resolution.csv")
+    return m
+
+
+def rows(path: Path) -> list[dict[str, str]]:
+    with path.open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def write(path: Path, header: list[str], lines: list[dict[str, str]]) -> None:
+    with path.open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=header)
+        w.writeheader()
+        w.writerows(lines)
+
+
+def found(folder: Path, kind: Kind) -> dict[str, str]:
+    return {f.where: f.detail for f in check_panel(folder, MODULE) if f.kind is kind}
+
+
+def test_the_real_panel_defines_every_allele_its_pairs_name(folder: Path) -> None:
+    assert found(folder, Kind.RULE) == {}
+    placeable = found(folder, Kind.COMPUTED)["CYP2C19 placeable"]
+    defined = {r["haplotype_name"] for r in rows(folder / "seed" / "haplotypes.csv")}
+    assert placeable.startswith(f"{len(defined)} of {len(defined)} alleles")  # every site resolves in this panel
+
+
+def test_an_allele_no_haplotype_line_defines_is_named_with_its_line_count(folder: Path) -> None:
+    hap = folder / "seed" / "haplotypes.csv"
+    lines = rows(hap)
+    gone = lines[-1]["haplotype_name"]
+    kept = [r for r in lines if r["haplotype_name"] != gone]
+    write(hap, list(lines[0]), kept)
+    naming = sum((r["haplotype_a"] == gone) + (r["haplotype_b"] == gone)
+                 for r in rows(folder / "seed" / "diplotypes.csv"))
+    detail = found(folder, Kind.RULE)[f"CYP2C19 {gone}"]
+    assert f"named by {naming} line(s)" in detail and "never be matched" in detail
+
+
+def test_a_site_with_no_reference_base_costs_the_alleles_that_do_not_name_it(folder: Path) -> None:
+    res = folder / "spec" / "resolution.csv"
+    lines = rows(res)
+    blanked = lines[0]["rsid"]
+    for r in lines:
+        if r["rsid"] == blanked:
+            r["ref"] = ""
+    write(res, list(lines[0]), lines)
+    warned = found(folder, Kind.UNVERIFIED)["CYP2C19 reference bases"]
+    assert warned.startswith("1 of") and blanked in warned
+
+    hap = rows(folder / "seed" / "haplotypes.csv")
+    names = {r["haplotype_name"] for r in hap}
+    still = {n for n in names if blanked in {r["rsid"] for r in hap if r["haplotype_name"] == n}}
+    assert found(folder, Kind.COMPUTED)["CYP2C19 placeable"].startswith(f"{len(still)} of {len(names)} alleles")
+    assert len(still) < len(names)  # the fixture's point: one unresolved site costs every allele that omits it
+
+
+def test_an_allele_defined_and_never_paired_is_reported_as_information(folder: Path) -> None:
+    dip = folder / "seed" / "diplotypes.csv"
+    lines = rows(dip)
+    dropped = lines[0]["haplotype_b"]
+    kept = [r for r in lines if dropped not in (r["haplotype_a"], r["haplotype_b"])]
+    assert kept and len(kept) < len(lines)
+    write(dip, list(lines[0]), kept)
+    assert dropped in found(folder, Kind.COMPUTED)["defined and never paired"]
+
+
+def test_a_module_with_no_panel_tables_is_not_checked(tmp_path: Path) -> None:
+    (tmp_path / "seed").mkdir(parents=True)
+    assert check_panel(tmp_path, MODULE) == []
+
+
+def test_the_spec_tables_are_read_when_the_seed_has_none(folder: Path) -> None:
+    for t in ("diplotypes.csv", "haplotypes.csv"):
+        shutil.move(folder / "seed" / t, folder / "spec" / t)
+    assert "CYP2C19 placeable" in found(folder, Kind.COMPUTED)

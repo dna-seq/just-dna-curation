@@ -15,6 +15,7 @@ import math
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from itertools import product
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import date
@@ -969,6 +970,94 @@ def seed_diplotypes(module_dir: Path) -> set[tuple[str, str, str, str]] | None:
                 if (r.get("drug") or "").strip()}
 
 
+PANEL_SITE_COLUMNS = ("rsid", "chrom", "start")
+
+
+def _site(row: dict[str, str]) -> str:
+    """A haplotype's site, named by its rsid where it has one and by position otherwise."""
+    return (row.get("rsid") or "").strip() or f"{(row.get('chrom') or '').strip()}-{(row.get('start') or '').strip()}"
+
+
+def _panel_table(folder: Path, name: str) -> Path | None:
+    """A panel table of the module, the frozen seed's before the spec's; None where it has neither."""
+    for d in ("seed", "spec"):
+        if (folder / d / name).is_file():
+            return folder / d / name
+    return None
+
+
+def check_panel(folder: Path, module: str) -> list[Finding]:
+    """A star-allele panel against itself, from the module's own files and no build (RM29).
+
+    Two faults, both found the hard way on 2026-12-20 and both checkable here:
+
+    - **An allele a pair names and the panel never defines.** statin_response 0.2.1 shipped two (`*48`, `*49`) and
+      CYP2C9 adds two more; the compiler found them during a build, and a pair naming one cannot be matched at all.
+    - **A site a haplotype needs whose reference base the module never resolved.** Every allele but the reference one
+      is defined at one or two sites and placed by the reference base elsewhere, so one unresolved site can make most
+      of a gene unplaceable: CYP2C9 had twelve, leaving 1 of 91 alleles reachable, which would have answered "usual"
+      to a genome reading reference everywhere and nothing to anyone else.
+
+    Also reported, as information: how many of each gene's alleles can be placed at all, how many pairs that reaches,
+    and the alleles the panel defines and never pairs."""
+    dip, hap = _panel_table(folder, "diplotypes.csv"), _panel_table(folder, "haplotypes.csv")
+    if dip is None or hap is None:
+        return []
+    findings: list[Finding] = []
+
+    def rows(path: Path) -> list[dict[str, str]]:
+        with path.open(encoding="utf-8", newline="") as fh:
+            return list(csv.DictReader(fh))
+
+    defined: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))  # gene -> allele -> its sites
+    sites: dict[str, set[str]] = defaultdict(set)  # gene -> every site the panel reads for it
+    for r in rows(hap):
+        gene, name = (r.get("gene") or "").strip(), (r.get("haplotype_name") or "").strip()
+        if gene and name:
+            defined[gene][name].add(_site(r))
+            sites[gene].add(_site(r))
+    used: Counter[tuple[str, str]] = Counter()  # (gene, allele) -> the diplotype lines naming it
+    for r in rows(dip):
+        gene = (r.get("gene") or "").strip()
+        for col in ("haplotype_a", "haplotype_b"):
+            name = (r.get(col) or "").strip()
+            if gene and name:
+                used[(gene, name)] += 1
+    for gene, name in sorted(used):
+        if name not in defined.get(gene, {}):
+            findings.append(Finding(Kind.RULE, module, dip, f"{gene} {name}",
+                                    f"named by {used[(gene, name)]} line(s) of {dip.name} and defined by no line of "
+                                    f"{hap.name}: a pair naming it can never be matched"))
+    never = sorted((g, a) for g, alleles in defined.items() for a in alleles if (g, a) not in used)
+    if never:
+        findings.append(Finding(Kind.COMPUTED, module, hap, "defined and never paired",
+                                ", ".join(f"{g} {a}" for g, a in never)))
+
+    res = folder / "spec" / "resolution.csv"
+    known: dict[str, str] = {}
+    if res.is_file():
+        for r in rows(res):
+            ref = (r.get("ref") or "").strip()
+            for key in {(r.get("rsid") or "").strip(), f"{(r.get('chrom') or '').strip()}-{(r.get('start') or '').strip()}"}:
+                if key and key != "-" and ref:
+                    known[key] = ref
+    for gene in sorted(sites):
+        unresolved = sorted(x for x in sites[gene] if x not in known)
+        if unresolved:
+            shown = ", ".join(unresolved[:5]) + (f", and {len(unresolved) - 5} more" if len(unresolved) > 5 else "")
+            # unknown rather than broken: whether the base is filled later is not visible in these files, and the
+            # placeable count below says what it costs if it is not (CLAUDE.md: unknown is said as unknown)
+            findings.append(Finding(Kind.UNVERIFIED, module, res if res.is_file() else hap, f"{gene} reference bases",
+                                    f"{len(unresolved)} of {len(sites[gene])} sites carry no reference base "
+                                    f"({shown}): an allele that does not name the site cannot be placed there"))
+        placeable = sorted(a for a, own in defined[gene].items() if not (sites[gene] - own - set(known)))
+        pairs = sum(1 for (g, a), (g2, b) in product(sorted(used), repeat=2)
+                    if g == gene and g2 == gene and a in placeable and b in placeable and a <= b)
+        findings.append(Finding(Kind.COMPUTED, module, hap, f"{gene} placeable",
+                                f"{len(placeable)} of {len(defined[gene])} alleles, reaching {pairs} pair(s)"))
+    return findings
+
+
 def seed_tiers(module_dir: Path) -> dict[str, str] | None:
     """Each rsid of the module's seed/variants.csv with the tier its flags give ("" when none); None without a seed."""
     seed = module_dir / "seed" / "variants.csv"
@@ -1381,6 +1470,7 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                         findings.append(Finding(Kind.RULE, module, vocab_path, f"heritability[{k}].value",
                                                 f"{part} is printed in none of its quotes ({', '.join(h['cites'])})"))
         findings += seed_study_flags(folder, module, {p.stem for p in rows}, vocab.seed_text_fixes)
+        findings += check_panel(folder, module)
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)
