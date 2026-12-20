@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Closed the clopidogrel wording review after verifying all three contexts in the example allele pair and the revised draft. Release review remains open.
 - Rechecked the clopidogrel draft against CPIC and flagged shared rapid and ultrarapid wording and two overly broad dose statements.
 - Verified all three production digests, 19 file hashes, READMEs and linked reviewer posts. Recorded why third-party report deliveries waited for a prompt.
 - skin_looks 0.4.3 (digest 305bec54) and sleep_rhythm_quirks 1.0.8 (8962773d) in production under just-dna-seq, the reviewed polygon builds, after the model-reviewer cleared both genomes' reports (653141270, 653141443).
