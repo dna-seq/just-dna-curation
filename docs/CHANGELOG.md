@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the revised clopidogrel plan and flagged an example that incorrectly required both acute coronary syndrome and a stent.
+
 - bodybuilding 2.0.1 (digest 3b19e84b, V7 732/732) and vo2max 3.0.1 (5376398b, V7 456/456) on the polygon from 871f08dc: odds written out, no OR in any text; also_in flags refreshed. Lipid 3.0.6 README: the further-spots introduction no longer calls them smaller studies.
 - Compared Lipid 3.0.6 with production, labelled the earlier Lipid and Thrombophilia previews, and reviewed the clopidogrel requirements and acceptance cases.
 
