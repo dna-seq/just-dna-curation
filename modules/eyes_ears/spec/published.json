@@ -123,10 +123,10 @@
     "name": "eyes_ears",
     "version": "0.3.0",
     "owner": null,
-    "artifact_digest": "sha256:9d1c7e3ffa548d8011cd9aff91e628dffe471a24bf8326a79549cddf141709a2",
-    "content_signature": "sha256:2a0acfda010044342e6b85eba152be89c820dd86cffb0e319e91a5403b06b40d",
+    "artifact_digest": "sha256:89fcc04c8a820bc2dc2867507bb620312d06b7144de11a1adc4f329cfe154409",
+    "content_signature": "sha256:82ca0466e97030c6d6e9ea658cd9048bc72b62989293cb066433026636c07e8e",
     "registry_url": "https://module-polygon.just-dna.life",
-    "published_at": "2026-12-20T19:40:18+00:00",
-    "source_commit": "498f62bb"
+    "published_at": "2026-12-20T22:22:24+00:00",
+    "source_commit": "3f5dc265"
   }
 ]
