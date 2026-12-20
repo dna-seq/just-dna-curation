@@ -4,6 +4,16 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM29 — `curate check rows`: every allele a diplotype line names is defined
+**State:** urgent
+**Owner:** lead
+
+statin_response 0.2.1 is in production carrying two SLCO1B1 alleles (`*48`, `*49`) that its own `haplotypes.csv`
+never defines, and CYP2C9 adds `*25` and `*6`; the compiler found it during a build, not us (module seat, 653232777).
+A pair naming an undefined allele is unreachable: no wrong answer, but a silent gap. The check is pure file reading —
+every `haplotype_a`/`haplotype_b` of `diplotypes.csv` appears in `haplotypes.csv` — so it belongs in `check rows`,
+where it costs no build and reports the count instead of leaving it to be counted by hand.
+
 ## RM28 — `curate check alleles` for diplotype rows
 **State:** unattended
 **Owner:** lead
