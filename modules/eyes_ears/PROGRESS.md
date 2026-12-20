@@ -18,14 +18,17 @@ The curator's order of work for this module, and why that order.
   measurement as prose without its cite was wrong on exactly that, and the model-reviewer refused it.
 
   **Settled 2026-12-20.** The 68 keep both measures, labelled, because both candidate units are millimetres of
-  mercury and the conclusion names which measure. **The 26 defer their corneal findings — studies and
-  `locus_overlap:` flags together — and their prior findings are unchanged.** Option 3, a corneal row of their
+  mercury and the conclusion names which measure. **25 sites defer their corneal findings — 76 analyses, with
+  the 34 `locus_overlap:` flags on 23 of them — and their prior findings are unchanged.** The 26th mixed site
+  outside the air-puff section is `rs12912010`, which already carried keratoconus odds beside corneal thickness
+  in production: it keeps its evidence and is untouched (the model-reviewer's counts against the rows,
+  653333275 and 653333712). Option 3, a corneal row of their
   own, was ruled out on evidence rather than taste: the compiler's `supporting()` unions every study at a site
   by rs number or coordinate with no trait or section filter, so both rows would inherit the same mixed studies
   and the same null unit (the model-reviewer, 653333047). A duplicate row would have cost the reader a repeated
   spot and bought nothing.
 
-  **What that costs, written down because it is a real loss:** 26 spots lose a measurement this release could
+  **What that costs, written down because it is a real loss:** 25 spots lose a measurement this release could
   otherwise have carried, and none of them has a corneal row elsewhere, so the number is gone from the module
   rather than moved. The evidence stays — the corpus note holds both table lines for every one of them — and it
   returns whenever the artifact can hold two units at one site. The README's coverage counts drop to match.
