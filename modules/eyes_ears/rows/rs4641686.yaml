@@ -39,9 +39,9 @@ genotypes:
     corneal hysteresis (P = 1.1e-19) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
     enough to survive the study's own stricter test. The G version is the less common one here, on about 47 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
-    resistance factor, by +0.0805 millimetres of mercury per copy of the same version.
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
+    moves corneal resistance factor, by +0.0805 millimetres of mercury per copy of the same version.
 - genotype: G/T
   state: neutral
   phenotype: 'Corneal cushioning 1 G (+0.0626 mmHg/copy)'
@@ -52,9 +52,10 @@ genotypes:
     millimetres of mercury of corneal hysteresis (P = 1.1e-19) — the same unit as an eye pressure reading, where
     most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The G version is the less common
-    one here, on about 47 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot
-    also moves corneal resistance factor, by +0.0805 millimetres of mercury per copy of the same version.
+    one here, on about 47 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    The same spot also moves corneal resistance factor, by +0.0805 millimetres of mercury per copy of the same
+    version.
 - genotype: T/T
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
@@ -65,9 +66,9 @@ genotypes:
     corneal hysteresis (P = 1.1e-19) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
     enough to survive the study's own stricter test. The G version is the less common one here, on about 47 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
-    resistance factor, by +0.0805 millimetres of mercury per copy of the same version.
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
+    moves corneal resistance factor, by +0.0805 millimetres of mercury per copy of the same version.
 studies:
 - note: pmid-32716492
   quote: q154

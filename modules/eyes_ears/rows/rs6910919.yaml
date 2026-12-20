@@ -1,72 +1,94 @@
 rsid: rs6910919
-gene: IBTK
-group: corneal_biomechanics_lead
-trait: corneal_resistance_factor
+gene: FAM46A
+group: corneal_thickness_lead
+trait: corneal_thickness
 verdict: added
 verdict_reason: >-
-  An independently associated spot of Simcoe 2020 for corneal resistance factor, Supplementary Table 2
-  (pmid-32716492#q312): the table prints C at frequency 0.253504, beta -0.0977725 mmHg per copy, standard error
-  0.00863884, P 6.4e-31, in UK Biobank. Re-tested in EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
-  (pmid-32716492#q768): beta -0.1266, P 1.855e-05, same direction and surviving the study's own correction: tier A.
-  No weight. Gene: the nearest one the table names, a label.
+  A genome-wide significant locus of Choquet 2020 for central corneal thickness, Supplementary Data 4 (pmid-32528159#q38):
+  C against T, beta -2.95 µm (SE 0.27), P 6.9 x 10-27, 44,039 people; effect allele by Supplementary Data 6, where C is A1
+  at frequency 0.2512 (pmid-32528159#q108). GERA alone: -3.33 (0.42), P 1.9 x 10-15; IGGC alone: -2.66 (0.36), P 2.5 x 10-13:
+  tier A. No weight. Gene: the paper's locus name ("FAM46A"), a label.
 tier:
   value: A
   cites:
+  - pmid-32528159#q38
+  - pmid-32528159#q7
+flags:
+- token: locus_overlap:corneal_resistance_factor
+  cites:
   - pmid-32716492#q312
-  - pmid-32716492#q768
 effect:
   effect_allele: C
-  effect_size: -0.0978
+  effect_size: -2.95
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
-    additive dosage in UK Biobank
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
   effect_model: per_allele
   direction: lower
   weight_scale: none
   cites:
-  - pmid-32716492#q312
+  - pmid-32528159#q38
+  - pmid-32528159#q108
+  - pmid-32528159#q4
+  - pmid-32528159#q6
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Corneal stiffness 2 C (−0.0978 mmHg/copy)'
+  phenotype: 'Thinner cornea: 2 C (−2.95 µm/copy)'
   conclusion: >-
-    At this spot near the IBTK gene you carry two copies of the C version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
-    strongly it resists changing shape. In UK Biobank each copy of the C version went with −0.0978 millimetres of
-    mercury of corneal resistance factor (P = 6.4e-31) — the same unit as an eye pressure reading, where most
-    adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there strongly enough to survive the study's own stricter test. The C version is the less common one here, on
-    about 25 % of chromosomes. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: A/C
+    At this spot near the FAM46A gene you carry two copies of the C version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the C version
+    went with a cornea 2.95 micrometres thinner (P = 6.9e-27). Both groups of people in the study showed it, one of them strongly
+    enough alone. The C version is the less common one, on about 25 % of chromosomes in White Americans. One spot moves the
+    thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a
+    diagnosis: an eye specialist measures the thickness directly.
+- genotype: C/T
   state: neutral
-  phenotype: 'Corneal stiffness 1 C (−0.0978 mmHg/copy)'
+  phenotype: 'Thinner cornea: 1 C (−2.95 µm/copy)'
   conclusion: >-
-    At this spot near the IBTK gene you carry one copy of the C version and one of the A version. The cornea is
-    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the C version went
-    with −0.0978 millimetres of mercury of corneal resistance factor (P = 6.4e-31) — the same unit as an eye
-    pressure reading, where most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk
-    and TwinsUK, and held up there strongly enough to survive the study's own stricter test. The C version is the
-    less common one here, on about 25 % of chromosomes. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: A/A
+    At this spot near the FAM46A gene you carry one copy of the C version and one of the T version. The cornea is the clear
+    front of the eye, about 550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries,
+    each copy of the C version went with a cornea 2.95 micrometres thinner (P = 6.9e-27). Both groups of people in the study
+    showed it, one of them strongly enough alone. The C version is the less common one, on about 25 % of chromosomes in White
+    Americans. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus,
+    but this is not a diagnosis: an eye specialist measures the thickness directly.
+- genotype: T/T
   state: neutral
-  phenotype: 'Corneal stiffness: 0 C copies'
+  phenotype: 'Corneal thickness: 0 C copies'
   conclusion: >-
-    At this spot near the IBTK gene you carry two copies of the A version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
-    strongly it resists changing shape. In UK Biobank each copy of the C version went with −0.0978 millimetres of
-    mercury of corneal resistance factor (P = 6.4e-31) — the same unit as an eye pressure reading, where most
-    adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there strongly enough to survive the study's own stricter test. The C version is the less common one here, on
-    about 25 % of chromosomes. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    At this spot near the FAM46A gene you carry two copies of the T version. The cornea is the clear front of the eye, about
+    550 micrometres (half a millimetre) thick. In a study of 44,039 people of several ancestries, each copy of the C version
+    went with a cornea 2.95 micrometres thinner (P = 6.9e-27). Both groups of people in the study showed it, one of them strongly
+    enough alone. The C version is the less common one, on about 25 % of chromosomes in White Americans. One spot moves the
+    thickness by far less than people differ. A thin cornea is more common in glaucoma and keratoconus, but this is not a
+    diagnosis: an eye specialist measures the thickness directly.
 studies:
+- note: pmid-32528159
+  quote: q38
+  role: anchor
+  trait: corneal_thickness
+  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  p_value: 6.9 x 10-27
+  p_value_num: 6.9e-27
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -2.95
+  effect_measure: beta
+  effect_unit: >-
+    micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
+  study_design: gwas_meta_analysis
+  statistical_test: linear regression on additive dosage per study, fixed-effect meta-analysis; Supplementary Data 4
+  sample_size: 44039
+  sample_unit: individuals
+  curator: claude-opus-5-5
 - note: pmid-32716492
   quote: q312
-  role: anchor
+  role: other
   trait: corneal_resistance_factor
   population: UK Biobank, European ancestry
   ancestry:
@@ -75,28 +97,11 @@ studies:
   p_value_num: 6.4e-31
   stat_significance: significant
   effect_allele: C
-  effect_size: -0.0978
+  effect_size: -0.0977725
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
-    additive dosage
+    millimetres of mercury of corneal resistance factor per copy of the allele the table names; linear regression
+    on additive dosage
   study_design: gwas
   statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
-  curator: claude-opus-5
-- note: pmid-32716492
-  quote: q768
-  role: replication
-  trait: corneal_resistance_factor
-  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
-  ancestry:
-  - EUR
-  p_value: 1.855e-05
-  p_value_num: 1.855e-05
-  effect_allele: C
-  effect_size: -0.1266
-  effect_measure: beta
-  effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the allele the table names
-  study_design: gwas
-  statistical_test: replication of the independent spots; Supplementary Table 8
   curator: claude-opus-5

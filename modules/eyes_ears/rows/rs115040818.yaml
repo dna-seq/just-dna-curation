@@ -39,8 +39,8 @@ genotypes:
     of mercury of corneal resistance factor (P = 2.6e-15) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 4 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    one here, on about 4 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: C/T
   state: neutral
   phenotype: 'Corneal stiffness 1 C (−0.1384 mmHg/copy)'
@@ -51,9 +51,9 @@ genotypes:
     went with −0.1384 millimetres of mercury of corneal resistance factor (P = 2.6e-15) — the same unit as an eye
     pressure reading, where most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk
     and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C
-    version is the less common one here, on about 4 % of chromosomes. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds.
+    version is the less common one here, on about 4 % of chromosomes in the study. This is an average difference
+    between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures
+    this directly in seconds.
 - genotype: T/T
   state: neutral
   phenotype: 'Corneal stiffness: 0 C copies'
@@ -64,8 +64,8 @@ genotypes:
     of mercury of corneal resistance factor (P = 2.6e-15) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 4 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    one here, on about 4 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q301

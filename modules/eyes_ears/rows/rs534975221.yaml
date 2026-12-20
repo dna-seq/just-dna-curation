@@ -37,8 +37,9 @@ genotypes:
     of mercury of corneal resistance factor (P = 7.5e-18) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was not among the spots re-tested in the other two groups of people, so nothing is
     known about whether it holds up elsewhere; that is not the same as its having failed. The A version is the
-    less common one here, on about 1 % of chromosomes. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    less common one here, on about 1 % of chromosomes in the study. This is an average difference between groups:
+    it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds.
 - genotype: A/G
   state: neutral
   phenotype: 'Corneal stiffness 1 A (−0.3386 mmHg/copy)'
@@ -49,9 +50,9 @@ genotypes:
     with −0.3386 millimetres of mercury of corneal resistance factor (P = 7.5e-18) — the same unit as an eye
     pressure reading, where most adults sit near 11. It was not among the spots re-tested in the other two groups
     of people, so nothing is known about whether it holds up elsewhere; that is not the same as its having failed.
-    The A version is the less common one here, on about 1 % of chromosomes. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds.
+    The A version is the less common one here, on about 1 % of chromosomes in the study. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds.
 - genotype: G/G
   state: neutral
   phenotype: 'Corneal stiffness: 0 A copies'
@@ -62,8 +63,9 @@ genotypes:
     of mercury of corneal resistance factor (P = 7.5e-18) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was not among the spots re-tested in the other two groups of people, so nothing is
     known about whether it holds up elsewhere; that is not the same as its having failed. The A version is the
-    less common one here, on about 1 % of chromosomes. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    less common one here, on about 1 % of chromosomes in the study. This is an average difference between groups:
+    it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds.
 studies:
 - note: pmid-32716492
   quote: q208

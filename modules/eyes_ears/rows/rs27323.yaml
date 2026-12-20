@@ -36,8 +36,8 @@ genotypes:
     that energy it soaks up. In UK Biobank each copy of the G version went with +0.1142 millimetres of mercury of
     corneal hysteresis (P = 5.2e-60) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The G version is the less common one here, on about 39 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
+    survive the study's own stricter test. The G version is the less common one here, on about 39 % of chromosomes
+    in the study. This is an average difference between groups: it cannot tell you your own measurement and it is
     not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: A/G
   state: neutral
@@ -49,8 +49,8 @@ genotypes:
     millimetres of mercury of corneal hysteresis (P = 5.2e-60) — the same unit as an eye pressure reading, where
     most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there strongly enough to survive the study's own stricter test. The G version is the less common one here, on
-    about 39 % of chromosomes. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    about 39 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
+    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: A/A
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
@@ -60,8 +60,8 @@ genotypes:
     that energy it soaks up. In UK Biobank each copy of the G version went with +0.1142 millimetres of mercury of
     corneal hysteresis (P = 5.2e-60) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The G version is the less common one here, on about 39 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
+    survive the study's own stricter test. The G version is the less common one here, on about 39 % of chromosomes
+    in the study. This is an average difference between groups: it cannot tell you your own measurement and it is
     not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492

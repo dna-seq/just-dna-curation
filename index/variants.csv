@@ -100,7 +100,7 @@ rs143384,bodybuilding,yes,,yes,re-tiered,B
 rs143384,sleep_rhythm_quirks,no,,yes,added,B
 rs151765,big_five_personality_snps,no,,yes,added,A
 rs152446,eyes_ears,no,,yes,added,A
-rs154001,eyes_ears,no,,yes,added,A
+rs154001,eyes_ears,no,,yes,added,B
 rs155646,big_five_personality_snps,no,,yes,added,A
 rs157333,coronary,yes,B,no,,
 rs161231,coronary,yes,B,no,,
@@ -286,7 +286,7 @@ rs437021,big_five_personality_snps,no,,yes,added,B
 rs438568,gut_liver_teeth,no,,yes,added,A
 rs440150,lipidmetabolism,yes,B,yes,kept,B
 rs440454,gut_liver_teeth,no,,yes,added,C
-rs448203,eyes_ears,no,,yes,added,A
+rs448203,eyes_ears,no,,yes,added,B
 rs448265,eyes_ears,no,,yes,added,A
 rs463291,big_five_personality_snps,no,,yes,added,B
 rs465002,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -517,7 +517,7 @@ rs821429,skin_looks,no,,yes,added,A
 rs824205,vo2max,yes,C,yes,kept,C
 rs830627,sleep_rhythm_quirks,no,,yes,added,B
 rs838133,lipidmetabolism,yes,B,yes,kept,B
-rs840464,eyes_ears,no,,yes,added,B
+rs840464,eyes_ears,no,,yes,added,A
 rs847148,gut_liver_teeth,no,,yes,added,B
 rs848092,gut_liver_teeth,no,,yes,added,B
 rs848293,sleep_rhythm_quirks,no,,yes,added,B
@@ -710,7 +710,7 @@ rs1192415,eyes_ears,no,,yes,added,A
 rs1196760,lipidmetabolism,yes,B,yes,kept,B
 rs1198594,big_five_personality_snps,no,,yes,added,B
 rs1200105,eyes_ears,no,,yes,added,A
-rs1200108,eyes_ears,no,,yes,added,A
+rs1200108,eyes_ears,no,,yes,added,B
 rs1200114,eyes_ears,no,,yes,added,A
 rs1206035,eyes_ears,no,,yes,added,B
 rs1211836,lipidmetabolism,yes,B,yes,kept,B
@@ -1406,7 +1406,7 @@ rs2498527,gut_liver_teeth,no,,yes,added,B
 rs2501290,gut_liver_teeth,no,,yes,added,B
 rs2503099,big_five_personality_snps,no,,yes,added,B
 rs2505344,sleep_rhythm_quirks,no,,yes,added,B
-rs2505507,eyes_ears,no,,yes,added,A
+rs2505507,eyes_ears,no,,yes,added,B
 rs2505559,gut_liver_teeth,no,,yes,added,B
 rs2509808,big_five_personality_snps,no,,yes,added,A
 rs2509902,lipidmetabolism,yes,B,yes,kept,B
@@ -1549,7 +1549,7 @@ rs2862928,gut_liver_teeth,no,,yes,added,C
 rs2871865,bodybuilding,no,,yes,added,B
 rs2871960,bodybuilding,yes,,yes,re-tiered,B
 rs2874890,gut_liver_teeth,no,,yes,added,B
-rs2875238,eyes_ears,no,,yes,added,B
+rs2875238,eyes_ears,no,,yes,added,A
 rs2879813,eyes_ears,no,,yes,added,A
 rs2885697,bodybuilding,no,,yes,added,B
 rs2891168,coronary,yes,A,no,,
@@ -1647,7 +1647,7 @@ rs3734572,big_five_personality_snps,yes,,yes,re-tiered,A
 rs3735569,lipidmetabolism,yes,B,yes,kept,B
 rs3739020,lipidmetabolism,yes,B,yes,kept,B
 rs3739776,big_five_personality_snps,no,,yes,added,B
-rs3740685,eyes_ears,no,,yes,added,A
+rs3740685,eyes_ears,no,,yes,added,B
 rs3745516,gut_liver_teeth,no,,yes,added,B
 rs3745780,big_five_personality_snps,no,,yes,added,B
 rs3746778,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -2010,7 +2010,7 @@ rs4841411,big_five_personality_snps,yes,,yes,re-tiered,C
 rs4841662,big_five_personality_snps,yes,,yes,re-tiered,C
 rs4843407,gut_liver_teeth,no,,yes,added,B
 rs4846306,eyes_ears,no,,yes,added,B
-rs4846476,eyes_ears,no,,yes,added,B
+rs4846476,eyes_ears,no,,yes,added,A
 rs4846913,lipidmetabolism,yes,A,yes,re-tiered,B
 rs4847406,big_five_personality_snps,no,,yes,added,B
 rs4848406,eyes_ears,no,,yes,added,A
@@ -2050,7 +2050,7 @@ rs4925825,big_five_personality_snps,no,,yes,added,B
 rs4930390,big_five_personality_snps,no,,yes,added,B
 rs4934932,lipidmetabolism,yes,B,yes,kept,B
 rs4937206,big_five_personality_snps,no,,yes,added,B
-rs4938174,eyes_ears,no,,yes,added,B
+rs4938174,eyes_ears,no,,yes,added,A
 rs4938809,coronary,yes,B,no,,
 rs4940694,gut_liver_teeth,no,,yes,added,C
 rs4947249,lipidmetabolism,yes,B,yes,kept,B
@@ -3575,7 +3575,7 @@ rs11656743,lipidmetabolism,yes,B,yes,kept,B
 rs11657730,vo2max,yes,C,yes,kept,C
 rs11657987,lipidmetabolism,yes,B,yes,kept,B
 rs11659508,big_five_personality_snps,no,,yes,added,A
-rs11659764,eyes_ears,no,,yes,added,A
+rs11659764,eyes_ears,no,,yes,added,S
 rs11661202,big_five_personality_snps,yes,,yes,re-tiered,C
 rs11663411,coronary,yes,B,no,,
 rs11663903,big_five_personality_snps,no,,yes,added,B
@@ -3681,7 +3681,7 @@ rs11903480,eyes_ears,no,,yes,added,B
 rs11903847,lipidmetabolism,yes,A,yes,re-tiered,B
 rs11916360,big_five_personality_snps,no,,yes,added,B
 rs11916858,big_five_personality_snps,no,,yes,added,B
-rs11917483,eyes_ears,no,,yes,added,A
+rs11917483,eyes_ears,no,,yes,added,B
 rs11923081,eyes_ears,no,,yes,added,B
 rs11928162,vo2max,yes,C,yes,kept,C
 rs11934065,big_five_personality_snps,no,,yes,added,B
@@ -4318,7 +4318,7 @@ rs28655666,big_five_personality_snps,yes,,yes,re-tiered,C
 rs28657030,gut_liver_teeth,no,,yes,added,C
 rs28658282,sleep_rhythm_quirks,no,,yes,added,B
 rs28663472,gut_liver_teeth,no,,yes,added,B
-rs28667150,eyes_ears,no,,yes,added,A
+rs28667150,eyes_ears,no,,yes,added,B
 rs28676539,big_five_personality_snps,no,,yes,added,B
 rs28680958,big_five_personality_snps,no,,yes,added,B
 rs28687959,lipidmetabolism,yes,B,yes,kept,B
@@ -4902,7 +4902,7 @@ rs72745974,gut_liver_teeth,no,,yes,added,B
 rs72748935,gut_liver_teeth,no,,yes,added,B
 rs72749502,lipidmetabolism,yes,B,yes,kept,B
 rs72753260,big_five_personality_snps,no,,yes,added,A
-rs72755233,eyes_ears,no,,yes,added,A
+rs72755233,eyes_ears,no,,yes,added,B
 rs72760500,gut_liver_teeth,no,,yes,added,B
 rs72762969,big_five_personality_snps,no,,yes,added,B
 rs72763605,big_five_personality_snps,no,,yes,added,B
@@ -5303,7 +5303,7 @@ rs117974417,gut_liver_teeth,no,,yes,added,B
 rs118012641,big_five_personality_snps,no,,yes,added,A
 rs118045325,vo2max,yes,C,yes,kept,C
 rs118162691,skin_looks,no,,yes,added,A
-rs121908120,eyes_ears,no,,yes,added,A
+rs121908120,eyes_ears,no,,yes,added,B
 rs121908120,gut_liver_teeth,no,,yes,added,C
 rs121908120,skin_looks,no,,yes,added,B
 rs121909550,thrombophilia,yes,S,yes,kept,S
@@ -5365,7 +5365,7 @@ rs141773782,eyes_ears,no,,yes,added,B
 rs141783576,gut_liver_teeth,no,,yes,added,C
 rs141951483,eyes_ears,no,,yes,added,B
 rs142385484,lipidmetabolism,yes,A,yes,re-tiered,B
-rs142493024,eyes_ears,no,,yes,added,A
+rs142493024,eyes_ears,no,,yes,added,B
 rs142556838,vo2max,yes,A,yes,re-tiered,B
 rs142662688,eyes_ears,no,,yes,added,B
 rs142720914,lipidmetabolism,yes,B,yes,re-tiered,S

@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1 (pmid-32716492#q48):
   the table prints T at frequency 0.810299, beta 0.171877 mmHg per copy, standard error 0.00879447, P 6.7e-91, in UK
-  Biobank. Written here for the less common C, beta -0.1719. Re-tested in EPIC-Norfolk and TwinsUK pooled,
+  Biobank. Written here for the less common G, beta -0.1719. Re-tested in EPIC-Norfolk and TwinsUK pooled,
   independent of UK Biobank (pmid-32716492#q509): beta 0.1773, P 0.005134, same direction at P below 0.05 but not
   surviving the study's own correction: tier A. Also an independent spot for corneal resistance factor (beta
   0.224425 mmHg per copy for T, P 6.9e-134), whose replication there is nominal: both measurements are kept on this
@@ -18,7 +18,7 @@ tier:
   - pmid-32716492#q48
   - pmid-32716492#q509
 effect:
-  effect_allele: C
+  effect_allele: G
   effect_size: -0.1719
   effect_measure: beta
   effect_unit: >-
@@ -31,45 +31,46 @@ effect:
   cites:
   - pmid-32716492#q48
 genotypes:
-- genotype: C/C
+- genotype: G/G
   state: neutral
-  phenotype: 'Corneal cushioning 2 C (−0.1719 mmHg/copy)'
+  phenotype: 'Corneal cushioning 2 G (−0.1719 mmHg/copy)'
   conclusion: >-
-    At this spot near the FNDC3B gene you carry two copies of the C version. The cornea is the clear front of your
+    At this spot near the FNDC3B gene you carry two copies of the G version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the C version went with −0.1719 millimetres of mercury of
+    that energy it soaks up. In UK Biobank each copy of the G version went with −0.1719 millimetres of mercury of
     corneal hysteresis (P = 6.7e-91) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The C version is the less common one here, on about 19 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
-    resistance factor, by −0.2244 millimetres of mercury per copy of the same version.
-- genotype: C/T
+    enough to survive the study's own stricter test. The G version is the less common one here, on about 19 % of
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
+    moves corneal resistance factor, by −0.2244 millimetres of mercury per copy of the same version.
+- genotype: G/T
   state: neutral
-  phenotype: 'Corneal cushioning 1 C (−0.1719 mmHg/copy)'
+  phenotype: 'Corneal cushioning 1 G (−0.1719 mmHg/copy)'
   conclusion: >-
-    At this spot near the FNDC3B gene you carry one copy of the C version and one of the T version. The cornea is
+    At this spot near the FNDC3B gene you carry one copy of the G version and one of the T version. The cornea is
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the C version went with −0.1719
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the G version went with −0.1719
     millimetres of mercury of corneal hysteresis (P = 6.7e-91) — the same unit as an eye pressure reading, where
     most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 19 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot
-    also moves corneal resistance factor, by −0.2244 millimetres of mercury per copy of the same version.
+    there, though not strongly enough to survive the study's own stricter test. The G version is the less common
+    one here, on about 19 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    The same spot also moves corneal resistance factor, by −0.2244 millimetres of mercury per copy of the same
+    version.
 - genotype: T/T
   state: neutral
-  phenotype: 'Corneal cushioning: 0 C copies'
+  phenotype: 'Corneal cushioning: 0 G copies'
   conclusion: >-
     At this spot near the FNDC3B gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the C version went with −0.1719 millimetres of mercury of
+    that energy it soaks up. In UK Biobank each copy of the G version went with −0.1719 millimetres of mercury of
     corneal hysteresis (P = 6.7e-91) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The C version is the less common one here, on about 19 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
-    resistance factor, by −0.2244 millimetres of mercury per copy of the same version.
+    enough to survive the study's own stricter test. The G version is the less common one here, on about 19 % of
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
+    moves corneal resistance factor, by −0.2244 millimetres of mercury per copy of the same version.
 studies:
 - note: pmid-32716492
   quote: q48
@@ -81,7 +82,7 @@ studies:
   p_value: 6.7e-91
   p_value_num: 6.7e-91
   stat_significance: significant
-  effect_allele: C
+  effect_allele: G
   effect_size: -0.1719
   effect_measure: beta
   effect_unit: >-
@@ -117,7 +118,7 @@ studies:
   p_value: 6.9e-134
   p_value_num: 6.9e-134
   stat_significance: significant
-  effect_allele: C
+  effect_allele: G
   effect_size: -0.2244
   effect_measure: beta
   effect_unit: >-

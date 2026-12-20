@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   An independently associated spot of Simcoe 2020 for corneal resistance factor, Supplementary Table 2
   (pmid-32716492#q254): the table prints T at frequency 0.606574, beta -0.0462585 mmHg per copy, standard error
-  0.00761903, P 1.6e-09, in UK Biobank. Written here for the less common A, beta 0.0463. Re-tested in EPIC-Norfolk
+  0.00761903, P 1.6e-09, in UK Biobank. Written here for the less common C, beta 0.0463. Re-tested in EPIC-Norfolk
   and TwinsUK pooled, independent of UK Biobank (pmid-32716492#q711): beta -0.0698, P 0.008925, same direction at P
   below 0.05 but not surviving the study's own correction: tier A. No weight. Gene: the nearest one the table names,
   a label.
@@ -16,7 +16,7 @@ tier:
   - pmid-32716492#q254
   - pmid-32716492#q711
 effect:
-  effect_allele: A
+  effect_allele: C
   effect_size: 0.0463
   effect_measure: beta
   effect_unit: >-
@@ -29,43 +29,43 @@ effect:
   cites:
   - pmid-32716492#q254
 genotypes:
-- genotype: A/A
+- genotype: C/C
   state: neutral
-  phenotype: 'Corneal stiffness 2 A (+0.0463 mmHg/copy)'
+  phenotype: 'Corneal stiffness 2 C (+0.0463 mmHg/copy)'
   conclusion: >-
-    At this spot near the KAT2B gene you carry two copies of the A version. The cornea is the clear front of your
+    At this spot near the KAT2B gene you carry two copies of the C version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
-    strongly it resists changing shape. In UK Biobank each copy of the A version went with +0.0463 millimetres of
+    strongly it resists changing shape. In UK Biobank each copy of the C version went with +0.0463 millimetres of
     mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The A version is the less common
-    one here, on about 39 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: A/T
+    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
+    one here, on about 39 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+- genotype: C/T
   state: neutral
-  phenotype: 'Corneal stiffness 1 A (+0.0463 mmHg/copy)'
+  phenotype: 'Corneal stiffness 1 C (+0.0463 mmHg/copy)'
   conclusion: >-
-    At this spot near the KAT2B gene you carry one copy of the A version and one of the T version. The cornea is
+    At this spot near the KAT2B gene you carry one copy of the C version and one of the T version. The cornea is
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the A version went
+    resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the C version went
     with +0.0463 millimetres of mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye
     pressure reading, where most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk
-    and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The A
-    version is the less common one here, on about 39 % of chromosomes. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds.
+    and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C
+    version is the less common one here, on about 39 % of chromosomes in the study. This is an average difference
+    between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures
+    this directly in seconds.
 - genotype: T/T
   state: neutral
-  phenotype: 'Corneal stiffness: 0 A copies'
+  phenotype: 'Corneal stiffness: 0 C copies'
   conclusion: >-
     At this spot near the KAT2B gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
-    strongly it resists changing shape. In UK Biobank each copy of the A version went with +0.0463 millimetres of
+    strongly it resists changing shape. In UK Biobank each copy of the C version went with +0.0463 millimetres of
     mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The A version is the less common
-    one here, on about 39 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
+    one here, on about 39 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q254
@@ -77,7 +77,7 @@ studies:
   p_value: 1.6e-09
   p_value_num: 1.6e-09
   stat_significance: significant
-  effect_allele: A
+  effect_allele: C
   effect_size: 0.0463
   effect_measure: beta
   effect_unit: >-

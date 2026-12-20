@@ -1,79 +1,103 @@
 rsid: rs11659764
 gene: TCF4
-group: corneal_biomechanics_lead
-trait: corneal_hysteresis
+group: fuchs_lead
+trait: fuchs_dystrophy
 verdict: added
 verdict_reason: >-
-  An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1
-  (pmid-32716492#q184): the table prints T at frequency 0.946851, beta 0.280738 mmHg per copy, standard error
-  0.0155017, P 2e-77, in UK Biobank. Written here for the less common A, beta -0.2807. Re-tested in EPIC-Norfolk and
-  TwinsUK pooled, independent of UK Biobank (pmid-32716492#q645): beta 0.2263, P 7.644e-06, same direction and
-  surviving the study's own correction: tier A. Also an independent spot for corneal resistance factor (beta
-  0.326568 mmHg per copy for T, P 3.9e-92), whose replication there is corrected: both measurements are kept on this
-  one row, each with its own replication, and the site is counted once. No weight. Gene: the nearest one the table
-  names, a label.
+  A genome-wide significant locus of Gorman 2024 for Fuchs dystrophy, Table 2 (pmid-38582945#q24): A against T, frequency
+  0.05, OR 7.15 (6.60-7.74), P 8.60 × 10−509. By cohort (Supplementary Data 3, pmid-38582945#q36): MVP European OR 6.41, P
+  9.40E-360; Afshari 2017, external, OR 10.78, P 2.3e-157. Genome-wide significant in MVP European, African and Hispanic participants
+  and in Afshari, each alone: tier S. It tags the untyped CTG18.1 repeat (pmid-38582945#q7, pmid-38582945#q6); no repeat status
+  is inferred. No weight. Gene: the paper's predicted causal gene, a label.
 tier:
-  value: A
+  value: S
+  cites:
+  - pmid-38582945#q36
+  - pmid-38582945#q4
+  - pmid-38582945#q10
+  - pmid-38582945#q11
+  - pmid-38582945#q12
+flags:
+- token: locus_overlap:corneal_hysteresis
   cites:
   - pmid-32716492#q184
-  - pmid-32716492#q645
+- token: locus_overlap:corneal_resistance_factor
+  cites:
+  - pmid-32716492#q438
 effect:
   effect_allele: A
-  effect_size: -0.2807
-  effect_measure: beta
-  effect_unit: >-
-    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
-    dosage in UK Biobank
-  effect_model: per_allele
-  oriented_from: T
-  direction: lower
+  effect_size: 7.15
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_model: unknown
+  direction: higher
   weight_scale: none
   cites:
-  - pmid-32716492#q184
+  - pmid-38582945#q24
+  - pmid-38582945#q3
 genotypes:
 - genotype: A/A
-  state: neutral
-  phenotype: 'Corneal cushioning 2 A (−0.2807 mmHg/copy)'
+  state: risk
+  phenotype: 'Higher Fuchs odds: 2 A (×7.15)'
   conclusion: >-
-    At this spot near the TCF4 gene you carry two copies of the A version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the A version went with −0.2807 millimetres of mercury of
-    corneal hysteresis (P = 2e-77) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The A version is the less common one here, on about 5 % of chromosomes.
-    This is an average difference between groups: it cannot tell you your own measurement and it is not a
-    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
-    factor, by −0.3266 millimetres of mercury per copy of the same version.
+    At this spot near the TCF4 gene you carry two copies of the A version. Fuchs dystrophy slowly clouds the cornea, the clear
+    front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version went
+    with 7.15 times the odds of the disease against the T version (P below 1e-300); above 1 means higher odds, below 1 lower.
+    It was found separately in people of European, African and Hispanic ancestry. The A version is the less common one, on
+    about 5 % of chromosomes. This spot is a marker for a repeated stretch of DNA in the TCF4 gene that is thought to drive
+    the disease; this result does not read the repeat itself, so some carriers have a normal-length repeat and some people
+    without the marker have a long one. It gives no separate figure for two copies. Since you carry it, mention this result
+    at your next eye check. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
 - genotype: A/T
-  state: neutral
-  phenotype: 'Corneal cushioning 1 A (−0.2807 mmHg/copy)'
+  state: risk
+  phenotype: 'Higher Fuchs odds: 1 A (×7.15)'
   conclusion: >-
-    At this spot near the TCF4 gene you carry one copy of the A version and one of the T version. The cornea is
-    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the A version went with −0.2807
-    millimetres of mercury of corneal hysteresis (P = 2e-77) — the same unit as an eye pressure reading, where
-    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there strongly enough to survive the study's own stricter test. The A version is the less common one here, on
-    about 5 % of chromosomes. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
-    moves corneal resistance factor, by −0.3266 millimetres of mercury per copy of the same version.
+    At this spot near the TCF4 gene you carry one copy of the A version and one of the T version. Fuchs dystrophy slowly clouds
+    the cornea, the clear front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without,
+    the A version went with 7.15 times the odds of the disease against the T version (P below 1e-300); above 1 means higher
+    odds, below 1 lower. It was found separately in people of European, African and Hispanic ancestry. The A version is the
+    less common one, on about 5 % of chromosomes. This spot is a marker for a repeated stretch of DNA in the TCF4 gene that
+    is thought to drive the disease; this result does not read the repeat itself, so some carriers have a normal-length repeat
+    and some people without the marker have a long one. It gives no separate figure for two copies. Since you carry it, mention
+    this result at your next eye check. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
 - genotype: T/T
   state: neutral
-  phenotype: 'Corneal cushioning: 0 A copies'
+  phenotype: 'Fuchs dystrophy odds: 0 A copies'
   conclusion: >-
-    At this spot near the TCF4 gene you carry two copies of the T version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the A version went with −0.2807 millimetres of mercury of
-    corneal hysteresis (P = 2e-77) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The A version is the less common one here, on about 5 % of chromosomes.
-    This is an average difference between groups: it cannot tell you your own measurement and it is not a
-    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
-    factor, by −0.3266 millimetres of mercury per copy of the same version.
+    At this spot near the TCF4 gene you carry two copies of the T version. Fuchs dystrophy slowly clouds the cornea, the clear
+    front of the eye, mostly after middle age. In a study of 3,655 people with it and 254,909 without, the A version went
+    with 7.15 times the odds of the disease against the T version (P below 1e-300); above 1 means higher odds, below 1 lower.
+    It was found separately in people of European, African and Hispanic ancestry. The A version is the less common one, on
+    about 5 % of chromosomes. This spot is a marker for a repeated stretch of DNA in the TCF4 gene that is thought to drive
+    the disease; this result does not read the repeat itself, so some carriers have a normal-length repeat and some people
+    without the marker have a long one. It gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
 studies:
+- note: pmid-38582945
+  quote: q24
+  role: anchor
+  trait: fuchs_dystrophy
+  population: Million Veteran Program (European ancestry) and Afshari 2017 (European)
+  ancestry:
+  - EUR
+  p_value: 8.60 × 10−509
+  p_value_num: 1.0e-300
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 7.15
+  effect_measure: OR
+  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  ci: 6.60-7.74
+  study_design: gwas_meta_analysis
+  statistical_test: >-
+    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+  sample_size: 258564
+  sample_unit: individuals
+  n_cases: 3655
+  curator: claude-opus-5-5
 - note: pmid-32716492
   quote: q184
-  role: anchor
+  role: other
   trait: corneal_hysteresis
   population: UK Biobank, European ancestry
   ancestry:
@@ -81,31 +105,14 @@ studies:
   p_value: 2e-77
   p_value_num: 2e-77
   stat_significance: significant
-  effect_allele: A
-  effect_size: -0.2807
+  effect_allele: T
+  effect_size: 0.280738
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
-    dosage
+    millimetres of mercury of corneal hysteresis per copy of the allele the table names; linear regression on
+    additive dosage
   study_design: gwas
   statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
-  curator: claude-opus-5
-- note: pmid-32716492
-  quote: q645
-  role: replication
-  trait: corneal_hysteresis
-  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
-  ancestry:
-  - EUR
-  p_value: 7.644e-06
-  p_value_num: 7.644e-06
-  effect_allele: T
-  effect_size: 0.2263
-  effect_measure: beta
-  effect_unit: >-
-    millimetres of mercury of corneal hysteresis per copy of the allele the table names
-  study_design: gwas
-  statistical_test: replication of the independent spots; Supplementary Table 7
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q438
@@ -117,12 +124,12 @@ studies:
   p_value: 3.9e-92
   p_value_num: 3.9e-92
   stat_significance: significant
-  effect_allele: A
-  effect_size: -0.3266
+  effect_allele: T
+  effect_size: 0.326568
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
-    additive dosage
+    millimetres of mercury of corneal resistance factor per copy of the allele the table names; linear regression
+    on additive dosage
   study_design: gwas
   statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
   curator: claude-opus-5

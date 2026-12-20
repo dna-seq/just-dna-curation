@@ -8,17 +8,12 @@ verdict_reason: >-
   (pmid-32716492#q313): the table prints C at frequency 0.409173, beta -0.0633871 mmHg per copy, standard error
   0.00757926, P 2.4e-17, in UK Biobank. Re-tested in EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
   (pmid-32716492#q769): beta -0.0636, P 0.01566, same direction at P below 0.05 but not surviving the study's own
-  correction: tier A. An C/G pair at a frequency near one half: the effect allele is kept as the source prints it
-  and the row is flagged strand_unconfirmed. No weight. Gene: the nearest one the table names, a label.
+  correction: tier A. No weight. Gene: the nearest one the table names, a label.
 tier:
   value: A
   cites:
   - pmid-32716492#q313
   - pmid-32716492#q769
-flags:
-- token: strand_unconfirmed
-  cites:
-  - pmid-32716492#q313
 effect:
   effect_allele: C
   effect_size: -0.0634
@@ -42,33 +37,33 @@ genotypes:
     of mercury of corneal resistance factor (P = 2.4e-17) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 41 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-- genotype: C/G
+    one here, on about 41 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+- genotype: C/T
   state: neutral
   phenotype: 'Corneal stiffness 1 C (−0.0634 mmHg/copy)'
   conclusion: >-
-    At this spot near the TRAF3IP2 gene you carry one copy of the C version and one of the G version. The cornea
+    At this spot near the TRAF3IP2 gene you carry one copy of the C version and one of the T version. The cornea
     is the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and
     corneal resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the C version
     went with −0.0634 millimetres of mercury of corneal resistance factor (P = 2.4e-17) — the same unit as an eye
     pressure reading, where most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk
     and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C
-    version is the less common one here, on about 41 % of chromosomes. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds.
-- genotype: G/G
+    version is the less common one here, on about 41 % of chromosomes in the study. This is an average difference
+    between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures
+    this directly in seconds.
+- genotype: T/T
   state: neutral
   phenotype: 'Corneal stiffness: 0 C copies'
   conclusion: >-
-    At this spot near the TRAF3IP2 gene you carry two copies of the G version. The cornea is the clear front of
+    At this spot near the TRAF3IP2 gene you carry two copies of the T version. The cornea is the clear front of
     your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is
     how strongly it resists changing shape. In UK Biobank each copy of the C version went with −0.0634 millimetres
     of mercury of corneal resistance factor (P = 2.4e-17) — the same unit as an eye pressure reading, where most
     adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 41 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    one here, on about 41 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q313

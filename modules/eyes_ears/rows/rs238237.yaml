@@ -37,8 +37,8 @@ genotypes:
     corneal hysteresis (P = 7.2e-36) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
     enough to survive the study's own stricter test. The G version is the less common one here, on about 20 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds.
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: A/G
   state: neutral
   phenotype: 'Corneal cushioning 1 G (+0.1022 mmHg/copy)'
@@ -49,8 +49,8 @@ genotypes:
     millimetres of mercury of corneal hysteresis (P = 7.2e-36) — the same unit as an eye pressure reading, where
     most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there, though not strongly enough to survive the study's own stricter test. The G version is the less common
-    one here, on about 20 % of chromosomes. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    one here, on about 20 % of chromosomes in the study. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: A/A
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
@@ -61,8 +61,8 @@ genotypes:
     corneal hysteresis (P = 7.2e-36) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
     enough to survive the study's own stricter test. The G version is the less common one here, on about 20 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
-    not a diagnosis, and an eye clinic measures this directly in seconds.
+    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q166

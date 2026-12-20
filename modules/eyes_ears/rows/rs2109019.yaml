@@ -38,8 +38,8 @@ genotypes:
     that energy it soaks up. In UK Biobank each copy of the A version went with −0.0729 millimetres of mercury of
     corneal hysteresis (P = 1.6e-18) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The A version is the less common one here, on about 21 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
+    survive the study's own stricter test. The A version is the less common one here, on about 21 % of chromosomes
+    in the study. This is an average difference between groups: it cannot tell you your own measurement and it is
     not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
     resistance factor, by −0.0869 millimetres of mercury per copy of the same version.
 - genotype: A/C
@@ -52,9 +52,9 @@ genotypes:
     millimetres of mercury of corneal hysteresis (P = 1.6e-18) — the same unit as an eye pressure reading, where
     most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
     there strongly enough to survive the study's own stricter test. The A version is the less common one here, on
-    about 21 % of chromosomes. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
-    moves corneal resistance factor, by −0.0869 millimetres of mercury per copy of the same version.
+    about 21 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
+    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot
+    also moves corneal resistance factor, by −0.0869 millimetres of mercury per copy of the same version.
 - genotype: C/C
   state: neutral
   phenotype: 'Corneal cushioning: 0 A copies'
@@ -64,8 +64,8 @@ genotypes:
     that energy it soaks up. In UK Biobank each copy of the A version went with −0.0729 millimetres of mercury of
     corneal hysteresis (P = 1.6e-18) — the same unit as an eye pressure reading, where most adults sit near 11. It
     was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
-    survive the study's own stricter test. The A version is the less common one here, on about 21 % of
-    chromosomes. This is an average difference between groups: it cannot tell you your own measurement and it is
+    survive the study's own stricter test. The A version is the less common one here, on about 21 % of chromosomes
+    in the study. This is an average difference between groups: it cannot tell you your own measurement and it is
     not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal
     resistance factor, by −0.0869 millimetres of mercury per copy of the same version.
 studies:
