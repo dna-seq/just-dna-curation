@@ -2,6 +2,8 @@
 
 ## 20 December · Mixed tables and regeneration
 
+Verified the three updated mixed rows from 9f312b87 on the production registry. Both Lipid groups now distinguish their endpoints. Bodybuilding grip has a single trait ID but the conclusions split into two raw and two weight-relative measurements. Check all three groups against the displayed findings, since the README counts refer to the full module. Lite f97656d adds the template label. Rebuilt pairs and proxy checks still pending.
+
 [Request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653000219). Lite asked for 12 production pairs with manifests by private delivery, ETA requested by 01:04 UTC. Done when refreshed HTML passes both genome checks for each module, both downloads are verified and the board points to them. The 77b87300 README update alone does not close this.
 
 Scanned 15,564 genotype rows in 74 category groups across 12 exports at 77b87300. The 73 named categories have exact README labels. Coronary has a blank category and one matching disease row. Two Lipid tables carry multiple trait IDs. Older findings have six LDL, four HDL and five triglyceride loci. Rare strong changes have nine coronary and one LDL (rs11591147). Require explicit trait keys or split tables. Do not equate a single ID with a single measurement. Five groups lack IDs (power athletes, beat, walking pace, training gain and athlete status). Match by phenotype and evidence.
