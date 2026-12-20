@@ -42,9 +42,15 @@ Two different things, never merged (model-reviewer 653037410):
 
 ## What the module must never say
 
-- **A limited panel never proves a normal gene.** The CYP2C19 panel reads four sites; a *1/*1 call from it means no tested
-  change was found, not that the gene works normally. Every such result says so in those words. The same holds for every
-  gene here (the rule `statin_response` already follows for SLCO1B1).
+- **A limited panel never proves a normal gene.** Two counts that are not the same (model-reviewer 653046163): the
+  imported panel README names **four scope SNPs**, while `haplotypes.csv` defines its alleles over **five distinct
+  sites** — the four (rs4244285 for *2, rs4986893 for *3, rs28399504 for *4, rs12248560 for *17) plus rs3758581 G,
+  which PharmVar's *1 definition carries and which *3, *4 and *17 also require here.
+  The alleles this panel can call are therefore **\*1, \*2, \*3, \*4 and \*17, and no others**; every other CYP2C19
+  allele is invisible to it, including the rare no-function ones CPIC names (\*5 to \*8 among them), one of which,
+  \*8, the guideline cites by name in its stroke evidence.
+  A *1/*1 call from it means no tested change was found, not that the gene works normally. Every such result says so in
+  those words. The same holds for every gene here (the rule `statin_response` already follows for SLCO1B1).
 - **A gene the file did not read is unknown**, never normal and never omitted silently.
 - **No personal advice on an unknown or ambiguous result**: what to discuss with a prescriber, never what to do.
 - **No duplicate answer.** A row is written only after its drug, clinical context and claim are compared with production
@@ -67,7 +73,9 @@ both. None carries studies, so every citation is read and quoted here.
 3. **MTHFR.** Deferred (model-reviewer 653037410): not in the first release. When it is taken up, each drug claim on its
    panel is judged on its own evidence; no blanket negative is written over the gene. Against deferring: a reader holding
    an MTHFR result from elsewhere gets no answer from us meanwhile.
-4. **Acceptance cases before production** (model-reviewer 652996398, 653037410): three independent control inputs, one
+4. **Acceptance cases before production** (model-reviewer 652996398, 653037410, 653046163): four independent control
+   inputs. One of them is a genome missing rs3758581 with the other four sites called: the module reports which calls
+   the resolver still supports and leaves an ambiguous one unknown, never guessing *1. The other three are one
    fully resolved call, one partial panel, one ambiguous two-copy result, each rendered and read. Anton's and Livia's
    genomes are read as they are: neither is expected to show all three states, since they are mutually exclusive.
    The release stops when the three indications, the allele coverage, the overlap with production `pharmgkb` and the three

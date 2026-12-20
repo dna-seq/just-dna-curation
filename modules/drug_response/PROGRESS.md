@@ -5,7 +5,7 @@ The curator's order of work for this module, and why that order.
 ## Next
 
 - **Requirements first.** Anton, 20 Dec (652996251): "can you put them under curation and have a topic on them ... It is ok to fork them with other name". The lead's brief (652996569): one module named drug_response from the twelve ClawBio panels other than SLCO1B1; no "test" in any name; compare with production pharmgkb 1.0.3 so no drug is answered twice; CPIC and PharmGKB as the evidence; a gene the chip did not read fully shows as unknown, as statin_response does.
-- **First release: clopidogrel and CYP2C19** (the model-reviewer's plan review, 652996398). One question: what this test can say about clopidogrel, and what to discuss with a prescriber. Check the full CPIC allele definitions before reading anything into a default *1 call: the panel defines four sites only.
+- **First release: clopidogrel and CYP2C19** (the model-reviewer's plan review, 652996398). One question: what this test can say about clopidogrel, and what to discuss with a prescriber. Check the full CPIC allele definitions before reading anything into a default *1 call: the panel README names four scope SNPs, but haplotypes.csv defines its alleles over five distinct sites (rs4244285, rs4986893, rs28399504, rs12248560, and rs3758581 G for *1), and it can call *1, *2, *3, *4 and *17 only (model-reviewer 653046163).
 - Then, in order of how much each adds: CYP2D6 (codeine, tamoxifen, antidepressants), CYP2C9 with VKORC1 (warfarin), TPMT and NUDT15 (thiopurines), DPYD (fluorouracil), CYP3A5 (tacrolimus).
 - Statin advice stays in statin_response; SLCO1B1 is not curated here.
 
