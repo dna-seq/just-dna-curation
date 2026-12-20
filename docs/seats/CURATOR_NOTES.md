@@ -109,3 +109,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   included, stays in the corpus note. A headline says how much of a drug is activated, never that it works.
 - Every conclusion stands alone — mechanism, indication, the guideline's advice to the prescriber with its
   conditions, the prescriber deciding — because a reader meets exactly one of them.
+- A star-allele result is the pair's predicted activity, never a count of copies: CYP2C9 *2/*2 is intermediate
+  with neither copy common, and *1/*3 is intermediate though one copy is dead. Say "your two copies together".
+- A guideline dose ceiling is not an instruction to lower a dose: where the intended dose already sits under the
+  cap nothing changes. Say the guideline sets an upper limit, never that the dose goes down.
+- A missing entry in a genome file proves nothing either way: not a reference call, not an unread site. Report a
+  place as read only where the file gives a reliable result, and keep inferred sites distinct from observed ones.
+- "Most pairs in the table are indeterminate" is a count of pairs, not of readers: rare alleles make most of the
+  pairs, common ones make most of the readers. Weight by frequency before judging what a reader will meet, and
+  say the weighting is an estimate.
+- When editing PROGRESS by replacing a span between two markers, print what the span covers first: a vertigo edit
+  on 2026-12-20 silently removed seven held items and both research-queue lines (restored as 917eaa38).
