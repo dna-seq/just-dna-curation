@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.2
+# Skin and looks, version 0.4.3
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -61,6 +61,11 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
+
+## What changed in 0.4.3
+
+- **Odds in words.** Tanning, acne, eczema and melanoma headlines read "1.12× odds" instead of "OR 1.12", and no text names
+  OR or HR. Same variants, values and tiers as 0.4.2.
 
 ## What changed in 0.4.2
 

@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.1
+# Coronary Artery Disease (coronary) — version 2.4.2
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -19,6 +19,12 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.2
+
+- **Odds in words.** Headlines read "Coronary disease: 1 T (1.10× odds/copy)" instead of "OR 1.10/copy", and no text names
+  OR or HR. Same variants, values and tiers as 2.4.1.
+- PCSK9 rs11591147 names the statin module it also appears in (`also_in:statin_response`).
 
 ## What changed in 2.4.1 (whole-genome scores)
 

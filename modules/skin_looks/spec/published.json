@@ -193,5 +193,18 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-19T01:44:41+00:00",
     "source_commit": "3a00f648"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/skin_looks@0.4.3",
+    "namespace": "test-just-dna-curation",
+    "name": "skin_looks",
+    "version": "0.4.3",
+    "owner": null,
+    "artifact_digest": "sha256:305bec54ca11d415dc20cd2c8d663bcb4e38309ed093e48fe0d1ab67ae002d06",
+    "content_signature": "sha256:0ca13e468d0259667425fdcb99ee574592f67845540acdc4e642cd505a64f34d",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-20T03:04:13+00:00",
+    "source_commit": "e6c071a5"
   }
 ]
