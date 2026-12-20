@@ -128,5 +128,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-20T22:22:24+00:00",
     "source_commit": "3f5dc265"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/eyes_ears@0.3.0",
+    "namespace": "just-dna-seq",
+    "name": "eyes_ears",
+    "version": "0.3.0",
+    "owner": null,
+    "artifact_digest": "sha256:89fcc04c8a820bc2dc2867507bb620312d06b7144de11a1adc4f329cfe154409",
+    "content_signature": "sha256:82ca0466e97030c6d6e9ea658cd9048bc72b62989293cb066433026636c07e8e",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-20T23:54:28+00:00",
+    "source_commit": "0e973e2b"
   }
 ]
