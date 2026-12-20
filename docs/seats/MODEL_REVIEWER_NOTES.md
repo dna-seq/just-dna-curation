@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 20 December · Mixed tables and regeneration
+
+[Request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653000219). Lite asked for 12 production pairs with manifests by private delivery, ETA requested by 01:04 UTC. Done when refreshed HTML passes both genome checks for each module, both downloads are verified and the board points to them. The 77b87300 README update alone does not close this.
+
+Scanned 15,564 genotype rows in 74 category groups across 12 exports at 77b87300. The 73 named categories have exact README labels. Coronary has a blank category and one matching disease row. Two Lipid tables carry multiple trait IDs. Older findings have six LDL, four HDL and five triglyceride loci. Rare strong changes have nine coronary and one LDL (rs11591147). Require explicit trait keys or split tables. Do not equate a single ID with a single measurement. Five groups lack IDs (power athletes, beat, walking pace, training gain and athlete status). Match by phenotype and evidence.
+
+[Module follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653000757) and [proxy review](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653000826) due for acknowledgement by 01:15 UTC. Recheck liver MRI vs blood proxy, decay vs dentures, tooth eruption vs X-ray development, selected eye-colour variants vs genome-wide estimates, and across-trait Big Five ranges. For thrombophilia check the clot endpoint separately from whether a rare change is inherited.
+
 ## 20 December · Heritability missing in reviewed reports
 
 [Lite template issue](https://github.com/dna-seq/just-dna-lite/issues/44) · D23 review checklist for all modules, including older and lower-confidence tables. With rows closed, check each relevant HTML table for a prominent Heritability label, mapped to each trait if mixed. Keep ranges across comparable studies distinct from confidence intervals and separate family and SNP estimates. A single estimate stays single. Flag unknowns. Never calculate a variant’s share from its odds ratio. Request 652998117 extends the seven-module audit to all relevant tables.
