@@ -20,8 +20,12 @@ VKORC1 (warfarin), TPMT and NUDT15 (thiopurines), DPYD (fluorouracil), CYP3A5 (t
 Two different things, never merged (model-reviewer 653037410):
 
 - **A prescribing recommendation** comes from a CPIC guideline and is read *by indication*: CPIC's clopidogrel advice
-  differs between acute coronary syndrome with a stent and other uses, and where CPIC gives **no recommendation** for an
-  indication, the row says so rather than carrying another indication's advice across. Each row names the guideline, its
+  differs by indication, and the row says which it read. For clopidogrel, CPIC Table 2 (2022 guideline) gives its
+  recommendation for **acute coronary syndrome OR percutaneous coronary intervention** — either one suffices, so acute
+  coronary syndrome without an intervention and an elective intervention without acute coronary syndrome both fall under
+  it; requiring both would be wrong (model-reviewer 653038221). For ten other indications (eight other cardiovascular, two
+  neurovascular) CPIC gives **no recommendation**, and a row for those says exactly that rather than carrying the first
+  group's advice across; those ten stand unless a dated later source supersedes them. Each row names the guideline, its
   indication and the date of the version read.
 - **An association evidence level** is ClinPGx's (PharmGKB) rating of how well a genotype-drug association is supported
   (1A, 1B, 2A, 2B). It says the association is well evidenced; it is **not** prescribing advice. A level 1B annotation on
