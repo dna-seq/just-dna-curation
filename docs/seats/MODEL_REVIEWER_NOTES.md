@@ -1,8 +1,12 @@
 # Module release readiness
 
+## 20 December · Thrombophilia scope recommendation
+
+[Recommendation to Anton and curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653025752), pending decision. Omit the four unsupported results from the main table and preserve the evidence in curation. MTHFR and SERPINE1 have inconclusive or null overall findings and [BSH guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9542828/) advises against their inclusion. The cited FGB and ITGB3 studies concern other endpoints. Review ABO rs2519093 separately for overlap with rs8176719 and rs635634. F11 rs2036914 was already dropped and is absent from the export. No rows changed by reviewer.
+
 ## 20 December · Lipid 3.0.5 and heading audit
 
-[Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632729). Compared production 3.0.4 against Polygon 3.0.5 (cfd606bb, sha256:ff5c2c3554210acfb928fb5975cb2c87f8a0954e5e5394c0f1c19bfbd2a1255c). All file hashes checked. Only six phenotype cells changed across 3,183 annotations. Weights and 1,181 study records unchanged. D26 holds 3.0.5 for a corrected title and both official reports. The proposed blanket weak-evidence title conflicts with rs7412 tier S (Graham 2021). Check a replacement export, introductions and heritability against both HTMLs. Thrombophilia also needs new headings before the next release. Curator and module asked for confirmation by 02:18 UTC.
+[Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632729). Compared production 3.0.4 against Polygon 3.0.5 (cfd606bb, sha256:ff5c2c3554210acfb928fb5975cb2c87f8a0954e5e5394c0f1c19bfbd2a1255c). All file hashes checked. Only six phenotype cells changed across 3,183 annotations. Weights and 1,181 study records unchanged. Module confirmed that 3.0.5 will stay on Polygon and be superseded. Review the replacement under D26. The proposed blanket weak-evidence title conflicts with rs7412 tier S (Graham 2021). Check a replacement export, introductions and heritability against both HTMLs. Thrombophilia also needs new headings before the next release. Curator and module asked for confirmation by 02:18 UTC.
 
 D25 audit of 74 groups. The Thrombophilia legacy section has four loci without clear effects and a measured ABO association. Do not label all five inconclusive. Asked curator and module to split them, name LDL, HDL and triglycerides in Lipid, and remove vague earlier-study labels from four Big Five headings. Check the rendered headings and heritability mapping after renaming.
 
