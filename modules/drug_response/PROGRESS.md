@@ -45,6 +45,60 @@ reason. The gene list only says where a duplicate is possible at all.
 Where this module adds what a per-site row cannot: a two-copy (diplotype) result and what it means for a named drug.
 That holds for all eight diplotype panels, including the three whose gene pharmgkb also names.
 
+### The comparison itself, run drug by drug (2026-12-20)
+
+pharmgkb 1.0.3's authored table was downloaded and every drug named in it matched against every drug named in the
+twelve panels. Same drug **and** same gene, so a duplicate is possible and must be settled before any row:
+
+| Panel | Drug | pharmgkb's gene for it |
+|---|---|---|
+| CYP2B6 | efavirenz | CYP2B6 |
+| DPYD | fluorouracil, capecitabine | DPYD |
+| MTHFR | methotrexate | MTHFR (also ATIC, SLC19A1) |
+| NUDT15 | azathioprine, mercaptopurine | NUDT15 |
+| VKORC1 | warfarin | VKORC1 (also CYP4F2) |
+
+Same drug, different gene, so no duplicate, but worth naming in the row's reason so a reader meeting the drug twice
+knows why: CYP2C19 clopidogrel against pharmgkb's CES1 rs71647871 (six rows, evidence 2B, on how fast the body
+hydrolyses clopidogrel rather than how it is activated); CYP3A5 tacrolimus against pharmgkb's CYP3A4; TPMT
+mercaptopurine against pharmgkb's NUDT15.
+
+No overlap of any kind: CYP1A2, CYP2C9, CYP2D6, UGT1A1 (pharmgkb names UGT1A1 but for other drugs).
+
+**The first release is clear.** pharmgkb 1.0.3 holds **no CYP2C19 row at all**, and its only clopidogrel rows are the
+six CES1 ones above: a different gene and a different claim. So the clopidogrel–CYP2C19 rows repeat nothing in
+production, and each row's reason says so in those terms.
+
+## Blocked: this module cannot be exported in the row format as it stands
+
+`curate export drug_response` refuses — the module has no `seed/`, and none can be made, because `curate seed` copies
+`spec/variants.csv` and `spec/studies.csv` and a star-allele panel has neither. The twelve panels are
+`diplotypes.csv`, `haplotypes.csv` and `allele_function.csv`: a claim keyed on a **pair** of alleles.
+
+The row format in `docs/FORMATS.md` is one row per variant, its genotypes the copies of one allele at one site. It
+cannot hold a CPIC recommendation, because CPIC keys the recommendation on the diplotype and the indication, not on a
+site. Writing the first release as five per-site rows instead would produce exactly what this module's REQUIREMENTS
+forbid: a one-site answer that reads like the whole one, with no way to say what `*2/*17` means.
+
+So the evidence work for the first release is done to the edge of the format, and the rows wait on code the curator
+seat does not own. What is needed, stated as the module needs it rather than as an implementation:
+
+1. `curate seed` and `curate export` to carry a module whose spec is diplotype tables, writing back the panel's own
+   tables rather than `variants.csv`.
+2. A curated row that keys on a gene, an allele pair and a clinical context, carrying the headline, the conclusion,
+   the tier, the citation and the reason, as a variant row does for a site.
+3. `curate check rows` to read such a row against the module's `vocab.yaml` and the corpus, as it does now.
+
+Filed to the lead 2026-12-20. Until it lands, the module's curation is the requirements, the inventory, the overlap
+comparison above and the drafted row text — all of which are independent of the format.
+
 ## Done
 
 - 2026-12-20: the twelve panels pulled from the polygon and inventoried; overlap with pharmgkb 1.0.3 read from the registry.
+- 2026-12-20: the diplotype-to-phenotype mapping confirmed complete in the panel itself — fifteen allele pairs over
+  five callable alleles, each already carrying its phenotype, and clopidogrel's forty-five lines being those fifteen
+  across three clinical contexts. Nothing had to be derived; the panel states it.
+- 2026-12-20: the pharmgkb overlap run drug by drug against the downloaded table, not by gene name alone. The first
+  release is clear of it; five same-drug same-gene pairs are named above for the releases that reach them.
+- 2026-12-20: the format gap found and filed to the lead — the rows cannot be written until the row format can key on
+  an allele pair.
