@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher otosclerosis odds: 2 T (×12.3/copy)'
+  phenotype: 'Higher otosclerosis odds (Finnish-led): 2T ×12.3/copy'
   conclusion: >-
     At this spot near the MEPE gene you carry two copies of the T version. In otosclerosis, extra bone grows around
     one of the three tiny bones of the middle ear and stops it moving freely, so less sound reaches the inner ear;
@@ -47,7 +47,7 @@ genotypes:
     and it can be treated with a hearing aid or with surgery.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher otosclerosis odds: 1 T (×12.3/copy)'
+  phenotype: 'Higher otosclerosis odds (Finnish-led): 1T ×12.3/copy'
   conclusion: >-
     At this spot near the MEPE gene you carry one copy of the T version and one of the C version. In otosclerosis,
     extra bone grows around one of the three tiny bones of the middle ear and stops it moving freely, so less sound
