@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the corrected Lipid introduction and compared the Muscle and strength and VO₂max candidates with production. Clarified how clopidogrel rows are counted by indication.
+
 - big_five_personality_snps 3.2.8 on the polygon (digest 85ff2dd2, V7 4704/4704) from 4e45800d: section names are the trait alone, no "(earlier studies)".
 - Verified the revised clopidogrel plan and flagged an example that incorrectly required both acute coronary syndrome and a stent.
 
