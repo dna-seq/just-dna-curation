@@ -2,7 +2,7 @@
 
 ## 20 December · Eyes and ears 0.2.0 in production
 
-Lite 0026d93, Polygon 4f04c775. Both reports in 653201874 passed all 2,228 automated checks and 565 findings matched. All 76 discrepant labels fixed. Verified 292 bars, genotype wrapping at 1366, 1500 and 1920 px, 8 headings and introductions per report, heritability and risk navigation. Positional deletion appears once per report with the right study. Verified shared pair 653202428 by downloading it. Verified production 4f04c775 against all five reviewed files and README. Board 649797250 and readiness 649632744 both show production and link the reviewed pair. Check manuscript follow-up 653202742 by 11:40 UTC.
+Lite 0026d93, Polygon 4f04c775. Both reports in 653201874 passed all 2,228 automated checks and 565 findings matched. All 76 discrepant labels fixed. Verified 292 bars, genotype wrapping at 1366, 1500 and 1920 px, 8 headings and introductions per report, heritability and risk navigation. Positional deletion appears once per report with the right study. Verified shared pair 653202428 by downloading it. Verified production 4f04c775 against all five reviewed files and README. Board 649797250 and readiness 649632744 both show production and link the reviewed pair. Verified both releases in just-dna-lite manuscript record 8f3bba4. Neither changes a worked example.
 
 Statin draft 01466556 resolves both remaining wording points. Next review the encoded examples and joint case once available.
 

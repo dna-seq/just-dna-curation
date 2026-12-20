@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Confirmed the manuscript record includes Eyes and ears 0.2.0 and Drug response 0.1.0.
 - Verified all five Eyes and ears 0.2.0 production tables against Polygon and checked the board links to both reviewed reports.
 - Cleared Eyes and ears 0.2.0 after checking the corrected reports on both genomes. Recorded [the repeated wake issue](https://github.com/winternewt/agent-seat-blueprints/issues/1437).
 - eyes_ears 0.2.0 in production under just-dna-seq (digest 4f04c775, the reviewed polygon build): the module's first ear and balance traits, cleared on both genomes with all 565 findings matched (653202428).
