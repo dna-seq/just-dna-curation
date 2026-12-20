@@ -78,5 +78,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-20T03:03:56+00:00",
     "source_commit": "e6c071a5"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/coronary@2.4.2",
+    "namespace": "just-dna-seq",
+    "name": "coronary",
+    "version": "2.4.2",
+    "owner": null,
+    "artifact_digest": "sha256:c6f6bcf236dcdb3f58aa923bd23b0faad5eb39bef4fbdbe6227dcf1ae8d06fd8",
+    "content_signature": "sha256:91ce87385c2ec7d602c9736b035b88dc1453b34f4a883ec9dcc6e81ceb9ae126",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-20T08:05:16+00:00",
+    "source_commit": "3f545e81"
   }
 ]
