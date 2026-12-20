@@ -43,8 +43,9 @@ trait.
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
-share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
-been read yet. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+share is low, most of what genes do for that trait lies outside spots like these. Both figures describe differences across a
+population: neither says how much one spot, or this module, tells about one person. "Not yet found" means no published
+figure has been read yet for that exact measure; a figure for a related measure is labelled "related:" and never stands in for it. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
 because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
 section holds rows of more than one trait, its row names each.
 
@@ -53,7 +54,7 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (European) | not yet found | not yet found | Unknown |
 | Skin colour (East Asian) | not yet found | 23 to 24 % | Moderate |
 | Tanning (European) | not yet found | not yet found | Unknown |
-| Eye colour | not yet found | about 53 % explained by the study's 112 lead spots | High |
+| Eye colour | not yet found | not yet found; related: the study's 112 lead spots together explained about 53 % of the differences | High for the lead spots |
 | Hair colour | not yet found | not yet found | Unknown |
 | Red hair | not yet found | not yet found | Unknown |
 | Melanoma | 43 to 73 % (Nordic twins, about 58 % at the centre) | not yet found | Moderate |

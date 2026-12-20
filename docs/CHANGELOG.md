@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Heritability rows after the model-reviewer's audit (653000826): a figure for a related measure is labelled "related:" and never stands in (gut blood-test liver fat, dentist-counted decay, X-ray tooth development; skin eye colour's lead-spot variance; Big Five's range across traits); the shared sentence that low heritability makes a large odds ratio say little is replaced by: both figures describe a population, neither how much one spot or this module tells one person; "Low: a DNA result says little" is now "Low". Amended in place on production.
 - Heritability rows checked against what each section holds (Anton 653000219): every figure is for the section's own trait; spots that also lead another trait carry that trait's study but not its figure; the two sections holding rows of two traits name each (lipid rare strong changes: heart disease and LDL; bodybuilding grip strength: grip and grip relative to body weight). Amended in place on production.
 - `curate check rows` fails a report section (a vocab group) with no heritability: each `heritability` entry names the
   groups it is shown under (`groups`), and a group with no figure says why in `heritability_unknown` (Anton: "odd

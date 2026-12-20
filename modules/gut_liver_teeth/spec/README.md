@@ -116,29 +116,30 @@ Nothing is summed into a score.
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
-share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
-been read yet. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+share is low, most of what genes do for that trait lies outside spots like these. Both figures describe differences across a
+population: neither says how much one spot, or this module, tells about one person. "Not yet found" means no published
+figure has been read yet for that exact measure; a figure for a related measure is labelled "related:" and never stands in for it. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
 because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
 section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Haemorrhoids | not yet found | about 5 % | Low: a DNA result says little |
-| Liver iron | not yet found | about 7 % | Low: a DNA result says little |
+| Haemorrhoids | not yet found | about 5 % | Low |
+| Liver iron | not yet found | about 7 % | Low |
 | Diverticular disease | 36 to 46 % (family studies) | about 11 % | Low from common spots |
-| Irritable bowel syndrome | 0 to 57 % (twin studies disagree) | about 6 % | Low: a DNA result says little |
-| Stool frequency | not yet found | about 7 % | Low: a DNA result says little |
+| Irritable bowel syndrome | 0 to 57 % (twin studies disagree) | about 6 % | Low |
+| Stool frequency | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
 | Barrett's oesophagus | not yet found | about 17 % | Low to moderate |
 | Inguinal hernia | not yet found | about 12 % | Low from common spots |
-| Tooth decay | not yet found | about 9 % (decay counted with denture use) | Low: a DNA result says little |
-| Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decay counted with denture use) | Low: a DNA result says little |
+| Tooth decay | not yet found | not yet found for dentist-counted decay; related: about 9 % for decay counted with denture use | Unknown for this measure |
+| Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decay counted with denture use) | Low |
 | Gallstones | about 29 % (one family study) | not yet found | Moderate |
 | Fatty liver | about 52 % (one twin study, MRI liver fat; 31 to 73 %) | not yet found | Moderate |
-| Liver fat estimated from blood tests, lower confidence | about 52 % for liver fat on MRI (one twin study) | not yet found | Moderate |
+| Liver fat estimated from blood tests, lower confidence | not yet found for the blood-test estimate; related: about 52 % for liver fat on MRI (one twin study) | not yet found | Unknown for this measure |
 | Blood bilirubin | about 49 % (one family study), much of it at UGT1A1 | not yet found | Moderate, mostly one gene |
-| Tooth development in children | 71 to 96 % (twins, when the first baby teeth come through) | none published for development on X-rays | High in twins |
-| Tooth development with baby-tooth counts, lower confidence | 71 to 96 % (twins, when the first baby teeth come through) | about 25 % (number of baby teeth in infancy) | Moderate |
+| Tooth development in children | not yet found for development on X-rays; related: 71 to 96 % in twins for when the first baby teeth come through | none published for development on X-rays | Unknown for this measure |
+| Tooth development with baby-tooth counts, lower confidence | related: 71 to 96 % in twins for when the first baby teeth come through | about 25 % (number of baby teeth in infancy) | Moderate |
 | Primary biliary cholangitis | not yet found | not yet found | Unknown |
 | Alcohol-related cirrhosis | not yet found | not yet found | Unknown |
 
