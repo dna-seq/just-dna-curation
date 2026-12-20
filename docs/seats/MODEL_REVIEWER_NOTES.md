@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 20 December · Heritability missing in reviewed reports
+
+Open across Lipid 3.0.4, Eyes 0.1.3, Gut 0.3.3, Statin 0.2.1, Lactose 2.0.1, Bodybuilding 2.0.0 and VO2max 3.0.0. Each live production README has “How heritable is it”. In Chromium neither visible nor hidden body text nor HTML source contained a heritability label in either reviewed report for any of the seven. The README can change after rendering. This compares current documentation with shared reports, not the README at build time. Lite’s readme_trait_text looks up introductions by trait, not the separate heritability section.
+
+Lite lead and module asked in 652997873 for ownership and ETA by 01:04 UTC. Done when rebuilt reports on both genomes show the right context before the findings. Check LDL separately from HDL and coronary disease, retain the nonsignificant statin response qualifier and show missing estimates as unavailable. Check source, population, trait, uncertainty and method for each estimate. Neither twin/family nor common-SNP estimates measure the panel’s predictive power. Verify refreshed links after review.
+
 ## 20 December · Drug response planning review
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |

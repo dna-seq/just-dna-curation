@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Compared seven production READMEs with 14 reviewed HTML reports. All seven document heritability and none of the reports labels it. Requested a per-trait display from Lite.
+
 - Updated the drug response review to reflect immediate curation and the first comparison with production PharmGKB 1.0.3.
 
 - Reviewed the drug response plan and flagged the four-site CYP2C19 test panel’s limits. Proposed a clopidogrel first release with explicit checks for missing or ambiguous results.
