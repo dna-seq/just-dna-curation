@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the Eyes and ears source repair preserves all 643 primary effects and names the outcome in 838 air-puff analyses.
 - Verified 13 production receipts and all 14 production files for the first two pharmacogenetic rebuild comparisons.
 - Traced all four contradictory Eyes and ears variants to the 26 overlaps with other traits. Recorded when the 68 paired air-puff findings can stay.
 - Compared compiler 0.11 and 0.12 unit selection on all 643 Eyes and ears sites. Verified that the first wording correction leaves 94 mixed-unit sites.
