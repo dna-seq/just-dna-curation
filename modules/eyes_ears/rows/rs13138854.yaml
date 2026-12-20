@@ -42,7 +42,7 @@ genotypes:
     This is an average difference between groups: it cannot tell you your own measurement and it is not a
     diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
     factor, by −0.0475 millimetres of mercury per copy of the same version. That second result did not hold up in
-    the two other groups of people, so it is less certain than the first.
+    the two other groups of people.
 - genotype: G/T
   state: neutral
   phenotype: 'Corneal cushioning 1 G (−0.0397 mmHg/copy)'
@@ -56,7 +56,7 @@ genotypes:
     chromosomes in the study. This is an average difference between groups: it cannot tell you your own
     measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
     moves corneal resistance factor, by −0.0475 millimetres of mercury per copy of the same version. That second
-    result did not hold up in the two other groups of people, so it is less certain than the first.
+    result did not hold up in the two other groups of people.
 - genotype: T/T
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
@@ -70,7 +70,7 @@ genotypes:
     This is an average difference between groups: it cannot tell you your own measurement and it is not a
     diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
     factor, by −0.0475 millimetres of mercury per copy of the same version. That second result did not hold up in
-    the two other groups of people, so it is less certain than the first.
+    the two other groups of people.
 studies:
 - note: pmid-32716492
   quote: q50
