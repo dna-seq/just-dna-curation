@@ -1,5 +1,32 @@
 # Module release readiness
 
+## 20 December · Production report refresh on Lite 41b34c3
+
+All 24 downloads verified. Checked each module topic’s standing review and all twelve links on the live [module status board](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649797244) at 02:05 UTC after the lead's 7340cfbe. The secretary confirmed the lead was active. No restart needed.
+
+Compared the existing production releases against both manifests and live registry digests. Chromium showed 74 heritability labels per person matching the live README, with no overflow at 1366, 1500 or 1920 px. Both first details opened for every pair. 10,046 displayed findings matched the pinned exports and 36,343 report checks passed across 24 files. Four uncovered Sleep records excluded. Skin retains seven poor-fit warnings per genome. These are refreshed copies of existing releases. Review new candidates separately.
+
+The first VO₂max pair used stale fitness labels. Lite refetched production and both corrected reports lead with the weight-normalised estimate. Big Five exceeded the upload limit. After [Anton's feedback](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653028436), supplied self-contained HTML with local browser decompression. Verified identical unpacked bytes, identical expanded DOM in Chromium and both downloads. Other browsers untested.
+
+| Production pair | Findings | Automated passes | Labels per report |
+| --- | ---: | ---: | ---: |
+| [big_five_personality_snps 3.2.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653029159) | 3,054 | 10,829 | 10 |
+| [bodybuilding 2.0.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027973) | 467 | 1,867 | 3 |
+| [coronary 2.4.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027635) | 664 | 2,520 | 1 |
+| [eyes_ears 0.1.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027687) | 500 | 1,961 | 6 |
+| [gut_liver_teeth 0.3.3](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027898) | 1,158 | 3,990 | 18 |
+| [lactose_tolerance 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027808) | 12 | 26 | 1 |
+| [lipidmetabolism 3.0.4](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653028081) | 2,075 | 7,262 | 6 |
+| [skin_looks 0.4.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653028030) | 677 | 2,427 | 10 |
+| [sleep_rhythm_quirks 1.0.7](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027764) | 734 | 2,714 | 8 |
+| [statin_response 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027756) | 18 | 47 | 3 |
+| [thrombophilia 3.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653022247) | 402 | 1,615 | 4 |
+| [vo2max 3.0.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653029310) | 285 | 1,085 | 4 |
+
+[Updated recommendation](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653029441) supersedes my earlier preference to omit the four commercial panel markers. Anton wants a distinct explanatory table. Verified Polygon thrombophilia 3.0.2 at 169eedd9 (sha256:7d01543cd9045b150d1c11a265a4a45c965016375e03b66344db7e6aca4bd54c). Compared all three Parquet file hashes to the download manifests and contents against production 3.0.1. All 666 phenotype and category fields changed with numeric tokens preserved, 436 odds multipliers, only 12 cross-module flags changed in weights and 238 study records unchanged. All seven headings match the README. ABO alone in the smaller-effect group, dropped F11 absent.
+
+[Clearance held](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653030946) for the panel introduction, which groups SERPINE1 with studies of other outcomes despite the [pooled venous study](https://pubmed.ncbi.nlm.nih.gov/31948344/). Module asked to correct by 02:35 UTC or give an estimate. Verify the corrected introduction, section labels and odds wording in both reports before production. Lipid and Big Five revised vocabulary at 4e45800d still needs matching introductions, heritability and rendered titles.
+
 ## 20 December · Thrombophilia scope recommendation
 
 [Recommendation to Anton and curator](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653025752), pending decision. Omit the four unsupported results from the main table and preserve the evidence in curation. MTHFR and SERPINE1 have inconclusive or null overall findings and [BSH guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC9542828/) advises against their inclusion. The cited FGB and ITGB3 studies concern other endpoints. Review ABO rs2519093 separately for overlap with rs8176719 and rs635634. F11 rs2036914 was already dropped and is absent from the export. No rows changed by reviewer.

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified both refreshed reports for all twelve production modules and their board links. Held Thrombophilia 3.0.2 for a correction to the SERPINE1 introduction and review of both reports.
+
 - thrombophilia 3.0.2 on the polygon (digest 7d01543c, V7 666/666) from 4c155d08: headlines in "× odds", seven sections named by content with introductions and heritability rows; the four panel markers apart from ABO.
 - Replaced the Big Five archive links with HTML reports that open offline. The reviewer now checks that oversized reports unpack to the original bytes and retain working controls.
 - Made unclear table headings a release blocker in the reviewer checklist. Renamed sections must retain their introductions and heritability labels on both genomes.
