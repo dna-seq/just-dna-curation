@@ -1,6 +1,6 @@
 rsid: rs2036914
 gene: F11
-group: legacy
+group: smaller_effect
 verdict: dropped
 verdict_reason: 'Its effect allele cannot be established from what could be read: LETS/MEGA gives OR 1.33 for risk against
   non-risk homozygotes without naming the risk allele (pmid-19583818#q1), and the other cited papers are abstracts that name

@@ -19,7 +19,8 @@ groups:
   gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins, from biobanks worldwide", source: "PMID 40554366, Table 1"}
   functional: {method: functional, category: "The well-known inherited clotting changes", source: "factor V Leiden, prothrombin G20210A, F5 rs4524, ABO non-O, PROCR"}
   deficiency: {method: clinvar, category: "Rare faults in the body's own clot brakes", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
-  legacy: {method: expert-curated, category: "Blood clots: single-gene studies from before genome-wide scans, weak evidence", source: "the 2.0 rebuild's legacy rows (Olga Borysova), with the 2026 audit's corrections"}
+  legacy: {method: expert-curated, category: "Markers sold in clotting test panels, no effect found", source: "MTHFR C677T, SERPINE1 4G/5G, FGB -455G>A, ITGB3 Leu33Pro: tested and settled negative, kept so an old test report can be answered"}
+  smaller_effect: {method: expert-curated, category: "Blood clots in the veins, smaller or less certain effects", source: "ABO rs2519093 and F11 rs2036914, each with a measured association"}
 
 directions: [higher, lower, unknown]   # on the odds of venous thromboembolism
 orientation: "risk-raising: a row's effect allele is the one that goes with higher odds of VTE; oriented_from names the allele the study printed when it printed the other"
@@ -27,7 +28,7 @@ orientation: "risk-raising: a row's effect allele is the one that goes with high
 weight_scales:
   none:
     compute: none
-    groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy]
+    groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy, smaller_effect]
 
 significance:
   significant: 5.0e-8
@@ -42,4 +43,4 @@ flags:
   - dosage_model_poor         # the study's estimate is not per copy: the report shows the value as reported
 
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
-  - {trait: "venous thromboembolism", kind: "family", value: "0.52", cites: ["pmid-15099278#q1"], groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy], note: "family study without known cancer"}
+  - {trait: "venous thromboembolism", kind: "family", value: "0.52", cites: ["pmid-15099278#q1"], groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy, smaller_effect], note: "family study without known cancer"}

@@ -26,14 +26,14 @@ groups:   # one per trait and source, so the export's category names the trait (
   conscientiousness_anchor_lead: {method: gwas-lead, category: "Conscientiousness", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
   extraversion_anchor_lead: {method: gwas-lead, category: "Extraversion", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
   extraversion_legacy: {method: gwas-catalog-2.1.2, category: "Extraversion", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
-  loneliness_affective_legacy: {method: gwas-catalog-2.1.2, category: "Loneliness, from the GWAS Catalog, not the main personality studies", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
-  mood_instability_affective_legacy: {method: gwas-catalog-2.1.2, category: "Mood instability, from the GWAS Catalog, not the main personality studies", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  loneliness_affective_legacy: {method: gwas-catalog-2.1.2, category: "Loneliness", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  mood_instability_affective_legacy: {method: gwas-catalog-2.1.2, category: "Mood instability", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
   neuroticism_anchor_lead: {method: gwas-lead, category: "Neuroticism", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
   neuroticism_legacy: {method: gwas-catalog-2.1.2, category: "Neuroticism", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
   openness_anchor_lead: {method: gwas-lead, category: "Openness", source: "Schwaba 2026, PMID 42686911, Suppl. Tables 6-10"}
   personality_unspecified_legacy: {method: gwas-catalog-2.1.2, category: "Personality, the study did not say which trait", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08)"}
-  wellbeing_affective_legacy: {method: gwas-catalog-2.1.2, category: "Wellbeing, from the GWAS Catalog, not the main personality studies", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
-  worry_affective_legacy: {method: gwas-catalog-2.1.2, category: "Worry, from the GWAS Catalog, not the main personality studies", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  wellbeing_affective_legacy: {method: gwas-catalog-2.1.2, category: "Wellbeing", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
+  worry_affective_legacy: {method: gwas-catalog-2.1.2, category: "Worry", source: "big_five_personality_snps 2.1.2 (GWAS Catalog, 2026-08); related mood traits, a separate group by D14"}
 
 directions: [higher, lower, unknown]   # on the trait's score; no value implied
 orientation: "as the anchor table prints its effect allele; direction says whether that allele goes with higher or lower scores"

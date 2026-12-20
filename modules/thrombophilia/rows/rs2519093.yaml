@@ -1,6 +1,6 @@
 rsid: rs2519093
 gene: ABO
-group: legacy
+group: smaller_effect
 verdict: re-tiered
 verdict_reason: 'Heit 2011 Table 3 (pmid-21463476#q4): OR 1.68 per copy of the minor allele, printed A on the gene''s strand,
   the forward strand''s T (pmid-21463476#q3 shows the convention on factor V Leiden), P 8.08e-16 in 2,927 people. Genome-wide
