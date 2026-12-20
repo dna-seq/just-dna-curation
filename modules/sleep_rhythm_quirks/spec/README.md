@@ -49,17 +49,21 @@ module), the Ebbinghaus illusion (its one study is paywalled; https://github.com
 
 ## How heritable is it
 
-Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
-how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
 
-| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Napping | 65 % (twins) | about 12 % | Low: these spots see a small part |
-| Insomnia | 22 to 25 % (family studies) | about 17 % | Low: most of the differences are not from genes |
-| Walking pace | no figure read yet | about 13 % (9 % once body weight is allowed for) | Low |
-| Beat synchronization | no figure read yet | 13 to 16 % | Low |
-| Reaction time variability | 28 to 50 % (twins) | 3 % | Very low: a DNA result says very little |
-| Left-handedness, ambidexterity, restless legs | no figure read yet | no figure read yet | |
+| Napping | about 65 % (twins) | about 12 % | Low from common spots |
+| Insomnia | 22 to 25 % (family studies) | about 17 % | Low |
+| Walking pace | not yet found | about 13 % (9 % once body weight is allowed for) | Low |
+| Beat synchronization | not yet found | 13 to 16 % | Low |
+| Reaction time variability | 28 to 50 % (twins) | about 3 % | Very low: a DNA result says very little |
+| Left-handedness | not yet found | not yet found | Unknown |
+| Ambidexterity | not yet found | not yet found | Unknown |
+| Restless legs | not yet found | not yet found | Unknown |
 
 ## No weights
 

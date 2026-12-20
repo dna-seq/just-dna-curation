@@ -8,12 +8,14 @@ diabetes and family history matter far more than any single spot, and nothing he
 
 ## How heritable is it
 
-Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
-how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
 
-| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (Million Veteran Program, four ancestry groups) | Moderate: genes count, but blood pressure, cholesterol, smoking and diabetes are what a doctor measures and treats |
+| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (Million Veteran Program, four ancestry groups) | Moderate |
 
 ## What changed in 2.4.1 (whole-genome scores)
 

@@ -41,17 +41,23 @@ trait.
 
 ## How heritable is it
 
-Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
-how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
 
-| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Eye colour | no figure read yet | 53 % explained by the study's 112 lead spots (TwinsUK) | High: DNA predicts eye colour well |
-| Skin colour (East Asian) | no figure read yet | 23 to 24 % | Moderate |
-| Acne | up to 85 % (an upper value from twin studies) | about 9 % | Low: these spots see little of it |
-| Atopic dermatitis (eczema) | about 80 % | about 6 % | Low: these spots see little of it |
-| Melanoma | 43 to 73 % (Nordic twins, about 58 % at the centre) | no figure read yet | Sun exposure, moles and skin type matter; a skin check finds it |
-| Skin colour (European), tanning, hair colour, red hair, hand eczema | no figure read yet | no figure read yet | |
+| Skin colour (European) | not yet found | not yet found | Unknown |
+| Skin colour (East Asian) | not yet found | 23 to 24 % | Moderate |
+| Tanning (European) | not yet found | not yet found | Unknown |
+| Eye colour | not yet found | about 53 % explained by the study's 112 lead spots | High |
+| Hair colour | not yet found | not yet found | Unknown |
+| Red hair | not yet found | not yet found | Unknown |
+| Melanoma | 43 to 73 % (Nordic twins, about 58 % at the centre) | not yet found | Moderate |
+| Atopic dermatitis (eczema) | about 80 % (twins) | about 6 % | Low from common spots |
+| Hand eczema | not yet found | not yet found | Unknown |
+| Acne | up to 85 % (an upper value from twin studies) | about 9 % | Low from common spots |
 
 ## What changed in 0.4.2
 

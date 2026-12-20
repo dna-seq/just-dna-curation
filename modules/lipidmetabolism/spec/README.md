@@ -8,8 +8,19 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 
 ## How heritable is it
 
-In a study of Chinese adult twins, genes accounted for about 66 % of the differences in LDL cholesterol and 27 % of those in
-HDL cholesterol.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| LDL cholesterol | about 66 % (adult twins in China) | not yet found | Moderate to high |
+| HDL cholesterol | about 27 % (adult twins in China) | not yet found | Low to moderate |
+| Triglycerides | not yet found | not yet found | Unknown |
+| Lipoprotein(a) | not yet found | not yet found | Unknown |
+| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | does not apply: single strong changes, each read on its own | does not apply | Each change matters on its own |
+| Blood lipids: older findings kept from earlier versions, lower confidence | as the lipid each row names: LDL about 66 %, HDL about 27 % (twins) | not yet found | See the lipid named |
 
 ## What changed in 3.0.4
 

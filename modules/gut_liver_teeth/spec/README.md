@@ -114,22 +114,31 @@ Nothing is summed into a score.
 
 ## How heritable is it
 
-| Trait | Share of the differences explained by common DNA spots |
-|---|---|
-| Haemorrhoids | about 5 % |
-| Liver iron | about 7 % |
-| Diverticular disease | about 11 % (36 to 46 % from family studies) |
-| Irritable bowel syndrome | about 6 % (0 to 57 % in twin studies, which disagree widely) |
-| Stool frequency | about 7 % |
-| Eosinophilic oesophagitis | about 19 % |
-| Barrett's oesophagus | about 17 % |
-| Inguinal hernia | about 12 % |
-| Tooth decay | about 9 % (decay counted together with denture use) |
-| Gallstones | about 29 % from one family study (symptomatic gallstones) |
-| Fatty liver | about 52 % in one twin study of MRI liver fat (31 to 73 %) |
-| Blood bilirubin | about 49 % from one family study, much of it at the UGT1A1 gene |
-| Tooth development in children | none published for development seen on X-rays; 71 to 96 % in one twin study of when the first baby teeth come through; about 25 % from common DNA spots for the number of baby teeth in infancy |
-| Primary biliary cholangitis, alcohol-related cirrhosis | no figure read yet |
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Haemorrhoids | not yet found | about 5 % | Low: a DNA result says little |
+| Liver iron | not yet found | about 7 % | Low: a DNA result says little |
+| Diverticular disease | 36 to 46 % (family studies) | about 11 % | Low from common spots |
+| Irritable bowel syndrome | 0 to 57 % (twin studies disagree) | about 6 % | Low: a DNA result says little |
+| Stool frequency | not yet found | about 7 % | Low: a DNA result says little |
+| Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
+| Barrett's oesophagus | not yet found | about 17 % | Low to moderate |
+| Inguinal hernia | not yet found | about 12 % | Low from common spots |
+| Tooth decay | not yet found | about 9 % (decay counted with denture use) | Low: a DNA result says little |
+| Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decay counted with denture use) | Low: a DNA result says little |
+| Gallstones | about 29 % (one family study) | not yet found | Moderate |
+| Fatty liver | about 52 % (one twin study, MRI liver fat; 31 to 73 %) | not yet found | Moderate |
+| Liver fat estimated from blood tests, lower confidence | about 52 % for liver fat on MRI (one twin study) | not yet found | Moderate |
+| Blood bilirubin | about 49 % (one family study), much of it at UGT1A1 | not yet found | Moderate, mostly one gene |
+| Tooth development in children | 71 to 96 % (twins, when the first baby teeth come through) | none published for development on X-rays | High in twins |
+| Tooth development with baby-tooth counts, lower confidence | 71 to 96 % (twins, when the first baby teeth come through) | about 25 % (number of baby teeth in infancy) | Moderate |
+| Primary biliary cholangitis | not yet found | not yet found | Unknown |
+| Alcohol-related cirrhosis | not yet found | not yet found | Unknown |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is

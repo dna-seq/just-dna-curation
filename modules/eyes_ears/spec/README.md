@@ -57,12 +57,19 @@ All other effects are small. Nothing is summed into a score.
 
 ## How heritable is it
 
-| Trait | Share of the differences explained by genes |
-|---|---|
-| Corneal thickness | 68 to 95 % in twin studies |
-| Open-angle glaucoma | 17 to 81 % across family studies |
-| Fuchs dystrophy | about 43 %, very uncertain |
-| Keratoconus | no figure read yet |
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Glaucoma (open-angle) | 17 to 81 % (family studies disagree) | not yet found | Uncertain: studies disagree |
+| Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies disagree) | not yet found | Uncertain: studies disagree |
+| Corneal thickness | 68 to 95 % (twins) | about 43 % | High |
+| Corneal thickness, second signals near known spots | 68 to 95 % (twins) | about 43 % | High |
+| Keratoconus | not yet found | not yet found | Unknown |
+| Fuchs corneal dystrophy | not yet found | about 43 %, very uncertain | Uncertain |
 
 ## What changed in 0.1.3
 

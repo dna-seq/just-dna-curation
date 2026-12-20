@@ -12,13 +12,23 @@ evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the or
 
 ## How heritable is it
 
-Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
-how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
 
-| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Personality (each of the five traits) | about 40 % (twin and family studies alone: 40 to 60 %) | 5 to 9 % (agreeableness lowest, extraversion highest) | Low: these spots see a small part of what genes do, and more than half of the differences are not from genes |
-| Loneliness, mood instability, wellbeing, worry (earlier studies) | no figure read yet | no figure read yet | Read as research only |
+| Neuroticism | about 40 % (40 to 60 % in twin and family studies) | 5 to 9 % across the five traits | Low: a DNA result says little |
+| Extraversion | about 40 % (40 to 60 % in twin and family studies) | 5 to 9 % across the five traits | Low: a DNA result says little |
+| Conscientiousness | about 40 % (40 to 60 % in twin and family studies) | 5 to 9 % across the five traits | Low: a DNA result says little |
+| Openness | about 40 % (40 to 60 % in twin and family studies) | 5 to 9 % across the five traits | Low: a DNA result says little |
+| Agreeableness | about 40 % (40 to 60 % in twin and family studies) | 5 to 9 % across the five traits | Low: a DNA result says little |
+| Worry (earlier studies) | not yet found | not yet found | Unknown |
+| Mood instability (earlier studies) | not yet found | not yet found | Unknown |
+| Wellbeing (earlier studies) | not yet found | not yet found | Unknown |
+| Loneliness (earlier studies) | not yet found | not yet found | Unknown |
+| Personality, trait not named | not yet found | not yet found | Unknown |
 
 ## What changed in 3.2.7
 

@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Heritability, one row per report section in all 12 production READMEs (Anton 652997965, 652998195): the "## How heritable is it" table's first column is the section's exact category, with genes overall (twin or family), common DNA spots and what it means; "not yet found" where no figure has been read. The contract just-dna-lite reads to show it in every report section. Amended in place on production and the polygon, digests unchanged.
 - Recorded D23 and added review checks for visible heritability labels, method-specific ranges and missing estimates at every relevant HTML table. [Lite template changes](https://github.com/dna-seq/just-dna-lite/issues/44) remain pending.
 
 - Heritability in every production README (Anton, 652997318): big_five 3.2.7, coronary 2.4.1, skin_looks 0.4.2, sleep_rhythm_quirks 1.0.7 and thrombophilia 3.0.1 gain a "How heritable is it" table from their vocab.yaml values (twin or family, and common DNA spots, with what it means); amended in place on production and the polygon, digests unchanged.

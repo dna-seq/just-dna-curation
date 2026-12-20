@@ -22,11 +22,16 @@ Each entry says what the section is, where its evidence comes from, and the main
 
 ## How heritable is it
 
-| Trait | How much runs in families |
-|---|---|
-| LDL lowering on a statin | about 12 % in one study of relatives who both took a statin; uncertain and not statistically significant |
-| Muscle symptoms on a statin | no figure found |
-| Statin blood levels | no figure found |
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Muscle symptoms on a statin | not yet found | not yet found | Unknown; the guideline spots have larger single effects |
+| Statin blood levels | not yet found | not yet found | Unknown; the guideline spot has a larger single effect |
+| LDL lowering on a statin, research findings | about 12 % (relatives who both took a statin; not significant) | not yet found | Low |
 
 For LDL lowering, most of the difference between people comes from other things: the statin and its dose, other
 medicines, diet and taking it as prescribed. The guideline variants for muscle symptoms and blood levels are single

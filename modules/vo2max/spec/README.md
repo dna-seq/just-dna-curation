@@ -9,8 +9,17 @@ studies found this kind of evidence insufficient for spotting talent or planning
 
 ## How heritable is it
 
-The gain in VO2max from training ran in families in the HERITAGE study: heritability was estimated at 47 %. The spots
-known so far account for very little of it reliably.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Fitness level | not yet found | not yet found | Unknown |
+| Fitness level (weak evidence) | not yet found | not yet found | Unknown |
+| Response to training (weak evidence) | about 47 % (HERITAGE families, 20 weeks of training) | not yet found | Moderate |
+| Athlete status | not yet found | not yet found | Unknown |
 
 ## What changed in 3.0.0
 

@@ -11,8 +11,14 @@ diagnoses lactose intolerance.
 
 ## How heritable is it
 
-Whether the enzyme stays active in adults is strongly inherited: in a Hungarian study all 52 pairs of identical twins matched
-(PMID 6432676). No study read gives a percentage. Symptoms depend on more than this gene.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Lactase persistence | strongly inherited: all 52 identical twin pairs in one study matched; no percentage published | not yet found | High |
 
 ## What is in it
 

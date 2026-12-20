@@ -8,8 +8,16 @@ and sex matter far more. Nothing here is a talent test, a training plan or a dia
 
 ## How heritable is it
 
-- **Lean mass of arms and legs:** common variants account for about 49 % of the differences in women and 48 % in men.
-- **Grip strength:** about 56 % in family studies. For grip relative to body weight, common variants account for about 13 %.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Lean mass | not yet found | about 48 to 49 % (men and women) | Moderate |
+| Grip strength | about 56 % (family studies) | about 13 % (grip relative to body weight) | Low from common spots |
+| Power athletes (weak evidence) | not yet found | not yet found | Unknown |
 
 ## What changed in 2.0.0
 

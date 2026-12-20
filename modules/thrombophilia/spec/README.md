@@ -60,13 +60,17 @@ contradicted.
 
 ## How heritable is it
 
-Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
-how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
+share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
+been read yet.
 
-| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Venous thromboembolism (clots in the veins) | about 52 % (a family study, people without known cancer) | no figure read yet | Moderate: about half of the differences are not from genes |
-| Inherited thrombophilia, clotting brake deficiency | does not apply: single strong variants, each counted on its own | | A blood test confirms them |
+| Venous thromboembolism | about 52 % (one family study, people without known cancer) | not yet found | Moderate |
+| Inherited thrombophilia | does not apply: single strong variants, each read on its own | does not apply | Each variant matters on its own; a blood test confirms it |
+| Clotting brake deficiency | does not apply: rare single-gene changes, each read on its own | does not apply | Each change matters on its own; a blood test confirms it |
+| Older candidate variants | about 52 % for clots in the veins (one family study) | not yet found | Moderate |
 
 ## Read rows, not a sum
 
