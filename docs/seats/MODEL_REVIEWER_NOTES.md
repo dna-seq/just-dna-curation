@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 20 December · Drug response 0.1.0 presentation hold
+
+Verified four Polygon downloads for 1211ed7a and all eight required flags. Loaded the compiled panel directly into Lite 2d2dab3 and rendered synthetic site evidence through Parquet and the HTML template. All 15 pairs gave distinct complete unphased inputs and 45 matching conclusions. Missing rs3758581 or rs12248560 on the *1/*2 control withheld the personal call and advice. An ambiguous pair cannot be demonstrated by claiming two complete signatures collide. Lite is preparing the controls and both genome reports (653180916).
+
+The *1/*1 result showed Normal Metabolizer twice before the limitation. Removing generic rows in memory preserved these 45 conclusions but left the heading. Keep the mappings and context keys in the data. Lite should qualify the heading, suppress generic prose, expand indication codes, deduplicate pairs and hide the empty possible-results disclosure. Verify those changes, the four controls, both genomes and the revised README (e8bb5233 still pending on Polygon at 10:06 UTC) before clearance.
+
+Statin 0.2.1 needs the same display check. Re-downloaded both reports from 653027756. The ambiguous report visibly repeats two raw pair labels and the unknown report does not. Requested a refreshed pair in 653181365. Check by 10:40 UTC. For Eyes and ears 1adba83c, confirmed all 27 Table 2 leads including seven reciprocal odds ratios and the exclusion of rs753138805. Check 653180642 by 10:35 UTC for the Finland wording on rs181831514. Verified all three readiness posts.
+
 ## 20 December · Drug response held at Polygon
 
 Verified all 15 pairs, phenotype labels and 45 CPIC strengths (17 strong, 18 moderate, 10 no recommendation), 92 row checks and all five GRCh38 positions and panel alleles independently through Ensembl. The automated allele check remains unverified for diplotypes. The four controls in 72bac773 now distinguish a single observed copy from a fully supported pair.
