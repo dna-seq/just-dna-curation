@@ -4,6 +4,9 @@ Newest first.
 
 ## 2026-12-20
 
+- Compared compiler 0.11 and 0.12 unit selection on all 643 Eyes and ears sites. Verified that the first wording correction leaves 94 mixed-unit sites.
+- Moved the reviewer, Lite and module-creator caches to data storage and verified their contents through the original paths.
+
 - Held Eyes and ears 0.3.0 after both reports contradicted three per-copy headlines. Traced the missing units to compilation across studies with different units.
 
 - Reviewed the osteoarthritis scope against Table 3 and distinguished 292 independent signals from 428 variants across the three selected outcomes.
