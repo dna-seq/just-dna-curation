@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the production Statin warning on the module board and separated the 0.2.2 report review from the blocked fluvastatin draft.
+
 - Reproduced a possible usual-function result when a synthetic SLCO1B1 deletion is invisible in diploid input. Flagged missing reader text for five labels in the Statin draft export.
 
 - Flagged a revised CYP2C9 sentence that incorrectly equated usual activity with no tested change for two of three pairs.
