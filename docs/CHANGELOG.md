@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Accepted the revised corneal opening and identified 17 shared sites where the two measurements need different replication labels.
+
 - Checked the corneal draft against all four discovery and replication tables. Sent the curator corrected effect sizes, source attribution and replication counts.
 
 - Traced five empty reviewer wakes to messages already handled and reported the delayed queue delivery to Seats.
