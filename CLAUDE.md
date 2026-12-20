@@ -290,4 +290,6 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-20, on thrombophilia's reports being kept private: "It must have a link no private bullshit": every
   module's reports on both genomes are linked on the board, thrombophilia's too; a seat never restates a finding from
   them in its own text. To the model-reviewer, the same night: "do not fucking make any decisions like this anymore until I
-  tell you explicitly": no seat withholds or restricts a report on its own judgment.
+  tell you explicitly": no seat withholds or restricts a report on its own judgment. And to the lead: "it is not fucking
+  first time when I told you do not fucking make decisions on hiding personal medical finding. Mine and Livia genomes
+  are public": a medical finding in a report on their two genomes is never a reason to hide or delay that report.
