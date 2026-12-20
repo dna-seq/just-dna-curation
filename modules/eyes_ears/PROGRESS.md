@@ -22,6 +22,20 @@ The curator's order of work for this module, and why that order.
   carries the file step as the person's move. Until it is answered the section stays out, and nothing else waits
   on it.
 - Next: the held items below, once the module's ear traits have shipped.
+- Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
+- Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
+- Research queue, corneal thickness' conditional signals (Supplementary Data 5): six whose random-effects P is not under 5e-8, results differing between ancestry groups (COL5A1 rs3124932, TTC41P rs117789382 and rs117995094, CERS3 rs58671886, ZNF469 rs28687756, COL6A2 rs386819406); two deletions whose letters differ from Ensembl's (rs398052472: TG/T printed, TT/T in Ensembl; rs201319128: TA/T printed, A/- in Ensembl, no European frequency).
+- Held: glaucoma's four X-chromosome loci (rs12846405, rs66819623, rs17146835, rs12013156), until a man's single copy can be shown (men were coded 0 or 2).
+- Held: two glaucoma indels, rs200621439 (study frequency 0.32, Ensembl 0.125: maybe another variant) and rs59101260 (a run of 18 A with 17 recorded lengths, often misread).
+- Held: keratoconus region 33 (20q13.31): Table 1 prints a chromosome 21 rs number for it, Supplementary
+  Data 4 gives 20:55336460 (GRCh37); a row once its rs number and effect are sure. **Tried 2026-12-20 and
+  it does not resolve**, so the hold is not for want of looking: Ensembl's assembly mapping puts GRCh37
+  20:55336460 at GRCh38 20:56761404, where nothing is recorded, and the eleven variants within ten bases
+  either way are intronic and either novel-numbered or repeat-length records, none a plausible
+  genome-wide lead with a frequency. The printed position names the region's lead no better than the
+  printed rs number does; the next attempt needs the study's summary statistics or its authors, not
+  another lift.
+- Heritability of keratoconus: none found (the scout, ec05d339); the description says it is not known.
 
 ## Done
 
