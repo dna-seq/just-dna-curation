@@ -1,0 +1,5 @@
+haplotype_name,rsid,chrom,start,ref,allele,gene,requires_callable
+*1,rs887829,2,233759924,,C,UGT1A1,
+*1,rs4148323,2,233760498,,G,UGT1A1,
+*1,rs35350960,2,233760973,,C,UGT1A1,
+*6,rs4148323,2,233760498,,A,UGT1A1,

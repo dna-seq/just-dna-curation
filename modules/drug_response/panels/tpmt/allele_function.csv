@@ -1,0 +1,6 @@
+gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
+TPMT,*1,,normal_function,,,,
+TPMT,*2,,no_function,,,,
+TPMT,*3A,,no_function,,,,
+TPMT,*3B,,no_function,,,,
+TPMT,*3C,,no_function,,,,

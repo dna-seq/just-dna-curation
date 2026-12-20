@@ -1,0 +1,4 @@
+gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
+NUDT15,*1,,normal_function,,,,
+NUDT15,*2,,no_function,,,,
+NUDT15,*3,,no_function,,,,

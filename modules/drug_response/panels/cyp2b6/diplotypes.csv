@@ -1,0 +1,13 @@
+conclusion_lay,conclusion_concise,gene,haplotype_a,haplotype_b,trait_efo_id,direction,clin_sig,phenotype,conclusion,drug,response,evidence_level,recommendation_strength,clinical_context,negatives,category
+,,CYP2B6,*1,*1,,,,Normal Metabolizer,CYP2B6 *1/*1: Normal Metabolizer,,,,,,,
+,,CYP2B6,*1,*18,,,,Intermediate Metabolizer,CYP2B6 *1/*18: Intermediate Metabolizer,,,,,,,
+,,CYP2B6,*1,*9,,,,Intermediate Metabolizer,CYP2B6 *1/*9: Intermediate Metabolizer,,,,,,,
+,,CYP2B6,*18,*18,,,,Poor Metabolizer,CYP2B6 *18/*18: Poor Metabolizer,,,,,,,
+,,CYP2B6,*18,*9,,,,Poor Metabolizer,CYP2B6 *9/*18: Poor Metabolizer,,,,,,,
+,,CYP2B6,*9,*9,,,,Poor Metabolizer,CYP2B6 *9/*9: Poor Metabolizer,,,,,,,
+,,CYP2B6,*1,*1,,,,Normal Metabolizer,Normal efavirenz metabolism Initiate efavirenz with standard dosing (600 mg/day),efavirenz,,,strong,child >40kg_adult,,
+,,CYP2B6,*1,*18,,,,Intermediate Metabolizer,Higher dose-adjusted trough concentrations of efavirenz compared with normal metabolizers; increased risk of CNS adverse events Consider initiating efavirenz with decreased dose of 400 mg/day,efavirenz,,,moderate,child >40kg_adult,,
+,,CYP2B6,*1,*9,,,,Intermediate Metabolizer,Higher dose-adjusted trough concentrations of efavirenz compared with normal metabolizers; increased risk of CNS adverse events Consider initiating efavirenz with decreased dose of 400 mg/day,efavirenz,,,moderate,child >40kg_adult,,
+,,CYP2B6,*18,*18,,,,Poor Metabolizer,Higher dose-adjusted trough concentrations of efavirenz compared with normal metabolizers; significantly increased risk of CNS adverse events and treatment discontinuation Consider initiating efavirenz with decreased dose of 400 or 200 mg/day,efavirenz,,,moderate,child >40kg_adult,,
+,,CYP2B6,*18,*9,,,,Poor Metabolizer,Higher dose-adjusted trough concentrations of efavirenz compared with normal metabolizers; significantly increased risk of CNS adverse events and treatment discontinuation Consider initiating efavirenz with decreased dose of 400 or 200 mg/day,efavirenz,,,moderate,child >40kg_adult,,
+,,CYP2B6,*9,*9,,,,Poor Metabolizer,Higher dose-adjusted trough concentrations of efavirenz compared with normal metabolizers; significantly increased risk of CNS adverse events and treatment discontinuation Consider initiating efavirenz with decreased dose of 400 or 200 mg/day,efavirenz,,,moderate,child >40kg_adult,,

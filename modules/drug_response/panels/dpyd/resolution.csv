@@ -1,0 +1,4 @@
+variant_key,rsid,chrom,start,ref,alts,genome_build,locus_index,vrs_id,vrs_spec,caid,source,authority,status,placement_witness,placement_verdict,left_aligned,authored_event,judged_coordinate,fetched_at,source_release,source_loci,dbsnp_history_release
+rs55886062,rs55886062,1,97515787,A,"C,T",GRCh38,0,"ga4gh:VA.YJy2fWscQoHx35BiGQFR3gWJ6zHzaYoT,ga4gh:VA.k3bcvrAL7-J_KfeDklSrC3BbFS0eRup2",2.0,,reversed,ensembl,resolved,clinvar+clinvar_gkm,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,,
+rs3918290,rs3918290,1,97450058,C,"A,G,T",GRCh38,0,"ga4gh:VA.n6fFeRypTEvPMsleu0-TG9mCbSMUl6uU,ga4gh:VA.5tWV_gE2go4TsJSfCzfz2zjeY-JHdF6c,ga4gh:VA.emlMgMwAdBkZ-6bNIkNlUdqSWJvQ282K",2.0,,reversed,ensembl,resolved,clinvar+clinvar_gkm,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,,
+rs67376798,rs67376798,1,97082391,T,A,GRCh38,0,ga4gh:VA.gfh1cgKDYrhZCmIHS0zXdDFI88SupwnY,2.0,,reversed,ensembl,resolved,clinvar+clinvar_gkm,same_event,true,,,,ensembl-variation-2026_07_13-vep116.0,,

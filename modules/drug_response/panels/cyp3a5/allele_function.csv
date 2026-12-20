@@ -1,0 +1,5 @@
+gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
+CYP3A5,*1,,normal_function,,,,
+CYP3A5,*3,,no_function,,,,
+CYP3A5,*6,,no_function,,,,
+CYP3A5,*7,,no_function,,,,

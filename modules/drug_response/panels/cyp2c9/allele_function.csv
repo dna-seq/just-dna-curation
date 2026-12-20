@@ -1,0 +1,4 @@
+gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
+CYP2C9,*1,1,normal_function,,,,
+CYP2C9,*2,0.5,decreased_function,,,,
+CYP2C9,*3,0,no_function,,,,

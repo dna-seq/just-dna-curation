@@ -1,0 +1,4 @@
+gene,allele,activity_value,function_status,suballele,copy_number,sv_type,hybrid_orientation
+UGT1A1,*1,,normal_function,,,,
+UGT1A1,*28,,decreased_function,,,,
+UGT1A1,*6,,decreased_function,,,,

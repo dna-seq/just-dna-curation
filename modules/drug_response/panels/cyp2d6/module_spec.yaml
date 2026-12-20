@@ -1,0 +1,28 @@
+schema_version: '1.0'
+module:
+  name: test_clawbio_pgx_cyp2d6
+  title: TEST — CYP2D6 pharmacogenomics (ClawBio panel scope)
+  description: CPIC CYP2D6 diplotypes and drug recommendations, scoped to ClawBio's
+    five-SNP panel.
+  report_title: TEST — CYP2D6 (ClawBio panel scope)
+  icon: pills
+  color: '#6435c9'
+  icon_set: fomantic
+  version: 0.1.3
+defaults:
+  curator: claude-fable-5-1
+  method: expert-panel
+genome_build: GRCh38
+authorship:
+- who: claude-fable-5-1
+  role: created
+  kind:
+  - ai
+  - agent
+  at: '2026-09-20'
+license: CC-BY-SA-4.0
+weighting:
+  scale: none — a PGx module authors no weights; every row is a source phenotype,
+    recommendation or clinical annotation, not a score
+  method: CPIC diplotype-to-phenotype tables and phenotype-keyed recommendations,
+    or ClinPGx clinical annotations, transcribed
