@@ -4,6 +4,20 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Found 2026-12-20, open: 741 lines of 0.2.1 carry the panel's own words, not ours.** Of `spec/diplotypes.csv`'s
+  4,446 lines, 3,705 name a drug and every one of those is curated plain English. The remaining 741 name no drug and
+  read `SLCO1B1 *1/*1: Normal Function`, `SLCO1B1 *1/*10: Indeterminate`, and so on. Two rules we already hold say
+  that text may not reach a reader: an internal code in user text (Anton, 2026-12-12, on `#118`-style names and
+  cryptic labels), and a limited panel claiming a normal gene. Whether a reader meets them depends on how the report
+  renders a pair that also has five curated drug lines, which the model-reviewer can see on the two genomes and I
+  cannot. Found while answering the same question for drug_response 0.1.0 (653179484), where the fix is to suppress
+  the drug-less lines.
+
+  Suppressing them here costs nothing a reader would notice: every one of the 741 pairs carries five curated lines,
+  one per statin, so no pair goes unanswered. Reworded in the seed is the worse option, since the seed is meant to be
+  the panel as pulled. Reported to the module seat and the model-reviewer the same day; a patch release if it does
+  reach the reader.
+
 - Brought in 2026-12-19 from test-sheep/test_statin_response 0.1.3 (the polygon), renamed statin_response. First findings:
   the model-reviewer's 651898579 and 651929406, the curator's 651929003.
 - Rows, in this order: SLCO1B1 single sites (rs4149056, rs59502379) deferring to the star-allele call, T/T limited to its site;
