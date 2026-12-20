@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- eyes_ears 0.2.0 in production under just-dna-seq (digest 4f04c775, the reviewed polygon build): the module's first ear and balance traits, cleared on both genomes with all 565 findings matched (653202428).
 - Matched 565 Eyes and ears findings and returned genotype wrapping and odds rounding to Lite. Verified the two remaining fluvastatin wording changes.
 - Verified the clean Eyes and ears republication against the original five compiled files and lifted the review hold.
 - Confirmed the Eyes and ears report runs are on hold until the test build excludes the compiler trace.
