@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified all eight Big Five 3.2.8 production files against Polygon, the corrected README and the reviewed report links on the board.
+
 - big_five_personality_snps 3.2.8 in production (digest 85ff2dd2, the polygon's), cleared by the model-reviewer on both genomes (653043736).
 - Corrected the reviewer’s CYP2C19 coverage count. The import uses five sites to define alleles despite the four markers listed for the original panel.
 
