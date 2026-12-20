@@ -80,9 +80,9 @@ The report lists one section per entry below.
 - **Blood clots in the veins, smaller or less certain effects:** a spot near the ABO blood-group gene with a measured but
   smaller or less certain effect.
 - **Still sold in clotting test panels, no proven effect on clots:** MTHFR C677T, SERPINE1 4G/5G, FGB -455 and ITGB3 PlA2, still
-  sold in commercial clotting panels and printed on old test reports, often as a risk. No study has shown an effect on clots
-  in the veins: MTHFR's pooled result was not significant, and the others were studied for heart attack or stroke. They are
-  shown so a reader holding such a report sees that answer.
+  sold in commercial clotting panels and printed on old test reports, often as a risk. For MTHFR and SERPINE1, pooled studies found no
+  clear overall link to clots in the veins. For FGB and ITGB3, the studies cited here looked at other outcomes (heart attack
+  or stroke). They are shown so a reader holding such a report sees that answer.
 
 ## How heritable is it
 
