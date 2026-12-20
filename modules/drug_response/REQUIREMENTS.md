@@ -80,3 +80,44 @@ both. None carries studies, so every citation is read and quoted here.
    genomes are read as they are: neither is expected to show all three states, since they are mutually exclusive.
    The release stops when the three indications, the allele coverage, the overlap with production `pharmgkb` and the three
    controls all pass, and both genome reports read clearly.
+
+## The five sites the CYP2C19 panel reads, and what each acceptance case must show
+
+Written 2026-12-20 by the curator, so the four control inputs of decision 4 can be built and read without anyone
+inventing a genotype. The sites are the panel's `haplotypes.csv`; each position, reference base and frequency below
+was read from the variant's own Ensembl record on the GRCh38 forward strand, not from the panel, and the two agree.
+
+| Site | GRCh38 chr10 | Reference | The allele the panel reads | Haplotypes that need it |
+|---|---|---|---|---|
+| rs3758581 | 94,842,866 | A | G | `*1`, `*17`, `*3`, `*4` |
+| rs12248560 | 94,761,900 | C | T | `*17` |
+| rs4244285 | 94,781,859 | G | A | `*2` |
+| rs4986893 | 94,780,653 | G | A | `*3` |
+| rs28399504 | 94,762,706 | A | G | `*4` |
+
+**rs3758581 is a reference-minor site, and four of the five haplotypes rest on it.** GRCh38 carries A there, while the
+G the panel reads is the common allele: 0.931 in 1000 Genomes Europeans and 0.952 across all of them (Ensembl, read
+2026-12-20). Two opposite mistakes follow from that, and a control has to rule out both:
+
+- Reading an absent call as the reference base denies `*1`, `*17`, `*3` and `*4` to the roughly nine in ten
+  chromosomes that carry G, and hands almost everyone a result built from `*2` alone or no result at all.
+- Reading an absent call as G guesses `*1`, which decision 4 forbids in those words.
+
+Where rs3758581 is not called, the only haplotype this panel can still prove is `*2`, which rests on rs4244285 alone.
+Everything else is unknown, and unknown is what the report must say.
+
+### The four controls
+
+1. **rs3758581 not called, the other four called.** Expected: the module names which calls it can still support and
+   leaves the rest unknown; it never prints `*1`, and never prints a diplotype it cannot prove. A reader sees that the
+   test could not finish, not a normal result.
+2. **Fully resolved.** All five sites called and the pair unambiguous. Expected: one diplotype, its phenotype, and the
+   three clinical contexts' answers for it, each as its row writes them.
+3. **Partial panel.** Some sites called and some not, with at least one haplotype still provable. Expected: what is
+   proved is reported, what is not is unknown, and the two are not mixed in one sentence.
+4. **Ambiguous two-copy result.** Calls consistent with more than one pair. Expected: the ambiguity is stated, no pair
+   is chosen, and no clinical context's advice is printed on a pair that was not established.
+
+Every one of the four is read as a rendered report, not as a table: the test is whether a reader can tell a proved
+result from an unproved one. All four read on a genome whose owner has published it, or on a synthetic input built
+from the sites above; none is read on a genome whose owner has not.
