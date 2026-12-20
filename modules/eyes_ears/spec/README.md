@@ -1,7 +1,7 @@
-# Eyes and ears (version 0.2.0)
+# Eyes and ears (version 0.3.0)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
-eye), and now to two ear and balance conditions: otosclerosis and vertigo.
+eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
 
 Nothing here is a diagnosis. An eye specialist finds each of these conditions by looking, and an eye pressure and optic nerve
 check finds glaucoma early whatever your DNA says.
@@ -17,6 +17,7 @@ check finds glaucoma early whatever your DNA says.
 | Glaucoma, further loci from biobanks worldwide | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
 | Vertigo | 6 | B 6 | Skuladottir 2021 (PMID 34620984) |
+| How the cornea responds to an air puff | 355 | — | Simcoe 2020 (PMID 32716492) |
 
 Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
 conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
@@ -45,6 +46,14 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Keratoconus:** the cornea thins and bulges into a cone, blurring sight, usually from the teens. The study compared
   4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
   it from a scan of the cornea.
+- **How the cornea responds to an air puff:** an eye test blows a brief puff of air at the cornea, the clear front of the
+  eye, which flattens and springs back. Two things are measured from that: **corneal hysteresis**, how much of the
+  puff's energy the cornea soaks up, and **corneal resistance factor**, how much it resists being flattened at all.
+  Both are read in millimetres of mercury, the same unit as an eye pressure reading. They are measurements of the eye
+  itself, not a disease: a low reading is linked to glaucoma in other studies, but nothing here says anyone has or will
+  get it. The study measured both in UK Biobank and re-tested each spot in two other groups of people, EPIC-Norfolk and
+  TwinsUK; each row says whether its result held up there, for each of the two measurements separately. Some spots in
+  this section also lead another trait in this module, and those keep their own section and say so.
 - **Otosclerosis: a stiffened ear bone that dulls hearing:** one of the three tiny bones that carry sound through the
   middle ear grows stiff where it should move freely, so sound reaches the inner ear poorly and hearing dulls, usually
   from the twenties onward. An ear specialist diagnoses it, and an operation can restore much of the hearing. The study
@@ -81,14 +90,23 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Glaucoma (open-angle) | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
 | Otosclerosis: a stiffened ear bone that dulls hearing | not yet found | 15 to 27 % (the span across the three methods the study used, which disagree on where in the range it falls) | Moderate |
+| Glaucoma (open-angle) | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+| How the cornea responds to an air puff | about 77 % (twins, corneal hysteresis only; no figure was found for corneal resistance factor, so this one does not stand for both) | not yet found | High (genes overall; common spots not yet found) |
 | Corneal thickness | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Corneal thickness, second signals near known spots | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Vertigo: the spinning feeling that comes from the balance organs | not yet found | 12 to 23 % (0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in) | Low to moderate |
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain, standard error 0.32; partly single-gene, TCF4) | Uncertain |
 | Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.0
+
+The cornea's response to a puff of air: 355 spots from Simcoe 2020 (PMID 32716492), for corneal hysteresis and
+corneal resistance factor, in one new section with its own heritability row. Each row says, for each of the two
+measurements, whether the result held up when re-tested in two other groups of people. Twenty-five of those spots
+already had a row here for another trait: those keep their trait, their section and their original finding, and the
+corneal measurements are added beside it rather than in place of it.
 
 ## What changed in 0.2.0
 

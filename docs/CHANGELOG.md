@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- eyes_ears 0.3.0 on the polygon (digest 9d1c7e3f, content signature 2a0acfda) from 498f62bb: the cornea's response to a puff of air, 355 spots in a new section with its own heritability row. The 25 spots that already had a row for another trait keep that trait, section and finding, with the corneal measurements added beside them; verified against production as 0 variants lost and 0 changing section, after a generator overwrote them (curator a267540f).
 - Cleared Eyes and ears for a test build after checking all 453 replication entries and the revised comparisons. Linked the printable module report to the maintained catalogue and verified the download.
 
 - Verified all 25 restored eye findings and 415 replication entries in the new section. Flagged an unsupported comparison in 102 genotype conclusions.
