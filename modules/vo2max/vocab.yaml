@@ -48,5 +48,5 @@ flags:
 
 heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
   - {trait: "gain in VO2max from training", kind: "family", value: "0.47", cites: ["pmid-21183627#q1"], groups: [training_response], note: "HERITAGE families, 20 weeks of standardized training"}
-  - {trait: "VO2max (fitness level)", kind: "family", value: "0.59–0.72", cites: ["pmid-26787216#q1"], groups: [fitness_lead, heart_rate_informed], note: "meta-analysis of twin and sibling studies, children to young adults; 0.59 in ml/min, 0.72 per kg body weight"}
+  - {trait: "VO2max (fitness level)", kind: "family", value: "0.72", cites: ["pmid-26787216#q1"], groups: [fitness_lead, heart_rate_informed], note: "VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"}
   - {trait: "athlete status", kind: "twin", value: "0.66", cites: ["pmid-18179392#q1"], groups: [candidate_gene], note: "British women twins; competed at county or national level"}
