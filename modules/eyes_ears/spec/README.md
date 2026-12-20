@@ -104,9 +104,13 @@ section holds rows of more than one trait, its row names each.
 
 The cornea's response to a puff of air: 355 spots from Simcoe 2020 (PMID 32716492), for corneal hysteresis and
 corneal resistance factor, in one new section with its own heritability row. Each row says, for each of the two
-measurements, whether the result held up when re-tested in two other groups of people. Twenty-five of those spots
-already had a row here for another trait: those keep their trait, their section and their original finding, and the
-corneal measurements are added beside it rather than in place of it.
+measurements, whether the result held up when re-tested in two other groups of people.
+
+Twenty-five of the spots this study measured already had a row here for another trait — corneal thickness,
+keratoconus, glaucoma or Fuchs dystrophy. **Those keep their own trait, section and finding, and this version does
+not add their corneal measurements**: a row can carry only one unit of measurement, and theirs is already the odds
+or the micrometres its own trait is measured in. Their corneal numbers wait for a version that can hold two units on
+one row, rather than being shown with no unit at all.
 
 ## What changed in 0.2.0
 
