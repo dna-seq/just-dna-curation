@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Held Eyes and ears 0.3.0 after both reports contradicted three per-copy headlines. Traced the missing units to compilation across studies with different units.
+
 - Reviewed the osteoarthritis scope against Table 3 and distinguished 292 independent signals from 428 variants across the three selected outcomes.
 
 - Verified Eyes and ears 0.3.0 on Polygon against all 864 earlier genotype entries and the 453 replication results in the supplied tables.
