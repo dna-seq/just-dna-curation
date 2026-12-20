@@ -12,21 +12,25 @@ pmid-12783984,12783984,,Associations between cardiorespiratory responses to exer
 pmid-12879365,12879365,,,,,bodybuilding,rs1815739
 pmid-12914565,12914565,,,,,lactose_tolerance,rs182549
 pmid-12915462,12915462,,Lactase persistence DNA variant enhances lactase promoter activity in vitro: functional role as a cis regulatory element.,abstract,lactose_tolerance,lactose_tolerance,rs4988235
+pmid-1415225,1415225,,Lipoprotein(a) in women twins: heritability and relationship to apolipoprotein(a) phenotypes.,abstract,,,
 pmid-14767871,14767871,,Apolipoprotein E genotype and changes in serum lipids and maximal oxygen uptake with exercise training.,abstract,vo2max,vo2max,rs7412|rs429358
 pmid-14996674,14996674,,,,,thrombophilia,rs6025
 pmid-15099278,15099278,,Familial segregation of venous thromboembolism.,abstract,,,
 pmid-15114531,15114531,,,,,lactose_tolerance,rs182549|rs4988235
+pmid-15607009,15607009,,Genetic influences in self-reported symptoms of obstructive sleep apnoea and restless legs: a twin study.,abstract,,,
 pmid-16424345,16424345,,,,,thrombophilia,rs1799889
 pmid-16554528,16554528,,"Sequence variations in PCSK9, low LDL, and protection against coronary heart disease.",abstract,coronary|lipidmetabolism,lipidmetabolism,rs11591147|rs28362286|rs67608943
 pmid-16651467,16651467,,,,,lipidmetabolism,rs268
 pmid-16741292,16741292,,,,,lipidmetabolism,rs268
 pmid-17159977,17159977,,Convergent adaptation of human lactase persistence in Africa and Europe.,full_text,lactose_tolerance,,rs41380347|rs41525747|rs145946881
+pmid-17301829,17301829,,Heritability of hand eczema is not explained by comorbidity with atopic dermatitis.,abstract,,,
 pmid-17357073,17357073,,,,,lipidmetabolism,rs5128
 pmid-17478681,17478681,,A common allele on chromosome 9 associated with coronary heart disease.,abstract,coronary,coronary,rs4977574
 pmid-17554300,17554300,,"Genome-wide association study of 14,000 cases of seven common diseases and 3,000 shared controls.",full_text,coronary,coronary,rs383830|rs688034|rs1333049|rs6922269|rs7250581|rs8055236|rs17672135
 pmid-17634449,17634449,,Genomewide association analysis of coronary artery disease.,full_text,coronary,coronary,rs501120|rs599839|rs1333049|rs2943634|rs6725887|rs6922269|rs17228212|rs17465637
 pmid-17911653,17911653,,The T/G 13915 variant upstream of the lactase gene (LCT) is the founder allele of lactase persistence in an urban Saudi population.,abstract,lactose_tolerance,,rs41380347
 pmid-18037648,18037648,,Strong genetic control of emergence of human primary incisors.,abstract,,,
+pmid-18179392,18179392,,Genome-wide linkage scan for athlete status in 700 British female DZ twin pairs.,abstract,,,
 pmid-18179885,18179885,,Independent introduction of two lactase-persistence alleles into human populations reflects different history of adaptation to milk culture.,abstract,,,
 pmid-18193044,18193044,,"Six new loci associated with blood low-density lipoprotein cholesterol, high-density lipoprotein cholesterol or triglycerides in humans.",full_text,lipidmetabolism,coronary|lipidmetabolism,rs328|rs11591147
 pmid-18222355,18222355,,,,,statin_response,rs20455
@@ -113,8 +117,10 @@ pmid-25091233,25091233,,,,,thrombophilia,rs2036914
 pmid-25350695,25350695,,Pharmacogenetic meta-analysis of genome-wide association studies of LDL cholesterol response to statins.,full_text,statin_response,lipidmetabolism|statin_response,rs10455872|rs12740374
 pmid-25435667,25435667,,THE GSTP1 c.313A>G POLYMORPHISM MODULATES THE CARDIORESPIRATORY RESPONSE TO AEROBIC TRAINING.,full_text,vo2max,vo2max,rs1695
 pmid-25628389,25628389,,SH2B3 Is a Genetic Determinant of Cardiac Inflammation and Fibrosis.,abstract,,,
+pmid-25715755,25715755,,"Genetics of wellbeing and its components satisfaction with life, happiness, and quality of life: a review and meta-analysis of heritability studies.",full_text,,,
 pmid-25961374,25961374,,Heritability of personality: A meta-analysis of behavior genetic studies.,full_text,,,
 pmid-25963972,25963972,,Genetics of skin color variation in Europeans: genome-wide association studies with functional follow-up.,supplement,skin_looks,,rs4268748|rs6059655|rs12203592|rs12913832|rs16891982
+pmid-26184321,26184321,,Heritability and Genome-Wide Association Studies for Hair Color in a Dutch Twin Family Based Sample.,full_text,,,
 pmid-26299412,26299412,,Heritability of Hepatic Fibrosis and Steatosis Based on a Prospective Twin Study.,full_text,,,
 pmid-26343387,26343387,,"A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease.",supplement,coronary,coronary,rs501120|rs964184|rs1122608|rs3184504|rs11206510|rs17228212|rs17514846|rs55730499
 pmid-26436499,26436499,,Male-specific association of the APC rs383830 T allele with the risk of coronary heart disease.,abstract,coronary,coronary,rs383830
@@ -127,6 +133,7 @@ pmid-27050191,27050191,,Diagnostic Yield and Clinical Utility of Sequencing Fami
 pmid-27067015,27067015,,Genome-wide analysis of over 106 000 individuals identifies 9 neuroticism-associated loci.,full_text,big_five_personality_snps,big_five_personality_snps,rs12682352
 pmid-27089181,27089181,,"Genetic variants associated with subjective well-being, depressive symptoms, and neuroticism identified through genome-wide analyses.",abstract,big_five_personality_snps,big_five_personality_snps,rs7554469
 pmid-27608031,27608031,,,,,lipidmetabolism,rs708272
+pmid-27629369,27629369,,Genome-Wide Association Study of Loneliness Demonstrates a Role for Common Variation.,abstract,,,
 pmid-27664493,27664493,,Association of rs1122608 with Coronary Artery Disease and Lipid Profile: A Meta-analysis.,abstract,coronary,coronary,rs1122608
 pmid-27882617,27882617,,Heritability estimates of muscle strength-related phenotypes: A systematic review and meta-analysis.,abstract,,,
 pmid-27918536,27918536,,Genome-wide analyses for personality traits identify six genomic loci and show correlations with psychiatric disorders.,full_text,big_five_personality_snps,big_five_personality_snps,rs1426371|rs2164273|rs6481128|rs6981523|rs57590327
@@ -201,6 +208,7 @@ pmid-31969989,31969989,,,,,statin_response,rs7412|rs11591147
 pmid-31972866,31972866,,Genome-wide association study of the sensitivity to environmental stress and adversity neuroticism cluster.,abstract,big_five_personality_snps,big_five_personality_snps,rs527528|rs2282040|rs34351088|rs35393419|rs35738585
 pmid-32049305,32049305,,Association of Monogenic vs Polygenic Hypercholesterolemia With Risk of Atherosclerotic Cardiovascular Disease.,full_text,,,
 pmid-32067586,32067586,,FURIN Expression in Vascular Endothelial Cells Is Modulated by a Coronary Artery Disease-Associated Genetic Variant and Influences Monocyte Transendothelial Migration.,full_text,,coronary,rs17514846
+pmid-32161301,32161301,,Gene-environment interactions due to quantile-specific heritability of triglyceride and VLDL concentrations.,full_text,,,
 pmid-32203549,32203549,,,,,lipidmetabolism,rs676210
 pmid-32341527,32341527,,Genome-wide association meta-analyses combining multiple risk phenotypes provide insights into the genetic architecture of cutaneous melanoma susceptibility.,full_text,skin_looks,,rs8444|rs32578|rs132941|rs408825|rs670318|rs871024|rs1056927|rs1126809|rs1278768|rs1339759|rs1800440|rs1801516|rs1805007|rs2369633|rs2695237|rs2967383|rs3780269|rs3950296|rs4237963|rs4354713|rs4420522|rs4731207|rs5766565|rs6059655|rs6908626|rs6914598|rs6994183|rs7778378|rs7902587|rs7941496|rs10739220|rs10859996|rs10931936|rs10960710|rs12215602|rs12290699|rs12473635|rs12539524|rs12913832|rs12984831|rs13178866|rs13263376|rs16891982|rs28986343|rs72834823|rs76798800|rs78378222|rs79966207|rs113469387|rs117132860|rs117648907|rs143190905|rs149617956
 pmid-32528159,32528159,,"A multiethnic genome-wide analysis of 44,039 individuals identifies 41 new loci associated with central corneal thickness.",supplement,eyes_ears,,rs25458|rs34869|rs96067|rs152446|rs154001|rs166474|rs448203|rs688601|rs785429|rs848546|rs880930|rs930847|rs1176321|rs1412710|rs1800440|rs1828481|rs1831902|rs1931656|rs2034809|rs2320163|rs2419835|rs2505507|rs2731646|rs3132303|rs3132307|rs3740685|rs4311997|rs4475548|rs4611262|rs4623781|rs4785955|rs4846476|rs4938174|rs6459472|rs6910919|rs7026684|rs7040970|rs7211723|rs7308752|rs7737693|rs7749695|rs7823059|rs8133436|rs9294963|rs9350413|rs9552680|rs9838430|rs9855175|rs9906577|rs10124621|rs10245642|rs10471310|rs10800558|rs10943848|rs10980623|rs11077857|rs11111869|rs11636578|rs11650127|rs11903480|rs11917483|rs12324079|rs12554217|rs12898341|rs12912010|rs13036662|rs13079175|rs13191376|rs17024437|rs28526212|rs28667150|rs35351529|rs35809595|rs56009602|rs56054326|rs56223983|rs56303154|rs57168185|rs62279162|rs62292788|rs71313931|rs72755233|rs73222243|rs75550549|rs113896694|rs121908120
@@ -325,5 +333,6 @@ pmid-42931598,42931598,,From Single Markers to Polygenic Panels: A Systematic Re
 pmid-6432676,6432676,,A study of lactose absorption capacity in twins.,abstract,,,
 pmid-7742536,7742536,,Protein C deficiency in a controlled series of unselected outpatients: an infrequent but clear risk factor for venous thrombosis (Leiden Thrombophilia Study),abstract,thrombophilia,thrombophilia,rs121918143|rs121918145|rs121918146|rs121918148|rs121918149|rs121918152|rs121918153|rs121918154|rs121918158|rs121918160|rs142742242|rs199469470|rs199469471|rs199469476|rs201907715|rs757583846|rs758576042|rs764546127|rs767112991|rs772629538|rs774572099|rs780456728|rs1321566264|rs1333329860|rs1434042239|rs1456533664|rs1688218776|rs2468324848|rs2468376955
 pmid-8598867,8598867,,A polymorphism of a platelet glycoprotein receptor as an inherited risk factor for coronary thrombosis.,abstract,thrombophilia,thrombophilia,rs5918
+pmid-8776880,8776880,,Heritability of the big five personality dimensions and their facets: a twin study.,abstract,,,
 pmid-9603795,9603795,,Association of mutations in the apolipoprotein B gene with hypercholesterolemia and the risk of ischemic heart disease.,abstract,coronary,coronary,rs5742904
 pmid-9700201,9700201,,,,,thrombophilia,rs5918|rs1799889
