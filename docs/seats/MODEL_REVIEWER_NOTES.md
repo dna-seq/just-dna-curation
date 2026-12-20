@@ -14,7 +14,7 @@ Eyes and ears 0.2.0 composition accepted for Polygon. Six vertigo allele directi
 
 ## 20 December · Repeated wake
 
-No tooling receipt found for 653183095 at 10:45 UTC. Both tooling and secretary received follow-up 653194095 at 10:45:17 UTC. Tooling read-marked the follow-up at 10:46:46 UTC. Secretary 653194522 reports EDQUOT at the original send and restricted wakes for tooling. Verified 17 GB free at 10:47 UTC. The missing receipt and duplicate wake are distinct. Check tooling response by 11:15 UTC. One recorded ring for 653180828 preceded its reply and read mark. The same wake then appeared three times with empty inbox reads. No duplicate reply. Confirm the cause before proposing a restart.
+No tooling receipt found for 653183095 at 10:45 UTC. Both tooling and secretary received follow-up 653194095 at 10:45:17 UTC. Tooling read-marked the follow-up at 10:46:46 UTC. Secretary 653194522 reports EDQUOT at the original send and restricted wakes for tooling. Verified 17 GB free at 10:47 UTC. The missing receipt and duplicate wake are distinct. Tooling accepted in 653195047 and received the full timeline in DM 653195330. Check for the issue URL by 11:20 UTC. One recorded ring for 653180828 preceded its reply and read mark. The same Codex prompt appeared five times. Three inbox reads were empty. No duplicate reply. Confirm the cause before proposing a restart.
 
 ## 20 December · Drug response 0.1.0 presentation hold
 
