@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Sleep 1.0.8 awaits both Lite reports
+
+Supersedes the draft hold. Verified Polygon 8962773d against e0034f0b and compared the three Parquets to production 1.0.7. Four qualified headlines and both one-of-each explanations are in the artifact. All 492 weight and 364 study unit changes remove citation suffixes only. The live README matches the source and Lite resolves eight introductions and eight heritability labels. Module reported requesting the pair in 653053767. Check both rendered reports for uncertainty wording, scale definitions and uncovered sites before clearance.
+
 ## 20 December · Coronary 2.4.2 and Skin 0.4.3 await Lite reports
 
 At 3f545e81 verified Polygon digests c6f6bcf2 and 305bec54 and downloaded and checked the three Parquets per version against 2.4.1 and 0.4.2 production. Studies identical, only flags changed in weights (rs11591147 adds statin_response, rs121908120 adds eyes_ears). All 681 and 78 changed headlines match after normalizing odds notation and punctuation. Module reported requesting both pairs in 653050512 and 653050580. Done when each pinned pair passes reader review including the coronary score exclusions, and the links and production files are verified.

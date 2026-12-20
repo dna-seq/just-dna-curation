@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the corrected Sleep 1.0.8 Polygon annotations and confirmed Lite reads all eight section explanations from the live README.
+
 - sleep_rhythm_quirks 1.0.8 on the polygon (digest 8962773d, V7 1155/1155) from 43d5c19b: odds as multiples, no-dosage-model wording, two strand-unconfirmed rows say "possibly"; README "What each section is" for all eight sections.
 - Compared the Coronary and Skin Polygon candidates with production. All 759 rewritten headlines preserve the original direction, value and dosage.
 
