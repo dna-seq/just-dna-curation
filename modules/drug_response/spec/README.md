@@ -22,11 +22,11 @@ reason a medicine is given, is its own separate answer.
 ## How heritable is it
 
 One row per report section. Most sections of most modules give a heritable share: how much of the difference between
-people comes from genes. This one cannot, and the reason is not a gap in the reading.
+people comes from genes. This one gives none, and the reason is not a gap in the reading.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Clopidogrel: how well your body switches it on | not applicable | not applicable | This is not an inherited trait with a heritable share: the gene either carries a change that stops the drug being switched on, or it does not |
+| Clopidogrel: how well your body switches it on | not applicable | not applicable | This report interprets a tested allele pair. It does not estimate how much response varies across a population |
 
 ## What is in it
 
