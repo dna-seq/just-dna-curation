@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher odds: 2 A (OR 1.03)"
+  phenotype: "Higher odds: 2 A, 1.03×"
   conclusion: >-
     At this spot near the TOX3 gene you carry two copies of the A version. In a study of about 238,000 people, the A
     version went with higher odds of frequent insomnia symptoms than the G version (odds ratio 1.03; the paper does
@@ -39,7 +39,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Higher odds: 1 A (OR 1.03)"
+  phenotype: "Higher odds: 1 A, 1.03×"
   conclusion: >-
     At this spot near the TOX3 gene you carry one copy of the A version and one of the G version. In a study of about
     238,000 people, the A version went with higher odds of frequent insomnia symptoms than the G version (odds ratio

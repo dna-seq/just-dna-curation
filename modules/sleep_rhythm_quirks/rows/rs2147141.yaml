@@ -41,7 +41,7 @@ genotypes:
     trouble sleeping is for a doctor to assess.
 - genotype: C/G
   state: neutral
-  phenotype: "Higher odds: 1 G (OR 1.03)"
+  phenotype: "Higher odds: 1 G, 1.03×"
   conclusion: >-
     At this spot near the SOX1 gene you carry one copy of the G version and one of the C version. In a study of about
     453,000 people, the G version went with higher odds of any insomnia symptoms than the C version (odds ratio 1.03;
@@ -54,7 +54,7 @@ genotypes:
     own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Higher odds: 2 G (OR 1.03)"
+  phenotype: "Higher odds: 2 G, 1.03×"
   conclusion: >-
     At this spot near the SOX1 gene you carry two copies of the G version. In a study of about 453,000 people, the G
     version went with higher odds of any insomnia symptoms than the C version (odds ratio 1.03; the paper does not say

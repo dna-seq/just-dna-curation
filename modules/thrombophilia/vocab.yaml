@@ -14,12 +14,12 @@ tiers:
 neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0; S rows may say risk (factor V Leiden, prothrombin, the deficiencies), still unweighted
 
 groups:
-  anchor_lead: {method: gwas-lead, category: "Venous thromboembolism", source: "Ghouse 2023, PMID 36658437, Supplementary Table 2 (93 loci)"}
-  merged_locus: {method: gwas-lead, category: "Venous thromboembolism", source: "Thibord 2022, PMID 36154123, combined analyses"}
-  gbmi_novel: {method: gwas-lead, category: "Venous thromboembolism", source: "PMID 40554366, Table 1"}
-  functional: {method: functional, category: "Inherited thrombophilia", source: "factor V Leiden, prothrombin G20210A, F5 rs4524, ABO non-O, PROCR"}
-  deficiency: {method: clinvar, category: "Clotting brake deficiency", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
-  legacy: {method: expert-curated, category: "Older candidate variants", source: "the 2.0 rebuild's legacy rows (Olga Borysova), with the 2026 audit's corrections"}
+  anchor_lead: {method: gwas-lead, category: "Blood clots in the veins (leg and lung clots)", source: "Ghouse 2023, PMID 36658437, Supplementary Table 2 (93 loci)"}
+  merged_locus: {method: gwas-lead, category: "Blood clots in the veins, from a second large study", source: "Thibord 2022, PMID 36154123, combined analyses"}
+  gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins, from biobanks worldwide", source: "PMID 40554366, Table 1"}
+  functional: {method: functional, category: "The well-known inherited clotting changes", source: "factor V Leiden, prothrombin G20210A, F5 rs4524, ABO non-O, PROCR"}
+  deficiency: {method: clinvar, category: "Rare faults in the body's own clot brakes", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
+  legacy: {method: expert-curated, category: "Blood clots: older findings carried from version 2.0, lower confidence", source: "the 2.0 rebuild's legacy rows (Olga Borysova), with the 2026 audit's corrections"}
 
 directions: [higher, lower, unknown]   # on the odds of venous thromboembolism
 orientation: "risk-raising: a row's effect allele is the one that goes with higher odds of VTE; oriented_from names the allele the study printed when it printed the other"

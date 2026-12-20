@@ -21,13 +21,13 @@ effect:
 genotypes:
 - genotype: TCA/TCA
   state: neutral
-  phenotype: 'Clot odds: 0 T copies'
+  phenotype: 'Blood clots: 0 T copies'
   conclusion: At this spot in the PROS1 gene (protein S, one of the body's natural brakes on clotting) you do not carry the
     change NM_000313.4(PROS1):c.76+2_76+3del, which ClinVar classes as disease-causing. You carry two copies of the usual
     TCA version.
 - genotype: T/TCA
   state: risk
-  phenotype: 'Clot odds: 1 T (OR 14.01)'
+  phenotype: 'Blood clots: 1 T, 14.01× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.76+2_76+3del (ClinVar
     VCV001330284, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: Thrombophilia
     due to protein S deficiency, autosomal recessive). In UK Biobank, people carrying one of the most damaging PROS1 changes
@@ -38,7 +38,7 @@ genotypes:
     Not a diagnosis.'
 - genotype: T/T
   state: risk
-  phenotype: 'Clot odds: 2 T (OR 14.01)'
+  phenotype: 'Blood clots: 2 T, 14.01× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.76+2_76+3del (ClinVar
     VCV001330284, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: Thrombophilia
     due to protein S deficiency, autosomal recessive). The odds ratio below was measured in people carrying one copy; two

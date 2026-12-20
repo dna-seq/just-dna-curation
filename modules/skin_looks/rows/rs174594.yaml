@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Acne risk: 2 C (OR 1.08)'
+  phenotype: 'Acne risk: 2 C, 1.08× odds'
   conclusion: >-
     At this spot near the FADS1 gene you carry two copies of the C version. In three European studies together (34,422 people
     with acne and 364,991 without), the C version went with 1.08 times the odds of acne against the A version (P = 4.4e-14);
@@ -38,7 +38,7 @@ genotypes:
     not a DNA file, assesses acne.
 - genotype: A/C
   state: neutral
-  phenotype: 'Acne risk: 1 C (OR 1.08)'
+  phenotype: 'Acne risk: 1 C, 1.08× odds'
   conclusion: >-
     At this spot near the FADS1 gene you carry one copy of the C version and one of the A version. In three European studies
     together (34,422 people with acne and 364,991 without), the C version went with 1.08 times the odds of acne against the

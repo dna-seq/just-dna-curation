@@ -28,7 +28,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Higher odds: 2 A (OR 1.11/copy)'
+  phenotype: 'Higher odds: 2 A, 1.11×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common A version at this spot near the PSRC1
     and SORT1 genes. An estimated 61 in 100 people of European ancestry carry this combination. Each copy of A was linked
@@ -39,7 +39,7 @@ genotypes:
     is not a diagnosis.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher odds: 1 A (OR 1.11/copy)'
+  phenotype: 'Higher odds: 1 A, 1.11×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common A version and one of the less common
     G version at this spot near the PSRC1 and SORT1 genes. An estimated 35 in 100 people of European ancestry carry this combination.

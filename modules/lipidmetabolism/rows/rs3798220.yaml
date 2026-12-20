@@ -22,13 +22,13 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Coronary: 0 C (study OR 1.92)'
+  phenotype: 'Coronary: 0 C, study 1.92× odds'
   conclusion: At this spot near the LPA gene you carry two copies of the T version. You do not carry the C version, one of
     the two best-known LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease.
     Your Lp(a) can still be high for other reasons, and one blood test in a lifetime shows it.
 - genotype: C/T
   state: risk
-  phenotype: 'Coronary: 1 C (study OR 1.92)'
+  phenotype: 'Coronary: 1 C, study 1.92× odds'
   conclusion: At this spot near the LPA gene you carry one copy of the C version and one of the T version. The C version is
     one of the two best-known LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease.
     In a study of 3,145 people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92
@@ -37,7 +37,7 @@ genotypes:
     level, so the useful step is to have your Lp(a) measured once and to show the number to a doctor. This is not a diagnosis.
 - genotype: C/C
   state: risk
-  phenotype: 'Coronary: 2 C (study OR 1.92)'
+  phenotype: 'Coronary: 2 C, study 1.92× odds'
   conclusion: At this spot near the LPA gene you carry two copies of the C version. The C version is one of the two best-known
     LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease. In a study of 3,145
     people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92 times the odds of coronary

@@ -19,7 +19,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: 0 C copies'
+  phenotype: 'Blood clots: 0 C copies'
   conclusion: 'At this spot near the A2ML1 gene you carry two copies of the T version. In a large genetic study of blood clots
     in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
     went with higher odds of a clot than the T version (odds ratio 1.042, as the study reports it; the paper does not say
@@ -29,7 +29,7 @@ genotypes:
     own.'
 - genotype: C/T
   state: neutral
-  phenotype: 'Clot odds: 1 C (OR 1.042)'
+  phenotype: 'Blood clots: 1 C, 1.042× odds'
   conclusion: 'At this spot near the A2ML1 gene you carry one copy of the C version and one of the T version. In a large genetic
     study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies),
     the C version went with higher odds of a clot than the T version (odds ratio 1.042, as the study reports it; the paper
@@ -39,7 +39,7 @@ genotypes:
     on its own.'
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot odds: 2 C (OR 1.042)'
+  phenotype: 'Blood clots: 2 C, 1.042× odds'
   conclusion: 'At this spot near the A2ML1 gene you carry two copies of the C version. In a large genetic study of blood clots
     in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
     went with higher odds of a clot than the T version (odds ratio 1.042, as the study reports it; the paper does not say

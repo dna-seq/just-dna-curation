@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Acne risk: 2 T (OR 1.06)'
+  phenotype: 'Acne risk: 2 T, 1.06× odds'
   conclusion: >-
     At this spot near the PPP1R12B gene you carry two copies of the T version. In three European studies together (34,422
     people with acne and 364,991 without), the T version went with 1.06 times the odds of acne against the C version (P =
@@ -38,7 +38,7 @@ genotypes:
     and a doctor, not a DNA file, assesses acne.
 - genotype: C/T
   state: neutral
-  phenotype: 'Acne risk: 1 T (OR 1.06)'
+  phenotype: 'Acne risk: 1 T, 1.06× odds'
   conclusion: >-
     At this spot near the PPP1R12B gene you carry one copy of the T version and one of the C version. In three European studies
     together (34,422 people with acne and 364,991 without), the T version went with 1.06 times the odds of acne against the

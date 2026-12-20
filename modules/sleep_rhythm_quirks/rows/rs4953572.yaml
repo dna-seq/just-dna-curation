@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher odds: 2 A (OR 1.0207)"
+  phenotype: "Higher odds: 2 A, 1.0207×"
   conclusion: >-
     At this spot near the FOXN2 gene you carry two copies of the A version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 686,000), the A version went with higher odds of being
@@ -38,7 +38,7 @@ genotypes:
     this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: "Higher odds: 1 A (OR 1.0207)"
+  phenotype: "Higher odds: 1 A, 1.0207×"
   conclusion: >-
     At this spot near the FOXN2 gene you carry one copy of the A version and one of the G version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 686,000), the A version went with higher

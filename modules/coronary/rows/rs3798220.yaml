@@ -26,7 +26,7 @@ genotypes:
     though other LPA variants can. A one-time Lp(a) blood test shows your actual level.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 C (OR 1.54/copy)'
+  phenotype: 'Higher odds: 1 C, 1.54×/copy'
   conclusion: >-
     Well established, larger effect (research grade): You carry one copy of the LPA I4399M version, carried by about 4 in
     100 people of European ancestry. Carriers have much higher lipoprotein(a), a blood fat linked to heart disease: in one
@@ -35,7 +35,7 @@ genotypes:
     level, which matters more than this DNA result; a doctor can tell you what it means for you.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher odds: 2 C (OR 1.54/copy)'
+  phenotype: 'Higher odds: 2 C, 1.54×/copy'
   conclusion: >-
     Well established, larger effect (research grade): You carry two copies of the LPA I4399M version; fewer than 1 in 1,000
     people do. People with two copies had the highest lipoprotein(a) levels in a large study, about fifteen times those of

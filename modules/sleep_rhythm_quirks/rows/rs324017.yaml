@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher odds: 2 A (OR 1.05)"
+  phenotype: "Higher odds: 2 A, 1.05×"
   conclusion: >-
     At this spot in the NAB2 gene you carry two copies of the A version. In a study of about 238,000 people, the A
     version went with higher odds of frequent insomnia symptoms than the C version (odds ratio 1.05; the paper does
@@ -38,7 +38,7 @@ genotypes:
     your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/C
   state: neutral
-  phenotype: "Higher odds: 1 A (OR 1.05)"
+  phenotype: "Higher odds: 1 A, 1.05×"
   conclusion: >-
     At this spot in the NAB2 gene you carry one copy of the A version and one of the C version. In a study of about
     238,000 people, the A version went with higher odds of frequent insomnia symptoms than the C version (odds ratio

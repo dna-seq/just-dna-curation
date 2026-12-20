@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Acne risk: 2 A (OR 1.11)'
+  phenotype: 'Acne risk: 2 A, 1.11× odds'
   conclusion: >-
     At this spot near the ANKRD55 gene you carry two copies of the A version. In three European studies together (34,422 people
     with acne and 364,991 without), the A version went with 1.11 times the odds of acne against the G version (P = 4e-8);
@@ -38,7 +38,7 @@ genotypes:
     not a DNA file, assesses acne.
 - genotype: A/G
   state: neutral
-  phenotype: 'Acne risk: 1 A (OR 1.11)'
+  phenotype: 'Acne risk: 1 A, 1.11× odds'
   conclusion: >-
     At this spot near the ANKRD55 gene you carry one copy of the A version and one of the G version. In three European studies
     together (34,422 people with acne and 364,991 without), the A version went with 1.11 times the odds of acne against the

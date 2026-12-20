@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Acne risk: 2 C (OR 1.07)'
+  phenotype: 'Acne risk: 2 C, 1.07× odds'
   conclusion: >-
     At this spot near the ALG12 gene you carry two copies of the C version. In three European studies together (34,422 people
     with acne and 364,991 without), the C version went with 1.07 times the odds of acne against the T version (P = 1.3e-9);
@@ -38,7 +38,7 @@ genotypes:
     not a DNA file, assesses acne.
 - genotype: C/T
   state: neutral
-  phenotype: 'Acne risk: 1 C (OR 1.07)'
+  phenotype: 'Acne risk: 1 C, 1.07× odds'
   conclusion: >-
     At this spot near the ALG12 gene you carry one copy of the C version and one of the T version. In three European studies
     together (34,422 people with acne and 364,991 without), the C version went with 1.07 times the odds of acne against the

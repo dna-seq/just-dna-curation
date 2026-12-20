@@ -24,7 +24,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Lower odds: 2 C (OR 0.943/copy)'
+  phenotype: 'Lower odds: 2 C, 0.943×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common C version at this spot in the region
     of the ZPR1 and APOA5 genes. An estimated 70 in 100 people of European ancestry carry this combination. You have no copy
@@ -33,7 +33,7 @@ genotypes:
     a diagnosis.
 - genotype: C/G
   state: risk
-  phenotype: 'Lower odds: 1 C (OR 0.943/copy)'
+  phenotype: 'Lower odds: 1 C, 0.943×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the less common G version at this spot in the region
     of the ZPR1 and APOA5 genes. An estimated 27 in 100 people of European ancestry carry this combination. Each copy of G

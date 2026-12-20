@@ -36,7 +36,7 @@ genotypes:
     pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 C (OR 1.14/copy)'
+  phenotype: 'Higher odds: 1 C, 1.14×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the less common C version at this spot near the
     WDR12 and NBEAL1 genes. An estimated 23 in 100 people of European ancestry carry this combination. Each copy of C was
@@ -46,7 +46,7 @@ genotypes:
     different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher odds: 2 C (OR 1.14/copy)'
+  phenotype: 'Higher odds: 2 C, 1.14×/copy'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the
     WDR12 and NBEAL1 genes. An estimated 2 in 100 people of European ancestry carry this combination. Each copy of C was linked

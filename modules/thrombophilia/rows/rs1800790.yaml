@@ -12,14 +12,14 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: At this spot in the FGB gene you carry two copies of the A version. This is the fibrinogen beta (FGB) -455G/A
     spot. It was studied for stroke in atrial fibrillation (479 patients) and for coronary disease, where the A version went
     with higher fibrinogen in the blood, not for clots in the veins. The largest genetic study of clots in the veins (Ghouse
     2023, 81,190 cases) did not list it among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: At this spot in the FGB gene you carry one copy of the A version and one of the G version. This is the fibrinogen
     beta (FGB) -455G/A spot. It was studied for stroke in atrial fibrillation (479 patients) and for coronary disease, where
     the A version went with higher fibrinogen in the blood, not for clots in the veins. The largest genetic study of clots
@@ -27,7 +27,7 @@ genotypes:
     not a diagnosis.
 - genotype: G/G
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: At this spot in the FGB gene you carry two copies of the G version. This is the fibrinogen beta (FGB) -455G/A
     spot. It was studied for stroke in atrial fibrillation (479 patients) and for coronary disease, where the A version went
     with higher fibrinogen in the blood, not for clots in the veins. The largest genetic study of clots in the veins (Ghouse

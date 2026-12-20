@@ -23,7 +23,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.035)'
+  phenotype: 'Coronary disease: not confirmed, 1.035× odds'
   conclusion: >-
     Not confirmed (research grade): You carry C/C at this spot near the FMN2 gene. About 1 in 100 people of European ancestry
     carry this combination, by an estimate. Although an early genome scan linked T to slightly higher odds of coronary artery
@@ -31,7 +31,7 @@ genotypes:
     Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.035)'
+  phenotype: 'Coronary disease: not confirmed, 1.035× odds'
   conclusion: >-
     Not confirmed (research grade): You carry C/T at this spot near the FMN2 gene. About 19 in 100 people of European ancestry
     carry this combination, by an estimate. Although an early genome scan linked T to slightly higher odds of coronary artery
@@ -39,7 +39,7 @@ genotypes:
     Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
 - genotype: T/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.035)'
+  phenotype: 'Coronary disease: not confirmed, 1.035× odds'
   conclusion: >-
     Not confirmed (research grade): You carry T/T at this spot near the FMN2 gene. About 79 in 100 people of European ancestry
     carry this combination, by an estimate. Although an early genome scan linked T to slightly higher odds of coronary artery

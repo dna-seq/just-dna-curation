@@ -24,7 +24,7 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.029)'
+  phenotype: 'Coronary disease: not confirmed, 1.029× odds'
   conclusion: >-
     Not confirmed (research grade): You carry two copies of the less common A version at this spot near the APC gene. An estimated
     4 in 100 people of European ancestry carry this combination. An early genome scan linked the other version, T, to slightly
@@ -33,7 +33,7 @@ genotypes:
     This is not a diagnosis.
 - genotype: A/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.029)'
+  phenotype: 'Coronary disease: not confirmed, 1.029× odds'
   conclusion: >-
     Not confirmed (research grade): You carry one copy of the A version and one of the T version at this spot near the APC
     gene. An estimated 31 in 100 people of European ancestry carry this combination. An early genome scan linked T to slightly
@@ -42,7 +42,7 @@ genotypes:
     This is not a diagnosis.
 - genotype: T/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed (OR 1.029)'
+  phenotype: 'Coronary disease: not confirmed, 1.029× odds'
   conclusion: >-
     Not confirmed (research grade): You carry two copies of the common T version at this spot near the APC gene. An estimated
     66 in 100 people of European ancestry carry this combination. An early genome scan linked T to slightly higher odds of

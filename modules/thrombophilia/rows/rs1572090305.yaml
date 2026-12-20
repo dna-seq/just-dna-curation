@@ -21,13 +21,13 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: 0 TG copies'
+  phenotype: 'Blood clots: 0 TG copies'
   conclusion: At this spot in the SERPINC1 gene (antithrombin, one of the body's natural brakes on clotting) you do not carry
     the change NM_000488.4(SERPINC1):c.448dup (p.Gln150fs), which ClinVar classes as disease-causing. You carry two copies
     of the usual T version.
 - genotype: T/TG
   state: risk
-  phenotype: 'Clot odds: 1 TG (OR 14.0)'
+  phenotype: 'Blood clots: 1 TG, 14.0× odds'
   conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry one copy of NM_000488.4(SERPINC1):c.448dup (p.Gln150fs)
     (ClinVar VCV000661606, classed pathogenic, reviewed by expert panel; condition: Antithrombin III deficiency). In a review
     of 19 studies, people with antithrombin deficiency had about 14 times the odds of a first clot in the veins of people
@@ -38,7 +38,7 @@ genotypes:
     Not a diagnosis.'
 - genotype: TG/TG
   state: risk
-  phenotype: 'Clot odds: 2 TG (OR 14.0)'
+  phenotype: 'Blood clots: 2 TG, 14.0× odds'
   conclusion: 'At this spot in the SERPINC1 gene (antithrombin) you carry two copies of NM_000488.4(SERPINC1):c.448dup (p.Gln150fs)
     (ClinVar VCV000661606, classed pathogenic, reviewed by expert panel; condition: Antithrombin III deficiency). The odds
     ratio below was measured in people carrying one copy; two copies were not studied there and can mean a severe deficiency,

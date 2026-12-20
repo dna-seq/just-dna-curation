@@ -38,7 +38,7 @@ genotypes:
     to assess.
 - genotype: A/T
   state: neutral
-  phenotype: "Lower odds: 1 T (OR 0.83)"
+  phenotype: "Lower odds: 1 T, 0.83×"
   conclusion: >-
     At this spot near the MAP2K5 gene you carry one copy of the A version and one of the T version. In a study of
     about 481,000 people (10,257 with restless legs syndrome), the A version went with higher odds of restless legs
@@ -49,7 +49,7 @@ genotypes:
     symptoms are for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: "Lower odds: 2 T (OR 0.83)"
+  phenotype: "Lower odds: 2 T, 0.83×"
   conclusion: >-
     At this spot near the MAP2K5 gene you carry two copies of the T version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the T

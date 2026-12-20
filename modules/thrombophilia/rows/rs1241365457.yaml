@@ -21,13 +21,13 @@ effect:
 genotypes:
 - genotype: AT/AT
   state: neutral
-  phenotype: 'Clot odds: 0 A copies'
+  phenotype: 'Blood clots: 0 A copies'
   conclusion: At this spot in the PROS1 gene (protein S, one of the body's natural brakes on clotting) you do not carry the
     change NM_000313.4(PROS1):c.252del (p.Lys84fs), which ClinVar classes as disease-causing. You carry two copies of the
     usual AT version.
 - genotype: A/AT
   state: risk
-  phenotype: 'Clot odds: 1 A (OR 14.01)'
+  phenotype: 'Blood clots: 1 A, 14.01× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.252del (p.Lys84fs) (ClinVar
     VCV000570367, classed pathogenic, criteria provided, multiple submitters, no conflicts; condition: not provided). In UK
     Biobank, people carrying one of the most damaging PROS1 changes (nonsense, frameshift or splice) had about 14 times the
@@ -37,7 +37,7 @@ genotypes:
     before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
 - genotype: A/A
   state: risk
-  phenotype: 'Clot odds: 2 A (OR 14.01)'
+  phenotype: 'Blood clots: 2 A, 14.01× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.252del (p.Lys84fs)
     (ClinVar VCV000570367, classed pathogenic, criteria provided, multiple submitters, no conflicts; condition: not provided).
     The odds ratio below was measured in people carrying one copy; two copies were not studied there and can mean a severe

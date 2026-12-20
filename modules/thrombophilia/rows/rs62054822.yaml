@@ -19,7 +19,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Clot odds: 0 G copies'
+  phenotype: 'Blood clots: 0 G copies'
   conclusion: 'At this spot near the MAPT-AS1 gene you carry two copies of the A version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the G version
     went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports it; the paper does not say
@@ -29,7 +29,7 @@ genotypes:
     own.'
 - genotype: A/G
   state: neutral
-  phenotype: 'Clot odds: 1 G (OR 1.053)'
+  phenotype: 'Blood clots: 1 G, 1.053× odds'
   conclusion: 'At this spot near the MAPT-AS1 gene you carry one copy of the G version and one of the A version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
     30 studies), the G version went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports
@@ -39,7 +39,7 @@ genotypes:
     about you on its own.'
 - genotype: G/G
   state: neutral
-  phenotype: 'Clot odds: 2 G (OR 1.053)'
+  phenotype: 'Blood clots: 2 G, 1.053× odds'
   conclusion: 'At this spot near the MAPT-AS1 gene you carry two copies of the G version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the G version
     went with higher odds of a clot than the A version (odds ratio 1.053, as the study reports it; the paper does not say

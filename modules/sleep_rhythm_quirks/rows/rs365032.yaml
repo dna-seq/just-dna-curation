@@ -39,7 +39,7 @@ genotypes:
     it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Higher odds: 1 G (OR 1.09)"
+  phenotype: "Higher odds: 1 G, 1.09×"
   conclusion: >-
     At this spot near the MYT1 gene you carry one copy of the G version and one of the A version. In a study of about
     481,000 people (10,257 with restless legs syndrome), the G version went with higher odds of restless legs syndrome
@@ -50,7 +50,7 @@ genotypes:
     whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Higher odds: 2 G (OR 1.09)"
+  phenotype: "Higher odds: 2 G, 1.09×"
   conclusion: >-
     At this spot near the MYT1 gene you carry two copies of the G version. In a study of about 481,000 people (10,257
     with restless legs syndrome), the G version went with higher odds of restless legs syndrome than the A version

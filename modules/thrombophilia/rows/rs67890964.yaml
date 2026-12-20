@@ -20,7 +20,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: 0 C copies'
+  phenotype: 'Blood clots: 0 C copies'
   conclusion: 'At this spot near the OSGIN1 gene you carry two copies of the T version. In the largest genetic study of blood
     clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
     Iceland, the United States, Finland and the United Kingdom), the C version went with higher odds of a clot than the T
@@ -30,7 +30,7 @@ genotypes:
     about you on its own.'
 - genotype: C/T
   state: neutral
-  phenotype: 'Clot odds: 1 C (OR 1.031)'
+  phenotype: 'Blood clots: 1 C, 1.031× odds'
   conclusion: 'At this spot near the OSGIN1 gene you carry one copy of the C version and one of the T version. In the largest
     genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
     cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the C version went with higher odds of
@@ -40,7 +40,7 @@ genotypes:
     nothing useful about you on its own.'
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot odds: 2 C (OR 1.031)'
+  phenotype: 'Blood clots: 2 C, 1.031× odds'
   conclusion: 'At this spot near the OSGIN1 gene you carry two copies of the C version. In the largest genetic study of blood
     clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
     Iceland, the United States, Finland and the United Kingdom), the C version went with higher odds of a clot than the T

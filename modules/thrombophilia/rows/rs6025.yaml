@@ -21,14 +21,14 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot odds: 0 T copies'
+  phenotype: 'Blood clots: 0 T copies'
   conclusion: 'At this spot in the F5 gene you carry two copies of the usual C version and no factor V Leiden (the T version
     here; in the gene''s own reading G1691A, p.R534Q). Factor V Leiden is the commonest inherited raiser of the odds of a
     blood clot in the veins (deep vein thrombosis, pulmonary embolism); you do not carry it. Your clot risk is set by everything
     else: age, weight, surgery, immobility, pregnancy, hormones, cancer and the many small DNA effects in this report.'
 - genotype: C/T
   state: risk
-  phenotype: 'Clot odds: 1 T (OR 4.22)'
+  phenotype: 'Blood clots: 1 T, 4.22× odds'
   conclusion: 'At this spot in the F5 gene you carry one copy of factor V Leiden (the T version here; in the gene''s own reading
     G1691A, p.R534Q). In a pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without),
     people with one copy had about four times the odds of a first clot of people with none (odds ratio 4.22). The effect was
@@ -39,7 +39,7 @@ genotypes:
     medicine. Not a diagnosis.'
 - genotype: T/T
   state: risk
-  phenotype: 'Clot odds: 2 T (OR 11.45)'
+  phenotype: 'Blood clots: 2 T, 11.45× odds'
   conclusion: 'At this spot in the F5 gene you carry two copies of factor V Leiden (the T version here; in the gene''s own
     reading G1691A, p.R534Q). In a pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521
     without), people with two copies had about eleven times the odds of a first clot of people with none (odds ratio 11.45).

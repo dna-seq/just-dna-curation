@@ -24,7 +24,7 @@ genotypes:
     or plan training.'
 - genotype: C/T
   state: neutral
-  phenotype: 'Power athletes: 1 C (OR 1.28)'
+  phenotype: 'Power athletes: 1 C, 1.28× odds'
   conclusion: 'At this spot in the ACTN3 gene you carry one copy of the C version and one of the T version. This is the best-known
     "sports gene" spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis
     of 25 studies (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28,
@@ -33,7 +33,7 @@ genotypes:
     talent or plan training.'
 - genotype: C/C
   state: neutral
-  phenotype: 'Power athletes: 2 C (OR 1.28)'
+  phenotype: 'Power athletes: 2 C, 1.28× odds'
   conclusion: 'At this spot in the ACTN3 gene you carry two copies of the C version. This is the best-known "sports gene"
     spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis of 25 studies
     (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28, P = 0.00001

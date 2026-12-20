@@ -21,13 +21,13 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Clot odds: 0 C copies'
+  phenotype: 'Blood clots: 0 C copies'
   conclusion: At this spot in the PROC gene (protein C, one of the body's natural brakes on clotting) you do not carry the
     change NM_000312.4(PROC):c.185A>C (p.Glu62Ala), which ClinVar classes as disease-causing. You carry two copies of the
     usual A version.
 - genotype: A/C
   state: risk
-  phenotype: 'Clot odds: 1 C (OR 6.5)'
+  phenotype: 'Blood clots: 1 C, 6.5× odds'
   conclusion: 'At this spot in the PROC gene (protein C) you carry one copy of NM_000312.4(PROC):c.185A>C (p.Glu62Ala) (ClinVar
     VCV000000664, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: not
     provided). In the Leiden Thrombophilia Study (474 people after a first clot in the veins and 474 without), DNA-confirmed
@@ -37,7 +37,7 @@ genotypes:
     this, it is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
 - genotype: C/C
   state: risk
-  phenotype: 'Clot odds: 2 C (OR 6.5)'
+  phenotype: 'Blood clots: 2 C, 6.5× odds'
   conclusion: 'At this spot in the PROC gene (protein C) you carry two copies of NM_000312.4(PROC):c.185A>C (p.Glu62Ala) (ClinVar
     VCV000000664, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: not
     provided). The odds ratio below was measured in people carrying one copy; two copies were not studied there and can mean

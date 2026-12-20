@@ -21,13 +21,13 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: 0 G copies'
+  phenotype: 'Blood clots: 0 G copies'
   conclusion: At this spot in the PROS1 gene (protein S, one of the body's natural brakes on clotting) you do not carry the
     change NM_000313.4(PROS1):c.200A>C (p.Glu67Ala), which ClinVar classes as disease-causing. You carry two copies of the
     usual T version.
 - genotype: G/T
   state: risk
-  phenotype: 'Clot odds: 1 G (OR 1.977)'
+  phenotype: 'Blood clots: 1 G, 1.977× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.200A>C (p.Glu67Ala) (ClinVar
     VCV000945955, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: Thrombophilia
     due to protein S deficiency, autosomal dominant). In UK Biobank, people carrying a less damaging PROS1 change (most of
@@ -38,7 +38,7 @@ genotypes:
     before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
 - genotype: G/G
   state: risk
-  phenotype: 'Clot odds: 2 G (OR 1.977)'
+  phenotype: 'Blood clots: 2 G, 1.977× odds'
   conclusion: 'At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.200A>C (p.Glu67Ala)
     (ClinVar VCV000945955, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition:
     Thrombophilia due to protein S deficiency, autosomal dominant). The odds ratio below was measured in people carrying one

@@ -11,7 +11,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: 'At this spot in the ITGB3 gene you carry two copies of the C version. This is the ITGB3 PlA2 spot (Leu33Pro).
     It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study of 71 patients and
     68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with a wide range, 1.2
@@ -19,7 +19,7 @@ genotypes:
     spots. We show no clot effect for it. It is not a diagnosis.'
 - genotype: C/T
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: 'At this spot in the ITGB3 gene you carry one copy of the C version and one of the T version. This is the ITGB3
     PlA2 spot (Leu33Pro). It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study
     of 71 patients and 68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with
@@ -27,7 +27,7 @@ genotypes:
     among its 93 risk spots. We show no clot effect for it. It is not a diagnosis.'
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: no clear effect'
+  phenotype: 'Blood clots: no clear effect'
   conclusion: 'At this spot in the ITGB3 gene you carry two copies of the T version. This is the ITGB3 PlA2 spot (Leu33Pro).
     It was studied for heart attacks and unstable angina, not for clots in the veins: in a small study of 71 patients and
     68 controls, people with the PlA2 version had higher odds of a coronary event (odds ratio 2.8, with a wide range, 1.2

@@ -18,7 +18,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Clot odds: 0 A copies'
+  phenotype: 'Blood clots: 0 A copies'
   conclusion: 'At this spot near the AKIRIN2 gene you carry two copies of the G version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
     went with higher odds of a clot than the G version (odds ratio 1.074, as the study reports it; the paper does not say
@@ -27,7 +27,7 @@ genotypes:
     this result says nothing useful about you on its own.'
 - genotype: A/G
   state: neutral
-  phenotype: 'Clot odds: 1 A (OR 1.074)'
+  phenotype: 'Blood clots: 1 A, 1.074× odds'
   conclusion: 'At this spot near the AKIRIN2 gene you carry one copy of the A version and one of the G version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
     30 studies), the A version went with higher odds of a clot than the G version (odds ratio 1.074, as the study reports
@@ -36,7 +36,7 @@ genotypes:
     matter far more, and this result says nothing useful about you on its own.'
 - genotype: A/A
   state: neutral
-  phenotype: 'Clot odds: 2 A (OR 1.074)'
+  phenotype: 'Blood clots: 2 A, 1.074× odds'
   conclusion: 'At this spot near the AKIRIN2 gene you carry two copies of the A version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the A version
     went with higher odds of a clot than the G version (odds ratio 1.074, as the study reports it; the paper does not say

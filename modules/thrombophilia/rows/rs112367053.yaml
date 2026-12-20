@@ -18,7 +18,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Clot odds: 0 T copies'
+  phenotype: 'Blood clots: 0 T copies'
   conclusion: 'At this spot near the LINC02103 gene you carry two copies of the G version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the T version
     went with higher odds of a clot than the G version (odds ratio 1.060, as the study reports it; the paper does not say
@@ -27,7 +27,7 @@ genotypes:
     this result says nothing useful about you on its own.'
 - genotype: G/T
   state: neutral
-  phenotype: 'Clot odds: 1 T (OR 1.060)'
+  phenotype: 'Blood clots: 1 T, 1.060× odds'
   conclusion: 'At this spot near the LINC02103 gene you carry one copy of the T version and one of the G version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
     30 studies), the T version went with higher odds of a clot than the G version (odds ratio 1.060, as the study reports
@@ -36,7 +36,7 @@ genotypes:
     matter far more, and this result says nothing useful about you on its own.'
 - genotype: T/T
   state: neutral
-  phenotype: 'Clot odds: 2 T (OR 1.060)'
+  phenotype: 'Blood clots: 2 T, 1.060× odds'
   conclusion: 'At this spot near the LINC02103 gene you carry two copies of the T version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the T version
     went with higher odds of a clot than the G version (odds ratio 1.060, as the study reports it; the paper does not say

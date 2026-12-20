@@ -38,7 +38,7 @@ genotypes:
     diabetes and family history. This is not a diagnosis.
 - genotype: T/TATTTA
   state: protective
-  phenotype: 'Lower odds: 1 T (OR 0.945/copy)'
+  phenotype: 'Lower odds: 1 T, 0.945×/copy'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version at a spot near
     the C1S gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own arteries,
@@ -50,7 +50,7 @@ genotypes:
     not destiny.
 - genotype: T/T
   state: protective
-  phenotype: 'Lower odds: 2 T (OR 0.945/copy)'
+  phenotype: 'Lower odds: 2 T, 0.945×/copy'
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of a less common version at a spot
     near the C1S gene that is linked to a slightly lower chance of coronary artery disease (narrowing of the heart's own arteries,

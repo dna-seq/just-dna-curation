@@ -21,14 +21,14 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Clot odds: 0 A copies'
+  phenotype: 'Blood clots: 0 A copies'
   conclusion: 'At this spot in the F2 (prothrombin) gene you carry two copies of the usual G version and not the prothrombin
     G20210A change (the A version), the second commonest inherited raiser of the odds of a blood clot in the veins. Your clot
     risk is set by everything else: age, weight, surgery, immobility, pregnancy, hormones, cancer and the many small DNA effects
     in this report.'
 - genotype: A/G
   state: risk
-  phenotype: 'Clot odds: 1 A (OR 2.79)'
+  phenotype: 'Blood clots: 1 A, 2.79× odds'
   conclusion: 'At this spot in the F2 (prothrombin) gene you carry one copy of prothrombin G20210A (the A version). In a pooled
     analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with one copy had nearly
     three times the odds of a first clot of people with none (odds ratio 2.79). The effect was stronger in women using oral
@@ -38,7 +38,7 @@ genotypes:
     it is worth telling a doctor before surgery, pregnancy or starting oestrogen-containing medicine. Not a diagnosis.'
 - genotype: A/A
   state: risk
-  phenotype: 'Clot odds: 2 A (OR 6.74)'
+  phenotype: 'Blood clots: 2 A, 6.74× odds'
   conclusion: 'At this spot in the F2 (prothrombin) gene you carry two copies of prothrombin G20210A (the A version). In a
     pooled analysis of 31 studies (11,239 adults after a first clot in the veins and 21,521 without), people with two copies
     had nearly seven times the odds of a first clot of people with none (odds ratio 6.74; few people carry two copies, so

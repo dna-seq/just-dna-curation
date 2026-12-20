@@ -28,7 +28,7 @@ genotypes:
     a diagnosis.
 - genotype: G/T
   state: protective
-  phenotype: 'Lower odds: 1 T (OR 0.778/copy)'
+  phenotype: 'Lower odds: 1 T, 0.778×/copy'
   conclusion: >-
     Genome-wide in one large study, moderate effect (research grade): You carry one copy of PCSK9 R46L, a version that lowers
     LDL ("bad") cholesterol, carried by about 3 in 100 people of European ancestry. In a study of about 920,000 people each
@@ -37,7 +37,7 @@ genotypes:
     a diagnosis.
 - genotype: T/T
   state: protective
-  phenotype: 'Lower odds: 2 T (OR 0.778/copy)'
+  phenotype: 'Lower odds: 2 T, 0.778×/copy'
   conclusion: >-
     Genome-wide in one large study, moderate effect (research grade): You carry two copies of PCSK9 R46L, a version that lowers
     LDL ("bad") cholesterol; about 2 in 10,000 people of European ancestry do. Each copy went with about 22 % lower odds of
