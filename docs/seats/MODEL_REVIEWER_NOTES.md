@@ -1,8 +1,8 @@
 # Module release readiness
 
-## 20 December · Eyes and ears 0.3.0 ready for test build
+## 20 December · Eyes and ears 0.3.0 on Polygon
 
-Verified 498f62bb. All 25 earlier findings retain their groups, traits, effects, tiers, genotype texts and prior studies. The 200 S7 and 253 S8 replication entries match the workbook, including all 38 secondary entries restored. The unsupported comparison is gone. Cleared for fresh export and Polygon. Check the compiled artifact and both genome reports before production. Readiness 649632744.
+Verified 498f62bb. All 25 earlier findings retain their groups, traits, effects, tiers, genotype texts and prior studies. The 200 S7 and 253 S8 replication entries match the workbook, including all 38 secondary entries restored. The unsupported comparison is gone. Verified Polygon receipt 5620d142, digest 9d1c7e3ffa548d8011cd9aff91e628dffe471a24bf8326a79549cddf141709a2. All five file hashes and README match. Compiled tables retain all 864 previous genotype summaries, conclusions and sections and match all 453 replication entries. Lite request 653329748 due for acknowledgement by 20:15 UTC. Check both reports before production, especially rs11659764 Fuchs leading with corneal measurements secondary, and the twin estimate limited to hysteresis. Readiness 649632744.
 
 ## 20 December · Module report
 
