@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Delivered a printable overview of 26 modules with linked descriptions, registry dates and local curation dates. Verified the uploaded PDF.
+
 - `curate check rows` checks a star-allele panel against its own files (RM29): an allele a pair names and no
   haplotype line defines is a failure with its line count; a site with no reference base is a warning; and the check
   reports how many alleles and pairs a gene can place at all. On statin_response it names all four undefined alleles

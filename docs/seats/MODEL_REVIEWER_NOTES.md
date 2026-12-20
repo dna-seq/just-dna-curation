@@ -1,5 +1,7 @@
 # Module release readiness
 
+20 December module report delivered in 653326349 and downloaded byte-for-byte. The 25 queue entries plus lactose tolerance give 26 modules. Registry creation and update dates cover 19 listings. Folder history through 305f7066 covers 20 directories. Count Longevity Map among the 14 published modules despite its lack of a local folder.
+
 ## 20 December · Eyes and ears corneal draft
 
 Reviewed 4c6350b8 against Simcoe et al. (PMID 32716492) and the supplied workbook. S1/S2 have 203 and 258 associations at 380 distinct markers, 81 shared with matching A1. Median absolute effects are 0.061 and 0.071 mmHg per copy. The blanket 0.01 estimate fails. S7/S8 match discovery A1 throughout. Pooled replication with matching direction and P′ below 0.05 gives 84/200 and 106/253 including 17 and 26 passing Bonferroni. Use row evidence over inconsistent narrative totals. Three X entries per measure and two further S2 entries (rs544072714, rs534975221) lack replication rows. Accepted revised opening d0571080. Eight untested associations span seven sites. Of 81 shared sites, 17 differ in replication outcome. Before release check separate labels for hysteresis and resistance on rs11594610 (unsupported / nominal), rs121908120 (nominal / unsupported) and rs12493217 (nominal / corrected).
