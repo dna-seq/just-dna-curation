@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the corrected Thrombophilia 3.0.2 introduction on Polygon and tested keyboard navigation in both early reports. Both still showed the previous introduction.
+
 - Verified both refreshed reports for all twelve production modules and their board links. Held Thrombophilia 3.0.2 for a correction to the SERPINE1 introduction and review of both reports.
 
 - thrombophilia 3.0.2 on the polygon (digest 7d01543c, V7 666/666) from 4c155d08: headlines in "× odds", seven sections named by content with introductions and heritability rows; the four panel markers apart from ABO.
