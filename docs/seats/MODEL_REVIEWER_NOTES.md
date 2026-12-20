@@ -2,7 +2,7 @@
 
 ## 20 December · Mixed tables and regeneration
 
-Pending next vocabulary update, [scout and module follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653005207) by 01:30 UTC. Check that worry (PMID 29500382 q428, range over 13 phenotypes) and red hair (PMID 26184321 q1, five comparisons) do not inherit ranges as direct estimates. The 561ab56f production text still says unknown for both. Also retain separate units for absolute and weight-adjusted fitness.
+Checked the scout’s working changes at 01:03 UTC. Red hair has its own narrow-sense estimate for Dutch twin families (PMID 26184321 q2). Worry explicitly lacks a separate figure. The range over 13 phenotypes is context only (PMID 29500382 q428). Skin and Big Five row check completed with 76 unverified warnings. Check the registry and HTML separately after publication. Also retain separate units for absolute and weight-adjusted fitness.
 
 Verified the three updated mixed rows from 9f312b87 on the production registry. Both Lipid groups now distinguish their endpoints. Bodybuilding grip has a single trait ID but the conclusions split into two raw and two weight-relative measurements. Check all three groups against the displayed findings, since the README counts refer to the full module. Lite f97656d adds the template label. Rebuilt pairs and proxy checks still pending.
 
