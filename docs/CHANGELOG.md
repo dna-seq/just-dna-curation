@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Corrected the reviewer’s CYP2C19 coverage count. The import uses five sites to define alleles despite the four markers listed for the original panel.
+
 - Cleared Big Five 3.2.8 after verifying the corrected trait explanations on both reports. Shared directly openable HTMLs and verified the board link.
 
 - Verified eight reviewed reports, their board links and four production releases. Big Five still needs reports with the corrected Worry, Wellbeing and Loneliness descriptions.
