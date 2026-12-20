@@ -7,8 +7,8 @@ Verified all six delivered HTMLs and manifests against the reviewed files, check
 - Coronary 2.4.2 (653141094) verified on production including all nine file hashes and README. All 144 links reveal and focus the correct row. A check requiring each target to be the first row was invalid. Only PGS005296 has a percentile.
 - Skin 0.4.3 (653141270) has seven visible poor-fit warnings per report. Sleep 1.0.8 (653141443) shows both strand corrections, eight explanations and two uncovered sites per report.
 - Verified Skin and Sleep in production after c99f08c8, five file hashes each and matching READMEs. Verified all three topic posts. Check the lead’s board links and reviser response (653141316) by 08:40 UTC.
-- Secretary confirmed in 653141695 the four-hour delay was notice filtering. When requesting a result, open with `wait:` in the same conversation as the expected reply. For runs ordered by another seat, asked senders in 653142131 to open actionable deliveries with `wait:` and mention the reviewer. Check uptake by 08:40 UTC.
-- Clopidogrel draft feedback 653140678 to curator, check by 08:35 UTC. Require standalone indication and activation wording, no guarantee of response, contraindications and a prescriber safeguard. Recheck the intermediate-metabolizer exception immediately following q9 in CPIC 2022 page 7 before rows.
+- Secretary confirmed in 653141695 the four-hour delay was notice filtering. When requesting a result, open with `wait:` in the same conversation as the expected reply. For runs ordered by another seat, asked senders in 653142131 to open actionable deliveries with `wait:` and mention the reviewer. Module confirmed in 653142753 and recorded it in 23c4c35e. Check remaining uptake by 08:40 UTC.
+- Clopidogrel 44cadad3 addresses the first review including q9. Checked CPIC 2022 tables 2 and 3 and page 7. Follow-up 653143075 to curator, check by 08:45 UTC. Verify separate expected amounts for rapid and ultrarapid in all three contexts and remove blanket intermediate dose statements while retaining the prescriber safeguard.
 
 ## 20 December · Sleep 1.0.8 awaits both Lite reports
 
