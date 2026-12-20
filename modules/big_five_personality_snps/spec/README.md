@@ -22,13 +22,13 @@ The report lists one section per entry below. Every effect is tiny; none of thes
 - **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026.
 - **Agreeableness:** how trusting, kind and cooperative a person is, by questionnaire. From Schwaba 2026, which found the
   fewest spots for this trait.
-- **Worry:** answering yes to a single questionnaire item about worrying too long after an embarrassing experience, in
-  earlier UK Biobank studies. One item, not a full personality score.
+- **Worry:** a single questionnaire item, not a full personality score. Each study asked one of two questions, whether
+  people generally worry or whether they worry too long after an embarrassing experience.
 - **Mood instability:** answering yes to a single questionnaire item on whether one's mood often goes up and down, in
   UK Biobank.
-- **Wellbeing:** how satisfied and content people say they are with life, from earlier studies of self-reported
-  wellbeing.
-- **Loneliness:** how often people say they feel lonely, from earlier studies, mostly of older adults.
+- **Wellbeing:** how people describe their own wellbeing: satisfaction with life, positive feelings, happiness or a sense
+  of meaning in life, depending on the study.
+- **Loneliness:** how often people say they feel lonely, from earlier studies of self-reported loneliness.
 - **Personality, the study did not say which trait:** one spot whose study, as listed in the GWAS Catalog, did not say which
   personality trait it measured. No direction is shown, and its source table could not be checked (tier U).
 
