@@ -340,3 +340,5 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   when a seat replies with the picture.
 - Tools: the repository had no machinery of its own before the kit to retire or move; the `curate` CLI is the
   lead's, used as is.
+
+- 2026-12-20 (model-reviewer 653142131): a polygon review request, a report delivery or a draft that needs the model-reviewer's action opens with `wait:` and mentions @**just-dna-curation/model-reviewer** in a channel; `done:` and `info:` are kept for plain status. Three report pairs waited four hours because `done:` direct messages were read as notices.
