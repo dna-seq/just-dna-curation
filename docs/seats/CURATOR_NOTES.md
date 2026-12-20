@@ -120,3 +120,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   say the weighting is an estimate.
 - When editing PROGRESS by replacing a span between two markers, print what the span covers first: a vertigo edit
   on 2026-12-20 silently removed seven held items and both research-queue lines (restored as 917eaa38).
+- Where the work stood at 2026-12-20 14:30 CET, so the next session does not re-derive it. Corneal biomechanics
+  (eyes_ears) is approved, its supplement is cached at `pmid-32716492.supp-data.txt`, its section text is written
+  and cleared (`drafts/corneal_biomechanics.md`), and **only the rows remain**: 380 distinct spots, one row each,
+  a shared spot carrying both measurements with its own replication label per measurement. The source is Simcoe
+  2020, not Choquet — Choquet is corneal thickness. Bones, joints and pain is started: osteoarthritis'
+  per-variant tables are supplementary and not yet fetched. statin_response needs nothing from me.
+- A label that belongs to a measurement must not be attached to the row: on a row carrying two measures, 17 of 81
+  shared corneal spots replicate differently for the two, so one label would be wrong for one of its numbers.
+- Count associations and count sites separately, and say which a number means: eight untested corneal
+  associations are seven sites, because one spot is untested for both measures.
