@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- sleep_rhythm_quirks 1.0.8 on the polygon (digest 8962773d, V7 1155/1155) from 43d5c19b: odds as multiples, no-dosage-model wording, two strand-unconfirmed rows say "possibly"; README "What each section is" for all eight sections.
 - Compared the Coronary and Skin Polygon candidates with production. All 759 rewritten headlines preserve the original direction, value and dosage.
 
 - coronary 2.4.2 (digest c6f6bcf2, V7 1026/1026) and skin_looks 0.4.3 (305bec54, V7 1047/1047) on the polygon: odds as "× odds", no OR or HR in any text; coronary's PCSK9 row names the statin module.

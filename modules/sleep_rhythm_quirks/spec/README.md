@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.7
+# Sleep, rhythm and quirks, version 1.0.8
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -21,6 +21,12 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 `Lower odds`, `More napping`), with the endpoint in the category; handedness is split into left-handedness and
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
+
+## What changed in 1.0.8
+
+- **Odds in words.** Headlines and texts write an odds ratio as its multiple ("Higher odds: 1 G, 1.05×"), never "OR".
+- Where a study states no dosage model (insomnia, handedness, restless legs), the text now says the study did not say how
+  the effect depends on the number of copies. Same variants, values and tiers as 1.0.7.
 
 ## What it holds
 
@@ -46,6 +52,27 @@ trait, read from the study's own tables:
 
 Left out (REQUIREMENTS, Decisions): REM sleep behaviour disorder (offered to brain_ageing), bitter taste (the taste
 module), the Ebbinghaus illusion (its one study is paywalled; https://github.com/longevity-genie/desk/issues/117's default).
+
+## What each section is
+
+The report lists one section per entry below. Every effect is small; none of these says anything useful about one person.
+
+- **Napping:** how often people say they nap during the day, answered on a three-step scale (never or rarely, sometimes,
+  usually) in about 453,000 UK Biobank participants (Dashti 2021). A step on that scale, not a number of naps or days
+  per week.
+- **Insomnia:** frequent trouble falling asleep or waking in the night, as people reported it, in about 238,000 UK
+  Biobank participants (Lane 2019). Insomnia is a health complaint a doctor assesses.
+- **Restless legs:** an urge to move the legs, mostly in the evening or at night, in about 481,000 people, 10,257 of them
+  with restless legs syndrome (Didriksen 2020). A doctor diagnoses it.
+- **Walking pace:** whether people describe their usual walking pace as slow, steady or brisk, in about 451,000 UK Biobank
+  participants (Timmins 2020). A step on that scale, not a measured speed.
+- **Beat synchronization:** answering yes to "Can you clap in time with a musical beat?", in about 607,000 23andMe
+  participants (Niarchou 2022).
+- **Left-handedness:** being left-handed rather than right-handed, as people reported it (Cuellar-Partida 2021).
+- **Ambidexterity:** reporting being able to use either hand equally, from the same study of handedness.
+- **Reaction time variability:** how much a person's reaction times vary from one try to the next on a simple computer
+  task, in about 404,000 UK Biobank participants (Wootton 2023). It is the spread of the times, not the average speed;
+  the study gives the direction of each link, not a size you would notice.
 
 ## How heritable is it
 
