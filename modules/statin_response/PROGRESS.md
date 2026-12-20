@@ -4,6 +4,26 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **CYP2C9 and fluvastatin: the guideline is read, the rows wait on the tables.** 2026-12-20, appended to
+  corpus/pmid-35152405.md as a second reading (q5-q14; the 2026-12-16 reading's q1-q4 are untouched). Table 4's
+  three phenotype rows are quoted, with the prose that states the two dose caps and names an alternative statin as
+  the answer where a higher dose is wanted, and the combined SLCO1B1-with-CYP2C9 statements.
+
+  **What changed today:** the diplotype row landed in docs/FORMATS.md, so a claim keyed on an allele pair and a
+  drug can now be written. That removes the reason CYP2C9 was left out of v1 - the fear was that the panel's 2,850
+  CYP2C9 lines name no drug, so a CYP2C9 result would read as statin advice it does not carry. A curated diplotype
+  row carries the advice, names fluvastatin, and says nothing about the other statins, which is what the guideline
+  itself says (q7).
+
+  **What is still missing, and whose:** CYP2C9's star-allele tables are not in this module's spec or seed, and the
+  seed holds variants and studies only. Bringing them in is the module seat's. Asked 2026-12-20.
+
+  **A rule the rows will keep:** no milligrams in a reader's text, as with ABCG2's "roughly double the dose". A row
+  says the guideline advises the prescriber to start lower than usual and to consider a different statin if more is
+  needed. Combined advice stays out of a first pass: the authors say little is known about adjusting initial doses
+  on combined genotype and call those tables extrapolated (q10), except the one concrete case, a poor CYP2C9 result
+  with decreased or poor SLCO1B1 function, where they recommend a different drug outright (q11).
+
 - **Found 2026-12-20, open: 741 lines of 0.2.1 carry the panel's own words, not ours.** Of `spec/diplotypes.csv`'s
   4,446 lines, 3,705 name a drug and every one of those is curated plain English. The remaining 741 name no drug and
   read `SLCO1B1 *1/*1: Normal Function`, `SLCO1B1 *1/*10: Indeterminate`, and so on. Two rules we already hold say
