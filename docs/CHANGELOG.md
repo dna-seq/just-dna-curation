@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Identified four missing warning translations in Lite’s first report fix and supplied their meanings to the renderer owner.
 - Found raw evidence and overlap codes in 591 report cells across nine modules and requested a shared rendering fix.
 - Checked both Eyes and ears reports for exposed overlap labels and verified removal of exactly 34 flags across 23 rows in source.
 - Verified the Eyes and ears source repair preserves all 643 primary effects and names the outcome in 838 air-puff analyses.
