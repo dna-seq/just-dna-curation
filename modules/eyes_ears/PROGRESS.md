@@ -18,12 +18,22 @@ The curator's order of work for this module, and why that order.
 
   The data is cached and locatable at `pmid-32716492.supp-data.txt`: Table S1 holds 203 independently associated
   spots for corneal hysteresis and Table S2 holds 258 for corneal resistance factor, each with region, position,
-  rs number, nearest gene, effect allele, frequency, imputation info, beta, standard error and P; Tables S7 and S8
-  carry the UK Biobank columns a replication claim would rest on. Positions are GRCh37 and must be lifted.
+  rs number, nearest gene, effect allele, frequency, imputation info, beta, standard error and P. The "region"
+  column groups SNPs in one associated block, so **the row unit is the independent SNP and never the region**, and
+  these are conditional results, which is the right unit rather than every genome-wide hit in a block. Positions
+  are GRCh37 and must be lifted.
 
-  To settle when it is written: one cornea section with a line saying what each measure is (the requirements'
-  default); whether the two measures are one section or two; and the replication standard, since S7 and S8 are the
-  same cohort as the discovery for part of the sample. The scout has the section's heritability ready (1e927d77).
+  **A real replication exists, and I had it wrong at first.** Tables S7 and S8 are not UK Biobank columns: they are
+  the same independent SNPs re-tested in **EPIC-Norfolk and TwinsUK**, cohorts outside the discovery, with their
+  own beta, standard error and P beside the discovery's. So tier A is available on this module's own standard,
+  P < 0.05 with the same allele and direction, variant by variant, rather than every row sitting at B.
+
+  The .docx that came with the files is the UK Biobank Eye and Vision Consortium membership list, not a guide to
+  the tables; the sheet captions inside the spreadsheet are the guide.
+
+  To settle when it is written: whether the two measures are one section or two, and the section's opening line on
+  what each measure is (the requirements' default is one section with that line). The scout has the heritability
+  ready (1e927d77). Nothing from the supplement is committed: it is a publisher's file and rows cite it.
 - Next: the held items below, once the module's ear traits have shipped.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
