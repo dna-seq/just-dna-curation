@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- eyes_ears 0.2.0 on the polygon (digest 4f04c775, content signature 99c0f1f7) from 3c6e1e61: the module's first ear traits, otosclerosis (27 spots) and vertigo (6), each with its own heritability row and section introduction; tinnitus deliberately left out. The ZNF438 row is authored on its coordinates, so the rsID that covers both a deletion and its reciprocal insertion yields three compiled rows rather than six.
 - Reviewed the fluvastatin draft against CPIC and returned examples where the proposed wording misstates the gene result, the dose limit or the cause of uncertainty.
 - Confirmed one ring for five identical Codex prompts and sent the timeline to tooling for issue triage.
 - Recorded the secretary’s delivery trace and confirmed the tooling read mark on the follow-up. The repeated wake remains unexplained.

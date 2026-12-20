@@ -1,7 +1,7 @@
-# Eyes and ears (version 0.1.3)
+# Eyes and ears (version 0.2.0)
 
-This module reads places in your DNA linked to three eye conditions and to the thickness of the cornea, the clear front of the
-eye. The ear and balance traits come in a later version.
+This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
+eye), and now to two ear and balance conditions: otosclerosis and vertigo.
 
 Nothing here is a diagnosis. An eye specialist finds each of these conditions by looking, and an eye pressure and optic nerve
 check finds glaucoma early whatever your DNA says.
@@ -15,6 +15,8 @@ check finds glaucoma early whatever your DNA says.
 | Keratoconus | 34 | A 6, B 28 | Hardcastle 2021 (PMID 33649486) |
 | Fuchs corneal dystrophy | 12 | S 1, A 6, B 5 | Gorman 2024 (PMID 38582945) |
 | Glaucoma, further loci from biobanks worldwide | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
+| Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
+| Vertigo | 6 | B 6 | Skuladottir 2021 (PMID 34620984) |
 
 Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
 conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
@@ -43,6 +45,18 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Keratoconus:** the cornea thins and bulges into a cone, blurring sight, usually from the teens. The study compared
   4,669 people with it with 116,547 without, of European, South Asian and African ancestry. An eye specialist diagnoses
   it from a scan of the cornea.
+- **Otosclerosis: a stiffened ear bone that dulls hearing:** one of the three tiny bones that carry sound through the
+  middle ear grows stiff where it should move freely, so sound reaches the inner ear poorly and hearing dulls, usually
+  from the twenties onward. An ear specialist diagnoses it, and an operation can restore much of the hearing. The study
+  pooled three biobanks, 3,504 people with it against 861,198 without. Every spot here is tier B for one reason: those
+  three groups are where the finding was made, so nothing confirms it in a separate sample yet. Two spots were led by
+  Finnish data in particular, and their rows say so.
+- **Vertigo: the spinning feeling that comes from the balance organs:** the sense that you or the room is spinning,
+  coming from the balance organs of the inner ear rather than from the eyes. The study pooled people from Iceland and the
+  United Kingdom. Two of the six spots disagree between the datasets they came from, and their rows say so in those
+  words. Two further spots that would pass a flat significance line are left out, because the study's own threshold
+  weighs a spot by its predicted effect on a gene and does not count them: this module does not overrule a study with a
+  number it deliberately did not use.
 - **Fuchs corneal dystrophy:** the inner cell layer of the cornea slowly fails, so the cornea swells and sight clouds, mostly
   after middle age. The study compared 3,970 people with it with 333,794 without, mostly in the Million Veteran Program.
   The TCF4 spot here marks, but does not measure, the DNA repeat thought to cause most cases.
@@ -68,11 +82,19 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Glaucoma (open-angle) | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+| Otosclerosis: a stiffened ear bone that dulls hearing | not yet found | 15 to 27 % (the span across the three methods the study used, which disagree on where in the range it falls) | Moderate |
 | Corneal thickness | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Corneal thickness, second signals near known spots | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
+| Vertigo: the spinning feeling that comes from the balance organs | not yet found | 12 to 23 % (0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in) | Low to moderate |
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain, standard error 0.32; partly single-gene, TCF4) | Uncertain |
 | Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.2.0
+
+The module's first ear and balance traits: otosclerosis (27 spots) and vertigo (6 spots), each in its own section, with
+its own heritability row. Tinnitus was read and deliberately left out: its scan found one genome-wide significant spot
+in a single group with nothing confirming it, which is too little to tell a reader anything useful.
 
 ## What changed in 0.1.3
 
