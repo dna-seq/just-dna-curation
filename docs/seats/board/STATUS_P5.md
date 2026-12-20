@@ -1,5 +1,5 @@
-✅ **#5 Eyes and ears · 0.2.0 in production** (just-dna-seq, 20 Dec, replacing 0.1.3; review passed on both genomes; the module's first ear and balance traits)
+✅ **#5 Eyes and ears · 0.3.0 in production** (just-dna-seq, 21 Dec, replacing 0.2.0; review passed on both genomes): eyes, ears and now the cornea — and the first module rebuilt on the new compiler
 📊 **coverage:** open-angle glaucoma (with two worldwide-biobank rows, Lo Faro 2024), corneal thickness (with 16 further independent signals, Choquet 2020), keratoconus, Fuchs corneal dystrophy; every section opens with what the trait is · ✅ ears and balance added in 0.2.0 (20 Dec): otosclerosis 27 spots, vertigo 6, each its own section with its own heritability figures; tinnitus left out, the evidence does not carry a section
 📄 **Assess, Anton and Livia:** [Eyes and ears 0.3.0, both reviewed HTMLs, 21 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653364207) · previous: [Eyes and ears 0.2.0, both reviewed HTMLs, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653202428)
-🟢 **0.3.0 cleared for production** (21 Dec, rebuilt on the new compiler): the cornea section you approved, plus the fix that stopped internal tags reaching the page. The module seat is publishing; this line says "in production" once it is up
+➡️ next: the rest of your modules rebuilt on the new compiler, two at a time, each read on both genomes before the next
 🧬 **heritability (20 Dec):** every table shows how much of the trait is genetic, or says not yet found (reports linked above)
