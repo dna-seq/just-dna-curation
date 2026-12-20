@@ -1,4 +1,3 @@
-rsid: rs71900142
 gene: ZNF438
 group: otosclerosis_lead
 trait: otosclerosis
@@ -7,8 +6,14 @@ verdict_reason: >-
   A lead variant of one of the 27 genome-wide significant loci of Ramo 2023 for otosclerosis, Table 2
   (pmid-36653343#q15): the table prints G against GCTTCTGGCTTAAGC, effect allele frequency 0.41, odds ratio 0.82
   (0.78–0.86) per copy, P 1.20E–15, 3,504 cases and 861,198 controls (pmid-36653343#q2). The three cohorts are the
-  discovery and there is no separate replication sample, so tier B (pmid-36653343#q8). No weight. Gene: the nearest
-  protein-coding gene the paper names, a label.
+  discovery and there is no separate replication sample, so tier B (pmid-36653343#q8). Named by its position rather
+  than by rs71900142, because dbSNP files two events at this spot under that one id, an insertion and a deletion of
+  the same fourteen letters, and a row has to say which it is about: this is the deletion, GCTTCTGGCTTAAGC to G at
+  10:30775253 on GRCh38. The paper's effect allele G is the short one, and the frequencies agree that it is the
+  deletion: the table gives G 0.41, and Ensembl's record gives the deletion 0.462 and the longer reference 0.538 in
+  1000 Genomes Europeans, read 2026-12-20. Ensembl writes the same deletion one base to the right of the paper's
+  anchor, with one more C, because the letters are a repeating unit; the row keeps the paper's own letters on the
+  paper's own anchor. No weight. Gene: the nearest protein-coding gene the paper names, a label.
 tier:
   value: B
   cites:

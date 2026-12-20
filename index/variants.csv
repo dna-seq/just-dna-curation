@@ -4556,7 +4556,6 @@ rs71620317,vo2max,yes,C,yes,kept,C
 rs71625130,skin_looks,no,,yes,added,A
 rs71646019,coronary,yes,B,no,,
 rs71646728,big_five_personality_snps,no,,yes,added,B
-rs71900142,eyes_ears,no,,yes,added,B
 rs72447384,coronary,yes,B,yes,kept,B
 rs72619338,lipidmetabolism,yes,B,yes,kept,B
 rs72620727,skin_looks,no,,yes,added,B
@@ -5220,6 +5219,7 @@ rs2526542281,thrombophilia,yes,S,yes,kept,S
 rs2526559702,thrombophilia,yes,S,yes,kept,S
 rs2526582621,thrombophilia,yes,S,yes,kept,S
 rs2526594866,thrombophilia,yes,S,yes,kept,S
+10-30775253-GCTTCTGGCTTAAGC-G,eyes_ears,no,,yes,added,B
 17-47617876-AT-A,eyes_ears,no,,yes,added,A
 8-30596692-CA-C,eyes_ears,no,,yes,added,A
 cyp2c19_17_17_clopidogrel,drug_response,no,,yes,kept,S
