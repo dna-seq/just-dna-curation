@@ -18,7 +18,7 @@ genotypes:
   phenotype: 'Power athletes: 0 C copies'
   conclusion: 'At this spot in the ACTN3 gene you carry two copies of the T version. This is the best-known "sports gene"
     spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis of 25 studies
-    (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28, P = 0.00001
+    (14,541 people), the C version was somewhat commoner among power athletes than among other people (1.28× the odds, P = 0.00001
     or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes with other
     people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick talent
     or plan training.'
@@ -27,7 +27,7 @@ genotypes:
   phenotype: 'Power athletes: 1 C, 1.28× odds'
   conclusion: 'At this spot in the ACTN3 gene you carry one copy of the C version and one of the T version. This is the best-known
     "sports gene" spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis
-    of 25 studies (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28,
+    of 25 studies (14,541 people), the C version was somewhat commoner among power athletes than among other people (1.28× the odds,
     P = 0.00001 or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes
     with other people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick
     talent or plan training.'
@@ -36,7 +36,7 @@ genotypes:
   phenotype: 'Power athletes: 2 C, 1.28× odds'
   conclusion: 'At this spot in the ACTN3 gene you carry two copies of the C version. This is the best-known "sports gene"
     spot, ACTN3 R577X: the T version stops the protein, which many healthy people do without. In a meta-analysis of 25 studies
-    (14,541 people), the C version was somewhat commoner among power athletes than among other people (OR 1.28, P = 0.00001
+    (14,541 people), the C version was somewhat commoner among power athletes than among other people (1.28× the odds, P = 0.00001
     or less). A second one, of 90 articles, agrees. This is weak evidence for any one person: it compares athletes with other
     people and measured no strength. A 2026 review of 204 studies says this kind of evidence is not enough to pick talent
     or plan training.'

@@ -33,14 +33,14 @@ genotypes:
   conclusion: At this spot near the APOC3 gene you carry one copy of the A version and one of the G version. This is APOC3
     IVS2+1G→A, a rare change that weakens a protein which slows the clearing of fat from the blood. In 14 studies (110,970
     people), carriers of one of four such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart
-    disease (OR 0.60, P = 4×10−6). The figure is for the four together. A routine blood test shows your actual level, and
+    disease (P = 4×10−6). The figure is for the four together. A routine blood test shows your actual level, and
     that number, not this result, is what a doctor acts on.
 - genotype: A/A
   state: protective
   phenotype: 'Coronary: 2 A, carriers 0.60× odds'
   conclusion: At this spot near the APOC3 gene you carry two copies of the A version. This is APOC3 IVS2+1G→A, a rare change
     that weakens a protein which slows the clearing of fat from the blood. In 14 studies (110,970 people), carriers of one
-    of four such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease (OR 0.60, P =
+    of four such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease (P =
     4×10−6). The figure is for the four together. A routine blood test shows your actual level, and that number, not this
     result, is what a doctor acts on. Nobody in the studies had two such changes, so two copies are unstudied.
 studies:

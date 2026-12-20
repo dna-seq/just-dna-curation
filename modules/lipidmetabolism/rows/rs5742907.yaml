@@ -26,7 +26,7 @@ genotypes:
   phenotype: 'Coronary: 0 A, carriers 0.70× odds'
   conclusion: At this spot near the CETP gene you carry two copies of the G version. The A version is a change that switches
     off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of any such CETP change had
-    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70, P = 5.1×10-3). The figure
+    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (P = 5.1×10-3). The figure
     is for all such changes together; the link with heart disease is suggestive, not firmly proven. A routine blood test shows
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Coronary: 1 A, carriers 0.70× odds'
   conclusion: At this spot near the CETP gene you carry one copy of the A version and one of the G version. The A version
     is a change that switches off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of
-    any such CETP change had HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70,
+    any such CETP change had HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (
     P = 5.1×10-3). The figure is for all such changes together; the link with heart disease is suggestive, not firmly proven.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
@@ -42,7 +42,7 @@ genotypes:
   phenotype: 'Coronary: 2 A, carriers 0.70× odds'
   conclusion: At this spot near the CETP gene you carry two copies of the A version. The A version is a change that switches
     off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of any such CETP change had
-    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (OR 0.70, P = 5.1×10-3). The figure
+    HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease (P = 5.1×10-3). The figure
     is for all such changes together; the link with heart disease is suggestive, not firmly proven. A routine blood test shows
     your actual level, and that number, not this result, is what a doctor acts on.
 flags:

@@ -17,8 +17,8 @@ genotypes:
   state: neutral
   phenotype: 'Power athletes: studies disagree'
   conclusion: At this spot in the PPARGC1A gene you carry two copies of the T version. This is PPARGC1A Gly482Ser. In a meta-analysis
-    of 21 studies, people with two C copies were commoner among White power athletes than among other people (OR 1.30), but
-    rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect. A study of muscle fibres
+    of 21 studies, people with two C copies were commoner among White power athletes than among other people (1.30× the odds), but
+    rarer among Asian ones (0.69× the odds). Because the two point in opposite ways, we show no effect. A study of muscle fibres
     in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review of 204 studies says this
     kind of evidence is not enough to pick talent or plan training.
 - genotype: C/T
@@ -26,15 +26,15 @@ genotypes:
   phenotype: 'Power athletes: studies disagree'
   conclusion: At this spot in the PPARGC1A gene you carry one copy of the C version and one of the T version. This is PPARGC1A
     Gly482Ser. In a meta-analysis of 21 studies, people with two C copies were commoner among White power athletes than among
-    other people (OR 1.30), but rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect.
+    other people (1.30× the odds), but rarer among Asian ones (0.69× the odds). Because the two point in opposite ways, we show no effect.
     A study of muscle fibres in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review
     of 204 studies says this kind of evidence is not enough to pick talent or plan training.
 - genotype: C/C
   state: neutral
   phenotype: 'Power athletes: studies disagree'
   conclusion: At this spot in the PPARGC1A gene you carry two copies of the C version. This is PPARGC1A Gly482Ser. In a meta-analysis
-    of 21 studies, people with two C copies were commoner among White power athletes than among other people (OR 1.30), but
-    rarer among Asian ones (OR 0.69). Because the two point in opposite ways, we show no effect. A study of muscle fibres
+    of 21 studies, people with two C copies were commoner among White power athletes than among other people (1.30× the odds), but
+    rarer among Asian ones (0.69× the odds). Because the two point in opposite ways, we show no effect. A study of muscle fibres
     in 214 Japanese people found a link in women only and is too small to settle it. A 2026 review of 204 studies says this
     kind of evidence is not enough to pick talent or plan training.
 flags:

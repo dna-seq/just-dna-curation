@@ -32,7 +32,7 @@ genotypes:
   conclusion: At this spot near the LPA gene you carry one copy of the C version and one of the T version. The C version is
     one of the two best-known LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease.
     In a study of 3,145 people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92
-    times the odds of coronary disease (OR 1.92; the study's summary does not say how it splits between one copy and two).
+    times the odds of coronary disease (the study's summary does not say how it splits between one copy and two).
     In UK Biobank, it went with a higher Lp(a) level (+0.6843 standard deviations). The extra risk came through the Lp(a)
     level, so the useful step is to have your Lp(a) measured once and to show the number to a doctor. This is not a diagnosis.
 - genotype: C/C
@@ -41,7 +41,7 @@ genotypes:
   conclusion: At this spot near the LPA gene you carry two copies of the C version. The C version is one of the two best-known
     LPA changes that raise lipoprotein(a), or Lp(a), a blood fat that raises the risk of heart disease. In a study of 3,145
     people with coronary disease and 3,352 without, confirmed in three more groups, it went with 1.92 times the odds of coronary
-    disease (OR 1.92; the study's summary does not say how it splits between one copy and two). In UK Biobank, it went with
+    disease (the study's summary does not say how it splits between one copy and two). In UK Biobank, it went with
     a higher Lp(a) level (+0.6843 standard deviations). The extra risk came through the Lp(a) level, so the useful step is
     to have your Lp(a) measured once and to show the number to a doctor. This is not a diagnosis.
 flags:

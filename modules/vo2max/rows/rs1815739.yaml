@@ -17,24 +17,24 @@ genotypes:
   phenotype: 'Endurance athletes: no link'
   conclusion: 'At this spot near the ACTN3 gene you carry two copies of the C version. This is the best-known "sports gene"
     spot, ACTN3 R577X: T stops the protein. For endurance, a meta-analysis of 90 articles (16,439 athletes and 36,349 other
-    people) found no link (OR 0.95 for T, with a range of 0.86 to 1.04 that includes no effect). For power sports, the T version
-    was less common among athletes (OR 0.71). These studies compare athletes with other people and did not measure fitness.
+    people) found no link (0.95× the odds for T, with a range of 0.86 to 1.04 that includes no effect). For power sports, the T version
+    was less common among athletes (0.71× the odds). These studies compare athletes with other people and did not measure fitness.
     A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
 - genotype: C/T
   state: neutral
   phenotype: 'Endurance athletes: no link'
   conclusion: 'At this spot near the ACTN3 gene you carry one copy of the C version and one of the T version. This is the
     best-known "sports gene" spot, ACTN3 R577X: T stops the protein. For endurance, a meta-analysis of 90 articles (16,439
-    athletes and 36,349 other people) found no link (OR 0.95 for T, with a range of 0.86 to 1.04 that includes no effect).
-    For power sports, the T version was less common among athletes (OR 0.71). These studies compare athletes with other people
+    athletes and 36,349 other people) found no link (0.95× the odds for T, with a range of 0.86 to 1.04 that includes no effect).
+    For power sports, the T version was less common among athletes (0.71× the odds). These studies compare athletes with other people
     and did not measure fitness. A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
 - genotype: T/T
   state: neutral
   phenotype: 'Endurance athletes: no link'
   conclusion: 'At this spot near the ACTN3 gene you carry two copies of the T version. This is the best-known "sports gene"
     spot, ACTN3 R577X: T stops the protein. For endurance, a meta-analysis of 90 articles (16,439 athletes and 36,349 other
-    people) found no link (OR 0.95 for T, with a range of 0.86 to 1.04 that includes no effect). For power sports, the T version
-    was less common among athletes (OR 0.71). These studies compare athletes with other people and did not measure fitness.
+    people) found no link (0.95× the odds for T, with a range of 0.86 to 1.04 that includes no effect). For power sports, the T version
+    was less common among athletes (0.71× the odds). These studies compare athletes with other people and did not measure fitness.
     A 2026 review of 204 studies says such evidence is not enough to pick talent or plan training.'
 studies:
 - note: pmid-40845214

@@ -29,7 +29,7 @@ genotypes:
   conclusion: 'At this spot near the PCSK9 gene you carry two copies of the T version. This is PCSK9 R46L. The T version keeps
     LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782 standard deviations).
     In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds of coronary heart disease
-    (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
+    (P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: G/T
   state: neutral
@@ -37,7 +37,7 @@ genotypes:
   conclusion: 'At this spot near the PCSK9 gene you carry one copy of the G version and one of the T version. This is PCSK9
     R46L. The T version keeps LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782
     standard deviations). In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds
-    of coronary heart disease (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not
+    of coronary heart disease (P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not
     a warning. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: G/G
   state: neutral
@@ -45,7 +45,7 @@ genotypes:
   conclusion: 'At this spot near the PCSK9 gene you carry two copies of the G version. This is PCSK9 R46L. The T version keeps
     LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782 standard deviations).
     In a meta-analysis, each T copy went with LDL about 0.5 mmol/L lower and with 0.77 times the odds of coronary heart disease
-    (OR 0.77, P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
+    (P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.'
 studies:
 - note: pmid-33462484
