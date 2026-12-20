@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the Lite missing-site fix in synthetic reports and checked all 45 curated conclusions and eight required-site flags in the clopidogrel export.
 - `release_drugs` in a panel module's vocab.yaml: the seed holds every panel once, and the export writes only the
   listed drugs' diplotype lines and their genes' phenotype, haplotype and allele-function lines, counting what it left
   out; a row for an unlisted drug fails the check and is refused. drug_response lists clopidogrel (its REQUIREMENTS
