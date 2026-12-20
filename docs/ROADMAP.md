@@ -4,6 +4,14 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM28 — `curate check alleles` for diplotype rows
+**State:** unattended
+**Owner:** lead
+
+A diplotype row names no rsid, so `curate check alleles drug_response` answers no_record for every row (exit 4,
+correctly unknown). It should read each pair's sites from the seed's haplotypes.csv (rsid, position, allele) and check
+those against Ensembl as it does a variant row's (curator, 653157777: rs3758581 is reference-minor, G at 0.93).
+
 ## RM15 — Publishes on format 0.11: skin_looks to the polygon, three modules to production
 **State:** unattended
 **Owner:** module
