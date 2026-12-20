@@ -52,11 +52,13 @@ not something to settle again here.
 already: the anchor base at 94,949,282 is `A` and the deleted base is the A at 94,949,283, the same event CPIC
 writes as `g.94949283del`. Its `ref` is authored as `A` from Ensembl (the module seat, 653328908).
 
-**What that check is worth, said exactly.** Ensembl and the enricher's FASTA are not two independent witnesses
-to that base: Ensembl's allele string is read off GRCh38, which is the assembly the FASTA holds, so the two
-agreeing does not confirm the base. What it does confirm is our **transcription** — a mistyped letter or, more
-usefully, a mistaken anchor position shows up as a mismatch. That is worth having and it is why the cell is
-filled rather than blank, but it is a typo check, not a second opinion, and this file does not claim more.
+**What that check is worth, said exactly.** The enricher's `reference_allele` check is witnessed by a FASTA and
+by seqrepo, never by Ensembl (the lead read `verification.py`, 653329391), so authoring from Ensembl and
+checking against the sequence really is two artifacts and not one talking to itself. The limit is provenance
+rather than plumbing: Ensembl's reference allele at a position *is* the GRCh38 base, so agreement cannot tell
+us the assembly is right there — it tells us **we transcribed the right base at the right position**, which is
+where our mistakes actually live. A wrong anchor or a mistyped letter fails it. That is why the cell is filled
+rather than blank, and the file claims that much and not more.
 
 `*25` is not clean. Ensembl places rs1304490498 at **94,942,206-94,942,222**, `AATGGAAAGAAATGGAA/AATGGAA`:
 the same ten-base deletion, left-aligned inside a repeat, where CPIC writes `g.94942213_94942222del`. Both
