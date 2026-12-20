@@ -150,3 +150,7 @@ The HTML report must visibly label heritability at every relevant table. Give ra
 ## D24 — Keep reviewed report links on the board (2026-12-20)
 
 Clarifies D17. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653018219) wrote “things are moved to private only when I ask it”. The reviewer had withheld the Thrombophilia pair, which left readers without the board link. The same delivery rule covers every module for the two authorized public genomes. Only Anton can request a switch to private delivery. Individual findings stay out of the accompanying text.
+
+## D25 — Name the trait and the evidence in report headings (2026-12-20)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653023159) asked “Older” than what? He [ruled out](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653021875) “Older candidate variants” across reports. Name what the section measures and any material evidence limitation. A label about the age of an internal list leaves readers guessing what the findings mean.

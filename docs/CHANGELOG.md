@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Recorded D25 after checking 74 report groups for unclear headings. Verified that Lipid 3.0.5 changes only six phenotype cells on Polygon.
+
 - Verified and shared both refreshed Thrombophilia reports with four heritability labels each. Checked risk and priority fields across 12 production modules.
 
 - lipidmetabolism 3.0.5 on the polygon (digest ff5c2c35, V7 3183/3183) from 67e8fb40: rs708272 and rs5128 headings name HDL cholesterol and triglycerides; only those six genotype lines change.
