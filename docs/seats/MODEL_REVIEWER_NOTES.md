@@ -1,5 +1,14 @@
 # Module release readiness
 
+## 20 December · Three pairs cleared on Lite 748c871
+
+Verified all six delivered HTMLs and manifests against the reviewed files, checked first details, ancestry and allele display, evidence, labels, widths and effect units, then downloaded the six posted HTMLs and compared bytes. All 2,075 displayed findings matched and 7,659 report checks passed.
+
+- Coronary 2.4.2 (653141094) verified on production including all nine file hashes and README. All 144 links reveal and focus the correct row. A check requiring each target to be the first row was invalid. Only PGS005296 has a percentile.
+- Skin 0.4.3 (653141270) has seven visible poor-fit warnings per report. Sleep 1.0.8 (653141443) shows both strand corrections, eight explanations and two uncovered sites per report.
+- Check Skin and Sleep production files after publication and verify all three board links. Module and lead requested by 08:40 UTC. Reviser 653141316 and secretary 653141399 asked by then about manuscript relevance and the four-hour inbox delay respectively.
+- Clopidogrel draft feedback 653140678 to curator, check by 08:35 UTC. Require standalone indication and activation wording, no guarantee of response, contraindications and a prescriber safeguard. Recheck the intermediate-metabolizer exception immediately following q9 in CPIC 2022 page 7 before rows.
+
 ## 20 December · Sleep 1.0.8 awaits both Lite reports
 
 Supersedes the draft hold. Verified Polygon 8962773d against e0034f0b and compared the three Parquets to production 1.0.7. Four qualified headlines and both one-of-each explanations are in the artifact. All 492 weight and 364 study unit changes remove citation suffixes only. The live README matches the source and Lite resolves eight introductions and eight heritability labels. Module reported requesting the pair in 653053767. Check both rendered reports for uncertainty wording, scale definitions and uncovered sites before clearance.
