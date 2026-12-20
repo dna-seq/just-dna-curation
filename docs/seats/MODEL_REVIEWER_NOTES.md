@@ -2,7 +2,7 @@
 
 ## 20 December · Eyes and ears 0.3.0 held
 
-305f7066 replaced 25 existing traits and dropped their citations. The working repair restored all 25 groups, traits, effects, tiers, genotype texts and prior studies against the parent. All gained Simcoe studies and overlap flags. Recheck the committed export including Fuchs rs11659764 before clearance. In 305f7066 all 81 shared rows lacked Table 8 as a study and all 243 genotype conclusions omitted the second replication outcome. Check 653326706 by 19:50 UTC, including the misleading reference to eye pressure. Verify separate reader labels against the workbook, then the rebuilt reports. Readiness 649632744 tracks the hold.
+Verified c5ded935 against the parent of 305f7066. All 25 groups, traits, effects, tiers, genotype texts and prior studies restored, including Fuchs rs11659764. The new section's 185 S7 and 230 S8 entries match workbook alleles, betas and P values. The unit line is fixed. Of 68 shared sites in this section, 34 lack support for both measures. Remove the unsupported comparison in 102 conclusions. Check 653327868 by 19:50 UTC. The 25 prior rows still lack 38 secondary replication entries (15 S7, 23 S8). Track separately. Verify rebuilt reports. Readiness 649632744 tracks the hold.
 
 20 December module report delivered in 653326349 and downloaded byte-for-byte. The 25 queue entries plus lactose tolerance give 26 modules. Registry creation and update dates cover 19 listings. Folder history through 305f7066 covers 20 directories. Count Longevity Map among the 14 published modules despite its lack of a local folder.
 
