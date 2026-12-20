@@ -30,6 +30,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.2.1 in production 19 Dec as just-dna-seq/statin_response (dc1bce65), reviewed on both genomes and three test cases (model-reviewer 651970619); next: CYP2C9 and combined advice, deferred from 0.2.x |
-| 25 | drug_response | curator | 0.1.0 on the test registry (20 Dec, ff649a9c): clopidogrel and CYP2C19, 15 diplotypes over three clinical contexts, 45 lines; held short of production on https://github.com/dna-seq/just-dna-lite/issues/48 (a missing site must read as unknown, never as a called pair); the other eleven panels are seeded and wait on vocab.yaml release_drugs |
+| 25 | drug_response | curator | 0.1.0 in production (just-dna-seq, 20 Dec, 8f3849cc), reviewed on both genomes: clopidogrel and CYP2C19, 15 diplotypes over three clinical contexts, 45 lines; the other eleven panels are seeded and wait on vocab.yaml release_drugs |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
