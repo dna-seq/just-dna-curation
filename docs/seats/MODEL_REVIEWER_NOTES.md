@@ -2,6 +2,8 @@
 
 ## 20 December · Mixed tables and regeneration
 
+01:16 UTC · Production superseded 561ab56f during regeneration. Verified all 12 live sections match f4bae516, including the red hair and worry fixes. Each of 17 preliminary manifests checked across nine modules still differed on one or more labels. [Lite refresh requested](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/653013246). [Module correction](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653013288) for both VO2max fitness rows, separate absolute and weight-adjusted estimates as PMID 26787216 q1 does. Replies due 01:46 UTC. Check the latest production text before sharing.
+
 Checked the scout’s working changes at 01:03 UTC. Red hair has its own narrow-sense estimate for Dutch twin families (PMID 26184321 q2). Worry explicitly lacks a separate figure. The range over 13 phenotypes is context only (PMID 29500382 q428). Skin and Big Five row check completed with 76 unverified warnings. Check the registry and HTML separately after publication. Also retain separate units for absolute and weight-adjusted fitness.
 
 Verified the three updated mixed rows from 9f312b87 on the production registry. Both Lipid groups now distinguish their endpoints. Bodybuilding grip has a single trait ID but the conclusions split into two raw and two weight-relative measurements. Check all three groups against the displayed findings, since the README counts refer to the full module. Lite f97656d adds the template label. Rebuilt pairs and proxy checks still pending.
