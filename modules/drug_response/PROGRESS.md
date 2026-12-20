@@ -105,5 +105,8 @@ comparison above and the drafted row text — all of which are independent of th
   and gives the guideline's own sentences for the ten rows that carry no recommendation — the guideline declined,
   rather than this module failing to find its advice. It also states why a reduced result means less effect and not
   more, and that raising the dose is not an answer to one.
+- 2026-12-20: the first release's row text drafted whole (`drafts/cyp2c19_clopidogrel.md`): five headlines and
+  fifteen conclusions, five results across three indications, each read from the guideline note. Format-independent,
+  so it is ready for whatever row shape lands.
 - 2026-12-20: the format gap found and filed to the lead — the rows cannot be written until the row format can key on
   an allele pair.
