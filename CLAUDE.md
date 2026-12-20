@@ -105,6 +105,7 @@ modules/<name>/spec/             the module's spec directory (module_spec.yaml a
 modules/<name>/seed/             its variants.csv and studies.csv before any row, frozen: what the export writes from
 modules/<name>/REQUIREMENTS.md   what the module reports and what counts as evidence for it, the person's
 modules/<name>/rows/             a curated row per variant or locus, the curator's (format: docs/FORMATS.md)
+modules/<name>/panel_additions/  definitions a pulled star-allele panel never carried, appended by the export, with SOURCES.md
 modules/<name>/PROGRESS.md       the curator's order of work for that module
 corpus/<key>.md                  one note per article (pmid-<PMID>, doi-<DOI>), shared by every module
 index/                           the joint index of every module's variants and cited articles, generated (`curate index`)

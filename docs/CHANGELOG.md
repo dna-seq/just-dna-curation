@@ -7,6 +7,11 @@ Newest first.
 - Checked restoration of 25 prior eye findings in the working draft and flagged missing replication details for the second measure on 81 shared rows.
 
 - Delivered a printable overview of 26 modules with linked descriptions, registry dates and local curation dates. Verified the uploaded PDF.
+- `modules/<m>/panel_additions/<table>.csv`, appended by `curate export` after the seed's lines of that table, with
+  `SOURCES.md` beside them naming each added allele. statin_response needs four allele definitions its pulled panel
+  never carried, and had nowhere to put them: the seed is the panel as pulled and `seed --add` adds a table, not a
+  line (module seat, 653324578). An addition whose key the panel already holds is refused, and `curate check rows`
+  counts an added definition as defined and fails one SOURCES.md does not name.
 
 - `curate check rows` checks a star-allele panel against its own files (RM29): an allele a pair names and no
   haplotype line defines is a failure with its line count; a site with no reference base is a warning; and the check

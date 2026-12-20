@@ -99,3 +99,34 @@ def test_the_spec_tables_are_read_when_the_seed_has_none(folder: Path) -> None:
     for t in ("diplotypes.csv", "haplotypes.csv"):
         shutil.move(folder / "seed" / t, folder / "spec" / t)
     assert "CYP2C19 placeable" in found(folder, Kind.COMPUTED)
+
+
+# ---- panel_additions/: a definition the pulled panel never carried
+
+def add_definition(folder: Path, name: str, sources: bool = True) -> dict[str, str]:
+    """One haplotype line for `name`, copied from an existing allele's line so every column is real."""
+    hap = rows(folder / "seed" / "haplotypes.csv")
+    line = {**hap[0], "haplotype_name": name}
+    (folder / "panel_additions").mkdir(exist_ok=True)
+    write(folder / "panel_additions" / "haplotypes.csv", list(hap[0]), [line])
+    if sources:
+        (folder / "panel_additions" / "SOURCES.md").write_text(
+            f"# Added definitions\n\n- `{name}`: CPIC's own definition for the panel's gene.\n", encoding="utf-8")
+    return line
+
+
+def test_an_added_definition_answers_the_undefined_allele_failure(folder: Path) -> None:
+    hap = folder / "seed" / "haplotypes.csv"
+    lines = rows(hap)
+    gone = lines[-1]["haplotype_name"]
+    write(hap, list(lines[0]), [r for r in lines if r["haplotype_name"] != gone])
+    assert f"CYP2C19 {gone}" in found(folder, Kind.RULE)  # undefined before
+    add_definition(folder, gone)
+    assert found(folder, Kind.RULE) == {}  # and defined after, from panel_additions alone
+
+
+def test_an_addition_no_sources_file_names_fails(folder: Path) -> None:
+    add_definition(folder, "*99", sources=False)
+    assert "CYP2C19 *99" in found(folder, Kind.MISSING)
+    (folder / "panel_additions" / "SOURCES.md").write_text("# Added definitions\n\nnothing yet\n", encoding="utf-8")
+    assert "an authored definition says where it comes from" in found(folder, Kind.RULE)["CYP2C19 *99"]

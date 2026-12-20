@@ -1016,6 +1016,29 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
         if gene and name:
             defined[gene][name].add(_site(r))
             sites[gene].add(_site(r))
+    # what we added to the panel ourselves: every added allele is named in SOURCES.md, because an authored
+    # definition is a claim like any other (lead, 653324742)
+    additions = folder / "panel_additions"
+    if additions.is_dir():
+        sources = (additions / "SOURCES.md")
+        text = sources.read_text(encoding="utf-8") if sources.is_file() else None
+        for path in sorted(additions.glob("*.csv")):
+            for r in rows(path):
+                name = (r.get("haplotype_name") or r.get("allele") or "").strip()
+                gene = (r.get("gene") or "").strip()
+                if not name:
+                    continue
+                if text is None:
+                    findings.append(Finding(Kind.MISSING, module, sources, f"{gene} {name}",
+                                            "panel_additions holds lines and no SOURCES.md says where they come from"))
+                elif name not in text:
+                    findings.append(Finding(Kind.RULE, module, sources, f"{gene} {name}",
+                                            f"added in {path.name} and named nowhere in SOURCES.md: an authored "
+                                            "definition says where it comes from"))
+                else:
+                    defined[gene][name].add(_site(r))  # an added definition counts as defined
+                    sites[gene].add(_site(r))
+
     used: Counter[tuple[str, str]] = Counter()  # (gene, allele) -> the diplotype lines naming it
     for r in rows(dip):
         gene = (r.get("gene") or "").strip()

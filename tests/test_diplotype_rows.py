@@ -322,3 +322,34 @@ def test_an_unresolvable_cite_on_the_readers_words_fails(tree: Path) -> None:
     v["phenotypes"][name] = {**v["phenotypes"][name], "cites": ["pmid-35034351#q999"]}
     p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
     assert any(w == f"phenotypes.{name}.cites" for _, w, _ in failing(tree))
+
+
+def test_a_panel_addition_is_appended_to_the_carried_table(tree: Path) -> None:
+    from just_dna_curation.export import ADDITIONS
+    m = tree / "modules" / MODULE
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    added = {**seed[0], "haplotype_name": "*99"}
+    (m / ADDITIONS).mkdir()
+    with (m / ADDITIONS / "haplotypes.csv").open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(seed[0]))
+        w.writeheader()
+        w.writerow(added)
+    (m / ADDITIONS / "SOURCES.md").write_text("- `*99`: CPIC's own definition.\n", encoding="utf-8")
+    out = export_module(tree, MODULE)
+    got = table(out.carried["haplotypes.csv"].decode())
+    assert got[:len(seed)] == seed and got[len(seed):] == [added]  # the panel's lines first, ours after
+    assert any(g.name == "PANEL_ADDITION" for (g, _) in out.gaps)
+
+
+def test_an_addition_that_restates_a_panel_line_is_refused(tree: Path) -> None:
+    from just_dna_curation.export import ADDITIONS
+    m = tree / "modules" / MODULE
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    (m / ADDITIONS).mkdir()
+    with (m / ADDITIONS / "haplotypes.csv").open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(seed[0]))
+        w.writeheader()
+        w.writerow({**seed[0], "allele": "T"})  # same key, different claim
+    (m / ADDITIONS / "SOURCES.md").write_text(f"- `{seed[0]['haplotype_name']}`: CPIC.\n", encoding="utf-8")
+    with pytest.raises(Refused, match="never restates or overrides"):
+        export_module(tree, MODULE)

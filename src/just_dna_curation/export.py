@@ -64,6 +64,7 @@ class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
     NOT_RELEASED = "seed line of a drug, or of a gene no released drug uses, that vocab.yaml release_drugs leaves out"
+    PANEL_ADDITION = "line appended from panel_additions/: a definition the pulled panel never carried"
     PHENOTYPE_TEXT = "drug-less seed line given the reader's words for its phenotype from vocab.yaml (the panel's own text stays in conclusion)"
 
     STUDY_CI = "study ci: no 0.11 column (the interval stays in the row)"
@@ -703,9 +704,62 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         for t in PANEL_TABLES[1:]:
             if (folder / "seed" / t).is_file():
                 raw_t = (folder / "seed" / t).read_bytes()
-                out.carried[t] = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
+                raw_t = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
+                out.carried[t] = with_additions(folder, t, raw_t, genes, out)
     out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
     return out
+
+
+ADDITIONS = "panel_additions"  # modules/<m>/panel_additions/<table>.csv, and SOURCES.md beside them
+ADDITION_KEYS = {"haplotypes.csv": ("haplotype_name", "gene", "rsid", "chrom", "start"),
+                 "allele_function.csv": ("gene", "allele"),
+                 "diplotypes.csv": ("gene", "haplotype_a", "haplotype_b", "drug", "clinical_context")}
+
+
+def addition_key(table: str, row: dict[str, str]) -> tuple[str, ...]:
+    return tuple((row.get(c) or "").strip() for c in ADDITION_KEYS[table])
+
+
+def with_additions(folder: Path, table: str, carried: bytes, genes: set[str] | None, out: Export) -> bytes:
+    """The carried table with `panel_additions/<table>.csv` appended: definitions the pulled panel never had.
+
+    A module cannot grow a definition any other way. The seed is the panel as pulled and nothing edits it, and
+    `curate seed --add` adds a table the seed lacks, never a line to a table it has — so an allele a pair names and
+    the panel never defined (statin_response's SLCO1B1 `*48`, CYP2C9 `*6`) had nowhere to live. These lines are ours,
+    they live in one directory with their sources beside them, and git shows when each arrived.
+
+    The additions carry the seed table's own header, and a line whose key the carried table already holds is refused
+    rather than appended: an addition adds what is missing and never restates or overrides what the panel said."""
+    path = folder / ADDITIONS / table
+    if not path.is_file():
+        return carried
+    text = carried.decode("utf-8")
+    lines = text.splitlines(keepends=True)
+    header = next(csv.reader([lines[0]])) if lines else []
+    with path.open(encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh)
+        own = list(reader.fieldnames or [])
+        added = list(reader)
+    if own != header:
+        raise Refused([f"{path}: its header is not {table}'s ({', '.join(header)})"])
+    if table not in ADDITION_KEYS:
+        raise Refused([f"{path}: {table} takes no additions"])
+    held = {addition_key(table, dict(zip(header, next(csv.reader([line]))))) for line in lines[1:] if line.strip()}
+    clash = sorted(k for k in (addition_key(table, r) for r in added) if k in held)
+    if clash:
+        raise Refused([f"{path}: {' '.join(k)} is already in {table}; an addition never restates or overrides a "
+                       "line the panel carried" for k in clash])
+    gi = header.index("gene") if "gene" in header else None
+    kept = [r for r in added if genes is None or gi is None or (r.get("gene") or "").strip() in genes]
+    for r in kept:
+        out.gap(Gap.PANEL_ADDITION, f"{table} {' '.join(addition_key(table, r))}")
+    if not kept:
+        return carried
+    buf = io.StringIO(newline="")
+    w = csv.writer(buf, lineterminator=LINE_END)
+    w.writerows([[r.get(c, "") for c in header] for r in kept])
+    tail = text if text.endswith(("\r\n", "\n")) or not text else text + LINE_END
+    return (tail + buf.getvalue()).encode("utf-8")
 
 
 def release_drugs(folder: Path) -> list[str] | None:

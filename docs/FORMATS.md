@@ -240,6 +240,14 @@ base in `resolution.csv` — unknown rather than broken, since the base may be f
 placeable count says what it costs if it is not: one unresolved site makes every allele that does not name that site
 unplaceable.
 
+**A definition the pulled panel never carried** goes in `modules/<name>/panel_additions/<table>.csv`, with that
+table's own header, and `curate export` appends those lines after the seed's. A line whose key the panel already
+holds is refused, so an addition adds what is missing and never restates or overrides what the panel said; the keys
+are (haplotype_name, gene, site) for `haplotypes.csv`, (gene, allele) for `allele_function.csv`, and (gene, pair,
+drug, clinical_context) for `diplotypes.csv`. `panel_additions/SOURCES.md` names every allele added and where its
+definition comes from, and `curate check rows` fails one it does not name: an authored definition is a claim like
+any other. The seed stays the panel as pulled, byte for byte, and everything we added is one directory of ours.
+
 A module seeded before it had panel tables grows its seed with `curate seed MODULE --add`, which copies in the spec
 tables the seed lacks and rewrites none of the tables it already holds; `curate seed` itself still refuses a seed that
 exists.
