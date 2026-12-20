@@ -10,6 +10,28 @@ more. Not a diagnosis, not a psychological assessment.
 Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
 
+## What each section is
+
+The report lists one section per entry below. Every effect is tiny; none of these says anything useful about one person.
+
+- **Neuroticism:** the tendency to feel worry, sadness, irritability or tension, measured by a personality questionnaire.
+  Most spots come from Schwaba 2026 (up to 1.14 million people); some from earlier studies of the same trait.
+- **Extraversion:** how outgoing, talkative and energetic a person is, by questionnaire. From Schwaba 2026 and earlier
+  studies.
+- **Conscientiousness:** how organised, careful and dependable a person is, by questionnaire. From Schwaba 2026.
+- **Openness:** curiosity and openness to new ideas, art and experience, by questionnaire. From Schwaba 2026.
+- **Agreeableness:** how trusting, kind and cooperative a person is, by questionnaire. From Schwaba 2026, which found the
+  fewest spots for this trait.
+- **Worry:** answering yes to a single questionnaire item about worrying too long after an embarrassing experience, in
+  earlier UK Biobank studies. One item, not a full personality score.
+- **Mood instability:** answering yes to a single questionnaire item on whether one's mood often goes up and down, in
+  UK Biobank.
+- **Wellbeing:** how satisfied and content people say they are with life, from earlier studies of self-reported
+  wellbeing.
+- **Loneliness:** how often people say they feel lonely, from earlier studies, mostly of older adults.
+- **Personality, the study did not say which trait:** one spot whose study, as listed in the GWAS Catalog, did not say which
+  personality trait it measured. No direction is shown, and its source table could not be checked (tier U).
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people

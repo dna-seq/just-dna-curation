@@ -6,6 +6,18 @@ Read it out of curiosity. The main study found 1,059 spots for lean mass, and al
 differences between people. A single spot changes lean mass by a few hundredths of a standard deviation. Training, food, age
 and sex matter far more. Nothing here is a talent test, a training plan or a diagnosis.
 
+## What each section is
+
+The report lists one section per entry below.
+
+- **Lean mass:** the mass of the arms and legs that is not fat, mostly muscle, measured by electrical
+  impedance in 450,243 UK Biobank participants (Pei 2020). Each spot moves it by a few hundredths of a standard
+  deviation.
+- **Grip strength:** how hard a person can squeeze a hand dynamometer, in UK Biobank; two spots for grip relative to body
+  weight (Tikkanen 2018) and two for grip itself (Schoeler 2025).
+- **Power athletes (weak evidence):** ACTN3, PPARGC1A and ADRB2, genes once proposed for sprint and power sport. Their
+  studies compare athletes with non-athletes in small groups and disagree; none is a test of talent.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people

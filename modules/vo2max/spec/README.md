@@ -7,6 +7,19 @@ Read it out of curiosity. All 160 fitness spots of the main study together expla
 fitness between people in a second study. Training, age, sex and body composition matter far more. A 2026 review of 204
 studies found this kind of evidence insufficient for spotting talent or planning training. Nothing here is a diagnosis.
 
+## What each section is
+
+The report lists one section per entry below.
+
+- **Fitness level:** VO2max, how much oxygen the body can use in hard exercise, estimated from a cycle test in 69,416 UK
+  Biobank participants (Cai 2023), per kg of fat-free mass. The 14 spots here passed the genome-wide bar.
+- **Fitness level (weak evidence):** 123 further spots from the same study, chosen because they affect resting heart rate,
+  not because they passed the bar for fitness itself. Each says so.
+- **Response to training (weak evidence):** how much VO2max rose after a training programme, in HERITAGE (about 470
+  people) and smaller training studies. None is confirmed in a large independent group.
+- **Athlete status:** ACTN3 and PPARGC1A, from meta-analyses comparing athletes with other people. They measured no
+  VO2max, and ACTN3 shows no link with endurance.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
