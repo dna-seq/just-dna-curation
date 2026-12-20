@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- drug_response 0.1.0 on the polygon (digest 1211ed7a, content signature bae0ecc6), the module's first build: clopidogrel and CYP2C19, fifteen pairs of gene versions across three clinical settings (17 strong, 18 moderate, 10 with no recommendation), from the curator's rows (3f24a392) and the twelve panels seeded whole with clopidogrel alone released (86a5703c). requires_callable True on all eight CYP2C19 lines, so an unread site reads as unknown. Production stays held until the four acceptance controls are read on a rendered report.
 - Verified the Lite missing-site fix in synthetic reports and checked all 45 curated conclusions and eight required-site flags in the clopidogrel export.
 - `release_drugs` in a panel module's vocab.yaml: the seed holds every panel once, and the export writes only the
   listed drugs' diplotype lines and their genes' phenotype, haplotype and allele-function lines, counting what it left

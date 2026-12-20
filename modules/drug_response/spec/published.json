@@ -1,0 +1,14 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/drug_response@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "drug_response",
+    "version": "0.1.0",
+    "owner": null,
+    "artifact_digest": "sha256:1211ed7a0b5136efea9ade5b721249cd9ad7791d223ffa14eb7f305a0a8507ad",
+    "content_signature": "sha256:bae0ecc6ea9f76f4d202889e31b9027db302916f88f8cbe5f4646191a58f6051",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-20T09:59:43+00:00"
+  }
+]
