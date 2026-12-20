@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Compared Lipid 3.0.6 with production, labelled the earlier Lipid and Thrombophilia previews, and reviewed the clopidogrel requirements and acceptance cases.
+
 - lipidmetabolism 3.0.6 on the polygon (digest f69d4403, V7 3183/3183) from 871f08dc: no OR or HR in any headline or conclusion; "Further spots for LDL, HDL and triglycerides" replaces the section named after earlier versions. Supersedes 3.0.5.
 - Verified the corrected Thrombophilia 3.0.2 introduction on Polygon and tested keyboard navigation in both early reports. Both still showed the previous introduction.
 
