@@ -14,6 +14,13 @@ A pair naming an undefined allele is unreachable: no wrong answer, but a silent 
 every `haplotype_a`/`haplotype_b` of `diplotypes.csv` appears in `haplotypes.csv` — so it belongs in `check rows`,
 where it costs no build and reports the count instead of leaving it to be counted by hand.
 
+Widened the same day by a second finding of the same family: 12 of CYP2C9's 88 sites carry a null `ref` in our own
+`resolution.csv` after enrichment, and since every allele but `*1` is defined at one or two sites and placed by
+reference elsewhere, **1 of 91 alleles and 1 of 2,850 pairs is reachable** — a module that would have answered "usual
+rate" to a genome reading reference everywhere and nothing to anyone else (module seat, 653234726; held, unpublished).
+So the check also reads `resolution.csv`: every site a haplotype needs carries a non-null `ref`, and the check
+reports how many alleles and pairs are placeable at all. Both halves are one command over files we already have.
+
 ## RM28 — `curate check alleles` for diplotype rows
 **State:** unattended
 **Owner:** lead
