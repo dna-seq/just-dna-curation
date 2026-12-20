@@ -8,6 +8,7 @@ Newest first.
   listed drugs' diplotype lines and their genes' phenotype, haplotype and allele-function lines, counting what it left
   out; a row for an unlisted drug fails the check and is refused. drug_response lists clopidogrel (its REQUIREMENTS
   decision 1), so its seed may hold all twelve panels.
+- Verified all 45 clopidogrel recommendation strengths. Held production after reproducing an unsupported allele pair with a missing site in [Lite issue 48](https://github.com/dna-seq/just-dna-lite/issues/48).
 
 - Verified the live Coronary, Sleep and Skin board links lead to the reviewed production report pairs.
 - Closed the clopidogrel wording review after verifying all three contexts in the example allele pair and the revised draft. Release review remains open.

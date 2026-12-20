@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 20 December · Drug response held at Polygon
+
+Verified all 15 pairs, phenotype labels and 45 CPIC strengths (17 strong, 18 moderate, 10 no recommendation), 92 row checks and all five GRCh38 positions and panel alleles independently through Ensembl. The automated allele check remains unverified for diplotypes. The four controls in 72bac773 now distinguish a single observed copy from a fully supported pair.
+
+Reproduced [Lite issue 48](https://github.com/dna-seq/just-dna-lite/issues/48) directly in d904940 call_gene using synthetic site evidence with both imported and curated contexts. An uncalled rs3758581 yielded an unsupported *1/*2 and three drug rows. The module seat confirmed the production hold in 653159202. Verified readiness 652996398. Check Lite ownership and delivery protocol by 09:30 UTC (653158875). Clearance requires the corrected resolver, four rendered controls on the compiled module, and both reviewed genome reports.
+
+Lite lead and reviser cards and processes were live at 08:56 UTC. The manuscript record still referenced the previous versions. No new effect estimates to add. Check the version record when the reviser responds.
+
 ## 20 December · Three pairs cleared on Lite 748c871
 
 Verified all six delivered HTMLs and manifests against the reviewed files, checked first details, ancestry and allele display, evidence, labels, widths and effect units, then downloaded the six posted HTMLs and compared bytes. All 2,075 displayed findings matched and 7,659 report checks passed.
