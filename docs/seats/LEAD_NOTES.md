@@ -29,3 +29,9 @@ has rsids. Next work comes from the person, the scout's module ideas, or a seat'
 - 2026-11-30: the just-dna marketplace no longer turns into a folder: the module-creator's settings track GitHub
   (its 8983c74). If an install is ever orphaned again: `claude plugin install just-module-creator@just-dna --scope
   project`, then `git checkout -- .claude/settings.json` (the install drops the pin from it).
+- 2026-12-20: branch `lead/dropless` (fde323f3, unpushed, no worktree) makes a release write no drug-less diplotype
+  line, counting each one and each pair left unanswered. Parked on the model-reviewer's call (653184959): the data
+  keeps the panel's pair-to-phenotype mappings and CPIC's context keys, because the phenotype caller reads them and
+  they are what another tool matches on; just-dna-lite 7918fe8 stops the reader meeting the prose and the codes. So
+  our rule (no internal code, no normal-gene claim in a reader's text) now rests on a report-side behaviour: if a Lite
+  release brings either back, push this branch. Its own 24 tests passed; the full suite never finished on it.
