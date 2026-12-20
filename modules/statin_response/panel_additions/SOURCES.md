@@ -46,6 +46,20 @@ The module seat's own reading, that the record anchors one base earlier, was rig
 spells what may be written without saying where the record sits — which is a gap to report to just-dna-format,
 not something to settle again here.
 
+## `ref` is left empty on both lines, and that is the honest answer
+
+The lead asked for `ref` authored from CPIC so the enricher could check it against the genome. **CPIC does not
+name it.** Its table gives the deleted sequence and its position — `g.94949283del`, and `A` as what `*1` carries
+there — and nothing at all about the base one position earlier, which is where the record now sits. I checked
+every column of the table for a position of 94,949,282 or 94,942,212: there is none (2026-12-20).
+
+So the only place that base could come from is the genome, which is the thing that would then check it — the
+one pattern this repository forbids outright, a value filled from the source that checks it, moving from
+honestly unverified to apparently verified. Both lines therefore carry **`ref` empty**, as all 184 of the
+panel's own CYP2C9 lines do, and the enricher resolves it as it resolves the rest. That makes the check the
+enricher's own placement rather than a comparison against our typing, which is the weaker of the two, and the
+weaker true check is worth more than the stronger-looking false one (the module seat, 653328571).
+
 ## SLCO1B1 `*48` and `*49`: not added, and why
 
 Both are **structural deletions**, not variant definitions: `*48` is a full gene deletion and `*49` a
