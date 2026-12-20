@@ -34,11 +34,11 @@ genotypes:
     At this spot near the DRP2 gene you carry two copies of the A version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the A version went with −0.0338 millimetres of mercury of
-    corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was not among the spots re-tested in the other two groups of people, so nothing is known about whether it
-    holds up elsewhere; that is not the same as its having failed. The A version is the less common one here, on
-    about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure; in this study these readings averaged
+    about 11. It was not among the spots re-tested in the other two groups of people, so nothing is known about
+    whether it holds up elsewhere; that is not the same as its having failed. The A version is the less common one
+    here, on about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell
+    you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: A/T
   state: neutral
   phenotype: 'Corneal cushioning 1 A (−0.0338 mmHg/copy)'
@@ -46,12 +46,12 @@ genotypes:
     At this spot near the DRP2 gene you carry one copy of the A version and one of the T version. The cornea is
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
     hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the A version went with −0.0338
-    millimetres of mercury of corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure reading, where
-    most adults sit near 11. It was not among the spots re-tested in the other two groups of people, so nothing is
-    known about whether it holds up elsewhere; that is not the same as its having failed. The A version is the
-    less common one here, on about 24 % of chromosomes in the study. This is an average difference between groups:
-    it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
-    seconds.
+    millimetres of mercury of corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure; in this study
+    these readings averaged about 11. It was not among the spots re-tested in the other two groups of people, so
+    nothing is known about whether it holds up elsewhere; that is not the same as its having failed. The A version
+    is the less common one here, on about 24 % of chromosomes in the study. This is an average difference between
+    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
+    directly in seconds.
 - genotype: T/T
   state: neutral
   phenotype: 'Corneal cushioning: 0 A copies'
@@ -59,11 +59,11 @@ genotypes:
     At this spot near the DRP2 gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the A version went with −0.0338 millimetres of mercury of
-    corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was not among the spots re-tested in the other two groups of people, so nothing is known about whether it
-    holds up elsewhere; that is not the same as its having failed. The A version is the less common one here, on
-    about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
-    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    corneal hysteresis (P = 3.4e-08) — the same unit as an eye pressure; in this study these readings averaged
+    about 11. It was not among the spots re-tested in the other two groups of people, so nothing is known about
+    whether it holds up elsewhere; that is not the same as its having failed. The A version is the less common one
+    here, on about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell
+    you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q203

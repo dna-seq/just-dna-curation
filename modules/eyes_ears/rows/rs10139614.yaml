@@ -36,10 +36,10 @@ genotypes:
     At this spot near the RTL1 gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the T version went with −0.0785 millimetres of mercury of
-    corneal hysteresis (P = 2e-15) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The T version is the less common one here, on about 14 % of
-    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    corneal hysteresis (P = 2e-15) — the same unit as an eye pressure; in this study these readings averaged about
+    11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not
+    strongly enough to survive the study's own stricter test. The T version is the less common one here, on about
+    14 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your own
     measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: C/T
   state: neutral
@@ -48,11 +48,12 @@ genotypes:
     At this spot near the RTL1 gene you carry one copy of the T version and one of the C version. The cornea is
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
     hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the T version went with −0.0785
-    millimetres of mercury of corneal hysteresis (P = 2e-15) — the same unit as an eye pressure reading, where
-    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The T version is the less common
-    one here, on about 14 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    millimetres of mercury of corneal hysteresis (P = 2e-15) — the same unit as an eye pressure; in this study
+    these readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK,
+    and held up there, though not strongly enough to survive the study's own stricter test. The T version is the
+    less common one here, on about 14 % of chromosomes in the study. This is an average difference between groups:
+    it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds.
 - genotype: C/C
   state: neutral
   phenotype: 'Corneal cushioning: 0 T copies'
@@ -60,10 +61,10 @@ genotypes:
     At this spot near the RTL1 gene you carry two copies of the C version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the T version went with −0.0785 millimetres of mercury of
-    corneal hysteresis (P = 2e-15) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The T version is the less common one here, on about 14 % of
-    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
+    corneal hysteresis (P = 2e-15) — the same unit as an eye pressure; in this study these readings averaged about
+    11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not
+    strongly enough to survive the study's own stricter test. The T version is the less common one here, on about
+    14 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your own
     measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492

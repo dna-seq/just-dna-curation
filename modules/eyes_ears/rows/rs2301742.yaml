@@ -36,12 +36,14 @@ genotypes:
     At this spot near the FSTL3 gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the T version went with −0.0395 millimetres of mercury of
-    corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The T version is the less common one here, on about 49 % of
-    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
-    moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the same version.
+    corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure; in this study these readings averaged
+    about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though
+    not strongly enough to survive the study's own stricter test. The T version is the less common one here, on
+    about 49 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
+    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot
+    also moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the same version. That
+    second result held up in the two other groups of people, though not strongly enough to survive the study's
+    stricter test.
 - genotype: G/T
   state: neutral
   phenotype: 'Corneal cushioning 1 T (−0.0395 mmHg/copy)'
@@ -49,13 +51,14 @@ genotypes:
     At this spot near the FSTL3 gene you carry one copy of the T version and one of the G version. The cornea is
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
     hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the T version went with −0.0395
-    millimetres of mercury of corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure reading, where
-    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The T version is the less common
-    one here, on about 49 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
-    The same spot also moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the same
-    version.
+    millimetres of mercury of corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure; in this study
+    these readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK,
+    and held up there, though not strongly enough to survive the study's own stricter test. The T version is the
+    less common one here, on about 49 % of chromosomes in the study. This is an average difference between groups:
+    it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds. The same spot also moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the
+    same version. That second result held up in the two other groups of people, though not strongly enough to
+    survive the study's stricter test.
 - genotype: G/G
   state: neutral
   phenotype: 'Corneal cushioning: 0 T copies'
@@ -63,12 +66,14 @@ genotypes:
     At this spot near the FSTL3 gene you carry two copies of the G version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
     that energy it soaks up. In UK Biobank each copy of the T version went with −0.0395 millimetres of mercury of
-    corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure reading, where most adults sit near 11. It
-    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though not strongly
-    enough to survive the study's own stricter test. The T version is the less common one here, on about 49 % of
-    chromosomes in the study. This is an average difference between groups: it cannot tell you your own
-    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
-    moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the same version.
+    corneal hysteresis (P = 3.2e-08) — the same unit as an eye pressure; in this study these readings averaged
+    about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there, though
+    not strongly enough to survive the study's own stricter test. The T version is the less common one here, on
+    about 49 % of chromosomes in the study. This is an average difference between groups: it cannot tell you your
+    own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot
+    also moves corneal resistance factor, by −0.0453 millimetres of mercury per copy of the same version. That
+    second result held up in the two other groups of people, though not strongly enough to survive the study's
+    stricter test.
 studies:
 - note: pmid-32716492
   quote: q189
@@ -124,4 +129,21 @@ studies:
     additive dosage
   study_design: gwas
   statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q902
+  role: replication
+  trait: corneal_resistance_factor
+  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
+  ancestry:
+  - EUR
+  p_value: 0.004728
+  p_value_num: 0.004728
+  effect_allele: T
+  effect_size: -0.0728
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the allele the table names
+  study_design: gwas
+  statistical_test: replication of the independent spots; Supplementary Table 8
   curator: claude-opus-5

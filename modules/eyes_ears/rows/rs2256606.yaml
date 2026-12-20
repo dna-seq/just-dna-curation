@@ -36,11 +36,12 @@ genotypes:
     At this spot near the COL8A1 gene you carry two copies of the C version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
     strongly it resists changing shape. In UK Biobank each copy of the C version went with −0.0741 millimetres of
-    mercury of corneal resistance factor (P = 2.2e-09) — the same unit as an eye pressure reading, where most
-    adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 10 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    mercury of corneal resistance factor (P = 2.2e-09) — the same unit as an eye pressure; in this study these
+    readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held
+    up there, though not strongly enough to survive the study's own stricter test. The C version is the less
+    common one here, on about 10 % of chromosomes in the study. This is an average difference between groups: it
+    cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds.
 - genotype: C/T
   state: neutral
   phenotype: 'Corneal stiffness 1 C (−0.0741 mmHg/copy)'
@@ -49,11 +50,11 @@ genotypes:
     the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
     resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the C version went
     with −0.0741 millimetres of mercury of corneal resistance factor (P = 2.2e-09) — the same unit as an eye
-    pressure reading, where most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk
-    and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C
-    version is the less common one here, on about 10 % of chromosomes in the study. This is an average difference
-    between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures
-    this directly in seconds.
+    pressure; in this study these readings averaged about 11. It was re-tested in two other groups of people,
+    EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own stricter
+    test. The C version is the less common one here, on about 10 % of chromosomes in the study. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds.
 - genotype: T/T
   state: neutral
   phenotype: 'Corneal stiffness: 0 C copies'
@@ -61,11 +62,12 @@ genotypes:
     At this spot near the COL8A1 gene you carry two copies of the T version. The cornea is the clear front of your
     eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
     strongly it resists changing shape. In UK Biobank each copy of the C version went with −0.0741 millimetres of
-    mercury of corneal resistance factor (P = 2.2e-09) — the same unit as an eye pressure reading, where most
-    adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 10 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    mercury of corneal resistance factor (P = 2.2e-09) — the same unit as an eye pressure; in this study these
+    readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held
+    up there, though not strongly enough to survive the study's own stricter test. The C version is the less
+    common one here, on about 10 % of chromosomes in the study. This is an average difference between groups: it
+    cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in
+    seconds.
 studies:
 - note: pmid-32716492
   quote: q261
