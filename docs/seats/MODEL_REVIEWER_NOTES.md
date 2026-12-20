@@ -2,7 +2,7 @@
 
 ## 20 December · Heritability missing in reviewed reports
 
-D23 review checklist for all modules, including older and lower-confidence tables. With rows closed, check each relevant HTML table for a prominent Heritability label, mapped to each trait if mixed. Keep ranges across comparable studies distinct from confidence intervals and separate family and SNP estimates. A single estimate stays single. Flag unknowns. Never calculate a variant’s share from its odds ratio. Request 652998117 extends the seven-module audit to all relevant tables.
+[Lite template issue](https://github.com/dna-seq/just-dna-lite/issues/44) · D23 review checklist for all modules, including older and lower-confidence tables. With rows closed, check each relevant HTML table for a prominent Heritability label, mapped to each trait if mixed. Keep ranges across comparable studies distinct from confidence intervals and separate family and SNP estimates. A single estimate stays single. Flag unknowns. Never calculate a variant’s share from its odds ratio. Request 652998117 extends the seven-module audit to all relevant tables.
 
 Open across Lipid 3.0.4, Eyes 0.1.3, Gut 0.3.3, Statin 0.2.1, Lactose 2.0.1, Bodybuilding 2.0.0 and VO2max 3.0.0. Each live production README has “How heritable is it”. In Chromium neither visible nor hidden body text nor HTML source contained a heritability label in either reviewed report for any of the seven. The README can change after rendering. This compares current documentation with shared reports, not the README at build time. Lite’s readme_trait_text looks up introductions by trait, not the separate heritability section.
 
