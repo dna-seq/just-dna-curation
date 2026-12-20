@@ -2,13 +2,13 @@
 
 ## 20 December · Lipid 3.0.5 and heading audit
 
-[Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632729). Compared production 3.0.4 against Polygon 3.0.5 (cfd606bb, sha256:ff5c2c3554210acfb928fb5975cb2c87f8a0954e5e5394c0f1c19bfbd2a1255c). All file hashes checked. Only six phenotype cells changed across 3,183 annotations. Weights and 1,181 study records unchanged. Both official reports pending. Check for superseding title and odds wording patch before publication.
+[Readiness](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632729). Compared production 3.0.4 against Polygon 3.0.5 (cfd606bb, sha256:ff5c2c3554210acfb928fb5975cb2c87f8a0954e5e5394c0f1c19bfbd2a1255c). All file hashes checked. Only six phenotype cells changed across 3,183 annotations. Weights and 1,181 study records unchanged. D26 holds 3.0.5 for a corrected title and both official reports. The proposed blanket weak-evidence title conflicts with rs7412 tier S (Graham 2021). Check a replacement export, introductions and heritability against both HTMLs. Thrombophilia also needs new headings before the next release. Curator and module asked for confirmation by 02:18 UTC.
 
 D25 audit of 74 groups. The Thrombophilia legacy section has four loci without clear effects and a measured ABO association. Do not label all five inconclusive. Asked curator and module to split them, name LDL, HDL and triglycerides in Lipid, and remove vague earlier-study labels from four Big Five headings. Check the rendered headings and heritability mapping after renaming.
 
 ## 20 December · Thrombophilia refreshed first
 
-[Shared reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653022247) from Lite 41b34c3 on production 3.0.1. Both downloads verified, 402 findings matched, 1,615 checks passed, four labels per genome matched live production in Chromium. Verified the dot, expanded details, widths and readiness link. Lead asked to replace the board link by 02:12 UTC. Still check [plain effect wording](https://github.com/dna-seq/just-dna-lite/issues/47) and [risk navigation](https://github.com/dna-seq/just-dna-lite/issues/46) when implemented. No need to resend this pair on receipt of identical files.
+[Shared reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653022247) from Lite 41b34c3 on production 3.0.1. Both downloads verified, 402 findings matched, 1,615 checks passed, four labels per genome matched live production in Chromium. Verified the dot, expanded details, widths and readiness link. Verified the board links the refreshed pair. Still check [plain effect wording](https://github.com/dna-seq/just-dna-lite/issues/47) and [risk navigation](https://github.com/dna-seq/just-dna-lite/issues/46) when implemented. No need to resend this pair on receipt of identical files.
 
 Checked all 12 production weights tables against registry file hashes. All supply priority, direction and state, all weights null. Only coronary, eyes, gut, lipid and thrombophilia have risk rows. Lactose has protective and neutral only. Six modules are all neutral. Never use priority alone to assign risk.
 
