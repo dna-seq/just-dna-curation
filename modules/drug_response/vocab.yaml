@@ -63,6 +63,14 @@ clinical_contexts:
 # is a finding of its own: the guideline declined, which a row says in those words.
 recommendation_strengths: [strong, moderate, optional, none]
 
+# The drugs this release writes out. The seed holds all twelve panels, frozen once and whole; export
+# writes diplotype lines for the drugs named here, the drug-less phenotype lines, and the haplotype
+# and allele-function lines of the genes they use, and counts what it left out by reason (the lead,
+# 653155453). A curated row for a drug not named here is refused, so nothing is dropped in silence.
+# Each later gene adds one line here rather than a re-seed. REQUIREMENTS decision 1 sets the first
+# release at clopidogrel and CYP2C19 alone.
+release_drugs: [clopidogrel]
+
 heritability:
 heritability_unknown:
   clopidogrel_cpic: "this is not an inherited trait with a heritable share: the gene either carries a change that stops the drug being switched on, or it does not"
