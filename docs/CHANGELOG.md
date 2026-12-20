@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified Lite’s shared-marker fix against the compiled clopidogrel panel in 75 single-site omissions and two rendered partial reports.
 - Verified the updated clopidogrel explanations and reported [an unsupported gene version in a partial result](https://github.com/dna-seq/just-dna-lite/issues/49).
 
 - Reported a repeated reviewer wake to tooling after verifying that the original message had already been answered.

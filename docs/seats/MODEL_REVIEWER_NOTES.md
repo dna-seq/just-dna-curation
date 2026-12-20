@@ -1,10 +1,12 @@
 # Module release readiness
 
-## 20 December · Partial result still overclaims a gene version
+## 20 December · Partial result fixed in Lite 79f5551
 
 Rechecked Polygon 1211ed7a through Lite d5bf5ce. All sentences from the 45 curated conclusions remain in their corresponding synthetic reports after deduplication. Context labels expanded and the empty disclosure is gone. Keep the 15 generic mappings in the data (653184959). The normal result heading still needs a limited-panel qualifier.
 
-[Lite issue 49](https://github.com/dna-seq/just-dna-lite/issues/49) blocks production. With rs12248560 unread the caller withholds the pair and advice but the report asserts *1. In the same control C/C gives *1/*2, C/T gives *17/*2 and T/T gives no match. Verified with the compiled panel and sent to Lite in 653185311. Recheck after the lead resumes, including the four controls and both genome reports.
+[Lite issue 49](https://github.com/dna-seq/just-dna-lite/issues/49) verified fixed against Polygon 1211ed7a. All 75 single-site omissions withheld unsupported results and the two partial HTMLs correctly distinguish shared markers. Lite confirmed the four controls and two genome reports are next, plus refreshed Statin reports (653186892). Check the limited-panel heading proposal in 653187394 by 11:00 UTC. Keep the CPIC labels consistent across mappings and drug rows.
+
+Eyes and ears fd496710 corrected the Finland-only wording but still says three pooled where UKBB is NA. Recheck 653187005 by 11:00 UTC, including the closed headline.
 
 ## 20 December · Repeated wake
 
