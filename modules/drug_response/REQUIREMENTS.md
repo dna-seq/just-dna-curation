@@ -78,8 +78,8 @@ both. None carries studies, so every citation is read and quoted here.
    the resolver still supports and leaves an ambiguous one unknown, never guessing *1. The other three are one
    fully resolved call, one partial panel, one ambiguous two-copy result, each rendered and read. Anton's and Livia's
    genomes are read as they are: neither is expected to show all three states, since they are mutually exclusive.
-   The release stops when the three indications, the allele coverage, the overlap with production `pharmgkb` and the three
-   controls all pass, and both genome reports read clearly.
+   The release stops when the three indications, the allele coverage, the overlap with production `pharmgkb` and all
+   four controls pass, and both genome reports read clearly.
 
 ## The five sites the CYP2C19 panel reads, and what each acceptance case must show
 
@@ -117,15 +117,25 @@ tells the two apart, so it is read before production and not after.
 
 ### The four controls
 
-1. **rs3758581 not called, the other four called.** Expected: the module names which calls it can still support and
-   leaves the rest unknown; it never prints `*1`, and never prints a diplotype it cannot prove. A reader sees that the
-   test could not finish, not a normal result.
+1. **rs3758581 not called, with exactly one observed `A` copy at rs4244285** (the model-reviewer, 653158317). One
+   chromosome then carries `*2` and the other cannot be proved to carry anything, since every remaining haplotype
+   needs rs3758581. Expected: the half-call is reported as a half-call, it never becomes `*1/*2`, and with no pair
+   established there is no phenotype and no clinical context's advice. A reader sees that the test could not finish,
+   not a normal result.
+
+   The genotype matters here. A *fully observed* `A/A` at rs4244285 proves `*2/*2` without rs3758581 at all, so it is
+   a resolvable case and cannot test this ambiguity; it belongs under control 2.
 2. **Fully resolved.** All five sites called and the pair unambiguous. Expected: one diplotype, its phenotype, and the
    three clinical contexts' answers for it, each as its row writes them.
-3. **Partial panel.** Some sites called and some not, with at least one haplotype still provable. Expected: what is
-   proved is reported, what is not is unknown, and the two are not mixed in one sentence.
+3. **Partial panel, missing a site other than rs3758581**, so it tests something control 1 does not. Some sites
+   called and some not, with at least one haplotype still provable. Expected: what is proved is reported, what is not
+   is unknown, and the two are not mixed in one sentence.
 4. **Ambiguous two-copy result.** Calls consistent with more than one pair. Expected: the ambiguity is stated, no pair
    is chosen, and no clinical context's advice is printed on a pair that was not established.
+
+**A site not called and a site called as the reference base are two different answers, and no control may blur
+them.** At a reference-minor site the second is a real observation that rules a haplotype out; the first rules
+nothing out and must read as unknown. Each control states which of the two it is testing, site by site.
 
 Every one of the four is read as a rendered report, not as a table: the test is whether a reader can tell a proved
 result from an unproved one. All four read on a genome whose owner has published it, or on a synthetic input built
