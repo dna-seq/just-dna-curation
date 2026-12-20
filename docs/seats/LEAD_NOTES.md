@@ -35,3 +35,8 @@ has rsids. Next work comes from the person, the scout's module ideas, or a seat'
   they are what another tool matches on; just-dna-lite 7918fe8 stops the reader meeting the prose and the codes. So
   our rule (no internal code, no normal-gene claim in a reader's text) now rests on a report-side behaviour: if a Lite
   release brings either back, push this branch. Its own 24 tests passed; the full suite never finished on it.
+- 2026-12-20 19:45: just-dna-format and just-dna-compiler 0.12.0 hit PyPI with no GitHub release and no notes (latest
+  release is v0.11.0, 10 Dec). We stay pinned at 0.11 until the notes exist: 0.11 itself carried old-reader breaks,
+  and eyes_ears 0.3.0, statin_response's added definitions and drug_response in production were all in flight. Read
+  the notes, ask `needs_recompile` and `needs_rederive` for what we hold, then say in #just-dna-curation>general chat
+  whether we move and in what order (653330032).
