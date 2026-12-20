@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 20 December · Drug response planning review
+
+| Module | Near-term promise | Current evidence | Release gap and stopping point |
+|---|---|---|---|
+| drug_response | High for users of covered drugs, behind Statin in readiness | [Plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398). Twelve test panels, no requirements yet. The [CYP2C19 rehearsal](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_clawbio_pgx_cyp2c19) covers four sites and 15 of 666 diplotypes in its snapshot. User yield unknown. | After the statin update, propose clopidogrel first. Curator to check complete allele definitions, three clinical contexts, conflicts and PharmGKB overlap. Review one resolved case, incomplete coverage, ambiguous phase and both genome reports. Defer the other panels. |
+
 ## 19 December · Lipid 3.0.4 cleared on Lite 83306d7
 
 Source 04b3d85d, receipt 140402f3, Polygon sha256:dcae8341838fbbee4097a05eb96e02c5c486762fe7e63de6cde4db56ed979acb. All 3,183 annotations matched. Only 75 category cells changed. Both reports pass 7,262 checks, all 2,075 findings match, six introductions visible, no duplicate IDs, no unresolved marks, desktop widths and first expanded details pass. Both superseded manifests said 429be2c. Ran the README lookup functions from both revisions against this export. The recorded revision found zero introductions and 83306d7 found six. Lite supplied [replacement reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652212851) from 83306d7. Verified both manifests and repeated the checks above. Both shared HTML downloads matched byte for byte and the readiness link was verified. Verified production 3.0.4 (a23c2f89) as latest and active against both full manifest digests. Verified the readiness post and board link. Verified the live board title now lists 3.0.4 in production and links both reports. Lite manuscript record 1f25b5a confirms no worked example or figure uses Lipid, Eyes or Gut. Table 1 remains with the manuscript team.
