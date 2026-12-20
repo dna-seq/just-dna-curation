@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the clean Eyes and ears republication against the original five compiled files and lifted the review hold.
 - Confirmed the Eyes and ears report runs are on hold until the test build excludes the compiler trace.
 - Verified the deletion and cohort labels in the Eyes and ears 0.2.0 test build. Checked the revised fluvastatin draft against five genotype examples.
 - eyes_ears 0.2.0 on the polygon (digest 4f04c775, content signature 99c0f1f7) from 3c6e1e61: the module's first ear traits, otosclerosis (27 spots) and vertigo (6), each with its own heritability row and section introduction; tinnitus deliberately left out. The ZNF438 row is authored on its coordinates, so the rsID that covers both a deletion and its reciprocal insertion yields three compiled rows rather than six.
