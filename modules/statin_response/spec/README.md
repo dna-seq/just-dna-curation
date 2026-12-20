@@ -89,6 +89,15 @@ The first version curated in just-dna-curation, from test-sheep/test_statin_resp
 - **ABCG2 star alleles:** CPIC names this gene's alleles in a form the haplotype tables refuse, so ABCG2 is stated in its
   variant rows instead.
 - 368 of the 741 SLCO1B1 diplotype pairs are labelled `Indeterminate` by CPIC itself and are kept as published.
+- **How many copies of a gene you have.** This module reads the letters at single places in the DNA. It does not
+  measure whether both copies of a gene are present. If one whole copy of SLCO1B1 were missing, the surviving copy
+  would read as though both copies carried it, and the result would look like an ordinary two-copy answer. So a result
+  here that looks usual means *no tested change was found in the copies that were read*, and it assumes both copies are
+  there. Two versions CPIC names for this gene, `*48` and `*49`, are exactly that kind of missing copy — one whole, one
+  partial — and CPIC publishes no letters for either, so nothing here can recognise them. A test that counts copies, or
+  a pharmacist's gene test, answers that question; this module cannot.
+- **Two versions this module's own tables never define.** `*48` and `*49` appear in 75 of the 741 SLCO1B1 pairs, which
+  no result can therefore match. Those pairs are kept rather than deleted, so the gap is visible rather than silent.
 
 ## What the bundle got wrong
 
