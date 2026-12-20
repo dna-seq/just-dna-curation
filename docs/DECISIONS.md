@@ -146,3 +146,7 @@ Her proposals and feedback follow the usual module topics and review process. Re
 [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652997965) wrote “users who annotate their gennomes read reports html, not readmes. Heritabilyt label must be in all the relevant tables” and [asked for a span](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652998195) where evidence permits.
 A reader seeing a large odds ratio needs separate context for the trait. README-only coverage leaves that question unanswered.
 The HTML report must visibly label heritability at every relevant table. Give ranges where supported, distinguishing methods, and flag missing estimates.
+
+## D24 — Keep reviewed report links on the board (2026-12-20)
+
+Clarifies D17. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653018219) wrote “things are moved to private only when I ask it”. The reviewer had withheld the Thrombophilia pair, which left readers without the board link. The same delivery rule covers every module for the two authorized public genomes. Only Anton can request a switch to private delivery. Individual findings stay out of the accompanying text.
