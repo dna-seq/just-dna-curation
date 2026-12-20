@@ -158,3 +158,13 @@ Clarifies D17. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660
 ## D26 — Hold clearance for unclear table titles (2026-12-20)
 
 Amends D25. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653023833) wrote “USERS DOES NOT FUCKING HAVE TO TRACK WHAT WAS IN PREVIOS VERSION NEVER DO LIKE THIS AND REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Expanding “older” into a version history still leaves a new reader guessing. The reviewer must withhold clearance until every heading describes its contents in language a first-time reader can understand.
+
+## D27 — Rebuild every module on the current format, rather than staying on the one it was built with (2026-12-20)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653332528) wrote “Then do fucking rebuild”, after the lead held the repository on just-dna-format and just-dna-compiler 0.11 for the night: 0.12.0 had reached the package index with no release, no notes and no statement of what it breaks for older readers, while eyes_ears 0.3.0 was mid-review and a compiler defect was still being counted.
+
+Every module is rebuilt and republished on 0.12: eyes_ears first, because it is the only one mid-review, then the modules with production receipts, each rebuilt, published and its reports re-read before the next. The lead owns the pin and the order; the module seat builds.
+
+What this costs, said plainly because it is easy to mistake for a content change: a rebuild moves each module's artifact digest without changing a word of its evidence, so anyone who pinned a digest sees it move while every claim and version number stays. Each changelog says so.
+
+The alternative rejected: staying on 0.11 until the notes exist. It was the safer order for one night and the wrong answer for a week — nobody upstream reads a version two minors behind, and the hold had no end condition anyone owned. The reviewer established the same night that 0.12 does **not** fix the mixed-unit defect found in eyes_ears, so the rebuild is worth doing on its own merits and is not a fix for anything open.
