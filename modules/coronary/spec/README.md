@@ -18,7 +18,7 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (Million Veteran Program, four ancestry groups) | Moderate |
+| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
 
 ## What changed in 2.4.1 (whole-genome scores)
 

@@ -22,16 +22,16 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Neuroticism | about 40 % for personality traits in general (40 to 60 % in twin and family studies) | not yet found for neuroticism alone; related: 5 to 9 % across the five traits | Low |
-| Extraversion | about 40 % for personality traits in general (40 to 60 % in twin and family studies) | not yet found for extraversion alone; related: 5 to 9 % across the five traits | Low |
-| Conscientiousness | about 40 % for personality traits in general (40 to 60 % in twin and family studies) | not yet found for conscientiousness alone; related: 5 to 9 % across the five traits | Low |
-| Openness | about 40 % for personality traits in general (40 to 60 % in twin and family studies) | not yet found for openness alone; related: 5 to 9 % across the five traits | Low |
-| Agreeableness | about 40 % for personality traits in general (40 to 60 % in twin and family studies) | not yet found for agreeableness alone; related: 5 to 9 % across the five traits | Low |
-| Worry (earlier studies) | not yet found | not yet found | Unknown |
-| Mood instability (earlier studies) | not yet found | not yet found | Unknown |
-| Wellbeing (earlier studies) | not yet found | not yet found | Unknown |
-| Loneliness (earlier studies) | not yet found | not yet found | Unknown |
-| Personality, trait not named | not yet found | not yet found | Unknown |
+| Neuroticism | about 41 % (twins, NEO-PI-R twin study) | 9 to 15 % (as cited by Nagel 2018) | Low to moderate |
+| Worry (earlier studies) | not yet found | not yet found | Unknown: no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them |
+| Mood instability (earlier studies) | not yet found | about 9 % (UK Biobank) | Low |
+| Wellbeing (earlier studies) | about 36 % (twins, meta-analysis of twin and family studies, 95% CI 0.34-0.38) | 5 to 10 % (from genotyped unrelated people, as cited by Bartels 2015) | Low to moderate |
+| Extraversion | about 53 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Loneliness (earlier studies) | 37 to 55 % (twins, twin and family studies, as cited by Gao 2017) | 14 to 27 % (adults aged 50 and over) | Moderate |
+| Personality, trait not named | not yet found | not yet found | Unknown: the study does not name which personality trait it measured |
+| Conscientiousness | about 44 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Openness | about 61 % (twins, NEO-PI-R twin study) | not yet found | High (genes overall; common spots not yet found) |
+| Agreeableness | about 41 % (twins, NEO-PI-R twin study) | not yet found | Moderate (genes overall; common spots not yet found) |
 
 ## What changed in 3.2.7
 

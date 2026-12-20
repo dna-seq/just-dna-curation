@@ -124,24 +124,24 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
+| Liver fat estimated from blood tests, lower confidence | not yet found | not yet found | Unknown: no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI |
 | Haemorrhoids | not yet found | about 5 % | Low |
-| Liver iron | not yet found | about 7 % | Low |
-| Diverticular disease | 36 to 46 % (family studies) | about 11 % | Low from common spots |
-| Irritable bowel syndrome | 0 to 57 % (twin studies disagree) | about 6 % | Low |
+| Gallstones | about 29 % (symptomatic gallstones, one family study) | not yet found | Low to moderate (genes overall; common spots not yet found) |
+| Inguinal hernia | not yet found | about 12 % (liability scale, LD score regression) | Low to moderate |
+| Diverticular disease | 36 to 46 % (family studies, from sibling risk) | about 11 % (European) | Low to moderate |
 | Stool frequency | not yet found | about 7 % | Low |
+| Primary biliary cholangitis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for primary biliary cholangitis |
+| Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
+| Fatty liver | about 52 % (twins, liver fat measured by MRI) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Barrett's oesophagus | not yet found | about 17 % (liability scale, 1.6% lifetime risk assumed) | Low to moderate |
+| Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
-| Barrett's oesophagus | not yet found | about 17 % | Low to moderate |
-| Inguinal hernia | not yet found | about 12 % | Low from common spots |
-| Tooth decay | not yet found | not yet found for dentist-counted decay; related: about 9 % for decay counted with denture use | Unknown for this measure |
-| Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decay counted with denture use) | Low |
-| Gallstones | about 29 % (one family study) | not yet found | Moderate |
-| Fatty liver | about 52 % (one twin study, MRI liver fat; 31 to 73 %) | not yet found | Moderate |
-| Liver fat estimated from blood tests, lower confidence | not yet found for the blood-test estimate; related: about 52 % for liver fat on MRI (one twin study) | not yet found | Unknown for this measure |
-| Blood bilirubin | about 49 % (one family study), much of it at UGT1A1 | not yet found | Moderate, mostly one gene |
-| Tooth development in children | not yet found for development on X-rays; related: 71 to 96 % in twins for when the first baby teeth come through | none published for development on X-rays | Unknown for this measure |
-| Tooth development with baby-tooth counts, lower confidence | related: 71 to 96 % in twins for when the first baby teeth come through | about 25 % (number of baby teeth in infancy) | Moderate |
-| Primary biliary cholangitis | not yet found | not yet found | Unknown |
-| Alcohol-related cirrhosis | not yet found | not yet found | Unknown |
+| Tooth decay | not yet found | not yet found | Unknown: the only common-variant figure counts decay together with dentures; none for decay alone |
+| Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
+| Alcohol-related cirrhosis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for alcohol-related cirrhosis |
+| Blood bilirubin | about 49 % (family studies, Framingham families) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure) | Low to moderate |
+| Tooth development in children | not yet found | not yet found | Unknown: no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are |
 
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is

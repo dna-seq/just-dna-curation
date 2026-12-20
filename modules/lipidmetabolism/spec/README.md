@@ -18,12 +18,12 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| LDL cholesterol | about 66 % (adult twins in China) | not yet found | Moderate to high |
-| HDL cholesterol | about 27 % (adult twins in China) | not yet found | Low to moderate |
-| Triglycerides | not yet found | not yet found | Unknown |
-| Lipoprotein(a) | not yet found | not yet found | Unknown |
-| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | 9 rows report heart disease: 40 to 60 % (twins); 1 row reports LDL cholesterol: about 66 % (twins) | heart disease: 30 to 36 %; LDL: not yet found | Each change has a large effect on its own |
-| Blood lipids: older findings kept from earlier versions, lower confidence | by the lipid each row names: LDL (6 rows) about 66 %, HDL (4 rows) about 27 % (twins), triglycerides (5 rows) not yet found | not yet found | See the lipid named |
+| Blood lipids: older findings kept from earlier versions, lower confidence | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| Triglycerides | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| LDL cholesterol | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
+| HDL cholesterol | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
+| Lipoprotein(a) | about 94 % (women twins) | not yet found | High (genes overall; common spots not yet found) |
+| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
 
 ## What changed in 3.0.4
 

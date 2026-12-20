@@ -70,10 +70,10 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Venous thromboembolism | about 52 % (one family study, people without known cancer) | not yet found | Moderate |
-| Inherited thrombophilia | does not apply: single strong variants, each read on its own | does not apply | Each variant matters on its own; a blood test confirms it |
-| Clotting brake deficiency | does not apply: rare single-gene changes, each read on its own | does not apply | Each change matters on its own; a blood test confirms it |
-| Older candidate variants | about 52 % for clots in the veins (one family study) | not yet found | Moderate |
+| Inherited thrombophilia | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Older candidate variants | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Venous thromboembolism | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Clotting brake deficiency | about 52 % (family study without known cancer) | not yet found | Moderate (genes overall; common spots not yet found) |
 
 ## Read rows, not a sum
 

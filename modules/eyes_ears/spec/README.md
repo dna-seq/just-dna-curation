@@ -67,12 +67,12 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Glaucoma (open-angle) | 17 to 81 % (family studies disagree) | not yet found | Uncertain: studies disagree |
-| Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies disagree) | not yet found | Uncertain: studies disagree |
-| Corneal thickness | 68 to 95 % (twins) | about 43 % | High |
-| Corneal thickness, second signals near known spots | 68 to 95 % (twins) | about 43 % | High |
-| Keratoconus | not yet found | not yet found | Unknown |
-| Fuchs corneal dystrophy | not yet found | about 43 %, very uncertain | Uncertain |
+| Glaucoma (open-angle) | 17 to 81 % (family studies, range across the studies in a systematic review) | not yet found | Uncertain: studies disagree |
+| Corneal thickness | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
+| Corneal thickness, second signals near known spots | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
+| Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
+| Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain, standard error 0.32) | Uncertain |
+| Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review) | not yet found | Uncertain: studies disagree |
 
 ## What changed in 0.1.3
 

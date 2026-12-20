@@ -59,14 +59,14 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Napping | about 65 % (twins) | about 12 % | Low from common spots |
-| Insomnia | 22 to 25 % (family studies) | about 17 % | Low |
-| Walking pace | not yet found | about 13 % (9 % once body weight is allowed for) | Low |
-| Beat synchronization | not yet found | 13 to 16 % | Low |
-| Reaction time variability | 28 to 50 % (twins) | about 3 % | Very low |
-| Left-handedness | not yet found | not yet found | Unknown |
-| Ambidexterity | not yet found | not yet found | Unknown |
-| Restless legs | not yet found | not yet found | Unknown |
+| Insomnia | 22 to 25 % (family studies cited by the insomnia GWAS) | about 17 % (an earlier UK Biobank estimate cited by the GWAS) | Low to moderate |
+| Left-handedness | about 26 % (twins, joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021) | 3 to 6 % | Low |
+| Beat synchronization | not yet found | 13 to 16 % (liability scale, by assumed prevalence) | Low to moderate |
+| Walking pace | not yet found | about 13 % (8.9% once body mass index is accounted for) | Low to moderate |
+| Napping | about 65 % (twins, a twin study cited by the napping GWAS) | about 12 % | Low to moderate |
+| Restless legs | about 54 % (self-reported symptoms, UK adult twins) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Reaction time variability | 28 to 50 % (twins) | about 3 % | Low |
+| Ambidexterity | not yet found | 12 to 15 % (liability scale, 1% prevalence) | Low to moderate |
 
 ## No weights
 

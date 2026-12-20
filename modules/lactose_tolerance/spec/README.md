@@ -21,7 +21,7 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Lactase persistence | strongly inherited: all 52 identical twin pairs in one study matched; no percentage published | not yet found | High |
+| Lactase persistence | not yet found | not yet found | Unknown: one variant near the lactase gene largely decides whether lactase stays active in adults, so a heritability figure adds nothing to reading it |
 
 ## What is in it
 

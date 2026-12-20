@@ -19,10 +19,10 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Fitness level | not yet found | not yet found | Unknown |
-| Fitness level (weak evidence) | not yet found | not yet found | Unknown |
-| Response to training (weak evidence) | about 47 % (HERITAGE families, 20 weeks of training) | not yet found | Moderate |
-| Athlete status | not yet found | not yet found | Unknown |
+| Response to training (weak evidence) | about 47 % (family studies, HERITAGE families, 20 weeks of standardized training) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Fitness level | 59 to 72 % (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
+| Fitness level (weak evidence) | 59 to 72 % (family studies, meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
+| Athlete status | about 66 % (British women twins) | not yet found | High (genes overall; common spots not yet found) |
 
 ## What changed in 3.0.0
 
