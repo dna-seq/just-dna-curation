@@ -2,7 +2,7 @@
 
 ## 20 December · Fluvastatin draft returned for revision
 
-Review 653196126 on 9103fb42 against CPIC Tables 1 and 4 (PMID 35152405). Check the response by 11:25 UTC. Verify *1/*3 and *2/*2 as intermediate, *2/*3 and *3/*3 as poor and *1/*7 as indeterminate. Use predicted activity across both copies. Describe adult starting dose limits without implying everyone needs a reduction. Check the combined exception in q11 and distinguish unread sites, ambiguity, unlisted pairs and uncertain function. No advice on an unresolved result. Production 0.2.1 is unaffected.
+Revised draft 74c2f8c2 passes the five genotype examples, adult starting dose limits and combined exception (PMID 35152405). In 653197164 requested two local corrections before encoding. Do not equate absence with no coverage. Replace the reference to a card above with the intermediate comparison. Check by 11:25 UTC. Next review the rendered joint case.
 
 ## 20 December · Drug response 0.1.0 cleared and Eyes and ears ready for Polygon
 
@@ -12,7 +12,7 @@ Production 29f7397d verified against Polygon. Haplotypes, allele functions and d
 
 Statin 0.2.1 on Lite 070f0c6 passed 47 checks. Confirmed the only rendered change from 205f4d4 was removal of the repeated reversed-pair label. Shared and re-downloaded both reports at 653192693. Verified the live board links to 653192693.
 
-Eyes and ears 0.2.0 build held on rs71900142. The resolver expands the same letter pair into an insertion and a deletion. Table 2 q15, the GRCh38 reference and Ensembl European frequencies support the deletion with G as the short effect allele. Asked module in 653192399 to check for three genotype rows at that event alone, or defer the locus if the format cannot distinguish them. Check by 11:10 UTC.
+Eyes and ears 0.2.0 on Polygon 4f04c775. Verified all five download hashes and README. Both annotations and weights carry the three genotypes at the deletion only. One study, PMID 36653343, effect G and OR 0.82. Both MEPE carrier headlines carry the Finnish limitation. Lite reports requested in 653197437, check by 11:25 UTC. Verify the positional study joins where present. Module to check source trace and exclude logs from production.
 
 Eyes and ears 0.2.0 composition accepted for Polygon. Six vertigo allele directions and rounded odds matched Supplementary Data 1. Keep the two heterogeneous effects with limitations and the Finnish reversal explained. Defer the two signals outside the paper’s threshold and tinnitus. Verified c0f2138d and a816bdbb on all three MEPE conclusions and both carrier headings. Next check both rendered reports and the closed multiplier.
 
