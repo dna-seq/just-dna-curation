@@ -41,10 +41,10 @@ genotypes:
     version is the less common one here, on about 0.24 % of chromosomes in these European groups. This one is strongly
     enriched in Finland and very rare in the Estonian and British groups. The estimate is driven mainly by the Finnish
     group and is uncertain elsewhere: the Finnish figure alone is 19.66, the Estonian one 2.04 with a range from 0.43
-    to 9.62, which includes no effect at all, and the 12.3 above is the three pooled. Read the multiplier with that in
-    mind. Otosclerosis is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis: an
-    ear specialist finds it with a hearing test and an examination, and it can be treated with a hearing aid or with
-    surgery.
+    to 9.62, which includes no effect at all, and 12.3 is the pooled estimate. The table reports no UK estimate for
+    this variant. Read the multiplier with that in mind. Otosclerosis is uncommon, so even raised odds leave most
+    carriers without it. This is not a diagnosis: an ear specialist finds it with a hearing test and an examination,
+    and it can be treated with a hearing aid or with surgery.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher otosclerosis odds: 1 T (×12.3/copy)'
@@ -58,10 +58,10 @@ genotypes:
     less certain. The T version is the less common one here, on about 0.24 % of chromosomes in these European groups.
     This one is strongly enriched in Finland and very rare in the Estonian and British groups. The estimate is driven
     mainly by the Finnish group and is uncertain elsewhere: the Finnish figure alone is 19.66, the Estonian one 2.04
-    with a range from 0.43 to 9.62, which includes no effect at all, and the 12.3 above is the three pooled. Read the
-    multiplier with that in mind. Otosclerosis is uncommon, so even raised odds leave most carriers without it. This
-    is not a diagnosis: an ear specialist finds it with a hearing test and an examination, and it can be treated with
-    a hearing aid or with surgery.
+    with a range from 0.43 to 9.62, which includes no effect at all, and 12.3 is the pooled estimate. The table
+    reports no UK estimate for this variant. Read the multiplier with that in mind. Otosclerosis is uncommon, so even
+    raised odds leave most carriers without it. This is not a diagnosis: an ear specialist finds it with a hearing
+    test and an examination, and it can be treated with a hearing aid or with surgery.
 - genotype: C/C
   state: neutral
   phenotype: 'Otosclerosis odds: 0 T copies'
@@ -75,10 +75,10 @@ genotypes:
     version is the less common one here, on about 0.24 % of chromosomes in these European groups. This one is strongly
     enriched in Finland and very rare in the Estonian and British groups. The estimate is driven mainly by the Finnish
     group and is uncertain elsewhere: the Finnish figure alone is 19.66, the Estonian one 2.04 with a range from 0.43
-    to 9.62, which includes no effect at all, and the 12.3 above is the three pooled. Read the multiplier with that in
-    mind. Otosclerosis is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis: an
-    ear specialist finds it with a hearing test and an examination, and it can be treated with a hearing aid or with
-    surgery.
+    to 9.62, which includes no effect at all, and 12.3 is the pooled estimate. The table reports no UK estimate for
+    this variant. Read the multiplier with that in mind. Otosclerosis is uncommon, so even raised odds leave most
+    carriers without it. This is not a diagnosis: an ear specialist finds it with a hearing test and an examination,
+    and it can be treated with a hearing aid or with surgery.
 studies:
 - note: pmid-36653343
   quote: q20
