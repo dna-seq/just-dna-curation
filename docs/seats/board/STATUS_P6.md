@@ -1,4 +1,4 @@
 ✅ **#6 Gut, liver and teeth · 0.3.3 in production** (just-dna-seq, 19 Dec, replacing 0.3.1; review passed on both genomes)
 📊 **coverage:** 0.3.1's thirteen traits (gallstones, IBS, inguinal hernia and more) plus blood bilirubin (UGT1A1: a marker that travels with the Gilbert's syndrome change and cannot confirm it) and tooth development in children; two lower-confidence sections kept apart and out of the totals: tooth decay or dentures (self-reported), liver fat estimated from blood tests
-📄 **Assess, Anton and Livia:** [Gut, liver and teeth 0.3.3 HTMLs, review passed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464)
+📄 **Previous reports, before the heritability labels:** [Gut, liver and teeth 0.3.3 HTMLs, review passed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464)
 🧬 **heritability (20 Dec):** every report section now gives how much of the trait is genetic (twins or families, and common DNA spots) or says not yet found; 🟡 reports with the new heritability labels being re-rendered by just-dna-lite on both genomes, then the model-reviewer, then linked here
