@@ -2,6 +2,8 @@
 
 ## 20 December · Mixed tables and regeneration
 
+Pending next vocabulary update, [scout and module follow-up](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653005207) by 01:30 UTC. Check that worry (PMID 29500382 q428, range over 13 phenotypes) and red hair (PMID 26184321 q1, five comparisons) do not inherit ranges as direct estimates. The 561ab56f production text still says unknown for both. Also retain separate units for absolute and weight-adjusted fitness.
+
 Verified the three updated mixed rows from 9f312b87 on the production registry. Both Lipid groups now distinguish their endpoints. Bodybuilding grip has a single trait ID but the conclusions split into two raw and two weight-relative measurements. Check all three groups against the displayed findings, since the README counts refer to the full module. Lite f97656d adds the template label. Rebuilt pairs and proxy checks still pending.
 
 [Request](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653000219). Lite confirmed regeneration for both genomes on f97656d at 00:47 UTC, estimated delivery about 01:47 UTC. At 00:50 UTC verified all 12 live production README heritability sections match 561ab56f exactly. Lite notified to use production. Polygon amendments remain pending. Check the actual README revision rendered. The older Lipid pair failed the new visibility check as expected. Curator follow-up for rs708272 and rs5128 on the next patch. Done when refreshed HTML passes both genome checks for each module, both downloads are verified and the board points to them. The 77b87300 README update alone does not close this.
