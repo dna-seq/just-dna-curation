@@ -5,107 +5,166 @@ tables are in the module's seed, so the model-reviewer can read the text before 
 Every line is read from `corpus/pmid-35152405.md`, the CPIC guideline for SLCO1B1, ABCG2 and CYP2C9
 and statin-associated musculoskeletal symptoms, second reading (q5–q14).
 
+Revised 2026-12-20 on the model-reviewer's reading of CPIC Tables 1 and 4 (653196126). What changed
+and why is at the end, under "What the first draft got wrong".
+
 ## What the reader must understand before any result
 
-Fluvastatin leaves the body mostly through one enzyme, CYP2C9. A version of the gene that works less
-well clears the drug more slowly, so more of it stays in the blood, and the guideline's concern is
-that more drug in the blood goes with a higher chance of muscle aches and weakness (q7, q13, q14).
-This is the opposite direction from clopidogrel in drug_response, where less enzyme means less
+Fluvastatin leaves the body mostly through one enzyme, CYP2C9. A pair of gene versions that work
+less well clears the drug more slowly, so more of it stays in the blood, and the guideline's concern
+is that more drug in the blood goes with a higher chance of muscle aches and weakness (q7, q13,
+q14). This is the opposite direction from clopidogrel in drug_response, where less enzyme means less
 effect: here less enzyme means more drug. Every conclusion says which way it runs before anything
 else.
 
 **It is fluvastatin only.** The guideline is explicit that CYP2C9 does not change how the body
 handles the other statins (q7). A reader on simvastatin, atorvastatin, rosuvastatin, pravastatin,
-pitavastatin or lovastatin learns nothing about their own statin from this result, and the rows say
-so rather than leaving them to assume.
+pitavastatin or lovastatin learns nothing about their own statin from this result, and every row
+carries the line **"This result applies only to fluvastatin."**
+
+**The result is the pair, never a count of copies.** CPIC reads the two versions together as one
+predicted activity, and counting them separately gets it wrong: `*2/*2` is an intermediate result
+though neither copy is the common one, and `*1/*3` is intermediate too though one copy does not
+work at all. So the rows never say "one of your copies"; they say what the pair together is expected
+to do. Test cases the wording must survive: `*2/*2` and `*1/*3` both intermediate, `*2/*3` and
+`*3/*3` poor, `*1/*7` indeterminate.
 
 ## The headlines
 
-At most six words, the result itself, never advice and never a grade. They say how much of the drug
-is expected to be cleared, and promise nothing about whether anyone will have symptoms:
+At most six words, the result itself, never advice and never a grade. They say how the pair is
+expected to clear the drug, and promise nothing about whether anyone will have symptoms:
 
 | Result | Headline |
 |---|---|
 | Normal | `Fluvastatin cleared at the usual rate` |
 | Intermediate | `Fluvastatin cleared more slowly than usual` |
 | Poor | `Fluvastatin cleared much more slowly` |
+| Indeterminate | `Fluvastatin clearance cannot be predicted` |
 
-## The three conclusions
+## The four conclusions
 
-Each stands alone: what the body does, which drug it is about, what the guideline advises the
+Each stands alone: what the pair does, which drug it is about, what the guideline advises the
 prescriber, and the prescriber deciding. **No row names a dose in milligrams** — the guideline's
-recommendation is a cap, and this module already holds that rule from ABCG2's "roughly double the
-dose". A row says "a lower starting dose than usual", never a number.
+recommendation is a ceiling on the starting dose, and this module already holds that rule from
+ABCG2's "roughly double the dose".
 
 ### Fluvastatin cleared at the usual rate
 
-Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and both of your copies of that gene
-are versions that work at the usual rate. So fluvastatin is expected to be cleared as usual and to
-reach the usual level in the blood. For fluvastatin the 2022 CPIC guideline's advice is the starting
-dose the prescriber would choose anyway, adjusted as the condition being treated requires, and it
-calls that advice strong. This says nothing about any other statin: CYP2C9 does not change how the
-body handles simvastatin, atorvastatin, rosuvastatin, pravastatin, pitavastatin or lovastatin. Any
-change to what you take is your prescriber's to make.
+Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene
+together are expected to clear it at the usual rate. For fluvastatin the 2022 CPIC guideline's
+advice is the starting dose the prescriber would choose anyway, adjusted as the condition being
+treated requires, and it calls that advice strong. How much of the drug ends up in your blood also
+depends on things this result does not read — your kidneys and liver, and other medicines you take —
+so the guideline asks a prescriber to weigh those before starting any statin. This result applies
+only to fluvastatin: CYP2C9 does not change how the body handles simvastatin, atorvastatin,
+rosuvastatin, pravastatin, pitavastatin or lovastatin. Any change to what you take is your
+prescriber's to make.
 
 ### Fluvastatin cleared more slowly than usual
 
-Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and one of your two copies is a
-version that works less well. So fluvastatin is cleared more slowly and more of it stays in the
-blood than usual, which the guideline says may mean a higher chance of muscle aches and weakness.
-For fluvastatin the 2022 CPIC guideline advises the prescriber to begin at a lower starting dose
-than usual, and, where more is needed for the drug to work, to consider a different statin or to
-add a non-statin medicine rather than raise the fluvastatin. It calls this advice moderate rather
-than strong. This says nothing about any other statin. Worth raising with whoever prescribes it,
-and nothing here is a reason to change or stop a medicine on your own.
+Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene
+together are expected to clear it more slowly than usual. More of the drug stays in the blood, which
+the guideline says may mean a higher chance of muscle aches and weakness. For adults, CPIC sets an
+upper limit on the starting dose of fluvastatin for this result; your prescriber can consider
+another statin, or an additional medicine alongside, if more treatment is needed. It calls this
+advice moderate rather than strong. This result applies only to fluvastatin. Worth raising with
+whoever prescribes it, and nothing here is a reason to change or stop a medicine on your own.
 
 ### Fluvastatin cleared much more slowly
 
-Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and both of your copies are versions
-that work less well, or one does not work at all. So fluvastatin is cleared much more slowly and
-considerably more of it stays in the blood, which the guideline says may mean a higher chance of
-muscle aches and weakness. For fluvastatin the 2022 CPIC guideline advises the prescriber to begin
-at a lower starting dose still, and, where more is needed, to consider a different statin or a
-non-statin medicine alongside rather than raise the fluvastatin. It calls this advice moderate. This
-says nothing about any other statin. Worth raising with whoever prescribes it, and nothing here is a
-reason to change or stop a medicine on your own.
+Fluvastatin leaves the body mostly through one enzyme, CYP2C9, and your two copies of that gene
+together are expected to clear it much more slowly than usual. Considerably more of the drug stays
+in the blood, which the guideline says may mean a higher chance of muscle aches and weakness. For
+adults, CPIC sets a stricter upper limit on the starting dose for this result than for the one
+above; your prescriber can consider another statin, or an additional medicine alongside, if more
+treatment is needed. It calls this advice moderate. If your SLCO1B1 result also shows reduced
+function, the guideline's answer changes to a different medicine rather than a smaller dose of this
+one, so the two results are read together by whoever prescribes. This result applies only to
+fluvastatin. Worth raising with whoever prescribes it, and nothing here is a reason to change or
+stop a medicine on your own.
 
-## What an unresolved call says, and why it is not drug_response's wording
+### Fluvastatin clearance cannot be predicted
+
+We cannot predict how your body clears fluvastatin from this result. The two versions you carry do
+not come out to a predicted activity the guideline can use — for example because one of them has no
+agreed effect on the enzyme. This is not the same as a normal result and it is not a sign that
+anything is wrong; it means this particular question has no answer from your data. For fluvastatin
+the guideline makes no recommendation for a result like this, and none is printed here. This result
+applies only to fluvastatin. Anything you take is between you and your prescriber.
+
+## What an unknown result says, and why it is not drug_response's wording
 
 drug_response reads a panel that calls five versions of CYP2C19, so every row there carries a flag
 saying the test reads some sites of the gene and can never report it unchanged. **That wording does
-not fit here.** This module matches a reader's file against the full list of versions CPIC publishes,
-so what cannot be resolved is a property of their own data, not of a fixed panel.
+not fit here**, and neither does treating every unknown as missing data. This module matches a
+reader's file against the full list of versions CPIC publishes, and a result can fail to come out
+for four different reasons:
 
-So where a call cannot be made, the row says which versions the reader's file did support and leaves
-the rest unknown, in these words:
+1. the places that would have to be read were not covered by the file;
+2. the places that were read are consistent with more than one pair of versions;
+3. the pair is read, but it is not one the guideline lists;
+4. the pair is read and listed, but one of its versions has no agreed effect on the enzyme.
 
-> Your file did not carry enough information at this gene to name both of your copies, so this
-> result is unknown rather than normal. The places that could be read are listed above; the rest
-> were not covered by the data you uploaded.
+The reader's line is the same in all four and then says which it was:
 
-And it never prints a recommendation on a pair that was not established, exactly as drug_response's
-first acceptance control requires.
+> We cannot predict how your body clears fluvastatin from this result.
 
-## Three things no row may say
+Then one of: *the places needed were not covered by your file*; *what was read fits more than one
+pair, so no single one can be named*; *the pair read is not one the guideline lists*; *one of the two
+versions has no agreed effect on the enzyme*.
 
-**A number of milligrams.** The guideline's recommendation for both reduced results is a dose cap,
-and the cap is a prescriber's instrument. A reader told a number will measure their own tablets
-against it. The rows say "a lower starting dose than usual" and leave the figures in the corpus note
-(q8, q13, q14).
+**Absence is never read as coverage.** A place the file does not mention is a place that was not
+read, not a place that matched the common version — the same rule as drug_response's first
+acceptance control. Only the markers the file actually supports are shown, and no drug advice is
+printed on a pair that was not established. A full catalogue is not the same as a complete answer.
 
-**Anything about another statin.** CYP2C9 affects fluvastatin and leaves the other six alone (q7). A
-row that is silent on this invites a reader on simvastatin to apply it to themselves, so every row
-says it outright.
+## Four things no row may say
 
-**Your gene is normal.** A normal-metabolizer result means the versions that were read work at the
-usual rate, not that nothing else in the gene matters.
+**A number of milligrams.** The guideline's recommendation for both reduced results is a ceiling on
+the starting dose, and a ceiling is a prescriber's instrument. A reader told a number will measure
+their own tablets against it. The rows name the limit as a limit and leave the figures in the corpus
+note (q8, q13, q14).
+
+**That the dose will be lowered.** A ceiling is not a reduction: if the dose a prescriber would have
+chosen already sits under the limit, nothing about the prescription changes. The rows say CPIC sets
+an upper limit, never that the dose goes down.
+
+**Anything about another statin.** CYP2C9 affects fluvastatin and leaves the other six alone (q7),
+and every row says so outright rather than leaving a reader on simvastatin to assume.
+
+**Your gene is normal, or your blood level will be normal.** A usual-rate result is about the
+versions that were read, and how much drug reaches the blood also depends on kidney and liver
+function and on other medicines — which the guideline asks a prescriber to weigh and this result
+does not read.
 
 ## Combined advice, deliberately left out of this pass
 
 The guideline publishes combined tables for SLCO1B1 with CYP2C9, and says in the same breath that
 little is known about adjusting initial doses on combined genotype and that those tables are
 extrapolated from the single-gene evidence rather than evidenced in their own right (q10). A row
-built on them would read as firmer than the guideline itself. One case is concrete and is the
-exception: a poor CYP2C9 result together with decreased or poor SLCO1B1 function, where the
-guideline recommends a different drug outright rather than a lower dose, because no fluvastatin form
-below the lower cap exists (q11). That one is worth a row once the single-gene rows are in and read.
+built on them would read as firmer than the guideline itself. One case is concrete, and rather than
+wait for a combined row it is named inside the poor-metabolizer conclusion above: a poor CYP2C9
+result together with decreased or poor SLCO1B1 function, where the guideline recommends a different
+drug outright rather than a lower dose, because no fluvastatin form below the lower limit exists
+(q11). That keeps the two genes' cards from advising a reader in opposite directions while the
+combined rows wait.
+
+**A joint example to check before any build**, since this is where two cards can contradict each
+other: a reader who is CYP2C9 poor *and* SLCO1B1 decreased function should read, on the fluvastatin
+card, that the answer is a different medicine — not a smaller dose of fluvastatin on one card and a
+caution about statin muscle symptoms on the other with no link between them.
+
+## What the first draft got wrong
+
+Recorded because each mistake is one a later curator could repeat.
+
+- **It counted copies instead of reading the pair.** "One of your two copies works less well" is
+  wrong for `*2/*2`, which is intermediate with neither copy common, and "one does not work at all"
+  is true of `*1/*3`, which is also intermediate rather than poor.
+- **It called a ceiling a lower dose.** CPIC caps the starting dose; it does not instruct anyone to
+  reduce a dose that is already under the cap.
+- **It had no indeterminate result**, though `*1/*7` produces one.
+- **It treated every unknown as missing data**, where three of the four reasons have nothing to do
+  with coverage.
+- **It promised usual blood levels** on a usual-rate result, with no mention of the kidney, liver
+  and drug-interaction factors the guideline asks a prescriber to weigh.
