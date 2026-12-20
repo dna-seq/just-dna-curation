@@ -19,7 +19,7 @@ groups:
   gbmi_novel: {method: gwas-lead, category: "Blood clots in the veins, from biobanks worldwide", source: "PMID 40554366, Table 1"}
   functional: {method: functional, category: "The well-known inherited clotting changes", source: "factor V Leiden, prothrombin G20210A, F5 rs4524, ABO non-O, PROCR"}
   deficiency: {method: clinvar, category: "Rare faults in the body's own clot brakes", source: "ClinVar P/LP in SERPINC1, PROC, PROS1"}
-  legacy: {method: expert-curated, category: "Blood clots: older findings carried from version 2.0, lower confidence", source: "the 2.0 rebuild's legacy rows (Olga Borysova), with the 2026 audit's corrections"}
+  legacy: {method: expert-curated, category: "Blood clots: single-gene studies from before genome-wide scans, weak evidence", source: "the 2.0 rebuild's legacy rows (Olga Borysova), with the 2026 audit's corrections"}
 
 directions: [higher, lower, unknown]   # on the odds of venous thromboembolism
 orientation: "risk-raising: a row's effect allele is the one that goes with higher odds of VTE; oriented_from names the allele the study printed when it printed the other"
