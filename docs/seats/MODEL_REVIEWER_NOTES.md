@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Osteoarthritis scope
+
+Reviewed 79f5ca9b and PMID 40205036 Table 3. Lead and reviewer support any-site, hip and knee. Check 653330530 by 20:20 UTC for the grouping. The 472 associations span 428 variants and 292 signals by locus and signal number. Lowest in-scope P gives 96 any-site, 108 hip, 88 knee without ties. These include 202 paper index leads and 90 in-scope representatives. Check the 13 coordinate identifiers before release. At selected variants 331 estimates share aligned alleles, 257 rows have one estimate, 31 have two, four have three. Keep 141 estimates for other variants separate. Combined hip/knee is distinct from the three surgery outcomes.
+
 ## 20 December · Eyes and ears 0.3.0 on Polygon
 
 Verified 498f62bb. All 25 earlier findings retain their groups, traits, effects, tiers, genotype texts and prior studies. The 200 S7 and 253 S8 replication entries match the workbook, including all 38 secondary entries restored. The unsupported comparison is gone. Verified Polygon receipt 5620d142, digest 9d1c7e3ffa548d8011cd9aff91e628dffe471a24bf8326a79549cddf141709a2. All five file hashes and README match. Compiled tables retain all 864 previous genotype summaries, conclusions and sections and match all 453 replication entries. Lite request 653329748 due for acknowledgement by 20:15 UTC. Check both reports before production, especially rs11659764 Fuchs leading with corneal measurements secondary, and the twin estimate limited to hysteresis. Readiness 649632744.

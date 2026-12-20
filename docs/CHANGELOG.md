@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Reviewed the osteoarthritis scope against Table 3 and distinguished 292 independent signals from 428 variants across the three selected outcomes.
+
 - Verified Eyes and ears 0.3.0 on Polygon against all 864 earlier genotype entries and the 453 replication results in the supplied tables.
 
 - eyes_ears 0.3.0 on the polygon (digest 9d1c7e3f, content signature 2a0acfda) from 498f62bb: the cornea's response to a puff of air, 355 spots in a new section with its own heritability row. The 25 spots that already had a row for another trait keep that trait, section and finding, with the corneal measurements added beside them; verified against production as 0 variants lost and 0 changing section, after a generator overwrote them (curator a267540f).
