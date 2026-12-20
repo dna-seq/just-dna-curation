@@ -31,8 +31,15 @@ The curator's order of work for this module, and why that order.
   The .docx that came with the files is the UK Biobank Eye and Vision Consortium membership list, not a guide to
   the tables; the sheet captions inside the spreadsheet are the guide.
 
-  To settle when it is written: whether the two measures are one section or two, and the section's opening line on
-  what each measure is (the requirements' default is one section with that line). The scout has the heritability
+  **The two measures share 81 of their spots**, measured from the tables: 203 independent spots for corneal
+  hysteresis and 258 for corneal resistance factor, 380 distinct variants between them. So this is one section
+  (the requirements' default, which Anton approved), and a shared spot gets **one row, not two**: the row keeps the
+  measure it is written for, gains the other's study, and carries `locus_overlap:` — the treatment rs1200108 and
+  rs1200114 already got for keratoconus and Fuchs. Writing 461 rows for 380 variants would show a reader the same
+  spot twice under two names few of them know.
+
+  Still to settle: the section's opening line on what each measure is, which goes to Anton before it ships, since
+  these are the two measures he warned could confuse a reader. The scout has the heritability
   ready (1e927d77). Nothing from the supplement is committed: it is a publisher's file and rows cite it.
 - Next: the held items below, once the module's ear traits have shipped.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
