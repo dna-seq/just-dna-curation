@@ -51,12 +51,19 @@ phenotypes:
   # reader's own words for a line that names no drug — the gene-level mapping, which otherwise
   # reaches a reader as a technical label (the lead, 653228941; the module seat, 653228375). They
   # name no statin, because a drug-less line is about the gene and not about a prescription.
+  #
+  # `Indeterminate` is for a pair the guideline lists whose function is uncertain, and for nothing else
+  # (the model-reviewer, 653231870). A missing allele definition, a pair the guideline does not list, or
+  # too few usable sites produce no phenotype line at all; those read the matching unknown explanation,
+  # which belongs to the drug rows, never this sentence.
   Normal Metabolizer:
     says: "clears fluvastatin at the usual rate"
     headline: "CYP2C9 works at the usual rate"
     conclusion: >-
       Your two CYP2C9 copies together are expected to work at the usual rate. CYP2C9 is one of the enzymes that
       clears medicines from the blood, and this result is about the gene rather than about any medicine you take.
+      It reads the versions of CYP2C9 your data covers, so it means no tested change was found rather than that
+      nothing else in the gene matters.
     cites: ["pmid-35152405#q15"]
   Intermediate Metabolizer:
     says: "clears fluvastatin more slowly than usual"
