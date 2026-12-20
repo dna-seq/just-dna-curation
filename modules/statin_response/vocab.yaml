@@ -62,8 +62,8 @@ phenotypes:
     conclusion: >-
       Your two CYP2C9 copies together are expected to work at the usual rate. CYP2C9 is one of the enzymes that
       clears medicines from the blood, and this result is about the gene rather than about any medicine you take.
-      It reads the versions of CYP2C9 your data covers, so it means no tested change was found rather than that
-      nothing else in the gene matters.
+      This prediction uses the versions of CYP2C9 the test can identify. Other changes in this gene may go
+      undetected.
     cites: ["pmid-35152405#q15"]
   Intermediate Metabolizer:
     says: "clears fluvastatin more slowly than usual"
