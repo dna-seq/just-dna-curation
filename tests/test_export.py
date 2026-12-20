@@ -579,7 +579,7 @@ def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
 
 
 def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_own_effect(tree: Path) -> None:
-    """vocab.yaml seed_values: a kept seed line with an odds ratio and its allele gets `<prefix>: k E (OR x/copy)`,
+    """vocab.yaml seed_values: a kept seed line with an odds ratio and its allele gets `<prefix>: k E (x× odds/copy)`,
     k the allele's copies in its genotype, and one sentence after its conclusion's first; its P only when its rsid's
     seed study gives the same effect (the same allele and OR, or the other allele and its reciprocal). A curated line and a line without an OR are left as the seed has them."""
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
@@ -613,8 +613,8 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
             assert a["phenotype"] == f"Coronary disease: 0 {e} copies"
         else:
             lead = {"higher": "Higher odds", "lower": "Lower odds"}["higher" if x > 1 else "lower"]
-            assert a["phenotype"].startswith(f"{lead}: {k} {e} (OR ") and a["phenotype"].endswith("/copy)")
-            printed = float(a["phenotype"].split("(OR ")[1].split("/")[0])
+            assert a["phenotype"].startswith(f"{lead}: {k} {e} (") and a["phenotype"].endswith("× odds/copy)")
+            printed = float(a["phenotype"].rsplit("(", 1)[1].split("×")[0])
             assert abs(printed - x) <= 0.0005 + 1e-12
         assert len(a["phenotype"].split()) <= 6
         added = a["conclusion"].replace(b["conclusion"][: b["conclusion"].find(". ") + 1], "", 1)

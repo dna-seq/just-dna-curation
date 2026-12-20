@@ -606,7 +606,11 @@ class _RowCheck:
 _NUM = r"\d+(?:\.\d+)?(?:\s*[eE]\s*[-−–]?\d+|\s*[×x·]\s*10\s*\^?\s*[-−–]?\d+)?"
 P_IN_TEXT = re.compile(r"(?<![\w.])[Pp](?:[- ]value)?\s*(?:=|of)\s*(" + _NUM + r")")
 SIGNED_IN_TEXT = re.compile(r"(?<![\w.])([+−–-])\s?(\d+\.\d+)(?:\s+per\s+([ACGT]+)\s+copy)?")
-OR_IN_TEXT = re.compile(r"(?<![\w.])(?:OR|odds ratio)\s*(?:=|of)?\s*(\d+\.\d+)")
+# an odds ratio as printed: "OR 1.08", "odds ratio of 1.08", or the multiple a headline writes since 2026-12-20
+# ("1.08×/copy", "4.22× the odds")
+OR_IN_TEXT = re.compile(r"(?<![\w.])(?:OR|odds ratio)\s*(?:=|of)?\s*(\d+\.\d+)|(?<![\w.])(\d+\.\d+)\s*×(?!\s*10)")
+OR_ACRONYM = re.compile(r"\b(?:OR|HR)\b")  # a headline never names the measure (Anton, 2026-12-20: "do you fucking really
+                                            # think that users understand what OR acronym is")
 
 
 def _parse_number(text: str) -> tuple[float, int] | None:
@@ -638,7 +642,7 @@ def text_number_problems(text: str, row: dict) -> list[str]:
     ps = [v for v in (_number(s.get("p_value_num", s.get("p_value"))) for s in studies) if v is not None]
     signed = [(e.get("effect_allele"), v) for e in effects
               if e.get("effect_measure") == "beta" and (v := _number(e.get("effect_size"))) is not None]
-    ors = [v for e in effects if e.get("effect_measure") == "OR" and (v := _number(e.get("effect_size")))]
+    ors = [v for e in effects if e.get("effect_measure") in ("OR", "HR") and (v := _number(e.get("effect_size")))]
     problems: list[str] = []
     for m in P_IN_TEXT.finditer(text):
         got = _parse_number(m.group(1))
@@ -655,9 +659,10 @@ def text_number_problems(text: str, row: dict) -> list[str]:
             where = f" per {allele} copy" if allele else ""
             problems.append(f"prints {m.group(0).strip()}, which no beta of the row gives{where}")
     for m in OR_IN_TEXT.finditer(text):
-        printed = float(m.group(1)); decimals = len(m.group(1).split(".")[1])
+        number = m.group(1) or m.group(2)
+        printed = float(number); decimals = len(number.split(".")[1])
         if not any(_agrees(printed, 0, o, decimals) or _agrees(printed, 0, 1 / o, decimals) for o in ors):
-            problems.append(f"prints OR {m.group(1)}, which no odds ratio of the row (or its inverse) gives")
+            problems.append(f"prints odds {number}, which no odds or hazard ratio of the row (or its inverse) gives")
     return problems
 
 
@@ -704,7 +709,7 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
         # to its headline
         texts = [text] + [str(g.get(f) or "") for g in row.get("genotypes") or [] if isinstance(g, dict)
                           for f in ("phenotype", "conclusion")]
-        printed = [m.group(1) for t in texts for m in OR_IN_TEXT.finditer(t)]
+        printed = [m.group(1) or m.group(2) for t in texts for m in OR_IN_TEXT.finditer(t)]
         for s in row.get("studies") or []:
             size = _number(s.get("effect_size")) if isinstance(s, dict) and s.get("effect_measure") in ("OR", "HR") else None
             if size and any(_agrees(float(o), 0, v, len(o.split(".")[1])) for o in printed for v in (size, 1 / size)):
@@ -930,6 +935,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             if isinstance(phenotype, str) and len(phenotype.split()) > 6:
                 c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
             if isinstance(phenotype, str):
+                if OR_ACRONYM.search(phenotype):
+                    c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
                 for detail in headline_allele_problems(phenotype, row):
                     c.add(Kind.RULE, f"{where}phenotype", detail)
             conclusion = c.need(g, "conclusion", where)

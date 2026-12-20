@@ -31,7 +31,8 @@ def generated_headline(row: dict, genotype: str, spec: dict[str, dict], per_copy
     vocabulary entry for its trait, a carrier model, or an effect allele the genotype cannot carry.
 
     `spec` is the vocabulary's `headline` map, trait -> {name, unit, higher, lower}; `per_copy` whether the row states
-    a per-copy model (check._states_per_copy), which alone earns "/copy". A beta in an abstract unit (SD, none) gives
+    a per-copy model (check._states_per_copy), which alone earns "/copy" (an odds or hazard ratio
+    written as "1.08× odds", never "OR"). A beta in an abstract unit (SD, none) gives
     the direction and the count only."""
     effect = row.get("effect") if isinstance(row.get("effect"), dict) else None
     if not effect or effect.get("effect_model") == "carrier":
@@ -50,11 +51,11 @@ def generated_headline(row: dict, genotype: str, spec: dict[str, dict], per_copy
         return f"{entry['name']}: 0 {allele} copies"
     measure = effect.get("effect_measure")
     suffix = "/copy" if per_copy else ""
-    if measure in ("OR", "HR"):
-        if size == 1:
+    if measure in ("OR", "HR"):  # never the acronym (Anton, 2026-12-20: "do you fucking really think that users understand
+        if size == 1:            # what OR acronym is"): the multiple, in words
             return None
         word = entry["higher"] if size > 1 else entry["lower"]
-        value = f"{measure} {_odds(size)}{suffix}"
+        value = f"{_odds(size)}× {'odds' if measure == 'OR' else 'risk'}{suffix}"  # as many words as "OR 1.08/copy"
     elif measure == "beta":
         if size == 0:
             return None

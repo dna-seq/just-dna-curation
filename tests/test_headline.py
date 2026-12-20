@@ -58,7 +58,7 @@ def test_an_odds_ratio_reads_higher_or_lower_odds_and_earns_per_copy_only_with_a
     spec = {r.get("trait") or "coronary": SPEC["coronary"]}
     g = f"{e['effect_allele']}/{e['effect_allele']}"
     with_model = generated_headline(r, g, spec, True)
-    assert with_model is not None and with_model.endswith("/copy)") and "OR " in with_model
+    assert with_model is not None and with_model.endswith("× odds/copy)") and "OR" not in with_model
     assert with_model.startswith("Higher odds" if float(e["effect_size"]) > 1 else "Lower odds")
     assert not generated_headline(r, g, spec, False).endswith("/copy)")
 
@@ -116,3 +116,18 @@ def test_a_beta_in_standard_deviations_or_no_unit_gives_the_direction_only() -> 
     for unit in ("score", "mg/dL"):
         spec = {"neuroticism": {**SPEC["neuroticism"], "unit": unit}}
         assert generated_headline(r, g, spec, True).endswith(f" {unit}/copy)"), unit
+
+
+def test_an_odds_ratio_headline_never_names_the_acronym() -> None:
+    """Anton, 2026-12-20: "do you fucking really think that users understand what OR acronym is". An odds ratio reads as
+    its multiple, "1.08× odds/copy"; a hazard ratio as "× risk"."""
+    _, r = measured("coronary")
+    e = r["effect"]
+    spec = {r.get("trait") or "coronary": SPEC["coronary"]}
+    g = f"{e['effect_allele']}/{e['effect_allele']}"
+    odds = generated_headline(r, g, spec, True)
+    risk = generated_headline({**r, "effect": {**e, "effect_measure": "HR"}}, g, spec, True)
+    for text, word in ((odds, "odds"), (risk, "risk")):
+        assert text is not None and "OR" not in text.split() and "HR" not in text.split()
+        assert text.endswith(f"× {word}/copy)")
+        assert float(text.rsplit("(", 1)[1].split("×")[0]) in (round(float(e["effect_size"]), 2), round(float(e["effect_size"]), 3))

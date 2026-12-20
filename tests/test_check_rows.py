@@ -581,16 +581,16 @@ def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) ->
             d["genotypes"][0]["phenotype"] = text
         return change
 
-    mutate(tree, headline("Coronary disease: carrier (OR 7.00)"))
+    mutate(tree, headline("Coronary disease: carrier (7.00× odds)"))
     assert not flagged()
-    for text in ("Coronary disease: 1 A (OR 7.00/copy)", "Coronary disease: 1 A (OR 7.00 each)"):
+    for text in ("Coronary disease: 1 A (7.00× odds/copy)", "Coronary disease: 1 A (7.00 each)"):
         mutate(tree, headline(text))
         assert flagged(), text
     write(row_path(tree, ROW), row)
 
     def negated_unit(d: dict) -> None:
         d["effect"]["effect_unit"] = "odds ratio of the effect allele; per copy not stated (pmid-9603795#q2)"
-        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (7.00× odds/copy)"
     mutate(tree, negated_unit)
     assert flagged(), "a unit saying per copy is not stated states no per-copy model"
     mutate(tree, lambda d: d["effect"].__setitem__("effect_unit", "odds ratio per copy of the effect allele (assumed)"))
@@ -600,7 +600,7 @@ def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) ->
     def unknown_model(d: dict) -> None:
         d["effect"]["effect_model"] = "unknown"
         d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele (pmid-9603795#q2)"
-        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (7.00× odds/copy)"
     mutate(tree, unknown_model)
     assert flagged(), "effect_model unknown: no text may say per copy, whatever the unit"
     assert (Kind.VOCAB, "effect.effect_model") not in failing(check_rows(tree, [MODULE]), row_path(tree, ROW))
@@ -609,14 +609,14 @@ def test_a_text_saying_per_copy_needs_a_per_copy_model_on_the_row(tree: Path) ->
     def doubt_elsewhere(d: dict) -> None:  # Big Five's unit: the doubt is about the scale, not the model
         d["effect"]["effect_model"] = "per_allele"
         d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele; the scale is not stated (pmid-9603795#q2)"
-        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (7.00× odds/copy)"
     mutate(tree, doubt_elsewhere)
     assert not flagged(), "a doubt in another clause leaves the per-copy model stated"
     write(row_path(tree, ROW), row)
 
     def per_copy_unit(d: dict) -> None:
         d["effect"]["effect_unit"] = "odds ratio per copy of the effect allele (pmid-9603795#q2)"
-        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (OR 7.00/copy)"
+        d["genotypes"][0]["phenotype"] = "Coronary disease: 1 A (7.00× odds/copy)"
     mutate(tree, per_copy_unit)
     assert not flagged()
     write(row_path(tree, ROW), row)
@@ -666,7 +666,7 @@ def test_a_legacy_row_without_an_effect_takes_the_model_of_the_study_its_text_pr
                 s.pop("effect_unit", None)
             if unit_on is not None:
                 d["studies"][unit_on]["effect_unit"] = "odds ratio per copy of the effect allele"
-            d["genotypes"][1]["phenotype"] = f"Higher odds: 1 A (OR {size:.2f}/copy)"
+            d["genotypes"][1]["phenotype"] = f"Higher odds: 1 A ({size:.2f}× odds/copy)"
         return change
 
     mutate(tree, setup(None), rsid)
@@ -796,3 +796,20 @@ def test_every_report_section_names_its_heritability_or_says_why_not(tmp_path: P
     vocab["heritability"][0]["groups"] = [first]
     vocab["heritability_unknown"][rest[0]] = " "
     assert "heritability_unknown" in missing(vocab)
+
+
+def test_a_headline_naming_or_or_hr_fails(tree: Path) -> None:
+    """Anton, 2026-12-20: "OR 4.22 as reported ... do you fucking really think that users understand what OR acronym is".
+    A headline writes the multiple ("4.22× odds"); "OR" or "HR" as a word fails, "odds" and "risk" pass."""
+    row = read(row_path(tree, ROW))
+    where = "genotypes[0].phenotype"
+
+    def acronym() -> bool:
+        return any(f.kind is Kind.RULE and f.where == where and "names OR or HR" in f.detail
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, ROW))
+
+    for text, fails in (("Coronary disease: carrier (OR 7.00)", True), ("Coronary disease: carrier (HR 7.00)", True),
+                        ("Coronary disease: carrier (7.00× odds)", False), ("Higher risk: carrier", False)):
+        mutate(tree, lambda d, t=text: d["genotypes"][0].__setitem__("phenotype", t))
+        assert acronym() is fails, text
+    write(row_path(tree, ROW), row)

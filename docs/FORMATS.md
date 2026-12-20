@@ -40,7 +40,7 @@ evidence. The shape:
 - `seed_values` (optional): `{prefix, outcome, reason}`, and optionally both `higher` and `lower` (at most two words
   each, the direction a headline opens with for an OR above or below 1, in place of `prefix`), the finding in at most two words (`Coronary disease`), the
   outcome as the text names it, and why. The export heads each kept seed line with an odds ratio and its allele
-  `<prefix>: k E (OR x/copy)`, k the allele's copies in the genotype (`<prefix>: 0 E copies` for none, the estimate
+  `<prefix>: k E (x× odds/copy)`, k the allele's copies in the genotype (`<prefix>: 0 E copies` for none, the estimate
   then only in the text), x to three decimals, and adds after its
   conclusion's first sentence `In the study, each copy of E went with x times the odds of <outcome> (P = p).`, the
   P from its rsid's seed study where that study gives the same effect (the same allele and OR, or the other allele and
@@ -106,7 +106,7 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
   the source gives a direction only, the text says so once, plainly. A Z statistic or a p-value is never presented as
   an effect's size, and a genotype is never paraphrased as "in between", "same" or "different" in place of the value
   (Anton, 2026-12-13, of Big Five 3.1.0's report: "Can we just give real values?"). The headline names the trait in
-  plain words before the count, with a value a reader can picture ("Coronary disease: 2 T (OR 1.08/copy)", "LDL: 1 T
+  plain words before the count, with a value a reader can picture ("Coronary disease: 2 T (1.08× odds/copy)", "LDL: 1 T
   (+2.1 mg/dL each)"); a beta in standard deviations, in no unit or "as reported" gives the direction only ("Lighter
   hair: 2 A"), its value in the study details and the report's bar (Anton, 2026-12-18: "beta -0.064 as reported ... is
   read like jibberish for non expert"; https://github.com/longevity-genie/desk/issues/227, option 1 by default), and a conclusion uses no statistician's terms the reader cannot follow (Anton, 2026-12-14, of skin_looks
@@ -162,13 +162,13 @@ The collapsed row, in this order (what the row's fields give; just-dna-lite rend
 | Gene | the gene the spot sits in or near | `gene` |
 | Your genotype | the two alleles, and how they were read: read directly / inferred / no call / not covered | the genome |
 | Phenotype | the trait the result is about, in plain words ("Restless legs", "Coronary disease", "Eye colour") | the row's `trait`, else the module's single trait |
-| Finding | the headline: copies of the effect allele and the study's value per copy ("2 T (OR 1.08 each)") | `genotypes[].phenotype` |
+| Finding | the headline: copies of the effect allele and the study's value per copy ("2 T (1.08× odds/copy)") | `genotypes[].phenotype` |
 | Bar | green (protective) through grey (no effect) to red (risk), length from copies × the study's per-copy effect; none without a measured size | the effect |
 | Evidence | population; number of papers; one of: single source / same direction / independently replicated / inconclusive / conflicting / unknown | `studies` |
 
 **Headlines the export writes.** `vocab.yaml` `headline` maps each trait to `{name, unit, higher, lower}` (unit only for
 a beta). For a genotype whose row gives no `phenotype`, the export writes it from the effect: `<higher|lower>: k E (±b
-unit/copy)` for a beta (`<higher|lower>: k E` where the unit is SD, none or "as reported"), `<higher|lower>: k E (OR x/copy)` for an OR or HR, `<name>: 0 E copies` for none, "/copy" only
+unit/copy)` for a beta (`<higher|lower>: k E` where the unit is SD, none or "as reported"), `<higher|lower>: k E (x× odds/copy)` for an OR, `(x× risk/copy)` for an HR; never the acronym OR or HR, which fails `curate check rows` (Anton, 2026-12-20: "do you fucking really think that users understand what OR acronym is"), `<name>: 0 E copies` for none, "/copy" only
 where the row states a per-copy model; a carrier model, no effect or an unmapped trait writes nothing, so the row keeps its
 own. A written `phenotype` overrides. `curate headlines MODULE [-v]` compares each written headline with the generated one
 (same, different, none generated), so the same ones can be dropped.
