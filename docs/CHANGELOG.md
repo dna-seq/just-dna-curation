@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Cleared Eyes and ears 0.2.0 after checking the corrected reports on both genomes. Recorded [the repeated wake issue](https://github.com/winternewt/agent-seat-blueprints/issues/1437).
 - eyes_ears 0.2.0 in production under just-dna-seq (digest 4f04c775, the reviewed polygon build): the module's first ear and balance traits, cleared on both genomes with all 565 findings matched (653202428).
 - Matched 565 Eyes and ears findings and returned genotype wrapping and odds rounding to Lite. Verified the two remaining fluvastatin wording changes.
 - Verified the clean Eyes and ears republication against the original five compiled files and lifted the review hold.
