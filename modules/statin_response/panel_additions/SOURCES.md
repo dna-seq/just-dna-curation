@@ -50,8 +50,13 @@ not something to settle again here.
 
 `*6` is clean. Ensembl places rs9332131 at 94,949,282-94,949,283 with `AA/A`, which is the anchored form
 already: the anchor base at 94,949,282 is `A` and the deleted base is the A at 94,949,283, the same event CPIC
-writes as `g.94949283del`. That `ref` may be authored from Ensembl, which is **not** the source that checks it
-(the enricher reads a FASTA), so the check stays a real comparison (the module seat, 653328908).
+writes as `g.94949283del`. Its `ref` is authored as `A` from Ensembl (the module seat, 653328908).
+
+**What that check is worth, said exactly.** Ensembl and the enricher's FASTA are not two independent witnesses
+to that base: Ensembl's allele string is read off GRCh38, which is the assembly the FASTA holds, so the two
+agreeing does not confirm the base. What it does confirm is our **transcription** — a mistyped letter or, more
+usefully, a mistaken anchor position shows up as a mismatch. That is worth having and it is why the cell is
+filled rather than blank, but it is a typo check, not a second opinion, and this file does not claim more.
 
 `*25` is not clean. Ensembl places rs1304490498 at **94,942,206-94,942,222**, `AATGGAAAGAAATGGAA/AATGGAA`:
 the same ten-base deletion, left-aligned inside a repeat, where CPIC writes `g.94942213_94942222del`. Both
