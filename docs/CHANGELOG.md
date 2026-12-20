@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the corrected Statin registry explanation and warning placement. Reported two synthetic calls where Lite described a detected variant shared by several alleles as absent.
+
 - Reviewed the in-place Statin 0.2.1 update. Flagged the incorrect usual-function explanation and verified in Chromium that the copy-number warning followed five drug explanations.
 
 - statin_response 0.2.1's README on production says what the module cannot see: it reads letters, not how many copies of a gene are present, so a usual-looking result assumes both copies are there; SLCO1B1 `*48` and `*49` are a missing whole or partial copy, CPIC publishes no letters for either, and the 75 pairs naming them cannot be matched (model-reviewer 653235513). Amended in place, no version spent, digest unchanged.
