@@ -297,3 +297,4 @@ machine and this project that reading the code does not reveal.
   in any reprots" and "'Older' than what?": a report section is named by what it tells the reader about the trait, never by
   where its rows came from (older, legacy, candidate, lead, proxy); and on "OR 4.22": "do you fucking really think that users
   understand what OR acronym is": no acronym a reader must decode (OR, HR, SD) in a headline or a section name.
+- Anton, 2026-12-20 (D26): “REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Every report title must explain the trait without requiring knowledge of previous releases. The reviewer checks every rendered table before clearance.

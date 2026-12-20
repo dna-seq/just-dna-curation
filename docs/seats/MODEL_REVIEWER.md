@@ -141,7 +141,13 @@ its outcome.
    REQUIREMENTS.md says why not (Sleep without Phenotype).
 9. **Labels you post are what they count.** A column in your own audit says what it measures ("Wrong-paper
    citations", not "Citation"; Anton read it as zero citations).
-10. **The board link:** once a pair is shared, mention the lead so the board's link moves the same hour.
+10. **Table titles must make sense on their own.** Enforced: observer(LLM:model-reviewer) reactor(LLM:model-reviewer).
+    Anton rejected “Older candidate variants” on 2026-12-20 (D25). Read every exported category and every
+    rendered heading on both genomes as a first-time reader. Hold clearance if a title depends on a previous
+    version, an internal group name or unexplained jargon. Name the trait in plain language. Check any claim
+    about evidence against all rows, including mixed traits. Give the curator the failed heading and a replacement.
+    After renaming, verify the title, introduction and heritability label together in the HTML.
+11. **The board link:** once a pair is shared, mention the lead so the board's link moves the same hour.
 
 ## Feedback and reset
 

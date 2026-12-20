@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Made unclear table headings a release blocker in the reviewer checklist. Renamed sections must retain their introductions and heritability labels on both genomes.
+
 - Recorded D25 after checking 74 report groups for unclear headings. Verified that Lipid 3.0.5 changes only six phenotype cells on Polygon.
 
 - Verified and shared both refreshed Thrombophilia reports with four heritability labels each. Checked risk and priority fields across 12 production modules.

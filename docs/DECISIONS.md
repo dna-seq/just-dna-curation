@@ -154,3 +154,7 @@ Clarifies D17. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660
 ## D25 — Name the trait and the evidence in report headings (2026-12-20)
 
 [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653023159) asked “Older” than what? He [ruled out](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653021875) “Older candidate variants” across reports. Name what the section measures and any material evidence limitation. A label about the age of an internal list leaves readers guessing what the findings mean.
+
+## D26 — Hold clearance for unclear table titles (2026-12-20)
+
+Amends D25. [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653023833) wrote “USERS DOES NOT FUCKING HAVE TO TRACK WHAT WAS IN PREVIOS VERSION NEVER DO LIKE THIS AND REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Expanding “older” into a version history still leaves a new reader guessing. The reviewer must withhold clearance until every heading describes its contents in language a first-time reader can understand.
