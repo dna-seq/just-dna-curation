@@ -17,9 +17,16 @@ VKORC1 (warfarin), TPMT and NUDT15 (thiopurines), DPYD (fluorouracil), CYP3A5 (t
 
 ## What counts as evidence
 
-- **Guideline**: a CPIC guideline, or a ClinPGx (PharmGKB) clinical annotation at level 1A/1B, naming the gene, the drug and
-  the outcome. Every row says which drug and which outcome, and dates the guideline it read.
-- **Research**: a published finding with no guideline behind it. Shown in its own group, said plainly to be research only.
+Two different things, never merged (model-reviewer 653037410):
+
+- **A prescribing recommendation** comes from a CPIC guideline and is read *by indication*: CPIC's clopidogrel advice
+  differs between acute coronary syndrome with a stent and other uses, and where CPIC gives **no recommendation** for an
+  indication, the row says so rather than carrying another indication's advice across. Each row names the guideline, its
+  indication and the date of the version read.
+- **An association evidence level** is ClinPGx's (PharmGKB) rating of how well a genotype-drug association is supported
+  (1A, 1B, 2A, 2B). It says the association is well evidenced; it is **not** prescribing advice. A level 1B annotation on
+  its own never licenses a recommendation sentence in a row.
+- **Research**: a published finding with neither of the above. Shown in its own group, said plainly to be research only.
 - **Conflicting claims** between sources are resolved against the guideline and dated, or the row is not written
   (model-reviewer 652996398).
 - **Two-gene advice is not stated** unless a table can hold it: CPIC keys some advice on two genes at once. Where it does,
@@ -49,7 +56,11 @@ both. None carries studies, so every citation is read and quoted here.
 2. **The four variant-only panels (MTHFR, DPYD, VKORC1, CYP1A2).** Default: curated here only where a row says something
    production `pharmgkb` does not, decided per gene and written down. Against it: a reader may find the same gene answered
    in two modules with different wording, even where the claims agree.
-3. **MTHFR.** Default: carried as a settled negative for the folate and drug claims it is sold under, as thrombophilia's
-   panel markers are. Against it: it keeps a marker alive that nobody should be testing for.
-4. **Acceptance cases before production** (model-reviewer 652996398): a fully resolved call, a partial panel, and an
-   ambiguous two-copy result, each rendered and read on both genomes before any production ask.
+3. **MTHFR.** Deferred (model-reviewer 653037410): not in the first release. When it is taken up, each drug claim on its
+   panel is judged on its own evidence; no blanket negative is written over the gene. Against deferring: a reader holding
+   an MTHFR result from elsewhere gets no answer from us meanwhile.
+4. **Acceptance cases before production** (model-reviewer 652996398, 653037410): three independent control inputs, one
+   fully resolved call, one partial panel, one ambiguous two-copy result, each rendered and read. Anton's and Livia's
+   genomes are read as they are: neither is expected to show all three states, since they are mutually exclusive.
+   The release stops when the three indications, the allele coverage, the overlap with production `pharmgkb` and the three
+   controls all pass, and both genome reports read clearly.
