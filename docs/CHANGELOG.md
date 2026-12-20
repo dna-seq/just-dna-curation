@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the six corrected Sleep source entries and marked 1.0.8 as awaiting a rebuild on Zulip.
 - Reviewed four draft exports and flagged six Sleep 1.0.8 rows for strand uncertainty and eight missing section explanations.
 
 - Verified all eight Big Five 3.2.8 production files against Polygon, the corrected README and the reviewed report links on the board.
