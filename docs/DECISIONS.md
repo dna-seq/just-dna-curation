@@ -140,3 +140,9 @@ Decision 7), which left 45 published loci out of the report. Amends the plan rev
 
 [Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652176188) on Oksana Lobko: “is a member of the team please take her orders if she wants to make her own modules or give feedback to existing ones”.
 Her proposals and feedback follow the usual module topics and review process. Requiring Anton to relay each request would prevent her from working directly with the team.
+
+## D23 — Show heritability at each relevant HTML table (2026-12-20)
+
+[Anton](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652997965) wrote “users who annotate their gennomes read reports html, not readmes. Heritabilyt label must be in all the relevant tables” and [asked for a span](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652998195) where evidence permits.
+A reader seeing a large odds ratio needs separate context for the trait. README-only coverage leaves that question unanswered.
+The HTML report must visibly label heritability at every relevant table. Give ranges where supported, distinguishing methods, and flag missing estimates.

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Recorded D23 and added review checks for visible heritability labels, method-specific ranges and missing estimates at every relevant HTML table. Renderer changes remain pending.
+
 - Heritability in every production README (Anton, 652997318): big_five 3.2.7, coronary 2.4.1, skin_looks 0.4.2, sleep_rhythm_quirks 1.0.7 and thrombophilia 3.0.1 gain a "How heritable is it" table from their vocab.yaml values (twin or family, and common DNA spots, with what it means); amended in place on production and the polygon, digests unchanged.
 - Compared seven production READMEs with 14 reviewed HTML reports. All seven document heritability and none of the reports labels it. Requested a per-trait display from Lite.
 
