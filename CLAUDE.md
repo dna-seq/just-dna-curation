@@ -293,3 +293,7 @@ machine and this project that reading the code does not reveal.
   tell you explicitly": no seat withholds or restricts a report on its own judgment. And to the lead: "it is not fucking
   first time when I told you do not fucking make decisions on hiding personal medical finding. Mine and Livia genomes
   are public": a medical finding in a report on their two genomes is never a reason to hide or delay that report.
+- The person, 2026-12-20, on the section "Older candidate variants · 5 variants": "such shit is cryptic, do not fucking use it
+  in any reprots" and "'Older' than what?": a report section is named by what it tells the reader about the trait, never by
+  where its rows came from (older, legacy, candidate, lead, proxy); and on "OR 4.22": "do you fucking really think that users
+  understand what OR acronym is": no acronym a reader must decode (OR, HR, SD) in a headline or a section name.
