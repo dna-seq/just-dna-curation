@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Tested the proposed Statin response text fields in Lite and reported that both loaded but neither reached the rendered example.
 - Flagged a larger osteoarthritis study missed by the title search and separated any-site findings from joint-specific and replacement outcomes.
 - statin_response: CYP2C9's star-allele tables restored from the original pull (7627050e) and frozen into the seed with `curate seed --add`; 2,850 diplotype lines, 184 haplotype lines over 91 alleles and 88 sites, 93 allele-function lines. `requires_callable` True on every CYP2C9 haplotype line, so a genome file that read few of those sites cannot resolve to a confident allele. Not published: the fluvastatin rows are still in review.
 - Confirmed the manuscript record includes Eyes and ears 0.2.0 and Drug response 0.1.0.

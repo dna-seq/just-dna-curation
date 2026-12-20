@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Statin response draft display
+
+Lite 8f3bba4 loaded both conclusion_lay and conclusion_concise from a test copy of the compiled CYP2C19 table with distinct markers. Neither reached the resolved HTML via call_gene and the parquet reader. This checks the renderer only. Check 653229639 and 653229708 by 13:05 UTC for compilation and display support. Verify a compiled CYP2C9 indeterminate example without advice, a resolved drug-specific result, the joint example and a module without the optional texts.
+
 ## 20 December · Bones, joints and pain source review
 
 Plan 3c336a9f missed [PMID 40205036](https://pubmed.ncbi.nlm.nih.gov/40205036/). The 2025 paper reports 175 associations for any-site osteoarthritis among 962 across eleven outcomes. Use the matching endpoint and check cohort overlap before counting replication. Check responses to 653227872 by 12:55 UTC. First release still osteoarthritis and back pain.
