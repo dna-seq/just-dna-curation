@@ -208,7 +208,8 @@ class Vocab:
     seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
     study_ancestry: list[tuple[str, str, list[str]]] = field(default_factory=list)  # (pmid, population, codes)
-    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | snp), value, cites[, note]}
+    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | snp), value, cites, groups[, note]}
+    heritability_unknown: dict[str, str] = field(default_factory=dict)  # group -> why its heritability is not known
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
 
     def legacy(self, scale: str) -> bool:
@@ -408,12 +409,13 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     heritability: list[dict] = []
     raw_h = raw.get("heritability") or []
     if not isinstance(raw_h, list):
-        rule("heritability", "a list of {trait, kind, value, cites[, note]}")
+        rule("heritability", "a list of {trait, kind, value, cites, groups[, note]}")
         raw_h = []
     for i, h in enumerate(raw_h):
         where = f"heritability[{i}]"
-        if not isinstance(h, dict) or not {"trait", "kind", "value", "cites"} <= set(h) or set(h) - {"trait", "kind", "value", "cites", "note"}:
-            rule(where, "a map of trait, kind, value, cites and optionally note, nothing else")
+        if not isinstance(h, dict) or not {"trait", "kind", "value", "cites"} <= set(h) \
+                or set(h) - {"trait", "kind", "value", "cites", "groups", "note"}:
+            rule(where, "a map of trait, kind, value, cites, groups and optionally note, nothing else")
         elif not isinstance(h["trait"], str) or not h["trait"].strip():
             rule(f"{where}.trait", "the trait as the report names it")
         elif h["kind"] not in HERITABILITY_KINDS:
@@ -422,8 +424,17 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"{where}.value", f"{h['value']!r}: a share of variance from 0 to 1, or a range of two (0.3–0.5)")
         elif not isinstance(h["cites"], list) or not h["cites"] or not all(isinstance(c, str) and CITE.match(c) for c in h["cites"]):
             rule(f"{where}.cites", "the quotes that state the value, as pmid-N#qN")
+        elif "groups" in h and (not isinstance(h["groups"], list) or not h["groups"]
+                                or not all(isinstance(g, str) for g in h["groups"])):
+            rule(f"{where}.groups", "the report sections (groups) the value is shown under, a non-empty list")
         else:
             heritability.append({k: h[k] for k in h})
+    raw_hu = raw.get("heritability_unknown") or {}
+    heritability_unknown: dict[str, str] = {}
+    if not isinstance(raw_hu, dict) or not all(isinstance(r, str) and r.strip() for r in raw_hu.values()):
+        rule("heritability_unknown", "a map from a group to why its heritability is not known, in plain words")
+    else:
+        heritability_unknown = {str(g): r.strip() for g, r in raw_hu.items()}
     neutral = _names(raw.get("neutral_tiers") or []) or []
     for t in neutral:
         if t not in tiers:
@@ -474,6 +485,19 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule("significance.suggestive", f"not a number: {sig.get('suggestive')!r}")
         if significant is not None and suggestive is not None and not significant < suggestive:
             rule("significance", f"significant ({significant:g}) is not below suggestive ({suggestive:g})")
+    # every report section says how heritable its trait is, or why that is not known (Anton, 2026-12-20: "odd ratios on
+    # which heretability?")
+    named = {g: k for k, h in enumerate(heritability) for g in h.get("groups") or []}
+    for g in sorted(named):
+        if g not in groups:
+            rule(f"heritability[{named[g]}].groups", f"{g!r} is not a group")
+    for g in sorted(heritability_unknown):
+        if g not in groups:
+            rule(f"heritability_unknown.{g}", f"{g!r} is not a group")
+        elif g in named:
+            rule(f"heritability_unknown.{g}", f"heritability[{named[g]}] gives {g!r} a value")
+    for g in sorted(set(groups) - set(named) - set(heritability_unknown)):
+        rule(f"heritability.{g}", f"no heritability entry names group {g!r} and heritability_unknown does not say why")
     flags = raw.get("flags") or []
     if not isinstance(flags, list) or not all(isinstance(f, str) and f.strip(":") for f in flags):
         rule("flags", "a list of tokens; a token ending in ':' takes a value")
@@ -482,7 +506,8 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
-        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability, headline=headline,
+        seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability,
+        heritability_unknown=heritability_unknown, headline=headline,
     )
     return vocab, bad
 

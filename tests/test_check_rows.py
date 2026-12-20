@@ -745,7 +745,7 @@ def test_a_heritability_entry_is_read_when_whole_and_refused_otherwise(tmp_path:
     path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
     loaded, findings = load_vocab(path, "coronary")
     assert loaded is not None and loaded.heritability == [good]
-    assert sorted({f.where.split(".")[0] for f in findings if f.kind is Kind.RULE}) == \
+    assert sorted({f.where.split(".")[0] for f in findings if f.kind is Kind.RULE and f.where.startswith("heritability[")}) == \
         [f"heritability[{i}]" for i in range(1, len(bad) + 1)]
 
 
@@ -756,10 +756,43 @@ def test_a_heritability_value_must_be_printed_in_a_quote_it_cites(tree: Path) ->
     shutil.copytree(REPO / "modules" / sleep / "rows", tree / "modules" / sleep / "rows")
     path = tree / "modules" / sleep / "vocab.yaml"
     shutil.copy(REPO / "modules" / sleep / "vocab.yaml", path)
-    where = lambda: sorted(f.where for f in check_rows(tree, [sleep]) if f.where.startswith("heritability"))
+    where = lambda: sorted(f.where for f in check_rows(tree, [sleep]) if f.where.startswith("heritability["))
     assert where() == []
     vocab = yaml.safe_load(path.read_text())
     entry = vocab["heritability"][0]
     entry["value"] = f"{float(entry['value']) + 0.01:.2f}"
     path.write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
     assert where() == ["heritability[0].value"]
+
+
+def test_every_report_section_names_its_heritability_or_says_why_not(tmp_path: Path) -> None:
+    """Anton, 2026-12-20: "You give odd ratios, but odd ratios on which heretability?". Each group (a report section) is
+    named by a heritability entry's `groups`, or `heritability_unknown` says why not; a name that is no group, or a
+    group given both, fails too."""
+    from just_dna_curation.check import load_vocab
+    vocab = yaml.safe_load((REPO / "modules" / "lipidmetabolism" / "vocab.yaml").read_text())
+    groups = sorted(vocab["groups"])
+    path = tmp_path / "vocab.yaml"
+
+    def missing(v: dict) -> list[str]:
+        path.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+        _, findings = load_vocab(path, "lipidmetabolism")
+        return sorted(f.where for f in findings if f.kind is Kind.RULE and "heritab" in f.where)
+
+    entry = {**vocab["heritability"][0]}
+    entry.pop("groups", None)
+    vocab["heritability"] = [entry]
+    vocab.pop("heritability_unknown", None)
+    assert missing(vocab) == [f"heritability.{g}" for g in groups]
+    first, rest = groups[0], groups[1:]
+    vocab["heritability"] = [{**entry, "groups": [first]}]
+    vocab["heritability_unknown"] = {g: "no twin or SNP estimate found" for g in rest}
+    assert missing(vocab) == []
+    vocab["heritability_unknown"][first] = "contradicts the entry"
+    assert missing(vocab) == [f"heritability_unknown.{first}"]
+    del vocab["heritability_unknown"][first]
+    vocab["heritability"][0]["groups"] = [first, "no_such_group"]
+    assert missing(vocab) == ["heritability[0].groups"]
+    vocab["heritability"][0]["groups"] = [first]
+    vocab["heritability_unknown"][rest[0]] = " "
+    assert "heritability_unknown" in missing(vocab)

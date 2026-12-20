@@ -283,3 +283,7 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-19: "@**Oksana Lobko** is a member of the team please take her orders if she wants to make her own
   modules or give feedback to existing ones": her requests for a module of her own, or her feedback on one, are worked
   as the team's, through the lead and the module's topic, as any request is.
+- The person, 2026-12-20: "users see somehting like 5x times higher odds but they do not know if it is 1% or 70% heritable
+  (ideally we should give some span of heretibilyty to whatever methods we find)", "users who annotate their gennomes read
+  reports html, not readmes. Heritabilyt label must be in all the relevant tables", "the tempalte MUST HAVE IT": every
+  report section names its heritability span or why none is known (`curate check rows` enforces it in vocab.yaml).

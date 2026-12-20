@@ -331,11 +331,19 @@ ancestry`); a population no entry names keeps none, so an unknown ancestry stays
 
 `vocab.yaml` states how heritable each trait the module reports is (Anton, 2026-12-16: "when the user opens the report
 she should know"; "If it is low heritable the user must know"): `heritability`, a list of `{trait, kind, value, cites,
-note}`, `kind` `twin` or `family` (how much of the variation between people is genetic at all) or `snp` (how much common
+groups, note}`, `kind` `twin` or `family` (how much of the variation between people is genetic at all) or `snp` (how much common
 variants explain), `value` a share from 0 to 1 or a range (`0.30–0.50`), `cites` the quotes stating it (resolved by
 `curate check rows`, which also fails a value printed in none of its quotes, as a share or a percentage), `note` optional plain words (the population, or what the value leaves out). A trait may have one
 entry of each kind. The module seat writes them into the module's description in plain words; a trait with no entry says
 its heritability is not known.
+
+**Every report section carries its heritability** (Anton, 2026-12-20: "users see somehting like 5x times higher odds but
+they do not know if it is 1% or 70% heritable"; "the tempalte MUST HAVE IT"). `groups` lists the groups (report
+sections) an entry's value is shown under; every group in `groups` is named by at least one entry, or by
+`heritability_unknown`, a map from the group to why no figure is given, in plain words ("no twin or SNP estimate
+found"). `curate check rows` fails a group named by neither, a name that is no group, and a group given both a value and
+a reason. The report shows the span across an entry's kinds (twins, families, common variants) at each section's table,
+just-dna-lite's https://github.com/dna-seq/just-dna-lite/issues/44.
 
 An anchor study whose effect allele and effect size are the row's effect, and which states no `effect_unit` of its own,
 is written with the row's `effect_unit`, so `studies.csv` says the unit and the per-copy model; each such line is counted
