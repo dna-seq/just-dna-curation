@@ -11,7 +11,9 @@ diabetes and family history matter far more than any single spot, and nothing he
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
 share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
-been read yet.
+been read yet. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
+section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|

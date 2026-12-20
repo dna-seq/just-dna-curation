@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-20
 
+- Heritability rows checked against what each section holds (Anton 653000219): every figure is for the section's own trait; spots that also lead another trait carry that trait's study but not its figure; the two sections holding rows of two traits name each (lipid rare strong changes: heart disease and LDL; bodybuilding grip strength: grip and grip relative to body weight). Amended in place on production.
+- `curate check rows` fails a report section (a vocab group) with no heritability: each `heritability` entry names the
+  groups it is shown under (`groups`), and a group with no figure says why in `heritability_unknown` (Anton: "odd
+  ratios on which heretability?"). All 12 curated modules fail it until their entries are mapped.
+
 - Heritability, one row per report section in all 12 production READMEs (Anton 652997965, 652998195): the "## How heritable is it" table's first column is the section's exact category, with genes overall (twin or family), common DNA spots and what it means; "not yet found" where no figure has been read. The contract just-dna-lite reads to show it in every report section. Amended in place on production and the polygon, digests unchanged.
 - Recorded D23 and added review checks for visible heritability labels, method-specific ranges and missing estimates at every relevant HTML table. [Lite template changes](https://github.com/dna-seq/just-dna-lite/issues/44) remain pending.
 

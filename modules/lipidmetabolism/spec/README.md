@@ -11,7 +11,9 @@ lifetime, show your actual levels, and those numbers are what a doctor acts on. 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
 share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
-been read yet.
+been read yet. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
+section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
@@ -19,8 +21,8 @@ been read yet.
 | HDL cholesterol | about 27 % (adult twins in China) | not yet found | Low to moderate |
 | Triglycerides | not yet found | not yet found | Unknown |
 | Lipoprotein(a) | not yet found | not yet found | Unknown |
-| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | does not apply: single strong changes, each read on its own | does not apply | Each change matters on its own |
-| Blood lipids: older findings kept from earlier versions, lower confidence | as the lipid each row names: LDL about 66 %, HDL about 27 % (twins) | not yet found | See the lipid named |
+| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | 9 rows report heart disease: 40 to 60 % (twins); 1 row reports LDL cholesterol: about 66 % (twins) | heart disease: 30 to 36 %; LDL: not yet found | Each change has a large effect on its own |
+| Blood lipids: older findings kept from earlier versions, lower confidence | by the lipid each row names: LDL (6 rows) about 66 %, HDL (4 rows) about 27 % (twins), triglycerides (5 rows) not yet found | not yet found | See the lipid named |
 
 ## What changed in 3.0.4
 

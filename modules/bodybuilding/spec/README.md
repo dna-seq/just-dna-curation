@@ -11,12 +11,14 @@ and sex matter far more. Nothing here is a talent test, a training plan or a dia
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
 share is low, even a large odds ratio on one spot says little about you. "Not yet found" means no published figure has
-been read yet.
+been read yet. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
+section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Lean mass | not yet found | about 48 to 49 % (men and women) | Moderate |
-| Grip strength | about 56 % (family studies) | about 13 % (grip relative to body weight) | Low from common spots |
+| Grip strength | grip strength (2 rows): about 56 % (family studies); grip relative to body weight (2 rows): not yet found | grip strength: not yet found; grip relative to body weight: about 13 % | Low from common spots |
 | Power athletes (weak evidence) | not yet found | not yet found | Unknown |
 
 ## What changed in 2.0.0
