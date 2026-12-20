@@ -1,4 +1,4 @@
-# Muscle and strength (bodybuilding, version 2.0.0)
+# Muscle and strength (bodybuilding, version 2.0.1)
 
 This module reads places in your DNA linked to lean mass in the arms and legs, to grip strength, and to being a power athlete.
 
@@ -21,6 +21,13 @@ section holds rows of more than one trait, its row names each.
 | Lean mass | not yet found | about 49 % (women; 0.476 in men) | Moderate |
 | Grip strength | grip strength: about 56 % (family studies, meta-analysis of studies of relatives, isometric grip subgroup, 95% CI 0.46-0.67; lower at older ages; the figure the grip GWAS cites) | grip strength relative to body weight: about 13 % | Low to moderate |
 | Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
+
+## What changed in 2.0.1
+
+- **Odds in words.** Texts that gave an odds ratio as "OR 1.30" now say "1.30 times the odds". Same variants, values and
+  tiers as 2.0.0.
+- Rows also found in another module name it (`also_in:`), so a reader adding up modules sees where one spot is counted
+  twice.
 
 ## What changed in 2.0.0
 

@@ -1,4 +1,4 @@
-# VO2max / athletic performance (version 3.0.0)
+# VO2max / athletic performance (version 3.0.1)
 
 This module reads places in your DNA linked to cardiorespiratory fitness (VO2max, how much oxygen your body can use in
 hard exercise), to how much fitness rises with training, and to being an endurance athlete.
@@ -23,6 +23,13 @@ section holds rows of more than one trait, its row names each.
 | Fitness level | about 72 % (family studies, VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
 | Fitness level (weak evidence) | about 72 % (family studies, VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
 | Athlete status | about 66 % (British women twins; competed at county or national level) | not yet found | High (genes overall; common spots not yet found) |
+
+## What changed in 3.0.1
+
+- **Odds in words.** Texts that gave an odds ratio as "OR 1.30" now say "1.30 times the odds". Same variants, values and
+  tiers as 3.0.0.
+- Rows also found in another module name it (`also_in:`), so a reader adding up modules sees where one spot is counted
+  twice.
 
 ## What changed in 3.0.0
 

@@ -111,7 +111,7 @@ The report lists one section per entry below.
 - **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
   Nine report the odds of heart disease, one LDL cholesterol. The PCSK9, APOC3 and CETP figures are for carriers of any
   change of that kind in the gene, not for this one change alone.
-- **Further spots for LDL, HDL and triglycerides:** 15 spots from smaller or single-gene studies: 6 for LDL cholesterol, 4 for HDL cholesterol and 5 for
+- **Further spots for LDL, HDL and triglycerides:** 15 spots: 6 for LDL cholesterol, 4 for HDL cholesterol and 5 for
   triglycerides. Their evidence ranges from strong (APOE rs7412, tier S) to weak (C), and each row says which.
 
 ## Limits
