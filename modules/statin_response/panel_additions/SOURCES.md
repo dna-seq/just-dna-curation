@@ -46,10 +46,34 @@ The module seat's own reading, that the record anchors one base earlier, was rig
 spells what may be written without saying where the record sits — which is a gap to report to just-dna-format,
 not something to settle again here.
 
-## `ref` is left empty on both lines, and that is the honest answer
+## `*25` is held: the deletion sits in a repeat and its spelling is not settled
+
+`*6` is clean. Ensembl places rs9332131 at 94,949,282-94,949,283 with `AA/A`, which is the anchored form
+already: the anchor base at 94,949,282 is `A` and the deleted base is the A at 94,949,283, the same event CPIC
+writes as `g.94949283del`. That `ref` may be authored from Ensembl, which is **not** the source that checks it
+(the enricher reads a FASTA), so the check stays a real comparison (the module seat, 653328908).
+
+`*25` is not clean. Ensembl places rs1304490498 at **94,942,206-94,942,222**, `AATGGAAAGAAATGGAA/AATGGAA`:
+the same ten-base deletion, left-aligned inside a repeat, where CPIC writes `g.94942213_94942222del`. Both
+spellings describe one event; they disagree on where it starts, and on which ten letters are the deleted ones.
+
+**The panel's own `*1` line does not settle it.** That line puts `AGAAATGGAA` at 94,942,213 because that is
+where the panel chose to write the sequence, which is a convention of the panel and not evidence about what a
+caller will see. A genome file is left-aligned by convention, so a consumer could meet the same deletion at
+94,942,205 with different letters. Neither CPIC's table nor PharmVar's page says which spelling a caller must
+match.
+
+So `*25` waits on the condition the model-reviewer already set for both of these (653235999): the normalised
+genomic representation is confirmed before either is used in a call. That is a question for whoever normalises
+a reader's genotypes, not one this file can answer, and writing a line now would be choosing a spelling and
+hoping. `*6` goes in meanwhile; it closes one of the four undefined alleles rather than none.
+
+## `ref` is left empty where it cannot be authored
 
 The lead asked for `ref` authored from CPIC so the enricher could check it against the genome. **CPIC does not
-name it.** Its table gives the deleted sequence and its position — `g.94949283del`, and `A` as what `*1` carries
+name it**, and where no other independent source does either, the field is left empty rather than filled from
+the checker. (For `*6` Ensembl does name it, independently of the FASTA the enricher reads, so that one line
+carries `ref` `A`.) Its table gives the deleted sequence and its position — `g.94949283del`, and `A` as what `*1` carries
 there — and nothing at all about the base one position earlier, which is where the record now sits. I checked
 every column of the table for a position of 94,949,282 or 94,942,212: there is none (2026-12-20).
 
