@@ -14,6 +14,7 @@
 
 🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
 • Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): ✅ in production 19 Dec as the new just-dna-seq/statin_response (dc1bce65), the build reviewed on both genomes and three test cases (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response); next: CYP2C9 and combined advice, deferred
+• Twelve single-gene drug-response panels (test-sheep/test_clawbio_pgx_*: CYP2C19, CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others) → one drug_response module (#25): ⚪ queued, next for a curator after statin's CYP2C9 step; checked against CPIC and PharmGKB guidelines
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)

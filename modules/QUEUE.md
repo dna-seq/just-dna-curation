@@ -30,5 +30,6 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |
 | 23 | smell | | not assessed: antonkulaga/smell 0.1.3 |
 | 24 | statin_response | curator | 0.2.1 in production 19 Dec as just-dna-seq/statin_response (dc1bce65), reviewed on both genomes and three test cases (model-reviewer 651970619); next: CYP2C9 and combined advice, deferred from 0.2.x |
+| 25 | drug_response | | ready, next for a curator after statin_response's CYP2C9 step (Anton, 18 Dec: high-actionability test modules count; 20 Dec asked where statins came from): the twelve other single-gene ClawBio panels on the test registry (test-sheep/test_clawbio_pgx_*: CYP2C19, CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1, CYP3A5, CYP2B6, CYP1A2, MTHFR) reviewed as one module against CPIC and PharmGKB guidelines (model-reviewer inventory 651895022); statin advice stays in statin_response, CYP2C9's statin part goes there |
 
 States: `waits for REQUIREMENTS.md`, `ready`, `curating`, `blocked: <why>`, `done <version>`.
