@@ -59,3 +59,18 @@ flags:
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
   - {trait: "personality (each of the five traits)", kind: "twin", value: "0.40", cites: ["pmid-25961374#q1"], note: "meta-analysis of behaviour-genetic studies; twin and pedigree studies alone give 40-60% (Schwaba 2026)"}
   - {trait: "personality (each of the five traits)", kind: "snp", value: "0.048–0.093", cites: ["pmid-42686911#q1307"], note: "agreeableness lowest, extraversion highest"}
+  - {trait: "neuroticism", kind: "twin", value: "0.41", cites: ["pmid-8776880#q1"], groups: [neuroticism_anchor_lead, neuroticism_legacy], note: "NEO-PI-R twin study"}
+  - {trait: "neuroticism", kind: "snp", value: "0.09–0.15", cites: ["pmid-29500382#q429"], groups: [neuroticism_anchor_lead, neuroticism_legacy], note: "as cited by Nagel 2018"}
+  - {trait: "extraversion", kind: "twin", value: "0.53", cites: ["pmid-8776880#q1"], groups: [extraversion_anchor_lead, extraversion_legacy], note: "NEO-PI-R twin study"}
+  - {trait: "openness", kind: "twin", value: "0.61", cites: ["pmid-8776880#q1"], groups: [openness_anchor_lead], note: "NEO-PI-R twin study"}
+  - {trait: "agreeableness", kind: "twin", value: "0.41", cites: ["pmid-8776880#q1"], groups: [agreeableness_anchor_lead], note: "NEO-PI-R twin study"}
+  - {trait: "conscientiousness", kind: "twin", value: "0.44", cites: ["pmid-8776880#q1"], groups: [conscientiousness_anchor_lead], note: "NEO-PI-R twin study"}
+  - {trait: "loneliness", kind: "twin", value: "0.37–0.55", cites: ["pmid-27629369#q1"], groups: [loneliness_affective_legacy], note: "twin and family studies, as cited by Gao 2017"}
+  - {trait: "loneliness", kind: "snp", value: "0.14–0.27", cites: ["pmid-27629369#q2"], groups: [loneliness_affective_legacy], note: "adults aged 50 and over"}
+  - {trait: "wellbeing", kind: "twin", value: "0.36", cites: ["pmid-25715755#q1"], groups: [wellbeing_affective_legacy], note: "meta-analysis of twin and family studies, 95% CI 0.34-0.38"}
+  - {trait: "wellbeing", kind: "snp", value: "0.05–0.10", cites: ["pmid-25715755#q2"], groups: [wellbeing_affective_legacy], note: "from genotyped unrelated people, as cited by Bartels 2015"}
+  - {trait: "mood instability", kind: "snp", value: "0.09", cites: ["pmid-31168069#q1"], groups: [mood_instability_affective_legacy], note: "UK Biobank"}
+  - {trait: "worry", kind: "snp", value: "0.08–0.12", cites: ["pmid-29500382#q428"], note: "range across neuroticism items and clusters, worry among them; worry alone is in a supplementary figure"}
+heritability_unknown:   # groups with no figure, and why (scout)
+  worry_affective_legacy: "no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them"
+  personality_unspecified_legacy: "the study does not name which personality trait it measured"

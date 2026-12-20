@@ -65,19 +65,25 @@ flags:
   - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
 
 heritability:   # how heritable each reported trait is (the scout, 2026-12-16; Anton: 'If it is low heritable the user must know')
-  - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"]}
-  - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"]}
-  - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], note: "from sibling risk; point estimate 0.406"}
-  - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], note: "European"}
-  - {trait: "irritable bowel syndrome", kind: "twin", value: "0.0–0.57", cites: ["pmid-34741163#q1"], note: "twin studies disagree widely"}
-  - {trait: "irritable bowel syndrome", kind: "snp", value: "0.0577", cites: ["pmid-34741163#q2"]}
-  - {trait: "stool frequency", kind: "snp", value: "0.073", cites: ["pmid-34957435#q1"]}
-  - {trait: "eosinophilic oesophagitis", kind: "snp", value: "0.19", cites: ["pmid-34506852#q1"]}
-  - {trait: "Barrett's oesophagus", kind: "snp", value: "0.174", cites: ["pmid-35882562#q22"], note: "liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma"}
-  - {trait: "inguinal hernia", kind: "snp", value: "0.123", cites: ["pmid-35680855#q77"], note: "liability scale, LD score regression; the paper's other two methods give lower values"}
-  - {trait: "tooth decay", kind: "snp", value: "0.085", cites: ["pmid-31235808#q8"], note: "decayed or filled tooth surfaces combined with denture use"}
-  - {trait: "gallstones", kind: "family", value: "0.29", cites: ["pmid-12035041#q1"], note: "symptomatic gallstones, one family study"}
-  - {trait: "fatty liver", kind: "twin", value: "0.52", cites: ["pmid-26299412#q1"], note: "liver fat measured by MRI; 95% interval 0.31–0.73"}
-  - {trait: "blood bilirubin", kind: "family", value: "0.49", cites: ["pmid-12618960#q1"], note: "Framingham families; much of it sits at the UGT1A1 gene"}
+  - {trait: "liver iron", kind: "snp", value: "0.07", cites: ["pmid-31226389#q1"], groups: [liver_iron_lead]}
+  - {trait: "haemorrhoidal disease", kind: "snp", value: "0.05", cites: ["pmid-33888516#q1"], groups: [haemorrhoids_lead]}
+  - {trait: "diverticular disease", kind: "family", value: "0.357–0.456", cites: ["pmid-37492107#q1"], groups: [diverticular_lead], note: "from sibling risk; point estimate 0.406"}
+  - {trait: "diverticular disease", kind: "snp", value: "0.113", cites: ["pmid-37492107#q2"], groups: [diverticular_lead], note: "European"}
+  - {trait: "irritable bowel syndrome", kind: "twin", value: "0.0–0.57", cites: ["pmid-34741163#q1"], groups: [ibs_lead], note: "twin studies disagree widely"}
+  - {trait: "irritable bowel syndrome", kind: "snp", value: "0.0577", cites: ["pmid-34741163#q2"], groups: [ibs_lead]}
+  - {trait: "stool frequency", kind: "snp", value: "0.073", cites: ["pmid-34957435#q1"], groups: [stool_lead]}
+  - {trait: "eosinophilic oesophagitis", kind: "snp", value: "0.19", cites: ["pmid-34506852#q1"], groups: [eoe_lead]}
+  - {trait: "Barrett's oesophagus", kind: "snp", value: "0.174", cites: ["pmid-35882562#q22"], groups: [barretts_lead], note: "liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma"}
+  - {trait: "inguinal hernia", kind: "snp", value: "0.123", cites: ["pmid-35680855#q77"], groups: [hernia_lead], note: "liability scale, LD score regression; the paper's other two methods give lower values"}
+  - {trait: "tooth decay", kind: "snp", value: "0.085", cites: ["pmid-31235808#q8"], groups: [caries_proxy], note: "decayed or filled tooth surfaces combined with denture use"}
+  - {trait: "gallstones", kind: "family", value: "0.29", cites: ["pmid-12035041#q1"], groups: [gallstones_lead], note: "symptomatic gallstones, one family study"}
+  - {trait: "fatty liver", kind: "twin", value: "0.52", cites: ["pmid-26299412#q1"], groups: [fatty_liver_lead], note: "liver fat measured by MRI; 95% interval 0.31–0.73"}
+  - {trait: "blood bilirubin", kind: "family", value: "0.49", cites: ["pmid-12618960#q1"], groups: [bilirubin_lead], note: "Framingham families; much of it sits at the UGT1A1 gene"}
   - {trait: "tooth development in children", kind: "twin", value: "0.71–0.96", cites: ["pmid-18037648#q1"], note: "timing of the first baby incisors; 82–94% in boys, 71–96% in girls"}
-  - {trait: "tooth development in children", kind: "snp", value: "0.248", cites: ["pmid-36437532#q7"], note: "number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays"}
+  - {trait: "tooth development in children", kind: "snp", value: "0.248", cites: ["pmid-36437532#q7"], groups: [dental_proxy], note: "number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays"}
+heritability_unknown:   # groups with no figure, and why (scout)
+  pbc_lead: "no twin, family or common-variant estimate found for primary biliary cholangitis"
+  cirrhosis_lead: "no twin, family or common-variant estimate found for alcohol-related cirrhosis"
+  fatty_liver_proxy: "no figure for liver fat estimated from blood tests; the twin figure is for liver fat measured by MRI"
+  caries_lead: "the only common-variant figure counts decay together with dentures; none for decay alone"
+  dental_lead: "no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are"

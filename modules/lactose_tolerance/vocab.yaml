@@ -29,3 +29,8 @@ flags:
 
 # No heritability entry (2026-12-16): the one source read, Metneki 1984 (pmid-6432676#q1), computes no value. What it shows,
 # all 52 identical twin pairs matching for lactase status, is said in the module's description (PROGRESS.md has the text).
+
+
+heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout)
+heritability_unknown:   # groups with no figure, and why (scout)
+  lp_variant: "one variant near the lactase gene largely decides whether lactase stays active in adults, so a heritability figure adds nothing to reading it"
