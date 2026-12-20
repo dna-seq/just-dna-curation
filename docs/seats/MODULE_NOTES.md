@@ -353,3 +353,8 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   first rehearsal carried `logs/trace/*.jsonl` to the polygon (the lead, 653197376: republish clean). The log sits
   beside the artifact, not inside it — the digest was identical before and after — so this costs a republish on the
   polygon and would be unfixable on production, where a version is immutable. Build, sweep, then publish.
+- 2026-12-20: statin_response's seed grew by `curate seed statin_response --add` (the lead's d757328f): the three panel
+  tables were frozen beside the June variants.csv and studies.csv, which are byte-identical after it. CYP2C9's lines
+  were restored into `spec/` first, from the original pull 7627050e, because `--add` refuses a table the seed already
+  holds — seed first and a gene restored later could never be seeded at all. `requires_callable` is True on all 184
+  CYP2C9 haplotype lines (the lead and the curator, 653224662 and 653224610), a change to the panel as pulled.

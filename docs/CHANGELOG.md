@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- statin_response: CYP2C9's star-allele tables restored from the original pull (7627050e) and frozen into the seed with `curate seed --add`; 2,850 diplotype lines, 184 haplotype lines over 91 alleles and 88 sites, 93 allele-function lines. `requires_callable` True on every CYP2C9 haplotype line, so a genome file that read few of those sites cannot resolve to a confident allele. Not published: the fluvastatin rows are still in review.
 - Confirmed the manuscript record includes Eyes and ears 0.2.0 and Drug response 0.1.0.
 - Verified all five Eyes and ears 0.2.0 production tables against Polygon and checked the board links to both reviewed reports.
 - Cleared Eyes and ears 0.2.0 after checking the corrected reports on both genomes. Recorded [the repeated wake issue](https://github.com/winternewt/agent-seat-blueprints/issues/1437).
