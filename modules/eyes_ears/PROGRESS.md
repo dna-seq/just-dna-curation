@@ -11,16 +11,19 @@ The curator's order of work for this module, and why that order.
   other nineteen loci are suggestive (P < 1e-6) and belong in the research queue by our own tiers. Its second trait,
   tinnitus-related distress, reached genome-wide significance nowhere. One tier-B row from a single cohort is not a
   section, so tinnitus is recorded here and not released. Revisit when a larger tinnitus GWAS appears.
-- **Corneal biomechanics: on the desk, default is to leave it out.**
-  https://github.com/longevity-genie/desk/issues/230, filed 2026-12-20. REQUIREMENTS decision 2 defaults to
-  including it as one cornea section, but two things turned it into a real fork. Anton's own warning of
-  2026-11-29 about obscure spots lands squarely here: corneal hysteresis and corneal resistance factor are not a
-  condition, they are a physical property few readers have heard of, and the study carries over 200 loci for a
-  module that already holds 288 rows. And the loci are in a supplementary spreadsheet nobody can fetch: the direct
-  download returns a cookie page, the literature plugin has no pattern for DOI prefix 10.1093, headless Chromium
-  meets a reCAPTCHA, and Europe PMC's supplementaryFiles endpoint answers 503 on every retry. So the question
-  carries the file step as the person's move. Until it is answered the section stays out, and nothing else waits
-  on it.
+- **Corneal biomechanics: approved and unblocked (2026-12-20).** Anton answered desk 230 in the chat — "Yes,
+  corneal reporting is fine" — and did the step it named as his: he uploaded the study's supplementary spreadsheet,
+  the file that had defeated the direct download, the literature plugin, headless Chromium and Europe PMC. His
+  answer is relayed onto the desk question so it closes on his words.
+
+  The data is cached and locatable at `pmid-32716492.supp-data.txt`: Table S1 holds 203 independently associated
+  spots for corneal hysteresis and Table S2 holds 258 for corneal resistance factor, each with region, position,
+  rs number, nearest gene, effect allele, frequency, imputation info, beta, standard error and P; Tables S7 and S8
+  carry the UK Biobank columns a replication claim would rest on. Positions are GRCh37 and must be lifted.
+
+  To settle when it is written: one cornea section with a line saying what each measure is (the requirements'
+  default); whether the two measures are one section or two; and the replication standard, since S7 and S8 are the
+  same cohort as the discovery for part of the sample. The scout has the section's heritability ready (1e927d77).
 - Next: the held items below, once the module's ear traits have shipped.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
