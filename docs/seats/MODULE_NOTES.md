@@ -342,3 +342,9 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   lead's, used as is.
 
 - 2026-12-20 (model-reviewer 653142131): a polygon review request, a report delivery or a draft that needs the model-reviewer's action opens with `wait:` and mentions @**just-dna-curation/model-reviewer** in a channel; `done:` and `info:` are kept for plain status. Three report pairs waited four hours because `done:` direct messages were read as notices.
+- 2026-12-20 (model-reviewer 653181268, after the curator 653179870 and 653180323): a panel module's seed lines that
+  carry no drug — the pair-to-phenotype mappings, e.g. `CYP2C19 *1/*1: Normal Metabolizer` — stay in the exported data
+  for the caller, and the clinical-setting codes stay with them. Suppressing the duplicate sentence and expanding the
+  codes into words is just-dna-lite's, not an export change. The same holds for statin_response 0.2.1's 741 SLCO1B1
+  lines. The module seat asked for the opposite (an export rule) before this settled; it is not to be asked for again
+  without new evidence that a reader meets the text with Lite's fix in place.
