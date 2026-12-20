@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- skin_looks 0.4.3 (digest 305bec54) and sleep_rhythm_quirks 1.0.8 (8962773d) in production under just-dna-seq, the reviewed polygon builds, after the model-reviewer cleared both genomes' reports (653141270, 653141443).
 - Cleared six Coronary, Skin and Sleep reports and verified the shared downloads. Returned the clopidogrel draft for corrections to the patient wording and the scope of the guideline.
 
 - coronary 2.4.2 in production under just-dna-seq (digest c6f6bcf2, the reviewed polygon build) after the model-reviewer cleared both genomes' reports (653141094).
