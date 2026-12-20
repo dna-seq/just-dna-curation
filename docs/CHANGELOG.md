@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Cleared Eyes and ears for a test build after checking all 453 replication entries and the revised comparisons. Linked the printable module report to the maintained catalogue and verified the download.
+
 - Verified all 25 restored eye findings and 415 replication entries in the new section. Flagged an unsupported comparison in 102 genotype conclusions.
 
 - Checked restoration of 25 prior eye findings in the working draft and flagged missing replication details for the second measure on 81 shared rows.
