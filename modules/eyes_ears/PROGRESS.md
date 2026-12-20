@@ -4,6 +4,21 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The mixed-unit hold on 0.3.0, and the rule if it has to be worked around** (2026-12-20). The compiler takes
+  a site's weights unit from its studies and writes null when they disagree
+  (https://github.com/dna-seq/just-dna-compiler/issues/58; 0.12.0 behaves the same, so upgrading does not fix it).
+  Standardising one unit string per measure, with the model wording moved to `statistical_test`, took the
+  affected sites from 375 to **94**: 81 carrying two units and 13 carrying three (the model-reviewer's count
+  against the artifact, 653331782), all of them spots that genuinely hold two endpoints.
+
+  The preferred answer is a supported path that selects the row's own `effect.effect_unit`, which every one of
+  those rows carries unambiguously. **If that is unavailable, the fallback is to defer each secondary effect
+  together with its studies — never to keep the number and drop the citation.** An uncited effect in a reader's
+  text is worse than no effect: it reads as a finding and cannot be checked. My earlier offer to carry the second
+  measurement as prose without its cite was wrong on exactly that, and the model-reviewer refused it.
+
+  The 25 restored rows keep their prior findings unchanged whichever way it goes.
+
 - Plan review. First scope: glaucoma and an explained cornea section, overlapping cohorts counted once; Fuchs: verify the TCF4 marker itself, never infer repeat status; biomechanics list and ear traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. Folded into REQUIREMENTS.md 2026-12-16.
 - **Tinnitus: no section.** Bhatt 2022 (PMID 36581688) read 2026-12-20: its tinnitus scan has exactly one
