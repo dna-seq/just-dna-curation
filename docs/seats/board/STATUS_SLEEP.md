@@ -4,3 +4,4 @@
 🧪 2.3.8 on the test registry has word-grade headlines ("Slightly higher risk"), withdrawn
 ✏️ headlines become odds ratios per copy (`Coronary: 2 T (OR 1.08 each)`): 47 curated rows done, the seed's lines next
 🧬 **2.4.1** with its own polygenic scores, shown in the report after the variants (research only); since 16 Dec only PGS005296 gets a percentile (just-prs withdrew the other two scores' reference data)
+🧬 **heritability (20 Dec):** every report section now gives how much of the trait is genetic (twins or families, and common DNA spots) or says not yet found; 🟡 reports with the new heritability labels being re-rendered by just-dna-lite on both genomes, then the model-reviewer, then linked here

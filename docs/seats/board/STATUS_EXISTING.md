@@ -14,7 +14,7 @@
 
 🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
 • Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): ✅ in production 19 Dec as the new just-dna-seq/statin_response (dc1bce65), the build reviewed on both genomes and three test cases (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response); next: CYP2C9 and combined advice, deferred
-• Twelve single-gene drug-response panels (test-sheep/test_clawbio_pgx_*: CYP2C19, CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others) → our drug_response (#25): 🟡 curator taking it now (Anton, 20 Dec), forked under our name, checked against CPIC and PharmGKB and against production pharmgkb 1.0.3
+• Twelve single-gene drug-response panels (test-sheep/test_clawbio_pgx_*: CYP2C19, CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others) → our drug_response (#25): 🟡 assigned to the curator, not started as of 20 Dec 02:00 CET (heritability work came first); first gene CYP2C19 (clopidogrel), checked against CPIC and PharmGKB and against production pharmgkb 1.0.3
 
 ⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
 • antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
@@ -22,3 +22,4 @@
 • winternewt/adhd_gwas_loci 1.0.3 (27) · ksuha-dna/placebo_response_claude 1.0.4 / placebo_response_research 2.0.4 (3 each)
 
 ⚙️ **Rule-based, not curated row by row** (report columns only): apoe_epsilon, blood_groups, fut2_secretor, hfe_compound_het, pharmgkb, and just-dna-seq/cancer, cardio, pathogenic (ClinVar-scale)
+🧬 **heritability (20 Dec):** our curated production modules here (lactose, bodybuilding, statin response) give heritability for every report section too; their reports with the new labels are being re-rendered with the rest

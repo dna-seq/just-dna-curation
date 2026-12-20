@@ -2,3 +2,4 @@
 📊 **coverage:** 222 variants re-curated ✅ · 📋 factor V Leiden, prothrombin, antithrombin/protein C/S, VTE risk spots
 📄 **Reports, Anton and Livia:** review passed 18 Dec (402 of 402 findings match), shared privately only: one report holds a personal medical finding; ask me in a direct message for it
 ➡️ nothing pending
+🧬 **heritability (20 Dec):** every report section now gives how much of the trait is genetic (twins or families, and common DNA spots) or says not yet found; 🟡 reports with the new heritability labels being re-rendered by just-dna-lite on both genomes, then the model-reviewer, then linked here

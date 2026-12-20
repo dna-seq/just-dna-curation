@@ -3,3 +3,4 @@
 📄 **Assess, Anton and Livia:** [Big Five 3.2.7, both HTMLs (ZIP), review passed 18 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852787)
 🧭 the mark showing whether the studies include your ancestry is being added by just-dna-lite; module content is unchanged by it
 🧹 the old antonkulaga/big_five_personality_snps 2.1.4 stays listed until you withdraw it with your key
+🧬 **heritability (20 Dec):** every report section now gives how much of the trait is genetic (twins or families, and common DNA spots) or says not yet found; 🟡 reports with the new heritability labels being re-rendered by just-dna-lite on both genomes, then the model-reviewer, then linked here
