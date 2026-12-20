@@ -101,3 +101,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   and the row says which cohorts it shares and that the non-overlapping part alone is not reported.
 - A table's lead column can hold signals that are not leads: check against the paper's own lead list.
 - Two traits sharing a variant: the row follows the smaller P and keeps the other trait's studies.
+- Anything of mine that needs the model-reviewer's action (a draft for review, a report pair, a polygon
+  request) opens with `wait:` and mentions them in the channel, never only in a direct message; their
+  `done:`/`info:` filtering kept three report pairs waiting four hours (agreed 2026-12-20).
+- Patient-facing text never rules a dose in or out: it says the result alone does not justify a higher dose
+  and to discuss any change with the prescriber. The guideline's own escalation wording, exceptions
+  included, stays in the corpus note. A headline says how much of a drug is activated, never that it works.
+- Every conclusion stands alone — mechanism, indication, the guideline's advice to the prescriber with its
+  conditions, the prescriber deciding — because a reader meets exactly one of them.
