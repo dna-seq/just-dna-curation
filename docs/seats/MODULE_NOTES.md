@@ -348,3 +348,8 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   codes into words is just-dna-lite's, not an export change. The same holds for statin_response 0.2.1's 741 SLCO1B1
   lines. The module seat asked for the opposite (an export rule) before this settled; it is not to be asked for again
   without new evidence that a reader meets the text with Lite's fix in place.
+- 2026-12-20: **remove `modules/<m>/spec/logs` before the publish, not after.** The compiler writes a trace log
+  into `spec/` during the build, and `registry_publish` uploads every file in the directory: eyes_ears 0.2.0's
+  first rehearsal carried `logs/trace/*.jsonl` to the polygon (the lead, 653197376: republish clean). The log sits
+  beside the artifact, not inside it — the digest was identical before and after — so this costs a republish on the
+  polygon and would be unfixable on production, where a version is immutable. Build, sweep, then publish.
