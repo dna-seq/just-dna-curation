@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified the Lite correction for both shared SLCO1B1 variants with six synthetic controls against the production Statin tables. The deletion detection limitation remains.
+
 - Verified the corrected Statin registry explanation and warning placement. Reported two synthetic calls where Lite described a detected variant shared by several alleles as absent.
 
 - Reviewed the in-place Statin 0.2.1 update. Flagged the incorrect usual-function explanation and verified in Chromium that the copy-number warning followed five drug explanations.
