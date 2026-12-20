@@ -4,8 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- thrombophilia 3.0.2 in production (just-dna-seq, digest 7d01543c, the polygon's), cleared by the model-reviewer on both genomes (653041175).
 - Headlines write an odds or hazard ratio as its multiple, "1.08× odds/copy" and "0.11× risk", never "OR" or "HR": the generator and the export's seed headlines write it so, and `curate check rows` fails a headline naming OR or HR. The printed-number check reads the multiple (not a p-value's "× 10"), and checks hazard ratios too (Anton: "do you fucking really think that users understand what OR acronym is").
-
 - Verified Big Five 3.2.8 against production. Found 17 missing section introductions across three candidates and confirmed the refreshed Thrombophilia preview still used the old introduction.
 
 - Verified the corrected Lipid introduction and compared the Muscle and strength and VO₂max candidates with production. Clarified how clopidogrel rows are counted by indication.

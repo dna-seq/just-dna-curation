@@ -63,5 +63,18 @@
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-20T02:03:20+00:00",
     "source_commit": "4c155d08"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/thrombophilia@3.0.2",
+    "namespace": "just-dna-seq",
+    "name": "thrombophilia",
+    "version": "3.0.2",
+    "owner": null,
+    "artifact_digest": "sha256:7d01543cd9045b150d1c11a265a4a45c965016375e03b66344db7e6aca4bd54c",
+    "content_signature": "sha256:074b0e617e864479d7075bb86ca467b09f8220607bd165a479c88241c9df00c5",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-20T02:34:27+00:00",
+    "source_commit": "669021f6"
   }
 ]
