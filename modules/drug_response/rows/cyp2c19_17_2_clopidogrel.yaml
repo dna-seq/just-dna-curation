@@ -49,11 +49,11 @@ contexts:
     advises the prescriber against the ordinary 75 mg dose where that is possible, and names prasugrel and ticagrelor
     at their usual doses as alternatives where they are clinically suitable and nothing rules them out — prasugrel is
     not an option for someone who has had a stroke or mini-stroke. It calls this advice strong, raised from moderate
-    in this version on the weight of outcome evidence. Raising the clopidogrel dose is not the answer: the guideline
-    states that the evidence does not support raising it on the strength of this gene. This is worth raising with
-    whoever prescribes it, before a procedure rather than after. This test reads five places and can tell apart five
-    versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make;
-    nothing here is a reason to change or stop a medicine on your own.
+    in this version on the weight of outcome evidence. This result alone does not justify a higher dose. Discuss any
+    change with your prescriber. This is worth raising with whoever prescribes it, before a procedure rather than
+    after. This test reads five places and can tell apart five versions of CYP2C19; others exist that it cannot see.
+    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
+    your own.
 - clinical_context: other_cardiovascular
   recommendation_strength: none
   state: risk
@@ -70,11 +70,10 @@ contexts:
     heart attack with no procedure now — the 2022 CPIC guideline gives no advice at all for this result, and says why
     in its own words: there are not enough data. That is the guideline declining, not a gap in what we read. What your
     body does with the drug is the same here as in any other setting; what the guideline is willing to recommend from
-    it is not, so its advice for the heart-attack and stent setting is not carried across. Raising the clopidogrel
-    dose is not the answer: the guideline states that the evidence does not support raising it on the strength of this
-    gene. This test reads five places and can tell apart five versions of CYP2C19; others exist that it cannot see.
-    Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
-    your own.
+    it is not, so its advice for the heart-attack and stent setting is not carried across. This result alone does not
+    justify a higher dose. Discuss any change with your prescriber. This test reads five places and can tell apart
+    five versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: moderate
   state: risk
@@ -90,10 +89,10 @@ contexts:
     for a procedure on the arteries of the brain or neck, the 2022 CPIC guideline suggests the prescriber consider a
     different platelet-blocking drug of the same class at its usual dose, where that is clinically suitable and
     nothing rules it out; it calls this advice moderate rather than strong. It notes that prasugrel is not an option
-    for someone who has had a stroke or mini-stroke. Raising the clopidogrel dose is not the answer: the guideline
-    states that the evidence does not support raising it on the strength of this gene. This test reads five places and
-    can tell apart five versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    for someone who has had a stroke or mini-stroke. This result alone does not justify a higher dose. Discuss any
+    change with your prescriber. This test reads five places and can tell apart five versions of CYP2C19; others exist
+    that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change
+    or stop a medicine on your own.
 studies:
 - note: pmid-35034351
   quote: q11
