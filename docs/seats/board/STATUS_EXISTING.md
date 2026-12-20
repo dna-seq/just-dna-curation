@@ -11,7 +11,7 @@
 
 ⚪ **Queued for re-curation (real values, shared headlines):**
 • antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955)
-🟢 **Muscle and strength 2.0.1 passed review 20 Dec on both genomes** (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432)); to production by the module seat (D19)
+✅ **Muscle and strength 2.0.1 in production** (just-dna-seq/bodybuilding, 20 Dec, replacing 2.0.0; 📄 [reviewed HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432))
 
 🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
 • Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): ✅ in production 19 Dec as the new just-dna-seq/statin_response (dc1bce65), the build reviewed on both genomes and three test cases (📄 [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response); next: CYP2C9 and combined advice, deferred
