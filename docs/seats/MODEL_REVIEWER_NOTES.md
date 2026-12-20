@@ -2,9 +2,9 @@
 
 ## 20 December · Statin response draft display
 
-Checked a3377bc1. The 2,850 CYP2C9 mappings agree with seed activity sums. All 666 fluvastatin rows have the expected recommendation strength and anchor. The other 2,184 pairs have no drug advice. Seed haplotypes omit *6 and *25, affecting 149 mapped pairs including 71 with drug rows. Eighteen defined names lack mappings. Check 653230421 by 13:10 UTC for compiled coverage and limitations. Verify the four generic explanations when drafted.
+Checked a3377bc1. The 2,850 CYP2C9 mappings agree with seed activity sums. All 666 fluvastatin rows have the expected recommendation strength and anchor. The other 2,184 pairs have no drug advice. Seed haplotypes omit *6 and *25, affecting 149 mapped pairs including 71 with drug rows. Eighteen defined names lack mappings. Module confirmed both gaps. At most 595 drug rows have both names defined. Check 653231370 by 13:15 UTC for separate missing-definition and unpaired controls with observed sites, plus a matched positive control.
 
-Lite 8f3bba4 loaded both conclusion_lay and conclusion_concise from a test copy of the compiled CYP2C19 table with distinct markers. Neither reached the resolved HTML via call_gene and the parquet reader. This checks the renderer only. Check 653229639 and 653229708 by 13:05 UTC for compilation and display support. Verify a compiled CYP2C9 indeterminate example without advice, a resolved drug-specific result, the joint example and a module without the optional texts.
+Approved the four generic explanations in b3138079 for encoding. Lite 92afbf7 displayed the lay explanation and preserved details on the earlier scratch CYP2C19 panel. The concise field appeared when a second section enabled the opening summary. Its normal label still needs the test limitation in that view. Verify these on the actual compiled CYP2C9 module, including an indeterminate call without advice.
 
 ## 20 December · Bones, joints and pain source review
 

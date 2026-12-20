@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Approved the four CYP2C9 gene explanations for encoding and verified the Lite display fix with a test panel. Actual CYP2C9 coverage remains to be checked.
 - Checked the 666 fluvastatin rows and flagged 71 that rely on missing seed haplotypes. Confirmed the wider osteoarthritis search and plan revision.
 - Tested the proposed Statin response text fields in Lite and reported that both loaded but neither reached the rendered example.
 - Flagged a larger osteoarthritis study missed by the title search and separated any-site findings from joint-specific and replacement outcomes.
