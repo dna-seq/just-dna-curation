@@ -287,3 +287,6 @@ machine and this project that reading the code does not reveal.
   (ideally we should give some span of heretibilyty to whatever methods we find)", "users who annotate their gennomes read
   reports html, not readmes. Heritabilyt label must be in all the relevant tables", "the tempalte MUST HAVE IT": every
   report section names its heritability span or why none is known (`curate check rows` enforces it in vocab.yaml).
+- The person, 2026-12-20, on thrombophilia's reports being kept private: "It must have a link no private bullshit": every
+  module's reports on both genomes are linked on the board, thrombophilia's too; a seat never restates a finding from
+  them in its own text.
