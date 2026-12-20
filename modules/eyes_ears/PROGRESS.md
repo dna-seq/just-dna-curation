@@ -6,8 +6,22 @@ The curator's order of work for this module, and why that order.
 
 - Plan review. First scope: glaucoma and an explained cornea section, overlapping cohorts counted once; Fuchs: verify the TCF4 marker itself, never infer repeat status; biomechanics list and ear traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. Folded into REQUIREMENTS.md 2026-12-16.
-- Next: tinnitus (Bhatt 2022, PMID 36581688) and vertigo (Skuladottir 2021, PMID 34620984), both fetched
-  2026-12-20; then corneal biomechanics. Otosclerosis is done (below). Each stands only if it stands on its own.
+- **Tinnitus: no section.** Bhatt 2022 (PMID 36581688) read 2026-12-20: its tinnitus scan has exactly one
+  genome-wide significant spot, rs71595470 near GPM6A at P 2.5e-8, in UK Biobank alone with no replication; the
+  other nineteen loci are suggestive (P < 1e-6) and belong in the research queue by our own tiers. Its second trait,
+  tinnitus-related distress, reached genome-wide significance nowhere. One tier-B row from a single cohort is not a
+  section, so tinnitus is recorded here and not released. Revisit when a larger tinnitus GWAS appears.
+- **Vertigo: in progress.** Skuladottir 2021 (PMID 34620984) read 2026-12-20, its reading appended to the existing
+  note (corpus/pmid-34620984.md, q2 onward; q1 stays the heritability sentence of the 2026-12-16 reading).
+  Supplementary Data 1 is cached as pmid-34620984.supp-moesm4.txt and every row will quote its own line. **The six
+  rows are not written yet.** What the reading settled: 48,072 cases and 894,541 controls over Iceland, the UK, the
+  US and Finland, fixed-effect meta, GRCh38; tier B throughout, since the four datasets are the discovery; the
+  study's threshold is weighted by predicted functional impact, not a flat 5e-8, so rs10152563 (P 1.02e-8) and
+  rs7541515 (3.16e-8) pass a flat threshold but not the study's own and go to the research queue rather than into
+  rows; two of the six show between-dataset heterogeneity (rs428549 P-het 3.4e-4, rs10862089 0.0040, from
+  Supplementary Table 1 in the supplementary PDF) and all six stay significant under random effects; rs612969 runs
+  the other way in Finland alone; rs2272744 is a C/G pair at frequency 0.42 and needs strand_unconfirmed.
+  Heritability 0.12 (Iceland) to 0.23 (UK) for the vocabulary. Next: write the six rows, then corneal biomechanics. Otosclerosis is done (below). Each stands only if it stands on its own.
   rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
