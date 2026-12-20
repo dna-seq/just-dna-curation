@@ -22,4 +22,4 @@
 • winternewt/adhd_gwas_loci 1.0.3 (27) · ksuha-dna/placebo_response_claude 1.0.4 / placebo_response_research 2.0.4 (3 each)
 
 ⚙️ **Rule-based, not curated row by row** (report columns only): apoe_epsilon, blood_groups, fut2_secretor, hfe_compound_het, pharmgkb, and just-dna-seq/cancer, cardio, pathogenic (ClinVar-scale)
-🧬 **heritability (20 Dec):** our curated production modules here (lactose, bodybuilding, statin response) give heritability for every report section too; the links above are the previous reports, before the heritability labels; new ones are being re-rendered with the rest
+🧬 **heritability (20 Dec):** lactose, bodybuilding and statin response give heritability for every report section; 📄 reports with the labels: [Lactose tolerance 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027808) · [Bodybuilding 2.0.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027973) · [Statin response 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027756)
