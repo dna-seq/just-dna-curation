@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Shared a Thrombophilia layout preview and recorded review checks for [higher-risk findings and summary navigation](https://github.com/dna-seq/just-dna-lite/issues/46). The template change is pending.
+
 - Restored the Thrombophilia 3.0.1 report links under D24. Verified both downloads, the readiness post and the module status board.
 
 - Heritability tables keep each source note whole (model-reviewer 653013288): VO2max fitness level reads 59 % in ml per minute and 72 % per kg of body weight, not one range; lean mass gives men's 48 % beside women's 49 %. Eight production READMEs amended in place.
