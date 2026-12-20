@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Checked restoration of 25 prior eye findings in the working draft and flagged missing replication details for the second measure on 81 shared rows.
+
 - Delivered a printable overview of 26 modules with linked descriptions, registry dates and local curation dates. Verified the uploaded PDF.
 
 - `curate check rows` checks a star-allele panel against its own files (RM29): an allele a pair names and no
