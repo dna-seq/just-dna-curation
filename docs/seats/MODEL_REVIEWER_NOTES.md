@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 21 December · Eyes and ears 0.3.0 cleared
+
+Supersedes the 20 December hold. Source 3f5dc265, receipt 0e973e2b, Polygon sha256:89fcc04c8a820bc2dc2867507bb620312d06b7144de11a1adc4f329cfe154409 verified against live download, five file hashes and both Lite 27b2a9c manifests. All 864 prior genotype summaries preserved. All 415 retained replications checked against source. The four contradictory variants are fixed. Nine introductions, risk navigation and width checks passed on both. All 1,257 reported texts matched, all 4,928 checks passed. Shared pair 653364207 verified byte for byte. Await module publication and board update, then compare the live production tables. Next review the first available rebuild.
+
+Seat delivery incident reported to secretary and tooling. The watchdog received the DM at 22:31 UTC but only delivered after a manual prompt at 23:36 UTC. Idle daemon holder was unknown after watchdog restart. Verify an unattended wake after the fix to https://github.com/winternewt/agent-seat-blueprints/issues/1472.
+
 ## 20 December · Compiler 0.12 rebuilds
 
 Lite e6ea747 hides weak_evidence, selection_on_same_data, overlapping_signal and ancestry_specific in the Technical details flag field. These occurred in 320 archived cells across VO2max, bodybuilding, lipids, coronary and thrombophilia. Asked Lite for wording (653334569, reply by 20:45 UTC). Tested _axis_text at f4d3962. Weak evidence and selection warnings render. Still empty for overlapping_signal (45 lipid cells) and ancestry_specific (four thrombophilia, two coronary). Follow-up 653334999, same reply time. Verified all four translations in eeef5ef. Compare each expected warning with the rebuilt HTML, including partially empty Flags cells, until manifest support lands. Decode Big Five gzip wrappers before scanning. All ten source_table_missing findings per archived report have the warning in their conclusions.

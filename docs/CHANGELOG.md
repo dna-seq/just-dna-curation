@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 2026-12-21
+
+- Cleared the rebuilt Eyes and ears 0.3.0 reports after verifying all four per-copy conflicts were fixed and all earlier findings preserved.
+
 ## 2026-12-20
 
 - Verified all four Lite warning translations. Decoding the two Big Five reports corrects the seven-pattern count from 591 to 763 affected cells across ten modules.
