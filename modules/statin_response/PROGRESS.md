@@ -5,9 +5,11 @@ The curator's order of work for this module, and why that order.
 ## Next
 
 - **The undefined alleles, measured and half of them answered (2026-12-20).** Four alleles appear in the module's
-  diplotype tables with no haplotype definition, so no reader carrying one gets an answer: SLCO1B1 `*48` and `*49`
-  (75 distinct pairs, 450 lines, in production in 0.2.1) and CYP2C9 `*6` and `*25` (149 pairs, not yet shipped).
-  Found with the lead's RM29 in mind; measured from the module's own tables rather than taken on report.
+  diplotype tables with no haplotype definition: SLCO1B1 `*48` and `*49` (75 distinct pairs, 450 lines, in
+  production in 0.2.1) and CYP2C9 `*6` and `*25` (149 pairs, not yet shipped). Found with the lead's RM29 in mind;
+  measured from the module's own tables rather than taken on report. **Not "no reader gets an answer"**: the
+  model-reviewer's synthetic case shows the worse outcome, a reader whose missing copy is invisible in diploid
+  input being called usual function where the published mapping says decreased (653235513).
 
   **CYP2C9 is answerable and the definitions are read.** CPIC's own allele definition table, the authority the
   guideline cites, gives both on GRCh38 (cached under the curation cache, `manual/cpic-alleles/`):
@@ -16,16 +18,22 @@ The curator's order of work for this module, and why that order.
   - `*25` is the deletion of AGAAATGGAA at chr10 g.94942213_94942222 (rs1304490498, legacy 3531delAGAAATGGAA,
     p.K118fs). The module's `*1` carries rs1304490498 AGAAATGGAA at 94942213, so this one is pinnable as a ten-base
     event and not a repeat-length guess.
-  Both are deletions, so each must be written as the event and not only as the rs number, as eyes_ears' ZNF438 row
-  was today.
+  Both are deletions, so each must be written as the event and not only as the rs number, as eyes_ears' ZNF438
+  row was today. The model-reviewer matched both events independently against CPIC's sequence-location
+  records and accepts the event identity only: the normalised genomic representation is confirmed before
+  either is used in a call (653235999).
 
-  **SLCO1B1 is not answerable from that table, and this is the finding.** CPIC lists `*48` and `*49` as alleles and
-  marks **no variant at all** in any of its 36 variant columns for either; the Notes sheet explains nothing, and no
-  other sheet carries them. So the gap in production is not our omission of something the guideline publishes: the
-  guideline's own definition table does not define them. PharmVar, the other authority, now refuses its API without
-  an account key (HTTP 401, checked 2026-12-20), which we do not hold. Until one of those two routes opens, the
-  honest state is that those 75 pairs cannot be called by anyone reading CPIC, and the module should say so rather
-  than appear to have overlooked them.
+  **SLCO1B1 `*48` and `*49` are defined, as structural deletions, which is why the variant columns are empty.**
+  My first reading of that table was wrong: an allele with no SNP marked is not an undefined allele. CPIC's own API
+  flags both `structuralvariation: true` and `matchesreferencesequence: false` (read 2026-12-20, no key needed),
+  and PharmVar's public pages describe `*48` (PV01732) as a full gene deletion and `*49` (PV01734) as a partial one
+  (the model-reviewer, 653235999). So the published classes exist and the gap is not in the literature: **this
+  panel cannot distinguish a deleted copy from an absent observation.**
+
+  That is a copy-number limitation, not a missing definition, and it must be answered as one. **No SNP and no
+  single span may be invented to stand for a class of deletions**: the two alleles are different events, and a made
+  up marker would turn an honest unknown into a confident wrong call. What the affected reports need is a visible
+  limitation saying the test cannot see a missing copy of this gene, so a reduced result can read as usual.
 
 - **CYP2C9 and fluvastatin: the guideline is read, the rows wait on the tables.** 2026-12-20, appended to
   corpus/pmid-35152405.md as a second reading (q5-q14; the 2026-12-16 reading's q1-q4 are untouched). Table 4's
