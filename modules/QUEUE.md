@@ -12,7 +12,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 4 | skin_looks | curator | 0.4.3 in production (just-dna-seq, 20 Dec, c99f08c8), review passed on both genomes; wrinkles still to curate |
 | 5 | eyes_ears | curator | 0.2.0 in production (just-dna-seq, 20 Dec, 5dfd5888), reviewed on both genomes: the first ear and balance traits (otosclerosis 27 spots, vertigo 6) beside the eye traits; tinnitus left out, the evidence does not carry a section; corneal biomechanics waits on Anton (https://github.com/longevity-genie/desk/issues/230) |
 | 6 | gut_liver_teeth | curator | 0.3.3 in production (just-dna-seq, 19 Dec: bilirubin, tooth development added); curating (taken 2026-12-18; liver iron first); requirements drafted 2026-12-13, Anton reads after, defaults in force; new, no published version; spec: no table yet |
-| 7 | bones_joints_pain | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 7 | bones_joints_pain | | started 20 Dec (requirements drafted 2026-12-13, Anton reads after, defaults in force); scout deepening its queue for the twelve traits, then rows; new, no published version; spec: no table yet |
 | 8 | heart_vessels | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 9 | brain_ageing | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 10 | mood_mind_habits | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
