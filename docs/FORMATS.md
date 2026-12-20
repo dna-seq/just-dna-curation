@@ -206,10 +206,25 @@ none. A second entry with `role: other` is how a row cites the source declining 
 something out.
 
 `curate export` writes one `diplotypes.csv` line per `contexts` entry: `gene`, `haplotype_a` and
-`haplotype_b` from `diplotype`; `phenotype` from `phenotype_call`; `drug` from the row; and
-`conclusion_concise`, `conclusion_lay`, `response`, `recommendation_strength` and `clinical_context`
-from the entry, the last through its vocabulary `exports` string. `category` comes from the row's
-group, as a variant row's does.
+`haplotype_b` from `diplotype`; `phenotype` from `phenotype_call`; `drug` from the row; `conclusion` from the
+entry's `conclusion`, `conclusion_concise` from its `phenotype` (the headline), `direction` from its `state`,
+`response` as written, `recommendation_strength` as written but `none` as just-dna-format's `no_recommendation`,
+and `clinical_context` through its vocabulary `exports` string. `category` comes from the row's group and
+`trait_efo_id` from the vocabulary, as a variant row's do. The row stands for its pair and drug whole: every seed
+line for that gene, pair and drug is replaced, whatever its context, so a context the row has not read is not
+exported from the seed's text; a seed line naming no drug (the pair's phenotype) is kept. `verdict: added` fails
+when the seed's `diplotypes.csv` already holds the pair and drug.
+
+`curate check rows` enforces: the pair sorted as text (`*17` before `*2`, as just-dna-format keys it), each name a
+haplotype name the format accepts, the file named by `diplotype_file_stem`, `drug` lower-cased, `phenotype_call`
+from the vocabulary with its cites, each context from the vocabulary and written once, its strength from the
+vocabulary, `state`, a headline of at most six words naming no OR or HR, and a `conclusion`. It does not read the
+conclusions for the `none` and limited-panel wording above: that is the reviewer's.
+
+A panel module's seed is its spec's `diplotypes.csv`, `haplotypes.csv` and `allele_function.csv` (with
+`variants.csv` and `studies.csv` when it has those too); `curate export` writes `diplotypes.csv` and carries the
+other two byte for byte, and writes no variant table for a module that has none. A diplotype row's `studies` stay
+in the row and in `quote_sources.csv`: the format's diplotype table has no study columns.
 
 ## The report every module shares: columns and words
 

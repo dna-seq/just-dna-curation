@@ -4,17 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM27 — Rows keyed on an allele pair: drug_response's format
-**State:** building
-**Owner:** lead
-
-drug_response's twelve panels are diplotype tables (diplotypes.csv, haplotypes.csv, allele_function.csv), and CPIC keys a
-recommendation on an allele pair and an indication, never a site; the row format is one row per variant, so the rows
-cannot be written (curator, 978bf564). Needed: a curated row keyed on gene, allele pair and clinical context, with the
-headline, conclusion, tier, citation and reason a variant row carries; `curate check rows` reading it against vocab.yaml
-and the corpus; `curate seed` and `curate export` carrying a panel module by writing its own tables back. The curator
-drafts the row shape and a worked CYP2C19 example on a local branch; the lead lands the code.
-
 ## RM15 — Publishes on format 0.11: skin_looks to the polygon, three modules to production
 **State:** unattended
 **Owner:** module

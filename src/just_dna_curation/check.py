@@ -211,6 +211,9 @@ class Vocab:
     heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | snp), value, cites, groups[, note]}
     heritability_unknown: dict[str, str] = field(default_factory=dict)  # group -> why its heritability is not known
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
+    phenotypes: dict[str, str] = field(default_factory=dict)  # a diplotype row's phenotype -> its `says` line
+    clinical_contexts: dict[str, dict] = field(default_factory=dict)  # context key -> {exports, says}
+    recommendation_strengths: list[str] = field(default_factory=list)  # the strengths a context entry may use
 
     def legacy(self, scale: str) -> bool:
         return scale in self.scales and self.scales[scale].get("formula") is None and not self.unweighted(scale)
@@ -284,6 +287,9 @@ def _scale_problems(scales: dict[str, dict]) -> list[str]:
 
 
 PRIORITIES = ("high", "medium", "low")
+# a guideline's strength for a pair in a context; none: the source declined to advise, a finding of its own, exported
+# as just-dna-format's no_recommendation
+RECOMMENDATION_STRENGTHS = ("strong", "moderate", "optional", "none")
 HERITABILITY_KINDS = ("twin", "family", "snp")  # twin or family studies: all genetic variation; snp: what common variants explain
 TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives", "statistical_test")  # the seed's prose columns a text fix may touch (statistical_test: studies.csv)  # the published seeds' values of variants.csv's priority
 
@@ -502,12 +508,52 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     if not isinstance(flags, list) or not all(isinstance(f, str) and f.strip(":") for f in flags):
         rule("flags", "a list of tokens; a token ending in ':' takes a value")
         flags = []
+    # a module with diplotype rows: the phenotypes a pair may be given, why the drug is considered, how firmly
+    phenotypes: dict[str, str] = {}
+    raw_ph = raw.get("phenotypes")
+    if raw_ph is not None:
+        if not isinstance(raw_ph, dict) or not raw_ph:
+            rule("phenotypes", "a map from each phenotype to {says: <the most a row may claim it means>}")
+        else:
+            for k, v in raw_ph.items():
+                says = v.get("says") if isinstance(v, dict) else None
+                if not isinstance(says, str) or not says.strip():
+                    rule(f"phenotypes.{k}", "a map with says: the most a row may claim it means")
+                else:
+                    phenotypes[str(k)] = says
+    clinical_contexts: dict[str, dict] = {}
+    raw_cc = raw.get("clinical_contexts")
+    if raw_cc is not None:
+        if not isinstance(raw_cc, dict) or not raw_cc:
+            rule("clinical_contexts", "a map from each context key to {exports, says}")
+        else:
+            exported: dict[str, str] = {}
+            for k, v in raw_cc.items():
+                if not isinstance(v, dict) or not all(isinstance(v.get(f), str) and v[f].strip() for f in ("exports", "says")):
+                    rule(f"clinical_contexts.{k}", "a map with exports (the spec table's string) and says (the reader's words)")
+                    continue
+                ex = " ".join(v["exports"].split())
+                if ex in exported:
+                    rule(f"clinical_contexts.{k}", f"exports {ex!r}, as {exported[ex]} does: two keys, one context")
+                exported[ex] = str(k)
+                clinical_contexts[str(k)] = {"exports": ex, "says": v["says"]}
+    strengths: list[str] = []
+    raw_rs = raw.get("recommendation_strengths")
+    if raw_rs is not None:
+        if not isinstance(raw_rs, list) or not raw_rs or not all(isinstance(x, str) for x in raw_rs):
+            rule("recommendation_strengths", f"a list drawn from {', '.join(RECOMMENDATION_STRENGTHS)}")
+        else:
+            for x in raw_rs:
+                if x not in RECOMMENDATION_STRENGTHS:
+                    rule("recommendation_strengths", f"{x!r} is not one of {', '.join(RECOMMENDATION_STRENGTHS)}")
+            strengths = [x for x in raw_rs if x in RECOMMENDATION_STRENGTHS]
     vocab = Vocab(
         tiers=tiers, neutral_tiers=set(neutral), groups=set(groups), directions=set(directions), scales=scales,
         traits=traits, significant=significant, suggestive=suggestive,
         flags_plain={f for f in flags if not f.endswith(":")}, flags_valued={f[:-1] for f in flags if f.endswith(":")}, priorities=priorities,
         seed_text_fixes=fixes, seed_values=seed_values, study_units=study_units, study_ancestry=study_ancestry, heritability=heritability,
         heritability_unknown=heritability_unknown, headline=headline,
+        phenotypes=phenotypes, clinical_contexts=clinical_contexts, recommendation_strengths=strengths,
     )
     return vocab, bad
 
@@ -538,6 +584,102 @@ STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "pop
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})
 GENOTYPE_FIELDS = frozenset({"genotype", "state", "phenotype", "conclusion", "weight"})
+# a diplotype row (docs/FORMATS.md): keyed on gene, allele pair and drug, one entry per clinical context
+DIPLOTYPE_ROW_FIELDS = (ROW_FIELDS - {"rsid", "effect", "genotypes", "clinvar"}) | {"diplotype", "drug", "phenotype_call", "contexts"}
+CONTEXT_FIELDS = frozenset({"clinical_context", "recommendation_strength", "state", "phenotype", "conclusion", "response"})
+
+
+def diplotype_file_stem(gene: str, a: str, b: str, drug: str) -> str:
+    """`cyp2c19_17_2_clopidogrel`: the gene, both alleles without their star, the drug; lower-cased, any other run of
+    characters one underscore."""
+    return "_".join(re.sub(r"[^a-z0-9]+", "_", x.lower().replace("*", "")).strip("_") for x in (gene, a, b, drug))
+
+
+def diplotype_key(row: dict) -> tuple[str, str, str, str] | None:
+    """(gene, haplotype_a, haplotype_b, drug) of a diplotype row, or None when the row does not state them."""
+    d = row.get("diplotype")
+    if not isinstance(d, dict):
+        return None
+    parts = (d.get("gene"), d.get("haplotype_a"), d.get("haplotype_b"), row.get("drug"))
+    return parts if all(isinstance(x, str) and x.strip() for x in parts) else None  # type: ignore[return-value]
+
+
+def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, dropped: bool) -> None:
+    """What a diplotype row has in place of rsid, effect and genotypes: the pair, the drug, the phenotype call and one
+    entry per clinical context."""
+    from just_dna_format.pgx import validate_haplotype_name
+    for k in ("effect", "genotypes", "rsid"):
+        if k in row:
+            c.add(Kind.RULE, k, "a diplotype row carries diplotype, drug, phenotype_call and contexts instead")
+    d = row.get("diplotype")
+    if not isinstance(d, dict):
+        c.add(Kind.MALFORMED, "diplotype", "a map with gene, haplotype_a and haplotype_b")
+        return
+    c.unknown_fields(d, frozenset({"gene", "haplotype_a", "haplotype_b"}), "diplotype.")
+    names = []
+    for k in ("haplotype_a", "haplotype_b"):
+        v = c.need(d, k, "diplotype.")
+        if isinstance(v, str):
+            try:
+                validate_haplotype_name(v, k)
+                names.append(v)
+            except ValueError as e:
+                c.add(Kind.RULE, f"diplotype.{k}", str(e).splitlines()[0])
+        elif v is not None:
+            c.add(Kind.RULE, f"diplotype.{k}", f"{v!r} is not a string: quote a star allele, '*2'")
+    if len(names) == 2 and names[0] > names[1]:
+        c.add(Kind.RULE, "diplotype", f"{names[0]}/{names[1]}: just-dna-format keys the pair sorted as text, "
+                                      f"{names[1]}/{names[0]}")
+    gene = c.need(d, "gene", "diplotype.")
+    if isinstance(gene, str) and isinstance(row.get("gene"), str) and gene != row["gene"]:
+        c.add(Kind.RULE, "diplotype.gene", f"{gene}, but the row's gene is {row['gene']}")
+    drug = c.need(row, "drug", "")
+    if drug is not None and (not isinstance(drug, str) or drug != drug.strip().lower()):
+        c.add(Kind.RULE, "drug", f"{drug!r}: one medicine, lower-cased")
+    key = diplotype_key(row)
+    if key is not None and len(names) == 2 and path.stem != diplotype_file_stem(*key):
+        c.add(Kind.MISNAMED, "", f"holds {key[0]} {key[1]}/{key[2]} {key[3]}; the file is named {path.name}, "
+                                 f"not {diplotype_file_stem(*key)}.yaml")
+    call = row.get("phenotype_call")
+    if call is None:
+        if not dropped:
+            c.add(Kind.MISSING, "phenotype_call", "required")
+    elif not isinstance(call, dict):
+        c.add(Kind.MALFORMED, "phenotype_call", "a map with phenotype and cites")
+    else:
+        c.unknown_fields(call, frozenset({"phenotype", "cites"}), "phenotype_call.")
+        c.closed(c.need(call, "phenotype", "phenotype_call."), vocab.phenotypes, "phenotype_call.phenotype", Kind.VOCAB)
+        c.take_cites(call, "phenotype_call.", required=True)
+    contexts = row.get("contexts")
+    if contexts is None:
+        if not dropped:
+            c.add(Kind.MISSING, "contexts", "required")
+        return
+    if not isinstance(contexts, list) or not contexts:
+        c.add(Kind.MALFORMED, "contexts", "a list, one entry per clinical context the row has read")
+        return
+    seen: set[str] = set()
+    for i, e in enumerate(contexts):
+        where = f"contexts[{i}]."
+        if not isinstance(e, dict):
+            c.add(Kind.MALFORMED, f"contexts[{i}]", "a map")
+            continue
+        c.unknown_fields(e, CONTEXT_FIELDS, where)
+        cc = c.need(e, "clinical_context", where)
+        if c.closed(cc, vocab.clinical_contexts, f"{where}clinical_context", Kind.VOCAB):
+            if cc in seen:
+                c.add(Kind.RULE, f"{where}clinical_context", f"{cc} is written twice")
+            seen.add(cc)
+        c.closed(c.need(e, "recommendation_strength", where), vocab.recommendation_strengths,
+                 f"{where}recommendation_strength", Kind.VOCAB)
+        c.closed(c.need(e, "state", where), STATES, f"{where}state")
+        headline = c.need(e, "phenotype", where)
+        if isinstance(headline, str):
+            if len(headline.split()) > 6:
+                c.add(Kind.RULE, f"{where}phenotype", f"{len(headline.split())} words; at most six")
+            if OR_ACRONYM.search(headline):
+                c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
+        c.need(e, "conclusion", where)
 
 
 def expected_significance(p: float, vocab: Vocab) -> str | None:
@@ -776,6 +918,20 @@ def seed_study_flags(module_dir: Path, module: str, curated: set[str], fixes: li
     return out
 
 
+def _pair_key(gene: str, a: str, b: str, drug: str) -> tuple[str, str, str, str]:
+    return (gene, *sorted((a, b)), drug.strip().lower())
+
+
+def seed_diplotypes(module_dir: Path) -> set[tuple[str, str, str, str]] | None:
+    """The (gene, pair sorted, drug) keys of the seed's diplotypes.csv lines that name a drug; None without one."""
+    path = module_dir / "seed" / "diplotypes.csv"
+    if not path.is_file():
+        return None
+    with path.open(encoding="utf-8", newline="") as fh:
+        return {_pair_key(r["gene"], r["haplotype_a"], r["haplotype_b"], r["drug"]) for r in csv.DictReader(fh)
+                if (r.get("drug") or "").strip()}
+
+
 def seed_tiers(module_dir: Path) -> dict[str, str] | None:
     """Each rsid of the module's seed/variants.csv with the tier its flags give ("" when none); None without a seed."""
     seed = module_dir / "seed" / "variants.csv"
@@ -795,9 +951,12 @@ def seed_tiers(module_dir: Path) -> dict[str, str] | None:
 def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, str] | None = None) -> _RowCheck:
     """Every rule of docs/FORMATS.md a row can break on its own; cites are resolved by the caller."""
     c = _RowCheck(module, path, vocab)
-    c.unknown_fields(row, ROW_FIELDS, "")
+    diplo = "diplotype" in row
+    c.unknown_fields(row, DIPLOTYPE_ROW_FIELDS if diplo else ROW_FIELDS, "")
     rsid = row.get("rsid")
-    if _present(rsid):
+    if diplo:
+        pass  # named by its pair and drug: _check_diplotype
+    elif _present(rsid):
         if not isinstance(rsid, str) or not RSID.match(rsid):
             c.add(Kind.RULE, "rsid", f"{rsid!r} is not rs<digits>")
         elif path.stem != rsid:
@@ -819,7 +978,14 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
     if verdict in ("re-tiered", "dropped") and not _present(row.get("verdict_reason")):
         c.add(Kind.MISSING, "verdict_reason", f"required on a {verdict} row")
     dropped = verdict == "dropped"
-    if verdict == "added":
+    if verdict == "added" and diplo:
+        pairs = seed_diplotypes(path.parent.parent)
+        dk = diplotype_key(row)
+        if pairs is None:
+            c.add(Kind.UNVERIFIED, "verdict", "added: no seed diplotypes.csv to confirm it lacks the pair and drug")
+        elif dk is not None and _pair_key(*dk) in pairs:
+            c.add(Kind.RULE, "verdict", f"added, yet the seed's diplotypes.csv holds {dk[1]}/{dk[2]} for {dk[3]}")
+    elif verdict == "added":
         key = rsid if isinstance(rsid, str) and _present(rsid) else path.stem
         if seed is None:
             c.add(Kind.UNVERIFIED, "verdict", "added: no seed to confirm it lacks the rsid")
@@ -857,105 +1023,108 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
         c.add(Kind.RULE, "previous_tier", "only on a re-tiered row")
     neutral = tier_value in vocab.neutral_tiers
 
-    # the scale, and the effect
-    scale = _row_scale(row, vocab)
-    legacy = scale is not None and vocab.legacy(scale)
-    unweighted = scale is not None and vocab.unweighted(scale)
-    effect = row.get("effect")
-    if effect is None:
-        if not (dropped or legacy or neutral or unweighted):
-            why = "no scale" if scale is None else f"scale {scale}"
-            c.add(Kind.MISSING, "effect", f"required unless the scale is legacy or the tier neutral ({why}, tier {tier_value})")
-    elif not isinstance(effect, dict):
-        c.add(Kind.MALFORMED, "effect", "a map")
+    if diplo:
+        _check_diplotype(c, path, row, vocab, dropped)
     else:
-        c.unknown_fields(effect, EFFECT_FIELDS, "effect.")
-        allele = c.need(effect, "effect_allele", "effect.")
-        if allele is not None and not (isinstance(allele, str) and ALLELE.match(allele)):
-            c.add(Kind.RULE, "effect.effect_allele", f"{allele!r} is not one allele as VCF writes it")
-        size = c.need(effect, "effect_size", "effect.")
-        if size is not None and _number(size) is None:
-            c.add(Kind.RULE, "effect.effect_size", f"{size!r} is not a number")
-        measure = c.need(effect, "effect_measure", "effect.")
-        c.closed(measure, EFFECT_MEASURES, "effect.effect_measure")
-        if measure == "beta" and not _present(effect.get("effect_unit")):
-            c.add(Kind.MISSING, "effect.effect_unit", "required with a beta: what one unit is")
-        if measure in ("OR", "HR") and _number(size) is not None and _number(size) <= 0:
-            c.add(Kind.RULE, "effect.effect_size", f"an {measure} is positive, not {size}")
-        c.closed(c.need(effect, "effect_model", "effect."), EFFECT_MODELS, "effect.effect_model")
-        c.closed(c.need(effect, "direction", "effect."), vocab.directions, "effect.direction", Kind.VOCAB)
-        ws = c.need(effect, "weight_scale", "effect.")
-        if c.closed(ws, vocab.scales, "effect.weight_scale", Kind.VOCAB) and isinstance(group, str):
-            listed = vocab.scales[ws].get("groups")
-            if listed and group not in listed:
-                c.add(Kind.VOCAB, "effect.weight_scale", f"{ws} serves {', '.join(listed)}, not group {group}")
-        oriented = effect.get("oriented_from")
-        if oriented is not None:
-            if not (isinstance(oriented, str) and ALLELE.match(oriented)):
-                c.add(Kind.RULE, "effect.oriented_from", f"{oriented!r} is not one allele as VCF writes it")
-            elif oriented == allele:
-                c.add(Kind.RULE, "effect.oriented_from", "the allele the study printed, so never the effect allele")
-        c.take_cites(effect, "effect.", required=True)
+        # the scale, and the effect
+        scale = _row_scale(row, vocab)
+        legacy = scale is not None and vocab.legacy(scale)
+        unweighted = scale is not None and vocab.unweighted(scale)
+        effect = row.get("effect")
+        if effect is None:
+            if not (dropped or legacy or neutral or unweighted):
+                why = "no scale" if scale is None else f"scale {scale}"
+                c.add(Kind.MISSING, "effect", f"required unless the scale is legacy or the tier neutral ({why}, tier {tier_value})")
+        elif not isinstance(effect, dict):
+            c.add(Kind.MALFORMED, "effect", "a map")
+        else:
+            c.unknown_fields(effect, EFFECT_FIELDS, "effect.")
+            allele = c.need(effect, "effect_allele", "effect.")
+            if allele is not None and not (isinstance(allele, str) and ALLELE.match(allele)):
+                c.add(Kind.RULE, "effect.effect_allele", f"{allele!r} is not one allele as VCF writes it")
+            size = c.need(effect, "effect_size", "effect.")
+            if size is not None and _number(size) is None:
+                c.add(Kind.RULE, "effect.effect_size", f"{size!r} is not a number")
+            measure = c.need(effect, "effect_measure", "effect.")
+            c.closed(measure, EFFECT_MEASURES, "effect.effect_measure")
+            if measure == "beta" and not _present(effect.get("effect_unit")):
+                c.add(Kind.MISSING, "effect.effect_unit", "required with a beta: what one unit is")
+            if measure in ("OR", "HR") and _number(size) is not None and _number(size) <= 0:
+                c.add(Kind.RULE, "effect.effect_size", f"an {measure} is positive, not {size}")
+            c.closed(c.need(effect, "effect_model", "effect."), EFFECT_MODELS, "effect.effect_model")
+            c.closed(c.need(effect, "direction", "effect."), vocab.directions, "effect.direction", Kind.VOCAB)
+            ws = c.need(effect, "weight_scale", "effect.")
+            if c.closed(ws, vocab.scales, "effect.weight_scale", Kind.VOCAB) and isinstance(group, str):
+                listed = vocab.scales[ws].get("groups")
+                if listed and group not in listed:
+                    c.add(Kind.VOCAB, "effect.weight_scale", f"{ws} serves {', '.join(listed)}, not group {group}")
+            oriented = effect.get("oriented_from")
+            if oriented is not None:
+                if not (isinstance(oriented, str) and ALLELE.match(oriented)):
+                    c.add(Kind.RULE, "effect.oriented_from", f"{oriented!r} is not one allele as VCF writes it")
+                elif oriented == allele:
+                    c.add(Kind.RULE, "effect.oriented_from", "the allele the study printed, so never the effect allele")
+            c.take_cites(effect, "effect.", required=True)
 
-    # genotypes
-    genotypes = row.get("genotypes")
-    if genotypes is None:
-        if not dropped:
-            c.add(Kind.MISSING, "genotypes", "required")
-    elif not isinstance(genotypes, list):
-        c.add(Kind.MALFORMED, "genotypes", "a list")
-    else:
-        seen: set[str] = set()
-        for i, g in enumerate(genotypes):
-            where = f"genotypes[{i}]."
-            if not isinstance(g, dict):
-                c.add(Kind.MALFORMED, f"genotypes[{i}]", "a map")
-                continue
-            c.unknown_fields(g, GENOTYPE_FIELDS, where)
-            gt = c.need(g, "genotype", where)
-            if isinstance(gt, str):
-                parts = gt.split("/")
-                if not 1 <= len(parts) <= 2 or not all(genotype_allele_ok(a) for a in parts):
-                    c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not one allele or two separated by '/'")
-                elif parts != sorted(parts, key=str.casefold):
-                    c.add(Kind.RULE, f"{where}genotype", f"{gt!r}: alleles sorted as just-dna-format requires, "
-                                                         f"{'/'.join(sorted(parts, key=str.casefold))}")
-                if gt in seen:
-                    c.add(Kind.RULE, f"{where}genotype", f"{gt} is written twice")
-                seen.add(gt)
-            elif gt is not None:
-                c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not a string")
-            state = c.need(g, "state", where)
-            c.closed(state, STATES, f"{where}state")
-            if neutral and state is not None and state != "neutral":
-                c.add(Kind.RULE, f"{where}state", f"tier {tier_value} is neutral: every genotype is neutral, not {state}")
-            phenotype = g.get("phenotype") or genotype_headline(row, g, vocab)
-            if not phenotype:
-                phenotype = c.need(g, "phenotype", where)  # no headline the vocabulary can write: the row must give one
-            if isinstance(phenotype, str) and len(phenotype.split()) > 6:
-                c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
-            if isinstance(phenotype, str):
-                if OR_ACRONYM.search(phenotype):
-                    c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
-                for detail in headline_allele_problems(phenotype, row):
-                    c.add(Kind.RULE, f"{where}phenotype", detail)
-            conclusion = c.need(g, "conclusion", where)
-            for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
-                if isinstance(text, str):
-                    for detail in text_number_problems(text, row):
-                        c.add(Kind.RULE, f"{where}{field}", detail)
-                    if PER_COPY_CLAIM.search(text) and not _states_per_copy(row, text):
-                        c.add(PER_COPY_KIND, f"{where}{field}", "says per copy, but the row's effect states no per-copy model "
-                              "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
-            if "weight" in g:
-                if unweighted:
-                    c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")
-                elif not legacy:
-                    c.add(Kind.RULE, f"{where}weight", f"a weight is written only on a legacy row (scale {scale})")
-                elif _number(g["weight"]) is None:
-                    c.add(Kind.RULE, f"{where}weight", f"{g['weight']!r} is not a number")
-            elif legacy:
-                c.add(Kind.MISSING, f"{where}weight", f"required on a legacy row (scale {scale})")
+        # genotypes
+        genotypes = row.get("genotypes")
+        if genotypes is None:
+            if not dropped:
+                c.add(Kind.MISSING, "genotypes", "required")
+        elif not isinstance(genotypes, list):
+            c.add(Kind.MALFORMED, "genotypes", "a list")
+        else:
+            seen: set[str] = set()
+            for i, g in enumerate(genotypes):
+                where = f"genotypes[{i}]."
+                if not isinstance(g, dict):
+                    c.add(Kind.MALFORMED, f"genotypes[{i}]", "a map")
+                    continue
+                c.unknown_fields(g, GENOTYPE_FIELDS, where)
+                gt = c.need(g, "genotype", where)
+                if isinstance(gt, str):
+                    parts = gt.split("/")
+                    if not 1 <= len(parts) <= 2 or not all(genotype_allele_ok(a) for a in parts):
+                        c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not one allele or two separated by '/'")
+                    elif parts != sorted(parts, key=str.casefold):
+                        c.add(Kind.RULE, f"{where}genotype", f"{gt!r}: alleles sorted as just-dna-format requires, "
+                                                             f"{'/'.join(sorted(parts, key=str.casefold))}")
+                    if gt in seen:
+                        c.add(Kind.RULE, f"{where}genotype", f"{gt} is written twice")
+                    seen.add(gt)
+                elif gt is not None:
+                    c.add(Kind.RULE, f"{where}genotype", f"{gt!r} is not a string")
+                state = c.need(g, "state", where)
+                c.closed(state, STATES, f"{where}state")
+                if neutral and state is not None and state != "neutral":
+                    c.add(Kind.RULE, f"{where}state", f"tier {tier_value} is neutral: every genotype is neutral, not {state}")
+                phenotype = g.get("phenotype") or genotype_headline(row, g, vocab)
+                if not phenotype:
+                    phenotype = c.need(g, "phenotype", where)  # no headline the vocabulary can write: the row must give one
+                if isinstance(phenotype, str) and len(phenotype.split()) > 6:
+                    c.add(Kind.RULE, f"{where}phenotype", f"{len(phenotype.split())} words; at most six")
+                if isinstance(phenotype, str):
+                    if OR_ACRONYM.search(phenotype):
+                        c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
+                    for detail in headline_allele_problems(phenotype, row):
+                        c.add(Kind.RULE, f"{where}phenotype", detail)
+                conclusion = c.need(g, "conclusion", where)
+                for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
+                    if isinstance(text, str):
+                        for detail in text_number_problems(text, row):
+                            c.add(Kind.RULE, f"{where}{field}", detail)
+                        if PER_COPY_CLAIM.search(text) and not _states_per_copy(row, text):
+                            c.add(PER_COPY_KIND, f"{where}{field}", "says per copy, but the row's effect states no per-copy model "
+                                  "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
+                if "weight" in g:
+                    if unweighted:
+                        c.add(Kind.RULE, f"{where}weight", f"scale {scale} weighs nothing (compute: none): no weight is written")
+                    elif not legacy:
+                        c.add(Kind.RULE, f"{where}weight", f"a weight is written only on a legacy row (scale {scale})")
+                    elif _number(g["weight"]) is None:
+                        c.add(Kind.RULE, f"{where}weight", f"{g['weight']!r} is not a number")
+                elif legacy:
+                    c.add(Kind.MISSING, f"{where}weight", f"required on a legacy row (scale {scale})")
 
     # flags
     flags = row.get("flags") or []

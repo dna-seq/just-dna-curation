@@ -22,13 +22,14 @@ from pathlib import Path
 
 import yaml
 from just_dna_compiler.compiler.load import load_csv_rows
+from just_dna_format.pgx import DiplotypeRow
 from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
     FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
     check_rows, load_corpus, load_vocab,
 )
-from just_dna_curation.seed import SEED_TABLES
+from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
 
 # The variants' curator cell on a curated line: this repository's curator seat, which wrote the row. A study's own
 # `curator` (who located its quote) goes on its studies.csv line.
@@ -99,8 +100,10 @@ class WeightChange:
 @dataclass
 class Export:
     module: str
-    variants: str = ""
-    studies: str = ""
+    variants: str | None = ""  # None: a panel module with no variant tables, so none is written
+    studies: str | None = ""
+    diplotypes: str | None = None  # None: the module has no diplotypes.csv
+    carried: dict[str, bytes] = field(default_factory=dict)  # haplotypes.csv, allele_function.csv: the seed's, unchanged
     quote_sources: str = ""
     counts: Counter[str] = field(default_factory=Counter)
     gaps: Counter[tuple[Gap, str]] = field(default_factory=Counter)
@@ -441,6 +444,15 @@ def _as_line(values: dict[str, str], header: list[str], table: str) -> list[str]
     return [values.get(c, "") for c in header]
 
 
+def _validate_table(text: str, name: str, model: type, genome_build: str) -> list[str]:
+    """One table through the compiler's own CSV loader and its 0.11 model; the refusals verbatim."""
+    with tempfile.TemporaryDirectory() as tmp:
+        p = Path(tmp) / name
+        p.write_text(text, encoding="utf-8", newline="")
+        _, errs, _ = load_csv_rows(p, model, name, genome_build)
+    return errs
+
+
 def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
     """Every line through the compiler's own CSV loader and 0.11's VariantRow / StudyRow; the refusals verbatim."""
     with tempfile.TemporaryDirectory() as tmp:
@@ -488,12 +500,18 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     folder = root / "modules" / module
     if not folder.is_dir():
         raise InputMissing(f"no module folder: {folder}")
-    missing = [t for t in SEED_TABLES if not (folder / "seed" / t).is_file()]
-    if missing:
-        raise InputMissing(f"{folder / 'seed'} lacks {', '.join(missing)}: run `curate seed {module}` first")
+    has_variants = all((folder / "seed" / t).is_file() for t in SEED_TABLES)
+    has_diplotypes = (folder / "seed" / "diplotypes.csv").is_file()
+    if not has_variants and not has_diplotypes:
+        missing = [t for t in SEED_TABLES if not (folder / "seed" / t).is_file()]
+        raise InputMissing(f"{folder / 'seed'} lacks {', '.join(missing)} (and diplotypes.csv): run `curate seed {module}` first")
     out = Export(module)
-    v_header, v_seed = read_table(folder / "seed" / "variants.csv")
-    s_header, s_seed = read_table(folder / "seed" / "studies.csv")
+    if has_variants:
+        v_header, v_seed = read_table(folder / "seed" / "variants.csv")
+        s_header, s_seed = read_table(folder / "seed" / "studies.csv")
+    else:  # a panel module: no variant line, so the variant half of the export runs on nothing and writes nothing
+        headers = authored_headers()
+        v_header, v_seed, s_header, s_seed = headers["variants.csv"], [], headers["studies.csv"], []
     for h, t in ((v_header, "variants.csv"), (s_header, "studies.csv")):
         if "rsid" not in h:
             raise InputMissing(f"seed/{t} has no rsid column")
@@ -504,6 +522,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
 
     row_paths = sorted((folder / "rows").glob("*.yaml"))
     rows: dict[str, tuple[Path, dict]] = {}
+    drows: dict[str, tuple[Path, dict]] = {}  # diplotype rows, by file stem
     ctx = None
     if row_paths:
         findings = [f for f in check_rows(root, [module]) if f.module == module]
@@ -531,7 +550,14 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         for path in row_paths:
             row = _load_row(path)
             assert isinstance(row, dict)  # the check refuses a row that does not parse
-            rows[row.get("rsid") or path.stem] = (path, row)
+            if "diplotype" in row:
+                drows[path.stem] = (path, row)
+            else:
+                rows[row.get("rsid") or path.stem] = (path, row)
+        if rows and not has_variants:
+            raise Refused([f"{len(rows)} variant row(s), but the seed has no variants.csv and studies.csv to write them into"])
+        if drows and not has_diplotypes:
+            raise Refused([f"{len(drows)} diplotype row(s), but the seed has no diplotypes.csv to write them into"])
 
     seed_by_rsid: dict[str, list[dict[str, str]]] = defaultdict(list)
     for d in v_dicts:
@@ -646,20 +672,90 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             if unit != line[ui]:
                 line[ui] = unit
                 out.gap(Gap.UNIT_CITE_STRIPPED, line[s_header.index("rsid")] if "rsid" in s_header else "")
-    bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
-    if bad_rows:
-        raise Refused(bad_rows)
-    out.variants, out.studies = render(v_header, v_lines), render(s_header, s_lines)
-    out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
     spec_yaml = folder / "spec" / "module_spec.yaml"
     build = "GRCh38"
     if spec_yaml.is_file():
         build = (yaml.safe_load(spec_yaml.read_text(encoding="utf-8")) or {}).get("genome_build") or build
-    errors = _validate(out.variants, out.studies, build)
-    if errors:
-        raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
-    out.quote_sources = quote_sources(rows, ctx, root, cache)
+    if has_variants:
+        bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
+        if bad_rows:
+            raise Refused(bad_rows)
+        out.variants, out.studies = render(v_header, v_lines), render(s_header, s_lines)
+        out.counts["variants.csv lines"], out.counts["studies.csv lines"] = len(v_lines), len(s_lines)
+        errors = _validate(out.variants, out.studies, build)
+        if errors:
+            raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+    else:
+        out.variants = out.studies = None
+    if has_diplotypes:
+        d_header, d_seed = read_table(folder / "seed" / "diplotypes.csv")
+        out.diplotypes = diplotypes_table(d_header, d_seed, drows, ctx, out)
+        errors = _validate_table(out.diplotypes, "diplotypes.csv", DiplotypeRow, build)
+        if errors:
+            raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+        for t in PANEL_TABLES[1:]:
+            if (folder / "seed" / t).is_file():
+                out.carried[t] = (folder / "seed" / t).read_bytes()
+    out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
     return out
+
+
+def diplotype_lines(row: dict, ctx: _Context) -> list[dict[str, str]]:
+    """One diplotypes.csv line per context entry of a diplotype row (docs/FORMATS.md)."""
+    d = row["diplotype"]
+    a, b = sorted((str(d["haplotype_a"]), str(d["haplotype_b"])))
+    group = ctx.groups.get(row["group"], {})
+    trait_id = ctx.trait_ids.get(row.get("trait"), ctx.trait_ids.get(None))
+    lines = []
+    for e in row["contexts"]:
+        strength = e["recommendation_strength"]
+        lines.append({
+            "gene": str(d["gene"]), "haplotype_a": a, "haplotype_b": b, "trait_efo_id": trait_id or "",
+            "direction": e["state"], "phenotype": row["phenotype_call"]["phenotype"],
+            "conclusion": " ".join(str(e["conclusion"]).split()), "conclusion_concise": " ".join(str(e["phenotype"]).split()),
+            "drug": row["drug"], "response": " ".join(str(e.get("response") or "").split()),
+            "recommendation_strength": "no_recommendation" if strength == "none" else strength,
+            "clinical_context": ctx.vocab.clinical_contexts[e["clinical_context"]]["exports"],
+            "category": str(group.get("category") or ""),
+        })
+    return lines
+
+
+def diplotypes_table(header: list[str], seed: list[list[str]], drows: dict[str, tuple[Path, dict]],
+                     ctx: _Context | None, out: Export) -> str:
+    """The seed's diplotypes.csv with each curated (gene, pair, drug) in place of every seed line for it, whatever its
+    context: the row is the whole claim for that pair and drug. A line naming no drug (the pair's phenotype) is kept;
+    a pair and drug the seed lacks goes after the seed, sorted."""
+    def key(gene: str, a: str, b: str, drug: str) -> tuple[str, str, str, str]:
+        return (gene, *sorted((a, b)), drug.strip().lower())
+    built: dict[tuple[str, str, str, str], list[list[str]]] = {}
+    for stem, (_, row) in sorted(drows.items()):
+        if row["verdict"] == "dropped":
+            out.counts["dropped"] += 1
+            built[key(str(row["diplotype"]["gene"]), str(row["diplotype"]["haplotype_a"]),
+                      str(row["diplotype"]["haplotype_b"]), str(row["drug"]))] = []
+            continue
+        out.counts[row["verdict"]] += row["verdict"] != "added"
+        assert ctx is not None
+        new = diplotype_lines(row, ctx)
+        built[key(new[0]["gene"], new[0]["haplotype_a"], new[0]["haplotype_b"], new[0]["drug"])] = \
+            [_as_line(x, header, "diplotypes.csv") for x in new]
+    gi, ai, bi, di = (header.index(c) for c in ("gene", "haplotype_a", "haplotype_b", "drug"))
+    lines: list[list[str]] = []
+    placed: set[tuple[str, str, str, str]] = set()
+    for line in seed:
+        k = key(line[gi], line[ai], line[bi], line[di])
+        if not line[di].strip() or k not in built:
+            lines.append(line)
+            out.counts["seed diplotype lines kept"] += 1
+        elif k not in placed:
+            placed.add(k)
+            lines += built[k]
+    for k in sorted(set(built) - placed):
+        lines += built[k]
+        out.counts["added"] += bool(built[k])
+    out.counts["diplotypes.csv lines"] = len(lines)
+    return render(header, lines)
 
 
 def _fmt_or(x: float) -> str:
@@ -730,7 +826,12 @@ def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
     """The two tables into `out_dir`; quote_sources.csv into `sources_dir` (the module folder, outside spec/, which
     the compiler reads)."""
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "variants.csv").write_text(result.variants, encoding="utf-8", newline="")
-    (out_dir / "studies.csv").write_text(result.studies, encoding="utf-8", newline="")
+    if result.variants is not None and result.studies is not None:
+        (out_dir / "variants.csv").write_text(result.variants, encoding="utf-8", newline="")
+        (out_dir / "studies.csv").write_text(result.studies, encoding="utf-8", newline="")
+    if result.diplotypes is not None:
+        (out_dir / "diplotypes.csv").write_text(result.diplotypes, encoding="utf-8", newline="")
+    for name, text in sorted(result.carried.items()):
+        (out_dir / name).write_bytes(text)
     sources_dir.mkdir(parents=True, exist_ok=True)
     (sources_dir / QUOTE_SOURCES).write_text(result.quote_sources, encoding="utf-8", newline="")

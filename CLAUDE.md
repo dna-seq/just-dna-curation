@@ -134,12 +134,13 @@ verdicts only.
 - `uv run curate new-module NAME --title T`: a new module folder from scratch.
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
   editable spec (the test registry by default), its seed frozen at once.
-- `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` frozen into `seed/`, once (exit 1
-  when it exists); the input `curate export` writes from, never edited.
+- `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's
+  `diplotypes.csv`, `haplotypes.csv`, `allele_function.csv`) frozen into `seed/`, once (exit 1 when it exists); the
+  input `curate export` writes from, never edited.
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), every line parsed by just-dna-format 0.11 (exit 1 refused, nothing written); and
+  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by just-dna-format 0.11 (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).

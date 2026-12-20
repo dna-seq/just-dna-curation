@@ -5,7 +5,6 @@ diplotype:
 gene: CYP2C19
 drug: clopidogrel
 group: clopidogrel_cpic
-trait: clopidogrel_response
 verdict: added
 verdict_reason: >-
   One copy that does not switch clopidogrel on (*2) and one that works at least as hard as usual (*17). CPIC does not
@@ -97,7 +96,6 @@ studies:
 - note: pmid-35034351
   quote: q11
   role: anchor
-  trait: clopidogrel_response
   population: >-
     The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
     implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
@@ -115,7 +113,6 @@ studies:
 - note: pmid-35034351
   quote: q5
   role: other
-  trait: clopidogrel_response
   population: >-
     People given clopidogrel for a cardiovascular reason that is neither an acute coronary syndrome nor a
     percutaneous coronary intervention

@@ -167,7 +167,8 @@ def seed(
     module: str = typer.Argument(..., help="The module's name."),
     root: Path = typer.Option(Path("."), help="The repository root."),
 ) -> None:
-    """Freeze the module's spec/variants.csv and spec/studies.csv into modules/<m>/seed/, once: the input
+    """Freeze the module's spec/variants.csv and spec/studies.csv (and a panel's diplotypes.csv, haplotypes.csv,
+    allele_function.csv) into modules/<m>/seed/, once: the input
     `curate export` writes from. Exit 0 copied, 1 seed/ exists (nothing touched), 2 no module or no tables."""
     folder = root / "modules" / module
     if not folder.is_dir():
@@ -221,8 +222,13 @@ def export_cmd(
     if c["seed weights blanked"]:
         typer.echo(f"seed weights blanked {c['seed weights blanked']}: every scale of the vocabulary is compute: none, "
                    "so no seed line keeps a hand weight")
-    typer.echo(f"wrote {target / 'variants.csv'} ({c['variants.csv lines']} lines) and "
-               f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.11")
+    if result.variants is not None:
+        typer.echo(f"wrote {target / 'variants.csv'} ({c['variants.csv lines']} lines) and "
+                   f"{target / 'studies.csv'} ({c['studies.csv lines']} lines), each line parsed by just-dna-format 0.11")
+    if result.diplotypes is not None:
+        typer.echo(f"wrote {target / 'diplotypes.csv'} ({c['diplotypes.csv lines']} lines, seed lines unchanged "
+                   f"{c['seed diplotype lines kept']}), each line parsed by just-dna-format 0.11"
+                   + "".join(f"; carried {target / t} unchanged" for t in sorted(result.carried)))
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
     if cache is None and results:

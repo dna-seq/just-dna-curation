@@ -1,0 +1,192 @@
+"""Diplotype rows (docs/FORMATS.md): drug_response's real rows, vocabulary and corpus note, with the CYP2C19 panel's own
+tables as the spec, copied into a temporary tree and mutated per test. Expected values are read from the copied
+fixture at run time."""
+
+from __future__ import annotations
+
+import csv
+import io
+import shutil
+from pathlib import Path
+
+import pytest
+import yaml
+
+from just_dna_curation.check import FAILING, Kind, check_rows, diplotype_file_stem
+from just_dna_curation.export import Refused, export_module, write
+from just_dna_curation.seed import PANEL_TABLES, seed_module
+
+REPO = Path(__file__).resolve().parent.parent
+MODULE = "drug_response"
+PANEL = REPO / "modules" / MODULE / "panels" / "cyp2c19"
+ROW = "cyp2c19_17_2_clopidogrel"
+
+
+@pytest.fixture()
+def tree(tmp_path: Path) -> Path:
+    m = tmp_path / "modules" / MODULE
+    shutil.copytree(REPO / "modules" / MODULE / "rows", m / "rows")
+    shutil.copy(REPO / "modules" / MODULE / "vocab.yaml", m / "vocab.yaml")
+    (m / "spec").mkdir()
+    for t in (*PANEL_TABLES, "module_spec.yaml"):
+        shutil.copy(PANEL / t, m / "spec" / t)
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    seed_module(m)
+    for p in sorted((m / "rows").glob("*.yaml")):  # the panel's seed holds each pair and drug: a curated one is kept
+        p.write_text(p.read_text().replace("verdict: added", "verdict: kept"))
+    return tmp_path
+
+
+def rows_of(tree: Path) -> dict[str, dict]:
+    return {p.stem: yaml.safe_load(p.read_text()) for p in sorted((tree / "modules" / MODULE / "rows").glob("*.yaml"))}
+
+
+def mutate(tree: Path, change, stem: str = ROW) -> None:
+    path = tree / "modules" / MODULE / "rows" / f"{stem}.yaml"
+    data = yaml.safe_load(path.read_text())
+    change(data)
+    path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+
+
+def failing(tree: Path) -> list[tuple[str, str, str]]:
+    return [(f.path.stem, f.where, f.detail) for f in check_rows(tree, [MODULE]) if f.kind in FAILING]
+
+
+def table(text: str) -> list[dict[str, str]]:
+    return list(csv.DictReader(io.StringIO(text)))
+
+
+def test_the_real_diplotype_rows_pass(tree: Path) -> None:
+    assert failing(tree) == []
+    seen = {f.path.stem for f in check_rows(tree, [MODULE]) if f.kind is Kind.ROW}
+    assert seen == set(rows_of(tree))
+
+
+def test_added_fails_where_the_seed_holds_the_pair_and_drug(tree: Path) -> None:
+    mutate(tree, lambda d: d.update(verdict="added"))
+    assert any(w == "verdict" and "holds *17/*2 for clopidogrel" in x for _, w, x in failing(tree))
+
+
+def test_seed_takes_a_panel_spec_whole_and_nothing_else(tree: Path) -> None:
+    seed = tree / "modules" / MODULE / "seed"
+    assert sorted(p.name for p in seed.iterdir()) == sorted(PANEL_TABLES)
+    for t in PANEL_TABLES:
+        assert (seed / t).read_bytes() == (PANEL / t).read_bytes()
+
+
+def test_seed_refuses_half_a_variant_pair(tmp_path: Path) -> None:
+    m = tmp_path / "m"
+    (m / "spec").mkdir(parents=True)
+    shutil.copy(PANEL / "diplotypes.csv", m / "spec" / "diplotypes.csv")
+    (m / "spec" / "variants.csv").write_text("rsid\n")
+    with pytest.raises(FileNotFoundError, match="without studies.csv"):
+        seed_module(m)
+    assert not (m / "seed").exists()
+
+
+def test_export_replaces_each_curated_pair_and_drug_and_keeps_every_other_seed_line(tree: Path) -> None:
+    out = export_module(tree, MODULE)
+    assert out.variants is None and out.studies is None
+    seed = table((tree / "modules" / MODULE / "seed" / "diplotypes.csv").read_text())
+    got = table(out.diplotypes)
+    vocab = yaml.safe_load((tree / "modules" / MODULE / "vocab.yaml").read_text())
+
+    def key(d: dict) -> tuple[str, ...]:
+        return (d["gene"], *sorted((d["haplotype_a"], d["haplotype_b"])), d["drug"])
+    curated = {key({**r["diplotype"], "drug": r["drug"]}): r for r in rows_of(tree).values()}
+    kept = [d for d in seed if key(d) not in curated or not d["drug"]]
+    assert [d for d in got if key(d) not in curated or not d["drug"]] == kept
+    for k, r in curated.items():
+        lines = [d for d in got if key(d) == k and d["drug"]]
+        assert len(lines) == len(r["contexts"])
+        for d, e in zip(lines, r["contexts"]):
+            assert d["clinical_context"] == vocab["clinical_contexts"][e["clinical_context"]]["exports"]
+            assert d["recommendation_strength"] == ("no_recommendation" if e["recommendation_strength"] == "none"
+                                                    else e["recommendation_strength"])
+            assert d["phenotype"] == r["phenotype_call"]["phenotype"]
+            assert d["conclusion_concise"] == e["phenotype"]
+            assert d["conclusion"] == " ".join(e["conclusion"].split())
+            assert d["category"] == vocab["groups"][r["group"]]["category"]
+    assert len(got) == len(kept) + sum(len(r["contexts"]) for r in curated.values())
+
+
+def test_export_writes_the_panel_tables_back_and_no_variant_table(tree: Path) -> None:
+    out = export_module(tree, MODULE)
+    spec = tree / "out"
+    write(out, spec, tree / "src")
+    assert sorted(p.name for p in spec.iterdir()) == sorted(PANEL_TABLES)
+    for t in PANEL_TABLES[1:]:
+        assert (spec / t).read_bytes() == (tree / "modules" / MODULE / "seed" / t).read_bytes()
+    assert export_module(tree, MODULE).diplotypes == out.diplotypes  # two runs, one result
+
+
+def test_a_none_strength_exports_as_no_recommendation_and_never_borrows_another_context(tree: Path) -> None:
+    r = rows_of(tree)[ROW]
+    declined = [e["clinical_context"] for e in r["contexts"] if e["recommendation_strength"] == "none"]
+    assert declined  # the fixture's point: *17/*2 has a context the guideline declines
+    got = [d for d in table(export_module(tree, MODULE).diplotypes) if d["haplotype_a"] == "*17" and d["drug"]]
+    assert {d["clinical_context"]: d["recommendation_strength"] for d in got}["CVI non-ACS non-PCI"] == "no_recommendation"
+
+
+def test_a_pair_written_out_of_order_fails(tree: Path) -> None:
+    def swap(d: dict) -> None:
+        d["diplotype"]["haplotype_a"], d["diplotype"]["haplotype_b"] = d["diplotype"]["haplotype_b"], d["diplotype"]["haplotype_a"]
+    mutate(tree, swap)
+    assert any(w == "diplotype" and "sorted as text" in x for _, w, x in failing(tree))
+
+
+def test_a_misnamed_file_fails(tree: Path) -> None:
+    mutate(tree, lambda d: d.update(drug="prasugrel"))
+    assert any(s == ROW and "the file is named" in x for s, _, x in failing(tree))
+    assert diplotype_file_stem("CYP2C19", "*17", "*2", "clopidogrel") == ROW
+
+
+@pytest.mark.parametrize("field,value,where", [
+    ("clinical_context", "dentistry", "contexts[0].clinical_context"),
+    ("recommendation_strength", "no_recommendation", "contexts[0].recommendation_strength"),
+    ("phenotype", "Clopidogrel switched on less than usual today", "contexts[0].phenotype"),
+    ("phenotype", "OR 2.1 for events", "contexts[0].phenotype"),
+])
+def test_a_bad_context_entry_fails(tree: Path, field: str, value: str, where: str) -> None:
+    mutate(tree, lambda d: d["contexts"][0].update({field: value}))
+    assert any(w == where for _, w, _ in failing(tree))
+
+
+def test_a_context_written_twice_fails(tree: Path) -> None:
+    mutate(tree, lambda d: d["contexts"].append(dict(d["contexts"][0])))
+    assert any("written twice" in x for _, _, x in failing(tree))
+
+
+def test_a_phenotype_outside_the_vocabulary_fails(tree: Path) -> None:
+    mutate(tree, lambda d: d["phenotype_call"].update(phenotype="Slow Metabolizer"))
+    assert any(w == "phenotype_call.phenotype" for _, w, _ in failing(tree))
+
+
+def test_an_effect_on_a_diplotype_row_fails(tree: Path) -> None:
+    mutate(tree, lambda d: d.update(genotypes=[]))
+    assert any(w == "genotypes" for _, w, _ in failing(tree))
+
+
+def test_a_dropped_row_removes_its_pair_and_drug_from_the_export(tree: Path) -> None:
+    mutate(tree, lambda d: d.update(verdict="dropped", verdict_reason="test"))
+    got = table(export_module(tree, MODULE).diplotypes)
+    assert not [d for d in got if (d["haplotype_a"], d["haplotype_b"], d["drug"]) == ("*17", "*2", "clopidogrel")]
+    assert [d for d in got if (d["haplotype_a"], d["haplotype_b"]) == ("*17", "*2") and not d["drug"]]
+
+
+def test_a_diplotype_row_without_a_seed_diplotypes_table_is_refused(tree: Path) -> None:
+    seed = tree / "modules" / MODULE / "seed"
+    (seed / "diplotypes.csv").unlink()
+    for t in ("variants.csv", "studies.csv"):
+        shutil.copy(REPO / "modules" / "coronary" / "seed" / t, seed / t)
+    with pytest.raises(Refused, match="no diplotypes.csv"):
+        export_module(tree, MODULE)
+
+
+def test_the_export_command_writes_a_panel_module(tree: Path) -> None:
+    from typer.testing import CliRunner
+    from just_dna_curation.cli import app
+    r = CliRunner().invoke(app, ["export", MODULE, "--root", str(tree), "--out", str(tree / "out")])
+    assert r.exit_code == 0, r.output
+    assert "diplotypes.csv" in r.output and "variants.csv" not in r.output
+    assert (tree / "out" / "diplotypes.csv").read_bytes() == export_module(tree, MODULE).diplotypes.encode()

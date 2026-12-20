@@ -5,7 +5,6 @@ diplotype:
 gene: CYP2C19
 drug: clopidogrel
 group: clopidogrel_cpic
-trait: clopidogrel_response
 verdict: added
 verdict_reason: >-
   The pair CPIC calls a normal metabolizer, from Table 2 and Table 3 of the 2022 guideline
@@ -75,7 +74,6 @@ studies:
 - note: pmid-35034351
   quote: q10
   role: anchor
-  trait: clopidogrel_response
   population: >-
     The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
     implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,

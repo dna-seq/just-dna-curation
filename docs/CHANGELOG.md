@@ -12,6 +12,13 @@ Newest first.
 - Cleared six Coronary, Skin and Sleep reports and verified the shared downloads. Returned the clopidogrel draft for corrections to the patient wording and the scope of the guideline.
 
 - coronary 2.4.2 in production under just-dna-seq (digest c6f6bcf2, the reviewed polygon build) after the model-reviewer cleared both genomes' reports (653141094).
+- Diplotype rows (RM27): a curated row keyed on gene, allele pair and drug, one entry per clinical context, for
+  drug_response's star-allele panels (shape and three CYP2C19 clopidogrel rows by the curator, 3b126dd3). `curate check
+  rows` checks them against vocab.yaml's new `phenotypes`, `clinical_contexts` and `recommendation_strengths`; `curate
+  seed` takes a panel spec's three tables; `curate export` writes `diplotypes.csv` (`none` as `no_recommendation`, each
+  curated pair and drug replacing every seed line for it) and carries `haplotypes.csv` and `allele_function.csv`. The
+  three rows lost a per-row `trait` the one-trait vocabulary refuses; the index lists them.
+
 - Verified the corrected Sleep 1.0.8 Polygon annotations and confirmed Lite reads all eight section explanations from the live README.
 
 - sleep_rhythm_quirks 1.0.8 on the polygon (digest 8962773d, V7 1155/1155) from 43d5c19b: odds as multiples, no-dosage-model wording, two strand-unconfirmed rows say "possibly"; README "What each section is" for all eight sections.

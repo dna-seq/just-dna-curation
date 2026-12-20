@@ -9,23 +9,37 @@ import shutil
 from pathlib import Path
 
 SEED_TABLES = ("variants.csv", "studies.csv")
+# a star-allele panel's tables (format 0.11 pgx): seeded where the spec has them; diplotypes.csv is what diplotype rows
+# replace lines of, the other two are carried to the export unchanged
+PANEL_TABLES = ("diplotypes.csv", "haplotypes.csv", "allele_function.csv")
 
 
 class SeedExists(Exception):
     """The module already has a seed: it is copied once."""
 
 
+def seed_tables(spec: Path) -> list[str]:
+    """The tables a spec directory seeds: variants.csv and studies.csv together, and a panel's tables where it has
+    diplotypes.csv. Raises FileNotFoundError when it has neither, or one of the variant pair without the other."""
+    have = {t for t in (*SEED_TABLES, *PANEL_TABLES) if (spec / t).is_file()}
+    pair = [t for t in SEED_TABLES if t in have]
+    if len(pair) == 1:
+        raise FileNotFoundError(f"{spec} has {pair[0]} without {next(t for t in SEED_TABLES if t not in have)}: "
+                                "nothing to seed from")
+    if not pair and "diplotypes.csv" not in have:
+        raise FileNotFoundError(f"{spec} lacks variants.csv and studies.csv, and diplotypes.csv: nothing to seed from")
+    return [t for t in (*SEED_TABLES, *PANEL_TABLES) if t in have and (pair or t in PANEL_TABLES)]
+
+
 def seed_module(module_dir: Path) -> Path:
-    """Copy `spec/variants.csv` and `spec/studies.csv` byte for byte into `seed/`. Raises FileNotFoundError when a
-    table is missing (nothing written), SeedExists when `seed/` exists (nothing touched)."""
+    """Copy the spec's tables (`seed_tables`) byte for byte into `seed/`. Raises FileNotFoundError when there is
+    nothing to seed from (nothing written), SeedExists when `seed/` exists (nothing touched)."""
     seed = module_dir / "seed"
     if seed.exists():
         raise SeedExists(f"{seed} exists; a module's seed is copied once and never edited")
-    missing = [t for t in SEED_TABLES if not (module_dir / "spec" / t).is_file()]
-    if missing:
-        raise FileNotFoundError(f"{module_dir / 'spec'} lacks {', '.join(missing)}: nothing to seed from")
+    tables = seed_tables(module_dir / "spec")
     seed.mkdir()
-    for t in SEED_TABLES:
+    for t in tables:
         shutil.copyfile(module_dir / "spec" / t, seed / t)
     return seed
 
