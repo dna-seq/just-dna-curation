@@ -13,13 +13,6 @@ tier:
   cites:
   - pmid-33649486#q27
   - pmid-33649486#q5
-flags:
-- token: locus_overlap:corneal_hysteresis
-  cites:
-  - pmid-32716492#q137
-- token: locus_overlap:corneal_resistance_factor
-  cites:
-  - pmid-32716492#q377
 effect:
   effect_allele: C
   effect_size: 0.84

@@ -17,7 +17,19 @@ The curator's order of work for this module, and why that order.
   text is worse than no effect: it reads as a finding and cannot be checked. My earlier offer to carry the second
   measurement as prose without its cite was wrong on exactly that, and the model-reviewer refused it.
 
-  The 25 restored rows keep their prior findings unchanged whichever way it goes.
+  **Settled 2026-12-20.** The 68 keep both measures, labelled, because both candidate units are millimetres of
+  mercury and the conclusion names which measure. **The 26 defer their corneal findings — studies and
+  `locus_overlap:` flags together — and their prior findings are unchanged.** Option 3, a corneal row of their
+  own, was ruled out on evidence rather than taste: the compiler's `supporting()` unions every study at a site
+  by rs number or coordinate with no trait or section filter, so both rows would inherit the same mixed studies
+  and the same null unit (the model-reviewer, 653333047). A duplicate row would have cost the reader a repeated
+  spot and bought nothing.
+
+  **What that costs, written down because it is a real loss:** 26 spots lose a measurement this release could
+  otherwise have carried, and none of them has a corneal row elsewhere, so the number is gone from the module
+  rather than moved. The evidence stays — the corpus note holds both table lines for every one of them — and it
+  returns whenever the artifact can hold two units at one site. The README's coverage counts drop to match.
+
 
 - Plan review. First scope: glaucoma and an explained cornea section, overlapping cohorts counted once; Fuchs: verify the TCF4 marker itself, never infer repeat status; biomechanics list and ear traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. Folded into REQUIREMENTS.md 2026-12-16.

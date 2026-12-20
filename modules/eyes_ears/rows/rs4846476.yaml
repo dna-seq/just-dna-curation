@@ -13,10 +13,6 @@ tier:
   cites:
   - pmid-32528159#q13
   - pmid-32528159#q7
-flags:
-- token: locus_overlap:corneal_resistance_factor
-  cites:
-  - pmid-32716492#q220
 effect:
   effect_allele: C
   effect_size: -2.03
