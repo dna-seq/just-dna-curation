@@ -47,10 +47,41 @@ heritability_unknown:   # groups with no figure, and why (scout)
 # never described by counting its copies (*2/*2 is intermediate with neither copy common, and *1/*3
 # is intermediate though one copy is dead).
 phenotypes:
-  Normal Metabolizer:        {says: "clears fluvastatin at the usual rate"}
-  Intermediate Metabolizer:  {says: "clears fluvastatin more slowly than usual"}
-  Poor Metabolizer:          {says: "clears fluvastatin much more slowly than usual"}
-  Indeterminate:             {says: "does not come out to a clearance the guideline can predict"}
+  # `says` is the most a row may claim the phenotype means. `headline` and `conclusion` are the
+  # reader's own words for a line that names no drug — the gene-level mapping, which otherwise
+  # reaches a reader as a technical label (the lead, 653228941; the module seat, 653228375). They
+  # name no statin, because a drug-less line is about the gene and not about a prescription.
+  Normal Metabolizer:
+    says: "clears fluvastatin at the usual rate"
+    headline: "CYP2C9 works at the usual rate"
+    conclusion: >-
+      Your two CYP2C9 copies together are expected to work at the usual rate. CYP2C9 is one of the enzymes that
+      clears medicines from the blood, and this result is about the gene rather than about any medicine you take.
+    cites: ["pmid-35152405#q15"]
+  Intermediate Metabolizer:
+    says: "clears fluvastatin more slowly than usual"
+    headline: "CYP2C9 works more slowly than usual"
+    conclusion: >-
+      Your two CYP2C9 copies together are expected to work more slowly than usual, so a medicine this enzyme clears
+      can stay in the blood longer. This result is about the gene; what it means for any particular medicine depends
+      on that medicine, and on what your prescriber knows about you.
+    cites: ["pmid-35152405#q15"]
+  Poor Metabolizer:
+    says: "clears fluvastatin much more slowly than usual"
+    headline: "CYP2C9 works much more slowly"
+    conclusion: >-
+      Your two CYP2C9 copies together are expected to work much more slowly than usual, so a medicine this enzyme
+      clears can stay in the blood considerably longer. This result is about the gene; what it means for any
+      particular medicine depends on that medicine, and on what your prescriber knows about you.
+    cites: ["pmid-35152405#q15"]
+  Indeterminate:
+    says: "does not come out to a clearance the guideline can predict"
+    headline: "CYP2C9 activity cannot be predicted"
+    conclusion: >-
+      We cannot predict how your two CYP2C9 copies work together, because at least one of them is a version whose
+      effect on the enzyme is not agreed. This is not the same as a usual-rate result and it is not a sign that
+      anything is wrong: it means this particular question has no answer from your data.
+    cites: ["pmid-35152405#q16"]
 
 # Fluvastatin's recommendation does not split by why the drug is being considered, so there is one
 # context, as the module's SLCO1B1 lines already use.
