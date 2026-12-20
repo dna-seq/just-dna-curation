@@ -298,3 +298,6 @@ machine and this project that reading the code does not reveal.
   where its rows came from (older, legacy, candidate, lead, proxy); and on "OR 4.22": "do you fucking really think that users
   understand what OR acronym is": no acronym a reader must decode (OR, HR, SD) in a headline or a section name.
 - Anton, 2026-12-20 (D26): “REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Every report title must explain the trait without requiring knowledge of previous releases. The reviewer checks every rendered table before clearance.
+- The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
+  board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
+  new post at the bottom of `#just-dna-curation > module status` saying what changed.
