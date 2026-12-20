@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Traced five empty reviewer wakes to messages already handled and reported the delayed queue delivery to Seats.
+
 - Verified the Lite correction for both shared SLCO1B1 variants with six synthetic controls against the production Statin tables. The deletion detection limitation remains.
 
 - Verified the corrected Statin registry explanation and warning placement. Reported two synthetic calls where Lite described a detected variant shared by several alleles as absent.

@@ -1,5 +1,7 @@
 # Module release readiness
 
+Five empty wakes on 20 December matched distinct messages handled earlier. [Kit issue](https://github.com/winternewt/agent-seat-blueprints/issues/1448) verified open. Check queue timing again after the driver fix.
+
 ## 20 December · Production Statin response 0.2.1
 
 Production 68288a6d has 118 populated references across 35 sites. Of 741 SLCO1B1 pairs, 75 name *48 or *49 (450 lines). Nine defined names lack mappings. [PharmVar](https://www.pharmvar.org/gene/SLCO1B1) lists full and partial gene deletions, PV01732 and PV01734. CPIC flags both structural. Lite 92afbf7 loaded no deletion spans. Synthetic called observations at all sites for *1 as a single copy gave no match. Duplicating that surviving copy as homozygous gave Normal Function and five drug rows. The table maps *1/*48 to Decreased Function. This shows ambiguous inputs, with no estimate of frequency or finding about either genome. A paired *1/*5 control returned five rows and *1/*50 none.
