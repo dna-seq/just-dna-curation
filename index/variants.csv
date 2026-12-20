@@ -265,6 +265,7 @@ rs422068,vo2max,yes,B,yes,kept,B
 rs424012,skin_looks,no,,yes,added,A
 rs426203,big_five_personality_snps,no,,yes,added,B
 rs427731,big_five_personality_snps,yes,,yes,re-tiered,C
+rs428549,eyes_ears,no,,yes,added,B
 rs429358,coronary,yes,A,no,,
 rs429358,gut_liver_teeth,no,,yes,added,B
 rs429358,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -346,6 +347,7 @@ rs602546,big_five_personality_snps,no,,yes,added,A
 rs603424,lipidmetabolism,yes,B,yes,kept,B
 rs603646,lipidmetabolism,yes,B,yes,kept,B
 rs611805,big_five_personality_snps,no,,yes,added,B
+rs612969,eyes_ears,no,,yes,added,B
 rs613872,big_five_personality_snps,yes,,yes,re-tiered,C
 rs614197,lipidmetabolism,yes,B,yes,kept,B
 rs614987,sleep_rhythm_quirks,no,,yes,added,B
@@ -1201,6 +1203,7 @@ rs2269426,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2270431,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2270894,bodybuilding,no,,yes,added,B
 rs2272128,skin_looks,no,,yes,added,A
+rs2272744,eyes_ears,no,,yes,added,B
 rs2272848,big_five_personality_snps,no,,yes,added,B
 rs2273085,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2273668,lipidmetabolism,yes,B,yes,kept,B
@@ -2166,6 +2169,7 @@ rs6740731,coronary,yes,A,no,,
 rs6742078,gut_liver_teeth,no,,yes,added,A
 rs6745423,big_five_personality_snps,no,,yes,added,A
 rs6749170,gut_liver_teeth,no,,yes,added,B
+rs6753393,eyes_ears,no,,yes,added,B
 rs6754292,bodybuilding,no,,yes,added,B
 rs6756629,lipidmetabolism,yes,A,yes,re-tiered,B
 rs6759676,coronary,yes,B,no,,
@@ -2306,6 +2310,7 @@ rs7124681,big_five_personality_snps,no,,yes,added,B
 rs7127307,skin_looks,no,,yes,added,A
 rs7128071,big_five_personality_snps,yes,,yes,re-tiered,U
 rs7129320,bodybuilding,no,,yes,added,B
+rs7130190,eyes_ears,no,,yes,added,B
 rs7132057,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7132434,lipidmetabolism,yes,B,yes,kept,B
 rs7132513,sleep_rhythm_quirks,no,,yes,added,B
@@ -3077,6 +3082,7 @@ rs10851907,gut_liver_teeth,no,,yes,added,C
 rs10852238,coronary,yes,B,no,,
 rs10853981,lipidmetabolism,yes,A,yes,re-tiered,B
 rs10859996,skin_looks,no,,yes,added,B
+rs10862089,eyes_ears,no,,yes,added,B
 rs10862220,sleep_rhythm_quirks,no,,yes,added,B
 rs10864074,big_five_personality_snps,no,,yes,added,B
 rs10865954,sleep_rhythm_quirks,no,,yes,added,B

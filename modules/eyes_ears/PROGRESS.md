@@ -11,27 +11,29 @@ The curator's order of work for this module, and why that order.
   other nineteen loci are suggestive (P < 1e-6) and belong in the research queue by our own tiers. Its second trait,
   tinnitus-related distress, reached genome-wide significance nowhere. One tier-B row from a single cohort is not a
   section, so tinnitus is recorded here and not released. Revisit when a larger tinnitus GWAS appears.
-- **Vertigo: in progress.** Skuladottir 2021 (PMID 34620984) read 2026-12-20, its reading appended to the existing
-  note (corpus/pmid-34620984.md, q2 onward; q1 stays the heritability sentence of the 2026-12-16 reading).
-  Supplementary Data 1 is cached as pmid-34620984.supp-moesm4.txt and every row will quote its own line. **The six
-  rows are not written yet.** What the reading settled: 48,072 cases and 894,541 controls over Iceland, the UK, the
-  US and Finland, fixed-effect meta, GRCh38; tier B throughout, since the four datasets are the discovery; the
-  study's threshold is weighted by predicted functional impact, not a flat 5e-8, so rs10152563 (P 1.02e-8) and
-  rs7541515 (3.16e-8) pass a flat threshold but not the study's own and go to the research queue rather than into
-  rows; two of the six show between-dataset heterogeneity (rs428549 P-het 3.4e-4, rs10862089 0.0040, from
-  Supplementary Table 1 in the supplementary PDF) and all six stay significant under random effects; rs612969 runs
-  the other way in Finland alone; rs2272744 is a C/G pair at frequency 0.42 and needs strand_unconfirmed.
-  Heritability 0.12 (Iceland) to 0.23 (UK) for the vocabulary. Next: write the six rows, then corneal biomechanics. Otosclerosis is done (below). Each stands only if it stands on its own.
-  rs1200114 (Fuchs, ATP1B1) and rs1200108 (keratoconus) are near-proxies (r2 0.93) and stand as two rows, one per trait.
-- Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
-- Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
-- Research queue, corneal thickness' conditional signals (Supplementary Data 5): six whose random-effects P is not under 5e-8, results differing between ancestry groups (COL5A1 rs3124932, TTC41P rs117789382 and rs117995094, CERS3 rs58671886, ZNF469 rs28687756, COL6A2 rs386819406); two deletions whose letters differ from Ensembl's (rs398052472: TG/T printed, TT/T in Ensembl; rs201319128: TA/T printed, A/- in Ensembl, no European frequency).
-- Held: glaucoma's four X-chromosome loci (rs12846405, rs66819623, rs17146835, rs12013156), until a man's single copy can be shown (men were coded 0 or 2).
-- Held: two glaucoma indels, rs200621439 (study frequency 0.32, Ensembl 0.125: maybe another variant) and rs59101260 (a run of 18 A with 17 recorded lengths, often misread).
-- Held: keratoconus region 33 (20q13.31): Table 1 prints a chromosome 21 rs number for it, Supplementary Data 4 gives 20:55336460 (GRCh37); a row once its rs number and effect are sure.
-- Heritability of keratoconus: none found (the scout, ec05d339); the description says it is not known.
+- Next: corneal biomechanics (Simcoe 2020, PMID 32716492), then the held items below.
 
 ## Done
+
+- 2026-12-20, 6 rows (the curator's ear/vrows.py): vertigo, Skuladottir 2021 (corpus/pmid-34620984.md, the reading
+  appended at q2; q1 stays the 2026-12-16 heritability sentence), the six lead variants of Supplementary Data 1,
+  tier B in their own group, "Vertigo: the spinning feeling that comes from the balance organs". 48,072 cases and
+  894,541 controls over Iceland, the UK, the US and Finland, fixed-effect meta, GRCh38; odds ratio per copy.
+  Supplementary Data 1 is cached as pmid-34620984.supp-moesm4.txt and each row quotes its own line.
+
+  **The study's threshold is weighted by predicted functional impact, not a flat 5e-8**, so rs10152563 (P 1.02e-8)
+  and rs7541515 (3.16e-8) pass a flat threshold but not the study's own. They are quoted in the note and go to the
+  research queue: the study that found them does not count them, and neither do we.
+
+  Two of the six show significant between-dataset heterogeneity (rs428549, rs10862089); both rows say the four
+  groups did not agree closely on the size, and that the association holds when that is allowed for, since all six
+  stay significant under a random-effects model. rs612969 runs the other way in Finland alone and its row says so.
+  rs2272744 is a C/G pair at 0.42 and carries strand_unconfirmed.
+
+  Heritability 0.12–0.23, the Icelandic and UK estimates. All six pass `curate check rows` and `curate check
+  alleles`.
+
+- **Tinnitus: no section** (decided 2026-12-20, see above).
 
 - 2026-12-20, 27 rows (the curator's ear/oto.py): otosclerosis, Ramo 2023 (corpus/pmid-36653343.md), all 27
   genome-wide significant leads of Table 2, tier B in their own group, "Otosclerosis: a stiffened ear bone that dulls
