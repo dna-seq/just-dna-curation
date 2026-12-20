@@ -4,7 +4,7 @@
 
 | Module | Near-term promise | Current evidence | Release gap and stopping point |
 |---|---|---|---|
-| drug_response | High for users of covered drugs, behind Statin in readiness | [Plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398). Twelve test panels, no requirements yet. The [CYP2C19 rehearsal](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_clawbio_pgx_cyp2c19) covers four sites and 15 of 666 diplotypes in its snapshot. User yield unknown. | After the statin update, propose clopidogrel first. Curator to check complete allele definitions, three clinical contexts, conflicts and PharmGKB overlap. Review one resolved case, incomplete coverage, ambiguous phase and both genome reports. Defer the other panels. |
+| drug_response | High for users of covered drugs, behind Statin in readiness | [Plan](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652996398). Twelve test panels, no requirements yet. The [CYP2C19 rehearsal](https://module-polygon.just-dna.life/ui/#/m/test-sheep/test_clawbio_pgx_cyp2c19) covers four sites and 15 of 666 diplotypes in its snapshot. User yield unknown. | Assigned now. Curator to check all twelve panels against production PharmGKB 1.0.3 before writing rows. Keep test prefixes out of the name and title. Propose clopidogrel first if it adds value. Check complete allele definitions, three clinical contexts and conflicting claims. Review one resolved case, incomplete coverage, ambiguous phase and both genome reports. Defer the other panels. |
 
 ## 19 December · Lipid 3.0.4 cleared on Lite 83306d7
 
