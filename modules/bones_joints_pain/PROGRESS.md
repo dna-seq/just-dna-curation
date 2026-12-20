@@ -25,6 +25,19 @@ The curator's order of work for this module, and why that order.
     open the section by saying what frailty means there - slower, weaker, more tired, more likely to fall, not a
     hospital code. Settled; it needs nothing from Anton unless the evidence pushes back, and then with the
     evidence.
+  - **Osteoarthritis: a larger source than Boer 2021 exists** (the model-reviewer's plan review, 653227872):
+    Hatzikotoulas 2025, PMID 40205036, up to 489,975 cases and 1,472,094 controls. The scout's search missed it
+    because its title says "Translational genomics" and the filter read titles only; the scout is adding it and
+    checking its cohorts against Boer and the Million Veteran Program. Four rules for writing from it, taken as
+    given:
+    - prefer the matching direct analysis, joint-specific or any-site, over a combined one where both exist;
+    - **962 associations across analyses are not 962 rows.** The same signal counted once per analysis is one
+      finding; the row count follows independent signals, not table lines;
+    - compare Boer's corrected estimates allele by allele and endpoint by endpoint before calling anything new;
+    - replication stays unverified until both the cohorts and the direction match, however much we would like it.
+  - **The first release stays on joint disease and back pain** (same review). Other traits wait rather than
+    widening it.
+
   - **The thin traits ship thin and labelled, or not at all.** Back pain (Stanaway 2025), all-site fracture
     (Morris 2019, with Nethander 2022's five hip-fracture signals), trigger finger (Patel 2022), muscle weakness
     (Jones 2021) and falls (UK Biobank alone, APOE only in Smith 2023) each rest on one study. Each section says
