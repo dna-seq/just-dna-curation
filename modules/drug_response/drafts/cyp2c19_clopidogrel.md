@@ -75,28 +75,61 @@ versions of CYP2C19; the guideline names others it cannot see, including rare on
 drug on poorly. A result of no tested change found is exactly that, not a clean bill for the gene.
 It is carried on all three of the above.
 
-### Clopidogrel switched on usual or more (`*1/*17`), and more than usual (`*17/*17`)
+### Clopidogrel switched on usual or more (`*1/*17`)
 
 **For a heart attack or unstable chest pain, or a stent or balloon opening of a heart artery —
-either one on its own.** You carry a version of CYP2C19 that works at least as hard as the common
-one, so clopidogrel is expected to be switched on at the usual rate or faster. For this reason for
-the drug, the 2022 CPIC guideline's advice is the ordinary 75 mg a day, called strong, and it
+either one on its own.** Clopidogrel arrives switched off and your body has to switch it on;
+CYP2C19 does most of that work. You carry one version of CYP2C19 that works harder than the common
+one. Your body is expected to make the usual amount of active clopidogrel or more. For this reason
+for the drug, the 2022 CPIC guideline's advice is the ordinary 75 mg a day, called strong, and it
 records no higher bleeding risk with this result (q10 and the guideline's rapid and ultrarapid
 rows). Any change to what you take is your prescriber's to make.
 
-**For another heart or circulation reason, with neither a heart attack nor a procedure now.** You
-carry a version of CYP2C19 that works at least as hard as the common one, so clopidogrel is expected
-to be switched on at the usual rate or faster. For this reason for the drug the guideline gives **no
-advice at all** for your result, and says why in its own words: there are not enough data (q5). That
-is the guideline declining, not this module failing to find its advice, and nothing here says any
-drug would be better or worse for you. What you take is between you and your prescriber.
+**For another heart or circulation reason, with neither a heart attack nor a procedure now.**
+Clopidogrel arrives switched off and your body has to switch it on; CYP2C19 does most of that
+work. You carry one version of CYP2C19 that works harder than the common one. Your body is
+expected to make the usual amount of active clopidogrel or more. For this reason for the drug the
+guideline gives **no advice at all** for your result, and says why in its own words: there are not
+enough data (q5). That is the guideline declining, not this module failing to find its advice, and
+nothing here says any drug would be better or worse for you. What you take is between you and your
+prescriber.
 
-**For a stroke or mini-stroke, or a procedure on the arteries of the brain or neck.** You carry a
-version of CYP2C19 that works at least as hard as the common one, so clopidogrel is expected to be
-switched on at the usual rate or faster. For this reason for the drug the guideline gives **no
+**For a stroke or mini-stroke, or a procedure on the arteries of the brain or neck.** Clopidogrel
+arrives switched off and your body has to switch it on; CYP2C19 does most of that work. You carry
+one version of CYP2C19 that works harder than the common one. Your body is expected to make the
+usual amount of active clopidogrel or more. For this reason for the drug the guideline gives **no
 advice at all** for your result, again for want of data on outcomes and bleeding in this setting
 (q8). That is the guideline declining, not a missing answer here, and nothing in it says any drug
 would be better or worse for you. What you take is between you and your prescriber.
+
+### Clopidogrel switched on more than usual (`*17/*17`)
+
+**For a heart attack or unstable chest pain, or a stent or balloon opening of a heart artery —
+either one on its own.** Clopidogrel arrives switched off and your body has to switch it on;
+CYP2C19 does most of that work. Both of your copies carry a version of CYP2C19 that works harder
+than the common one. Your body is expected to make more active clopidogrel than usual. For this
+reason for the drug, the 2022 CPIC guideline's advice is the ordinary 75 mg a day, called strong,
+and it records no higher bleeding risk with this result (q10 and the guideline's rapid and
+ultrarapid rows). Any change to what you take is your prescriber's to make.
+
+**For another heart or circulation reason, with neither a heart attack nor a procedure now.**
+Clopidogrel arrives switched off and your body has to switch it on; CYP2C19 does most of that
+work. Both of your copies carry a version of CYP2C19 that works harder than the common one. Your
+body is expected to make more active clopidogrel than usual. For this reason for the drug the
+guideline gives **no advice at all** for your result, and says why in its own words: there are not
+enough data (q5). That is the guideline declining, not this module failing to find its advice, and
+nothing here says any drug would be better or worse for you. What you take is between you and your
+prescriber.
+
+**For a stroke or mini-stroke, or a procedure on the arteries of the brain or neck.** Clopidogrel
+arrives switched off and your body has to switch it on; CYP2C19 does most of that work. Both of
+your copies carry a version of CYP2C19 that works harder than the common one. Your body is
+expected to make more active clopidogrel than usual. For this reason for the drug the guideline
+gives **no advice at all** for your result, again for want of data on outcomes and bleeding in
+this setting (q8). That is the guideline declining, not a missing answer here, and nothing in it
+says any drug would be better or worse for you. What you take is between you and your prescriber.
+
+
 
 ### Clopidogrel switched on less than usual (`*1/*2`, `*1/*3`, `*1/*4`, `*17/*2`, `*17/*3`, `*17/*4`)
 
@@ -108,9 +141,8 @@ this reason for the drug, the 2022 CPIC guideline advises the prescriber against
 dose where that is possible, and names prasugrel and ticagrelor at their usual doses as alternatives
 where they are clinically suitable and nothing rules them out — prasugrel is not an option for
 someone who has had a stroke or mini-stroke. It calls this advice strong, raised from moderate in
-this version on the weight of outcome evidence (q11, q3, q4). Raising the clopidogrel dose is not
-the answer: the guideline states that the evidence does not support it on the strength of this gene
-(q9). This is worth raising with whoever prescribes it, before a procedure rather than after; the
+this version on the weight of outcome evidence (q11, q3, q4). This result alone does not justify a higher dose. Discuss any change
+with your prescriber (q9). This is worth raising with whoever prescribes it, before a procedure rather than after; the
 decision is theirs, and nothing here is a reason to change or stop a medicine on your own.
 
 **For another heart or circulation reason, with neither a heart attack nor a procedure now.** One of
@@ -127,7 +159,7 @@ and platelets stay more active while on it. For this reason for the drug, the gu
 prescriber consider a different platelet-blocking drug of the same class at its usual dose, where
 that is clinically suitable and nothing rules it out, and calls this advice moderate rather than
 strong; it notes that prasugrel is not an option for someone who has had a stroke or mini-stroke
-(q7, q13). Raising the clopidogrel dose is not the answer here either (q9). Worth raising with your
+(q7, q13). This result alone does not justify a higher dose. Discuss any change with your prescriber (q9). Worth raising with your
 prescriber, who decides what you take.
 
 ### Clopidogrel switched on much less (`*2/*2`, `*2/*3`, `*2/*4`, `*3/*3`, `*3/*4`, `*4/*4`)
@@ -162,10 +194,12 @@ for it here either (q9). Take this to whoever prescribes it; the decision is the
 
 ## Three things no row may say
 
-**Take more of it.** A reader told the drug is switched on less will reach for a bigger dose. The
-guideline rules that out: the evidence does not support raising the clopidogrel dose on the strength
-of this gene, and where both copies are affected raising it is not likely to produce enough effect
-(q9). Every conclusion for a reduced result carries that sentence. The guideline does leave one
+**Take more of it.** A reader told the drug is switched on less will reach for a bigger dose. Every
+conclusion for a reduced result therefore says that the result alone does not justify a higher dose
+and that any change is to be discussed with the prescriber. The evidence behind that line stays in
+the note rather than the row: the guideline does not support raising the dose on the strength of
+this gene, and where both copies are affected raising it is not likely to produce enough effect
+(q9). The guideline does leave one
 exception for an intermediate result where clopidogrel cannot be avoided, at a dose it names; that
 is a prescriber's judgement on a drug they are prescribing, so no row names that dose or suggests
 it. The only dose a row ever names is the ordinary one.
