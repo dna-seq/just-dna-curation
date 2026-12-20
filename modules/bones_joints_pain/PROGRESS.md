@@ -4,6 +4,20 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **Started 2026-12-20, osteoarthritis first.** Hatzikotoulas 2025 (PMID 40205036) fetched, full text cached. Two
+  facts from the first read that change how it must be curated, before any row:
+
+  - **The 962 associations are spread over eleven phenotype analyses**, not 962 places in the genome: 175 for
+    osteoarthritis at any site, 151 hip, 146 knee, 131 hip and/or knee, 136 for another, 14 hand, 7 finger, 5
+    thumb, 4 spine and so on. One signal counted once per analysis it reaches is one finding, exactly as the plan
+    review warned. The row count follows independent signals in the analysis a section reports, never the sum.
+  - **Its significance threshold is its own, P <= 1.3e-8**, not the module's 5e-8. A variant passing 5e-8 but not
+    the study's own threshold is not an association by the study that found it, and goes to the research queue, as
+    vertigo's two did in eyes_ears.
+
+  The per-variant tables are supplementary: the full text names only nine rs numbers. The literature plugin cannot
+  build a download pattern for this DOI suffix, so the supplement needs fetching another way before any row.
+
 - **Sources and section rules, settled 2026-12-20 before any row** (the scout's per-trait sweep e53d4bd6, the
   lead's direction 653226651). Written down so the first curation pass does not decide them again.
 
