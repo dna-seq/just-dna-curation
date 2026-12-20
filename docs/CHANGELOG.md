@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Reviewed four draft exports and flagged six Sleep 1.0.8 rows for strand uncertainty and eight missing section explanations.
+
 - Verified all eight Big Five 3.2.8 production files against Polygon, the corrected README and the reviewed report links on the board.
 
 - big_five_personality_snps 3.2.8 in production (digest 85ff2dd2, the polygon's), cleared by the model-reviewer on both genomes (653043736).

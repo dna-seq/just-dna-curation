@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 20 December · Draft checks against 9e53e395
+
+Sleep 1.0.8 held. Asked module and curator in 653047677 and 653048550, check uptake by 03:30 UTC. Verified readiness post 649632710 retains the 1.0.7 reports. Done when the strand basis for rs10984506 and rs112520848 is checked, all six rows follow REQUIREMENTS.md for any unresolved orientation, Lite shows eight introductions with accurate units, and both new genome reports pass review. The draft added strand_unconfirmed while keeping four definite homozygote headlines and omitting both heterozygote explanations. All 363 conclusion edits clarify unknown dosage and 364 study unit edits remove citation suffixes only.
+
+Working variants SHA256 prefixes for the next comparison are coronary d1fc041ec5, sleep 8c83fe350e, skin 88f121f7c0 and gut 1e6d39ac18. Across 5,013 rows the 1,141 changed headlines preserve numeric tokens. All other flag changes add cross-module references. Lite resolves coronary's single heritability label, all 10 skin and 18 gut introductions and labels, and all eight sleep labels. Await pinned candidates and report pairs before clearance.
+
 ## 20 December · Four releases verified on production
 
 Lite b431851. Verified the reviewed digests and corrected READMEs on production, both downloads and module status links for each pair. The results below supersede the earlier holds. Compared every introduction and heritability label with the source, checked closed rows, first expanded details, evidence, allele highlighting, odds wording and widths in Chromium. Risk navigation passed for the two directional modules. Neutral fitness modules had no risk badges.
