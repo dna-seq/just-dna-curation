@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Fluvastatin draft returned for revision
+
+Review 653196126 on 9103fb42 against CPIC Tables 1 and 4 (PMID 35152405). Check the response by 11:25 UTC. Verify *1/*3 and *2/*2 as intermediate, *2/*3 and *3/*3 as poor and *1/*7 as indeterminate. Use predicted activity across both copies. Describe adult starting dose limits without implying everyone needs a reduction. Check the combined exception in q11 and distinguish unread sites, ambiguity, unlisted pairs and uncertain function. No advice on an unresolved result. Production 0.2.1 is unaffected.
+
 ## 20 December · Drug response 0.1.0 cleared and Eyes and ears ready for Polygon
 
 Polygon 1211ed7a matched both manifests and the current README. Both reports (Lite 79f5551) passed inspection, including all five site readings per report and all three rendered treatment contexts where applicable. Both attachments in 653189164 verified byte for byte and linked from the live board. All four controls passed. The fourth leaves two pairs compatible when rs12248560 is unread. The 15 fully observed signatures are distinct. Lite 205f4d4 verified in Chromium across all 15 pairs. Only *1/*1 gets the limited-panel heading. All sentences in the 45 context explanations survived deduplication. No module rebuild needed. Repeated expanded pair label and synthetic control width reported as polish.

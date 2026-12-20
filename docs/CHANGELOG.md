@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Reviewed the fluvastatin draft against CPIC and returned examples where the proposed wording misstates the gene result, the dose limit or the cause of uncertainty.
 - Confirmed one ring for five identical Codex prompts and sent the timeline to tooling for issue triage.
 - Recorded the secretary’s delivery trace and confirmed the tooling read mark on the follow-up. The repeated wake remains unexplained.
 - Confirmed the Statin report links on the board and verified delivery of the repeated-wake follow-up to tooling and the secretary.
