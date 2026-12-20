@@ -104,10 +104,9 @@ studies:
   effect_size: -0.0711381
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal hysteresis per copy of the allele the table names; linear regression on
-    additive dosage
+    millimetres of mercury of corneal hysteresis per copy of the effect allele
   study_design: gwas
-  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
+  statistical_test: linear regression on additive dosage; conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q495
@@ -122,9 +121,9 @@ studies:
   effect_size: -0.0724
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal hysteresis per copy of the allele the table names
+    millimetres of mercury of corneal hysteresis per copy of the effect allele
   study_design: gwas
-  statistical_test: replication of the independent spots; Supplementary Table 7
+  statistical_test: linear regression on additive dosage; replication of the independent spots; Supplementary Table 7
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q255
@@ -140,10 +139,9 @@ studies:
   effect_size: -0.0743724
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the allele the table names; linear regression
-    on additive dosage
+    millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  statistical_test: linear regression on additive dosage; conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q712
@@ -158,7 +156,7 @@ studies:
   effect_size: -0.0856
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the allele the table names
+    millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: replication of the independent spots; Supplementary Table 8
+  statistical_test: linear regression on additive dosage; replication of the independent spots; Supplementary Table 8
   curator: claude-opus-5

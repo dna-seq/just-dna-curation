@@ -19,8 +19,7 @@ effect:
   effect_size: 0.1428
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
-    additive dosage in UK Biobank
+    millimetres of mercury of corneal resistance factor per copy of the effect allele
   effect_model: per_allele
   oriented_from: G
   direction: higher
@@ -79,10 +78,9 @@ studies:
   effect_size: 0.1428
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
-    additive dosage
+    millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  statistical_test: linear regression on additive dosage; conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q686
@@ -97,7 +95,7 @@ studies:
   effect_size: -0.0252
   effect_measure: beta
   effect_unit: >-
-    millimetres of mercury of corneal resistance factor per copy of the allele the table names
+    millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: replication of the independent spots; Supplementary Table 8
+  statistical_test: linear regression on additive dosage; replication of the independent spots; Supplementary Table 8
   curator: claude-opus-5
