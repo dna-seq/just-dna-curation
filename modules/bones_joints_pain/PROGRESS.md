@@ -50,6 +50,19 @@ The curator's order of work for this module, and why that order.
   The three replacement endpoints go to the research queue with the reason written down. `HIPKNEE` is a combined
   disease endpoint rather than surgery, and is out of this scope for overlap, not for that reason.
 
+  **What the 292 representatives look like, profiled before writing any text**, so the section's framing is set
+  by the data rather than by the first row read:
+
+  - **Every effect is small.** Odds ratios run from 0.854 to 1.21 — no spot here is a large effect, and none may
+    be written as one. That is the opposite shape to Fuchs in eyes_ears and the section must not borrow its tone.
+  - Effect allele frequencies span 0.017 to 0.980, so a reader's "less common version" is sometimes the one
+    almost everybody carries; each row says which, as eyes_ears' rows do.
+  - Case counts per signal run from 42,084 to 489,955 depending on the outcome, so the row names its own
+    sample rather than the paper's headline total.
+  - 17 of the 292 have between-cohort heterogeneity at P < 0.05, which those rows say.
+  - By consequence: 159 intronic, 54 intergenic, 22 downstream, 14 upstream — mostly regulatory, so no row may
+    imply the spot changes a protein.
+
 - **Sources and section rules, settled 2026-12-20 before any row** (the scout's per-trait sweep e53d4bd6, the
   lead's direction 653226651). Written down so the first curation pass does not decide them again.
 
