@@ -1,5 +1,18 @@
 # Module release readiness
 
+## 20 December · Four releases verified on production
+
+Lite b431851. Verified the reviewed digests and corrected READMEs on production, both downloads and module status links for each pair. The results below supersede the earlier holds. Compared every introduction and heritability label with the source, checked closed rows, first expanded details, evidence, allele highlighting, odds wording and widths in Chromium. Risk navigation passed for the two directional modules. Neutral fitness modules had no risk badges.
+
+| Reviewed HTMLs | Findings matched | Automated checks passed | Introductions per report |
+| --- | ---: | ---: | ---: |
+| [Thrombophilia 3.0.2](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653041175) | 402 | 1,625 | 7 |
+| [Lipid metabolism 3.0.6](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653041754) | 2,075 | 7,262 | 6 |
+| [Muscle and strength 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432) | 467 | 1,867 | 3 |
+| [VO₂max 3.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042602) | 285 | 1,085 | 4 |
+
+Big Five remains open. Verified all 17 introductions added at fb98a5c6 with Lite describe_groups. The first Worry description applied to only 13 of 42 variants. The other 29 concern being a worrier. Verified ce349091 on Polygon corrects both questions, covers the range of wellbeing measures and removes the unsupported age claim for loneliness. Both 03:37 CET reports still use the old description. [Requested fresh reports](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/653042506) from Lite by 03:10 UTC. Check each description and share directly openable HTMLs.
+
 ## 20 December · Big Five 3.2.8 and section introductions
 
 Verified Polygon Big Five 3.2.8 at beab65d0 (sha256:85ff2dd2b852c442ed385fa17711da32560f360b2fb172311e8dc44575aa5042). Compared all three Parquet file hashes per version and contents against 3.2.7. Only 279 category cells and six cross-module flags changed across 4,704 genotype rows. All 2,294 studies unchanged. Five revised titles pass.

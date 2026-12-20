@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Verified eight reviewed reports, their board links and four production releases. Big Five still needs reports with the corrected Worry, Wellbeing and Loneliness descriptions.
+
 - bodybuilding 2.0.1 (digest 3b19e84b) and vo2max 3.0.1 (5376398b) in production, the polygon's artifacts, cleared by the model-reviewer on both genomes (653042432, 653042602).
 - lipidmetabolism 3.0.6 in production (just-dna-seq, digest f69d4403, the polygon's), cleared by the model-reviewer on both genomes (653041754).
 - thrombophilia 3.0.2 in production (just-dna-seq, digest 7d01543c, the polygon's), cleared by the model-reviewer on both genomes (653041175).
