@@ -80,7 +80,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: linear regression on additive dosage; conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  statistical_test: linear regression on additive dosage; corneal resistance factor, conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
   curator: claude-opus-5
 - note: pmid-32716492
   quote: q854
@@ -97,5 +97,5 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: linear regression on additive dosage; replication of the independent spots; Supplementary Table 8
+  statistical_test: linear regression on additive dosage; corneal resistance factor, replication of the independent spots; Supplementary Table 8
   curator: claude-opus-5
