@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Matched 565 Eyes and ears findings and returned genotype wrapping and odds rounding to Lite. Verified the two remaining fluvastatin wording changes.
 - Verified the clean Eyes and ears republication against the original five compiled files and lifted the review hold.
 - Confirmed the Eyes and ears report runs are on hold until the test build excludes the compiler trace.
 - Verified the deletion and cohort labels in the Eyes and ears 0.2.0 test build. Checked the revised fluvastatin draft against five genotype examples.

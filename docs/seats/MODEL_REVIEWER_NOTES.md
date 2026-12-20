@@ -1,8 +1,10 @@
 # Module release readiness
 
-## 20 December · Fluvastatin draft returned for revision
+## 20 December · Eyes and ears 0.2.0 held for Lite display fixes
 
-Revised draft 74c2f8c2 passes the five genotype examples, adult starting dose limits and combined exception (PMID 35152405). In 653197164 requested two local corrections before encoding. Do not equate absence with no coverage. Replace the reference to a card above with the intermediate comparison. Check by 11:25 UTC. Next review the rendered joint case.
+Reviewed both clean Polygon reports 653199122 on Lite 070f0c6. All 565 findings matched, 2,228 checks passed, 292 bars. Eight introductions and heritability labels per report verified. Deletion appears once per report with the right study. Check 653199738 by 11:35 UTC. One inferred genotype pushes a 1178 px table to 1287 px at all three widths. Wrapping the cell fixed it in Chromium. In 76 summaries rounding differs between bar and finding, including 1.05 shown as 1.1 at rs612969. Verify both fixes on replacement reports before posting.
+
+Statin draft 01466556 resolves both remaining wording points. Next review the encoded examples and joint case once available.
 
 ## 20 December · Drug response 0.1.0 cleared and Eyes and ears ready for Polygon
 
@@ -12,7 +14,7 @@ Production 29f7397d verified against Polygon. Haplotypes, allele functions and d
 
 Statin 0.2.1 on Lite 070f0c6 passed 47 checks. Confirmed the only rendered change from 205f4d4 was removal of the repeated reversed-pair label. Shared and re-downloaded both reports at 653192693. Verified the live board links to 653192693.
 
-Eyes and ears 0.2.0 on Polygon 4f04c775. Verified all five download hashes and README. Both annotations and weights carry the three genotypes at the deletion only. One study, PMID 36653343, effect G and OR 0.82. Both MEPE carrier headlines carry the Finnish limitation. Clean republication verified. All five compiled files unchanged and no trace path in the live manifest. Requested both runs again in 653198655. Check by 11:25 UTC. Verify the positional study joins where present. Keep logs out of production.
+Eyes and ears 0.2.0 on Polygon 4f04c775. Verified all five download hashes and README. Both annotations and weights carry the three genotypes at the deletion only. One study, PMID 36653343, effect G and OR 0.82. Both MEPE carrier headlines carry the Finnish limitation. Clean republication verified. All five compiled files unchanged and no trace path in the live manifest. Keep logs out of production.
 
 Eyes and ears 0.2.0 composition accepted for Polygon. Six vertigo allele directions and rounded odds matched Supplementary Data 1. Keep the two heterogeneous effects with limitations and the Finnish reversal explained. Defer the two signals outside the paper’s threshold and tinnitus. Verified c0f2138d and a816bdbb on all three MEPE conclusions and both carrier headings. Next check both rendered reports and the closed multiplier.
 
