@@ -3,12 +3,11 @@ gene: PRKCA
 group: napping_lead
 trait: napping
 verdict: added
-verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
-  Data 1, pmid-33568662#q35; beta 0.00702449 for C, P 1.8e-08), added by the module's build (REQUIREMENTS, seed list). Replication
-  in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q36: beta 0.00356, P 0.00426, same direction, P < 0.05).
-  Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no weight
-  (scale none). The GRCh38 record lists more alleles (G/C/T); the row reads the two the study tested.
+verdict_reason: 'Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank
+  (Supplementary Data 1, pmid-33568662#q35; beta 0.00702449 for C, P 1.8e-08), added by the module''s build (REQUIREMENTS,
+  seed list). Replication in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q36: beta 0.00356, P 0.00426, same
+  direction, P < 0.05). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper''s own threshold was stricter, pmid-33568662#q12),
+  no weight (scale none). The GRCh38 record lists more alleles (G/C/T); the row reads the two the study tested.'
 tier:
   value: A
   cites:
@@ -28,32 +27,37 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "More napping: 2 C (+0.00702 points/copy)"
-  conclusion: >-
-    At this spot near the PRKCA gene you carry two copies of the C version. In a study of about 453,000 people, each
-    copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of a
-    step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
-    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
-    and health than by any single DNA spot, and this result says nothing useful about you on its own.
+  phenotype: 'Napping: possibly 2 C (+0.00702 points/copy)'
+  conclusion: 'At this spot near the PRKCA gene you carry two copies of the C version. In a study of about 453,000 people,
+    each copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of
+    a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
+    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own. Caution: C and G read
+    the same on either DNA strand, and both are common (42 % and 58 % of chromosomes in Europeans), so your file may name
+    the two versions the other way round from the study. That is why this result says "possibly": the count could be the
+    other way about.'
 - genotype: C/G
   state: neutral
-  phenotype: "More napping: 1 C (+0.00702 points/copy)"
-  conclusion: >-
-    At this spot near the PRKCA gene you carry one copy of the C version and one of the G version. In a study of about
-    453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the G version:
-    about 0.007 of a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less
-    common one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
-    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis.
+  phenotype: 'More napping: 1 C (+0.00702 points/copy)'
+  conclusion: 'At this spot near the PRKCA gene you carry one copy of the C version and one of the G version. In a study
+    of about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the G
+    version: about 0.007 of a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is
+    the less common one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age,
+    work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own.
+    Not a diagnosis. Caution: C and G read the same on either DNA strand, so your file may name the two versions the other
+    way round from the study. This result is the one that is unaffected: with one of each version it reads the same either
+    way, so it needs no "possibly".'
 - genotype: G/G
   state: neutral
-  phenotype: "Napping: 0 C copies"
-  conclusion: >-
-    At this spot near the PRKCA gene you carry two copies of the G version. In a study of about 453,000 people, each
-    copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of a
-    step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
-    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
-    and health than by any single DNA spot, and this result says nothing useful about you on its own.
+  phenotype: 'Napping: possibly 0 C copies'
+  conclusion: 'At this spot near the PRKCA gene you carry two copies of the G version. In a study of about 453,000 people,
+    each copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of
+    a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
+    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own. Caution: C and G read
+    the same on either DNA strand, and both are common (42 % and 58 % of chromosomes in Europeans), so your file may name
+    the two versions the other way round from the study. That is why this result says "possibly": the count could be the
+    other way about.'
 flags:
 - token: strand_unconfirmed
   cites:
