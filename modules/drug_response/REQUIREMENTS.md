@@ -106,6 +106,15 @@ G the panel reads is the common allele: 0.931 in 1000 Genomes Europeans and 0.95
 Where rs3758581 is not called, the only haplotype this panel can still prove is `*2`, which rests on rs4244285 alone.
 Everything else is unknown, and unknown is what the report must say.
 
+The format carries the switch for this: `haplotypes.csv`'s `requires_callable`, which just-dna-format 0.11 reads as
+"prove the position was callable before reading the absence of the allele as reference" (the module seat, 653158104).
+The panel as pulled leaves it empty on all eight lines, and empty says nothing rather than False. It belongs on every
+CYP2C19 line, not only the rs3758581 ones: an uncalled rs4244285 must not read as "no `*2`" either.
+
+**Setting the flag is not the same as honouring it.** The flag is an instruction to whatever resolves the genotype,
+and a resolver that ignores it reports a guessed `*1` from a panel that asked it not to. Control 1 below is what
+tells the two apart, so it is read before production and not after.
+
 ### The four controls
 
 1. **rs3758581 not called, the other four called.** Expected: the module names which calls it can still support and
