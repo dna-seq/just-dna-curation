@@ -69,28 +69,25 @@ No overlap of any kind: CYP1A2, CYP2C9, CYP2D6, UGT1A1 (pharmgkb names UGT1A1 bu
 six CES1 ones above: a different gene and a different claim. So the clopidogrel–CYP2C19 rows repeat nothing in
 production, and each row's reason says so in those terms.
 
-## Blocked: this module cannot be exported in the row format as it stands
+## The format landed; the fifteen clopidogrel rows are written
 
-`curate export drug_response` refuses — the module has no `seed/`, and none can be made, because `curate seed` copies
-`spec/variants.csv` and `spec/studies.csv` and a star-allele panel has neither. The twelve panels are
-`diplotypes.csv`, `haplotypes.csv` and `allele_function.csv`: a claim keyed on a **pair** of alleles.
+The blocker recorded here on 2026-12-20 is gone. The lead landed the diplotype row on main (1d5b5c8f, 7936acca):
+`curate check rows` reads a row keyed on a gene, an allele pair and a clinical context; `curate seed` takes a panel
+spec's `diplotypes.csv`, `haplotypes.csv` and `allele_function.csv`; `curate export` writes one `diplotypes.csv` line
+per context and carries the other two tables byte for byte. `docs/FORMATS.md` holds the shape.
 
-The row format in `docs/FORMATS.md` is one row per variant, its genotypes the copies of one allele at one site. It
-cannot hold a CPIC recommendation, because CPIC keys the recommendation on the diplotype and the indication, not on a
-site. Writing the first release as five per-site rows instead would produce exactly what this module's REQUIREMENTS
-forbid: a one-site answer that reads like the whole one, with no way to say what `*2/*17` means.
+All fifteen CYP2C19 clopidogrel pairs are now rows, three contexts each, forty-five exported lines: the five
+phenotypes CPIC calls over the five alleles the panel reads. Every strength matches the panel line for line — strong
+for all three indications only at `*1/*1`; strong, none, moderate for every intermediate pair; strong, moderate,
+moderate for every poor one; and strong, none, none for the two increased-function pairs. `curate check rows
+drug_response` passes on all fifteen (92 checks), and the note's nineteen quotes are all located verbatim.
 
-So the evidence work for the first release is done to the edge of the format, and the rows wait on code the curator
-seat does not own. What is needed, stated as the module needs it rather than as an implementation:
+Two of the lead's corrections are kept, and both were right. `phenotype_call.phenotype` holds the CPIC term, not the
+reader's headline: it exports to the panel's phenotype column, and the plain words belong in each context's headline.
+And with a seed in place `verdict: added` is wrong for a pair the panel already holds, so all fifteen read `kept`.
 
-1. `curate seed` and `curate export` to carry a module whose spec is diplotype tables, writing back the panel's own
-   tables rather than `variants.csv`.
-2. A curated row that keys on a gene, an allele pair and a clinical context, carrying the headline, the conclusion,
-   the tier, the citation and the reason, as a variant row does for a site.
-3. `curate check rows` to read such a row against the module's `vocab.yaml` and the corpus, as it does now.
-
-Filed to the lead 2026-12-20. Until it lands, the module's curation is the requirements, the inventory, the overlap
-comparison above and the drafted row text — all of which are independent of the format.
+What still waits on the module seat: `drug_response` has no `spec/` yet, so `curate seed` and `curate export` cannot
+run here. The rows are checked but not exported.
 
 ## Done
 
