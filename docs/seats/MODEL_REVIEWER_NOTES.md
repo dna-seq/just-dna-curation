@@ -2,7 +2,7 @@
 
 ## 20 December · Compiler 0.12 rebuilds
 
-Lite e6ea747 hides weak_evidence, selection_on_same_data, overlapping_signal and ancestry_specific in the Technical details flag field. These occurred in 320 archived cells across VO2max, bodybuilding, lipids, coronary and thrombophilia. Asked Lite for wording (653334569, reply by 20:45 UTC). Check _axis_text with each token and inspect both reports for retained warnings.
+Lite e6ea747 hides weak_evidence, selection_on_same_data, overlapping_signal and ancestry_specific in the Technical details flag field. These occurred in 320 archived cells across VO2max, bodybuilding, lipids, coronary and thrombophilia. Asked Lite for wording (653334569, reply by 20:45 UTC). Tested _axis_text at f4d3962. Weak evidence and selection warnings render. Still empty for overlapping_signal (45 lipid cells) and ancestry_specific (four thrombophilia, two coronary). Follow-up 653334999, same reply time. Recheck both and inspect rebuilt reports for retained warnings.
 
 Checked archived HTML for both genomes for 13 production versions, excluding Longevity Map 3.0.1. In nine modules 591 Flags cells contain at least one of locus_overlap, strand_unconfirmed, weak_evidence, selection_on_same_data, overlapping_signal, dosage_model_poor or ancestry_specific. VO2max accounts for 257. Module identifiers counted separately, including gut_liver_teeth in Statin. Asked Lite to translate warnings and display names. Check expanded details on every rebuilt pair, preserving all evidence limitations.
 
