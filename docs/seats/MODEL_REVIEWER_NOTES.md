@@ -1,10 +1,18 @@
 # Module release readiness
 
+## 20 December · Production Statin response 0.2.1
+
+Production 68288a6d has 118 populated references across 35 sites. Of 741 SLCO1B1 pairs, 75 name *48 or *49 (450 lines). Nine defined names lack mappings. [PharmVar](https://www.pharmvar.org/gene/SLCO1B1) lists full and partial gene deletions, PV01732 and PV01734. CPIC flags both structural. Lite 92afbf7 loaded no deletion spans. Synthetic called observations at all sites for *1 as a single copy gave no match. Duplicating that surviving copy as homozygous gave Normal Function and five drug rows. The table maps *1/*48 to Decreased Function. This shows ambiguous inputs, with no estimate of frequency or finding about either genome. A paired *1/*5 control returned five rows and *1/*50 none.
+
+Readiness post 651955446 verified. Check 653235513 and 653235809 by 13:20 UTC for the board and visible copy-number limitation before advice. Verify in rendered reports. On future panels check reachable pairs and invisible events separately.
+
 ## 20 December · Statin response draft display
 
-Checked a3377bc1. The 2,850 CYP2C9 mappings agree with seed activity sums. All 666 fluvastatin rows have the expected recommendation strength and anchor. The other 2,184 pairs have no drug advice. Seed haplotypes omit *6 and *25, affecting 149 mapped pairs including 71 with drug rows. Eighteen defined names lack mappings. Module confirmed both gaps. At most 595 drug rows have both names defined. Check 653231370 by 13:15 UTC for separate missing-definition and unpaired controls with observed sites, plus a matched positive control.
+**Hold.** Module reports 12 sites still missing references after enrichment ([upstream](https://github.com/dna-seq/just-module-creator/issues/9)). CPIC sequence locations 948046 and 948023 agree with the curator on *6 and *25 deletion events. Normalization remains open. Actual export at 7128a0cc refused five SLCO1B1 labels without reader text. Check 653235115 by 13:20 UTC and rerun after correction.
 
-Approved the four generic explanations in b3138079 for encoding. Revision 00946a27 added a false negative claim for *1/*9 and *9/*9. Both contain rs2256871 G and predict usual activity. Check 653232741 by 13:15 UTC. Verify the corrected text alongside a known indeterminate result and preserve drug-specific advice in the resolved case. Lite 92afbf7 displayed the lay explanation and preserved details on the earlier scratch CYP2C19 panel. The concise field appeared when a second section enabled the opening summary. Its normal label still needs the test limitation in that view. Verify these on the actual compiled CYP2C9 module, including an indeterminate call without advice.
+Checked a3377bc1. The 2,850 CYP2C9 mappings agree with seed activity sums. All 666 fluvastatin rows have the expected recommendation strength and anchor. The other 2,184 pairs have no drug advice. Seed haplotypes omit *6 and *25, affecting 149 mapped pairs including 71 with drug rows. Eighteen defined names lack mappings. Module confirmed both gaps. At most 595 drug rows have both names defined. After the reference fix check 653231370 for separate missing-definition and unpaired controls with observed sites, plus a matched positive control.
+
+Approved the four generic explanations in b3138079 for encoding. Revision 00946a27 added a false negative claim for *1/*9 and *9/*9. Both contain rs2256871 G and predict usual activity. Accepted the correction in 868a3731. Verify the corrected text alongside a known indeterminate result and preserve drug-specific advice in the resolved case. Lite 92afbf7 displayed the lay explanation and preserved details on the earlier scratch CYP2C19 panel. The concise field appeared when a second section enabled the opening summary. Its normal label still needs the test limitation in that view. Verify these on the actual compiled CYP2C9 module, including an indeterminate call without advice.
 
 ## 20 December · Bones, joints and pain source review
 
