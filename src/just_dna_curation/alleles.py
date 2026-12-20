@@ -17,7 +17,7 @@ from typing import Callable
 
 import yaml
 
-from .check import Finding, Kind, module_names
+from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
 ENSEMBL_BATCH = "https://rest.ensembl.org/variation/homo_sapiens?pops=1"  # POST {"ids": [...]}, at most 200
@@ -163,6 +163,43 @@ def row_findings(row: dict, rec: dict | None, module: str, path: Path) -> list[F
     return out
 
 
+def panel_lines(module_dir: Path) -> list[tuple[str, str, str, str, Path]]:
+    """Every (gene, haplotype, rsid, file) a panel's haplotype table defines, for the alleles a diplotype row names.
+
+    A diplotype row carries no rsid, so `check_alleles` had nothing to look up and answered `no_record` for every one
+    of them — correctly unknown, and useless (curator, 653157777). The sites are in the panel's own `haplotypes.csv`:
+    each line names the haplotype, the site by rsid, and the base that defines it there. Those are checkable against
+    the same Ensembl records every variant row is checked against."""
+    for d in ("seed", "spec"):
+        hap = module_dir / d / "haplotypes.csv"
+        if hap.is_file():
+            with hap.open(encoding="utf-8", newline="") as fh:
+                return [((r.get("gene") or "").strip(), (r.get("haplotype_name") or "").strip(),
+                         (r.get("rsid") or "").strip(), (r.get("allele") or "").strip(), hap)
+                        for r in csv.DictReader(fh) if (r.get("rsid") or "").strip()]
+    return []
+
+
+def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict | None, module: str,
+                       path: Path) -> list[Finding]:
+    """One haplotype line against its site's GRCh38 record (None: unknown)."""
+    where = f"{gene} {name} {rsid}"
+    if rec is None:
+        return [Finding(Kind.NO_RECORD, module, path, where, f"no GRCh38 record could be read: unknown")]
+    out = [Finding(Kind.ROW, module, path, where)]
+    if not allele:
+        return out  # a line naming no base claims nothing about the site; the panel check reads its reference
+    if allele in set(rec["alleles"]):
+        return out
+    if len(allele) == 1 and allele.translate(COMPLEMENT) in set(rec["alleles"]):
+        out.append(Finding(Kind.RULE, module, path, where, f"the defining base {allele} is printed on the reverse "
+                           f"strand: the record holds {allele.translate(COMPLEMENT)} ({'/'.join(rec['alleles'])})"))
+    else:
+        out.append(Finding(Kind.RULE, module, path, where,
+                           f"the defining base {allele} is not in the record ({'/'.join(rec['alleles'])})"))
+    return out
+
+
 def seed_rows(module_dir: Path, curated: set[str]) -> list[tuple[dict, Path]]:
     """The frozen seed's variants no row replaces, each as the fields the check reads: its genotypes, its effect allele,
     and its flags (the seed's `strand_ambiguous` read as `strand_unconfirmed`). The path names the seed line's rsid."""
@@ -198,16 +235,33 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
     names = sorted(set(modules)) if modules else module_names(root)
     seeds = {n: seed_rows(modules_dir / n, {p.stem for p in (modules_dir / n / "rows").glob("*.yaml")})
              for n in names if seed and (modules_dir / n).is_dir()}
-    prefetch([p.stem for n in names for p in (modules_dir / n / "rows").glob("*.yaml")]
-             + [r["rsid"] for rows in seeds.values() for r, _ in rows], cache, post)
+    # a panel module's sites: the alleles its diplotype rows name, read from haplotypes.csv rather than from the rows,
+    # which carry no rsid of their own
+    panels = {n: panel_lines(modules_dir / n) for n in names if (modules_dir / n).is_dir()}
+    prefetch([p.stem for n in names for p in (modules_dir / n / "rows").glob("*.yaml") if RSID.match(p.stem)]
+             + [r["rsid"] for rows in seeds.values() for r, _ in rows]
+             + sorted({r[2] for lines in panels.values() for r in lines}), cache, post)
     for name in names:
         d = modules_dir / name
         if not d.is_dir():
             findings.append(Finding(Kind.NO_MODULE, name, d, "", "no such module"))
             continue
+        wanted: set[tuple[str, str]] = set()  # (gene, haplotype) a diplotype row of this module names
         for path in sorted((d / "rows").glob("*.yaml")):
             row = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            dip = row.get("diplotype")
+            if isinstance(dip, dict):  # a diplotype row is checked through its alleles' sites, below
+                gene = str(dip.get("gene") or "")
+                wanted |= {(gene, str(dip.get(k) or "")) for k in ("haplotype_a", "haplotype_b")}
+                findings.append(Finding(Kind.ROW, name, path))
+                continue
             findings += row_findings(row, record(str(row.get("rsid", path.stem)), cache, get), name, path)
+        seen: set[tuple[str, str, str]] = set()
+        for gene, hap, rsid, allele, hap_path in panels.get(name, []):
+            if (gene, hap) not in wanted or (gene, hap, rsid) in seen:
+                continue
+            seen.add((gene, hap, rsid))
+            findings += haplotype_findings(gene, hap, rsid, allele, record(rsid, cache, get), name, hap_path)
         for row, path in seeds.get(name, []):
             findings += row_findings(row, record(row["rsid"], cache, get), name, path)
     return findings

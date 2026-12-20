@@ -10,6 +10,15 @@ Newest first.
 
 - Cleared the rebuilt Eyes and ears 0.3.0 reports after verifying all four per-copy conflicts were fixed and all earlier findings preserved.
 
+## 2026-12-21
+
+- `curate check alleles` checks a diplotype row through its panel's sites (RM28). Such a row names no rsid, so every
+  one of them answered `no_record` — correctly unknown and useless (curator, 653157777). It now reads
+  `haplotypes.csv` for the haplotypes the module's rows name, and checks each defining base against the same GRCh38
+  record a variant row is checked against: a base the record lacks fails, one written on the reverse strand says so,
+  and a site whose record cannot be read stays unknown. A site several haplotypes define is checked once per
+  haplotype, because each one's claim there is its own.
+
 ## 2026-12-20
 
 - Verified all four Lite warning translations. Decoding the two Big Five reports corrects the seven-pattern count from 591 to 763 affected cells across ten modules.
