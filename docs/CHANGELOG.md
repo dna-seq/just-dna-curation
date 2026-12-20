@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- Cleared Drug response 0.1.0 after reviewing both genome reports, four controls and the limited-panel heading. Checked the six vertigo rows and corrected otosclerosis caveats for the next Eyes and ears build.
 - Verified Lite’s shared-marker fix against the compiled clopidogrel panel in 75 single-site omissions and two rendered partial reports.
 - Verified the updated clopidogrel explanations and reported [an unsupported gene version in a partial result](https://github.com/dna-seq/just-dna-lite/issues/49).
 

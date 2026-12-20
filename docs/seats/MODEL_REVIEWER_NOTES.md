@@ -1,12 +1,12 @@
 # Module release readiness
 
-## 20 December · Partial result fixed in Lite 79f5551
+## 20 December · Drug response 0.1.0 cleared and Eyes and ears ready for Polygon
 
-Rechecked Polygon 1211ed7a through Lite d5bf5ce. All sentences from the 45 curated conclusions remain in their corresponding synthetic reports after deduplication. Context labels expanded and the empty disclosure is gone. Keep the 15 generic mappings in the data (653184959). The normal result heading still needs a limited-panel qualifier.
+Polygon 1211ed7a matched both manifests and the current README. Both reports (Lite 79f5551) passed inspection, including all five site readings per report and all three rendered treatment contexts where applicable. Both attachments in 653189164 verified byte for byte and linked from the live board. All four controls passed. The fourth leaves two pairs compatible when rs12248560 is unread. The 15 fully observed signatures are distinct. Lite 205f4d4 verified in Chromium across all 15 pairs. Only *1/*1 gets the limited-panel heading. All sentences in the 45 context explanations survived deduplication. No module rebuild needed. Repeated expanded pair label and synthetic control width reported as polish.
 
-[Lite issue 49](https://github.com/dna-seq/just-dna-lite/issues/49) verified fixed against Polygon 1211ed7a. All 75 single-site omissions withheld unsupported results and the two partial HTMLs correctly distinguish shared markers. Lite confirmed the four controls and two genome reports are next, plus refreshed Statin reports (653186892). Check the limited-panel heading proposal in 653187394 by 11:00 UTC. Keep the CPIC labels consistent across mappings and drug rows.
+By 11:10 UTC check publication, live digest, README, board and manuscript follow-up. Statin reports still await the Lite refresh. Keep the 15 generic mappings in the data.
 
-Eyes and ears fd496710 corrected the Finland-only wording but still says three pooled where UKBB is NA. Recheck 653187005 by 11:00 UTC, including the closed headline.
+Eyes and ears 0.2.0 composition accepted for Polygon. Six vertigo allele directions and rounded odds matched Supplementary Data 1. Keep the two heterogeneous effects with limitations and the Finnish reversal explained. Defer the two signals outside the paper’s threshold and tinnitus. Verified c0f2138d and a816bdbb on all three MEPE conclusions and both carrier headings. Next check both rendered reports and the closed multiplier.
 
 ## 20 December · Repeated wake
 
