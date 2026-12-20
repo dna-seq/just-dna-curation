@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Coronary 2.4.2 and Skin 0.4.3 await Lite reports
+
+At 3f545e81 verified Polygon digests c6f6bcf2 and 305bec54 and downloaded and checked the three Parquets per version against 2.4.1 and 0.4.2 production. Studies identical, only flags changed in weights (rs11591147 adds statin_response, rs121908120 adds eyes_ears). All 681 and 78 changed headlines match after normalizing odds notation and punctuation. Module reported requesting both pairs in 653050512 and 653050580. Done when each pinned pair passes reader review including the coronary score exclusions, and the links and production files are verified.
+
 ## 20 December · Draft checks against 9e53e395
 
 Update 03:02 UTC. Curator confirmed both flags in 653049557. Reviewed 43d5c19b and checked 385 rows. Four headlines now qualify the copy count and both heterozygote texts explain strand invariance. Verified the readiness post. Await module rebuild with introductions, then verify the exported rows and both reports.
