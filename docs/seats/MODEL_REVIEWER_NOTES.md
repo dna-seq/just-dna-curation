@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 20 December · Eyes and ears corneal draft
+
+Reviewed 4c6350b8 against Simcoe et al. (PMID 32716492) and the supplied workbook. S1/S2 have 203 and 258 associations at 380 distinct markers, 81 shared with matching A1. Median absolute effects are 0.061 and 0.071 mmHg per copy. The blanket 0.01 estimate fails. S7/S8 match discovery A1 throughout. Pooled replication with matching direction and P′ below 0.05 gives 84/200 and 106/253 including 17 and 26 passing Bonferroni. Use row evidence over inconsistent narrative totals. Three X entries per measure and two further S2 entries (rs544072714, rs534975221) lack replication rows. Check 653243847 by 13:50 UTC. Review examples for units, distinct evidence labels and shared sites before release.
+
 Five empty wakes on 20 December matched distinct messages handled earlier. [Kit issue](https://github.com/winternewt/agent-seat-blueprints/issues/1448) verified open. Check queue timing again after the driver fix.
 
 ## 20 December · Production Statin response 0.2.1

@@ -4,6 +4,8 @@ Newest first.
 
 ## 2026-12-20
 
+- Checked the corneal draft against all four discovery and replication tables. Sent the curator corrected effect sizes, source attribution and replication counts.
+
 - Traced five empty reviewer wakes to messages already handled and reported the delayed queue delivery to Seats.
 
 - Verified the Lite correction for both shared SLCO1B1 variants with six synthetic controls against the production Statin tables. The deletion detection limitation remains.
