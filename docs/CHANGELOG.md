@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- bodybuilding 2.0.1 (digest 3b19e84b) and vo2max 3.0.1 (5376398b) in production, the polygon's artifacts, cleared by the model-reviewer on both genomes (653042432, 653042602).
 - lipidmetabolism 3.0.6 in production (just-dna-seq, digest f69d4403, the polygon's), cleared by the model-reviewer on both genomes (653041754).
 - thrombophilia 3.0.2 in production (just-dna-seq, digest 7d01543c, the polygon's), cleared by the model-reviewer on both genomes (653041175).
 - Headlines write an odds or hazard ratio as its multiple, "1.08× odds/copy" and "0.11× risk", never "OR" or "HR": the generator and the export's seed headlines write it so, and `curate check rows` fails a headline naming OR or HR. The printed-number check reads the multiple (not a p-value's "× 10"), and checks hazard ratios too (Anton: "do you fucking really think that users understand what OR acronym is").
