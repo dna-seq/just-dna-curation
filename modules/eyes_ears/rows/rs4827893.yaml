@@ -1,0 +1,86 @@
+rsid: rs4827893
+gene: DRP2
+group: corneal_biomechanics_lead
+trait: corneal_resistance_factor
+verdict: added
+verdict_reason: >-
+  An independently associated spot of Simcoe 2020 for corneal resistance factor, Supplementary Table 2
+  (pmid-32716492#q461): the table prints C at frequency 0.794462, beta 0.0455638 mmHg per copy, standard error
+  0.0076906, P 1.6e-09, in UK Biobank. Written here for the less common G, beta -0.0456. Not among the spots
+  re-tested in EPIC-Norfolk and TwinsUK (Supplementary Table 8), so its replication is unknown rather than failed:
+  tier B. No weight. Gene: the nearest one the table names, a label.
+tier:
+  value: B
+  cites:
+  - pmid-32716492#q461
+effect:
+  effect_allele: G
+  effect_size: -0.0456
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
+    additive dosage in UK Biobank
+  effect_model: per_allele
+  oriented_from: C
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-32716492#q461
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Corneal stiffness 2 G (−0.0456 mmHg/copy)'
+  conclusion: >-
+    At this spot near the DRP2 gene you carry two copies of the G version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
+    strongly it resists changing shape. In UK Biobank each copy of the G version went with −0.0456 millimetres of
+    mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye pressure reading, where most
+    adults sit near 11. It was not among the spots re-tested in the other two groups of people, so nothing is
+    known about whether it holds up elsewhere; that is not the same as its having failed. The G version is the
+    less common one here, on about 21 % of chromosomes. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Corneal stiffness 1 G (−0.0456 mmHg/copy)'
+  conclusion: >-
+    At this spot near the DRP2 gene you carry one copy of the G version and one of the C version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    resistance factor is how strongly it resists changing shape. In UK Biobank each copy of the G version went
+    with −0.0456 millimetres of mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye
+    pressure reading, where most adults sit near 11. It was not among the spots re-tested in the other two groups
+    of people, so nothing is known about whether it holds up elsewhere; that is not the same as its having failed.
+    The G version is the less common one here, on about 21 % of chromosomes. This is an average difference between
+    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
+    directly in seconds.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Corneal stiffness: 0 G copies'
+  conclusion: >-
+    At this spot near the DRP2 gene you carry two copies of the C version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal resistance factor is how
+    strongly it resists changing shape. In UK Biobank each copy of the G version went with −0.0456 millimetres of
+    mercury of corneal resistance factor (P = 1.6e-09) — the same unit as an eye pressure reading, where most
+    adults sit near 11. It was not among the spots re-tested in the other two groups of people, so nothing is
+    known about whether it holds up elsewhere; that is not the same as its having failed. The G version is the
+    less common one here, on about 21 % of chromosomes. This is an average difference between groups: it cannot
+    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+studies:
+- note: pmid-32716492
+  quote: q461
+  role: anchor
+  trait: corneal_resistance_factor
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.6e-09
+  p_value_num: 1.6e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0456
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
+    additive dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  curator: claude-opus-5

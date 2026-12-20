@@ -11,36 +11,6 @@ The curator's order of work for this module, and why that order.
   other nineteen loci are suggestive (P < 1e-6) and belong in the research queue by our own tiers. Its second trait,
   tinnitus-related distress, reached genome-wide significance nowhere. One tier-B row from a single cohort is not a
   section, so tinnitus is recorded here and not released. Revisit when a larger tinnitus GWAS appears.
-- **Corneal biomechanics: approved and unblocked (2026-12-20).** Anton answered desk 230 in the chat — "Yes,
-  corneal reporting is fine" — and did the step it named as his: he uploaded the study's supplementary spreadsheet,
-  the file that had defeated the direct download, the literature plugin, headless Chromium and Europe PMC. His
-  answer is relayed onto the desk question so it closes on his words.
-
-  The data is cached and locatable at `pmid-32716492.supp-data.txt`: Table S1 holds 203 independently associated
-  spots for corneal hysteresis and Table S2 holds 258 for corneal resistance factor, each with region, position,
-  rs number, nearest gene, effect allele, frequency, imputation info, beta, standard error and P. The "region"
-  column groups SNPs in one associated block, so **the row unit is the independent SNP and never the region**, and
-  these are conditional results, which is the right unit rather than every genome-wide hit in a block. Positions
-  are GRCh37 and must be lifted.
-
-  **A real replication exists, and I had it wrong at first.** Tables S7 and S8 are not UK Biobank columns: they are
-  the same independent SNPs re-tested in **EPIC-Norfolk and TwinsUK**, cohorts outside the discovery, with their
-  own beta, standard error and P beside the discovery's. So tier A is available on this module's own standard,
-  P < 0.05 with the same allele and direction, variant by variant, rather than every row sitting at B.
-
-  The .docx that came with the files is the UK Biobank Eye and Vision Consortium membership list, not a guide to
-  the tables; the sheet captions inside the spreadsheet are the guide.
-
-  **The two measures share 81 of their spots**, measured from the tables: 203 independent spots for corneal
-  hysteresis and 258 for corneal resistance factor, 380 distinct variants between them. So this is one section
-  (the requirements' default, which Anton approved), and a shared spot gets **one row, not two**: the row keeps the
-  measure it is written for, gains the other's study, and carries `locus_overlap:` — the treatment rs1200108 and
-  rs1200114 already got for keratoconus and Fuchs. Writing 461 rows for 380 variants would show a reader the same
-  spot twice under two names few of them know.
-
-  Still to settle: the section's opening line on what each measure is, which goes to Anton before it ships, since
-  these are the two measures he warned could confuse a reader. The scout has the heritability
-  ready (1e927d77). Nothing from the supplement is committed: it is a publisher's file and rows cite it.
 - Next: the held items below, once the module's ear traits have shipped.
 - Research queue, glaucoma, Lo Faro 2024: CCDC13 rs6442057, ZFP91-CNTF rs12361770 and MYO1B rs77136907 fell below genome-wide significance once IGGC and GGLAD were added (P 6.2e-8, 1.7e-6, 2.8e-6); F5 rs1469837390 dropped once FinnGen was left out. Its sex-specific loci (Table S4, S5) are low-frequency and unreplicated.
 - Held: corneal thickness' four insertions or deletions printed without an rs number in Supplementary Data 4 (GRCh37): each sits in a repeat run with several recorded lengths (Ensembl GRCh37 overlap, 2026-12-19), so no rs number and letters can be pinned: FNDC3B 3:171992317 (TCTCT run), RABGEF1 7:66262284 (poly-T, rs34557764 has five lengths), FOXO1 13:41112152 (ATA repeat), ETS2 21:40195541 (G/GT printed, poly-T rs11422952 with six lengths). Same reason as glaucoma's rs59101260.
@@ -58,6 +28,27 @@ The curator's order of work for this module, and why that order.
 - Heritability of keratoconus: none found (the scout, ec05d339); the description says it is not known.
 
 ## Done
+
+- 2026-12-20, 380 rows (the curator's cb/cb_rows.py): corneal biomechanics, Simcoe 2020 (corpus/pmid-32716492.md,
+  the reading appended at q2; q1 stays the 2026-12-16 heritability sentence), in their own group, "How the cornea
+  responds to an air puff". Anton approved the section (desk 230) and sent the supplement that no automatic route
+  could fetch; its 914 table lines are quoted in the note and every row cites its own.
+
+  **380 rows for 461 associations**, because 81 spots lead both measures: one row per site, carrying both
+  measurements, each with its own replication label. 17 of those 81 replicate differently for the two measures, so
+  a single label on the row would have been wrong for one of its numbers.
+
+  Replication is EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank: 84 of 200 hysteresis spots and 106 of
+  253 resistance-factor spots reach P < 0.05 with the same direction (tier A by the module's rule), of which 17 and
+  26 survive the study's own correction, which each row says. Eight associations over seven sites were never
+  tested there and are tier B saying so, since an untested spot is not a failed one.
+
+  Effects are millimetres of mercury per copy, the same unit as an eye pressure reading. No blanket "a hundredth
+  of a unit": the median absolute effect is 0.06056 and 0.07101, the largest 1.042 and 1.142, and each row prints
+  its own. The section's opening text is `drafts/corneal_biomechanics.md`, cleared by the model-reviewer.
+
+  Heritability 0.77 for hysteresis (Carbonaro 2008, twins); none found for resistance factor, which the section
+  says. Nothing from the publisher's supplement is committed.
 
 - 2026-12-20, 6 rows (the curator's ear/vrows.py): vertigo, Skuladottir 2021 (corpus/pmid-34620984.md, the reading
   appended at q2; q1 stays the 2026-12-16 heritability sentence), the six lead variants of Supplementary Data 1,

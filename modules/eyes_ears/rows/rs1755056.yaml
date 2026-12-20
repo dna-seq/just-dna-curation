@@ -1,0 +1,103 @@
+rsid: rs1755056
+gene: RUNX2
+group: corneal_biomechanics_lead
+trait: corneal_hysteresis
+verdict: added
+verdict_reason: >-
+  An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1 (pmid-32716492#q78):
+  the table prints C at frequency 0.652173, beta -0.050074 mmHg per copy, standard error 0.00732699, P 1.1e-12, in
+  UK Biobank. Written here for the less common A, beta 0.0501. Re-tested in EPIC-Norfolk and TwinsUK pooled,
+  independent of UK Biobank (pmid-32716492#q539): beta 0.0018, P 0.9442, not supported: tier B. No weight. Gene: the
+  nearest one the table names, a label.
+tier:
+  value: B
+  cites:
+  - pmid-32716492#q78
+  - pmid-32716492#q539
+effect:
+  effect_allele: A
+  effect_size: 0.0501
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage in UK Biobank
+  effect_model: per_allele
+  oriented_from: C
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32716492#q78
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Corneal cushioning 2 A (+0.0501 mmHg/copy)'
+  conclusion: >-
+    At this spot near the RUNX2 gene you carry two copies of the A version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the A version went with +0.0501 millimetres of mercury of
+    corneal hysteresis (P = 1.1e-12) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The A version is the less common one here, on about 35 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Corneal cushioning 1 A (+0.0501 mmHg/copy)'
+  conclusion: >-
+    At this spot near the RUNX2 gene you carry one copy of the A version and one of the C version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the A version went with +0.0501
+    millimetres of mercury of corneal hysteresis (P = 1.1e-12) — the same unit as an eye pressure reading, where
+    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not
+    hold up there, so it is less certain. The A version is the less common one here, on about 35 % of chromosomes.
+    This is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Corneal cushioning: 0 A copies'
+  conclusion: >-
+    At this spot near the RUNX2 gene you carry two copies of the C version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the A version went with +0.0501 millimetres of mercury of
+    corneal hysteresis (P = 1.1e-12) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The A version is the less common one here, on about 35 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds.
+studies:
+- note: pmid-32716492
+  quote: q78
+  role: anchor
+  trait: corneal_hysteresis
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 1.1e-12
+  p_value_num: 1.1e-12
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0501
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q539
+  role: replication
+  trait: corneal_hysteresis
+  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
+  ancestry:
+  - EUR
+  p_value: 0.9442
+  p_value_num: 0.9442
+  effect_allele: C
+  effect_size: 0.0018
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the allele the table names
+  study_design: gwas
+  statistical_test: replication of the independent spots; Supplementary Table 7
+  curator: claude-opus-5

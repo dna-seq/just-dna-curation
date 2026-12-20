@@ -1,96 +1,126 @@
 rsid: rs1931656
-gene: LINC02542
-group: corneal_thickness_joint
-trait: corneal_thickness
+gene: IBTK
+group: corneal_biomechanics_lead
+trait: corneal_hysteresis
 verdict: added
 verdict_reason: >-
-  A further independent signal of Choquet 2020's conditional and joint analysis for central corneal thickness, Supplementary
-  Data 5 (pmid-32528159#q158): A against T, joint beta 2.7597 µm, P 7.297e-31 (random effects 2.7597, P 7.297e-31; I² 0 %),
-  across 4 ancestry groups; A1 at frequency 0.4557 in GERA non-Hispanic whites (pmid-32528159#q174). Genome-wide significant
-  only in the combined analysis, with no replication sample: tier B. No weight. Gene: the paper's locus name ("LINC02542"),
-  a label.
+  An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1 (pmid-32716492#q81):
+  the table prints A at frequency 0.455408, beta 0.0429875 mmHg per copy, standard error 0.00697957, P 5.4e-11, in
+  UK Biobank. Re-tested in EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank (pmid-32716492#q542): beta
+  -0.0303, P 0.2018, not supported: tier B. Also an independent spot for corneal resistance factor (beta 0.0645769
+  mmHg per copy for A, P 7.4e-21), whose replication there is unsupported: both measurements are kept on this one
+  row, each with its own replication, and the site is counted once. No weight. Gene: the nearest one the table
+  names, a label.
 tier:
   value: B
   cites:
-  - pmid-32528159#q158
-  - pmid-32528159#q151
+  - pmid-32716492#q81
+  - pmid-32716492#q542
 effect:
   effect_allele: A
-  effect_size: 2.76
+  effect_size: 0.043
   effect_measure: beta
   effect_unit: >-
-    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
-    of additive dosage effects
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage in UK Biobank
   effect_model: per_allele
   direction: higher
   weight_scale: none
   cites:
-  - pmid-32528159#q158
-  - pmid-32528159#q174
-  - pmid-32528159#q153
-  - pmid-32528159#q4
+  - pmid-32716492#q81
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Corneal thickness: strand unresolved'
+  phenotype: 'Corneal cushioning 2 A (+0.043 mmHg/copy)'
   conclusion: >-
-    At this spot near the LINC02542 gene you carry two copies of the A version. The cornea is the clear front of the eye,
-    about 550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of
-    44,039 people of several ancestries, once that one was allowed for, each copy of the A version went with a cornea 2.76
-    micrometres thicker (P = 7.3e-31). It was found only with all the groups of people combined, so it still needs confirming.
-    The A version is the less common one, on about 46 % of chromosomes in White Americans. Caution: A and T read the same
-    on either DNA strand, so your file may name these two versions the other way round from the study, and no direction is
-    given for you. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and
-    keratoconus, but this is not a diagnosis: an eye specialist measures the thickness directly.
-- genotype: A/T
+    At this spot near the IBTK gene you carry two copies of the A version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the A version went with +0.043 millimetres of mercury of
+    corneal hysteresis (P = 5.4e-11) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The A version is the less common one here, on about 46 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0646
+    millimetres of mercury per copy of the same version.
+- genotype: A/C
   state: neutral
-  phenotype: 'Corneal thickness: strand unresolved'
+  phenotype: 'Corneal cushioning 1 A (+0.043 mmHg/copy)'
   conclusion: >-
-    At this spot near the LINC02542 gene you carry one copy of the A version and one of the T version. The cornea is the clear
-    front of the eye, about 550 micrometres (half a millimetre) thick. This region holds another signal, reported separately;
-    in a study of 44,039 people of several ancestries, once that one was allowed for, each copy of the A version went with
-    a cornea 2.76 micrometres thicker (P = 7.3e-31). It was found only with all the groups of people combined, so it still
-    needs confirming. The A version is the less common one, on about 46 % of chromosomes in White Americans. Caution: A and
-    T read the same on either DNA strand, so your file may name these two versions the other way round from the study, and
-    no direction is given for you. One spot moves the thickness by far less than people differ. A thin cornea is more common
-    in glaucoma and keratoconus, but this is not a diagnosis: an eye specialist measures the thickness directly.
-- genotype: T/T
+    At this spot near the IBTK gene you carry one copy of the A version and one of the C version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the A version went with +0.043
+    millimetres of mercury of corneal hysteresis (P = 5.4e-11) — the same unit as an eye pressure reading, where
+    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not
+    hold up there, so it is less certain. The A version is the less common one here, on about 46 % of chromosomes.
+    This is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
+    factor, by +0.0646 millimetres of mercury per copy of the same version.
+- genotype: C/C
   state: neutral
-  phenotype: 'Corneal thickness: strand unresolved'
+  phenotype: 'Corneal cushioning: 0 A copies'
   conclusion: >-
-    At this spot near the LINC02542 gene you carry two copies of the T version. The cornea is the clear front of the eye,
-    about 550 micrometres (half a millimetre) thick. This region holds another signal, reported separately; in a study of
-    44,039 people of several ancestries, once that one was allowed for, each copy of the A version went with a cornea 2.76
-    micrometres thicker (P = 7.3e-31). It was found only with all the groups of people combined, so it still needs confirming.
-    The A version is the less common one, on about 46 % of chromosomes in White Americans. Caution: A and T read the same
-    on either DNA strand, so your file may name these two versions the other way round from the study, and no direction is
-    given for you. One spot moves the thickness by far less than people differ. A thin cornea is more common in glaucoma and
-    keratoconus, but this is not a diagnosis: an eye specialist measures the thickness directly.
-flags:
-- token: strand_unconfirmed
+    At this spot near the IBTK gene you carry two copies of the C version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the A version went with +0.043 millimetres of mercury of
+    corneal hysteresis (P = 5.4e-11) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The A version is the less common one here, on about 46 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0646
+    millimetres of mercury per copy of the same version.
 studies:
-- note: pmid-32528159
-  quote: q158
+- note: pmid-32716492
+  quote: q81
   role: anchor
-  trait: corneal_thickness
-  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  trait: corneal_hysteresis
+  population: UK Biobank, European ancestry
   ancestry:
-  - AFR
-  - AMR
-  - EAS
   - EUR
-  p_value: '7.297e-31'
-  p_value_num: 7.297e-31
+  p_value: 5.4e-11
+  p_value_num: 5.4e-11
   stat_significance: significant
   effect_allele: A
-  effect_size: 2.7597
+  effect_size: 0.043
   effect_measure: beta
   effect_unit: >-
-    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
-    of additive dosage effects
-  study_design: gwas_meta_analysis
-  statistical_test: >-
-    conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5
-  sample_size: 44039
-  sample_unit: individuals
-  curator: claude-opus-5-5
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q542
+  role: replication
+  trait: corneal_hysteresis
+  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
+  ancestry:
+  - EUR
+  p_value: 0.2018
+  p_value_num: 0.2018
+  effect_allele: A
+  effect_size: -0.0303
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the allele the table names
+  study_design: gwas
+  statistical_test: replication of the independent spots; Supplementary Table 7
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q310
+  role: other
+  trait: corneal_resistance_factor
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 7.4e-21
+  p_value_num: 7.4e-21
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0646
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
+    additive dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  curator: claude-opus-5

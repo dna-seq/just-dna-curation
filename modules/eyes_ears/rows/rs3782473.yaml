@@ -1,88 +1,127 @@
 rsid: rs3782473
 gene: GALNT6
-group: keratoconus_lead
-trait: keratoconus
+group: corneal_biomechanics_lead
+trait: corneal_hysteresis
 verdict: added
 verdict_reason: >-
-  The lead of a genome-wide significant region of Hardcastle 2021 for keratoconus, Table 1, 12q13.13 (pmid-33649486#q27):
-  T against C, log odds ratio 0.172 (SE 0.028), P 6.60E−10, 4,669 cases and 116,547 controls; OR exp(0.172) = 1.19, computed;
-  written here for the less common C, 0.84. Replication: the lead itself was not tested in a separate sample: tier B. Frequency:
-  1000 Genomes Europeans, Ensembl's record. No weight. Gene: the nearest the paper names for the region, a label.
+  An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1
+  (pmid-32716492#q137): the table prints T at frequency 0.764294, beta -0.0538178 mmHg per copy, standard error
+  0.00814271, P 3.6e-11, in UK Biobank. Written here for the less common C, beta 0.0538. Re-tested in EPIC-Norfolk
+  and TwinsUK pooled, independent of UK Biobank (pmid-32716492#q598): beta -0.0043, P 0.8753, not supported: tier B.
+  Also an independent spot for corneal resistance factor (beta -0.0710558 mmHg per copy for T, P 2.4e-16), whose
+  replication there is unsupported: both measurements are kept on this one row, each with its own replication, and
+  the site is counted once. No weight. Gene: the nearest one the table names, a label.
 tier:
   value: B
   cites:
-  - pmid-33649486#q27
-  - pmid-33649486#q5
+  - pmid-32716492#q137
+  - pmid-32716492#q598
 effect:
   effect_allele: C
-  effect_size: 0.84
-  effect_measure: OR
+  effect_size: 0.0538
+  effect_measure: beta
   effect_unit: >-
-    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage in UK Biobank
   effect_model: per_allele
   oriented_from: T
-  direction: lower
+  direction: higher
   weight_scale: none
   cites:
-  - pmid-33649486#q27
-  - pmid-33649486#q2
-  - pmid-33649486#q4
+  - pmid-32716492#q137
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Lower keratoconus odds: 2 C (×0.84/copy)'
+  phenotype: 'Corneal cushioning 2 C (+0.0538 mmHg/copy)'
   conclusion: >-
-    At this spot near the GALNT6 gene you carry two copies of the C version. In keratoconus the cornea, the clear front of
-    the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a study of 4,669 people
-    with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version went with 0.84
-    times the odds of keratoconus (P = 6.6e-10); above 1 means higher odds, below 1 lower. It has not yet been tested on its
-    own in a separate group, so it is less certain. The C version is the less common one in Europeans, on about 28 % of chromosomes.
-    Keratoconus is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis: an eye specialist
-    finds it by scanning the shape of the cornea.
+    At this spot near the GALNT6 gene you carry two copies of the C version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the C version went with +0.0538 millimetres of mercury of
+    corneal hysteresis (P = 3.6e-11) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The C version is the less common one here, on about 24 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0711
+    millimetres of mercury per copy of the same version.
 - genotype: C/T
   state: neutral
-  phenotype: 'Lower keratoconus odds: 1 C (×0.84/copy)'
+  phenotype: 'Corneal cushioning 1 C (+0.0538 mmHg/copy)'
   conclusion: >-
-    At this spot near the GALNT6 gene you carry one copy of the C version and one of the T version. In keratoconus the cornea,
-    the clear front of the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a
-    study of 4,669 people with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version
-    went with 0.84 times the odds of keratoconus (P = 6.6e-10); above 1 means higher odds, below 1 lower. It has not yet been
-    tested on its own in a separate group, so it is less certain. The C version is the less common one in Europeans, on about
-    28 % of chromosomes. Keratoconus is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis:
-    an eye specialist finds it by scanning the shape of the cornea.
+    At this spot near the GALNT6 gene you carry one copy of the C version and one of the T version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the C version went with +0.0538
+    millimetres of mercury of corneal hysteresis (P = 3.6e-11) — the same unit as an eye pressure reading, where
+    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not
+    hold up there, so it is less certain. The C version is the less common one here, on about 24 % of chromosomes.
+    This is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
+    factor, by +0.0711 millimetres of mercury per copy of the same version.
 - genotype: T/T
   state: neutral
-  phenotype: 'Keratoconus odds: 0 C copies'
+  phenotype: 'Corneal cushioning: 0 C copies'
   conclusion: >-
-    At this spot near the GALNT6 gene you carry two copies of the T version. In keratoconus the cornea, the clear front of
-    the eye, thins and bulges into a cone, mostly in teenagers and young adults, and blurs sight. In a study of 4,669 people
-    with it and 116,547 without, of European, South Asian and African ancestry, each copy of the C version went with 0.84
-    times the odds of keratoconus (P = 6.6e-10); above 1 means higher odds, below 1 lower. It has not yet been tested on its
-    own in a separate group, so it is less certain. The C version is the less common one in Europeans, on about 28 % of chromosomes.
-    Keratoconus is uncommon, so even raised odds leave most carriers without it. This is not a diagnosis: an eye specialist
-    finds it by scanning the shape of the cornea.
+    At this spot near the GALNT6 gene you carry two copies of the T version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the C version went with +0.0538 millimetres of mercury of
+    corneal hysteresis (P = 3.6e-11) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and did not hold up there, so it is
+    less certain. The C version is the less common one here, on about 24 % of chromosomes. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0711
+    millimetres of mercury per copy of the same version.
 studies:
-- note: pmid-33649486
-  quote: q27
+- note: pmid-32716492
+  quote: q137
   role: anchor
-  trait: keratoconus
-  population: 'Hardcastle 2021 final meta-analysis: European, South Asian and African ancestry'
+  trait: corneal_hysteresis
+  population: UK Biobank, European ancestry
   ancestry:
-  - AFR
   - EUR
-  - SAS
-  p_value: 6.60E−10
-  p_value_num: 6.6e-10
+  p_value: 3.6e-11
+  p_value_num: 3.6e-11
   stat_significance: significant
-  effect_allele: T
-  effect_size: 1.188
-  effect_measure: OR
+  effect_allele: C
+  effect_size: 0.0538
+  effect_measure: beta
   effect_unit: >-
-    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
-  study_design: gwas_meta_analysis
-  statistical_test: >-
-    Firth or logistic regression on allele dosage per cohort, fixed-effect inverse-variance meta-analysis; Table 1
-  sample_size: 121216
-  sample_unit: individuals
-  n_cases: 4669
-  curator: claude-opus-5-5
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q598
+  role: replication
+  trait: corneal_hysteresis
+  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
+  ancestry:
+  - EUR
+  p_value: 0.8753
+  p_value_num: 0.8753
+  effect_allele: T
+  effect_size: -0.0043
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the allele the table names
+  study_design: gwas
+  statistical_test: replication of the independent spots; Supplementary Table 7
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q377
+  role: other
+  trait: corneal_resistance_factor
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.4e-16
+  p_value_num: 2.4e-16
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0711
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
+    additive dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  curator: claude-opus-5

@@ -7,6 +7,8 @@ traits:
   glaucoma: MONDO_0005338          # open-angle glaucoma (MONDO; EFO_0004190 is obsolete, replaced by it); Gharahkhani 2021
   corneal_thickness: EFO_0005213   # central corneal thickness (EFO); Choquet 2020, micrometres
   keratoconus: MONDO_0015486       # keratoconus (MONDO; EFO_0004223 is obsolete); Hardcastle 2021
+  corneal_hysteresis: EFO_0010066         # corneal hysteresis (EFO); Simcoe 2020
+  corneal_resistance_factor: EFO_0010067  # corneal resistance factor (EFO); Simcoe 2020
   vertigo: HP_0002321             # vertigo (HP; MONDO_0000102 is obsolete with no successor); Skuladottir 2021
   otosclerosis: MONDO_0005349      # otosclerosis (MONDO; EFO_0004213 is obsolete, replaced by it); Ramo 2023
 
@@ -27,6 +29,7 @@ groups:   # one per trait, so the export's category names it
   glaucoma_gbmi: {method: gwas-lead, category: "Glaucoma (open-angle), further loci from biobanks worldwide", source: "Lo Faro 2024, PMID 38382466, Table 1"}
   otosclerosis_lead: {method: gwas-lead, category: "Otosclerosis: a stiffened ear bone that dulls hearing", source: "Ramo 2023, PMID 36653343, Table 2"}
   vertigo_lead: {method: gwas-lead, category: "Vertigo: the spinning feeling that comes from the balance organs", source: "Skuladottir 2021, PMID 34620984, Supplementary Data 1"}
+  corneal_biomechanics_lead: {method: gwas-lead, category: "How the cornea responds to an air puff", source: "Simcoe 2020, PMID 32716492, Supplementary Tables S1 and S2 (independent spots), S7 and S8 (replication in EPIC-Norfolk and TwinsUK)"}
 
 directions: [higher, lower, unknown]   # the odds of the condition, or a thicker or thinner cornea
 orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that is the other one); direction says whether it goes with higher or lower odds of the condition"
@@ -35,7 +38,7 @@ weight_scales:
   none:
     compute: none
     groups: [fuchs_lead, glaucoma_lead, corneal_thickness_lead, keratoconus_lead, corneal_thickness_joint, glaucoma_gbmi,
-             otosclerosis_lead, vertigo_lead]
+             otosclerosis_lead, vertigo_lead, corneal_biomechanics_lead]
 
 significance:
   significant: 5.0e-8
@@ -53,5 +56,6 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "open-angle glaucoma", kind: "family", value: "0.17–0.81", cites: ["pmid-31229521#q1"], groups: [glaucoma_lead, glaucoma_gbmi], note: "range across the studies in a systematic review; no pooled figure in its abstract"}
   - {trait: "otosclerosis", kind: "snp", value: "0.15–0.27", cites: ["pmid-36653343#q1"], groups: [otosclerosis_lead], note: "the span across the three methods the study used, which disagree on where in the range it falls"}
   - {trait: "vertigo", kind: "snp", value: "0.12–0.23", cites: ["pmid-34620984#q1"], groups: [vertigo_lead], note: "0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in"}
+  - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-18439682#q1"], groups: [corneal_biomechanics_lead], note: "95% confidence interval 0.70-0.82 (Carbonaro 2008, twins); no figure was found for corneal resistance factor, so the section gives this one for hysteresis alone and says so"}
 heritability_unknown:   # groups with no figure, and why (scout)
   keratoconus_lead: "no twin, family or common-variant estimate found for keratoconus"

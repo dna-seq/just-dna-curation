@@ -1,0 +1,128 @@
+rsid: rs77542162
+gene: ABCA6
+group: corneal_biomechanics_lead
+trait: corneal_hysteresis
+verdict: added
+verdict_reason: >-
+  An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1
+  (pmid-32716492#q175): the table prints A at frequency 0.977495, beta -0.395667 mmHg per copy, standard error
+  0.0232932, P 6.7e-66, in UK Biobank. Written here for the less common G, beta 0.3957. Re-tested in EPIC-Norfolk
+  and TwinsUK pooled, independent of UK Biobank (pmid-32716492#q636): beta -0.4842, P 2.723e-09, same direction and
+  surviving the study's own correction: tier A. Also an independent spot for corneal resistance factor (beta
+  -0.471067 mmHg per copy for A, P 2.2e-78), whose replication there is corrected: both measurements are kept on
+  this one row, each with its own replication, and the site is counted once. No weight. Gene: the nearest one the
+  table names, a label.
+tier:
+  value: A
+  cites:
+  - pmid-32716492#q175
+  - pmid-32716492#q636
+effect:
+  effect_allele: G
+  effect_size: 0.3957
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage in UK Biobank
+  effect_model: per_allele
+  oriented_from: A
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-32716492#q175
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Corneal cushioning 2 G (+0.3957 mmHg/copy)'
+  conclusion: >-
+    At this spot near the ABCA6 gene you carry two copies of the G version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the G version went with +0.3957 millimetres of mercury of
+    corneal hysteresis (P = 6.7e-66) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
+    survive the study's own stricter test. The G version is the less common one here, on about 2 % of chromosomes.
+    This is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
+    factor, by +0.4711 millimetres of mercury per copy of the same version.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Corneal cushioning 1 G (+0.3957 mmHg/copy)'
+  conclusion: >-
+    At this spot near the ABCA6 gene you carry one copy of the G version and one of the A version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the G version went with +0.3957
+    millimetres of mercury of corneal hysteresis (P = 6.7e-66) — the same unit as an eye pressure reading, where
+    most adults sit near 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
+    there strongly enough to survive the study's own stricter test. The G version is the less common one here, on
+    about 2 % of chromosomes. This is an average difference between groups: it cannot tell you your own
+    measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The same spot also
+    moves corneal resistance factor, by +0.4711 millimetres of mercury per copy of the same version.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Corneal cushioning: 0 G copies'
+  conclusion: >-
+    At this spot near the ABCA6 gene you carry two copies of the A version. The cornea is the clear front of your
+    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
+    that energy it soaks up. In UK Biobank each copy of the G version went with +0.3957 millimetres of mercury of
+    corneal hysteresis (P = 6.7e-66) — the same unit as an eye pressure reading, where most adults sit near 11. It
+    was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up there strongly enough to
+    survive the study's own stricter test. The G version is the less common one here, on about 2 % of chromosomes.
+    This is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds. The same spot also moves corneal resistance
+    factor, by +0.4711 millimetres of mercury per copy of the same version.
+studies:
+- note: pmid-32716492
+  quote: q175
+  role: anchor
+  trait: corneal_hysteresis
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 6.7e-66
+  p_value_num: 6.7e-66
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.3957
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the effect allele; linear regression on additive
+    dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 1
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q636
+  role: replication
+  trait: corneal_hysteresis
+  population: EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank
+  ancestry:
+  - EUR
+  p_value: 2.723e-09
+  p_value_num: 2.723e-09
+  effect_allele: A
+  effect_size: -0.4842
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal hysteresis per copy of the allele the table names
+  study_design: gwas
+  statistical_test: replication of the independent spots; Supplementary Table 7
+  curator: claude-opus-5
+- note: pmid-32716492
+  quote: q432
+  role: other
+  trait: corneal_resistance_factor
+  population: UK Biobank, European ancestry
+  ancestry:
+  - EUR
+  p_value: 2.2e-78
+  p_value_num: 2.2e-78
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.4711
+  effect_measure: beta
+  effect_unit: >-
+    millimetres of mercury of corneal resistance factor per copy of the effect allele; linear regression on
+    additive dosage
+  study_design: gwas
+  statistical_test: conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  curator: claude-opus-5
