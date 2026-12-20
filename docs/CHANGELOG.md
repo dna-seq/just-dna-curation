@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-20
 
+- big_five_personality_snps 3.2.8 on the polygon (digest 85ff2dd2, V7 4704/4704) from 4e45800d: section names are the trait alone, no "(earlier studies)".
 - Verified the revised clopidogrel plan and flagged an example that incorrectly required both acute coronary syndrome and a stent.
 
 - bodybuilding 2.0.1 (digest 3b19e84b, V7 732/732) and vo2max 3.0.1 (5376398b, V7 456/456) on the polygon from 871f08dc: odds written out, no OR in any text; also_in flags refreshed. Lipid 3.0.6 README: the further-spots introduction no longer calls them smaller studies.
