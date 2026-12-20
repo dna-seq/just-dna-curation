@@ -58,6 +58,16 @@ Tiers: S, an effect that matters on its own; A, genome-wide significant and repl
 sample; B, genome-wide significant in one study; C, not genome-wide significant for these clots; D, null or
 contradicted.
 
+## How heritable is it
+
+Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
+how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+
+| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Venous thromboembolism (clots in the veins) | about 52 % (a family study, people without known cancer) | no figure read yet | Moderate: about half of the differences are not from genes |
+| Inherited thrombophilia, clotting brake deficiency | does not apply: single strong variants, each counted on its own | | A blood test confirms them |
+
 ## Read rows, not a sum
 
 Some signals are carried by more than one row (ABO by rs8176719, rs2519093 and rs635634), marked

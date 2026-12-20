@@ -6,6 +6,15 @@ linked to a slightly higher, slightly lower or typical chance, compared with peo
 common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
 
+## How heritable is it
+
+Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
+how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+
+| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (Million Veteran Program, four ancestry groups) | Moderate: genes count, but blood pressure, cholesterol, smoking and diabetes are what a doctor measures and treats |
+
 ## What changed in 2.4.1 (whole-genome scores)
 
 The module now names three published polygenic scores for coronary artery disease, which add up about a million or more

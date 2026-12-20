@@ -39,6 +39,20 @@ trait.
 - **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
 
+## How heritable is it
+
+Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
+how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+
+| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Eye colour | no figure read yet | 53 % explained by the study's 112 lead spots (TwinsUK) | High: DNA predicts eye colour well |
+| Skin colour (East Asian) | no figure read yet | 23 to 24 % | Moderate |
+| Acne | up to 85 % (an upper value from twin studies) | about 9 % | Low: these spots see little of it |
+| Atopic dermatitis (eczema) | about 80 % | about 6 % | Low: these spots see little of it |
+| Melanoma | 43 to 73 % (Nordic twins, about 58 % at the centre) | no figure read yet | Sun exposure, moles and skin type matter; a skin check finds it |
+| Skin colour (European), tanning, hair colour, red hair, hand eczema | no figure read yet | no figure read yet | |
+
 ## What changed in 0.4.2
 
 - **Headlines give the direction, not a coefficient.** Where a study measured its trait in standard deviations or on its

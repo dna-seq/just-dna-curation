@@ -10,6 +10,16 @@ more. Not a diagnosis, not a psychological assessment.
 Curated in just-dna-curation from `modules/big_five_personality_snps/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
 
+## How heritable is it
+
+Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
+how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+
+| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Personality (each of the five traits) | about 40 % (twin and family studies alone: 40 to 60 %) | 5 to 9 % (agreeableness lowest, extraversion highest) | Low: these spots see a small part of what genes do, and more than half of the differences are not from genes |
+| Loneliness, mood instability, wellbeing, worry (earlier studies) | no figure read yet | no figure read yet | Read as research only |
+
 ## What changed in 3.2.7
 
 - **One wrong allele fixed.** rs4269101 listed A and T, but the two versions people carry are G and T, so carriers of G got

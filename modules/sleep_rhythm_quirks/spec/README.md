@@ -47,6 +47,20 @@ trait, read from the study's own tables:
 Left out (REQUIREMENTS, Decisions): REM sleep behaviour disorder (offered to brain_ageing), bitter taste (the taste
 module), the Ebbinghaus illusion (its one study is paywalled; https://github.com/longevity-genie/desk/issues/117's default).
 
+## How heritable is it
+
+Twin and family studies say how much genes matter for a trait at all. Common DNA spots, the kind this module reads, say
+how much of it a test like this can see. Where that share is low, a DNA result says little about you.
+
+| Trait | Genes at all (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Napping | 65 % (twins) | about 12 % | Low: these spots see a small part |
+| Insomnia | 22 to 25 % (family studies) | about 17 % | Low: most of the differences are not from genes |
+| Walking pace | no figure read yet | about 13 % (9 % once body weight is allowed for) | Low |
+| Beat synchronization | no figure read yet | 13 to 16 % | Low |
+| Reaction time variability | 28 to 50 % (twins) | 3 % | Very low: a DNA result says very little |
+| Left-handedness, ambidexterity, restless legs | no figure read yet | no figure read yet | |
+
 ## No weights
 
 The module carries **no per-variant weights** (its vocabulary's one scale is `none`): each row shows the direction of
