@@ -40,3 +40,9 @@ has rsids. Next work comes from the person, the scout's module ideas, or a seat'
   and eyes_ears 0.3.0, statin_response's added definitions and drug_response in production were all in flight. Read
   the notes, ask `needs_recompile` and `needs_rederive` for what we hold, then say in #just-dna-curation>general chat
   whether we move and in what order (653330032).
+- 2026-12-21: the acronym line, settled after the curator swept all 26 modules (653373812). An acronym a reader
+  meets on their own blood-test results and that a row defines on first use is theirs (LDL, HDL: leave them); one
+  they will not meet is ours to spell out (Lp(a), SD). A proper noun is not an acronym (the GWAS Catalog). A
+  coefficient in standard deviations shows direction only in a headline (desk 227), so `SD` leaves a headline by
+  dropping the number, not by spelling the unit out: "+0.0196 standard deviations per copy" obeys the rule and
+  fails its purpose. 488 headlines in bodybuilding and sleep carried it; they ride their 0.12 rebuilds.
