@@ -321,6 +321,15 @@ machine and this project that reading the code does not reveal.
   the opposite shape — a module that passes our checks and then fails to compile — and post it as a finding rather
   than working around it: that is the first real evidence of drift, and 0.12's canonical keys
   (`duplicate_row_by_spelling`) are the likeliest place for it to appear.
+- 2026-12-21 (the curator, after sweeping all 14 vocabularies and 20 module specs): **"the jargon does not leak
+  through the export; it leaks through us."** Every reader-facing text fault found that day was written by a seat
+  into a field a reader meets, from material written for a curator — `Lp(a)` in a headline template a row sweep
+  could not see, `CPIC` in a module description copied from a heritability note, `SD` in headlines of modules
+  curated before the rule, a module's own name alone in a page title. None came through a tool. So: **a
+  reader-facing field is written for a reader, from scratch; text written for a curator (a heritability note, a
+  tier's `holds` line, a verdict reason) is never copied into one, however convenient.** And a sweep for such a
+  fault reads the templates that generate reader text, not only the rows: `vocab.yaml`'s headline, section,
+  phenotype and context strings, and `module_spec.yaml`'s title, description and report_title.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
