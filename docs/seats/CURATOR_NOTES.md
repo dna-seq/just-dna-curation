@@ -168,3 +168,30 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   acronym there is the common form, not the rare one), `module_spec.yaml`'s `title`, `description` and
   `report_title`, and the module README on the registry page. My 2026-12-21 acronym sweep touched rows and drafts
   and missed all three; the rendered page found what the checks could not.
+
+## A row generator can overwrite another trait's work, and nothing warns you (2026-12-21)
+
+Writing the back pain rows into `modules/bones_joints_pain/rows/<rsid>.yaml` silently replaced two osteoarthritis
+rows: rs12154055 and rs13107325 lead for both traits. Nothing refused it, and every check passed afterwards,
+because the replacements were themselves valid rows. The only sign was arithmetic: 292 + 87 should be 379 and the
+checker counted 377. **Count the rows before and after a generated batch, and make the generator refuse to write a
+file whose existing content names a different group.** Both were restored from git and now carry the back pain
+effect with the `locus_overlap:` flag, so the finding is kept where the variant's row already lives.
+
+## Counting a header line as data cost two published numbers (2026-12-21)
+
+The first reading of Stanaway 2025 said 59 variants replicate nominally and 27 strictly. The real counts are 57
+and 26, as the paper's own text says: the filter that picked data rows accepted the header, whose first cell is
+the literal string `rsid`, which passes a `startswith("rs")` test. **A row filter over a sheet is anchored, not
+prefix-matched** (`^rs\d+$`), and a count derived from a sheet is checked against the paper's own sentence before
+it goes anywhere. Here the paper carried the right number and my count was wrong; the rule holds in both
+directions, and where they disagree neither is adopted until the difference is explained.
+
+## Which column is the effect allele is a question with an experiment (2026-12-21)
+
+Two supplementary sheets, one printing a coefficient for its `a1` and one an odds ratio for its `EA`, with no
+shared convention. Rather than trust the headers, align the alleles and count direction agreement both ways: `EA`
+as effect gave 57 of 57 and the other column 0 of 57. A header is a claim; agreement across 57 independent
+variants is evidence. The same move checks a unit conversion: exp(coefficient) for rs12533005 is 0.9625 and the
+paper's own text prints 0.96 for that variant, so the conversion is confirmed by a number the source published
+separately, not by my own arithmetic agreeing with itself.
