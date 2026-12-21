@@ -1,0 +1,105 @@
+rsid: rs35693910
+gene: MC4R
+group: osteoarthritis_knee_lead
+trait: knee_osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for knee osteoarthritis, Supplementary Table 3
+  (pmid-40205036#q437): the table prints A as the effect allele at frequency 0.2561, odds ratio 1.02952 (1.0198 to
+  1.0392), P 1.471e-09, in 171,020 cases and 1,074,618 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no
+  replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
+  nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the nearest protein-coding gene
+  Ensembl names, about 124 kb away, a label and not a claim about cause; at that distance the row's text says the
+  distance rather than calling the spot the gene's.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q437
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: A
+  effect_size: 1.030
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q437
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Knee osteoarthritis: 2 A (1.030× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 18, with no gene close by — the nearest, MC4R, is about 124 kilobases away you
+    carry two copies of the A version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint
+    wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled,
+    171,020 people with knee osteoarthritis and 1,074,618 people without, each copy of the A version went with
+    1.030 times the odds of knee osteoarthritis (P = 1.471e-09) — about 3.0 % higher odds per copy. That is a
+    small difference, and it is typical of this study: none of its hundreds of findings is large. The A version is
+    the less common one, on about 26 % of chromosomes in the study. The study pooled people of several ancestries
+    and is about seven in eight European. This is an average difference between large groups and cannot tell you
+    whether you will develop osteoarthritis in the knee: age, weight, injury and the work a joint has done matter
+    more than any one spot, and hundreds of spots like this one each add a little.
+- genotype: A/G
+  state: risk
+  phenotype: 'Knee osteoarthritis: 1 A (1.030× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 18, with no gene close by — the nearest, MC4R, is about 124 kilobases away you
+    carry one copy of the A version and one of the G version. Osteoarthritis is joint disease: the smooth
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of
+    it so far, 87 datasets pooled, 171,020 people with knee osteoarthritis and 1,074,618 people without, each copy
+    of the A version went with 1.030 times the odds of knee osteoarthritis (P = 1.471e-09) — about 3.0 % higher
+    odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of findings
+    is large. The A version is the less common one, on about 26 % of chromosomes in the study. The study pooled
+    people of several ancestries and is about seven in eight European. This is an average difference between large
+    groups and cannot tell you whether you will develop osteoarthritis in the knee: age, weight, injury and the
+    work a joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Knee osteoarthritis: 0 A copies'
+  conclusion: >-
+    At this spot on chromosome 18, with no gene close by — the nearest, MC4R, is about 124 kilobases away you
+    carry two copies of the G version, and none of the A version this study measured. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 171,020 people with knee osteoarthritis and 1,074,618
+    people without, each copy of the A version went with 1.030 times the odds of knee osteoarthritis (P =
+    1.471e-09) — about 3.0 % higher odds per copy. You carry none of that version, so nothing is added or taken
+    away here. That is a small difference, and it is typical of this study: none of its hundreds of findings is
+    large. The A version is the less common one, on about 26 % of chromosomes in the study. The study pooled
+    people of several ancestries and is about seven in eight European. This is an average difference between large
+    groups and cannot tell you whether you will develop osteoarthritis in the knee: age, weight, injury and the
+    work a joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+studies:
+- note: pmid-40205036
+  quote: q437
+  role: anchor
+  trait: knee_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '1.471e-09'
+  p_value_num: 1.471e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.030
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0198 to 1.0392'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 1245638
+  sample_unit: people
+  n_cases: 171020
+  curator: claude-opus-5

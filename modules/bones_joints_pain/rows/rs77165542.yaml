@@ -1,0 +1,141 @@
+rsid: rs77165542
+gene: ALKAL2
+group: osteoarthritis_any_lead
+trait: osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for osteoarthritis in any joint, Supplementary Table 3
+  (pmid-40205036#q54): the table prints T as the effect allele at frequency 0.0307, odds ratio 0.94374 (0.9277 to
+  0.9599), P 2.289e-11, in 478,626 cases and 1,336,595 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports, and a lead for our scope rather than an
+  index variant of the paper. Tier B: this meta-analysis has no replication sample, and the earlier osteoarthritis
+  scans that reported many of these loci are inside it, so nothing here is replicated independently
+  (pmid-40205036#q12). No weight. Gene: the nearest protein-coding gene Ensembl names, about 141 kb away, a label
+  and not a claim about cause; at that distance the row's text says the distance rather than calling the spot the
+  gene's.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q54
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: T
+  effect_size: 0.944
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-40205036#q54
+genotypes:
+- genotype: T/T
+  state: protective
+  phenotype: 'Osteoarthritis: 2 T (0.944× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 2, with no gene close by — the nearest, ALKAL2, is about 141 kilobases away you
+    carry two copies of the T version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint
+    wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled,
+    478,626 people with osteoarthritis in any joint and 1,336,595 people without, each copy of the T version went
+    with 0.944 times the odds of osteoarthritis in any joint (P = 2.289e-11) — about 5.6 % lower odds per copy.
+    That is a small difference, and it is typical of this study: none of its hundreds of findings is large. The T
+    version is the less common one, on about 3 % of chromosomes in the study. The study pooled people of several
+    ancestries and is about seven in eight European. This is an average difference between large groups and cannot
+    tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint has
+    done matter more than any one spot, and hundreds of spots like this one each add a little.
+- genotype: C/T
+  state: protective
+  phenotype: 'Osteoarthritis: 1 T (0.944× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 2, with no gene close by — the nearest, ALKAL2, is about 141 kilobases away you
+    carry one copy of the T version and one of the C version. Osteoarthritis is joint disease: the smooth
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of
+    it so far, 87 datasets pooled, 478,626 people with osteoarthritis in any joint and 1,336,595 people without,
+    each copy of the T version went with 0.944 times the odds of osteoarthritis in any joint (P = 2.289e-11) —
+    about 5.6 % lower odds per copy. That is a small difference, and it is typical of this study: none of its
+    hundreds of findings is large. The T version is the less common one, on about 3 % of chromosomes in the study.
+    The study pooled people of several ancestries and is about seven in eight European. This is an average
+    difference between large groups and cannot tell you whether you will develop osteoarthritis in any joint: age,
+    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
+    one each add a little.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Osteoarthritis: 0 T copies'
+  conclusion: >-
+    At this spot on chromosome 2, with no gene close by — the nearest, ALKAL2, is about 141 kilobases away you
+    carry two copies of the C version, and none of the T version this study measured. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 478,626 people with osteoarthritis in any joint and
+    1,336,595 people without, each copy of the T version went with 0.944 times the odds of osteoarthritis in any
+    joint (P = 2.289e-11) — about 5.6 % lower odds per copy. You carry none of that version, so nothing is added
+    or taken away here. That is a small difference, and it is typical of this study: none of its hundreds of
+    findings is large. The T version is the less common one, on about 3 % of chromosomes in the study. The study
+    pooled people of several ancestries and is about seven in eight European. This is an average difference
+    between large groups and cannot tell you whether you will develop osteoarthritis in any joint: age, weight,
+    injury and the work a joint has done matter more than any one spot, and hundreds of spots like this one each
+    add a little.
+flags:
+- token: scope_lead
+  cites:
+  - pmid-40205036#q54
+studies:
+- note: pmid-40205036
+  quote: q54
+  role: anchor
+  trait: osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '2.289e-11'
+  p_value_num: 2.289e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.944
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.9277 to 0.9599'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and
+    joint analysis for independent signals; Supplementary Table 3
+  sample_size: 1815221
+  sample_unit: people
+  n_cases: 478626
+  curator: claude-opus-5
+- note: pmid-40205036
+  quote: q55
+  role: other
+  trait: knee_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '1.928e-10'
+  p_value_num: 1.928e-10
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.919
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.8954 to 0.9433'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 1173267
+  sample_unit: people
+  n_cases: 165529
+  curator: claude-opus-5

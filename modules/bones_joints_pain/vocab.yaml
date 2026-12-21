@@ -18,7 +18,8 @@ tiers:
   - {name: B, priority: medium, holds: "a lead of the source GWAS, significant there only by the study's own threshold"}
   - {name: C, priority: low, holds: "not significant for the trait by the study's own threshold: research queue, not released"}
   - {name: D, priority: low, holds: "contradicted: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
-neutral_tiers: [A, B, C, D]   # no per-variant weights; every effect here is small and none is weighted
+neutral_tiers: []   # weightlessness comes from the `none` scale below, not from the tier: a genotype here still
+                    # carries a state, so the report can draw its risk-to-protection bar (Anton, 2026-12-13)
 
 groups:   # one per section, so the export's category names it
   osteoarthritis_any_lead:
@@ -35,8 +36,12 @@ groups:   # one per section, so the export's category names it
     source: "Hatzikotoulas 2025, PMID 40205036, Supplementary Table 3 (the knee analysis)"
 
 directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
-orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that
-  is the other one); direction says whether it goes with higher or lower odds"
+orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Supplementary Table 3, which is
+  sometimes the commoner version and sometimes the rarer one; the row says which, with the frequency the study
+  itself reports. It is not re-oriented to the less common European allele, as eyes_ears' rows are: the odds ratio
+  comes from a multi-ancestry meta-analysis, the European frequency would come from Ensembl, and `curate check
+  alleles` checks rows against Ensembl, so orienting by it would fill a value from the source that checks it.
+  direction says whether that printed allele goes with higher or lower odds"
 
 weight_scales:
   none:
@@ -56,8 +61,13 @@ flags:
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
 # is 1 % or 70 % heritable, so every section says its span or why none is known).
+# Read 2026-12-21. Hatzikotoulas 2025 gives no heritability for a whole trait: its Supplementary Table 22 splits
+# heritability across 24 functional lines of evidence, each a fraction of a percent, which is not a figure a reader
+# can use. The hip and knee spans come from MacGregor 2009 (corpus/pmid-19153142.md), a twin study of 992 women in
+# which osteoarthritis was read from X-rays; they are twin estimates of the whole inherited share, not the share
+# common variants explain, and each section says so.
 heritability:
+  - {trait: "osteoarthritis of the hip", kind: "twin", value: "0.15-0.40", cites: ["pmid-19153142#q1"], groups: [osteoarthritis_hip_lead], note: "28 % with a confidence interval of 15 to 40 in 992 female twins whose hips were read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "osteoarthritis of the knee", kind: "twin", value: "0.28-0.48", cites: ["pmid-19153142#q2"], groups: [osteoarthritis_knee_lead], note: "37 % with a confidence interval of 28 to 48 in the same twins, knees read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
 heritability_unknown:
-  osteoarthritis_any_lead: "not yet read from the source; Supplementary Table 22 of Hatzikotoulas 2025 reports genetic heritability and is cached, so this is a gap to fill before the first build rather than a figure that does not exist"
-  osteoarthritis_hip_lead: "not yet read from the source; see the any-joint note"
-  osteoarthritis_knee_lead: "not yet read from the source; see the any-joint note"
+  osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

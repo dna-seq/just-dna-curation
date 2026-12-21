@@ -1,0 +1,109 @@
+rsid: rs2605111
+gene: LYPLAL1-AS1
+group: osteoarthritis_knee_lead
+trait: knee_osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for knee osteoarthritis, Supplementary Table 3
+  (pmid-40205036#q49): the table prints C as the effect allele at frequency 0.318, odds ratio 1.04352 (1.0335 to
+  1.0535), P 5.471e-18, in 141,354 cases and 1,027,448 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports, and a lead for our scope rather than an
+  index variant of the paper. Tier B: this meta-analysis has no replication sample, and the earlier osteoarthritis
+  scans that reported many of these loci are inside it, so nothing here is replicated independently
+  (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as Ensembl names it, a label and
+  not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q49
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: C
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q49
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Knee osteoarthritis: 2 C (1.044× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LYPLAL1-AS1 gene you carry two copies of the C version. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 141,354 people with knee osteoarthritis and 1,027,448
+    people without, each copy of the C version went with 1.044 times the odds of knee osteoarthritis (P =
+    5.471e-18) — about 4.4 % higher odds per copy. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The C version is the less common one, on about 32 % of chromosomes
+    in the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in the
+    knee: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots
+    like this one each add a little.
+- genotype: C/G
+  state: risk
+  phenotype: 'Knee osteoarthritis: 1 C (1.044× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LYPLAL1-AS1 gene you carry one copy of the C version and one of the G version.
+    Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
+    painful and stiff. In the largest study of it so far, 87 datasets pooled, 141,354 people with knee
+    osteoarthritis and 1,027,448 people without, each copy of the C version went with 1.044 times the odds of knee
+    osteoarthritis (P = 5.471e-18) — about 4.4 % higher odds per copy. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The C version is the less common one, on
+    about 32 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in
+    eight European. This is an average difference between large groups and cannot tell you whether you will
+    develop osteoarthritis in the knee: age, weight, injury and the work a joint has done matter more than any one
+    spot, and hundreds of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Knee osteoarthritis: 0 C copies'
+  conclusion: >-
+    At this spot in or beside the LYPLAL1-AS1 gene you carry two copies of the G version, and none of the C
+    version this study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears
+    away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 141,354
+    people with knee osteoarthritis and 1,027,448 people without, each copy of the C version went with 1.044 times
+    the odds of knee osteoarthritis (P = 5.471e-18) — about 4.4 % higher odds per copy. You carry none of that
+    version, so nothing is added or taken away here. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The C version is the less common one, on about 32 % of chromosomes
+    in the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in the
+    knee: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots
+    like this one each add a little.
+flags:
+- token: scope_lead
+  cites:
+  - pmid-40205036#q49
+studies:
+- note: pmid-40205036
+  quote: q49
+  role: anchor
+  trait: knee_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '5.471e-18'
+  p_value_num: 5.471e-18
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0335 to 1.0535'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 1168802
+  sample_unit: people
+  n_cases: 141354
+  curator: claude-opus-5

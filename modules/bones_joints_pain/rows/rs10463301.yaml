@@ -1,0 +1,109 @@
+rsid: rs10463301
+gene: SYNPO
+group: osteoarthritis_any_lead
+trait: osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for osteoarthritis in any joint, Supplementary Table 3
+  (pmid-40205036#q165): the table prints A as the effect allele at frequency 0.3969, odds ratio 0.98186 (0.9759 to
+  0.9878), P 5.161e-09, in 403,143 cases and 1,177,095 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports, and a lead for our scope rather than an
+  index variant of the paper. Tier B: this meta-analysis has no replication sample, and the earlier osteoarthritis
+  scans that reported many of these loci are inside it, so nothing here is replicated independently
+  (pmid-40205036#q12). No weight. Gene: the nearest one Ensembl names, about 9 kb away, a label and not a claim
+  about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q165
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: A
+  effect_size: 0.982
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-40205036#q165
+genotypes:
+- genotype: A/A
+  state: protective
+  phenotype: 'Osteoarthritis: 2 A (0.982× odds/copy)'
+  conclusion: >-
+    At this spot near the SYNPO gene you carry two copies of the A version. Osteoarthritis is joint disease: the
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest
+    study of it so far, 87 datasets pooled, 403,143 people with osteoarthritis in any joint and 1,177,095 people
+    without, each copy of the A version went with 0.982 times the odds of osteoarthritis in any joint (P =
+    5.161e-09) — about 1.8 % lower odds per copy. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The A version is the less common one, on about 40 % of chromosomes
+    in the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in any
+    joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots
+    like this one each add a little.
+- genotype: A/G
+  state: protective
+  phenotype: 'Osteoarthritis: 1 A (0.982× odds/copy)'
+  conclusion: >-
+    At this spot near the SYNPO gene you carry one copy of the A version and one of the G version. Osteoarthritis
+    is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and
+    stiff. In the largest study of it so far, 87 datasets pooled, 403,143 people with osteoarthritis in any joint
+    and 1,177,095 people without, each copy of the A version went with 0.982 times the odds of osteoarthritis in
+    any joint (P = 5.161e-09) — about 1.8 % lower odds per copy. That is a small difference, and it is typical of
+    this study: none of its hundreds of findings is large. The A version is the less common one, on about 40 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Osteoarthritis: 0 A copies'
+  conclusion: >-
+    At this spot near the SYNPO gene you carry two copies of the G version, and none of the A version this study
+    measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the
+    joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 403,143 people with
+    osteoarthritis in any joint and 1,177,095 people without, each copy of the A version went with 0.982 times the
+    odds of osteoarthritis in any joint (P = 5.161e-09) — about 1.8 % lower odds per copy. You carry none of that
+    version, so nothing is added or taken away here. That is a small difference, and it is typical of this study:
+    none of its hundreds of findings is large. The A version is the less common one, on about 40 % of chromosomes
+    in the study. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in any
+    joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots
+    like this one each add a little.
+flags:
+- token: scope_lead
+  cites:
+  - pmid-40205036#q165
+studies:
+- note: pmid-40205036
+  quote: q165
+  role: anchor
+  trait: osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '5.161e-09'
+  p_value_num: 5.161e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.982
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.9759 to 0.9878'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and
+    joint analysis for independent signals; Supplementary Table 3
+  sample_size: 1580238
+  sample_unit: people
+  n_cases: 403143
+  curator: claude-opus-5

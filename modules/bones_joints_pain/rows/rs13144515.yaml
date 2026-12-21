@@ -1,0 +1,104 @@
+rsid: rs13144515
+gene: LINC02517
+group: osteoarthritis_hip_lead
+trait: hip_osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for hip osteoarthritis, Supplementary Table 3
+  (pmid-40205036#q127): the table prints A as the effect allele at frequency 0.2766, odds ratio 1.04362 (1.0287 to
+  1.0586), P 4.865e-09, in 62,314 cases and 824,376 controls. It is the representative of its signal, the variant
+  with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no replication
+  sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so nothing here is
+  replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as
+  Ensembl names it, a label and not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q127
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: A
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q127
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Hip osteoarthritis: 2 A (1.044× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LINC02517 gene you carry two copies of the A version. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 62,314 people with hip osteoarthritis and 824,376 people
+    without, each copy of the A version went with 1.044 times the odds of hip osteoarthritis (P = 4.865e-09) —
+    about 4.4 % higher odds per copy. That is a small difference, and it is typical of this study: none of its
+    hundreds of findings is large. The A version is the less common one, on about 28 % of chromosomes in the
+    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
+    difference between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age,
+    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
+    one each add a little.
+- genotype: A/G
+  state: risk
+  phenotype: 'Hip osteoarthritis: 1 A (1.044× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LINC02517 gene you carry one copy of the A version and one of the G version.
+    Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
+    painful and stiff. In the largest study of it so far, 87 datasets pooled, 62,314 people with hip
+    osteoarthritis and 824,376 people without, each copy of the A version went with 1.044 times the odds of hip
+    osteoarthritis (P = 4.865e-09) — about 4.4 % higher odds per copy. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The A version is the less common one, on
+    about 28 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in
+    eight European. This is an average difference between large groups and cannot tell you whether you will
+    develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than any one
+    spot, and hundreds of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Hip osteoarthritis: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the LINC02517 gene you carry two copies of the G version, and none of the A version
+    this study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away,
+    and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 62,314 people
+    with hip osteoarthritis and 824,376 people without, each copy of the A version went with 1.044 times the odds
+    of hip osteoarthritis (P = 4.865e-09) — about 4.4 % higher odds per copy. You carry none of that version, so
+    nothing is added or taken away here. That is a small difference, and it is typical of this study: none of its
+    hundreds of findings is large. The A version is the less common one, on about 28 % of chromosomes in the
+    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
+    difference between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age,
+    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
+    one each add a little.
+studies:
+- note: pmid-40205036
+  quote: q127
+  role: anchor
+  trait: hip_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '4.865e-09'
+  p_value_num: 4.865e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0287 to 1.0586'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 886690
+  sample_unit: people
+  n_cases: 62314
+  curator: claude-opus-5

@@ -4,6 +4,45 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The 292 osteoarthritis rows are written, 2026-12-21.** What the writing settled, each checked before it was
+  written down:
+
+  - **Supplementary Table 3's coordinates are GRCh37, which the paper never says.** rs12081179 is printed at
+    1:2251119, and Ensembl puts that variant at 1:2319680 on GRCh38 and at 1:2251119 on GRCh37; rs143383 agrees.
+    This matters only for the 13 representatives named by position: each was lifted to GRCh38 through Ensembl's
+    assembly mapping and the GRCh38 reference sequence read back at the new position. **All 13 read exactly the
+    bases the table calls the reference allele**, so each row is named and written on its GRCh38 position, and
+    each says so in its own words.
+  - **No row is tier A, because the study has no replication sample.** It is one meta-analysis, and the earlier
+    osteoarthritis scans that first reported many of these loci are among its 87 datasets, so under the module's
+    standing rule they do not replicate it. Every row is tier B. This is not a defect of the curation and is not
+    written as one; it is what a single pooled analysis can carry.
+  - **Heritability does not come from this paper.** Supplementary Table 22 turned out to be partitioned
+    heritability across 24 functional lines of evidence, each a fraction of a percent, not a figure for a whole
+    trait — so the note in the vocabulary calling it a gap to fill rested on a wrong reading of that table, and
+    is corrected. The hip and knee spans now come from MacGregor 2009 (PMID 19153142, `corpus/pmid-19153142.md`):
+    **28 % (15-40) at the hip and 37 % (28-48) at the knee**, twin estimates in 992 women whose joints were read
+    from X-rays. Osteoarthritis at any joint keeps no figure, with the reason written out: that study measured
+    several joints in the same women, found 28 % to 68 % across them, and found little sign of one set of genes
+    acting at all of them.
+  - **The rows are oriented on the allele the study prints, not on the less common European one.** The odds
+    ratio is from a multi-ancestry meta-analysis while a European frequency would come from Ensembl, and
+    `curate check alleles` checks rows against Ensembl: orienting by it would fill a value from the source that
+    checks it. Every number on a row is now the table's own.
+  - **`neutral_tiers` is empty.** Weightlessness comes from the `none` scale; the tier does not make a genotype
+    neutral, so the rows keep risk and protective states and the report can draw its bar.
+  - **The gene on a row is a label from Ensembl**, the gene the spot sits in or beside; where the nearest
+    protein-coding gene is 100 kb or more away (20 rows), the row prints the distance instead of letting the
+    reader read the spot as that gene's. rs12866004 is the far end: 587 kb from FGF9.
+  - **Each of the 292 is one signal, its representative the lowest-P variant across the three outcomes**, as
+    settled on 2026-12-20. The 39 further associations that sit on a chosen variant in another in-scope outcome
+    are on its row as `role: other`; the 141 that name a different variant of the same signal are on no row.
+
+- **Still open for this module**: the research queue for the replacement endpoints and for hand, finger, thumb
+  and spine is not written; back pain and the other traits in the sources rule are not started; and the shape
+  question the draft raises (292 small findings one per line) waits on the bodybuilding read, since the answer
+  will apply to all three sections at once.
+
 - **Started 2026-12-20, osteoarthritis first.** Hatzikotoulas 2025 (PMID 40205036) fetched, full text cached. Two
   facts from the first read that change how it must be curated, before any row:
 

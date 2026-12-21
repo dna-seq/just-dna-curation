@@ -1,0 +1,105 @@
+rsid: rs2031112
+gene: TBX18
+group: osteoarthritis_hip_lead
+trait: hip_osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for hip osteoarthritis, Supplementary Table 3
+  (pmid-40205036#q207): the table prints T as the effect allele at frequency 0.3697, odds ratio 1.04749 (1.0346 to
+  1.0605), P 1.897e-13, in 72,115 cases and 826,452 controls. It is the representative of its signal, the variant
+  with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no replication
+  sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so nothing here is
+  replicated independently (pmid-40205036#q12). No weight. Gene: the nearest protein-coding gene Ensembl names,
+  about 188 kb away, a label and not a claim about cause; at that distance the row's text says the distance rather
+  than calling the spot the gene's.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q207
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: T
+  effect_size: 1.047
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q207
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Hip osteoarthritis: 2 T (1.047× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 6, with no gene close by — the nearest, TBX18, is about 188 kilobases away you
+    carry two copies of the T version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint
+    wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled,
+    72,115 people with hip osteoarthritis and 826,452 people without, each copy of the T version went with 1.047
+    times the odds of hip osteoarthritis (P = 1.897e-13) — about 4.7 % higher odds per copy. That is a small
+    difference, and it is typical of this study: none of its hundreds of findings is large. The T version is the
+    less common one, on about 37 % of chromosomes in the study. The study pooled people of several ancestries and
+    is about seven in eight European. This is an average difference between large groups and cannot tell you
+    whether you will develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter
+    more than any one spot, and hundreds of spots like this one each add a little.
+- genotype: C/T
+  state: risk
+  phenotype: 'Hip osteoarthritis: 1 T (1.047× odds/copy)'
+  conclusion: >-
+    At this spot on chromosome 6, with no gene close by — the nearest, TBX18, is about 188 kilobases away you
+    carry one copy of the T version and one of the C version. Osteoarthritis is joint disease: the smooth
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of
+    it so far, 87 datasets pooled, 72,115 people with hip osteoarthritis and 826,452 people without, each copy of
+    the T version went with 1.047 times the odds of hip osteoarthritis (P = 1.897e-13) — about 4.7 % higher odds
+    per copy. That is a small difference, and it is typical of this study: none of its hundreds of findings is
+    large. The T version is the less common one, on about 37 % of chromosomes in the study. The study pooled
+    people of several ancestries and is about seven in eight European. This is an average difference between large
+    groups and cannot tell you whether you will develop osteoarthritis in the hip: age, weight, injury and the
+    work a joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Hip osteoarthritis: 0 T copies'
+  conclusion: >-
+    At this spot on chromosome 6, with no gene close by — the nearest, TBX18, is about 188 kilobases away you
+    carry two copies of the C version, and none of the T version this study measured. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 72,115 people with hip osteoarthritis and 826,452 people
+    without, each copy of the T version went with 1.047 times the odds of hip osteoarthritis (P = 1.897e-13) —
+    about 4.7 % higher odds per copy. You carry none of that version, so nothing is added or taken away here. That
+    is a small difference, and it is typical of this study: none of its hundreds of findings is large. The T
+    version is the less common one, on about 37 % of chromosomes in the study. The study pooled people of several
+    ancestries and is about seven in eight European. This is an average difference between large groups and cannot
+    tell you whether you will develop osteoarthritis in the hip: age, weight, injury and the work a joint has done
+    matter more than any one spot, and hundreds of spots like this one each add a little.
+studies:
+- note: pmid-40205036
+  quote: q207
+  role: anchor
+  trait: hip_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '1.897e-13'
+  p_value_num: 1.897e-13
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.047
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0346 to 1.0605'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 898567
+  sample_unit: people
+  n_cases: 72115
+  curator: claude-opus-5

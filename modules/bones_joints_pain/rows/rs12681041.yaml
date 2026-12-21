@@ -1,0 +1,104 @@
+rsid: rs12681041
+gene: SGCZ
+group: osteoarthritis_any_lead
+trait: osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for osteoarthritis in any joint, Supplementary Table 3
+  (pmid-40205036#q240): the table prints T as the effect allele at frequency 0.4982, odds ratio 1.01633 (1.0107 to
+  1.0219), P 6.388e-09, in 484,984 cases and 1,453,485 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no
+  replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
+  nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
+  beside, as Ensembl names it, a label and not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q240
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: T
+  effect_size: 1.016
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q240
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Osteoarthritis: 2 T (1.016× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the SGCZ gene you carry two copies of the T version. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 484,984 people with osteoarthritis in any joint and
+    1,453,485 people without, each copy of the T version went with 1.016 times the odds of osteoarthritis in any
+    joint (P = 6.388e-09) — about 1.6 % higher odds per copy. That is a small difference, and it is typical of
+    this study: none of its hundreds of findings is large. The T version is the less common one, on about 50 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
+- genotype: C/T
+  state: risk
+  phenotype: 'Osteoarthritis: 1 T (1.016× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the SGCZ gene you carry one copy of the T version and one of the C version.
+    Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
+    painful and stiff. In the largest study of it so far, 87 datasets pooled, 484,984 people with osteoarthritis
+    in any joint and 1,453,485 people without, each copy of the T version went with 1.016 times the odds of
+    osteoarthritis in any joint (P = 6.388e-09) — about 1.6 % higher odds per copy. That is a small difference,
+    and it is typical of this study: none of its hundreds of findings is large. The T version is the less common
+    one, on about 50 % of chromosomes in the study. The study pooled people of several ancestries and is about
+    seven in eight European. This is an average difference between large groups and cannot tell you whether you
+    will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than
+    any one spot, and hundreds of spots like this one each add a little.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Osteoarthritis: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the SGCZ gene you carry two copies of the C version, and none of the T version this
+    study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and
+    the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 484,984 people
+    with osteoarthritis in any joint and 1,453,485 people without, each copy of the T version went with 1.016
+    times the odds of osteoarthritis in any joint (P = 6.388e-09) — about 1.6 % higher odds per copy. You carry
+    none of that version, so nothing is added or taken away here. That is a small difference, and it is typical of
+    this study: none of its hundreds of findings is large. The T version is the less common one, on about 50 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
+studies:
+- note: pmid-40205036
+  quote: q240
+  role: anchor
+  trait: osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '6.388e-09'
+  p_value_num: 6.388e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.016
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0107 to 1.0219'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and
+    joint analysis for independent signals; Supplementary Table 3
+  sample_size: 1938469
+  sample_unit: people
+  n_cases: 484984
+  curator: claude-opus-5

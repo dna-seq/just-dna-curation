@@ -1,0 +1,167 @@
+rsid: rs75621460
+gene: CCDC97
+group: osteoarthritis_any_lead
+trait: osteoarthritis
+verdict: added
+verdict_reason: >-
+  An independently associated signal of Hatzikotoulas 2025 for osteoarthritis in any joint, Supplementary Table 3
+  (pmid-40205036#q447): the table prints A as the effect allele at frequency 0.0245, odds ratio 1.09133 (1.0688 to
+  1.1142), P 1.475e-16, in 463,226 cases and 1,341,545 controls. It is the representative of its signal, the
+  variant with the lowest P across the three outcomes this module reports, and a lead for our scope rather than an
+  index variant of the paper. Tier B: this meta-analysis has no replication sample, and the earlier osteoarthritis
+  scans that reported many of these loci are inside it, so nothing here is replicated independently
+  (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as Ensembl names it, a label and
+  not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40205036#q447
+  - pmid-40205036#q12
+  - pmid-40205036#q9
+effect:
+  effect_allele: A
+  effect_size: 1.091
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40205036#q447
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Osteoarthritis: 2 A (1.091× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the CCDC97 gene you carry two copies of the A version. Osteoarthritis is joint
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
+    the largest study of it so far, 87 datasets pooled, 463,226 people with osteoarthritis in any joint and
+    1,341,545 people without, each copy of the A version went with 1.091 times the odds of osteoarthritis in any
+    joint (P = 1.475e-16) — about 9.1 % higher odds per copy. That is a small difference, and it is typical of
+    this study: none of its hundreds of findings is large. The A version is the less common one, on about 2 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
+- genotype: A/G
+  state: risk
+  phenotype: 'Osteoarthritis: 1 A (1.091× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the CCDC97 gene you carry one copy of the A version and one of the G version.
+    Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
+    painful and stiff. In the largest study of it so far, 87 datasets pooled, 463,226 people with osteoarthritis
+    in any joint and 1,341,545 people without, each copy of the A version went with 1.091 times the odds of
+    osteoarthritis in any joint (P = 1.475e-16) — about 9.1 % higher odds per copy. That is a small difference,
+    and it is typical of this study: none of its hundreds of findings is large. The A version is the less common
+    one, on about 2 % of chromosomes in the study. The study pooled people of several ancestries and is about
+    seven in eight European. This is an average difference between large groups and cannot tell you whether you
+    will develop osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than
+    any one spot, and hundreds of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Osteoarthritis: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the CCDC97 gene you carry two copies of the G version, and none of the A version
+    this study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away,
+    and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 463,226 people
+    with osteoarthritis in any joint and 1,341,545 people without, each copy of the A version went with 1.091
+    times the odds of osteoarthritis in any joint (P = 1.475e-16) — about 9.1 % higher odds per copy. You carry
+    none of that version, so nothing is added or taken away here. That is a small difference, and it is typical of
+    this study: none of its hundreds of findings is large. The A version is the less common one, on about 2 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
+flags:
+- token: scope_lead
+  cites:
+  - pmid-40205036#q447
+studies:
+- note: pmid-40205036
+  quote: q447
+  role: anchor
+  trait: osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '1.475e-16'
+  p_value_num: 1.475e-16
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.091
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0688 to 1.1142'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and
+    joint analysis for independent signals; Supplementary Table 3
+  sample_size: 1804771
+  sample_unit: people
+  n_cases: 463226
+  curator: claude-opus-5
+- note: pmid-40205036
+  quote: q448
+  role: other
+  trait: hip_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '2.402e-12'
+  p_value_num: 2.402e-12
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.140
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0990 to 1.1826'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 1068175
+  sample_unit: people
+  n_cases: 93119
+  curator: claude-opus-5
+- note: pmid-40205036
+  quote: q449
+  role: other
+  trait: knee_osteoarthritis
+  population: >-
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  p_value: '2.519e-09'
+  p_value_num: 2.519e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.096
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.0632 to 1.1289'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
+    analysis for independent signals; Supplementary Table 3
+  sample_size: 1105488
+  sample_unit: people
+  n_cases: 159361
+  curator: claude-opus-5
