@@ -448,3 +448,25 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   put an invented commit id in a message to the lead twice in one day (`6a0f1b1`, then `8ef1a0d6`), both times
   because I drafted the `done:`/`info:` object line before the commit existed and nothing forced me back to it.
   Both were corrected in channel within the minute, but the habit is the defect and the ordering is the fix.
+- 2026-12-21, **the fill works, and the number moved all the way: CYP2C9 goes from 1 of 92 alleles reaching 1
+  pair to 92 of 92 reaching 2,775.** The lead's three steps (653498667), run in a scratch copy:
+  1. `ref` filled on the 184 CYP2C9 lines from the reference-allele line at each site.
+  2. Re-enrich: **all ten coordinate-authored sites resolved**, no row left without a reference base. The
+     enricher could always place them; it had nothing to place them from.
+  3. `ref_checked: 131` of 131 (was 121) with **`ref_mismatches: []`** — GRCh38 agreed with every one of the 88
+     bases CPIC states, read from a FASTA and seqrepo, a different artifact from the curator's Ensembl check
+     that said 88 agree, 0 disagree.
+  **The 75 pairs still missing are exactly those naming `*25`** (2,850 − 75 = 2,775, checked not assumed), the
+  allele held on left-alignment. The count is now limited by a decision we made, not by a gap we did not
+  understand.
+  - **How the count was taken, since it touched the working tree:** the placeable line reads
+    `spec/resolution.csv`, so the scratch run's copy was placed there, `check rows -v` run, and the committed
+    file restored with `git checkout --` in the same command. Nothing committed, tree clean. Worth repeating
+    exactly that way, and worth saying out loud each time, because a clean tree otherwise implies the number
+    came from nowhere.
+  - The measured result is added to https://github.com/dna-seq/just-module-creator/issues/11: the data was
+    complete in the drafted file all along and only the column was empty, which makes it a drafting fix rather
+    than a resolution one.
+  - **Two readings of one assembly is what we have, and it is enough for the failure we fear.** Neither check
+    confirms GRCh38 is right at a position; both would catch a mistyped or misplaced base, which is where our
+    mistakes actually live.
