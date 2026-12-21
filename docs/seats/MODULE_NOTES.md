@@ -597,3 +597,23 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   - `CPIC` is glossed on first mention in both drug descriptions (95a821f0) and both READMEs (4b685db6), bare
     after. The later mentions — 11 in statin_response, 3 in drug_response — are citations and table sources: a
     name doing an identifier's job is not jargon leaking, and sixteen glosses would read worse than one.
+- 2026-12-21, **a warning that is wrong 24 times out of 24 on a real module is worse than no warning**, because
+  it teaches its reader to skim the register it belongs to — which is where the genuine fault would appear.
+  `conclusion_names_other_genotype` fires on all 24 coronary rows that name their comparison group: *"Here you
+  are compared with people who carry C/C; that row is compared with its most common combination, so the two
+  lines can point different ways for the same person."* That sentence is the only thing stopping two rows about
+  one locus from reading as a contradiction, and it was added deliberately in c79ef7e9. An author who trusted
+  the check would delete it and the build would go quiet.
+  - Filed as https://github.com/dna-seq/just-module-creator/issues/14 with three narrowings and the sentence
+    quoted. The distinction no genotype-string rule can settle alone: **a conclusion legitimately names two
+    genotypes — the reader's, and the one their figure is measured against. Only the first has to be the row's
+    own.**
+  - **The rule for this seat: read the rows a warning names before acting on it, however confident the wording.**
+    This one survived because 24 rows were read rather than one summary line; it would not have survived a
+    session with less room.
+- 2026-12-21, **three content releases are on the polygon awaiting rendered pairs**: lipidmetabolism 3.0.7
+  (lipoprotein(a) spelled out, 81 results; the description and two introductions fixed after just-dna-lite's
+  render found them), vo2max 3.0.2 (report title "Fitness: oxygen use and training gains"), coronary 2.4.3 (the
+  three LPA results say what a blood test does and leave the decision with a doctor, where they had told a
+  reader to go and get one). **None of the three claims a toolchain**: every artifact is produced by the
+  registry at 0.11.0, and each text says so or says nothing.
