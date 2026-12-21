@@ -38,6 +38,37 @@ The curator's order of work for this module, and why that order.
     settled on 2026-12-20. The 39 further associations that sit on a chosen variant in another in-scope outcome
     are on its row as `role: other`; the 141 that name a different variant of the same signal are on no row.
 
+- **The research queue for the osteoarthritis analyses we did not release, written 2026-12-21.** Counted from the
+  cached Supplementary Table 3, with the overlap against the 292 rows computed rather than assumed, so that a later
+  session can act on this without re-deriving it. "New signals" means signals no in-scope row already represents.
+
+  | Analysis | Associations | Signals | New signals | Odds ratios |
+  |---|---|---|---|---|
+  | Total hip replacement | 136 | 125 | 17 | 0.782-1.249 |
+  | Total knee replacement | 92 | 88 | 20 | 0.907-1.263 |
+  | Total joint replacement | 101 | 94 | 5 | 0.857-1.180 |
+  | Hip and/or knee osteoarthritis | 131 | 125 | 5 | 0.915-1.152 |
+  | Hand | 14 | 14 | 4 | 0.915-1.088 |
+  | Finger | 7 | 7 | 4 | 0.855-1.142 |
+  | Thumb | 5 | 5 | 1 | 0.870-1.107 |
+  | Spine | 4 | 4 | 1 | 0.938-1.061 |
+
+  - **The three replacement analyses stay out, and the reason is the phenotype, not the evidence.** They count who
+    had an operation, which depends on a health system, a surgeon's threshold and what a person could afford or
+    wait for, as much as on the joint. Their statistics are as strong as the released ones — the largest effect in
+    the whole paper, 0.782, is a hip-replacement row — so this is a decision about what a reader is being told,
+    and it is reversible if anyone decides a reader wants it. **It would add 42 new signals** across the three.
+  - **Hip and/or knee stays out for a different reason**: it is a disease endpoint, not surgery, but it pools the
+    two joints the module already reports separately, so releasing it would show a reader the same finding twice
+    under a third name. It holds only 5 signals the released sections do not.
+  - **Hand, finger, thumb and spine are too thin for a section each** — 4, 4, 1 and 1 new signals. They are not
+    dropped: a later release could carry one "osteoarthritis of the hands" section from hand, finger and thumb
+    together, 10 new signals, if the model-reviewer judges that a reader is better served by a small honest
+    section than by nothing. Spine has one new signal and no section is possible from it.
+  - **Nothing in this queue is a tier C case.** Every line in Supplementary Table 3 clears the study's own
+    threshold; these are excluded by scope, not by strength, and the queue says so, so that nobody later reads
+    them as weak evidence.
+
 - **Still open for this module**: the research queue for the replacement endpoints and for hand, finger, thumb
   and spine is not written; back pain and the other traits in the sources rule are not started; and the shape
   question the draft raises (292 small findings one per line) waits on the bodybuilding read, since the answer
