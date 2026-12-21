@@ -412,3 +412,18 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
     genes, and `spec/resolution.csv` still holds the 42-row table from the 0.2.1 build. The reference bases exist
     only in an enriched artifact, so this comparison cannot be made from committed files alone — it needs an
     enrich run, which is why it waits for the pin rather than being done twice.
+- 2026-12-21, the post-pin check for statin_response, fixed in advance so it is not improvised under the pressure
+  of a landed pin (agreed with the lead, 653431039; the changelog correction is 8381d6aa, RM29 closed):
+  1. `curate check rows statin_response` before anything is built, and its result posted whatever it says.
+  2. Re-enrich, then read the resolution table for the ten coordinates, reporting **`*1` first and separately**
+     from the other nine, with the four that carry no rsID (94938788, 94947907, 94949163, 94972123) named one by
+     one — those four distinguish a real RM595 from an incidental cache refresh, because no rsID lookup could
+     have reached them.
+  3. Only if `*1` fills, a rendered case through the caller to prove the mechanism; then, and not before, the
+     "every pair is read against `*1`" claim is said without its hedge.
+- 2026-12-21, a hazard worth more than the four words it cost: **an allele name beginning with an asterisk is a
+  shell glob.** The lead's message about `*1` lost every occurrence of it to expansion before it was sent — in a
+  message whose entire point was that allele. Mine survived only because the text happened to sit inside single
+  quotes. Everything this seat writes about a star-allele panel — messages, commit bodies, README paragraphs —
+  goes through a quoted heredoc from now on. The same applies to whatever generates reader text for these modules:
+  a README that silently dropped every `*1` would render perfectly and be wrong.
