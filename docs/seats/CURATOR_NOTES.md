@@ -146,3 +146,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   no Ensembl record for a row named by position (13 of osteoarthritis', 3 of eyes_ears'), so those rows are
   unknown to it; each was verified by hand against the GRCh38 reference sequence at the lifted position, which is
   a different check and is reported as one.
+- Agreement among a panel's own lines is not a safety property. At rs3758581 (CYP2C19, 10:94,842,866) all four
+  haplotype lines carry G and the GRCh38 reference is A: every line agrees with every other and every one of them
+  is the wrong base for the reference column. Whether a reference-allele base is the reference base is a question
+  for the genome, per site, every time — never for the table's internal consistency.
