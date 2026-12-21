@@ -638,3 +638,25 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
     methods and still be addressed to the reader.
   - It does **not** settle `weighting.scale`: a spec field has no head and no place on a page, so it cannot be
     marked — and **a field we cannot mark, we must measure**. Still with the model-reviewer.
+- 2026-12-21, **"it is in the artifact" and "a reader sees it" are different claims, and only a render settles
+  the second.** The same fault appeared twice in one day in two layers: the pin said 0.12.1 while the artifact
+  said 0.11.0, and vo2max 3.0.2's new report title is in the manifest's display block while the page still shows
+  the old one — just-dna-lite's `modules.yaml` carries its own entry and wins over a module's declared display
+  values. **This seat announced that title as "live rather than only committed", which was the same conflation
+  it had spent the morning congratulating itself for catching.**
+  - **The lead's hold, applied to all three polygon versions:** no release note says a text change is live, only
+    that it is in the module. coronary 2.4.3 now says the change happens "everywhere this module writes it" and
+    names what decides whether a reader meets it; lipidmetabolism 3.0.7 keeps the stronger claim because it is
+    the one version checked against a rendered report, and the text says so; vo2max says a reader may not see
+    the title at all, and **does not go to production while its only reader-facing change is invisible**.
+  - **Open with just-dna-lite:** which modules have `modules.yaml` entries and which keys each overrides. If any
+    overrides `description`, today's description fixes may not have reached a reader, and we cannot tell which
+    without that list. Asked for one more thing in their fix: **when a default replaces a module's own value,
+    say so where a builder can see it** — this failure survived a publish, an announcement and a review because
+    it was silent.
+- 2026-12-21, **read back what an amend returned, not just whether it succeeded.** Amending lipidmetabolism
+  3.0.7's readme this seat passed the text as `readme_text` where `spec_dir` was meant, and the polygon page was
+  the single word `placeholder` for about forty seconds. Both calls answered `"success": true`; only the echoed
+  body distinguished them. The tool's own description warns of exactly this, having been read the same morning.
+  Recoverable here because a readme sits outside the digest and this was the polygon — on production the page is
+  still amendable, but a reader could meet the wrong text in between, and nothing bounds "in between".
