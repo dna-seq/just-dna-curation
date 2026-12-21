@@ -358,3 +358,17 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   were restored into `spec/` first, from the original pull 7627050e, because `--add` refuses a table the seed already
   holds — seed first and a gene restored later could never be seeded at all. `requires_callable` is True on all 184
   CYP2C9 haplotype lines (the lead and the curator, 653224662 and 653224610), a change to the panel as pulled.
+- 2026-12-21: the D27 rebuild queue is **held at twelve modules** by the lead (653428183) for one suite run: the
+  toolchain moved again, 0.12.0 → 0.12.1, a patch published 00:59 UTC with eleven fixes and no new field, table,
+  warning code or public name. Two matter here. RM595 makes a CPIC draft state each site's reference base from
+  CPIC's own reference row — that is the twelve null-ref sites of
+  https://github.com/dna-seq/just-module-creator/issues/9, which left statin_response's CYP2C9 with 1 of 2,850
+  diplotype pairs placeable. RM578 joins a study that names a coordinate-authored variant by its rsID to that
+  variant, so the weights row keeps its `effect_unit`. Nothing was mid-flight when the hold arrived: lipidmetabolism
+  had only had `curate check rows` run on it (exit 0; 1,062 rows, 5,397 checks ok, 43 unverified), and bodybuilding
+  2.0.2 is the only 0.12.0 artifact anywhere, on the polygon, where its open question is the headline shape and not
+  the compiler. **The reason the hold is right, written down so it is not re-argued:** a rebuild moves a digest
+  without changing a claim, so a module rebuilt on 0.12.0 and then again on 0.12.1 spends two versions to say the
+  same thing. When the pin lands, statin_response goes first, because RM595 is the only fix whose effect is a
+  countable number — how many of CYP2C9's 91 alleles become placeable — and that count decides whether the module
+  is worth a version. The fix is not treated as working until a real re-derive produces it.
