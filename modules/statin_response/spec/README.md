@@ -100,7 +100,7 @@ The first version curated in just-dna-curation, from test-sheep/test_statin_resp
 - **Two versions this module's own tables never define.** `*48` and `*49` appear in 75 of the 741 SLCO1B1 pairs, which
   no result can therefore match. Those pairs are kept rather than deleted, so the gap is visible rather than silent.
 
-## What the bundle got wrong
+## What the bundle got wrong (for anyone checking the module's work)
 
 Checking rather than trusting changed two things:
 
