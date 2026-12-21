@@ -527,3 +527,30 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   - **If a module ever passes our checks and fails to compile, post it as a finding rather than fixing it
     locally.** That failure is the first real evidence of drift and is worth more than the minutes it costs to
     work around.
+- 2026-12-21, **a sweep over rows does not reach the text that generates rows.** just-dna-lite's render of
+  lipidmetabolism 3.0.7 found two `Lp(a)` the 81-result sweep had missed, both module prose rather than results:
+  `module_spec.yaml`'s description, which heads the rendered report, and the section introduction. The lead then
+  found a third home, `vocab.yaml`'s `higher`/`lower` headline templates, which **generate** headlines and so
+  would have put the abbreviation back into every future build. Reader text lives in at least four places and a
+  row sweep covers one:
+  1. the rows themselves,
+  2. `module_spec.yaml` — `title`, `description`, `report_title`,
+  3. the README's live-voice prose (its historical "What changed" entries are records and are not rewritten),
+  4. `vocab.yaml` — `headline`, `phenotypes`, `clinical_contexts`, `groups.category`, the curator's file.
+  - **Swept 2 and reported it:** all 20 modules' three `module_spec` fields, **two hits, both vo2max, both the
+    module's own name** (`report_title: "VO2max / Athletic Performance"` and the description's gloss). Proposed
+    changing the report title only, since it stands alone at the top of a page with nothing explaining it;
+    the description's "fitness (VO2max)" gloss is the right pattern. Not changed unilaterally — it is reader text.
+  - **Not swept, and said so rather than reported as clean:** the READMEs. They carry legitimate historical
+    mentions, so that sweep needs a judgement a mechanical pass cannot make; do it module by module at rebuild.
+- 2026-12-21, **editing any spec file after enrichment invalidates the attestation, and only a strict validate
+  says so.** Changing `module_spec.yaml` after enriching made `verification.json` stale; the validator's words:
+  "the attestation was computed over different module bytes … the manifest records no verification for this
+  compile, which says nothing rather than claiming a pass." Re-enrich before publishing, every time.
+- 2026-12-21, **a republish whose digest does not move can still be a real republish.** lipidmetabolism 3.0.7
+  was deleted from the polygon and published again with the prose fix: digest `5168f492` and signature
+  `022faccf` unchanged, correctly, because no row changed and the content signature covers the data rather than
+  the prose. The proof it took effect is elsewhere in the manifest — the new `module_spec.yaml` hash
+  (`d5b20676`, matching the local file byte for byte), a compile at 12:38:54, and the description reading
+  "lipoprotein(a)". The publish tool echoed the stale receipt again (issue #10), so the receipt was corrected by
+  hand from the registry as usual.
