@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-21
 
+- vo2max 3.0.2 built on the 0.12.1 toolchain, where 3.0.1 was built on 0.11. **Nothing a reader meets changed**:
+  all 456 results are the same, in the same sections, with the same conclusions and the same wording, 0 added and
+  0 removed, and `studies.csv` is byte-identical. Three results gained a generated `also_in` link to
+  bones_joints_pain. The release exists to move the module onto the current format under D27, and it moves the
+  artifact digest and nothing else.
+
 - lipidmetabolism 3.0.7 built on the 0.12.1 toolchain. "Lp(a)" is spelled out as
   lipoprotein(a) in every conclusion and short line a reader meets: 81 of 3,183 results changed their wording,
   with 0 added, 0 removed, no section changed, and no result changing what it concludes or which way it points.

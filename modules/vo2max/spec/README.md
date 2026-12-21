@@ -37,6 +37,12 @@ section holds rows of more than one trait, its row names each.
 | Fitness level (weak evidence) | about 72 % (family studies, VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
 | Athlete status | about 66 % (British women twins; competed at county or national level) | not yet found | High (genes overall; common spots not yet found) |
 
+## What changed in 3.0.2
+
+- **Nothing a reader meets has changed.** All 456 results are the same, in the same sections, with the same conclusions and the same wording: 0 added, 0 removed, and the list of studies is byte-identical to 3.0.1's.
+- **Built on a newer version of the tools** (just-dna-format, compiler and enricher 0.12.1, where 3.0.1 was built on 0.11). That is the whole of this release. It moves the artifact's fingerprint, so anyone who pinned the old fingerprint will see it move while every claim stays as it was.
+- **Three results gained a cross-reference** to bones_joints_pain, a module that did not exist when 3.0.1 was built and that reports the same spot. These links are generated, not written by hand.
+
 ## What changed in 3.0.1
 
 - **Odds in words.** Texts that gave an odds ratio as "OR 1.30" now say "1.30 times the odds". Same variants, values and
