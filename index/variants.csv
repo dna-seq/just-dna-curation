@@ -39,6 +39,7 @@ rs7542,sleep_rhythm_quirks,no,,yes,added,B
 rs7599,gut_liver_teeth,no,,yes,added,A
 rs7599,lipidmetabolism,yes,B,yes,kept,B
 rs7679,lipidmetabolism,yes,A,yes,re-tiered,B
+rs7680,bones_joints_pain,no,,yes,added,A
 rs7820,gut_liver_teeth,no,,yes,added,B
 rs8444,skin_looks,no,,yes,added,B
 rs9038,eyes_ears,no,,yes,added,A
@@ -80,6 +81,7 @@ rs38189,lipidmetabolism,yes,B,yes,kept,B
 rs38205,lipidmetabolism,yes,A,yes,re-tiered,B
 rs39375,eyes_ears,no,,yes,added,B
 rs39819,gut_liver_teeth,no,,yes,added,B
+rs41165,bones_joints_pain,no,,yes,added,B
 rs42038,thrombophilia,yes,B,yes,kept,B
 rs42039,bodybuilding,no,,yes,added,B
 rs43182,sleep_rhythm_quirks,no,,yes,added,B
@@ -198,6 +200,7 @@ rs261223,bodybuilding,no,,yes,added,B
 rs261291,lipidmetabolism,yes,A,yes,re-tiered,B
 rs263575,big_five_personality_snps,no,,yes,added,B
 rs263771,gut_liver_teeth,no,,yes,added,C
+rs264921,bones_joints_pain,no,,yes,added,A
 rs267733,lipidmetabolism,yes,A,yes,re-tiered,B
 rs271057,sleep_rhythm_quirks,no,,yes,added,A
 rs273512,sleep_rhythm_quirks,no,,yes,added,B
@@ -594,6 +597,7 @@ rs905938,bodybuilding,no,,yes,added,B
 rs906283,gut_liver_teeth,no,,yes,added,B
 rs907683,vo2max,yes,C,yes,kept,C
 rs908839,eyes_ears,no,,yes,added,A
+rs910187,bones_joints_pain,no,,yes,added,A
 rs910187,sleep_rhythm_quirks,no,,yes,added,A
 rs911211,big_five_personality_snps,no,,yes,added,A
 rs920778,gut_liver_teeth,no,,yes,added,B
@@ -628,6 +632,7 @@ rs964184,lipidmetabolism,yes,A,yes,re-tiered,B
 rs966541,lipidmetabolism,yes,B,yes,kept,B
 rs971415,sleep_rhythm_quirks,no,,yes,added,A
 rs972583,big_five_personality_snps,no,,yes,added,A
+rs976536,bones_joints_pain,no,,yes,added,B
 rs977987,gut_liver_teeth,no,,yes,added,B
 rs979646,lipidmetabolism,yes,B,yes,kept,B
 rs985891,lipidmetabolism,yes,B,yes,kept,B
@@ -651,6 +656,8 @@ rs1012434,big_five_personality_snps,no,,yes,added,B
 rs1014283,lipidmetabolism,yes,A,yes,re-tiered,B
 rs1019016,coronary,yes,B,no,,
 rs1019969,big_five_personality_snps,no,,yes,added,B
+rs1021469,bones_joints_pain,no,,yes,added,B
+rs1024120,bones_joints_pain,no,,yes,added,B
 rs1026873,skin_looks,no,,yes,added,B
 rs1029645,lipidmetabolism,yes,B,yes,kept,B
 rs1029709,lipidmetabolism,yes,B,yes,kept,B
@@ -732,6 +739,7 @@ rs1152966,bones_joints_pain,no,,yes,added,B
 rs1156533,gut_liver_teeth,no,,yes,added,B
 rs1160962,thrombophilia,yes,B,yes,kept,B
 rs1168548,lipidmetabolism,yes,B,yes,kept,B
+rs1168574,bones_joints_pain,no,,yes,added,B
 rs1169288,lipidmetabolism,yes,A,yes,re-tiered,B
 rs1169289,gut_liver_teeth,no,,yes,added,C
 rs1171615,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -812,6 +820,7 @@ rs1342780,big_five_personality_snps,no,,yes,added,B
 rs1344672,eyes_ears,no,,yes,added,A
 rs1349028,sleep_rhythm_quirks,no,,yes,added,B
 rs1351442,big_five_personality_snps,no,,yes,added,B
+rs1352379,bones_joints_pain,no,,yes,added,A
 rs1352724,gut_liver_teeth,no,,yes,added,C
 rs1354087,big_five_personality_snps,no,,yes,added,A
 rs1355927,eyes_ears,no,,yes,added,B
@@ -819,6 +828,7 @@ rs1358175,skin_looks,no,,yes,added,A
 rs1358394,big_five_personality_snps,no,,yes,added,B
 rs1358756,lipidmetabolism,yes,B,yes,kept,B
 rs1360485,eyes_ears,no,,yes,added,B
+rs1360661,bones_joints_pain,no,,yes,added,A
 rs1362862,big_five_personality_snps,no,,yes,added,B
 rs1366689,eyes_ears,no,,yes,added,B
 rs1370572,big_five_personality_snps,no,,yes,added,B
@@ -866,6 +876,7 @@ rs1431040,big_five_personality_snps,no,,yes,added,A
 rs1431071,big_five_personality_snps,no,,yes,added,A
 rs1434282,lipidmetabolism,yes,B,yes,kept,B
 rs1436502,skin_looks,no,,yes,added,A
+rs1438299,bones_joints_pain,no,,yes,added,B
 rs1438479,big_five_personality_snps,yes,,yes,re-tiered,C
 rs1438673,gut_liver_teeth,no,,yes,added,B
 rs1440476,big_five_personality_snps,yes,,yes,re-tiered,C
@@ -883,6 +894,7 @@ rs1461773,big_five_personality_snps,no,,yes,added,B
 rs1463877,big_five_personality_snps,no,,yes,added,B
 rs1464780,lipidmetabolism,yes,B,yes,kept,B
 rs1468701,sleep_rhythm_quirks,no,,yes,added,B
+rs1468739,bones_joints_pain,no,,yes,added,A
 rs1469024,eyes_ears,no,,yes,added,B
 rs1472852,bodybuilding,yes,,yes,re-tiered,B
 rs1474490,lipidmetabolism,yes,B,yes,kept,B
@@ -1167,6 +1179,7 @@ rs2015110,bones_joints_pain,no,,yes,added,B
 rs2021078,big_five_personality_snps,no,,yes,added,B
 rs2021408,bones_joints_pain,no,,yes,added,B
 rs2022003,lipidmetabolism,yes,B,yes,kept,B
+rs2024843,bones_joints_pain,no,,yes,added,B
 rs2025802,big_five_personality_snps,no,,yes,added,B
 rs2025905,skin_looks,no,,yes,added,B
 rs2029938,big_five_personality_snps,no,,yes,added,B
@@ -1216,6 +1229,7 @@ rs2075756,skin_looks,no,,yes,added,B
 rs2076440,gut_liver_teeth,no,,yes,added,B
 rs2076545,bones_joints_pain,no,,yes,added,B
 rs2080001,big_five_personality_snps,no,,yes,added,B
+rs2080090,bones_joints_pain,no,,yes,added,A
 rs2081687,lipidmetabolism,yes,A,yes,re-tiered,B
 rs2081786,bones_joints_pain,no,,yes,added,B
 rs2084839,sleep_rhythm_quirks,no,,yes,added,B
@@ -1314,6 +1328,7 @@ rs2235232,big_five_personality_snps,no,,yes,added,A
 rs2236406,bodybuilding,no,,yes,added,B
 rs2236950,big_five_personality_snps,no,,yes,added,A
 rs2237421,eyes_ears,no,,yes,added,A
+rs2238647,bones_joints_pain,no,,yes,added,A
 rs2238651,gut_liver_teeth,no,,yes,added,C
 rs2239016,big_five_personality_snps,no,,yes,added,B
 rs2244608,coronary,yes,A,no,,
@@ -1329,6 +1344,7 @@ rs2252641,big_five_personality_snps,no,,yes,added,B
 rs2252867,lipidmetabolism,yes,B,yes,kept,B
 rs2256606,eyes_ears,no,,yes,added,A
 rs2266015,big_five_personality_snps,no,,yes,added,B
+rs2269071,bones_joints_pain,no,,yes,added,A
 rs2269199,big_five_personality_snps,no,,yes,added,B
 rs2269426,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2270431,big_five_personality_snps,yes,,yes,re-tiered,C
@@ -1375,6 +1391,7 @@ rs2296580,sleep_rhythm_quirks,no,,yes,added,B
 rs2297359,lipidmetabolism,yes,B,yes,kept,B
 rs2298308,bones_joints_pain,no,,yes,added,B
 rs2298333,bodybuilding,no,,yes,added,B
+rs2298526,bones_joints_pain,no,,yes,added,B
 rs2301597,sleep_rhythm_quirks,no,,yes,added,B
 rs2301742,eyes_ears,no,,yes,added,A
 rs2302429,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -1435,6 +1452,7 @@ rs2394931,lipidmetabolism,yes,B,yes,kept,B
 rs2395943,lipidmetabolism,yes,B,yes,kept,B
 rs2407746,big_five_personality_snps,yes,,yes,re-tiered,A
 rs2409663,lipidmetabolism,yes,B,yes,kept,B
+rs2409754,bones_joints_pain,no,,yes,added,A
 rs2410859,coronary,yes,B,no,,
 rs2413631,big_five_personality_snps,yes,,yes,re-tiered,C
 rs2413926,lipidmetabolism,yes,B,yes,kept,B
@@ -1466,6 +1484,7 @@ rs2468511,eyes_ears,no,,yes,added,B
 rs2469128,lipidmetabolism,yes,B,yes,kept,B
 rs2469878,sleep_rhythm_quirks,no,,yes,added,B
 rs2469991,gut_liver_teeth,no,,yes,added,B
+rs2471323,bones_joints_pain,no,,yes,added,A
 rs2472494,eyes_ears,no,,yes,added,A
 rs2480691,big_five_personality_snps,no,,yes,added,A
 rs2488398,big_five_personality_snps,yes,,yes,re-tiered,C
@@ -1629,6 +1648,7 @@ rs2861078,big_five_personality_snps,no,,yes,added,B
 rs2861709,gut_liver_teeth,no,,yes,added,B
 rs2861805,sleep_rhythm_quirks,no,,yes,added,A
 rs2862928,gut_liver_teeth,no,,yes,added,C
+rs2863730,bones_joints_pain,no,,yes,added,A
 rs2867109,bones_joints_pain,no,,yes,added,B
 rs2871865,bodybuilding,no,,yes,added,B
 rs2871960,bodybuilding,yes,,yes,re-tiered,B
@@ -1730,6 +1750,7 @@ rs3732085,sleep_rhythm_quirks,no,,yes,added,A
 rs3732356,lipidmetabolism,yes,A,yes,re-tiered,B
 rs3732359,lipidmetabolism,yes,A,yes,re-tiered,B
 rs3732512,big_five_personality_snps,no,,yes,added,B
+rs3733385,bones_joints_pain,no,,yes,added,A
 rs3734254,bodybuilding,no,,yes,added,B
 rs3734572,big_five_personality_snps,yes,,yes,re-tiered,A
 rs3735569,lipidmetabolism,yes,B,yes,kept,B
@@ -1753,6 +1774,7 @@ rs3757584,gut_liver_teeth,no,,yes,added,B
 rs3757840,bones_joints_pain,no,,yes,added,B
 rs3758669,lipidmetabolism,yes,B,yes,kept,B
 rs3758673,lipidmetabolism,yes,B,yes,kept,B
+rs3759377,bones_joints_pain,no,,yes,added,B
 rs3759741,big_five_personality_snps,yes,,yes,re-tiered,C
 rs3760230,gut_liver_teeth,no,,yes,added,C
 rs3760662,vo2max,yes,C,yes,kept,C
@@ -1786,6 +1808,7 @@ rs3800461,lipidmetabolism,yes,B,yes,kept,B
 rs3801108,skin_looks,no,,yes,added,B
 rs3802548,gut_liver_teeth,no,,yes,added,A
 rs3803357,lipidmetabolism,yes,A,yes,re-tiered,B
+rs3806624,bones_joints_pain,no,,yes,added,A
 rs3808072,big_five_personality_snps,yes,,yes,re-tiered,C
 rs3808460,gut_liver_teeth,no,,yes,added,A
 rs3808460,lipidmetabolism,yes,B,yes,kept,B
@@ -1876,6 +1899,7 @@ rs4140748,coronary,yes,B,no,,
 rs4141194,eyes_ears,no,,yes,added,A
 rs4147358,lipidmetabolism,yes,B,yes,kept,B
 rs4149056,statin_response,yes,,yes,re-tiered,G
+rs4150526,bones_joints_pain,no,,yes,added,B
 rs4233681,gut_liver_teeth,no,,yes,added,B
 rs4235677,gut_liver_teeth,no,,yes,added,B
 rs4236060,sleep_rhythm_quirks,no,,yes,added,A
@@ -2076,6 +2100,7 @@ rs4790985,lipidmetabolism,yes,B,yes,kept,B
 rs4791058,big_five_personality_snps,no,,yes,added,A
 rs4792891,sleep_rhythm_quirks,no,,yes,added,B
 rs4794213,eyes_ears,no,,yes,added,B
+rs4794318,bones_joints_pain,no,,yes,added,A
 rs4796223,lipidmetabolism,yes,B,yes,kept,B
 rs4799461,big_five_personality_snps,yes,,yes,re-tiered,C
 rs4803937,lipidmetabolism,yes,B,yes,kept,B
@@ -2186,6 +2211,7 @@ rs4979341,bones_joints_pain,no,,yes,added,B
 rs4980950,big_five_personality_snps,no,,yes,added,B
 rs4983329,sleep_rhythm_quirks,no,,yes,added,A
 rs4984902,vo2max,yes,C,yes,kept,C
+rs4986211,bones_joints_pain,no,,yes,added,A
 rs4988235,lactose_tolerance,yes,,yes,kept,S
 rs5003013,big_five_personality_snps,no,,yes,added,B
 rs5005507,skin_looks,no,,yes,added,A
@@ -2290,6 +2316,7 @@ rs6449500,big_five_personality_snps,no,,yes,added,B
 rs6449782,big_five_personality_snps,no,,yes,added,A
 rs6452787,sleep_rhythm_quirks,no,,yes,added,B
 rs6456173,eyes_ears,no,,yes,added,B
+rs6457765,bones_joints_pain,no,,yes,added,B
 rs6458869,lipidmetabolism,yes,A,yes,re-tiered,B
 rs6459472,eyes_ears,no,,yes,added,B
 rs6459884,big_five_personality_snps,no,,yes,added,B
@@ -2422,6 +2449,7 @@ rs6753393,eyes_ears,no,,yes,added,B
 rs6754292,bodybuilding,no,,yes,added,B
 rs6756629,lipidmetabolism,yes,A,yes,re-tiered,B
 rs6759676,coronary,yes,B,no,,
+rs6761679,bones_joints_pain,no,,yes,added,B
 rs6762186,vo2max,yes,C,yes,kept,C
 rs6762851,bodybuilding,no,,yes,added,B
 rs6763292,sleep_rhythm_quirks,no,,yes,added,B
@@ -2454,6 +2482,7 @@ rs6866562,lipidmetabolism,yes,B,yes,kept,B
 rs6867042,gut_liver_teeth,no,,yes,added,B
 rs6869704,lipidmetabolism,yes,B,yes,kept,B
 rs6871028,big_five_personality_snps,no,,yes,added,B
+rs6872726,bones_joints_pain,no,,yes,added,B
 rs6874202,lipidmetabolism,yes,A,yes,re-tiered,B
 rs6874844,eyes_ears,no,,yes,added,A
 rs6883598,coronary,yes,B,no,,
@@ -2484,6 +2513,7 @@ rs6923139,big_five_personality_snps,yes,,yes,re-tiered,C
 rs6924805,lipidmetabolism,yes,A,yes,re-tiered,B
 rs6925748,big_five_personality_snps,no,,yes,added,B
 rs6926458,lipidmetabolism,yes,A,yes,re-tiered,B
+rs6930421,bones_joints_pain,no,,yes,added,A
 rs6931421,bodybuilding,no,,yes,added,B
 rs6932158,sleep_rhythm_quirks,no,,yes,added,B
 rs6932293,coronary,yes,B,no,,
@@ -2501,6 +2531,7 @@ rs6954712,big_five_personality_snps,no,,yes,added,B
 rs6957752,eyes_ears,no,,yes,added,A
 rs6964590,gut_liver_teeth,no,,yes,added,B
 rs6965423,big_five_personality_snps,no,,yes,added,A
+rs6965900,bones_joints_pain,no,,yes,added,A
 rs6967145,gut_liver_teeth,no,,yes,added,C
 rs6968554,lipidmetabolism,yes,B,yes,kept,B
 rs6970537,gut_liver_teeth,no,,yes,added,B
@@ -2528,6 +2559,7 @@ rs7012637,gut_liver_teeth,no,,yes,added,B
 rs7014590,bodybuilding,no,,yes,added,B
 rs7019538,eyes_ears,no,,yes,added,A
 rs7020944,bones_joints_pain,no,,yes,added,B
+rs7023669,bones_joints_pain,no,,yes,added,A
 rs7025044,eyes_ears,no,,yes,added,A
 rs7025144,big_five_personality_snps,yes,,yes,re-tiered,A
 rs7026022,big_five_personality_snps,no,,yes,added,B
@@ -2548,6 +2580,7 @@ rs7074233,skin_looks,no,,yes,added,A
 rs7077291,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7077446,big_five_personality_snps,no,,yes,added,B
 rs7077962,coronary,yes,B,no,,
+rs7083196,bones_joints_pain,no,,yes,added,A
 rs7084736,eyes_ears,no,,yes,added,B
 rs7088364,skin_looks,no,,yes,added,A
 rs7091593,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -2749,7 +2782,9 @@ rs7710828,big_five_personality_snps,no,,yes,added,A
 rs7711696,sleep_rhythm_quirks,no,,yes,added,A
 rs7715342,gut_liver_teeth,no,,yes,added,B
 rs7715383,gut_liver_teeth,no,,yes,added,A
+rs7716293,bones_joints_pain,no,,yes,added,B
 rs7719168,coronary,yes,B,no,,
+rs7721577,bones_joints_pain,no,,yes,added,A
 rs7722242,eyes_ears,no,,yes,added,A
 rs7730244,thrombophilia,yes,B,yes,kept,B
 rs7731023,bodybuilding,no,,yes,added,B
@@ -2792,16 +2827,20 @@ rs7808613,lipidmetabolism,yes,B,yes,kept,B
 rs7812870,big_five_personality_snps,no,,yes,added,B
 rs7814873,sleep_rhythm_quirks,no,,yes,added,A
 rs7814941,bones_joints_pain,no,,yes,added,B
+rs7815955,bones_joints_pain,no,,yes,added,A
 rs7816342,bodybuilding,no,,yes,added,B
+rs7817655,bones_joints_pain,no,,yes,added,A
 rs7818437,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7822348,big_five_personality_snps,no,,yes,added,B
 rs7823059,eyes_ears,no,,yes,added,A
+rs7826218,bones_joints_pain,no,,yes,added,A
 rs7829975,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7830939,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7831711,big_five_personality_snps,no,,yes,added,B
 rs7832968,big_five_personality_snps,yes,,yes,re-tiered,C
 rs7837935,big_five_personality_snps,no,,yes,added,A
 rs7843258,skin_looks,no,,yes,added,A
+rs7843878,bones_joints_pain,no,,yes,added,B
 rs7849060,bodybuilding,no,,yes,added,B
 rs7852129,gut_liver_teeth,no,,yes,added,C
 rs7853181,gut_liver_teeth,no,,yes,added,B
@@ -2812,6 +2851,7 @@ rs7858700,gut_liver_teeth,no,,yes,added,B
 rs7858712,bodybuilding,no,,yes,added,B
 rs7863424,eyes_ears,no,,yes,added,A
 rs7864568,lipidmetabolism,yes,B,yes,kept,B
+rs7873013,bones_joints_pain,no,,yes,added,A
 rs7884019,coronary,yes,B,no,,
 rs7886690,eyes_ears,no,,yes,added,B
 rs7890102,gut_liver_teeth,no,,yes,added,A
@@ -2828,6 +2868,7 @@ rs7904973,lipidmetabolism,yes,A,yes,re-tiered,B
 rs7905967,thrombophilia,yes,B,yes,kept,B
 rs7908223,big_five_personality_snps,no,,yes,added,B
 rs7908745,lipidmetabolism,yes,A,yes,re-tiered,B
+rs7909492,bones_joints_pain,no,,yes,added,B
 rs7916441,gut_liver_teeth,no,,yes,added,C
 rs7918807,gut_liver_teeth,no,,yes,added,C
 rs7919525,eyes_ears,no,,yes,added,B
@@ -2853,6 +2894,7 @@ rs7944584,big_five_personality_snps,no,,yes,added,A
 rs7950105,bones_joints_pain,no,,yes,added,B
 rs7951393,big_five_personality_snps,no,,yes,added,B
 rs7952095,eyes_ears,no,,yes,added,B
+rs7953894,bones_joints_pain,no,,yes,added,A
 rs7958127,big_five_personality_snps,no,,yes,added,B
 rs7960840,thrombophilia,yes,B,yes,kept,B
 rs7961279,big_five_personality_snps,no,,yes,added,A
@@ -2989,6 +3031,7 @@ rs9323468,big_five_personality_snps,no,,yes,added,B
 rs9325110,vo2max,yes,C,yes,kept,C
 rs9329221,big_five_personality_snps,yes,,yes,re-tiered,C
 rs9337951,coronary,yes,A,no,,
+rs9340850,bones_joints_pain,no,,yes,added,B
 rs9344688,big_five_personality_snps,yes,,yes,re-tiered,C
 rs9347258,skin_looks,no,,yes,added,A
 rs9349379,coronary,yes,A,no,,
@@ -3080,6 +3123,7 @@ rs9627109,big_five_personality_snps,no,,yes,added,B
 rs9632849,lipidmetabolism,yes,B,yes,kept,B
 rs9632885,skin_looks,no,,yes,added,B
 rs9634212,bodybuilding,no,,yes,added,B
+rs9637192,bones_joints_pain,no,,yes,added,A
 rs9645660,sleep_rhythm_quirks,no,,yes,added,B
 rs9645690,skin_looks,no,,yes,added,A
 rs9647379,vo2max,yes,C,yes,kept,C
@@ -3105,10 +3149,12 @@ rs9730220,big_five_personality_snps,no,,yes,added,A
 rs9747201,eyes_ears,no,,yes,added,B
 rs9747347,skin_looks,no,,yes,added,B
 rs9772654,big_five_personality_snps,no,,yes,added,B
+rs9807185,bones_joints_pain,no,,yes,added,A
 rs9808396,skin_looks,no,,yes,added,B
 rs9809323,big_five_personality_snps,no,,yes,added,B
 rs9811585,big_five_personality_snps,yes,,yes,re-tiered,C
 rs9818780,skin_looks,no,,yes,added,B
+rs9820710,bones_joints_pain,no,,yes,added,B
 rs9821691,skin_looks,no,,yes,added,A
 rs9823839,skin_looks,no,,yes,added,A
 rs9828283,big_five_personality_snps,no,,yes,added,B
@@ -3193,6 +3239,8 @@ rs10015223,skin_looks,no,,yes,added,B
 rs10017313,lipidmetabolism,yes,B,yes,kept,B
 rs10027926,big_five_personality_snps,yes,,yes,re-tiered,C
 rs10031157,big_five_personality_snps,no,,yes,added,B
+rs10035289,bones_joints_pain,no,,yes,added,A
+rs10035673,bones_joints_pain,no,,yes,added,A
 rs10038746,gut_liver_teeth,no,,yes,added,B
 rs10044509,big_five_personality_snps,no,,yes,added,B
 rs10044639,big_five_personality_snps,no,,yes,added,B
@@ -3257,6 +3305,7 @@ rs10185019,lipidmetabolism,yes,B,yes,kept,B
 rs10188070,big_five_personality_snps,yes,,yes,re-tiered,C
 rs10188680,sleep_rhythm_quirks,no,,yes,added,B
 rs10192717,bones_joints_pain,no,,yes,added,B
+rs10192869,bones_joints_pain,no,,yes,added,A
 rs10194082,bodybuilding,no,,yes,added,B
 rs10202701,bodybuilding,no,,yes,added,B
 rs10202845,bodybuilding,no,,yes,added,B
@@ -3335,6 +3384,7 @@ rs10512249,big_five_personality_snps,yes,,yes,re-tiered,C
 rs10516757,thrombophilia,yes,B,yes,kept,B
 rs10517281,eyes_ears,no,,yes,added,A
 rs10518426,bodybuilding,no,,yes,added,B
+rs10518705,bones_joints_pain,no,,yes,added,A
 rs10519146,big_five_personality_snps,no,,yes,added,A
 rs10519488,skin_looks,no,,yes,added,A
 rs10592836,eyes_ears,no,,yes,added,B
@@ -3380,7 +3430,9 @@ rs10783420,big_five_personality_snps,no,,yes,added,B
 rs10783483,big_five_personality_snps,no,,yes,added,B
 rs10783578,lipidmetabolism,yes,B,yes,kept,B
 rs10786899,big_five_personality_snps,no,,yes,added,B
+rs10788274,bones_joints_pain,no,,yes,added,A
 rs10788639,eyes_ears,no,,yes,added,A
+rs10789488,bones_joints_pain,no,,yes,added,B
 rs10790068,big_five_personality_snps,no,,yes,added,A
 rs10790077,bones_joints_pain,no,,yes,added,B
 rs10790275,skin_looks,no,,yes,added,A
@@ -3406,6 +3458,7 @@ rs10811662,gut_liver_teeth,no,,yes,added,C
 rs10811723,gut_liver_teeth,no,,yes,added,C
 rs10814543,eyes_ears,no,,yes,added,A
 rs10817467,eyes_ears,no,,yes,added,A
+rs10818061,bones_joints_pain,no,,yes,added,B
 rs10822037,skin_looks,no,,yes,added,A
 rs10823790,big_five_personality_snps,no,,yes,added,B
 rs10824747,bodybuilding,no,,yes,added,B
@@ -3416,6 +3469,7 @@ rs10828250,gut_liver_teeth,no,,yes,added,B
 rs10828265,gut_liver_teeth,no,,yes,added,B
 rs10830439,big_five_personality_snps,no,,yes,added,B
 rs10832343,gut_liver_teeth,no,,yes,added,B
+rs10832722,bones_joints_pain,no,,yes,added,A
 rs10832956,lipidmetabolism,yes,B,yes,kept,B
 rs10832963,bodybuilding,no,,yes,added,B
 rs10835420,sleep_rhythm_quirks,no,,yes,added,A
@@ -3453,6 +3507,7 @@ rs10877461,sleep_rhythm_quirks,no,,yes,added,B
 rs10878346,bones_joints_pain,no,,yes,added,B
 rs10882167,eyes_ears,no,,yes,added,A
 rs10883027,big_five_personality_snps,no,,yes,added,B
+rs10883033,bones_joints_pain,no,,yes,added,A
 rs10883618,sleep_rhythm_quirks,no,,yes,added,B
 rs10883765,big_five_personality_snps,no,,yes,added,B
 rs10883922,gut_liver_teeth,no,,yes,added,B
@@ -3528,7 +3583,9 @@ rs10988863,skin_looks,no,,yes,added,A
 rs10990535,thrombophilia,yes,B,yes,kept,B
 rs10992409,lipidmetabolism,yes,B,yes,kept,B
 rs10992800,big_five_personality_snps,yes,,yes,re-tiered,C
+rs10992865,bones_joints_pain,no,,yes,added,A
 rs10993706,thrombophilia,yes,B,yes,kept,B
+rs11000138,bones_joints_pain,no,,yes,added,A
 rs11000443,lipidmetabolism,yes,B,yes,kept,B
 rs11001788,bones_joints_pain,no,,yes,added,B
 rs11002234,bones_joints_pain,no,,yes,added,B
@@ -3539,6 +3596,7 @@ rs11014595,eyes_ears,no,,yes,added,B
 rs11021221,eyes_ears,no,,yes,added,B
 rs11021409,bones_joints_pain,no,,yes,added,B
 rs11022666,skin_looks,no,,yes,added,B
+rs11022766,bones_joints_pain,no,,yes,added,A
 rs11024110,eyes_ears,no,,yes,added,B
 rs11030381,bones_joints_pain,no,,yes,added,B
 rs11031146,big_five_personality_snps,no,,yes,added,B
@@ -3564,6 +3622,7 @@ rs11047094,big_five_personality_snps,no,,yes,added,A
 rs11049576,bodybuilding,no,,yes,added,B
 rs11052722,gut_liver_teeth,no,,yes,added,B
 rs11054402,thrombophilia,yes,B,yes,kept,B
+rs11058282,bones_joints_pain,no,,yes,added,A
 rs11061620,gut_liver_teeth,no,,yes,added,B
 rs11062107,vo2max,yes,B,yes,kept,B
 rs11062146,big_five_personality_snps,no,,yes,added,B
@@ -3603,6 +3662,7 @@ rs11117432,gut_liver_teeth,no,,yes,added,B
 rs11117882,vo2max,yes,C,yes,kept,C
 rs11123286,big_five_personality_snps,no,,yes,added,B
 rs11124765,big_five_personality_snps,no,,yes,added,B
+rs11125443,bones_joints_pain,no,,yes,added,B
 rs11125776,sleep_rhythm_quirks,no,,yes,added,A
 rs11126989,eyes_ears,no,,yes,added,B
 rs11128749,lipidmetabolism,yes,B,yes,kept,B
@@ -3622,6 +3682,7 @@ rs11155510,bones_joints_pain,no,,yes,added,B
 rs11156128,big_five_personality_snps,no,,yes,added,B
 rs11156962,eyes_ears,no,,yes,added,A
 rs11157219,big_five_personality_snps,no,,yes,added,A
+rs11158794,bones_joints_pain,no,,yes,added,B
 rs11159145,big_five_personality_snps,no,,yes,added,B
 rs11162079,big_five_personality_snps,no,,yes,added,B
 rs11164653,bones_joints_pain,no,,yes,added,B
@@ -3706,6 +3767,7 @@ rs11591147,lipidmetabolism,yes,A,yes,re-tiered,B
 rs11591147,statin_response,yes,,yes,re-tiered,E
 rs11592442,bones_joints_pain,no,,yes,added,B
 rs11594610,eyes_ears,no,,yes,added,B
+rs11596214,bones_joints_pain,no,,yes,added,A
 rs11601507,coronary,yes,A,no,,
 rs11601507,lipidmetabolism,yes,A,yes,re-tiered,B
 rs11601860,gut_liver_teeth,no,,yes,added,B
@@ -3762,6 +3824,7 @@ rs11672003,lipidmetabolism,yes,B,yes,kept,B
 rs11672900,gut_liver_teeth,no,,yes,added,C
 rs11673344,sleep_rhythm_quirks,no,,yes,added,B
 rs11676272,gut_liver_teeth,no,,yes,added,C
+rs11676475,bones_joints_pain,no,,yes,added,A
 rs11678716,bodybuilding,no,,yes,added,B
 rs11679703,lipidmetabolism,yes,B,yes,kept,B
 rs11683921,eyes_ears,no,,yes,added,B
@@ -3963,6 +4026,7 @@ rs12290699,skin_looks,no,,yes,added,B
 rs12303104,big_five_personality_snps,no,,yes,added,B
 rs12303671,lipidmetabolism,yes,B,yes,kept,B
 rs12306780,lipidmetabolism,yes,B,yes,kept,B
+rs12308843,bones_joints_pain,no,,yes,added,A
 rs12309229,eyes_ears,no,,yes,added,B
 rs12310519,bones_joints_pain,no,,yes,added,B
 rs12316300,lipidmetabolism,yes,B,yes,kept,B
@@ -4048,6 +4112,7 @@ rs12526513,eyes_ears,no,,yes,added,A
 rs12528848,big_five_personality_snps,no,,yes,added,B
 rs12531711,gut_liver_teeth,no,,yes,added,B
 rs12532734,gut_liver_teeth,no,,yes,added,A
+rs12533005,bones_joints_pain,no,,yes,added,A
 rs12533280,lipidmetabolism,yes,B,yes,kept,B
 rs12533452,bodybuilding,no,,yes,added,B
 rs12534818,gut_liver_teeth,no,,yes,added,B
@@ -4103,6 +4168,7 @@ rs12658009,big_five_personality_snps,no,,yes,added,B
 rs12662589,lipidmetabolism,yes,B,yes,kept,B
 rs12667582,skin_looks,no,,yes,added,A
 rs12667675,eyes_ears,no,,yes,added,A
+rs12672406,bones_joints_pain,no,,yes,added,A
 rs12681041,bones_joints_pain,no,,yes,added,B
 rs12682352,big_five_personality_snps,yes,,yes,re-tiered,C
 rs12686184,eyes_ears,no,,yes,added,A
@@ -4125,6 +4191,7 @@ rs12740374,coronary,yes,A,no,,
 rs12740374,lipidmetabolism,yes,A,yes,re-tiered,B
 rs12743272,lipidmetabolism,yes,B,yes,kept,B
 rs12744205,big_five_personality_snps,no,,yes,added,A
+rs12745294,bones_joints_pain,no,,yes,added,A
 rs12749578,skin_looks,no,,yes,added,B
 rs12750321,lipidmetabolism,yes,B,yes,kept,B
 rs12753797,thrombophilia,yes,B,yes,kept,B
@@ -4223,6 +4290,7 @@ rs13054099,big_five_personality_snps,yes,,yes,re-tiered,C
 rs13054837,lipidmetabolism,yes,B,yes,kept,B
 rs13055886,thrombophilia,yes,B,yes,kept,B
 rs13061253,big_five_personality_snps,no,,yes,added,A
+rs13064576,bones_joints_pain,no,,yes,added,A
 rs13066793,lipidmetabolism,yes,A,yes,re-tiered,B
 rs13071684,eyes_ears,no,,yes,added,B
 rs13072632,big_five_personality_snps,no,,yes,added,B
@@ -4253,6 +4321,7 @@ rs13132699,big_five_personality_snps,no,,yes,added,A
 rs13135092,big_five_personality_snps,no,,yes,added,B
 rs13135475,gut_liver_teeth,no,,yes,added,B
 rs13136118,big_five_personality_snps,no,,yes,added,B
+rs13137536,bones_joints_pain,no,,yes,added,B
 rs13138854,eyes_ears,no,,yes,added,B
 rs13141170,eyes_ears,no,,yes,added,B
 rs13144515,bones_joints_pain,no,,yes,added,B
@@ -4440,6 +4509,7 @@ rs17581137,coronary,yes,A,no,,
 rs17581570,vo2max,yes,C,yes,kept,C
 rs17585887,lipidmetabolism,yes,A,yes,re-tiered,B
 rs17589316,big_five_personality_snps,no,,yes,added,B
+rs17601612,bones_joints_pain,no,,yes,added,A
 rs17602729,vo2max,yes,C,yes,kept,C
 rs17608766,coronary,yes,A,no,,
 rs17611770,big_five_personality_snps,no,,yes,added,A
@@ -4498,6 +4568,7 @@ rs28425635,eyes_ears,no,,yes,added,A
 rs28448413,big_five_personality_snps,no,,yes,added,B
 rs28451064,coronary,yes,A,no,,
 rs28452470,bones_joints_pain,no,,yes,added,B
+rs28454024,bones_joints_pain,no,,yes,added,B
 rs28461471,lipidmetabolism,yes,B,yes,kept,B
 rs28471687,lipidmetabolism,yes,B,yes,kept,B
 rs28489326,big_five_personality_snps,no,,yes,added,A
@@ -4644,6 +4715,7 @@ rs35246381,lipidmetabolism,yes,A,yes,re-tiered,B
 rs35257264,thrombophilia,yes,A,yes,re-tiered,B
 rs35282906,lipidmetabolism,yes,B,yes,kept,B
 rs35288270,bodybuilding,no,,yes,added,B
+rs35288270,bones_joints_pain,no,,yes,added,B
 rs35318931,gut_liver_teeth,no,,yes,added,A
 rs35321365,lipidmetabolism,yes,B,yes,kept,B
 rs35327499,big_five_personality_snps,yes,,yes,re-tiered,C
@@ -4699,6 +4771,7 @@ rs36000907,vo2max,yes,C,yes,kept,C
 rs36002015,coronary,yes,B,yes,kept,B
 rs36006259,big_five_personality_snps,no,,yes,added,A
 rs36014207,lipidmetabolism,yes,B,yes,kept,B
+rs36030569,bones_joints_pain,no,,yes,added,A
 rs36033161,coronary,yes,B,no,,
 rs36062478,sleep_rhythm_quirks,no,,yes,added,B
 rs36086195,lipidmetabolism,yes,B,yes,kept,B
@@ -4797,6 +4870,7 @@ rs56113850,lipidmetabolism,yes,A,yes,re-tiered,B
 rs56114706,eyes_ears,no,,yes,added,B
 rs56116032,big_five_personality_snps,yes,,yes,re-tiered,C
 rs56122758,big_five_personality_snps,no,,yes,added,B
+rs56153265,bones_joints_pain,no,,yes,added,B
 rs56161228,eyes_ears,no,,yes,added,B
 rs56170783,coronary,yes,A,no,,
 rs56180058,sleep_rhythm_quirks,no,,yes,added,B
@@ -4865,6 +4939,7 @@ rs58747679,vo2max,yes,C,yes,kept,C
 rs58839393,lipidmetabolism,yes,B,yes,kept,B
 rs58895965,lipidmetabolism,yes,A,yes,re-tiered,B
 rs58933977,eyes_ears,no,,yes,added,A
+rs58941960,bones_joints_pain,no,,yes,added,A
 rs58979150,skin_looks,no,,yes,added,A
 rs59035901,vo2max,yes,C,yes,kept,C
 rs59277920,thrombophilia,yes,B,yes,kept,B
@@ -4924,8 +4999,10 @@ rs61804164,thrombophilia,yes,B,yes,kept,B
 rs61806987,coronary,yes,B,no,,
 rs61812150,bodybuilding,no,,yes,added,B
 rs61814077,eyes_ears,no,,yes,added,B
+rs61815035,bones_joints_pain,no,,yes,added,A
 rs61815704,skin_looks,no,,yes,added,A
 rs61816766,skin_looks,no,,yes,added,B
+rs61862011,bones_joints_pain,no,,yes,added,B
 rs61867194,big_five_personality_snps,no,,yes,added,A
 rs61875118,vo2max,yes,C,yes,kept,C
 rs61886339,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -4941,6 +5018,7 @@ rs61979093,big_five_personality_snps,no,,yes,added,B
 rs61991252,big_five_personality_snps,no,,yes,added,A
 rs61993290,big_five_personality_snps,no,,yes,added,A
 rs61993685,lipidmetabolism,yes,A,yes,re-tiered,B
+rs62004866,bones_joints_pain,no,,yes,added,B
 rs62014217,sleep_rhythm_quirks,no,,yes,added,B
 rs62014489,eyes_ears,no,,yes,added,B
 rs62014490,eyes_ears,no,,yes,added,B
@@ -4991,6 +5069,7 @@ rs62250713,big_five_personality_snps,yes,,yes,re-tiered,C
 rs62251113,sleep_rhythm_quirks,no,,yes,added,B
 rs62254071,big_five_personality_snps,no,,yes,added,B
 rs62257174,eyes_ears,no,,yes,added,A
+rs62257764,bones_joints_pain,no,,yes,added,B
 rs62258679,big_five_personality_snps,no,,yes,added,A
 rs62269315,eyes_ears,no,,yes,added,B
 rs62271373,lipidmetabolism,yes,A,yes,re-tiered,B
@@ -5059,6 +5138,7 @@ rs66716358,skin_looks,no,,yes,added,A
 rs66756859,eyes_ears,no,,yes,added,A
 rs66778572,coronary,yes,A,no,,
 rs66899205,big_five_personality_snps,no,,yes,added,A
+rs66976175,bones_joints_pain,no,,yes,added,A
 rs66989638,bones_joints_pain,no,,yes,added,B
 rs67023896,big_five_personality_snps,no,,yes,added,A
 rs67057051,lipidmetabolism,yes,B,yes,kept,B
@@ -5214,6 +5294,7 @@ rs73125634,bodybuilding,no,,yes,added,B
 rs73132911,skin_looks,no,,yes,added,A
 rs73140982,big_five_personality_snps,no,,yes,added,B
 rs73144111,gut_liver_teeth,no,,yes,added,B
+rs73145513,bones_joints_pain,no,,yes,added,A
 rs73164496,bones_joints_pain,no,,yes,added,B
 rs73167163,vo2max,yes,C,yes,kept,C
 rs73167315,big_five_personality_snps,no,,yes,added,B
@@ -5322,6 +5403,7 @@ rs76440173,lipidmetabolism,yes,B,yes,kept,B
 rs76457470,bones_joints_pain,no,,yes,added,B
 rs76554933,big_five_personality_snps,no,,yes,added,B
 rs76631792,vo2max,yes,C,yes,kept,C
+rs76634758,bones_joints_pain,no,,yes,added,A
 rs76645364,skin_looks,no,,yes,added,B
 rs76667725,eyes_ears,no,,yes,added,A
 rs76798800,skin_looks,no,,yes,added,B
@@ -5358,6 +5440,7 @@ rs77542162,lipidmetabolism,yes,A,yes,re-tiered,B
 rs77542162,thrombophilia,yes,B,yes,kept,B
 rs77580167,big_five_personality_snps,no,,yes,added,A
 rs77583146,eyes_ears,no,,yes,added,B
+rs77651711,bones_joints_pain,no,,yes,added,B
 rs77706860,bones_joints_pain,no,,yes,added,B
 rs77742255,big_five_personality_snps,no,,yes,added,B
 rs77787671,coronary,yes,B,no,,
@@ -5516,6 +5599,7 @@ rs114139997,lipidmetabolism,yes,A,yes,re-tiered,B
 rs114165349,lipidmetabolism,yes,A,yes,re-tiered,B
 rs114192718,coronary,yes,B,no,,
 rs114200620,vo2max,yes,C,yes,kept,C
+rs114361953,bones_joints_pain,no,,yes,added,A
 rs114367221,eyes_ears,no,,yes,added,A
 rs114422939,big_five_personality_snps,no,,yes,added,B
 rs114503346,skin_looks,no,,yes,added,A
@@ -5791,6 +5875,7 @@ rs555628099,lipidmetabolism,yes,B,yes,kept,B
 rs558152372,lipidmetabolism,yes,B,yes,kept,B
 rs562494568,lipidmetabolism,yes,B,yes,kept,B
 rs563563230,lipidmetabolism,yes,B,yes,kept,B
+rs564957276,bones_joints_pain,no,,yes,added,A
 rs569975937,lipidmetabolism,yes,B,yes,kept,B
 rs570553136,lipidmetabolism,yes,B,yes,kept,B
 rs571173399,gut_liver_teeth,no,,yes,added,C

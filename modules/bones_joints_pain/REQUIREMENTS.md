@@ -108,6 +108,18 @@ the larger common effects; its rows are checked for it).
 - **Rows are oriented on the allele the source prints.** Not on the less common European allele: the odds ratio is
   from a multi-ancestry meta-analysis, a European frequency would come from Ensembl, and `curate check alleles`
   checks rows against Ensembl, so orienting by it would fill a value from the source that checks it.
+- **Chronic back pain's source is Stanaway 2025** (PMID 39934103): 553,601 participants of the Million Veteran
+  Program, chronic back pain defined from health records as two or more back pain codes at least 90 days apart.
+  One section, one row per locus lead, 85 rows for its 87 loci (two of the loci already had osteoarthritis rows
+  in this module and carry the back pain finding there).
+- **Back pain rows can be tier A, and 55 of the 85 are.** This source has its own independent, non-overlapping
+  replication sample, so the tier table's A applies. 57 of the locus leads replicated at p < 0.05; 55 of them
+  have a back pain row of their own and the remaining two are the loci recorded on their osteoarthritis rows.
+  The 25 that also cleared the stricter threshold say so with a flag, and the other 30 rows are tier B.
+- **A locus is called new or known only where the paper and its own supplement agree.** They disagree about
+  exactly one, rs2298526, whose prior report the authors themselves query; that row calls it neither.
+- **Every back pain conclusion says who was studied.** About 91 % of the participants are men and all are United
+  States veterans, which bears on how far the finding carries; no row leaves it out.
 
 ## Decisions left to the module's author
 

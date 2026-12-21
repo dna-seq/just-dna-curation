@@ -1,0 +1,139 @@
+rsid: rs12533005
+gene: FOXP2
+group: back_pain_lead
+trait: chronic_back_pain
+verdict: added
+verdict_reason: >-
+  A locus lead of Stanaway 2025 for chronic back pain, Supplementary Data 13 (pmid-39934103#q69): the table prints
+  C as the effect allele at frequency 0.3949, coefficient -0.0382 with standard error 0.0041, P 1.613e-20, in
+  553,601 participants of the Million Veteran Program, 294,723 of them with chronic back pain (pmid-39934103#q3).
+  That coefficient is 0.963 times the odds per copy. The paper counts this locus as newly reported
+  (pmid-39934103#q69). Tier A: it replicated in the paper's own independent, non-overlapping replication sample, a
+  meta-analysis of spinal pain in 119,100 cases and 909,847 controls (pmid-39934103#q8), where C carries odds
+  ratio 0.9774 at P = 1.8e-06 (pmid-39934103#q141) — the same allele and the same direction as here, and at the
+  stricter threshold of 0.000556 that allows for all 85 variants tested (pmid-39934103#q6). No weight. Gene:
+  FOXP2, the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-39934103#q69
+  - pmid-39934103#q6
+  - pmid-39934103#q141
+effect:
+  effect_allele: C
+  effect_size: 0.963
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-39934103#q69
+genotypes:
+- genotype: C/C
+  state: protective
+  phenotype: 'Back pain: 2 C (0.963× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FOXP2 gene you carry two copies of C. Chronic back pain here means back pain
+    written in a health record at least twice, with at least 90 days between the two entries, which is the usual
+    line between long-lasting and short-lived back pain. In a study of 553,601 United States military veterans,
+    294,723 of whom had it, each copy of C went with 0.963 times the odds of chronic back pain (P = 1.613e-20) —
+    about 3.7 % lower odds per copy. That is a small difference, and it is typical of this study: every one of its
+    87 findings is small. C is on about 39 % of chromosomes in the study. The people studied were almost all men —
+    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
+- genotype: C/G
+  state: protective
+  phenotype: 'Back pain: 1 C (0.963× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FOXP2 gene you carry one copy of C and one of G. Chronic back pain here means back
+    pain written in a health record at least twice, with at least 90 days between the two entries, which is the
+    usual line between long-lasting and short-lived back pain. In a study of 553,601 United States military
+    veterans, 294,723 of whom had it, each copy of C went with 0.963 times the odds of chronic back pain (P =
+    1.613e-20) — about 3.7 % lower odds per copy. That is a small difference, and it is typical of this study: every
+    one of its 87 findings is small. C is on about 39 % of chromosomes in the study. The people studied were almost
+    all men — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five
+    of African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot
+    tell you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
+    dozens of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Back pain: 0 C copies'
+  conclusion: >-
+    At this spot in or beside the FOXP2 gene you carry two copies of G, and none of the C version this study
+    measured. Chronic back pain here means back pain written in a health record at least twice, with at least 90
+    days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
+    of 553,601 United States military veterans, 294,723 of whom had it, each copy of C went with 0.963 times the
+    odds of chronic back pain (P = 1.613e-20) — about 3.7 % lower odds per copy. You carry none of that version, so
+    nothing is added or taken away here. That is a small difference, and it is typical of this study: every one of
+    its 87 findings is small. C is on about 39 % of chromosomes in the study. The people studied were almost all men
+    — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of
+    African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell
+    you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
+    dozens of spots like this one each add a little.
+flags:
+- token: strand_unconfirmed
+  cites:
+  - pmid-39934103#q69
+- token: heterogeneous_cohorts
+  cites:
+  - pmid-39934103#q69
+- token: replicated_strictly
+  cites:
+  - pmid-39934103#q141
+studies:
+- note: pmid-39934103
+  quote: q69
+  role: anchor
+  trait: chronic_back_pain
+  population: >-
+    553,601 participants of the United States Million Veteran Program, 72.6 % European, 19.2 % African and 8.2 %
+    Hispanic, almost all men
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '1.613e-20'
+  p_value_num: 1.613e-20
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.963
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program;
+    Supplementary Data 13
+  sample_size: 553601
+  sample_unit: people
+  n_cases: 294723
+  curator: claude-opus-5
+- note: pmid-39934103
+  quote: q141
+  role: replication
+  trait: chronic_back_pain
+  population: >-
+    the independent, non-overlapping meta-analysis of spinal pain by Bjornsdottir and colleagues, 119,100 cases and
+    909,847 controls from Iceland, Denmark, the United Kingdom and Finland
+  ancestry:
+  - EUR
+  p_value: '1.8e-06'
+  p_value_num: 1.8e-06
+  stat_significance: suggestive
+  effect_allele: C
+  effect_size: 0.9774
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    meta-analysis of the record-defined spinal pain phenotype; Supplementary Data 7, the variants that replicate at
+    the nominal threshold
+  sample_size: 1028947
+  sample_unit: people
+  n_cases: 119100
+  curator: claude-opus-5

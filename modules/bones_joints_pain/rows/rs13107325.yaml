@@ -11,6 +11,7 @@ verdict_reason: >-
   replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
   nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
   beside, as Ensembl names it, a label and not a claim about cause.
+  This spot is also one of the 87 locus leads for chronic back pain in Stanaway 2025 (pmid-39934103#q49), where T goes with 1.075 times the odds per copy (P 2.551e-20); the module keeps one row per variant, so that finding is recorded here, on this row, rather than in the back pain section.
 tier:
   value: B
   cites:
@@ -72,6 +73,10 @@ genotypes:
     This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
     in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
     spots like this one each add a little.
+flags:
+- token: 'locus_overlap: chronic_back_pain'
+  cites:
+  - pmid-39934103#q49
 studies:
 - note: pmid-40205036
   quote: q138

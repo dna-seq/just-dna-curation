@@ -1,0 +1,129 @@
+rsid: rs66976175
+gene: AGBL1
+group: back_pain_lead
+trait: chronic_back_pain
+verdict: added
+verdict_reason: >-
+  A locus lead of Stanaway 2025 for chronic back pain, Supplementary Data 13 (pmid-39934103#q106): the table
+  prints A as the effect allele at frequency 0.6777, coefficient 0.0244 with standard error 0.0042, P 7.697e-09,
+  in 553,601 participants of the Million Veteran Program, 294,723 of them with chronic back pain
+  (pmid-39934103#q3). That coefficient is 1.025 times the odds per copy. The paper counts this locus as newly
+  reported (pmid-39934103#q106). Tier A: it replicated in the paper's own independent, non-overlapping replication
+  sample, a meta-analysis of spinal pain in 119,100 cases and 909,847 controls (pmid-39934103#q8), where G carries
+  odds ratio 0.983 at P = 0.0013 (pmid-39934103#q165) — the same allele and the same direction as here, at the
+  nominal threshold of 0.05; it does not reach the stricter 0.000556 (pmid-39934103#q6). No weight. Gene: AGBL1,
+  the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-39934103#q106
+  - pmid-39934103#q6
+  - pmid-39934103#q165
+effect:
+  effect_allele: A
+  effect_size: 1.025
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-39934103#q106
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Back pain: 2 A (1.025× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the AGBL1 gene you carry two copies of A. Chronic back pain here means back pain
+    written in a health record at least twice, with at least 90 days between the two entries, which is the usual
+    line between long-lasting and short-lived back pain. In a study of 553,601 United States military veterans,
+    294,723 of whom had it, each copy of A went with 1.025 times the odds of chronic back pain (P = 7.697e-09) —
+    about 2.5 % higher odds per copy. That is a small difference, and it is typical of this study: every one of its
+    87 findings is small. A is on about 68 % of chromosomes in the study. The people studied were almost all men —
+    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
+- genotype: A/G
+  state: risk
+  phenotype: 'Back pain: 1 A (1.025× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the AGBL1 gene you carry one copy of A and one of G. Chronic back pain here means back
+    pain written in a health record at least twice, with at least 90 days between the two entries, which is the
+    usual line between long-lasting and short-lived back pain. In a study of 553,601 United States military
+    veterans, 294,723 of whom had it, each copy of A went with 1.025 times the odds of chronic back pain (P =
+    7.697e-09) — about 2.5 % higher odds per copy. That is a small difference, and it is typical of this study:
+    every one of its 87 findings is small. A is on about 68 % of chromosomes in the study. The people studied were
+    almost all men — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one
+    in five of African ancestry and one in twelve Hispanic. This is an average difference between large groups and
+    cannot tell you whether your back will hurt: age, injury, work, weight and mood all matter more than any one
+    spot, and dozens of spots like this one each add a little.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Back pain: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the AGBL1 gene you carry two copies of G, and none of the A version this study
+    measured. Chronic back pain here means back pain written in a health record at least twice, with at least 90
+    days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
+    of 553,601 United States military veterans, 294,723 of whom had it, each copy of A went with 1.025 times the
+    odds of chronic back pain (P = 7.697e-09) — about 2.5 % higher odds per copy. You carry none of that version, so
+    nothing is added or taken away here. That is a small difference, and it is typical of this study: every one of
+    its 87 findings is small. A is on about 68 % of chromosomes in the study. The people studied were almost all men
+    — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of
+    African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell
+    you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
+    dozens of spots like this one each add a little.
+studies:
+- note: pmid-39934103
+  quote: q106
+  role: anchor
+  trait: chronic_back_pain
+  population: >-
+    553,601 participants of the United States Million Veteran Program, 72.6 % European, 19.2 % African and 8.2 %
+    Hispanic, almost all men
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '7.697e-09'
+  p_value_num: 7.697e-09
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.025
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program;
+    Supplementary Data 13
+  sample_size: 553601
+  sample_unit: people
+  n_cases: 294723
+  curator: claude-opus-5
+- note: pmid-39934103
+  quote: q165
+  role: replication
+  trait: chronic_back_pain
+  population: >-
+    the independent, non-overlapping meta-analysis of spinal pain by Bjornsdottir and colleagues, 119,100 cases and
+    909,847 controls from Iceland, Denmark, the United Kingdom and Finland
+  ancestry:
+  - EUR
+  p_value: '0.0013'
+  p_value_num: 0.0013
+  stat_significance: not_significant
+  effect_allele: G
+  effect_size: 0.983
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    meta-analysis of the record-defined spinal pain phenotype; Supplementary Data 7, the variants that replicate at
+    the nominal threshold
+  sample_size: 1028947
+  sample_unit: people
+  n_cases: 119100
+  curator: claude-opus-5

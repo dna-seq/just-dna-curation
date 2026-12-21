@@ -200,3 +200,40 @@ The curator's order of work for this module, and why that order.
 - Plan review. First scope: osteoarthritis and back pain; check Stanaway's correction and phenotype against Suri before preferring it, missing Suri leads logged as unverified; fracture kept apart from density and forearm fracture; ageing traits deferred.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ; to fold into the draft at its first row.
 ## Done
+
+## Chronic back pain, written 2026-12-21
+
+**85 rows landed**, from Stanaway 2025 (PMID 39934103), `corpus/pmid-39934103.md`, 175 quotes, all located.
+`check rows` 377 rows 0 failures, `check alleles` no rule failure, `check quotes` 662 located.
+
+What the writing settled, and what it corrects in the reading entry above:
+
+- **87 loci, 90 independent lead variants, not "87 lead variants".** Supplementary Data 13 gives one
+  representative per locus; three of the paper's 90 leads are not representatives and get no row. rs363092 is one
+  of them, which is why it turns up in the replication sheets and in no row.
+- **57 replicate nominally and 26 strictly, not 59 and 27.** The earlier counts came from counting a sheet's
+  header line as data. The paper's own text says 57 and 26, and the sheets hold 58 and 26 data lines; subtracting
+  rs363092, which is not a locus representative, leaves 57 locus leads replicating nominally and 25 strictly. 55
+  of those 57 carry a back pain row; the other two are the overlap loci below.
+- **The 66/21 versus 67/20 disagreement is one locus, and it is named.** rs2298526 on chromosome 11 is marked
+  Known in the supplement's column with the authors' own query attached to the prior report
+  (`30747904  ?? Was not significant after GC?`). Its row calls the locus neither new nor known. Every other row
+  takes the supplement's column: 66 novel, 20 known.
+- **The effect allele was established by direction, not by a header.** Taking Supplementary Data 7's `EA` column
+  as the effect allele, its odds ratios agree in direction with Supplementary Data 13's coefficients for 57 of 57
+  shared variants; taking the other column, 0 of 57. The coefficient-to-odds conversion was checked against a
+  number the paper prints independently: rs12533005, coefficient -0.0382, is 0.9625 odds per copy, and the text
+  gives that variant an odds ratio of 0.96.
+- **Two of the 87 already had a row.** rs12154055 and rs13107325 are leads for osteoarthritis here too. The
+  module keeps one row per variant, so their back pain effect, allele and P went onto the osteoarthritis rows
+  they already had, with the `locus_overlap: chronic_back_pain` flag. The back pain section therefore holds 85
+  rows for 87 loci, and nothing was dropped or overwritten. **Open for the module seat and the lead**: whether a
+  variant that leads for two of a module's traits should appear in both sections. It cannot today.
+- **The cohort is about 91 % men**, 504,527 of 553,601, all United States veterans. Every conclusion says so.
+  Table 1's own percentage cells for sex are shifted against their counts (47.4 % beside 504,527 of 553,601), so
+  the proportion is computed from the counts and that row's percentages are used nowhere.
+- **Heritability is in the paper**: liability-scale, from common variants, 0.093 European, 0.075 African, 0.066
+  Hispanic. The section's span is 0.066-0.093 and says it is the common-variant share, not everything inherited.
+
+Still unwritten for this module: migraine, fracture, multisite pain, carpal tunnel, Dupuytren, trigger finger,
+muscle weakness, frailty, falls.

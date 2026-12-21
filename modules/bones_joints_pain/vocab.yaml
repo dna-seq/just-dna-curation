@@ -11,6 +11,7 @@ traits:
                                           # successor is an unrelated term, so it is not used); Hatzikotoulas 2025
   knee_osteoarthritis: MONDO_0005416      # osteoarthritis, knee (MONDO; EFO_0004616 is obsolete, replaced by
                                           # it); Hatzikotoulas 2025
+  chronic_back_pain: EFO_0022861          # chronic back pain (EFO), searched in OLS4 2026-12-21; Stanaway 2025
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -34,6 +35,10 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "Osteoarthritis of the knee"
     source: "Hatzikotoulas 2025, PMID 40205036, Supplementary Table 3 (the knee analysis)"
+  back_pain_lead:
+    method: gwas-lead
+    category: "Long-lasting back pain"
+    source: "Stanaway 2025, PMID 39934103, Supplementary Data 13 (one lead variant per locus)"
 
 directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
 orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Supplementary Table 3, which is
@@ -46,7 +51,7 @@ orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Suppl
 weight_scales:
   none:
     compute: none
-    groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead]
+    groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead]
 
 significance:
   significant: 5.0e-8
@@ -58,6 +63,10 @@ flags:
   - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
   - heterogeneous_cohorts # the study's own test finds the effect differs between its cohorts (P < 0.05)
   - scope_lead            # the representative of its signal for our three outcomes, not an index lead of the paper
+  - replicated_strictly   # it replicated in the source's own independent sample at the stricter threshold that
+                          # allows for every variant tested there, not only at p < 0.05
+  - prior_report_doubted  # an earlier report of this spot exists, and the source's own authors query whether it
+                          # held up; the row calls the locus neither new nor known
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
 # is 1 % or 70 % heritable, so every section says its span or why none is known).
@@ -69,5 +78,6 @@ flags:
 heritability:
   - {trait: "osteoarthritis of the hip", kind: "twin", value: "0.15-0.40", cites: ["pmid-19153142#q1"], groups: [osteoarthritis_hip_lead], note: "28 % with a confidence interval of 15 to 40 in 992 female twins whose hips were read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "osteoarthritis of the knee", kind: "twin", value: "0.28-0.48", cites: ["pmid-19153142#q2"], groups: [osteoarthritis_knee_lead], note: "37 % with a confidence interval of 28 to 48 in the same twins, knees read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "chronic back pain", kind: "snp", value: "0.066-0.093", cites: ["pmid-39934103#q10"], groups: [back_pain_lead], note: "liability-scale estimates from common variants in the study's own three ancestry groups: 0.093 in European, 0.075 in African, 0.066 in Hispanic participants (Stanaway 2025). This is the share common variants explain, not everything inherited, and it is smaller than a twin study would give"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"
