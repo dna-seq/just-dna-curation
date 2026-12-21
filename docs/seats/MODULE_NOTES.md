@@ -513,3 +513,17 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   in a version shipped an hour earlier. The same thing happened twice today: eyes_ears 0.3.0's production
   manifest settled whether the registry compiles at 0.11.0, and lipidmetabolism 3.0.7's polygon manifest settled
   whether it recompiles at all. Both would have cost a day of someone's work to establish by building.
+- 2026-12-21, **the format split is deliberate and the lead's reasoning is the one to keep** (653507306): the two
+  halves are not symmetric. Our own checks run at 0.12.1 and run **first** — `check rows` and `check alleles`
+  refuse before anything reaches a compiler, and `export` refuses a line 0.12 will not parse — while the
+  artifact is produced at 0.11.0. So a drift surfaces as *we refused something 0.11 would have accepted*, work
+  not done, rather than *we shipped something the format does not allow*. The dangerous direction would be our
+  half being laxer than the producer's, and it is not. Rolling back to 0.11 would cost the reference-base work
+  measured this morning and buy agreement nothing needs yet.
+  - **The thing to watch, named so it is not a surprise:** 0.12 made keys canonical — `rs1` and `RS1`, `A/G` and
+    `G/A`, a drug in any case are one key; refused on tables new in 0.8, warned as `duplicate_row_by_spelling`
+    on older ones. That is a semantic change, not a stricter check, and it is the kind that reads differently
+    either side of a split.
+  - **If a module ever passes our checks and fails to compile, post it as a finding rather than fixing it
+    locally.** That failure is the first real evidence of drift and is worth more than the minutes it costs to
+    work around.
