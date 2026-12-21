@@ -1,4 +1,4 @@
-# VO2max / athletic performance (version 3.0.1)
+# VO2max / athletic performance (version 3.0.2)
 
 This module reads places in your DNA linked to cardiorespiratory fitness (VO2max, how much oxygen your body can use in
 hard exercise), to how much fitness rises with training, and to being an endurance athlete.

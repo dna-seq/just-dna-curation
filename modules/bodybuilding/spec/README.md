@@ -1,4 +1,4 @@
-# Muscle and strength (bodybuilding, version 2.0.1)
+# Muscle and strength (bodybuilding, version 2.0.2)
 
 This module reads places in your DNA linked to lean mass in the arms and legs, to grip strength, and to being a power athlete.
 

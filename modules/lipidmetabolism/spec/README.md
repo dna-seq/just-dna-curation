@@ -1,4 +1,4 @@
-# Lipid metabolism (version 3.0.6)
+# Lipid metabolism (version 3.0.7)
 
 **Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
