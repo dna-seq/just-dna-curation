@@ -12,7 +12,7 @@ A doctor or pharmacist can order a guideline gene test where it matters.
 Each entry says what the section is, where its evidence comes from, and the main limit.
 
 - **Muscle symptoms on a statin:** aches, weakness or, rarely, muscle damage while taking a statin. SLCO1B1 (two spots) is
-  in the CPIC prescribing guideline; LILRB5 is a research finding. The large early SLCO1B1 effects came from a high
+  in the prescribing guideline of the international group that writes them (CPIC); LILRB5 is a research finding. The large early SLCO1B1 effects came from a high
   simvastatin dose, and later studies on today's doses find much smaller ones.
 - **Statin blood levels:** how much rosuvastatin reaches the blood, read from ABCG2 rs2231142, which the CPIC guideline
   uses for rosuvastatin only. A higher level raises the chance of side effects.

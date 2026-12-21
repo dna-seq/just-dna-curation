@@ -13,7 +13,8 @@ reason a medicine is given, is its own separate answer.
 - **Clopidogrel: how well your body switches it on:** clopidogrel arrives switched off, and the body has to switch it
   on before it can thin the blood. The gene CYP2C19 does most of that work. This section reads the two copies of
   CYP2C19 as a pair, because one working copy and one that does not work say something different from two of either,
-  and gives the prescribing advice of the CPIC guideline for CYP2C19 and clopidogrel, 2022 update. The advice differs
+  and gives the prescribing advice of the guideline for CYP2C19 and clopidogrel, 2022 update, written by the
+  international group that writes prescribing guidelines (CPIC). The advice differs
   by the reason the medicine is given, so each result is answered three times: once for a heart attack, unstable chest
   pain, a stent or a balloon opening of a heart artery; once for another heart or circulation reason; and once for a
   stroke, a mini-stroke or a procedure on the arteries of the brain or neck. Where the guideline gives no advice for a
