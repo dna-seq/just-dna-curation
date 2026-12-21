@@ -15,6 +15,13 @@ Newest first.
   before anything was written. A non-empty target, a fill matching no line, and a file that fills nothing are each
   refused.
 
+- coronary 2.4.3: the three LPA results say what a blood test does and leave the decision with a doctor. They read
+  "A one-time Lp(a) blood test shows your actual level" and now read "A single blood test measures lipoprotein(a)
+  directly", adding that whether to have one, and what it means, is the doctor's call — the old wording told a
+  reader to go and get a test. "Lp(a)" is spelled out wherever a reader meets it. Six results changed their
+  wording and nothing else: 1,026 rows, 0 added, 0 removed, no section, conclusion or direction moved, and
+  `studies.csv` is byte-identical to 2.4.2's.
+
 - vo2max 3.0.2: the report's title says what the page is about. "VO2max / Athletic Performance" becomes
   "Fitness: oxygen use and training gains" — a page title stands alone with nothing beside it to explain it,
   while the description keeps "fitness (VO2max)" because the gloss does the work there (the lead and the

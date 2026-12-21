@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.2
+# Coronary Artery Disease (coronary) — version 2.4.3
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -19,6 +19,12 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.3
+
+- **The three LPA results say what a blood test does, and who decides on it.** They read "A one-time Lp(a) blood test shows your actual level"; they now read "A single blood test measures lipoprotein(a) directly", and say that whether to have one, and what it means for you, is a decision for your doctor. The old wording told a reader to go and get a test; this one tells them what the test does and leaves the decision where it belongs.
+- **"Lp(a)" is spelled out as lipoprotein(a)** wherever a reader meets it.
+- Six results changed their wording and nothing else: 0 added, 0 removed, no result changed its section, what it concludes or which way it points, and the list of studies is byte-identical to 2.4.2's.
 
 ## What changed in 2.4.2
 
