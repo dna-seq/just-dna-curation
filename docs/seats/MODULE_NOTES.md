@@ -470,3 +470,31 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   - **Two readings of one assembly is what we have, and it is enough for the failure we fear.** Neither check
     confirms GRCh38 is right at a position; both would catch a mistyped or misplaced base, which is where our
     mistakes actually live.
+- 2026-12-21, **the rebuilds were never on 0.12, and this seat said they were, repeatedly.** Found when a
+  `verification.json` happened to appear in `git status`: it read `producer: just-dna-enricher 0.11.0`,
+  `produced_at: 2026-12-21T12:20:00Z` — written today, after the pin moved. Every attestation in the repository
+  says the same, oldest lactose_tolerance 19 Dec, newest vo2max today.
+  - **Cause**, confirmed by the curator and the lead from the plugin's own metadata: just-module-creator caps
+    `just-dna-format`, `just-dna-compiler` and `just-dna-enricher` at `>=0.11.0,<0.12` **at every tag that
+    exists**, v0.48.45 included, and carries them itself. `uv sync` moves *our* environment, so `check rows`,
+    `check alleles` and `export` genuinely run at 0.12.1; enrich, validate and compile run inside the plugin and
+    cannot. Two toolchains, one repository, both halves of what we said separately true.
+  - **The registry compiles with 0.11.0 too** — eyes_ears 0.3.0's production manifest records
+    `compiled_by: marketplace-server`, `compiler_version: just-dna-compiler 0.11.0`. So no 0.12 artifact exists
+    anywhere in this story. **D27 cannot be carried out by this route at all** until the plugin ships a 0.12
+    release; that is the lead's to request and Anton's to hear.
+  - **Corrected, no version spent:** eyes_ears 0.3.0's production changelog, lipidmetabolism 3.0.7's polygon
+    changelog and readme, bodybuilding 2.0.2's polygon readme, and the three READMEs in the repository. Each
+    correction **quotes the attestation** rather than naming a version in prose, which is the curator's rule and
+    a better one: prose about a version is a claim, the attestation is a record.
+  - Filed https://github.com/dna-seq/just-module-creator/issues/13: a compiled artifact records `polars` and
+    `python` and not the compiler, format or enricher. Those two move an artifact's bytes; the library versions
+    decide what it *means*, and they are in neither the compile result nor the registry's version record. The
+    only honest record is `verification.json`, written as a side effect, which nobody is told to read.
+  - **The standing rule from this: read `verification.json`'s `producer` after every enrichment**, and never
+    write a toolchain claim from the environment's pin. The pin describes our shell; the attestation describes
+    the artifact.
+- 2026-12-21, a second fault found while fixing the first: **three README pages carried the previous version in
+  their own title** — lipidmetabolism 3.0.6 on a 3.0.7 page, vo2max 3.0.1 on 3.0.2, bodybuilding 2.0.1 on 2.0.2.
+  The version lives in three places — `module_spec.yaml`, the page title, the "What changed" heading — and only
+  the first two were being moved. All three fixed and re-amended on the registry; eyes_ears was already right.
