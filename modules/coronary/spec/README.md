@@ -23,7 +23,7 @@ section holds rows of more than one trait, its row names each.
 ## What changed in 2.4.3
 
 - **The three LPA results say what a blood test does, and who decides on it.** They read "A one-time Lp(a) blood test shows your actual level"; they now read "A single blood test measures lipoprotein(a) directly", and say that whether to have one, and what it means for you, is a decision for your doctor. The old wording told a reader to go and get a test; this one tells them what the test does and leaves the decision where it belongs.
-- **"Lp(a)" is spelled out as lipoprotein(a)** everywhere this module writes it. Whether a reader sees it depends on the program that builds the report, which can carry text of its own; this version has not yet been checked against a rendered page.
+- **"Lp(a)" is spelled out as lipoprotein(a)** everywhere this module writes it. Checked against a rendered report on both public genomes: the abbreviation appears 0 times, and so does "one-time". Each genome reads two of the three LPA spots, so two of the three new sentences were seen rendered and the third is the same text from the same source.
 - Six results changed their wording and nothing else: 0 added, 0 removed, no result changed its section, what it concludes or which way it points, and the list of studies is byte-identical to 2.4.2's.
 
 ## What changed in 2.4.2
