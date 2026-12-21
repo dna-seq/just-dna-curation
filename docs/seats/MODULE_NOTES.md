@@ -427,3 +427,24 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   quotes. Everything this seat writes about a star-allele panel — messages, commit bodies, README paragraphs —
   goes through a quoted heredoc from now on. The same applies to whatever generates reader text for these modules:
   a README that silently dropped every `*1` would render perfectly and be wrong.
+- 2026-12-21, **RM595 answered, and the answer was not either branch we planned for.** `*1` did not fill: 0 of
+  the 10 sites gained a reference base, on two re-enrich runs of a scratch copy (the second with
+  `resolution.csv` deleted, since the tool merges a kept sidecar and never clobbers it). But the data is not
+  missing — it is in a different column. A fresh `draft_from_cpic` for CYP2C9 on 0.12.1 writes **no `ref`
+  column at all** (header `haplotype_name,rsid,chrom,start,allele,gene`) and writes a `*1` line at every one of
+  the 88 sites; `*1` carries no variants, so its base at a site *is* the reference base. Our committed table
+  already holds a `*1` line at all 88, and the fresh draft agrees at **88 of 88 with no disagreement**. So the
+  release satisfied RM595 in substance and not in plumbing.
+  - Filed upstream as https://github.com/dna-seq/just-module-creator/issues/11, naming the one case that must
+    stay empty so a fix does not fill a deletion anchor from the genome.
+  - The values are in `modules/statin_response/panel_additions/fills/haplotypes.csv` (commit 091cbd2d), 184
+    fill lines over 88 sites, keyed on the line, carrying only `ref`, every target cell verified empty first.
+    The lead is building the export side: `panel_additions/fills/<table>.csv`, a fill refused where the target
+    cell is non-empty, never an override. Filling the panel's own lines by hand was the wrong move and the
+    invariant exists to stop it.
+  - The independence argument that made this permitted: **CPIC states the base, the genome checks it.** Filling
+    `ref` from the genome would have been the forbidden shape. This is the same distinction as `*6`'s anchor.
+- 2026-12-21, **a rule, not an intention: commit first, then read the id out of `git log` into the message.** I
+  put an invented commit id in a message to the lead twice in one day (`6a0f1b1`, then `8ef1a0d6`), both times
+  because I drafted the `done:`/`info:` object line before the commit existed and nothing forced me back to it.
+  Both were corrected in channel within the minute, but the habit is the defect and the ordering is the fix.
