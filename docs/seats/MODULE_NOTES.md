@@ -554,3 +554,20 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   (`d5b20676`, matching the local file byte for byte), a compile at 12:38:54, and the description reading
   "lipoprotein(a)". The publish tool echoed the stale receipt again (issue #10), so the receipt was corrected by
   hand from the registry as usual.
+- 2026-12-21, **the rule to check before any reader-facing text ships, above every sweep** (the curator's
+  sentence, the lead's ruling, 653511464): *"the jargon does not leak through the export; it leaks through us."*
+  A reader-facing field is written for a reader, from scratch. Text written for a curator — a heritability note,
+  a tier's `holds` line, a verdict reason, a draft's shorthand — is never copied into one, however convenient.
+  It explains both of this seat's text failures today better than either account of them did: lipidmetabolism's
+  description still said `Lp(a)` because it was prose written once and never re-read as a reader, and vo2max's
+  page title said `VO2max` because it was a name carried over from a curator's shorthand. Neither came through
+  a tool. A sweep finds what it is told to look for; this finds what put it there.
+  - **Where an acronym may stay:** where a reader meets it on their own device or lab report **and** the page
+    glosses it. It goes wherever it stands alone. That is why `LDL`/`HDL` stay in lipidmetabolism's headlines,
+    `VO2max` stays in a description reading "fitness (VO2max)" and left the page title, and `CPIC` is glossed on
+    first use in both drug modules (95a821f0) and bare after.
+  - **`weighting.scale` and `weighting.method` keep the bare acronym**: they define what a tier means for whoever
+    curates the next row, so they are curator text. Glossing them would be the same fault mirrored.
+  - **Open with the lead:** the two drug READMEs carry 12 and 4 mentions of `CPIC`. Most are identifiers doing a
+    citation's job rather than jargon leaking ("CPIC's allele definition table"), so the proposal is to gloss the
+    first mention in each and leave the rest. Not touched pending their word.
