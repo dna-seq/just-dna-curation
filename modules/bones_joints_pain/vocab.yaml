@@ -1,0 +1,63 @@
+# Bones, joints and pain: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-12-13) and the
+# model-reviewer's plan review (649633018), as amended by the sources and section rules settled 2026-12-20
+# (PROGRESS, "Sources and section rules"). A trait joins this list with its first row, so the traits below are the
+# first release's only: osteoarthritis at any site, hip and knee, and chronic back pain. The rest wait.
+#
+# Trait ids searched in OLS4 with the plugin's search_trait_terms, 2026-12-21.
+
+traits:
+  osteoarthritis: MONDO_0005178           # osteoarthritis (MONDO); Hatzikotoulas 2025, the any-site analysis
+  hip_osteoarthritis: MONDO_0006629       # osteoarthritis, hip (MONDO; MONDO_0005274 is obsolete and its
+                                          # successor is an unrelated term, so it is not used); Hatzikotoulas 2025
+  knee_osteoarthritis: MONDO_0005416      # osteoarthritis, knee (MONDO; EFO_0004616 is obsolete, replaced by
+                                          # it); Hatzikotoulas 2025
+
+tiers:
+  - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
+  - {name: A, priority: high, holds: "a lead of the source GWAS that replicated: in the paper's own independent replication sample, or genome-wide significant in a later GWAS of the same trait whose sample is independent of the source's, same allele and direction"}
+  - {name: B, priority: medium, holds: "a lead of the source GWAS, significant there only by the study's own threshold"}
+  - {name: C, priority: low, holds: "not significant for the trait by the study's own threshold: research queue, not released"}
+  - {name: D, priority: low, holds: "contradicted: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
+neutral_tiers: [A, B, C, D]   # no per-variant weights; every effect here is small and none is weighted
+
+groups:   # one per section, so the export's category names it
+  osteoarthritis_any_lead:
+    method: gwas-lead
+    category: "Osteoarthritis in any joint"
+    source: "Hatzikotoulas 2025, PMID 40205036, Supplementary Table 3 (the any-site analysis)"
+  osteoarthritis_hip_lead:
+    method: gwas-lead
+    category: "Osteoarthritis of the hip"
+    source: "Hatzikotoulas 2025, PMID 40205036, Supplementary Table 3 (the hip analysis)"
+  osteoarthritis_knee_lead:
+    method: gwas-lead
+    category: "Osteoarthritis of the knee"
+    source: "Hatzikotoulas 2025, PMID 40205036, Supplementary Table 3 (the knee analysis)"
+
+directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
+orientation: "the less common allele in Europeans (effect.oriented_from names the printed effect allele where that
+  is the other one); direction says whether it goes with higher or lower odds"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the spot is a lead for another of the module's traits; value: that trait
+  - "also_in:"            # the spot is in another just-dna module; value: the module
+  - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+  - heterogeneous_cohorts # the study's own test finds the effect differs between its cohorts (P < 0.05)
+  - scope_lead            # the representative of its signal for our three outcomes, not an index lead of the paper
+
+# How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
+# is 1 % or 70 % heritable, so every section says its span or why none is known).
+heritability:
+heritability_unknown:
+  osteoarthritis_any_lead: "not yet read from the source; Supplementary Table 22 of Hatzikotoulas 2025 reports genetic heritability and is cached, so this is a gap to fill before the first build rather than a figure that does not exist"
+  osteoarthritis_hip_lead: "not yet read from the source; see the any-joint note"
+  osteoarthritis_knee_lead: "not yet read from the source; see the any-joint note"
