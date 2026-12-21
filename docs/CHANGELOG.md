@@ -3,6 +3,11 @@
 Newest first.
 
 ## 2026-12-21
+- `curate check alleles` fails a filled reference base the genome contradicts, before any build; an unreadable
+  record is unknown rather than a pass. The module seat found rs3758581, where the panel's reference-allele line
+  carries `G` and GRCh38 carries `A`, and the curator found that all four haplotype lines at that site carry `G` —
+  so the panel agreeing with itself proves nothing, and only the genome, per site, can say whether a reference
+  allele's base is the reference base (653500833, 653501158).
 - `panel_additions/fills/<table>.csv`: our value for a cell a pulled panel left empty, written into the carried table
   by `curate export` only where the panel wrote nothing. CYP2C9 states each site's reference base as a
   reference-allele line and never in `haplotypes.csv`'s `ref` column, which is the column the enricher and the checks

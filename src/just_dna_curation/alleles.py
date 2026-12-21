@@ -180,6 +180,41 @@ def panel_lines(module_dir: Path) -> list[tuple[str, str, str, str, Path]]:
     return []
 
 
+def fill_findings(folder: Path, module: str) -> list[tuple[str, Finding | tuple[str, str, str]]]:
+    """Every reference base `panel_additions/fills/haplotypes.csv` writes, as (rsid, (where, gene, base)) to check.
+
+    A fill is a value we authored into a cell the pulled panel left empty, and the rule that makes it honest is that
+    a different source checks it. The source it comes from is CPIC's reference-allele line; the source that checks it
+    is the genome. **Agreement among the panel's own lines is not a safety property**: at rs3758581 all four
+    haplotype lines carry `G` and GRCh38 carries `A`, so a rule reading only the panel would have written the wrong
+    base with every line agreeing (curator, 653501158; module seat, 653500833)."""
+    path = folder / "panel_additions" / "fills" / "haplotypes.csv"
+    if not path.is_file():
+        return []
+    out: list[tuple[str, tuple[str, str, str]]] = []
+    with path.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            rsid, ref = (r.get("rsid") or "").strip(), (r.get("ref") or "").strip()
+            if rsid and ref:
+                out.append((rsid, (f"{(r.get('gene') or '').strip()} {(r.get('haplotype_name') or '').strip()} {rsid}",
+                                   (r.get("gene") or "").strip(), ref)))
+    return out
+
+
+def filled_ref_findings(where: str, ref: str, rec: dict | None, module: str, path: Path) -> list[Finding]:
+    """One filled reference base against its site's GRCh38 record (None: unknown, never a pass)."""
+    if rec is None:
+        return [Finding(Kind.NO_RECORD, module, path, where,
+                        f"the filled reference base {ref} could not be checked: no GRCh38 record: unknown")]
+    actual = rec["alleles"][0] if rec["alleles"] else ""
+    if ref == actual:
+        return [Finding(Kind.ROW, module, path, where)]
+    return [Finding(Kind.RULE, module, path, where,
+                    f"the filled reference base {ref} is not GRCh38's at that site ({actual}; the record reads "
+                    f"{'/'.join(rec['alleles'])}): a fill is checked by the genome, never by the panel agreeing "
+                    "with itself")]
+
+
 def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict | None, module: str,
                        path: Path) -> list[Finding]:
     """One haplotype line against its site's GRCh38 record (None: unknown)."""
@@ -240,7 +275,9 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
     panels = {n: panel_lines(modules_dir / n) for n in names if (modules_dir / n).is_dir()}
     prefetch([p.stem for n in names for p in (modules_dir / n / "rows").glob("*.yaml") if RSID.match(p.stem)]
              + [r["rsid"] for rows in seeds.values() for r, _ in rows]
-             + sorted({r[2] for lines in panels.values() for r in lines}), cache, post)
+             + sorted({r[2] for lines in panels.values() for r in lines})
+             + sorted({rsid for n in names if (modules_dir / n).is_dir()
+                       for rsid, _ in fill_findings(modules_dir / n, n)}), cache, post)
     for name in names:
         d = modules_dir / name
         if not d.is_dir():
@@ -256,6 +293,10 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
                 findings.append(Finding(Kind.ROW, name, path))
                 continue
             findings += row_findings(row, record(str(row.get("rsid", path.stem)), cache, get), name, path)
+        fills = fill_findings(d, name)
+        fill_path = d / "panel_additions" / "fills" / "haplotypes.csv"
+        for rsid, (where, _gene, ref) in fills:
+            findings += filled_ref_findings(where, ref, record(rsid, cache, get), name, fill_path)
         seen: set[tuple[str, str, str]] = set()
         for gene, hap, rsid, allele, hap_path in panels.get(name, []):
             if (gene, hap) not in wanted or (gene, hap, rsid) in seen:

@@ -250,8 +250,12 @@ that table's key columns and the columns it fills. `curate export` writes those 
 line is refused, and a file naming only key columns is refused as filling nothing. A pulled panel can state a value
 somewhere our tools do not read — CYP2C9 writes each site's reference base as a reference-allele line and never into
 `haplotypes.csv`'s `ref` column — and this is where our copy of it lives, rather than typed onto a line the panel
-wrote and lost at the next export. The enricher then checks the filled column against the genome, which is a
-different source from the one the value came from.
+wrote and lost at the next export. `curate check alleles` checks every filled reference base against that site's GRCh38 record **before any build**: a
+disagreement fails, a record that cannot be read is unknown, and silence is never a pass. The value comes from
+CPIC's reference-allele line and the genome checks it, which are two sources — and the check is per site, every
+time, because **agreement among the panel's own lines is not a safety property**: at rs3758581 all four haplotype
+lines carry `G` while GRCh38 carries `A`, so a rule reading only the panel would write the wrong base with every
+line agreeing.
 
 `panel_additions/SOURCES.md` names every allele added and where its
 definition comes from, and `curate check rows` fails one it does not name: an authored definition is a claim like

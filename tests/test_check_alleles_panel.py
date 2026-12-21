@@ -133,3 +133,42 @@ def test_panel_lines_reads_the_seed_before_the_spec(tree: Path) -> None:
     assert ("CYP2C19", "*9", "rs999", "A", m / "spec" / "haplotypes.csv") not in panel_lines(m)
     (m / "seed" / "haplotypes.csv").unlink()
     assert ("CYP2C19", "*9", "rs999", "A", m / "spec" / "haplotypes.csv") in panel_lines(m)
+
+
+# ---- a filled reference base is checked by the genome, never by the panel agreeing with itself
+
+def write_fill(folder: Path, rsid: str, ref: str, gene: str = "CYP2C19", hap: str = "*1") -> Path:
+    d = folder / "panel_additions" / "fills"
+    d.mkdir(parents=True, exist_ok=True)
+    p = d / "haplotypes.csv"
+    with p.open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=["haplotype_name", "gene", "rsid", "chrom", "start", "ref"])
+        w.writeheader()
+        w.writerow({"haplotype_name": hap, "gene": gene, "rsid": rsid, "chrom": "10", "start": "1", "ref": ref})
+    return p
+
+
+def test_a_filled_reference_base_the_genome_contradicts_fails(tree: Path) -> None:
+    """rs3758581's four lines all carry G and GRCh38 carries A: every panel line agreeing is not evidence."""
+    folder = tree / "modules" / MODULE
+    write_fill(folder, "rs3758581", "G")
+    findings, _ = run(tree, {"rs3758581": rec(["A", "C", "G", "T"])})
+    bad = [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+    assert len(bad) == 1 and "is not GRCh38's" in bad[0].detail and "(A;" in bad[0].detail
+
+
+def test_a_filled_reference_base_the_genome_confirms_passes(tree: Path) -> None:
+    folder = tree / "modules" / MODULE
+    write_fill(folder, "rs3758581", "A")
+    findings, _ = run(tree, {"rs3758581": rec(["A", "C", "G", "T"])})
+    assert not [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+    assert any(f.kind is Kind.ROW and f.where.endswith("rs3758581") for f in findings)
+
+
+def test_a_filled_reference_base_with_no_record_is_unknown_not_a_pass(tree: Path) -> None:
+    folder = tree / "modules" / MODULE
+    write_fill(folder, "rs3758581", "G")
+    findings, _ = run(tree, {})
+    unknown = [f for f in findings if f.kind is Kind.NO_RECORD and "filled reference base" in f.detail]
+    assert len(unknown) == 1
+    assert not [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
