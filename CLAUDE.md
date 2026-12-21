@@ -313,6 +313,14 @@ machine and this project that reading the code does not reveal.
   the only honest record, and the compile result names no library version at all. Read the attestation after every
   enrichment; never write a toolchain version into a README, changelog or message from the pin. Filed as
   https://github.com/dna-seq/just-module-creator/issues/12.
+- 2026-12-21: **the two halves of the toolchain disagree, and the split is deliberate.** `curate check rows`,
+  `check alleles` and `export` run at the pinned library version in this repository's own environment; enrich,
+  validate and compile run at whatever the module-creator plugin carries, which is capped below it. We keep the
+  split rather than rolling our own half back, because our half is the **stricter** one and runs **first**: a
+  disagreement surfaces as work refused here, never as a line shipped that the producer's format forbids. Watch for
+  the opposite shape — a module that passes our checks and then fails to compile — and post it as a finding rather
+  than working around it: that is the first real evidence of drift, and 0.12's canonical keys
+  (`duplicate_row_by_spelling`) are the likeliest place for it to appear.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
