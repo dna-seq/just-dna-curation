@@ -21,14 +21,6 @@ rate" to a genome reading reference everywhere and nothing to anyone else (modul
 So the check also reads `resolution.csv`: every site a haplotype needs carries a non-null `ref`, and the check
 reports how many alleles and pairs are placeable at all. Both halves are one command over files we already have.
 
-## RM28 — `curate check alleles` for diplotype rows
-**State:** unattended
-**Owner:** lead
-
-A diplotype row names no rsid, so `curate check alleles drug_response` answers no_record for every row (exit 4,
-correctly unknown). It should read each pair's sites from the seed's haplotypes.csv (rsid, position, allele) and check
-those against Ensembl as it does a variant row's (curator, 653157777: rs3758581 is reference-minor, G at 0.93).
-
 ## RM15 — Publishes on format 0.11: skin_looks to the polygon, three modules to production
 **State:** unattended
 **Owner:** module
