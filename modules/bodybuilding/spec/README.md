@@ -40,8 +40,10 @@ section holds rows of more than one trait, its row names each.
   `Higher lean mass: 1 C`. Two hundredths of a standard deviation is not a quantity anyone can picture, and the
   abbreviation was one a reader had to decode; the measured value and its units stay in the study details under each
   row, unchanged. 478 headlines are affected, and no variant, value or tier moves.
-- Rebuilt on just-dna-format and just-dna-compiler 0.12.0, so the artifact's digest differs from 2.0.1's for that
-  reason too, with no change to the evidence.
+- Rebuilt, so the artifact's digest differs from 2.0.1's for that reason too, with no change to the evidence. This
+  was first described here as a rebuild on just-dna-format and just-dna-compiler 0.12.0; that was wrong. The build's
+  own attestation reads `just-dna-enricher 0.11.0`, because the tool that enriches, validates and compiles a module
+  carries its own libraries and is capped below 0.12.
 
 ## What changed in 2.0.1
 

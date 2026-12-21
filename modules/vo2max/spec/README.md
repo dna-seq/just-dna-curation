@@ -40,7 +40,7 @@ section holds rows of more than one trait, its row names each.
 ## What changed in 3.0.2
 
 - **Nothing a reader meets has changed.** All 456 results are the same, in the same sections, with the same conclusions and the same wording: 0 added, 0 removed, and the list of studies is byte-identical to 3.0.1's.
-- **Built on a newer version of the tools** (just-dna-format, compiler and enricher 0.12.1, where 3.0.1 was built on 0.11). That is the whole of this release. It moves the artifact's fingerprint, so anyone who pinned the old fingerprint will see it move while every claim stays as it was.
+- **Rebuilt, which moves the artifact's fingerprint and nothing else.** Anyone who pinned the old fingerprint will see it move while every claim stays as it was. The build's attestation reads `just-dna-enricher 0.11.0`, the same producer as 3.0.1's: the tool that enriches, validates and compiles a module carries its own libraries and is capped below 0.12, whatever this repository's own environment is pinned at.
 - **Three results gained a cross-reference** to bones_joints_pain, a module that did not exist when 3.0.1 was built and that reports the same spot. These links are generated, not written by hand.
 
 ## What changed in 3.0.1
