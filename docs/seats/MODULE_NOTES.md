@@ -571,3 +571,18 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   - **Open with the lead:** the two drug READMEs carry 12 and 4 mentions of `CPIC`. Most are identifiers doing a
     citation's job rather than jargon leaking ("CPIC's allele definition table"), so the proposal is to gloss the
     first mention in each and leave the rest. Not touched pending their word.
+- 2026-12-21, **a vocabulary headline block is a source and a renderer, and which one it is today is a fact about
+  the rows, not the file** (the curator, 653511866, from `export.py` line 355: `g.get("phenotype") or
+  genotype_headline(row, g, vocab)` — the row wins where it has a headline, the template renders where it does
+  not). Measured repository-wide rather than for the three modules with a `headline` block:
+  **0 of 16,710 genotypes across 6,253 row files have no headline of their own.** Not one genotype anywhere
+  renders from a template today, which is why lipidmetabolism's export came out byte-identical after the
+  curator's `Lp(a)` fix.
+  - **The tripwire, with a number:** watch *genotypes with no headline of their own*, repository-wide,
+    **currently 0**. The day it is not zero, every template fault in that module stops being a debt and becomes
+    a page. Proposed to the lead as one counted line in `check rows`, beside the placeable count — the same
+    shape of number, and it would have settled in one command what took two measurements and a wrong assumption.
+  - **Why the template fix still mattered though it changed no page:** a row written from the vocabulary
+    tomorrow takes the template as written, and a regeneration — the curator's 292 osteoarthritis rows this
+    morning — takes it for every row at once. A wrong template is one script away from 3,183 wrong headlines,
+    and being zero today is exactly what makes it easy to leave wrong.
