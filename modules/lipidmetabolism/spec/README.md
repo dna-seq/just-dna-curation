@@ -25,6 +25,12 @@ section holds rows of more than one trait, its row names each.
 | Lipoprotein(a) | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
 
+## What changed in 3.0.7
+
+- **"Lp(a)" is spelled out as lipoprotein(a) everywhere a reader meets it.** 81 results changed their wording: the abbreviation is gone from every conclusion and from the short line a reader sees first. Nothing about which spots are reported, what they mean or how strong the evidence is has changed — 0 results were added, 0 removed, no result changed its section, and no result changed what it concludes or which way it points — only how it is worded.
+- **Built on a newer version of the tools** (just-dna-format, compiler and enricher 0.12.1, where 3.0.6 was built on 0.11). This moves the artifact's fingerprint without changing a word of the evidence, so anyone who pinned the old fingerprint will see it move while every claim and every version number stays as it was.
+- **Twelve results gained a cross-reference** to another module that reports the same spot — bones_joints_pain and eyes_ears, which did not exist or did not cover these spots when 3.0.6 was built. These links are generated, not written by hand.
+
 ## What changed in 3.0.6
 
 - **Headlines say "× odds"**, never "OR".

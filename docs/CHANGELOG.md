@@ -4,6 +4,13 @@ Newest first.
 
 ## 2026-12-21
 
+- lipidmetabolism 3.0.7 built on the 0.12.1 toolchain. "Lp(a)" is spelled out as
+  lipoprotein(a) in every conclusion and short line a reader meets: 81 of 3,183 results changed their wording,
+  with 0 added, 0 removed, no section changed, and no result changing what it concludes or which way it points.
+  Twelve results gained a generated `also_in` link to bones_joints_pain or eyes_ears. Verified against the
+  production export row by row before the build; `studies.csv` is byte-identical. The rebuild moves the
+  artifact digest without changing a claim, as D27 says it would.
+
 - A panel's placeable count prints from `curate check rows` without `-v`. It is the number RM29 exists to produce,
   and it was classed as information, which the command aggregates unless asked — so the module seat ran the check,
   read the summary as the whole output, and concluded the check could not answer the question it was built for
