@@ -130,3 +130,15 @@ def test_an_addition_no_sources_file_names_fails(folder: Path) -> None:
     assert "CYP2C19 *99" in found(folder, Kind.MISSING)
     (folder / "panel_additions" / "SOURCES.md").write_text("# Added definitions\n\nnothing yet\n", encoding="utf-8")
     assert "an authored definition says where it comes from" in found(folder, Kind.RULE)["CYP2C19 *99"]
+
+
+def test_the_placeable_line_prints_without_verbose(folder: Path, tmp_path: Path) -> None:
+    """RM29's number is why check rows reads a panel; a line that needs -v is a line that gets missed (653496266)."""
+    from typer.testing import CliRunner
+    from just_dna_curation.cli import app
+    shutil.copy(REPO / "modules" / "drug_response" / "vocab.yaml", folder / "vocab.yaml")
+    shutil.copytree(REPO / "corpus", tmp_path / "corpus")
+    plain = CliRunner().invoke(app, ["check", "rows", MODULE, "--root", str(tmp_path)])
+    wordy = CliRunner().invoke(app, ["check", "rows", MODULE, "--root", str(tmp_path), "-v"])
+    assert "CYP2C19 placeable" in plain.output, plain.output
+    assert plain.output.count("placeable") == wordy.output.count("placeable")  # said once either way

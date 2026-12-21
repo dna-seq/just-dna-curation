@@ -280,6 +280,12 @@ def _report(findings: list[Finding], verbose: bool, root: Path) -> None:
         for kind, n in sorted(Counter(f.kind.value for f in findings if f.kind in WARNING).items()):
             typer.echo(f"warning {kind}: {n} (-v lists them)")
     computed = Counter((f.where, f.detail) for f in findings if f.kind is Kind.COMPUTED)
+    # a panel's placeable count is why `check rows` reads a panel at all (RM29), and a line that needs -v to be seen
+    # is a line that will be missed on the day it matters: the module seat ran the check, read the summary as the
+    # whole output and concluded the number was not there (653496266). So these print whether or not -v was asked.
+    for (where, detail), _n in sorted(computed.items()):
+        if where.endswith(" placeable") and not verbose:
+            typer.echo(f"{'computed':13} {where}  {detail}")
     eur = {d: n for (w, d), n in computed.items() if w == "eur_only_evidence"}
     if eur:
         typer.echo("computed eur_only_evidence: " + ", ".join(f"{d} {n}" for d, n in sorted(eur.items())))

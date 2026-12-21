@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-21
 
+- A panel's placeable count prints from `curate check rows` without `-v`. It is the number RM29 exists to produce,
+  and it was classed as information, which the command aggregates unless asked — so the module seat ran the check,
+  read the summary as the whole output, and concluded the check could not answer the question it was built for
+  (653496266). A line that needs a flag to be seen is a line that gets missed on the day it matters.
+
 - A correction to a number this repository has quoted since yesterday: CYP2C9 has **ten** sites with no reference
   base, not twelve, and one of them is `*1` itself (module seat, 653430577, read off the committed spec and the
   20 Dec resolution table). Ten of the 91 alleles rest on those sites and 435 of the 2,850 pairs name one, but
