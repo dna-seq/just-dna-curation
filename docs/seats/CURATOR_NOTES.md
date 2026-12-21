@@ -130,3 +130,19 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   shared corneal spots replicate differently for the two, so one label would be wrong for one of its numbers.
 - Count associations and count sites separately, and say which a number means: eight untested corneal
   associations are seven sites, because one spot is untested for both measures.
+- A supplementary table's coordinates are on whatever build the authors used, and the paper may never say which.
+  Hatzikotoulas 2025's Supplementary Table 3 is GRCh37 and says so nowhere; it showed up only because Ensembl
+  put the first lead 68 kb from the printed position. Before writing any row from a coordinate table, take one
+  variant with an rs number and compare the printed position against both builds.
+- A heritability table is not necessarily a heritability figure. Hatzikotoulas 2025's Supplementary Table 22
+  looks like the source for the module's span and is partitioned heritability over 24 functional annotations,
+  fractions of a percent each. Read the table before promising a section its number, not the table's title.
+- A pooled meta-analysis that contains its predecessors replicates nothing: 489,975 cases is a bigger study, not
+  a confirmed one. Osteoarthritis is tier B throughout for that reason, and the sections never say "replicated".
+- The ambiguity flag for an A/T or C/G spot is decided on the frequency the CHECK uses, the European one, not on
+  the frequency the paper prints. rs1899068 is 0.3991 in a multi-ancestry meta-analysis and 0.41 in 1000 Genomes
+  Europeans, so it needs the flag the study's own number would have let it skip.
+- Where the tool cannot answer, say what you checked instead and keep the two apart. `curate check alleles` reads
+  no Ensembl record for a row named by position (13 of osteoarthritis', 3 of eyes_ears'), so those rows are
+  unknown to it; each was verified by hand against the GRCh38 reference sequence at the lifted position, which is
+  a different check and is reported as one.

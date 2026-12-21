@@ -83,6 +83,9 @@ flags:
 - token: heterogeneous_cohorts
   cites:
   - pmid-40205036#q293
+- token: strand_unconfirmed
+  cites:
+  - pmid-40205036#q293
 studies:
 - note: pmid-40205036
   quote: q293
