@@ -91,5 +91,18 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-20T08:05:16+00:00",
     "source_commit": "3f545e81"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/coronary@2.4.3",
+    "namespace": "test-just-dna-curation",
+    "name": "coronary",
+    "version": "2.4.3",
+    "owner": null,
+    "artifact_digest": "sha256:d8f01f0fa5a22050382f28b16f1677b30e2ebde0b45211614b010e7091c2db6b",
+    "content_signature": "sha256:759b0300d7a40fee778c448318372d067702cf56da90f2305107d44cb5cedc1c",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-21T13:08:35+00:00",
+    "source_commit": "fbe4f2c5"
   }
 ]
