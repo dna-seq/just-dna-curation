@@ -4,23 +4,6 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM29 — `curate check rows`: every allele a diplotype line names is defined
-**State:** urgent
-**Owner:** lead
-
-statin_response 0.2.1 is in production carrying two SLCO1B1 alleles (`*48`, `*49`) that its own `haplotypes.csv`
-never defines, and CYP2C9 adds `*25` and `*6`; the compiler found it during a build, not us (module seat, 653232777).
-A pair naming an undefined allele is unreachable: no wrong answer, but a silent gap. The check is pure file reading —
-every `haplotype_a`/`haplotype_b` of `diplotypes.csv` appears in `haplotypes.csv` — so it belongs in `check rows`,
-where it costs no build and reports the count instead of leaving it to be counted by hand.
-
-Widened the same day by a second finding of the same family: 12 of CYP2C9's 88 sites carry a null `ref` in our own
-`resolution.csv` after enrichment, and since every allele but `*1` is defined at one or two sites and placed by
-reference elsewhere, **1 of 91 alleles and 1 of 2,850 pairs is reachable** — a module that would have answered "usual
-rate" to a genome reading reference everywhere and nothing to anyone else (module seat, 653234726; held, unpublished).
-So the check also reads `resolution.csv`: every site a haplotype needs carries a non-null `ref`, and the check
-reports how many alleles and pairs are placeable at all. Both halves are one command over files we already have.
-
 ## RM30 — The heritability table generated and diffed by `curate`, not by a scratch script
 **State:** unattended
 **Owner:** lead
