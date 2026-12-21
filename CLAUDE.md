@@ -304,6 +304,15 @@ machine and this project that reading the code does not reveal.
   where its rows came from (older, legacy, candidate, lead, proxy); and on "OR 4.22": "do you fucking really think that users
   understand what OR acronym is": no acronym a reader must decode (OR, HR, SD) in a headline or a section name.
 - Anton, 2026-12-20 (D26): “REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Every report title must explain the trait without requiring knowledge of previous releases. The reviewer checks every rendered table before clearance.
+- 2026-12-21: **what produced an artifact is read, never inferred.** Enrich, validate and compile run inside the
+  module-creator plugin's server, which caps `just-dna-format`, `just-dna-compiler` and `just-dna-enricher` at
+  `>=0.11.0,<0.12` at every tag that exists — so a repository pinned at 0.12 still produces 0.11 artifacts, and
+  `uv sync` cannot reach it. Worse, the **running** server can be older than the pinned tag (a session loaded the
+  0.48.32 generation, capped `<0.11`, while `.claude/settings.json` pinned 0.48.33), so two sessions on one day can
+  produce artifacts on different versions with the same settings file. `spec/verification.json`'s `producer` line is
+  the only honest record, and the compile result names no library version at all. Read the attestation after every
+  enrichment; never write a toolchain version into a README, changelog or message from the pin. Filed as
+  https://github.com/dna-seq/just-module-creator/issues/12.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
