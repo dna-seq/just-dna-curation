@@ -71,8 +71,12 @@ the larger common effects; its rows are checked for it).
 
 - `trait` (one of the section traits) and `tier` with its cites;
 - `effect_allele`, `effect_size`, `effect_measure` (OR or beta), `effect_unit`, `direction`, from the source;
-- no per-variant weights (`scale: none`, D9): every genotype state `neutral`; the report shows direction and tier,
-  never a sum (Decision 2);
+- no per-variant weights (`scale: none`, D9): the report shows direction and tier, never a sum (Decision 2).
+  **A genotype still carries a state** — `risk`, `protective` or `neutral`. The first draft of this line said every
+  state is `neutral`, which conflated two different things: weightlessness is what keeps the report from summing
+  spots, while the state is what lets it draw the risk-to-protection picture Anton asked for (2026-12-13, "in a
+  protective-risk scale we want to see something visual"). Written as `neutral_tiers: []` in the vocabulary, with
+  the `none` scale doing the weightlessness. Changed by the curator on 2026-12-21, with the osteoarthritis rows;
 - `gene` as in sleep_rhythm_quirks (the paper's gene, else the VEP gene, else the nearest protein-coding gene; a label,
   never a causal claim);
 - `ancestry`; `locus_overlap:` and `also_in:<module>` where they apply;
@@ -86,6 +90,24 @@ the larger common effects; its rows are checked for it).
    table read once into its note, the rows generated from it and checked by `curate check`, a sample reviewed by a
    second model.
 3. Replication (A against B), trait by trait, from each paper's replication table, then from later GWAS.
+
+## Settled while curating
+
+- **Osteoarthritis's source is Hatzikotoulas 2025** (PMID 40205036), not Boer 2021: 489,975 cases to Boer's
+  826,690 individuals, and Boer's cohorts are inside it. Three sections — any joint, hip, knee — one row per
+  independent signal, 292 rows. Settled 2026-12-20 with the lead and the model-reviewer.
+- **The surgery endpoints are out of scope.** Total hip, total knee and total joint replacement count who had an
+  operation, which depends on a health system as much as on a joint. Hip-and-or-knee is left out as well, because
+  it would double-count the two joint sections. All four go to the research queue.
+- **No osteoarthritis row is tier A.** The source is one meta-analysis with no replication sample, and the earlier
+  scans that first reported many of its loci are among its 87 datasets, so under the replication rule above they
+  do not replicate it. The tier table is unchanged; nothing in this source reaches A.
+- **Heritability comes from a twin study, not from the source.** Hatzikotoulas 2025 reports no figure for a whole
+  trait. Hip 28 % (15-40) and knee 37 % (28-48) from MacGregor 2009, said as twin estimates of everything
+  inherited; osteoarthritis at any joint carries no figure, with the reason in the vocabulary.
+- **Rows are oriented on the allele the source prints.** Not on the less common European allele: the odds ratio is
+  from a multi-ancestry meta-analysis, a European frequency would come from Ensembl, and `curate check alleles`
+  checks rows against Ensembl, so orienting by it would fill a value from the source that checks it.
 
 ## Decisions left to the module's author
 
