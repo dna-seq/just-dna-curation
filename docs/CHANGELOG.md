@@ -15,11 +15,14 @@ Newest first.
   before anything was written. A non-empty target, a fill matching no line, and a file that fills nothing are each
   refused.
 
-- vo2max 3.0.2 built on the 0.12.1 toolchain, where 3.0.1 was built on 0.11. **Nothing a reader meets changed**:
-  all 456 results are the same, in the same sections, with the same conclusions and the same wording, 0 added and
-  0 removed, and `studies.csv` is byte-identical. Three results gained a generated `also_in` link to
-  bones_joints_pain. The release exists to move the module onto the current format under D27, and it moves the
-  artifact digest and nothing else.
+- vo2max 3.0.2: the report's title says what the page is about. "VO2max / Athletic Performance" becomes
+  "Fitness: oxygen use and training gains" — a page title stands alone with nothing beside it to explain it,
+  while the description keeps "fitness (VO2max)" because the gloss does the work there (the lead and the
+  curator, 653510323 and 653510506; the curator's wording, which names what is measured rather than fitness in
+  general). **No result changed**: 456 the same, same sections, same conclusions, same wording, 0 added, 0
+  removed, `studies.csv` byte-identical. Three results gained a generated `also_in` link to bones_joints_pain.
+  The version was first built for the toolchain move of D27 and had no reader-facing content at all; it ships
+  because it now has some.
 
 - lipidmetabolism 3.0.7 built on the 0.12.1 toolchain. "Lp(a)" is spelled out as
   lipoprotein(a) in every conclusion and short line a reader meets: 81 of 3,183 results changed their wording,

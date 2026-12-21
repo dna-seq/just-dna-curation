@@ -39,9 +39,10 @@ section holds rows of more than one trait, its row names each.
 
 ## What changed in 3.0.2
 
-- **Nothing a reader meets has changed.** All 456 results are the same, in the same sections, with the same conclusions and the same wording: 0 added, 0 removed, and the list of studies is byte-identical to 3.0.1's.
-- **Rebuilt, which moves the artifact's fingerprint and nothing else.** Anyone who pinned the old fingerprint will see it move while every claim stays as it was. The build's attestation reads `just-dna-enricher 0.11.0`, the same producer as 3.0.1's: the tool that enriches, validates and compiles a module carries its own libraries and is capped below 0.12, whatever this repository's own environment is pinned at.
+- **The report's title says what the page is about.** It read "VO2max / Athletic Performance" and now reads "Fitness: oxygen use and training gains". A page title stands alone with nothing beside it to explain it, and VO2max is a term a reader meets on a running watch rather than on a page heading. The word is kept where it is explained: the module's description still says "fitness (VO2max)".
+- **No result changed.** All 456 are the same, in the same sections, with the same conclusions and the same wording: 0 added, 0 removed, and the list of studies is byte-identical to 3.0.1's.
 - **Three results gained a cross-reference** to bones_joints_pain, a module that did not exist when 3.0.1 was built and that reports the same spot. These links are generated, not written by hand.
+- The artifact's fingerprint moves, as it does on any rebuild, while every claim stays as it was. Its attestation reads `just-dna-enricher 0.11.0`, the same producer as 3.0.1's: the tool that builds a module carries its own libraries, whatever this repository's own environment is pinned at.
 
 ## What changed in 3.0.1
 
