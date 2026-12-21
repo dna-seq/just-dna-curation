@@ -3,7 +3,8 @@ module:
   name: drug_response
   title: Your genes and medicines
   description: 'How inherited differences in genes that switch medicines on or clear them change what a named medicine
-    does, read as pairs of gene versions and the CPIC prescribing guideline. First release: clopidogrel and CYP2C19. Each
+    does, read as pairs of gene versions and the guideline of the international group that writes prescribing
+    guidelines (CPIC). First release: clopidogrel and CYP2C19. Each
     medicine is its own answer; nothing here tells anyone to start, stop or change a medicine.'
   report_title: Your genes and medicines
   icon: pills

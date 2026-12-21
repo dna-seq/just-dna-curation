@@ -3,7 +3,8 @@ module:
   name: statin_response
   title: Statin response genetics
   description: 'Inherited variants that change how much statin reaches the blood, how likely muscle symptoms are, and how
-    far LDL cholesterol falls, in three separate groups. The SLCO1B1 and ABCG2 results follow the CPIC prescribing guideline;
+    far LDL cholesterol falls, in three separate groups. The SLCO1B1 and ABCG2 results follow the prescribing guideline of the
+    international group that writes them (CPIC);
     the LDL-lowering findings are research only. Nothing here decides whether to take or change a statin.'
   report_title: Your genes and statins
   icon: pills
