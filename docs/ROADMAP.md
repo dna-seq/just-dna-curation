@@ -21,6 +21,21 @@ rate" to a genome reading reference everywhere and nothing to anyone else (modul
 So the check also reads `resolution.csv`: every site a haplotype needs carries a non-null `ref`, and the check
 reports how many alleles and pairs are placeable at all. Both halves are one command over files we already have.
 
+## RM30 — The heritability table generated and diffed by `curate`, not by a scratch script
+**State:** unattended
+**Owner:** lead
+
+The standing duty that keeps each module's README heritability table honest runs from a script in one seat's session
+scratchpad, so it is exactly as durable as that session (module seat, 653429928). It belongs beside `check rows`,
+which already reads the same `vocab.yaml` figures: generate the table, diff it against the README, write nothing,
+and report a module the generator cannot run on (drug_response has no `spec/variants.csv`, being keyed on allele
+pairs) as unknown rather than as a pass.
+
+**Fix the note rule before it moves.** The scratch generator blanks any vocab note containing the word "says", and
+eyes_ears' note ends "...and says so" — so regenerating that module would have silently deleted a limitation from a
+production README ("corneal hysteresis only; no figure was found for corneal resistance factor, so this one does not
+stand for both"). The published text is the better text. A rule that drops prose by keyword will do this again.
+
 ## RM15 — Publishes on format 0.11: skin_looks to the polygon, three modules to production
 **State:** unattended
 **Owner:** module
