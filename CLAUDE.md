@@ -330,6 +330,17 @@ machine and this project that reading the code does not reveal.
   tier's `holds` line, a verdict reason) is never copied into one, however convenient.** And a sweep for such a
   fault reads the templates that generate reader text, not only the rows: `vocab.yaml`'s headline, section,
   phenotype and context strings, and `module_spec.yaml`'s title, description and report_title.
+- 2026-12-21: **a page a reader can open may hold a section that is not for readers, marked.** A module's README is
+  reader-facing, and its methods appendix (how rows were chosen, evidence tiers, the bibliography, per-row
+  corrections) is written for whoever checks our work: glossing its terms would make it unreadable for the one
+  person who needs it and help nobody. So such a section may keep its technical words if all three hold — it says
+  at its head who it is for in plain words ("How the rows were chosen, for anyone checking the module's work",
+  never a bare "Methods"); it comes after everything written for the reader; and nothing in it is needed to
+  understand a result, because anything a reader must read to make sense of their own finding belongs in the
+  reader's part in plain words. "Written for a curator" is the reason, "a reader meets it" is the test, and a
+  marked section is the third case: a reader meets it and is told, where they meet it, that it is not addressed to
+  them. A field with no head and no visible place on the page (`weighting.scale`) cannot be marked, so it is
+  measured instead — read a rendered report.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
