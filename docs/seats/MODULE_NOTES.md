@@ -392,3 +392,23 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   The wider point for whoever holds this seat next: the generator is a script in a session scratchpad, so this duty
   is only as durable as one session's files. It belongs in `curate` alongside `check rows`, which already reads
   `vocab.yaml` for the same figures; that is the lead's tool to extend, not this seat's to patch.
+- 2026-12-21, the statin_response baseline fixed in numbers before 0.12.1 lands, so the after-number can be
+  compared rather than remembered (the lead, 653429690, asked for `curate check rows statin_response` first). Read
+  off the committed spec and the 20 Dec resolution table of the re-derive, nothing built:
+  - **Ten sites carry no reference base, not twelve.** Four are authored coordinates with no rsID (94938788,
+    94947907, 94949163, 94972123) and six are recent rsIDs the cache has no record for (94938719, 94942018,
+    94942226, 94949129, 94972183, 94981199). The four without an rsID are the real test of RM595: no rsID lookup
+    could ever have reached them, so only CPIC's own reference row can fill them.
+  - They touch **ten of CYP2C9's 91 alleles** — `*1`, `*40`, `*49`, `*57`, `*64`, `*65`, `*80`, `*81`, `*83`,
+    `*92` — and **435 of the 2,850 pairs** name one of those, 15 %.
+  - **`*1` is one of the ten.** The reference allele sits on a site with no reference base, which is the likeliest
+    reason the fixture read 1 of 2,850 rather than ~2,400: every pair is read against `*1`, so a gap there costs
+    most of the panel rather than its 15 % share. Not proven — the caller was not re-run — and said that way in
+    the channel, because the last reasoning from a fixture on this gene blamed the wrong side.
+  - So the first number to read after the pin is not how many of 91 alleles become placeable but **whether `*1`
+    does**. `*1` filled and the rest not: the panel is usable and the disclosure covers nine alleles. `*1` still
+    empty: nothing improved whatever the other nine do, and CYP2C9 publishes disclosed as planned.
+  - Note for whoever re-checks this: the committed `spec/haplotypes.csv` has an empty `ref` on all 302 lines, both
+    genes, and `spec/resolution.csv` still holds the 42-row table from the 0.2.1 build. The reference bases exist
+    only in an enriched artifact, so this comparison cannot be made from committed files alone — it needs an
+    enrich run, which is why it waits for the pin rather than being done twice.
