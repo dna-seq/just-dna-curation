@@ -150,3 +150,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   haplotype lines carry G and the GRCh38 reference is A: every line agrees with every other and every one of them
   is the wrong base for the reference column. Whether a reference-allele base is the reference base is a question
   for the genome, per site, every time — never for the table's internal consistency.
+- Our `uv` environment and the module-creator plugin server are two toolchains, and only one of them builds the
+  artifact. On 2026-12-21 the repository was pinned at just-dna-format/compiler/enricher 0.12.1 while every
+  module's `spec/verification.json` said `just-dna-enricher 0.11.0`: the plugin pinned at v0.48.33 requires
+  `>=0.11.0,<0.12` and locks 0.11.0, so enrich, validate and compile can never use what `uv sync` installs. Read
+  the attestation after an enrichment; never report a build's version from the repository's pin.
+- The running plugin server can be older than the pin. v0.48.32 (capped `<0.11`, locked 0.10.0) was still on disk
+  beside v0.48.33, and a session started earlier carries it — its own instructions announce which. So the version
+  that produced an artifact depends on when the session started, and only the attestation records it.
