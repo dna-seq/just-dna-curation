@@ -29,38 +29,39 @@ genotypes:
   state: neutral
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
-    At this spot near the SLC45A3 gene you carry two copies of the G version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the G version went with a skin lightness score +0.046 standard deviations (SD, a measure
-    of how much lightness varied in the study group) per copy compared with the C version (P = 1.9e-11). Lightness was measured
-    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The G version is on about
-    46 % of chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0051
-    per copy, P = 0.8). Caution: G and C read the same on either DNA strand, so your file may name these two versions the
-    other way round from the study, so no direction is given for you. These results come from people of East Asian ancestry
-    and cannot predict your own skin tone.
+    At this spot near the SLC45A3 gene you carry two copies of the G version. In a study of 48,433 people of East
+    Asian ancestry living in South Korea, each copy of the G version went with a skin lightness score +0.046 standard
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version (P =
+    1.9e-11). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The G version is on about 46 % of chromosomes in that study. In the study's replication group
+    (4,992 people) the result was inconclusive (+0.0051 per copy, P = 0.8). Caution: G and C read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, so no direction is given
+    for you. These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/G
   state: neutral
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
-    At this spot near the SLC45A3 gene you carry one copy of the G version and one of the C version. In a study of 48,433
-    people of East Asian ancestry living in South Korea, each copy of the G version went with a skin lightness score +0.046
-    standard deviations (SD, a measure of how much lightness varied in the study group) per copy compared with the C version
-    (P = 1.9e-11). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
-    lighter skin. The G version is on about 46 % of chromosomes in that study. In the study's replication group (4,992 people)
-    the result was inconclusive (+0.0051 per copy, P = 0.8). Caution: G and C read the same on either DNA strand, so your
-    file may name these two versions the other way round from the study, so no direction is given for you. These results come
-    from people of East Asian ancestry and cannot predict your own skin tone.
+    At this spot near the SLC45A3 gene you carry one copy of the G version and one of the C version. In a study of
+    48,433 people of East Asian ancestry living in South Korea, each copy of the G version went with a skin lightness
+    score +0.046 standard deviations (a measure of how much lightness varied in the study group) per copy compared
+    with the C version (P = 1.9e-11). Lightness was measured from photographs of sun-exposed skin; in the study
+    population a higher score means lighter skin. The G version is on about 46 % of chromosomes in that study. In the
+    study's replication group (4,992 people) the result was inconclusive (+0.0051 per copy, P = 0.8). Caution: G and C
+    read the same on either DNA strand, so your file may name these two versions the other way round from the study,
+    so no direction is given for you. These results come from people of East Asian ancestry and cannot predict your
+    own skin tone.
 - genotype: C/C
   state: neutral
   phenotype: 'Skin lightness: strand unresolved'
   conclusion: >-
-    At this spot near the SLC45A3 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the G version went with a skin lightness score +0.046 standard deviations (SD, a measure
-    of how much lightness varied in the study group) per copy compared with the C version (P = 1.9e-11). Lightness was measured
-    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The G version is on about
-    46 % of chromosomes in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0051
-    per copy, P = 0.8). Caution: G and C read the same on either DNA strand, so your file may name these two versions the
-    other way round from the study, so no direction is given for you. These results come from people of East Asian ancestry
-    and cannot predict your own skin tone.
+    At this spot near the SLC45A3 gene you carry two copies of the C version. In a study of 48,433 people of East
+    Asian ancestry living in South Korea, each copy of the G version went with a skin lightness score +0.046 standard
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version (P =
+    1.9e-11). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The G version is on about 46 % of chromosomes in that study. In the study's replication group
+    (4,992 people) the result was inconclusive (+0.0051 per copy, P = 0.8). Caution: G and C read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, so no direction is given
+    for you. These results come from people of East Asian ancestry and cannot predict your own skin tone.
 flags:
 - token: strand_unconfirmed
 studies:

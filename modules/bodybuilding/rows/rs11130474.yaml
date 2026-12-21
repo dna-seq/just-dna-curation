@@ -33,7 +33,7 @@ genotypes:
     training, food, age and sex matter far more, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: 'Lean mass: 1 C (+0.0172 SD/copy)'
+  phenotype: 'Higher lean mass: 1 C'
   conclusion: At this spot, about 10 thousand letters from the nearest gene (WNT5A), you carry one copy of the C version and
     one of the G version. In a study of 450,243 UK Biobank participants of White background, each copy of the C version went
     with slightly more lean mass in the arms and legs, for the same fat mass (+0.0172 standard deviations per C copy, P =
@@ -42,7 +42,7 @@ genotypes:
     between people; training, food, age and sex matter far more, and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
-  phenotype: 'Lean mass: 2 C (+0.0172 SD/copy)'
+  phenotype: 'Higher lean mass: 2 C'
   conclusion: At this spot, about 10 thousand letters from the nearest gene (WNT5A), you carry two copies of the C version.
     In a study of 450,243 UK Biobank participants of White background, each copy of the C version went with slightly more
     lean mass in the arms and legs, for the same fat mass (+0.0172 standard deviations per C copy, P = 1.563e-19), in men

@@ -34,7 +34,7 @@ genotypes:
     and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Lean mass: 1 C (+0.0196 SD/copy)'
+  phenotype: 'Higher lean mass: 1 C'
   conclusion: At this spot near the USP53 gene you carry one copy of the C version and one of the T version. In a study of
     450,243 UK Biobank participants of White background, each copy of the C version went with slightly more lean mass in the
     arms and legs, for the same fat mass (+0.0196 standard deviations per C copy, P = 7.105e-22), in men and in women alike.
@@ -43,7 +43,7 @@ genotypes:
     age and sex matter far more, and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
-  phenotype: 'Lean mass: 2 C (+0.0196 SD/copy)'
+  phenotype: 'Higher lean mass: 2 C'
   conclusion: At this spot near the USP53 gene you carry two copies of the C version. In a study of 450,243 UK Biobank participants
     of White background, each copy of the C version went with slightly more lean mass in the arms and legs, for the same fat
     mass (+0.0196 standard deviations per C copy, P = 7.105e-22), in men and in women alike. The C version is on about 69

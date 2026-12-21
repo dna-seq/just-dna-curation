@@ -29,33 +29,35 @@ genotypes:
   state: neutral
   phenotype: 'Skin lighter: 2 C'
   conclusion: >-
-    At this spot near the TRPS1 gene you carry two copies of the C version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the C version went with a skin lightness score +0.059 standard deviations (SD, a measure
-    of how much lightness varied in the study group) per copy compared with the A version (P = 1.1e-11). Lightness was measured
-    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The C version is on about
-    19 % of chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave +0.05 per
-    copy (P = 0.047). These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    At this spot near the TRPS1 gene you carry two copies of the C version. In a study of 48,433 people of East Asian
+    ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.059 standard
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the A version (P =
+    1.1e-11). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The C version is on about 19 % of chromosomes in that study. In the study's replication group
+    (4,992 people) the same comparison gave +0.05 per copy (P = 0.047). These results come from people of East Asian
+    ancestry and cannot predict your own skin tone.
 - genotype: A/C
   state: neutral
   phenotype: 'Skin lighter: 1 C'
   conclusion: >-
-    At this spot near the TRPS1 gene you carry one copy of the C version and one of the A version. In a study of 48,433 people
-    of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.059 standard
-    deviations (SD, a measure of how much lightness varied in the study group) per copy compared with the A version (P = 1.1e-11).
-    Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means lighter skin.
-    The C version is on about 19 % of chromosomes in that study. In the study's replication group (4,992 people) the same
-    comparison gave +0.05 per copy (P = 0.047). These results come from people of East Asian ancestry and cannot predict your
-    own skin tone.
+    At this spot near the TRPS1 gene you carry one copy of the C version and one of the A version. In a study of
+    48,433 people of East Asian ancestry living in South Korea, each copy of the C version went with a skin lightness
+    score +0.059 standard deviations (a measure of how much lightness varied in the study group) per copy compared
+    with the A version (P = 1.1e-11). Lightness was measured from photographs of sun-exposed skin; in the study
+    population a higher score means lighter skin. The C version is on about 19 % of chromosomes in that study. In the
+    study's replication group (4,992 people) the same comparison gave +0.05 per copy (P = 0.047). These results come
+    from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: A/A
   state: neutral
   phenotype: 'Skin lightness: 0 C copies'
   conclusion: >-
-    At this spot near the TRPS1 gene you carry two copies of the A version. In a study of 48,433 people of East Asian ancestry
-    living in South Korea, each copy of the C version went with a skin lightness score +0.059 standard deviations (SD, a measure
-    of how much lightness varied in the study group) per copy compared with the A version (P = 1.1e-11). Lightness was measured
-    from photographs of sun-exposed skin; in the study population a higher score means lighter skin. The C version is on about
-    19 % of chromosomes in that study. In the study's replication group (4,992 people) the same comparison gave +0.05 per
-    copy (P = 0.047). These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    At this spot near the TRPS1 gene you carry two copies of the A version. In a study of 48,433 people of East Asian
+    ancestry living in South Korea, each copy of the C version went with a skin lightness score +0.059 standard
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the A version (P =
+    1.1e-11). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The C version is on about 19 % of chromosomes in that study. In the study's replication group
+    (4,992 people) the same comparison gave +0.05 per copy (P = 0.047). These results come from people of East Asian
+    ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q14
