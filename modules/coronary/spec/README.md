@@ -129,7 +129,7 @@ safely (strand-ambiguous SNPs, multi-allelic indels, an allele mismatch), and 3 
 The module now covers 342 variants near 283 genes. Every dropped candidate and its reason is listed in
 `REBUILD_REPORT.md`.
 
-## Inclusion rule (exact)
+## How the rows were chosen (for checking the work)
 
 1. **Tier A — anchor.** Aragam KG et al., *Nat Genet* 2022 (PMID 36474045): all 241 conditionally independent
    associations (GCTA-COJO, p<5e-8) of Supplementary Table 3, and all 38 loci of Supplementary Table 17
@@ -171,7 +171,7 @@ GWAS leads mark regions; the nearest gene named in each row is not necessarily t
 use current HGNC symbols where the source used an old one (e.g. GUCY1A3 → GUCY1A1, PPAP2B → PLPP3). The label
 is blank where the source named only an unnamed transcript.
 
-## Sources
+## Sources (for checking the work)
 
 * Aragam KG et al. Discovery and systematic characterization of risk variants and genes for coronary artery
   disease in over a million participants. *Nat Genet* 2022. PMID 36474045. Supplementary Tables 3 and 17
@@ -194,7 +194,7 @@ Original expert curator: Olga Borysova (v1.x, all `expert-curated` rows). The 20
 README, weighting) was AI-assisted (recorded in `authorship:` as `kind: [ai, agent]`). No human has reviewed
 the new rows yet. The independent lay-reader and scientific reviews described in module-voice have not been run.
 
-## Evidence tiers
+## What each evidence tier means (for checking the work)
 
 Every variant carries an evidence tier in `flags` (`tier:S` … `tier:D`) and in `priority`
 (S = high, A = medium, B/C/D = low). The tier is evidence only: the module carries no weights (since 2.3.6). Most variants in this module are
@@ -214,7 +214,7 @@ publications may overlap). `also_in:<module>` marks the 23 variants that also ap
 module: a reader adding up findings across modules would count those signals twice. The rules are adapted from the Longevity Map v2
 requirements (`docs/longevitymap_v2/`).
 
-## Corrections to the original expert-curated rows
+## Corrections to the original expert-curated rows (for checking the work)
 
 The 2026 audit of the Generation I content (Supplementary Table S14 of the Just-DNA-Lite paper) found errors that were still present in v1.1.0. Version 2.0.0 corrects them, changing only the cell that was wrong. Each change is recorded with its reason in `provenance.json` and `logs/authoring.log`.
 
