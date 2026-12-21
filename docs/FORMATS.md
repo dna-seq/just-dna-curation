@@ -244,7 +244,16 @@ unplaceable.
 table's own header, and `curate export` appends those lines after the seed's. A line whose key the panel already
 holds is refused, so an addition adds what is missing and never restates or overrides what the panel said; the keys
 are (haplotype_name, gene, site) for `haplotypes.csv`, (gene, allele) for `allele_function.csv`, and (gene, pair,
-drug, clinical_context) for `diplotypes.csv`. `panel_additions/SOURCES.md` names every allele added and where its
+drug, clinical_context) for `diplotypes.csv`. **A cell the panel left empty** is filled from `modules/<name>/panel_additions/fills/<table>.csv`, which carries
+that table's key columns and the columns it fills. `curate export` writes those cells into the lines they name,
+**only where the panel wrote nothing**: a non-empty target is refused rather than overwritten, a fill matching no
+line is refused, and a file naming only key columns is refused as filling nothing. A pulled panel can state a value
+somewhere our tools do not read — CYP2C9 writes each site's reference base as a reference-allele line and never into
+`haplotypes.csv`'s `ref` column — and this is where our copy of it lives, rather than typed onto a line the panel
+wrote and lost at the next export. The enricher then checks the filled column against the genome, which is a
+different source from the one the value came from.
+
+`panel_additions/SOURCES.md` names every allele added and where its
 definition comes from, and `curate check rows` fails one it does not name: an authored definition is a claim like
 any other. The seed stays the panel as pulled, byte for byte, and everything we added is one directory of ours.
 

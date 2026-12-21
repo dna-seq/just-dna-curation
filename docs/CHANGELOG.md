@@ -3,6 +3,12 @@
 Newest first.
 
 ## 2026-12-21
+- `panel_additions/fills/<table>.csv`: our value for a cell a pulled panel left empty, written into the carried table
+  by `curate export` only where the panel wrote nothing. CYP2C9 states each site's reference base as a
+  reference-allele line and never in `haplotypes.csv`'s `ref` column, which is the column the enricher and the checks
+  read; the module seat found that the two agree at 88 of 88 sites and the curator checked all 88 against GRCh38
+  before anything was written. A non-empty target, a fill matching no line, and a file that fills nothing are each
+  refused.
 
 - vo2max 3.0.2 built on the 0.12.1 toolchain, where 3.0.1 was built on 0.11. **Nothing a reader meets changed**:
   all 456 results are the same, in the same sections, with the same conclusions and the same wording, 0 added and
@@ -37,11 +43,7 @@ Newest first.
 - bodybuilding 2.0.2 on the polygon (digest 51af450b, read back from the registry): 478 headlines drop a figure no reader can picture and gain their direction, from the curator's sweep (ef25abdc); checked row by row against 2.0.1 as 0 rows lost, 0 sections changed, 0 conclusions changed, 478 headlines changed. Rebuilt on 0.12.0 (D27).
 - eyes_ears 0.3.0 in production under just-dna-seq (digest 89fcc04c, content signature 82ca0466, read back from the registry rather than from the publish result): the cornea's response to an air puff, 355 spots, and the first module rebuilt on just-dna-format and just-dna-compiler 0.12.0 (D27). The 25 spots that already had a row for another trait keep it; their corneal measurements wait for a format that can hold two units on one row.
 
-## 2026-12-21
-
 - Cleared the rebuilt Eyes and ears 0.3.0 reports after verifying all four per-copy conflicts were fixed and all earlier findings preserved.
-
-## 2026-12-21
 
 - `curate check alleles` checks a diplotype row through its panel's sites (RM28). Such a row names no rsid, so every
   one of them answered `no_record` — correctly unknown and useless (curator, 653157777). It now reads

@@ -353,3 +353,57 @@ def test_an_addition_that_restates_a_panel_line_is_refused(tree: Path) -> None:
     (m / ADDITIONS / "SOURCES.md").write_text(f"- `{seed[0]['haplotype_name']}`: CPIC.\n", encoding="utf-8")
     with pytest.raises(Refused, match="never restates or overrides"):
         export_module(tree, MODULE)
+
+
+def fills_file(tree: Path, rows: list[dict[str, str]], cols: list[str]) -> None:
+    from just_dna_curation.export import ADDITIONS
+    d = tree / "modules" / MODULE / ADDITIONS / "fills"
+    d.mkdir(parents=True, exist_ok=True)
+    with (d / "haplotypes.csv").open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols)
+        w.writeheader()
+        w.writerows(rows)
+
+
+KEY = ["haplotype_name", "gene", "rsid", "chrom", "start"]
+
+
+def test_a_fill_writes_only_where_the_panel_left_the_cell_empty(tree: Path) -> None:
+    m = tree / "modules" / MODULE
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    assert all(not r["ref"] for r in seed)  # the fixture's point: the panel states no reference base here
+    want = {(r["haplotype_name"], r["rsid"]): "A" for r in seed}
+    fills_file(tree, [{**{k: r[k] for k in KEY}, "ref": want[(r["haplotype_name"], r["rsid"])]} for r in seed],
+               [*KEY, "ref"])
+    out = export_module(tree, MODULE)
+    got = table(out.carried["haplotypes.csv"].decode())
+    assert [r["ref"] for r in got] == [want[(r["haplotype_name"], r["rsid"])] for r in got]
+    assert [{k: v for k, v in r.items() if k != "ref"} for r in got] == \
+           [{k: v for k, v in r.items() if k != "ref"} for r in seed]  # nothing else moved
+    assert sum(n for (g, _), n in out.gaps.items() if g.name == "PANEL_FILL") == len(seed)
+
+
+def test_a_fill_over_a_cell_the_panel_wrote_is_refused(tree: Path) -> None:
+    m = tree / "modules" / MODULE
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    with (m / "seed" / "haplotypes.csv").open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(seed[0]))
+        w.writeheader()
+        w.writerows([{**seed[0], "ref": "G"}, *seed[1:]])  # the panel states this one
+    fills_file(tree, [{**{k: seed[0][k] for k in KEY}, "ref": "A"}], [*KEY, "ref"])
+    with pytest.raises(Refused, match="already has ref"):
+        export_module(tree, MODULE)
+
+
+def test_a_fill_that_matches_no_line_is_refused(tree: Path) -> None:
+    seed = table((tree / "modules" / MODULE / "seed" / "haplotypes.csv").read_text())
+    fills_file(tree, [{**{k: seed[0][k] for k in KEY}, "haplotype_name": "*404", "ref": "A"}], [*KEY, "ref"])
+    with pytest.raises(Refused, match="fills no line"):
+        export_module(tree, MODULE)
+
+
+def test_a_fill_naming_only_key_columns_fills_nothing_and_is_refused(tree: Path) -> None:
+    seed = table((tree / "modules" / MODULE / "seed" / "haplotypes.csv").read_text())
+    fills_file(tree, [{k: seed[0][k] for k in KEY}], KEY)
+    with pytest.raises(Refused, match="fills nothing"):
+        export_module(tree, MODULE)

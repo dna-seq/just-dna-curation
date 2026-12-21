@@ -64,6 +64,7 @@ class Gap(StrEnum):
     """What the export could not write as the row holds it, by reason; counted, never a failure."""
 
     NOT_RELEASED = "seed line of a drug, or of a gene no released drug uses, that vocab.yaml release_drugs leaves out"
+    PANEL_FILL = "cell the panel left empty, filled from panel_additions/fills/ and checked by the enricher after"
     PANEL_ADDITION = "line appended from panel_additions/: a definition the pulled panel never carried"
     PHENOTYPE_TEXT = "drug-less seed line given the reader's words for its phenotype from vocab.yaml (the panel's own text stays in conclusion)"
 
@@ -705,7 +706,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
             if (folder / "seed" / t).is_file():
                 raw_t = (folder / "seed" / t).read_bytes()
                 raw_t = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
-                out.carried[t] = with_additions(folder, t, raw_t, genes, out)
+                out.carried[t] = with_additions(folder, t, with_fills(folder, t, raw_t, out), genes, out)
     out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
     return out
 
@@ -718,6 +719,70 @@ ADDITION_KEYS = {"haplotypes.csv": ("haplotype_name", "gene", "rsid", "chrom", "
 
 def addition_key(table: str, row: dict[str, str]) -> tuple[str, ...]:
     return tuple((row.get(c) or "").strip() for c in ADDITION_KEYS[table])
+
+
+def with_fills(folder: Path, table: str, carried: bytes, out: Export) -> bytes:
+    """The carried table with the cells of `panel_additions/fills/<table>.csv` written into the lines they name.
+
+    A pulled panel can leave a cell empty that it states elsewhere: CYP2C9's reference base is written as a
+    reference-allele line at every site and never into `haplotypes.csv`'s `ref` column, which is the column the
+    enricher and the checks read. Our value for such a cell belongs with everything else of ours, not typed onto a
+    line the panel wrote and silently lost at the next export.
+
+    **A fill writes only where the panel wrote nothing.** A non-empty target is refused, not overwritten, so this
+    adds what is missing and never restates or contradicts the panel — the same rule the additions follow. The value
+    is then checked by the enricher against the genome, which is a different source from the one it came from.
+
+    The file carries the key columns of `ADDITION_KEYS[table]` plus the columns it fills, and no others."""
+    path = folder / ADDITIONS / "fills" / table
+    if not path.is_file():
+        return carried
+    if table not in ADDITION_KEYS:
+        raise Refused([f"{path}: {table} takes no fills"])
+    text = carried.decode("utf-8")
+    lines = text.splitlines(keepends=True)
+    if not lines:
+        return carried
+    header = next(csv.reader([lines[0]]))
+    with path.open(encoding="utf-8", newline="") as fh:
+        reader = csv.DictReader(fh)
+        own = list(reader.fieldnames or [])
+        rows = list(reader)
+    key_cols = list(ADDITION_KEYS[table])
+    filled = [c for c in own if c not in key_cols]
+    unknown = sorted(c for c in own if c not in header)
+    if unknown:
+        raise Refused([f"{path}: {table} has no column {', '.join(unknown)}"])
+    if not filled:
+        raise Refused([f"{path}: it names only key columns, so it fills nothing"])
+    wanted = {addition_key(table, r): r for r in rows}
+    if len(wanted) != len(rows):
+        raise Refused([f"{path}: two lines fill the same line of {table}"])
+    out_lines = [lines[0]]
+    seen: set[tuple[str, ...]] = set()
+    for line in lines[1:]:
+        if not line.strip():
+            continue
+        values = next(csv.reader([line]))
+        row = dict(zip(header, values))
+        fill = wanted.get(addition_key(table, row))
+        if fill is None:
+            out_lines.append(line)
+            continue
+        seen.add(addition_key(table, row))
+        for col in filled:
+            if (row.get(col) or "").strip():
+                raise Refused([f"{path}: {' '.join(addition_key(table, row))} already has {col}="
+                               f"{row[col]!r} in {table}; a fill writes only where the panel wrote nothing"])
+            values[header.index(col)] = (fill.get(col) or "").strip()
+            out.gap(Gap.PANEL_FILL, f"{table} {col}")
+        buf = io.StringIO(newline="")
+        csv.writer(buf, lineterminator=LINE_END).writerow(values)
+        out_lines.append(buf.getvalue())
+    missing = sorted(k for k in wanted if k not in seen)
+    if missing:
+        raise Refused([f"{path}: {' '.join(k)} fills no line of {table}" for k in missing])
+    return "".join(out_lines).encode("utf-8")
 
 
 def with_additions(folder: Path, table: str, carried: bytes, genes: set[str] | None, out: Export) -> bytes:
