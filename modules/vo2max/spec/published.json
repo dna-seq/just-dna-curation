@@ -50,5 +50,18 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-20T02:39:07+00:00",
     "source_commit": "fb98a5c6"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/vo2max@3.0.2",
+    "namespace": "test-just-dna-curation",
+    "name": "vo2max",
+    "version": "3.0.2",
+    "owner": null,
+    "artifact_digest": "sha256:8152e52c4b650c56944371046ae9ba0aed552e494c69c1e9101a56860949c5c9",
+    "content_signature": "sha256:50b201564d2116feff3d2c2909cfbc4e68a96d84aeaf760330bed53144286e42",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-21T12:49:32+00:00",
+    "source_commit": "55b13abb"
   }
 ]
