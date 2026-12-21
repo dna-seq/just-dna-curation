@@ -1,9 +1,9 @@
 # Lipid metabolism (version 3.0.7)
 
-**Read first: the 21 Lp(a) spots lie close together in one gene and share one signal. Never add their effects up.**
+**Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
 This module reads places in your DNA linked to the fats in your blood: LDL cholesterol, HDL cholesterol, triglycerides and
-lipoprotein(a), or Lp(a). Nearly every place moves a level only a little. A routine blood test, and one Lp(a) test in a
+lipoprotein(a). Nearly every place moves a level only a little. A routine blood test, and one lipoprotein(a) test in a
 lifetime, show your actual levels, and those numbers are what a doctor acts on. Nothing here is a diagnosis.
 
 ## How heritable is it
@@ -27,7 +27,7 @@ section holds rows of more than one trait, its row names each.
 
 ## What changed in 3.0.7
 
-- **"Lp(a)" is spelled out as lipoprotein(a) everywhere a reader meets it.** 81 results changed their wording: the abbreviation is gone from every conclusion and from the short line a reader sees first. Nothing about which spots are reported, what they mean or how strong the evidence is has changed — 0 results were added, 0 removed, no result changed its section, and no result changed what it concludes or which way it points — only how it is worded.
+- **"Lp(a)" is spelled out as lipoprotein(a) everywhere a reader meets it** — in the module's own description, in the opening paragraph and in the lipoprotein(a) section's introduction, as well as in the results. 81 results changed their wording: the abbreviation is gone from every conclusion and from the short line a reader sees first. Nothing about which spots are reported, what they mean or how strong the evidence is has changed — 0 results were added, 0 removed, no result changed its section, and no result changed what it concludes or which way it points — only how it is worded. The abbreviation survives on this page in three places only, and deliberately: in this bullet, which names it, and in the 3.0.1 and 3.0.0 entries below, which record what was said at the time and are not rewritten.
 - **Rebuilt, which moves the artifact's fingerprint without changing a word of the evidence.** Anyone who pinned the old fingerprint will see it move while every claim and every version number stays as it was. This release was first described here as built on a newer toolchain, 0.12.1; that was wrong. The build's own attestation reads `just-dna-enricher 0.11.0`, because the tool that enriches, validates and compiles a module carries its own libraries and is capped below 0.12. The repository's own checks do run at 0.12.1; the artifact steps do not.
 - **Twelve results gained a cross-reference** to another module that reports the same spot — bones_joints_pain and eyes_ears, which did not exist or did not cover these spots when 3.0.6 was built. These links are generated, not written by hand.
 
@@ -93,7 +93,7 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
 | Group | Tier | Variants | Source |
 |---|---|---|---|
 | Blood-fat leads | B | 1,015 | Graham 2021 (PMID 34887591): 378 LDL, 425 triglycerides, 212 HDL |
-| Lp(a) spots in the LPA gene | S 4, B 17 | 21 | Sinnott-Armstrong 2021 (PMID 33462484), UK Biobank |
+| Lipoprotein(a) spots in the LPA gene | S 4, B 17 | 21 | Sinnott-Armstrong 2021 (PMID 33462484), UK Biobank |
 | Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
 | Further spots for LDL, HDL and triglycerides | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
 
@@ -111,7 +111,7 @@ The report lists one section per entry below.
   with inflammation of the pancreas. Same study.
 - **HDL cholesterol:** the cholesterol carried in HDL particles, which take it back to the liver; a low level goes with heart
   disease. Same study.
-- **Lipoprotein(a):** Lp(a), a particle like LDL whose level is set mostly by the LPA gene and changes little over life; a
+- **Lipoprotein(a):** a particle like LDL whose level is set mostly by the LPA gene and changes little over life; a
   high level raises the risk of heart disease. One blood test measures it. The 21 spots here
   share one signal: never add them up.
 - **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
