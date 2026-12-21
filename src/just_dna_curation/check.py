@@ -986,6 +986,100 @@ def _panel_table(folder: Path, name: str) -> Path | None:
     return None
 
 
+HERITABILITY_HEADING = "## How heritable is it"
+NOT_FOUND = "not yet found"
+
+
+def _table_rows(text: str) -> list[list[str]] | None:
+    """The heritability table's data rows as cells, or None where the README has no such table."""
+    if HERITABILITY_HEADING not in text:
+        return None
+    body = text.split(HERITABILITY_HEADING, 1)[1].split("\n## ", 1)[0]
+    rows = [ln.strip() for ln in body.splitlines() if ln.strip().startswith("|")]
+    rows = [r for r in rows if not set(r) <= set("|-: ")]  # the separator line
+    return [[c.strip() for c in r.strip("|").split("|")] for r in rows[1:]] if len(rows) > 1 else []
+
+
+def _figures(value: object) -> list[float]:
+    """The shares a vocabulary value states, as percentages: 0.43 -> 43.0, 0.15-0.27 -> 15.0, 27.0."""
+    out = []
+    for part in re.split(r"[–—-]", str(value or "").strip()):
+        part = part.strip()
+        if not part:
+            continue
+        try:
+            out.append(float(part) * 100)
+        except ValueError:
+            return []
+    return out
+
+
+def _states(said: str, figure: float) -> bool:
+    """Whether the row states that share, rounded as a README rounds it (0.425 is written "about 43 %")."""
+    return any(abs(float(n) - figure) <= 0.5 for n in re.findall(r"\d+(?:\.\d+)?", said))
+
+
+def check_heritability_table(folder: Path, module: str, vocab: Vocab, raw: dict) -> list[Finding]:
+    """The README's heritability table against `vocab.yaml`, reading both and writing neither (RM30).
+
+    Every report section gets a row, every row's figures are the vocabulary's, and a section the vocabulary says has
+    no figure says so rather than borrowing one. The check **reads** the table instead of regenerating it: a
+    generator that rewrites the README deletes whatever it cannot reproduce, and one did — it blanked a note by
+    keyword and would have dropped "corneal hysteresis only; no figure was found for corneal resistance factor" from
+    a production README, with the table still looking right (module seat, 653429928)."""
+    readme = folder / "spec" / "README.md"
+    if not readme.is_file():
+        return []
+    rows = _table_rows(readme.read_text(encoding="utf-8"))
+    if rows is None:
+        return [Finding(Kind.UNVERIFIED, module, readme, "heritability",
+                        f"no {HERITABILITY_HEADING!r} section: the table cannot be checked")]
+    groups = {g: (v or {}).get("category") for g, v in (raw.get("groups") or {}).items()} \
+        if isinstance(raw.get("groups"), dict) else {}
+    by_section: dict[str, list[str]] = defaultdict(list)
+    for s in rows:
+        if s and s[0]:
+            by_section[s[0]].append(" | ".join(s[1:]))
+    out: list[Finding] = []
+    named = {g: c for g, c in groups.items() if c}
+    if not named:
+        # a module whose groups carry no category reports one section, the trait itself: there is nothing to match a
+        # row against, so the table is checked for the figures rather than for its section names (coronary)
+        said = " ".join(" | ".join(r) for r in rows)
+        for h in vocab.heritability:
+            missing = [f for f in _figures(h.get("value")) if not _states(said, f)]
+            if missing:
+                out.append(Finding(Kind.RULE, module, readme, "heritability",
+                                   f"vocab.yaml gives {h.get('trait')} {h.get('value')} ({h.get('kind')}) and the "
+                                   f"table states no share within rounding of {', '.join(f'{f:g}' for f in missing)} %"))
+        out.append(Finding(Kind.ROW, module, readme, "heritability"))
+        return out
+    for group, section in sorted(named.items()):
+        if not section:
+            continue
+        cells = by_section.get(section)
+        if cells is None:
+            out.append(Finding(Kind.RULE, module, readme, section,
+                               f"group {group} reports this section and the table has no row for it"))
+            continue
+        said = " ".join(cells)
+        wanted = [h for h in vocab.heritability if group in (h.get("groups") or [])]
+        for h in wanted:
+            missing = [f for f in _figures(h.get("value")) if not _states(said, f)]
+            if missing:
+                out.append(Finding(Kind.RULE, module, readme, section,
+                                   f"vocab.yaml gives {h.get('trait')} {h.get('value')} ({h.get('kind')}) and the "
+                                   f"row states no share within rounding of {', '.join(f'{f:g}' for f in missing)} %"))
+        if not wanted and group in vocab.heritability_unknown and NOT_FOUND not in said.lower():
+            out.append(Finding(Kind.RULE, module, readme, section,
+                               f"vocab.yaml has no figure for {group} and the row does not say {NOT_FOUND!r}"))
+        out.append(Finding(Kind.ROW, module, readme, section))
+    for section in sorted(set(by_section) - set(named.values())):
+        out.append(Finding(Kind.RULE, module, readme, section,
+                           "the table has a row for a section no group of vocab.yaml reports"))
+    return out
+
+
 def check_panel(folder: Path, module: str) -> list[Finding]:
     """A star-allele panel against itself, from the module's own files and no build (RM29).
 
@@ -1494,6 +1588,8 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                                                 f"{part} is printed in none of its quotes ({', '.join(h['cites'])})"))
         findings += seed_study_flags(folder, module, {p.stem for p in rows}, vocab.seed_text_fixes)
         findings += check_panel(folder, module)
+        findings += check_heritability_table(folder, module, vocab,
+                                             yaml.safe_load(vocab_path.read_text(encoding="utf-8")) or {})
         seed = seed_tiers(folder)
         for path in rows:
             row = _load_row(path)

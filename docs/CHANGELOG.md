@@ -3,6 +3,14 @@
 Newest first.
 
 ## 2026-12-21
+
+- `curate check rows` reads each README's heritability table against `vocab.yaml` (RM30): every reported section has
+  a row, every row states the figures the vocabulary gives (compared as numbers, so "about 43 %" satisfies 0.425),
+  and a section the vocabulary gives no figure says "not yet found" rather than borrowing one. A module whose groups
+  carry no section name is checked for its figures instead, and a README without the table is **unknown**, not a
+  pass. It reads and never writes: the scratch generator this replaces blanked a vocabulary note by keyword and
+  would have dropped "no figure was found for corneal resistance factor" from a production README with the table
+  still looking right (module seat, 653429928).
 - `curate check alleles` fails a filled reference base the genome contradicts, before any build; an unreadable
   record is unknown rather than a pass. The module seat found rs3758581, where the panel's reference-allele line
   carries `G` and GRCh38 carries `A`, and the curator found that all four haplotype lines at that site carry `G` —

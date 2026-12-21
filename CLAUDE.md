@@ -146,7 +146,10 @@ verdicts only.
   (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by just-dna-format 0.11 (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
-  corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked).
+  corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked). It also reads the README's heritability
+  table against `vocab.yaml` — every section a row, every figure the vocabulary's, a section with no figure saying
+  so — and **reads rather than regenerates**: a generator deletes whatever it cannot reproduce, and one nearly
+  dropped a limitation from a production README while leaving the table looking right.
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes
