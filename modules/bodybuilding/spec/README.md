@@ -34,6 +34,15 @@ section holds rows of more than one trait, its row names each.
 | Grip strength | grip strength: about 56 % (family studies, meta-analysis of studies of relatives, isometric grip subgroup, 95% CI 0.46-0.67; lower at older ages; the figure the grip GWAS cites) | grip strength relative to body weight: about 13 % | Low to moderate |
 | Power athletes (weak evidence) | about 66 % (British women twins; competed at county or national level in any sport, not power sports alone) | not yet found | High (genes overall; common spots not yet found) |
 
+## What changed in 2.0.2
+
+- **Headlines say which way, not by how much.** A headline that read `Higher lean mass: 1 C (+0.02 SD)` now reads
+  `Higher lean mass: 1 C`. Two hundredths of a standard deviation is not a quantity anyone can picture, and the
+  abbreviation was one a reader had to decode; the measured value and its units stay in the study details under each
+  row, unchanged. 478 headlines are affected, and no variant, value or tier moves.
+- Rebuilt on just-dna-format and just-dna-compiler 0.12.0, so the artifact's digest differs from 2.0.1's for that
+  reason too, with no change to the evidence.
+
 ## What changed in 2.0.1
 
 - **Odds in words.** Texts that gave an odds ratio as "OR 1.30" now say "1.30 times the odds". Same variants, values and

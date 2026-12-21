@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-21
 
+- bodybuilding 2.0.2 on the polygon (digest 51af450b, read back from the registry): 478 headlines drop a figure no reader can picture and gain their direction, from the curator's sweep (ef25abdc); checked row by row against 2.0.1 as 0 rows lost, 0 sections changed, 0 conclusions changed, 478 headlines changed. Rebuilt on 0.12.0 (D27).
 - eyes_ears 0.3.0 in production under just-dna-seq (digest 89fcc04c, content signature 82ca0466, read back from the registry rather than from the publish result): the cornea's response to an air puff, 355 spots, and the first module rebuilt on just-dna-format and just-dna-compiler 0.12.0 (D27). The 25 spots that already had a row for another trait keep it; their corneal measurements wait for a format that can hold two units on one row.
 
 ## 2026-12-21
