@@ -69,6 +69,30 @@ The curator's order of work for this module, and why that order.
     threshold; these are excluded by scope, not by strength, and the queue says so, so that nobody later reads
     them as weak evidence.
 
+- **Back pain started 2026-12-21: the source is in hand, counted, and nothing is written yet.** Stanaway 2025
+  (PMID 39934103) fetched; its supplement came from Europe PMC's supplementary endpoint and the six sheets a row
+  needs are cached as `pmid-39934103.supp-tables.txt`, quotable line by line. Nothing from it is committed.
+
+  - **Who was studied, and it changes what a row may claim.** 553,601 Million Veteran Program participants,
+    **72.6 % European, 19.2 % African, 8.8 % Hispanic** — the most ancestrally mixed source this module has. A
+    case is somebody with **two back-pain diagnosis codes at least 90 days apart in their medical record**, not
+    somebody who answered a questionnaire, which is a different phenotype from Suri 2018's self-reported chronic
+    back pain and must be said in the section's opening.
+  - **87 lead variants in Supplementary Data 13**, one per genomic risk locus, each with its allele pair,
+    frequency, beta, standard error, P and between-cohort heterogeneity. Effects are betas on the log-odds scale
+    from -0.0731 to +0.0723, frequencies 0.046 to 0.933.
+  - **A discrepancy to carry rather than smooth over**: the abstract says 67 novel and 20 known loci; the
+    supplement's own column counts **66 novel and 21 known**. 87 either way. Which loci moved between the two
+    counts is not yet checked, and no row may describe a locus as novel or known until it is.
+  - **There is a real replication, which no other trait in this module has.** 59 of the 87 leads replicate at
+    nominal significance in Bjornsdottir et al., a **non-overlapping** dorsalgia meta-analysis, and 27 of those
+    survive Bonferroni correction; the 27 are a subset of the 59. 57 of the 59 are leads of the 87. Under this
+    module's own tier rule — P < 0.05, same allele and direction, independent cohort — **the nominal set is
+    tier A**, and the allele and direction still have to be checked variant by variant before any row says so.
+  - **Heritability is low and the section must lead with it.** Supplementary Data 5: common variants explain
+    **9.2 % (standard error 0.3) of liability in Europeans and 7.4 % (1.0) in people of African ancestry**. That
+    is a figure a reader needs before any odds ratio, and it is the clearest case yet of Anton's 2026-12-20 point.
+
 - **Still open for this module**: the research queue for the replacement endpoints and for hand, finger, thumb
   and spine is not written; back pain and the other traits in the sources rule are not started; and the shape
   question the draft raises (292 small findings one per line) waits on the bodybuilding read, since the answer
