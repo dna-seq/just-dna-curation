@@ -27,7 +27,7 @@ section holds rows of more than one trait, its row names each.
 
 ## What changed in 3.0.7
 
-- **"Lp(a)" is spelled out as lipoprotein(a) everywhere a reader meets it** — in the module's own description, in the opening paragraph and in the lipoprotein(a) section's introduction, as well as in the results. 81 results changed their wording: the abbreviation is gone from every conclusion and from the short line a reader sees first. Nothing about which spots are reported, what they mean or how strong the evidence is has changed — 0 results were added, 0 removed, no result changed its section, and no result changed what it concludes or which way it points — only how it is worded. The abbreviation survives on this page in three places only, and deliberately: in this bullet, which names it, and in the 3.0.1 and 3.0.0 entries below, which record what was said at the time and are not rewritten.
+- **"Lp(a)" is spelled out as lipoprotein(a) everywhere a reader meets it** — in the module's own description, in the opening paragraph and in the lipoprotein(a) section's introduction, as well as in the results. 81 results changed their wording: the abbreviation is gone from every conclusion and from the short line a reader sees first. Nothing about which spots are reported, what they mean or how strong the evidence is has changed — 0 results were added, 0 removed, no result changed its section, and no result changed what it concludes or which way it points — only how it is worded. The abbreviation survives on this page in one place only, and deliberately: in this bullet, which names the thing being removed. The 3.0.1 and 3.0.0 entries below describe past changes rather than quote their wording, so they say lipoprotein(a) too.
 - **Rebuilt, which moves the artifact's fingerprint without changing a word of the evidence.** Anyone who pinned the old fingerprint will see it move while every claim and every version number stays as it was. This release was first described here as built on a newer toolchain, 0.12.1; that was wrong. The build's own attestation reads `just-dna-enricher 0.11.0`, because the tool that enriches, validates and compiles a module carries its own libraries and is capped below 0.12. The repository's own checks do run at 0.12.1; the artifact steps do not.
 - **Twelve results gained a cross-reference** to another module that reports the same spot — bones_joints_pain and eyes_ears, which did not exist or did not cover these spots when 3.0.6 was built. These links are generated, not written by hand.
 
@@ -70,7 +70,7 @@ After the model-reviewer read the report on two genomes:
   not one block.
 - **Carrier figures say so.** The PCSK9, APOC3 and CETP results give the study's figure for carriers, labelled "carriers",
   also when you carry no copy; the two LPA heart-disease results are labelled "study".
-- **The Lp(a) warning comes first**, in the module's description and at the top of this page.
+- **The lipoprotein(a) warning comes first**, in the module's description and at the top of this page.
 
 ## What changed in 3.0.0
 
@@ -82,7 +82,7 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
   triglycerides.
 - **Evidence grades lowered.** Most variants are "found in one study" (B). The studies that seemed to confirm them used people
   already counted in Graham 2021.
-- **The Lp(a) spots are not independent of each other.** The old module called their effects conditional on one another. The
+- **The lipoprotein(a) spots are not independent of each other.** The old module called their effects conditional on one another. The
   paper's tables give one-variant results, so the effects overlap and must not be added up.
 - **No per-variant weights.** Nothing is summed into a score.
 - **Two old candidates show no effect.** CETP rs708272 and APOC3 rs5128: the paper cited for them does not name them.
@@ -112,8 +112,8 @@ The report lists one section per entry below.
 - **HDL cholesterol:** the cholesterol carried in HDL particles, which take it back to the liver; a low level goes with heart
   disease. Same study.
 - **Lipoprotein(a):** a particle like LDL whose level is set mostly by the LPA gene and changes little over life; a
-  high level raises the risk of heart disease. One blood test measures it. The 21 spots here
-  share one signal: never add them up.
+  high level raises the risk of heart disease. One blood test measures it. The spots here
+  share one signal: never add them up, however many of them your file could be read for.
 - **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
   Nine report the odds of heart disease, one LDL cholesterol. The PCSK9, APOC3 and CETP figures are for carriers of any
   change of that kind in the gene, not for this one change alone.
