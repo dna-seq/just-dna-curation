@@ -38,7 +38,10 @@ headline:
   ldl: {name: "LDL", unit: "SD", higher: "Higher LDL", lower: "Lower LDL"}
   triglycerides: {name: "Triglycerides", unit: "SD", higher: "Higher triglycerides", lower: "Lower triglycerides"}
   hdl: {name: "HDL", unit: "SD", higher: "Higher HDL", lower: "Lower HDL"}
-  lpa: {name: "Lipoprotein(a)", unit: "SD", higher: "Higher Lp(a)", lower: "Lower Lp(a)"}
+  # Spelled out, never "Lp(a)": the acronym was the one form a reader actually met, because `higher` and `lower`
+  # head every genotype that carries a copy while `name` heads only the no-copy one (the report-ui-builder found
+  # two survivals in 3.0.7, 653509066; my sweep ef25abdc missed this block). Two words each, so six still fits.
+  lpa: {name: "Lipoprotein(a)", unit: "SD", higher: "Higher lipoprotein(a)", lower: "Lower lipoprotein(a)"}
 
 significance:
   significant: 5.0e-8
