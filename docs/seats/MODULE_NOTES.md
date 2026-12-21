@@ -372,3 +372,23 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   same thing. When the pin lands, statin_response goes first, because RM595 is the only fix whose effect is a
   countable number — how many of CYP2C9's 91 alleles become placeable — and that count decides whether the module
   is worth a version. The fix is not treated as working until a real re-derive produces it.
+- 2026-12-21, the standing heritability-table duty checked across every module that has one (a generate-and-diff run
+  of the scratchpad generator, no file written): **twelve of thirteen reproduce exactly from their `vocab.yaml`** —
+  big_five_personality_snps, bodybuilding, coronary, gut_liver_teeth, lactose_tolerance, lipidmetabolism, skin_looks,
+  sleep_rhythm_quirks, statin_response, thrombophilia, vo2max. Two do not, each for its own reason, and neither is a
+  stale table:
+  - **drug_response** has no `spec/variants.csv` at all (a panel module keyed on an allele pair), so the generator,
+    which walks that file's categories, cannot run on it. Its one row is hand-written and says the honest thing — the
+    module interprets a tested pair and estimates nothing across a population. It stays hand-written until the
+    generator learns panels.
+  - **eyes_ears** differs in one cell, and the published README is the better text: it carries "about 77 % (twins,
+    corneal hysteresis only; no figure was found for corneal resistance factor, so this one does not stand for both)"
+    where the generator produces "about 77 % (twins)". The cause is in the generator, not the data: it blanks any
+    note containing the word "says", and the vocab note ends "...and says so". That rule silently deleted the
+    qualifier, which is why this line was written by hand in the first place. Do not regenerate eyes_ears's table
+    until the rule is narrowed — a regeneration would quietly drop a limitation from a production README. Reconcile
+    at eyes_ears's next build, and decide there whether the note's 95 % confidence interval (0.70–0.82, Carbonaro
+    2008) belongs in a reader's table at all.
+  The wider point for whoever holds this seat next: the generator is a script in a session scratchpad, so this duty
+  is only as durable as one session's files. It belongs in `curate` alongside `check rows`, which already reads
+  `vocab.yaml` for the same figures; that is the lead's tool to extend, not this seat's to patch.
