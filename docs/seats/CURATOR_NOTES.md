@@ -158,3 +158,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - The running plugin server can be older than the pin. v0.48.32 (capped `<0.11`, locked 0.10.0) was still on disk
   beside v0.48.33, and a session started earlier carries it — its own instructions announce which. So the version
   that produced an artifact depends on when the session started, and only the attestation records it.
+- The acronym rule, as I am applying it until someone overrules it: **an acronym may stay where a reader meets it
+  on their own device or lab report and the page glosses it; it goes wherever it stands alone with nothing
+  explaining it.** So `LDL` and `HDL` stay in lipidmetabolism's headlines (they are printed on the reader's own
+  blood test), `Lp(a)` goes (nobody meets it anywhere), and `VO2max` keeps its place in a description that reads
+  "fitness (VO2max)" while losing it in a page title that stands alone. Offered to the model-reviewer to overrule.
+- A sweep over rows is not a sweep over reader text. Three kinds of string never appear in a row and all reach a
+  reader: `vocab.yaml`'s `headline` templates (`higher`/`lower` head every genotype that carries a copy, so an
+  acronym there is the common form, not the rare one), `module_spec.yaml`'s `title`, `description` and
+  `report_title`, and the module README on the registry page. My 2026-12-21 acronym sweep touched rows and drafts
+  and missed all three; the rendered page found what the checks could not.
