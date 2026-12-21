@@ -102,3 +102,34 @@ any of its 36 columns — an allele with no SNP marked is not an undefined allel
 made-up marker would turn an honest unknown into a confident wrong call. The panel cannot distinguish
 a deleted copy from an absent observation, which is a copy-number limitation of the test and is
 answered as one, in the reader's report, rather than here.
+
+## CYP2C9 reference bases, filled into `fills/haplotypes.csv` (2026-12-21)
+
+**184 fill lines over 88 sites**, one per CYP2C9 line the panel wrote, each carrying only `ref` — a cell the
+panel left empty on every one of its own lines. A fill never restates or overrides a value the panel gave; the
+export refuses one whose target cell is non-empty, and these were all verified empty before the file was
+written.
+
+- **Where the value comes from:** CPIC's own reference-allele line for that gene at that site. The reference
+  allele is defined as the one carrying no variants, so the base it holds at a defining site *is* the reference
+  base. CPIC states it; we did not derive it.
+- **Independently checked, 88 of 88, no disagreement:** a fresh `draft_from_cpic` for CYP2C9 on just-dna-format
+  and just-dna-compiler 0.12.1, drafted 2026-12-21 into a scratch directory outside this repository, writes a
+  reference-allele line at all 88 sites, and its bases agree with the panel's at every one. No site carries a
+  second allele sharing that base, so there is no ambiguity about which base is reference.
+- **Why this is two sources and not one talking to itself:** CPIC states the base; `enrich_module` checks the
+  filled column against GRCh38, witnessed by a FASTA and by seqrepo, never by the table it came from. Filling
+  `ref` from the genome would have been the forbidden shape — a value filled from the source that checks it.
+  Filling it from CPIC and letting the genome disagree is the permitted one, and a disagreement anywhere is a
+  finding that stops a publish rather than a cell to correct.
+- **What is deliberately not filled:** the two deletion anchors of `*6` and `*25`, at 94,949,282 and
+  94,942,212. No reference-allele line sits at either position — the anchor is one base before the event — so
+  CPIC names no base there and the section above still holds: those stay empty rather than filled from the
+  checker.
+- **One site to read with care:** 94,942,213 carries a ten-base value, `AGAAATGGAA`, and it is the contested
+  `*25` site. The fill restates the panel's own line there and decides nothing about `*25`, whose
+  left-alignment against Ensembl's 94,942,206–94,942,222 spelling is still open and still held.
+
+**What this does not claim.** It does not claim that filling the column makes the panel placeable. The placeable
+count — `1 of 92 alleles, reaching 1 pair` on the committed spec — depends on the caller as well as the column,
+and the number will be read from a real run rather than predicted here.
