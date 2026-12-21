@@ -498,3 +498,18 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   their own title** — lipidmetabolism 3.0.6 on a 3.0.7 page, vo2max 3.0.1 on 3.0.2, bodybuilding 2.0.1 on 2.0.2.
   The version lives in three places — `module_spec.yaml`, the page title, the "What changed" heading — and only
   the first two were being moved. All three fixed and re-amended on the registry; eyes_ears was already right.
+- 2026-12-21, **the registry recompiles and re-enriches every publish itself, at 0.11.0** — so the plugin is only
+  the first of two constraints, and building locally on 0.12.1 would change nothing a reader sees. Read off
+  lipidmetabolism 3.0.7's polygon manifest, a version this seat had published an hour earlier:
+  `compiled_by: marketplace-server`, `compiler_version: just-dna-compiler 0.11.0`, `compiled_at 12:12:38` —
+  twenty-six seconds after the publish call, on a module compiled locally minutes before. The manifest's
+  verification block reads `produced_at 12:12:32` where the local sidecar reads `12:11:19`: seventy-three
+  seconds apart, both inside the publish window, so **the enrichment attestation in a published module is the
+  registry's, not ours.** A 0.12 plugin release is necessary and not sufficient; the marketplace server has to
+  move too, or a 0.12 module cannot exist in the catalog however it was built.
+- 2026-12-21, **a method worth keeping: before proving something on a new build, ask whether something already
+  published answers it.** The curator called for a ten-minute check — publish one module through the 0.12.1
+  chain and read `compiler_version` back — and the honest cost turned out to be zero, because the evidence sat
+  in a version shipped an hour earlier. The same thing happened twice today: eyes_ears 0.3.0's production
+  manifest settled whether the registry compiles at 0.11.0, and lipidmetabolism 3.0.7's polygon manifest settled
+  whether it recompiles at all. Both would have cost a day of someone's work to establish by building.
