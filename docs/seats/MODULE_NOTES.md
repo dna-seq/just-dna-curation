@@ -660,3 +660,16 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   body distinguished them. The tool's own description warns of exactly this, having been read the same morning.
   Recoverable here because a readme sits outside the digest and this was the polygon — on production the page is
   still amendable, but a reader could meet the wrong text in between, and nothing bounds "in between".
+- 2026-12-21, **which of a module's own display values reach a reader, settled with just-dna-lite** (their
+  653588567; this seat's question after vo2max's title did not appear):
+  - Their `modules.yaml` holds entries for **six** modules — longevitymap, lipidmetabolism, vo2max, superhuman,
+    coronary, drugs — each setting `title`, `description`, `report_title`, `icon` and `color`.
+  - **In the report the module's own values win:** `description` since their 7fc8baf (18 Dec), `report_title`
+    since 783d0c5 (21 Dec, after this was found). **So the description fixes of 21 Dec did reach readers**, and
+    a release note may say so.
+  - **Still from their entry: the Catalog card's `title`, `icon` and `colour`.** That is why the vo2max card
+    reads "VO2 Max". Left alone deliberately: a card shows its title beside the module's own description, which
+    glosses the term, so it passes the rule settled the same day.
+  - They added `module_display_source` (3cc7d96): a run now logs both values wherever a default stands in for
+    something a module states itself. **That ends the class of fault, not just this instance** — the original
+    failure survived a publish, an announcement and a review only because the substitution was silent.
