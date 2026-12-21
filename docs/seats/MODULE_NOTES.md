@@ -586,3 +586,14 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
     tomorrow takes the template as written, and a regeneration — the curator's 292 osteoarthritis rows this
     morning — takes it for every row at once. A wrong template is one script away from 3,183 wrong headlines,
     and being zero today is exactly what makes it easy to leave wrong.
+- 2026-12-21, **the test for whether a field is reader-facing is a rendered page, not who wrote it** (the lead,
+  653512350). "Written for a curator" is a *reason* a field may stay technical; **"a reader never meets it" is
+  the test.** A field written for curators that nevertheless appears in a report is reader-facing, and its
+  purpose does not protect it. This seat argued the opposite about `weighting.scale` and `weighting.method` —
+  soundly, but from the file rather than from the page — two hours after the pin-versus-artifact lesson, which
+  is the same mistake in a different costume: a fact about what we intended standing in for a fact about what
+  exists. Open with the model-reviewer: does anything from `weighting` reach a page in either drug module?
+  `ClinPGx` rides on the same answer.
+  - `CPIC` is glossed on first mention in both drug descriptions (95a821f0) and both READMEs (4b685db6), bare
+    after. The later mentions — 11 in statin_response, 3 in drug_response — are citations and table sources: a
+    name doing an identifier's job is not jargon leaking, and sixteen glosses would read worse than one.
