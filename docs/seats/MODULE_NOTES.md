@@ -617,3 +617,24 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   three LPA results say what a blood test does and leave the decision with a doctor, where they had told a
   reader to go and get one). **None of the three claims a toolchain**: every artifact is produced by the
   registry at 0.11.0, and each text says so or says nothing.
+- 2026-12-21, **a reader-facing page may hold a section that is not for readers, under three conditions** (the
+  lead, 653518412, settling a boundary this seat hit twice in one day):
+  1. it says **at its head** who it is for, in plain words — not "Methods", not "Technical appendix";
+  2. it comes **after** everything written for the reader;
+  3. **nothing in it is needed to understand a result** — if a reader must read it to make sense of their own
+     finding, it belongs in the reader's part, in plain words.
+  The audience goes **in the heading**, not under it (the curator): a line underneath is invisible to anyone
+  arriving by anchor link, search result, or a page that renders one section.
+  - Applied: coronary's four methods sections and statin_response's "What the bundle got wrong" are marked
+    `(for anyone checking the module's work)`; the acronyms stay, because **precision is the contract in that
+    register, the way plainness is the contract in a conclusion**. Amended on the polygon and on production,
+    no version spent (147fb363).
+  - **drug_response has no section that passes, and was left alone** — read rather than matched by heading.
+    "Where the evidence comes from" fails conditions 2 and 3: another section follows it, and its last line
+    ("No finding here is this project's own measurement") is something a reader needs. Marking it would label
+    reader text as not-for-readers, which is the worse failure.
+  - **The third condition is the one doing the work.** It stops the pattern becoming a dumping ground, and it
+    is what distinguishes an appendix from a section that merely sounds technical: a heading can be about
+    methods and still be addressed to the reader.
+  - It does **not** settle `weighting.scale`: a spec field has no head and no place on a page, so it cannot be
+    marked — and **a field we cannot mark, we must measure**. Still with the model-reviewer.
