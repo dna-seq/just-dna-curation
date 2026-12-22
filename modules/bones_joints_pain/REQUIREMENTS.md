@@ -120,6 +120,13 @@ the larger common effects; its rows are checked for it).
   exactly one, rs2298526, whose prior report the authors themselves query; that row calls it neither.
 - **Every back pain conclusion says who was studied.** About 91 % of the participants are men and all are United
   States veterans, which bears on how far the finding carries; no row leaves it out.
+- **Carpal tunnel syndrome's source is Skuladottir 2022** (PMID 35332129): 48,843 cases and 1,190,837 controls
+  from Iceland, the United Kingdom, Denmark and Finland. Wiberg 2019 is a quarter the size and its data sit inside
+  it, so it is neither a source nor a replication. Settled 2026-12-22.
+- **A second signal at a locus gets its own row**, where the source's conditional analysis keeps it significant
+  once the locus's first variant is allowed for; the row says so with the `secondary_signal` flag.
+- **No carpal tunnel row is tier A**, for the same reason as osteoarthritis: one meta-analysis, no replication
+  sample, and the earlier study inside it.
 - **Migraine's source is Hautakangas 2022** (PMID 35115687), the largest published migraine study: 102,084 cases
   and 771,257 controls, all of European ancestry, 123 independent risk loci. Choquet 2021 is smaller and shares the
   UK Biobank with it, so it is neither a source nor a replication. Settled 2026-12-22.

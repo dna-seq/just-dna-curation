@@ -1,0 +1,94 @@
+rsid: rs6712473
+gene: LTBP1
+group: carpal_tunnel_lead
+trait: carpal_tunnel_syndrome
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Skuladottir 2022 for carpal tunnel syndrome, Supplementary Data 1
+  (pmid-35332129#q32): The table prints G as the effect allele at frequency 46.3 %, odds ratio 1.0502, P 1.58e-12,
+  in a meta-analysis of four national datasets with 48,843 cases and 1,190,837 controls (pmid-35332129#q3). The
+  variant was reported for carpal tunnel syndrome before this study (pmid-35332129#q4). Its position is printed on
+  the current genome build, chromosome 2 at 33188573. The variant changes a protein (splice region), as the
+  table's own column says (pmid-35332129#q32). Tier B: the four datasets are meta-analysed together with no
+  separate replication sample, and the one earlier study of any size is the United Kingdom data inside this meta-
+  analysis (pmid-35332129#q4). No weight. Gene: LTBP1, the closest protein-coding gene as the paper names it, a
+  label and not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-35332129#q32
+  - pmid-35332129#q4
+effect:
+  effect_allele: G
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35332129#q32
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Carpal tunnel: 2 G (1.050× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LTBP1 gene you carry two copies of G. Carpal tunnel syndrome is pressure on the
+    nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
+    often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
+    without it, each copy of G went with 1.050 times the odds of having it (P = 1.58e-12). That is about 5.0 %
+    higher odds per copy. G is on about 46.3 % of chromosomes in the study. Everyone studied lived in Iceland, the
+    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
+    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
+    no DNA file can do.
+- genotype: G/T
+  state: risk
+  phenotype: 'Carpal tunnel: 1 G (1.050× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LTBP1 gene you carry one copy of G and one of T. Carpal tunnel syndrome is
+    pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
+    in the hand, often worst at night. In a study of four national datasets, 48,843 people with the condition and
+    1,190,837 without it, each copy of G went with 1.050 times the odds of having it (P = 1.58e-12). That is about
+    5.0 % higher odds per copy. G is on about 46.3 % of chromosomes in the study. Everyone studied lived in Iceland,
+    the United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work,
+    pregnancy, weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve
+    directly, which no DNA file can do.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Carpal tunnel: 0 G copies'
+  conclusion: >-
+    At this spot in or beside the LTBP1 gene you carry two copies of T, and none of the G version this study
+    measured. Carpal tunnel syndrome is pressure on the nerve that passes through a narrow channel in the wrist. It
+    causes numbness, tingling and pain in the hand, often worst at night. In a study of four national datasets,
+    48,843 people with the condition and 1,190,837 without it, each copy of G went with 1.050 times the odds of
+    having it (P = 1.58e-12). That is about 5.0 % higher odds per copy. You carry none of that version, so nothing
+    is added or taken away here. G is on about 46.3 % of chromosomes in the study. Everyone studied lived in
+    Iceland, the United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work,
+    pregnancy, weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve
+    directly, which no DNA file can do.
+studies:
+- note: pmid-35332129
+  quote: q32
+  role: anchor
+  trait: carpal_tunnel_syndrome
+  population: >-
+    48,843 people with carpal tunnel syndrome and 1,190,837 without it, from four national datasets: Iceland, the
+    United Kingdom, Denmark and Finland
+  ancestry:
+  - EUR
+  p_value: '1.58e-12'
+  p_value_num: 1.58e-12
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance weighted meta-analysis of the four datasets; Supplementary Data 1
+  sample_size: 1239680
+  sample_unit: individuals
+  n_cases: 48843
+  curator: claude-opus-5

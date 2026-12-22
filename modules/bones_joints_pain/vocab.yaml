@@ -14,6 +14,8 @@ traits:
   chronic_back_pain: EFO_0022861          # chronic back pain (EFO), searched in OLS4 2026-12-21; Stanaway 2025
   migraine: MONDO_0005277                 # migraine disorder (MONDO), searched in OLS4 2026-12-22 (the EFO term
                                           # is obsolete and names this as its successor); Hautakangas 2022
+  carpal_tunnel_syndrome: MONDO_0007275   # carpal tunnel syndrome (MONDO), searched in OLS4 2026-12-22 (the EFO
+                                          # term is obsolete and names this as its successor); Skuladottir 2022
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -45,6 +47,11 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "Migraine headaches"
     source: "Hautakangas 2022, PMID 35115687, Supplementary Table 3a (one lead variant per risk locus)"
+  carpal_tunnel_lead:
+    method: gwas-lead
+    category: "Carpal tunnel syndrome: a squeezed nerve at the wrist"
+    source: "Skuladottir 2022, PMID 35332129, Supplementary Data 1 (one variant per locus) and Supplementary
+      Data 2 (the three second signals that stay significant once the first is allowed for)"
 
 directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
 orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Supplementary Table 3, which is
@@ -58,7 +65,7 @@ weight_scales:
   none:
     compute: none
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
-             migraine_lead]
+             migraine_lead, carpal_tunnel_lead]
 
 significance:
   significant: 5.0e-8
@@ -82,6 +89,8 @@ flags:
                           # migraine with aura and not in migraine without aura
   - migraine_without_aura_only  # the same, the other way round
   - both_migraine_subtypes      # above 95 % probability that the effect is present in both migraine subtypes
+  - secondary_signal      # a second independent signal at a locus, still significant once the locus's first
+                          # variant is allowed for; the source reports it in its conditional analysis
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
 # is 1 % or 70 % heritable, so every section says its span or why none is known).
@@ -96,5 +105,7 @@ heritability:
   - {trait: "chronic back pain", kind: "snp", value: "0.066-0.093", cites: ["pmid-39934103#q10"], groups: [back_pain_lead], note: "liability-scale estimates from common variants in the study's own three ancestry groups: 0.093 in European, 0.075 in African, 0.066 in Hispanic participants (Stanaway 2025). This is the share common variants explain, not everything inherited, and it is smaller than a twin study would give"}
   - {trait: "migraine", kind: "snp", value: "0.108-0.116", cites: ["pmid-35115687#q7"], groups: [migraine_lead], note: "11.2 % of liability, with a confidence interval of 10.8 % to 11.6 %, from common variants in 873,341 people of European ancestry (Hautakangas 2022), assuming migraine affects 16 % of the population. This is the share common variants explain, not everything inherited"}
   - {trait: "migraine", kind: "twin", value: "0.40-0.60", cites: ["pmid-35115687#q5"], groups: [migraine_lead], note: "40 % to 60 % from twin and family studies, which is everything inherited rather than the share common variants explain. Hautakangas 2022 quotes this figure from earlier work and does not estimate it itself"}
+  - {trait: "carpal tunnel syndrome", kind: "snp", value: "0.16-0.34", cites: ["pmid-35332129#q7"], groups: [carpal_tunnel_lead], note: "from common variants, measured apart in each country's data: 0.19 in Iceland, 0.34 in the United Kingdom, 0.16 in Denmark (Skuladottir 2022). The share common variants explain, not everything inherited"}
+  - {trait: "carpal tunnel syndrome", kind: "twin", value: "0.46", cites: ["pmid-35332129#q2"], groups: [carpal_tunnel_lead], note: "46 % in women, and 17 % to 39 % of cases run in families. Skuladottir 2022 quotes both figures from earlier work rather than estimating them"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

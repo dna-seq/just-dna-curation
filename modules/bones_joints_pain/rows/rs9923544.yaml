@@ -1,0 +1,93 @@
+rsid: rs9923544
+gene: FTO
+group: carpal_tunnel_lead
+trait: carpal_tunnel_syndrome
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Skuladottir 2022 for carpal tunnel syndrome, Supplementary Data 1
+  (pmid-35332129#q21): The table prints T as the effect allele at frequency 43.1 %, odds ratio 1.0561, P 5.03e-15,
+  in a meta-analysis of four national datasets with 48,843 cases and 1,190,837 controls (pmid-35332129#q3). The
+  paper counts this variant as newly reported (pmid-35332129#q21). Its position is printed on the current genome
+  build, chromosome 16 at 53768073. Tier B: the four datasets are meta-analysed together with no separate
+  replication sample, and the one earlier study of any size is the United Kingdom data inside this meta-analysis
+  (pmid-35332129#q4). No weight. Gene: FTO, the closest protein-coding gene as the paper names it, a label and not
+  a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-35332129#q21
+  - pmid-35332129#q4
+effect:
+  effect_allele: T
+  effect_size: 1.056
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35332129#q21
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Carpal tunnel: 2 T (1.056× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FTO gene you carry two copies of T. Carpal tunnel syndrome is pressure on the
+    nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
+    often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
+    without it, each copy of T went with 1.056 times the odds of having it (P = 5.03e-15). That is about 5.6 %
+    higher odds per copy. T is on about 43.1 % of chromosomes in the study. Everyone studied lived in Iceland, the
+    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
+    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
+    no DNA file can do.
+- genotype: C/T
+  state: risk
+  phenotype: 'Carpal tunnel: 1 T (1.056× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FTO gene you carry one copy of T and one of C. Carpal tunnel syndrome is pressure
+    on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
+    hand, often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
+    without it, each copy of T went with 1.056 times the odds of having it (P = 5.03e-15). That is about 5.6 %
+    higher odds per copy. T is on about 43.1 % of chromosomes in the study. Everyone studied lived in Iceland, the
+    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
+    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
+    no DNA file can do.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Carpal tunnel: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the FTO gene you carry two copies of C, and none of the T version this study measured.
+    Carpal tunnel syndrome is pressure on the nerve that passes through a narrow channel in the wrist. It causes
+    numbness, tingling and pain in the hand, often worst at night. In a study of four national datasets, 48,843
+    people with the condition and 1,190,837 without it, each copy of T went with 1.056 times the odds of having it
+    (P = 5.03e-15). That is about 5.6 % higher odds per copy. You carry none of that version, so nothing is added or
+    taken away here. T is on about 43.1 % of chromosomes in the study. Everyone studied lived in Iceland, the United
+    Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight,
+    thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA
+    file can do.
+studies:
+- note: pmid-35332129
+  quote: q21
+  role: anchor
+  trait: carpal_tunnel_syndrome
+  population: >-
+    48,843 people with carpal tunnel syndrome and 1,190,837 without it, from four national datasets: Iceland, the
+    United Kingdom, Denmark and Finland
+  ancestry:
+  - EUR
+  p_value: '5.03e-15'
+  p_value_num: 5.03e-15
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.056
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance weighted meta-analysis of the four datasets; Supplementary Data 1
+  sample_size: 1239680
+  sample_unit: individuals
+  n_cases: 48843
+  curator: claude-opus-5

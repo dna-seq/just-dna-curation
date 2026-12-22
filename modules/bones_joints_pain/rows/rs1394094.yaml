@@ -10,7 +10,11 @@ verdict_reason: >-
   variant with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no
   replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
   nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
-  beside, as Ensembl names it, a label and not a claim about cause.
+  beside, as Ensembl names it, a label and not a claim about cause. This variant is also a genome-wide significant
+  finding of Skuladottir 2022 for carpal tunnel syndrome (pmid-35332129#q36), where A is the effect allele at
+  frequency 31.1 % with odds ratio 0.9498 and P 6.62e-12, in 48,843 people with the condition and 1,190,837
+  without it. The module keeps one row per variant, so that finding is recorded here rather than in a carpal
+  tunnel row of its own.
 tier:
   value: B
   cites:
@@ -72,6 +76,10 @@ genotypes:
     This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
     in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
     spots like this one each add a little.
+flags:
+- token: 'locus_overlap: carpal_tunnel_syndrome'
+  cites:
+  - pmid-35332129#q36
 studies:
 - note: pmid-40205036
   quote: q110

@@ -266,5 +266,30 @@ corpus/pmid-35115687.md, 172 quotes. Section draft: drafts/migraine.md.
 - **Every effect is small**: odds ratios from 1.028 to 1.170 per copy, effect allele frequencies from 0.019 to
   0.988.
 
-Still unwritten for this module: fracture, multisite pain, carpal tunnel, Dupuytren, trigger finger, muscle
-weakness, frailty, falls.
+## Carpal tunnel syndrome, written 2026-12-22
+
+51 rows from Skuladottir 2022 (PMID 35332129): four national datasets meta-analysed, 48,843 cases and 1,190,837
+controls from Iceland, the United Kingdom, Denmark and Finland, 53 variants at 50 loci, 32 of them new. Note:
+corpus/pmid-35332129.md, 64 quotes.
+
+- **53 findings, 51 rows.** Fifty come from Supplementary Data 1, one variant per locus; three from
+  Supplementary Data 2, second signals that stay significant once their locus's first variant is allowed for, and
+  those three carry the new `secondary_signal` flag. Two variants already had a row here: rs28929474, a migraine
+  lead in this module, and rs1394094, an osteoarthritis lead. Their carpal tunnel finding sits on those rows with
+  `locus_overlap: carpal_tunnel_syndrome`.
+- **No lifting was needed.** The supplement prints positions on the current genome build, unlike the
+  osteoarthritis and back pain tables.
+- **Every row is tier B.** The four datasets are meta-analysed together with no separate replication sample, and
+  the only earlier carpal tunnel study of any size is the United Kingdom data inside this meta-analysis. The paper
+  does re-test the earlier reports without the overlapping data, and 19 of 20 testable signals held; that supports
+  the earlier work, not these 53.
+- **The four countries agree**, so no row carries a heterogeneity flag: the paper's own test clears every variant
+  at its threshold of 0.00094.
+- **Heritability, two kinds.** Common variants explain 0.19 in Iceland, 0.34 in the United Kingdom and 0.16 in
+  Denmark. Earlier work put the inherited share at 46 % in women, with 17 % to 39 % of cases running in families,
+  which this paper quotes rather than measures.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row for
+  it, which `curate check rows` enforces. Sent as a paste-ready row, 2026-12-22.
+
+Still unwritten for this module: fracture, multisite pain, Dupuytren, trigger finger, muscle weakness, frailty,
+falls.

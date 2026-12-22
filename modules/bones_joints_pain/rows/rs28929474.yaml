@@ -11,7 +11,11 @@ verdict_reason: >-
   migraine study of more than 433,000 United States veterans, independent of the cohorts here, the same variant
   has P = 0.009937, nominally significant (pmid-41420111#q59). That lookup prints no allele and no effect, so the
   direction there could not be checked, and it is support rather than a replication. No weight. Gene: SERPINA1,
-  the gene the paper names the locus after, a label and not a claim about cause.
+  the gene the paper names the locus after, a label and not a claim about cause. This variant is also a genome-
+  wide significant finding of Skuladottir 2022 for carpal tunnel syndrome (pmid-35332129#q10), where T is the
+  effect allele at frequency 1.86 % with odds ratio 0.763 and P 2.9e-24, in 48,843 people with the condition and
+  1,190,837 without it. The module keeps one row per variant, so that finding is recorded here rather than in a
+  carpal tunnel row of its own.
 tier:
   value: B
   cites:
@@ -73,6 +77,9 @@ genotypes:
     is small. This is an average difference between large groups, and it cannot tell you whether you will have
     migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
 flags:
+- token: 'locus_overlap: carpal_tunnel_syndrome'
+  cites:
+  - pmid-35332129#q10
 studies:
 - note: pmid-35115687
   quote: q113
