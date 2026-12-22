@@ -3,8 +3,10 @@ module:
   name: bones_joints_pain
   title: Bones, joints and pain
   report_title: Bones, joints and pain
-  description: Variants linked to osteoarthritis of the hip, the knee and any joint, to back pain
-    lasting three months or more, and to migraine headaches, each taken from the largest published
-    study of that condition.
+  description: Spots in the DNA tied to painful joints, long-lasting back pain, migraine headaches,
+    a squeezed nerve at the wrist, broken bones at any site and at the forearm and hip, pain in
+    several places at once, a weak grip in later life, how many health problems add up with age, a
+    finger that catches or locks, and fingers that slowly curl into the palm. Each one is read from
+    the largest published study of that condition, and almost every effect is small.
   version: 0.1.0
 genome_build: GRCh38

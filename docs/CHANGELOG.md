@@ -4,6 +4,19 @@ Newest first.
 
 ## 2026-12-23
 
+- Bones, joints and pain 0.1.0 is published to the polygon, as `test-just-dna-curation/bones_joints_pain`:
+  765 variants in fourteen report sections from eight source studies, with the artifact digest
+  `sha256:ea90a8fe6b0d`. The attestation's own producer line reads just-dna-enricher 0.12.3, and the artifact was
+  built with just-dna-format and just-dna-compiler 0.12.3 under just-module-creator at main `44ec303`, one commit
+  past v0.48.51. This session's client runs format 0.12.3 against the polygon's 0.12.1; they share a minor, which
+  is why the contract check passes.
+- Re-deriving `resolution.csv` on 0.12.3 did what the release notes said it would. Chromosome 3, position
+  124763647 carried two rows under `rs150512726`, one reading as an insertion and one as a deletion; it now
+  carries one, keyed by coordinate as `3:124763647:TTTGTTGAAC:T`, and the enricher names the old row as dropped.
+- The AlphaGenome variant-impact check did not run and is recorded as skipped for want of a reference: no impact
+  snapshot is provisioned on this machine, and the published one is about 30 GB. A check that could not run is
+  not a check that passed.
+
 - Statin response: the reference base and the callability claim are written on all 302 haplotype lines, which is
   why a whole genome came back with SLCO1B1's function unknown. A plain file lists only the differences, so with
   an empty `ref` a caller could not tell the ordinary result from nothing known, and with an empty
