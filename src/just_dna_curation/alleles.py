@@ -57,7 +57,13 @@ def record(rsid: str, cache: Path, get: Callable[[str], bytes]) -> dict | None:
     when it cannot be read (the network, or an rsid the record does not hold)."""
     path = cache / "ensembl" / f"{rsid}.json"
     if path.is_file():
-        return json.loads(path.read_text())
+        kept = json.loads(path.read_text())
+        if "alleles" in kept:
+            return kept
+        # The cache is shared, and another tool keeps Ensembl's whole answer under the same name. Read it as what
+        # it is rather than crash on a missing key (66 of statin_response's 113 panel records were of that shape):
+        # the same record, untrimmed. A record with no GRCh38 mapping stays unknown, never a pass.
+        return _trim(kept) if "mappings" in kept else None
     try:
         raw = json.loads(get(ENSEMBL.format(rsid=rsid)))
     except (urllib.error.URLError, TimeoutError, OSError, ValueError):

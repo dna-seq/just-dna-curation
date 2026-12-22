@@ -395,6 +395,25 @@ def test_a_fill_over_a_cell_the_panel_wrote_is_refused(tree: Path) -> None:
         export_module(tree, MODULE)
 
 
+def test_an_empty_cell_in_a_fills_file_fills_nothing_and_collides_with_nothing(tree: Path) -> None:
+    """One file fills `ref` on every line of a two-gene panel and another column only where that column is empty
+    (statin_response: `requires_callable` is stated on CYP2C9's lines and empty on SLCO1B1's). An empty cell is
+    not a fill, so the line the panel already wrote is left alone instead of refused."""
+    m = tree / "modules" / MODULE
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    with (m / "seed" / "haplotypes.csv").open("w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(seed[0]))
+        w.writeheader()
+        w.writerows([{**seed[0], "requires_callable": "True"}, *seed[1:]])  # the panel states this one
+    seed = table((m / "seed" / "haplotypes.csv").read_text())
+    fills_file(tree, [{**{k: r[k] for k in KEY}, "ref": "A",
+                       "requires_callable": "" if i == 0 else "False"} for i, r in enumerate(seed)],
+               [*KEY, "ref", "requires_callable"])
+    got = table(export_module(tree, MODULE).carried["haplotypes.csv"].decode())
+    assert [r["requires_callable"] for r in got] == ["True", *["False"] * (len(seed) - 1)]
+    assert all(r["ref"] == "A" for r in got)
+
+
 def test_a_fill_that_matches_no_line_is_refused(tree: Path) -> None:
     seed = table((tree / "modules" / MODULE / "seed" / "haplotypes.csv").read_text())
     fills_file(tree, [{**{k: seed[0][k] for k in KEY}, "haplotype_name": "*404", "ref": "A"}], [*KEY, "ref"])

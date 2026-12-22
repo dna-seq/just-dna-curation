@@ -2,6 +2,20 @@
 
 Newest first.
 
+## 2026-12-23
+
+- Statin response: the reference base and the callability claim are written on all 302 haplotype lines, which is
+  why a whole genome came back with SLCO1B1's function unknown. A plain file lists only the differences, so with
+  an empty `ref` a caller could not tell the ordinary result from nothing known, and with an empty
+  `requires_callable` it was told nothing about whether it may read an absent call as reference. The 118 SLCO1B1
+  bases are the panel's own `*1` bases and the genome confirms every one; the callability claim is CPIC's, whose
+  caveat `panel_additions/SOURCES.md` quotes. CYP2C9's lines are untouched.
+- `curate check alleles` was crashing on this module rather than passing. The article cache is shared, and
+  another tool keeps Ensembl's whole answer under the same file name, which 66 of the module's 113 records were.
+  An untrimmed record now reads as the same record, and one with no GRCh38 mapping stays unknown.
+- An empty cell in a `panel_additions/fills/` file now fills nothing and collides with nothing, so one file can
+  fill a column on every line and another only on the lines that lack it.
+
 ## 2026-12-22
 
 - RM30 opened on two faults in `curate check alleles`, and the first matters more than the work that found it. The

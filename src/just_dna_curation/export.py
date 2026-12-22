@@ -784,6 +784,11 @@ def with_fills(folder: Path, table: str, carried: bytes, out: Export) -> bytes:
             continue
         seen.add(addition_key(table, row))
         for col in filled:
+            # An empty cell in the fills file fills nothing, and so never collides with what the panel wrote: one
+            # file fills `ref` on every line of a two-gene panel and `requires_callable` on the gene whose lines
+            # lack it, without restating the value the other gene's lines already carry.
+            if not (fill.get(col) or "").strip():
+                continue
             if (row.get(col) or "").strip():
                 raise Refused([f"{path}: {' '.join(addition_key(table, row))} already has {col}="
                                f"{row[col]!r} in {table}; a fill writes only where the panel wrote nothing"])

@@ -4,6 +4,7 @@ the check reads; expected values come from those records at run time."""
 
 from __future__ import annotations
 
+import json
 import shutil
 import urllib.error
 from pathlib import Path
@@ -53,6 +54,21 @@ def test_the_repository_rows_agree_with_their_records(tree: Path) -> None:
     found = check_alleles(tree, [MODULE], tree / "cache", offline)
     assert rules(found) == []
     assert sum(f.kind is Kind.ROW for f in found) == 3
+
+
+def test_a_cached_record_another_tool_kept_whole_is_read_rather_than_crashed_on(tree: Path) -> None:
+    """The cache is shared, and another tool keeps Ensembl's whole answer under the same name: 66 of
+    statin_response's 113 panel records were of that shape, and the check died on a missing key. The untrimmed
+    record reads as the same record; one with no GRCh38 mapping stays unknown."""
+    rec = record(CLEAN, tree / "cache", offline)
+    path = tree / "cache" / "ensembl" / f"{CLEAN}.json"
+    whole = {"mappings": [{"assembly_name": "GRCh38", "allele_string": "/".join(rec["alleles"])},
+                          {"assembly_name": "GRCh37", "allele_string": "N/N"}],
+             "populations": [], "MAF": 0.1}
+    path.write_text(json.dumps(whole))
+    assert record(CLEAN, tree / "cache", offline)["alleles"] == rec["alleles"]
+    path.write_text(json.dumps({"mappings": [{"assembly_name": "GRCh37", "allele_string": "N/N"}]}))
+    assert record(CLEAN, tree / "cache", offline) is None
 
 
 def test_an_effect_allele_printed_on_the_reverse_strand_fails(tree: Path) -> None:
