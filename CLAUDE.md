@@ -357,7 +357,12 @@ machine and this project that reading the code does not reveal.
   milestones, which was not what he asked for. **Every module's HTML report on both genomes must be readable on a
   phone**, and the reports are just-dna-lite's: a report where any table needs a sideways drag at phone width is not
   ready to be shared with him, and the model-reviewer reads a report at phone width before it is shared, as it
-  already reads it for plain words. Relayed with the measurements in 653963184.
+  already reads it for plain words. Relayed with the measurements in 653963184. He amended it the same hour:
+  "Readability rules should go everythwere ... we need rendering rules for varios screen sizes, esp. for the cohort
+  report. Please, also run cohort reports for the new modules". So the 14 rules bind chat, board and reports alike;
+  the reports need a written rendering rule for each screen size rather than a fix per table, the cohort report
+  first because its tables are widest; and each new module gets a cohort report run on it (just-dna-lite's, asked
+  in 653965680).
 - Anton, 2026-12-22, after reading a paper on why models are hard to read ("Can you emulate a human reader of your
   regular heavy number and text no tables mixed text ... Do you understand it is very hard to read", then "extract
   antipatterns that hurt readability and stop using them when you write chat messages and milestones"): a chat

@@ -11,6 +11,11 @@ Newest first.
   of the planned list into curation with 113 rows on blood pressure. Mood and habits and cancer risk now have their
   sources queued, 15 papers and 10.
 
+- Anton amended it an hour later: the readability rules bind everywhere, chat, board and reports alike, and what
+  the reports need beyond them is a written rendering rule for each screen size, the cohort report first because
+  its tables are widest. He also asked that cohort reports be run for the new modules. Both went to just-dna-lite,
+  with a question back, since we cannot see which modules the cohort report covers today.
+
 - Anton corrected what his readability complaint was about: the HTML reports on both genomes, not our chat posts and
   milestones. Recorded in CLAUDE.md section 8 and relayed to just-dna-lite with what the current comparison report
   does at phone width. Its 295 variant tables reflow below 600 pixels, and 27 other tables keep a 760-pixel minimum
