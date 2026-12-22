@@ -1,0 +1,130 @@
+rsid: rs111632154
+gene: FGFRL1
+group: fracture_any_lead
+trait: fracture
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4
+  (pmid-30598549#q18): the table prints T as the effect allele against C, at frequency 0.9544, odds ratio 0.9119
+  with an interval of 0.8847 to 0.9400 and P 2.48882e-09, in 53,184 fracture cases and 373,661 controls of the UK
+  Biobank. The pair reported here comes from the conditional analysis of the FGFRL1 locus, because this is the
+  locus's second signal and its p-value in the scan itself, 7.8e-08, does not meet the threshold of 6.6e-09 the
+  authors set for this dataset. It is the second signal at the FGFRL1 locus and is reported from the conditional
+  joint analysis, which is where it reaches the study's own threshold. Tier A: the variant was tested in 23andMe,
+  a cohort independent of the UK Biobank, where the same allele moved the odds the same way, with an odds ratio
+  of 0.9510 and P 4.78e-09 in 367,900 cases and 363,919 controls (pmid-30598549#q18). No weight. Gene: FGFRL1,
+  the physically closest gene as the paper annotates it, a label and not a claim about cause. The table's
+  positions are on the older genome build, so the row is keyed on its rs number.
+tier:
+  value: A
+  cites:
+  - pmid-30598549#q18
+effect:
+  effect_allele: T
+  effect_size: 0.912
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-30598549#q18
+genotypes:
+- genotype: T/T
+  state: protective
+  phenotype: 'Fracture: 2 T (0.912× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FGFRL1 gene you carry two copies of T. A fracture is a broken bone. In this
+    study someone counted as a case either because a hospital recorded a fracture or because they said they had
+    broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of
+    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry,
+    each copy of T went with 0.912 times the odds of a fracture (P = 2.48882e-09) — about 8.8 % lower odds per
+    copy. That is a small difference. T is the more common version here, on about 95.4 % of chromosomes in the
+    study. Everyone studied was of White British ancestry, so the figure may read differently elsewhere. Falls,
+    age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than any single
+    spot does, and only a doctor can say why a bone broke.
+- genotype: C/T
+  state: protective
+  phenotype: 'Fracture: 1 T (0.912× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FGFRL1 gene you carry one copy of T and one of C. A fracture is a broken bone.
+    In this study someone counted as a case either because a hospital recorded a fracture or because they said
+    they had broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a
+    study of 53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British
+    ancestry, each copy of T went with 0.912 times the odds of a fracture (P = 2.48882e-09) — about 8.8 % lower
+    odds per copy. That is a small difference. T is the more common version here, on about 95.4 % of chromosomes
+    in the study. Everyone studied was of White British ancestry, so the figure may read differently elsewhere.
+    Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than any
+    single spot does, and only a doctor can say why a bone broke.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Fracture: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the FGFRL1 gene you carry two copies of C, and none of the T version this study
+    measured. A fracture is a broken bone. In this study someone counted as a case either because a hospital
+    recorded a fracture or because they said they had broken a bone in the past five years; breaks of the skull,
+    face, hands and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and
+    373,661 who had not, all of White British ancestry, each copy of T went with 0.912 times the odds of a
+    fracture (P = 2.48882e-09) — about 8.8 % lower odds per copy. That is a small difference. You carry none of
+    that version, so nothing is added or taken away here. T is the more common version here, on about 95.4 % of
+    chromosomes in the study. Everyone studied was of White British ancestry, so the figure may read differently
+    elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks
+    than any single spot does, and only a doctor can say why a bone broke.
+flags:
+- token: 'secondary_signal'
+  cites:
+  - pmid-30598549#q18
+studies:
+- note: pmid-30598549
+  quote: q18
+  role: anchor
+  trait: fracture
+  population: >-
+    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+  ancestry:
+  - EUR
+  p_value: '2.48882e-09'
+  p_value_num: 2.48882e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.912
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.8847-0.9400'
+  study_design: gwas
+  statistical_test: >-
+    approximate conditional and joint analysis with GCTA at the FGFRL1 locus, the joint columns of Supplementary
+    Table 4; the odds ratio, its interval and the p-value here are that one set
+  sample_size: 428752
+  sample_unit: individuals
+  n_cases: 53184
+  curator: claude-opus-5
+- note: pmid-30598549
+  quote: q18
+  role: replication
+  trait: fracture
+  population: >-
+    367,900 people with a fracture and 363,919 without it, unrelated research participants of European ancestry
+    in the 23andMe cohort
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '4.78e-09'
+  p_value_num: 4.78e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.9510
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    lookup of the variant in the 23andMe cohort's own association results, adjusted for age, sex, five principal
+    components and the genotyping platform, the replication columns of Supplementary Table 4; the odds ratio and
+    the p-value here are that one pair
+  sample_size: 731819
+  sample_unit: individuals
+  n_cases: 367900
+  curator: claude-opus-5

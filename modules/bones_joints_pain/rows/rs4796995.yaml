@@ -1,0 +1,124 @@
+rsid: rs4796995
+gene: FAM210A
+group: fracture_any_lead
+trait: fracture
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4
+  (pmid-30598549#q28): the table prints A as the effect allele against G, at frequency 0.6413, odds ratio 0.9571
+  with an interval of 0.9444 to 0.9700 and P 1.4e-10, in 53,184 fracture cases and 373,661 controls of the UK
+  Biobank. The pair reported here comes from the genome-wide scan itself. Tier A: the variant was tested in
+  23andMe, a cohort independent of the UK Biobank, where the same allele moved the odds the same way, with an
+  odds ratio of 0.9697 and P 4.86e-19 in 367,900 cases and 363,919 controls (pmid-30598549#q28). No weight. Gene:
+  FAM210A, the physically closest gene as the paper annotates it, a label and not a claim about cause. The
+  table's positions are on the older genome build, so the row is keyed on its rs number.
+tier:
+  value: A
+  cites:
+  - pmid-30598549#q28
+effect:
+  effect_allele: A
+  effect_size: 0.957
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-30598549#q28
+genotypes:
+- genotype: A/A
+  state: protective
+  phenotype: 'Fracture: 2 A (0.957× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FAM210A gene you carry two copies of A. A fracture is a broken bone. In this
+    study someone counted as a case either because a hospital recorded a fracture or because they said they had
+    broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a study of
+    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry,
+    each copy of A went with 0.957 times the odds of a fracture (P = 1.4e-10) — about 4.3 % lower odds per copy.
+    That is a small difference. A is the more common version here, on about 64.1 % of chromosomes in the study.
+    Everyone studied was of White British ancestry, so the figure may read differently elsewhere. Falls, age,
+    bone strength, what you weigh and what you do bear far more on whether a bone breaks than any single spot
+    does, and only a doctor can say why a bone broke.
+- genotype: A/G
+  state: protective
+  phenotype: 'Fracture: 1 A (0.957× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the FAM210A gene you carry one copy of A and one of G. A fracture is a broken bone.
+    In this study someone counted as a case either because a hospital recorded a fracture or because they said
+    they had broken a bone in the past five years; breaks of the skull, face, hands and feet were left out. In a
+    study of 53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British
+    ancestry, each copy of A went with 0.957 times the odds of a fracture (P = 1.4e-10) — about 4.3 % lower odds
+    per copy. That is a small difference. A is the more common version here, on about 64.1 % of chromosomes in
+    the study. Everyone studied was of White British ancestry, so the figure may read differently elsewhere.
+    Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than any
+    single spot does, and only a doctor can say why a bone broke.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Fracture: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the FAM210A gene you carry two copies of G, and none of the A version this study
+    measured. A fracture is a broken bone. In this study someone counted as a case either because a hospital
+    recorded a fracture or because they said they had broken a bone in the past five years; breaks of the skull,
+    face, hands and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and
+    373,661 who had not, all of White British ancestry, each copy of A went with 0.957 times the odds of a
+    fracture (P = 1.4e-10) — about 4.3 % lower odds per copy. That is a small difference. You carry none of that
+    version, so nothing is added or taken away here. A is the more common version here, on about 64.1 % of
+    chromosomes in the study. Everyone studied was of White British ancestry, so the figure may read differently
+    elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks
+    than any single spot does, and only a doctor can say why a bone broke.
+studies:
+- note: pmid-30598549
+  quote: q28
+  role: anchor
+  trait: fracture
+  population: >-
+    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+  ancestry:
+  - EUR
+  p_value: '1.4e-10'
+  p_value_num: 1.4e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.957
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.9444-0.9700'
+  study_design: gwas
+  statistical_test: >-
+    genome-wide scan of the UK Biobank under a linear mixed model with BOLT-LMM, adjusted for age, sex,
+    genotyping array, assessment centre and twenty principal components, the mixed-model columns of Supplementary
+    Table 4; the odds ratio, its interval and the p-value here are that one set
+  sample_size: 426795
+  sample_unit: individuals
+  n_cases: 53184
+  curator: claude-opus-5
+- note: pmid-30598549
+  quote: q28
+  role: replication
+  trait: fracture
+  population: >-
+    367,900 people with a fracture and 363,919 without it, unrelated research participants of European ancestry
+    in the 23andMe cohort
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '4.86e-19'
+  p_value_num: 4.86e-19
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.9697
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    lookup of the variant in the 23andMe cohort's own association results, adjusted for age, sex, five principal
+    components and the genotyping platform, the replication columns of Supplementary Table 4; the odds ratio and
+    the p-value here are that one pair
+  sample_size: 731819
+  sample_unit: individuals
+  n_cases: 367900
+  curator: claude-opus-5

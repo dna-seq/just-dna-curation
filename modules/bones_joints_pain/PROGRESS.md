@@ -324,4 +324,35 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row
   for it, as the carpal tunnel section did.
 
-Still unwritten for this module: fracture, multisite pain, trigger finger, muscle weakness, frailty, falls.
+## Breaking a bone, written 2026-12-22
+
+- **The source is Morris 2019 (PMID 30598549), and only its fracture part.** The paper is an atlas of bone
+  density; its fracture scan of the UK Biobank reports 14 independent signals at 13 places, and those 14 are the
+  rows. None of its 1,103 bone density signals is a row here, as REQUIREMENTS asks.
+- **All 14 are tier A.** Every one was tested in 23andMe, a cohort independent of the UK Biobank, and pointed
+  the same way there. The weakest replication, rs10490045 at P 1.54e-07, is above this module's own bound for a
+  significant result, so that study entry is marked suggestive and the row says why it is still a replication.
+- **One row reports a conditional estimate rather than the scan's own.** rs111632154 is the second signal at the
+  FGFRL1 locus, and its scan p-value of 7.8e-08 does not meet the threshold of 6.6e-09 that the authors set for
+  this dataset; the conditional joint analysis that identifies it gives 2.5e-09, so that pair is what the row
+  reports, with the `secondary_signal` flag.
+- **The paper's own counts of its controls differ by fifty**, 373,611 in the text against 373,661 in
+  Supplementary Table 4. The rows carry the table's figure, because every other number on a row comes from that
+  table, and the note records the disagreement instead of resolving it.
+- **What counts as a fracture here is broad**, and every row's text says so: a hospital record of a break, or an
+  answer that one had happened in the past five years, with the skull, face, hands and feet left out. Most cases
+  are self-reported.
+- **rs4793022 carries `strand_unconfirmed`**: its two alleles are C and G, which read the same either way round,
+  and the effect allele sits near half of chromosomes, so the letters cannot settle which strand the paper used.
+- **Heritability comes from Michaelsson 2005** (PMID 16157825, `corpus/pmid-16157825.md`), 33,432 Swedish twins:
+  under 20 % for breaking any bone after 50, 27 % for the fractures typical of thin bones, 48 % for the hip, and
+  the hip figure falls steeply with age.
+- **Hip fracture is not written yet.** Nethander 2022 (PMID 36260985) reports five hip fracture signals, one of
+  them acting through falls rather than bone density, and its Table 1 gives each one's effect allele, odds ratio
+  and p-value but not the other allele of the pair. Those five rows wait until that second letter can be read
+  from the paper's own supplement, which is a PDF the download gate would not serve today.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row
+  for it, as carpal tunnel and Dupuytren's did.
+
+Still unwritten for this module: hip fracture, forearm fracture, multisite pain, trigger finger, muscle weakness,
+frailty, falls.

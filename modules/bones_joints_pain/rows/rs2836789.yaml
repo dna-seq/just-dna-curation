@@ -1,0 +1,126 @@
+rsid: rs2836789
+gene: LINC01700
+group: fracture_any_lead
+trait: fracture
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Morris 2019 for breaking a bone, Supplementary Table 4
+  (pmid-30598549#q29): the table prints C as the effect allele against T, at frequency 0.2738, odds ratio 0.9505
+  with an interval of 0.9370 to 0.9643 and P 5.6e-12, in 53,184 fracture cases and 373,661 controls of the UK
+  Biobank. The pair reported here comes from the genome-wide scan itself. This spot sits 11,125 bases from
+  rs11088458, the ETS2 signal that Nethander 2022 reports for hip fracture in this module; they are two variants
+  and so two rows. Tier A: the variant was tested in 23andMe, a cohort independent of the UK Biobank, where the
+  same allele moved the odds the same way, with an odds ratio of 0.9674 and P 2.37e-19 in 367,900 cases and
+  363,919 controls (pmid-30598549#q29). No weight. Gene: LINC01700, the physically closest gene as the paper
+  annotates it, a label and not a claim about cause. The table's positions are on the older genome build, so the
+  row is keyed on its rs number.
+tier:
+  value: A
+  cites:
+  - pmid-30598549#q29
+effect:
+  effect_allele: C
+  effect_size: 0.951
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-30598549#q29
+genotypes:
+- genotype: C/C
+  state: protective
+  phenotype: 'Fracture: 2 C (0.951× odds/copy)'
+  conclusion: >-
+    At this spot, whose nearest gene is the LINC01700 gene, 7,360 bases away you carry two copies of C. A
+    fracture is a broken bone. In this study someone counted as a case either because a hospital recorded a
+    fracture or because they said they had broken a bone in the past five years; breaks of the skull, face, hands
+    and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and 373,661 who
+    had not, all of White British ancestry, each copy of C went with 0.951 times the odds of a fracture (P =
+    5.6e-12) — about 4.9 % lower odds per copy. That is a small difference. C is the less common version here, on
+    about 27.4 % of chromosomes in the study. Everyone studied was of White British ancestry, so the figure may
+    read differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on
+    whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
+- genotype: C/T
+  state: protective
+  phenotype: 'Fracture: 1 C (0.951× odds/copy)'
+  conclusion: >-
+    At this spot, whose nearest gene is the LINC01700 gene, 7,360 bases away you carry one copy of C and one of
+    T. A fracture is a broken bone. In this study someone counted as a case either because a hospital recorded a
+    fracture or because they said they had broken a bone in the past five years; breaks of the skull, face, hands
+    and feet were left out. In a study of 53,184 people in the UK Biobank who had broken a bone and 373,661 who
+    had not, all of White British ancestry, each copy of C went with 0.951 times the odds of a fracture (P =
+    5.6e-12) — about 4.9 % lower odds per copy. That is a small difference. C is the less common version here, on
+    about 27.4 % of chromosomes in the study. Everyone studied was of White British ancestry, so the figure may
+    read differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on
+    whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Fracture: 0 C copies'
+  conclusion: >-
+    At this spot, whose nearest gene is the LINC01700 gene, 7,360 bases away you carry two copies of T, and none
+    of the C version this study measured. A fracture is a broken bone. In this study someone counted as a case
+    either because a hospital recorded a fracture or because they said they had broken a bone in the past five
+    years; breaks of the skull, face, hands and feet were left out. In a study of 53,184 people in the UK Biobank
+    who had broken a bone and 373,661 who had not, all of White British ancestry, each copy of C went with 0.951
+    times the odds of a fracture (P = 5.6e-12) — about 4.9 % lower odds per copy. That is a small difference. You
+    carry none of that version, so nothing is added or taken away here. C is the less common version here, on
+    about 27.4 % of chromosomes in the study. Everyone studied was of White British ancestry, so the figure may
+    read differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on
+    whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
+studies:
+- note: pmid-30598549
+  quote: q29
+  role: anchor
+  trait: fracture
+  population: >-
+    53,184 people in the UK Biobank who had broken a bone and 373,661 who had not, all of White British ancestry
+  ancestry:
+  - EUR
+  p_value: '5.6e-12'
+  p_value_num: 5.6e-12
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.951
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.9370-0.9643'
+  study_design: gwas
+  statistical_test: >-
+    genome-wide scan of the UK Biobank under a linear mixed model with BOLT-LMM, adjusted for age, sex,
+    genotyping array, assessment centre and twenty principal components, the mixed-model columns of Supplementary
+    Table 4; the odds ratio, its interval and the p-value here are that one set
+  sample_size: 426795
+  sample_unit: individuals
+  n_cases: 53184
+  curator: claude-opus-5
+- note: pmid-30598549
+  quote: q29
+  role: replication
+  trait: fracture
+  population: >-
+    367,900 people with a fracture and 363,919 without it, unrelated research participants of European ancestry
+    in the 23andMe cohort
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '2.37e-19'
+  p_value_num: 2.37e-19
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.9674
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    lookup of the variant in the 23andMe cohort's own association results, adjusted for age, sex, five principal
+    components and the genotyping platform, the replication columns of Supplementary Table 4; the odds ratio and
+    the p-value here are that one pair
+  sample_size: 731819
+  sample_unit: individuals
+  n_cases: 367900
+  curator: claude-opus-5

@@ -93,6 +93,18 @@ the larger common effects; its rows are checked for it).
 
 ## Settled while curating
 
+- **A study's own significance threshold is the one that decides its rows.** Morris 2019 estimated a threshold
+  of 6.6e-09 for the UK Biobank rather than taking the usual 5e-08, and one of its fourteen fracture signals
+  meets that threshold only in the conditional analysis. That row reports the conditional pair and says so;
+  this module does not promote a variant on the looser threshold the paper declined to use. Settled
+  2026-12-22 while writing the fracture section.
+- **A replication that this module calls suggestive is still a replication**, where the paper's own design makes
+  it one. The weakest of Morris 2019's fourteen replications has a p-value of 1.54e-07, above this module's bound
+  for significance and far below any threshold allowing for fourteen tests. The study entry is marked suggestive,
+  the tier stays A, and the row carries both facts rather than one of them.
+- **Where a paper counts the same thing twice and gets two answers, the table wins and the note records both.**
+  Morris 2019 gives 373,611 controls in its text and 373,661 in the table every row is written from.
+
 - **Dupuytren's source is Riesmeijer 2024** (PMID 38172110), not Ng 2017: 11,320 cases to Ng's smaller British
   sample, which sits inside it. Settled 2026-12-22 while writing the section.
 - **A replication threshold the source sets for itself is recorded, not substituted.** Riesmeijer 2024 looks its
