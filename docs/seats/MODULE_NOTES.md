@@ -673,3 +673,34 @@ mismatches are the curator's to judge when it re-curates that locus, not fixed h
   - They added `module_display_source` (3cc7d96): a run now logs both values wherever a default stands in for
     something a module states itself. **That ends the class of fault, not just this instance** — the original
     failure survived a publish, an announcement and a review only because the substitution was silent.
+
+## 2026-12-22 — the first build of bones_joints_pain, and the two faults it found
+
+The module was buildable the moment migraine landed: 496 rows, three conditions, five sections. Two faults
+stopped it, and neither was visible to `curate check rows`.
+
+**A word the checker never read.** Every row of bones_joints_pain and heart_vessels carried
+`sample_unit: people`. The format allows `individuals` or `lives` only, so the exporter refused all 662 study
+lines and wrote nothing, while `check rows` exited 0 on the same rows. Eleven other modules use `individuals`.
+The curator changed it in both modules (6f5c047d). The gap is ours: a value the exporter refuses should not
+pass the check. The lead has it.
+
+Two things worth keeping from that hour. The refusal text names "just-dna-format 0.11" while the environment
+runs 0.12.1 — that version is a literal in our own `export.py`, not the library speaking, and it is exactly
+the sort of string that wastes an hour in a week when toolchain versions are the live question. And the fault
+reached a second module before anyone noticed, because the curator had started heart_vessels with the same
+habit: a value fault spreads at the speed of curation, so it is told at once, not filed for later.
+
+**Indels whose spelling names two opposite events.** Strict validation then refused on rs77651711, where an
+insertion and a deletion share allele spellings and dbSNP files the rsID under three events at one place. The
+authored genotype cannot be hosted by the event the resolver picked. Two more rows, rs9340850 and
+rs143353139, pass with the same ambiguity as a warning, which means they assert less than they look. The
+tool's advice is to author the event's coordinate instead of the rsID. That is a reading of the source, so it
+went to the curator rather than being fixed here, with three ways out and a recommendation.
+
+The general shape, for next time: our checks are stricter than the exporter on rows and weaker on cells. A
+module can pass `check rows` and fail to export on a vocabulary value, and pass both and fail strict
+validation on an indel. Neither is toolchain drift; both are gaps between checkers that read different things.
+
+Enrichment itself was clean: 500 resolved, none unresolved, 500 reference bases checked against the genome,
+no mismatch, 888 VRS ids minted.
