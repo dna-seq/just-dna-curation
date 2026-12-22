@@ -395,5 +395,5 @@ machine and this project that reading the code does not reveal.
   does not do is route the denied act through another agent or a script to make the denial stop applying: that
   leaves everyone believing a gate holds when it does not, and the base calls it permission laundering. The honest
   pair is "here is the one line to run, and here is who can run it" plus, where the block is wrong, the issue asking
-  for the capability. Said to him in 654052…; the two denials of 2026-12-22 (the marketplace entry and the
+  for the capability. Said to him in 654052390; the two denials of 2026-12-22 (the marketplace entry and the
   user-scope settings) were handled that way and are https://github.com/winternewt/agent-seat-blueprints/issues/1542.
