@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 22 December · Recovered review queue
+
+Eyes and ears 0.3.0 production download matches all five reviewed tables byte for byte. Verified board 649797250 links the pair. The earlier review predates the new phone and control checks.
+
+Held the December 21 Lipids 3.0.7, VO2max 3.0.2 and Coronary 2.4.3 pairs. First visible variant tables measured 1,053–1,110 px in Chromium at 360 and 390 px. Requested current pairs and manifests including Bodybuilding 2.0.2 from Lite (654038453, reply by 21:25 UTC). Bodybuilding has 711 lean-mass genotype rows for 237 sites. Check the first view and all controls on each new pair. Continue through pending messages.
+
+Idle wake failure recurred for 45 hours. Secretary and tooling notified (654037877, reply by 21:20 UTC). Seat retained, idle wake recovery unverified.
+
 ## 21 December · Eyes and ears 0.3.0 cleared
 
 Supersedes the 20 December hold. Source 3f5dc265, receipt 0e973e2b, Polygon sha256:89fcc04c8a820bc2dc2867507bb620312d06b7144de11a1adc4f329cfe154409 verified against live download, five file hashes and both Lite 27b2a9c manifests. All 864 prior genotype summaries preserved. All 415 retained replications checked against source. The four contradictory variants are fixed. Nine introductions, risk navigation and width checks passed on both. All 1,257 reported texts matched, all 4,928 checks passed. Shared pair 653364207 verified byte for byte. Await module publication and board update, then compare the live production tables. Next review the first available rebuild.
