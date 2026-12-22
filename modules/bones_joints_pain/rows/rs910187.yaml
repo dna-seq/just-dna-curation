@@ -12,7 +12,11 @@ verdict_reason: >-
   sample, a meta-analysis of spinal pain in 119,100 cases and 909,847 controls (pmid-39934103#q8), where A carries
   odds ratio 0.9839 at P = 0.00092 (pmid-39934103#q173) — the same allele and the same direction as here, at the
   nominal threshold of 0.05; it does not reach the stricter 0.000556 (pmid-39934103#q6). No weight. Gene: ZMYND8,
-  the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about cause.
+  the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about cause. This variant
+  is also a lead of Hautakangas 2022 for migraine, Supplementary Table 3a (pmid-35115687#q134), where G is the
+  effect allele at frequency 0.6283 with odds ratio 1.0355 (1.02-1.05) and P 1.14e-10 in 873,341 people of
+  European ancestry. The module keeps one row per variant, so that finding is recorded here rather than in a
+  migraine row of its own.
 tier:
   value: A
   cites:
@@ -74,6 +78,10 @@ genotypes:
     African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell
     you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
     dozens of spots like this one each add a little.
+flags:
+- token: 'locus_overlap: migraine'
+  cites:
+  - pmid-35115687#q134
 studies:
 - note: pmid-39934103
   quote: q114

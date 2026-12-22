@@ -120,6 +120,19 @@ the larger common effects; its rows are checked for it).
   exactly one, rs2298526, whose prior report the authors themselves query; that row calls it neither.
 - **Every back pain conclusion says who was studied.** About 91 % of the participants are men and all are United
   States veterans, which bears on how far the finding carries; no row leaves it out.
+- **Migraine's source is Hautakangas 2022** (PMID 35115687), the largest published migraine study: 102,084 cases
+  and 771,257 controls, all of European ancestry, 123 independent risk loci. Choquet 2021 is smaller and shares the
+  UK Biobank with it, so it is neither a source nor a replication. Settled 2026-12-22.
+- **Migraine replication comes from a second paper, read only for that.** Gasperi 2026 (PMID 41420111) is a
+  migraine study in more than 433,000 United States veterans whose sample did not contribute to Hautakangas 2022.
+  It looks up earlier migraine variants in its own data and prints a p-value for each, with no allele and no
+  effect, so direction can be checked only for the three leads that are also its own lead variants. Those three
+  are tier A; the rest are tier B and say what the veterans study found.
+- **No migraine row calls a locus new or known.** The paper counts 86 new and 37 known but prints the count as a
+  total, not against each lead. The 16 leads that are themselves a previously reported migraine variant say so.
+- **Two migraine leads get no row.** rs200314499 and rs56019088 are insertion and deletion variants whose alleles
+  the paper writes as `I` and `D`; our format needs the sequence, and deciding which sequence each letter stands
+  for would be our inference, not the paper's.
 
 ## Decisions left to the module's author
 

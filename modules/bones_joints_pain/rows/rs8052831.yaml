@@ -1,0 +1,129 @@
+rsid: rs8052831
+gene: ZCCHC14
+group: migraine_lead
+trait: migraine
+verdict: added
+verdict_reason: >-
+  A lead variant of Hautakangas 2022 for migraine, Supplementary Table 3a (pmid-35115687#q117): the table prints G
+  as the effect allele at frequency 0.3444, odds ratio 1.0435 (1.03-1.05), coefficient 0.04257 with standard error
+  0.005479, P 8.25e-15, in a meta-analysis of 873,341 people of European ancestry, 102,084 of them with migraine
+  (pmid-35115687#q6). This same variant had been reported for migraine before this study (pmid-35115687#q163).
+  Tier B: a lead of this meta-analysis, significant by its own threshold. In a later migraine study of more than
+  433,000 United States veterans, independent of the cohorts here, the same variant has P = 0.03532, nominally
+  significant (pmid-41420111#q75). That lookup prints no allele and no effect, so the direction there could not be
+  checked, and it is support rather than a replication. No weight. Gene: ZCCHC14, the gene the paper names the
+  locus after, a label and not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-35115687#q117
+  - pmid-41420111#q75
+effect:
+  effect_allele: G
+  effect_size: 1.043
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35115687#q117
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Migraine: 2 G (1.043× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ZCCHC14 gene you carry two copies of G. Migraine is a headache disorder, not a
+    single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
+    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
+    common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had
+    migraine, each copy of G went with 1.043 times the odds of migraine (P = 8.25e-15). That is about 4.3 % higher
+    odds per copy. G is on about 34 % of chromosomes in the study. Everyone studied was of European ancestry, and in
+    four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
+    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
+    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
+    sleep, stress, hormones and many other spots like this one each add a little.
+- genotype: A/G
+  state: risk
+  phenotype: 'Migraine: 1 G (1.043× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ZCCHC14 gene you carry one copy of G and one of A. Migraine is a headache
+    disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with
+    nausea and with a dislike of light and sound. About one person in six has migraine at some point, and it is
+    about three times as common in women as in men. In a meta-analysis of 873,341 people of European ancestry,
+    102,084 of whom had migraine, each copy of G went with 1.043 times the odds of migraine (P = 8.25e-15). That is
+    about 4.3 % higher odds per copy. G is on about 34 % of chromosomes in the study. Everyone studied was of
+    European ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a
+    clinic, so the figure may read differently elsewhere. The difference is small, and every one of this study's 123
+    findings is small. This is an average difference between large groups, and it cannot tell you whether you will
+    have migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Migraine: 0 G copies'
+  conclusion: >-
+    At this spot in or beside the ZCCHC14 gene you carry two copies of A, and none of the G version this study
+    measured. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually one-
+    sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
+    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
+    people of European ancestry, 102,084 of whom had migraine, each copy of G went with 1.043 times the odds of
+    migraine (P = 8.25e-15). That is about 4.3 % higher odds per copy. You carry none of that version, so nothing is
+    added or taken away here. G is on about 34 % of chromosomes in the study. Everyone studied was of European
+    ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so
+    the figure may read differently elsewhere. The difference is small, and every one of this study's 123 findings
+    is small. This is an average difference between large groups, and it cannot tell you whether you will have
+    migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
+flags:
+- token: 'same_variant_reported_before'
+  cites:
+  - pmid-35115687#q163
+studies:
+- note: pmid-35115687
+  quote: q117
+  role: anchor
+  trait: migraine
+  population: >-
+    873,341 people of European ancestry from five study collections, 102,084 of them with migraine; in four of the
+    five collections migraine was self-reported
+  ancestry:
+  - EUR
+  p_value: '8.25e-15'
+  p_value_num: 8.25e-15
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.043
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '(1.03-1.05)'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
+    Table 3a
+  sample_size: 865839
+  sample_unit: people
+  n_cases: 102084
+  curator: claude-opus-5
+- note: pmid-41420111
+  quote: q75
+  role: replication
+  trait: migraine
+  independent_of_anchor: true
+  population: >-
+    more than 433,000 United States veterans of European, African and Hispanic ancestry, 87,859 of them with
+    migraine; independent of the collections above
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '0.03532'
+  p_value_num: 0.03532
+  stat_significance: not_significant
+  study_design: gwas
+  statistical_test: >-
+    lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which
+    prints a p-value only
+  sample_size: 433010
+  sample_unit: people
+  n_cases: 87859
+  curator: claude-opus-5

@@ -10,7 +10,10 @@ verdict_reason: >-
   variant with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no
   replication sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so
   nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
-  beside, as Ensembl names it, a label and not a claim about cause.
+  beside, as Ensembl names it, a label and not a claim about cause. This variant is also a lead of Hautakangas
+  2022 for migraine, Supplementary Table 3a (pmid-35115687#q81), where G is the effect allele at frequency 0.3472
+  with odds ratio 1.0346 (1.02-1.05) and P 7.51e-09 in 873,341 people of European ancestry. The module keeps one
+  row per variant, so that finding is recorded here rather than in a migraine row of its own.
 tier:
   value: B
   cites:
@@ -72,6 +75,10 @@ genotypes:
     This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
     in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
     spots like this one each add a little.
+flags:
+- token: 'locus_overlap: migraine'
+  cites:
+  - pmid-35115687#q81
 studies:
 - note: pmid-40205036
   quote: q277

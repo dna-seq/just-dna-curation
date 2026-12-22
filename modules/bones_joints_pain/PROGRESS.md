@@ -235,5 +235,36 @@ What the writing settled, and what it corrects in the reading entry above:
 - **Heritability is in the paper**: liability-scale, from common variants, 0.093 European, 0.075 African, 0.066
   Hispanic. The section's span is 0.066-0.093 and says it is the common-variant share, not everything inherited.
 
-Still unwritten for this module: migraine, fracture, multisite pain, carpal tunnel, Dupuytren, trigger finger,
-muscle weakness, frailty, falls.
+## Migraine, written 2026-12-22
+
+119 rows from Hautakangas 2022 (PMID 35115687), the largest published migraine study: 102,084 cases and 771,257
+controls, all of European ancestry, 123 independent risk loci in Supplementary Table 3a. Note:
+corpus/pmid-35115687.md, 172 quotes. Section draft: drafts/migraine.md.
+
+- **123 leads, 119 rows.** Two leads already had a row in this module for another trait, so their migraine finding
+  sits on the row they had, with the `locus_overlap: migraine` flag: rs10828247, an osteoarthritis lead, and
+  rs910187, a chronic back pain lead. Two more are insertion and deletion variants whose alleles the paper writes
+  only as `I` and `D`; our format needs the sequence, so they get no row and are named in the note.
+- **Replication is a second paper, and it is thin.** Hautakangas 2022 has no replication sample of its own. Gasperi
+  2026 (PMID 41420111, note corpus/pmid-41420111.md, 134 quotes) is a migraine study in more than 433,000 United
+  States veterans, independent of the five European collections. Of the 123 leads, 7 reach genome-wide
+  significance there, 29 pass the threshold that allows for 123 tested, 74 are nominally significant and 6 were
+  not tested. Its lookup table prints a p-value with no allele and no effect, so direction can be read only for
+  the three leads that are also its own lead variants: rs9349379, rs11172113 and rs4814864. Those three are tier
+  A; the other 116 rows are tier B and each says what the veterans study found and that the direction there could
+  not be checked.
+- **Direction was checked, not assumed, for the three.** Aligning alleles, the veterans table gives A higher odds
+  at rs9349379, T at rs11172113 and C at rs4814864; Hautakangas 2022 gives the same three alleles the higher odds.
+- **No row calls a locus new or known.** The paper counts 86 new and 37 known as a total, and its table of earlier
+  reports is keyed on the earlier variants, not on the new leads; matching them would be my inference. The 16
+  leads that are themselves a previously reported migraine variant say so and quote that line.
+- **Fourteen rows carry a subtype.** Three spots act in migraine with aura and not without it, two the other way
+  round, and nine in both, each above 95 % probability in the paper's own model comparison.
+- **Heritability, two figures.** Common variants explain 11.2 % of liability (10.8 % to 11.6 %); twin and family
+  studies put everything inherited at 40 % to 60 %, which this paper quotes rather than estimates. Both are in
+  vocab.yaml, and the section says which is which.
+- **Every effect is small**: odds ratios from 1.028 to 1.170 per copy, effect allele frequencies from 0.019 to
+  0.988.
+
+Still unwritten for this module: fracture, multisite pain, carpal tunnel, Dupuytren, trigger finger, muscle
+weakness, frailty, falls.

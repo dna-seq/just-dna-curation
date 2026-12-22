@@ -12,6 +12,8 @@ traits:
   knee_osteoarthritis: MONDO_0005416      # osteoarthritis, knee (MONDO; EFO_0004616 is obsolete, replaced by
                                           # it); Hatzikotoulas 2025
   chronic_back_pain: EFO_0022861          # chronic back pain (EFO), searched in OLS4 2026-12-21; Stanaway 2025
+  migraine: MONDO_0005277                 # migraine disorder (MONDO), searched in OLS4 2026-12-22 (the EFO term
+                                          # is obsolete and names this as its successor); Hautakangas 2022
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -39,6 +41,10 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "Long-lasting back pain"
     source: "Stanaway 2025, PMID 39934103, Supplementary Data 13 (one lead variant per locus)"
+  migraine_lead:
+    method: gwas-lead
+    category: "Migraine headaches"
+    source: "Hautakangas 2022, PMID 35115687, Supplementary Table 3a (one lead variant per risk locus)"
 
 directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
 orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Supplementary Table 3, which is
@@ -51,7 +57,8 @@ orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Suppl
 weight_scales:
   none:
     compute: none
-    groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead]
+    groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
+             migraine_lead]
 
 significance:
   significant: 5.0e-8
@@ -67,6 +74,14 @@ flags:
                           # allows for every variant tested there, not only at p < 0.05
   - prior_report_doubted  # an earlier report of this spot exists, and the source's own authors query whether it
                           # held up; the row calls the locus neither new nor known
+  - same_variant_reported_before  # this exact variant, not merely its locus, was already a reported hit for the
+                          # trait before the source study; the source lists it among the earlier reports
+  - independent_p_only    # a later study with an independent sample finds this variant significant, but prints
+                          # only a p-value for it, so the allele and the direction there could not be checked
+  - migraine_with_aura_only     # the source's subtype analysis gives above 95 % probability that the effect is in
+                          # migraine with aura and not in migraine without aura
+  - migraine_without_aura_only  # the same, the other way round
+  - both_migraine_subtypes      # above 95 % probability that the effect is present in both migraine subtypes
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
 # is 1 % or 70 % heritable, so every section says its span or why none is known).
@@ -79,5 +94,7 @@ heritability:
   - {trait: "osteoarthritis of the hip", kind: "twin", value: "0.15-0.40", cites: ["pmid-19153142#q1"], groups: [osteoarthritis_hip_lead], note: "28 % with a confidence interval of 15 to 40 in 992 female twins whose hips were read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "osteoarthritis of the knee", kind: "twin", value: "0.28-0.48", cites: ["pmid-19153142#q2"], groups: [osteoarthritis_knee_lead], note: "37 % with a confidence interval of 28 to 48 in the same twins, knees read from X-rays (MacGregor 2009); a twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "chronic back pain", kind: "snp", value: "0.066-0.093", cites: ["pmid-39934103#q10"], groups: [back_pain_lead], note: "liability-scale estimates from common variants in the study's own three ancestry groups: 0.093 in European, 0.075 in African, 0.066 in Hispanic participants (Stanaway 2025). This is the share common variants explain, not everything inherited, and it is smaller than a twin study would give"}
+  - {trait: "migraine", kind: "snp", value: "0.108-0.116", cites: ["pmid-35115687#q7"], groups: [migraine_lead], note: "11.2 % of liability, with a confidence interval of 10.8 % to 11.6 %, from common variants in 873,341 people of European ancestry (Hautakangas 2022), assuming migraine affects 16 % of the population. This is the share common variants explain, not everything inherited"}
+  - {trait: "migraine", kind: "twin", value: "0.40-0.60", cites: ["pmid-35115687#q5"], groups: [migraine_lead], note: "40 % to 60 % from twin and family studies, which is everything inherited rather than the share common variants explain. Hautakangas 2022 quotes this figure from earlier work and does not estimate it itself"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

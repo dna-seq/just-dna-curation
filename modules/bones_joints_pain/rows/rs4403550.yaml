@@ -1,0 +1,100 @@
+rsid: rs4403550
+gene: MED14
+group: migraine_lead
+trait: migraine
+verdict: added
+verdict_reason: >-
+  A lead variant of Hautakangas 2022 for migraine, Supplementary Table 3a (pmid-35115687#q139): the table prints T
+  as the effect allele at frequency 0.7118, odds ratio 1.031 (1.02-1.04), coefficient 0.030532 with standard error
+  0.005147, P 3.07e-09, in a meta-analysis of 873,341 people of European ancestry, 102,084 of them with migraine
+  (pmid-35115687#q6). Tier B: a lead of this meta-analysis, significant by its own threshold, with no independent
+  replication. The later veterans migraine study lists this variant but reports no p-value for it, so it was not
+  tested there (pmid-41420111#q128). No weight. Gene: MED14, the gene the paper names the locus after, a label and
+  not a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-35115687#q139
+  - pmid-41420111#q128
+effect:
+  effect_allele: T
+  effect_size: 1.031
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-35115687#q139
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Migraine: 2 T (1.031× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the MED14 gene you carry two copies of T. Migraine is a headache disorder, not a
+    single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
+    dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
+    common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had
+    migraine, each copy of T went with 1.031 times the odds of migraine (P = 3.07e-09). That is about 3.1 % higher
+    odds per copy. T is on about 71 % of chromosomes in the study. Everyone studied was of European ancestry, and in
+    four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
+    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
+    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
+    sleep, stress, hormones and many other spots like this one each add a little.
+- genotype: C/T
+  state: risk
+  phenotype: 'Migraine: 1 T (1.031× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the MED14 gene you carry one copy of T and one of C. Migraine is a headache disorder,
+    not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and
+    with a dislike of light and sound. About one person in six has migraine at some point, and it is about three
+    times as common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom
+    had migraine, each copy of T went with 1.031 times the odds of migraine (P = 3.07e-09). That is about 3.1 %
+    higher odds per copy. T is on about 71 % of chromosomes in the study. Everyone studied was of European ancestry,
+    and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure
+    may read differently elsewhere. The difference is small, and every one of this study's 123 findings is small.
+    This is an average difference between large groups, and it cannot tell you whether you will have migraine
+    attacks: sleep, stress, hormones and many other spots like this one each add a little.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Migraine: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the MED14 gene you carry two copies of C, and none of the T version this study
+    measured. Migraine is a headache disorder, not a single headache: attacks of moderate to severe, usually one-
+    sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
+    migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
+    people of European ancestry, 102,084 of whom had migraine, each copy of T went with 1.031 times the odds of
+    migraine (P = 3.07e-09). That is about 3.1 % higher odds per copy. You carry none of that version, so nothing is
+    added or taken away here. T is on about 71 % of chromosomes in the study. Everyone studied was of European
+    ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so
+    the figure may read differently elsewhere. The difference is small, and every one of this study's 123 findings
+    is small. This is an average difference between large groups, and it cannot tell you whether you will have
+    migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
+studies:
+- note: pmid-35115687
+  quote: q139
+  role: anchor
+  trait: migraine
+  population: >-
+    873,341 people of European ancestry from five study collections, 102,084 of them with migraine; in four of the
+    five collections migraine was self-reported
+  ancestry:
+  - EUR
+  p_value: '3.07e-09'
+  p_value_num: 3.07e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.031
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '(1.02-1.04)'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
+    Table 3a
+  sample_size: 856214
+  sample_unit: people
+  n_cases: 102084
+  curator: claude-opus-5
