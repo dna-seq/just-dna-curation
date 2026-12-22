@@ -3,6 +3,8 @@ module:
   name: bones_joints_pain
   title: Bones, joints and pain
   report_title: Bones, joints and pain
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  description: Variants linked to osteoarthritis of the hip, the knee and any joint, to back pain
+    lasting three months or more, and to migraine headaches, each taken from the largest published
+    study of that condition.
   version: 0.1.0
 genome_build: GRCh38
