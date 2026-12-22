@@ -1,4 +1,6 @@
-✅ **#6 Gut, liver and teeth · 0.3.3 in production** (just-dna-seq, 19 Dec, replacing 0.3.1; review passed on both genomes)
-📊 **coverage:** 0.3.1's thirteen traits (gallstones, IBS, inguinal hernia and more) plus blood bilirubin (UGT1A1: a marker that travels with the Gilbert's syndrome change and cannot confirm it) and tooth development in children; two lower-confidence sections kept apart and out of the totals: tooth decay or dentures (self-reported), liver fat estimated from blood tests
-📄 **Assess, Anton and Livia:** [Gut, liver and teeth 0.3.3 with heritability labels, both HTMLs, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027898) · previous: [Gut, liver and teeth 0.3.3 HTMLs, review passed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464)
-🧬 **heritability (20 Dec):** every table shows how much of the trait is genetic, or says not yet found (reports linked above)
+✅ **#6 Gut, liver and teeth — 0.3.3 in production**
+just-dna-seq published it on 19 Dec, replacing 0.3.1. The model-reviewer read both reports and passed them.
+📊 **Coverage:** the thirteen traits of 0.3.1, such as gallstones, irritable bowel syndrome and inguinal hernia. Two more came after: blood bilirubin, and tooth development in children. The bilirubin marker travels with the change behind Gilbert's syndrome, and it cannot confirm that syndrome on its own.
+⚖️ Two sections rest on weaker evidence, so they stay apart and stay out of the totals. One is tooth decay or dentures, which people reported themselves. The other is liver fat, which is estimated from blood tests.
+📄 **Assess, you and Livia:** [both reports for 0.3.3 with heritability labels, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027898). Earlier pair: [0.3.3 reports, 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/652193464).
+🧬 **Heritability:** every table says how much of the trait is inherited, or says that no figure was found.

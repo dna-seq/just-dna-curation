@@ -1,4 +1,8 @@
-**Module status board**: status posts only (talk goes to general chat or the module's own topic); one post per module below, in priority order (#1 first; a planned module starts when the one before it is done), each edited in place by the lead whenever its state moves.
+**Module status board.** One post per module, in priority order. The lead edits each post in place when a module moves, so nothing here is ever a new message. Status only; talk goes to general chat or to the module's own topic.
 
-🟢 **your turn**: reports ready to assess, or your go is asked · 🟡 **seats working**: nothing needed from you · ⚪ **planned**: waits for its turn in the queue · 🔴 **blocked**
-📄 reports on Anton and Livia · ❓ your decision · ➡️ next step · 🧪 test registry · 🚀 production
+🟢 **your turn** — reports are ready to assess, or we need your go
+🟡 **seats working** — nothing is needed from you
+⚪ **planned** — waits for its turn
+🔴 **blocked**
+
+📄 reports on you and Livia · ❓ your decision · ➡️ next step · 🧪 test registry · 🚀 production

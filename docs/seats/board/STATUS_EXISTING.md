@@ -1,26 +1,43 @@
-📦 **Existing production modules** (main registry, 24), and what happens to each
-📄 **Reports on Anton and Livia, all 24 (14 Dec; downloads and layout checked only):** [index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210)
-⚠️ **Need source review, not just a new layout:** coronary 1.1.3, lipidmetabolism, vo2max and superhuman (longevitymap and thrombophilia since replaced): their rows lack phenotype, effect size and unit (model-reviewer, 14 Dec). Each gets a plain finding first, a bar only where a paper supports a per-copy effect; all six are in the queue below. Also: drug response uses grouped sections; the rule-based modules show call status.
-⚠️ **Report bug in 15 of them:** the Evidence cell says "Population not specified" over studies that name it (2,212 of 2,264 rows), and in 46 rows a study-design citation names another paper; treat those details as unreliable until just-dna-lite fixes the cell and the curator checks the citations.
+📦 **Existing production modules — 24 on the main registry, and what happens to each**
+📄 **Reports on you and Livia for all 24, 14 Dec:** [the index](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649853210). We checked only that they download and lay out correctly.
 
-✅ **Replaced in production (19 Dec):** just-dna-seq/lipidmetabolism 1.1.3 → 3.0.3 (📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967745)) · just-dna-seq/coronary 1.1.3 → 2.4.1 (📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745)) · eric-mods/lactose_tolerance 1.0.5 → just-dna-seq/lactose_tolerance 2.0.1 (📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811); headlines give the study's share tested intolerant)
-✅ **Replaced in production (16 Dec):** antonkulaga/big_five_personality_snps 2.1.4 → just-dna-seq 3.2.6 (the old one is withdrawn once you run the command in 650560870 with your key) · just-dna-seq/thrombophilia 1.1.3 → 3.0.1 · new: just-dna-seq sleep_rhythm_quirks 1.0.7, skin_looks 0.4.0 · just-dna-seq/longevitymap 1.2.3 → 3.0.1, re-curated (📄 [reports on Anton and Livia](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650741836), model-reviewer checked 14 Dec; the evidence-tier legend still open)
+⚠️ **Four need their sources reviewed, not just a new layout.** They are coronary 1.1.3, lipidmetabolism, vo2max and superhuman. Their rows carry no trait, no effect size and no unit, which the model-reviewer found on 14 Dec. Longevitymap and thrombophilia had the same fault and are already replaced. Each gets a finding in plain words first, and a bar only where a paper supports an effect per copy. All of them are in the queue below.
 
-🟡 **Being replaced by our curation:**
-• just-dna-seq/vo2max 1.1.3 → our 3.0.0: on the test registry, with the model-reviewer (#16)
+⚠️ **A report bug affects 15 of them.** The Evidence cell says "Population not specified" over studies that do name their population, in 2,212 of 2,264 rows. In 46 further rows, the citation for the study design names a different paper. Treat those two details as unreliable until just-dna-lite fixes the cell and the curator checks the citations.
 
-⚪ **Queued for re-curation (real values, shared headlines):**
-• antonkulaga/bodybuilding 1.0.4 → our 2.0.0 (muscle and strength, 244 variants): in production 18 Dec, [both HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651852955)
-✅ **Muscle and strength 2.0.1 in production** (just-dna-seq/bodybuilding, 20 Dec, replacing 2.0.0; 📄 [reviewed HTMLs](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432))
+✅ **Replaced in production on 19 Dec**
+• lipidmetabolism went from 1.1.3 to 3.0.3 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651967745)
+• coronary went from 1.1.3 to 2.4.1 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945745)
+• lactose_tolerance moved to just-dna-seq at 2.0.1 — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651945811). Its headlines give the share of the study's people who tested intolerant.
 
-🟡 **From the test registry, by actionability** (36 test modules not in production, model-reviewer's inventory [651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022)):
-• Statin response 0.1.3 + the SLCO1B1 panel → our statin_response 0.2.1 (#24): ✅ in production 19 Dec as the new just-dna-seq/statin_response (dc1bce65), the build reviewed on both genomes and three test cases (📄 [both HTMLs, 20 Dec, after the repeated technical label was removed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653192693) · previous: [the pair reviewed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619)); three separate groups (muscle symptoms, rosuvastatin levels, LDL response). 🔴 **found 20 Dec, and it is worse than lost coverage:** 75 of its 741 gene-pair results name one of two gene versions the module never defines, and both are missing stretches of the gene rather than letter changes. If a genome file shows only the surviving copy and nothing marks the other as missing, the result can read as the usual one when the published mapping says reduced. Shown to be possible on constructed input; **not seen in Anton's or Livia's own reports**. Until it is fixed, affected reports must say plainly that a missing copy may not be visible. The fix is to author the four missing versions; next: CYP2C9 and fluvastatin
-• Twelve single-gene drug-response panels (test-sheep/test_clawbio_pgx_*: CYP2C19, CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others) → our drug_response (#25): **First release:** (20 Dec, ff649a9c on the test registry): clopidogrel and CYP2C19 only, all 15 two-copy results curated, 45 lines over three treatment settings; nothing overlaps production pharmgkb 1.0.3, which has no CYP2C19 row. [On the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/drug_response). 📄 **Assess, Anton and Livia:** [Drug response 0.1.0, both reviewed HTMLs, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766) · previous: [the pair before the heading fix](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653189164) — both reports match the panel, all four unread-site checks passed, both report bugs fixed (https://github.com/dna-seq/just-dna-lite/issues/48, https://github.com/dna-seq/just-dna-lite/issues/49). ✅ **0.1.0 in production** (just-dna-seq, 20 Dec, 8f3849cc), the reviewed build: the heading of a no-tested-change result says the test reads five sites, all 15 pairs rendered, all 45 explanations kept
+✅ **Replaced in production on 16 Dec**
+• big_five_personality_snps moved to just-dna-seq at 3.2.6. The old copy is withdrawn once you run the command in message 650560870 with your key.
+• thrombophilia went from 1.1.3 to 3.0.1.
+• longevitymap went from 1.2.3 to 3.0.1, curated again — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650741836), which the model-reviewer checked on 14 Dec. The legend for the evidence tiers is still open.
+• New that day: sleep_rhythm_quirks 1.0.7 and skin_looks 0.4.0.
 
-⚪ **Not yet assessed** (to be checked against the shared standard and queued; order below is the default, tell the lead to change it):
-• antonkulaga/risk_impulsivity_snps 2.0.4 (474 variants) · antonkulaga/cognitive_intelligence 2.0.4 (32) · antonkulaga/aggression_anger_snps 2.0.4 (28)
-• just-dna-seq/superhuman 2.4.3 (needs source review) · antonkulaga/smell 0.1.3
-• winternewt/adhd_gwas_loci 1.0.3 (27) · ksuha-dna/placebo_response_claude 1.0.4 / placebo_response_research 2.0.4 (3 each)
+✅ **Muscle and strength — bodybuilding 2.0.1 in production**
+just-dna-seq published it on 20 Dec, replacing 2.0.0, over 244 variants — 📄 [reviewed reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432).
 
-⚙️ **Rule-based, not curated row by row** (report columns only): apoe_epsilon, blood_groups, fut2_secretor, hfe_compound_het, pharmgkb, and just-dna-seq/cancer, cardio, pathogenic (ClinVar-scale)
-🧬 **heritability (20 Dec):** lactose, bodybuilding and statin response give heritability for every report section; 📄 reports with the labels: [Lactose tolerance 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027808) · [Bodybuilding 2.0.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027973) · [Statin response 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027756)
+🟡 **From the test registry, taken by how much a reader can act on them.** The model-reviewer listed 36 test modules that are not in production, in [message 651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022).
+
+🚀 **Statin response 0.2.1 in production, #24.** just-dna-seq published it on 19 Dec. The model-reviewer read both genomes and three test cases. It has three separate groups: muscle symptoms, rosuvastatin levels, and how much LDL falls.
+📄 [both reports, 20 Dec, after the repeated technical label was removed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653192693). Earlier pair: [reviewed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619).
+🔴 **A fault found on 20 Dec, and it is worse than missing coverage.** 75 of the module's 741 gene-pair results name one of two gene versions that the module never defines. Both of those versions are missing stretches of the gene rather than single letter changes. If a genome file shows only the surviving copy, and nothing marks the other as missing, the result can read as the ordinary one while the published mapping says reduced. We showed this on constructed input, and we did not see it in your report or in Livia's. Until it is fixed, an affected report must say plainly that a missing copy may be invisible. The fix is to write the four missing versions. After that come CYP2C9 and fluvastatin.
+
+🚀 **Drug response 0.1.0 in production, #25.** just-dna-seq published it on 20 Dec. It covers clopidogrel and the gene CYP2C19 only. All 15 two-copy results are curated, over 45 lines and three treatment settings. Nothing overlaps the production module pharmgkb 1.0.3, which has no CYP2C19 row. It also sits [on the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/drug_response).
+📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). Both reports match the panel, all four unread-site checks passed, and both report bugs are fixed: [just-dna-lite issue 48](https://github.com/dna-seq/just-dna-lite/issues/48) and [issue 49](https://github.com/dna-seq/just-dna-lite/issues/49).
+➡️ Eleven further single-gene panels are seeded and wait on the drug list in the vocabulary. They cover CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others.
+
+⚪ **Not assessed yet.** We check each against the shared standard and then queue it. This order is the default, and you can tell the lead to change it.
+• antonkulaga/risk_impulsivity_snps 2.0.4, with 474 variants
+• antonkulaga/cognitive_intelligence 2.0.4, with 32
+• antonkulaga/aggression_anger_snps 2.0.4, with 28
+• just-dna-seq/superhuman 2.4.3, which needs its sources reviewed
+• antonkulaga/smell 0.1.3
+• winternewt/adhd_gwas_loci 1.0.3, with 27
+• ksuha-dna/placebo_response_claude 1.0.4 and placebo_response_research 2.0.4, with 3 each
+
+⚙️ **Rule-based, not curated row by row.** These produce report columns only: apoe_epsilon, blood_groups, fut2_secretor, hfe_compound_het, pharmgkb, and the just-dna-seq modules cancer, cardio and pathogenic.
+
+🧬 **Heritability.** Lactose, bodybuilding and statin response give a heritability figure for every report section. 📄 Reports with the labels: [Lactose tolerance 2.0.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027808) · [Bodybuilding 2.0.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027973) · [Statin response 0.2.1](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653027756)

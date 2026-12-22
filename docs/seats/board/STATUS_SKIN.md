@@ -1,6 +1,8 @@
-✅ **#4 Skin looks · 0.4.3 in production** (just-dna-seq, 20 Dec, review passed on both genomes; odds in plain words, no "OR")
-📊 **coverage:** all 9 traits in: ✅ skin colour (East Asian) · ✅ eye colour · ✅ tanning · ✅ skin colour in Europeans (Liu 2015) · ✅ hair colour (Hysi 2018) · ✅ red hair (Morgan 2018) · ❌ wrinkles, ruled out 20 Dec: the study that could have carried it reports how old a face looks, not wrinkling itself · ✅ acne · ✅ eczema · ✅ melanoma
-📄 **Assess, Anton and Livia:** [Skin looks 0.4.3, both reviewed HTMLs, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653141270) · previous: [Skin looks 0.4.2 with heritability labels, both HTMLs, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653028030)
-🧮 IrisPlex eye-colour model: needs a format change, https://github.com/dna-seq/just-dna-compiler/issues/55
-🧭 the mark showing whether the studies include your ancestry is being added by just-dna-lite; module content is unchanged by it
-🧬 **heritability (20 Dec):** every table shows how much of the trait is genetic, or says not yet found (reports linked above)
+✅ **#4 Skin looks — 0.4.3 in production**
+just-dna-seq published it on 20 Dec. The model-reviewer read both reports and passed them. Odds are written in plain words.
+📊 **Coverage:** eight traits are in, and one is ruled out. In: skin colour in East Asians, skin colour in Europeans, eye colour, tanning, hair colour, red hair, acne, eczema and melanoma.
+❌ Wrinkles are out, decided on 20 Dec. The study that could have carried the section reports how old a face looks, not wrinkling itself.
+📄 **Assess, you and Livia:** [both reports for 0.4.3, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653141270). Earlier pair: [0.4.2 with heritability labels, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653028030).
+🧮 The IrisPlex eye-colour model needs a change in the format first. We filed it as [just-dna-compiler issue 55](https://github.com/dna-seq/just-dna-compiler/issues/55).
+🧭 just-dna-lite is adding the mark that says whether a study included your ancestry. The module itself does not change.
+🧬 **Heritability:** every table says how much of the trait is inherited, or says that no figure was found.

@@ -1,5 +1,5 @@
-⚪ **#13 Cancer risk** (planned, no version yet)
-📊 **coverage:** 0 of 5 planned traits · 📋 polygenic cancer risk (ranked low: little a person can act on)
-📝 requirements drafted 2026-12-13 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/cancer_risk/REQUIREMENTS.md)); defaults in force until you correct them
-➡️ to do: scout finds the largest study per trait → curator writes rows with real values → model-reviewer → module seat builds 0.1.0 → both genomes → your go
-⏳ starts after #12 is done (one module curated at a time)
+⚪ **#13 Cancer risk — planned, no version yet**
+📊 **Coverage:** no rows yet, and 5 traits are planned, all of them combined-score cancer risk. We ranked this module low, because little of what it reports can be acted on.
+📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/cancer_risk/REQUIREMENTS.md). The defaults hold until you correct them.
+🔬 The scout reads sources for it after mood, mind and habits.
+➡️ **Next:** the curator writes rows, the model-reviewer reads them, the module seat builds 0.1.0, both genomes are run, and your go follows.

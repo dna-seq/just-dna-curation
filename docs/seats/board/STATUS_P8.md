@@ -1,5 +1,5 @@
-⚪ **#8 Heart and vessels** (planned, no version yet)
-📊 **coverage:** 0 of 13 planned traits · 📋 blood pressure, atrial fibrillation, heart rate, QT, heart failure, aortic stenosis, vessels (coronary and lipids stay separate)
-📝 requirements drafted 2026-12-13 ([read](https://github.com/dna-seq/just-dna-curation/blob/main/modules/heart_vessels/REQUIREMENTS.md)); defaults in force until you correct them
-➡️ to do: scout finds the largest study per trait → curator writes rows with real values → model-reviewer → module seat builds 0.1.0 → both genomes → your go
-⏳ starts after #7 is done (one module curated at a time)
+🟡 **#8 Heart and vessels — rows start today, no version yet**
+📊 **Coverage:** no rows yet, and 13 traits are planned. They are blood pressure, atrial fibrillation, heart rate, the QT interval, heart failure, aortic stenosis and the vessels. Coronary disease and lipids stay in their own modules.
+📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/heart_vessels/REQUIREMENTS.md). The defaults hold until you correct them.
+🔬 **Sources are read already.** Keaton 2024 carries systolic and diastolic blood pressure. It is a single meta-analysis with no separate replication stage, so each of its new findings rests on one study, and the rows will say that. Young 2022 carries the QT interval in the general population. Hoffmann 2022 may replicate it, once we check how far its people overlap Young's.
+➡️ **Next:** the curator writes blood pressure first, because that is the module's reason to exist for a reader. Then the model-reviewer reads the rows, the module seat builds 0.1.0, both genomes are run, and your go follows.

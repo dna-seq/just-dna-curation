@@ -347,3 +347,12 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
+- Anton, 2026-12-22, after reading a paper on why models are hard to read ("Can you emulate a human reader of your
+  regular heavy number and text no tables mixed text ... Do you understand it is very hard to read", then "extract
+  antipatterns that hurt readability and stop using them when you write chat messages and milestones"): a chat
+  message, a board post or a milestone opens with the finding in words and at most one number; a sentence holds at
+  most two numbers and three or more go in a table with a column saying which direction is better; a pair of numbers
+  takes a verb ("it rose from 0.729 to 0.755"); the small words stay ("that", "which"); only people act like people;
+  no three nouns in a row and no brackets inside brackets; one idea a sentence, the subject beside its verb. A
+  simplified verdict keeps its uncertainty: "we could not tell which did better", never "equal" (kron-fm/astra, the
+  same day). The 14 rules live in the desk's house style, section "Sentences a person can read".
