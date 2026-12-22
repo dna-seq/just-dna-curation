@@ -207,13 +207,28 @@ def fill_findings(folder: Path, module: str) -> list[tuple[str, Finding | tuple[
     return out
 
 
+def _deleted_sequences(alleles: list[str]) -> set[str]:
+    """The bases each deletion in the record removes: for a record spelled as the whole reference against a shorter
+    allele sharing its start (`AA/A`, `AATGGAAAGAAATGGAA/AATGGAA`), what is left after the shared prefix.
+
+    A panel writes the deleted bases, which is what VCF and PharmVar write; Ensembl writes the whole reference. Both
+    describe the same event, and holding one against the other as if they were plain bases calls a correct fill
+    contradicted (RM30: it did, on CYP2C9's two deletion anchors, until 2026-12-23). The match stays exact — one
+    letter out and the fill still fails — so this reads the record's own spelling rather than loosening the check."""
+    if not alleles:
+        return set()
+    reference = alleles[0]
+    return {reference[len(alt):] for alt in alleles[1:]
+            if 0 < len(alt) < len(reference) and reference.startswith(alt)}
+
+
 def filled_ref_findings(where: str, ref: str, rec: dict | None, module: str, path: Path) -> list[Finding]:
     """One filled reference base against its site's GRCh38 record (None: unknown, never a pass)."""
     if rec is None:
         return [Finding(Kind.NO_RECORD, module, path, where,
                         f"the filled reference base {ref} could not be checked: no GRCh38 record: unknown")]
     actual = rec["alleles"][0] if rec["alleles"] else ""
-    if ref == actual:
+    if ref == actual or ref in _deleted_sequences(rec["alleles"]):
         return [Finding(Kind.ROW, module, path, where)]
     return [Finding(Kind.RULE, module, path, where,
                     f"the filled reference base {ref} is not GRCh38's at that site ({actual}; the record reads "
@@ -230,8 +245,8 @@ def haplotype_findings(gene: str, name: str, rsid: str, allele: str, rec: dict |
     out = [Finding(Kind.ROW, module, path, where)]
     if not allele:
         return out  # a line naming no base claims nothing about the site; the panel check reads its reference
-    if allele in set(rec["alleles"]):
-        return out
+    if allele in set(rec["alleles"]) or allele in _deleted_sequences(rec["alleles"]):
+        return out  # a deletion: the panel writes the bases removed, the record the whole reference (RM30)
     if len(allele) == 1 and allele.translate(COMPLEMENT) in set(rec["alleles"]):
         out.append(Finding(Kind.RULE, module, path, where, f"the defining base {allele} is printed on the reverse "
                            f"strand: the record holds {allele.translate(COMPLEMENT)} ({'/'.join(rec['alleles'])})"))

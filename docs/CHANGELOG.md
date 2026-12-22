@@ -1,3 +1,13 @@
+## 2026-12-23
+
+- Half of RM30: the allele check knows a deletion when it meets one, so two correct fills stop reading as
+  contradictions. Ensembl spells a deletion as the whole reference against the shorter allele,
+  `AATGGAAAGAAATGGAA/AATGGAA`; a panel writes the bases the deletion removes, `AGAAATGGAA`, which is what VCF and
+  PharmVar write. Holding one against the other as plain bases called CYP2C9's two deletion anchors wrong, in the
+  filled reference base and again in the defining allele. Both now read the record's own spelling, and the match
+  stays exact: one letter out still fails, with a test for that. On the real module the check goes from three rule
+  failures to two, and the two left are reverse-strand findings that were always real.
+
 # Changelog
 
 Newest first.

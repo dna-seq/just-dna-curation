@@ -172,3 +172,48 @@ def test_a_filled_reference_base_with_no_record_is_unknown_not_a_pass(tree: Path
     unknown = [f for f in findings if f.kind is Kind.NO_RECORD and "filled reference base" in f.detail]
     assert len(unknown) == 1
     assert not [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+
+
+def test_a_filled_base_that_is_an_indels_deleted_sequence_is_confirmed(tree: Path) -> None:
+    """The module seat, 2026-12-22, filling CYP2C9's reference bases: the two deletion anchors came back as
+    contradicted. They are not. Ensembl spells a deletion as the whole reference against the shorter allele, so
+    `AA/A` and `AATGGAAAGAAATGGAA/AATGGAA` carry the deleted bases after the shared prefix. The panel writes those
+    deleted bases, which is what VCF and PharmVar write, so the two agree and the check must say so (RM30).
+
+    The records are the real ones: rs9332131 (CYP2C9 *6) and rs1304490498 (*25)."""
+    folder = tree / "modules" / MODULE
+    for rsid, alleles, filled in (("rs9332131", ["AA", "A", "AAA"], "A"),
+                                  ("rs1304490498", ["AATGGAAAGAAATGGAA", "AATGGAA"], "AGAAATGGAA")):
+        write_fill(folder, rsid, filled)
+        findings, _ = run(tree, {rsid: rec(alleles)})
+        bad = [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+        assert not bad, f"{rsid}: {bad[0].detail if bad else ''}"
+        assert any(f.kind is Kind.ROW and f.where.endswith(rsid) for f in findings), rsid
+
+
+def test_a_filled_base_an_indel_does_not_delete_still_fails(tree: Path) -> None:
+    """The indel reading must not become a way for any base to pass. The deleted sequence is exact: one letter out
+    and the fill is still contradicted (RM30)."""
+    folder = tree / "modules" / MODULE
+    write_fill(folder, "rs9332131", "C")
+    findings, _ = run(tree, {"rs9332131": rec(["AA", "A", "AAA"])})
+    bad = [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+    assert len(bad) == 1, [f.detail for f in findings]
+    write_fill(folder, "rs1304490498", "AGAAATGGAT")
+    findings, _ = run(tree, {"rs1304490498": rec(["AATGGAAAGAAATGGAA", "AATGGAA"])})
+    assert [f for f in findings if f.kind is Kind.RULE and "filled reference base" in f.detail]
+
+
+def test_a_defining_allele_that_is_an_indels_deleted_sequence_is_read_as_the_record_spells_it(tree: Path) -> None:
+    """The same indel blindness sat in the haplotype check, and the real data found it: CYP2C9 *1 names
+    AGAAATGGAA at rs1304490498, which is what the record's deletion removes, and the check called it absent.
+    A panel writes the deleted bases; Ensembl writes the whole reference. One letter out still fails (RM30)."""
+    from just_dna_curation.alleles import haplotype_findings
+    record = {"alleles": ["AATGGAAAGAAATGGAA", "AATGGAA"], "eur": {}}
+    ok = haplotype_findings("CYP2C9", "*1", "rs1304490498", "AGAAATGGAA", record, "m", Path("p"))
+    assert not [f for f in ok if f.kind is Kind.RULE], [f.detail for f in ok]
+    bad = haplotype_findings("CYP2C9", "*1", "rs1304490498", "AGAAATGGAT", record, "m", Path("p"))
+    assert [f for f in bad if f.kind is Kind.RULE and "not in the record" in f.detail]
+    short = {"alleles": ["AA", "A", "AAA"], "eur": {}}
+    assert not [f for f in haplotype_findings("CYP2C9", "*6", "rs9332131", "A", short, "m", Path("p"))
+                if f.kind is Kind.RULE]
