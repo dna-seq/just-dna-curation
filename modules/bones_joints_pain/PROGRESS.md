@@ -354,5 +354,28 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row
   for it, as carpal tunnel and Dupuytren's did.
 
-Still unwritten for this module: hip fracture, forearm fracture, multisite pain, trigger finger, muscle weakness,
-frailty, falls.
+## Breaking a bone in the forearm, written 2026-12-22
+
+- **The source is Nethander 2023 (PMID 37919453), Table 1**, which the cached full text carries in full, so no
+  supplement was needed. Fifty signals at 43 places replicated and all fifty are rows; the nine that did not
+  replicate are not.
+- **Every row is tier A, and 23 of them replicated only in the paper's own looser sense.** The study counts a
+  signal replicated when its p-value is below 0.05 and the effect points the same way, so those 23 rows carry a
+  replication entry this module labels suggestive or not significant, and each says so in its own words.
+- **Each row reports the discovery pair alone.** The replication and the combined analysis of 100,026 cases sit
+  on the row as their own study entries, so no row mixes analyses in one number.
+- **Two spots already had a row here**, rs2908007 near WNT16 and rs78520297 near FGFRL1, written from Morris 2019
+  for fractures at any site. Under this module's rule a spot leading two traits keeps one row, under the trait
+  with the smaller p-value, so both moved into this section, kept the earlier study as `role: other`, and carry
+  `locus_overlap:fracture`. For rs78520297 the two papers name opposite alleles of one pair, which is the same
+  finding read from the other side, and the row says so.
+- **rs419918 and rs9482773 carry `strand_unconfirmed`**: C and G read the same either way round and the effect
+  allele sits near half of chromosomes.
+- **rs11088458 near ETS2 is the one spot shared with the hip fracture study** that this module has not written.
+- **The paper's own two counts of its controls differ by a thousand**, 970,623 in the text and 969,623 in Table
+  1; the rows carry the table's figure.
+- **Heritability** comes from the sentence the note already carried: about 50 % for hip and forearm fractures in
+  twin studies, against 24 % for the spine.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Still unwritten for this module: hip fracture, multisite pain, trigger finger, muscle weakness, frailty, falls.

@@ -1,0 +1,124 @@
+rsid: rs4389863
+gene: C7orf76
+group: forearm_fracture_lead
+trait: forearm_fracture
+verdict: added
+verdict_reason: >-
+  A genome-wide significant signal of Nethander 2023 for forearm fracture, Table 1 (pmid-37919453#q28): the table
+  prints A as the effect allele against G, at frequency 0.32, odds ratio 1.05 with an interval of 1.03-1.07 and P
+  5e-10, in 50,471 cases and 969,623 controls of the discovery scan. The pair reported here is that one set. Tier
+  A: the signal replicated in two further cohorts, in Iceland and in Denmark, with the same allele and the same
+  direction, odds ratio 1.05 and P 4.2e-11 (pmid-37919453#q28). Combining discovery and replication, 100,026
+  cases and 1,589,983 controls, gives odds ratio 1.05 and P 1.4e-19. No weight. Gene: C7orf76, the closest gene
+  as the paper names it, a label and not a claim about cause. The table's positions are on the older genome
+  build, so the row is keyed on its rs number.
+tier:
+  value: A
+  cites:
+  - pmid-37919453#q28
+effect:
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-37919453#q28
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Forearm fracture: 2 A (1.05× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the C7orf76 gene you carry two copies of A. A forearm fracture is a break in the
+    radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an
+    adult to hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people
+    with a forearm fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the
+    United Kingdom, each copy of A went with 1.05 times the odds of breaking a forearm (P = 5e-10) — about 5.0 %
+    higher odds per copy. That is a small difference. A is the less common version here, on about 32 % of
+    chromosomes in the study. Everyone studied was of European ancestry, so the figure may read differently
+    elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks
+    than any single spot does, and only a doctor can say why a bone broke.
+- genotype: A/G
+  state: risk
+  phenotype: 'Forearm fracture: 1 A (1.05× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the C7orf76 gene you carry one copy of A and one of G. A forearm fracture is a
+    break in the radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone
+    that brings an adult to hospital, and it usually happens in a fall onto an outstretched hand. In a study of
+    50,471 people with a forearm fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia,
+    Finland and the United Kingdom, each copy of A went with 1.05 times the odds of breaking a forearm (P =
+    5e-10) — about 5.0 % higher odds per copy. That is a small difference. A is the less common version here, on
+    about 32 % of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a
+    bone breaks than any single spot does, and only a doctor can say why a bone broke.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Forearm fracture: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the C7orf76 gene you carry two copies of G, and none of the A version this study
+    measured. A forearm fracture is a break in the radius or ulna, the two bones between the elbow and the wrist.
+    It is the commonest broken bone that brings an adult to hospital, and it usually happens in a fall onto an
+    outstretched hand. In a study of 50,471 people with a forearm fracture and 969,623 without it, from five
+    cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom, each copy of A went with 1.05 times the
+    odds of breaking a forearm (P = 5e-10) — about 5.0 % higher odds per copy. That is a small difference. You
+    carry none of that version, so nothing is added or taken away here. A is the less common version here, on
+    about 32 % of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a
+    bone breaks than any single spot does, and only a doctor can say why a bone broke.
+studies:
+- note: pmid-37919453
+  quote: q28
+  role: anchor
+  trait: forearm_fracture
+  population: >-
+    50,471 people with a forearm fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia,
+    Finland and the United Kingdom
+  ancestry:
+  - EUR
+  p_value: '5e-10'
+  p_value_num: 5e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.03-1.07'
+  study_design: gwas
+  statistical_test: >-
+    meta-analysis of the five discovery cohorts, the discovery columns of Table 1; the odds ratio, its interval
+    and the p-value here are that one set
+  sample_size: 1020094
+  sample_unit: individuals
+  n_cases: 50471
+  curator: claude-opus-5
+- note: pmid-37919453
+  quote: q28
+  role: replication
+  trait: forearm_fracture
+  population: >-
+    49,555 further people with a forearm fracture and 620,360 without it, in two replication cohorts, one in
+    Iceland and one in Denmark
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '4.2e-11'
+  p_value_num: 4.2e-11
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.04-1.07'
+  study_design: gwas
+  statistical_test: >-
+    meta-analysis of the two replication cohorts, the replication columns of Table 1; the paper counts a signal
+    replicated when the p-value is below 0.05 and the effect points the same way as in the discovery scan
+  sample_size: 669915
+  sample_unit: individuals
+  n_cases: 49555
+  curator: claude-opus-5

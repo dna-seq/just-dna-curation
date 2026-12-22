@@ -18,6 +18,9 @@ traits:
                                           # term is obsolete and names this as its successor); Skuladottir 2022
   fracture: MONDO_0005315                 # bone fracture (MONDO), searched in OLS4 2026-12-22 (the EFO term is
                                           # obsolete and names this as its successor); Morris 2019
+  forearm_fracture: HP_0003961            # fractured forearm bone, the radius, ulna or wrist (HP), searched in
+                                          # OLS4 2026-12-22; the EFO and MONDO terms name the ulna alone, which
+                                          # is narrower than what the study counted; Nethander 2023
   dupuytren_disease: EFO_0004229          # Dupuytren Contracture (EFO), searched in OLS4 2026-12-22 and confirmed
                                           # current; the MONDO term with the same meaning is obsolete and its
                                           # successor is the broader palmar fibromatosis, so EFO is used here;
@@ -63,6 +66,11 @@ groups:   # one per section, so the export's category names it
     category: "Breaking a bone"
     source: "Morris 2019, PMID 30598549, Supplementary Table 4 (the fourteen fracture signals, with their
       replication in 23andMe); the paper's bone density results are not read here"
+  forearm_fracture_lead:
+    method: gwas-lead
+    category: "Breaking a bone in the forearm"
+    source: "Nethander 2023, PMID 37919453, Table 1 (the fifty replicated signals, with their discovery,
+      replication and combined columns)"
   dupuytren_lead:
     method: gwas-lead
     category: "Dupuytren's disease: fingers that slowly curl into the palm"
@@ -82,7 +90,8 @@ weight_scales:
   none:
     compute: none
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
-             migraine_lead, carpal_tunnel_lead, dupuytren_lead, fracture_any_lead]
+             migraine_lead, carpal_tunnel_lead, dupuytren_lead, fracture_any_lead,
+             forearm_fracture_lead]
 
 significance:
   significant: 5.0e-8
@@ -132,5 +141,6 @@ heritability:
   - {trait: "Dupuytren's disease", kind: "twin", value: "0.80", cites: ["pmid-38172110#q3"], groups: [dupuytren_lead], note: "80 % of the whole inherited share, of which 67 % is put down to common variants. Riesmeijer 2024 quotes both figures from earlier work rather than estimating them"}
   - {trait: "Dupuytren's disease", kind: "snp", value: "0.67", cites: ["pmid-38172110#q3"], groups: [dupuytren_lead], note: "67 % of the inherited share is attributable to common genetic variants, as earlier work estimated it and Riesmeijer 2024 quotes it. The 85 variants this study reports explain up to 38.1 % of the variance, which is what these spots account for rather than the inherited share"}
   - {trait: "breaking a bone", kind: "twin", value: "0.20", cites: ["pmid-16157825#q2"], note: "under 20 % of the differences in whether an older person breaks a bone at all, in 33,432 Swedish twins followed after the age of 50 (Michaelsson 2005). The same study gives 27 % for the fractures typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age. A twin estimate of everything inherited, not the share these spots explain", groups: [fracture_any_lead]}
+  - {trait: "breaking a bone in the forearm", kind: "twin", value: "0.50", cites: ["pmid-37919453#q1"], groups: [forearm_fracture_lead], note: "about 50 % for the two commonest fractures outside the spine, the hip and the forearm, against 24 % for the spine. Nethander 2023 quotes these twin figures from earlier work rather than estimating them, and they are twin estimates of everything inherited, not the share these spots explain"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"
