@@ -96,7 +96,7 @@ studies:
     inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
     Table 3a
   sample_size: 843709
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 102084
   curator: claude-opus-5
 - note: pmid-41420111
@@ -119,6 +119,6 @@ studies:
     lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which
     prints a p-value only
   sample_size: 433010
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 87859
   curator: claude-opus-5

@@ -96,6 +96,6 @@ studies:
     inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
     Table 3a
   sample_size: 839795
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 102084
   curator: claude-opus-5

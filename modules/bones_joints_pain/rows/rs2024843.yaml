@@ -96,6 +96,6 @@ studies:
     inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program;
     Supplementary Data 13
   sample_size: 553601
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 294723
   curator: claude-opus-5

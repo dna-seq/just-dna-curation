@@ -87,5 +87,5 @@ studies:
     inverse-variance weighted single-stage meta-analysis of the gap between the two numbers of a blood pressure
     reading; Table 3, the new loci whose strongest trait is this one
   sample_size: 1028980
-  sample_unit: people
+  sample_unit: individuals
   curator: claude-opus-5

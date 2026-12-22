@@ -90,5 +90,5 @@ studies:
     inverse-variance weighted single-stage meta-analysis of the lower number of a blood pressure reading; Table 2,
     the new loci whose strongest trait is this one
   sample_size: 1028980
-  sample_unit: people
+  sample_unit: individuals
   curator: claude-opus-5

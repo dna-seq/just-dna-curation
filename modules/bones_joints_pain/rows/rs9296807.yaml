@@ -99,6 +99,6 @@ studies:
     inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
     analysis for independent signals; Supplementary Table 3
   sample_size: 1258830
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 157082
   curator: claude-opus-5

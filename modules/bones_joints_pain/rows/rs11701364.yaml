@@ -99,6 +99,6 @@ studies:
     inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint
     analysis for independent signals; Supplementary Table 3
   sample_size: 1151848
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 96643
   curator: claude-opus-5

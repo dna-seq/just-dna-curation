@@ -107,7 +107,7 @@ studies:
     inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program;
     Supplementary Data 13
   sample_size: 553601
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 294723
   curator: claude-opus-5
 - note: pmid-39934103
@@ -132,6 +132,6 @@ studies:
     meta-analysis of the record-defined spinal pain phenotype; Supplementary Data 7, the variants that replicate at
     the nominal threshold
   sample_size: 1028947
-  sample_unit: people
+  sample_unit: individuals
   n_cases: 119100
   curator: claude-opus-5
