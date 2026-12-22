@@ -1,4 +1,3 @@
-rsid: rs143353139
 gene: RPL17P38
 group: osteoarthritis_knee_lead
 trait: knee_osteoarthritis
@@ -10,7 +9,13 @@ verdict_reason: >-
   with the lowest P across the three outcomes this module reports. Tier B: this meta-analysis has no replication
   sample, and the earlier osteoarthritis scans that reported many of these loci are inside it, so nothing here is
   replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as
-  Ensembl names it, a label and not a claim about cause.
+  Ensembl names it, a label and not a claim about cause. The row is named on its position, not on the rs number
+  rs143353139: that number covers more than one event at this place, an insertion and a deletion of the same
+  spelling, so a row keyed on it cannot say which event it means, and strict validation refuses it. The source is
+  Hatzikotoulas 2025, whose Supplementary Table 3 names the signal 12:108117303_G_GA on build GRCh37. On build
+  GRCh37 the reference at 12:108117303 reads G, and the same flanking sequence sits on build GRCh38 at
+  12:107723526, where the reference also reads G (checked against the genome, 2026-12-22), so the row is written
+  as 12:107723526 G to GA.
 tier:
   value: B
   cites:

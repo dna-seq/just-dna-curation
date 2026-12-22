@@ -1,4 +1,3 @@
-rsid: rs77651711
 gene: RABGAP1L
 group: back_pain_lead
 trait: chronic_back_pain
@@ -11,7 +10,12 @@ verdict_reason: >-
   (pmid-39934103#q34). Tier B: it is a lead of this study, significant by the study's own threshold, and it is not
   among the variants that replicated in the paper's independent replication sample (pmid-39934103#q6). No weight.
   Gene: RABGAP1L, the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about
-  cause.
+  cause. The row is named on its position, not on the rs number rs77651711: that number covers more than one event
+  at this place, an insertion and a deletion of the same spelling, so a row keyed on it cannot say which event it
+  means, and strict validation refuses it. The source is Stanaway 2025, whose Supplementary Data 13 prints both
+  builds and spells the event 1:174542897:C:CA. On build GRCh37 the reference at 1:174542897 reads C, and the same
+  flanking sequence sits on build GRCh38 at 1:174573759, where the reference also reads C (checked against the
+  genome, 2026-12-22), so the row is written as 1:174573759 C to CA.
 tier:
   value: B
   cites:
