@@ -34,6 +34,9 @@ traits:
                                           # EFO_0006941 is the measurement of grip strength rather than the
                                           # condition of gripping weakly, which is what the study counted;
                                           # Jones 2021
+  frailty_index: EFO_0009885              # frailty measurement (EFO), searched in OLS4 2026-12-22: the study's
+                                          # trait is a count of health problems a person has, not a diagnosis,
+                                          # so the measurement term fits where HP_0033675 would not; Atkins 2021
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -93,6 +96,10 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "A weak grip in later life"
     source: "Jones 2021, PMID 33510174, Table 1 (the fifteen lead variants, one per place)"
+  frailty_lead:
+    method: gwas-lead
+    category: "How many health problems add up with age"
+    source: "Atkins 2021, PMID 34431594, Table 2 (the fourteen places found in both samples together)"
   dupuytren_lead:
     method: gwas-lead
     category: "Dupuytren's disease: fingers that slowly curl into the palm"
@@ -114,7 +121,7 @@ weight_scales:
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
              migraine_lead, carpal_tunnel_lead, dupuytren_lead, fracture_any_lead,
              forearm_fracture_lead, multisite_pain_lead, trigger_finger_lead,
-             muscle_weakness_lead]
+             muscle_weakness_lead, frailty_lead]
 
 significance:
   significant: 5.0e-8
@@ -169,5 +176,7 @@ heritability:
   - {trait: "a finger that catches or locks", kind: "snp", value: "0.008", cites: ["pmid-36043126#q1"], groups: [trigger_finger_lead], note: "about 0.8 % of the differences between people in whether they get trigger finger, from common variants in 2,908 people with it and 436,579 without it (Patel 2022, standard error 0.1 %). That is small: it is the share common variants explain, and no twin study of this condition was found"}
   - {trait: "a weak grip in later life", kind: "snp", value: "0.044", cites: ["pmid-33510174#q6"], groups: [muscle_weakness_lead], note: "4.4 % of the differences between people aged 60 and over in whether they grip weakly, from common spots in 256,523 people (Jones 2021, standard error 0.3 %). The share common spots explain, not everything inherited"}
   - {trait: "grip strength", kind: "twin", value: "0.48-0.55", cites: ["pmid-33510174#q1"], groups: [muscle_weakness_lead], note: "48 % to 55 % in 1,757 male twin pairs aged 45 to 96, for grip strength measured as a number rather than for gripping weakly, which is what this section reports. Jones 2021 quotes the figure from earlier work and says the two are not the same thing; it is given here as the nearest measure, never as a stand-in"}
+  - {trait: "how many health problems add up with age", kind: "snp", value: "0.11", cites: ["pmid-34431594#q2"], groups: [frailty_lead], note: "11 % of the differences between people in the frailty index, from common spots in 175,226 people (Atkins 2021, standard error 0.5 %). The share common spots explain, not everything inherited"}
+  - {trait: "how many health problems add up with age", kind: "family", value: "0.30-0.45", cites: ["pmid-34431594#q1"], groups: [frailty_lead], note: "30 % to 45 % of the differences, from family and twin work that Atkins 2021 quotes rather than measures. Everything inherited, which is three to four times what the common spots above account for"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

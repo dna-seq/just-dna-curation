@@ -454,4 +454,26 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   the same neighbourhood and keeps its own row.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
 
-Still unwritten for this module: hip fracture, frailty, falls.
+## How many health problems add up with age, written 2026-12-22
+
+- **The source is Atkins 2021 (PMID 34431594), Table 2**, which the cached full text carries whole. The study
+  counted how many of 49 health problems each person had and scanned the genome against that count in 164,610
+  people of the UK Biobank aged 60 to 70 and 10,616 Swedish twins.
+- **The larger study was not used, and the reason is the reader.** Mak 2025 has 53 places and replicates them,
+  but its measure is built from how a hospital coded someone's admissions, which a reader cannot see in
+  themselves. The module settled this on 2026-12-20; D28 reserves a changed trait definition for Anton, and
+  this is that shape, so nothing was swapped quietly.
+- **Fourteen rows**, the places Table 2 lists under the pooled analysis. The variants it lists for the UK
+  Biobank alone are not rows.
+- **Every row is tier B**: the Swedish twins sit inside the pooled analysis rather than being held back to
+  confirm it.
+- **Each row carries two numbers, and gives the reader the second.** The scan ran on the index after it was
+  stretched into a normal distribution, which no reader can picture, so each conclusion gives the same table's
+  effect on the untouched count, in deficits out of 49 in the British half.
+- **Three of the fourteen pointed opposite ways in the two samples**, which the table records in its direction
+  column; each of those three rows says so in its own words.
+- **Heritability**: common spots explain 11 %, while family and twin work puts everything inherited between
+  30 % and 45 %, three to four times as much.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Still unwritten for this module: hip fracture, falls.

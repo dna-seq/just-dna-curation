@@ -1,0 +1,96 @@
+rsid: rs2071207
+gene: SEMA3F-AS1
+group: frailty_lead
+trait: frailty_index
+verdict: added
+verdict_reason: >-
+  A genome-wide significant lead of Atkins 2021 for the frailty index, Table 2 (pmid-34431594#q10): the table
+  prints T as the effect allele at frequency 0.52, a change of 0.019 in the index after it was stretched into a
+  normal distribution, P 1.5e-08, in 164,610 people of the UK Biobank and 10,616 Swedish twins (pmid-34431594#q3).
+  On the untouched index, counted in deficits out of 49 in the British half, the same copy moves the count by
+  0.069 (pmid-34431594#q10). Both samples pointed the same way. Tier B: the Swedish twins are inside the pooled
+  analysis rather than a sample held back to confirm it, so nothing here has been shown twice (pmid-34431594#q5).
+  No weight. Gene: SEMA3F-AS1, a label and not a claim about cause. Everyone studied was of European descent
+  (pmid-34431594#q3).
+tier:
+  value: B
+  cites:
+  - pmid-34431594#q10
+  - pmid-34431594#q5
+effect:
+  effect_allele: T
+  effect_size: 0.019
+  effect_measure: beta
+  effect_unit: >-
+    change in the frailty index per copy of the effect allele, the index first stretched into a
+    normal distribution
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-34431594#q10
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Frailty: 2 T (higher)'
+  conclusion: >-
+    At this spot in or beside the SEMA3F-AS1 gene you carry two copies of T. Frailty here is a count: how many of 49
+    health problems a person has, from aches and poor sleep to diagnosed illnesses. A higher count goes with being
+    slower, weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people of the UK
+    Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems (P =
+    1.5e-08). In the British half, each copy of T went with about 0.07 of one extra health problem out of the 49
+    counted, more. T is on about 52 % of chromosomes in the study. Everyone studied was of European descent, most of
+    them between 60 and 70, so the figure belongs to older European people. What a person does, what they have had,
+    and where they live shape this count far more than any one spot, and dozens of spots like this one each add a
+    very little.
+- genotype: C/T
+  state: risk
+  phenotype: 'Frailty: 1 T (higher)'
+  conclusion: >-
+    At this spot in or beside the SEMA3F-AS1 gene you carry one copy of T and one of C. Frailty here is a count: how
+    many of 49 health problems a person has, from aches and poor sleep to diagnosed illnesses. A higher count goes
+    with being slower, weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people
+    of the UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems
+    (P = 1.5e-08). In the British half, each copy of T went with about 0.07 of one extra health problem out of the
+    49 counted, more. T is on about 52 % of chromosomes in the study. Everyone studied was of European descent, most
+    of them between 60 and 70, so the figure belongs to older European people. What a person does, what they have
+    had, and where they live shape this count far more than any one spot, and dozens of spots like this one each add
+    a very little.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Frailty: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the SEMA3F-AS1 gene you carry two copies of C, and none of the T version this study
+    measured. Frailty here is a count: how many of 49 health problems a person has, from aches and poor sleep to
+    diagnosed illnesses. A higher count goes with being slower, weaker and more likely to fall ill or be admitted to
+    hospital. In a study of 164,610 people of the UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went
+    with a higher count of health problems (P = 1.5e-08). In the British half, each copy of T went with about 0.07
+    of one extra health problem out of the 49 counted, more. T is on about 52 % of chromosomes in the study. You
+    carry none of that version, so nothing is added or taken away here. Everyone studied was of European descent,
+    most of them between 60 and 70, so the figure belongs to older European people. What a person does, what they
+    have had, and where they live shape this count far more than any one spot, and dozens of spots like this one
+    each add a very little.
+studies:
+- note: pmid-34431594
+  quote: q10
+  role: anchor
+  trait: frailty_index
+  population: >-
+    164,610 people of the UK Biobank aged 60 to 70 and 10,616 Swedish twins aged 41 to 87
+  ancestry:
+  - EUR
+  p_value: '1.5e-08'
+  p_value_num: 1.5e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.019
+  effect_measure: beta
+  effect_unit: >-
+    change in the frailty index per copy of the effect allele, the index first stretched into a
+    normal distribution
+  study_design: gwas
+  statistical_test: >-
+    fixed-effect meta-analysis of the UK Biobank and TwinGene scans; Table 2
+  sample_size: 175226
+  sample_unit: individuals
+  curator: claude-opus-5
