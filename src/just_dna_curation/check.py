@@ -1036,6 +1036,11 @@ def _panel_table(folder: Path, name: str) -> Path | None:
 
 HERITABILITY_HEADING = "## How heritable is it"
 NOT_FOUND = "not yet found"
+# A section that reads a tested pair of gene versions in one person has no population figure to find: how much a
+# trait varies across a population is a question that does not apply there, and telling a reader it was "not yet
+# found" invites them to wonder who should look (the curator, 2026-12-22, of clopidogrel and fluvastatin).
+NOT_APPLICABLE = "not applicable"
+NO_FIGURE = (NOT_FOUND, NOT_APPLICABLE)
 
 
 def _table_rows(text: str) -> list[list[str]] | None:
@@ -1118,9 +1123,10 @@ def check_heritability_table(folder: Path, module: str, vocab: Vocab, raw: dict)
                 out.append(Finding(Kind.RULE, module, readme, section,
                                    f"vocab.yaml gives {h.get('trait')} {h.get('value')} ({h.get('kind')}) and the "
                                    f"row states no share within rounding of {', '.join(f'{f:g}' for f in missing)} %"))
-        if not wanted and group in vocab.heritability_unknown and NOT_FOUND not in said.lower():
+        if not wanted and group in vocab.heritability_unknown and not any(m in said.lower() for m in NO_FIGURE):
             out.append(Finding(Kind.RULE, module, readme, section,
-                               f"vocab.yaml has no figure for {group} and the row does not say {NOT_FOUND!r}"))
+                               f"vocab.yaml has no figure for {group} and the row says neither {NOT_FOUND!r} nor "
+                               f"{NOT_APPLICABLE!r}"))
         out.append(Finding(Kind.ROW, module, readme, section))
     for section in sorted(set(by_section) - set(named.values())):
         out.append(Finding(Kind.RULE, module, readme, section,

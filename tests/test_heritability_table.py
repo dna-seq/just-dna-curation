@@ -95,7 +95,19 @@ def test_a_section_the_vocabulary_gives_no_figure_must_say_so(folder: Path) -> N
     row = next(ln for ln in section_text(folder).splitlines() if ln.startswith(f"| {section} "))
     edit_section(folder, row, row.replace("not yet found", "about 50 %"))
     bad = dict(failures(folder))
-    assert "does not say 'not yet found'" in bad[section]
+    assert "says neither 'not yet found' nor 'not applicable'" in bad[section]
+
+
+def test_a_section_whose_question_does_not_apply_may_say_not_applicable(folder: Path) -> None:
+    """A section reading one person's tested pair of gene versions has no population figure to find, so the row
+    says the question does not apply rather than that nobody has looked yet (the curator, 2026-12-22)."""
+    v = yaml.safe_load((folder / "vocab.yaml").read_text())
+    section = v["groups"]["keratoconus_lead"]["category"]
+    row = next(ln for ln in section_text(folder).splitlines() if ln.startswith(f"| {section} "))
+    edit_section(folder, row, row.replace("not yet found", "not applicable"))
+    assert "not yet found" not in next(
+        ln for ln in section_text(folder).splitlines() if ln.startswith(f"| {section} "))
+    assert failures(folder) == []
 
 
 def test_a_rounded_share_is_accepted(folder: Path) -> None:

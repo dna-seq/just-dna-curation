@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-22
 
+- The heritability check now accepts "not applicable" beside "not yet found". A section that reads the pair of gene
+  versions one person carries has no population figure to find, so the old wording told a reader something was
+  missing and invited them to wonder who should look. The curator raised it on clopidogrel and fluvastatin. Statin
+  response also gained the fluvastatin row its table never had, and both drug READMEs say what the marker means.
+  The new test fails against the old condition.
+
 - Four heritability rows filled from the curator's new figures, in skin and looks and in gut, liver and teeth. Eye
   colour reads 74 % from twin families; tooth decay reads 49.1 % to 62.7 % from Swedish twins, with under 2 % of it
   seen by the known spots; primary biliary cholangitis gains the 21 % that common spots explain, beside the 63 % of

@@ -26,7 +26,7 @@ One row per report section. **Genes overall** (twin or family studies) says how 
 comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. When that
 share is low, most of what genes do for that trait lies outside spots like these. Both figures describe differences across a
 population: neither says how much one spot, or this module, tells about one person. "Not yet found" means no published
-figure has been read yet for that exact measure; a figure for a related measure is labelled "related:" and never stands in for it. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
+figure has been read yet for that exact measure; a figure for a related measure is labelled "related:" and never stands in for it. "Not applicable" means the question does not apply to that section, because it reads the pair of gene versions you carry rather than comparing people with each other. Each figure is for the section's own trait. A few spots in a section also carry a study of another trait,
 because they lead two traits at once; that other trait's figure is in its own section or module, never this one. Where a
 section holds rows of more than one trait, its row names each.
 
@@ -34,6 +34,7 @@ section holds rows of more than one trait, its row names each.
 |---|---|---|---|
 | Muscle symptoms on a statin | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for muscle symptoms on a statin |
 | Statin blood levels | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for statin blood levels |
+| Fluvastatin: how quickly your body clears it | not applicable | not applicable | This section reads the two gene versions you carry and says what they do. It does not compare people with each other, which is what a heritability figure measures |
 | LDL lowering on a statin, research findings | about 12 % (family studies, first-degree relatives who both took a statin; uncertain, standard error 0.086, not significant) | not yet found | Uncertain |
 
 For LDL lowering, most of the difference between people comes from other things: the statin and its dose, other
