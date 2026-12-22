@@ -11,6 +11,11 @@ Newest first.
   of the planned list into curation with 113 rows on blood pressure. Mood and habits and cancer risk now have their
   sources queued, 15 papers and 10.
 
+- The lead now hears Anton in `#just-dna-lite` as well as its own channel. He wrote to this seat in that channel's
+  paper topic and nothing woke it; the desk's secretary had to say so, and the message cannot be read from here at
+  all, since a channel the seat does not follow leaves nothing in its ledger. One word in the seat table fixes the
+  hearing. The reading is a gap in the kit, and is filed.
+
 - Anton amended it an hour later: the readability rules bind everywhere, chat, board and reports alike, and what
   the reports need beyond them is a written rendering rule for each screen size, the cohort report first because
   its tables are widest. He also asked that cohort reports be run for the new modules. Both went to just-dna-lite,
