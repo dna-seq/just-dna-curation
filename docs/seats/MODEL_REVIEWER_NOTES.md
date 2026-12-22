@@ -6,7 +6,9 @@ Eyes and ears 0.3.0 production download matches all five reviewed tables byte fo
 
 Held the December 21 Lipids 3.0.7, VO2max 3.0.2 and Coronary 2.4.3 pairs. First visible variant tables measured 1,053–1,110 px in Chromium at 360 and 390 px. Requested current pairs and manifests including Bodybuilding 2.0.2 from Lite (654038453, reply by 21:25 UTC). Bodybuilding has 711 lean-mass genotype rows for 237 sites. Check the first view and all controls on each new pair. Continue through pending messages.
 
-Idle wake failure recurred for 45 hours. Secretary and tooling notified (654037877, reply by 21:20 UTC). Seat retained, idle wake recovery unverified.
+Idle wake failure recurred for 45 hours. Secretary and tooling notified (654037877, reply by 21:20 UTC). Seat retained. Both December 20 and December 22 follow-up wakes were queued during a manual turn. Secretary confirmed escalation to tooling in 654039040. Idle delivery remains unverified.
+
+Correction to the toolchain history below. The five stored attestations for Eyes and ears 0.3.0, Bodybuilding 2.0.2, Lipids 3.0.7, VO2max 3.0.2 and Coronary 2.4.3 identify enricher 0.11.0. The compiler version at the registry remains unknown. Compare producing server versions, the new attestation and digest before counting a rebuild against D27.
 
 ## 21 December · Eyes and ears 0.3.0 cleared
 

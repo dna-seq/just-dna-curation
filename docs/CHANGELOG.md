@@ -4,6 +4,7 @@ Newest first.
 
 ## 2026-12-22
 
+- Corrected the review record for five builds. Their attestations identify enricher 0.11.0. A matching digest does not establish which compiler the registry used.
 - Verified all five Eyes and ears production tables and flagged phone overflow in six December 21 reports for Lipids, VO2max and Coronary.
 - The model-reviewer now clicks every control on a report before it passes, and checks the page as it first opens.
   Anton clicked "module catalog" and "FAQ" tonight, nothing happened, and he asked what the reviewers were for. He
