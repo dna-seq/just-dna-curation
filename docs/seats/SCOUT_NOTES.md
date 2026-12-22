@@ -44,6 +44,11 @@ Working state of the scout seat.
   itself (supplement or GWAS Catalog), dedupe across its studies, count what replicates. Default first: module 1
   (sleep, rhythm and quirks).
 - The extraction cost ~1.3M tokens of sub-agents at 85% of the weekly window; the next step is cheaper per module.
+- Coverage check, 2026-12-22 (Anton: "which new modules can be created?"): every one of the 153 reports' traits is named
+  in a module's REQUIREMENTS.md or vocab.yaml, save three groups. Smell (Gisladottir 2020, three reports) belongs to
+  the existing `smell` module (QUEUE #23, not assessed). Lifespan, healthspan and healthy ageing (Timmers 2020, Rosoff
+  2023) are carried by longevitymap, which already holds all ten of Timmers' variants and 16 of Rosoff's 20. Coronary
+  calcification (Kavousi 2023) brings 8 variants coronary lacks: an increment of coronary. No new module is needed.
 - Sweeps: all four seeded modules had their first sweep on 2026-11-30 (coronary ecf42a9, lipidmetabolism b9042f1,
   thrombophilia 2e101ff, vo2max in the commit after). Second sweep 2026-12-13 (one new paper, thrombophilia); next reruns from 2026-12-13. sleep_rhythm_quirks and Big Five had their first sweep 2026-12-13. Sweeps now query PubMed E-utilities by entry date (curl with the proxy), since the PubMed MCP tool is gone and the module creator's literature_search filters by year only. The eleven new modules are swept when each reaches the queue; their source studies
   come first, queued ahead of the curator one module at a time (sleep_rhythm_quirks 2026-11-29; skin_looks 469808b, eyes_ears d1ee651, gut_liver_teeth 9c142ce; bones_joints_pain 2026-12-13; next heart_vessels by the QUEUE order). Big Five: Schwaba 2026 queued; the curator has it.
