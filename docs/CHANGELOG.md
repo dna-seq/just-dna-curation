@@ -4,6 +4,16 @@ Newest first.
 
 ## 2026-12-22
 
+- RM30 opened on two faults in `curate check alleles`, and the first matters more than the work that found it. The
+  check did not pass on statin_response before tonight, it crashed: our Ensembl cache is shared, another tool keeps
+  a whole answer under the same file name, 66 of that module's 113 records were of that shape, and the check died
+  on a missing key. Every claim that the module's alleles had been checked against the genome was therefore empty,
+  and the failure read as a bad day rather than as a silent gap. The module seat has fixed the reading; what is
+  open is the trap, a cache file name no other tool writes to. The second fault: a filled reference base at the two
+  CYP2C9 deletion anchors is reported as contradicted, because one base is held against the first allele of an
+  indel record. Those lines are unknown until the comparison knows an indel, since a wrong failure teaches people
+  to ignore failures.
+
 - Bones and joints reports every condition its sources allow: pain in several places at once, breaking a bone in
   the forearm, a finger that catches or locks, a weak grip in later life, how many health problems add up with
   age, and breaking a hip. The README carries each one's trait entry and heritability row, and says why its
