@@ -1,13 +1,13 @@
 # Bones, joints and pain, version 0.1.0
 
-A module about painful joints, long-lasting back pain and migraine. Each row says which version of a DNA spot
+A module about painful joints, long-lasting back pain, migraine and a squeezed nerve at the wrist. Each row says which version of a DNA spot
 went, on average, with higher or lower odds of a condition among the participants of a large study, and how
 strong the evidence for that is. **Every effect here is small.** The strongest osteoarthritis spot changes the
 odds by about a fifth, and nothing in this module predicts whether a person will get any of these conditions.
 Not a diagnosis. Weight, activity, injuries and age matter far more than any spot listed here.
 
-This is the module's first release. It reports three conditions out of the twelve its plan plans to cover; the
-rest are being curated and will arrive in later versions.
+This is the module's first release. It reports four conditions of the twelve its plan covers; the rest are being
+curated and will arrive in later versions.
 
 Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -28,6 +28,10 @@ section per entry.
 - **Long-lasting back pain:** back pain that has lasted three months or more. The rows come from a study of more
   than a million United States veterans, of whom 119,100 had such pain. Back pain has many causes, most of them
   nothing to do with genes, and a doctor assesses new or worsening pain.
+- **Carpal tunnel syndrome: a squeezed nerve at the wrist:** pressure on the nerve that passes through a narrow
+  channel in the wrist, causing numbness, tingling and pain in the hand, often worst at night. The rows come from a
+  study across Iceland, the United Kingdom, Denmark and Finland, in which 48,843 people had the condition. Repetitive
+  hand work, pregnancy, diabetes and thyroid disease all raise the risk, and a doctor assesses numbness that persists.
 - **Migraine headaches:** recurring headaches, often on one side and often with sickness or a dislike of light.
   Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
   873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
@@ -48,6 +52,7 @@ one person. "Not yet found" means no published figure has been read yet for that
 | Osteoarthritis of the knee | 28 to 48 % (the same twins, knees read from X-rays; point estimate 37 %, the range is its confidence interval) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Long-lasting back pain | not yet found | 6.6 to 9.3 % (liability scale; 9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study) | Low |
 | Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (liability scale, assuming migraine affects 16 % of people) | Moderate overall, and common spots see about a tenth of it |
+| Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (liability scale, measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark) | Moderate overall, and common spots see a good part of it |
 
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
@@ -55,7 +60,7 @@ comparable with each other.
 
 ## What changed in 0.1.0
 
-The first release: 496 variants in five sections, from three source studies.
+The first release: 547 variants in six sections, from four source studies.
 
 ## How the rows were chosen, for anyone checking the module's work
 
