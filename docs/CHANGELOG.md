@@ -4,6 +4,17 @@ Newest first.
 
 ## 2026-12-22
 
+- The model-reviewer now clicks every control on a report before it passes, and checks the page as it first opens.
+  Anton clicked "module catalog" and "FAQ" tonight, nothing happened, and he asked what the reviewers were for. He
+  was right. Every check in that brief reads a page, so a control that does nothing passed all of them. The hole
+  was in what the lead asked for, not in a brief being ignored, and the fix says so. A dead control now holds the
+  report; one that cannot be exercised here is unknown and never a pass. The same list gained the phone widths,
+  360 and 390 px, which until now lived only in a message.
+
+  Neither of the two files built this evening carries the words "Module catalog" or "FAQ" anywhere in its markup,
+  so what he clicked is in the application he cloned, not in those reports. Told to him and to just-dna-lite, to
+  save a hunt in the wrong file.
+
 - The question of whether `weighting.scale` and `weighting.method` reach a reader is answered, and the answer is no.
   Those two fields have no heading and no visible place on a page, so they could not be marked as written for a
   curator and had to be measured against a rendered report instead. Reading both comparisons built this evening, the

@@ -140,7 +140,11 @@ its outcome.
    codes.
 6. **Bars:** both ends labelled with the row closed, the sign beside its word, no bar without a measured
    per-copy size (Anton, eye colour, 2026-12-14).
-7. **Width:** every table fits at 1366, 1500 and 1920 px in Chromium, nothing clipped (Big Five 3.2.6).
+7. **Width, desktop and phone:** every table fits at 1366, 1500 and 1920 px in Chromium, nothing clipped (Big
+   Five 3.2.6), **and at 360 and 390 px no table needs a sideways drag** (Anton, 2026-12-22: "html reports must
+   have a way to be read on phone as well"). just-dna-lite's rule for each screen size is `docs/REPORT_LAYOUT.md`
+   in their repository: on a phone every table becomes a card per row. A table that drags sideways is a failure
+   against that page, so name the table and the width and the lead takes it to them.
 8. **Every column of the shared standard** in docs/FORMATS.md, Phenotype included, or the module's
    REQUIREMENTS.md says why not (Sleep without Phenotype).
 9. **Labels you post are what they count.** A column in your own audit says what it measures ("Wrong-paper
@@ -152,6 +156,16 @@ its outcome.
     about evidence against all rows, including mixed traits. Give the curator the failed heading and a replacement.
     After renaming, verify the title, introduction and heritability label together in the HTML.
 11. **The board link:** once a pair is shared, mention the lead so the board's link moves the same hour.
+12. **Click every control; reading is not reviewing.** Anton, 2026-12-22, after "module catalog" and "FAQ" did
+    nothing: "Why the fuck you had reviwers if you could not find this basic issue?" He was right, and the hole
+    was in what the lead asked for, not in this brief being ignored: every check above reads a page, so a control
+    that does nothing passed them all. So before a report passes, click every tab, link, button, disclosure and
+    filter, including those inside a collapsed section you must open first. A control that does nothing, leads
+    nowhere or lands on an empty panel is a failure: name it, say what you expected and what happened, and hold
+    the report. **Check the page as it first opens, before touching anything**: Anton found the no-selection view
+    empty the same evening, where it used to carry an infographic telling him where he stands. A control you
+    cannot exercise in the environment you have is unknown and never a pass: say which ones and why, and the lead
+    gets you what you need.
 
 ## Feedback and reset
 
