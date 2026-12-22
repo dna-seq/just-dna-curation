@@ -1,0 +1,93 @@
+rsid: rs7624084
+gene: ZBTB38
+group: muscle_weakness_lead
+trait: muscle_weakness
+verdict: added
+verdict_reason: >-
+  A genome-wide significant lead of Jones 2021 for a weak grip in later life, Table 1 (pmid-33510174#q19): the
+  table prints T as the effect allele at frequency 0.56, odds ratio 1.044, P 8.5e-9, in 22 groups of people aged
+  60 and over pooled together, 256,523 in all, of whom 48,596 gripped weakly (pmid-33510174#q3). Tier B: this is
+  one pooled analysis with no separate sample to confirm it, and twelve of its fifteen places had not been
+  reported before, so nothing here has been shown twice (pmid-33510174#q5). No weight. Gene: ZBTB38, the nearest
+  gene as the table names it, a label and not a claim about cause. Everyone studied was of European ancestry and
+  aged 60 or over (pmid-33510174#q4).
+tier:
+  value: B
+  cites:
+  - pmid-33510174#q19
+  - pmid-33510174#q5
+effect:
+  effect_allele: T
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-33510174#q19
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Weak grip: 2 T (1.044×/copy)'
+  conclusion: >-
+    At this spot in or beside the ZBTB38 gene you carry two copies of T. A weak grip in later life means the hand
+    squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors read it
+    as a sign that muscle has been lost with age, and it goes with poorer health later on. In a pooled study of
+    256,523 people aged 60 and over, 48,596 of whom gripped weakly, each copy of T went with 1.044 times the odds of
+    gripping weakly (P = 8.5e-9). That is about 4.4 % higher odds per copy. T is on about 56 % of chromosomes in the
+    study. Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently in
+    younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more
+    than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
+- genotype: C/T
+  state: risk
+  phenotype: 'Weak grip: 1 T (1.044×/copy)'
+  conclusion: >-
+    At this spot in or beside the ZBTB38 gene you carry one copy of T and one of C. A weak grip in later life means
+    the hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman.
+    Doctors read it as a sign that muscle has been lost with age, and it goes with poorer health later on. In a
+    pooled study of 256,523 people aged 60 and over, 48,596 of whom gripped weakly, each copy of T went with 1.044
+    times the odds of gripping weakly (P = 8.5e-9). That is about 4.4 % higher odds per copy. T is on about 56 % of
+    chromosomes in the study. Everyone studied was of European ancestry and aged 60 or over, so the figure may read
+    differently in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on
+    this far more than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can
+    do.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Weak grip: 0 T copies'
+  conclusion: >-
+    At this spot in or beside the ZBTB38 gene you carry two copies of C, and none of the T version this study
+    measured. A weak grip in later life means the hand squeezes with less force than a set mark, under 30 kilograms
+    for a man and under 20 for a woman. Doctors read it as a sign that muscle has been lost with age, and it goes
+    with poorer health later on. In a pooled study of 256,523 people aged 60 and over, 48,596 of whom gripped
+    weakly, each copy of T went with 1.044 times the odds of gripping weakly (P = 8.5e-9). That is about 4.4 %
+    higher odds per copy. T is on about 56 % of chromosomes in the study. You carry none of that version, so nothing
+    is added or taken away here. Everyone studied was of European ancestry and aged 60 or over, so the figure may
+    read differently in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear
+    on this far more than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file
+    can do.
+studies:
+- note: pmid-33510174
+  quote: q19
+  role: anchor
+  trait: muscle_weakness
+  population: >-
+    256,523 people aged 60 and over from 22 groups, 48,596 of whom gripped weakly
+  ancestry:
+  - EUR
+  p_value: '8.5e-9'
+  p_value_num: 8.5e-9
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.044
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    fixed-effects meta-analysis of 22 cohorts; Table 1, the lead variant of each place
+  sample_size: 256523
+  sample_unit: individuals
+  n_cases: 48596
+  curator: claude-opus-5

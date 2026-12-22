@@ -12,6 +12,7 @@ verdict_reason: >-
   scans that reported many of these loci are inside it, so nothing here is replicated independently
   (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or beside, as Ensembl names it, a label and
   not a claim about cause.
+  This spot is also a lead for a weak grip in later life in Jones 2021 (pmid-33510174#q20), where C goes with 1.182 times the odds of gripping weakly per copy (P 1.2e-8) in 256,523 people aged 60 and over; the module keeps one row per variant and this trait has the smaller p-value, so that finding is recorded here rather than in the muscle section.
 tier:
   value: B
   cites:
@@ -77,6 +78,9 @@ genotypes:
     develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than any one
     spot, and hundreds of spots like this one each add a little.
 flags:
+- token: 'locus_overlap: muscle_weakness'
+  cites:
+  - pmid-33510174#q20
 - token: scope_lead
   cites:
   - pmid-40205036#q457
@@ -141,4 +145,27 @@ studies:
   sample_size: 1806671
   sample_unit: individuals
   n_cases: 477516
+  curator: claude-opus-5
+- note: pmid-33510174
+  quote: q20
+  role: other
+  trait: muscle_weakness
+  population: >-
+    256,523 people aged 60 and over from 22 groups, 48,596 of whom gripped weakly
+  ancestry:
+  - EUR
+  p_value: '1.2e-8'
+  p_value_num: 1.2e-8
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.182
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    fixed-effects meta-analysis of 22 cohorts; Table 1, the lead variant of each place
+  sample_size: 256523
+  sample_unit: individuals
+  n_cases: 48596
   curator: claude-opus-5

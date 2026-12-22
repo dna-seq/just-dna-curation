@@ -12,6 +12,7 @@ verdict_reason: >-
   nothing here is replicated independently (pmid-40205036#q12). No weight. Gene: the gene the variant sits in or
   beside, as Ensembl names it, a label and not a claim about cause.
   This spot is also one of the 87 locus leads for chronic back pain in Stanaway 2025 (pmid-39934103#q49), where T goes with 1.075 times the odds per copy (P 2.551e-20); the module keeps one row per variant, so that finding is recorded here, on this row, rather than in the back pain section.
+  This spot is also a lead for a weak grip in later life in Jones 2021 (pmid-33510174#q13), where T goes with 1.094 times the odds of gripping weakly per copy (P 7.4e-11) in 256,523 people aged 60 and over; the module keeps one row per variant and this trait has the smaller p-value, so that finding is recorded here rather than in the muscle section.
 tier:
   value: B
   cites:
@@ -74,6 +75,9 @@ genotypes:
     in any joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
     spots like this one each add a little.
 flags:
+- token: 'locus_overlap: muscle_weakness'
+  cites:
+  - pmid-33510174#q13
 - token: 'locus_overlap: chronic_back_pain'
   cites:
   - pmid-39934103#q49
@@ -164,4 +168,27 @@ studies:
   sample_size: 1155706
   sample_unit: individuals
   n_cases: 164592
+  curator: claude-opus-5
+- note: pmid-33510174
+  quote: q13
+  role: other
+  trait: muscle_weakness
+  population: >-
+    256,523 people aged 60 and over from 22 groups, 48,596 of whom gripped weakly
+  ancestry:
+  - EUR
+  p_value: '7.4e-11'
+  p_value_num: 7.4e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.094
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    fixed-effects meta-analysis of 22 cohorts; Table 1, the lead variant of each place
+  sample_size: 256523
+  sample_unit: individuals
+  n_cases: 48596
   curator: claude-opus-5

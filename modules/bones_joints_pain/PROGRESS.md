@@ -431,4 +431,27 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   normalises that dot; told to the lead, who owns the checker.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
 
-Still unwritten for this module: hip fracture, muscle weakness, frailty, falls.
+## A weak grip in later life, written 2026-12-22
+
+- **The source is Jones 2021 (PMID 33510174), Table 1**, which the cached full text carries whole: fifteen lead
+  variants with both letters, the frequency, the odds and the probability. The study pooled 22 groups of people
+  aged 60 and over, 256,523 in all, and counted who gripped under 30 kilograms as a man or under 20 as a woman.
+- **Thirteen new rows, and two findings carried onto rows this module already had.** rs13107325 stands under
+  osteoarthritis in any joint and rs79723785 under hip osteoarthritis, both with far smaller probabilities
+  there, so under the module's rule each keeps its one row, carries the Jones study as a further finding and
+  gains a `locus_overlap: muscle_weakness` flag.
+- **Every row is tier B.** One pooled analysis, no separate sample to confirm it, and twelve of the fifteen
+  places were new, so nothing here has been shown twice.
+- **The study counts its own cases twice**: 48,596 in the summary and beside Table 1, 46,596 in the results
+  section, both called 18.9 % of 256,523. The rows report 48,596, which agrees with the share; the note holds
+  both.
+- **Weakness is not strength.** Twelve of these fifteen places were missed by earlier studies of grip strength
+  measured as a number across all ages, and the paper says plainly that the two are different. The heritability
+  rows say the same: 4.4 % from common spots for gripping weakly, against a twin figure of 48 % to 55 % that
+  belongs to strength as a number and is named as the nearest measure, never as a stand-in.
+- **rs8061064 carries `strand_unconfirmed`**: A and T read the same either way round at a frequency near half.
+  It sits in FTO, about 3,700 bases from the trigger finger lead rs10521304, which is a different variant of
+  the same neighbourhood and keeps its own row.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Still unwritten for this module: hip fracture, frailty, falls.

@@ -93,6 +93,11 @@ the larger common effects; its rows are checked for it).
 
 ## Settled while curating
 
+- **A heritability figure for a near-neighbour measure is named as that, never as the section's own.** Jones
+  2021 reports 4.4 % from common spots for gripping weakly and quotes 48 % to 55 % from twins for grip strength
+  as a number, and says the two are different things. The vocabulary carries both, the twin figure under its own
+  trait name with the difference written out. Settled 2026-12-22 while writing the muscle weakness section.
+
 - **Where a paper's two tables point opposite ways about one variant, the row reports the discovery figure and
   is not called replicated.** Patel 2022 gives the Finnish odds for rs4244811 as 0.90 against a discovery figure
   of 1.17 in one table, and marks the same variant as moving the same way in both samples in the next. Neither
