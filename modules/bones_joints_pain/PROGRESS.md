@@ -490,4 +490,29 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   effect on falling in a form that can be oriented, that finding goes onto that row.
 - **No falling section, no heritability entry**, and the vocabulary is untouched.
 
-Still unwritten for this module: hip fracture, which waits on a supplement no route has served yet.
+## Breaking a hip, written 2026-12-22
+
+- **The supplement came down at last, and the route is worth keeping.** `mmc1.pdf` had defeated the article
+  page, the literature tools, a headless browser and Europe PMC's supplementary-files service, which answered
+  429 and then 500. Crossref holds the publisher's own identifier for the article, and with it the file sits at
+  `https://ars.els-cdn.com/content/image/1-s2.0-<identifier>-mmc1.pdf`. That is the step that worked, and it is
+  in the curator notes.
+- **The supplement was needed for one column.** Table 1 of the paper prints each signal's effect allele and its
+  odds; Table S5 prints the other letter of the pair, without which a row cannot tell a reader what their own
+  pair means.
+- **Two rows, and three findings carried onto rows this module already had.** rs35339719 near REST and
+  rs4142680 in HOXC8 are new; rs429358 keeps its row under osteoarthritis and rs11088458 and rs62028332 theirs
+  under breaking a forearm, each with a `locus_overlap: hip_fracture` flag and the Nethander study on it.
+- **Every row is tier B.** The five biobanks are pooled with nothing held back, and the authors write that
+  their findings still need to be replicated in cohorts they did not use. The analysis that drops the Finnish
+  cohort is the same people minus one group, not a replication, and the rows say so.
+- **One of the five signals is about falling rather than bone**, the APOE one, which the paper states and which
+  is why it sits beside bone biology rather than inside it.
+- **The chromosome 12 signal rests on fewer people**, 509,569 with 8,401 broken hips against 735,354 with
+  11,516 for the other four, because two biobanks had no result for it. Its row says so.
+- **Heritability comes from Michaelsson 2005**: 48 % for the hip alone, falling steeply with age, from 68 %
+  before 69 to 3 % after 79.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Nothing is left unwritten for this module. Hip fracture was the last planned trait, and falling was read and
+left out with its reason above.

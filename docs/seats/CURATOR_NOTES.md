@@ -82,6 +82,20 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   rsid that becomes a row shows as a gap, so drop it from the list.
 - Generator scripts for Big Five and sleep live in the account's data area, curator-scripts/.
 
+- **A supplement no route serves is often one Crossref call away.** Nethander 2022's `mmc1.pdf` defeated the
+  article page, the literature tools, a headless browser and Europe PMC's supplementary-files service, which
+  answered 429 and then 500. `https://api.crossref.org/works/<doi>` returns the publisher's own identifier for
+  the article (`alternative-id`), and an Elsevier supplement then sits at
+  `https://ars.els-cdn.com/content/image/1-s2.0-<identifier>-mmc1.pdf`, with `mmc2.xlsx` beside it. Found
+  2026-12-22, after the file had been parked as unreachable for a day.
+- **Europe PMC's `supplementaryFiles` route does work, and it is slow.** It served the Patel 2022 appendix as a
+  1.3 MB archive after `list_supplementary` said no host would serve it. A 90-second timeout truncated the
+  first attempt into a file that looked like a valid archive and was not; give it ten minutes.
+- **A corpus note may already exist for a paper you are about to read.** Three notes tonight were heritability
+  readings filed in December with one or two quotes each, and generating a fresh note silently replaced them.
+  Only `git status` showed it. Check before writing, keep the old reading section, and number the new quotes
+  after it.
+
 ## Lessons that still hold
 
 - Before writing "the paper does not say", search its Methods and supplement for the thing itself (additive, dosage,

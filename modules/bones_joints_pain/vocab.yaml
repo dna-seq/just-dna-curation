@@ -37,6 +37,9 @@ traits:
   frailty_index: EFO_0009885              # frailty measurement (EFO), searched in OLS4 2026-12-22: the study's
                                           # trait is a count of health problems a person has, not a diagnosis,
                                           # so the measurement term fits where HP_0033675 would not; Atkins 2021
+  hip_fracture: MONDO_0005327             # hip fracture (MONDO), searched in OLS4 2026-12-22; the EFO term
+                                          # with the same name is obsolete and names this as its successor;
+                                          # Nethander 2022
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -100,6 +103,11 @@ groups:   # one per section, so the export's category names it
     method: gwas-lead
     category: "How many health problems add up with age"
     source: "Atkins 2021, PMID 34431594, Table 2 (the fourteen places found in both samples together)"
+  hip_fracture_lead:
+    method: gwas-lead
+    category: "Breaking a hip"
+    source: "Nethander 2022, PMID 36260985, supplementary Table S5 (the five signals, with both letters of
+      each pair); Table 1 of the paper prints only the effect allele"
   dupuytren_lead:
     method: gwas-lead
     category: "Dupuytren's disease: fingers that slowly curl into the palm"
@@ -121,7 +129,7 @@ weight_scales:
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
              migraine_lead, carpal_tunnel_lead, dupuytren_lead, fracture_any_lead,
              forearm_fracture_lead, multisite_pain_lead, trigger_finger_lead,
-             muscle_weakness_lead, frailty_lead]
+             muscle_weakness_lead, frailty_lead, hip_fracture_lead]
 
 significance:
   significant: 5.0e-8
@@ -178,5 +186,6 @@ heritability:
   - {trait: "grip strength", kind: "twin", value: "0.48-0.55", cites: ["pmid-33510174#q1"], groups: [muscle_weakness_lead], note: "48 % to 55 % in 1,757 male twin pairs aged 45 to 96, for grip strength measured as a number rather than for gripping weakly, which is what this section reports. Jones 2021 quotes the figure from earlier work and says the two are not the same thing; it is given here as the nearest measure, never as a stand-in"}
   - {trait: "how many health problems add up with age", kind: "snp", value: "0.11", cites: ["pmid-34431594#q2"], groups: [frailty_lead], note: "11 % of the differences between people in the frailty index, from common spots in 175,226 people (Atkins 2021, standard error 0.5 %). The share common spots explain, not everything inherited"}
   - {trait: "how many health problems add up with age", kind: "family", value: "0.30-0.45", cites: ["pmid-34431594#q1"], groups: [frailty_lead], note: "30 % to 45 % of the differences, from family and twin work that Atkins 2021 quotes rather than measures. Everything inherited, which is three to four times what the common spots above account for"}
+  - {trait: "breaking a hip", kind: "twin", value: "0.48", cites: ["pmid-16157825#q2"], groups: [hip_fracture_lead], note: "48 % for the hip alone, with a confidence interval of 28 to 57, in 33,432 Swedish twins followed after the age of 50 (Michaelsson 2005). The same study gives under 20 % for any fracture, and the hip figure falls steeply with age: 68 % before 69, 47 % between 69 and 79, 3 % after 79. A twin estimate of everything inherited, not the share these spots explain"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

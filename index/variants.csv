@@ -2027,6 +2027,7 @@ rs4135275,gut_liver_teeth,no,,yes,added,C
 rs4140413,gut_liver_teeth,no,,yes,added,A
 rs4140748,coronary,yes,B,no,,
 rs4141194,eyes_ears,no,,yes,added,A
+rs4142680,bones_joints_pain,no,,yes,added,B
 rs4146140,bones_joints_pain,no,,yes,added,B
 rs4147358,lipidmetabolism,yes,B,yes,kept,B
 rs4149056,statin_response,yes,,yes,re-tiered,G
@@ -5118,6 +5119,7 @@ rs35288270,bones_joints_pain,no,,yes,added,B
 rs35318931,gut_liver_teeth,no,,yes,added,A
 rs35321365,lipidmetabolism,yes,B,yes,kept,B
 rs35327499,big_five_personality_snps,yes,,yes,re-tiered,C
+rs35339719,bones_joints_pain,no,,yes,added,B
 rs35351529,eyes_ears,no,,yes,added,B
 rs35355856,big_five_personality_snps,no,,yes,added,B
 rs35360670,lipidmetabolism,yes,B,yes,kept,B

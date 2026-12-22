@@ -14,6 +14,7 @@ verdict_reason: >-
   cases and 1,589,983 controls, gives odds ratio 1.06 and P 2.1e-14. No weight. Gene: SALL1, the closest gene as
   the paper names it, a label and not a claim about cause. The table's positions are on the older genome build,
   so the row is keyed on its rs number.
+  This spot is also one of the five signals for breaking a hip in Nethander 2022 (pmid-36260985#q10), where G goes with 1.15 times the odds per copy (P 1.4e-9, range 1.10 to 1.20) in 735354 people of five European biobanks of whom 11516 had broken a hip; the module keeps one row per variant and this row's trait has the smaller p-value, so that finding is recorded here rather than in the hip section.
 tier:
   value: A
   cites:
@@ -29,6 +30,10 @@ effect:
   weight_scale: none
   cites:
   - pmid-37919453#q48
+flags:
+- token: 'locus_overlap: hip_fracture'
+  cites:
+  - pmid-36260985#q10
 genotypes:
 - genotype: G/G
   state: risk
@@ -123,4 +128,28 @@ studies:
   sample_size: 669915
   sample_unit: individuals
   n_cases: 49555
+  curator: claude-opus-5
+- note: pmid-36260985
+  quote: q10
+  role: other
+  trait: hip_fracture
+  population: >-
+    735354 people from five European biobanks, of whom 11516 had broken a hip
+  ancestry:
+  - EUR
+  p_value: '1.4e-9'
+  p_value_num: 1.4e-9
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.15
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '1.10 to 1.20'
+  study_design: gwas
+  statistical_test: >-
+    inverse-variance weighted meta-analysis of five biobanks; supplementary Table S5
+  sample_size: 735354
+  sample_unit: individuals
+  n_cases: 11516
   curator: claude-opus-5
