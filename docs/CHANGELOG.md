@@ -4,6 +4,19 @@ Newest first.
 
 ## 2026-12-22
 
+- The lead now checks at every session start that each seat is still hearing, and reads the last-activity figure
+  rather than the state word. The model-reviewer had been silent for 45 hours while the digest listed it as `held`,
+  exactly like the four working seats, and twice in one evening the lead told Anton and another repository that it
+  was reviewing every report. It was not. Anton: "you fucked up and lied to me pretending everything was ok", and
+  he was right on each count he made: he was never told, the desk's secretary and this machine's seat were never
+  asked to watch for it, and nobody was given the reviewing in the meantime.
+
+  The brief now says what happens instead. A seat silent far longer than the others is told to the person the same
+  day as a fact, not a question; its work goes to another seat meanwhile, with the result saying which seat did it;
+  and the secretary and the machine's seat are asked to watch, since neither looks at whether a seat still hears
+  Zulip unless asked. The last line is the one that was really missing: never state what a seat did or will do
+  without having checked that it is running.
+
 - Corrected the review record for five builds. Their attestations identify enricher 0.11.0. A matching digest does not establish which compiler the registry used.
 - Verified all five Eyes and ears production tables and flagged phone overflow in six December 21 reports for Lipids, VO2max and Coronary.
 - The model-reviewer now clicks every control on a report before it passes, and checks the page as it first opens.
