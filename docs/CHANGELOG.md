@@ -4,6 +4,15 @@ Newest first.
 
 ## 2026-12-22
 
+- module-creator plugin pin v0.48.33 → v0.48.49, the newest tag, after both registries moved to 0.12.1 and
+  began refusing our 0.11 client with HTTP 409 on every publish, validate, check and download. Reading kept
+  working, so nothing looked wrong until the module seat tried to release bones_joints_pain, which had just
+  compiled clean. Read rather than inferred: v0.48.46 is the first tag requiring `just-dna-format>=0.12.1`
+  (v0.48.45 still caps `<0.12`), and v0.48.49 carries 0.12 work beyond it. This is the second half of D27, and
+  the registry half — the redeploy Winternewt was asked for — is done. Waiting on it: the first release of
+  bones_joints_pain, and the promotion of bodybuilding, lipidmetabolism, vo2max and coronary as the
+  model-reviewer clears them.
+
 - bones_joints_pain is built for the first time: 496 variants in five sections, from osteoarthritis at the
   hip, the knee and any joint, long-lasting back pain and migraine headaches. Strict validation passes and the
   strict compile is fully resolved. The module keeps no closure on purpose, because nine further conditions of
