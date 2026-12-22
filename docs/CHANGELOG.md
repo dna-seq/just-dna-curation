@@ -4,6 +4,15 @@ Newest first.
 
 ## 2026-12-22
 
+- Bones and joints reports every condition its sources allow: pain in several places at once, breaking a bone in
+  the forearm, a finger that catches or locks, a weak grip in later life, how many health problems add up with
+  age, and breaking a hip. The README carries each one's trait entry and heritability row, and says why its
+  fourteen sections outnumber its eleven conditions.
+- A quote that prints its decimal point as a middle dot, as the Lancet journals do, no longer fails the
+  heritability check. It read Patel 2022's own "0.8 %" as the numbers 0 and 8, so a right value in `vocab.yaml`
+  failed and `curate export` refused the whole module. A dot between two digits now reads as a decimal point,
+  and nothing else is rewritten.
+
 - RM29 opened, and it explains a complaint that looked like a sequencing fault. Anton read that SLCO1B1's function
   was unknown for Livia because her file lists none of the 35 positions the result reads, on a whole genome. The
   file is right: a plain VCF carries only where a person differs from the reference, so somebody ordinary at all 35

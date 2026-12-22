@@ -9,9 +9,10 @@ the exception: a few rare spots there more than double the odds per copy, which 
 person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
 spot listed here.
 
-This is the module's first release. It reports eight of the twelve conditions its plan covers, in ten sections,
-because osteoarthritis is reported at the hip, at the knee and across all joints. The rest are being curated and
-will arrive in later versions.
+This is the module's first release. It reports eleven of the twelve conditions its plan covers, in fourteen sections,
+because osteoarthritis is reported at the hip, at the knee and across all joints, and a broken bone is reported
+at the forearm and at the hip as well as at any site. The last condition is being curated and will arrive in a
+later version.
 
 Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -55,6 +56,26 @@ section per entry.
   leads both this section and the one above is kept here when the evidence for the forearm is the stronger,
   which is why the all-site section holds fewer rows than its source study reports. A forearm break usually
   follows a fall on an outstretched hand, and thin bones make it likelier.
+- **How many health problems add up with age:** a count of how many of 49 health problems a person has, from
+  symptoms and disabilities to diagnosed diseases, which is the usual way of measuring frailty. The rows come
+  from a study of 164,610 people in the UK Biobank and 10,616 Swedish twins. The scan itself ran on that count
+  after it had been stretched into a normal shape, which nobody can picture, so every row gives the plain
+  figure instead: the effect on the count of problems out of 49. The largest is about 0.15 of one problem per
+  copy, at the immune stretch of chromosome 6.
+- **Breaking a hip:** a broken hip, the break that most often ends an older person's independence. The rows
+  come from a study of the UK Biobank and Iceland. Three further signals of that study already had a row in
+  this module under another condition, so each carries the hip finding instead and this section reports two
+  variants of its own. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
+  than any spot here.
+- **A weak grip in later life:** a hand grip weak enough to count as weakness at 60 and over, measured with a
+  gauge that the person squeezes. It is read as a sign of how the muscles are faring with age rather than as a
+  disease of the hand. The rows come from a study of 256,523 people in that age group. A weak grip follows
+  from illness, inactivity and age far more than from any spot here.
+- **A finger that catches or locks:** a finger that sticks as it bends and then snaps straight, because the
+  cord that moves it no longer slides freely through its sheath. The rows come from one study of the UK
+  Biobank, in which 2,908 people had been treated for it and 436,579 had not; two of the five spots were
+  confirmed in Finland and three were not. Diabetes and repeated gripping both raise the risk, and a hand
+  surgeon treats a finger that locks.
 - **Dupuytren's disease: fingers that slowly curl into the palm:** a thickening of the tissue just under the
   skin of the palm, which over years pulls one or more fingers towards the palm so that they will not
   straighten. The rows come from six studies read together, with 11,320 people who had the condition and 47,023
@@ -80,6 +101,10 @@ one person. "Not yet found" means no published figure has been read yet for that
 | Breaking a bone | under 20 % (33,432 Swedish twins followed from the age of 50; the same study gives 27 % for the breaks typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age) | not yet found | Low |
 | Pain in several places at once | not yet found (the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (liability scale, from common spots in 387,649 people of the UK Biobank) | Low |
 | Breaking a bone in the forearm | about 50 % (twin studies of the two commonest breaks outside the spine, the hip and the forearm, against 24 % for the spine; the source study quotes these figures from earlier work rather than estimating them) | not yet found | Moderate |
+| How many health problems add up with age | 30 to 45 % (family and twin work, quoted by the source study rather than estimated by it) | 11 % (from common spots in 175,226 people; the standard error is 0.5 %) | Moderate overall, and common spots see about a third of it |
+| Breaking a hip | 48 % (33,432 Swedish twins followed after the age of 50; the range is 28 to 57 %, and it falls steeply with age, from 68 % before 69 to 3 % after 79) | not yet found | Moderate to high in younger old age, and much lower after 79 |
+| A weak grip in later life | not yet found for gripping weakly; the nearest measure is 48 to 55 % for grip strength as a number, in 1,757 male twin pairs aged 45 to 96, which the source study says is not the same thing | 4.4 % (from common spots in 256,523 people aged 60 and over; the standard error is 0.3 %) | Low, and what is known describes the strength of a grip rather than a weak one |
+| A finger that catches or locks | not yet found | 0.8 % (from common spots in 2,908 people treated for the condition and 436,579 without it; the standard error is 0.1 %) | Very low: common spots see almost none of it, and no twin study of this condition was found |
 | Dupuytren's disease: fingers that slowly curl into the palm | 80 % (quoted by the source study from earlier work rather than estimated by it) | 67 % of that inherited share is put down to common spots (quoted the same way); the 85 spots the source study reports account for up to 38.1 % of the variation | High, and the highest in this module |
 
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
