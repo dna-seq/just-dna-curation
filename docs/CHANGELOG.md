@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-22
 
+- Bones and joints: the README now carries the two sections the curator added, breaking a bone and Dupuytren's
+  disease, so the row check passes again and the export writes. Its heritability table gains a row for each, and
+  two older claims are corrected. The module is no longer one of small effects only: a Dupuytren's spot reaches
+  tier S with an odds ratio of 2.04 per copy, and a second has the larger effect, 2.59, and stays at tier B
+  because it did not replicate. The release now stands at 645 variants in eight sections from six source studies.
+
 - docs/MODULES.md brought to the day. Fourteen modules read one patch low, because the registry raises a patch
   itself when it recompiles a module to a new format and tells nobody; the file now says so, and says that its
   versions were read from the catalog while its row counts were counted here. Bones, joints and pain is written up

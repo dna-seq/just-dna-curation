@@ -1,13 +1,17 @@
 # Bones, joints and pain, version 0.1.0
 
-A module about painful joints, long-lasting back pain, migraine and a squeezed nerve at the wrist. Each row says which version of a DNA spot
-went, on average, with higher or lower odds of a condition among the participants of a large study, and how
-strong the evidence for that is. **Every effect here is small.** The strongest osteoarthritis spot changes the
-odds by about a fifth, and nothing in this module predicts whether a person will get any of these conditions.
-Not a diagnosis. Weight, activity, injuries and age matter far more than any spot listed here.
+A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
+fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
+lower odds of a condition among the participants of a large study, and how strong the evidence for that is.
+**Almost every effect here is small**, and nothing in this module predicts whether a person will get any of
+these conditions. The strongest osteoarthritis spot changes the odds by about a fifth. Dupuytren's disease is
+the exception: a few rare spots there more than double the odds per copy, which is still far from telling one
+person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
+spot listed here.
 
-This is the module's first release. It reports four conditions of the twelve its plan covers; the rest are being
-curated and will arrive in later versions.
+This is the module's first release. It reports six of the twelve conditions its plan covers, in eight sections,
+because osteoarthritis is reported at the hip, at the knee and across all joints. The rest are being curated and
+will arrive in later versions.
 
 Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -36,6 +40,15 @@ section per entry.
   Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
   873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
   subtype rather than the other; the rest make no distinction.
+- **Breaking a bone:** any bone broken at any site, as the records of a large volunteer study hold it. The rows
+  come from a study of the UK Biobank in which 53,184 people had broken a bone and 373,661 had not, and each
+  spot was then tested again in a separate cohort. The study also measured bone density, which this module does
+  not report. A broken bone is mostly a matter of a fall, an injury, age and bone strength.
+- **Dupuytren's disease: fingers that slowly curl into the palm:** a thickening of the tissue just under the
+  skin of the palm, which over years pulls one or more fingers towards the palm so that they will not
+  straighten. The rows come from six studies read together, with 11,320 people who had the condition and 47,023
+  who did not, all of European ancestry. Age, being male, diabetes, smoking and heavy drinking all bear on it,
+  and a hand surgeon assesses a finger that no longer straightens.
 
 ## How heritable is it
 
@@ -53,6 +66,8 @@ one person. "Not yet found" means no published figure has been read yet for that
 | Long-lasting back pain | not yet found | 6.6 to 9.3 % (liability scale; 9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study) | Low |
 | Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (liability scale, assuming migraine affects 16 % of people) | Moderate overall, and common spots see about a tenth of it |
 | Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (liability scale, measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark) | Moderate overall, and common spots see a good part of it |
+| Breaking a bone | under 20 % (33,432 Swedish twins followed from the age of 50; the same study gives 27 % for the breaks typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age) | not yet found | Low |
+| Dupuytren's disease: fingers that slowly curl into the palm | 80 % (quoted by the source study from earlier work rather than estimated by it) | 67 % of that inherited share is put down to common spots (quoted the same way); the 85 spots the source study reports account for up to 38.1 % of the variation | High, and the highest in this module |
 
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
@@ -60,7 +75,7 @@ comparable with each other.
 
 ## What changed in 0.1.0
 
-The first release: 547 variants in six sections, from four source studies.
+The first release: 645 variants in eight sections, from six source studies.
 
 ## How the rows were chosen, for anyone checking the module's work
 
@@ -69,8 +84,10 @@ The first release: 547 variants in six sections, from four source studies.
 - **Tiers.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
   significant in a later study of the same condition whose sample does not overlap the source's, with the same
   allele and the same direction. Tier B is a lead significant in the source study alone. Tier C is not released.
-  Tier D is contradicted by a larger study of the same condition and ancestry. No row reaches tier S, which asks
-  for an effect at least twice the baseline odds: the largest effect in this module is about 1.21.
+  Tier D is contradicted by a larger study of the same condition and ancestry. Tier S asks for an effect at
+  least twice the baseline odds together with a replication, and one row reaches it: a Dupuytren's disease spot
+  whose odds ratio is 2.04 per copy. A second Dupuytren's spot has the larger effect, 2.59, and stays at tier B
+  because it did not replicate. Outside that condition the largest effect is about 1.21.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
@@ -80,9 +97,10 @@ The first release: 547 variants in six sections, from four source studies.
   sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
-- **Three spots are keyed on their position, not their rs number.** Each is an insertion or a deletion at a
-  place where both spellings read the same, and the public databases file one rs number under two or three
-  different events there. Naming the position says which event the row is about.
+- **Insertions and deletions are keyed on their position, not an rs number.** Seventeen rows name the
+  chromosome, the position and both spellings instead. At several of those places the public databases file one
+  rs number under two or three different events, so the position is the only name that says which event the row
+  is about.
 - **Flags** mark a spot that leads another of this module's conditions, a spot already carried by another
   just-dna module, an A/T or C/G pair at a frequency too close to half for the strand to be certain, a study
   whose own test finds the effect differs between its cohorts, and the migraine subtype findings.
