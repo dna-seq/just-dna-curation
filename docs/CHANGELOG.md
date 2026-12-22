@@ -30,8 +30,10 @@ Newest first.
   all, since a channel the seat does not follow leaves nothing in its ledger. The reading is a gap in the kit, and
   is filed. The hearing took two tries and is not finished: `wake_people` is a comma-separated list, and written
   with a space it became one channel name that does not exist, which the zulip plugin said plainly. Written
-  correctly it still needs the seat's account subscribed to the other channel, which only an administrator can do,
-  and that is asked.
+  correctly it works at once: Anton's next post in that channel reached the seat by itself. No subscription was
+  missing. The plugin's message said the account was not subscribed to a channel whose name was the two names
+  joined, which is what a space in a comma-separated list produces, and that was read here as the harder problem
+  before the simpler one was ruled out.
 
 - Anton amended it an hour later: the readability rules bind everywhere, chat, board and reports alike, and what
   the reports need beyond them is a written rendering rule for each screen size, the cohort report first because
