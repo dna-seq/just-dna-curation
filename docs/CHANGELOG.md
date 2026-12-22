@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-22
 
+- just-dna-enricher 0.12.1 → 0.12.2 in the lock, published this morning; format and compiler stay at 0.12.1,
+  which is what both registries serve. A one-package swap, and no code here imports the enricher, so no check
+  or export changes; 298 tests pass against it. What a module is enriched with is unaffected: that runs in the
+  plugin's server, and the attestation stays the only record of it.
+
 - module-creator plugin pin v0.48.33 → v0.48.49, the newest tag, after both registries moved to 0.12.1 and
   began refusing our 0.11 client with HTTP 409 on every publish, validate, check and download. Reading kept
   working, so nothing looked wrong until the module seat tried to release bones_joints_pain, which had just
