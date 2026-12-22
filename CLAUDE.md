@@ -348,7 +348,13 @@ machine and this project that reading the code does not reveal.
   reader's part in plain words. "Written for a curator" is the reason, "a reader meets it" is the test, and a
   marked section is the third case: a reader meets it and is told, where they meet it, that it is not addressed to
   them. A field with no head and no visible place on the page (`weighting.scale`) cannot be marked, so it is
-  measured instead — read a rendered report.
+  measured instead — read a rendered report. **Measured, 2026-12-22**, on the pair and cohort comparisons built that
+  evening: `weighting.scale` and `weighting.method` reach no reader. Neither name, nor any scale value such as
+  `log_odds_capped`, occurs anywhere in either file; the word "scale" a reader meets is plain English ("the scale runs
+  from blond to black", "liability scale"). So those two fields may keep a curator's words. What does reach a reader is
+  the row's `weight`: the report gives it a column headed Weight and writes `0.0` where our row carries none, on every
+  cell of both files, and the same `Module weight: 0.0` rides into the prompt behind "Ask an AI". That is a reader-facing
+  fault on just-dna-lite's side, reported to them in 654032897.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.

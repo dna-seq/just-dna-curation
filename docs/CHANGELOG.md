@@ -4,6 +4,20 @@ Newest first.
 
 ## 2026-12-22
 
+- The question of whether `weighting.scale` and `weighting.method` reach a reader is answered, and the answer is no.
+  Those two fields have no heading and no visible place on a page, so they could not be marked as written for a
+  curator and had to be measured against a rendered report instead. Reading both comparisons built this evening, the
+  pair and the seven-person cohort: neither field name occurs, and no scale value such as `log_odds_capped` occurs
+  either. The word "scale" a reader does meet is plain English, "the scale runs from blond to black". So the two
+  fields may keep a curator's words.
+
+  The same read found something that does reach a reader, on just-dna-lite's side rather than ours. The report gives
+  a column headed Weight and prints `0.0` in it wherever our row carries no weight, which is every cell of both
+  files: 433 of 433 in the pair, 1,447 of 1,447 in the cohort. A column headed Weight reads as a measurement, so an
+  empty field is shown to the reader as a spot weighed and found to count for nothing. The same value rides into the
+  prompt behind "Ask an AI" as `Module weight: 0.0`, where a model will reason from it. Reported to their
+  report-ui-builder in 654032897, with the counts; the fix is theirs.
+
 - Bones and joints reports an eighth condition: pain in several places at once, 39 spots from Johnston 2019.
   The README says what the count of painful sites is, that the study had no second sample so every row rests on
   one cohort, and how small the effect is: dozens of copies for one more painful place. Its heritability table
