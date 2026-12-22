@@ -75,6 +75,9 @@ The first release: 496 variants in five sections, from three source studies.
   sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
+- **Three spots are keyed on their position, not their rs number.** Each is an insertion or a deletion at a
+  place where both spellings read the same, and the public databases file one rs number under two or three
+  different events there. Naming the position says which event the row is about.
 - **Flags** mark a spot that leads another of this module's conditions, a spot already carried by another
   just-dna module, an A/T or C/G pair at a frequency too close to half for the strand to be certain, a study
   whose own test finds the effect differs between its cohorts, and the migraine subtype findings.
