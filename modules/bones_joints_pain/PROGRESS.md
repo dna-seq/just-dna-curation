@@ -378,4 +378,26 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   twin studies, against 24 % for the spine.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
 
-Still unwritten for this module: hip fracture, multisite pain, trigger finger, muscle weakness, frailty, falls.
+## Pain in several places at once, written 2026-12-22
+
+- **The source is Johnston 2019 (PMID 31194737), Table 1**, which the cached full text carries whole. The study
+  counted how many of seven body sites had hurt in the past month in 387,649 people of the UK Biobank, and the
+  39 rows are the one lead per place; the other 37 independent signals sit where a row already stands.
+- **Every row is tier B.** One cohort, no replication sample, so nothing here has been confirmed in people the
+  study did not use, and every row says so.
+- **The effect is a count of painful body sites, which is what makes it readable**, and it is tiny: between
+  0.012 and 0.033 of a site per copy, so a whole extra site would take dozens of copies. Each row gives the
+  figure and says how small it is.
+- **The table's frequency column is the less common version's, not the effect allele's**, so no row claims how
+  common its own effect allele is. This is a real limit of the source, not an omission.
+- **Eighteen of the 39 positions are rounded to the nearest million** by the journal's typesetting
+  (rs197422 is printed at 1:112000000), so no position from this table is used; the rows are keyed on rs numbers.
+- **One signal has no rs number**, named 9:140251458_G_A on the older build. Ensembl maps it to 9:137357006 on
+  the current build, where the reference base reads G, exactly what the name calls the reference allele, so the
+  row is keyed there.
+- **rs10888692 carries `strand_unconfirmed`**: C and G read the same either way round at a frequency near half.
+- **Heritability**: common variants explain about 10 % of the differences in the count, against 16 % for any
+  chronic pain and 30 % for severe chronic pain from family studies.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Still unwritten for this module: hip fracture, trigger finger, muscle weakness, frailty, falls.
