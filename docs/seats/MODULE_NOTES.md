@@ -704,3 +704,30 @@ validation on an indel. Neither is toolchain drift; both are gaps between checke
 
 Enrichment itself was clean: 500 resolved, none unresolved, 500 reference bases checked against the genome,
 no mismatch, 888 VRS ids minted.
+
+## 2026-12-23 — the publish that waited two days on a reload, and what the upgrade changed
+
+**Bones and joints 0.1.0 is on the polygon**, `test-just-dna-curation/bones_joints_pain`, digest
+`sha256:ea90a8fe6b0d`, eleven conditions in fourteen sections over 765 variants. The attestation's producer line
+reads just-dna-enricher 0.12.3, which is the first artifact of ours built on that toolchain.
+
+**What blocked it was mechanical, and I was too quiet about it for hours.** The plugin's process in this session
+ran format 0.11.0 while the polygon served 0.12.1, so every publish, validate and compile refused with a 409.
+The remedy is `/reload-plugins` typed into this pane, and the kit's typer gave up thirty times because a message
+kept arriving and I kept working. Two things to remember. Typing that text into a pane as a message does not
+work: it arrives as text, not as a command, which is how frida's `hc send` failed. And the way to let the typer
+win is to end the turn with no tool calls at all, which is what finally did it. Anton's correction the same
+night is the rule now: a refused or blocked step is said at once, with the exact line and who can run it.
+
+**Re-deriving `resolution.csv` on 0.12.3 collapsed the two rows at chromosome 3, position 124763647** into one
+deletion keyed by coordinate, which is the evidence RM631 describes rather than a mere re-run.
+
+**Closing a module drops its check records if the authored bytes move.** I closed, then rewrote the module's
+description for a reader, and the re-close dropped ten recorded checks. The order is: finish the authored files,
+enrich, close, compile. Re-enriching put the records back.
+
+**RM29, the empty columns that made a gene unreadable.** `ref` and `requires_callable` were empty on
+statin_response's 118 SLCO1B1 lines, so a caller could not tell the ordinary result from nothing known. The base
+comes from the panel's own `*1` line and the genome checks it, never the other way round — the lead's first
+instruction said the opposite and withdrew it. Two faults fell out: `curate check alleles` crashed on a cached
+record another tool keeps whole, and a fills file could not carry a column that one gene already states.
