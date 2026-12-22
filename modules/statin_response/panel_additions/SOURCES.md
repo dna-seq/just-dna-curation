@@ -126,6 +126,36 @@ made-up marker would turn an honest unknown into a confident wrong call. The pan
 a deleted copy from an absent observation, which is a copy-number limitation of the test and is
 answered as one, in the reader's report, rather than here.
 
+## The symbolic form does not rescue `*48` and `*49`, checked 2026-12-23
+
+The lead asked whether a symbolic structural allele, the `<DEL:1500>` the format's own description gives as an
+example, lets these two be written after all. It does not, and here is what was read before saying so.
+
+- **CPIC holds no coordinates for either.** Its definition records say `structuralvariation: true`,
+  `matchesreferencesequence: false`, `pharmvarid: null`, and its table of positions for an allele definition is
+  empty for both (`allele_location_value`, read 2026-12-23). There is nothing to anchor a line on.
+- **PharmVar holds no record for either**, as release 6.2.30's files show, the same as for CYP2D6 `*5`.
+- **The one paper behind them gives uncertain breakpoints on an old assembly.** CPIC cites a single study of
+  eight families with Rotor syndrome (PMID 22232210, evidence strength "Limited"). Its own table footnote writes
+  the larger event as `g.(20898911)_(21303509)del(CA)ins` and the smaller as `g.(20927077)_(20934292)del(N205)ins`
+  on NCBI36/hg18. The brackets are the standard way of saying the breakpoints are not known exactly, the text
+  calls the first "approximately 405-kb", and both are deletions *with an insertion at the join*, which a
+  `<DEL:n>` cannot say.
+- **The larger event is wider than the gene.** The paper describes it as removing SLCO1B3 and the LST-3TM12
+  pseudogene as well as SLCO1B1, so a line on an SLCO1B1 haplotype would be describing something bigger than the
+  gene it sits under.
+- **Which allele is which is not stated cleanly.** CPIC's record for `*49` reads "SLCO1B1*48 is assigned no
+  function due to evidence supporting a partial gene deletion": its own text names the other allele. Mapping the
+  two names onto the paper's haplotypes would be our inference, not either source's statement.
+
+So writing a span would mean lifting uncertain 2012 coordinates to the current assembly ourselves and rounding
+away the insertion, which is inventing precision to make an export pass. The two stay declared rather than
+written, and the limitation keeps its place in the reader's report: this panel cannot tell a deleted copy from
+an unobserved one.
+
+What would change the answer: a published record that gives exact breakpoints on GRCh38 for either allele, from
+CPIC, PharmVar or a study large enough to replace a single family series.
+
 ## CYP2C9 reference bases, filled into `fills/haplotypes.csv` (2026-12-21)
 
 **184 fill lines over 88 sites**, one per CYP2C9 line the panel wrote, each carrying only `ref` — a cell the
@@ -181,3 +211,27 @@ in their file, and without a reference base in our table a caller cannot tell "m
 **What this does not claim.** A reference base makes absence readable; it does not make absence safe. A position
 missing from a VCF is also what a stretch that was never callable looks like, and only coverage tells the two
 apart. Whatever a report says about this gene has to say which of the two it is assuming.
+
+## SLCO1B1 callability, filled into `fills/haplotypes.csv` (2026-12-22)
+
+**118 fill lines, all 35 sites, `requires_callable` set to False**, which records the claim that a position with
+no call is read as the reference base. The column was empty on every SLCO1B1 line, and empty says nothing either
+way: a consumer told nothing can only withhold the result, which is why a whole genome came back with this gene's
+function unknown.
+
+- **Where the claim comes from:** CPIC's own allele definition table for SLCO1B1, the authority the statin
+  guideline cites. Its caveat for the whole table states the assumption plainly: a "wild-type" call rests on a
+  test that interrogates only the known sites of functional variation, and a new, previously undiscovered site
+  "may confer loss-of-function in an individual, and thus lead to the rare possibility of a non-functional allele
+  being erroneously called as wild-type". That is the star-allele system reading an uninterrogated position as
+  reference, with its own warning attached, and False is how our format records it.
+- **Why all 35 and not a subset:** the caveat is stated once for the table rather than per position, and every
+  one of the 35 sites is a single-base substitution whose reference base is the assembly's. No site here is a
+  deletion, an insertion or a repeat, which are the shapes where absence and no coverage are genuinely different
+  questions. Had one been, it would have stayed empty and been named here.
+- **CYP2C9 is untouched.** Its 184 lines carry True, a stronger claim that a position must be proven callable,
+  and two of its sites are deletions, where that claim is the right one. Nothing in this section weakens it.
+
+**What a reader must be told.** False does not make absence safe. A position missing from a file is also what a
+stretch that was never sequenced looks like. The report says which it is assuming, in these words: your file
+lists no difference here, so we read this as the ordinary result.
