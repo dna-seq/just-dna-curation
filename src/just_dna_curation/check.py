@@ -1111,6 +1111,8 @@ NOT_FOUND = "not yet found"
 # found" invites them to wonder who should look (the curator, 2026-12-22, of clopidogrel and fluvastatin).
 NOT_APPLICABLE = "not applicable"
 NO_FIGURE = (NOT_FOUND, NOT_APPLICABLE)
+# A middle dot between two digits is a decimal point in the Lancet journals ("0·8%").
+MIDDLE_DOT = re.compile(r"(\d)[·⋅](\d)")
 
 
 def _table_rows(text: str) -> list[list[str]] | None:
@@ -1708,7 +1710,12 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
             for k, h in enumerate(vocab.heritability):  # each value printed in a quote it cites (scout, 650677176)
                 texts = [notes[c.partition("#")[0]].quotes[c.partition("#")[2]].text for c in h["cites"]
                          if c.partition("#")[0] in notes and c.partition("#")[2] in notes[c.partition("#")[0]].quotes]
-                printed = {float(x) for t in texts for x in re.findall(r"\d*\.\d+|\d+", t)}
+                # The Lancet journals print a decimal point as a middle dot ("0·8%"): read it as a point between two
+                # digits, or the quote's own figure is never found and a right value fails (the curator, 654058534,
+                # on Patel 2022). Nothing else is rewritten, so a middle dot used for anything else still reads as
+                # the separator it is.
+                plain = [MIDDLE_DOT.sub(r"\1.\2", t) for t in texts]
+                printed = {float(x) for t in plain for x in re.findall(r"\d*\.\d+|\d+", t)}
                 for part in re.split(r"[–-]", str(h["value"]).strip()):
                     v = float(part)
                     if texts and not any(math.isclose(v, x, abs_tol=1e-9) or math.isclose(v * 100, x, abs_tol=1e-9)

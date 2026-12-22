@@ -765,6 +765,26 @@ def test_a_heritability_value_must_be_printed_in_a_quote_it_cites(tree: Path) ->
     assert where() == ["heritability[0].value"]
 
 
+def test_a_middle_dot_in_a_quote_reads_as_a_decimal_point(tree: Path) -> None:
+    """The curator, 654058534: the Lancet journals print a decimal point as a middle dot, so Patel 2022's own
+    "0·8%" was read as 0 and 8 and a right heritability value failed. A dot between two digits is a point."""
+    sleep = "sleep_rhythm_quirks"
+    shutil.copytree(REPO / "modules" / sleep / "rows", tree / "modules" / sleep / "rows")
+    path = tree / "modules" / sleep / "vocab.yaml"
+    shutil.copy(REPO / "modules" / sleep / "vocab.yaml", path)
+    where = lambda: sorted(f.where for f in check_rows(tree, [sleep]) if f.where.startswith("heritability["))
+    assert where() == []
+    vocab = yaml.safe_load(path.read_text())
+    k, entry = next((k, h) for k, h in enumerate(vocab["heritability"])
+                    if "." in f"{float(str(h['value']).split('–')[0]) * 100:g}")
+    printed = f"{float(str(entry['value']).split('–')[0]) * 100:g}"
+    note = tree / "corpus" / f"{str(entry['cites'][0]).partition('#')[0]}.md"
+    text = note.read_text(encoding="utf-8")
+    assert printed in text, f"the fixture no longer prints {printed}"
+    note.write_text(text.replace(printed, printed.replace(".", "·")), encoding="utf-8")
+    assert where() == [], f"the middle dot in entry {k} was not read as a decimal point"
+
+
 def test_every_report_section_names_its_heritability_or_says_why_not(tmp_path: Path) -> None:
     """Anton, 2026-12-20: "You give odd ratios, but odd ratios on which heretability?". Each group (a report section) is
     named by a heritability entry's `groups`, or `heritability_unknown` says why not; a name that is no group, or a
