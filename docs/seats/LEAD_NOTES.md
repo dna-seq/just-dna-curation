@@ -15,6 +15,26 @@ Working state of the lead seat.
   sorting gene-name index cards on mustard yellow. Set it with `avatar lead --from ID --says TEXT` when it comes.
 - Read mark: started at the trunk's head on seating; the repository's history is not backlog.
 
+## The marketplace pin, and why moving it changed nothing (2026-12-22)
+
+The repository pins the module-creator marketplace in the tracked `.claude/settings.json`. The user-scope
+`~/.claude/settings.json` names the same marketplace with no `ref`, and that entry wins: the client keeps the clone
+it first fetched and never reads the tracked tag. The clone stood at 13 December, older than the first tag asking
+for just-dna-format 0.12.1, which is why the module seat's process answered 0.11.0 for two days while both
+registries served 0.12.1 and refused it.
+
+What works and what does not, tried in this order:
+
+- `claude plugin marketplace remove just-dna` — refused by the auto-mode classifier, destructive.
+- editing the user-scope entry to carry the `ref` — refused, undermining oversight. Not worked around.
+- `claude plugin marketplace update just-dna` — allowed, and it replaced the clone. With no `ref` in the winning
+  entry it fetches main, so the client on disk is an unreleased commit (44ec303, one past v0.48.51), which asks for
+  0.12.3.
+
+So the pin in `.claude/settings.json` is currently inert, and the tag written there says nothing about what runs.
+Pinning needs one line from Anton in his own settings; asked in 653814978, kept as `ask-plugin-pin` in human
+decisions. Filed as https://github.com/winternewt/agent-seat-blueprints/issues/1542.
+
 ## Lesson from the seating
 
 Anton was angry twice that the seats pushed work back to him: the requirements (each module's 2.0 README already
