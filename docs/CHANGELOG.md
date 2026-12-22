@@ -4,6 +4,16 @@ Newest first.
 
 ## 2026-12-22
 
+- just-dna-format, just-dna-compiler and just-dna-enricher 0.12.1/0.12.2 → 0.12.3, all three released together
+  at 08:17 UTC. Two items reach us. A single rsID that stands for several different changes at one position no
+  longer sinks the batch it was looked up in: the rows left unanswered are looked up again through gnomAD's
+  variant search, and the release names `resolution.csv` as the one table a consumer re-derives between 0.12.2
+  and 0.12.3. bones_joints_pain met exactly that shape — rs150512726 sits twice at chromosome 3, position
+  124763647, once as an insertion and once as a deletion — and it is the row whose publish the module seat is
+  holding, so its table is re-derived before the release. The AlphaGenome check also now reaches rows carrying
+  only an rsID, by reading `resolution.csv`. Recompiling moves nothing by itself: the library's own 24
+  reference modules came out the same under 0.12.1 and 0.12.3.
+
 - just-dna-enricher 0.12.1 → 0.12.2 in the lock, published this morning; format and compiler stay at 0.12.1,
   which is what both registries serve. A one-package swap, and no code here imports the enricher, so no check
   or export changes; 298 tests pass against it. What a module is enriched with is unaffected: that runs in the
