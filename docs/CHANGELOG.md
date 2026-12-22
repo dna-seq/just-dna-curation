@@ -4,6 +4,11 @@ Newest first.
 
 ## 2026-12-22
 
+- Bones and joints reports a seventh condition: breaking a bone in the forearm, 50 replicated spots from
+  Nethander 2023. The README names the new section, says what a forearm break is and why the all-site section
+  now holds twelve rows rather than fourteen, and its heritability table gives the twin figure the vocabulary
+  carries, about half. The module stands at 693 variants in nine sections from seven source studies.
+
 - A headline on a genotype that carries the effect allele must now print the measured value, and `curate check rows`
   fails one that does not. This is the last piece of RM16, which Anton asked for on 13 December of a coronary
   headline reading only "Slightly higher coronary risk": "in short description we want some real signal". The rule
