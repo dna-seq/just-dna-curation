@@ -66,13 +66,23 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-30867560
-  quote_absent: unchecked
+  quote: q12
   role: other
   trait: neuroticism
   population: 270,059 British ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007709 for ''General factor of neuroticism'', P 1e-14,
-    effect -0.01347, allele G'
-  curator: claude-opus-5-5
+  p_value: '1.03276140576e-14'
+  p_value_num: 1.03276140576e-14
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.01347
+  effect_measure: beta
+  effect_unit: >-
+    change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
+    headed odds ratio and holds a beta, which the GWAS Catalog read the same way
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead,
+    the other letter being A
+  curator: claude-opus-5

@@ -5,7 +5,8 @@ trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of -0.013869 for G written as a
-  beta; that value is in none of the tables read for this row. The row rests on Luciano 2018 (pmid-29255261#q62): genome-wide
+  beta; that value is Hill 2020's own, Supplementary Table 3 (pmid-30867560#q6), read from the publisher's file host and
+  confirmed on 2026-12-23. The row rests on Luciano 2018 (pmid-29255261#q62): genome-wide
   significant for neuroticism there, Z -10.362 for A, P 3.71e-25. It is not a lead variant of Schwaba 2026 nor listed among
   a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018,
   it shares UK Biobank and 23andMe with the anchor, so the two are not independent. The seed's other record is kept unchecked
@@ -65,13 +66,23 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-30867560
-  quote_absent: unchecked
+  quote: q6
   role: other
   trait: neuroticism
   population: 270,059 British ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007709 for ''General factor of neuroticism'', P 1e-15,
-    effect -0.013869, allele G'
-  curator: claude-opus-5-5
+  p_value: '1.11173172728e-15'
+  p_value_num: 1.11173172728e-15
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.013869
+  effect_measure: beta
+  effect_unit: >-
+    change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
+    headed odds ratio and holds a beta, which the GWAS Catalog read the same way
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead,
+    the other letter being A
+  curator: claude-opus-5

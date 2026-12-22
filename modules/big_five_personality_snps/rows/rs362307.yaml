@@ -72,13 +72,23 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-30867560
-  quote_absent: unchecked
+  quote: q17
   role: other
   trait: worry
   population: 270,059 British ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST007708 for ''Worry/vulnerability (special factor of neuroticism)'',
-    P 1e-09, effect -0.008061, allele C'
-  curator: claude-opus-5-5
+  p_value: '1.44777142298e-09'
+  p_value_num: 1.44777142298e-09
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.0080611
+  effect_measure: beta
+  effect_unit: >-
+    change in the score for the worry and vulnerability factor of neuroticism per copy of the effect allele; the table's column is
+    headed odds ratio and holds a beta, which the GWAS Catalog read the same way
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; Supplementary Table 9, the line where this variant is its own lead,
+    the other letter being T
+  curator: claude-opus-5
