@@ -4,6 +4,20 @@ Newest first.
 
 ## 2026-12-22
 
+- bones_joints_pain is built for the first time: 496 variants in five sections, from osteoarthritis at the
+  hip, the knee and any joint, long-lasting back pain and migraine headaches. Strict validation passes and the
+  strict compile is fully resolved. The module keeps no closure on purpose, because nine further conditions of
+  its plan are still being curated, and the README says so where a reader meets it.
+- The build is not published. Both registries were upgraded to just-dna-format 0.12.1 while we were building,
+  and the module-creator plugin our clone pins speaks 0.11.0, so every publish, validate, check and download
+  answers 409 on the polygon and on production alike. Reads keep working, which is why the mismatch surfaced
+  only at the first publish. The plugin requires 0.12.1 from its tag v0.48.46 onward; our pin is v0.48.33, and
+  moving it is the lead's.
+- Three insertion or deletion rows of bones_joints_pain are keyed on their position rather than an rs number.
+  At each of those places an insertion and a deletion share allele spellings and the databases file one rs
+  number under several events, so strict validation could not place the authored genotype. The curator
+  re-authored them from the source.
+
 - `curate check rows` checks every value the format draws from a closed list, reading the lists out of
   just-dna-format's own field markers rather than copying them (RM31). The module seat found the hole the
   expensive way: `sample_unit: people` passed the check on all 496 rows of bones_joints_pain and then refused
