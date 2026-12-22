@@ -195,3 +195,22 @@ as effect gave 57 of 57 and the other column 0 of 57. A header is a claim; agree
 variants is evidence. The same move checks a unit conversion: exp(coefficient) for rs12533005 is 0.9625 and the
 paper's own text prints 0.96 for that variant, so the conversion is confirmed by a number the source published
 separately, not by my own arithmetic agreeing with itself.
+
+## 2026-12-22, from the migraine and blood pressure batches
+
+- **A reading heading's depth token is `full_text`, not `full text`.** One space instead of an underscore made the
+  note unparsable, and every row citing it failed as `malformed` rather than as a note fault. The quickest check
+  on a new note is `grep -h "^## Reading" corpus/*.md | sort | uniq -c` on the depth field: a token with a count
+  of one is almost always a typo.
+- **A replication lookup that prints only a p-value cannot give a tier A.** Gasperi 2026 tests earlier migraine
+  variants in an independent cohort but prints no allele and no effect, so direction is unverifiable for all but
+  the few variants that are also its own lead variants. The honest shape is tier B with the p-value recorded in
+  the row and a flag saying what could not be checked, never a tier A that quietly drops the direction clause.
+- **A paper's own supplement must be converted into `<key>.supp-*.txt` before a quote from it will locate.**
+  `check quotes` reads `<key>.txt` and `<key>.supp-*.txt` only, so a sheet of an xlsx has to be written out, one
+  `### SHEET <name>` header and tab-joined rows, before any table line can be cited.
+- **A novelty count given as a total is not a per-row fact.** Hautakangas 2022 says 86 new and 37 known but keys
+  its table of earlier reports on the earlier variants, so matching them to the new leads would be our inference.
+  Only the 16 leads that are themselves a previously reported variant can say so.
+- **Indel leads coded as `I` and `D` get no row.** The format needs the sequence, and deciding which sequence
+  each letter stands for is our inference; naming the dropped variants in the note is the honest alternative.
