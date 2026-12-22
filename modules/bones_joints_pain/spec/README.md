@@ -1,0 +1,80 @@
+# Bones, joints and pain, version 0.1.0
+
+A module about painful joints, long-lasting back pain and migraine. Each row says which version of a DNA spot
+went, on average, with higher or lower odds of a condition among the participants of a large study, and how
+strong the evidence for that is. **Every effect here is small.** The strongest osteoarthritis spot changes the
+odds by about a fifth, and nothing in this module predicts whether a person will get any of these conditions.
+Not a diagnosis. Weight, activity, injuries and age matter far more than any spot listed here.
+
+This is the module's first release. It reports three conditions out of the twelve its plan plans to cover; the
+rest are being curated and will arrive in later versions.
+
+Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
+evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What each trait is
+
+Each entry says what the condition is, which study the rows come from, and the main limit. The report lists one
+section per entry.
+
+- **Osteoarthritis in any joint:** the common form of joint disease, in which the smooth cartilage covering the
+  ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
+  million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
+  Because that count pools every joint, a spot here may act at one joint and not at another.
+- **Osteoarthritis of the hip:** the same disease, counted only at the hip, in the same study. Hip osteoarthritis
+  is the kind most often ending in a joint replacement.
+- **Osteoarthritis of the knee:** the same disease, counted only at the knee, in the same study. Carrying extra
+  weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
+- **Long-lasting back pain:** back pain that has lasted three months or more. The rows come from a study of more
+  than a million United States veterans, of whom 119,100 had such pain. Back pain has many causes, most of them
+  nothing to do with genes, and a doctor assesses new or worsening pain.
+- **Migraine headaches:** recurring headaches, often on one side and often with sickness or a dislike of light.
+  Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
+  873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
+  subtype rather than the other; the rest make no distinction.
+
+## How heritable is it
+
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between
+people comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can
+see. When that share is low, most of what genes do for that condition lies outside spots like these. Both
+figures describe differences across a population: neither says how much one spot, or this module, tells about
+one person. "Not yet found" means no published figure has been read yet for that exact measure.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Osteoarthritis in any joint | not yet found | not yet found | Unknown: the one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints |
+| Osteoarthritis of the hip | 15 to 40 % (992 female twins, hips read from X-rays; point estimate 28 %, the range is its confidence interval) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Osteoarthritis of the knee | 28 to 48 % (the same twins, knees read from X-rays; point estimate 37 %, the range is its confidence interval) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Long-lasting back pain | not yet found | 6.6 to 9.3 % (liability scale; 9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study) | Low |
+| Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (liability scale, assuming migraine affects 16 % of people) | Moderate overall, and common spots see about a tenth of it |
+
+The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
+estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
+comparable with each other.
+
+## What changed in 0.1.0
+
+The first release: 496 variants in five sections, from three source studies.
+
+## How the rows were chosen, for anyone checking the module's work
+
+- **One independent signal, one row.** Each lead variant the source paper calls independent is a row. A variant
+  reported only as correlated with a lead is not a row.
+- **Tiers.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
+  significant in a later study of the same condition whose sample does not overlap the source's, with the same
+  allele and the same direction. Tier B is a lead significant in the source study alone. Tier C is not released.
+  Tier D is contradicted by a larger study of the same condition and ancestry. No row reaches tier S, which asks
+  for an effect at least twice the baseline odds: the largest effect in this module is about 1.21.
+- **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
+  up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
+  source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
+  for three leads only, and those three are the module's only tier A migraine rows. The other 116 rows say what
+  the veterans study found and that the direction there could not be checked.
+- **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, which is
+  sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
+  itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
+  later checks it.
+- **Flags** mark a spot that leads another of this module's conditions, a spot already carried by another
+  just-dna module, an A/T or C/G pair at a frequency too close to half for the strand to be certain, a study
+  whose own test finds the effect differs between its cohorts, and the migraine subtype findings.
