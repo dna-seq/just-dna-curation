@@ -397,3 +397,15 @@ machine and this project that reading the code does not reveal.
   pair is "here is the one line to run, and here is who can run it" plus, where the block is wrong, the issue asking
   for the capability. Said to him in 654052390; the two denials of 2026-12-22 (the marketplace entry and the
   user-scope settings) were handled that way and are https://github.com/winternewt/agent-seat-blueprints/issues/1542.
+- Anton, 2026-12-22, reading a ClinVar line that said "If the condition is recessive, one copy usually means [the
+  reader] is a carrier without the condition; if it is dominant, one copy can be enough. A genetic counsellor or
+  doctor can tell which applies", beside a condition already named "Autosomal recessive OCA2-related disorders":
+  "why the fuck you say 'A genetic counsellor or doctor can tell which applies' - mean it is fucking written
+  'RECESSIVE' already", and "in the results you actually DO KNOW if she has one copy or two and from description
+  you know if it is dominant or recessive. Do not fucking put this text but actually give nice labels: dominant,
+  receccive and so on and if the user hovers over terms we can give basic info". **Never print a both-ways hedge
+  over something the data already settles.** Where the row or the record says which way it is, say that one way and
+  say it plainly; a label the reader can learn from (dominant, recessive) with its meaning on hover beats a
+  sentence covering both; and "ask a doctor which applies" is only honest where we genuinely cannot tell, never as
+  padding beside an answer we are holding. The line he read is just-dna-lite's report template rather than a row of
+  ours, and our own rows carry no such hedge (checked the same night), but the rule binds any text we write.
