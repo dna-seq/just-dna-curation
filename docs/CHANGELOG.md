@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-22
 
+- Bones and joints reports an eighth condition: pain in several places at once, 39 spots from Johnston 2019.
+  The README says what the count of painful sites is, that the study had no second sample so every row rests on
+  one cohort, and how small the effect is: dozens of copies for one more painful place. Its heritability table
+  gives the 10.2 % that common spots see, with the family-study figures beside it. The module stands at 731
+  variants in ten sections from eight source studies.
+
 - Bones and joints reports a seventh condition: breaking a bone in the forearm, 50 replicated spots from
   Nethander 2023. The README names the new section, says what a forearm break is and why the all-site section
   now holds twelve rows rather than fourteen, and its heritability table gives the twin figure the vocabulary

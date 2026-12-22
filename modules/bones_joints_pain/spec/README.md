@@ -9,7 +9,7 @@ the exception: a few rare spots there more than double the odds per copy, which 
 person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
 spot listed here.
 
-This is the module's first release. It reports seven of the twelve conditions its plan covers, in nine sections,
+This is the module's first release. It reports eight of the twelve conditions its plan covers, in ten sections,
 because osteoarthritis is reported at the hip, at the knee and across all joints. The rest are being curated and
 will arrive in later versions.
 
@@ -44,6 +44,11 @@ section per entry.
   come from a study of the UK Biobank in which 53,184 people had broken a bone and 373,661 had not, and each
   spot was then tested again in a separate cohort. The study also measured bone density, which this module does
   not report. A broken bone is mostly a matter of a fall, an injury, age and bone strength.
+- **Pain in several places at once:** how many of seven body sites hurt — the head, the face, the neck or
+  shoulder, the back, the stomach, the hip and the knee. The rows come from one study of 387,649 people in the
+  UK Biobank, which had no second sample to test its signals in, so every row here says the evidence rests on
+  that one cohort. The effect is counted in painful sites, and it is very small: a copy of one of these versions
+  goes with between 0.012 and 0.033 of a site, so a whole extra painful place would take dozens of copies.
 - **Breaking a bone in the forearm:** a break of the radius, the ulna or the wrist, the commonest break of all
   and often the first one a person has. The rows come from a study that first looked in the UK Biobank and then
   tested every signal again in Iceland and in Denmark, so each row here passed that second test. A spot that
@@ -73,6 +78,7 @@ one person. "Not yet found" means no published figure has been read yet for that
 | Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (liability scale, assuming migraine affects 16 % of people) | Moderate overall, and common spots see about a tenth of it |
 | Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (liability scale, measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark) | Moderate overall, and common spots see a good part of it |
 | Breaking a bone | under 20 % (33,432 Swedish twins followed from the age of 50; the same study gives 27 % for the breaks typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age) | not yet found | Low |
+| Pain in several places at once | not yet found (the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (liability scale, from common spots in 387,649 people of the UK Biobank) | Low |
 | Breaking a bone in the forearm | about 50 % (twin studies of the two commonest breaks outside the spine, the hip and the forearm, against 24 % for the spine; the source study quotes these figures from earlier work rather than estimating them) | not yet found | Moderate |
 | Dupuytren's disease: fingers that slowly curl into the palm | 80 % (quoted by the source study from earlier work rather than estimated by it) | 67 % of that inherited share is put down to common spots (quoted the same way); the 85 spots the source study reports account for up to 38.1 % of the variation | High, and the highest in this module |
 
@@ -82,7 +88,7 @@ comparable with each other.
 
 ## What changed in 0.1.0
 
-The first release: 693 variants in nine sections, from seven source studies.
+The first release: 731 variants in ten sections, from eight source studies.
 
 ## How the rows were chosen, for anyone checking the module's work
 
