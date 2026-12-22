@@ -224,3 +224,26 @@ separately, not by my own arithmetic agreeing with itself.
   change as a loss of three amino acids, so the event is the nine-base deletion, written
   `3-124763647-TTTGTTGAAC-T`. The derived resolution table carries both events under that number; the longer
   allele being the reference at that position settles which is which.
+- **Before generating rows from a new source, list its variants against the module's existing rows.** Three
+  sources on 2026-12-22 each held a lead that already had a row under another trait of the same module
+  (rs2908007 and rs78520297 under fractures at any site, rs34811474 under osteoarthritis). The generator
+  overwrote them silently; only `git status` showed it. The module's rule is one row per spot, filed under the
+  trait with the smaller p-value, the other study kept as `role: other` with a `locus_overlap:` flag — and the
+  section it leaves loses a row, which the report to the module seat has to say.
+- **A missing trait identifier is a claim to check before anyone re-curates.** just-dna-lite reported coronary as
+  not assessed for direction, which was read here as the rows naming no trait. They do: all 1,026 variant lines
+  and all 427 study lines carry MONDO_0005010, which is exactly what the PGS Catalog files its coronary scores
+  under. The fault was in the reading, not the module. Four traits of other modules genuinely have no identifier,
+  because no ontology has a term for them.
+- **A section with no heritability figure still owes the reader something.** Anton, 2026-12-22: "in modules I
+  still see many modules wihtout properly filled heredity". Three honest shapes came out of that sweep: a figure
+  with its source; a near measure named as near and never as a stand-in (corneal thickness for keratoconus); and,
+  where the question does not apply because the section reads one person's pair of gene versions, a plain
+  sentence saying so instead of "not yet found". The last shape needed a code change, which the lead made.
+- **A reworded `heritability_unknown` reason moves the module seat's README row too.** The check compares the
+  README's table against the vocabulary, so a reason that changes wording leaves the README failing until that
+  seat rewrites the row. Send the new wording with the report.
+- **A published table can be typeset wrongly, and the note says so rather than quietly using it.** Johnston 2019
+  prints eighteen of its 39 positions rounded to the nearest million, and its frequency column is the less
+  common version's, which cannot be attached to the effect allele. Both facts went into the note and into every
+  row, and no row claims a frequency the table cannot support.
