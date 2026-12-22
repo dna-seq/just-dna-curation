@@ -79,6 +79,8 @@ studies:
   effect_unit: >-
     odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
   study_design: gwas_meta_analysis
-  statistical_test: SAIGE and GCTA-COJO per group, METAL meta-analysis; Supplementary Data 3
+  statistical_test: >-
+    SAIGE in each group and a METAL meta-analysis across the five of them; Supplementary Data 3, sheet
+    'meta ING all', the meta-analysis columns, which are where this row's effect and p-value both come from
   sample_unit: individuals
   curator: claude-opus-5-5
