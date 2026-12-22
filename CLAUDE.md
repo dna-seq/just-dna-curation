@@ -387,3 +387,13 @@ machine and this project that reading the code does not reveal.
   cannot be exercised is unknown, never a pass. Written into the model-reviewer's brief as item 12 (eabe8ed4). He
   also said what he meant by asking for reviewers: the cohort reports, the new UI and the code, all reviewed and
   the bugs fixed, not the module reports alone.
+- Anton, 2026-12-22, reading a seat report that it could not type into another seat's pane and stop there: "then why
+  the hack you do not inform others and find workarounds? For example a script or codex can do things when you get
+  idiocrazy". **A refusal is never where the work stops and never where the talking stops.** A seat blocked by a
+  permission, a classifier or a tool says so at once to the person and to whoever can act, with the exact command or
+  step needed, and goes on with everything the block does not touch; it files the kit defect the same turn. What it
+  does not do is route the denied act through another agent or a script to make the denial stop applying: that
+  leaves everyone believing a gate holds when it does not, and the base calls it permission laundering. The honest
+  pair is "here is the one line to run, and here is who can run it" plus, where the block is wrong, the issue asking
+  for the capability. Said to him in 654052…; the two denials of 2026-12-22 (the marketplace entry and the
+  user-scope settings) were handled that way and are https://github.com/winternewt/agent-seat-blueprints/issues/1542.
