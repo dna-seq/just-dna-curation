@@ -27,6 +27,14 @@ Working state of the scout seat.
   Search `trait[tiab] AND (genome-wide association OR GWAS)[tiab] AND (loci OR cases)[tiab]`, drop Mendelian
   randomisation titles, read 40 by relevance. A study sharing a cohort (UK Biobank most often) with the source is
   never its replication; post per-trait findings, the replication question answered.
+- **Cross-check every trait against the GWAS Catalog's bulk studies table** (Anton, 2026-12-22: "did you explore
+  gwas catalog? ... can be downloaded to save time"): `$CURATION_CACHE/gwas-catalog-bulk/` holds the studies table and
+  the full associations (release 2026-12-08, downloaded 2026-12-22); rank a trait's studies by cases. It lags new papers
+  (Strom 2026 missing), so it backs the PubMed search, never replaces it. Refresh it from
+  https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/ when a new release is out.
+- **RM14 sweeps are standing work, not waiting work** (Anton, 2026-12-22: "why I do not see you scouting for the new
+  papers for our modules?"): when nothing is asked, sweep a module. Read the whole inbox at each wake, not only the
+  lines the prompt shows: a direct ask from the lead sat 9 hours unseen behind 300 notices.
 
 ## Module ideas (asked by the maintainer, 2026-11-29)
 
