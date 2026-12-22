@@ -1,0 +1,2 @@
+haplotype_name,rsid,chrom,start,ref,allele,gene,requires_callable
+*6,rs5030655,22,42129083,C,<DEL:1>,CYP2D6,True

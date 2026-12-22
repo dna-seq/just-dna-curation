@@ -46,7 +46,7 @@ The module seat's own reading, that the record anchors one base earlier, was rig
 spells what may be written without saying where the record sits — which is a gap to report to just-dna-format,
 not something to settle again here.
 
-## `*25` is held: the deletion sits in a repeat and its spelling is not settled
+## `*25`: held on a spelling, then settled by PharmVar's own record
 
 `*6` is clean. Ensembl places rs9332131 at 94,949,282-94,949,283 with `AA/A`, which is the anchored form
 already: the anchor base at 94,949,282 is `A` and the deleted base is the A at 94,949,283, the same event CPIC
@@ -70,10 +70,25 @@ caller will see. A genome file is left-aligned by convention, so a consumer coul
 94,942,205 with different letters. Neither CPIC's table nor PharmVar's page says which spelling a caller must
 match.
 
-So `*25` waits on the condition the model-reviewer already set for both of these (653235999): the normalised
-genomic representation is confirmed before either is used in a call. That is a question for whoever normalises
-a reader's genotypes, not one this file can answer, and writing a line now would be choosing a spelling and
-hoping. `*6` goes in meanwhile; it closes one of the four undefined alleles rather than none.
+So `*25` waited on the condition the model-reviewer set for both of these (653235999): the normalised genomic
+representation is confirmed before either is used in a call.
+
+### `*25` is written, 2026-12-22, and what settled it
+
+PharmVar publishes the allele as a genomic record of its own, which nobody here had read. Release 6.2.30's
+GRCh38 file for this allele (`CYP2C9_25.vcf`, cached under `manual/pharmvar/`) reads
+`chr10  94942212  rs1304490498  AAGAAATGGAA  A`. That is the anchored form: the record sits at 94,942,212,
+the anchor base is `A`, and ten letters go. It is the same frame CPIC writes in words, from a second authority
+that states the anchor and the anchor base outright, so the line is written as
+`<DEL:10>` at 94,942,212 with `ref` `A`, and `ref` comes from PharmVar rather than from the genome that
+checks it. PharmVar's record for `*6` agrees with the line already here, `chr10  94949282  rs9332131  AA  A`.
+
+**The ambiguity has not gone away, and the line does not pretend it has.** Both authorities place the event in
+one frame; a caller that normalises a genome the usual way, by sliding a deletion as far left as the sequence
+allows, spells the same ten bases from 94,942,205. A file spelled that way will not match this line. That is
+the normaliser's question, exactly as the paragraphs above say, and whoever answers it should read this line
+as the authorities' frame rather than as a claim about every caller. Flagged to the lead and the
+model-reviewer when the line went in.
 
 ## `ref` is left empty where it cannot be authored
 
@@ -86,8 +101,11 @@ every column of the table for a position of 94,949,282 or 94,942,212: there is n
 
 So the only place that base could come from is the genome, which is the thing that would then check it — the
 one pattern this repository forbids outright, a value filled from the source that checks it, moving from
-honestly unverified to apparently verified. Both lines therefore carry **`ref` empty**, as all 184 of the
-panel's own CYP2C9 lines do, and the enricher resolves it as it resolves the rest. That makes the check the
+honestly unverified to apparently verified.
+
+**Both lines now carry `ref` after all, and from neither CPIC nor the genome.** `*6` takes `A` from Ensembl, as
+the paragraph above says, and `*25` takes `A` from PharmVar's own GRCh38 record, read 2026-12-22. Where no such
+source states the anchor base, the cell stays empty as all 184 of the panel's own CYP2C9 lines do, and the enricher resolves it as it resolves the rest. That makes the check the
 enricher's own placement rather than a comparison against our typing, which is the weaker of the two, and the
 weaker true check is worth more than the stronger-looking false one (the module seat, 653328571).
 
@@ -97,6 +115,11 @@ Both are **structural deletions**, not variant definitions: `*48` is a full gene
 partial one. CPIC's API returns `structuralvariation: true` and `matchesreferencesequence: false` for
 both (read 2026-12-20, no key needed), which is why its allele definition table marks no variant in
 any of its 36 columns — an allele with no SNP marked is not an undefined allele.
+
+**PharmVar's own files agree, checked 2026-12-22.** Its release 6.2.30 archive for this gene carries a GRCh38
+record for each allele it defines by sequence, and there is none for `*48` or `*49` — as there is none for
+CYP2D6 `*5`, the whole-gene deletion, which is the same kind of event. Two authorities now say the same thing,
+from different directions: these are not alleles anyone forgot to define.
 
 **No SNP and no single span may be invented to stand for them.** They are two different events, and a
 made-up marker would turn an honest unknown into a confident wrong call. The panel cannot distinguish
@@ -133,3 +156,28 @@ written.
 **What this does not claim.** It does not claim that filling the column makes the panel placeable. The placeable
 count — `1 of 92 alleles, reaching 1 pair` on the committed spec — depends on the caller as well as the column,
 and the number will be read from a real run rather than predicted here.
+
+## SLCO1B1 reference bases, filled into `fills/haplotypes.csv` (2026-12-22)
+
+**118 fill lines over 35 sites**, one per SLCO1B1 line the panel wrote, each carrying only `ref`. The column was
+empty on every one of them, which is why a whole genome came back as unknown for this gene: a plain VCF lists
+only the places where a person differs from the reference, so a person ordinary at all 35 sites has none of them
+in their file, and without a reference base in our table a caller cannot tell "matches the reference" from
+"nothing is known".
+
+- **Where the value comes from:** the panel's own reference haplotype. `*1` is the allele defined as carrying no
+  variants, so the base its line holds at a defining site is the reference base, and the panel states it at all
+  35. Nothing is derived by us.
+- **What checks it:** the genome, through the enricher and `curate check alleles`, which read GRCh38 and never
+  the table the value came from. A disagreement there is a finding that stops a publish, not a cell to correct.
+- **One thing said plainly, because it bears on the rule above.** Before writing these lines, the GRCh38
+  assembly sequence was read at all 35 positions through Ensembl's REST service, and it agrees with the panel at
+  every one. That read is not the source of any value written here: each `ref` is the panel's own `*1` base, and
+  the file would carry it unchanged had the assembly disagreed. A disagreement would have been reported rather
+  than resolved in favour of either side.
+- **Nothing else is filled.** No SLCO1B1 line carries a deletion anchor, so the empty-anchor case of the CYP2C9
+  section above does not arise here.
+
+**What this does not claim.** A reference base makes absence readable; it does not make absence safe. A position
+missing from a VCF is also what a stretch that was never callable looks like, and only coverage tells the two
+apart. Whatever a report says about this gene has to say which of the two it is assuming.

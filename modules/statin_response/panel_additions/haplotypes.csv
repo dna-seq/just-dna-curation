@@ -1,2 +1,3 @@
 haplotype_name,rsid,chrom,start,ref,allele,gene,requires_callable
 *6,rs9332131,10,94949282,A,<DEL:1>,CYP2C9,True
+*25,rs1304490498,10,94942212,A,<DEL:10>,CYP2C9,True
