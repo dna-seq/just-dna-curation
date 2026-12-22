@@ -1,7 +1,24 @@
 🟡 **#7 Bones, joints and pain — being curated, no version yet**
-📊 **Coverage:** four conditions are written, over 547 rows, and 12 traits are planned. They are migraine, chronic pain, back pain, osteoarthritis, fractures, carpal tunnel, Dupuytren, frailty, falls, trigger finger, muscle weakness and knee pain.
+📊 **Coverage:** fourteen conditions now carry rows, 765 in all, and the module is close to the twelve traits planned rather than partway into them.
+
+| Condition | Rows |
+|---|---|
+| Migraine | 119 |
+| Osteoarthritis of the hip | 108 |
+| Osteoarthritis, any joint | 95 |
+| Osteoarthritis of the knee | 88 |
+| Chronic back pain | 85 |
+| Dupuytren's disease | 84 |
+| Carpal tunnel syndrome | 51 |
+| Breaking a bone in the forearm | 50 |
+| Pain in several places at once | 39 |
+| Frailty | 14 |
+| Muscle weakness | 13 |
+| Breaking a bone, any | 12 |
+| Trigger finger | 5 |
+| Breaking a hip | 2 |
+
 📝 We drafted the requirements on 2026-12-13, and you can [read them](https://github.com/dna-seq/just-dna-curation/blob/main/modules/bones_joints_pain/REQUIREMENTS.md). The defaults hold until you correct them.
-🔬 **What the evidence looks like:** the scout read it trait by trait and found 14 papers. Migraine, carpal tunnel and Dupuytren gained bigger studies. Osteoarthritis, chronic pain and frailty keep the studies they had. Five traits rest on a single study each, and every report will say so. Frailty is reported the way a reader can recognise it, as slower, weaker and more tired, rather than as a hospital score.
-🧭 A plan review then found a much larger osteoarthritis study that the search had missed, because the search reads titles and that paper is called "Translational genomics". We widened the search and rechecked the traits already swept.
-✍️ **Written so far:** osteoarthritis, chronic back pain, migraine and carpal tunnel syndrome. Carpal tunnel came today, with 51 rows. Migraine is written, with 119 rows, and every check passed. Its source covers 873,341 people of European ancestry and reports 123 spots. That study never replicated itself, so the curator read a second one in United States veterans, whose people did not take part in the first. Seven spots hold up strongly there. Only three rows reach our top tier, because the veterans table prints a p-value without an allele, so the direction can be checked for three spots alone. The other 116 rows say that plainly. Before migraine, chronic back pain gained 85 rows on 21 Dec, from Stanaway 2025.
-➡️ **Next:** the curator writes the remaining traits, then the model-reviewer reads them, then the module seat builds 0.1.0, then both genomes, then your go.
+🔬 **What the evidence looks like:** the scout read it trait by trait and found 14 papers. Migraine, carpal tunnel and Dupuytren gained bigger studies. Five traits rest on a single study each, and every report says so. Frailty is reported the way a reader can recognise it, as slower, weaker and more tired, rather than as a hospital score. Migraine's source covers 873,341 people of European ancestry; because that study never replicated itself, the curator read a second one in United States veterans whose people did not take part in the first. Seven spots hold up strongly there, and only three rows reach our top tier, because the veterans table prints a p-value without an allele. The other 116 rows say so plainly.
+🔴 **What is holding the first version, and it is not the curation.** The build waits on a re-derivation of the variant table under the libraries released on 22 December, then a strict compile. Tonight a second block was found and cleared: the heritability check read the middle dot that the Lancet journals print as a decimal point as two separate numbers, so a correct figure failed and `curate export` refuses while any rule fails. The module seat found it, tested it against the old code and fixed it.
+➡️ **Next:** the re-derivation, the strict compile, then both genomes, then your go.
