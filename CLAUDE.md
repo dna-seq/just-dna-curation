@@ -352,6 +352,12 @@ machine and this project that reading the code does not reveal.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
   new post at the bottom of `#just-dna-curation > module status` saying what changed.
+- Anton, 2026-12-22, correcting how his readability complaint was read: "what posts? I meant that html reports must
+  have a way to be read on phone as well". The 14 rules below were applied to chat messages, board posts and
+  milestones, which was not what he asked for. **Every module's HTML report on both genomes must be readable on a
+  phone**, and the reports are just-dna-lite's: a report where any table needs a sideways drag at phone width is not
+  ready to be shared with him, and the model-reviewer reads a report at phone width before it is shared, as it
+  already reads it for plain words. Relayed with the measurements in 653963184.
 - Anton, 2026-12-22, after reading a paper on why models are hard to read ("Can you emulate a human reader of your
   regular heavy number and text no tables mixed text ... Do you understand it is very hard to read", then "extract
   antipatterns that hurt readability and stop using them when you write chat messages and milestones"): a chat

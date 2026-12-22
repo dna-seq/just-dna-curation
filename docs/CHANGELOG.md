@@ -4,6 +4,18 @@ Newest first.
 
 ## 2026-12-22
 
+- docs/MODULES.md brought to the day. Fourteen modules read one patch low, because the registry raises a patch
+  itself when it recompiles a module to a new format and tells nobody; the file now says so, and says that its
+  versions were read from the catalog while its row counts were counted here. Bones, joints and pain is written up
+  as it stands, seven conditions over 645 rows with Dupuytren's disease among them, and heart and vessels moves out
+  of the planned list into curation with 113 rows on blood pressure. Mood and habits and cancer risk now have their
+  sources queued, 15 papers and 10.
+
+- Anton corrected what his readability complaint was about: the HTML reports on both genomes, not our chat posts and
+  milestones. Recorded in CLAUDE.md section 8 and relayed to just-dna-lite with what the current comparison report
+  does at phone width. Its 295 variant tables reflow below 600 pixels, and 27 other tables keep a 760-pixel minimum
+  and must be dragged sideways, the summary panels at the top of the page among them.
+
 - Roadmap trimmed to open work. RM15 is gone: skin_looks reached the polygon and then production as 0.4.3, and
   Sleep, Big Five and coronary were all published long since, so the item described a world where the pin still sat
   on format 0.11. RM16 keeps only what is genuinely left of it. Coronary's rows still do not name their trait's EFO
