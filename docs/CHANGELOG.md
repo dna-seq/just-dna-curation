@@ -11,6 +11,14 @@ Newest first.
   of the planned list into curation with 113 rows on blood pressure. Mood and habits and cancer risk now have their
   sources queued, 15 papers and 10.
 
+- Correction, within the same day: coronary does carry its trait identifier. The roadmap claimed it did not,
+  because the check behind that claim searched the spec for the column's name instead of reading the column. The
+  curator read the column and found MONDO_0005010 on all 1,026 variant lines and all 427 study lines, the same term
+  the PGS Catalog files those scores under, and I confirmed it. RM16 is down to the headline rule alone. Four traits
+  genuinely have no identifier, because no ontology carries a term for them: walking pace, keeping time to a beat,
+  training response and athlete status; each stays empty with its reason beside it rather than borrowing a term that
+  means something else.
+
 - The lead now hears Anton in `#just-dna-lite` as well as its own channel. He wrote to this seat in that channel's
   paper topic and nothing woke it; the desk's secretary had to say so, and the message cannot be read from here at
   all, since a channel the seat does not follow leaves nothing in its ledger. One word in the seat table fixes the
