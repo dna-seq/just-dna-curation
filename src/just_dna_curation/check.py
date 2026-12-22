@@ -28,6 +28,8 @@ from just_dna_format.normalize import parse_p_value
 from just_dna_format.pgx import DiplotypeRow
 from just_dna_format.spec import StudyRow, VariantRow
 
+from just_dna_curation.headline import abstract_unit
+
 
 class Kind(StrEnum):
     OK = "ok"  # a cite resolves to a quote the corpus holds
@@ -951,6 +953,74 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
                and not NO_MODEL.search(c) for c in clauses)
 
 
+# RM16. Anton, 2026-12-13, reading coronary 2.3.8, where a headline said only "Slightly higher coronary risk": "in
+# short description we want some real signal". So a genotype that carries the effect allele, on a row that measures an
+# effect, fails when its headline prints no value. What counts as a value was settled on desk
+# https://github.com/longevity-genie/desk/issues/227 (2026-12-18): a number belongs in a headline when a reader can
+# picture its unit, and a coefficient in standard deviations gives the direction in words instead. So this rule asks
+# for odds or a hazard as a multiple, or a beta in an everyday unit, and never asks a standard deviation back.
+HEADLINE_VALUE_KIND = Kind.RULE
+# the study could not estimate this genotype (no homozygote observed): the headline says so, and no number exists to ask for
+NO_ESTIMATE = re.compile(r"\b(unknown|not known|no estimate|not estimated|not measured|uncertain)\b", re.I)
+# A row that already says, in a field, that its number cannot be attached to a count of copies: `strand_unconfirmed`
+# leaves which allele carries the effect unsettled, and `dosage_model_poor` means one copy does not do a copy's share.
+# Both headline their genotypes without a value on purpose, and the rule reads the flag rather than the prose: the two
+# tokens are the ones the rows carry for this reason (sweep of every module's flags, 2026-12-22).
+NO_VALUE_PER_GENOTYPE = frozenset({"strand_unconfirmed", "dosage_model_poor"})
+COUNTED_COPIES = re.compile(r"\b\d+ [ACGT]+\b(?: cop(?:y|ies))?", re.I)  # "1 T copies": the count, not the effect
+
+
+def headline_entry(row: dict, vocab: Vocab) -> dict | None:
+    """The vocabulary's headline entry for the row's trait, as `generated_headline` finds it; None where the
+    vocabulary writes no headline for it, and the check therefore cannot tell what unit a reader would meet."""
+    spec = vocab.headline
+    if not spec:
+        return None
+    trait = row.get("trait")
+    if trait in spec:
+        return spec[trait]
+    return next(iter(spec.values())) if len(spec) == 1 else None
+
+
+def headline_prints_a_value(headline: str) -> bool:
+    """Whether a number survives once the count of effect-allele copies is taken out: "1 T" is the genotype, not the
+    effect, so a headline reading "Higher odds: 1 T" prints no value."""
+    return any(ch.isdigit() for ch in COUNTED_COPIES.sub("", headline))
+
+
+def headline_value_problems(headline: str, row: dict, genotype: object, vocab: Vocab) -> list[str]:
+    """The one RM16 rule: see HEADLINE_VALUE_KIND above. Silent wherever the answer is not known: a row with no
+    measured effect, a row flagged as giving no value per genotype, a genotype carrying no copy of the effect allele,
+    an effect of exactly no change, a measure that is neither odds nor a beta, and a beta whose unit the vocabulary
+    does not give."""
+    effect = row.get("effect") if isinstance(row.get("effect"), dict) else None
+    allele = effect.get("effect_allele") if effect else None
+    size = _number(effect.get("effect_size")) if effect else None
+    if not allele or not isinstance(allele, str) or size is None:
+        return []
+    if any(isinstance(f, dict) and f.get("token") in NO_VALUE_PER_GENOTYPE for f in row.get("flags") or []):
+        return []
+    if not isinstance(genotype, str) or genotype.split("/").count(allele) == 0:
+        return []
+    measure = effect.get("effect_measure")
+    if measure in ("OR", "HR"):
+        if size == 1:  # no measured change: the headline says that in words
+            return []
+        want = "the odds as a multiple" if measure == "OR" else "the risk as a multiple"
+    elif measure == "beta":
+        entry = headline_entry(row, vocab)
+        unit = entry.get("unit") if entry else None
+        if entry is None or size == 0 or abstract_unit(unit):
+            return []  # a coefficient in standard deviations gives the direction in words (desk 227)
+        want = f"the effect in {unit}"
+    else:
+        return []
+    if headline_prints_a_value(headline) or NO_ESTIMATE.search(headline):
+        return []
+    return [f"carries {allele}, and the row measures an effect, but the headline prints no value: give {want} "
+            f"(Anton, 2026-12-13; settled on desk https://github.com/longevity-genie/desk/issues/227)"]
+
+
 def genotype_headline(row: dict, g: dict, vocab: Vocab) -> str | None:
     """The headline the export writes for a genotype the row gives none (just_dna_curation.headline)."""
     from just_dna_curation.headline import generated_headline
@@ -1407,6 +1477,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                         c.add(Kind.RULE, f"{where}phenotype", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
                     for detail in headline_allele_problems(phenotype, row):
                         c.add(Kind.RULE, f"{where}phenotype", detail)
+                    for detail in headline_value_problems(phenotype, row, g.get("genotype"), vocab):
+                        c.add(HEADLINE_VALUE_KIND, f"{where}phenotype", detail)
                 conclusion = c.need(g, "conclusion", where)
                 for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
                     if isinstance(text, str):

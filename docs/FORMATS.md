@@ -293,7 +293,20 @@ The collapsed row, in this order (what the row's fields give; just-dna-lite rend
 a beta). For a genotype whose row gives no `phenotype`, the export writes it from the effect: `<higher|lower>: k E (±b
 unit/copy)` for a beta (`<higher|lower>: k E` where the unit is SD, none or "as reported"), `<higher|lower>: k E (x× odds/copy)` for an OR, `(x× risk/copy)` for an HR; never the acronym OR or HR, which fails `curate check rows` (Anton, 2026-12-20: "do you fucking really think that users understand what OR acronym is"), `<name>: 0 E copies` for none, "/copy" only
 where the row states a per-copy model; a carrier model, no effect or an unmapped trait writes nothing, so the row keeps its
-own. A written `phenotype` overrides. `curate headlines MODULE [-v]` compares each written headline with the generated one
+own. A written `phenotype` overrides.
+
+**A headline on a carried effect allele prints the measured value** (Anton, 2026-12-13, reading coronary 2.3.8: "in
+short description we want some real signal", of a headline that said only "Slightly higher coronary risk"). So
+`curate check rows` fails a genotype that carries a copy of the effect allele, on a row with a measured effect, whose
+headline prints no number beyond the copy count. What counts as a value was settled on desk
+https://github.com/longevity-genie/desk/issues/227: odds and hazards as a multiple, and a beta only where the
+vocabulary's `unit` is one a reader can picture; a coefficient in standard deviations gives the direction in words, and
+the check never asks the number back. Three answers are not failures, because no value is being withheld: a headline
+saying the effect is unknown for that genotype, a row whose `flags` carry `strand_unconfirmed` or `dosage_model_poor`
+(the number cannot be attached to a count of copies of a named allele), and a beta whose unit the vocabulary does not
+give, which the check cannot judge.
+
+`curate headlines MODULE [-v]` compares each written headline with the generated one
 (same, different, none generated), so the same ones can be dropped.
 
 The words, everywhere: **effect allele** (the allele the study counted), **comparator** (the allele or group it was

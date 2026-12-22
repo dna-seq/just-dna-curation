@@ -813,3 +813,88 @@ def test_a_headline_naming_or_or_hr_fails(tree: Path) -> None:
         mutate(tree, lambda d, t=text: d["genotypes"][0].__setitem__("phenotype", t))
         assert acronym() is fails, text
     write(row_path(tree, ROW), row)
+
+
+def test_a_headline_on_a_carried_effect_allele_prints_the_measured_value(tree: Path) -> None:
+    """Anton, 2026-12-13, of coronary 2.3.8: "in short description we want some real signal". A genotype that carries
+    the effect allele, on a row with a measured effect, fails when its headline prints no value. Settled on desk
+    https://github.com/longevity-genie/desk/issues/227 (RM16): odds and everyday units only, never a standard
+    deviation asked back, and a genotype the study could not estimate says so instead."""
+    from just_dna_curation.check import HEADLINE_VALUE_KIND
+    row = read(row_path(tree, ROW))  # coronary rs5742904: odds 7.0 for carriers of T
+    allele = row["effect"]["effect_allele"]
+    carrier = next(i for i, g in enumerate(row["genotypes"]) if g["genotype"].split("/").count(allele) == 1)
+    absent = next(i for i, g in enumerate(row["genotypes"]) if allele not in g["genotype"].split("/"))
+
+    def flagged(i: int) -> bool:
+        where = f"genotypes[{i}].phenotype"
+        return any(f.kind is HEADLINE_VALUE_KIND and f.where == where and "prints no value" in f.detail
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, ROW))
+
+    def headline(i: int, text: str):
+        def change(d: dict) -> None:
+            d["genotypes"][i]["phenotype"] = text
+        return change
+
+    assert not flagged(carrier), "the row as curated prints its odds"
+    mutate(tree, headline(carrier, "Slightly higher coronary risk"))
+    assert flagged(carrier), "the headline Anton rejected: a carried effect allele and no number"
+    mutate(tree, headline(carrier, "Higher odds: carrier, 7.00×"))
+    assert not flagged(carrier)
+    mutate(tree, headline(carrier, "Higher odds: effect unknown"))
+    assert not flagged(carrier), "a genotype with no estimate says so; no number is asked for"
+    write(row_path(tree, ROW), row)
+
+    mutate(tree, headline(absent, "Coronary disease: no change"))
+    assert not flagged(absent), "a genotype carrying no copy of the effect allele is asked for no value"
+    write(row_path(tree, ROW), row)
+
+    def as_beta(unit: str):
+        def change(d: dict) -> None:
+            d["effect"].update(effect_measure="beta", effect_size=0.21, effect_unit=f"{unit} per copy (pmid-9603795#q2)")
+            d["genotypes"][carrier]["phenotype"] = "Higher cholesterol: carrier"
+        return change
+
+    def with_unit(unit: str):
+        def change(d: dict) -> None:
+            d["headline"] = {"coronary_artery_disease": {"name": "Cholesterol", "unit": unit,
+                                                         "higher": "Higher cholesterol", "lower": "Lower cholesterol"}}
+        return change
+
+    mutate(tree, as_beta("mg/dL"))
+    mutate_vocab(tree, with_unit("mg/dL"))
+    assert flagged(carrier), "a unit a reader can picture: the headline prints the effect"
+    mutate_vocab(tree, with_unit("SD"))
+    assert not flagged(carrier), "a coefficient in standard deviations gives the direction in words (desk 227)"
+    mutate_vocab(tree, with_unit(""))
+    assert not flagged(carrier), "no unit at all is no unit a reader can picture"
+
+
+def test_a_row_whose_flag_says_the_value_cannot_be_split_per_genotype_is_asked_for_none(tree: Path) -> None:
+    """The rule above reads a field, not the prose. eyes_ears and gut_liver_teeth headline every genotype without a
+    value because the strand is unconfirmed, and skin_looks' MC1R rows because one copy does not do a copy's share;
+    both say so in `flags`, so no value is asked of them (sweep of every module, 2026-12-22, RM16)."""
+    from just_dna_curation.check import HEADLINE_VALUE_KIND, NO_VALUE_PER_GENOTYPE
+    row = read(row_path(tree, ROW))
+    allele = row["effect"]["effect_allele"]
+    carrier = next(i for i, g in enumerate(row["genotypes"]) if g["genotype"].split("/").count(allele) == 1)
+    where = f"genotypes[{carrier}].phenotype"
+
+    def flagged() -> bool:
+        return any(f.kind is HEADLINE_VALUE_KIND and f.where == where and "prints no value" in f.detail
+                   for f in check_rows(tree, [MODULE]) if f.path == row_path(tree, ROW))
+
+    def with_flag(token: str | None):
+        def change(d: dict) -> None:
+            d["genotypes"][carrier]["phenotype"] = "Coronary disease: carrier"
+            d["flags"] = [{"token": token}] if token else []
+        return change
+
+    mutate(tree, with_flag(None))
+    assert flagged(), "no flag: the value is asked for"
+    for token in sorted(NO_VALUE_PER_GENOTYPE):
+        mutate(tree, with_flag(token))
+        assert not flagged(), token
+    mutate(tree, with_flag("weak_evidence"))
+    assert flagged(), "weak evidence is still a measured effect, and the headline prints it"
+    write(row_path(tree, ROW), row)

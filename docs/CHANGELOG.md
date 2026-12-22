@@ -4,6 +4,25 @@ Newest first.
 
 ## 2026-12-22
 
+- A headline on a genotype that carries the effect allele must now print the measured value, and `curate check rows`
+  fails one that does not. This is the last piece of RM16, which Anton asked for on 13 December of a coronary
+  headline reading only "Slightly higher coronary risk": "in short description we want some real signal". The rule
+  asks only for what a reader can picture, as desk https://github.com/longevity-genie/desk/issues/227 settled on
+  18 December: odds and hazards as a multiple, a beta only where the vocabulary gives an everyday unit. A
+  coefficient in standard deviations keeps giving its direction in words, and the check never asks the number back.
+
+  Three answers are not failures. A headline may say the effect is unknown for that genotype, as coronary's
+  homozygote does, because the one study saw none. A row may carry `strand_unconfirmed` or `dosage_model_poor` in
+  its flags, which say in a field that the number cannot be attached to a count of copies of a named allele; the
+  check reads those flags rather than the words of the headline. And a beta whose unit the vocabulary does not give
+  is left alone, because nothing there says what a reader would meet.
+
+  No row in this repository fails the new rule. The first sweep flagged 64 genotypes across skin and looks, gut,
+  liver and teeth, and eyes and ears; reading them showed every one to be honest, 25 rows with an unconfirmed
+  strand and 7 MC1R rows where one copy does not do a copy's share, and the flags they already carried became the
+  exemption. So the rule guards against the next such headline rather than naming one today. Both new tests fail
+  against the code as it stood.
+
 - The heritability check now accepts "not applicable" beside "not yet found". A section that reads the pair of gene
   versions one person carries has no population figure to find, so the old wording told a reader something was
   missing and invited them to wonder who should look. The curator raised it on clopidogrel and fluvastatin. Statin
