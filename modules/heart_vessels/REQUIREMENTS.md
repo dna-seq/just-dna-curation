@@ -128,3 +128,17 @@ Each has a default the curator follows now; none blocks work.
    Against it: the known signals are the better replicated ones (reported before), so the first release shows the less
    certain half; taking all ~1,840 at once makes a very large module of tiny effects.
 4. **No weights.** Default: `scale: none`, direction and tier only (D9). Against it: the app shows no number per trait.
+
+## Settled while curating
+
+- **Blood pressure's first rows are all 113 new leads of Keaton 2024**, not only the 35 that clear the stricter
+  line. The 35 carry a `stricter_threshold` flag, so a release may still take the stricter set. Settled
+  2026-12-22 with the lead, who asked for the 113.
+- **No blood pressure row is tier A.** The source is a single-stage meta-analysis with no replication sample, so
+  every lead is a single-study finding. An independent later study of the same trait can raise them.
+- **Heritability comes from a twin study, not from the source.** Keaton 2024 reports only the share of
+  common-variant heritability its signals explain. The figures are Kupper 2005's: 44 % to 57 % for the upper
+  number and 46 % to 63 % for the lower. The gap between the two numbers carries no figure, with the reason in
+  the vocabulary.
+- **Genotypes keep a state.** Draft Decision 4 said every state should be `neutral`; Anton asked on 2026-12-13
+  for a risk-to-protection picture in the report, which a state draws. No weight is computed either way.

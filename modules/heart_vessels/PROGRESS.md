@@ -4,6 +4,32 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Blood pressure is written; atrial fibrillation and heart failure wait for the two genome reports, as the plan review asked.
 - Plan review done (649707750, 2026-12-13): the first release narrowed and the review's rules folded into REQUIREMENTS.md. Waits for its turn in the queue (one module at a time).
 
 ## Done
+
+## Blood pressure, written 2026-12-22
+
+113 rows from Keaton 2024 (PMID 38689001), the largest blood pressure study: 1,028,980 people of European
+ancestry, 2,103 independent signals, of which 113 are newly reported. Note: corpus/pmid-38689001.md, 124 quotes.
+Three sections, by the trait the paper calls each lead's strongest: 40 for the upper number of a reading, 42 for
+the lower, 31 for the gap between them.
+
+- **All 113, not only the stricter 35.** REQUIREMENTS.md records two readings of the first release: its seed-list
+  rule takes the 113 new loci, and its order-of-curation line, narrowed in the plan review, takes the 35 that
+  clear P below 5e-9. The lead asked for the 113 on 2026-12-22. Both are served: all 113 are written, and the 35
+  carry the `stricter_threshold` flag, so a release can take either set without the paper being read again.
+- **Every row is tier B.** The study is single-stage, with no separate replication sample, so no lead here is
+  replicated. A later increment can look for an independent study of the same trait.
+- **The unit is millimetres of mercury per copy**, as the tables' footnote states, and every effect is a fraction
+  of one millimetre. Each conclusion says that a cuff measures the thing itself in a minute, and that weight,
+  salt, alcohol, exercise and medicines move a reading far more.
+- **Heritability comes from a twin study**, Kupper 2005 (corpus/pmid-15557390.md): 44 % to 57 % for the upper
+  number and 46 % to 63 % for the lower, in 535 twins and 257 of their siblings. Keaton 2024 reports only the
+  share of common-variant heritability its signals explain, which is not a figure a reader can use. The gap
+  between the two numbers has no estimate of its own, and the vocabulary says so.
+- **Genotype states are kept, against draft Decision 4.** The draft said every genotype state should be `neutral`.
+  Anton asked on 2026-12-13 for a risk-to-protection picture in the report, which needs a state, so a copy of an
+  allele that raises a reading is `risk` and one that lowers it is `protective`, while no weight is computed. The
+  module's author can overturn this.

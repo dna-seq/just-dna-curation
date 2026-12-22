@@ -1,0 +1,68 @@
+# Heart and vessels: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md (draft 1, 2026-12-13) and the
+# model-reviewer's plan review (649707750). A trait joins this list with its first row, so the three below are the
+# first release's only: the two numbers of a blood pressure reading and the gap between them. The other sections
+# named in REQUIREMENTS.md wait for their sources to be read.
+#
+# Trait ids searched in OLS4 with the plugin's search_trait_terms, 2026-12-22.
+
+traits:
+  systolic_blood_pressure: EFO_0006335    # systolic blood pressure (EFO); Keaton 2024
+  diastolic_blood_pressure: EFO_0006336   # diastolic blood pressure (EFO); Keaton 2024
+  pulse_pressure: EFO_0005763             # pulse pressure measurement (EFO), the difference between the two;
+                                          # Keaton 2024
+
+tiers:
+  - {name: S, priority: high, holds: "an effect large enough to read on its own, robustly replicated; no blood pressure spot comes near it, the largest here moving a reading by about half a millimetre of mercury per copy"}
+  - {name: A, priority: high, holds: "a lead of the source study that replicated: in the paper's own independent replication sample, or genome-wide significant in a later study of the same trait whose sample is independent of the source's, same allele and direction"}
+  - {name: B, priority: medium, holds: "a lead of the source study, significant there only by the study's own threshold"}
+  - {name: C, priority: low, holds: "not significant for the trait by the study's own threshold: research queue, not released"}
+  - {name: D, priority: low, holds: "contradicted: the opposite direction, or a well-powered null, in a larger study of the same trait and ancestry"}
+neutral_tiers: []
+
+groups:   # one per section, so the export's category names it
+  blood_pressure_systolic:
+    method: gwas-lead
+    category: "Blood pressure: the upper number"
+    source: "Keaton 2024, PMID 38689001, Table 1 (the new loci whose strongest trait is the upper number)"
+  blood_pressure_diastolic:
+    method: gwas-lead
+    category: "Blood pressure: the lower number"
+    source: "Keaton 2024, PMID 38689001, Table 2 (the new loci whose strongest trait is the lower number)"
+  blood_pressure_pulse:
+    method: gwas-lead
+    category: "Blood pressure: the gap between the two numbers"
+    source: "Keaton 2024, PMID 38689001, Table 3 (the new loci whose strongest trait is the gap)"
+
+directions: [higher, lower, unknown]   # the reading, in millimetres of mercury
+
+orientation: "the effect allele exactly as Keaton 2024 prints it in the A1 column of Tables 1 to 3, with the
+  frequency the study itself reports. It is not re-oriented to the less common European allele: `curate check
+  alleles` checks rows against Ensembl, so orienting by Ensembl would fill a value from the source that checks it.
+  direction says whether that printed allele goes with a higher or a lower reading"
+
+weight_scales:
+  none:
+    compute: none
+    groups: [blood_pressure_systolic, blood_pressure_diastolic, blood_pressure_pulse]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "locus_overlap:"      # the spot is also significant for another of the module's traits; value: that trait
+  - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
+  - heterogeneous_cohorts # the study's own test finds the effect differs between its cohorts (P < 0.05)
+  - stricter_threshold    # the spot also clears the stricter line the paper applies to a single-stage study,
+                          # P < 5e-9, which 35 of its 113 new loci do
+
+# How heritable each reported trait is (Anton, 2026-12-20: a reader told a number must be able to tell whether it
+# is 1 % or 70 % heritable). Keaton 2024 reports no heritability for a trait, only the share of it its signals
+# explain, so the figures come from a twin study: Kupper 2005 (corpus/pmid-15557390.md), daytime readings worn on
+# the arm in 535 twins and 257 of their siblings. They are twin estimates of everything inherited, not the share
+# common spots explain, and each section says so.
+heritability:
+  - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
+heritability_unknown:
+  blood_pressure_pulse: "no twin or common-variant estimate was found for the gap between the two numbers on its own. The two numbers it is made of are 44 % to 57 % and 46 % to 63 % inherited in the twin study above, which is the nearest thing to a figure for it"
