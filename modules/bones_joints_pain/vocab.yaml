@@ -27,6 +27,9 @@ traits:
                                           # current; the MONDO term with the same meaning is obsolete and its
                                           # successor is the broader palmar fibromatosis, so EFO is used here;
                                           # Riesmeijer 2024
+  trigger_finger: EFO_0010822             # stenosing tenosynovitis (EFO), searched in OLS4 2026-12-22 and
+                                          # confirmed current; the HP term names the same condition as a sign
+                                          # rather than a diagnosis; Patel 2022
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -77,6 +80,11 @@ groups:   # one per section, so the export's category names it
     category: "Breaking a bone in the forearm"
     source: "Nethander 2023, PMID 37919453, Table 1 (the fifty replicated signals, with their discovery,
       replication and combined columns)"
+  trigger_finger_lead:
+    method: gwas-lead
+    category: "A finger that catches or locks"
+    source: "Patel 2022, PMID 36043126, appendix Table 3 (the five lead variants, one per place), with the
+      Finnish replication of each in appendix Table 4"
   dupuytren_lead:
     method: gwas-lead
     category: "Dupuytren's disease: fingers that slowly curl into the palm"
@@ -97,7 +105,7 @@ weight_scales:
     compute: none
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
              migraine_lead, carpal_tunnel_lead, dupuytren_lead, fracture_any_lead,
-             forearm_fracture_lead, multisite_pain_lead]
+             forearm_fracture_lead, multisite_pain_lead, trigger_finger_lead]
 
 significance:
   significant: 5.0e-8
@@ -149,5 +157,6 @@ heritability:
   - {trait: "breaking a bone", kind: "twin", value: "0.20", cites: ["pmid-16157825#q2"], note: "under 20 % of the differences in whether an older person breaks a bone at all, in 33,432 Swedish twins followed after the age of 50 (Michaelsson 2005). The same study gives 27 % for the fractures typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age. A twin estimate of everything inherited, not the share these spots explain", groups: [fracture_any_lead]}
   - {trait: "breaking a bone in the forearm", kind: "twin", value: "0.50", cites: ["pmid-37919453#q1"], groups: [forearm_fracture_lead], note: "about 50 % for the two commonest fractures outside the spine, the hip and the forearm, against 24 % for the spine. Nethander 2023 quotes these twin figures from earlier work rather than estimating them, and they are twin estimates of everything inherited, not the share these spots explain"}
   - {trait: "pain in several places at once", kind: "snp", value: "0.102", cites: ["pmid-31194737#q2"], groups: [multisite_pain_lead], note: "about 10 % of the differences between people in how many body sites hurt, from common variants in 387,649 people of the UK Biobank (Johnston 2019). The same paper puts that beside 16 % for any chronic pain and 30 % for severe chronic pain from family studies, so what is inherited overall is larger than what these spots see"}
+  - {trait: "a finger that catches or locks", kind: "snp", value: "0.008", cites: ["pmid-36043126#q1"], groups: [trigger_finger_lead], note: "about 0.8 % of the differences between people in whether they get trigger finger, from common variants in 2,908 people with it and 436,579 without it (Patel 2022, standard error 0.1 %). That is small: it is the share common variants explain, and no twin study of this condition was found"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"

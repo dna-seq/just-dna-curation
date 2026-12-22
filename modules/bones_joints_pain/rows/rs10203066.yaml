@@ -1,0 +1,121 @@
+rsid: rs10203066
+gene: DIRC3
+group: trigger_finger_lead
+trait: trigger_finger
+verdict: added
+verdict_reason: >-
+  A genome-wide significant lead of Patel 2022 for trigger finger, appendix Table 3 (pmid-36043126#q14): the table
+  prints A as the effect allele at frequency 0.14, odds ratio 0.75 (0.69-0.82), P 6.73e-13, in a scan of 2,908
+  people treated for trigger finger against 436,579 others in the UK Biobank (pmid-36043126#q3). Tier A: the same
+  letter moved the same way in the Finnish sample, 1,485 people with trigger finger and 137,185 without it, at a
+  probability of 0.0055 (odds ratio 0.88, 0.81-0.96; pmid-36043126#q21), and those people were not in the first
+  scan. This is the spot the paper studied most closely. It sits beside DIRC3, a gene that makes a long RNA rather
+  than a protein, and the same spot is linked to carpal tunnel syndrome, which often comes with trigger finger
+  (pmid-36043126#q7). Within this one signal the authors picked rs62175241 as the likeliest variant to be doing
+  the work, because it breaks an enhancer that is switched on in the cells that build tendon sheaths
+  (pmid-36043126#q9, pmid-36043126#q30); that variant is part of the same signal, so it has no row of its own. No
+  weight. Gene: DIRC3, a label for the place and not a claim about cause. Everyone studied was of European
+  ancestry (pmid-36043126#q4).
+tier:
+  value: A
+  cites:
+  - pmid-36043126#q14
+  - pmid-36043126#q21
+effect:
+  effect_allele: A
+  effect_size: 0.75
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-36043126#q14
+genotypes:
+- genotype: A/A
+  state: protective
+  phenotype: 'Trigger finger: 2 A (0.75× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the DIRC3 gene you carry two copies of A. Trigger finger is a finger or thumb that
+    catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
+    sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
+    all in the UK Biobank, each copy of A went with 0.75 times the odds of trigger finger (P = 6.73e-13). That is
+    about 25.0 % lower odds per copy. A is on about 14 % of chromosomes in the study. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+- genotype: A/G
+  state: protective
+  phenotype: 'Trigger finger: 1 A (0.75× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the DIRC3 gene you carry one copy of A and one of G. Trigger finger is a finger or
+    thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely
+    through its sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579
+    without it, all in the UK Biobank, each copy of A went with 0.75 times the odds of trigger finger (P =
+    6.73e-13). That is about 25.0 % lower odds per copy. A is on about 14 % of chromosomes in the study. Everyone in
+    the scan was of European ancestry in the United Kingdom, because too few people of other ancestries in the
+    cohort had the condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes
+    and rheumatoid arthritis all bear on this condition, and a doctor can see a catching finger directly, which no
+    DNA file can do.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Trigger finger: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the DIRC3 gene you carry two copies of G, and none of the A version this study
+    measured. Trigger finger is a finger or thumb that catches, clicks or locks as it bends, because the tendon that
+    pulls it no longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated
+    for trigger finger and 436,579 without it, all in the UK Biobank, each copy of A went with 0.75 times the odds
+    of trigger finger (P = 6.73e-13). That is about 25.0 % lower odds per copy. A is on about 14 % of chromosomes in
+    the study. You carry none of that version, so nothing is added or taken away here. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+studies:
+- note: pmid-36043126
+  quote: q14
+  role: anchor
+  trait: trigger_finger
+  population: >-
+    2,908 people treated for trigger finger and 436,579 without it, in the UK Biobank
+  ancestry:
+  - EUR
+  p_value: '6.73e-13'
+  p_value_num: 6.73e-13
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.75
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; appendix Table 3, the lead variant of each locus
+  sample_size: 439487
+  sample_unit: individuals
+  n_cases: 2908
+  curator: claude-opus-5
+- note: pmid-36043126
+  quote: q21
+  role: replication
+  trait: trigger_finger
+  population: >-
+    1,485 people with trigger finger and 137,185 without it, in the FinnGen study
+  ancestry:
+  - EUR
+  p_value: '0.0055'
+  p_value_num: 0.0055
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 0.88
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    the same five spots read in the FinnGen study, release 4; appendix Table 4
+  sample_size: 138670
+  sample_unit: individuals
+  n_cases: 1485
+  independent_of_anchor: true
+  curator: claude-opus-5

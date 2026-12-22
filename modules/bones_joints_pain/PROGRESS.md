@@ -400,4 +400,35 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   chronic pain and 30 % for severe chronic pain from family studies.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
 
-Still unwritten for this module: hip fracture, trigger finger, muscle weakness, frailty, falls.
+## A finger that catches or locks, written 2026-12-22
+
+- **The source is Patel 2022 (PMID 36043126), appendix Table 3.** The paper's own text names one of the five
+  lead variants; the other four are printed only in the appendix, which came down tonight from Europe PMC's
+  supplementary-files route after the article page itself refused every fetch. The appendix tables are in the
+  article cache beside the full text, and the note quotes them.
+- **Five rows, one per place**, from a scan of 2,908 people treated for trigger finger against 436,579 others
+  in the UK Biobank.
+- **Two rows are tier A and three are tier B.** The authors read the same five places in the FinnGen study,
+  1,485 people with trigger finger against 137,185 without it. The spot beside DIRC3 held at 0.0055 and the
+  one in WWP2 at 0.0009, both with the same letter moving the same way; one answered 0.62, one 0.056, and one
+  is the disagreement below.
+- **The paper disagrees with itself about the chromosome 11 spot, rs4244811, and the row says so.** Its
+  sensitivity table gives the Finnish odds as 0.90 against a discovery figure of 1.17, which is the other
+  direction, while the meta-analysis table on the next page marks that variant as moving the same way in both
+  samples. The row is tier B and reports the discovery figure alone.
+- **One printed odds ratio cannot go with its own interval**: the sensitivity table gives the chromosome 5
+  spot as 1.20 with an interval of 0.78 to 0.88. The rows are written from the main results table, which gives
+  0.84 (0.79-0.89) for the same analysis.
+- **The study counts its own patients twice**: 2,908 in the text, 2,326 plus 887 with carpal tunnel syndrome
+  in the appendix's cohort table, which is 3,213. The rows report the scan's own numbers and the note holds
+  both counts.
+- **The fine-mapped variant rs62175241 is not a row.** It sits in the same signal as rs10203066 and is the
+  credible set's best candidate for the one that acts, so the DIRC3 row names it in its words.
+- **rs3790086 carries `strand_unconfirmed`**: C and G read the same either way round at a frequency near half.
+- **Heritability is 0.8 %, and `curate check rows` cannot read it.** The paper prints it as `0·8%`, with the
+  middle dot that Lancet journals use for a decimal point, and the checker's number reader sees `0` and `8`.
+  The vocabulary carries the true figure and the check reports one rule failure on it until the reader
+  normalises that dot; told to the lead, who owns the checker.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
+
+Still unwritten for this module: hip fracture, muscle weakness, frailty, falls.

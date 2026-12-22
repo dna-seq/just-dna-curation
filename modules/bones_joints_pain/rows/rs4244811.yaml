@@ -1,0 +1,94 @@
+rsid: rs4244811
+gene: LTBP3
+group: trigger_finger_lead
+trait: trigger_finger
+verdict: added
+verdict_reason: >-
+  A genome-wide significant lead of Patel 2022 for trigger finger, appendix Table 3 (pmid-36043126#q16): the table
+  prints G as the effect allele at frequency 0.33, odds ratio 1.17 (1.11-1.23), P 3.37e-9, in a scan of 2,908
+  people treated for trigger finger against 436,579 others in the UK Biobank (pmid-36043126#q3). Tier B: the
+  Finnish sample of 1,485 people with trigger finger and 137,185 without it did not confirm this spot
+  (pmid-36043126#q23), so nothing here has been shown twice. The paper disagrees with itself about this spot. In
+  Finland the probability was 0.0205, which would normally count, but the odds moved the other way there, 0.90
+  against 1.17 (pmid-36043126#q23), while the paper's next table marks this same variant as moving the same way in
+  both samples (pmid-36043126#q28). Both cannot be true, so this row reports the discovery figure alone and is not
+  called replicated. No weight. Gene: LTBP3, a label for the place and not a claim about cause. Everyone studied
+  was of European ancestry (pmid-36043126#q4).
+tier:
+  value: B
+  cites:
+  - pmid-36043126#q16
+  - pmid-36043126#q23
+effect:
+  effect_allele: G
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36043126#q16
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Trigger finger: 2 G (1.17× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LTBP3 gene you carry two copies of G. Trigger finger is a finger or thumb that
+    catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
+    sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
+    all in the UK Biobank, each copy of G went with 1.17 times the odds of trigger finger (P = 3.37e-9). That is
+    about 17.0 % higher odds per copy. G is on about 33 % of chromosomes in the study. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+- genotype: A/G
+  state: risk
+  phenotype: 'Trigger finger: 1 G (1.17× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the LTBP3 gene you carry one copy of G and one of A. Trigger finger is a finger or
+    thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely
+    through its sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579
+    without it, all in the UK Biobank, each copy of G went with 1.17 times the odds of trigger finger (P = 3.37e-9).
+    That is about 17.0 % higher odds per copy. G is on about 33 % of chromosomes in the study. Everyone in the scan
+    was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Trigger finger: 0 G copies'
+  conclusion: >-
+    At this spot in or beside the LTBP3 gene you carry two copies of A, and none of the G version this study
+    measured. Trigger finger is a finger or thumb that catches, clicks or locks as it bends, because the tendon that
+    pulls it no longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated
+    for trigger finger and 436,579 without it, all in the UK Biobank, each copy of G went with 1.17 times the odds
+    of trigger finger (P = 3.37e-9). That is about 17.0 % higher odds per copy. G is on about 33 % of chromosomes in
+    the study. You carry none of that version, so nothing is added or taken away here. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+studies:
+- note: pmid-36043126
+  quote: q16
+  role: anchor
+  trait: trigger_finger
+  population: >-
+    2,908 people treated for trigger finger and 436,579 without it, in the UK Biobank
+  ancestry:
+  - EUR
+  p_value: '3.37e-9'
+  p_value_num: 3.37e-9
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; appendix Table 3, the lead variant of each locus
+  sample_size: 439487
+  sample_unit: individuals
+  n_cases: 2908
+  curator: claude-opus-5

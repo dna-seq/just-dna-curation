@@ -1,0 +1,121 @@
+rsid: rs3790086
+gene: WWP2
+group: trigger_finger_lead
+trait: trigger_finger
+verdict: added
+verdict_reason: >-
+  A genome-wide significant lead of Patel 2022 for trigger finger, appendix Table 3 (pmid-36043126#q18): the table
+  prints C as the effect allele at frequency 0.54, odds ratio 0.87 (0.83-0.92), P 3.61e-8, in a scan of 2,908
+  people treated for trigger finger against 436,579 others in the UK Biobank (pmid-36043126#q3). Tier A: the same
+  letter moved the same way in the Finnish sample, 1,485 people with trigger finger and 137,185 without it, at a
+  probability of 0.0009 (odds ratio 0.88, 0.82-0.95; pmid-36043126#q25), and those people were not in the first
+  scan. The spot lies inside WWP2, a gene already known from studies of osteoarthritis. Its two versions are C and
+  G at almost equal shares, and a C-G pair at that frequency cannot be told from its mirror image on the other
+  strand of the DNA, so the row carries a flag saying the strand is unconfirmed. No weight. Gene: WWP2, a label
+  for the place and not a claim about cause. Everyone studied was of European ancestry (pmid-36043126#q4).
+tier:
+  value: A
+  cites:
+  - pmid-36043126#q18
+  - pmid-36043126#q25
+effect:
+  effect_allele: C
+  effect_size: 0.87
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-36043126#q18
+flags:
+- token: strand_unconfirmed
+  cites:
+  - pmid-36043126#q18
+genotypes:
+- genotype: C/C
+  state: protective
+  phenotype: 'Trigger finger: 2 C (0.87× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the WWP2 gene you carry two copies of C. Trigger finger is a finger or thumb that
+    catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
+    sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579 without it,
+    all in the UK Biobank, each copy of C went with 0.87 times the odds of trigger finger (P = 3.61e-8). That is
+    about 13.0 % lower odds per copy. C is on about 54 % of chromosomes in the study. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+- genotype: C/G
+  state: protective
+  phenotype: 'Trigger finger: 1 C (0.87× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the WWP2 gene you carry one copy of C and one of G. Trigger finger is a finger or
+    thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely
+    through its sheath at the base of the finger. In a scan of 2,908 people treated for trigger finger and 436,579
+    without it, all in the UK Biobank, each copy of C went with 0.87 times the odds of trigger finger (P = 3.61e-8).
+    That is about 13.0 % lower odds per copy. C is on about 54 % of chromosomes in the study. Everyone in the scan
+    was of European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Trigger finger: 0 C copies'
+  conclusion: >-
+    At this spot in or beside the WWP2 gene you carry two copies of G, and none of the C version this study
+    measured. Trigger finger is a finger or thumb that catches, clicks or locks as it bends, because the tendon that
+    pulls it no longer slides freely through its sheath at the base of the finger. In a scan of 2,908 people treated
+    for trigger finger and 436,579 without it, all in the UK Biobank, each copy of C went with 0.87 times the odds
+    of trigger finger (P = 3.61e-8). That is about 13.0 % lower odds per copy. C is on about 54 % of chromosomes in
+    the study. You carry none of that version, so nothing is added or taken away here. Everyone in the scan was of
+    European ancestry in the United Kingdom, because too few people of other ancestries in the cohort had the
+    condition for a scan to work, so the figure may read differently elsewhere. Hand use, diabetes and rheumatoid
+    arthritis all bear on this condition, and a doctor can see a catching finger directly, which no DNA file can do.
+studies:
+- note: pmid-36043126
+  quote: q18
+  role: anchor
+  trait: trigger_finger
+  population: >-
+    2,908 people treated for trigger finger and 436,579 without it, in the UK Biobank
+  ancestry:
+  - EUR
+  p_value: '3.61e-8'
+  p_value_num: 3.61e-8
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.87
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; appendix Table 3, the lead variant of each locus
+  sample_size: 439487
+  sample_unit: individuals
+  n_cases: 2908
+  curator: claude-opus-5
+- note: pmid-36043126
+  quote: q25
+  role: replication
+  trait: trigger_finger
+  population: >-
+    1,485 people with trigger finger and 137,185 without it, in the FinnGen study
+  ancestry:
+  - EUR
+  p_value: '0.0009'
+  p_value_num: 0.0009
+  stat_significance: not_significant
+  effect_allele: C
+  effect_size: 0.88
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    the same five spots read in the FinnGen study, release 4; appendix Table 4
+  sample_size: 138670
+  sample_unit: individuals
+  n_cases: 1485
+  independent_of_anchor: true
+  curator: claude-opus-5

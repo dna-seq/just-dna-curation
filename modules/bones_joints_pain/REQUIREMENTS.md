@@ -93,6 +93,16 @@ the larger common effects; its rows are checked for it).
 
 ## Settled while curating
 
+- **Where a paper's two tables point opposite ways about one variant, the row reports the discovery figure and
+  is not called replicated.** Patel 2022 gives the Finnish odds for rs4244811 as 0.90 against a discovery figure
+  of 1.17 in one table, and marks the same variant as moving the same way in both samples in the next. Neither
+  is averaged and neither is dropped: the row carries the discovery figure, states the conflict, and stays tier
+  B. Settled 2026-12-22 while writing the trigger finger section.
+- **A decimal point printed as a middle dot defeats the heritability check.** Lancet journals write 0·8%, and
+  `curate check rows` reads the figures out of a quote with a plain number reader, so it finds no 0.8 and
+  reports the vocabulary entry as unprinted. The entry stays true and the failure is reported to whoever owns
+  the checker; no figure is bent to make a check pass. Settled 2026-12-22.
+
 - **A study's own significance threshold is the one that decides its rows.** Morris 2019 estimated a threshold
   of 6.6e-09 for the UK Biobank rather than taking the usual 5e-08, and one of its fourteen fracture signals
   meets that threshold only in the conditional analysis. That row reports the conditional pair and says so;
