@@ -214,3 +214,13 @@ separately, not by my own arithmetic agreeing with itself.
   Only the 16 leads that are themselves a previously reported variant can say so.
 - **Indel leads coded as `I` and `D` get no row.** The format needs the sequence, and deciding which sequence
   each letter stands for is our inference; naming the dropped variants in the note is the honest alternative.
+- **`statistical_test` names the analysis the pair came from, and nothing else.** Three carpal tunnel rows took
+  their reason for inclusion from the conditional columns of a table and their effect size and p-value from the
+  combined columns beside them, then named both analyses in one field. The check rightly asked whether the two
+  numbers came from the same place. They did; the field was the error. A field that describes the reported pair
+  carries one analysis, and the reason a row was picked belongs in the verdict reason.
+- **An rs number that stands for both an insertion and a deletion is keyed on coordinates, and the paper's own
+  table says which event it means.** For rs150512726 the table printed the two alleles and annotated the protein
+  change as a loss of three amino acids, so the event is the nine-base deletion, written
+  `3-124763647-TTTGTTGAAC-T`. The derived resolution table carries both events under that number; the longer
+  allele being the reference at that position settles which is which.

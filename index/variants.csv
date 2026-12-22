@@ -6068,7 +6068,6 @@ rs150090666,lipidmetabolism,yes,A,yes,re-tiered,B
 rs150202082,eyes_ears,no,,yes,added,A
 rs150260898,bodybuilding,no,,yes,added,B
 rs150261265,lipidmetabolism,yes,B,yes,kept,B
-rs150512726,bones_joints_pain,no,,yes,added,B
 rs150611042,lipidmetabolism,yes,B,yes,kept,B
 rs150629672,eyes_ears,no,,yes,added,A
 rs150990106,eyes_ears,no,,yes,added,B
@@ -6232,6 +6231,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 17-47617876-AT-A,eyes_ears,no,,yes,added,A
 17-71191075-AT-A,bones_joints_pain,no,,yes,added,B
 2-55815715-TTGAAA-T,bones_joints_pain,no,,yes,added,B
+3-124763647-TTTGTTGAAC-T,bones_joints_pain,no,,yes,added,B
 3-35603948-GA-G,bones_joints_pain,no,,yes,added,B
 6-151881486-G-GT,bones_joints_pain,no,,yes,added,B
 6-152025055-TC-T,bones_joints_pain,no,,yes,added,B

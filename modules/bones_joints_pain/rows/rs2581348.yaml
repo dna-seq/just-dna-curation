@@ -5,14 +5,15 @@ trait: carpal_tunnel_syndrome
 verdict: added
 verdict_reason: >-
   A genome-wide significant variant of Skuladottir 2022 for carpal tunnel syndrome, Supplementary Data 2
-  (pmid-35332129#q62): it is the second independent signal at its locus, still significant after the locus's first
-  variant at chr15:100152748 is allowed for, P 2.07e-10 with odds ratio 1.048 in that conditional test. The table
-  prints C as the effect allele at frequency 32.7 %, odds ratio 1.0414, P 3.4e-08, in a meta-analysis of four
-  national datasets with 48,843 cases and 1,190,837 controls (pmid-35332129#q3). The paper counts this variant as
-  newly reported (pmid-35332129#q62). Its position is printed on the current genome build, chromosome 15 at
-  99973858. Tier B: the four datasets are meta-analysed together with no separate replication sample, and the one
-  earlier study of any size is the United Kingdom data inside this meta-analysis (pmid-35332129#q4). No weight.
-  Gene: ADAMTS17, the closest protein-coding gene as the paper names it, a label and not a claim about cause.
+  (pmid-35332129#q62): it is the second independent signal at its locus, still significant after the locus's
+  first variant at chr15:100152748 is allowed for, P 2.07e-10 with odds ratio 1.048 in that conditional test. The
+  pair this row reports is the combined one, which the table prints beside the conditional test: C as the effect
+  allele at frequency 32.7 %, odds ratio 1.0414, P 3.4e-08, in a meta-analysis of four national datasets with
+  48,843 cases and 1,190,837 controls (pmid-35332129#q3). The paper counts this variant as newly reported
+  (pmid-35332129#q62). Its position is printed on the current genome build, chromosome 15 at 99973858. Tier B:
+  the four datasets are meta-analysed together with no separate replication sample, and the one earlier study of
+  any size is the United Kingdom data inside this meta-analysis (pmid-35332129#q4). No weight. Gene: ADAMTS17,
+  the closest protein-coding gene as the paper names it, a label and not a claim about cause.
 tier:
   value: B
   cites:
@@ -91,7 +92,8 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted meta-analysis of the four datasets; Supplementary Data 2, the conditional analysis
+    inverse-variance weighted meta-analysis of the four datasets, the combined columns of Supplementary Data 2;
+    the effect size and the p-value here are that one pair
   sample_size: 1239680
   sample_unit: individuals
   n_cases: 48843
