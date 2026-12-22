@@ -4,6 +4,15 @@ Newest first.
 
 ## 2026-12-22
 
+- RM29 opened, and it explains a complaint that looked like a sequencing fault. Anton read that SLCO1B1's function
+  was unknown for Livia because her file lists none of the 35 positions the result reads, on a whole genome. The
+  file is right: a plain VCF carries only where a person differs from the reference, so somebody ordinary at all 35
+  has none of them. Our own panel is what cannot cope. `spec/haplotypes.csv` has a reference-base column and it is
+  empty on all 302 rows, both genes, so a caller has nothing to compare an absent call against and can only answer
+  unknown, for most whole genomes. Filling it needs no new machinery: `curate check alleles` already checks a
+  filled reference base three ways. The caution that stays either way is that absence also looks like a stretch
+  that was never callable, and only coverage separates the two.
+
 - D28 settles who may swap the source a planned module is built on. The scout found a larger or newer study than
   the requirements name for six traits in brain_ageing and immune_inflammation. Those documents are Anton's, so
   each swap looked like a question for him, and six questions in one evening would have been six parrots. Now the

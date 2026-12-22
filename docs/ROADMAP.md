@@ -4,6 +4,28 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM29 — The statin panel's reference bases, so an ordinary genome stops reading as unknown
+**State:** urgent
+**Owner:** module
+
+Anton, 2026-12-22, reading Livia's report: "it is full-genome sequencing and the stuf fis known", of a line saying
+SLCO1B1's function is unknown because her file lists none of the 35 positions the result reads.
+
+It is not a sequencing fault. A plain VCF carries only the places a person differs from the reference, so someone
+ordinary at all 35 positions has none of them in the file. Our `modules/statin_response/spec/haplotypes.csv` has a
+`ref` column for the reference base at each position and it is **empty on all 302 rows**, CYP2C9 and SLCO1B1 alike.
+A caller with no reference base cannot tell "matches the reference" from "nothing is known", so it says unknown,
+and it will say so for most whole genomes.
+
+Fill `ref` for all 302 rows from the GRCh38 record. `curate check alleles` already checks a filled reference base
+three ways, contradicted by the genome, confirmed by it, and no record at all, which stays unknown; the tests exist
+in `tests/test_check_alleles_panel.py`. Nothing new has to be built.
+
+What this does not fix, and the module's text must say so rather than imply otherwise: absence from a VCF is also
+what a stretch that was never callable looks like. Coverage is the only thing that separates the two, and until a
+report reads a file carrying it, a result resting on absence is resting on an assumption. Say which assumption, in
+the reader's own words, beside the result.
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
