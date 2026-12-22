@@ -56,7 +56,7 @@ section holds rows of more than one trait, its row names each.
 | Acne | about 85 % (twins, an upper value from twin studies) | about 9 % (liability scale, 30% prevalence assumed) | Low |
 | Hair colour | 73 to 99 % (twins, Dutch twin families; range across five hair colour comparisons) | not yet found | High (genes overall; common spots not yet found) |
 | Tanning (European) | not yet found | about 45 % (ease of tanning, UK Biobank, as cited by Visconti 2018) | Moderate |
-| Eye colour | not yet found | not yet found | Unknown: no twin or common-variant heritability found; the published 53% is what the lead variants explain, a different measure |
+| Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | Very high overall; the often-quoted 53 % is what the lead spots explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |

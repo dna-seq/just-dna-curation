@@ -130,15 +130,15 @@ section holds rows of more than one trait, its row names each.
 | Inguinal hernia | not yet found | about 12 % (liability scale, LD score regression; the paper's other two methods give lower values) | Low to moderate |
 | Diverticular disease | 36 to 46 % (family studies, from sibling risk; point estimate 0.406) | about 11 % (European) | Low to moderate |
 | Stool frequency | not yet found | about 7 % | Low |
-| Primary biliary cholangitis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for primary biliary cholangitis |
+| Primary biliary cholangitis | not yet found, though among identical twins both are affected in 63 % of pairs, so what is inherited is far larger than what common spots see | 21 % (liability scale, from common spots in a Japanese sample; this module's rows come from European studies) | Moderate |
 | Tooth decay or dentures (self-reported), lower confidence | not yet found | about 9 % (decayed or filled tooth surfaces combined with denture use) | Low |
 | Fatty liver | about 52 % (twins, liver fat measured by MRI; 95% interval 0.31–0.73) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Barrett's oesophagus | not yet found | about 17 % (liability scale, 1.6% lifetime risk assumed; 0.124 for oesophageal adenocarcinoma) | Low to moderate |
 | Liver iron | not yet found | about 7 % | Low |
 | Eosinophilic oesophagitis | not yet found | about 19 % | Low to moderate |
-| Tooth decay | not yet found | not yet found | Unknown: the only common-variant figure counts decay together with dentures; none for decay alone |
+| Tooth decay | 49.1 % to 62.7 % (up to 41,678 Swedish twins aged 7 to 97, their decay read from dental records) | not yet found for decay alone, and the same twin study says the known spots account for under 2 % of it | High overall, and common spots see very little of it |
 | Irritable bowel syndrome | 0 to 57 % (twins, twin studies disagree widely) | about 6 % | Uncertain: studies disagree |
-| Alcohol-related cirrhosis | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for alcohol-related cirrhosis |
+| Alcohol-related cirrhosis | 50 % (15,924 twin pairs followed into their seventies; most of what is inherited is the liability to alcoholism itself rather than to the liver damage) | not yet found | Moderate |
 | Blood bilirubin | about 49 % (family studies, Framingham families; much of it sits at the UGT1A1 gene) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Tooth development with baby-tooth counts, lower confidence | not yet found | about 25 % (number of baby teeth in infancy, the lower-confidence measure; none published for development seen on X-rays) | Low to moderate |
 | Tooth development in children | not yet found | not yet found | Unknown: no figure for tooth development seen on X-rays; the published ones are for when baby teeth come through and how many there are |

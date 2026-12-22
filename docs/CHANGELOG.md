@@ -4,6 +4,12 @@ Newest first.
 
 ## 2026-12-22
 
+- Four heritability rows filled from the curator's new figures, in skin and looks and in gut, liver and teeth. Eye
+  colour reads 74 % from twin families; tooth decay reads 49.1 % to 62.7 % from Swedish twins, with under 2 % of it
+  seen by the known spots; primary biliary cholangitis gains the 21 % that common spots explain, beside the 63 % of
+  identical twin pairs in which both are affected; alcohol-related cirrhosis reads 50 %, most of it the inherited
+  liability to alcoholism rather than to the liver damage. Both row checks pass again.
+
 - Bones and joints: the README now carries the two sections the curator added, breaking a bone and Dupuytren's
   disease, so the row check passes again and the export writes. Its heritability table gains a row for each, and
   two older claims are corrected. The module is no longer one of small effects only: a Dupuytren's spot reaches
