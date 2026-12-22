@@ -37,9 +37,9 @@ flags:
 heritability:   # how heritable each reported trait is (scout, 2026-12-19, Anton: "If it is low heritable the user must know"); muscle symptoms and statin blood levels: none found, unknown
   - {trait: "LDL lowering on a statin", kind: "family", value: "0.117", cites: ["pmid-30354326#q1"], groups: [statin_ldl], note: "first-degree relatives who both took a statin; uncertain (standard error 0.086, not significant)"}
 heritability_unknown:   # groups with no figure, and why (scout)
-  statin_muscle: "no twin, family or common-variant estimate found for muscle symptoms on a statin"
-  statin_exposure: "no twin, family or common-variant estimate found for statin blood levels"
-  cyp2c9_fluvastatin: "This report interprets a tested allele pair. It does not estimate how much response varies across a population."
+  statin_muscle: "nobody has measured how much of muscle aching on a statin is inherited. The trials large enough to do it did not include twins or families, and the one gene version this section reports was found by comparing people who ached with people who did not, which says nothing about the share for a population"
+  statin_exposure: "nobody has measured how much of the statin level in the blood is inherited. The studies that measured those levels dosed unrelated volunteers, which cannot separate what is inherited from what is not"
+  cyp2c9_fluvastatin: "a share for a population does not apply here. This section reads the two gene versions you carry, one from each parent, and says what they do; it does not compare people with each other, which is what a heritability figure measures"
 
 # The phenotypes an allele pair may be given, and the plain words a row may use for each. The value
 # is what the export writes to `phenotype`; `says` is what the reader is told it means, and no row

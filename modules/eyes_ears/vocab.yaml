@@ -58,4 +58,4 @@ heritability:   # how heritable each reported trait is (the scout, 2026-12-16; A
   - {trait: "vertigo", kind: "snp", value: "0.12–0.23", cites: ["pmid-34620984#q1"], groups: [vertigo_lead], note: "0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in"}
   - {trait: "corneal hysteresis", kind: "twin", value: "0.77", cites: ["pmid-18439682#q1"], groups: [corneal_biomechanics_lead], note: "95% confidence interval 0.70-0.82 (Carbonaro 2008, twins); no figure was found for corneal resistance factor, so the section gives this one for hysteresis alone and says so"}
 heritability_unknown:   # groups with no figure, and why (scout)
-  keratoconus_lead: "no twin, family or common-variant estimate found for keratoconus"
+  keratoconus_lead: "no twin, family or common-variant estimate has been published for keratoconus itself. Related, and not a stand-in: the thickness of the cornea, the measure that most marks the disease, is 85 % inherited at the apex and 82 % at the pupil centre in 1,383 people of 382 households (Hashemi 2019, corpus/pmid-31558493.md); a thin cornea is not the disease, and most people with one never develop it"

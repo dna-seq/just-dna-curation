@@ -77,5 +77,6 @@ release_drugs: [clopidogrel]
 
 heritability:
 heritability_unknown:
-  clopidogrel_cpic: "This report interprets a tested allele pair. It does not estimate how much response varies
-    across a population."   # the model-reviewer, 653180380: the earlier line read as a binary either/or
+  clopidogrel_cpic: "a share for a population does not apply here. This section reads the two gene versions you
+    carry, one from each parent, and says what they do to the drug; it does not compare people with each other,
+    which is what a heritability figure measures."   # the model-reviewer, 653180380: the earlier line read as a binary either/or
