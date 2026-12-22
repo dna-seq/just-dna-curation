@@ -159,7 +159,8 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
     `effect_allele`, `effect_size`, `effect_measure`, `effect_unit` (for every measure, an OR or HR too: the report says
     "per copy" only where it does, model-reviewer 649806322), `ci` (the interval as printed),
     `study_design`, `statistical_test`, `proxy_rsid` (the variant the study reported, where the row's rsid is its
-    proxy), `sample_size`, `sample_unit`, `n_cases`;
+    proxy), `sample_size`, `sample_unit` (just-dna-format's `individuals` or `lives`, and nothing else),
+    `n_cases`;
   - `curator`, who located the quote: a name or a model id.
 
 A cite is `<note key>#<quote id>`: `pmid-36474045#q3`.
@@ -340,6 +341,14 @@ refuses, by kind:
   named by its rsid (or, with no rsid, by `<chrom>-<start>-<ref>-<alt>`). `missing`: a required field absent or empty.
 - `vocab`: a tier, `previous_tier`, group, trait, direction, weight scale or flag token the vocabulary does not
   hold; a weight scale whose `groups` does not list the row's group.
+- `rule`, from the format rather than from the module: a value outside a vocabulary just-dna-format closes, on any
+  field a row authors. The allowed values are read from the library's own field markers at run time, never copied
+  here, so a field the library adds is checked the day it arrives. This exists because `sample_unit: people` passed
+  the check on all 496 rows of a module and refused every line at export, where it was found; a value this check
+  holds its own list for (`ancestry`, `stat_significance`, a direction, an effect measure) keeps its own message,
+  and `tests/test_format_vocabularies.py` holds each of those lists against the library's so ours stays the
+  narrower one. A value the export translates on the way out is left alone here, because the authored word is
+  ours and never reaches the format: `recommendation_strength: none` is written as `no_recommendation`.
 - `rule`: verdict not `kept`, `re-tiered`, `dropped`, `added`; `added` for an rsid the seed holds; `verdict_reason` absent on a re-tiered or dropped row; `previous_tier` absent on
   a re-tiered row, equal to the tier, `none` where the seed tiers the rsid, or present on any other (read beside `tier` or inside it); `trait` on a row or
   study of a one-trait module; `effect` absent unless the row's scale is one whose `formula` is null (the scale is
@@ -387,7 +396,7 @@ something that is not Europe PMC's (`malformed`); 3 the service did not answer (
 Writes the module's `variants.csv` and `studies.csv` (into its `spec/` unless `--out` names another directory)
 from its `seed/`, `rows/`, `vocab.yaml` and the corpus, never from the tables it writes. Exit **0** written; **1**
 refused, nothing written: the module's `curate check rows` fails (run first, in the same process), a line
-just-dna-format 0.11 refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
+the installed just-dna-format refuses, or an effect measure its scale's `compute` does not read; **2** an input missing:
 no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
 
 - **The seed's shape is kept**: its header and column order, its line order and its dialect (minimal quoting,
@@ -423,9 +432,11 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `spec/resolution.csv` (the enricher's): a curated row's allele that is neither refuses the export (exit 1, the
   rsid and the record named); a seed line's is reported (a shifted indel notation carried from an older build,
   which no genome file matches). An rsid the resolution lacks, or a module with none, is reported unchecked.
-- **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into 0.11's `VariantRow` and
-  `StudyRow` before anything is written; a refusal is printed verbatim.
-- **Reported by reason, with a count, never dropped silently**: what 0.11 has no column for (a study's `ci`,
+- **Every line is parsed** by the compiler's own CSV loader (`load_csv_rows`) into the installed format's
+  `VariantRow` and `StudyRow` before anything is written; a refusal is printed verbatim. Every message a person
+  reads names the version actually installed, never a literal: the refusal said 0.11 while the environment ran
+  0.12.1, and a seat chasing a toolchain question lost minutes to it (2026-12-22).
+- **Reported by reason, with a count, never dropped silently**: what the format has no column for (a study's `ci`,
   `role`, `independent_of_anchor`; the effect's `effect_unit` on a variant, `effect_model`, `oriented_from`,
   `direction`; a `clinvar` entry), a `quote_absent`, a negative without text, a tier with no priority, an effect
   allele in no genotype. And per genotype, each curated row whose weight differs from the seed's (seed against

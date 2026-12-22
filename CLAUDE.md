@@ -128,7 +128,10 @@ verdicts only.
 ## 4. Build, run, test
 
 - `uv sync`: the environment (Python 3.13, uv; never `uv pip install`). It carries `just-dna-compiler`,
-  `just-dna-enricher` and `just-dna-format` 0.11.
+  `just-dna-enricher` and `just-dna-format` at the version `pyproject.toml` pins, 0.12.1 as this line is written.
+  **No message, document or changelog line names that version from memory**: `export.format_version()` reads what
+  is installed, and anything a person sees says that. A literal 0.11 outlived the pin by a week and misled a seat
+  that was chasing a toolchain question.
 - The module-creator plugin (`dna-seq/just-module-creator`, marketplace `just-dna`) is enabled for every clone by
   `.claude/settings.json`, pinned at a tag; the lead moves the pin.
 - `uv run pytest`: the tests.
@@ -143,9 +146,11 @@ verdicts only.
 - `uv run curate index [--check]`: the joint index, `index/variants.csv` and `index/studies.csv`, from every module's
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
-  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by just-dna-format 0.11 (exit 1 refused, nothing written); and
+  (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
   `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
-- `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml` and the
+- `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml`, the
+  closed vocabularies just-dna-format itself declares (read from the library, never copied: `sample_unit: people`
+  once passed this check on 496 rows and refused every line at export) and the
   corpus (exit 0 pass, 1 failure, 2 input missing, 4 not all checked). It also reads the README's heritability
   table against `vocab.yaml` — every section a row, every figure the vocabulary's, a section with no figure saying
   so — and **reads rather than regenerates**: a generator deletes whatever it cannot reproduce, and one nearly

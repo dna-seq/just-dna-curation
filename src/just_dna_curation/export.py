@@ -4,7 +4,7 @@ imported), with one change of shape: here the rows replace part of a seed that k
 column order, line order and CSV dialect are kept, and an export with no rows gives the seed back byte for byte.
 
 The export reads `seed/`, `rows/`, `vocab.yaml` and `corpus/`, never the tables it writes. It refuses a module whose
-`curate check rows` fails; every line it writes is parsed by just-dna-format 0.11's own `VariantRow` / `StudyRow`
+`curate check rows` fails; every line it writes is parsed by the installed just-dna-format's own `VariantRow` / `StudyRow`
 through the compiler's own CSV loader before anything is written. What the format has no place for is reported by
 reason with a count (`Gap`), never dropped silently; what curation changed in a weight is reported per genotype."""
 
@@ -16,6 +16,7 @@ import math
 import re
 import tempfile
 from collections import Counter, defaultdict
+from importlib.metadata import PackageNotFoundError, version as _package_version
 from dataclasses import dataclass, field
 from enum import StrEnum
 from pathlib import Path
@@ -36,6 +37,17 @@ from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
 CURATOR = "just-dna-curation curator seat"
 COMPUTES = ("neg_log_or", "neg_beta", "beta_over")
 FLAG_SEP = "|"  # the seed's: tier:A|also_in:lipidmetabolism
+def format_version() -> str:
+    """The just-dna-format actually installed, for anything a person reads.
+
+    Never a literal. The refusal text named 0.11 while the environment ran 0.12.1, and it cost a seat
+    minutes on the day it was chasing a toolchain question (the module seat, 2026-12-22)."""
+    try:
+        return _package_version("just-dna-format")
+    except PackageNotFoundError:  # not installed: say so rather than naming a version we guessed
+        return "an unknown version"
+
+
 MULTI_SEP = ";"  # a list cell (ancestry), which 0.11 splits on , ; or |
 LINE_END = "\r\n"  # the seed's dialect: csv's minimal quoting, CRLF
 QUOTE_SOURCES = "quote_sources.csv"
@@ -459,7 +471,8 @@ def _validate_table(text: str, name: str, model: type, genome_build: str) -> lis
 
 
 def _validate(variants: str, studies: str, genome_build: str) -> list[str]:
-    """Every line through the compiler's own CSV loader and 0.11's VariantRow / StudyRow; the refusals verbatim."""
+    """Every line through the compiler's own CSV loader and the installed format's VariantRow / StudyRow; the
+    refusals verbatim."""
     with tempfile.TemporaryDirectory() as tmp:
         errors = []
         for name, text, model in (("variants.csv", variants, VariantRow), ("studies.csv", studies, StudyRow)):

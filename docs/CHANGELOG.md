@@ -2,6 +2,26 @@
 
 Newest first.
 
+## 2026-12-22
+
+- `curate check rows` checks every value the format draws from a closed list, reading the lists out of
+  just-dna-format's own field markers rather than copying them (RM31). The module seat found the hole the
+  expensive way: `sample_unit: people` passed the check on all 496 rows of bones_joints_pain and then refused
+  **every** line at export, so a module could look finished and be unbuildable. `people` reads perfectly well
+  and the format holds only `individuals` and `lives`. Reading the library's markers rather than writing a list
+  means a field the library closes later is checked the day it arrives; the four lists we do keep (`ancestry`,
+  `stat_significance`, the three directions, the three effect measures) keep their own messages, because ours
+  are deliberately narrower, and a test holds each against the library so ours can never become the wider one.
+  `effect_measure` is left out of the sweep on purpose: the format marks it open, so a fourth measure is legal
+  there and not here. So is a field the export translates: the first version of the sweep failed ten rows of
+  drug_response, in production since 20 Dec, over `recommendation_strength: none`, which `diplotype_lines`
+  writes as the format's `no_recommendation` — a word the format never sees is not the format's to judge. That
+  came out of running the new check over four production modules before landing it, not out of the tests.
+- Every version a person reads is the version installed. `export.format_version()` reads it from the package
+  metadata, and the export's messages, `docs/FORMATS.md` and `CLAUDE.md` no longer name 0.11. The literal had
+  outlived the 0.12.1 pin by a week, and the module seat lost minutes to a refusal that named a version we had
+  not run since 15 Dec while it was chasing a toolchain question.
+
 ## 2026-12-21
 
 - `curate check rows` reads each README's heritability table against `vocab.yaml` (RM30): every reported section has

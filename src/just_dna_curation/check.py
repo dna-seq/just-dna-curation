@@ -23,8 +23,10 @@ from enum import StrEnum
 from pathlib import Path
 
 import yaml
-from just_dna_format.base import genotype_allele_ok
+from just_dna_format.base import field_vocabularies, genotype_allele_ok
 from just_dna_format.normalize import parse_p_value
+from just_dna_format.pgx import DiplotypeRow
+from just_dna_format.spec import StudyRow, VariantRow
 
 
 class Kind(StrEnum):
@@ -606,6 +608,37 @@ ANCESTRIES = ("AFR", "AMR", "EAS", "EUR", "SAS")
 SIGNIFICANCE = ("significant", "suggestive", "not_significant", "unknown")
 INDEPENDENT = (True, False, "unknown")
 COMPUTED_FLAGS = ("also_in", "eur_only_evidence")
+
+
+def format_vocabularies(model) -> dict[str, frozenset[str]]:
+    """Every closed vocabulary the format binds to one of `model`'s fields, read from the library.
+
+    The list is never copied here. A hand-kept copy is what let `sample_unit: people` pass this check
+    and refuse at export: the field had no list on our side at all, and the lists we do keep can drift
+    from the library's the day it adds a member (`tests/test_format_vocabularies.py` holds each of ours
+    against the library's). An open vocabulary (`closed: false`) is a set of suggestions, so a value
+    outside it is legal and is not reported."""
+    out: dict[str, frozenset[str]] = {}
+    for name, marker in field_vocabularies(model).items():
+        if marker.get("closed", True):
+            out[name] = frozenset(str(o) for o in marker.get("options") or ())
+    return out
+
+
+STUDY_VOCABULARIES = format_vocabularies(StudyRow)
+VARIANT_VOCABULARIES = format_vocabularies(VariantRow)
+DIPLOTYPE_VOCABULARIES = format_vocabularies(DiplotypeRow)
+# Two reasons a field is left out of the sweep, and both matter.
+#
+# Checked field by field above, with their own message or their own shape (a list, a bool), so the sweep
+# would report one wrong value twice:
+CHECKED_BY_HAND = frozenset({"ancestry", "effect_measure", "stat_significance", "direction", "clin_sig"})
+# Translated by the export on the way out, so the authored word is ours and never reaches the format:
+# `recommendation_strength: none` is written as the format's `no_recommendation` (export.diplotype_lines),
+# and sweeping it would fail ten rows of a module that has been in production since 20 Dec. A field only
+# belongs here while the export really does translate it.
+TRANSLATED_ON_EXPORT = frozenset({"recommendation_strength"})  # tests/test_format_vocabularies.py holds the production rows against this
+NOT_SWEPT = CHECKED_BY_HAND | TRANSLATED_ON_EXPORT
 RSID = re.compile(r"^rs\d+$")
 POSITION_NAME = re.compile(r"^(?:chr)?(?:[1-9]|1\d|2[0-2]|X|Y|MT?)-[1-9]\d*-[ACGTN]+-[ACGTN]+$")
 ALLELE = re.compile(r"^[ACGTN]+$")
@@ -711,6 +744,7 @@ def _check_diplotype(c: "_RowCheck", path: Path, row: dict, vocab: Vocab, droppe
         c.closed(c.need(e, "recommendation_strength", where), vocab.recommendation_strengths,
                  f"{where}recommendation_strength", Kind.VOCAB)
         c.closed(c.need(e, "state", where), STATES, f"{where}state")
+        c.format_vocab(e, DIPLOTYPE_VOCABULARIES, where)
         headline = c.need(e, "phenotype", where)
         if isinstance(headline, str):
             if len(headline.split()) > 6:
@@ -762,6 +796,20 @@ class _RowCheck:
             self.add(kind, where, f"{value!r} is not one of {shown}")
             return False
         return True
+
+    def format_vocab(self, mapping: dict, vocabularies: dict[str, frozenset[str]], where: str) -> None:
+        """Each value the format draws from a closed list, against the library's own list for that field.
+
+        The export parses every line through the format's models, so a value outside one of these is a
+        refusal there and nothing is written. Reporting it here names the row and the field instead of
+        the whole module."""
+        for key, allowed in sorted(vocabularies.items()):
+            if key in NOT_SWEPT or key not in mapping:
+                continue
+            value = mapping[key]
+            if value is None or value == "":
+                continue
+            self.closed(str(value), allowed, f"{where}{key}")
 
     def unknown_fields(self, mapping: dict, known: frozenset[str], where: str) -> None:
         for k in sorted(set(map(str, mapping)) - known):
@@ -1282,6 +1330,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             c.add(Kind.MALFORMED, "effect", "a map")
         else:
             c.unknown_fields(effect, EFFECT_FIELDS, "effect.")
+            c.format_vocab(effect, VARIANT_VOCABULARIES, "effect.")
             allele = c.need(effect, "effect_allele", "effect.")
             if allele is not None and not (isinstance(allele, str) and ALLELE.match(allele)):
                 c.add(Kind.RULE, "effect.effect_allele", f"{allele!r} is not one allele as VCF writes it")
@@ -1324,6 +1373,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                     c.add(Kind.MALFORMED, f"genotypes[{i}]", "a map")
                     continue
                 c.unknown_fields(g, GENOTYPE_FIELDS, where)
+                c.format_vocab(g, VARIANT_VOCABULARIES, where)
                 gt = c.need(g, "genotype", where)
                 if isinstance(gt, str):
                     parts = gt.split("/")
@@ -1478,6 +1528,7 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
             c.closed(s["effect_measure"], EFFECT_MEASURES, f"{where}effect_measure")
         label = s.get("stat_significance")
         c.closed(label, SIGNIFICANCE, f"{where}stat_significance")
+        c.format_vocab(s, STUDY_VOCABULARIES, where)
         p = _number(s.get("p_value_num")) if "p_value_num" in s else None
         if "p_value_num" in s and (p is None or not math.isfinite(p) or not 0 <= p <= 1):
             c.add(Kind.RULE, f"{where}p_value_num", f"{s['p_value_num']!r} is not a p-value")
