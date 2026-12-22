@@ -378,3 +378,12 @@ machine and this project that reading the code does not reveal.
   no three nouns in a row and no brackets inside brackets; one idea a sentence, the subject beside its verb. A
   simplified verdict keeps its uncertainty: "we could not tell which did better", never "equal" (kron-fm/astra, the
   same day). The 14 rules live in the desk's house style, section "Sentences a person can read".
+- Anton, 2026-12-22, after "module catalog" and "FAQ" in the new report UI did nothing when he clicked them ("Why
+  the fuck you had reviwers if you could not find this basic issue?", then "the fact that core tabs are not clicked
+  and nothign was reviewed is fucking disgrace"): "Obviosly each reviwer tha treviwes ui must click through it".
+  Reading a page is not reviewing it. A reviewer of anything a reader clicks opens the page as it first loads, with
+  nothing selected, then clicks every tab, link, button, disclosure and filter, including those inside a collapsed
+  section; a control that does nothing, leads nowhere or lands on an empty panel holds the release, and one that
+  cannot be exercised is unknown, never a pass. Written into the model-reviewer's brief as item 12 (eabe8ed4). He
+  also said what he meant by asking for reviewers: the cohort reports, the new UI and the code, all reviewed and
+  the bugs fixed, not the module reports alone.
