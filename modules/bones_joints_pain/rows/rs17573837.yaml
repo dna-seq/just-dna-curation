@@ -1,0 +1,117 @@
+rsid: rs17573837
+gene: ATXN10
+group: dupuytren_lead
+trait: dupuytren_disease
+verdict: added
+verdict_reason: >-
+  A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
+  (pmid-38172110#q93): the table prints A as the effect allele, odds ratio 0.81 with an interval of 0.76-0.86, P
+  1.7x10-16, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
+  its position on the current genome build, chromosome 22 at 45753315, its other allele G, the effect allele on
+  86.9 % of chromosomes, and the gene nearest it (pmid-38172110#q181). Tier A: in FinnGen, an independent cohort,
+  the effect points the same way with a p-value of 0.00943, which meets this module's rule for a replication,
+  though it is short of the stricter threshold the paper set for all 85 lookups (pmid-38172110#q181). The paper
+  marks this variant in bold as newly reported. No weight. Gene: ATXN10, the gene the paper names as nearest, a
+  label and not a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-38172110#q93
+  - pmid-38172110#q181
+effect:
+  effect_allele: A
+  effect_size: 0.81
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-38172110#q93
+genotypes:
+- genotype: A/A
+  state: protective
+  phenotype: 'Dupuytren: 2 A (0.81× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ATXN10 gene you carry two copies of A. Dupuytren's disease thickens the tissue
+    just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
+    straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A went with
+    0.81 times the odds of having it (P = 1.7e-16). That is about 19 % lower odds per copy. A is on about 86.9 %
+    of chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently
+    elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand
+    surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+- genotype: A/G
+  state: protective
+  phenotype: 'Dupuytren: 1 A (0.81× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ATXN10 gene you carry one copy of A and one of G. Dupuytren's disease thickens
+    the tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and
+    will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of A
+    went with 0.81 times the odds of having it (P = 1.7e-16). That is about 19 % lower odds per copy. A is on
+    about 86.9 % of chromosomes in the study. Everyone studied had European ancestry, so the figure may read
+    differently elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and
+    a hand surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dupuytren: 0 A copies'
+  conclusion: >-
+    At this spot in or beside the ATXN10 gene you carry two copies of G, and none of the A version this study
+    measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one or
+    more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition
+    and 47,023 without it, each copy of A went with 0.81 times the odds of having it (P = 1.7e-16). That is about
+    19 % lower odds per copy. You carry none of that version, so nothing is added or taken away here. A is on
+    about 86.9 % of chromosomes in the study. Everyone studied had European ancestry, so the figure may read
+    differently elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and
+    a hand surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+studies:
+- note: pmid-38172110
+  quote: q93
+  role: anchor
+  trait: dupuytren_disease
+  population: >-
+    11,320 people with Dupuytren's disease and 47,023 without it, from six studies in the Netherlands, the United
+    Kingdom and Germany
+  ancestry:
+  - EUR
+  p_value: '1.7e-16'
+  p_value_num: 1.7e-16
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.81
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  ci: '0.76-0.86'
+  study_design: gwas
+  statistical_test: >-
+    fixed-effects inverse-variance weighted meta-analysis of the six studies; the odds ratio, its interval and
+    the p-value are the one set printed in Supplementary Data 3
+  sample_size: 58343
+  sample_unit: individuals
+  n_cases: 11320
+  curator: claude-opus-5
+- note: pmid-38172110
+  quote: q181
+  role: replication
+  trait: dupuytren_disease
+  population: >-
+    participants of the FinnGen study in Finland, looked up for this variant; the paper gives no case and control
+    counts for the lookup
+  ancestry:
+  - EUR
+  independent_of_anchor: true
+  p_value: '0.00943'
+  p_value_num: 0.00943
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: -0.11798
+  effect_measure: beta
+  effect_unit: >-
+    log odds per copy of the effect allele
+  study_design: gwas
+  statistical_test: >-
+    a lookup of this variant in the FinnGen study's own association results; the paper counts it as replicated
+    only below a p-value of 5.88e-04, which allows for all 85 lookups
+  sample_unit: individuals
+  curator: claude-opus-5

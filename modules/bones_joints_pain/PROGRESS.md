@@ -291,5 +291,37 @@ corpus/pmid-35332129.md, 64 quotes.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row for
   it, which `curate check rows` enforces. Sent as a paste-ready row, 2026-12-22.
 
-Still unwritten for this module: fracture, multisite pain, Dupuytren, trigger finger, muscle weakness, frailty,
-falls.
+## Dupuytren's disease, written 2026-12-22
+
+84 rows from Riesmeijer 2024 (PMID 38172110), the largest study of the condition: six studies from the
+Netherlands, the United Kingdom and Germany, 11,320 cases and 47,023 controls, 85 independent variants at 56
+loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
+
+- **84 rows for 85 variants.** rs11126214 is left out. Supplementary Data 3 prints an odds ratio of 1.1 with an
+  interval of 1.04 to 1.17 for it, which cannot go with the p-value of 3.16x10-18 on the same line, while
+  Supplementary Data 5 prints a frequency and a coefficient that do go together. The two tables disagree about
+  one variant, so neither number can be reported as the study's finding. The note names it and says why.
+- **Each row is written from two tables.** The odds ratio, its interval and the p-value come from Supplementary
+  Data 3 alone, so the effect and its p-value are one printed pair. The position on the current build, both
+  alleles, the frequency and the nearest gene come from Supplementary Data 5, which is also where the FinnGen
+  lookup is printed.
+- **Three tiers, from a replication that is real but partial.** FinnGen is independent of the six discovery
+  studies, and 34 of the 85 variants replicated there at the threshold the paper set for all 85 lookups: those
+  rows carry `replicated_strictly`, and 33 of them are tier A. Twenty-two more are tier A on this module's own
+  rule, a
+  p-value below 0.05 with the same direction. Twenty-eight are tier B: the lookup fails both tests, points the
+  other way, or the variant was not in FinnGen at all, which is five of them. The paper says plainly why it
+  still reports all 85, and the note quotes that.
+- **One tier S row, the first in this module.** rs149796768 near EPDR1 and NME8 raises the odds 2.04 times per
+  copy and replicated at the strict threshold, which is what the requirements ask of tier S.
+- **Two rows where the tables spell the effect allele differently.** For rs12881869 and rs17791680 the two
+  tables print complementary letters while giving the same frequency and the same effect, so they mean one
+  allele written on opposite strands. The rows follow Supplementary Data 5, which prints both alleles of the
+  pair and so can be checked against the genome, and carry `allele_spelled_on_other_strand`.
+- **Heritability.** Earlier work put the whole inherited share at 80 %, of which 67 % is put down to common
+  variants; Riesmeijer 2024 quotes both rather than estimating them. The study's own 85 variants explain up to
+  38.1 % of the variance, which is a different thing and stays out of the heritability figures.
+- **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row
+  for it, as the carpal tunnel section did.
+
+Still unwritten for this module: fracture, multisite pain, trigger finger, muscle weakness, frailty, falls.

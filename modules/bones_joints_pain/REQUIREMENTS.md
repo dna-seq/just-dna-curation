@@ -93,6 +93,19 @@ the larger common effects; its rows are checked for it).
 
 ## Settled while curating
 
+- **Dupuytren's source is Riesmeijer 2024** (PMID 38172110), not Ng 2017: 11,320 cases to Ng's smaller British
+  sample, which sits inside it. Settled 2026-12-22 while writing the section.
+- **A replication threshold the source sets for itself is recorded, not substituted.** Riesmeijer 2024 looks its
+  85 variants up in FinnGen and counts one replicated only below a p-value that allows for all 85 lookups. This
+  module's own rule for tier A is a p-value below 0.05 with the same allele and direction, which is looser. Both
+  are kept: a row that meets this module's rule is tier A, and a row that also meets the paper's own threshold
+  carries `replicated_strictly`, so a later reader can take either set without the paper being read again.
+- **Where two tables of one paper disagree, the row says so and the disagreement is not averaged.** Riesmeijer
+  2024 prints the effect allele of two variants as complementary letters in its two tables, and prints an odds
+  ratio for a third that cannot go with its own p-value. The first two are written from the table that prints
+  both alleles, flagged `allele_spelled_on_other_strand`; the third, rs11126214, has no row, and the note says
+  why.
+
 - **Osteoarthritis's source is Hatzikotoulas 2025** (PMID 40205036), not Boer 2021: 489,975 cases to Boer's
   826,690 individuals, and Boer's cohorts are inside it. Three sections — any joint, hip, knee — one row per
   independent signal, 292 rows. Settled 2026-12-20 with the lead and the model-reviewer.

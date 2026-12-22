@@ -16,6 +16,10 @@ traits:
                                           # is obsolete and names this as its successor); Hautakangas 2022
   carpal_tunnel_syndrome: MONDO_0007275   # carpal tunnel syndrome (MONDO), searched in OLS4 2026-12-22 (the EFO
                                           # term is obsolete and names this as its successor); Skuladottir 2022
+  dupuytren_disease: EFO_0004229          # Dupuytren Contracture (EFO), searched in OLS4 2026-12-22 and confirmed
+                                          # current; the MONDO term with the same meaning is obsolete and its
+                                          # successor is the broader palmar fibromatosis, so EFO is used here;
+                                          # Riesmeijer 2024
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own (OR >= 2 per allele), robustly replicated; no osteoarthritis spot reaches it, the largest here being 1.21"}
@@ -52,6 +56,12 @@ groups:   # one per section, so the export's category names it
     category: "Carpal tunnel syndrome: a squeezed nerve at the wrist"
     source: "Skuladottir 2022, PMID 35332129, Supplementary Data 1 (one variant per locus) and Supplementary
       Data 2 (the three second signals that stay significant once the first is allowed for)"
+  dupuytren_lead:
+    method: gwas-lead
+    category: "Dupuytren's disease: fingers that slowly curl into the palm"
+    source: "Riesmeijer 2024, PMID 38172110, Supplementary Data 3 (the odds ratio, its interval, the frequency
+      and the p-value) with Supplementary Data 5 (the position on the current build, both alleles, the nearest
+      gene, and the lookup in FinnGen)"
 
 directions: [higher, lower, unknown]   # the odds of osteoarthritis in that joint
 orientation: "the effect allele exactly as Hatzikotoulas 2025 prints it in Supplementary Table 3, which is
@@ -65,7 +75,7 @@ weight_scales:
   none:
     compute: none
     groups: [osteoarthritis_any_lead, osteoarthritis_hip_lead, osteoarthritis_knee_lead, back_pain_lead,
-             migraine_lead, carpal_tunnel_lead]
+             migraine_lead, carpal_tunnel_lead, dupuytren_lead]
 
 significance:
   significant: 5.0e-8
@@ -91,6 +101,11 @@ flags:
   - both_migraine_subtypes      # above 95 % probability that the effect is present in both migraine subtypes
   - secondary_signal      # a second independent signal at a locus, still significant once the locus's first
                           # variant is allowed for; the source reports it in its conditional analysis
+  - allele_spelled_on_other_strand  # the source's two tables print the effect allele as complementary letters
+                          # while giving the same frequency and the same effect; the row follows the table that
+                          # prints both alleles of the pair, so the spelling can be checked against the genome
+  - not_in_replication_cohort  # the source looked the variant up in its replication cohort and the variant was
+                          # not there, so nothing was learned either way
 
 # How heritable each reported trait is (Anton, 2026-12-20: a reader told "5x higher odds" cannot tell whether that
 # is 1 % or 70 % heritable, so every section says its span or why none is known).
@@ -107,5 +122,7 @@ heritability:
   - {trait: "migraine", kind: "twin", value: "0.40-0.60", cites: ["pmid-35115687#q5"], groups: [migraine_lead], note: "40 % to 60 % from twin and family studies, which is everything inherited rather than the share common variants explain. Hautakangas 2022 quotes this figure from earlier work and does not estimate it itself"}
   - {trait: "carpal tunnel syndrome", kind: "snp", value: "0.16-0.34", cites: ["pmid-35332129#q7"], groups: [carpal_tunnel_lead], note: "from common variants, measured apart in each country's data: 0.19 in Iceland, 0.34 in the United Kingdom, 0.16 in Denmark (Skuladottir 2022). The share common variants explain, not everything inherited"}
   - {trait: "carpal tunnel syndrome", kind: "twin", value: "0.46", cites: ["pmid-35332129#q2"], groups: [carpal_tunnel_lead], note: "46 % in women, and 17 % to 39 % of cases run in families. Skuladottir 2022 quotes both figures from earlier work rather than estimating them"}
+  - {trait: "Dupuytren's disease", kind: "twin", value: "0.80", cites: ["pmid-38172110#q3"], groups: [dupuytren_lead], note: "80 % of the whole inherited share, of which 67 % is put down to common variants. Riesmeijer 2024 quotes both figures from earlier work rather than estimating them"}
+  - {trait: "Dupuytren's disease", kind: "snp", value: "0.67", cites: ["pmid-38172110#q3"], groups: [dupuytren_lead], note: "67 % of the inherited share is attributable to common genetic variants, as earlier work estimated it and Riesmeijer 2024 quotes it. The 85 variants this study reports explain up to 38.1 % of the variance, which is what these spots account for rather than the inherited share"}
 heritability_unknown:
   osteoarthritis_any_lead: "no study estimates it for osteoarthritis taken across all joints. The one twin study that measured several joints in the same women found the inherited share differs by joint - 28 % at the hip, 37 % at the knee, 65 % at the end finger joints, 68 % at the base of the thumb - and found little evidence that the same genes act at all of them (corpus/pmid-19153142.md), so no single figure stands for all joints"
