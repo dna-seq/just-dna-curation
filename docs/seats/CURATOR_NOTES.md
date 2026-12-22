@@ -82,6 +82,18 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   rsid that becomes a row shows as a gap, so drop it from the list.
 - Generator scripts for Big Five and sleep live in the account's data area, curator-scripts/.
 
+- **PharmVar's data comes without an API key, from its download files.** The API now answers 401 without a
+  key and the website is rendered by JavaScript, so a fetch of a gene page returns the single word PharmVar.
+  `https://www.pharmvar.org/get-download-file?name=<GENE>&refSeq=ALL&fileType=zip&version=current` serves the
+  whole gene: one GRCh38 VCF per allele, with anchor, reference and variant allele and the rsID, plus a
+  haplotypes table. That settled a deletion spelling that had been held for two days, and it answers "does this
+  allele exist" cleanly: an allele PharmVar defines by sequence has a file, and one it does not, such as a gene
+  deletion, has none. Cached under `manual/pharmvar/`, 2026-12-22.
+- **CPIC's allele definition table can list an allele and define it by nothing.** SLCO1B1 *48 and *49 and
+  NUDT15 *2 all have a row and no marked variant in any column. For the first two the reason is in CPIC's API
+  (structural variation); for the third it is in the table's own change log, which says the allele became a
+  sub-allele of another in January. Read the change log and the notes sheet before calling a blank row a defect.
+
 - **A supplement no route serves is often one Crossref call away.** Nethander 2022's `mmc1.pdf` defeated the
   article page, the literature tools, a headless browser and Europe PMC's supplementary-files service, which
   answered 429 and then 500. `https://api.crossref.org/works/<doi>` returns the publisher's own identifier for
