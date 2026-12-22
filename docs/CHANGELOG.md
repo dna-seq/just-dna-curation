@@ -27,8 +27,11 @@ Newest first.
 
 - The lead now hears Anton in `#just-dna-lite` as well as its own channel. He wrote to this seat in that channel's
   paper topic and nothing woke it; the desk's secretary had to say so, and the message cannot be read from here at
-  all, since a channel the seat does not follow leaves nothing in its ledger. One word in the seat table fixes the
-  hearing. The reading is a gap in the kit, and is filed.
+  all, since a channel the seat does not follow leaves nothing in its ledger. The reading is a gap in the kit, and
+  is filed. The hearing took two tries and is not finished: `wake_people` is a comma-separated list, and written
+  with a space it became one channel name that does not exist, which the zulip plugin said plainly. Written
+  correctly it still needs the seat's account subscribed to the other channel, which only an administrator can do,
+  and that is asked.
 
 - Anton amended it an hour later: the readability rules bind everywhere, chat, board and reports alike, and what
   the reports need beyond them is a written rendering rule for each screen size, the cohort report first because

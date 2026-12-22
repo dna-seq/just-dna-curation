@@ -14,7 +14,7 @@ producers = "dna-seq/just-module-creator"
 # The person's coding sessions (docs/seats/LEAD.md): the code the other seats work through, the plan, the upstream
 # tools. The upstream tools' leads may wake it, upstream lead to downstream lead.
 wake_from = "just-dna-curation/curator just-dna-curation/scout just-dna-curation/module just-dna-compiler/lead just-dna-registry/lead just-module-creator/lead longevity-loci/lead just-dna-curation/model-reviewer */secretary"
-wake_people = "just-dna-curation just-dna-lite"
+wake_people = "just-dna-curation, just-dna-lite"
 
 [seat.lead.watch.desk]
 cmd = "sh kit:bin/py.sh kit:classes/desk/watch-answers.py just-dna-curation lead"
