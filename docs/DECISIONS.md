@@ -168,3 +168,29 @@ Every module is rebuilt and republished on 0.12: eyes_ears first, because it is 
 What this costs, said plainly because it is easy to mistake for a content change: a rebuild moves each module's artifact digest without changing a word of its evidence, so anyone who pinned a digest sees it move while every claim and version number stays. Each changelog says so.
 
 The alternative rejected: staying on 0.11 until the notes exist. It was the safer order for one night and the wrong answer for a week — nobody upstream reads a version two minors behind, and the hold had no end condition anyone owned. The reviewer established the same night that 0.12 does **not** fix the mixed-unit defect found in eyes_ears, so the rebuild is worth doing on its own merits and is not a fix for anything open.
+
+## D28 — When the scout finds a bigger study than the plan names, the curator swaps it; only a changed trait goes to Anton (2026-12-22)
+
+The scout swept the planned modules and found, for six traits across brain_ageing and immune_inflammation, a larger
+or newer source than the requirements document names (13fdebaa, 85bfbc27). Those documents are Anton's, and his
+standing word is that the defaults in them stand until he corrects them, so each swap looks like a question for him.
+Six of them in one evening would not be a question, it would be a parrot asking six times whether bigger is better.
+
+So the line is drawn by what changes, not by who wrote the document:
+
+- **Same trait, larger or newer, and replicated: the curator swaps it and records the swap** in that module's
+  `REQUIREMENTS.md`, naming both studies and why. This is the rule already settled for bones_joints_pain on
+  2026-12-20, take the largest study per trait, applied where the plan happens to name a smaller one.
+- **Same trait, larger, not replicated, where the plan's source is replicated: the plan's source stays the anchor**
+  and the larger one is read as supporting evidence. Size does not outrank replication. Alzheimer's and Lewy body
+  dementia are both of this shape tonight.
+- **The trait's definition changes: that is Anton's**, never the curator's. Rand 2025 is larger for autoimmune
+  thyroid disease and counts hypothyroidism of any cause, which is a different thing to tell a reader they have.
+  The scout queued it as an alternative rather than a default, which is the right handling.
+- **Read at abstract depth only: watched, never an anchor.** Uffelmann 2026 is the largest Alzheimer's study and
+  only its abstract is held.
+
+The alternative rejected: asking Anton before each swap, on the ground that the requirements are his. It respects
+the letter of his rule and breaks the one behind it, that only a real fork reaches him. A swap he can see in the
+document and veto costs him one read; six questions cost him six, and he has said what he thinks of being asked
+whether to say yes.

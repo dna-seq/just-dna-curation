@@ -4,6 +4,14 @@ Newest first.
 
 ## 2026-12-22
 
+- D28 settles who may swap the source a planned module is built on. The scout found a larger or newer study than
+  the requirements name for six traits in brain_ageing and immune_inflammation. Those documents are Anton's, so
+  each swap looked like a question for him, and six questions in one evening would have been six parrots. Now the
+  line follows what changes rather than who wrote the document: the curator swaps a larger replicated study for the
+  same trait and records it; replication outranks size, so an unreplicated giant does not displace a replicated
+  anchor; a changed trait definition is Anton's alone; and a paper held only at abstract depth is watched, never an
+  anchor.
+
 - The lead now checks at every session start that each seat is still hearing, and reads the last-activity figure
   rather than the state word. The model-reviewer had been silent for 45 hours while the digest listed it as `held`,
   exactly like the four working seats, and twice in one evening the lead told Anton and another repository that it
