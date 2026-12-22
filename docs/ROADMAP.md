@@ -4,26 +4,22 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM15 — Publishes on format 0.11: skin_looks to the polygon, three modules to production
+## RM16 — Coronary carries its trait identifier, and the headline check follows the settled rule
 **State:** unattended
-**Owner:** module
+**Owner:** curator, then the lead
 
-The plugin pin is on module-creator v0.48.33 (format 0.11), so publishes are no longer refused. The module seat publishes
-`spec/` as committed (staging for 0.10 retired): skin_looks 0.1.0 to the polygon, then Sleep 1.0.4, Big Five 3.2.1 and
-coronary 2.3.8 to production, each on Anton's go (asked 649747778, 649747793, 649747811); just-dna-lite/writer and reviser are told each version.
+Two pieces are left of this item; everything else in it landed with coronary 2.4.1 and later.
 
-## RM16 — Coronary in real values, then 2.4.0
-**State:** urgent
-**Owner:** curator
+Each coronary row names its trait's EFO identifier in `trait_efo_id`. The column stands in the spec and no row
+fills it, so just-dna-lite's direction check against the PGS Catalog still reports coronary as not assessed.
 
-Anton, 2026-12-13 (649789926): the headlines' word grades ("Slightly higher coronary risk", 132 genotypes) say nothing
-real. Rewrite coronary under docs/FORMATS.md as Big Five was: headline the OR per copy of the effect allele and the gene,
-conclusion the OR, comparator, P and N; `curate check rows coronary`; then the model-reviewer, the module seat's 2.3.9 build
-and both genomes. The risk-to-protection bar is just-dna-lite's (asked in #agent-chat, 649790040). Once it lands, the lead adds to `curate check rows`: a
-genotype with a copy of the effect allele on a row with a measured OR or beta fails when its headline prints no value
-(Anton, 649790144: "It was very obvious that short text is not informative").
-
-Also before 2.4.1: each coronary row carries its trait's EFO id (`trait_efo_id`), so that just-dna-lite's V6 check (PGS Catalog direction, b012b9f) can run on it. As of 2026-12-14, coronary is "not assessed" for lack of one.
+Then the lead adds a rule to `curate check rows`. Anton asked for it on 2026-12-13, when a headline said only
+"Slightly higher coronary risk": a genotype carrying a copy of the effect allele, on a row with a measured effect,
+fails when its headline prints no value. What counts as a value moved on 2026-12-18 and was settled on desk 227:
+a number belongs in a headline when its unit is one a reader can picture, such as mg/dL, kilograms or years, and a
+coefficient in standard deviations gives the direction in words instead. So the rule fails a headline with no
+value only where the unit is an everyday one or the effect is given as odds, and never asks for a standard
+deviation back.
 
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended

@@ -4,6 +4,13 @@ Newest first.
 
 ## 2026-12-22
 
+- Roadmap trimmed to open work. RM15 is gone: skin_looks reached the polygon and then production as 0.4.3, and
+  Sleep, Big Five and coronary were all published long since, so the item described a world where the pin still sat
+  on format 0.11. RM16 keeps only what is genuinely left of it. Coronary's rows still do not name their trait's EFO
+  identifier, so just-dna-lite reports the module as not assessed on direction; and the headline check Anton asked
+  for on 13 December is restated under the rule that settled on 18 December, so it asks for a number only where the
+  unit is one a reader can picture, and never asks a standard deviation back into a headline.
+
 - just-dna-format, just-dna-compiler and just-dna-enricher 0.12.1/0.12.2 → 0.12.3, all three released together
   at 08:17 UTC. Two items reach us. A single rsID that stands for several different changes at one position no
   longer sinks the batch it was looked up in: the rows left unanswered are looked up again through gnomAD's
