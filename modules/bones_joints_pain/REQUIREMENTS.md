@@ -93,6 +93,11 @@ the larger common effects; its rows are checked for it).
 
 ## Settled while curating
 
+- **A finding whose direction the source contradicts itself about is not written at all.** Smith 2023's one
+  genome-wide result for falling has a table and a sentence that disagree about which letter raises the risk,
+  and the frequency column settles neither. No row guesses, no row averages, and the trait goes without a
+  section until a source gives it in a form that can be oriented. Settled 2026-12-22.
+
 - **A heritability figure for a near-neighbour measure is named as that, never as the section's own.** Jones
   2021 reports 4.4 % from common spots for gripping weakly and quotes 48 % to 55 % from twins for grip strength
   as a number, and says the two are different things. The vocabulary carries both, the twin figure under its own

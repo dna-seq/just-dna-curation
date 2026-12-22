@@ -476,4 +476,18 @@ loci. Note: corpus/pmid-38172110.md, 188 quotes. One section, `dupuytren_lead`.
   30 % and 45 %, three to four times as much.
 - **The section waits on one line from the module seat**: the heritability table in spec/README.md needs a row.
 
-Still unwritten for this module: hip fracture, falls.
+## Falling: read, and left out, 2026-12-22
+
+- **Smith 2023 (PMID 37945700) gives one genome-wide finding and it cannot be oriented.** Its table names C
+  as the effect allele at a frequency of 0.85 with an effect of minus 0.085, which makes C the letter that
+  lowers the risk; the sentence beside the table says the C version, the one known as APOE e4, raises it. In
+  Europeans that version sits on about 15 % of chromosomes, not 85 %, so at least one column of that table is
+  mislabelled. A row must say which letter does what, so no row was written. The reading is in
+  `corpus/pmid-37945700.md` with the quotes, so nobody reads it again expecting a section.
+- **The second variant in that paper, rs2908008 near WNT16, passed the line only in the hospital-record half**
+  of the same people, not in the main analysis.
+- **Nothing is lost.** rs429358 already carries a row here under osteoarthritis; when a source gives its
+  effect on falling in a form that can be oriented, that finding goes onto that row.
+- **No falling section, no heritability entry**, and the vocabulary is untouched.
+
+Still unwritten for this module: hip fracture, which waits on a supplement no route has served yet.
