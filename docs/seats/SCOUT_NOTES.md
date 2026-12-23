@@ -33,6 +33,14 @@ Working state of the scout seat.
   molecular-QTL credible sets of rs13107325 and rs429358: ROSMAP, GTEx v10, UKB-PPP, Sun 2018 only); passed to
   just-module-creator's lead as a source to consider (654323999). Done.
 
+- brain_ageing lead tables for the curator (654486510), in `scout/leads/`: Mishra 2022 stroke (464c42db, 48 of 60
+  replicate), ILAE 2023 epilepsy (8bf56d3d) and Jansen 2020 brain volume (05da82b5). The last two publish Z scores only,
+  with no effect size; said to the curator (654489492, 654489897). Parkinson's (Nalls 2019, Kim 2024) has no cached text yet.
+- openSNP: class rules 1495d904, effect alleles 816d1c4e. Scripts count_a.py and count_b.py, and extract.sbatch, are in
+  the dump's work/ folder in the datasets area; both scripts agree on the classed users (lactose 533, earwax 294,
+  asparagus 95, photic sneeze 193, coriander 229). Extraction is job 7008543 (the first, 7008509, ran out of memory at 8G);
+  output goes to the genotypes/ folder there. Next: run both scripts, compare, lactose first.
+
 ## Credits
 
 - The maintainer, 2026-11-29: "I also, think it is better not to go all modules curation in parallel as it may such all
