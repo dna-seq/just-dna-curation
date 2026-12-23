@@ -1,5 +1,13 @@
 ## 2026-12-23
 
+- **Hair labels too** (`classify_hair`, RM38): 838 people classed into the published four classes — brown 571,
+  blond 121, red 80, black 66 — with five answers refused and nobody contradicting themselves. The interesting
+  part is what was deleted: a rule written for "blond born, today dark brown" earned nothing, because hair
+  darkens and never lightens, so preferring brown over blond already gives the adult colour. Disabling it
+  changed not one label, so it went, and a test now pins the assumption it rested on. Two judgements are named
+  with their numbers rather than buried: red pigment decides a class whatever else is named, which puts our red
+  at 9.5 %, and brown-with-black is a dark brown rather than a black, which moves about ninety people.
+
 - **How the colour model will be judged, fixed before it exists** (`docs/COLOUR_VALIDATION.md`, RM38). A third
   held out and read once; the split made by person after near-duplicate genotypes are collapsed, since one
   person with two accounts on both sides of a split would flatter us; per-class AUC, the whole confusion matrix

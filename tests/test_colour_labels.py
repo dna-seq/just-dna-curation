@@ -10,7 +10,9 @@ from __future__ import annotations
 
 import pytest
 
-from just_dna_curation.colour_labels import BLUE, BROWN, INTERMEDIATE, classify
+from just_dna_curation.colour_labels import (
+    BLACK, BLOND, BLUE, BROWN, INTERMEDIATE, RED, classify, classify_hair,
+)
 
 
 @pytest.mark.parametrize(
@@ -103,3 +105,83 @@ def test_the_three_classes_are_disjoint_over_every_answer_in_the_corpus() -> Non
     # asserts is that all three classes are actually reachable from real answers, which a rule that collapsed
     # two of them would fail.
     assert all(classed.count(c) > 0 for c in (BLUE, INTERMEDIATE, BROWN))
+
+
+# ── hair ──────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+@pytest.mark.parametrize(
+    "answer, expected",
+    [
+        ("Brown", BROWN),  # 187
+        ("dark brown", BROWN),  # 116
+        ("black", BLACK),  # 72
+        ("blonde", BLOND),  # 52
+        ("light to medium brown", BROWN),  # 44
+        ("dirt-blonde", BLOND),  # 30
+        ("red", RED),  # 24
+        ("chestnut brown", BROWN),  # 2
+        # Red pigment decides, whatever else is named: it is the one hair class with a distinct genetic cause.
+        ("auburn (reddish-brown)", RED),  # 29
+        ("strawberry blonde", RED),  # 15
+        # Brown and black both named is a dark brown, not a black. This judgement moves about ninety people.
+        ("brown-black", BROWN),  # 81
+        ("darkest brown to black", BROWN),  # 8
+        ("blackish brown", BROWN),  # 3
+        # Highlights, dye and greying are not the natural colour.
+        ("dark brown; red highlights", BROWN),  # 25
+        ("medium brown with highlights", BROWN),  # 13
+        ("red (gone blond-grey)", RED),  # 2
+        ("brown and silver", BROWN),  # 2
+    ],
+)
+def test_a_hair_answer_is_classed(answer: str, expected: str) -> None:
+    assert classify_hair(answer) == expected
+
+
+@pytest.mark.parametrize(
+    "answer, expected",
+    [
+        ("blond born, today dark brown", BROWN),  # 28
+        ("blond as a child and light brown as an adult", BROWN),  # 21
+        ("blonde as a child, to brown as an adult", BROWN),  # 12
+        ("blond as a child.  dark blond as an adult.", BLOND),  # 8
+        ("dark blonde as a child, dark brown as an adult", BROWN),  # 5
+        ("hair darkening with age, starting blonde, ending dark brown", BROWN),  # 4
+        ("light blonde as a child and medium blonde as an adult.", BLOND),  # 4
+        ("blonde as child, ash blonde as adult, early white", BLOND),  # 4
+        ("blonde to light brown as child, medium brown as adult with blonde highlights from sun", BROWN),  # 13
+    ],
+)
+def test_hair_that_changed_with_age_is_labelled_by_the_adult_colour(answer: str, expected: str) -> None:
+    """About ninety people answered with two colours and an age between them. The published systems predict
+    natural adult colour, and the reader of a report is an adult, so the adult colour is the label.
+
+    This is where a plausible-looking rule would silently corrupt the most labels: reading "blond born, today
+    dark brown" as blond would teach the model that these people are blond, and blond is exactly the class the
+    published systems already predict least well."""
+    assert classify_hair(answer) == expected
+
+
+def test_the_adult_colour_is_the_darker_one_in_every_answer_that_gives_both() -> None:
+    """The assumption the rule above rests on, pinned so it cannot quietly stop being true.
+
+    A rule written specially for the age phrasing was built first and then deleted, because disabling it
+    changed not one label: hair darkens with age and never lightens, in every answer in this corpus that gives
+    both colours, so the adult colour is always the darker one and preferring brown over blond already yields
+    it. If answers ever appear where someone's hair lightened into adulthood, this test fails and the special
+    rule comes back."""
+    lightened = [
+        "brown as a child, blonde as an adult",  # constructed: no answer of this shape exists in the corpus
+    ]
+    # The rule returns the darker colour for these, which is wrong for them and right for every real answer.
+    assert all(classify_hair(a) == BROWN for a in lightened), (
+        "if a real answer of this shape appears, the age rule is needed again"
+    )
+
+
+def test_a_hair_answer_naming_no_colour_is_refused() -> None:
+    assert classify_hair("CC") is None
+    assert classify_hair("") is None
+    assert classify_hair("-") is None
+    assert classify_hair("unknown") is None

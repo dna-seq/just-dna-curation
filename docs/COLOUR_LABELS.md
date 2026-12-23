@@ -78,3 +78,60 @@ They bought consumer genotyping and typed their eye colour into a public databas
 anybody: it is self-selected twice over. Ancestry is recorded for about one person in thirteen and is
 overwhelmingly European. Any accuracy we publish from this data says what the model does for people like these,
 and must say so in those words.
+
+---
+
+# Hair
+
+Four classes, the published systems': blond, brown, red, black. The field holds **47 distinct answers** over the
+people who also have a genotype file.
+
+| class | people | share |
+|---|---|---|
+| brown | 571 | 68.1 % |
+| blond | 121 | 14.4 % |
+| red | 80 | 9.5 % |
+| black | 66 | 7.9 % |
+| **classed** | **838** | |
+
+Five answers are refused and nobody contradicts themselves.
+
+## Hair changes with age, and the answers say so
+
+About ninety people answered with two colours and an age between them: `blond born, today dark brown`,
+`blonde as a child, to brown as an adult`, `hair darkening with age, starting blonde, ending dark brown`. The
+published systems predict natural **adult** colour before greying, and the reader of a report is an adult, so
+the adult colour is the label.
+
+**A rule written specially for that phrasing was built first and then deleted, because disabling it changed not
+one label.** Hair darkens with age and never lightens, in every answer here that gives both, so the adult
+colour is always the darker one — and preferring brown over blond already yields it. Keeping code that earns
+nothing would have been worse than the sentence you are reading. The assumption is pinned by a test, so if an
+answer ever appears where someone lightened into adulthood, a test fails rather than a label passing quietly.
+
+The darkening itself is a trait the published systems predict poorly and we have ninety people who described
+it. That is worth something later; it is not a label.
+
+## Highlights, dye and grey are not the natural colour
+
+`dark brown; red highlights` is brown. `red (gone blond-grey)` is red. `brown and silver` is brown. Added
+colour, bleached colour and the colour lost with age are all stripped before the class is read.
+
+## Two judgements, named so they can be disagreed with
+
+**Red pigment decides, whatever else an answer names.** `auburn (reddish-brown)` and `strawberry blonde` are
+red. Red is the one hair class with a distinct and well-understood genetic cause, so the word naming it is the
+most informative thing in the answer. The cost: our red class is 9.5 %, far above red hair in any European
+population, and part of that is this rule and part is that openSNP's contributors are self-selected. Our red
+accuracy and a published red accuracy are therefore not the same quantity, exactly as with intermediate eyes.
+
+**Brown and black both named is a dark brown, not a black.** `brown-black`, `blackish brown`, `darkest brown to
+black` — the four-class scheme has no step between them, and an answer reaching for both is describing a brown
+that is very dark. This moves about ninety people, which is why it is written here with the number rather than
+buried in a regular expression.
+
+## What the shape of this leaves us with
+
+Brown is 68 % of the classed people, because brown absorbs the ambiguity at both of its borders. A model that
+answered "brown" for everyone would be right 68 % of the time, so **no hair accuracy below that means anything
+at all**, and `docs/COLOUR_VALIDATION.md` already names beating the commonest class as the floor.

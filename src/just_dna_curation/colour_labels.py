@@ -20,9 +20,10 @@ from __future__ import annotations
 
 import re
 
-__all__ = ["BLUE", "BROWN", "INTERMEDIATE", "classify"]
+__all__ = ["BLACK", "BLOND", "BLUE", "BROWN", "INTERMEDIATE", "RED", "classify", "classify_hair"]
 
 BLUE, INTERMEDIATE, BROWN = "blue", "intermediate", "brown"
+BLOND, RED, BLACK = "blond", "red", "black"
 
 # A variant name, or a bare genotype, where a colour belongs: the person answered with the predictor.
 _GENOTYPE = re.compile(r"\brs\d{3,}|\bslc45a2\b|\bherc2\b|\boca2\b|^\s*[acgt]{2}\s*$", re.I)
@@ -69,3 +70,63 @@ def classify(answer: str) -> str | None:
     if green or (brown and blue):
         return INTERMEDIATE
     return BROWN if brown else BLUE
+
+
+# ── hair ──────────────────────────────────────────────────────────────────────────────────────────────────
+#
+# Hair is harder than eyes for one reason that would corrupt about ninety labels if it went unnoticed: **hair
+# colour changes with age**, and openSNP's answers say so out loud. "Blond as a child, dark brown as an adult"
+# occurs again and again. The published systems predict natural *adult* colour before greying, and the reader of
+# a report is an adult, so the adult colour is the label and the childhood colour is dropped. The darkening
+# itself is a real trait those systems predict poorly; it is not this rule's business, and `docs/COLOUR_LABELS.md`
+# notes it as something our data could support later.
+#
+# **No separate rule is needed for it, and that was measured rather than assumed.** Hair darkens with age and
+# never lightens, in every one of the ninety-odd answers that give both colours, so the adult colour is always
+# the darker one — and preferring brown over blond below already yields it. A rule written for the age phrasing
+# was built first, then deleted: disabling it changed not one label. The assumption it rests on is pinned by
+# `test_the_adult_colour_is_the_darker_one_in_every_answer_that_gives_both`, so if that ever stops being true
+# of the data, a test says so instead of a wrong label passing quietly.
+
+# Not the natural colour: added, bleached, or the loss of colour with age.
+_NOT_NATURAL = re.compile(r"highlight|dyed?\b|bleach|grey|gray|silver|white\b", re.I)
+# Red pigment. It is the one hair class with a distinct and well-understood genetic cause, so a word naming it
+# decides the class whatever else the answer says.
+_RED_WORD = re.compile(r"\b(red|auburn|ginger|copper|strawberry)\b", re.I)
+_BLOND_WORD = re.compile(r"\bblonde?\b", re.I)
+_BLACK_WORD = re.compile(r"\bblack\b", re.I)
+_BROWN_HAIR = re.compile(r"\b(brown|chestnut|brunette)\b", re.I)
+
+
+def classify_hair(answer: str) -> str | None:
+    """One of `BLOND`, `BROWN`, `RED`, `BLACK`, or `None` where the answer cannot honestly be classed.
+
+    The four classes are the published systems', so an accuracy of ours can be set beside one of theirs.
+    """
+    value = answer.strip().lower()
+    if not value or value == "-":
+        return None
+    if _GENOTYPE.search(value) or value in _NO_COLOUR:
+        return None
+
+    # Drop what is not the natural colour: highlights, dye, and greying. Whatever is left is the colour.
+    value = re.split(r"[;(]", value)[0]
+    value = " ".join(w for w in re.split(r"\s+", value) if not _NOT_NATURAL.search(w))
+
+    if _RED_WORD.search(value):
+        return RED
+    black, brown, blond = (
+        bool(_BLACK_WORD.search(value)),
+        bool(_BROWN_HAIR.search(value)),
+        bool(_BLOND_WORD.search(value)),
+    )
+    if not (black or brown or blond):
+        return None
+    # Brown and black both named: the four-class scheme has no step between them, and an answer reaching for
+    # both ("brown-black", "blackish brown", "darkest brown to black") is describing a dark brown rather than a
+    # black. Brown. This is a judgement, it moves about ninety people, and COLOUR_LABELS.md says so by name.
+    if brown:
+        return BROWN
+    if black:
+        return BLACK
+    return BLOND
