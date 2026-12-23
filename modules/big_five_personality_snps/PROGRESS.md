@@ -21,9 +21,12 @@ The curator's order of work for this module, and why that order.
   anchors.
 
   The sixth is rs7554469 on Okbay 2016 (`pmid-27089181`). Its life-satisfaction result is in that paper's
-  Supplementary Table 7, which no route has served: the file list carries no URLs, Europe PMC's archive
-  answers 500 or truncates, every Springer name answers 403, and the accepted manuscript at an institutional
-  repository holds the main text without that table. **One thing not to do**: Kim 2022's Supplementary Table 1
+  Supplementary Table 7, which no route has served: the file list carries no URLs, every Springer name
+  answers 403, and the accepted manuscript at an institutional repository holds the main text without that
+  table. Europe PMC's archive was asked seven times over three hours, four of them twenty-five minutes apart,
+  and answered 500 three times, a dropped connection once, and three times a 200 carrying
+  `Failed: HTTP error code: 429` in an XML body rather than a zip. A backoff does not open it; do not spend
+  another night on that route for this article. **One thing not to do**: Kim 2022's Supplementary Table 1
   prints this variant's figures, but that half of the table is a copy of the GWAS Catalog's own columns, so it
   restates the record rather than checking it.
 
