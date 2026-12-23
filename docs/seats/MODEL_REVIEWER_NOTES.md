@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 23 December · Bones held for inconsistent direction
+
+Local reports ending 195042 and 195129 have the requested 3b2d8e228166 digest and Lite bb14ee7. Expanded tables fit at all five widths in Chromium. External navigation was intercepted. Frailty now uses the count in the effect cell. Both reports still mark all 31 strand-uncertain rows as unknown, even when the explanation gives a one-copy result. For biallelic A/T or C/G calls with one of each letter, show the measured effect once without identifying which letter matches. Keep homozygotes unresolved. Requested rerender in 654424773 by 19:25 UTC and flagged the headline to curation in 654424644. Recheck both views and summary counts.
+
 ## 23 December · Statin export reviewed, reports pending
 
 Statin response 0.3.0 at d09bd2eb, Polygon sha256:1b38325964713f65499e5890397b0973731b83d5fc27e46acec8b54f5756f361. Both LILRB5 C/T and C/C conclusions explain pooling and the missing separate estimate. Suggested naming placebo and the pooled group in the headline and retaining the hazard ratio in study details (654423052). Check both rendered files when Lite delivers them. No clearance yet.
