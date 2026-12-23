@@ -1,5 +1,21 @@
 ## 2026-12-23
 
+- **An added allele definition is spelled the way a caller writes it, and a repeat is the matcher's problem (D35).**
+  The two CYP2C9 deletions were written symbolically, so neither could ever have been confirmed from an ordinary
+  genome file and a carrier would have been told nothing — the same shape as the fault statin_response had just
+  closed. They are ordinary records now. `*25` keeps the authority's anchor rather than being left-aligned,
+  because the panel's own frozen line for that variant sits seven bases away and D29 freezes it; just-dna-lite is
+  teaching their matcher instead that a same-length indel shifted inside the window is one event, which fixes
+  every module with an indel in a repeat rather than our one line.
+- **The eye and skin colour model is not ours to carry, and the reason is a licence notice rather than a paywall**
+  (RM34, desk 243). The authors' webtool manual says the knowledge is covered by a European patent and may not be
+  reproduced without consent, and that the live model was refit on data that was never published. The item keeps
+  the table writer, which any published model needs, and drops colour.
+- **RM37: the other species are filed as work instead of living in chat.** Dog, cattle, cat and horse rest almost
+  entirely on one database that states no licence at all, which is on Anton's desk as 244; mouse is the wrong
+  shape, since its records describe inbred strains rather than an animal. The half that needs nobody's permission
+  is that the format cannot say which species a module is for and the compiler reasons in the human genome only.
+
 - Reviewers check that inferred results stay visible and carry a clear label in the Overview and the details (D34).
 - **`curate fetch` exits 4 when all it could get was the abstract**, instead of 0. The text is cached either way,
   but a caller reading success had to open the `.source.json` sidecar to learn it held two thousand characters
