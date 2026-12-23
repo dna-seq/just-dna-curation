@@ -205,7 +205,7 @@ studies:
     the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being T
   curator: claude-opus-5
 - note: pmid-35898629
-  quote_absent: unchecked
+  quote: q3
   role: other
   trait: neuroticism
   population: 64,717 decaffeinated coffee drinking cases, 380,060 individuals with neuroticism measurements, 264,954 controls,
@@ -213,6 +213,11 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST90134530 for ''Decaffeinated coffee consumption and/or
-    neuroticism'', P 7e-21, effect not given, allele not given in the record'
-  curator: claude-opus-5-5
+  p_value: '7.16e-21'
+  p_value_num: 7.16e-21
+  stat_significance: significant
+  statistical_test: >-
+    a joint analysis of neuroticism with decaffeinated coffee drinking; Table 2 of the paper. On its own,
+    neuroticism gives 4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's.
+    The table prints the two letters, C and T, and no effect size, so this entry carries a probability alone
+  curator: claude-opus-5
