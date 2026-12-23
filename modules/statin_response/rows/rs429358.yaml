@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: '2 C: APOE type needs rs7412'
+  phenotype: '2 C: cannot tell LDL fall'
   conclusion: >-
     You carry two copies of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. A C here is
     part of the e4 type only together with a C at rs7412; this site alone cannot tell the APOE type. If you do have e4: in
@@ -22,7 +22,7 @@ genotypes:
     e3 type. This is a research finding: no guideline uses it, and the size is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: '1 C: APOE type needs rs7412'
+  phenotype: '1 C: cannot tell LDL fall'
   conclusion: >-
     You carry one copy of the C version at rs429358, in APOE, a gene for carrying cholesterol in the blood. A C here is part
     of the e4 type only together with a C at rs7412; this site alone cannot tell the APOE type. If you do have e4: in a meta-analysis
@@ -30,7 +30,7 @@ genotypes:
     is a research finding: no guideline uses it, and the size is small next to the dose and the statin chosen.
 - genotype: T/T
   state: neutral
-  phenotype: 'No C: APOE type needs rs7412'
+  phenotype: 'No C: cannot tell LDL fall'
   conclusion: >-
     Your result at rs429358 is T/T: no C at this APOE site, so no e4 here. The APOE type is read from two sites, this one
     and rs7412.

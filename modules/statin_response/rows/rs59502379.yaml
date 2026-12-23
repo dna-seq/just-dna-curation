@@ -16,7 +16,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: '2 copies: this pump stops working'
+  phenotype: '2 copies: much less statin cleared'
   conclusion: >-
     You carry two copies of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
     takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
@@ -26,7 +26,7 @@ genotypes:
     a prescriber can weigh it.
 - genotype: C/G
   state: neutral
-  phenotype: '1 copy: one pump copy dead'
+  phenotype: '1 copy: less statin cleared'
   conclusion: >-
     You carry one copy of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
     takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
