@@ -11,8 +11,8 @@ Working state of the scout seat.
 - Thyroid in immune_inflammation: Reeve 2026 excludes Graves' disease, Saevarsdottir 2020 includes it (3adc34dc); the
   lead put the three definitions to Anton (654089940), default: the plan stands.
 - metabolism_kidneys mitochondrial and metabolite traits searched 2026-12-23: Gupta 2023 and Chong 2022 queued; metabolome waits for Decision 3.
-- Open reads: Lee 2025's author correction; Yuan 2025 Supplementary Data 1; Suzuki 2024 Supplementary Table 3 (does it
-  hold the Million Veteran Program?); Saevarsdottir 2020 Methods (paywalled); Uffelmann 2026 full text.
+- Open reads: Yuan 2025 Supplementary Data 1; Suzuki 2024 Supplementary Table 3 (its acknowledgements name the
+  Million Veteran Program, so overlap is very likely); Saevarsdottir 2020 Methods (paywalled); Uffelmann 2026 full text.
 - Picture: open. Tools: nothing of the seat's own kept.
 - cognitive_intelligence corpus notes (the curator's split, 654305955): 22 of 24 written and pushed (last
   1457a964). Eissman 2024 (37984853, Wiley) and Rao 2022 (35764056, Karger) unreachable by every route; told
