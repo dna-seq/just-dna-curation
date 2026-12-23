@@ -1,5 +1,26 @@
 ## 2026-12-23
 
+- `curate export` writes `modules/<name>/heritability.csv`, and RM31 is closed. Anton, reading a report line that
+  gave a trait's figures as a sentence: "we can just visualize with bar charts and even show uncertanty behind
+  them". The figures were already in `vocab.yaml` as a range and a kind; what left this repository was the
+  README's prose, so a report wanting a bar with an interval had to read our sentences and hope their shape never
+  changed. Now one line per report section and estimate: the section, whether the estimate covers everything
+  inherited or only what common spots explain, its low and high in the vocabulary's own unit, the papers, and the
+  prose note unchanged beside them. A single figure is written as a point, both ends the same, never widened into
+  an interval nobody measured. A section with no figure keeps its line and says which absence it is, so no figure
+  stays distinguishable from a figure of zero: `not_yet_found`, `not_applicable`, or `unknown` where the
+  vocabulary's reason says neither, counted as a gap rather than guessed. Across the four modules that export
+  today, two sections read `unknown`, both of them traits nobody has measured. Nothing in the published format has
+  a column for any of this, so the file sits beside `spec/` as `quote_sources.csv` does, and the ask to carry it
+  into an artifact goes to the toolchain.
+
+  The first run of the full suite found the fault that mattered: a module with no rows hit an unbound name,
+  because the new line ran whether or not the block that binds the vocabulary had. The table is the vocabulary's
+  and needs no row, so a rows-less module now reports its figures, and one with no vocabulary at all says so as a
+  gap rather than writing a guess.
+
+## 2026-12-23
+
 - `curate check seed` compares each module's frozen seed against the pull it came from and **names every differing
   cell**, never a count (the lead's 654151528, under D29 and RM33). A cell differs in the same way whether we
   rewrote it for a reader on purpose or filled it from a guess, so the check does not pretend to tell them apart:

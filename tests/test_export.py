@@ -825,3 +825,92 @@ def test_every_study_line_of_a_position_named_row_carries_its_locus() -> None:
     assert all(s["rsid"] or (s["chrom"] and s["start"] and s["ref"]) for s in studies)
     keyed = {f"{s['chrom']}-{s['start']}-{s['ref']}" for s in studies if not s["rsid"]}
     assert {n.rsplit("-", 1)[0].removeprefix("chr") for n in named} <= keyed
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Heritability as data (RM31)
+
+def test_the_heritability_figures_leave_as_data_in_the_vocabularys_own_unit(tree: Path) -> None:
+    """Anton, 2026-12-23: "we can just visualize with bar charts and even show uncertanty behind them". What left
+    this repository was the README's sentences; the figures were in vocab.yaml all along."""
+    import re
+    kinds = {"twin": "twin_or_family", "family": "twin_or_family", "snp": "common_variants"}
+    v = read_yaml(folder(tree) / "vocab.yaml")
+    want = []
+    for h in v["heritability"]:
+        parts = [p for p in re.split(r"[–—-]", str(h["value"]).strip()) if p]
+        want.append((h["trait"], kinds[h["kind"]], parts[0], parts[-1]))
+    rows = table(export_module(tree, MODULE).heritability)
+    assert sorted((r["category"], r["kind"], r["low"], r["high"]) for r in rows) == sorted(want)
+    assert all(r["status"] == "found" and r["pmid"] for r in rows)
+
+
+def test_a_single_figure_is_written_as_a_point_and_never_widened_into_an_interval() -> None:
+    """Over every vocabulary this repository holds: a range keeps its two ends, and a point has the same figure at
+    both, which is a point and not an interval with invented ends. A vocabulary value cannot be mutated for this
+    test, because `check rows` rightly refuses a figure its quotes do not state."""
+    import re
+    from just_dna_curation.export import _bounds
+    points: dict[str, tuple[str, str]] = {}
+    for path in sorted((REPO / "modules").glob("*/vocab.yaml")):
+        for h in yaml.safe_load(path.read_text()).get("heritability") or []:
+            value = str(h["value"]).strip()
+            low, high = _bounds(value)
+            if re.search(r"[–—-]", value):
+                assert low != high and value.startswith(low) and value.endswith(high), (path.parent.name, value)
+            else:
+                points[f"{path.parent.name} {value}"] = (low, high)
+    assert points, "no vocabulary states a single figure, so the point case is untested"
+    assert all(low == high == key.split(" ")[-1] for key, (low, high) in points.items())
+
+
+def test_a_section_with_no_figure_says_which_absence_it_is_and_an_unclear_reason_stays_unknown(tree: Path) -> None:
+    """A trait nobody has measured, a section where the question does not apply, and a reason that says neither are
+    three different things to tell a reader; a share of zero would be a fourth. The third is not guessed."""
+    reasons = ["not applicable: this section reads one person's pair of gene versions",
+               "not yet found: nobody has published an estimate for it",
+               "the published estimates disagree too much to state one"]
+    picked: list[str] = []
+
+    def change(d: dict) -> None:
+        picked.extend(sorted(d["groups"])[:3])
+        for g, why in zip(picked, reasons):
+            d["groups"][g] = {**(d["groups"][g] or {}), "category": f"Section {g}"}
+            d.setdefault("heritability_unknown", {})[g] = why
+        for h in d["heritability"]:
+            h["groups"] = [g for g in h["groups"] if g not in picked]
+
+    mutate_vocab(tree, change)
+    result = export_module(tree, MODULE)
+    rows = {r["groups"]: r for r in table(result.heritability)}
+    assert [rows[g]["status"] for g in picked] == ["not_applicable", "not_yet_found", "unknown"]
+    assert all(rows[g]["low"] == "" and rows[g]["high"] == "" and rows[g]["kind"] == "" for g in picked)
+    assert [rows[g]["note"] for g in picked] == reasons
+    assert [d for (gap, d) in result.gaps if gap is Gap.HERITABILITY_WHY] == [f"Section {picked[2]}: {picked[2]}"]
+
+
+def test_the_heritability_table_is_written_beside_the_module_not_into_its_spec(tree: Path) -> None:
+    """Beside quote_sources.csv, outside spec/: it is ours, and nothing in the published format carries it yet."""
+    result = CliRunner().invoke(app, ["export", MODULE, "--root", str(tree)])
+    assert result.exit_code == 0, result.output
+    assert not (folder(tree) / "spec" / "heritability.csv").exists()
+    assert table((folder(tree) / "heritability.csv").read_text(newline="")) == table(export_module(tree, MODULE).heritability)
+
+
+def test_a_module_with_no_rows_still_reports_its_heritability_from_the_vocabulary(tree: Path) -> None:
+    """The figures are the vocabulary's and no row is needed to read them. The export of a rows-less module once
+    died on an unbound name here, which the seed round-trip test found before anything shipped."""
+    shutil.rmtree(folder(tree) / "rows")
+    result = export_module(tree, MODULE)
+    rows = table(result.heritability)
+    v = yaml.safe_load((folder(tree) / "vocab.yaml").read_text())
+    assert len(rows) == len(v["heritability"]) and all(r["status"] == "found" for r in rows)
+    assert not [d for (gap, d) in result.gaps if gap is Gap.HERITABILITY_NO_VOCAB]
+
+
+def test_a_module_with_neither_rows_nor_a_vocabulary_says_so_rather_than_writing_a_table(tree: Path) -> None:
+    shutil.rmtree(folder(tree) / "rows")
+    (folder(tree) / "vocab.yaml").unlink()
+    result = export_module(tree, MODULE)
+    assert result.heritability == ""
+    assert [d for (gap, d) in result.gaps if gap is Gap.HERITABILITY_NO_VOCAB] == ["the module has no vocab.yaml"]

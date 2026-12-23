@@ -28,7 +28,7 @@ from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
     FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
-    check_rows, load_corpus, load_vocab,
+    check_rows, load_corpus, load_vocab, NOT_APPLICABLE, NOT_FOUND,
 )
 from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
 
@@ -55,6 +55,14 @@ QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "fil
 # result: where `curate check quotes` stands on the quote. located (file names the cached file it is in), not_found,
 # no_text and shallow_text (unknown: the file it was read in is not cached, or only its abstract is), no_cache (the
 # export ran without $CURATION_CACHE: unknown), quote_absent (the study cites no quote).
+HERITABILITY = "heritability.csv"
+HERITABILITY_COLUMNS = ("category", "kind", "low", "high", "status", "groups", "pmid", "note")
+# kind: twin_or_family (everything inherited) or common_variants (the share these spots explain); the two measure
+# different things and a chart that puts them on one axis says something neither estimate says.
+HERITABILITY_KIND = {"twin": "twin_or_family", "family": "twin_or_family", "snp": "common_variants"}
+HERITABILITY_SEP = "|"  # a list cell: the groups a line covers, the pmids that state it
+# the two absences the README wording rule already separates, as a status a report can branch on
+NOT_FOUND_STATUS, NOT_APPLICABLE_STATUS = "not_yet_found", "not_applicable"
 POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
 
 
@@ -103,6 +111,8 @@ class Gap(StrEnum):
     UNIT_CITE_STRIPPED = "effect_unit naming its cites: the cites left in the row, the unit written without them (the report prints it)"
     ANCESTRY_FROM_VOCAB = "study line without ancestry: its paper's codes for that population from vocab.yaml study_ancestry written on it"
     UNIT_CARRIED = "anchor study without effect_unit: the row's effect_unit written on it (same allele, same effect size)"
+    HERITABILITY_NO_VOCAB = "no heritability table: the module has no row and no vocabulary to read one from"
+    HERITABILITY_WHY = "report section with no heritability figure whose vocabulary reason says neither 'not yet found' nor 'not applicable': written as unknown"
 
 
 @dataclass
@@ -122,6 +132,7 @@ class Export:
     diplotypes: str | None = None  # None: the module has no diplotypes.csv
     carried: dict[str, bytes] = field(default_factory=dict)  # haplotypes.csv, allele_function.csv: the seed's, unchanged
     quote_sources: str = ""
+    heritability: str = ""
     counts: Counter[str] = field(default_factory=Counter)
     gaps: Counter[tuple[Gap, str]] = field(default_factory=Counter)
     changes: list[WeightChange] = field(default_factory=list)
@@ -451,6 +462,91 @@ def quote_sources(rows: dict[str, tuple[Path, dict]], ctx: _Context | None, root
     return buf.getvalue()
 
 
+def _bounds(value: object) -> tuple[str, str]:
+    """A vocabulary value as a low and a high, in the unit the vocabulary keeps (a share of variance from 0 to 1).
+
+    A point is written as a point: both ends are the one figure the vocabulary states, never widened into an
+    interval nobody measured. Anton, 2026-12-23: "we can just visualize with bar charts and even show uncertanty
+    behind them" - the uncertainty shown has to be the one the study reported."""
+    parts = [p.strip() for p in re.split(r"[\u2013\u2014-]", str(value or "").strip()) if p.strip()]
+    if not parts:
+        return "", ""
+    return parts[0], parts[-1]
+
+
+def _pmids(cites: object) -> str:
+    """The papers a heritability entry cites, from its quote ids (`pmid-15099278#q1`), each once, in the order given."""
+    seen: dict[str, None] = {}
+    for c in cites if isinstance(cites, list) else []:
+        head = str(c).split("#", 1)[0]
+        if head.startswith("pmid-"):
+            seen.setdefault(head.removeprefix("pmid-"), None)
+    return HERITABILITY_SEP.join(seen)
+
+
+def heritability_table(vocab: Vocab, groups: dict[str, dict], out: Export) -> str:
+    """Each report section's heritability as data, from `vocab.yaml`: RM31.
+
+    The figures are already in the vocabulary as a range and a kind; what left this repository was the README's
+    sentences, so a report wanting a bar with an interval had to read our prose and hope its shape never changed.
+    The prose note stays exactly where it is, because it carries what a number cannot - that a twin estimate
+    measures everything inherited rather than the share these spots explain, which is the distinction a bar chart
+    is most likely to flatten.
+
+    One line per section and estimate, sorted. A section with no figure keeps its line and says which absence it
+    is: `not_yet_found`, `not_applicable`, or `unknown` where the vocabulary's reason says neither. Those are
+    different things to tell a reader - a trait nobody has measured, and a result read from one person's pair of
+    gene versions, where how much a trait varies across a population is a question that does not apply - and a
+    status of zero would be a third thing again."""
+    by_category: dict[str, set[str]] = defaultdict(set)
+    for group, v in groups.items():
+        category = str((v or {}).get("category") or "").strip()
+        if category:
+            by_category[category].add(group)
+    lines: list[dict[str, str]] = []
+
+    def figure(category: str, covered: list[str], h: dict) -> None:
+        low, high = _bounds(h.get("value"))
+        lines.append({"category": category, "kind": HERITABILITY_KIND.get(str(h.get("kind")), str(h.get("kind"))),
+                      "low": low, "high": high, "status": "found",
+                      "groups": HERITABILITY_SEP.join(covered), "pmid": _pmids(h.get("cites")),
+                      "note": str(h.get("note") or "")})
+
+    if not by_category:
+        # a module whose groups carry no category reports one section, the trait itself (coronary): there is no
+        # section name to key on, so the entry's own trait is the category rather than an invented one
+        for h in vocab.heritability:
+            figure(str(h.get("trait") or ""), sorted(h.get("groups") or []), h)
+    else:
+        for category, gs in sorted(by_category.items()):
+            wanted = [h for h in vocab.heritability if gs & set(h.get("groups") or [])]
+            for h in wanted:
+                figure(category, sorted(gs & set(h.get("groups") or [])), h)
+            if wanted:
+                continue
+            # every group of a section without a figure, by which absence its vocabulary reason states: a section
+            # whose groups disagree keeps both lines rather than one line that averages two different answers
+            by_status: dict[str, list[str]] = defaultdict(list)
+            for g in sorted(gs):
+                why = str(vocab.heritability_unknown.get(g) or "").lower()
+                status = NOT_APPLICABLE_STATUS if NOT_APPLICABLE in why else \
+                    NOT_FOUND_STATUS if NOT_FOUND in why else "unknown"
+                if status == "unknown":
+                    out.gap(Gap.HERITABILITY_WHY, f"{category}: {g}")
+                by_status[status].append(g)
+            for status, covered in sorted(by_status.items()):
+                note = "; ".join(sorted({str(vocab.heritability_unknown.get(g) or "") for g in covered} - {""}))
+                lines.append({"category": category, "kind": "", "low": "", "high": "", "status": status,
+                              "groups": HERITABILITY_SEP.join(covered), "pmid": "", "note": note})
+    lines.sort(key=lambda l: tuple(l[c] for c in HERITABILITY_COLUMNS))
+    out.counts["heritability lines written"] += len(lines)
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=HERITABILITY_COLUMNS, lineterminator="\n")
+    w.writeheader()
+    w.writerows(lines)
+    return buf.getvalue()
+
+
 # ---------------------------------------------------------------------------------------------------------------
 # The module
 
@@ -562,9 +658,8 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         notes, _ = load_corpus(root / "corpus")
         heads = {k: _front_matter(n.path.read_text(encoding="utf-8"))[0] for k, n in notes.items()}
         held, names = holders(root, module)
-        groups = raw["groups"] if isinstance(raw.get("groups"), dict) else {
-            (g if isinstance(g, str) else g["name"]): ({} if isinstance(g, str) else g) for g in raw.get("groups") or []}
-        ctx = _Context(module, vocab, {k: v or {} for k, v in groups.items()}, trait_ids, notes, heads, priority_convention(v_dicts), held, names, out)
+        groups = _groups_of(raw)
+        ctx = _Context(module, vocab, groups, trait_ids, notes, heads, priority_convention(v_dicts), held, names, out)
         for path in row_paths:
             row = _load_row(path)
             assert isinstance(row, dict)  # the check refuses a row that does not parse
@@ -721,7 +816,29 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
                 raw_t = raw_t if genes is None else lines_of_genes(raw_t, genes, t, out)
                 out.carried[t] = with_additions(folder, t, with_fills(folder, t, raw_t, out), genes, out)
     out.quote_sources = quote_sources({**rows, **drows}, ctx, root, cache)
+    # The heritability table is the vocabulary's, and no row is needed to read it: a module whose rows are not
+    # written yet still reports which of its sections have a figure. Before this, the export of a module with no row
+    # died on an unbound name (RM31's line ran whether or not the block that binds it had), and the one test that
+    # exercised a rows-less module is what found it.
+    if ctx is not None:
+        out.heritability = heritability_table(ctx.vocab, ctx.groups, out)
+    elif (folder / "vocab.yaml").is_file():
+        vocab, _ = load_vocab(folder / "vocab.yaml", module)
+        if vocab is None:
+            out.gap(Gap.HERITABILITY_NO_VOCAB, "vocab.yaml cannot be read")
+        else:
+            out.heritability = heritability_table(
+                vocab, _groups_of(yaml.safe_load((folder / "vocab.yaml").read_text(encoding="utf-8"))), out)
+    else:
+        out.gap(Gap.HERITABILITY_NO_VOCAB, "the module has no vocab.yaml")
     return out
+
+
+def _groups_of(raw: dict) -> dict[str, dict]:
+    """The vocabulary's groups, by name, however it spells them: a map, or a list of names or of maps."""
+    groups = raw["groups"] if isinstance(raw.get("groups"), dict) else {
+        (g if isinstance(g, str) else g["name"]): ({} if isinstance(g, str) else g) for g in raw.get("groups") or []}
+    return {k: v or {} for k, v in groups.items()}
 
 
 ADDITIONS = "panel_additions"  # modules/<m>/panel_additions/<table>.csv, and SOURCES.md beside them
@@ -1043,8 +1160,8 @@ def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str,
 
 
 def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
-    """The two tables into `out_dir`; quote_sources.csv into `sources_dir` (the module folder, outside spec/, which
-    the compiler reads)."""
+    """The two tables into `out_dir`; quote_sources.csv and heritability.csv into `sources_dir` (the module folder,
+    outside spec/, which the compiler reads)."""
     out_dir.mkdir(parents=True, exist_ok=True)
     if result.variants is not None and result.studies is not None:
         (out_dir / "variants.csv").write_text(result.variants, encoding="utf-8", newline="")
@@ -1055,3 +1172,4 @@ def write(result: Export, out_dir: Path, sources_dir: Path) -> None:
         (out_dir / name).write_bytes(text)
     sources_dir.mkdir(parents=True, exist_ok=True)
     (sources_dir / QUOTE_SOURCES).write_text(result.quote_sources, encoding="utf-8", newline="")
+    (sources_dir / HERITABILITY).write_text(result.heritability, encoding="utf-8", newline="")

@@ -463,6 +463,22 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `quote_absent` (the study cites no quote). It lets a module's README say why the enricher's literature pass,
   which searches only an abstract or a body text, finds fewer quotes than were authored (dna-seq/just-dna-compiler#53).
 
+- **`heritability.csv`**, beside `spec/` in the module folder (into `--out` when given; the compiler never reads
+  it, because the published format has no column for any of this): one line per report section and estimate,
+  `category`, `kind`, `low`, `high`, `status`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
+  section as the report names it, from each group's `category` in `vocab.yaml`; a module whose groups carry no
+  category reports one section and the entry's own trait stands in its place. `groups` and `pmid` are lists
+  separated by `|`. `kind` is `twin_or_family`, everything inherited, or `common_variants`, the share these spots
+  explain: the two measure different things, and a chart that puts them on one axis says something neither
+  estimate says. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
+  **equal where the vocabulary states a point**: a single figure is a point, never an interval with invented ends.
+  `status` is `found`, or which absence it is where no figure exists: `not_yet_found` (nobody has published one),
+  `not_applicable` (the section reads one person's pair of gene versions, where how much a trait varies across a
+  population is a question that does not apply), or `unknown` where the vocabulary's reason says neither, which is
+  counted as a gap rather than guessed. A section with no figure keeps its line, so no figure stays distinguishable
+  from a figure of zero. The prose note stays exactly where it is and is carried in `note`: it says what a number
+  cannot, and it is the thing a bar chart is most likely to flatten.
+
 `vocab.yaml` may state, per paper, the unit its effects are in: `study_units`, a list of `{pmid, measure, unit, cites}`, `measure` the
 OR, HR or beta the unit is for, the unit naming what it is per ("odds ratio per copy of the effect allele") and `cites` the quotes of that paper that state the
 model (`curate check rows` resolves them). The export writes it on every study line of that paper and that measure, seed or row, that

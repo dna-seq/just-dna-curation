@@ -26,28 +26,6 @@ what a stretch that was never callable looks like. Coverage is the only thing th
 report reads a file carrying it, a result resting on absence is resting on an assumption. Say which assumption, in
 the reader's own words, beside the result.
 
-## RM31 — Heritability leaves this repository as numbers, not only as prose
-**State:** unattended
-**Owner:** lead
-
-Anton, 2026-12-23, of a report line reading "genes overall 68 to 95 % (twins, broad-sense) · common DNA spots about
-43 % · Moderate": "we can just visualize with bar charts and even show uncertanty behind them".
-
-We already hold what that needs. `vocab.yaml` keeps each heritability entry as a range and a kind,
-`value: '0.15-0.40'` with `kind: twin`, beside the prose note that explains it. What the export writes is the
-README's table and nothing else: no spec table carries the figures, so a report wanting a bar with an interval has
-to read our sentences and hope their shape never changes.
-
-So the export gains the figures as data, one row per entry: the trait, the groups it covers, the kind of estimate,
-its low and high bounds, and the cite. The prose note stays exactly as it is, because it carries what a number
-cannot — that a twin estimate measures everything inherited rather than the share these spots explain, which is the
-distinction a bar chart is most likely to flatten.
-
-Two things to settle while building it rather than after. A section with no figure must stay distinguishable from
-one with a figure of zero, which is the whole point of the "not yet found" and "not applicable" wording the check
-already enforces. And a single figure, "about 43 %", is not an interval: it is written as a point, never as a bar
-with invented ends.
-
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended
 **Owner:** curator

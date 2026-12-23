@@ -147,7 +147,8 @@ verdicts only.
   seed and rows and the corpus; `--check` exits 1 when the committed copy is stale.
 - `uv run curate export MODULE [--out DIR]`: the rows and the seed written as `variants.csv` and `studies.csv`
   (default the module's `spec/`), and a panel module's diplotype rows as `diplotypes.csv` with its other two tables carried, every line parsed by the installed just-dna-format (exit 1 refused, nothing written); and
-  `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in.
+  `modules/<name>/quote_sources.csv`, the cached file each exported quote was located in, and
+  `modules/<name>/heritability.csv`, each report section's heritability as figures rather than as the README's sentences.
 - `uv run curate check rows [MODULE ...]`: each row against `docs/FORMATS.md`, its module's `vocab.yaml`, the
   closed vocabularies just-dna-format itself declares (read from the library, never copied: `sample_unit: people`
   once passed this check on 496 rows and refused every line at export) and the
