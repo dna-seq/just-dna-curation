@@ -94,11 +94,28 @@ as first-class spec tables. One row per variant per outcome class, the outcome i
 second is the shape IrisPlex and HIrisPlex-S are.
 
 **What is missing is on our side and in the evidence.** `curate` knows neither table: it cannot write one, cannot
-check one against its citations, and `docs/FORMATS.md` does not describe either. That is this item. Beside it, the
-coefficients have to come from the papers: Liu 2009 (PMID 19278628) is free at the publisher, while Walsh 2011
-(PMID 20457092) and Chaitanya 2018 (PMID 29753263) are paywalled, the official manual publishes rules without
-numbers, and the web tool computes on Erasmus MC's server. A later open-access paper reprinting the table is a
-legitimate source and is being looked for; which paper a number came from is recorded, never blurred.
+check one against its citations, and `docs/FORMATS.md` does not describe either. That is this item, and it still
+stands: the table writer is worth having for any published model.
+
+**The colour coefficients themselves are settled, and the answer is that they are not obtainable (2026-12-23).**
+This is a finding, not a fetch that is still being retried. Four routes were run to the end. Liu 2009 (PMID
+19278628) is two pages of correspondence, R192 to R193, with no supplement; Europe PMC records no open copy and
+no PDF, and the authors' own repository at Rotterdam records it as closed access with no file deposited, which its
+metadata endpoint answers plainly even while its web pages sit behind a bot check. A headless browser against the
+publisher and against that repository returned Cloudflare's challenge and HTTP 403, which finishes Anton's
+2026-12-14 ladder. Walsh 2017 (PMC5487854, CC-BY) prints the 36 per-variant coefficients and no intercepts, so it
+cannot yield a probability. And the authors' own webtool manual, a public download, carries the two sentences that
+decide it: the knowledge is covered by European patent EP2195448 and no part of the site or manual may be
+reproduced without consent, and the tool's predictions differ from the published ones because the model was refit
+on a larger database that was never published. So the published parameters are an old model, the live model is
+unpublished, and reproducing it is refused in writing. Reading the intercepts off the tool by predicting a genome
+carrying none of the variants would be exact arithmetic on the wrong model and against that notice, so it is not
+done. No open implementation carries the coefficients either: a CRAN package, a Go toolkit for ancient DNA and
+several converters all format input for the authors' website or tidy its output.
+
+**So colour is not shipped as a model of ours.** What a reader sees instead is Anton's call, filed as desk question
+https://github.com/longevity-genie/desk/issues/243; we build the recommended option, each variant's own effect in
+plain words with the authors' tool linked for the single answer, unless he says otherwise.
 
 **What this must not become.** A score we compute ourselves from weights we chose is what D9 removed from the four
 older modules. This is the opposite: a model published by its authors, carried with its own citation, its own

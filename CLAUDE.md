@@ -465,3 +465,17 @@ machine and this project that reading the code does not reveal.
   wrong citation in a published module. What still reaches him is what he cannot learn from the outcome: a decision
   that changes what a reader is told (D30's dosing fold), a cost he carries (a licence he must ask for), or a fork
   where we genuinely cannot pick. The red-line form stays for those; this was not one.
+
+- 2026-12-23: **the eye and skin colour prediction model cannot be carried as ours, and the reason is a notice
+  rather than a paywall.** The authors' HIrisPlex-S webtool manual, a public PDF, says the knowledge is covered by
+  European patent EP2195448 and that no part of the site or manual may be reproduced without consent, and that the
+  tool's predictions differ from the published ones because the model was refit on a larger database that was never
+  published. So the papers' parameters are an old model and the live one is not ours to copy. Liu 2009 is two pages
+  of correspondence with no supplement, recorded closed with no file in the authors' own repository; the one CC-BY
+  paper gives per-variant coefficients and no intercepts, which cannot make a probability; no open implementation
+  carries the numbers, because every one of them calls the authors' website. The tempting arithmetic — asking the
+  tool to predict a genome with none of the variants, which inverts exactly to the intercepts — is not done: it
+  would give unpublished numbers from the model we were told not to reproduce. **Before chasing a published model's
+  coefficients, read the tool's own licence and disclaimer first**: a day of fetching went to three papers when two
+  sentences on the authors' download page held the answer. Filed for Anton as desk
+  https://github.com/longevity-genie/desk/issues/243.
