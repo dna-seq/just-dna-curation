@@ -366,3 +366,45 @@ Anton, in [the discussion of the statin Overview](https://longevity-genie.zulipc
 Review the Overview and the detailed result together. Both should identify an inferred result beside the finding. Explain what was assumed and why it is less certain. An unresolved result stays unresolved.
 
 Excluding inferred findings from the Overview would hide information that readers want. Listing them under an introduction that promises only direct observations would make the evidence sound stronger than it is.
+
+## D35 — A variant is written the way a caller writes it, and a repeat is the matcher's problem, not the panel's (2026-12-23)
+
+**The call.** An allele definition we add to a panel is spelled as an ordinary variant record — literal bases, the
+anchor base followed by the event — because that is what a variant caller emits and what a consumer compares
+against. A symbolic spelling such as `<DEL:10>` is not used for an allele we expect a genome file to confirm.
+Where the authority's position and a caller's left-aligned position differ because the event sits in a repeat, our
+line stays where the authority and the frozen panel put it, and the consumer's matcher is taught that the two
+spellings are one event.
+
+**What it replaces.** The lead decided on 2026-12-20, in
+[653328462](https://longevity-genie.zulipchat.com/#narrow/near/653328462), that CYP2C9 `*6` and `*25` should be
+written symbolically, reading just-dna-format's grammar against VCF 4.4. That reading of the grammar was not
+wrong; the consequence was. A symbolic record cannot be confirmed from an ordinary genome file, so both lines
+could never have matched anybody, and a reader carrying either deletion would have been told nothing. The fault
+we had just spent two days closing in `statin_response` was of exactly that shape: an allele the module did not
+define let a result read as ordinary. Reversed in `dddec247`.
+
+**The alternative it rejects, and why.** The obvious fix for `*25` was to spell it left-aligned as Ensembl does,
+at 94,942,206 instead of CPIC's 94,942,212, so that a caller's record matches ours today. It was rejected because
+the panel's own frozen `*1` line for that variant sits at 94,942,213, and D29 keeps the seed frozen, so
+left-aligning ours alone would put our line seven bases out of step with the panel's for one variant — a
+disagreement inside one table that nobody could later explain. just-dna-lite confirmed from their own code that
+their caller normalises neither side, and offered instead to treat a same-length indel shifted inside the match
+window as one event. That fixes the class rather than our instance: any module with an indel in a repeat has this
+silent miss today, in either direction.
+
+**What made it decidable.** The curator measured the reference rather than arguing from it: around `*25` the
+sequence reads `CAATGGAAAGAAATGGAAG`, and deleting ten bases at any of eight placements from 94,942,206 to
+94,942,213 gives an identical result. Eight spellings, one event. That measurement is also the test fixture, and
+it carries its own negative case, since a ten-base deletion in the same window that is not one of the eight must
+still be refused.
+
+**And where the anchors came from.** They were verified against the UCSC sequence service, not Ensembl, because
+`curate check alleles` reads Ensembl: authoring from it would have been a value filled from the source that then
+checks it, which §2 forbids. Reaching for a second sequence service to author from is the move that rule exists
+to produce.
+
+**What stays true whichever way a spelling goes.** All three added CYP2C9 lines keep `requires_callable` true.
+That field governs what an *unseen* deletion may be taken to mean — the absence is the informative call, so a
+consumer without callability data withholds the absence conclusion rather than asserting it. It is a different
+axis from whether a *seen* deletion matches, and no spelling argument touches it.
