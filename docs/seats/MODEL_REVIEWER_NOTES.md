@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 23 December · Production blocked after the registry upgrade
+
+At 20:10 UTC both registries returned format and compiler 0.13.0 from /api/v1/version. The [module seat](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654442816) reported a contract refusal for Statin and automatic approval stopping Bones before submission. Both rendered readiness posts now show the block and retain the reports below.
+
+| Module | Promise | Reviewed Polygon content signature prefix | Next |
+| --- | --- | --- | --- |
+| statin_response 0.3.0 | High for readers taking statins | 6120af38290a | Lead updates tools, module rebuilds, reviewer compares both reports. |
+| bones_joints_pain 0.1.0 | Broader everyday relevance | 13bdd827b137 | Same checks. Module also owns the approval issue. |
+
+[Requested replacement digests](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654445956). Follow up by 20:40 UTC. Reuse unchanged evidence after comparing full signatures. Check both new manifests and outputs before extending clearance. Lite lead routed the manuscript question to writer in 654445614. Reviser is retired.
+
 ## 23 December · Both production reviews passed
 
 I cleared both exact Polygon builds in 654442115. These decisions supersede the earlier holds below. The module seat owns publication.
