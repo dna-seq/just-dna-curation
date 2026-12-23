@@ -1,20 +1,18 @@
 schema_version: '1.0'
 module:
   name: cognitive_intelligence
-  title: Cognitive & Intelligence
-  description: Curated variants with known biological mechanisms affecting cognition,
-    memory, learning, and brain development. 32 SNPs across 31 genes, each with a
-    mechanistic interpretation — from the APOE cluster (Alzheimer risk) to synaptic
-    machinery (SNAP25, BSN), neurotransmitter signaling (COMT, DRD2, HTR2A), neuroplasticity
-    (BDNF, KIBRA), and stress response (FKBP5, FOXO3). Selected from GWAS hits and
-    candidate-gene studies for individually meaningful biological effects.
-  report_title: Cognitive & Intelligence — Genetic Associations
+  title: Thinking, memory and schooling
+  description: Spots in the DNA tied to scores on tests of thinking and reasoning, to remembering
+    events, and to how long people stayed in education, each read from a large published study of
+    that measure. Every effect is tiny, a few hundredths of a standard step per copy, and none of them
+    tells a person how well they think. A research preview.
+  report_title: Your genes and thinking, memory and schooling
   icon: brain
   color: '#a333c8'
   icon_set: fomantic
-  version: 2.0.4
+  version: 3.0.0
 defaults:
-  curator: ai-module-creator
+  curator: just-dna-seq
   method: literature-review
 genome_build: GRCh38
 authorship:
