@@ -2403,7 +2403,6 @@ rs5762532,sleep_rhythm_quirks,no,,yes,added,B
 rs5763821,bodybuilding,no,,yes,added,B
 rs5766565,skin_looks,no,,yes,added,B
 rs5784791,gut_liver_teeth,no,,yes,added,B
-rs5800113,bones_joints_pain,no,,yes,added,A
 rs5820757,coronary,yes,B,yes,kept,B
 rs5867305,coronary,yes,B,yes,kept,B
 rs5905042,gut_liver_teeth,no,,yes,added,B
@@ -6442,6 +6441,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 12-108758324-AT-A,bones_joints_pain,no,,yes,added,B
 12-123248222-ATACT-A,bones_joints_pain,no,,yes,added,B
 12-19228432-TTC-T,bones_joints_pain,no,,yes,added,B
+12-93748410-AT-A,bones_joints_pain,no,,yes,added,A
 12-93802495-TGGGCCAG-T,bones_joints_pain,no,,yes,added,B
 13-50596657-ACTC-A,bones_joints_pain,no,,yes,added,B
 15-62775234-CTG-C,bones_joints_pain,no,,yes,added,B
