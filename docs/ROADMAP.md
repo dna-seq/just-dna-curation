@@ -28,6 +28,23 @@ IT, LT, LU, LV and MT; only France shows renewal payments, last at year twelve i
 not legal advice**, and anything that comes to rest on it wants an hour from someone qualified against the German
 and European registers.
 
+**The risk runs toward this item, not toward what we already ship** (the curator, 2026-12-23). Our existing HERC2
+rows report an effect per variant with a scale — one copy of T moves a self-rated eye-colour score by 2.605 points,
+in 157,483 people — rather than returning a colour. Claim 1 is precisely about taking a HERC2 genotype and
+returning a colour. So the shape we ship today sits outside the claims and the shape this item would output sits
+inside them, wherever the patent is still alive. Nothing in `skin_looks` or `eyes_ears` names the patent and
+neither needs changing. What this item owes: when the model has a shape, an hour from someone who gives legal
+opinions, **on what it outputs** rather than on what it was trained on, before it ships. If a class output is
+fine we have lost nothing; if it is not, a per-variant output is still worth building and we already write those.
+
+**What a sober gain looks like, so the item is not measured against a boast.** Blue against brown is near its
+ceiling: one variant, rs12913832, carries most of eye colour in Europeans, and no modelling adds signal the
+biology does not hold. The room is in green and hazel eyes, where the published system is much weaker; in hair,
+especially shades of blond and brown, where no single variant dominates; in skin as a gradient rather than a few
+boxes; and in anyone not of European ancestry, where the published models were trained thin. The lever is more
+people, far more variants than forty, and a phenotype that is measured rather than guessed — not the model class.
+Their reported accuracies go here as figures read from the papers, not quoted from memory.
+
 **The work, in order.**
 1. The training data, which is the whole difficulty: individuals with both genotypes and an observed colour, with
    a licence that lets us use them and no signature we cannot give. A survey is running; it reports counts,
