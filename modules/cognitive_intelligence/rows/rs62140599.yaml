@@ -90,7 +90,9 @@ studies:
     0.0017
   statistical_test: >-
     sheet 3 of the supplement, the conditional analysis of the schooling scan, where this spot is a primary
-    signal; the sample lies inside the anchor's
+    signal. The effect size and the probability are both read from that one line of that one sheet, so they
+    come from the same analysis rather than from the conditional and the marginal fits mixed. The sample lies
+    inside the anchor's
   sample_size: 1131810
   sample_unit: individuals
   curator: claude-opus-5
