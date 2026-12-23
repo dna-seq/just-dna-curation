@@ -301,3 +301,32 @@ that we have not read and that the suite, not a reading, vouches for.
 
 **When this is revisited:** when `/api/v1/version` on both instances says 0.13, and not before. The check is one
 `curl` and it is the only evidence that counts.
+
+## D32 — A reviewer that does not answer in five minutes is replaced by one of our own (2026-12-23)
+
+Anton, 2026-12-23: "model reviwer is not reliable substitute it with your own independnt sbuagent reviwer when
+it does not answer for more then 5 mins".
+
+**The call.** Where a seat's work waits on the model-reviewer — a readiness read, a clearance under D19, a
+report read at phone width — the seat asks it as before, and starts its own independent reviewer as a subagent
+once five minutes pass with no answer. The subagent's review is the review: it gates the publish exactly as the
+model-reviewer's would, and the seat does not wait any longer. The model-reviewer's own answer, if it arrives
+later, is read and reconciled; where the two disagree, the stricter reading holds and the difference is said in
+the module's topic.
+
+**What a substitute reviewer must still do**, because the point is reliability and not a lighter gate: it reads
+the rendered reports on both genomes rather than the rows, it clicks through everything a reader clicks (Anton,
+2026-12-22), it reads a report at 390 px before clearance, and it names what it could not exercise as unknown
+rather than as a pass. A subagent that merely reads the spec has not reviewed the module.
+
+**Why.** The model-reviewer's holder has been unprobeable for days — the digest has carried
+`unknown: its holder, daemon pid 803060, cannot be probed` — and a module cleared by nobody is a module that
+sits. Anton saw the result from the outside as seats not working.
+
+**The alternative rejected:** wait for the model-reviewer and report the block. That is what we were doing, and
+it is what he is correcting: the block was real, said once, and then allowed to stand for days. A reviewer whose
+absence stops the line is a single point of failure, and we hold the means to replace it.
+
+**The limit.** A review of our own work by our own subagent is weaker evidence than a second, independent seat,
+because it shares our blind spots. So a substitute review is named as such wherever it is quoted, and it never
+raises a module past what its evidence supports.

@@ -447,3 +447,9 @@ machine and this project that reading the code does not reveal.
   the settings moves nothing on its own. So a session that needs to know what produced an artifact reads
   `spec/verification.json`, never the pin, and a session moving the pin refetches the marketplace and checks what
   the machine then holds.
+- Anton, 2026-12-23: "model reviwer is not reliable substitute it with your own independnt sbuagent reviwer when it
+  does not answer for more then 5 mins" (D32). A seat whose work waits on the model-reviewer asks it as before, and
+  starts its own reviewer as a subagent once five minutes pass with no answer; that review gates the publish as the
+  model-reviewer's would. The substitute reads the rendered reports on both genomes, clicks every control, reads one
+  at 390 px, and says unknown where it could not exercise something. It is named as a substitute wherever quoted,
+  because our own subagent shares our blind spots.
