@@ -32,44 +32,47 @@ effect:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Forearm fracture: 2 G (1.11× odds/copy)'
+  phenotype: 'Forearm fracture: cannot be matched'
   conclusion: >-
-    At this spot in or beside the RSPO3 gene you carry two copies of G. A forearm fracture is a break in the radius
-    or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an adult to
-    hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people with a forearm
-    fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom,
-    each copy of G went with 1.11 times the odds of breaking a forearm — about 11 % higher odds per copy. That is a
-    small difference. G is the more common version here, on about 52 % of chromosomes in the study. Everyone studied
-    was of European ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you
-    weigh and what you do bear far more on whether a bone breaks than any single spot does, and only a doctor can
-    say why a bone broke.
+    At this spot in or beside the RSPO3 gene your file reads two copies of G. A forearm fracture is a break in the
+    radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an
+    adult to hospital, and it usually happens in a fall onto an outstretched hand. **The study's result cannot be
+    lined up with your letters here.** The two versions at this spot are G and C, which swap places when a
+    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
+    study's G is the G in your file or the C. The study found one of the two versions going with 1.11 times the odds
+    of breaking a forearm, and which of them you carry cannot be said, so no result is shown for you at this spot.
+    That is a small difference. Everyone studied was of European ancestry, so the figure may read differently
+    elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than
+    any single spot does, and only a doctor can say why a bone broke.
 - genotype: C/G
   state: risk
   phenotype: 'Forearm fracture: 1 G (1.11× odds/copy)'
   conclusion: >-
-    At this spot in or beside the RSPO3 gene you carry one copy of G and one of C. A forearm fracture is a break in
-    the radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings
-    an adult to hospital, and it usually happens in a fall onto an outstretched hand. In a study of 50,471 people
-    with a forearm fracture and 969,623 without it, from five cohorts in Sweden, Norway, Estonia, Finland and the
-    United Kingdom, each copy of G went with 1.11 times the odds of breaking a forearm — about 11 % higher odds per
-    copy. That is a small difference. G is the more common version here, on about 52 % of chromosomes in the study.
-    Everyone studied was of European ancestry, so the figure may read differently elsewhere. Falls, age, bone
-    strength, what you weigh and what you do bear far more on whether a bone breaks than any single spot does, and
-    only a doctor can say why a bone broke.
+    At this spot in or beside the RSPO3 gene your file reads one copy of G and one of C. A forearm fracture is a
+    break in the radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that
+    brings an adult to hospital, and it usually happens in a fall onto an outstretched hand. The two versions at
+    this spot are G and C, which swap places when a laboratory reads the other strand of the DNA. That does not
+    matter for your own result: carrying one of each means you carry exactly one copy of the version the study
+    measured, whichever letter it wrote for it. In a study of 50,471 people with a forearm fracture and 969,623
+    without it, from five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom, each copy of G went
+    with 1.11 times the odds of breaking a forearm — about 11 % higher odds per copy. That is a small difference. G
+    is the more common version here, on about 52 % of chromosomes in the study. Everyone studied was of European
+    ancestry, so the figure may read differently elsewhere. Falls, age, bone strength, what you weigh and what you
+    do bear far more on whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
 - genotype: C/C
   state: neutral
-  phenotype: 'Forearm fracture: 0 G copies'
+  phenotype: 'Forearm fracture: cannot be matched'
   conclusion: >-
-    At this spot in or beside the RSPO3 gene you carry two copies of C, and none of the G version this study
-    measured. A forearm fracture is a break in the radius or ulna, the two bones between the elbow and the wrist. It
-    is the commonest broken bone that brings an adult to hospital, and it usually happens in a fall onto an
-    outstretched hand. In a study of 50,471 people with a forearm fracture and 969,623 without it, from five cohorts
-    in Sweden, Norway, Estonia, Finland and the United Kingdom, each copy of G went with 1.11 times the odds of
-    breaking a forearm — about 11 % higher odds per copy. That is a small difference. You carry none of that
-    version, so nothing is added or taken away here. G is the more common version here, on about 52 % of chromosomes
-    in the study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. Falls,
-    age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than any single spot
-    does, and only a doctor can say why a bone broke.
+    At this spot in or beside the RSPO3 gene your file reads two copies of C. A forearm fracture is a break in the
+    radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an
+    adult to hospital, and it usually happens in a fall onto an outstretched hand. **The study's result cannot be
+    lined up with your letters here.** The two versions at this spot are G and C, which swap places when a
+    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
+    study's G is the G in your file or the C. The study found one of the two versions going with 1.11 times the odds
+    of breaking a forearm, and which of them you carry cannot be said, so no result is shown for you at this spot.
+    That is a small difference. Everyone studied was of European ancestry, so the figure may read differently
+    elsewhere. Falls, age, bone strength, what you weigh and what you do bear far more on whether a bone breaks than
+    any single spot does, and only a doctor can say why a bone broke.
 flags:
 - token: 'strand_unconfirmed'
   cites:

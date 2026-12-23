@@ -34,44 +34,49 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Back pain: 2 A (1.043× odds/copy)'
+  phenotype: 'Back pain: cannot be matched'
   conclusion: >-
-    At this spot in or beside the CHST3 gene you carry two copies of A. Chronic back pain here means back pain
+    At this spot in or beside the CHST3 gene your file reads two copies of A. Chronic back pain here means back pain
     written in a health record at least twice, with at least 90 days between the two entries, which is the usual
-    line between long-lasting and short-lived back pain. In a study of 553,601 United States military veterans,
-    294,723 of whom had it, each copy of A went with 1.043 times the odds of chronic back pain — about 4.3 % higher
-    odds per copy. That is a small difference, and it is typical of this study: every one of its 87 findings is
-    small. A is on about 63 % of chromosomes in the study. The people studied were almost all men — 504,527 of the
-    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
-    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
-    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
-    one each add a little.
+    line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your letters
+    here.** The two versions at this spot are A and T, which swap places when a laboratory reads the other strand of
+    the DNA, and both are common, so there is no way to tell whether the study's A is the A in your file or the T.
+    The study found one of the two versions going with 1.043 times the odds of chronic back pain, and which of them
+    you carry cannot be said, so no result is shown for you at this spot. That is a small difference, and it is
+    typical of this study: every one of its 87 findings is small. The people studied were almost all men — 504,527
+    of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
 - genotype: A/T
   state: risk
   phenotype: 'Back pain: 1 A (1.043× odds/copy)'
   conclusion: >-
-    At this spot in or beside the CHST3 gene you carry one copy of A and one of T. Chronic back pain here means back
-    pain written in a health record at least twice, with at least 90 days between the two entries, which is the
-    usual line between long-lasting and short-lived back pain. In a study of 553,601 United States military
-    veterans, 294,723 of whom had it, each copy of A went with 1.043 times the odds of chronic back pain — about 4.3
-    % higher odds per copy. That is a small difference, and it is typical of this study: every one of its 87
-    findings is small. A is on about 63 % of chromosomes in the study. The people studied were almost all men —
-    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
-    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
-    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
-    spots like this one each add a little.
+    At this spot in or beside the CHST3 gene your file reads one copy of A and one of T. Chronic back pain here
+    means back pain written in a health record at least twice, with at least 90 days between the two entries, which
+    is the usual line between long-lasting and short-lived back pain. The two versions at this spot are A and T,
+    which swap places when a laboratory reads the other strand of the DNA. That does not matter for your own result:
+    carrying one of each means you carry exactly one copy of the version the study measured, whichever letter it
+    wrote for it. In a study of 553,601 United States military veterans, 294,723 of whom had it, each copy of A went
+    with 1.043 times the odds of chronic back pain — about 4.3 % higher odds per copy. That is a small difference,
+    and it is typical of this study: every one of its 87 findings is small. A is on about 63 % of chromosomes in the
+    study. The people studied were almost all men — 504,527 of the 553,601 — and they were veterans, about seven in
+    ten of European ancestry, one in five of African ancestry and one in twelve Hispanic. This is an average
+    difference between large groups and cannot tell you whether your back will hurt: age, injury, work, weight and
+    mood all matter more than any one spot, and dozens of spots like this one each add a little.
 - genotype: T/T
   state: neutral
-  phenotype: 'Back pain: 0 A copies'
+  phenotype: 'Back pain: cannot be matched'
   conclusion: >-
-    At this spot in or beside the CHST3 gene you carry two copies of T, and none of the A version this study
-    measured. Chronic back pain here means back pain written in a health record at least twice, with at least 90
-    days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
-    of 553,601 United States military veterans, 294,723 of whom had it, each copy of A went with 1.043 times the
-    odds of chronic back pain — about 4.3 % higher odds per copy. You carry none of that version, so nothing is
-    added or taken away here. That is a small difference, and it is typical of this study: every one of its 87
-    findings is small. A is on about 63 % of chromosomes in the study. The people studied were almost all men —
-    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    At this spot in or beside the CHST3 gene your file reads two copies of T. Chronic back pain here means back pain
+    written in a health record at least twice, with at least 90 days between the two entries, which is the usual
+    line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your letters
+    here.** The two versions at this spot are A and T, which swap places when a laboratory reads the other strand of
+    the DNA, and both are common, so there is no way to tell whether the study's A is the A in your file or the T.
+    The study found one of the two versions going with 1.043 times the odds of chronic back pain, and which of them
+    you carry cannot be said, so no result is shown for you at this spot. That is a small difference, and it is
+    typical of this study: every one of its 87 findings is small. The people studied were almost all men — 504,527
+    of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
     ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
     whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
     spots like this one each add a little.

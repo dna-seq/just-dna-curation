@@ -33,47 +33,52 @@ effect:
 genotypes:
 - genotype: C/C
   state: protective
-  phenotype: 'Back pain: 2 C (0.963× odds/copy)'
+  phenotype: 'Back pain: cannot be matched'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry two copies of C. Chronic back pain here means back pain
+    At this spot in or beside the FOXP2 gene your file reads two copies of C. Chronic back pain here means back pain
     written in a health record at least twice, with at least 90 days between the two entries, which is the usual
-    line between long-lasting and short-lived back pain. In a study of 553,601 United States military veterans,
-    294,723 of whom had it, each copy of C went with 0.963 times the odds of chronic back pain — about 3.7 % lower
-    odds per copy. That is a small difference, and it is typical of this study: every one of its 87 findings is
-    small. C is on about 39 % of chromosomes in the study. The people studied were almost all men — 504,527 of the
-    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
-    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
-    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
-    one each add a little.
+    line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your letters
+    here.** The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
+    the DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G.
+    The study found one of the two versions going with 0.963 times the odds of chronic back pain, and which of them
+    you carry cannot be said, so no result is shown for you at this spot. That is a small difference, and it is
+    typical of this study: every one of its 87 findings is small. The people studied were almost all men — 504,527
+    of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
 - genotype: C/G
   state: protective
   phenotype: 'Back pain: 1 C (0.963× odds/copy)'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry one copy of C and one of G. Chronic back pain here means back
-    pain written in a health record at least twice, with at least 90 days between the two entries, which is the
-    usual line between long-lasting and short-lived back pain. In a study of 553,601 United States military
-    veterans, 294,723 of whom had it, each copy of C went with 0.963 times the odds of chronic back pain — about 3.7
-    % lower odds per copy. That is a small difference, and it is typical of this study: every one of its 87 findings
-    is small. C is on about 39 % of chromosomes in the study. The people studied were almost all men — 504,527 of
-    the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry
-    and one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your
-    back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like
-    this one each add a little.
+    At this spot in or beside the FOXP2 gene your file reads one copy of C and one of G. Chronic back pain here
+    means back pain written in a health record at least twice, with at least 90 days between the two entries, which
+    is the usual line between long-lasting and short-lived back pain. The two versions at this spot are C and G,
+    which swap places when a laboratory reads the other strand of the DNA. That does not matter for your own result:
+    carrying one of each means you carry exactly one copy of the version the study measured, whichever letter it
+    wrote for it. In a study of 553,601 United States military veterans, 294,723 of whom had it, each copy of C went
+    with 0.963 times the odds of chronic back pain — about 3.7 % lower odds per copy. That is a small difference,
+    and it is typical of this study: every one of its 87 findings is small. C is on about 39 % of chromosomes in the
+    study. The people studied were almost all men — 504,527 of the 553,601 — and they were veterans, about seven in
+    ten of European ancestry, one in five of African ancestry and one in twelve Hispanic. This is an average
+    difference between large groups and cannot tell you whether your back will hurt: age, injury, work, weight and
+    mood all matter more than any one spot, and dozens of spots like this one each add a little.
 - genotype: G/G
   state: neutral
-  phenotype: 'Back pain: 0 C copies'
+  phenotype: 'Back pain: cannot be matched'
   conclusion: >-
-    At this spot in or beside the FOXP2 gene you carry two copies of G, and none of the C version this study
-    measured. Chronic back pain here means back pain written in a health record at least twice, with at least 90
-    days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
-    of 553,601 United States military veterans, 294,723 of whom had it, each copy of C went with 0.963 times the
-    odds of chronic back pain — about 3.7 % lower odds per copy. You carry none of that version, so nothing is added
-    or taken away here. That is a small difference, and it is typical of this study: every one of its 87 findings is
-    small. C is on about 39 % of chromosomes in the study. The people studied were almost all men — 504,527 of the
-    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
-    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
-    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
-    one each add a little.
+    At this spot in or beside the FOXP2 gene your file reads two copies of G. Chronic back pain here means back pain
+    written in a health record at least twice, with at least 90 days between the two entries, which is the usual
+    line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your letters
+    here.** The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
+    the DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G.
+    The study found one of the two versions going with 0.963 times the odds of chronic back pain, and which of them
+    you carry cannot be said, so no result is shown for you at this spot. That is a small difference, and it is
+    typical of this study: every one of its 87 findings is small. The people studied were almost all men — 504,527
+    of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
+    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
+    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
+    spots like this one each add a little.
 flags:
 - token: strand_unconfirmed
   cites:

@@ -32,40 +32,44 @@ effect:
 genotypes:
 - genotype: G/G
   state: protective
-  phenotype: 'Carpal tunnel: 2 G (0.941× odds/copy)'
+  phenotype: 'Carpal tunnel: cannot be matched'
   conclusion: >-
-    At this spot in or beside the R3HCC1L gene you carry two copies of G. Carpal tunnel syndrome is pressure on the
-    nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
-    often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
-    without it, each copy of G went with 0.941 times the odds of having it. That is about 5.9 % lower odds per copy.
-    G is on about 43 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom, Denmark
-    or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid disease
-    and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
+    At this spot in or beside the R3HCC1L gene your file reads two copies of G. Carpal tunnel syndrome is pressure
+    on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
+    hand, often worst at night. **The study's result cannot be lined up with your letters here.** The two versions
+    at this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
+    common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
+    the two versions going with 0.941 times the odds of having it, and which of them you carry cannot be said, so no
+    result is shown for you at this spot. Everyone studied lived in Iceland, the United Kingdom, Denmark or Finland,
+    so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid disease and diabetes
+    all bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: C/G
   state: protective
   phenotype: 'Carpal tunnel: 1 G (0.941× odds/copy)'
   conclusion: >-
-    At this spot in or beside the R3HCC1L gene you carry one copy of G and one of C. Carpal tunnel syndrome is
+    At this spot in or beside the R3HCC1L gene your file reads one copy of G and one of C. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
-    in the hand, often worst at night. In a study of four national datasets, 48,843 people with the condition and
-    1,190,837 without it, each copy of G went with 0.941 times the odds of having it. That is about 5.9 % lower odds
-    per copy. G is on about 43 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom,
-    Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid
-    disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can
-    do.
+    in the hand, often worst at night. The two versions at this spot are G and C, which swap places when a
+    laboratory reads the other strand of the DNA. That does not matter for your own result: carrying one of each
+    means you carry exactly one copy of the version the study measured, whichever letter it wrote for it. In a study
+    of four national datasets, 48,843 people with the condition and 1,190,837 without it, each copy of G went with
+    0.941 times the odds of having it. That is about 5.9 % lower odds per copy. G is on about 43 % of chromosomes in
+    the study. Everyone studied lived in Iceland, the United Kingdom, Denmark or Finland, so the figure may read
+    differently elsewhere. Hand use at work, pregnancy, weight, thyroid disease and diabetes all bear on this
+    condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: C/C
   state: neutral
-  phenotype: 'Carpal tunnel: 0 G copies'
+  phenotype: 'Carpal tunnel: cannot be matched'
   conclusion: >-
-    At this spot in or beside the R3HCC1L gene you carry two copies of C, and none of the G version this study
-    measured. Carpal tunnel syndrome is pressure on the nerve that passes through a narrow channel in the wrist. It
-    causes numbness, tingling and pain in the hand, often worst at night. In a study of four national datasets,
-    48,843 people with the condition and 1,190,837 without it, each copy of G went with 0.941 times the odds of
-    having it. That is about 5.9 % lower odds per copy. You carry none of that version, so nothing is added or taken
-    away here. G is on about 43 % of chromosomes in the study. Everyone studied lived in Iceland, the United
-    Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight,
-    thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA
-    file can do.
+    At this spot in or beside the R3HCC1L gene your file reads two copies of C. Carpal tunnel syndrome is pressure
+    on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
+    hand, often worst at night. **The study's result cannot be lined up with your letters here.** The two versions
+    at this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
+    common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
+    the two versions going with 0.941 times the odds of having it, and which of them you carry cannot be said, so no
+    result is shown for you at this spot. Everyone studied lived in Iceland, the United Kingdom, Denmark or Finland,
+    so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid disease and diabetes
+    all bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 flags:
 - token: 'strand_unconfirmed'
   cites:

@@ -19,11 +19,11 @@ tier:
   - pmid-34431594#q5
 effect:
   effect_allele: A
-  effect_size: 0.022
+  effect_size: 0.086
   effect_measure: beta
   effect_unit: >-
-    change in the frailty index per copy of the effect allele, the index first stretched into a
-    normal distribution
+    change in the count of health problems, out of the 49 the study counts, per copy of the effect
+    allele; the same copy moves the index the study stretched into a normal distribution by 0.022
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -108,7 +108,7 @@ studies:
   study_design: gwas
   statistical_test: >-
     the same Table 2 row's untransformed column, which the table's key calls the effect on the
-    frailty index in total points, in the UK Biobank only; its standard error is 0.013
+    frailty index in total points, in the UK Biobank only; give or take 0.013
   sample_size: 164610
   sample_unit: individuals
   curator: claude-opus-5

@@ -31,13 +31,15 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Osteoarthritis: 2 A (1.020× odds/copy)'
+  phenotype: 'Osteoarthritis: cannot be matched'
   conclusion: >-
-    At this spot near the ADO gene you carry two copies of the A version. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study
-    of it so far, 87 datasets pooled, 485,843 people with osteoarthritis in any joint and 1,449,475 people without,
-    each copy of the A version went with 1.020 times the odds of osteoarthritis in any joint — about 2.0 % higher
-    odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of findings is
+    At this spot near the ADO gene your file reads two copies of A. Osteoarthritis is joint disease: the smooth
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result cannot
+    be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
+    study's A is the A in your file or the T. The study found one of the two versions going with 1.020 times the
+    odds of osteoarthritis in any joint, and which of them you carry cannot be said, so no result is shown for you
+    at this spot. That is a small difference, and it is typical of this study: none of its hundreds of findings is
     large. The A version is the less common one, on about 41 % of chromosomes in the study. The study's own test
     found the effect was not the same in every group of people it pooled, so this one rests less evenly than most of
     the others. The study pooled people of several ancestries and is about seven in eight European. This is an
@@ -48,33 +50,36 @@ genotypes:
   state: risk
   phenotype: 'Osteoarthritis: 1 A (1.020× odds/copy)'
   conclusion: >-
-    At this spot near the ADO gene you carry one copy of the A version and one of the T version. Osteoarthritis is
-    joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff.
-    In the largest study of it so far, 87 datasets pooled, 485,843 people with osteoarthritis in any joint and
-    1,449,475 people without, each copy of the A version went with 1.020 times the odds of osteoarthritis in any
-    joint — about 2.0 % higher odds per copy. That is a small difference, and it is typical of this study: none of
-    its hundreds of findings is large. The A version is the less common one, on about 41 % of chromosomes in the
-    study. The study's own test found the effect was not the same in every group of people it pooled, so this one
-    rests less evenly than most of the others. The study pooled people of several ancestries and is about seven in
-    eight European. This is an average difference between large groups and cannot tell you whether you will develop
-    osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one spot,
-    and hundreds of spots like this one each add a little.
+    At this spot near the ADO gene your file reads one copy of A and one of T. Osteoarthritis is joint disease: the
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two versions at
+    this spot are A and T, which swap places when a laboratory reads the other strand of the DNA. That does not
+    matter for your own result: carrying one of each means you carry exactly one copy of the version the study
+    measured, whichever letter it wrote for it. In the largest study of it so far, 87 datasets pooled, 485,843
+    people with osteoarthritis in any joint and 1,449,475 people without, each copy of the A version went with 1.020
+    times the odds of osteoarthritis in any joint — about 2.0 % higher odds per copy. That is a small difference,
+    and it is typical of this study: none of its hundreds of findings is large. The A version is the less common
+    one, on about 41 % of chromosomes in the study. The study's own test found the effect was not the same in every
+    group of people it pooled, so this one rests less evenly than most of the others. The study pooled people of
+    several ancestries and is about seven in eight European. This is an average difference between large groups and
+    cannot tell you whether you will develop osteoarthritis in any joint: age, weight, injury and the work a joint
+    has done matter more than any one spot, and hundreds of spots like this one each add a little.
 - genotype: T/T
   state: neutral
-  phenotype: 'Osteoarthritis: 0 A copies'
+  phenotype: 'Osteoarthritis: cannot be matched'
   conclusion: >-
-    At this spot near the ADO gene you carry two copies of the T version, and none of the A version this study
-    measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint
-    becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 485,843 people with
-    osteoarthritis in any joint and 1,449,475 people without, each copy of the A version went with 1.020 times the
-    odds of osteoarthritis in any joint — about 2.0 % higher odds per copy. You carry none of that version, so
-    nothing is added or taken away here. That is a small difference, and it is typical of this study: none of its
-    hundreds of findings is large. The A version is the less common one, on about 41 % of chromosomes in the study.
-    The study's own test found the effect was not the same in every group of people it pooled, so this one rests
-    less evenly than most of the others. The study pooled people of several ancestries and is about seven in eight
-    European. This is an average difference between large groups and cannot tell you whether you will develop
-    osteoarthritis in any joint: age, weight, injury and the work a joint has done matter more than any one spot,
-    and hundreds of spots like this one each add a little.
+    At this spot near the ADO gene your file reads two copies of T. Osteoarthritis is joint disease: the smooth
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result cannot
+    be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
+    study's A is the A in your file or the T. The study found one of the two versions going with 1.020 times the
+    odds of osteoarthritis in any joint, and which of them you carry cannot be said, so no result is shown for you
+    at this spot. That is a small difference, and it is typical of this study: none of its hundreds of findings is
+    large. The A version is the less common one, on about 41 % of chromosomes in the study. The study's own test
+    found the effect was not the same in every group of people it pooled, so this one rests less evenly than most of
+    the others. The study pooled people of several ancestries and is about seven in eight European. This is an
+    average difference between large groups and cannot tell you whether you will develop osteoarthritis in any
+    joint: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots
+    like this one each add a little.
 flags:
 - token: heterogeneous_cohorts
   cites:
