@@ -10,8 +10,8 @@ curator's, read 2026-12-20.
 ## CYP2C9 `*6`
 
 - **Event:** deletion of the single A at chromosome 10, position 94,949,283 on GRCh38.
-- **Written as:** `<DEL:1>` at 94,949,282, the base *before* the deleted A, with `ref` the base at that
-  anchor. A symbolic allele follows VCF's convention: the record sits on the padding base before the event and
+- **Written as:** an ordinary deletion record at 94,949,282, `ref` `AA` and `allele` `A`: the anchor base
+  followed by the deleted one, which is what a variant caller writes. A symbolic allele follows VCF's convention: the record sits on the padding base before the event and
   the length gives the span (the lead, 653328462, reading just-dna-format's grammar against VCF 4.4).
 - **Source:** CPIC's own CYP2C9 allele definition table, the authority the statin guideline cites
   (`CYP2C9_allele_definition_table.xlsx`, cached under the curation cache at `manual/cpic-alleles/`).
@@ -25,8 +25,8 @@ curator's, read 2026-12-20.
 ## CYP2C9 `*25`
 
 - **Event:** deletion of AGAAATGGAA at chromosome 10, positions 94,942,213 to 94,942,222 on GRCh38.
-- **Written as:** `<DEL:10>` at 94,942,212, the base before the deleted ten, with `ref` the base at that
-  anchor.
+- **Written as:** an ordinary deletion record at 94,942,212, `ref` `AAGAAATGGAA` and `allele` `A`: the anchor
+  base followed by the ten deleted ones.
 - **Source:** the same CPIC table: legacy name 3531delAGAAATGGAA, protein consequence p.K118fs,
   rs1304490498, position `NC_000010.11:g.94942213_94942222del`.
 - **Checked before writing:** the seed's `*1` line carries rs1304490498 with allele `AGAAATGGAA` at
@@ -294,3 +294,26 @@ stops being one.
 either allele, and a marker invented to stand for one would turn an honest unknown into a confident wrong call. The
 answer is the reader sentence in this module's `REQUIREMENTS.md`, which says the result is undetermined rather than
 normal.
+
+
+## Why these two stopped being symbolic records (2026-12-23)
+
+Both were first written as symbolic records, `<DEL:1>` and `<DEL:10>`, on the reading of VCF 4.4 that the lead
+and the curator settled in 653328462. That reading is not wrong, and it made the rows unreachable: a symbolic
+record cannot be confirmed from an ordinary genome file, so a reader carrying `*6` would never have been told
+so. just-dna-lite's lead pointed out that a caller writes a one-base deletion as an ordinary record, and the
+module seat brought the choice back here rather than changing a convention that was written down (654342981).
+
+**The call: both lines go literal, so the table keeps one convention rather than two.** A ten-base deletion is
+written the same ordinary way as a one-base one, so there is no reason to split them.
+
+**The anchor bases were verified before they were written, from a source our checks do not read.** `curate
+check alleles` reads Ensembl, so filling these from Ensembl would fill a value from the source that checks it.
+The UCSC sequence service, on GRCh38, answers `AA` for chromosome 10 at 94,949,282 to 94,949,283 and
+`AAGAAATGGAAG` at 94,942,212 to 94,942,223, read 2026-12-23. The ten bases after the second anchor are
+`AGAAATGGAA`, which is CPIC's own deleted string for `*25`, letter for letter, so the position and the sequence
+confirm each other.
+
+**The check that needs no genome and no network still holds**, in a new form: the length of `ref` minus one
+equals the length of the `*1` line's allele at the position after the anchor. One for `*6`, ten for `*25`. A
+wrong anchor or a wrong length fails it, as before.
