@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 23 December · Statin reports on 1b3832596471
+
+Both attachments from 654426701 match the local HTML. Manifests confirm Lite bb14ee7 and the digest in the export entry below. Chromium opened the tabs and disclosures at phone and desktop widths. Expanded tables fit at all five widths. External navigation was intercepted and remains unverified. Inference and undecided results are distinguished. The expanded LILRB5 explanation gives the pooled comparison. Requested a headline naming placebo and removal of literal double asterisks in all three conclusions (654427243 and 654427327, confirmation by 19:35 UTC). Recheck the new pair before clearance.
+
 ## 23 December · Bones held for inconsistent direction
 
 Local reports ending 195042 and 195129 have the requested 3b2d8e228166 digest and Lite bb14ee7. Expanded tables fit at all five widths in Chromium. External navigation was intercepted. Frailty now uses the count in the effect cell. Both reports still mark all 31 strand-uncertain rows as unknown, even when the explanation gives a one-copy result. For biallelic A/T or C/G calls with one of each letter, show the measured effect once without identifying which letter matches. Keep homozygotes unresolved. Requested rerender in 654424773 by 19:25 UTC and flagged the headline to curation in 654424644. Recheck both views and summary counts.
