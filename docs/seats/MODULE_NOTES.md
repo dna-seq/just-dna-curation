@@ -740,3 +740,32 @@ README, and every section of theirs carries the figures the vocabulary gives. Fi
 to read a table against. heart_vessels has a vocabulary and no `spec/README.md`, because its export is still
 being written: that one is **unchecked, not passed**, and it is the one to run again once the README lands. The
 sweep script is small enough to rewrite from `check.py`, so it was not kept.
+
+## 2026-12-23, afternoon — where each of my modules stands
+
+**Anton's rule of today is D32 (mine, the reviewer rule): ask the model-reviewer, and after five minutes run my
+own reviewer as a subagent; its review gates the publish.** The lead's later entry on undefinable alleles also
+says D32; I asked the lead to renumber theirs (654293562).
+
+**bones_joints_pain 0.1.0: HELD by the substitute review.** Both reports exist (just-dna-lite's job of 01:42,
+digest `sha256:a619142dd60c`) and are posted in the module's topic; I had missed them for ten hours. Five blocking
+findings, posted in 654293167. Ours, for the curator: the hip and knee sections never say what the trait is; the
+frailty headline and effect carry no unit; the heritability lines say "liability scale" and "standard error".
+just-dna-lite's (654293407): a "Higher risk" badge on rows that could not be matched, and a "Conclusions" column
+empty on every study row, which is empty in `studies.csv` of every module we ship. Evidence is kept in
+the `bones_review` folder of this machine's curation audits, outside git. Next: rebuild and republish to the polygon when the curator's
+wording lands, new reports, review again.
+
+**statin_response 0.3.0: on the polygon, digest `sha256:c3f0b15210f7`, both genome reports in
+the `statin_review` folder beside it, substitute review running.** The seed's 3,705 SLCO1B1 statin
+conclusions are in `conclusion_lay` and declared; the curator rewrote 25 of the sentences after the first build,
+which is why the rehearsal was deleted and published twice. `*48` and `*49` are gene deletions (PharmVar), declared
+in `panel_additions/UNDEFINABLE.csv` by the lead's mechanism; my own branch `module/panel-omitted` duplicates it
+and is dead, never to land. On a cleared review: publish to production under D19, tell just-dna-lite/writer, and
+the builder wanted a look at a two-register row at 390 px first.
+
+**A mistake worth keeping.** I reported `*48` and `*49` as a blocker for three days. The README already said they
+were a missing whole copy and a partial one. Read the module's own README before chasing a refusal about it.
+
+**The leak gate's waiver** matches the line as the gate prints it, path and line number included, so an anchored
+`^dbsnp` never matches; `licensing\.csv:[0-9]+: dbsnp,resolution,public-domain` does.
