@@ -4,6 +4,33 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM40 — `curate fetch` stops at the article and never looks at its supplement
+**State:** unattended
+**Owner:** lead
+
+**What it cost, measured rather than imagined.** On 2026-12-23 three subagents and the lead spent a day deciding
+that the HIrisPlex eye and hair coefficients were unobtainable. They are in Supplementary Table 3 of Walsh 2014
+(PMID 24528593), the authors' own Excel prediction tool, and the publisher serves that file openly although the
+paper is paywalled: a plain GET to the CDN returns it, 200 and sixty kilobytes, verified that day. The ladder had
+asked Europe PMC whether the article was open access, been told no, and stopped.
+
+**The fault.** `fetch` treats "is the article open?" as "is anything of this paper reachable?". Those are
+different questions, and for a supplement they are often answered differently — supplementary files are commonly
+served from a publisher's static host with no paywall in front of them, because the paywall sits on the article
+page. A reading that needs a coefficient table, a methods figure or a data file is exactly the reading that needs
+the supplement rather than the article, which is also why exit 4 exists.
+
+**What it should do.** For an article with no open full text, ask what supplementary files it has and try them,
+and say in the result what was found: no text and no supplement is a different answer from no text but a
+supplement in hand. Europe PMC exposes a supplementary-files endpoint for anything it holds, and a publisher's
+own landing metadata names them for much of what it does not.
+
+**What it must not do.** Guess a CDN path from a DOI, or present a file as the paper's supplement without having
+been told it is one. A fabricated URL that happens to 200 is worse than a miss.
+
+**And it does not relax the ladder.** A supplement reached this way is still a machine route; a person is asked
+only after curl, the literature tools, the supplement route and a browser have all failed.
+
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead

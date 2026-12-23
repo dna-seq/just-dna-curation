@@ -1,5 +1,11 @@
 ## 2026-12-23
 
+- **RM40: `curate fetch` never looks at a paper's supplement, and that cost a day.** It asks whether the article
+  is open access, is told no, and stops — while supplementary files are commonly served openly from a publisher's
+  static host even when the article is paywalled. That is exactly how the HIrisPlex coefficients were missed: one
+  ordinary GET away, behind a paper that is not open. Filed with what it must not do, which is guess a URL from a
+  DOI: a fabricated link that happens to answer 200 is worse than a miss.
+
 - **FORMATS: a row whose evidence is a tally of ours gets its own marked place, never a seat beside rows that
   cite papers.** Written for the openSNP work Anton asked for: such a row describes volunteers rather than
   measuring a trait, so unmarked beside a study-backed row the weaker borrows the stronger's authority — D9's
