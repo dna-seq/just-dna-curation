@@ -493,3 +493,33 @@ at all, since today nothing shipped explains them in a reader's register.
 putting an information button beside it. Both are right, and the second needs this text to exist before anything
 can be wired to it: an information button with the `holds` line behind it would ship the jargon to a reader
 rather than remove it.
+
+## RM44 — How common is it: a baseline per report section, so an odds ratio means something
+**State:** unattended
+**Owner:** curator, scout finding the figures
+
+**Asked for by Anton on 2026-12-24**, reading the cohort report: an odds ratio beside nothing says little, because
+a reader cannot tell 1.3 times a rare thing from 1.3 times a common one. He asked for it per row where a paper
+allows; just-dna-lite asked for it per section, keyed like the heritability table, with the baseline, the
+population and age range it holds for, and its source.
+
+**Per row is refused, with the measurement behind the refusal.** statin_response carries `n_cases` and
+`sample_size` together on 0 of its 21 study rows, so there is nothing to build from. bones_joints_pain carries
+both on 952 of 1,098, and that ratio is not a baseline: across those rows it runs from 0.007 to 0.532, median
+0.125. A balanced case-control GWAS gives 0.5 because of how it was sampled; a cohort gives something near the
+real rate; both sit in the same column with nothing marking which. A figure right for some rows and badly wrong
+for others, unmarked, is worse than none, because it reads as data.
+
+**So the shape is per section**, in the module's README as `## How common is it`, columns report section, how
+common, population, source, read the way `## How heritable is it` is read. A section with no defensible figure
+leaves its row out, and the report says no baseline is published rather than inventing one. Lifetime risk is what
+a reader wants and prevalence is usually what exists; for the age-dependent traits here a figure without its age
+range means nothing, which is why the age range is a column and not a note.
+
+**One thing the report must get right, said here because the rows are ours.** The translation from an odds ratio
+to "about N in 100" is only valid on the odds scale, and an odds ratio approximates a risk ratio only while the
+outcome is rare. At a baseline of 8 in 100 an odds ratio of 1.3 gives 10.2 in 100; at 40 in 100 the same
+multiplication done on the percentage gives 52 when the answer is 46. Several bones traits are not rare.
+
+**Cost, honestly:** about a working day for bones' 14 sections, well under one for statin's 3, and statin's are
+the weaker because drug response sections have no population rate the way a condition does.
