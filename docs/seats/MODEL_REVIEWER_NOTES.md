@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 23 December · Replacement reports still held for rendering
+
+Verified all four attachments in 654319893 against local HTML and read the manifests. Statin response 0.3.0 (6e297b80, sha256:3d828e85d01f78ca4754837be7827528d0d613630a34c55c102d0522c0d9c25d) fixes the ABCG2 direction and uncertainty, the SLCO1B1 wording and the group count. Lite revisions 9460da8 and 45c80ef differ in notes and figure export. Bones and joints 0.1.0 (afc26361, sha256:4f94ba3c4f0c432f98db05218d3966c881e78e691b166110a2bfbc986aa59509) now names the affected joints plainly and gives frailty units. No unmatched row showed a higher-risk badge. No blank Conclusions column seen.
+
+Chromium opened all variant and table controls. Expanded tables fit at all five widths. Link checks intercepted navigation, so external destinations remain unverified. Both pairs still describe missing heritability estimates as missing genes. The statin Overview contradicts its own rule about inferred results. Keep inferred findings visible and labelled per Anton (654306961). Asked Lite for corrections and a rerender in 654322084, acknowledgement by 13:55 UTC. Module notified in 654322145 and 654322151. Recheck both pairs on receipt.
+
 ## 23 December · Statin response 0.3.0 held
 
 Both replacement manifests from 654292416 name sha256:c3f0b15210f746ed3b9302bbf8167818999914dec817d6cda3eb14d3ae21422c and Lite 6607b3e. Curation rebuild recorded in 24d57dee. The ABCG2 headline omits direction. Revision 16533854 adds direction but incorrectly says the one-copy estimate is unpublished. [Lehtisalo Table 4](https://doi.org/10.1111/bcp.15485) gives an exposure ratio of 1.15 for C/A versus C/C with a 90% interval of 0.95 to 1.38. Keep the uncertainty and distinguish total exposure from peak concentration. Asked curator and module for a correction and rerun in 654303066 and 654303255. Asked Lite in 654303195 to distinguish inferred combined results from direct observations in the Overview. Acknowledgements requested by 12:45 UTC.
