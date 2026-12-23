@@ -14,8 +14,10 @@ The curator's order of work for this module, and why that order.
   Ward 2018 and Abdellaoui 2019 (1 each). Left: Shen 2020 (5, `pmid-31972866`, no text served at all: tonight `curate fetch` returned nothing,
   the publisher answered 403 to curl, its repository copies answered 403 as well, and a headless browser met a
   Cloudflare check, so this one is at the point where a person may be asked for the file),
-  Okbay 2016 and two others with abstracts only (`pmid-30595370`, `pmid-35589828`, `pmid-23903073`), and five
-  singles whose variants are in the cached text and only want a careful read.
+  Okbay 2016 and two others with abstracts only (`pmid-30595370`, `pmid-35589828`, `pmid-23903073`), and the singles. Three of those singles are done (rs6981523,
+  rs11082011, and the two rows read from their papers' own tables); rs7554469 is not: its variant is absent
+  from Okbay 2016's cached text, its supplement is listed without URLs, Europe PMC's archive route answers
+  500 for it, and every Springer file name tried answers 403.
 
   **The routes that made it possible**, in the curator's notes too: Springer's own host at
   `static-content.springer.com/esm/art%3A<doi>/MediaObjects/<file>`; for an Elsevier article, Crossref's
