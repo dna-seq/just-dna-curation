@@ -324,7 +324,8 @@ machine and this project that reading the code does not reveal.
 - Anton, 2026-12-20 (D26): “REVIEVER NEVEER PASS TABLE NAMES THAT HAVE NO SENSE FOR THE USERS!” Every report title must explain the trait without requiring knowledge of previous releases. The reviewer checks every rendered table before clearance.
 - 2026-12-21: **what produced an artifact is read, never inferred.** Enrich, validate and compile run inside the
   module-creator plugin's server, which caps `just-dna-format`, `just-dna-compiler` and `just-dna-enricher` at
-  `>=0.11.0,<0.12` at every tag that exists — so a repository pinned at 0.12 still produces 0.11 artifacts, and
+  `>=0.11.0,<0.12` at every tag that exists (**the cap moved; measured 2026-12-23, last entry of this section**) —
+  so a repository pinned at 0.12 still produces 0.11 artifacts, and
   `uv sync` cannot reach it. Worse, the **running** server can be older than the pinned tag (a session loaded the
   0.48.32 generation, capped `<0.11`, while `.claude/settings.json` pinned 0.48.33), so two sessions on one day can
   produce artifacts on different versions with the same settings file. `spec/verification.json`'s `producer` line is
@@ -333,7 +334,8 @@ machine and this project that reading the code does not reveal.
   https://github.com/dna-seq/just-module-creator/issues/12.
 - 2026-12-21: **the two halves of the toolchain disagree, and the split is deliberate.** `curate check rows`,
   `check alleles` and `export` run at the pinned library version in this repository's own environment; enrich,
-  validate and compile run at whatever the module-creator plugin carries, which is capped below it. We keep the
+  validate and compile run at whatever the module-creator plugin carries, which is capped below it (**no longer
+  below it; measured 2026-12-23, last entry of this section**). We keep the
   split rather than rolling our own half back, because our half is the **stricter** one and runs **first**: a
   disagreement surfaces as work refused here, never as a line shipped that the producer's format forbids. Watch for
   the opposite shape — a module that passes our checks and then fails to compile — and post it as a finding rather
@@ -429,3 +431,19 @@ machine and this project that reading the code does not reveal.
   because a larger study prints a smaller probability, so a falling count would be the worrying number, not a
   rising one. `unverified` is this repository's way of saying unknown out loud, and a seat that reports it as a
   queue to be emptied has misread the exit code it is quoting.
+
+- 2026-12-23: **the toolchain split closed, and the pin never moved what runs.** Three facts, each measured today
+  rather than read off a file. (1) The module-creator plugin now requires `just-dna-format`, `just-dna-compiler`
+  and `just-dna-enricher` at `>=0.12.3,<0.13`, at our pinned tag v0.48.49 and at the head v0.48.52 alike, so the
+  two halves of the toolchain stand on the same minor and the entries above describing a `<0.12` cap are stale.
+  (2) **Do not move our half to 0.13.** Both instances answer `/api/v1/version` with `format: 0.12.1`, and the
+  registry returns `HTTP 409: just-dna-format contract mismatch` to a client on a different `0.x` minor in either
+  direction, which takes out publish, download, import, `registry_check` and `registry_validate` while health and
+  search keep answering — a partial outage that reads like something else. 0.13.0 of all three published
+  2026-12-23T05:56Z and passes our whole suite (332, exit 0, in a worktree), and passing our suite is not
+  permission to move: the gate is what the instances serve. (3) **The pin in `.claude/settings.json` is not what
+  runs.** It names v0.48.49; the machine's marketplace record carries no ref at all and holds a shallow one-commit
+  clone at 44ec303, whose `plugin.json` says 0.48.51 and which is 38 commits behind v0.48.52. Editing the ref in
+  the settings moves nothing on its own. So a session that needs to know what produced an artifact reads
+  `spec/verification.json`, never the pin, and a session moving the pin refetches the marketplace and checks what
+  the machine then holds.

@@ -1,5 +1,13 @@
 ## 2026-12-23
 
+- **The toolchain's two halves are on one minor again, and the pin was never what runs.** The module-creator
+  plugin requires the three libraries at `>=0.12.3,<0.13` both at our pinned tag and at its head, so the `<0.12`
+  cap that CLAUDE.md §8 described is gone. Our own pin stays at 0.12.3 though 0.13.0 passes the whole suite
+  (332, exit 0), because both registry instances serve `format: 0.12.1` and the contract answers a client on
+  another `0.x` minor with `HTTP 409` on publish, download and import while health and search keep working
+  (D31). Measured today: `.claude/settings.json` names v0.48.49 while the machine's marketplace record carries
+  no ref and holds a shallow clone at 44ec303, 38 commits behind the head, whose `plugin.json` says 0.48.51.
+
 - **statin_response's 3,705 SLCO1B1 conclusions moved to `conclusion_lay`, and the panel's own text came back
   into `conclusion`.** The frozen seed held our prose in the column CPIC wrote, which is the fault D29 names and
   RM33 built `curate check seed` to find. Every one of those cells names a drug, and the panel's line for it

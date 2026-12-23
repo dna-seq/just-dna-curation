@@ -275,3 +275,29 @@ out by the maintainer's standing instruction, said twice on 2026-12-20, and the 
 are the source's own; the lay register is what a reader meets first and the fold is where the prescriber's text
 belongs. So it proceeds, and it is said here and told to him rather than decided quietly, because what a reader
 can reach changed.
+
+## D31 — Our library half stays on 0.12 because the registry refuses another minor, not because the suite says so (2026-12-23)
+
+`just-dna-format`, `just-dna-compiler` and `just-dna-enricher` all published 0.13.0 at 05:56 UTC. Our whole suite
+passes against them: 332 tests, exit 0, run in a worktree so the four seats sharing this clone kept a working
+environment. We are staying on 0.12.3 anyway.
+
+**The reason is what the registry serves, not what our tests say.** Both instances answer `/api/v1/version` with
+`format: 0.12.1`, and the format contract returns `HTTP 409: just-dna-format contract mismatch` to a client on a
+different `0.x` minor in either direction. That refusal takes out publish, download, import, `registry_check` and
+`registry_validate` while health, search, whoami and `get_module` keep answering, so it presents as a partial
+outage rather than as a version problem — which is how it would have reached us.
+
+**The alternative rejected:** move our half to 0.13.0 on the strength of a green suite, since our half is the
+stricter one and runs first, and let the producer's half catch up. It fails because the gate is not strictness, it
+is a contract check on the minor, and we would have found out at the next publish with a 409 that does not say
+"you moved too early".
+
+**What 0.13.0 actually carries**, read rather than taken from release notes: no new fields on `VariantRow`,
+`StudyRow` or the pgx models; no heritability field anywhere, so
+https://github.com/dna-seq/just-module-creator/issues/15 stands open; four new diagnostic codes, of which
+`haplotype_site_without_ref` names RM29's exact fault; and about 10,700 changed lines across the three packages
+that we have not read and that the suite, not a reading, vouches for.
+
+**When this is revisited:** when `/api/v1/version` on both instances says 0.13, and not before. The check is one
+`curl` and it is the only evidence that counts.
