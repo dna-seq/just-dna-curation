@@ -1,5 +1,25 @@
 ## 2026-12-23
 
+- `curate check seed` compares each module's frozen seed against the pull it came from and **names every differing
+  cell**, never a count (the lead's 654151528, under D29 and RM33). A cell differs in the same way whether we
+  rewrote it for a reader on purpose or filled it from a guess, so the check does not pretend to tell them apart:
+  a difference the module declares in `seed/DECLARED.csv`, with the decision that authorises it, reads as ours,
+  and every other one is unknown. A module whose `seed/PULL.json` records no pull is unknown too, and nothing
+  searches git for a commit that looks like one. Run on statin_response it answers the question the hand audit
+  could only estimate: the 3,705 differences are one column, `conclusion`, on SLCO1B1's rows alone, and every one
+  of them replaces a non-empty cell of CPIC's. CYP2C9's conclusions are untouched, and so are the other four
+  tables. Nothing is swept: the listing is what the diplotype decision rests on. `docs/SEED_PROVENANCE.md` holds
+  both files' shape, for `curate pull` to write the same record it reads. Fourteen tests, three of them watched
+  failing against the code broken on purpose: pairing by line rather than by key, an undeclared cell counted as a
+  pass, and the listing shortened like the terminal line.
+- `modules/statin_response/seed/PULL.json` records the polygon pull of 2026-12-19, written by hand because
+  `curate pull` did not record its source then, and saying so in the file: the registry, namespace, name and
+  version come from the module's own PROGRESS.md of that day, and the commit from the one that added the pulled
+  tables. Checked rather than assumed, the pull's haplotypes at that commit are byte-identical to the seed
+  restored under D29.
+
+## 2026-12-23
+
 - `curate check alleles` keeps its records in a folder of its own, `$CURATION_CACHE/ensembl-curate/`, and closes
   RM30. The shared `ensembl/` folder belongs to another tool that keeps Ensembl's whole answer under the same file
   names; reading both shapes was the first half of the fix, and the trap itself was the second. Our trimmed file

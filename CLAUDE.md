@@ -162,6 +162,14 @@ verdicts only.
   tool's folder, read where it already holds a record and never written to); a record not read is unknown (exit 4). A
   diplotype row carries no rsid, so its alleles are checked through the sites its panel's `haplotypes.csv` defines,
   and only for the haplotypes its rows actually name.
+- `uv run curate check seed [MODULE ...] [--csv FILE]`: each module's frozen `seed/` against the pull it came from,
+  **naming every differing cell rather than counting them**, with what is known about each: declared as ours in
+  `seed/DECLARED.csv` with its reason, or unknown. A module whose `seed/PULL.json` says nothing (one pulled before
+  that record existed) is unknown too, never a pass, and nothing guesses its pull from git. Exit 4 while any cell is
+  undeclared; a difference is evidence, not a failure. `docs/SEED_PROVENANCE.md` holds both files' shape. **A frozen
+  seed holds the panel's words, and a cell of ours in it is declared or it is unknown**: CYP2C9's alleles went
+  unplaced for three days over one such cell, and 3,705 of SLCO1B1's diplotype conclusions are our prose wearing the
+  panel's authority (D29, RM33).
 - `uv run curate fetch PMID ...`: an article's full text from Europe PMC, else PMC's copy at NCBI, else its abstract, into
   `$CURATION_CACHE` (exit 3: unreachable, retry).
 

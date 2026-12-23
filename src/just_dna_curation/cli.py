@@ -17,7 +17,7 @@ from just_dna_compiler.compiler import reverse_module
 
 from just_dna_curation.check import (
     FAILING, INFO, INPUT_MISSING, UNKNOWN, WARNING, Finding, Kind, check_quotes, check_rows, cited_notes, exit_code,
-    summary,
+    ordered, summary,
 )
 from just_dna_curation.export import (QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
 from just_dna_curation.fetch import Outcome, fetch
@@ -329,6 +329,33 @@ def rows_cmd(
     """Each row against docs/FORMATS.md, its module's vocab.yaml and the corpus; computes each row's
     eur_only_evidence and also_in."""
     _report(_run(check_rows, root, modules or None), verbose, root)
+
+
+@check_app.command("seed")
+def seed_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a seed when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    csv_out: Path | None = typer.Option(None, "--csv", help="Write every differing cell here, values whole."),
+) -> None:
+    """Each module's frozen seed against the pull it came from, naming every differing cell rather than counting
+    them: a cell the module declares as ours (seed/DECLARED.csv) with its reason, one nothing declares as unknown,
+    and a module with no pull record (seed/PULL.json) as unknown too. Nothing here is a failure: a difference is
+    evidence, and whose words a cell holds is what the listing is for."""
+    from just_dna_curation.seed_check import check_seed, read_declarations, write_cells
+    findings, cells = _run(check_seed, root, modules or None)
+    for f in ordered(findings):  # every cell, never a count: aggregating is the fault this check exists to find
+        typer.echo(_line(f, root))
+    if csv_out is not None:
+        declarations = {m: read_declarations(root / "modules" / m / "seed")[0] for m in {m for m, _ in cells}}
+        write_cells(csv_out, cells, declarations)
+        typer.echo(f"wrote {csv_out} ({len(cells)} differing cell(s))")
+    counts = summary(findings)
+    if counts:
+        typer.echo("  ".join(f"{k.value}: {n}" for k, n in sorted(counts.items(), key=lambda kv: kv[0].value)))
+    code = exit_code(findings)
+    if code == 4:
+        typer.echo("not all checked: a cell nothing declares is unknown, neither ours nor the panel's")
+    raise typer.Exit(code)
 
 
 @check_app.command("quotes")

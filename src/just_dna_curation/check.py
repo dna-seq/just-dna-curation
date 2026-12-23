@@ -51,15 +51,20 @@ class Kind(StrEnum):
     NO_TEXT = "no_text"  # no cached text for the note: unknown, not checked
     SHALLOW_TEXT = "shallow_text"  # not in the cached text, which its sidecar says is only the abstract: unknown
     NO_RECORD = "no_record"  # the variant's GRCh38 record could not be read (check alleles): unknown, not checked
+    SEED_TABLE = "seed_table"  # a frozen table was compared against its pull (check seed)
+    SEED_OURS = "seed_ours"  # a differing cell the module declares as ours, with its reason
+    SEED_UNDECLARED = "seed_undeclared"  # a differing cell, and nothing says whose words it holds: unknown
+    NO_PULL = "no_pull"  # the module records no pull to compare its seed against: unknown, not checked
+    STALE_DECLARATION = "stale_declaration"  # a declaration of ours matching no difference (a warning)
 
 
 FAILING = frozenset({Kind.MALFORMED, Kind.MISNAMED, Kind.MISSING, Kind.RULE, Kind.VOCAB, Kind.NO_NOTE,
                      Kind.NO_QUOTE, Kind.NOT_FOUND})
 INPUT_MISSING = frozenset({Kind.NO_MODULE, Kind.NO_VOCAB})
-UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD})
-WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED})
-INFO = frozenset({Kind.COMPUTED})
-PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED})
+UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD, Kind.SEED_UNDECLARED, Kind.NO_PULL})
+WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED, Kind.STALE_DECLARATION})
+INFO = frozenset({Kind.COMPUTED, Kind.SEED_OURS})
+PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED, Kind.SEED_TABLE})
 
 
 @dataclass(frozen=True)
