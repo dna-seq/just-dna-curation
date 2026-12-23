@@ -295,6 +295,11 @@ a copy-number event has no base to list, so no site table could define them and 
 A pair naming one of them is never matched, which means the reader is told their result is undetermined for that
 pair rather than left to read silence as a usual result.
 
+**A phenotype label two genes share** (`Indeterminate`) takes each gene's own words from
+`phenotypes.<label>.genes.<GENE>`, a map of `headline`, `conclusion` and `cites` under the phenotype's own, which
+it replaces on that gene's drug-less lines. The export refuses reader's words that name another gene of the same
+table: CYP2C9's sentence once rode on 368 SLCO1B1 lines.
+
 A module seeded before it had panel tables grows its seed with `curate seed MODULE --add`, which copies in the spec
 tables the seed lacks and rewrites none of the tables it already holds; `curate seed` itself still refuses a seed that
 exists.

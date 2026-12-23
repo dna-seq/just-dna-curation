@@ -1,5 +1,16 @@
 ## 2026-12-23
 
+- **Reader's words that name the wrong gene are refused, and a phenotype may give each gene its own.** statin_response
+  0.3.0 reached the polygon with CYP2C9's sentence, "We cannot predict how your two CYP2C9 copies work together",
+  on all 368 SLCO1B1 lines whose phenotype is `Indeterminate`: the vocabulary keys a drug-less line's words by its
+  label, and two genes share that label. The module seat's substitute review found it in a rendered report; no
+  check of ours had read it. Now `curate export` refuses reader's words that name another gene of the same table,
+  with the count, and a phenotype in `vocab.yaml` may carry `genes: {GENE: {headline, conclusion, cites}}`, which
+  replaces its words on that gene's lines and is held to the same rules as the phenotype's own. Each of the two
+  tests was watched failing against the code without its half.
+
+## 2026-12-23
+
 - **cognitive_intelligence 2.0.4 pulled from the main registry and read** (RM35). Anton asked whether we had an
   intelligence module in production; we had none, and nobody had looked at the one he published. 32 variants, 96
   genotype rows, 32 papers, one per variant, so no row carries independent replication. 81 of 89 study lines are

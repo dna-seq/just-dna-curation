@@ -1086,13 +1086,26 @@ def lay_text(header: list[str], lines: list[list[str]], ctx: _Context, out: Expo
     if missing:
         raise Refused([f"vocab.yaml phenotypes: {p!r} writes no conclusion for the reader, and {ctx.module}'s "
                        "diplotypes.csv has a line of that phenotype naming no drug" for p in missing])
+    gi = header.index("gene")
+    genes = {line[gi] for line in lines}
+    wrong: Counter[str] = Counter()
     for line in lines:
         if line[di].strip():
             continue
-        text = ctx.vocab.phenotype_text[line[pi]]
+        text = ctx.vocab.phenotype_text.get(f"{line[gi]}\t{line[pi]}") or ctx.vocab.phenotype_text[line[pi]]
+        # a label two genes share once put CYP2C9's sentence on 368 SLCO1B1 lines: words that name another gene
+        # of this table are refused, and the phenotype's `genes:` map gives each gene its own
+        named = sorted(g for g in genes - {line[gi]}
+                       if re.search(rf"\b{re.escape(g)}\b", text["conclusion"] + " " + text["headline"]))
+        if named:
+            wrong[f"{line[pi]!r} on a {line[gi]} line names {', '.join(named)}"] += 1
+            continue
         line[lay] = " ".join(text["conclusion"].split())
         line[concise] = " ".join(text["headline"].split())
         out.gap(Gap.PHENOTYPE_TEXT, line[pi])
+    if wrong:
+        raise Refused([f"vocab.yaml phenotypes: the reader's words for {w} ({n} line(s)): write that gene's own "
+                       "under the phenotype's genes:" for w, n in sorted(wrong.items())])
 
 
 def _fmt_or(x: float) -> str:

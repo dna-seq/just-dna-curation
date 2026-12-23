@@ -553,6 +553,26 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                     rule(f"phenotypes.{k}.cites", "required: the quotes the reader's words rest on, <note key>#<quote id>")
                     continue
                 phenotype_text[str(k)] = {**written, "cites": list(cites)}
+                # a label two genes share ("Indeterminate") needs each gene's own words: `genes: {GENE: {headline,
+                # conclusion, cites}}` overrides the phenotype's for that gene's lines, kept under "GENE\tphenotype"
+                per_gene = v.get("genes")
+                if per_gene is not None and not isinstance(per_gene, dict):
+                    rule(f"phenotypes.{k}.genes", "a map from a gene to {headline, conclusion, cites}")
+                    per_gene = None
+                for gene, gv in (per_gene or {}).items():
+                    where = f"phenotypes.{k}.genes.{gene}"
+                    if not isinstance(gv, dict) or not all(isinstance(gv.get(f), str) and gv[f].strip()
+                                                           for f in ("headline", "conclusion")):
+                        rule(where, "both a headline and a conclusion")
+                        continue
+                    if len(gv["headline"].split()) > 6:
+                        rule(f"{where}.headline", f"{len(gv['headline'].split())} words; at most six")
+                    gc = gv.get("cites")
+                    if not isinstance(gc, list) or not gc or not all(isinstance(c, str) and CITE.match(c) for c in gc):
+                        rule(f"{where}.cites", "required: the quotes the reader's words rest on, <note key>#<quote id>")
+                        continue
+                    phenotype_text[f"{gene}\t{k}"] = {"headline": gv["headline"], "conclusion": gv["conclusion"],
+                                                      "cites": list(gc)}
     clinical_contexts: dict[str, dict] = {}
     raw_cc = raw.get("clinical_contexts")
     if raw_cc is not None:

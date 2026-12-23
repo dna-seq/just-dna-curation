@@ -426,3 +426,56 @@ def test_a_fill_naming_only_key_columns_fills_nothing_and_is_refused(tree: Path)
     fills_file(tree, [{k: seed[0][k] for k in KEY}], KEY)
     with pytest.raises(Refused, match="fills nothing"):
         export_module(tree, MODULE)
+
+
+def _second_gene(tree: Path) -> int:
+    """A second gene in the seed's table, sharing the first one's phenotype labels: one drug-less line of the panel
+    copied under another gene's name, as statin_response's SLCO1B1 and CYP2C9 share `Indeterminate`."""
+    p = tree / "modules" / MODULE / "seed" / "diplotypes.csv"
+    lines = table(p.read_text())
+    extra = [{**d, "gene": "OTHERGENE"} for d in lines if not d["drug"]][:1]
+    out = io.StringIO()
+    w = csv.DictWriter(out, fieldnames=list(lines[0]), lineterminator="\n")
+    w.writeheader()
+    w.writerows(lines + extra)
+    p.write_text(out.getvalue())
+    hp = tree / "modules" / MODULE / "seed" / "haplotypes.csv"  # and its alleles defined, or the panel check refuses
+    hap = table(hp.read_text())
+    names = {extra[0]["haplotype_a"], extra[0]["haplotype_b"]}
+    out = io.StringIO()
+    w = csv.DictWriter(out, fieldnames=list(hap[0]), lineterminator="\n")
+    w.writeheader()
+    w.writerows(hap + [{**h, "gene": "OTHERGENE"} for h in hap if h["haplotype_name"] in names])
+    hp.write_text(out.getvalue())
+    return len(extra)
+
+
+def _name_the_gene(tree: Path, v: dict) -> None:
+    v.pop("release_drugs", None)  # a release list keeps only the genes its drugs use; here every seed line is written
+    for entry in v["phenotypes"].values():
+        if "conclusion" in entry:
+            entry["conclusion"] = "Your two CYP2C19 copies. " + entry["conclusion"]
+    (tree / "modules" / MODULE / "vocab.yaml").write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+
+
+def test_readers_words_naming_another_gene_of_the_table_are_refused(tree: Path) -> None:
+    assert _second_gene(tree) == 1
+    _name_the_gene(tree, with_phenotype_text(tree))
+    with pytest.raises(Refused, match="on a OTHERGENE line names CYP2C19"):
+        export_module(tree, MODULE)
+
+
+def test_a_gene_takes_its_own_words_where_the_phenotype_gives_them(tree: Path) -> None:
+    _second_gene(tree)
+    v = with_phenotype_text(tree)
+    for entry in v["phenotypes"].values():
+        if "conclusion" in entry:
+            entry["genes"] = {"OTHERGENE": {"headline": "The other gene's words", "conclusion": "Written for the other gene.",
+                                            "cites": LAY["cites"]}}
+    _name_the_gene(tree, v)
+    got = table(export_module(tree, MODULE).diplotypes)
+    other = [d for d in got if d["gene"] == "OTHERGENE"]
+    assert other and all(d["conclusion_lay"] == "Written for the other gene." and
+                         d["conclusion_concise"] == "The other gene's words" for d in other)
+    first = [d for d in got if d["gene"] != "OTHERGENE" and not d["drug"]]
+    assert first and all(d["conclusion_lay"].startswith("Your two CYP2C19 copies.") for d in first)
