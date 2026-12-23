@@ -49,7 +49,7 @@ flags:
 - token: source_table_missing:wendt2023_supplement
 studies:
 - note: pmid-36244801
-  quote_absent: unchecked
+  quote: q4
   role: other
   trait: neuroticism
   population: Wendt 2023, about 129,000 men of European ancestry (as the GWAS Catalog records it)
@@ -57,5 +57,16 @@ studies:
   - EUR
   stat_significance: unknown
   study_design: gwas
-  statistical_test: 'not read: Wendt 2023 supplement: not reached; the full text does not name it'
-  curator: claude-opus-5-5
+  p_value: '2.69447e-12'
+  p_value_num: 2.69447e-12
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.0896464
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's neuroticism score per copy of the effect allele, in men
+  statistical_test: >-
+    a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is
+    where this spot reached genome-wide significance; in women the same letter gives -0.0389795 at a probability of
+    0.00151671. The other letter is A
+  curator: claude-opus-5

@@ -168,13 +168,23 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-36244801
-  quote_absent: unchecked
+  quote: q5
   role: other
   trait: neuroticism
   population: 129,229 European ancestry men, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST90258646 for ''Neuroticism'', P 6e-13, effect -0.109696,
-    allele G'
-  curator: claude-opus-5-5
+  p_value: '6.06081e-13'
+  p_value_num: 6.06081e-13
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.109696
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's neuroticism score per copy of the effect allele, in men
+  statistical_test: >-
+    a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is
+    where this spot reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of
+    1.4982e-10. The other letter is A
+  curator: claude-opus-5
