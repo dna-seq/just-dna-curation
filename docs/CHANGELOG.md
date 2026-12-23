@@ -1,5 +1,13 @@
 ## 2026-12-23
 
+- **cognitive_intelligence 2.0.4 pulled from the main registry and read** (RM35). Anton asked whether we had an
+  intelligence module in production; we had none, and nobody had looked at the one he published. 32 variants, 96
+  genotype rows, 32 papers, one per variant, so no row carries independent replication. 81 of 89 study lines are
+  GWAS on large European cohorts; the other 8 are candidate-gene studies on the best-known variants in the field
+  (COMT, BDNF, KIBRA, ANKK1, SNAP25, FKBP5, OXTR, APOE) and none of those 8 states a p-value, an effect size or a
+  population. 60 rows carry hand-set weights that D9 removed elsewhere, `conclusion_lay` is empty on all 96 while
+  `conclusion` is written for a specialist, and no corpus note exists for any of the 32 papers.
+
 - **A published prediction model is checked for the one thing that makes it a probability.** `curate check rows`
   now reads `model_terms.csv` and `meta.csv`: it refuses a model no meta row declares, and refuses an outcome
   class that carries coefficients and no intercept under any link but `identity`. Without the constant the model

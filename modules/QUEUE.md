@@ -24,7 +24,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 16 | vo2max | | 3.0.1 in production (just-dna-seq, 20 Dec, 6b421541), review passed on both genomes; 152 variants, weak evidence flagged |
 | 17 | risk_impulsivity_snps | | not assessed: antonkulaga/risk_impulsivity_snps 2.0.4 on the main registry (474 variants); pull, check against the shared standard, re-curate |
 | 18 | longevitymap | | 3.0.1 in production (just-dna-seq, 16 Dec), re-curated; reports on both genomes checked by the model-reviewer 14 Dec; open: the evidence-tier legend |
-| 19 | cognitive_intelligence | | not assessed: antonkulaga/cognitive_intelligence 2.0.4 (32 variants) |
+| 19 | cognitive_intelligence | | pulled and read (d367992f), Anton's "build on top of cognitive intelligence": 32 variants, 96 genotype rows, 32 papers, one per variant; 81 of 89 study lines GWAS, 8 candidate-gene with no p, no effect size and no population; hand-set weights on 60 rows (D9), conclusion_lay empty on all 96, no corpus note for any paper. RM35 |
 | 20 | aggression_anger_snps | | not assessed: antonkulaga/aggression_anger_snps 2.0.4 (28 variants) |
 | 21 | bodybuilding | | 2.0.1 in production (just-dna-seq, 20 Dec, 6b421541), review passed on both genomes; 244 variants |
 | 22 | superhuman | | not assessed: just-dna-seq/superhuman 2.4.3 |

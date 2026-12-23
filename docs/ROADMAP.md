@@ -4,6 +4,40 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM35 — Cognitive intelligence, curated so the eight famous rows do not carry the module
+**State:** unattended
+**Owner:** curator
+
+Anton, 2026-12-23, asked whether we have an intelligence module in production. We do not, and nobody had read the
+one he published. Told that, and told why this is the trait where our evidence rules bite hardest, he answered:
+"build on top of cognitive intelligence". So `antonkulaga/cognitive_intelligence` 2.0.4 is pulled and frozen
+(`d367992f`), and this item is the curation.
+
+**What the pull holds.** 32 variants over 31 genes as 96 genotype rows, and 89 study lines citing 32 distinct
+PubMed ids: one paper per variant, so no row in the module carries independent replication. 81 of the 89 study
+lines are GWAS, several on very large European cohorts, and that half is good material.
+
+**The eight that are not.** COMT `rs4680`, BDNF `rs6265`, KIBRA `rs17070145`, ANKK1 `rs1800497`, SNAP25
+`rs363050`, FKBP5 `rs1360780`, OXTR `rs53576` and APOE `rs7412` come from candidate-gene studies, and not one of
+them states a p-value, an effect size or a study population anywhere in the module. These are the best-known
+variants in behavioural genetics and the ones a reader will recognise and want to believe. They are also the
+literature's standard example of findings that did not survive well-powered replication. A module that presents
+them beside a three-million-person GWAS, in the same type, with the same confidence, is telling a reader something
+false about what is known.
+
+So each of the eight is read against its paper and then either carries its statistics and a tier that says how
+weak it is, or it is dropped with the reason recorded. Deciding that per variant is the work; a blanket answer in
+either direction is not.
+
+**What else must change before anything ships.** The 60 hand-set per-variant weights go, as D9 removed them from
+the four older modules and for the same reason. `conclusion_lay` is empty on all 96 rows while `conclusion` is
+written for a specialist, so every reader-facing text is written from scratch. No corpus note exists for any of
+the 32 papers, so no quote is checkable yet and `curate check quotes` cannot pass.
+
+**And the thing this module must say out loud.** The evidence is almost entirely European-ancestry, and a score
+fitted in one population does not transfer. That belongs in the reader's own words beside the result, not in a
+methods appendix, because on this trait a reader will over-read a number more than anywhere else we curate.
+
 ## RM34 — Eye and skin colour as the published model, not only as rows
 **State:** urgent
 **Owner:** lead
