@@ -172,7 +172,10 @@ verdicts only.
   unplaced for three days over one such cell, and 3,705 of SLCO1B1's diplotype conclusions are our prose wearing the
   panel's authority (D29, RM33).
 - `uv run curate fetch PMID ...`: an article's full text from Europe PMC, else PMC's copy at NCBI, else its abstract, into
-  `$CURATION_CACHE` (exit 3: unreachable, retry).
+  `$CURATION_CACHE` (exit 3: unreachable, retry; **exit 4: it arrived as the abstract alone**, cached, with whatever
+  the paper says beyond its abstract unknown — a supplement, a coefficient table and a methods figure are all out of
+  reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
+  morning read that as success.
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
 needs an interactive terminal: then hand over the exact line.

@@ -20,7 +20,7 @@ from just_dna_curation.check import (
     ordered, summary,
 )
 from just_dna_curation.export import (QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
-from just_dna_curation.fetch import Outcome, fetch
+from just_dna_curation.fetch import Outcome, Source, fetch
 from just_dna_curation.seed import SeedExists, add_to_seed, seed_module, write_pull_record
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
@@ -412,8 +412,9 @@ def index_cmd(
 @app.command("fetch")
 def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch")) -> None:
     """Fetch articles into $CURATION_CACHE: Europe PMC's open full text where there is one, else the abstract, with
-    a <key>.source.json sidecar. Exit 0 all fetched, 1 one has no record, no text, was refused or answered
-    malformed, 3 the service did not answer (retry)."""
+    a <key>.source.json sidecar. Exit 0 all fetched as full text, 1 one has no record, no text, was refused or
+    answered malformed, 3 the service did not answer (retry), 4 everything asked for arrived but at least one came
+    as the abstract alone: the article is cached and what it says beyond its abstract is unknown."""
     cache = _cache()
     results = [fetch(int(p) if p.isdigit() else p, cache) for p in pmids]
     for r in results:
@@ -422,6 +423,11 @@ def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' 
         raise typer.Exit(3)
     if not all(results):
         raise typer.Exit(1)
+    # An abstract is not the full text that was asked for. It used to exit 0, so a caller read success and had to
+    # open the sidecar to find out it held two thousand characters; three agents hit that in one morning chasing
+    # coefficient tables (2026-12-23). The text is cached either way, and 4 is this repository's "not all of it".
+    if any(r.source is Source.ABSTRACT for r in results):
+        raise typer.Exit(4)
 
 
 @app.command("validate")

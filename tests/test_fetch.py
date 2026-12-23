@@ -16,7 +16,7 @@ from typer.testing import CliRunner
 
 from just_dna_curation.check import load_note
 from just_dna_curation.cli import app
-from just_dna_curation.fetch import Outcome, Source, fetch, jats_to_text, strip_tags
+from just_dna_curation.fetch import Fetched, Outcome, Source, fetch, jats_to_text, strip_tags
 
 REPO = Path(__file__).resolve().parent.parent
 PMID = 24941081
@@ -208,3 +208,42 @@ def test_a_failing_europe_pmc_full_text_without_pmcs_copy_stays_unreachable(serv
     state.search, state.full, state.ncbi = search([HIT]), (500, b""), ncbi
     got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
     assert got.outcome is Outcome.UNREACHABLE and list(tmp_path.iterdir()) == []
+
+
+# ---- an abstract is not the full text that was asked for (2026-12-23)
+#
+# `curate fetch` wrote an abstract and exited 0, so an agent asking for full text read success and had to open the
+# sidecar to learn it had two thousand characters of abstract. Three agents hit this on one morning chasing
+# coefficient tables. Our own rule says a check that could not run is not a check that passed; the same holds for a
+# fetch that could not reach what was asked for. 4 is this repository's code for "not all of it, unknown".
+#
+# What is under test here is the exit decision the command makes from its results, so the fetches themselves are
+# stood in for; every other test in this file drives the real fetch against the local service.
+
+def _result(source: Source) -> Fetched:
+    return Fetched(key=f"pmid-{PMID}", outcome=Outcome.FETCHED, source=source, title="A title.", detail="")
+
+
+def _invoke(monkeypatch: pytest.MonkeyPatch, tmp_path: Path, *sources: Source):
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    answers = iter(sources)
+    monkeypatch.setattr("just_dna_curation.cli.fetch", lambda *a, **k: _result(next(answers)))
+    return CliRunner().invoke(app, ["fetch", *[str(PMID)] * len(sources)])
+
+
+def test_an_abstract_only_fetch_exits_4_rather_than_reporting_success(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    result = _invoke(monkeypatch, tmp_path, Source.ABSTRACT)
+    assert "abstract" in result.output and result.exit_code == 4
+
+
+def test_a_full_text_fetch_still_exits_0(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    result = _invoke(monkeypatch, tmp_path, Source.FULL_TEXT)
+    assert "full_text" in result.output and result.exit_code == 0
+
+
+def test_one_abstract_among_full_texts_still_says_so(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    """A batch is only as fetched as its weakest article; a caller reading 0 would miss the one that is thin."""
+    result = _invoke(monkeypatch, tmp_path, Source.FULL_TEXT, Source.ABSTRACT, Source.FULL_TEXT)
+    assert result.exit_code == 4

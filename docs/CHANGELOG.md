@@ -1,5 +1,12 @@
 ## 2026-12-23
 
+- **`curate fetch` exits 4 when all it could get was the abstract**, instead of 0. The text is cached either way,
+  but a caller reading success had to open the `.source.json` sidecar to learn it held two thousand characters
+  rather than a paper; three agents hit that in one morning chasing coefficient tables. 4 is this repository's code
+  for "not all of it, unknown", and that is what an abstract is when a supplement or a coefficient table was the
+  point. The same lesson came back from the module-creator's own authoring transcripts: a check that could not run
+  must never read as passed.
+
 - **RM36: eQTLGen is not a module, it is the fix for 810 rows that name the nearest gene** (697 in
   bones_joints_pain, 113 in heart_vessels, counted in the files). Those rows tell a reader a variant is "in or
   beside" a gene, which is the neighbourhood rather than the gene it acts on. The item carries the line the work
