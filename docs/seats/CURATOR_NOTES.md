@@ -370,3 +370,32 @@ separately, not by my own arithmetic agreeing with itself.
   prints eighteen of its 39 positions rounded to the nearest million, and its frequency column is the less
   common version's, which cannot be attached to the effect allele. Both facts went into the note and into every
   row, and no row claims a frequency the table cannot support.
+- **Markdown in a conclusion reaches the reader as asterisks.** 84 conclusions of three modules carried `**bold**`
+  for emphasis on 2026-12-23; the report shows a conclusion as plain text, so readers of two of those modules
+  would have met literal stars. Emphasis in a reader-facing field is carried by the words and their order, never
+  by a mark. The sweep is `**` inside `conclusion:` and `phenotype:` blocks; `verdict_reason` may keep them,
+  because whoever checks our work reads it rendered.
+- **A spot whose two versions swap under a strand flip can still be read for a heterozygote.** Carrying one of
+  each letter is one copy of whatever the study measured, whichever letter it wrote. So `strand_unconfirmed`
+  silences the two homozygous results and not the middle one, which keeps its figure and says why it can be
+  read. just-dna-lite marked whole rows unmatched until this was pointed out (2026-12-23, 36 rows across two
+  modules). The homozygous headlines then carry no number, by the rule the check already enforces.
+- **A genotype comparison is not a drug effect, and a reader wants the second.** LILRB5's row printed the odds of
+  muscle pain for two copies against everyone else, which says nothing about whether a statin caused the pain.
+  The same trial compared drug against placebo inside each genotype group and found no clear difference for two
+  copies and a rise for the others, which reverses what the row told a reader. Where a paper reports both, the
+  row's headline carries the within-genotype comparison and the genotype contrast goes to the study details.
+- **A model is pooled until the paper says otherwise, and "no estimate" is not "no effect".** The same paper
+  compares two copies against one copy and none together, so neither of those two has an estimate of its own.
+  Membership of a comparison group is not evidence of absence, and a row that says "no known effect" there is
+  making a claim the study never tested.
+- **A figure another agent transcribes from a document we cannot open is not evidence yet, however senior the
+  agent.** The model-reviewer sent Table 3's pulse pressure row from a publisher PDF behind Cloudflare. The row
+  carried two different values and no column headings, so it did not even settle which number the module should
+  quote. The note records the transcription, marked as reported, and the vocabulary stays empty until the text
+  is in the cache where `check quotes` can reach it.
+- **The fetch order ends at a person, and the refusal that sends it there can be correct.** For Snieder 2003:
+  `curate fetch` gave the abstract, the open-access lookup found nothing, the publisher's PDF answered 403, a
+  headless Chromium run returned an empty document, and a curl presenting a browser's own identity was refused
+  on this machine as working around a block. That last refusal is right and is not routed around; the next step
+  is a person with a library login, asked where they read, with the exact URL and the exact row wanted.
