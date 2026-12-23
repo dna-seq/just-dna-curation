@@ -72,8 +72,9 @@ the 32 papers, so no quote is checkable yet and `curate check quotes` cannot pas
 fitted in one population does not transfer. That belongs in the reader's own words beside the result, not in a
 methods appendix, because on this trait a reader will over-read a number more than anywhere else we curate.
 
-## RM34 — Eye and skin colour as the published model, not only as rows
-**State:** urgent
+## RM34 — A published model carried as model terms, not only as rows
+**State:** unattended — it was urgent while colour looked reachable; the writer now has no model waiting for it,
+so it is built when nothing nearer the reader is open, and it becomes urgent again the day a usable model arrives.
 **Owner:** lead
 
 Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have
