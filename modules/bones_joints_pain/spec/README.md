@@ -22,13 +22,13 @@ evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the or
 Each entry says what the condition is, which study the rows come from, and the main limit. The report lists one
 section per entry.
 
-- **Osteoarthritis in any joint:** the common form of joint disease, in which the smooth cartilage covering the
+- **Osteoarthritis in any joint: joint wear that brings pain and stiffness:** the common form of joint disease, in which the smooth cartilage covering the
   ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
   million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
   Because that count pools every joint, a spot here may act at one joint and not at another.
-- **Osteoarthritis of the hip:** the same disease, counted only at the hip, in the same study. Hip osteoarthritis
+- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** osteoarthritis counted only at the hip, in the same study of about a million people. Hip osteoarthritis
   is the kind most often ending in a joint replacement.
-- **Osteoarthritis of the knee:** the same disease, counted only at the knee, in the same study. Carrying extra
+- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** osteoarthritis counted only at the knee, in the same study of about a million people. Carrying extra
   weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
 - **Long-lasting back pain:** back pain that has lasted three months or more. The rows come from a study of more
   than a million United States veterans, of whom 119,100 had such pain. Back pain has many causes, most of them
@@ -53,7 +53,7 @@ section per entry.
 - **Breaking a bone in the forearm:** a break of the radius, the ulna or the wrist, the commonest break of all
   and often the first one a person has. The rows come from a study that first looked in the UK Biobank and then
   tested every signal again in Iceland and in Denmark, so each row here passed that second test. A spot that
-  leads both this section and the one above is kept here when the evidence for the forearm is the stronger,
+  leads both this section and the section on breaking any bone is kept here when the evidence for the forearm is the stronger,
   which is why the all-site section holds fewer rows than its source study reports. A forearm break usually
   follows a fall on an outstretched hand, and thin bones make it likelier.
 - **How many health problems add up with age:** a count of how many of 49 health problems a person has, from
@@ -63,8 +63,7 @@ section per entry.
   figure instead: the effect on the count of problems out of 49. The largest is about 0.15 of one problem per
   copy, at the immune stretch of chromosome 6.
 - **Breaking a hip:** a broken hip, the break that most often ends an older person's independence. The rows
-  come from a study of the UK Biobank and Iceland. Three further signals of that study already had a row in
-  this module under another condition, so each carries the hip finding instead and this section reports two
+  come from a study of the UK Biobank and Iceland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
   variants of its own. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
 - **A weak grip in later life:** a hand grip weak enough to count as weakness at 60 and over, measured with a
@@ -85,27 +84,27 @@ section per entry.
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between
-people comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can
-see. When that share is low, most of what genes do for that condition lies outside spots like these. Both
+people comes from genes at all. **Share explained by common DNA spots** says how much of it spots like the ones in this
+module can see. When that share is low, most of what genes do for that condition lies outside spots like these. Both
 figures describe differences across a population: neither says how much one spot, or this module, tells about
-one person. "Not yet found" means no published figure has been read yet for that exact measure.
+one person. "Not yet found" means no estimate has been published, or none has been read yet, for that exact measure: it never means that no DNA spots were found.
 
-| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+| Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| Osteoarthritis in any joint | not yet found | not yet found | Unknown: the one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints |
-| Osteoarthritis of the hip | 15 to 40 % (992 female twins, hips read from X-rays; point estimate 28 %, the range is its confidence interval) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Osteoarthritis of the knee | 28 to 48 % (the same twins, knees read from X-rays; point estimate 37 %, the range is its confidence interval) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Long-lasting back pain | not yet found | 6.6 to 9.3 % (liability scale; 9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study) | Low |
-| Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (liability scale, assuming migraine affects 16 % of people) | Moderate overall, and common spots see about a tenth of it |
-| Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (liability scale, measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark) | Moderate overall, and common spots see a good part of it |
+| Osteoarthritis in any joint: joint wear that brings pain and stiffness | not yet found | not yet found | Unknown: the one twin study that measured several joints in the same women found the inherited share differs by joint, from 28 % at the hip to 68 % at the base of the thumb, and found little sign that the same genes act at all of them, so no single figure stands for all joints |
+| Osteoarthritis of the hip: joint wear that brings pain and stiffness | 15 to 40 % (992 female twins, hips read from X-rays; the best estimate is 28 %, and the study's range of uncertainty runs from 15 % to 40 %) | not yet found | Moderate (genes overall; no estimate for common spots) |
+| Osteoarthritis of the knee: joint wear that brings pain and stiffness | 28 to 48 % (the same twins, knees read from X-rays; the best estimate is 37 %, and the range of uncertainty runs from 28 % to 48 %) | not yet found | Moderate (genes overall; no estimate for common spots) |
+| Long-lasting back pain | not yet found | 6.6 to 9.3 % (9.3 % in European, 7.5 % in African and 6.6 % in Hispanic participants of the source study; a share of the underlying risk of having the condition, which is how such shares are compared between conditions of different rarity) | Low |
+| Migraine headaches | 40 to 60 % (twin and family studies, quoted by the source study rather than estimated by it) | 10.8 to 11.6 % (a share of the underlying risk of having migraine, worked out on the assumption that migraine affects 16 % of people) | Moderate overall: common spots account for about 11 %, where twin studies find 40 to 60 % from genes overall |
+| Carpal tunnel syndrome: a squeezed nerve at the wrist | 46 % in women, and 17 to 39 % of cases run in families (quoted by the source study rather than estimated by it) | 16 to 34 % (measured apart in each country: 19 % Iceland, 34 % United Kingdom, 16 % Denmark; a share of the underlying risk of having the condition) | Moderate overall, and common spots see a good part of it |
 | Breaking a bone | under 20 % (33,432 Swedish twins followed from the age of 50; the same study gives 27 % for the breaks typical of thin bones and 48 % for the hip alone, and the hip figure falls steeply with age) | not yet found | Low |
-| Pain in several places at once | not yet found (the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (liability scale, from common spots in 387,649 people of the UK Biobank) | Low |
+| Pain in several places at once | not yet found (the source study quotes 16 % for any long-lasting pain and 30 % for severe long-lasting pain from family studies, neither of which measures the count of painful places) | 10.2 % (from common spots in 387,649 people of the UK Biobank) | Low |
 | Breaking a bone in the forearm | about 50 % (twin studies of the two commonest breaks outside the spine, the hip and the forearm, against 24 % for the spine; the source study quotes these figures from earlier work rather than estimating them) | not yet found | Moderate |
-| How many health problems add up with age | 30 to 45 % (family and twin work, quoted by the source study rather than estimated by it) | 11 % (from common spots in 175,226 people; the standard error is 0.5 %) | Moderate overall, and common spots see about a third of it |
-| Breaking a hip | 48 % (33,432 Swedish twins followed after the age of 50; the range is 28 to 57 %, and it falls steeply with age, from 68 % before 69 to 3 % after 79) | not yet found | Moderate to high in younger old age, and much lower after 79 |
-| A weak grip in later life | not yet found for gripping weakly; the nearest measure is 48 to 55 % for grip strength as a number, in 1,757 male twin pairs aged 45 to 96, which the source study says is not the same thing | 4.4 % (from common spots in 256,523 people aged 60 and over; the standard error is 0.3 %) | Low, and what is known describes the strength of a grip rather than a weak one |
-| A finger that catches or locks | not yet found | 0.8 % (from common spots in 2,908 people treated for the condition and 436,579 without it; the standard error is 0.1 %) | Very low: common spots see almost none of it, and no twin study of this condition was found |
-| Dupuytren's disease: fingers that slowly curl into the palm | 80 % (quoted by the source study from earlier work rather than estimated by it) | 67 % of that inherited share is put down to common spots (quoted the same way); the 85 spots the source study reports account for up to 38.1 % of the variation | High, and the highest in this module |
+| How many health problems add up with age | 30 to 45 % (family and twin work, quoted by the source study rather than estimated by it) | 11 % (from common spots in 175,226 people, give or take about half a percentage point) | Moderate overall: common spots account for 11 %, where family and twin work finds 30 to 45 % from genes overall |
+| Breaking a hip | 48 % (33,432 Swedish twins followed after the age of 50; the range of uncertainty runs from 28 % to 57 %, and it falls steeply with age, from 68 % before 69 to 3 % after 79) | not yet found | Moderate to high in younger old age, and much lower after 79 |
+| A weak grip in later life | not yet found for gripping weakly; the nearest measure is 48 to 55 % for grip strength as a number, in 1,757 male twin pairs aged 45 to 96, which the source study says is not the same thing | 4.4 % (from common spots in 256,523 people aged 60 and over, give or take about three tenths of a percentage point) | Low, and what is known describes the strength of a grip rather than a weak one |
+| A finger that catches or locks | not yet found | 0.8 % (from common spots in 2,908 people treated for the condition and 436,579 without it, give or take about a tenth of a percentage point) | Very low: common spots see almost none of it, and no twin study of this condition was found |
+| Dupuytren's disease: fingers that slowly curl into the palm | 80 % (quoted by the source study from earlier work rather than estimated by it) | 67 % of everything inherited is accounted for by common spots (quoted the same way); the 85 spots the source study reports account for up to 38.1 % of the variation | High, and the highest in this module |
 
 The hip and knee figures come from one twin study of 992 women whose joints were read from X-rays. They are twin
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
