@@ -17,6 +17,19 @@ added together:
 A reader learns which statin-related findings a doctor or pharmacist could act on (the clinical guideline's genes) and which
 are research findings only. It never tells anyone to start, stop or change a statin.
 
+**One limit is reported to the reader, in the reader's own part of the report, and not as a footnote.** Two versions of the
+SLCO1B1 gene are losses of DNA rather than changes to it, so nothing this module reads can find them, and a reader who
+carries one would otherwise see a result that looks ordinary. The wording, which the curator owns and a reviewer checks as
+reader text:
+
+> This test reads single letters of DNA. Two versions of the SLCO1B1 gene are not letter changes at all: one is the loss of
+> the whole gene, the other the loss of part of it. The test cannot see either. If you carry one, your result for this gene
+> is undetermined rather than normal, and what you read here about it may be more reassuring than your genes warrant.
+
+The evidence for the limit, read from the panel's own authority on 2026-12-23, is in `panel_additions/UNDEFINABLE.csv` and
+the section of `panel_additions/SOURCES.md` beneath it. Nothing is dropped from the exported tables on account of it: the
+pairs stay, and the reader is told their result is undetermined.
+
 ## Seed list
 
 The test module's 28 variant lines and 20 study lines (frozen in `seed/`) and its star-allele tables (haplotypes, allele

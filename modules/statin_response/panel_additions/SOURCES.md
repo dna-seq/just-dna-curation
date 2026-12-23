@@ -263,3 +263,34 @@ goes back where our claims belong, in `fills/haplotypes.csv`:
 **The rule this followed.** Each value is False because CPIC's caveat holds at that position, never because it
 unlocks an allele. Where the caveat and the gain ever point different ways, the caveat wins and the allele stays
 locked.
+
+## SLCO1B1 `*48` and `*49`: the other side of this file
+
+These two are not additions and never will be. They are recorded in `UNDEFINABLE.csv` beside this file, which
+answers the opposite question: `SOURCES.md` says where a definition we added came from, and that file says why a
+definition can never be added. The reason word for both is `structural_variant`, and the module's rows for the
+pairs that name them are kept rather than dropped.
+
+**What was read, and by whom.** The module seat reached PharmVar's pages through a browser and reported both as
+gene deletions (654276831). The curator then checked it from two directions on 2026-12-23, without a key and
+without that report in hand:
+
+- **The panel's own authority.** CPIC's allele definition records for both carry `structuralvariation: true` and
+  `matchesreferencesequence: false`, and its allele records give the finding sentence in each case. Both responses
+  are cached under the curation cache at `manual/pharmvar-slco1b1/`.
+- **PharmVar's own distribution.** The current SLCO1B1 download, version 6.2.30, holds sequence files for 45
+  alleles. It jumps from `*47` to `*50`: neither of these two is in it, on either genome build. An allele PharmVar
+  does not ship a sequence for is an allele nobody can define by position, which is the claim we need and is
+  stronger than a sentence on a page.
+
+**One honest wrinkle.** CPIC's record for `*49` states "SLCO1B1\*48 is assigned no function due to evidence
+supporting a partial gene deletion (22232210)". The sentence opens with the `*48` name although the record's own
+name field reads `*49`. That is a slip in CPIC's text, not a second record for `*48`: the two records carry
+different identifiers and different definitions, and the partial deletion belongs to `*49` in the guideline. It is
+quoted as it stands in `UNDEFINABLE.csv`, with the slip named, because correcting a source quietly is how a quote
+stops being one.
+
+**Why this is not a hole in our work.** A copy-number event has no base to list, so no line added here could define
+either allele, and a marker invented to stand for one would turn an honest unknown into a confident wrong call. The
+answer is the reader sentence in this module's `REQUIREMENTS.md`, which says the result is undetermined rather than
+normal.
