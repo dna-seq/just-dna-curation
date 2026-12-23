@@ -1,0 +1,4 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier,model,scoring_digest,weight_coverage_floor
+PGS003724,EFO_0004337,Intelligence quotient; 6.7M variants; Hatoum 2022 Biol Psychiatry (PMID 36150907); SBLUP method; R2=0.121 in EUR validation,intelligence,EUR,UK Biobank,,research_only,,,
+PGS001919,EFO_0004337,Fluid intelligence score; 26K variants; Prive 2022 Am J Hum Genet; partial r=0.06-0.17 across ancestries,intelligence,EUR,UK Biobank,,research_only,,,
+PGS001232,EFO_0004337,Fluid intelligence score; 10K variants; Tanigawa 2022 PLoS Genet; snpnet method; R2=0.015-0.127 varies by ancestry,intelligence,EUR,UK Biobank,,research_only,,,

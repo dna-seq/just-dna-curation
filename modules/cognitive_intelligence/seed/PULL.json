@@ -1,0 +1,9 @@
+{
+  "commit": "",
+  "name": "cognitive_intelligence",
+  "namespace": "antonkulaga",
+  "note": "written by `curate pull`; commit empty until this pull is committed, and it is the commit that added this file",
+  "pulled_at": "2026-12-23T12:06:23Z",
+  "registry": "https://module-registry.just-dna.life",
+  "version": "2.0.4"
+}

@@ -1,0 +1,27 @@
+schema_version: '1.0'
+module:
+  name: cognitive_intelligence
+  title: Cognitive & Intelligence
+  description: Curated variants with known biological mechanisms affecting cognition,
+    memory, learning, and brain development. 32 SNPs across 31 genes, each with a
+    mechanistic interpretation — from the APOE cluster (Alzheimer risk) to synaptic
+    machinery (SNAP25, BSN), neurotransmitter signaling (COMT, DRD2, HTR2A), neuroplasticity
+    (BDNF, KIBRA), and stress response (FKBP5, FOXO3). Selected from GWAS hits and
+    candidate-gene studies for individually meaningful biological effects.
+  report_title: Cognitive & Intelligence — Genetic Associations
+  icon: brain
+  color: '#a333c8'
+  icon_set: fomantic
+  version: 2.0.4
+defaults:
+  curator: ai-module-creator
+  method: literature-review
+genome_build: GRCh38
+authorship:
+- who: ai-module-creator
+  role: created
+  kind:
+  - ai
+  - agent
+  at: '2026-08-14'
+license: CC-BY-4.0
