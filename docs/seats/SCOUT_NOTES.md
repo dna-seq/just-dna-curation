@@ -14,6 +14,14 @@ Working state of the scout seat.
 - Open reads: Lee 2025's author correction; Yuan 2025 Supplementary Data 1; Suzuki 2024 Supplementary Table 3 (does it
   hold the Million Veteran Program?); Saevarsdottir 2020 Methods (paywalled); Uffelmann 2026 full text.
 - Picture: open. Tools: nothing of the seat's own kept.
+- cognitive_intelligence corpus notes (the curator's split, 654305955: scout takes the 24 genome-wide papers):
+  21 written (434287fb, e8b9c96a, a9a22033). Open: Du 2023 (38434247; Table S6 in a zip no route serves:
+  publisher 403, Europe PMC 500, headless browser no download), Eissman 2024 (37984853; Wiley; Europe PMC
+  answers 297 bytes), Rao 2022 (35764056; Karger, Cloudflare). Scratch tools for this: `tools/getsupp.sh`
+  (download and convert), `tools/mknote.py` + `matchlib.py` (match a seed record to its table line by rsid and
+  p, write or append a note), `tools/hbdl.py` (headless download), in the session scratchpad.
+- eQTLGen (Anton, 654311969): answered 654312558; default, check whether Open Targets' colocalisation snapshot
+  already carries eQTLGen, and if not, file it with just-module-creator.
 
 ## Credits
 
