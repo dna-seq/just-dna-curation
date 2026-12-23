@@ -4,20 +4,28 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **The seed's unchecked catalogue records, 2026-12-23: 37 of 54 are now checked, 17 are left.** Each of these
+- **The seed's unchecked catalogue records, 2026-12-23: 48 of 54 are now checked, 6 are left.** Each of these
   entries came from the 2.1.2 seed as a GWAS Catalog record and was marked `quote_absent: unchecked`, because the
   per-variant results sit in supplementary tables that no route served when the rows were written. Every one
   checked so far matched its record exactly, so no number changed; what changed is that each now names the table
   it comes from, and several gained the effect allele their catalogue record never carried.
 
-  Done: Hill 2020 (14), Turley 2018 (8), Ward 2020 (5), Hindley 2023 (3), Day 2018 (3), Wendt 2023 (2),
-  Ward 2018 and Abdellaoui 2019 (1 each). Left: Shen 2020 (5, `pmid-31972866`, no text served at all: tonight `curate fetch` returned nothing,
-  the publisher answered 403 to curl, its repository copies answered 403 as well, and a headless browser met a
-  Cloudflare check, so this one is at the point where a person may be asked for the file),
-  Okbay 2016 and two others with abstracts only (`pmid-30595370`, `pmid-35589828`, `pmid-23903073`), and the singles. Three of those singles are done (rs6981523,
-  rs11082011, and the two rows read from their papers' own tables); rs7554469 is not: its variant is absent
-  from Okbay 2016's cached text, its supplement is listed without URLs, Europe PMC's archive route answers
-  500 for it, and every Springer file name tried answers 403.
+  Done: Hill 2020 (14), Turley 2018 (8), Ward 2020 (5), Bralten 2021 (2), Kichaev 2019 (3), Kim 2022 (3),
+  Kim 2013 (1), Hindley 2023 (3), Day 2018 (3), Wendt 2023 (2), Ward 2018 and Abdellaoui 2019 (1 each).
+
+  **Six are left, and five of them are one paper.** Shen 2020 (`pmid-31972866`) serves no text by any route:
+  `curate fetch` returns nothing, the publisher answers 403 to curl, both repository copies answer 403, and a
+  headless browser meets a Cloudflare check at the publisher and a plain 403 at each repository. Every route
+  this seat knows is spent, so the file is at the point where a person with a library login may be asked for
+  it; nothing is blocked meanwhile, since all five entries are further studies on rows that stand on other
+  anchors.
+
+  The sixth is rs7554469 on Okbay 2016 (`pmid-27089181`). Its life-satisfaction result is in that paper's
+  Supplementary Table 7, which no route has served: the file list carries no URLs, Europe PMC's archive
+  answers 500 or truncates, every Springer name answers 403, and the accepted manuscript at an institutional
+  repository holds the main text without that table. **One thing not to do**: Kim 2022's Supplementary Table 1
+  prints this variant's figures, but that half of the table is a copy of the GWAS Catalog's own columns, so it
+  restates the record rather than checking it.
 
   **The routes that made it possible**, in the curator's notes too: Springer's own host at
   `static-content.springer.com/esm/art%3A<doi>/MediaObjects/<file>`; for an Elsevier article, Crossref's
@@ -35,9 +43,16 @@ The curator's order of work for this module, and why that order.
 
   That table prints probabilities alone: no effect allele, no effect size, and the catalogue record gives the
   effect allele as unknown. So both rows now carry the result with its probability and no direction, beside a new
-  entry for the sociability score, which the paper's own table does orient. Fifteen records remain unchecked.
+  entry for the sociability score, which the paper's own table does orient.
 
-  **One finding for the module seat before any republish**: until those 15 are checked, the rows carry them
+  **A second surprise, the same night**: the one record whose study named no trait named one after all. Kim 2013
+  is open access at the publisher, and its Table 2 lists rs2146180 under openness, with the G version 0.31 lower
+  on the openness score at 1.67e-08 in 1,089 young Korean women; it did not replicate in the paper's second
+  sample. That row moved from tier U to tier C, the vocabulary lost `personality_unspecified` and its group, and
+  the section merges into Openness. The module's README still carries a heritability row for the old section,
+  which is the module seat's file to change (told in 654164678).
+
+  **One finding for the module seat before any republish**: until those 6 are checked, the rows carry them
   without telling a reader, and the lead has ruled that a republish either confirms them first or says plainly,
   where those results appear, that they rest on a catalogue record nobody held against the paper.
 
