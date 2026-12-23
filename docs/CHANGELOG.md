@@ -1,5 +1,12 @@
 ## 2026-12-23
 
+- **RM39: the first external check on a module we already ship.** openSNP's recovered dump holds people who
+  published both a genotype file and a trait — lactose intolerance 783, colour blindness 804, ability to tan 699,
+  blood type 603, earwax 431. Twenty-five published modules and we have never once compared a module's call with
+  what a person says about themselves. The item is written with its limits first: self-report is not the trait, so
+  no accuracy figure comes out of it and no module is ever tuned to agree with it. What it catches is the fault no
+  paper can reveal — a flipped allele or a call backwards for everybody.
+
 - **Hair labels too** (`classify_hair`, RM38): 838 people classed into the published four classes — brown 571,
   blond 121, red 80, black 66 — with five answers refused and nobody contradicting themselves. The interesting
   part is what was deleted: a rule written for "blond born, today dark brown" earned nothing, because hair

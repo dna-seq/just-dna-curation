@@ -4,6 +4,37 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM39 — Check a shipped module against what people say about themselves
+**State:** unattended
+**Owner:** lead
+
+Anton, 2026-12-23, on the recovered openSNP archive: "If openSNP archive can be downloaded can you actually check
+what is there and how we can use it in our modules". The trait sweep is the scout's; this item is the use.
+
+**We have published twenty-five modules and never once checked a module's call against what a person reports about
+themselves.** Rows are checked against papers, reports against reviewers. Neither is that. openSNP's final dump
+gives, under a public-domain waiver, people who published both a genotype file and a trait, counted on this
+machine: lactose intolerance 783, blood type 603, ability to tan 699, freckling 609, colour blindness 804, earwax
+type 431, among 752 columns holding at least one answer over 6,804 people with a genotype file.
+
+**Lactose tolerance first**, because the module is in production and 783 of these people answered. Then blood type
+and earwax, both strongly determined by one place in the genome.
+
+**What this check can and cannot show, written before any number exists.** Self-report is not the trait: a person
+may avoid milk without the genotype, or carry the tolerant genotype and avoid it anyway. So **a mismatch is not
+automatically our fault and agreement is not proof we are right**, and no accuracy-sounding figure comes out of
+this. What it catches, and nothing else we run catches, is a module wrong in a way no paper can reveal: a flipped
+allele, a wrong reference base, a call backwards for everybody. On a trait with one dominant site, a mismatch rate
+above a few per cent means the fault is ours.
+
+**So the output is a finding, never a score.** Either "nothing here contradicts the module", or a named, reproduced
+disagreement with the rows it comes from. A module is never tuned to improve its agreement with self-report; that
+would be fitting our evidence to a noisy label, which is the fault D9 removed from four modules in a different
+costume.
+
+**And nothing from this data reaches a reader.** These are other people's genomes and other people's answers,
+published for research. They test our work; they never appear in it.
+
 ## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
 **State:** unattended
 **Owner:** lead
