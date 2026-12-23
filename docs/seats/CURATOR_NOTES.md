@@ -14,7 +14,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   undefinable, each with what was read and what would change the answer. `curate export` for the two modules
   still refuses on those four names, and the lead is deciding between dropping the pairs and teaching the
   checker to read a declaration.
-- **big_five's unchecked catalogue records: 41 of 54 checked**, the rest listed in that module's PROGRESS with
+- **big_five's unchecked catalogue records: 48 of 54 checked**, the rest listed in that module's PROGRESS with
   what each still needs. Every one matched; no number changed. The one that looked like a misattribution is not
   one: the catalogue curated a second analysis of Bralten 2021, its scan of the single question about
   embarrassment, beside the paper's own scan of the sociability score (3b986ef5). Nothing suggests the seed
@@ -132,6 +132,31 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   readings filed in December with one or two quotes each, and generating a fresh note silently replaced them.
   Only `git status` showed it. Check before writing, keep the old reading section, and number the new quotes
   after it.
+
+## Three more ways to a paper nobody could reach (2026-12-23)
+
+Tonight these turned four "unreachable" papers into read tables. They are worth trying in this order, before
+a person is asked.
+
+- **An institutional repository's own file.** `lookup_open_access` lists them; a Pure site's file path
+  (`research.vu.nl/ws/files/<id>/<name>.pdf`, `ora.ox.ac.uk/objects/uuid:<id>/files/<id>`) serves the PDF
+  straight to curl, while its landing page answers 403 to curl and to a headless browser alike. Take the file
+  URL from the open-access lookup, never from the page.
+- **A publisher's own open-access PDF.** `nature.com/articles/<stem>.pdf` served a 2013 article that every
+  other route refused.
+- **Elsevier, by hand.** `list_supplementary` still answers `not_determinable` for DOI prefix 10.1016, so do
+  it yourself: Crossref's `alternative-id` is the article identifier, and
+  `ars.els-cdn.com/content/image/1-s2.0-<id>-mmc<N>.<ext>` serves each supplement. Probe both `pdf` and `xlsx`
+  per index; a wrong extension answers 404 and a wrong index answers 404 too.
+
+**Two that stay shut.** Wiley's `onlinelibrary.wiley.com` answers a Cloudflare check to a headless browser,
+not only to curl, and no repository copy of that article opens. Europe PMC's `supplementaryFiles` answers 500
+for PMC4884152 on every attempt, four tonight over an hour, so for that article it is not load but a fault.
+
+**A PDF whose minus signs are gone.** `pdftotext -layout` reads an old publisher PDF far more cleanly than
+pdfplumber, but it silently drops a glyph it cannot map, and a minus sign is exactly such a glyph: an effect
+of minus 0.31 comes out as `0.31`. pdfplumber keeps the unmapped glyph as `(cid:3)`, which is ugly and
+honest. Use pdfplumber where a sign or an exponent matters, and say in the note what the markers stand for.
 
 ## The GWAS Catalog's old REST API is gone (2026-12-23)
 
