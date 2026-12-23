@@ -1,5 +1,14 @@
 ## 2026-12-23
 
+- **The colour model's labelling rule, written before any model exists** (RM38): `colour_labels.classify` turns
+  one of openSNP's 53 free-text eye-colour answers into blue, intermediate, brown, or a refusal, with
+  `docs/COLOUR_LABELS.md` giving the reason for each part and `tests/test_colour_labels.py` pinning it against
+  the answers people actually typed. It classes 1,576 people: 610 intermediate, 505 brown, 461 blue, with 40
+  answers refused and no person contradicting themselves. Three refusals matter — an answer naming a variant
+  rather than a colour would train the model on its own predictor; two differently coloured eyes have nowhere
+  to go in a three-class scheme; and "mixed" is not a colour. Written first on purpose: a labelling rule chosen
+  after seeing which split scores better is a hyperparameter, not a label.
+
 - **We build our own colour model instead of carrying theirs (RM38, desk 243 closed).** Anton: "please reproduce
   it, learn how they did it and the train a proper machine learning model that will put them to dust by its
   accuracy". And a correction to what this repository said two hours earlier: the patent that the authors' manual
