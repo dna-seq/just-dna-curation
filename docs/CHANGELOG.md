@@ -1,5 +1,26 @@
 ## 2026-12-23
 
+- **statin_response's 3,705 SLCO1B1 conclusions moved to `conclusion_lay`, and the panel's own text came back
+  into `conclusion`.** The frozen seed held our prose in the column CPIC wrote, which is the fault D29 names and
+  RM33 built `curate check seed` to find. Every one of those cells names a drug, and the panel's line for it
+  prescribes a dose on 1,865 of them, for example "limit dose to <20mg/day"; ours states the risk and stops
+  there. The move keeps both registers and puts each where a reader meets it: the lay wording is what the report
+  shows as the result, and CPIC's text now rides in the detailed fold, byte for byte as the pull shipped it.
+  `conclusion` is identical to the pull on all 7,296 rows again, and `seed/DECLARED.csv` declares the lay column
+  as ours with that reason, so `curate check seed statin_response` exits 0 with the cells read as declared rather
+  than unknown. The 3,591 rows that name no drug were left alone: their conclusion is a bare function label,
+  such as "SLCO1B1 *1/*1: Normal Function", with no dosing in it at all.
+  - It waited on a fact neither repository could settle alone. just-dna-lite's report builder confirmed, from the
+    commits rather than the code, that `92afbf7` is an ancestor of the code behind the last reports of both
+    genomes, so a row that states `conclusion_lay` shows it; and warned that a row leaving it empty still shows
+    `conclusion`, so a half-moved table would put prescriber text in front of a reader. That is why every drug row
+    moved in one go and none was left behind.
+  - The lead settled the other half from the compiler's own code: `_omit_unstated_columns` drops an optional
+    column that is null on every row, so the published artifact's missing `conclusion_lay` was our 7,296 empty
+    cells, never a format that could not carry it.
+
+## 2026-12-23
+
 - `curate pull` records where a module came from, and RM33 is closed. `modules/<m>/seed/PULL.json` carries the
   registry, the namespace, the module's name in that registry, the version and when it was pulled, written beside
   the seed the pull froze. The commit is left **empty on purpose**: a pull cannot know the commit it will land

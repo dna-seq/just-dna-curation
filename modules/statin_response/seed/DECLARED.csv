@@ -1,0 +1,2 @@
+table,key,column,whose,why
+diplotypes.csv,*,conclusion_lay,ours,"Ours, under D30: for every SLCO1B1 pair that names a drug, we wrote the lay register ourselves. It states the risk the panel states and withholds the dose the panel prescribes, which is a narrowing, not a rewording: CPIC's own text keeps that dose and stays in `conclusion`, byte for byte as the pull shipped it, where the report shows it in its detailed fold. Moved here on 2026-12-23 once just-dna-lite's report builder confirmed that a reader is shown `conclusion_lay` when a row states it."
