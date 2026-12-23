@@ -88,3 +88,22 @@ The check pairs a seed row with the pull row that means the same thing, by these
 Several rows under one key pair in file order, so a locus of two lines costs the pairing nothing and an extra line
 is reported as a row on one side only. A table whose key columns one side lacks is paired by line, and the
 `seed_table` line says so in words: there, a row inserted on one side shifts every cell after it.
+
+## The edit ledger, which answers a different half of the same question
+
+`modules/<m>/spec/logs/trace/<date>-<session>.jsonl` is not ours. The module-creator plugin's host hook writes it
+after a tool call that changes a spec table: one line per edit, with the time, the file, the route the edit came by
+(`Bash`, one of the plugin's tools, or `unobserved`) and the sha256 of every row added and removed. It holds no
+path, no article text and no conversation, by design, and **it publishes inside the artifact**: bones and joints
+0.1.0 on the polygon carries both of its files in the manifest's `logs`.
+
+It and `PULL.json` answer two halves of one question and neither covers the other.
+
+| | what it can say | where it is blind |
+|---|---|---|
+| the ledger | who changed which row, when, and by what route | it begins at our first edit: the pulled state has no event |
+| `PULL.json` | what the registry shipped, so the seed can be compared against it | it says nothing about what happened afterwards |
+
+So a pull leaves the ledger empty and the record full, and a long editing session leaves the opposite. Keep both.
+The ledger is committed with the module for one plain reason: it already travels inside what we publish, so a
+repository that did not hold it could not account for what it had shipped.
