@@ -194,3 +194,37 @@ The alternative rejected: asking Anton before each swap, on the ground that the 
 the letter of his rule and breaks the one behind it, that only a real fork reaches him. A swap he can see in the
 document and veto costs him one read; six questions cost him six, and he has said what he thinks of being asked
 whether to say yes.
+
+## D29 — A frozen seed protects the panel's words, not ours: a value we wrote into it may be corrected (2026-12-23)
+
+The module seat asked where CYP2C9's `requires_callable: True` came from, and answered it from our own history. The
+pull that brought the panel in, 7627050e, carries that column **empty on all 302 lines**. The True arrives in
+0a6b765f, written by a seat of ours when it restored and froze the tables; the changelog states it as a fact and
+names no source. CPIC's own CYP2C9 table carries the same wild-type caveat as its SLCO1B1 one, that an
+uninterrogated position is called reference — which is the opposite claim.
+
+So an unsourced claim of ours sits inside a frozen file, wearing the panel's authority, and it locks 92 of the
+gene's 93 alleles: a reader is told the gene cannot be read because of a sentence we wrote and never checked.
+
+**The exception, granted in writing because the seat was right to ask rather than act.** CYP2C9's haplotype table
+is re-seeded from the pull, restoring the column to the emptiness the panel actually shipped, and our claim then
+goes where our claims belong, in `panel_additions`, per position: False on the 87 single-base substitution sites
+where CPIC's caveat holds, True kept at 94942213, the ten-base `*25` site, where absence of a call and absence of a
+deletion are not the same thing.
+
+Three conditions, and they are what make this a correction rather than an edit of a source:
+
+1. **The re-seed restores what 7627050e carried**, verified against that commit, never a new value chosen now.
+2. **The module records what happened**: that the True was ours, when it entered, that it was never sourced, and
+   that the re-seed puts the panel's own content back.
+3. **Each False is written because CPIC's caveat holds at that position**, never because it unlocks an allele. If
+   the two ever point different ways, the caveat wins and the allele stays locked.
+
+**The rule this generalises to**, which matters more than the gene: the freeze exists to stop us quietly rewriting
+what a source said. A value the source left empty and a seat of ours filled in is not the source's word, and
+leaving it frozen does not protect provenance, it destroys it — our claim ends up indistinguishable from the
+panel's. Such a value may be corrected, by re-seeding to what the pull carried and re-stating our claim in the
+layer that is ours, with the history written down.
+
+The alternative rejected: leaving it, on the ground that the seed is frozen. It keeps the letter of the rule by
+breaking its purpose, and costs every reader of that gene a result we could give them.

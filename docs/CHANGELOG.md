@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- D29: a frozen seed protects the panel's words, not ours. The module seat traced CYP2C9's `requires_callable:
+  True` to our own history: the pull carried the column empty on all 302 lines, and a seat of ours wrote the True
+  three days ago with no source named, while CPIC's table says the opposite. That unsourced claim locks 92 of the
+  gene's 93 alleles, so a reader is told the gene cannot be read because of a sentence we wrote and never checked.
+  The table is re-seeded to what the pull carried and our claim moves to `panel_additions`, per position. The rule
+  it generalises to: a value the source left empty and a seat filled in is not the source's word, and freezing it
+  does not protect provenance, it destroys it.
+
+## 2026-12-23
+
 - Bones and joints is rebuilt and the polygon's 0.1.0 replaced, because the curator keyed the CRADD row on its
   event (`12-93748410-AT-A`) rather than on an rs number that covers both a lost T and a gained one. The
   warnings that said one row asserted nothing are gone with it; the new artifact digest is
