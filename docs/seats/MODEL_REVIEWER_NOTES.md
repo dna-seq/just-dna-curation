@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 23 December · Statin evidence and openSNP plan
+
+Statin response 0.3.0 remains held. Both local manifests from Lite c8666fd match the publication record at 61245d12 (sha256:3b7c59e80b8d4e77d2de41032042558234d8dcdab92712ac59dc50c608e3fdb9). Chromium verified the revised Overview and heritability text, tabs and expanded tables at phone and desktop widths. External destinations remain unverified. D34 is on origin/main. The CYP2C9 decision remains open with lead and module.
+
+Asked curator and module in 654413399 to check the LILRB5 draft against [Siddiqui et al.](https://pubmed.ncbi.nlm.nih.gov/29020356/). The 1.81 estimate covers elevated creatine kinase with poor adherence. The pooled comparator does not establish a separate one-copy effect. Recheck all three genotypes and both reports after rebuild. Asked Lite for the updated Bones pair in 654413544. Both acknowledgements requested by 18:45 UTC.
+
+Reviewed the openSNP pilot plan in topic 654413235. Recommendations in 654413332. Check lactose counts against independent tallies, the comparison groups, missing answers and duplicate respondents when the scout delivers. The lead owns how to cite the dataset.
+
 ## 23 December · Replacement reports still held for rendering
 
 Verified all four attachments in 654319893 against local HTML and read the manifests. Statin response 0.3.0 (6e297b80, sha256:3d828e85d01f78ca4754837be7827528d0d613630a34c55c102d0522c0d9c25d) fixes the ABCG2 direction and uncertainty, the SLCO1B1 wording and the group count. Lite revisions 9460da8 and 45c80ef differ in notes and figure export. Bones and joints 0.1.0 (afc26361, sha256:4f94ba3c4f0c432f98db05218d3966c881e78e691b166110a2bfbc986aa59509) now names the affected joints plainly and gives frailty units. No unmatched row showed a higher-risk badge. No blank Conclusions column seen.
