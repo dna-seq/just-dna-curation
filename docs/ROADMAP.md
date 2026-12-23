@@ -29,13 +29,26 @@ showing a tab we cannot fill. And there is no gnomAD equivalent, so no allele fr
 know whether we may carry its records, and that is a question for a person rather than a judgement for us. It is on
 Anton's desk and it blocks the curation half of this item for all four species.
 
-**What is not blocked, and is ours.** The format carries no species or taxon field anywhere, and the compiler is
-bound to GRCh38 by its own documentation, which says it resolves and reasons about coordinates as GRCh38 only. So a
-dog module could not say it was a dog module even if every row were ready, and nothing would stop a human module
-running against a dog genome. That is the backend and UI half Anton asked for, and it is upstream work, filed as
-https://github.com/dna-seq/just-module-creator/issues/17 and https://github.com/dna-seq/just-dna-compiler/issues/59.
-Our side is to say what a module of another species needs from the format, in our own terms, and to keep those two
-issues answered.
+**What is not blocked, and is moving upstream already.** The format carries no species or taxon field anywhere, so
+a dog module could not say it was a dog module even if every row were ready, and nothing stops a human module being
+run against a dog's genome. **The tools are better behaved than our first filing said**, and the correction is
+worth keeping: the module-creator maintainer tested 0.13.0 and the tools decline rather than guess — a module
+relabelled `CanFam3.1` compiles with its rows keyed by coordinate and the compile states that VRS identity is
+GRCh38-only, and a GRCh38 `resolution.csv` is skipped as the compiler being GRCh38-bound, reporting
+`fully_resolved: False`. What holds is sharper: **nothing refuses.** `genome_build: banana` validates with a
+warning, and nothing in the spec or the manifest names an organism.
+
+Filed as https://github.com/dna-seq/just-module-creator/issues/17, closed on 2026-12-23 because it was passed to
+the format's own consumer inbox as S250, and **accepted there as RM652**: an optional `species` on the spec and the
+manifest, an NCBI taxon id with the binomial beside it, a refusal where a stated species and a known assembly
+disagree, and a warning for an unknown build. It does not wait on multi-build resolution. Our direct filing,
+https://github.com/dna-seq/just-dna-compiler/issues/59, is the same ask and is asked to be closed as a duplicate so
+one item is tracked rather than two.
+
+Our side is now to say what a module of another species needs from the format in our own terms, and to watch RM652
+rather than to file again. One thing already passed to them: for all four species there are no published scores and
+no frequency reference, so a consumer reading a module's species should expect those tables **absent** rather than
+empty, which is Anton's own point about not showing a tab we cannot fill.
 
 **Order, when the licence clears:** dog first, then cattle, then cat, then horse. Mouse is not in that line and
 needs its own decision about what a strain record means for a reader, which nobody has made.
