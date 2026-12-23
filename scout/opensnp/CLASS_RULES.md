@@ -42,14 +42,17 @@ with its reason, never an edit.
 - dropped, cites genetics: `varies with humidity/amt. of ambient dust (heterozygous)`, `wet dry (hetero)`, `cc`,
   `c/t wet`, `rs17822931`
 - dropped, unclear: `wet, dry`
-- Variant rs17822931 (ABCC11 538G>A, A dry, Yoshiura 2006); strand checked before counting.
+- Variant rs17822931 (ABCC11 538G>A, A dry, Yoshiura 2006). Forward-strand alleles C/T; T is the dry version (A on
+  the gene's strand): Ensembl's 1000 Genomes gives T at 13.6 % in Europeans and 97.1 % in Han Chinese in Beijing.
 
 ## Asparagus (column `Asparagus Metabolite Detection`), described
 
 - can smell: `yes`; cannot: `can't smell`
 - dropped, unclear: `don't know`
 - dropped, cites genetics: `gg but... i can smell it`, `ag`
-- Variant rs4481887 (near OR2M7, Eriksson 2010, Markt 2016); effect allele read from the papers before counting.
+- Variant rs4481887 (near OR2M7, Eriksson 2010, Markt 2016). Forward alleles G/A; A, the minor version (27.7 % in
+  Europeans), lowers the odds of not smelling it: Eriksson 2010 Table 2 lists G/A, minor-allele frequency 0.26, odds
+  ratio 0.598.
 
 ## Photic sneeze (column `Photic Sneeze Reflex (Photoptarmis)`), described
 
@@ -59,7 +62,10 @@ with its reason, never an edit.
   sneezing (moves it along) but not an uncontrollable source of.`
 - dropped, cites genetics: `photic sneezer with the snp`, `i have the snp but no sneezing`, `photic sneezer but do
   not have snp`, `rs10427255`, `cc`
-- Variant rs10427255 (Eriksson 2010, Wang 2019); effect allele read from the papers before counting.
+- Variant rs10427255 (Eriksson 2010, Wang 2019). Forward alleles C/T; C raises the share of sneezers. Eriksson 2010
+  Table 10 counts sneezers at 27.6 % of TT, 32.1 % of TC and 40.1 % of CC. Wang 2019 names T as its risk allele at
+  44 %, but in Han Chinese in Beijing 1000 Genomes puts T at 54.4 % and C at 45.6 %, so its letters look swapped; read by
+  frequency, its risk allele is C too. Eriksson's table is the comparison for openSNP's shares.
 
 ## Coriander tastes of soap (column `Does cilantro taste like soap to you?`), described
 
@@ -67,7 +73,8 @@ with its reason, never an edit.
 - dropped, unclear: `it used to but i like it now`, `never tasted`, `not sure about soap but i dont like it`,
   `spectrum child, but love love cilantro now`, `never until i got pregnant`
 - dropped, cites genetics: the answer that is a line of a genotype file (`rs190214723 1 693625 T T`)
-- Variant rs72921001 (OR6A2, Eriksson 2012); effect allele read from the paper before counting.
+- Variant rs72921001 (OR6A2, Eriksson 2012). Forward alleles C/A; A, the minor version (35.7 % in Europeans), lowers
+  the odds of tasting soap, odds ratio 0.81 per A.
 
 Tanning, freckling and hair colour get their rules here before they are counted, beside skin_looks' MC1R and HERC2
 rows.
