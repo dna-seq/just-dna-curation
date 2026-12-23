@@ -8,6 +8,10 @@ verdict_reason: >-
   ABCG2 c.421C>A (Q141K; T on GRCh38's forward strand): the guideline's rosuvastatin gene (pmid-35152405#q4); the minor allele
   cuts BCRP by 30 to 40% and raises rosuvastatin levels (pmid-35152405#q3): tier G. Rosuvastatin AUC (pmid-35942816#q1). The
   seed's "equivalent of roughly double the dose" is removed (no treatment instructions, model-reviewer 651931877). No weight.
+  Rewritten 2026-12-23 after Anton read the row and asked what "the change leaves less of the pump" meant and whether the
+  finding meant higher or lower (654295661, 654295371): the headline now says the direction, the protein is named as a
+  protein rather than as a pump, and the measured figure is given with the fact that it was measured in people with two
+  copies (pmid-35152405#q36), since neither source publishes one for a single copy.
 tier:
   value: G
   cites:
@@ -16,26 +20,33 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Rosuvastatin levels: 2 ABCG2 Q141K'
+  phenotype: 'Rosuvastatin in blood: much higher'
   conclusion: >-
-    You carry two copies of the T version at rs2231142, the change Q141K in ABCG2, a pump that clears rosuvastatin from the
-    body; the change leaves less of the pump, so rosuvastatin levels in the blood run higher. The clinical guideline for genes
-    and statins (CPIC 2022) takes this change into account for rosuvastatin only; it does not apply to other statins. This
-    is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
+    You carry two copies of the T version at rs2231142. This change swaps one building block of the ABCG2 protein, which
+    sits in the wall of the gut and the liver and pushes rosuvastatin back out of the body. The changed protein is made in
+    smaller amounts and clears the drug less well, so more rosuvastatin stays in the blood. In people with two copies, the
+    amount of the drug the blood sees was 144 % higher than in people with none, which is about two and a half times as
+    much. This is about rosuvastatin alone: the clinical guideline for genes and statins (CPIC 2022) uses this change for
+    rosuvastatin and for no other statin. Nothing here is advice about a medicine. Do not start, stop or change a statin on
+    this result; a prescriber can weigh it with everything else they know about you.
 - genotype: G/T
   state: neutral
-  phenotype: 'Rosuvastatin levels: 1 ABCG2 Q141K'
+  phenotype: 'Rosuvastatin in blood: higher than usual'
   conclusion: >-
-    You carry one copy of the T version at rs2231142, the change Q141K in ABCG2, a pump that clears rosuvastatin from the
-    body; the change leaves less of the pump, so rosuvastatin levels in the blood run somewhat higher. The clinical guideline
-    for genes and statins (CPIC 2022) takes this change into account for rosuvastatin only; it does not apply to other statins.
-    This is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
+    You carry one copy of the T version at rs2231142. This change swaps one building block of the ABCG2 protein, which sits
+    in the wall of the gut and the liver and pushes rosuvastatin back out of the body. The changed protein is made in
+    smaller amounts and clears the drug less well, so more rosuvastatin stays in the blood. How much more is not published
+    for one copy. What has been measured is two copies against none, where the amount of the drug the blood sees was 144 %
+    higher; one copy sits between the two. This is about rosuvastatin alone: the clinical guideline for genes and statins
+    (CPIC 2022) uses this change for rosuvastatin and for no other statin. Nothing here is advice about a medicine. Do not
+    start, stop or change a statin on this result; a prescriber can weigh it with everything else they know about you.
 - genotype: G/G
   state: neutral
-  phenotype: 'Rosuvastatin levels: no ABCG2 Q141K'
+  phenotype: 'Rosuvastatin in blood: as usual'
   conclusion: >-
-    Your result at rs2231142 is G/G: you do not carry Q141K, the change in ABCG2 that raises rosuvastatin levels. Rosuvastatin
-    is cleared at the usual rate as far as this site goes.
+    Your result at rs2231142 is G/G: you do not carry the change called Q141K. The ABCG2 protein, which pushes rosuvastatin
+    back out of the body, is the usual version in both of your copies, so as far as this one spot goes the drug is cleared
+    at the usual rate and nothing is added to or taken away from your result.
 studies:
 - note: pmid-35152405
   quote: q3
@@ -50,6 +61,19 @@ studies:
   statistical_test: CPIC guideline review
   stat_significance: unknown
   curator: claude-opus-5-5
+- note: pmid-35152405
+  quote: q36
+  role: other
+  trait: statin_exposure
+  population: healthy volunteers with two copies of the change against volunteers with none
+  ancestry:
+  - EUR
+  study_design: guideline
+  statistical_test: >-
+    the guideline's own statement of the measured exposure, 144 % greater in people with two copies than in people with
+    none; no figure is published for a single copy
+  stat_significance: unknown
+  curator: claude-opus-5
 - note: pmid-35942816
   quote: q1
   role: other
