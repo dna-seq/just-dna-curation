@@ -471,7 +471,18 @@ machine and this project that reading the code does not reveal.
   otherwise.** The authors' HIrisPlex-S webtool manual, a public PDF, says the knowledge is covered by European
   patent EP2195448 and that no part of the site or manual may be reproduced without consent, and that the tool's
   predictions differ from the published ones because the model was refit on a larger database that was never
-  published. So the papers' parameters are an old model and the live one is not ours to copy. **Then the patent was
+  published. So the papers' parameters are an old model and the live one is not ours to copy. **This entry was wrong about eye and hair, corrected the same day.** The coefficients and the intercepts for
+  all three published models sit in our own compiler repository, under `reference_examples/hirisplex`, carried
+  there on 2026-12-15 from Supplementary Table 3 of Walsh 2014 (PMID 24528593) — the authors' own Excel tool,
+  whose macro sheet holds every parameter. **The paper is paywalled and that supplement is not**: a plain GET to
+  the publisher's CDN returns it, 200 and sixty kilobytes, verified 2026-12-23. Skin stands as written and is
+  genuinely unavailable: Walsh 2017's published betas are five separate one-versus-rest fits rather than the
+  multinomial model, so its equations cannot be evaluated, which upstream concluded independently.
+  **Two lessons, and the second is a hole in our own tool.** Look in our own repositories before concluding that
+  something does not exist — the standing note to check the team's own copies first was written down and not
+  followed. And `curate fetch` stops at the article: it asks whether the paper is open access, gets no, and never
+  tries the supplementary files, which are very often served openly from a paywalled paper. A whole day went to a
+  file that was one ordinary download away. **Then the patent was
   read instead of quoted.** EP2195448B1, "Method to predict iris color", Erasmus MC, filed 2007-08-20, expiry
   2027-08-20: five claims, all confined to **HERC2**, all about the **iris**, covering assay of fifteen named HERC2
   variants or a HERC2 marker in LD with them, plus one laboratory probe method. It is the 2007 discovery patent,

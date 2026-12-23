@@ -139,7 +139,11 @@ polygenic score for it in the PGS Catalog, while hair and skin have several unde
 3. Our own fit, judged by `docs/COLOUR_VALIDATION.md`, which fixes the split, the measures, the comparison and
    what would make us throw the model away — all written before any model exists, as the labelling rule was. A multinomial regression over forty variants in a few thousand people is seconds of computation, so the
    cost here is the data and the discipline, not the machine.
-4. The model written as `model_terms.csv` and `score_references.csv`, which is RM34 — so RM34 stops being a writer
+4. **The head-to-head, which is now clean.** The authors' published eye and hair models, with their intercepts,
+   are in our compiler repository already. So their model and ours run on the same held-out people, in our own
+   code, from published numbers — no guessing what a webtool would have said, and nothing sent to anyone's
+   server. That removes the question `docs/COLOUR_VALIDATION.md` reserved for Anton.
+5. The model written as `model_terms.csv` and `score_references.csv`, which is RM34 — so RM34 stops being a writer
    with nothing to write and becomes this item's last step.
 
 **What must be stated wherever the result appears.** Which data it was trained on, its ancestry composition, how
@@ -293,7 +297,15 @@ second is the shape IrisPlex and HIrisPlex-S are.
 check one against its citations, and `docs/FORMATS.md` does not describe either. That is this item, and it still
 stands: the table writer is worth having for any published model.
 
-**The colour coefficients themselves are settled, and the answer is that they are not obtainable (2026-12-23).**
+**Corrected 2026-12-23, within hours: the eye and hair coefficients are obtainable, and we already had them.**
+`reference_examples/hirisplex` in our own compiler repository carries all three published models with every
+intercept, taken on 2026-12-15 from Supplementary Table 3 of Walsh 2014 (PMID 24528593), the authors' own Excel
+tool. **The paper is paywalled and that supplement is not** — a plain GET to the publisher's CDN returns it,
+verified here. So carrying the published eye and hair models is ordinary work. Everything below is what was
+concluded before that was found; it stands only for **skin**, which upstream judged unavailable for the same
+reason and which Anton dropped on 2026-12-19.
+
+**The original finding, which holds for skin alone:**
 This is a finding, not a fetch that is still being retried. Four routes were run to the end. Liu 2009 (PMID
 19278628) is two pages of correspondence, R192 to R193, with no supplement; Europe PMC records no open copy and
 no PDF, and the authors' own repository at Rotterdam records it as closed access with no file deposited, which its

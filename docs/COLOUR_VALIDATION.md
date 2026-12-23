@@ -44,7 +44,13 @@ theirs (`docs/COLOUR_LABELS.md`), our people are self-selected twice over, and o
 about themselves rather than a photograph. So setting our number beside their paper's number compares two
 different quantities, and any table that does it says so in the table.
 
-**There is one true head-to-head available and it costs nothing.** Their prediction tool is public and is meant
+**Corrected 2026-12-23: the head-to-head needs no webtool and no decision from Anton.** The authors' published
+eye and hair models, intercepts included, are carried in our own compiler repository from Walsh 2014's
+supplementary tool. We run their model and ours over the same held-out people, in our own code. Nothing is sent
+anywhere and nobody has to weigh sending it. The paragraph below is kept because it was the plan, and because the
+question it raised was a real one that happened to dissolve.
+
+**There was thought to be one true head-to-head, at a cost.** Their prediction tool is public and is meant
 to be used. Running our held-out people through it and comparing its calls with ours, on the same people with
 the same labels, is the only comparison where the two numbers mean the same thing. It reproduces nothing and
 copies nothing: it uses the service for the purpose it exists for.
