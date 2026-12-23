@@ -76,3 +76,47 @@ the field renamed, not a genotype we fail to call.
 
 A definition written here does not make the allele placeable in a reader's genome: that depends on the
 caller as well as on the table. The placeable count is read from a real run, never predicted here.
+
+## The ambiguity sweep, 2026-12-24: eight haplotypes of ours drop a position CPIC leaves open
+
+Run after the lead found that CYP2C19 `*2` cannot be matched in anyone who is G/G at rs3758581 (654497409). CPIC
+defines `*2` by rs4244285 G>A and writes `R`, meaning either A or G, at three further positions. Our panel keeps
+only the determinative site, and whatever reads these tables then requires the reference base at a site a
+haplotype does not list, so "either" silently became "A".
+
+**Can our tables say "either base here"? No.** `haplotypes.csv` carries one `allele` per line, described by the
+format as "the defining (variant) allele on this haplotype". There is no way to write an open site, and the
+table's own `requires_callable` column states the convention that makes the omission harmful: absence of the
+defining allele is read as the reference base. So this is not a row to edit; it is a finding for the toolchain.
+
+**How many others.** Every star-allele haplotype of both panel modules was compared against CPIC's own allele
+definition tables, read from its interface on 2026-12-24 (`allele_definition`, `allele_location_value` and
+`sequence_location`, joined on the location id, with any single-letter value outside A, C, G and T counted as an
+ambiguity code).
+
+| | |
+|---|---|
+| Haplotypes we carry that CPIC also defines | 162 |
+| Of those, with an ambiguity code in CPIC's definition | 8 |
+| Of those 8, with at least one such position absent from our copy | 8 |
+| Ambiguous positions in those definitions | 31 |
+
+| Gene | Allele | Module | Ambiguous positions | Absent from our copy | The positions |
+|---|---|---|---|---|---|
+| CYP2D6 | `*4` | drug_response | 20 | 20 | rs1135840, rs28371736, rs747998333, rs75467367, rs74478221, rs1135837 and 14 more |
+| CYP2C19 | `*2` | drug_response | 3 | 3 | rs12769205, rs58973490, rs3758581 |
+| CYP2D6 | `*1` | drug_response | 2 | 2 | rs150163869, rs1058164 |
+| SLCO1B1 | `*45` | statin_response | 2 | 2 | rs2306283, rs4149056 |
+| CYP2D6 | `*2` | drug_response | 1 | 1 | rs1058164 |
+| CYP2C9 | `*36` | statin_response | 1 | 1 | rs28371686 |
+| CYP2B6 | `*18` | drug_response | 1 | 1 | rs2279343 |
+| CYP2C19 | `*4` | drug_response | 1 | 1 | rs12248560 |
+
+The three positions found for CYP2C19 `*2` are the three the lead read by hand, which is the check on the method.
+
+**What this does and does not say.** It says which of our haplotypes are defined by CPIC with an open site that
+our copy does not carry. It does not say that each produces a wrong answer: that depends on how the matcher
+treats a site a haplotype omits, which is the toolchain question the lead is filing. Two entries are worth
+naming for their reach: CYP2D6 `*1` and CYP2C19 `*2`, because a reference haplotype and a common no-function
+one are carried by a great many people, and SLCO1B1 `*45`, because one of its two open sites is rs4149056, the
+variant statin_response reports in production.

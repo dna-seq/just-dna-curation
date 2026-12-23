@@ -320,3 +320,19 @@ confirm each other.
 **The check that needs no genome and no network still holds**, in a new form: the length of `ref` minus one
 equals the length of the `*1` line's allele at the position after the anchor. One for `*6`, ten for `*25`. A
 wrong anchor or a wrong length fails it, as before.
+
+## The ambiguity sweep, 2026-12-24: two of this module's haplotypes drop a position CPIC leaves open
+
+The sweep itself, its method and its whole table are recorded once, in `modules/drug_response/panel_additions/SOURCES.md`,
+because the fault spans both panel modules and was found in the other one. This module's share of it:
+
+| Gene | Allele | Ambiguous positions in CPIC's definition | Absent from our copy | The positions |
+|---|---|---|---|---|
+| SLCO1B1 | `*45` | 2 | 2 | rs2306283, rs4149056 |
+| CYP2C9 | `*36` | 1 | 1 | rs28371686 |
+
+`*45` is the one to watch: one of its two open sites is rs4149056, the SLCO1B1 variant this module reports in
+production and the one the guideline turns on. CPIC writes an ambiguity code there for `*45`, meaning either base
+is consistent with that haplotype, while our copy carries no line for it — and a consumer that reads a missing
+line as "the reference base is required" will refuse `*45` to some people who have it. Whether it does read it
+that way is the toolchain question the lead is filing; nothing in this module's own rows is wrong.
