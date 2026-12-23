@@ -466,11 +466,20 @@ machine and this project that reading the code does not reveal.
   that changes what a reader is told (D30's dosing fold), a cost he carries (a licence he must ask for), or a fork
   where we genuinely cannot pick. The red-line form stays for those; this was not one.
 
-- 2026-12-23: **the eye and skin colour prediction model cannot be carried as ours, and the reason is a notice
-  rather than a paywall.** The authors' HIrisPlex-S webtool manual, a public PDF, says the knowledge is covered by
-  European patent EP2195448 and that no part of the site or manual may be reproduced without consent, and that the
-  tool's predictions differ from the published ones because the model was refit on a larger database that was never
-  published. So the papers' parameters are an old model and the live one is not ours to copy. Liu 2009 is two pages
+- 2026-12-23: **the eye and skin colour prediction model cannot be *copied*, and the reason is a notice rather than
+  a paywall — but the patent it names is much smaller than the notice sounds, and this entry's first version said
+  otherwise.** The authors' HIrisPlex-S webtool manual, a public PDF, says the knowledge is covered by European
+  patent EP2195448 and that no part of the site or manual may be reproduced without consent, and that the tool's
+  predictions differ from the published ones because the model was refit on a larger database that was never
+  published. So the papers' parameters are an old model and the live one is not ours to copy. **Then the patent was
+  read instead of quoted.** EP2195448B1, "Method to predict iris color", Erasmus MC, filed 2007-08-20, expiry
+  2027-08-20: five claims, all confined to **HERC2**, all about the **iris**, covering assay of fifteen named HERC2
+  variants or a HERC2 marker in LD with them, plus one laboratory probe method. It is the 2007 discovery patent,
+  not the multinomial model, and it says nothing about hair or skin or about the other thirty-odd variants the
+  system uses. The EPO post-grant record shows it lapsed for non-payment in **Germany effective 2014-03-01** and in
+  BE, CH, CY, CZ, DK, HU, IT, LT, LU, LV and MT; only France shows renewal payments, last at year twelve in 2018.
+  **The lesson: a licence notice naming a patent is a pointer, not a finding.** Reading the claims took ten
+  minutes and changed the conclusion; quoting the notice had already been posted to four seats. Liu 2009 is two pages
   of correspondence with no supplement, recorded closed with no file in the authors' own repository; the one CC-BY
   paper gives per-variant coefficients and no intercepts, which cannot make a probability; no open implementation
   carries the numbers, because every one of them calls the authors' website. The tempting arithmetic — asking the

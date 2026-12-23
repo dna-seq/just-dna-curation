@@ -4,6 +4,48 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
+**State:** unattended
+**Owner:** lead
+
+Anton, 2026-12-23, answering the question of what to do about the colour model we cannot copy: "for eye and skin
+nothing blocks us for researching the patent , so please reproduce it, learn how they did it and the train a
+proper machine learning model that will put them to dust by its accuracy". That closes desk
+https://github.com/longevity-genie/desk/issues/243 with a fourth answer none of our three options held.
+
+**Why this is not what D9 removed.** D9 took a score out of four modules because its weights were ours and chosen.
+This is the opposite and must stay the opposite: a model fitted to data, held out, validated, with its accuracy
+measured per outcome class and published beside it, and refused rather than shipped where the validation does not
+support it. The moment it becomes weights we picked because they looked right, it is D9 again and it comes out.
+
+**What the patent turned out to be**, read rather than quoted (CLAUDE.md §8 carries the correction). EP2195448B1,
+"Method to predict iris color", Erasmus MC, filed 2007-08-20, expiry 2027-08-20. Five claims, every one confined
+to HERC2 and to the iris: assay of fifteen named HERC2 variants or a HERC2 marker in LD with them, three
+single-variant rules, and one laboratory probe method. It is the 2007 discovery patent, not the multinomial model,
+and it reaches neither hair nor skin nor the other thirty-odd variants the published system uses. The EPO
+post-grant record shows it lapsed for non-payment in Germany effective 2014-03-01, and in BE, CH, CY, CZ, DK, HU,
+IT, LT, LU, LV and MT; only France shows renewal payments, last at year twelve in 2018. **That is a register read,
+not legal advice**, and anything that comes to rest on it wants an hour from someone qualified against the German
+and European registers.
+
+**The work, in order.**
+1. The training data, which is the whole difficulty: individuals with both genotypes and an observed colour, with
+   a licence that lets us use them and no signature we cannot give. A survey is running; it reports counts,
+   licences, ancestry composition and whether any source offers a quantitative pigmentation measure rather than
+   categories.
+2. The method as the papers describe it, read for what it does rather than for its numbers: which variants, which
+   outcome classes, which link, how the classes were defined from photographs or self-report, and how accuracy was
+   measured. None of that is secret; only the fitted parameters are.
+3. Our own fit, with the held-out set decided before it is run, and accuracy stated per class rather than as one
+   number. A multinomial regression over forty variants in a few thousand people is seconds of computation, so the
+   cost here is the data and the discipline, not the machine.
+4. The model written as `model_terms.csv` and `score_references.csv`, which is RM34 — so RM34 stops being a writer
+   with nothing to write and becomes this item's last step.
+
+**What must be stated wherever the result appears.** Which data it was trained on, its ancestry composition, how
+the colour categories were decided, and the accuracy per class. A model that beats theirs on a European set and is
+untested elsewhere says exactly that.
+
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
 **State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
 do not need it are unattended
@@ -126,8 +168,8 @@ fitted in one population does not transfer. That belongs in the reader's own wor
 methods appendix, because on this trait a reader will over-read a number more than anywhere else we curate.
 
 ## RM34 — A published model carried as model terms, not only as rows
-**State:** unattended — it was urgent while colour looked reachable; the writer now has no model waiting for it,
-so it is built when nothing nearer the reader is open, and it becomes urgent again the day a usable model arrives.
+**State:** after RM38 — the writer had no model waiting for it while colour looked unreachable; RM38 now produces
+one, and this item is its last step rather than a thing on its own.
 **Owner:** lead
 
 Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have

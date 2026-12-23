@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- **We build our own colour model instead of carrying theirs (RM38, desk 243 closed).** Anton: "please reproduce
+  it, learn how they did it and the train a proper machine learning model that will put them to dust by its
+  accuracy". And a correction to what this repository said two hours earlier: the patent that the authors' manual
+  names was quoted rather than read. EP2195448B1 is the 2007 iris discovery patent — five claims, all confined to
+  HERC2 and to the iris, reaching neither hair nor skin nor the other thirty-odd variants the published system
+  uses — and the EPO record shows it lapsed for non-payment in Germany effective 2014-03-01 and in eleven other
+  states. What actually stops us copying their model is the manual's reproduction notice and the fact that the
+  live model's parameters were never published, which is about copying and not about inventing. A licence notice
+  naming a patent is a pointer, not a finding.
+
 - **An added allele definition is spelled the way a caller writes it, and a repeat is the matcher's problem (D35).**
   The two CYP2C9 deletions were written symbolically, so neither could ever have been confirmed from an ordinary
   genome file and a carrier would have been told nothing — the same shape as the fault statin_response had just
