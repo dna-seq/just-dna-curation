@@ -14,8 +14,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   undefinable, each with what was read and what would change the answer. `curate export` for the two modules
   still refuses on those four names, and the lead is deciding between dropping the pairs and teaching the
   checker to read a declaration.
-- **big_five's unchecked catalogue records: 37 of 54 checked**, the rest listed in that module's PROGRESS with
-  what each still needs. Every one matched; no number changed.
+- **big_five's unchecked catalogue records: 41 of 54 checked**, the rest listed in that module's PROGRESS with
+  what each still needs. Every one matched; no number changed. The one that looked like a misattribution is not
+  one: the catalogue curated a second analysis of Bralten 2021, its scan of the single question about
+  embarrassment, beside the paper's own scan of the sociability score (3b986ef5). Nothing suggests the seed
+  misattributes records elsewhere.
 - **The fallback read of both bones reports is done and posted** (654119511), opening with the line that says
   the model-reviewer did not do it. One thing stays open there: about twenty of the module's 765 variants appear
   on neither page and a reader is told nothing about them. That is just-dna-lite's to answer.
@@ -129,6 +132,21 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   readings filed in December with one or two quotes each, and generating a fresh note silently replaced them.
   Only `git status` showed it. Check before writing, keep the old reading section, and number the new quotes
   after it.
+
+## The GWAS Catalog's old REST API is gone (2026-12-23)
+
+`https://www.ebi.ac.uk/gwas/rest/api/...` now answers 410 with a migration note, and the v2 path under
+`/gwas/api/v2/` answers 404. The one that works is `https://www.ebi.ac.uk/gwas/rest/api/v2/...`, and it is
+how a seed's catalogue record is read without a browser:
+
+- a study: `rest/api/v2/studies/GCST012111` gives its trait, sample and PubMed id;
+- every association of one variant: `rest/api/v2/associations?rs_id=rs4245154&size=200`, which prints each
+  record's study accession, reported trait, probability, effect allele and effect size.
+
+Its filters are not all honoured: `?study_accession=` was ignored and returned another study's rows, so read
+back the `accession_id` of every record before believing it belongs to the study you asked for. An effect
+allele printed as `?` means the catalogue holds none, and no amount of reading the record will orient it;
+only the paper can.
 
 ## Lessons that still hold
 
