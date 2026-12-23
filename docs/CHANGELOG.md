@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- **The publishing half moved too: the plugin pin is at v0.48.54 and the block is gone.** The release was cut
+  while the request for it was being filed, so the issue asking for it was answered by the thing it asked for.
+  Verified by the installed copies in the plugin's own environment rather than by the tag or the pin, for the
+  reason the 2026-12-21 entry gives: `just_dna_format` 0.13.0, `just_dna_compiler` 0.13.0, `just_dna_enricher`
+  0.13.0, `just_dna_registry` 0.42.0. The release also capped `just-dna-registry` at `>=0.42.0,<0.43`, which was
+  the one uncapped line left in that file. A session that still sees a refused publish is running an older copy
+  and needs its plugins reloaded; the cached 0.48.51 generation, which holds 0.12.3, is still on this machine.
+
+## 2026-12-23
+
 - **The three library pins moved to 0.13, because the registries did.** Both instances served `format: 0.13.0`
   and `compiler: 0.13.0` at 20:10Z, which inverted the mismatch D31 was holding against: a client still on 0.12.3
   is now the one on the wrong minor, and gets the same `HTTP 409` in the same partial shape, publish and download
