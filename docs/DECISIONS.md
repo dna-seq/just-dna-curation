@@ -330,3 +330,29 @@ absence stops the line is a single point of failure, and we hold the means to re
 **The limit.** A review of our own work by our own subagent is weaker evidence than a second, independent seat,
 because it shares our blind spots. So a substitute review is named as such wherever it is quoted, and it never
 raises a module past what its evidence supports.
+
+## D32 — A gap that can close and a gap that cannot are different kinds, and only one of them clears a check (2026-12-23)
+
+`curate export statin_response` refused for a day over SLCO1B1 `*48` and `*49`, named by 234 diplotype lines each and
+defined by no haplotype line. The module seat reached PharmVar through a headless browser and found why: `*48` is a
+full gene deletion and `*49` a partial one. A copy-number event has no base to list, so no site table can define
+them, and CPIC's own table agrees by its silence — of 47 alleles those two alone have no defining cell in any of 35
+site columns.
+
+So the gap is permanent, and that is a different fact from "we have not found the definition yet". The two read
+identically in a table and mean opposite things: one says stop looking, the other says look again. The mechanism
+holds the reason rather than only the fact, in `panel_additions/UNDEFINABLE.csv`, with a closed vocabulary of three
+reasons. `structural_variant` and `source_defines_none` are permanent and clear the failure; `source_unreachable`
+records what was tried and **does not clear it**, because a definition we could not reach is unknown and unknown is
+not a pass.
+
+A cleared gap is reported rather than silent: the check prints the allele, the number of pairs that name it and the
+reason, so an export says what it cannot match instead of shipping a quieter table than the panel's.
+
+**The alternative rejected:** drop the 468 diplotype lines that name the two alleles, which the curator proposed and
+which would have let the export run today. It fails because the omission would be ours and invisible — the panel
+would ship shorter than CPIC's with nothing saying why — and because a pair naming a deleted allele still has to
+tell the reader their result is undetermined rather than let silence read as a usual result.
+
+**Also rejected:** letting any declared reason clear the check, which would have made the file a way to silence a
+refusal rather than a way to record a fact.

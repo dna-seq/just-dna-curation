@@ -1211,6 +1211,53 @@ def check_heritability_table(folder: Path, module: str, vocab: Vocab, raw: dict)
     return out
 
 
+UNDEFINABLE = "UNDEFINABLE.csv"
+#: Why an allele a pair names can carry no definition. The first two are permanent and clear the failure; the
+#: third records what was tried and does **not**, because a definition we could not reach is unknown, and unknown
+#: is not a pass (CLAUDE.md §2). The distinction is the point of the file: "a deletion has no base to list" and
+#: "we have not found it yet" read identically in a table and mean opposite things (module seat, 654277109).
+UNDEFINABLE_PERMANENT = frozenset({"structural_variant", "source_defines_none"})
+UNDEFINABLE_REASONS = UNDEFINABLE_PERMANENT | {"source_unreachable"}
+UNDEFINABLE_EVIDENCE = ("detail", "source")
+
+
+def _declared_gaps(additions: Path, module: str) -> tuple[dict[tuple[str, str], str], list[Finding]]:
+    """`panel_additions/UNDEFINABLE.csv` read into (gene, allele) -> reason, with what it got wrong.
+
+    A declaration is a claim about a source, like any other row here, so it names the source and quotes what that
+    source says; one that does not is refused rather than believed."""
+    path = additions / UNDEFINABLE
+    if not path.is_file():
+        return {}, []
+    out: dict[tuple[str, str], str] = {}
+    findings: list[Finding] = []
+    with path.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            gene, allele = (r.get("gene") or "").strip(), (r.get("allele") or "").strip()
+            if not gene or not allele:
+                findings.append(Finding(Kind.MISSING, module, path, f"{gene} {allele}".strip() or path.name,
+                                        "a declared gap names its gene and its allele"))
+                continue
+            where, reason = f"{gene} {allele}", (r.get("reason") or "").strip()
+            if reason not in UNDEFINABLE_REASONS:
+                findings.append(Finding(Kind.VOCAB, module, path, where,
+                                        f"{reason!r} is no reason this check knows; it holds "
+                                        f"{', '.join(sorted(UNDEFINABLE_REASONS))}"))
+                continue
+            empty = [c for c in UNDEFINABLE_EVIDENCE if not (r.get(c) or "").strip()]
+            if empty:
+                findings.append(Finding(Kind.MISSING, module, path, where,
+                                        f"a declared gap states {' and '.join(empty)}: it is a claim about a "
+                                        "source, so it says which source and what that source says"))
+                continue
+            out[(gene, allele)] = reason
+            if reason not in UNDEFINABLE_PERMANENT:
+                findings.append(Finding(Kind.UNVERIFIED, module, path, where,
+                                        f"declared {reason}, which records what was tried and clears nothing: "
+                                        "the definition is still unknown"))
+    return out, findings
+
+
 def check_panel(folder: Path, module: str) -> list[Finding]:
     """A star-allele panel against itself, from the module's own files and no build (RM29).
 
@@ -1244,10 +1291,14 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
     # what we added to the panel ourselves: every added allele is named in SOURCES.md, because an authored
     # definition is a claim like any other (lead, 653324742)
     additions = folder / "panel_additions"
+    undefinable, gap_findings = _declared_gaps(additions, module)
+    findings.extend(gap_findings)
     if additions.is_dir():
         sources = (additions / "SOURCES.md")
         text = sources.read_text(encoding="utf-8") if sources.is_file() else None
         for path in sorted(additions.glob("*.csv")):
+            if path.name == UNDEFINABLE:  # a declared gap is the opposite of a definition, never read as one
+                continue
             for r in rows(path):
                 name = (r.get("haplotype_name") or r.get("allele") or "").strip()
                 gene = (r.get("gene") or "").strip()
@@ -1273,6 +1324,13 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
                 used[(gene, name)] += 1
     for gene, name in sorted(used):
         if name not in defined.get(gene, {}):
+            reason = undefinable.get((gene, name))
+            if reason in UNDEFINABLE_PERMANENT:
+                findings.append(Finding(Kind.COMPUTED, module, dip, f"{gene} {name} undefinable",
+                                        f"named by {used[(gene, name)]} line(s) of {dip.name} and declared "
+                                        f"undefinable ({reason}): no pair naming it is ever matched, and the "
+                                        f"reader is told the result is undetermined rather than usual"))
+                continue
             findings.append(Finding(Kind.RULE, module, dip, f"{gene} {name}",
                                     f"named by {used[(gene, name)]} line(s) of {dip.name} and defined by no line of "
                                     f"{hap.name}: a pair naming it can never be matched"))

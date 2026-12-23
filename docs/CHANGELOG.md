@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- **An allele no site table can ever define is declared, with its reason, instead of refusing the module forever.**
+  `panel_additions/UNDEFINABLE.csv` carries `gene`, `allele`, `reason`, `detail`, `source` and `checked`, and the
+  reason is one of three words. `structural_variant` and `source_defines_none` clear the undefined-allele failure
+  and are reported as information with the reason named; `source_unreachable` records what was tried and clears
+  nothing, because a definition we could not reach is unknown (D32). A declaration states its detail and its source
+  or it is refused, as any claim about a source is. The file lives in `panel_additions/` beside `SOURCES.md` and is
+  explicitly skipped when that folder is read for authored definitions — it has an `allele` column, so the adder
+  would otherwise have read a declared gap as a definition and satisfied the very rule it declares. A test pins
+  that. Unblocks statin_response, whose SLCO1B1 `*48` and `*49` are a full and a partial gene deletion.
+
 - **The toolchain's two halves are on one minor again, and the pin was never what runs.** The module-creator
   plugin requires the three libraries at `>=0.12.3,<0.13` both at our pinned tag and at its head, so the `<0.12`
   cap that CLAUDE.md §8 described is gone. Our own pin stays at 0.12.3 though 0.13.0 passes the whole suite

@@ -262,6 +262,27 @@ line agreeing.
 definition comes from, and `curate check rows` fails one it does not name: an authored definition is a claim like
 any other. The seed stays the panel as pulled, byte for byte, and everything we added is one directory of ours.
 
+**An allele no definition can ever reach** goes in `panel_additions/UNDEFINABLE.csv`, the mirror of the file above:
+`SOURCES.md` says where a definition we added came from, and this says why one can never be added. Its columns are
+`gene`, `allele`, `reason`, `detail`, `source` and `checked`, and `reason` is one of three words:
+
+| reason | what it means | does it clear the failure |
+|---|---|---|
+| `structural_variant` | a copy-number change, so there is no base to list at any site | yes, permanently |
+| `source_defines_none` | the authoritative panel publishes no defining sites, for a reason it states | yes, while that source stands |
+| `source_unreachable` | we could not get the definition | **no** |
+
+The third is the point of the vocabulary. A definition we could not reach is unknown, and unknown is not a pass, so
+the module still fails; the row exists to record what was tried and when, and the check reports it as `unverified`.
+The first two stop the failure and are reported as `computed`, with the reason named, so a cleared gap is visible
+rather than silent. A declaration states `detail` and `source` or it is refused: it is a claim about a source, so it
+says which source and what that source says.
+
+SLCO1B1 `*48` and `*49` are the worked example. PharmVar states that they are a full and a partial gene deletion, and
+a copy-number event has no base to list, so no site table could define them and no later curator should go looking.
+A pair naming one of them is never matched, which means the reader is told their result is undetermined for that
+pair rather than left to read silence as a usual result.
+
 A module seeded before it had panel tables grows its seed with `curate seed MODULE --add`, which copies in the spec
 tables the seed lacks and rewrites none of the tables it already holds; `curate seed` itself still refuses a seed that
 exists.

@@ -142,3 +142,79 @@ def test_the_placeable_line_prints_without_verbose(folder: Path, tmp_path: Path)
     wordy = CliRunner().invoke(app, ["check", "rows", MODULE, "--root", str(tmp_path), "-v"])
     assert "CYP2C19 placeable" in plain.output, plain.output
     assert plain.output.count("placeable") == wordy.output.count("placeable")  # said once either way
+
+
+# ---- panel_additions/UNDEFINABLE.csv: an allele no site list can ever define (D32)
+#
+# statin_response's SLCO1B1 *48 and *49 are a full and a partial gene deletion. A copy-number event has no base
+# to list, so no haplotype line can define them and no later curator will find one. That is a different fact from
+# "we have not got the definition yet", and the two read identically in a table (module seat, 654277109).
+
+UNDEFINABLE_HEADER = ["gene", "allele", "reason", "detail", "source", "checked"]
+
+
+def declare(folder: Path, allele: str, reason: str = "structural_variant", gene: str = "CYP2C19",
+            **over: str) -> dict[str, str]:
+    """One UNDEFINABLE.csv line for `allele`, every column filled unless a test empties one."""
+    line = {"gene": gene, "allele": allele, "reason": reason,
+            "detail": "PharmVar states this allele is a full gene deletion and points at the gene's "
+                      "structural variation page.",
+            "source": "https://www.pharmvar.org/gene/SLCO1B1", "checked": "2026-12-23"}
+    line.update(over)
+    (folder / "panel_additions").mkdir(exist_ok=True)
+    write(folder / "panel_additions" / "UNDEFINABLE.csv", UNDEFINABLE_HEADER, [line])
+    return line
+
+
+def undefine(folder: Path) -> str:
+    """Delete the last allele's definition, as a panel that never carried one would leave it."""
+    hap = folder / "seed" / "haplotypes.csv"
+    lines = rows(hap)
+    gone = lines[-1]["haplotype_name"]
+    write(hap, list(lines[0]), [r for r in lines if r["haplotype_name"] != gone])
+    return gone
+
+
+def test_an_allele_declared_undefinable_for_a_permanent_reason_stops_being_a_failure(folder: Path) -> None:
+    gone = undefine(folder)
+    assert f"CYP2C19 {gone}" in found(folder, Kind.RULE)  # refused before the declaration
+    declare(folder, gone)
+    assert found(folder, Kind.RULE) == {}
+
+
+def test_a_gap_we_could_not_reach_is_still_refused_because_unknown_is_not_a_pass(folder: Path) -> None:
+    """The one reason that records what was tried and does not clear the check (CLAUDE.md section 2)."""
+    gone = undefine(folder)
+    declare(folder, gone, reason="source_unreachable")
+    detail = found(folder, Kind.RULE)[f"CYP2C19 {gone}"]
+    assert "never be matched" in detail
+
+
+def test_a_declared_gap_is_reported_with_its_reason_rather_than_passing_silently(folder: Path) -> None:
+    gone = undefine(folder)
+    declare(folder, gone)
+    assert "structural_variant" in found(folder, Kind.COMPUTED)[f"CYP2C19 {gone} undefinable"]
+
+
+def test_a_reason_the_vocabulary_does_not_hold_is_refused(folder: Path) -> None:
+    gone = undefine(folder)
+    declare(folder, gone, reason="we_gave_up")
+    assert "we_gave_up" in found(folder, Kind.VOCAB)[f"CYP2C19 {gone}"]
+
+
+@pytest.mark.parametrize("column", ["detail", "source"])
+def test_a_declaration_without_its_evidence_is_refused(folder: Path, column: str) -> None:
+    """A declaration is a claim about a source, so it names the source and what it says."""
+    gone = undefine(folder)
+    declare(folder, gone, **{column: ""})
+    assert column in found(folder, Kind.MISSING)[f"CYP2C19 {gone}"]  # names the column, not SOURCES.md
+    assert f"CYP2C19 {gone}" in found(folder, Kind.RULE)  # and the allele is still undefined
+
+
+def test_the_declaration_file_is_never_read_as_an_added_definition(folder: Path) -> None:
+    """panel_additions/*.csv is globbed for authored definitions, and this file lives there with an `allele`
+    column, which the adder would read as a haplotype name and count as defined."""
+    gone = undefine(folder)
+    declare(folder, gone, reason="source_unreachable")  # a reason that must NOT clear the failure
+    assert f"CYP2C19 {gone}" in found(folder, Kind.RULE)  # not silently satisfied by being a line in that folder
+    assert f"CYP2C19 {gone}" not in found(folder, Kind.MISSING)  # nor demanded of SOURCES.md
