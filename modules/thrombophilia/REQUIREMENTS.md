@@ -54,6 +54,20 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
   to 0 (its corrections table). So a D row whose studies are null or contradict it is re-tiered with its weights
   set to 0 and `state: neutral`, the seed's weight named in the verdict; one whose studies support the weight is
   re-tiered upward instead.
+- **Only a tier S genotype is marked `risk`; every genotype of every other tier is `neutral`.** The rule lives
+  in `vocab.yaml` as `neutral_tiers: [A, B, C, D]` and `check rows` enforces it, so it cannot drift. It is
+  written here too because this is where someone looks for it: on 2026-12-24 Anton read 518 of 666 rows marked
+  neutral and asked whether that was a judgment or a default never set (654499897). It is a judgment. Measured
+  that day: all 74 rows that mark a genotype `risk` are tier S, every row below S marks all three neutral, and
+  among the 144 neutral rows carrying an odds ratio the median is 1.05 with 117 of them below 1.10, where
+  colouring a genotype would tell a reader more than the number supports.
+- **Three rows below S carry an odds ratio that reaches the S threshold** and stay neutral by that rule:
+  rs114102448 at 2.59, rs2519093 at 1.68, rs112106699 at 1.57. Each is genome-wide significant in one study
+  only, so it fails the second half of tier S rather than the first. Their headlines and their words give the
+  reader the number, so what is withheld is the mark and not the finding. Revisit if any of the three is seen
+  again in an independent sample: that makes it tier A, and whether tier A should stay neutral is then a real
+  question rather than this one.
+
 - **A row is dropped** when its effect allele cannot be established, the cited study does not support it, its
   direction did not replicate, or it is an LD proxy of a kept functional variant. A legacy row is re-tiered, not
   dropped, unless its studies contradict it.

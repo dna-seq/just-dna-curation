@@ -4,7 +4,7 @@ group: smaller_effect
 verdict: re-tiered
 verdict_reason: 'Heit 2011 Table 3 (pmid-21463476#q4): OR 1.68 per copy of the minor allele, printed A on the gene''s strand,
   the forward strand''s T (pmid-21463476#q3 shows the convention on factor V Leiden), P 8.08e-16 in 2,927 people. Genome-wide
-  significant, but in one candidate-gene study: tier B, down from the seed''s S (its effect is below 1.5 per copy). Carries
+  significant, but in one candidate-gene study: tier B, down from the seed''s S because tier S asks for an effect that matters on its own **and** robust support, and this rests on one candidate-gene study. (Corrected 2026-12-24: this clause read "its effect is below 1.5 per copy", which the row''s own 1.68 contradicts; the size was never the reason.). Carries
   the ABO signal with rs8176719 and Ghouse 2023''s lead rs635634.'
 tier:
   value: B
