@@ -2,6 +2,10 @@
 
 ## 23 December · Comparison layout and inbox recovery
 
+Follow-up at 11:25 CET. The watchdog treated the idle thread as unknown from at least 06:09 CET until the bosun prompted it. Secretary and tooling notified in 654273730. Verify idle delivery with a human mention. The seat stayed held.
+
+For the pair comparison ending 032316 I clicked all 20 tabs in Chromium at 360 and 1366 px. Each selected section contained visible text and Overview restored the heat map. No page overflow. Replied in 654273924. This covers navigation only. Nested controls, scores and backend remain unverified.
+
 The comparison request is complete when the topic contains the sketch and the builder has the selection, coverage and phone recommendations. Verified the attachment link in 654162672 and answered the builder in 654162798. This is a proposal only. The secretary has the link. Reported intermittent thread reads to tooling in 654162947. The watchdog recovered during activity. Delivery when idle remains unverified.
 
 Chromium first views fit at 360, 390, 1366, 1500 and 1920 px for both replacement Bones reports (654119208), both full production reports (654042198) and the December 23 pair comparison ending 030018. Only visible tables and document width checked. No clearance. Next check each tab and control plus the evidence and provenance for the queue below. Lite reports that both production manifests give the wrong rendering revision. Verify before relying on them. Use the replacement Bones digest beginning a619142dd60c only. For whole-genome calls inferred entirely from absence, apply Lite's revised rule in 654076228 and check that the missing coverage caveat is visible.
