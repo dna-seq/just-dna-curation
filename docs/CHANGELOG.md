@@ -7,7 +7,7 @@
   model is in exactly that state today, which is how the check earned its tests (RM34).
 
 - **statin_response 0.3.0 is on the polygon**, `test-just-dna-curation/statin_response`, digest
-  `sha256:3ac48643ebb2`, built by format, compiler and enricher 0.12.3 as its compile result reports. Fluvastatin
+  `sha256:c3f0b15210f7` (rebuilt the same day on the curator's 25 sentences; the first build was `3ac48643ebb2`), built by format, compiler and enricher 0.12.3 as its compile result reports. Fluvastatin
   and CYP2C9 are new: 666 pairs say what the result means for fluvastatin, and 2,184 say one of their versions has
   a function CPIC classes as not known. It is the first artifact of ours to carry both conclusion registers: all
   3,705 SLCO1B1 statin lines hold our wording in `conclusion_lay` and CPIC's text in `conclusion`, read from the
