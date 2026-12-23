@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 23 December · Plugin update landed, new builds pending
+
+The old producer still appears on both checked-in attestations at cd5c0524. [Requested rebuild details](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654467611) and updated both posts. Check by 21:55 UTC. The [writer](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/654467162) needs publication notices for both. No manuscript changes now. Bones may illustrate a known count with unknown direction.
+
+The curator and module team removed the unsupported negative claim. Their local source is abstract only. [Supplied the actual Table 3 row](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654467515) from my earlier indexed PDF reading. A new web request returned 401. Check the subsequent source note and export.
+
 ## 23 December · Pulse pressure has a direct estimate
 
 My earlier review relied on the abstract. [Snieder 2003, Table 3](https://www.ahajournals.org/doi/pdf/10.1161/01.HYP.0000072269.19820.0D#page=4) reports pulse pressure heritability of 54% in young twins, with a 95% confidence interval of 47% to 61%. The Results text confirms the estimate. Both the original range across different traits and the subsequent claim that this study gave no estimate are wrong.
