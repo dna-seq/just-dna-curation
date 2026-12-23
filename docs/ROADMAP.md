@@ -45,11 +45,43 @@ boxes; and in anyone not of European ancestry, where the published models were t
 people, far more variants than forty, and a phenotype that is measured rather than guessed — not the model class.
 Their reported accuracies go here as figures read from the papers, not quoted from memory.
 
+**The training data, surveyed 2026-12-23, and the headline is that we can start without anyone signing anything.**
+openSNP shut down and deleted its data on 2025-04-30, but its final dump survives on the Internet Archive under
+CC0: https://archive.org/details/opensnp_datadump.20250407. Counted in the phenotype tables on this machine rather
+than read off a page — **about 1,700 people with a genotype file and an eye-colour answer, about 1,000 with hair,
+about 740 with both, about 1,100 with skin or tanning.** Three consumer genotype files checked against the
+published 36-variant list carry rs12913832 directly, and 22 to 23 of the 36. The phenotype tables are preserved
+on this machine's large-file storage beside the other datasets, outside git since they are not ours to republish;
+the genotype files themselves are a 33 GB download, measured at about five hours through our proxy.
+
+**Two hazards in it, both measured.** The labels are free text the users typed: 52 distinct answers in the eye
+column, so classing them is curation and not parsing. And **29 rows answer the eye-colour question with the
+person's own rs12913832 genotype** — those teach the model the answer and are dropped, never parsed. The archive
+item was uploaded by a private individual rather than by openSNP, with no published checksum; it cross-checks
+against the 2017 staff-uploaded dump for structure and growth, which is corroboration and not proof.
+
+**The honest ceiling without a signature is about 1,700 mostly European people**, against roughly 9,500 for the
+system we are measuring against. That is a credible model and an honest validation, not a model that beats theirs
+on blue against brown. Two further free sets help: ENA PRJEB35224, 286 people with exome sequence over 53
+pigmentation genes and expert photograph-graded labels, which is the best label quality obtainable openly and the
+only open source covering MC1R properly; and a Kazakh set of 515 under CC BY, useful for the brown end.
+
+**What would change the project, and it is Anton's to decide** (asked 2026-12-23): the Estonian Biobank, about
+200,000 genotyped people, and **it records eye colour where UK Biobank does not** — UK Biobank carries hair, skin
+and tanning and has no eye-colour field at all. Per-person data fees are zero for a public EU institution; the cost
+is about €6,020 to apply plus €1,250 for their secure environment, and a signature. Separately and free: two dbGaP
+melanoma studies would add about 4,600 Europeans with eye, hair and skin, needing a permanent independent
+researcher plus an institutional signing official.
+
+**Not obtainable by anyone, so nobody should look:** CANDELA, with instrument-measured skin pigmentation and
+photograph-measured iris colour in 6,236 people, whose ethics approval forbids release in the authors' own words;
+the published system's own training sets; and the 23andMe arm of the largest eye-colour scan. Every eye-colour
+study in the GWAS Catalog is top-hits-only — there are no full summary statistics for eye colour anywhere, and no
+polygenic score for it in the PGS Catalog, while hair and skin have several under CC0.
+
 **The work, in order.**
-1. The training data, which is the whole difficulty: individuals with both genotypes and an observed colour, with
-   a licence that lets us use them and no signature we cannot give. A survey is running; it reports counts,
-   licences, ancestry composition and whether any source offers a quantitative pigmentation measure rather than
-   categories.
+1. The training data, above: pull the openSNP genotypes, curate the free-text labels into classes with the rule
+   written down, and drop the contaminated rows.
 2. The method as the papers describe it, read for what it does rather than for its numbers: which variants, which
    outcome classes, which link, how the classes were defined from photographs or self-report, and how accuracy was
    measured. None of that is secret; only the fitted parameters are.
