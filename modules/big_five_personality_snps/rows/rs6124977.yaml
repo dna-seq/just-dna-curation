@@ -5,8 +5,7 @@ trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
   The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005328, Turley 2018) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q7)
-  is cited for that provenance. The study's own table could not be reached (Turley 2018 Supplementary Tables: served by no
-  source (Europe PMC lists none, PMC 404), the main text names none of them), so its result, allele and direction are unverified:
+  is cited for that provenance. The study's own table was reached on 2026-12-23 from the publisher's file host (pmid-29292387#q18), so its result, allele and direction are unverified:
   tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair
   G/T is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
 previous_tier: none
@@ -50,7 +49,7 @@ flags:
 - token: source_table_missing:turley2018_supplement
 studies:
 - note: pmid-29292387
-  quote_absent: unchecked
+  quote: q18
   role: other
   trait: wellbeing
   population: Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
@@ -58,7 +57,14 @@ studies:
   - EUR
   stat_significance: unknown
   study_design: gwas
+  p_value: '3.7e-09'
+  p_value_num: 3.7e-09
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0138997
+  effect_measure: beta
+  effect_unit: >-
+    change in the standardised score per copy of the effect allele, as the study's table prints it
   statistical_test: >-
-    not read: Turley 2018 Supplementary Tables: served by no source (Europe PMC lists none, PMC 404), the main text names
-    none of them
-  curator: claude-opus-5-5
+    the single-trait meta-analysis for subjective well-being; Supplementary Table 9, panel C, the other letter being G
+  curator: claude-opus-5

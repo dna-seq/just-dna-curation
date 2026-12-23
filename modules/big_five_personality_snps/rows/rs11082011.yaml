@@ -186,16 +186,24 @@ studies:
     not individuals
   curator: claude-opus-5-5
 - note: pmid-29292387
-  quote_absent: unchecked
+  quote: q7
   role: other
   trait: neuroticism
   population: 168,105 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST005326 for ''Neuroticism (MTAG)'', P 3e-12, effect 0.0207,
-    allele C'
-  curator: claude-opus-5-5
+  p_value: '2.98538971322e-12'
+  p_value_num: 2.98538971322e-12
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0207431623232
+  effect_measure: beta
+  effect_unit: >-
+    change in the standardised score per copy of the effect allele, as the study's table prints it
+  statistical_test: >-
+    the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being T
+  curator: claude-opus-5
 - note: pmid-35898629
   quote_absent: unchecked
   role: other
