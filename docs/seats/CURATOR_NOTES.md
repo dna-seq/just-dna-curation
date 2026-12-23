@@ -145,9 +145,12 @@ are not a backlog**, and nobody should be sent to clear them. They are four kind
   carry a label the source states in words ("significant association ... was found") or an interval that
   excludes one (odds ratio 2.8, interval 1.2 to 6.4); both are honest readings of a paper that prints no
   probability.
-- **11 frozen panel sites with no reference base.** The pulled star-allele panels' `haplotypes.csv` carries
-  no `ref` column values, and the seed is frozen by D29, so the check cannot place those sites. Our own
-  additions in `panel_additions/` carry theirs.
+- **11 panel sites with no reference base.** The pulled star-allele panels' `haplotypes.csv` carries no
+  `ref` column values, and the frozen seed keeps the panel's words as pulled (D29), so the check cannot place
+  those sites. Our own additions in `panel_additions/` carry theirs. **Not nothing, and not the curator's**:
+  filling `ref` in the spec is RM29, urgent, owned by the module seat, because a whole genome with no
+  difference at a position reads as unknown rather than as the reference. The count here will move when that
+  lands, so do not read it as settled.
 - **5 quote_absent on Shen 2020**, the one paper no route serves.
 
 So the right reading of a rising unverified count is: look at what kind it is before calling it work. Only a
