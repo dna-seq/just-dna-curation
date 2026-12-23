@@ -1,5 +1,11 @@
 ## 2026-12-23
 
+- **A published prediction model is checked for the one thing that makes it a probability.** `curate check rows`
+  now reads `model_terms.csv` and `meta.csv`: it refuses a model no meta row declares, and refuses an outcome
+  class that carries coefficients and no intercept under any link but `identity`. Without the constant the model
+  gives relative contributions, and whoever evaluates it supplies the missing number themselves. The skin-colour
+  model is in exactly that state today, which is how the check earned its tests (RM34).
+
 - **statin_response 0.3.0 is on the polygon**, `test-just-dna-curation/statin_response`, digest
   `sha256:3ac48643ebb2`, built by format, compiler and enricher 0.12.3 as its compile result reports. Fluvastatin
   and CYP2C9 are new: 666 pairs say what the result means for fluvastatin, and 2,184 say one of their versions has

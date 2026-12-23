@@ -1211,6 +1211,63 @@ def check_heritability_table(folder: Path, module: str, vocab: Vocab, raw: dict)
     return out
 
 
+MODEL_TERMS, MODEL_META = "model_terms.csv", "meta.csv"
+INTERCEPT = "constant"  # just_dna_format.scoring: `covariate` holds `constant` for the intercept
+
+
+def check_models(folder: Path, module: str) -> list[Finding]:
+    """A published multi-SNP prediction model against the one thing that makes it a probability (RM34).
+
+    The format carries an IrisPlex-shaped model since 0.12: `meta.csv` declares the model and its `link`,
+    `model_terms.csv` holds one coefficient per variant per outcome class, and the intercept rides in the same
+    table as `covariate: constant`. A model whose link maps linear predictors to outcomes and whose terms carry no
+    intercept is not a model a consumer can evaluate — it gives relative contributions, and the consumer has to
+    invent the constant. That is not hypothetical: the skin model's development paper (Walsh 2017, open access)
+    prints 36 betas, states that an intercept was derived, and prints none, in the paper or in either supplement.
+    So we refuse it here rather than ship something whose probability is somebody's guess."""
+    terms_path, meta_path = _panel_table(folder, MODEL_TERMS), _panel_table(folder, MODEL_META)
+    if terms_path is None:
+        return []
+    findings: list[Finding] = []
+
+    def read(path: Path) -> list[dict[str, str]]:
+        with path.open(encoding="utf-8", newline="") as fh:
+            return list(csv.DictReader(fh))
+
+    declared: dict[str, set[str]] = defaultdict(set)  # model -> the links its meta rows give it
+    if meta_path is not None:
+        for r in read(meta_path):
+            name = (r.get("model") or "").strip()
+            if name:
+                declared[name].add((r.get("link") or "").strip())
+
+    intercepts: set[tuple[str, str]] = set()
+    classes: set[tuple[str, str]] = set()
+    for r in read(terms_path):
+        name, phenotype = (r.get("model") or "").strip(), (r.get("phenotype") or "").strip()
+        if not name:
+            continue
+        classes.add((name, phenotype))
+        if (r.get("covariate") or "").strip() == INTERCEPT:
+            intercepts.add((name, phenotype))
+    for name, phenotype in sorted(classes):
+        where = f"{name} {phenotype}".strip()
+        if name not in declared:
+            findings.append(Finding(Kind.RULE, module, terms_path, where,
+                                    f"{MODEL_TERMS} names the model {name!r} and no row of {MODEL_META} declares "
+                                    "it, so nothing says how its linear predictors become outcomes"))
+            continue
+        # only a link that maps predictors to probabilities needs the constant; `identity` is the model itself
+        if not {lnk for lnk in declared[name] if lnk and lnk != "identity"}:
+            continue
+        if (name, phenotype) not in intercepts:
+            findings.append(Finding(Kind.MISSING, module, terms_path, where,
+                                    f"the outcome class {phenotype!r} carries coefficients and no intercept "
+                                    f"(a row with covariate {INTERCEPT!r}): without it the model gives relative "
+                                    "contributions and no probability, and a consumer must invent the constant"))
+    return findings
+
+
 UNDEFINABLE = "UNDEFINABLE.csv"
 #: Why an allele a pair names can carry no definition. The first two are permanent and clear the failure; the
 #: third records what was tried and does **not**, because a definition we could not reach is unknown, and unknown
@@ -1272,10 +1329,10 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
 
     Also reported, as information: how many of each gene's alleles can be placed at all, how many pairs that reaches,
     and the alleles the panel defines and never pairs."""
+    findings: list[Finding] = check_models(folder, module)
     dip, hap = _panel_table(folder, "diplotypes.csv"), _panel_table(folder, "haplotypes.csv")
     if dip is None or hap is None:
-        return []
-    findings: list[Finding] = []
+        return findings
 
     def rows(path: Path) -> list[dict[str, str]]:
         with path.open(encoding="utf-8", newline="") as fh:

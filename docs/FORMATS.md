@@ -278,6 +278,18 @@ The first two stop the failure and are reported as `computed`, with the reason n
 rather than silent. A declaration states `detail` and `source` or it is refused: it is a claim about a source, so it
 says which source and what that source says.
 
+**A published multi-SNP prediction model** is carried by the format since 0.12 and checked here since RM34.
+`meta.csv` declares the model and its `link` (`identity` or `multinomial_logit`, and `versus` names the reference
+class of a multinomial equation); `model_terms.csv` holds one coefficient per variant per outcome class, with the
+intercept in the same table as `covariate: constant`.
+
+`curate check rows` refuses two things. A model named in `model_terms.csv` that no `meta.csv` row declares, because
+nothing then says how its linear predictors become outcomes. And **an outcome class that carries coefficients and
+no intercept**, under any link but `identity`: without the constant the model yields relative contributions rather
+than a probability, so a consumer evaluating it has to invent one. That is the state the skin-colour model is
+actually in — its development paper (Walsh 2017, open access) prints 36 betas, says an intercept was derived from
+1,423 people, and prints none, in the paper or in either supplement. A model is shipped whole or not at all.
+
 SLCO1B1 `*48` and `*49` are the worked example. PharmVar states that they are a full and a partial gene deletion, and
 a copy-number event has no base to list, so no site table could define them and no later curator should go looking.
 A pair naming one of them is never matched, which means the reader is told their result is undetermined for that

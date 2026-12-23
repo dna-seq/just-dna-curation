@@ -218,3 +218,70 @@ def test_the_declaration_file_is_never_read_as_an_added_definition(folder: Path)
     declare(folder, gone, reason="source_unreachable")  # a reason that must NOT clear the failure
     assert f"CYP2C19 {gone}" in found(folder, Kind.RULE)  # not silently satisfied by being a line in that folder
     assert f"CYP2C19 {gone}" not in found(folder, Kind.MISSING)  # nor demanded of SOURCES.md
+
+
+# ---- model_terms.csv: a published multi-SNP model, and the intercept that makes it a probability (RM34)
+#
+# The format carries IrisPlex-shaped models since 0.12: meta.csv declares the model and its link, model_terms.csv
+# holds one coefficient per variant per outcome class, and the intercept rides as `covariate: constant`. Without
+# the intercept a multinomial_logit model yields relative contributions and no probability, so a consumer that
+# evaluates it has to invent the constant. The skin model is in exactly that state: its development paper prints
+# 36 betas and no intercept anywhere.
+
+META_HEADER = ["model", "link", "phenotype", "versus", "members"]
+TERM_HEADER = ["model", "phenotype", "rsid", "effect_allele", "covariate", "coefficient"]
+
+
+def model_files(folder: Path, terms: list[dict[str, str]], meta: list[dict[str, str]] | None = None) -> None:
+    spec = folder / "spec"
+    spec.mkdir(exist_ok=True)
+    write(spec / "model_terms.csv", TERM_HEADER, terms)
+    if meta is None:
+        meta = [{"model": "irisplex", "link": "multinomial_logit", "phenotype": "blue", "versus": "brown",
+                 "members": "model_terms"}]
+    write(spec / "meta.csv", META_HEADER, meta)
+
+
+def term(phenotype: str, rsid: str = "rs12913832", covariate: str = "", coefficient: str = "1.2",
+         model: str = "irisplex") -> dict[str, str]:
+    return {"model": model, "phenotype": phenotype, "rsid": rsid,
+            "effect_allele": "G" if not covariate else "", "covariate": covariate, "coefficient": coefficient}
+
+
+def test_a_model_whose_outcome_class_has_no_intercept_is_refused(folder: Path) -> None:
+    """Without it the model gives relative contributions, and a consumer must invent the constant."""
+    model_files(folder, [term("blue"), term("blue", "rs1800407")])
+    assert "intercept" in found(folder, Kind.MISSING)["irisplex blue"]
+
+
+def test_a_model_with_an_intercept_for_every_class_passes(folder: Path) -> None:
+    model_files(folder, [term("blue"), term("blue", "", "constant", "3.94")])
+    assert found(folder, Kind.MISSING) == {} and found(folder, Kind.RULE) == {}
+
+
+def test_one_class_with_an_intercept_does_not_cover_another_without_one(folder: Path) -> None:
+    model_files(folder,
+                [term("blue"), term("blue", "", "constant", "3.94"), term("intermediate")],
+                meta=[{"model": "irisplex", "link": "multinomial_logit", "phenotype": "blue", "versus": "brown",
+                       "members": "model_terms"},
+                      {"model": "irisplex", "link": "multinomial_logit", "phenotype": "intermediate",
+                       "versus": "brown", "members": "model_terms"}])
+    assert "irisplex intermediate" in found(folder, Kind.MISSING)
+    assert "irisplex blue" not in found(folder, Kind.MISSING)
+
+
+def test_a_term_naming_a_model_no_meta_row_declares_is_refused(folder: Path) -> None:
+    model_files(folder, [term("blue", model="hirisplex"), term("blue", "", "constant", model="hirisplex")])
+    assert "hirisplex" in found(folder, Kind.RULE)["hirisplex blue"]
+
+
+def test_an_identity_model_needs_no_intercept(folder: Path) -> None:
+    """Only a link that maps linear predictors to probabilities needs the constant."""
+    model_files(folder, [term("", "rs12913832")],
+                meta=[{"model": "irisplex", "link": "identity", "phenotype": "", "versus": "",
+                       "members": "model_terms"}])
+    assert found(folder, Kind.MISSING) == {}
+
+
+def test_a_module_with_no_model_tables_is_not_checked(folder: Path) -> None:
+    assert found(folder, Kind.MISSING) == {} and found(folder, Kind.RULE) == {}
