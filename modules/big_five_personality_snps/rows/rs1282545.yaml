@@ -73,12 +73,17 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-30595370
-  quote_absent: unchecked
+  quote: q3
   role: other
   trait: neuroticism
-  population: approximately 372,000 European ancestry individuals (UK Biobank), as the seed records it
+  population: Kichaev 2019 genome-wide scan of neuroticism in the UK Biobank, people of European ancestry
   ancestry:
   - EUR
+  p_value: '1.1e-12'
+  p_value_num: 1.1e-12
+  stat_significance: significant
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 1e-12, allele not given'
-  curator: claude-opus-5-5
+  statistical_test: 'the ordinary (unweighted) scan, Supplementary Data 2, sheet 459K_all; the variant is found
+    by both that scan and the functionally weighted one; no effect allele and no effect size are printed there
+    or in the GWAS Catalog record, so the direction is not known'
+  curator: claude-opus-5
