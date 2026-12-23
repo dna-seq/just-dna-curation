@@ -11,8 +11,10 @@ curator's, read 2026-12-20.
 
 - **Event:** deletion of the single A at chromosome 10, position 94,949,283 on GRCh38.
 - **Written as:** an ordinary deletion record at 94,949,282, `ref` `AA` and `allele` `A`: the anchor base
-  followed by the deleted one, which is what a variant caller writes. A symbolic allele follows VCF's convention: the record sits on the padding base before the event and
-  the length gives the span (the lead, 653328462, reading just-dna-format's grammar against VCF 4.4).
+  followed by the deleted one, which is what a variant caller writes. It was first written as the symbolic
+  `<DEL:1>`, on the lead's reading of VCF 4.4 in 653328462, where a symbolic record sits on the padding base and
+  the length gives the span. That reading of the grammar still holds and we abandoned it anyway, because a
+  symbolic record cannot be matched from an ordinary genome file: see the last section of this document.
 - **Source:** CPIC's own CYP2C9 allele definition table, the authority the statin guideline cites
   (`CYP2C9_allele_definition_table.xlsx`, cached under the curation cache at `manual/cpic-alleles/`).
   It gives the legacy name 10601delA, the protein consequence p.K273fs, rs9332131, and the position as
@@ -36,9 +38,10 @@ curator's, read 2026-12-20.
 ## Why the record sits one base before the deleted sequence
 
 CPIC writes both as `g.<start>del`, so the *deleted sequence* starts where the `*1` line sits — but the
-*record* does not. just-dna-format takes its symbolic-allele grammar from VCF 4.4 by reference, and in VCF a
-symbolic record sits on the padding base before the event, with the span given by the length. So the anchor is
-one base earlier than the deletion, and `ref` is the base at the anchor.
+*record* does not. A deletion record, symbolic or literal, sits on the padding base before the event: the
+symbolic form gives the span as a length, and the literal form, which is what these two lines now carry, spells
+the anchor base and the deleted bases into `ref` and the anchor base alone into `allele`. Either way the anchor
+is one base earlier than the deletion, which is the part that has not changed.
 
 This was decided the other way first, on the argument that keeping the `*1` position keeps the key: the curator
 confirmed that reading on 2026-12-20 and it was wrong. A shared key is tidiness; a wrong base is a wrong claim.
