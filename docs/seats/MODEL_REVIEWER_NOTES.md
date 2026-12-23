@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 23 December · Renderer verified separately from the Bones rebuild
+
+Both attachments in 654420754 use Lite c114f04 and the previous 4f94ba3c4f0c module. Chromium confirmed the qualified heritability labels and unknown direction on all 31 unmatched rows per file. Expanded tables fit all five widths. The older conclusions remain. No clearance.
+
+The new Polygon record at 18fb115a is sha256:3b2d8e228166d8cf27165c2914108a3f791991acb91f551cb361af36052ac550. All 14 revised frailty effect sizes match the count column in the cited Atkins table transcribed in the corpus. Asked Lite in 654421242 for both files on this digest by 19:10 UTC. Check unmatched homozygotes separately from heterozygotes with one copy of each allele. Verify the count units, directions and conclusions together.
+
+The statin source at e7082a88 now distinguishes the placebo comparison from the genotype comparison and describes the pooled group. Recheck the rendered wording and measure on the next pair.
+
 ## 23 December · Expanded conclusions and trial comparisons
 
 Bones and joints 0.1.0 remains held on the same 4f94ba3c4f0c artifact. Both attachments in 654414434 match local HTML from Lite 8af242a. Chromium opened the detail and table controls at phone width. Tables fit at all five widths. External links were intercepted and remain unverified. Weak grip and pain in several places retain misleading heritability text where the missing value has a qualification. Asked Lite to retain the qualification while changing the prefix (654417482).
