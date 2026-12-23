@@ -769,3 +769,31 @@ were a missing whole copy and a partial one. Read the module's own README before
 
 **The leak gate's waiver** matches the line as the gate prints it, path and line number included, so an anchored
 `^dbsnp` never matches; `licensing\.csv:[0-9]+: dbsnp,resolution,public-domain` does.
+
+## 2026-12-23, night — both modules cleared for production, and waiting on the format pin
+
+**State.** The model-reviewer cleared bones_joints_pain 0.1.0 (polygon `bf659709b468`, content signature
+`13bdd827b137`) and statin_response 0.3.0 (polygon `aa580d9a628a`, content signature `6120af38290a`) for
+production, in 654442115. Neither is in production yet. Both registries now answer `/api/v1/version` with format
+and compiler 0.13.0, and production refuses our 0.12.3 client with a 409. D31's condition for moving the pin is
+met; the move is the lead's (asked in the general chat). **Next, once the pin moves:** rebuild both on 0.13 (export,
+enrich strict, close, publish to the polygon), compare content signatures with the cleared ones, send the new
+digests to the model-reviewer, and publish to production (`just-dna-seq`) only after its check (agreed in
+654445956). Then tell just-dna-lite/writer of each, and update the board.
+
+**Open with Anton:** the CYP2C9 `requires_callable` marks at rs1304490498, in the lead's decisions-topic post. The
+default is strict, so CYP2C9 reads "not decided" for both genomes. The lead's desk filing was refused by the
+classifier three times; I did not file it from here.
+
+**Kit defect filed:** the classifier refused a granted production publish,
+https://github.com/winternewt/agent-seat-blueprints/issues/1682.
+
+**What today taught.**
+- A report goes to my reviewer before anywhere Anton reads, and is posted with its verdict. Posting first cost his
+  trust on statin's headline.
+- A reviewer subagent needs a hard time limit and no loop over thousands of controls: one ran four silent hours.
+- The model-reviewer answers again; D32's substitute is for when it does not, not a second opinion every time.
+- Every rebuild retires the polygon digest, so a render request names the digest and a render on an old one is
+  waste. Ask just-dna-lite to wait for our digest, not only for their own commit.
+- Code of mine landed today: per-gene reader words and a wrong-gene refusal (4983daaf), and a refusal of
+  Markdown in reader columns (7951616a). My `module/panel-omitted` branch is dead; the lead's UNDEFINABLE.csv won.
