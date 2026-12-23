@@ -14,7 +14,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 6 | gut_liver_teeth | curator | 0.3.3 in production (just-dna-seq, 19 Dec: bilirubin, tooth decay, liver iron); every first-release trait and both deferred ones written (liver iron 18 Dec, 3 rows, Wilman 2019); the research queue remains, recorded and not released |
 | 7 | bones_joints_pain | curator | started 20 Dec (requirements drafted 2026-12-13, Anton reads after, defaults in force); scout deepening its queue for the twelve traits, then rows; new, no published version; spec: no table yet |
 | 8 | heart_vessels | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
-| 9 | brain_ageing | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
+| 9 | brain_ageing | curator | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 10 | mood_mind_habits | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
