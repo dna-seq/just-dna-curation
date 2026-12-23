@@ -502,3 +502,20 @@ def test_star_alleles_in_the_readers_words_are_not_read_as_markdown(tree: Path) 
     }
     p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
     assert not [w for _, w, _ in failing(tree) if w == f"phenotypes.{name}.conclusion"]
+
+
+def test_markdown_in_a_rows_readers_words_is_refused(tree: Path) -> None:
+    """The export's own guard: text a row writes into a reader column, which the vocabulary check never reads."""
+    mutate(tree, lambda d: d["contexts"][0].update(phenotype="**Clopidogrel switched on less than usual**"))
+    with pytest.raises(Refused, match=r"diplotypes.csv conclusion_concise: 1 line\(s\) carry Markdown"):
+        export_module(tree, MODULE)
+
+
+@pytest.mark.parametrize("text,marked", [
+    ("**bold**", True), ("a `code` word", True), ("see [the paper](https://x.org)", True), ("_a_ and __b__", True),
+    ("an *emphasised* word", True), ("2 × 3 = 6, and *1/*2 is a pair", False), ("plain words, 1.2× odds", False),
+])
+def test_what_counts_as_markdown(text: str, marked: bool) -> None:
+    from just_dna_curation.export import markdown_in_reader_text
+    got = markdown_in_reader_text(f"rsid,conclusion\nrs1,\"{text}\"\n", "variants.csv")
+    assert bool(got) is marked, got

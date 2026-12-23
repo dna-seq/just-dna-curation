@@ -798,6 +798,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         errors = _validate(out.variants, out.studies, build)
         if errors:
             raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+        marked = markdown_in_reader_text(out.variants, "variants.csv")
+        if marked:
+            raise Refused(marked)
     else:
         out.variants = out.studies = None
     if has_diplotypes:
@@ -810,6 +813,9 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
         errors = _validate_table(out.diplotypes, "diplotypes.csv", DiplotypeRow, build)
         if errors:
             raise Refused([f"just-dna-format 0.11 refuses {e}" for e in errors])
+        marked = markdown_in_reader_text(out.diplotypes, "diplotypes.csv")
+        if marked:
+            raise Refused(marked)
         for t in PANEL_TABLES[1:]:
             if (folder / "seed" / t).is_file():
                 raw_t = (folder / "seed" / t).read_bytes()
@@ -969,6 +975,27 @@ def release_drugs(folder: Path) -> list[str] | None:
         return None
     rd = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("release_drugs")
     return None if rd is None else sorted({str(x).strip().lower() for x in rd})
+
+
+READER_COLUMNS = ("phenotype", "conclusion", "conclusion_lay", "conclusion_concise")
+# A report prints these cells as plain text, so Markdown in one reaches a reader as literal marks: "**The study's
+# result cannot be lined up**" stood in 62 bones lines and 3 statin lines on 2026-12-23 until a review saw it.
+MARKDOWN = re.compile(r"\*\*|__|(?<![\w*])\*(?=\S)[^*\n]+(?<=\S)\*(?![\w*])|`|^#{1,6} |\[[^\]]+\]\([^)]+\)", re.M)
+
+
+def markdown_in_reader_text(text: str, table: str) -> list[str]:
+    """Each column a reader meets that carries Markdown marks, once per column with a count and one example."""
+    rows = list(csv.DictReader(io.StringIO(text)))
+    out = []
+    for col in READER_COLUMNS:
+        hit = [r for r in rows if col in r and MARKDOWN.search(r[col] or "")]
+        if hit:
+            first = hit[0]
+            where = first.get("rsid") or " ".join(first.get(c, "") for c in ("gene", "haplotype_a", "haplotype_b"))
+            mark = MARKDOWN.search(first[col]).group(0)
+            out.append(f"{table} {col}: {len(hit)} line(s) carry Markdown, which a report prints literally "
+                       f"(first: {where.strip()}, {mark!r})")
+    return out
 
 
 def released_lines(header: list[str], seed: list[list[str]], drows: dict[str, tuple[Path, dict]], release: list[str],

@@ -1,5 +1,17 @@
 ## 2026-12-23
 
+- **`curate export` refuses Markdown in a column a reader meets.** A report prints `phenotype`, `conclusion`,
+  `conclusion_lay` and `conclusion_concise` as plain text, so "**The study's result cannot be lined up**" reached
+  both genomes' reports with its asterisks showing, in 62 bones and joints lines and 3 statin_response lines; the
+  curator found 84 such conclusions across three modules and removed them in ff3b96d0. The export now names each
+  marked column once, with its count and first row, and writes nothing. Bold, code marks, links, headings and
+  single-star emphasis count; a star allele such as `*1/*2` and a multiplication sign do not. Fields only a curator
+  reads are untouched. It complements the vocabulary check in `curate check rows` (903693d8): that one reads
+  `vocab.yaml`'s reader words, this one reads every reader column as exported, so text a row writes is covered
+  too. The end-to-end test puts the marks in a row and was watched failing with the guard switched off.
+
+## 2026-12-23
+
 - **`curate check rows` refuses Markdown in the words a reader meets.** 84 conclusions across three modules
   shipped `**like this**` and the report printed the asterisks; the rows are fixed, and now the check is what
   stops the next one. **Paired markers only, and never a lone asterisk** — a star allele is `*25` and a pair is
