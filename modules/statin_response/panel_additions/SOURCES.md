@@ -235,3 +235,31 @@ function unknown.
 **What a reader must be told.** False does not make absence safe. A position missing from a file is also what a
 stretch that was never sequenced looks like. The report says which it is assuming, in these words: your file
 lists no difference here, so we read this as the ordinary result.
+
+## CYP2C9 callability: a value of ours that the freeze made look like the panel's (2026-12-23)
+
+**What was wrong.** From 20 December to tonight, all 184 CYP2C9 haplotype lines in `seed/haplotypes.csv` carried
+`requires_callable: True`, the claim that a position must be proven callable before an absent call may be read as
+the reference base. That claim locked 92 of the gene's 93 alleles: the module placed one.
+
+**Where it came from, and it was not CPIC.** The pull that brought this module in, commit `7627050e`, carries the
+column **empty on all 302 lines**, CYP2C9 included. The True arrives in `0a6b765f`, where a seat of ours restored
+CYP2C9's tables and froze them into the seed. Its changelog line states the True as a fact and names no source
+for it. Nobody downstream could tell that claim from the panel's own, because the freeze gave it the panel's
+authority.
+
+**What was done, under D29.** The seed's CYP2C9 lines are restored to exactly what `7627050e` shipped, verified
+by comparing the whole file against that commit: it is now identical to the pull, byte for byte. The claim then
+goes back where our claims belong, in `fills/haplotypes.csv`:
+
+- **False at the 87 single-base sites**, because CPIC's own CYP2C9 allele definition table carries the same
+  caveat as its SLCO1B1 one: a "wild-type" call rests on a test that interrogates only the known sites of
+  functional variation, and an undiscovered site may make a non-functional allele look wild-type. That is the
+  star-allele system reading an uninterrogated position as reference.
+- **True at 94942213**, the one site carrying a ten-base value and the contested `*25` site. Absence of a call
+  and absence of a deletion are not the same question, which is what the flag exists to say.
+- The two deletion anchors in `panel_additions/haplotypes.csv` keep their own True and are untouched.
+
+**The rule this followed.** Each value is False because CPIC's caveat holds at that position, never because it
+unlocks an allele. Where the caveat and the gain ever point different ways, the caveat wins and the allele stays
+locked.

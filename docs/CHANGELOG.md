@@ -1,5 +1,14 @@
 ## 2026-12-23
 
+- CYP2C9's callability claim is given back its true author, under D29. From 20 December all 184 of its haplotype
+  lines carried `requires_callable: True` in the frozen seed, which locked 92 of the gene's 93 alleles. The pull
+  that brought the module in carries that column empty on all 302 lines: the True was written by a seat of ours,
+  stated as a fact and never sourced, and the freeze then lent it the panel's authority. The seed is restored to
+  the pull byte for byte, and the claim moves to `panel_additions/fills/`: False at the 87 single-base sites,
+  because CPIC's own caveat reads an uninterrogated position as reference, and True at 94942213, the ten-base
+  `*25` site, where absence of a call and absence of a deletion are different questions. The gene's placeable
+  count cannot move until `curate export` runs again, which SLCO1B1 `*48` and `*49` still block.
+
 - D29: a frozen seed protects the panel's words, not ours. The module seat traced CYP2C9's `requires_callable:
   True` to our own history: the pull carried the column empty on all 302 lines, and a seat of ours wrote the True
   three days ago with no source named, while CPIC's table says the opposite. That unsourced claim locks 92 of the
