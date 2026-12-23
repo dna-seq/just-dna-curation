@@ -149,9 +149,15 @@ a person is asked.
   `ars.els-cdn.com/content/image/1-s2.0-<id>-mmc<N>.<ext>` serves each supplement. Probe both `pdf` and `xlsx`
   per index; a wrong extension answers 404 and a wrong index answers 404 too.
 
-**Two that stay shut.** Wiley's `onlinelibrary.wiley.com` answers a Cloudflare check to a headless browser,
-not only to curl, and no repository copy of that article opens. Europe PMC's `supplementaryFiles` answers 500
-for PMC4884152 on every attempt, four tonight over an hour, so for that article it is not load but a fault.
+**One that stays shut.** Wiley's `onlinelibrary.wiley.com` answers a Cloudflare check to a headless browser,
+not only to curl, and no repository copy of that article opens.
+
+**Europe PMC rate-limits with a 200.** Its `supplementaryFiles` answered 500 twice and 200 twice for one
+article over an hour, and each 200 carried 275 bytes that were not a zip:
+`<errMsg>Failed: HTTP error code: 429</errMsg>` inside an XML error body. A script that trusts the status
+code stores that as a supplement, and `file` calls a truncated real download a zip, so neither check is
+enough. Read the first two bytes for `PK`, run `unzip -t`, and when the body is XML read its `errMsg`. The
+cure is a long backoff, twenty-five minutes or more, not a retry loop.
 
 **A PDF whose minus signs are gone.** `pdftotext -layout` reads an old publisher PDF far more cleanly than
 pdfplumber, but it silently drops a glyph it cannot map, and a minus sign is exactly such a glyph: an effect
