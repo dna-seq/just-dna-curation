@@ -1,5 +1,17 @@
 ## 2026-12-23
 
+- **statin_response 0.3.0 is on the polygon**, `test-just-dna-curation/statin_response`, digest
+  `sha256:3ac48643ebb2`, built by format, compiler and enricher 0.12.3 as its compile result reports. Fluvastatin
+  and CYP2C9 are new: 666 pairs say what the result means for fluvastatin, and 2,184 say one of their versions has
+  a function CPIC classes as not known. It is the first artifact of ours to carry both conclusion registers: all
+  3,705 SLCO1B1 statin lines hold our wording in `conclusion_lay` and CPIC's text in `conclusion`, read from the
+  compiled parquet rather than from the table we wrote. The 666 CYP2C9 fluvastatin lines carry one register only,
+  the curator's reader wording, which names the guideline's dose limit where the SLCO1B1 wording withholds it; that
+  difference is put to the curator and the lead rather than settled here. `*48` and `*49` stay in the tables, declared
+  undefinable (D32, the lead's mechanism), and the compiler still warns that nothing can match them, which is true.
+
+## 2026-12-23
+
 - **An allele no site table can ever define is declared, with its reason, instead of refusing the module forever.**
   `panel_additions/UNDEFINABLE.csv` carries `gene`, `allele`, `reason`, `detail`, `source` and `checked`, and the
   reason is one of three words. `structural_variant` and `source_defines_none` clear the undefined-allele failure

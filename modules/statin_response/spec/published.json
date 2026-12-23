@@ -37,5 +37,17 @@
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-19T02:44:54+00:00",
     "source_commit": "ab656fc6"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/statin_response@0.3.0",
+    "namespace": "test-just-dna-curation",
+    "name": "statin_response",
+    "version": "0.3.0",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:3ac48643ebb2b708360619beb9d1b865cf0a7fa81750fccfbef6e9526b9237df",
+    "content_signature": "sha256:35e3255489424f78f1cbc1a17c63d3512abbeab011121664a38ff94e5111e551",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-23T11:03:29+00:00"
   }
 ]

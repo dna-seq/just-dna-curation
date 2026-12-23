@@ -1,0 +1,5 @@
+category,kind,low,high,status,groups,pmid,note
+Fluvastatin: how quickly your body clears it,,,,unknown,cyp2c9_fluvastatin,,"a share for a population does not apply here. This section reads the two gene versions you carry, one from each parent, and says what they do; it does not compare people with each other, which is what a heritability figure measures"
+"LDL lowering on a statin, research findings",twin_or_family,0.117,0.117,found,statin_ldl,30354326,"first-degree relatives who both took a statin; uncertain (standard error 0.086, not significant)"
+Muscle symptoms on a statin,,,,unknown,statin_muscle,,"nobody has measured how much of muscle aching on a statin is inherited. The trials large enough to do it did not include twins or families, and the one gene version this section reports was found by comparing people who ached with people who did not, which says nothing about the share for a population"
+Statin blood levels,,,,unknown,statin_exposure,,"nobody has measured how much of the statin level in the blood is inherited. The studies that measured those levels dosed unrelated volunteers, which cannot separate what is inherited from what is not"

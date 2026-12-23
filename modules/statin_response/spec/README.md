@@ -1,4 +1,4 @@
-# Statin response genetics (version 0.2.1)
+# Statin response genetics (version 0.3.0)
 
 How inherited differences change what a statin does: how much of the drug reaches the blood, how likely muscle symptoms
 are, and how far LDL cholesterol falls.
@@ -16,6 +16,10 @@ Each entry says what the section is, where its evidence comes from, and the main
   simvastatin dose, and later studies on today's doses find much smaller ones.
 - **Statin blood levels:** how much rosuvastatin reaches the blood, read from ABCG2 rs2231142, which the CPIC guideline
   uses for rosuvastatin only. A higher level raises the chance of side effects.
+- **Fluvastatin: how quickly your body clears it:** fluvastatin leaves the body mostly through one enzyme, made by the
+  gene CYP2C9. This section reads the two versions of that gene you carry and says whether fluvastatin is cleared at the
+  usual rate, more slowly or much more slowly, as the same guideline group (CPIC) classes them. Slower clearing leaves
+  more of the drug in the blood. It speaks for fluvastatin only, and a second gene, SLCO1B1, also changes the level.
 - **LDL lowering on a statin, research findings:** how far LDL cholesterol fell on a statin in research studies, for APOE
   (two spots), LPA, PCSK9 and KIF6. No guideline uses any of them, and for KIF6 large trials found no clear difference in
   benefit.
@@ -59,7 +63,9 @@ N: well tested, no clear difference.
 
 Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 118 haplotype definitions, 47
 allele functions and 4,446 diplotypes with CPIC's function phenotype and, for simvastatin, atorvastatin, pravastatin,
-pitavastatin and lovastatin, what each result means for that statin. The site rows for rs4149056 and rs59502379 speak only for their one site and
+pitavastatin and lovastatin, what each result means for that statin. It also carries CPIC's CYP2C9 tables: 93 gene
+versions, their function, 2,850 pairs with CPIC's function label, and for 666 of those pairs what the result means for
+fluvastatin. The site rows for rs4149056 and rs59502379 speak only for their one site and
 defer to the full SLCO1B1 result where the genome file gives one.
 
 - **APOE:** each of the two rows counts only the letter at its own site. One site cannot tell the APOE type (e2, e3, e4);
@@ -67,6 +73,18 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.0
+
+- **Fluvastatin and CYP2C9 are new.** 666 pairs of CYP2C9 versions now say what the result means for fluvastatin. The
+  other 2,184 CYP2C9 pairs include a version whose function CPIC itself classes as not known, so they say that and
+  give no fluvastatin reading.
+- **Each SLCO1B1 result for a statin now shows two texts.** The first is ours, in plain words: what the result means for
+  blood levels and muscle risk. Under "more details" is the guideline's own text for prescribers, exactly as CPIC
+  published it, which includes dose limits. Version 0.2.1 replaced the guideline's text with ours; this version keeps
+  both, and says which is which.
+- **Lines that name no statin** (the gene's function alone) now open with a plain sentence instead of a technical label.
+- Two versions of SLCO1B1 are losses of the gene itself, and this module says plainly that it cannot see them (below).
 
 ## What changed in 0.2.1
 
@@ -86,7 +104,8 @@ The first version curated in just-dna-curation, from test-sheep/test_statin_resp
 ## What this module cannot say
 
 - **Two-gene recommendations:** CPIC bases rosuvastatin advice on SLCO1B1 and ABCG2 together, and fluvastatin advice on
-  CYP2C9 and SLCO1B1 together. No table here is keyed on two genes, so neither is stated; read the CPIC guideline.
+  CYP2C9 and SLCO1B1 together. No table here is keyed on two genes, so the combined advice is not stated: the
+  fluvastatin section speaks for CYP2C9 alone and says so. For the combined advice, read the CPIC guideline.
 - **ABCG2 star alleles:** CPIC names this gene's alleles in a form the haplotype tables refuse, so ABCG2 is stated in its
   variant rows instead.
 - 368 of the 741 SLCO1B1 diplotype pairs are labelled `Indeterminate` by CPIC itself and are kept as published.
@@ -98,8 +117,11 @@ The first version curated in just-dna-curation, from test-sheep/test_statin_resp
   versions CPIC names, `*48` and `*49`, are exactly that kind of missing copy — one whole, one partial — and CPIC
   publishes no letters for either, so nothing here can recognise them. Answering that question needs a laboratory test
   that counts how many copies of the gene are present, which a doctor or pharmacist can order; this module cannot.
-- **Two versions this module's own tables never define.** `*48` and `*49` appear in 75 of the 741 SLCO1B1 pairs, which
-  no result can therefore match. Those pairs are kept rather than deleted, so the gap is visible rather than silent.
+- **Two versions of SLCO1B1 this module cannot see.** This test reads single letters of DNA. Two versions of the
+  SLCO1B1 gene are not letter changes at all: one is the loss of the whole gene, the other the loss of part of it. The
+  test cannot see either. If you carry one, your result for this gene is undetermined rather than normal, and what you
+  read here about it may be more reassuring than your genes warrant. CPIC lists 75 of its 741 SLCO1B1 pairs with one of
+  these two versions; they stay in the module's tables, and no result here can match them.
 
 ## What the bundle got wrong (for anyone checking the module's work)
 
