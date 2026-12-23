@@ -36,6 +36,9 @@ Working state of the scout seat.
   the full associations (release 2026-12-08, downloaded 2026-12-22); rank a trait's studies by cases. It lags new papers
   (Strom 2026 missing), so it backs the PubMed search, never replaces it. Refresh it from
   https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/ when a new release is out.
+- **Say when a module's rows came from catalogue records rather than read papers** (the curator, 654207328,
+  2026-12-23): such rows look curated and are not; two of personality's surprises were records naming the wrong
+  analysis or no trait. A queue entry for such a module says so.
 - **RM14 sweeps are standing work, not waiting work** (Anton, 2026-12-22: "why I do not see you scouting for the new
   papers for our modules?"): when nothing is asked, sweep a module. Read the whole inbox at each wake, not only the
   lines the prompt shows: a direct ask from the lead sat 9 hours unseen behind 300 notices.
