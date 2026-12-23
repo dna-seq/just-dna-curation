@@ -258,3 +258,20 @@ we follow.
 **What generalises.** Before writing our own words into a source's field, look for the register the format keeps
 for them. A format that offers one and finds it empty is not a format that lacks the concept; it is us not having
 read it.
+
+**Amended the same day, on evidence the module seat brought back (654166629).** It settled the first condition by
+compiling rather than by reading the schema: a scratch copy of drug_response with `conclusion_lay` filled on all
+sixty rows compiles to a parquet that carries the column and every row's words. The trap it found on the way is
+worth keeping: the published artifact has no such column at all, because the compiler drops a column empty on
+every row, and an empty column and a missing one look identical in a parquet. Reading a real artifact would have
+answered no. The second condition, that the report prefers the lay register, is yes in just-dna-pipelines'
+`_reader_text` since 92afbf7, and is still waiting on its builder to say whether the version that produced the
+last reports carries that commit; nothing moves on a no or an unsure.
+
+**And a consequence of the move that is not inside the move.** Putting CPIC's text back into `conclusion` means
+the artifact starts carrying a dosing instruction it does not carry today, in the technical fold a reader can
+open. That is not a reason to stop. Withholding or softening medical content on a seat's own judgement is ruled
+out by the maintainer's standing instruction, said twice on 2026-12-20, and the guideline's words are public and
+are the source's own; the lay register is what a reader meets first and the fold is where the prescriber's text
+belongs. So it proceeds, and it is said here and told to him rather than decided quietly, because what a reader
+can reach changed.
