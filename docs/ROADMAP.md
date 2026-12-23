@@ -4,6 +4,33 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM34 — Eye and skin colour as the published model, not only as rows
+**State:** urgent
+**Owner:** lead
+
+Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have
+to check if it is in line with our just-dna-lite format and if code of upstream libs/format needs changing". He asked
+again on 2026-12-23, having seen nothing in the report. The scout queued the three papers the same day it was asked
+and routed the format check to the lead, who never made it and never filed this item. Nine days.
+
+**The format check, made 2026-12-23: it fits, and nothing upstream needs changing.** `just_dna_format.scoring`
+carries `ModelTermRow` and `ScoreReferenceRow`, and the compiler reads `model_terms.csv` and `score_references.csv`
+as first-class spec tables. One row per variant per outcome class, the outcome in `phenotype`, the intercept as
+`covariate: constant`, and the link vocabulary holds exactly two members, `identity` and `multinomial_logit`. The
+second is the shape IrisPlex and HIrisPlex-S are.
+
+**What is missing is on our side and in the evidence.** `curate` knows neither table: it cannot write one, cannot
+check one against its citations, and `docs/FORMATS.md` does not describe either. That is this item. Beside it, the
+coefficients have to come from the papers: Liu 2009 (PMID 19278628) is free at the publisher, while Walsh 2011
+(PMID 20457092) and Chaitanya 2018 (PMID 29753263) are paywalled, the official manual publishes rules without
+numbers, and the web tool computes on Erasmus MC's server. A later open-access paper reprinting the table is a
+legitimate source and is being looked for; which paper a number came from is recorded, never blurred.
+
+**What this must not become.** A score we compute ourselves from weights we chose is what D9 removed from the four
+older modules. This is the opposite: a model published by its authors, carried with its own citation, its own
+accuracy and its own reference distribution, and refused rather than approximated where a coefficient cannot be
+read. A coefficient nobody could obtain stays unknown and the model is not shipped half-filled.
+
 ## RM29 — The statin panel's reference bases, so an ordinary genome stops reading as unknown
 **State:** urgent
 **Owner:** module
