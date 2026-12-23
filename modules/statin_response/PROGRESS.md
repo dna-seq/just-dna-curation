@@ -99,6 +99,19 @@ The curator's order of work for this module, and why that order.
   21458191; JUPITER, PMID 21493817). ABCG2 rs2231142's dose wording ("roughly double the dose") is checked against the rule of no
   treatment instructions. Both real genomes reviewed once; missing-coverage cases as separately labelled synthetic controls.
 
+- **The SLCO1B1 result now tells a reader what kind of advice the guideline gives (2026-12-23).** The module seat
+  found the two genes speaking differently about dose and asked for the call (654284775, answered in 654285448).
+  Its premise needed one correction, checked across every row first: no CYP2C9 row names a figure in milligrams,
+  and the only such figure in the module describes the old simvastatin trial behind rs4149056. So both genes
+  already withheld the dose, and the real difference was the shape of the advice. CYP2C9 said there is an upper
+  limit on the starting dose; SLCO1B1 said only that "specific advice" exists, in the same sentence for all five
+  statins, while the guideline advises a different statin for simvastatin and lovastatin, a lower starting dose
+  for atorvastatin and pitavastatin, and the usual dose with care for pravastatin. One wording flattened three
+  recommendations into one. The 25 lay sentences behind 1,865 lines were rewritten from Table 2, quoted as q24 to
+  q35 of the corpus note; no number was added; `seed/DECLARED.csv` records the rewrite under D30. It did not hold
+  0.3.0 on the polygon, because the old sentence was vague rather than wrong and a reader report in hand is worth
+  more than a tidier one tomorrow.
+
 ## Done
 
 - 2026-12-19, drug coverage: no row says "all statins"; SLCO1B1 rows speak of statins in general (CPIC covers SLCO1B1 for all
