@@ -12,6 +12,7 @@ traits:
   wellbeing: EFO_0007869
   mood_instability: EFO_0008475
   personality_unspecified: EFO_0004365   # rs2146180 only: the GWAS Catalog's "personality dimensions" (Kim 2013), none of the five named; the seed's own id
+  sociability: EFO_0009592            # Bralten 2021's sociability score, carried only as a further study on two neuroticism rows
 
 tiers:
   - {name: A, priority: high, holds: "a lead variant of Schwaba 2026 (P < 5e-8) its table marks Replicated"}

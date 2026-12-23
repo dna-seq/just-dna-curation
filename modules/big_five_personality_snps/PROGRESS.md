@@ -24,15 +24,20 @@ The curator's order of work for this module, and why that order.
   `alternative-id` then `ars.els-cdn.com/content/image/1-s2.0-<id>-mmc1.pdf`; and Europe PMC's
   `supplementaryFiles` archive, which is slow enough that a short timeout truncates it silently.
 
-  **Two of the seventeen are a different shape, and should not be swept.** rs4245154 and rs527528 carry a
-  catalogue record for "worry too long after an embarrassing experience" with probabilities of 9e-09 and 4e-11.
-  The paper the record names, Bralten 2021 on sociability, prints those same two variants in its own table at
-  7.17e-09 and 4.02e-10, for its own phenotype. So either the catalogue curated a different analysis of the same
-  study, or the record is attached to the wrong paper. Checking that means reading the catalogue record itself
-  against the paper's several analyses, and it is worth doing properly: if a record is misattributed here, the
-  same could be true elsewhere in the seed.
+  **Two of the seventeen looked like a misattribution, and were read out on 2026-12-23. They are not one.**
+  rs4245154 and rs527528 carried a catalogue record on Bralten 2021 for "worry too long after an embarrassing
+  experience", while that paper's own table prints the two variants for sociability at other probabilities. The
+  paper ran a genome-wide scan of each of the four questions behind its sociability score as well as of the score,
+  and the third question is the one about embarrassment; Supplementary Table 4 gives its probabilities, 3.5e-11
+  for rs527528 and 8.9e-09 for rs4245154, which are the catalogue's own figures. The catalogue also holds the
+  score's own record on the same paper, so the two records are two analyses, not one record on the wrong paper.
+  Nothing suggests the seed misattributes records elsewhere.
 
-  **One finding for the module seat before any republish**: until those 17 are checked, the rows carry them
+  That table prints probabilities alone: no effect allele, no effect size, and the catalogue record gives the
+  effect allele as unknown. So both rows now carry the result with its probability and no direction, beside a new
+  entry for the sociability score, which the paper's own table does orient. Fifteen records remain unchecked.
+
+  **One finding for the module seat before any republish**: until those 15 are checked, the rows carry them
   without telling a reader, and the lead has ruled that a republish either confirms them first or says plainly,
   where those results appear, that they rest on a catalogue record nobody held against the paper.
 

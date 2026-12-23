@@ -13,8 +13,11 @@ verdict_reason: >-
   the same direction once aligned to one allele, a sample not independent of the first. Genome-wide significant for the
   worry cluster score in Nagel 2018 (worry cluster), mood swings in Nagel 2018 (item-level), worrying too long after an
   embarrassing experience in Nagel 2018 (item-level, worry after embarrassment) too, a different analysis, kept as further
-  studies. The seed's other record is kept unchecked (pmid-34054130): the analysis behind it is not one of the tables read
-  for this row.
+  studies. The seed's other record (pmid-34054130) was read on 2026-12-23 and is not misattributed: it is Bralten 2021's
+  genome-wide scan of the single question about worrying after social embarrassment, one of the four questions behind that
+  paper's sociability score, which the paper ran separately from the score itself. It prints a probability and no effect
+  allele, so that entry carries no direction; the paper's own table for the sociability score does carry one, and is kept
+  beside it.
 previous_tier: none
 tier:
   value: C
@@ -152,13 +155,37 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-34054130
-  quote_absent: unchecked
+  quote: q11
   role: other
   trait: worry
-  population: 342,461 European ancestry individuals, as the seed records it
+  population: Bralten 2021 genome-wide scan of the single question about worrying after social embarrassment,
+    UK Biobank, people of European ancestry
   ancestry:
   - EUR
+  p_value: '8.92356e-09'
+  p_value_num: 8.92356e-09
+  stat_significance: significant
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST012111 for ''Worry too long after an embarrassing experience'',
-    P 9e-09, effect not given, allele not given in the record'
-  curator: claude-opus-5-5
+  statistical_test: 'linear regression (PLINK 2.0) on the single question, Supplementary Table 4, column Q3;
+    no effect allele and no effect size are printed there or in the GWAS Catalog record GCST012111, so the
+    direction is not known'
+  sample_size: 342461
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-34054130
+  quote: q7
+  role: other
+  trait: sociability
+  population: Bralten 2021 genome-wide scan of the sociability score, UK Biobank, people of European ancestry
+  ancestry:
+  - EUR
+  p_value: '7.17e-09'
+  p_value_num: 7.17e-09
+  stat_significance: significant
+  effect_allele: G
+  study_design: gwas
+  statistical_test: 'linear regression (PLINK 2.0), Table 1; beta 0.01236 for G on the four-point sociability
+    score'
+  sample_size: 342461
+  sample_unit: individuals
+  curator: claude-opus-5
