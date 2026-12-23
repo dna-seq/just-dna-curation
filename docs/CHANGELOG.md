@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- **statin_response 0.3.0 is in production**, `just-dna-seq/statin_response`, digest `sha256:5ce962830cb4`,
+  producer just-dna-enricher 0.13.0 as its attestation reads. It replaces 0.2.1. Cleared by the model-reviewer on the
+  0.12 build, then rebuilt at format 0.13 with its exported rows byte-identical and its rendered reports read again
+  by the module seat's substitute reviewer, which found no change a reader meets. Fluvastatin and CYP2C9 are new,
+  each SLCO1B1 statin result carries our plain wording beside the guideline's text, and CYP2C9 says "this file
+  cannot tell" until Anton rules on the two marks at rs1304490498. The 0.13 build raises one new note for the
+  module's authors, `study_effect_units_disagree`, put to the curator.
+
+## 2026-12-23
+
 - **The publishing half moved too: the plugin pin is at v0.48.54 and the block is gone.** The release was cut
   while the request for it was being filed, so the issue asking for it was answered by the thing it asked for.
   Verified by the installed copies in the plugin's own environment rather than by the tag or the pin, for the
