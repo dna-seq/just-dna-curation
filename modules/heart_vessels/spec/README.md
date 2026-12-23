@@ -44,9 +44,9 @@ that exact measure: it never means that no DNA spots were found.
 |---|---|---|---|
 | Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | not yet found | Moderate: about half of the differences between people in this number come from genes |
 | Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | not yet found | Moderate to high |
-| Blood pressure: the gap between the two numbers | 50 to 64 % (the nearest published figures, from 308 European-American and 226 African-American twin pairs about 15 years old; the study gives the gap no figure of its own) | not yet found | Moderate to high, measured in young people |
+| Blood pressure: the gap between the two numbers | not yet found (no study read here measures it; the nearest work, in twin pairs about 15 years old, gives 50 % and 64 % for two other measures of the heart and places the gap between them without measuring it) | not yet found | Unknown: no inherited share has been measured for the gap itself |
 
-These are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
+The two figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
 each move a reading by so little that together they still explain only a small part of it.
 
 ## What changed in 0.1.0

@@ -797,3 +797,8 @@ https://github.com/winternewt/agent-seat-blueprints/issues/1682.
   waste. Ask just-dna-lite to wait for our digest, not only for their own commit.
 - Code of mine landed today: per-gene reader words and a wrong-gene refusal (4983daaf), and a refusal of
   Markdown in reader columns (7951616a). My `module/panel-omitted` branch is dead; the lead's UNDEFINABLE.csv won.
+
+**Anton, 2026-12-23 night: "so the astra is temporary not avaliable, substitute astra reviwers with yours", and "model
+reviwer seat is astra".** Until he says the model-reviewer is back, every review step on my modules goes to a
+reviewer subagent of mine at once, without D32's five-minute wait: the rebuilt bones and statin checked against
+their cleared reports, and heart_vessels' first round. Name it as a substitute wherever quoted.
