@@ -1,5 +1,9 @@
 # Module release readiness
 
+## 23 December · Statin export reviewed, reports pending
+
+Statin response 0.3.0 at d09bd2eb, Polygon sha256:1b38325964713f65499e5890397b0973731b83d5fc27e46acec8b54f5756f361. Both LILRB5 C/T and C/C conclusions explain pooling and the missing separate estimate. Suggested naming placebo and the pooled group in the headline and retaining the hazard ratio in study details (654423052). Check both rendered files when Lite delivers them. No clearance yet.
+
 ## 23 December · Renderer verified separately from the Bones rebuild
 
 Both attachments in 654420754 use Lite c114f04 and the previous 4f94ba3c4f0c module. Chromium confirmed the qualified heritability labels and unknown direction on all 31 unmatched rows per file. Expanded tables fit all five widths. The older conclusions remain. No clearance.
