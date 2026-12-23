@@ -419,3 +419,13 @@ machine and this project that reading the code does not reveal.
   sentence covering both; and "ask a doctor which applies" is only honest where we genuinely cannot tell, never as
   padding beside an answer we are holding. The line he read is just-dna-lite's report template rather than a row of
   ours, and our own rows carry no such hedge (checked the same night), but the rule binds any text we write.
+
+- 2026-12-23 (the curator, after reading every one of the repository's 104 unverified labels, 654168751): **an
+  `unverified` count is not a backlog, and the kind is read before anyone is sent to clear it.** Of the 104, 73
+  are a bound or a probability that underflows, because below about 1e-308 a double is zero; 15 are a label the
+  paper states in words or as an interval, printing no probability at all; 11 are frozen panel sites whose pull
+  carries no reference column, which D29 keeps frozen; and 5 are records nobody has held against their paper,
+  waiting on a library login. Only the last kind is work. The first two kinds **grow as the curation improves**,
+  because a larger study prints a smaller probability, so a falling count would be the worrying number, not a
+  rising one. `unverified` is this repository's way of saying unknown out loud, and a seat that reports it as a
+  queue to be emptied has misread the exit code it is quoting.
