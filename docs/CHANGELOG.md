@@ -1,5 +1,11 @@
 ## 2026-12-23
 
+- Bones and joints is rebuilt and the polygon's 0.1.0 replaced, because the curator keyed the CRADD row on its
+  event (`12-93748410-AT-A`) rather than on an rs number that covers both a lost T and a gained one. The
+  warnings that said one row asserted nothing are gone with it; the new artifact digest is
+  `sha256:a619142dd60c`, and its AlphaGenome record is the real one. The old rehearsal was deleted rather than
+  left standing beside rows it no longer matches, which is what a polygon version is for.
+
 - The whole repository was read against its vocabularies after the night's edits: 6,937 rows over 23 modules,
   36,366 checks passed, and four rule failures, all of them star alleles the frozen seeds name and no haplotype
   line defines. Every README's heritability table agrees with its module's `vocab.yaml`. 122 rows stay

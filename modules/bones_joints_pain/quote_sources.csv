@@ -7,6 +7,7 @@ rsid,pmid,note,quote,depth,result,file
 12-123248222-ATACT-A,40205036,pmid-40205036,q339,supplement,located,pmid-40205036.supp-tables.txt
 12-123248222-ATACT-A,40205036,pmid-40205036,q340,supplement,located,pmid-40205036.supp-tables.txt
 12-19228432-TTC-T,40205036,pmid-40205036,q314,supplement,located,pmid-40205036.supp-tables.txt
+12-93748410-AT-A,37919453,pmid-37919453,q41,full_text,located,pmid-37919453.txt
 12-93802495-TGGGCCAG-T,40205036,pmid-40205036,q331,supplement,located,pmid-40205036.supp-tables.txt
 13-50596657-ACTC-A,40205036,pmid-40205036,q348,supplement,located,pmid-40205036.supp-tables.txt
 15-62775234-CTG-C,40205036,pmid-40205036,q366,supplement,located,pmid-40205036.supp-tables.txt
@@ -347,7 +348,6 @@ rs4986211,39934103,pmid-39934103,q169,supplement,located,pmid-39934103.supp-tabl
 rs4988321,37919453,pmid-37919453,q35,full_text,located,pmid-37919453.txt
 rs5750495,40205036,pmid-40205036,q484,supplement,located,pmid-40205036.supp-tables.txt
 rs5758007,35332129,pmid-35332129,q35,supplement,located,pmid-35332129.supp-tables.txt
-rs5800113,37919453,pmid-37919453,q41,full_text,located,pmid-37919453.txt
 rs6012893,40205036,pmid-40205036,q466,supplement,located,pmid-40205036.supp-tables.txt
 rs6057599,35115687,pmid-35115687,q133,supplement,located,pmid-35115687.supp-tables.txt
 rs6057599,41420111,pmid-41420111,q18,supplement,located,pmid-41420111.supp-tables.txt
