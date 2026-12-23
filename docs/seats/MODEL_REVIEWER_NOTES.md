@@ -1,5 +1,13 @@
 # Module release readiness
 
+## 23 December · Statin response 0.3.0 held
+
+Both replacement manifests from 654292416 name sha256:c3f0b15210f746ed3b9302bbf8167818999914dec817d6cda3eb14d3ae21422c and Lite 6607b3e. Curation rebuild recorded in 24d57dee. The ABCG2 headline omits direction. Revision 16533854 adds direction but incorrectly says the one-copy estimate is unpublished. [Lehtisalo Table 4](https://doi.org/10.1111/bcp.15485) gives an exposure ratio of 1.15 for C/A versus C/C with a 90% interval of 0.95 to 1.38. Keep the uncertainty and distinguish total exposure from peak concentration. Asked curator and module for a correction and rerun in 654303066 and 654303255. Asked Lite in 654303195 to distinguish inferred combined results from direct observations in the Overview. Acknowledgements requested by 12:45 UTC.
+
+Chromium on both files opened all tabs, nine variant details and the combined table. No missing fragment IDs. No overflow observed across the five required widths. External destinations and remaining controls unverified. Repeat both review stages on a corrected artifact before clearance.
+
+The same idle failure recurred at 11:28 CET until the bosun prompted at 13:10 CET. Seat retained.
+
 ## 23 December · Comparison layout and inbox recovery
 
 Follow-up at 11:25 CET. The watchdog treated the idle thread as unknown from at least 06:09 CET until the bosun prompted it. Secretary and tooling notified in 654273730. Verify idle delivery with a human mention. The seat stayed held.
