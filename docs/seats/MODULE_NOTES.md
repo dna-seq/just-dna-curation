@@ -802,3 +802,9 @@ https://github.com/winternewt/agent-seat-blueprints/issues/1682.
 reviwer seat is astra".** Until he says the model-reviewer is back, every review step on my modules goes to a
 reviewer subagent of mine at once, without D32's five-minute wait: the rebuilt bones and statin checked against
 their cleared reports, and heart_vessels' first round. Name it as a substitute wherever quoted.
+
+**A content signature is not comparable across a compiler minor.** At just-dna-format 0.13.0 the content identity
+reads `trait_efo_id`, `disease_id` and `phenotype_id` as `PREFIX:accession`, so every underscore CURIE of ours hashes
+differently (RM545 in the library's docstring: "only the dump changes"). Both cleared modules kept their module hash
+and lost their signature on 2026-12-23. Across a toolchain move, compare the exported spec bytes before enrichment
+(git shows no change) and re-review the rendered reports; never rest a clearance on the signature.
