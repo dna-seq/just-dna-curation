@@ -423,3 +423,42 @@ work in `modules/coronary/PROGRESS.md`. The legacy rows' verdicts that say "weig
 **Owner:** scout
 
 New papers for every module in `modules/QUEUE.md`, queued in `scout/queue.md` under each module they bear on.
+
+## RM41 — statin_response 0.3.1: a diagnostic 0.13 raises that 0.12 never did
+**State:** unattended
+**Owner:** curator
+
+**How it surfaced.** The 0.13 rebuild of statin_response, published to production as 0.3.0 on 2026-12-23, carries
+a note for the module's authors that no 0.12 build ever raised: `study_effect_units_disagree`, under the SLCO1B1
+and CYP2C9 results. D31 recorded that 0.13.0 adds four diagnostic codes and that we had read none of the roughly
+10,700 changed lines behind them; this is the first of those codes to fire on our own work.
+
+**Why it is not urgent and not ignorable.** It is curator-facing, so no reader meets it, and the module is in
+production with a render the substitute reviewer compared against the cleared pair line by line. But a code
+saying two studies' effect units disagree is the kind of thing that is either a labelling slip in our rows or a
+real mismatch between what two papers measured, and only reading the rows against the papers tells which. A
+diagnostic that fires and is never read is worse than one that does not exist, because the next person assumes
+somebody looked.
+
+**What done means.** Each firing site read against its source, the disagreement either corrected in the rows or
+written down as real with the reason, and 0.3.1 published. If it turns out to be a false positive on a shape our
+rows use legitimately, that goes to just-module-creator as a finding rather than being silenced here.
+
+## RM42 — The LDL heritability line speaks statistics at a reader
+**State:** unattended
+**Owner:** curator
+
+**The text, unchanged from the cleared pair and still live in production:** "uncertain, standard error 0.086, not
+significant", in statin_response's LDL heritability line.
+
+**Why it breaks a rule we already hold.** Anton's standing instruction is that no reader has to decode an
+acronym or a coefficient to understand their own result, and that a report section names its heritability span
+or says plainly that none is known. A standard error and a significance verdict are neither: they are the
+apparatus behind the figure, printed where the figure belongs. The model-reviewer passed the pair because the
+line is unchanged from what was already cleared, which is the right call on a toolchain rebuild and is also how
+a fault survives a review — nothing compares a line against the rules when the comparison is against the
+previous build.
+
+**What done means.** The line says what is actually known about how heritable LDL is, in words, with the
+uncertainty kept rather than dropped: "we could not tell" is an honest answer and "not significant" is not a
+reader's sentence. It ships with RM41 in 0.3.1.
