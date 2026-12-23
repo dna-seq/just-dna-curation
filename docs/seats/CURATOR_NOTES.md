@@ -133,6 +133,26 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   Only `git status` showed it. Check before writing, keep the old reading section, and number the new quotes
   after it.
 
+## The repository's 104 unverified labels are all honest unknowns (2026-12-23)
+
+A sweep of all twenty modules, `curate check rows -v`, reports 13,689 computed, 36,387 ok, 4 rule failures
+and 104 unverified. The 4 rules are the pharmacogenetic allele names, which the lead is deciding. **The 104
+are not a backlog**, and nobody should be sent to clear them. They are four kinds, each already right:
+
+- **88 significance labels with no number to compare.** 73 of them print a bound or a figure no double can
+  hold: `<E-100`, `<1e-300`, `2.3e-1566`, `9.6e-611`. A p-value below about 1e-308 underflows to zero, so
+  there is no comparable number to store, and the lead has ruled that none may be invented. The rest, 15,
+  carry a label the source states in words ("significant association ... was found") or an interval that
+  excludes one (odds ratio 2.8, interval 1.2 to 6.4); both are honest readings of a paper that prints no
+  probability.
+- **11 frozen panel sites with no reference base.** The pulled star-allele panels' `haplotypes.csv` carries
+  no `ref` column values, and the seed is frozen by D29, so the check cannot place those sites. Our own
+  additions in `panel_additions/` carry theirs.
+- **5 quote_absent on Shen 2020**, the one paper no route serves.
+
+So the right reading of a rising unverified count is: look at what kind it is before calling it work. Only a
+`quote_absent` is a record nobody has held against its paper.
+
 ## Three more ways to a paper nobody could reach (2026-12-23)
 
 Tonight these turned four "unreachable" papers into read tables. They are worth trying in this order, before
