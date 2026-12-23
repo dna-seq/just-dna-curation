@@ -118,13 +118,21 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-31168069
-  quote_absent: unchecked
+  quote: q7
   role: other
   trait: mood_instability
   population: 157,039 European ancestry cases, 206,666 European ancestry controls, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST008357 for ''Mood instability'', P 3e-11, effect -0.008123,
-    allele not given in the record'
-  curator: claude-opus-5-5
+  p_value: '3.1e-11'
+  p_value_num: 3.1e-11
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.00812276
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's mood instability measure per copy of the effect allele
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being C
+  curator: claude-opus-5

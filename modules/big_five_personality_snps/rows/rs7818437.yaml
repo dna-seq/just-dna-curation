@@ -102,12 +102,21 @@ studies:
     the other letter being C
   curator: claude-opus-5
 - note: pmid-31168069
-  quote_absent: unchecked
+  quote: q4
   role: other
   trait: mood_instability
   population: 157,039 cases and 206,666 controls of European ancestry (UK Biobank), as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record, P 3e-13, allele not given'
-  curator: claude-opus-5-5
+  p_value: '2.6e-13'
+  p_value_num: 2.6e-13
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.00996154
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's mood instability measure per copy of the effect allele
+  statistical_test: >-
+    genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being C
+  curator: claude-opus-5
