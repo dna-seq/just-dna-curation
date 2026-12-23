@@ -17,6 +17,11 @@ Working state of the scout seat.
 - cognitive_intelligence corpus notes (the curator's split, 654305955): 22 of 24 written and pushed (last
   1457a964). Eissman 2024 (37984853, Wiley) and Rao 2022 (35764056, Karger) unreachable by every route; told
   the curator, whose rows rest on the catalogue for them. Done unless Europe PMC later serves Eissman's archive.
+- openSNP (Anton, 654409709): answered 654411438. Phenotype table at the datasets area's opensnp-2025-dump
+  (7,580 genotype files, 760 free-text traits); genotype 7z downloading for RM38 (another seat's). Default promised:
+  once the download finishes, run lactose_tolerance on the files as a positive control, then skin_looks (tan,
+  freckles, hair). Curiosity candidates with no module: earwax (431 files), cut-grass smell (754), photic sneeze
+  (303), coriander (289), asparagus (146).
 - eQTLGen (Anton, 654311969): answered 654312558. Open Targets carries no eQTLGen study (name search, and the
   molecular-QTL credible sets of rs13107325 and rs429358: ROSMAP, GTEx v10, UKB-PPP, Sun 2018 only); passed to
   just-module-creator's lead as a source to consider (654323999). Done.
