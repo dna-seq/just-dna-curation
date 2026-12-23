@@ -228,3 +228,33 @@ layer that is ours, with the history written down.
 
 The alternative rejected: leaving it, on the ground that the seed is frozen. It keeps the letter of the rule by
 breaking its purpose, and costs every reader of that gene a result we could give them.
+
+## D30 — Our words for a reader go in the register the format gave us, and a narrowing is said out loud (2026-12-23)
+
+`curate check seed`, built by the module seat the same night as D29, listed every cell where a frozen seed differs
+from the pull it came from. For statin_response the answer was one shape repeated 3,705 times: every drug
+conclusion of SLCO1B1, CPIC's prescriber text replaced by a reader's text that states the risk and does not repeat
+the dose. Four of the module's five tables compare clean, cell for cell.
+
+The text is right. It is the rule this repository already holds, that a reader-facing field is written for a
+reader from scratch, applied consistently rather than by sweep. **Where it was put is wrong.** `diplotypes.csv`
+carries `conclusion_lay`, "the same claim as the detailed conclusion, written by the author for a lay reader", in
+just-dna-format since 0.10.0, and it is empty on all 7,296 rows of that seed. We had a register of our own and
+used the source's column instead, which is exactly why no audit could tell our voice from CPIC's: the thing it
+would have compared against had been overwritten.
+
+**So: `conclusion` goes back to the pull's text, our wordings move to `conclusion_lay`, and `seed/DECLARED.csv`
+names them ours with this decision behind them.** Rejected: declaring them in place, which marks the provenance
+and leaves the panel's words destroyed; and restoring without moving, which would hand a lay reader a prescriber's
+dosing instruction. Conditional on two checks first, because doing it blind is worse than leaving it: the compiled
+artifact must carry `conclusion_lay`, and the report must prefer it where a row has one.
+
+**And the part that is not a translation.** Our lay text withholds CPIC's dose and sends the reader to a
+prescriber. That is right for a lay reader and it stays, but it is a narrowing of the claim, not a rendering of
+it, and the register it will live in promises sameness. It is recorded here rather than left to ride unsaid, and
+the question of whether a lay register may withhold a prescriber instruction goes to the toolchain, whose answer
+we follow.
+
+**What generalises.** Before writing our own words into a source's field, look for the register the format keeps
+for them. A format that offers one and finds it empty is not a format that lacks the concept; it is us not having
+read it.
