@@ -32,8 +32,25 @@ disagreement with the rows it comes from. A module is never tuned to improve its
 would be fitting our evidence to a noisy label, which is the fault D9 removed from four modules in a different
 costume.
 
-**And nothing from this data reaches a reader.** These are other people's genomes and other people's answers,
-published for research. They test our work; they never appear in it.
+**And nothing from this data reaches a reader, in this item.** These are other people's genomes and other
+people's answers, published for research. Here they test our work; they do not appear in it.
+
+**A module built from the same data is a separate thing, and the two must not touch.** Anton, 2026-12-23: "Do you
+think we can have just open-snp report as some people love it and want to get results in open-snp structure?" —
+agreed, as one curiosity module whose rows read "of the contributors with your two copies, this share said that",
+the scout holding the plan. Three constraints are the lead's and belong here, beside the check, because the thing
+that could go wrong is the interaction between them:
+
+* **A trait is tested with this data or described from it, never both.** If we check the lactose module against
+  these people and also build a lactose row from them, the check is the module checking itself and agrees
+  perfectly. That is the fault §2 names first, in a new costume.
+* **Its own evidence tier, and no row of it ever states a risk, an odds ratio or a recommendation.** Every row we
+  otherwise ship cites a paper; these rows cite a tally of ours over a public dataset, which is the shape D9
+  removed from four modules. What keeps it honest is that it describes people rather than claiming an effect, and
+  the moment a row says what the share means for the reader it has become a claim we cannot support.
+* **A floor on how many people stand behind any share, set before the first one is computed.** These contributors
+  are real and their files are public; a share over three of them is meaningless and is closer to pointing at
+  individuals than we should ever be.
 
 ## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
 **State:** unattended
