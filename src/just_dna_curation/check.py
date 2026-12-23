@@ -548,6 +548,12 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
                     rule(f"phenotypes.{k}.headline", f"{len(written['headline'].split())} words; at most six")
                 if OR_ACRONYM.search(written["headline"]):
                     rule(f"phenotypes.{k}.headline", "names OR or HR: write the multiple, \"1.08× odds/copy\"")
+                for f, text in written.items():
+                    marker = MARKDOWN_IN_READER_TEXT.search(text)
+                    if marker:
+                        rule(f"phenotypes.{k}.{f}",
+                             f"carries the Markdown {marker.group(0)!r}: the report prints it as the characters "
+                             "themselves, so a reader sees the asterisks. Write the emphasis out in words")
                 cites = v.get("cites")
                 if not isinstance(cites, list) or not cites or not all(isinstance(c, str) and CITE.match(c) for c in cites):
                     rule(f"phenotypes.{k}.cites", "required: the quotes the reader's words rest on, <note key>#<quote id>")
@@ -864,6 +870,13 @@ SIGNED_IN_TEXT = re.compile(r"(?<![\w.])([+−–-])\s?(\d+\.\d+)(?:\s+per\s+([A
 # an odds ratio as printed: "OR 1.08", "odds ratio of 1.08", or the multiple a headline writes since 2026-12-20
 # ("1.08×/copy", "4.22× the odds")
 OR_IN_TEXT = re.compile(r"(?<![\w.])(?:OR|odds ratio)\s*(?:=|of)?\s*(\d+\.\d+)|(?<![\w.])(\d+\.\d+)\s*×(?!\s*10)")
+#: Markdown a reader meets as the characters themselves. 84 conclusions across three modules shipped `**like
+#: this**` and the report printed the asterisks (the model-reviewer, 2026-12-23, reading both Bones files).
+#: **Paired markers only, and never a lone asterisk**: a star allele is written `*25`, and `*1/*3` holds two
+#: asterisks that an italic pattern would read as emphasis around `1/`, which would refuse every pharmacogenomic
+#: row in the repository. Curator-facing text (`verdict_reason`) is not checked and may hold Markdown freely:
+#: 21 rows do, and they are written for whoever checks our work, not for a reader.
+MARKDOWN_IN_READER_TEXT = re.compile(r"\*\*.+?\*\*|__.+?__|`[^`]+`", re.S)
 OR_ACRONYM = re.compile(r"\b(?:OR|HR)\b")  # a headline never names the measure (Anton, 2026-12-20: "do you fucking really
                                             # think that users understand what OR acronym is")
 

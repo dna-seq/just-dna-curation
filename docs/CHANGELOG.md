@@ -1,5 +1,12 @@
 ## 2026-12-23
 
+- **`curate check rows` refuses Markdown in the words a reader meets.** 84 conclusions across three modules
+  shipped `**like this**` and the report printed the asterisks; the rows are fixed, and now the check is what
+  stops the next one. **Paired markers only, and never a lone asterisk** — a star allele is `*25` and a pair is
+  `*1/*3`, which a naive italic pattern reads as emphasis and would refuse every pharmacogenomic row we have. A
+  test pins that, and it fails against the naive pattern. Curator-facing text is untouched: 21 rows carry
+  Markdown in `verdict_reason` and may keep it, because that field is written for whoever checks our work.
+
 - **RM40: `curate fetch` never looks at a paper's supplement, and that cost a day.** It asks whether the article
   is open access, is told no, and stops — while supplementary files are commonly served openly from a publisher's
   static host even when the article is paywalled. That is exactly how the HIrisPlex coefficients were missed: one

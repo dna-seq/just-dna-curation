@@ -302,6 +302,11 @@ def test_without_the_words_nothing_changes(tree: Path) -> None:
     ({"headline": "OR 1.0 for this pair"}, "headline"),
     ({"cites": []}, "cites"),
     ({"conclusion": ""}, ""),
+    # Markdown a reader meets as the characters themselves: 84 conclusions across three modules shipped this and
+    # the report printed the asterisks (2026-12-23).
+    ({"conclusion": "Your pair is usual. **The study's result cannot be lined up with your letters here.**"},
+     "conclusion"),
+    ({"headline": "Clopidogrel: `CYP2C19` works as usual"}, "headline"),
 ])
 def test_bad_readers_words_fail_the_check(tree: Path, change: dict, where: str) -> None:
     p = tree / "modules" / MODULE / "vocab.yaml"
@@ -479,3 +484,21 @@ def test_a_gene_takes_its_own_words_where_the_phenotype_gives_them(tree: Path) -
                          d["conclusion_concise"] == "The other gene's words" for d in other)
     first = [d for d in got if d["gene"] != "OTHERGENE" and not d["drug"]]
     assert first and all(d["conclusion_lay"].startswith("Your two CYP2C19 copies.") for d in first)
+
+
+def test_star_alleles_in_the_readers_words_are_not_read_as_markdown(tree: Path) -> None:
+    """The reason the Markdown check looks only for paired markers.
+
+    A star allele is written `*25`, and a pair is `*1/*3` — two asterisks with text between them, which any
+    italic pattern reads as emphasis around `1/`. A check that flagged a lone asterisk would refuse every
+    pharmacogenomic row in this repository, which is most of what the panel modules are."""
+    p = tree / "modules" / MODULE / "vocab.yaml"
+    with_phenotype_text(tree)
+    v = yaml.safe_load(p.read_text())
+    name = next(iter(v["phenotypes"]))
+    v["phenotypes"][name] = {
+        **v["phenotypes"][name],
+        "conclusion": "Your pair is *1/*3. One copy of *2 and one of *17 would read differently, and *25 is rare.",
+    }
+    p.write_text(yaml.safe_dump(v, sort_keys=False, allow_unicode=True))
+    assert not [w for _, w, _ in failing(tree) if w == f"phenotypes.{name}.conclusion"]
