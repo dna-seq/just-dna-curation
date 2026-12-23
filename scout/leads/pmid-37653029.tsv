@@ -1,0 +1,31 @@
+rsid	phenotype	locus	new_or_replication	a1	a2	freq_a1	z_a1	p	prioritised_gene	note
+rs13032423	All epilepsy	2p16.1	Replication	A	G	0.53	-7.04	1.85e-12	BCL11A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs59237858	All epilepsy	2q24.3	Replication	T	C	0.23	-6.89	5.75e-12	SCN1A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs4744696	All epilepsy	9q21.13	New	A	G	0.82	-5.74	9.69e-9	RORB	no odds ratio published: Table 1 and the summary statistics give Z only
+rs3740422	All epilepsy	10q24.32	New	C	G	0.33	6.04	1.52e-9	KCNIP2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs876793	GGE	1q43	New	T	C	0.67	-5.95	2.64e-9	RYR2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs11688767	GGE	2p16.1	Replication	A	T	0.53	9.38	6.58e-21	BCL11A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs62151809	GGE	2q12.1	New	T	C	0.43	6.77	1.28e-11	POU3F3	no odds ratio published: Table 1 and the summary statistics give Z only
+rs11890028	GGE	2q24.3	Replication	T	G	0.72	5.63	1.73e-8	SCN1A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs6721964	GGE	2q32.2	Replication	A	G	0.66	-6.18	6.54e-10	GLS	no odds ratio published: Table 1 and the summary statistics give Z only
+rs9861238	GGE	3p22.3	New	A	G	0.41	-6.42	1.33e-10	STAC	no odds ratio published: Table 1 and the summary statistics give Z only
+rs739431	GGE	3p21.31	New	A	G	0.84	6.23	4.82e-10	CACNA2D2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs1463849	GGE	4p15.1	Replication	A	G	0.59	-6.59	4.38e-11	PCDH7	no odds ratio published: Table 1 and the summary statistics give Z only
+rs4596374	GGE	5q22.3	Replication	T	C	0.55	-6.98	2.91e-12	KCNN2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs2905552	GGE	5q31.2	New	C	G	0.48	-6.33	2.49e-10	SPOCK1	no odds ratio published: Table 1 and the summary statistics give Z only
+rs13219424	GGE	6q22.33	Replication	T	C	0.29	-5.49	3.87e-8	PTPRK	no odds ratio published: Table 1 and the summary statistics give Z only
+rs37276	GGE	7p14.1	New	T	G	0.26	-5.69	1.29e-8	SUGCT	no odds ratio published: Table 1 and the summary statistics give Z only
+rs2780103	GGE	9q21.32	New	T	C	0.26	-6.93	4.34e-12	RMI1	no odds ratio published: Table 1 and the summary statistics give Z only
+rs11191156	GGE	10q24.32	New	A	G	0.67	-7.55	4.41e-14	KCNIP2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs114131287	GGE	12q13.13	New	A	T	0.02	5.83	5.46e-9	SCN8A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs62014006	GGE	16p13.3	New	T	G	0.05	5.88	4.22e-9	RBFOX1	no odds ratio published: Table 1 and the summary statistics give Z only
+rs2585398	GGE	17p13.1	New	A	C	0.53	-6.37	1.84e-10	ARHGEF15	no odds ratio published: Table 1 and the summary statistics give Z only
+rs16955463	GGE	17q21.32	Replication	T	G	0.25	-5.97	2.30e-9	CDK5RAP3	no odds ratio published: Table 1 and the summary statistics give Z only
+rs75483641	GGE	19p13.3	New	T	C	0.14	-6.22	4.85e-10	AP3D1	no odds ratio published: Table 1 and the summary statistics give Z only
+rs1487946	GGE	21q21.1	New	A	G	0.59	5.47	4.41e-8	TMPRSS15	no odds ratio published: Table 1 and the summary statistics give Z only
+rs7277479	GGE	21q22.1	Replication	A	G	0.36	-6.82	8.94e-12	GRIK1	no odds ratio published: Table 1 and the summary statistics give Z only
+rs469999	GGE	22q13.32	New	A	G	0.31	-6.32	2.65e-10	FAM19A5	no odds ratio published: Table 1 and the summary statistics give Z only
+rs12185644	CAE	2p16.1	Replication	A	C	0.70	-7.12	1.04e-12	BCL11A	no odds ratio published: Table 1 and the summary statistics give Z only
+rs17537141	JME	4p12	Replication	T	C	0.851	-5.47	4.62e-8	GABRA2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs3019359	JME	8q23.1	New	T	C	0.414	-5.55	2.89e-8	RSPO2	no odds ratio published: Table 1 and the summary statistics give Z only
+rs1046276	JME	16p11.2	Replication	T	C	0.353	6.19	6.05e-10	STX1B	no odds ratio published: Table 1 and the summary statistics give Z only
