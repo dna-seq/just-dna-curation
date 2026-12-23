@@ -1,0 +1,25 @@
+locus	rsid	chr	pos_hg19	a1	a2	z_a1	p	direction_ukb_enigma_hc	note
+1	rs10927041	1	243731890	T	C	-6.836	8.158e-12	---	new; no effect size published: weighted Z meta-analysis
+2	rs41288837	2	85531116	T	C	-5.968	2.395e-09	---	new; no effect size published: weighted Z meta-analysis
+2	rs7608881	2	85542686	C	G	5.996	2.019e-09	+?+	new; no effect size published: weighted Z meta-analysis
+3	rs288326	2	183703336	A	G	6.937	3.991e-12	+++	new; no effect size published: weighted Z meta-analysis
+4	rs34514405	3	141717441	A	G	-6.65	2.937e-11	---	new; no effect size published: weighted Z meta-analysis
+5	rs73390208	6	31326131	T	C	-5.842	5.171e-09	-?-	new; no effect size published: weighted Z meta-analysis
+5	rs3134953	6	32109165	A	G	-6.219	5.014e-10	---	new; no effect size published: weighted Z meta-analysis
+6	rs2764264	6	108934461	T	C	9.361	7.918e-21	+++	known from Adams 2016; no effect size published: weighted Z meta-analysis
+7	rs11154343	6	126412953	T	C	-5.563	2.657e-08	---	known from Adams 2016; no effect size published: weighted Z meta-analysis
+7	rs4273712	6	126964510	A	G	-9.34	9.676e-21	---	known from Adams 2016; no effect size published: weighted Z meta-analysis
+7	rs78698613	6	127340656	T	C	5.863	4.549e-09	+++	known from Adams 2016; no effect size published: weighted Z meta-analysis
+8	rs2237468	7	50734362	T	C	5.809	6.273e-09	+++	new; no effect size published: weighted Z meta-analysis
+9	rs151057105	7	54944920	T	C	6.324	2.541e-10	+++	new; no effect size published: weighted Z meta-analysis
+10	rs42035	7	92239531	A	G	6.699	2.104e-11	+++	new; no effect size published: weighted Z meta-analysis
+11	rs478839	10	89731870	A	G	5.468	4.55e-08	+++	new; no effect size published: weighted Z meta-analysis
+12	rs1628768	10	105012994	T	C	-6.811	9.714e-12	---	known from Adams 2016; no effect size published: weighted Z meta-analysis
+13	rs3217870	12	4400111	T	C	-5.931	3.019e-09	---	new; no effect size published: weighted Z meta-analysis
+14	rs2066827	12	12871099	T	G	6.253	4.018e-10	+++	excluded by the authors (red font, low confidence, Supplementary Note 3); new; no effect size published: weighted Z meta-analysis
+15	rs7970368	12	53815974	T	G	-6.414	1.419e-10	---	new; no effect size published: weighted Z meta-analysis
+16	rs7297175	12	56473808	T	C	6.839	7.98e-12	+++	new; no effect size published: weighted Z meta-analysis
+17	rs112204843	12	66315998	T	C	-5.827	5.648e-09	---	known from Adams 2016; no effect size published: weighted Z meta-analysis
+17	rs7306710	12	66376091	T	C	7.367	1.742e-13	+++	known from Adams 2016; no effect size published: weighted Z meta-analysis
+18	rs28675824	12	123853449	C	G	5.897	3.701e-09	+?+	new; no effect size published: weighted Z meta-analysis
+19	rs62057149	17	43903546	A	G	9.943	2.715e-23	+++	known from Adams 2016; no effect size published: weighted Z meta-analysis
