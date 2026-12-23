@@ -7,9 +7,11 @@
 
 traits:
   intelligence: EFO_0004337
+  cognitive_performance: EFO_0008354
+  educational_attainment: EFO_0011015
   episodic_memory: EFO_0005036
+  reaction_time: EFO_0008393
   cognitive_decline: EFO_0005039
-  empathy: EFO_0008354
   executive_function: EFO_0008496
   elite_athlete_status: EFO_0007630
 
@@ -44,7 +46,27 @@ tiers:
 
 neutral_tiers: [N, U]
 
+# Sections are named by what they tell a reader about themselves, never by the biology behind them.
+# The seed grouped its rows as "Brain development", "Synaptic structure", "Gene regulation" and
+# "Epigenetic regulation", which tell a reader nothing about what was measured and which this
+# repository's rules forbid in a section a reader meets.
 groups:
+  schooling_lead:
+    method: gwas-lead
+    category: "How long people stayed in education"
+    source: "the genome-wide scans of years of schooling this module cites, chiefly Lee 2018 (PMID 30038396)"
+  thinking_lead:
+    method: gwas-lead
+    category: "Scores on tests of thinking and reasoning"
+    source: "the genome-wide scans of cognitive performance and intelligence this module cites"
+  memory_lead:
+    method: gwas-lead
+    category: "Remembering events"
+    source: "the genome-wide scans of memory this module cites"
+  reaction_lead:
+    method: gwas-lead
+    category: "How quickly people answer a simple test"
+    source: "the genome-wide scans of reaction time this module cites"
   memory_candidate:
     method: candidate-gene
     category: "Memory: a single spot studied on its own"
@@ -60,7 +82,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [memory_candidate]
+    groups: [schooling_lead, thinking_lead, memory_lead, reaction_lead, memory_candidate]
 
 significance:
   significant: 5.0e-8
@@ -80,6 +102,17 @@ flags:
 heritability: []
 
 heritability_unknown:
+  schooling_lead: >-
+    no figure is quoted here yet. How long someone stays in education is shaped by the country, the
+    century and the family they were born into at least as much as by anything inherited, and a single
+    share would hide that rather than explain it
+  thinking_lead: >-
+    no figure is quoted here yet. The curator has read no estimate for this module, and a share taken
+    from a study this module does not cite would be a number nobody here has checked
+  memory_lead: >-
+    no figure is quoted here yet, for the same reason as the section above
+  reaction_lead: >-
+    no figure is quoted here yet, for the same reason as the section above
   memory_candidate: >-
     nobody has measured how much of a person's memory is inherited in a way this module can quote yet.
     The studies behind this section measured one spot at a time and report how little of the differences
