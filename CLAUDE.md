@@ -439,7 +439,13 @@ machine and this project that reading the code does not reveal.
   rather than read off a file. (1) The module-creator plugin now requires `just-dna-format`, `just-dna-compiler`
   and `just-dna-enricher` at `>=0.12.3,<0.13`, at our pinned tag v0.48.49 and at the head v0.48.52 alike, so the
   two halves of the toolchain stand on the same minor and the entries above describing a `<0.12` cap are stale.
-  (2) **Do not move our half to 0.13.** Both instances answer `/api/v1/version` with `format: 0.12.1`, and the
+  (2) **Superseded at 20:10Z the same day: the instances moved to 0.13.0 and so did we** (D36). What follows held
+  until then and is why the move waited; what now holds is that the mismatch runs the other way, a client left on
+  0.12 being the one refused, and that **the half which publishes is the plugin's server at the plugin's own pins,
+  not ours** — its newest tag still pins `<0.13`, so moving our pins does not make a publish work
+  (https://github.com/dna-seq/just-module-creator/issues/18). The lasting rule is the one both directions share:
+  **a move across a `0.x` minor is read off `/api/v1/version` on both instances and never off a green suite.**
+  Both instances answer `/api/v1/version` with `format: 0.12.1`, and the
   registry returns `HTTP 409: just-dna-format contract mismatch` to a client on a different `0.x` minor in either
   direction, which takes out publish, download, import, `registry_check` and `registry_validate` while health and
   search keep answering — a partial outage that reads like something else. 0.13.0 of all three published

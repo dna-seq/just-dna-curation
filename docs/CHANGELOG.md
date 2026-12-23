@@ -1,5 +1,20 @@
 ## 2026-12-23
 
+- **The three library pins moved to 0.13, because the registries did.** Both instances served `format: 0.13.0`
+  and `compiler: 0.13.0` at 20:10Z, which inverted the mismatch D31 was holding against: a client still on 0.12.3
+  is now the one on the wrong minor, and gets the same `HTTP 409` in the same partial shape, publish and download
+  and import failing while health and search answer. Pins are `>=0.13.0,<0.14`, locked and synced; the suite was
+  run on main rather than on the prepared branch, because main carries the Markdown checks the branch predates.
+  The one-minor cap stays, for the reason it was added hours earlier: it does not prevent the move, it keeps a
+  move across a minor from happening by accident inside a routine upgrade. Recorded as D36; the branch
+  `format-013` is now redundant.
+- **Publishing is still blocked, and not by us.** Enrich, validate, compile and publish run inside the
+  module-creator plugin's server at its own pins, and its newest tag still pins `<0.13`. Statin response 0.3.0 and
+  Bones, joints and pain 0.1.0 are cleared and waiting on that release, asked for with the measurements at
+  https://github.com/dna-seq/just-module-creator/issues/18.
+
+## 2026-12-23
+
 - **`curate export` refuses Markdown in a column a reader meets.** A report prints `phenotype`, `conclusion`,
   `conclusion_lay` and `conclusion_concise` as plain text, so "**The study's result cannot be lined up**" reached
   both genomes' reports with its asterisks showing, in 62 bones and joints lines and 3 statin_response lines; the

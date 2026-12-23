@@ -5,13 +5,13 @@ description = "Curation of just-dna annotation modules from their evidence: one 
 readme = "README.md"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    # The cap is the registries, not the code: both instances serve format 0.12.1 and answer HTTP 409 to a
-    # client on another 0.x minor, which takes out publish, download, import and both registry checks. Our suite
-    # passes on 0.13.0 (measured 2026-12-23, 332 tests in a worktree); passing it is not permission to move. Lift
-    # all three caps the day the instances serve 0.13, and not before (D31).
-    "just-dna-compiler>=0.12.3,<0.13",
-    "just-dna-enricher>=0.12.3,<0.13",
-    "just-dna-format>=0.12.3,<0.13",
+    # Both registry instances served format 0.13.0 as of 2026-12-23T20:10Z, measured on /api/v1/version,
+    # so a client left on 0.12 is now the mismatched one and gets HTTP 409 on publish, download, import and
+    # both registry checks. The cap stays one minor wide for the same reason it was added: an upgrade across
+    # a minor must be deliberate, because it fails as a partial outage that reads like a registry fault (D31).
+    "just-dna-compiler>=0.13.0,<0.14",
+    "just-dna-enricher>=0.13.0,<0.14",
+    "just-dna-format>=0.13.0,<0.14",
     "pyyaml>=6.0.3",
     "typer>=0.27.3",
 ]

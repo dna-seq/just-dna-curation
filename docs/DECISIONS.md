@@ -278,6 +278,9 @@ can reach changed.
 
 ## D31 — Our library half stays on 0.12 because the registry refuses another minor, not because the suite says so (2026-12-23)
 
+**Superseded the same day by D36**: its own condition was met at 20:10Z and the move was made. The reasoning
+below still holds and is why the move waited.
+
 `just-dna-format`, `just-dna-compiler` and `just-dna-enricher` all published 0.13.0 at 05:56 UTC. Our whole suite
 passes against them: 332 tests, exit 0, run in a worktree so the four seats sharing this clone kept a working
 environment. We are staying on 0.12.3 anyway.
@@ -408,3 +411,32 @@ to produce.
 That field governs what an *unseen* deletion may be taken to mean — the absence is the informative call, so a
 consumer without callability data withholds the absence conclusion rather than asserting it. It is a different
 axis from whether a *seen* deletion matches, and no spelling argument touches it.
+
+## D36 — The registries moved to 0.13, so we moved the same hour; the publishing half is now the one behind (2026-12-23)
+
+D31 said this would be revisited when `/api/v1/version` on both instances says 0.13 and not before, and that the
+check is one request. It does. Both the production and the test instance served `format: 0.13.0` and
+`compiler: 0.13.0` at 20:10Z, with the registry itself at 0.42.0.
+
+**So the direction of the mismatch inverted.** A client left on 0.12.3 is now the one on the wrong minor, and gets
+the same `HTTP 409` D31 describes, in the same partial shape: publish, download, import and both registry checks
+fail while health and search answer. Staying put stopped being the safe option at the moment the instances moved;
+there is no version of this where both halves sit still.
+
+Our three pins are therefore at `>=0.13.0,<0.14`, locked and synced, with the whole suite run on main at 0.13
+rather than on the branch, because main carries the Markdown checks the branch predates. The branch `format-013`
+was the preparation and is now redundant.
+
+**The cap stays one minor wide**, and that is the part worth keeping. It was added hours earlier, when the pins had
+no upper bound at all and any `uv sync --upgrade` would have moved us across a minor silently. The cap does not
+resist the move; it makes a move across a minor something a person decides, because the failure it would otherwise
+cause arrives disguised as a registry fault.
+
+**What this does not fix, and the alternative rejected:** publishing. Enrich, validate, compile and publish run
+inside the module-creator plugin's server at the plugin's own pins, and its newest tag still pins `<0.13`, read
+from the tag rather than from an installed copy. The rejected alternative was to reach production another way
+while that is true — a different client, an older instance, a hand-built request. It is rejected because a module
+published from a 0.12 client to a 0.13 registry is worse than a module published late: the mismatch the contract
+exists to catch would have been routed around rather than resolved, and nobody downstream would know. Two cleared
+versions wait instead, and the release is asked for at
+https://github.com/dna-seq/just-module-creator/issues/18.
