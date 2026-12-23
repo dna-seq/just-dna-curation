@@ -4,8 +4,9 @@ frequencies (ROADMAP RM18), the check the curator scripted by hand for every new
 A row's effect allele is its effect's, else its anchor study's. Failures: an allele the record does not hold, on either
 strand (`rule`); an effect allele printed on the reverse strand, its complement in the record (`rule`); an A/T or C/G
 pair at a European frequency between 0.4 and 0.6 without `strand_unconfirmed` (`rule`). A record that could not be read
-(no network, an rsid Ensembl does not know) is unknown, never a pass (`no_record`). Each record is read once and kept,
-trimmed, at <cache>/ensembl/<rsid>.json."""
+(no network, an rsid Ensembl does not know) is unknown, never a pass (`no_record`). Each record is read once and kept, trimmed, at
+<cache>/ensembl-curate/<rsid>.json; <cache>/ensembl/ is another tool's folder, read where it already holds a record
+and never written to."""
 
 from __future__ import annotations
 
@@ -34,12 +35,25 @@ def _trim(raw: dict) -> dict | None:
             "eur": {p["allele"]: p["frequency"] for p in raw.get("populations") or [] if p.get("population") == EUR}}
 
 
+def _ours(cache: Path, rsid: str) -> Path:
+    """Where this command keeps a record. Its own folder, because `<cache>/ensembl/` is shared: another tool keeps
+    Ensembl's whole answer there under the same names, and we keep a trimmed one. Reading both shapes was the first
+    half of the fix; not writing into the other tool's folder is the second, since our trimmed file in a name it
+    expects to hold a whole answer breaks it exactly as its whole answer broke us (RM30)."""
+    return cache / "ensembl-curate" / f"{rsid}.json"
+
+
+def _shared(cache: Path, rsid: str) -> Path:
+    """The shared folder, read only. Whatever is already there stays useful, so this costs no re-fetching."""
+    return cache / "ensembl" / f"{rsid}.json"
+
+
 def prefetch(rsids: list[str], cache: Path, post: Callable[[str, bytes], bytes] | None) -> None:
     """The records not yet kept, read 200 at a time from Ensembl's batch endpoint; a failed batch leaves its records
     unread, for record() to try one by one (and report unknown if that fails too)."""
     if post is None:
         return
-    todo = sorted({r for r in rsids if not (cache / "ensembl" / f"{r}.json").is_file()})
+    todo = sorted({r for r in rsids if not _ours(cache, r).is_file() and not _shared(cache, r).is_file()})
     for i in range(0, len(todo), 200):
         try:
             got = json.loads(post(ENSEMBL_BATCH, json.dumps({"ids": todo[i:i + 200]}).encode()))
@@ -48,16 +62,18 @@ def prefetch(rsids: list[str], cache: Path, post: Callable[[str, bytes], bytes] 
         for rsid, raw in sorted(got.items()):
             rec = _trim(raw)
             if rec is not None:
-                (cache / "ensembl").mkdir(parents=True, exist_ok=True)
-                (cache / "ensembl" / f"{rsid}.json").write_text(json.dumps(rec, sort_keys=True))
+                path = _ours(cache, rsid)
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(json.dumps(rec, sort_keys=True))
 
 
 def record(rsid: str, cache: Path, get: Callable[[str], bytes]) -> dict | None:
     """The variant's GRCh38 alleles and 1000 Genomes European allele frequencies, {"alleles": [...], "eur": {...}}; None
     when it cannot be read (the network, or an rsid the record does not hold)."""
-    path = cache / "ensembl" / f"{rsid}.json"
-    if path.is_file():
-        kept = json.loads(path.read_text())
+    path = _ours(cache, rsid)
+    kept_path = path if path.is_file() else _shared(cache, rsid)
+    if kept_path.is_file():
+        kept = json.loads(kept_path.read_text())
         if "alleles" in kept:
             return kept
         # The cache is shared, and another tool keeps Ensembl's whole answer under the same name. Read it as what

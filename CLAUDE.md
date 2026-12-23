@@ -158,7 +158,8 @@ verdicts only.
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes
-  European frequencies (Ensembl, kept under `$CURATION_CACHE/ensembl/`); a record not read is unknown (exit 4). A
+  European frequencies (Ensembl, kept under `$CURATION_CACHE/ensembl-curate/`, ours alone; `ensembl/` is another
+  tool's folder, read where it already holds a record and never written to); a record not read is unknown (exit 4). A
   diplotype row carries no rsid, so its alleles are checked through the sites its panel's `haplotypes.csv` defines,
   and only for the haplotypes its rows actually name.
 - `uv run curate fetch PMID ...`: an article's full text from Europe PMC, else PMC's copy at NCBI, else its abstract, into

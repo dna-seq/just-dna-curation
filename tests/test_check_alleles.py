@@ -13,7 +13,7 @@ import pytest
 import yaml
 from typer.testing import CliRunner
 
-from just_dna_curation.alleles import COMPLEMENT, check_alleles, record, row_findings
+from just_dna_curation.alleles import COMPLEMENT, EUR, check_alleles, prefetch, record, row_findings
 from just_dna_curation.check import Kind
 from just_dna_curation.cli import app
 
@@ -176,3 +176,54 @@ def test_a_common_european_allele_the_row_lacks_fails(tree: Path, freq: float, f
     other = next(a for a in "ACGT" if a not in gt)
     rec = {"alleles": sorted({*rec["alleles"], other}), "eur": {**rec["eur"], other: freq}}
     assert rules(row_findings(row, rec, MODULE, Path(f"{CLEAN}.yaml"))) == ([(CLEAN, "genotypes")] if fails else [])
+
+
+def raw_answer(rec: dict) -> bytes:
+    """Ensembl's own shape for a record we already hold trimmed, so the expected values come from the fixture."""
+    return json.dumps({"mappings": [{"assembly_name": "GRCh38", "allele_string": "/".join(rec["alleles"])}],
+                       "populations": [{"population": EUR, "allele": a, "frequency": f}
+                                       for a, f in sorted(rec["eur"].items())]}).encode()
+
+
+def test_a_record_we_fetch_is_kept_in_our_own_folder_and_never_in_the_shared_one(tree: Path, tmp_path: Path) -> None:
+    """RM30, the second half. `<cache>/ensembl/` belongs to another tool, which keeps Ensembl's whole answer there;
+    our trimmed file under a name it expects to hold a whole answer breaks it exactly as its whole answer broke us."""
+    rec = record(CLEAN, tree / "cache", offline)
+    fresh = tmp_path / "fresh-cache"
+    assert record(CLEAN, fresh, lambda url: raw_answer(rec)) == rec
+    assert json.loads((fresh / "ensembl-curate" / f"{CLEAN}.json").read_text()) == rec
+    assert not (fresh / "ensembl").exists()
+
+
+def test_a_record_the_shared_folder_holds_is_still_read_and_not_fetched_again(tree: Path) -> None:
+    """The shared folder stays useful read-only: whatever is already there costs no re-fetching."""
+    def refuse(url: str) -> bytes:
+        raise AssertionError(f"fetched {url}, which the shared cache already held")
+
+    assert record(CLEAN, tree / "cache", refuse)["alleles"]
+    assert not (tree / "cache" / "ensembl-curate").exists()
+
+
+def test_prefetch_asks_only_for_records_neither_folder_holds(tree: Path) -> None:
+    cache = tree / "cache"
+    kept = record(CLEAN, cache, offline)
+    (cache / "ensembl" / f"{SECOND}.json").rename(_ours_path(cache, SECOND))  # the same record, in our folder
+    missing = "rs1805007"  # an MC1R row of this repository, kept in neither folder here
+    assert not (cache / "ensembl" / f"{missing}.json").exists()
+    asked: list[list[str]] = []
+
+    def post(url: str, body: bytes) -> bytes:
+        ids = json.loads(body)["ids"]
+        asked.append(ids)
+        return json.dumps({r: json.loads(raw_answer(kept)) for r in ids}).encode()
+
+    prefetch([CLEAN, SECOND, missing], cache, post)
+    assert asked == [[missing]]
+    assert json.loads((cache / "ensembl-curate" / f"{missing}.json").read_text()) == kept
+    assert not (cache / "ensembl" / f"{missing}.json").exists()
+
+
+def _ours_path(cache: Path, rsid: str) -> Path:
+    path = cache / "ensembl-curate" / f"{rsid}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    return path

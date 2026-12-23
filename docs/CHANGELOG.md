@@ -1,5 +1,15 @@
 ## 2026-12-23
 
+- `curate check alleles` keeps its records in a folder of its own, `$CURATION_CACHE/ensembl-curate/`, and closes
+  RM30. The shared `ensembl/` folder belongs to another tool that keeps Ensembl's whole answer under the same file
+  names; reading both shapes was the first half of the fix, and the trap itself was the second. Our trimmed file
+  written under a name that tool expects to hold a whole answer breaks it exactly as its whole answer broke us,
+  which cost 66 of statin_response's 113 records a check that only looked like it had run. The shared folder is
+  still read where it already holds a record, so nothing is fetched twice, and never written to. Three tests, two
+  of them watched failing against the old code.
+
+## 2026-12-23
+
 - CYP2C9's callability claim is given back its true author, under D29. From 20 December all 184 of its haplotype
   lines carried `requires_callable: True` in the frozen seed, which locked 92 of the gene's 93 alleles. The pull
   that brought the module in carries that column empty on all 302 lines: the True was written by a seat of ours,

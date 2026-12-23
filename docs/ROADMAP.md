@@ -26,29 +26,6 @@ what a stretch that was never callable looks like. Coverage is the only thing th
 report reads a file carrying it, a result resting on absence is resting on an assumption. Say which assumption, in
 the reader's own words, beside the result.
 
-## RM30 — The allele check must know an indel when it sees one, and must not share a cache file with another tool
-**State:** urgent
-**Owner:** lead
-
-Two faults in `curate check alleles`, both found by the module seat while filling the statin panel's reference
-bases (654076997), both mine.
-
-**It crashed rather than passed.** The Ensembl cache under `$CURATION_CACHE/ensembl/` is shared, and another tool
-keeps a whole answer under the same file name. 66 of statin_response's 113 records were of that shape, and the
-check died on a missing key. So every claim that this module's alleles had been checked against the genome was
-empty, and the failure looked like a bad day rather than a silent gap. The module seat has made the check read an
-untrimmed record as the same record, with a test that fails against the old code. What is still open is the trap
-itself: **give our cache a name no other tool writes to**, so two tools cannot disagree about what a file holds.
-
-**It calls a deletion a contradiction.** The filled reference base at rs9332131 and rs1304490498, the CYP2C9 `*6`
-and `*25` sites, is reported as contradicted by the genome. The check holds one base against the first allele of
-an indel record: our `A` against the record's `AA`, our ten letters against seventeen. Until the comparison knows
-an indel when it meets one, those lines are unknown rather than contradicted. A failure that is wrong teaches
-people to ignore failures, which costs more than the two lines.
-
-Both are in the half of the toolchain that runs first and strictest, which is the half whose faults ship as work
-wrongly refused or wrongly passed rather than as a bad artifact. That is why this is urgent rather than tidy-up.
-
 ## RM31 — Heritability leaves this repository as numbers, not only as prose
 **State:** unattended
 **Owner:** lead
