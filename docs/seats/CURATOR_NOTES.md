@@ -172,12 +172,15 @@ a person is asked.
 **One that stays shut.** Wiley's `onlinelibrary.wiley.com` answers a Cloudflare check to a headless browser,
 not only to curl, and no repository copy of that article opens.
 
-**Europe PMC rate-limits with a 200.** Its `supplementaryFiles` answered 500 twice and 200 twice for one
-article over an hour, and each 200 carried 275 bytes that were not a zip:
-`<errMsg>Failed: HTTP error code: 429</errMsg>` inside an XML error body. A script that trusts the status
-code stores that as a supplement, and `file` calls a truncated real download a zip, so neither check is
-enough. Read the first two bytes for `PK`, run `unzip -t`, and when the body is XML read its `errMsg`. The
-cure is a long backoff, twenty-five minutes or more, not a retry loop.
+**Europe PMC rate-limits with a 200, and a backoff does not clear it.** Its `supplementaryFiles` was asked
+for one article seven times over three hours, four of them twenty-five minutes apart. The answers were 500
+three times, a dropped connection once, and 200 three times, each 200 carrying 275 bytes that are not a zip:
+`<errMsg>Failed: HTTP error code: 429</errMsg>` inside an XML error body. So a script that trusts the status
+code stores a rate-limit message as a supplement, and `file` calls a truncated real download a zip too:
+neither check is enough. Read the first two bytes for `PK`, run `unzip -t`, and when the body is XML read
+its `errMsg`. Patience is not the cure, whatever the 429 implies; for that article the route is simply shut
+today. just-module-creator fixed the same trap in `list_supplementary` on 2026-12-23 (067751c): a body with
+no `<article>` element now says "could not tell" instead of "no files published".
 
 **A PDF whose minus signs are gone.** `pdftotext -layout` reads an old publisher PDF far more cleanly than
 pdfplumber, but it silently drops a glyph it cannot map, and a minus sign is exactly such a glyph: an effect
