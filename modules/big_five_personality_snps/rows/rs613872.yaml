@@ -95,16 +95,25 @@ studies:
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-29970889
-  quote_absent: unchecked
+  quote: q7
   role: other
   trait: loneliness
   population: 487,647 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST006924 for ''Loneliness (MTAG)'', P 4e-17, effect -0.022767,
-    allele G'
-  curator: claude-opus-5-5
+  p_value: '3.7581436682e-17'
+  p_value_num: 3.7581436682e-17
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.0227669454058
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's loneliness measure per copy of the effect allele, from its multi-trait analysis
+  statistical_test: >-
+    a multi-trait analysis of loneliness, which borrows strength from neighbouring traits; Supplementary
+    Data 1, the other letter being T
+  curator: claude-opus-5
 - note: pmid-31168069
   quote: q8
   role: other
