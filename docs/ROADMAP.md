@@ -4,6 +4,40 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM36 — The gene a variant acts on, instead of the gene it sits next to
+**State:** unattended
+**Owner:** curator
+
+Anton, 2026-12-23, asked whether eQTLGen phase 1 could become a module or improve the ones we have. Three seats
+answered him; this is the one plan they converge on, so he gets a decision rather than three opinions.
+
+**Not a module.** eQTLGen reports which variant changes which gene's activity in blood, across 31,684 people in 37
+cohorts. "Your version of this spot goes with more of this transcript in blood" is not something a reader has or
+feels, and a report full of it is the kind of text we have been told twice not to write.
+
+**The fault it fixes is ours and it is countable.** 810 of our row files tell a reader a variant is "in or beside"
+a gene: 697 in bones_joints_pain and 113 in heart_vessels, verified by reading the files rather than taken on
+trust. That phrase is the nearest gene on the map, and for a regulatory variant the nearest gene is frequently not
+the one it acts on. Where the evidence names a gene, the row can say which gene and why instead of gesturing at
+the neighbourhood.
+
+**The line this work does not cross.** A variant changing a gene's activity is not evidence that it changes a
+trait. Seven rows were dropped from cognitive_intelligence on 2026-12-23 for exactly that confusion, mechanism
+written up as evidence. So eQTL data improves what a row *says* about itself and never raises a row's tier, and a
+row with no trait evidence does not acquire one by acquiring a gene.
+
+**Check the cheap route first.** `colocalisations.csv`, `expression_effects.csv` and `locus_to_gene.csv` already
+compile, and our colocalisation model is built around Open Targets' own output, down to its column names and
+method labels. Open Targets already colocalises GWAS against eQTL studies, eQTLGen among them. So read theirs
+before processing gigabytes ourselves, and only go to the raw files where they have not covered what we need. No
+module of ours carries a single row in any of those three tables today.
+
+**Two practical warnings from the curator's reading.** The files are gigabytes and live in the cache, never in the
+repository. And eQTLGen's own changelog records a release in which every direction was reversed, so the current
+file is taken and that changelog is read before any sign is trusted.
+
+**Order:** bones_joints_pain first, where 697 of the 810 are, after the current cognitive_intelligence pass.
+
 ## RM35 — Cognitive intelligence, curated so the eight famous rows do not carry the module
 **State:** unattended
 **Owner:** curator

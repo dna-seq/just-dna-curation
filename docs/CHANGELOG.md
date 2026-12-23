@@ -1,5 +1,13 @@
 ## 2026-12-23
 
+- **RM36: eQTLGen is not a module, it is the fix for 810 rows that name the nearest gene** (697 in
+  bones_joints_pain, 113 in heart_vessels, counted in the files). Those rows tell a reader a variant is "in or
+  beside" a gene, which is the neighbourhood rather than the gene it acts on. The item carries the line the work
+  must not cross: a variant changing a gene's activity is not evidence that it changes a trait, so this improves
+  what a row says about itself and never raises a tier — the confusion that cost cognitive_intelligence seven rows
+  the same day. Open Targets' colocalisation is checked before any raw file is processed, since our
+  `colocalisations.csv` model is built around their output and they already colocalise against eQTLGen.
+
 - **Reader's words that name the wrong gene are refused, and a phenotype may give each gene its own.** statin_response
   0.3.0 reached the polygon with CYP2C9's sentence, "We cannot predict how your two CYP2C9 copies work together",
   on all 368 SLCO1B1 lines whose phenotype is `Indeterminate`: the vocabulary keys a drug-less line's words by its
