@@ -19,7 +19,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Schooling: 2 T, -0.04 steps'
+  phenotype: 'Schooling: 2 copies, -0.04 standard steps'
   conclusion: >-
     At this spot in the gene CELF4 you carry two copies of the T version. In three million people, each copy of T
     went with very slightly less time spent in education, about 0.019 of one standard step, so two copies come to
@@ -29,7 +29,7 @@ genotypes:
     belongs in a decision about anybody's education or work.
 - genotype: C/T
   state: neutral
-  phenotype: 'Schooling: 1 T, -0.02 steps'
+  phenotype: 'Schooling: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene CELF4 you carry one copy of the T version and one of C. In three million people,
     each copy of T went with very slightly less time spent in education, about 0.019 of one standard step. How
@@ -39,7 +39,7 @@ genotypes:
     decision about anybody's education or work.
 - genotype: C/C
   state: neutral
-  phenotype: 'Schooling: no T copies'
+  phenotype: 'Schooling: no copies of T'
   conclusion: >-
     At this spot in the gene CELF4 you carry two copies of C and none of the T version this study measured. T is
     the less common version here, on about 35 in 100 chromosomes. Each copy of it went with very slightly less

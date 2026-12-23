@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Reasoning score: 2 T, -0.04 lower'
+  phenotype: 'Reasoning: 2 copies, -0.04 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of the T version. In 254,641 people, each copy of T went
     with a slightly lower score on a short reasoning test, about 0.020 of one standard step, so two copies come
@@ -31,7 +31,7 @@ genotypes:
     health, age and hundreds of other spots matter more.
 - genotype: C/T
   state: neutral
-  phenotype: 'Reasoning score: 1 T, -0.02 lower'
+  phenotype: 'Reasoning: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry one copy of the T version and one of C. In 254,641 people, each
     copy of T went with a slightly lower score on a short reasoning test, about 0.020 of one standard step.
@@ -40,7 +40,7 @@ genotypes:
     large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: C/C
   state: neutral
-  phenotype: 'Reasoning score: no T copies'
+  phenotype: 'Reasoning: no copies of T'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of C and none of the T version these studies measured.
     Each copy of T went with a slightly lower score on a short reasoning test, about 0.020 of one standard step,

@@ -20,7 +20,7 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Schooling: 2 A, +0.03 steps'
+  phenotype: 'Schooling: 2 copies, +0.03 standard steps'
   conclusion: >-
     At this spot in the gene NRXN1 you carry two copies of the A version. In three million people, each copy of A
     went with very slightly more time spent in education, about 0.016 of one standard step, so two copies come to
@@ -31,7 +31,7 @@ genotypes:
     anybody's education or work.
 - genotype: A/T
   state: neutral
-  phenotype: 'Schooling: 1 A, +0.02 steps'
+  phenotype: 'Schooling: 1 copy, +0.02 standard steps'
   conclusion: >-
     At this spot in the gene NRXN1 you carry one copy of the A version and one of T. In three million people,
     each copy of A went with very slightly more time spent in education, about 0.016 of one standard step. How
@@ -41,7 +41,7 @@ genotypes:
     in a decision about anybody's education or work.
 - genotype: T/T
   state: neutral
-  phenotype: 'Schooling: no A copies'
+  phenotype: 'Schooling: no copies of A'
   conclusion: >-
     At this spot in the gene NRXN1 you carry two copies of T and none of the A version these studies measured.
     Each copy of A went with very slightly more time spent in education, about 0.016 of one standard step, and

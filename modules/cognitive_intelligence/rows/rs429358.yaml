@@ -7,7 +7,7 @@ previous_tier: none
 verdict_reason: >-
   **The module's first tier A, and the only spot here whose effect a person could notice.** Kang 2023 scored
   memory repeatedly in 23,066 older Americans of five cohorts and found the C version going with a much lower
-  score, 0.323 of a standard step per copy, at a probability below anything this module holds
+  score, 0.323 per copy on the study's own memory scale, at a probability below anything this module holds
   (pmid-37349795#q6); the same table shows the gap widening with age (pmid-37349795#q6), and the paper's own
   text reads the C version as lowering every cognitive domain it measured (pmid-37349795#q8). Schoeler 2025 then
   found the same version going the same way in 404,449 UK Biobank participants (pmid-40374629#q15). **Those two
@@ -25,10 +25,10 @@ flags: []
 genotypes:
 - genotype: C/C
   state: risk
-  phenotype: 'Memory score: 2 C, -0.65 lower'
+  phenotype: 'Memory score: 2 copies, -0.65 lower'
   conclusion: >-
     At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over
-    years, each copy of C went with a lower memory score, about 0.32 of one standard step, so two copies come to
+    years, each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, so two copies come to
     about 0.65. That is twenty times the size of anything else in this module, and the gap grew as people aged.
     This spot is the one that defines the APOE ε4 type, which is the best known inherited risk factor for
     Alzheimer's disease; two copies is the ε4/ε4 pairing. This module measures memory scores and does not
@@ -37,21 +37,21 @@ genotypes:
     question is worth taking to a doctor rather than to a report.
 - genotype: C/T
   state: risk
-  phenotype: 'Memory score: 1 C, -0.32 lower'
+  phenotype: 'Memory score: 1 copy, -0.32 lower'
   conclusion: >-
     At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people
-    followed over years, each copy of C went with a lower memory score, about 0.32 of one standard step, and the
+    followed over years, each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, and the
     gap grew as people aged. This spot is the one that defines the APOE ε4 type, which is the best known
     inherited risk factor for Alzheimer's disease; one copy of C is one copy of ε4. This module measures memory
     scores and does not measure that risk, and reading your APOE type in full needs a second spot as well, which
-    this module does not carry. A third of a standard step is small against the spread between people, and many
+    this module does not carry. The study does not say what one unit of its memory scale means, so the size cannot be put in everyday terms; many
     people carrying this version keep their memory well into old age.
 - genotype: T/T
   state: neutral
-  phenotype: 'Memory score: no C copies'
+  phenotype: 'Memory score: no copies of C'
   conclusion: >-
     At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured.
-    Each copy of C went with a lower memory score, about 0.32 of one standard step, and you carry none of it.
+    Each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, and you carry none of it.
     The C version is the one that defines the APOE ε4 type, the best known inherited risk factor for Alzheimer's
     disease, and you do not carry it here. That is one risk factor absent rather than a clean bill of health:
     most people who develop dementia do not carry it either.

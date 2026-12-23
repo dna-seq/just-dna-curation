@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Thinking tests: 2 C, +0.05 higher'
+  phenotype: 'Thinking: 2 copies, +0.05 standard steps'
   conclusion: >-
     At this spot in the gene SH2B1 you carry two copies of the C version. In 257,210 people, each copy of C went
     with a slightly higher score on tests of thinking, about 0.026 of one standard step, so two copies come to
@@ -31,7 +31,7 @@ genotypes:
     health, age and hundreds of other spots matter more.
 - genotype: C/G
   state: neutral
-  phenotype: 'Thinking tests: 1 C, +0.03 higher'
+  phenotype: 'Thinking: 1 copy, +0.03 standard steps'
   conclusion: >-
     At this spot in the gene SH2B1 you carry one copy of the C version and one of G. In 257,210 people, each copy
     of C went with a slightly higher score on tests of thinking, about 0.026 of one standard step. Everyone in
@@ -40,7 +40,7 @@ genotypes:
     schooling, health, age and hundreds of other spots matter more.
 - genotype: G/G
   state: neutral
-  phenotype: 'Thinking tests: no C copies'
+  phenotype: 'Thinking: no copies of C'
   conclusion: >-
     At this spot in the gene SH2B1 you carry two copies of G and none of the C version these studies measured. G
     is the less common version, on about 39 in 100 chromosomes. Each copy of C went with a slightly higher score

@@ -24,31 +24,34 @@ flags:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Memory recall: 2 G, -0.21 lower'
+  phenotype: 'Memory score: 2 copies, -0.21 lower'
   conclusion: >-
-    At this spot in the gene TOMM40 you carry two copies of the G version. In about 7,000 older people, each
-    copy of G went with a lower memory score, about 0.11 of one standard step, so two copies come to about 0.21.
-    A second study of 19,910 people found the same version going the same way, without publishing a size. This
-    spot sits beside APOE and mostly carries the same information: the module's APOE row is the one to read,
-    and this row should not be counted as a separate finding on top of it. Two copies of G here is uncommon,
-    since G is carried on about 15 in 100 chromosomes.
+    At this spot in the gene TOMM40 you carry two copies of the G version. In about 7,000 older people, each copy of
+    G went with a lower memory score, about 0.11 on the study's own memory scale, so two copies come to about 0.21.
+    A second study of 19,910 people found the same version going the same way, without publishing a size. This spot
+    sits beside APOE and mostly carries the same information: the module's APOE row is the one to read, and this row
+    should not be counted as a separate finding on top of it. Two copies of G here is uncommon, since G is carried
+    on about 15 in 100 chromosomes. The study does not say what one unit of its memory scale means, so what is solid
+    here is the direction and not the size.
 - genotype: A/G
   state: risk
-  phenotype: 'Memory recall: 1 G, -0.11 lower'
+  phenotype: 'Memory score: 1 copy, -0.11 lower'
   conclusion: >-
-    At this spot in the gene TOMM40 you carry one copy of the G version and one of A. In about 7,000 older
-    people, each copy of G went with a lower memory score, about 0.11 of one standard step. A second study of
-    19,910 people found the same version going the same way, without publishing a size. This spot sits beside
-    APOE and mostly carries the same information: the module's APOE row is the one to read, and this row should
-    not be counted as a separate finding on top of it.
+    At this spot in the gene TOMM40 you carry one copy of the G version and one of A. In about 7,000 older people,
+    each copy of G went with a lower memory score, about 0.11 on the study's own memory scale. A second study of
+    19,910 people found the same version going the same way, without publishing a size. This spot sits beside APOE
+    and mostly carries the same information: the module's APOE row is the one to read, and this row should not be
+    counted as a separate finding on top of it. The study does not say what one unit of its memory scale means, so
+    what is solid here is the direction and not the size.
 - genotype: A/A
   state: neutral
-  phenotype: 'Memory recall: no G copies'
+  phenotype: 'Memory score: no copies of G'
   conclusion: >-
-    At this spot in the gene TOMM40 you carry two copies of A and none of the G version these studies measured.
-    Each copy of G went with a lower memory score, about 0.11 of one standard step, and you carry none of it.
-    This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to
-    read.
+    At this spot in the gene TOMM40 you carry two copies of A and none of the G version these studies measured. Each
+    copy of G went with a lower memory score, about 0.11 on the study's own memory scale, and you carry none of it.
+    This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to read.
+    The study does not say what one unit of its memory scale means, so what is solid here is the direction and not
+    the size.
 studies:
 - note: pmid-35974141
   quote: q6

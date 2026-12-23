@@ -24,7 +24,7 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Memory recall: 2 A, +0.48 higher'
+  phenotype: 'Memory: 2 copies, +0.48 standard steps'
   conclusion: >-
     At this spot you carry two copies of the A version; the spot lies between genes, and the nearest named gene
     is HTR2A. In 1,887 adults of a rural South African community, each copy of A went with a better score on a
@@ -35,7 +35,7 @@ genotypes:
     test was scored against that community rather than against any other.
 - genotype: A/G
   state: neutral
-  phenotype: 'Memory recall: 1 A, +0.24 higher'
+  phenotype: 'Memory: 1 copy, +0.24 standard steps'
   conclusion: >-
     At this spot you carry one copy of the A version and one of G; the spot lies between genes, and the nearest
     named gene is HTR2A. In 1,887 adults of a rural South African community, each copy of A went with a better
@@ -44,7 +44,7 @@ genotypes:
     rather than a settled one: first findings in small samples usually shrink when a larger study repeats them.
 - genotype: G/G
   state: neutral
-  phenotype: 'Memory recall: no A copies'
+  phenotype: 'Memory score: no copies of A'
   conclusion: >-
     At this spot you carry two copies of G and none of the A version this study measured; the spot lies between
     genes, and the nearest named gene is HTR2A. In that study the people with two copies of G scored lower on a

@@ -23,31 +23,34 @@ flags:
 genotypes:
 - genotype: T/T
   state: risk
-  phenotype: 'Memory recall: 2 T, -0.22 lower'
+  phenotype: 'Memory score: 2 copies, -0.22 lower'
   conclusion: >-
-    At this spot in the gene NECTIN2 you carry two copies of the T version. In about 7,000 older people, each
-    copy of T went with a lower memory score, about 0.11 of one standard step, so two copies come to about 0.22.
-    A second study of 19,910 people found the same version going the same way, without publishing a size.
-    This spot sits beside APOE and mostly carries the same information: the module's APOE row is the one to
-    read, and this row should not be counted as a separate finding on top of it. Two copies of T here is
-    uncommon, since T is carried on about 18 in 100 chromosomes.
+    At this spot in the gene NECTIN2 you carry two copies of the T version. In about 7,000 older people, each copy
+    of T went with a lower memory score, about 0.11 on the study's own memory scale, so two copies come to about
+    0.22. A second study of 19,910 people found the same version going the same way, without publishing a size. This
+    spot sits beside APOE and mostly carries the same information: the module's APOE row is the one to read, and
+    this row should not be counted as a separate finding on top of it. Two copies of T here is uncommon, since T is
+    carried on about 18 in 100 chromosomes. The study does not say what one unit of its memory scale means, so what
+    is solid here is the direction and not the size.
 - genotype: C/T
   state: risk
-  phenotype: 'Memory recall: 1 T, -0.11 lower'
+  phenotype: 'Memory score: 1 copy, -0.11 lower'
   conclusion: >-
-    At this spot in the gene NECTIN2 you carry one copy of the T version and one of C. In about 7,000 older
-    people, each copy of T went with a lower memory score, about 0.11 of one standard step. A second study of
-    19,910 people found the same version going the same way, without publishing a size. This spot sits beside
-    APOE and mostly carries the same information: the module's APOE row is the one to read, and this row should
-    not be counted as a separate finding on top of it.
+    At this spot in the gene NECTIN2 you carry one copy of the T version and one of C. In about 7,000 older people,
+    each copy of T went with a lower memory score, about 0.11 on the study's own memory scale. A second study of
+    19,910 people found the same version going the same way, without publishing a size. This spot sits beside APOE
+    and mostly carries the same information: the module's APOE row is the one to read, and this row should not be
+    counted as a separate finding on top of it. The study does not say what one unit of its memory scale means, so
+    what is solid here is the direction and not the size.
 - genotype: C/C
   state: neutral
-  phenotype: 'Memory recall: no T copies'
+  phenotype: 'Memory score: no copies of T'
   conclusion: >-
     At this spot in the gene NECTIN2 you carry two copies of C and none of the T version these studies measured.
-    Each copy of T went with a lower memory score, about 0.11 of one standard step, and you carry none of it.
-    This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to
-    read.
+    Each copy of T went with a lower memory score, about 0.11 on the study's own memory scale, and you carry none of
+    it. This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to
+    read. The study does not say what one unit of its memory scale means, so what is solid here is the direction and
+    not the size.
 studies:
 - note: pmid-35974141
   quote: q8

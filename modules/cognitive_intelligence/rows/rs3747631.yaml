@@ -22,7 +22,7 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Schooling: 2 C, +0.04 steps'
+  phenotype: 'Schooling: 2 copies, +0.04 standard steps'
   conclusion: >-
     At this spot in the gene LRRN2 you carry two copies of the C version. In three million people, each copy of C
     went with very slightly more time spent in education, about 0.020 of one standard step, so two copies come to
@@ -33,7 +33,7 @@ genotypes:
     anybody's education or work.
 - genotype: C/G
   state: neutral
-  phenotype: 'Schooling: 1 C, +0.02 steps'
+  phenotype: 'Schooling: 1 copy, +0.02 standard steps'
   conclusion: >-
     At this spot in the gene LRRN2 you carry one copy of the C version and one of G. In three million people,
     each copy of C went with very slightly more time spent in education, about 0.020 of one standard step. How
@@ -43,7 +43,7 @@ genotypes:
     in a decision about anybody's education or work.
 - genotype: G/G
   state: neutral
-  phenotype: 'Schooling: no C copies'
+  phenotype: 'Schooling: no copies of C'
   conclusion: >-
     At this spot in the gene LRRN2 you carry two copies of G and none of the C version these studies measured.
     Each copy of C went with very slightly more time spent in education, about 0.020 of one standard step, and
