@@ -1,5 +1,11 @@
 ## 2026-12-23
 
+- **FORMATS: a row whose evidence is a tally of ours gets its own marked place, never a seat beside rows that
+  cite papers.** Written for the openSNP work Anton asked for: such a row describes volunteers rather than
+  measuring a trait, so unmarked beside a study-backed row the weaker borrows the stronger's authority — D9's
+  fault, harder to see. It carries its count, nothing shows below a floor set in advance, it never states a risk
+  or a recommendation, and a trait is tested with that data or described from it, never both.
+
 - **RM39: the first external check on a module we already ship.** openSNP's recovered dump holds people who
   published both a genotype file and a trait — lactose intolerance 783, colour blindness 804, ability to tan 699,
   blood type 603, earwax 431. Twenty-five published modules and we have never once compared a module's call with

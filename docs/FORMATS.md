@@ -566,3 +566,26 @@ committed with any row or note that changes it.
   `doi`, `title` and `depth` (from the note, empty with none), `curated_in` (modules whose rows cite its note),
   `seed_cites_in` (modules whose seed cites the PMID), `rsids`.
 
+
+## Evidence that is a tally of ours, not a study
+
+openSNP's recovered archive lets a row say "of the contributors with your two copies, this share said that". Such
+a row cites **a count we computed over a public dataset**, not a paper, and that is a different kind of claim from
+every other row this repository ships.
+
+**It may only appear in its own marked place.** Its own module, or its own section or tier inside an existing one,
+headed in the reader's words — what volunteers reported about themselves, rather than what a study measured. It is
+never a row sitting unmarked beside rows that cite papers: side by side a reader cannot tell them apart, and the
+weaker borrows the authority of the stronger. That is the fault D9 removed from four modules, and it is harder to
+see here than it was there.
+
+**No such row states a risk, an odds ratio or a recommendation.** It describes those people. The moment it says
+what the share means for the reader, it has become a claim the data cannot carry and it comes out.
+
+**Every such row carries the number of people behind it, and nothing is shown below a floor set in advance.** The
+contributors are real and their files are public; a share computed over three of them is meaningless and is nearer
+to pointing at individuals than this repository should ever be.
+
+**A trait is tested with this data or described from it, never both.** `curate` checking a shipped module against
+these people and a row of that same module quoting them are the same data on both sides of the check, which agrees
+perfectly and means nothing (§2, "Never fill a value from the same source that checks it").
