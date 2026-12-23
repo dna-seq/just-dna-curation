@@ -4,6 +4,26 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The seed's unchecked catalogue records, 2026-12-23: 37 of 54 are now checked, 17 are left.** Each of these
+  entries came from the 2.1.2 seed as a GWAS Catalog record and was marked `quote_absent: unchecked`, because the
+  per-variant results sit in supplementary tables that no route served when the rows were written. Every one
+  checked so far matched its record exactly, so no number changed; what changed is that each now names the table
+  it comes from, and several gained the effect allele their catalogue record never carried.
+
+  Done: Hill 2020 (14), Turley 2018 (8), Ward 2020 (5), Hindley 2023 (3), Day 2018 (3), Wendt 2023 (2),
+  Ward 2018 and Abdellaoui 2019 (1 each). Left: Shen 2020 (5, `pmid-31972866`, no text served at all),
+  Okbay 2016 and two others with abstracts only (`pmid-30595370`, `pmid-35589828`, `pmid-23903073`), and five
+  singles whose variants are in the cached text and only want a careful read.
+
+  **The routes that made it possible**, in the curator's notes too: Springer's own host at
+  `static-content.springer.com/esm/art%3A<doi>/MediaObjects/<file>`; for an Elsevier article, Crossref's
+  `alternative-id` then `ars.els-cdn.com/content/image/1-s2.0-<id>-mmc1.pdf`; and Europe PMC's
+  `supplementaryFiles` archive, which is slow enough that a short timeout truncates it silently.
+
+  **One finding for the module seat before any republish**: until those 17 are checked, the rows carry them
+  without telling a reader, and the lead has ruled that a republish either confirms them first or says plainly,
+  where those results appear, that they rest on a catalogue record nobody held against the paper.
+
 - Done 2026-12-14 (the curator's big_five/headlines.py): **the headline names the trait** (model-reviewer 649790586,
   after Anton 649790144; 1,975 results showed a bare number): `Neuroticism · 1 G (−0.0169 each)`,
   `Neuroticism · 0 G (reference)`, direction-only `Worry · 2 A (higher)`, unverified `Wellbeing: source table
