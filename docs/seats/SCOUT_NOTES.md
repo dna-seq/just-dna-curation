@@ -22,7 +22,8 @@ Working state of the scout seat.
   who builds the spec. Waits on the genotype 7z (another seat downloading to the datasets area's
   opensnp-2025-dump/archive). Order: lactose first as the reading check, then earwax, tanning, freckling, coriander,
   asparagus, photic sneeze; cut-grass dropped (98 % yes). Drop answers that are a genotype; drop lactose "False"/"No".
-  Write each class rule down before computing. Anton told why openSNP closed (654413139) and may stop it.
+  Write each class rule down before computing. Reviewer (654413332): one user per person, skipped apart from "no",
+  strand of the published variant, counts recomputed by a second independent script, hold until the lead settles citing. Anton told why openSNP closed (654413139) and may stop it.
   Upstream (654413324): libraries 0.12.3 vs 0.13.0, plugin pin v0.48.49 vs v0.48.53, both the lead's.
 - eQTLGen (Anton, 654311969): answered 654312558. Open Targets carries no eQTLGen study (name search, and the
   molecular-QTL credible sets of rs13107325 and rs429358: ROSMAP, GTEx v10, UKB-PPP, Sun 2018 only); passed to
