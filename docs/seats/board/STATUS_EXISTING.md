@@ -21,9 +21,15 @@ just-dna-seq published it on 20 Dec, replacing 2.0.0, over 244 variants — 📄
 
 🟡 **From the test registry, taken by how much a reader can act on them.** The model-reviewer listed 36 test modules that are not in production, in [message 651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022).
 
-🚀 **Statin response 0.2.1 in production, #24.** just-dna-seq published it on 19 Dec. The model-reviewer read both genomes and three test cases. It has three separate groups: muscle symptoms, rosuvastatin levels, and how much LDL falls.
-📄 [both reports, 20 Dec, after the repeated technical label was removed](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653192693). Earlier pair: [reviewed 19 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651970619).
-🟡 **The 20 Dec fault is answered, and 0.3.0 waits on a second review.** 75 of the module's 741 gene-pair results named gene versions the module never defined. Two of them, in CYP2C9, are now written out site by site. The other two cannot be: CPIC's own records say they are a whole and a partial deletion of the gene, so there is no site list that would define them, and we say that in the module rather than leaving the gap silent. A reader meeting one of them is told the copy may be missing instead of reading it as ordinary. 0.3.0 is rebuilt on the polygon and the model-reviewer is holding it a second time; production stays on 0.2.1 until it passes. After that come CYP2C9 and fluvastatin.
+🚀 **Statin response 0.3.0 in production, #24.** Published 23 Dec, and the first module of ours built on the new
+toolchain (format 0.13). It has three separate groups: muscle symptoms, rosuvastatin levels, and how much LDL falls.
+The muscle pain summary now names placebo and explains which groups the study combined.
+📄 **Assess, you and Livia:** [both reports for 0.3.0, 23 Dec, on the published build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/654482801). Earlier pair: [0.2.1, reviewed 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653192693).
+🟡 **Two things are already queued for 0.3.1, and the module stays up meanwhile.** One line still speaks statistics
+at a reader — "uncertain, standard error 0.086, not significant", in the LDL heritability line — and it survived
+review because it was unchanged from the build before it, which is how such a line gets missed. The new toolchain
+also raises a note for us, not for a reader, saying two studies' effect units disagree under SLCO1B1 and CYP2C9;
+nobody has read it against the papers yet, and somebody will. After those come CYP2C9 and fluvastatin.
 
 🚀 **Drug response 0.1.0 in production, #25.** just-dna-seq published it on 20 Dec. It covers clopidogrel and the gene CYP2C19 only. All 15 two-copy results are curated, over 45 lines and three treatment settings. Nothing overlaps the production module pharmgkb 1.0.3, which has no CYP2C19 row. It also sits [on the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/drug_response).
 📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). Both reports match the panel, all four unread-site checks passed, and both report bugs are fixed: [just-dna-lite issue 48](https://github.com/dna-seq/just-dna-lite/issues/48) and [issue 49](https://github.com/dna-seq/just-dna-lite/issues/49).
