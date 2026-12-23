@@ -33,36 +33,36 @@ genotypes:
   state: protective
   phenotype: 'Dupuytren: 2 T (0.7× odds/copy)'
   conclusion: >-
-    At this spot in or beside the EPDR1 and SFRP4 genes you carry two copies of T. Dupuytren's disease thickens
-    the tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and
-    will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T
-    went with 0.7 times the odds of having it (P = 7.86e-79). That is about 30 % lower odds per copy. T is on
-    about 62.6 % of chromosomes in the study. Everyone studied had European ancestry, so the figure may read
-    differently elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and
-    a hand surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+    At this spot in or beside the EPDR1 and SFRP4 genes you carry two copies of T. Dupuytren's disease thickens the
+    tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and will
+    not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of T went with
+    0.7 times the odds of having it. That is about 30 % lower odds per copy. T is on about 62.6 % of chromosomes in
+    the study. Everyone studied had European ancestry, so the figure may read differently elsewhere. Age, being
+    male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it by looking
+    at and feeling the palm, which no DNA file can do.
 - genotype: G/T
   state: protective
   phenotype: 'Dupuytren: 1 T (0.7× odds/copy)'
   conclusion: >-
     At this spot in or beside the EPDR1 and SFRP4 genes you carry one copy of T and one of G. Dupuytren's disease
     thickens the tissue just under the skin of the palm, so that over years one or more fingers curl towards the
-    palm and will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy
-    of T went with 0.7 times the odds of having it (P = 7.86e-79). That is about 30 % lower odds per copy. T is
-    on about 62.6 % of chromosomes in the study. Everyone studied had European ancestry, so the figure may read
-    differently elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and
-    a hand surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+    palm and will not straighten. In a study of 11,320 people with the condition and 47,023 without it, each copy of
+    T went with 0.7 times the odds of having it. That is about 30 % lower odds per copy. T is on about 62.6 % of
+    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
+    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
+    by looking at and feeling the palm, which no DNA file can do.
 - genotype: G/G
   state: neutral
   phenotype: 'Dupuytren: 0 T copies'
   conclusion: >-
     At this spot in or beside the EPDR1 and SFRP4 genes you carry two copies of G, and none of the T version this
-    study measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years
-    one or more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the
-    condition and 47,023 without it, each copy of T went with 0.7 times the odds of having it (P = 7.86e-79).
-    That is about 30 % lower odds per copy. You carry none of that version, so nothing is added or taken away
-    here. T is on about 62.6 % of chromosomes in the study. Everyone studied had European ancestry, so the figure
-    may read differently elsewhere. Age, being male, diabetes, smoking and heavy drinking all bear on this
-    condition, and a hand surgeon can see it by looking at and feeling the palm, which no DNA file can do.
+    study measured. Dupuytren's disease thickens the tissue just under the skin of the palm, so that over years one
+    or more fingers curl towards the palm and will not straighten. In a study of 11,320 people with the condition
+    and 47,023 without it, each copy of T went with 0.7 times the odds of having it. That is about 30 % lower odds
+    per copy. You carry none of that version, so nothing is added or taken away here. T is on about 62.6 % of
+    chromosomes in the study. Everyone studied had European ancestry, so the figure may read differently elsewhere.
+    Age, being male, diabetes, smoking and heavy drinking all bear on this condition, and a hand surgeon can see it
+    by looking at and feeling the palm, which no DNA file can do.
 flags:
 - token: 'replicated_strictly'
   cites:

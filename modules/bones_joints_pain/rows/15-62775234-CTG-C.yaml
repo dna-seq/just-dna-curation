@@ -36,29 +36,29 @@ genotypes:
   phenotype: 'Hip osteoarthritis: 2 CTG (1.073× odds/copy)'
   conclusion: >-
     At this spot in or beside the TLN2 gene you carry two copies of the longer version. Osteoarthritis is joint
-    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In
-    the largest study of it so far, 87 datasets pooled, 64,712 people with hip osteoarthritis and 840,049 people
-    without, each copy of the longer version went with 1.073 times the odds of hip osteoarthritis (P = 1.016e-17)
-    — about 7.3 % higher odds per copy. That is a small difference, and it is typical of this study: none of its
-    hundreds of findings is large. The longer version is the more common one, on about 79 % of chromosomes in the
-    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
-    difference between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age,
-    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this
-    one each add a little.
+    disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the
+    largest study of it so far, 87 datasets pooled, 64,712 people with hip osteoarthritis and 840,049 people
+    without, each copy of the longer version went with 1.073 times the odds of hip osteoarthritis — about 7.3 %
+    higher odds per copy. That is a small difference, and it is typical of this study: none of its hundreds of
+    findings is large. The longer version is the more common one, on about 79 % of chromosomes in the study. The
+    study pooled people of several ancestries and is about seven in eight European. This is an average difference
+    between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age, weight, injury
+    and the work a joint has done matter more than any one spot, and hundreds of spots like this one each add a
+    little.
 - genotype: C/CTG
   state: risk
   phenotype: 'Hip osteoarthritis: 1 CTG (1.073× odds/copy)'
   conclusion: >-
-    At this spot in or beside the TLN2 gene you carry one copy of the longer version and one of the shorter
-    version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint
-    becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 64,712 people with hip
-    osteoarthritis and 840,049 people without, each copy of the longer version went with 1.073 times the odds of
-    hip osteoarthritis (P = 1.016e-17) — about 7.3 % higher odds per copy. That is a small difference, and it is
-    typical of this study: none of its hundreds of findings is large. The longer version is the more common one,
-    on about 79 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in
-    eight European. This is an average difference between large groups and cannot tell you whether you will
-    develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than any one
-    spot, and hundreds of spots like this one each add a little.
+    At this spot in or beside the TLN2 gene you carry one copy of the longer version and one of the shorter version.
+    Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears away, and the joint becomes
+    painful and stiff. In the largest study of it so far, 87 datasets pooled, 64,712 people with hip osteoarthritis
+    and 840,049 people without, each copy of the longer version went with 1.073 times the odds of hip osteoarthritis
+    — about 7.3 % higher odds per copy. That is a small difference, and it is typical of this study: none of its
+    hundreds of findings is large. The longer version is the more common one, on about 79 % of chromosomes in the
+    study. The study pooled people of several ancestries and is about seven in eight European. This is an average
+    difference between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age,
+    weight, injury and the work a joint has done matter more than any one spot, and hundreds of spots like this one
+    each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Hip osteoarthritis: 0 CTG copies'
@@ -66,14 +66,14 @@ genotypes:
     At this spot in or beside the TLN2 gene you carry two copies of the shorter version, and none of the longer
     version this study measured. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears
     away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 64,712
-    people with hip osteoarthritis and 840,049 people without, each copy of the longer version went with 1.073
-    times the odds of hip osteoarthritis (P = 1.016e-17) — about 7.3 % higher odds per copy. You carry none of
-    that version, so nothing is added or taken away here. That is a small difference, and it is typical of this
-    study: none of its hundreds of findings is large. The longer version is the more common one, on about 79 % of
-    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
-    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
-    in the hip: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
-    spots like this one each add a little.
+    people with hip osteoarthritis and 840,049 people without, each copy of the longer version went with 1.073 times
+    the odds of hip osteoarthritis — about 7.3 % higher odds per copy. You carry none of that version, so nothing is
+    added or taken away here. That is a small difference, and it is typical of this study: none of its hundreds of
+    findings is large. The longer version is the more common one, on about 79 % of chromosomes in the study. The
+    study pooled people of several ancestries and is about seven in eight European. This is an average difference
+    between large groups and cannot tell you whether you will develop osteoarthritis in the hip: age, weight, injury
+    and the work a joint has done matter more than any one spot, and hundreds of spots like this one each add a
+    little.
 flags:
 - token: scope_lead
   cites:

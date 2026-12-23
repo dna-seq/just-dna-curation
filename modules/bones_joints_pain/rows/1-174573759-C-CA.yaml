@@ -41,9 +41,9 @@ genotypes:
     Chronic back pain here means back pain written in a health record at least twice, with at least 90 days between
     the two entries, which is the usual line between long-lasting and short-lived back pain. In a study of 553,601
     United States military veterans, 294,723 of whom had it, each copy of CA (the longer of the two versions here)
-    went with 1.025 times the odds of chronic back pain (P = 3.404e-09) — about 2.5 % higher odds per copy. That is
-    a small difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 %
-    of chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
+    went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per copy. That is a small
+    difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 % of
+    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
     veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
     This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
     work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
@@ -55,13 +55,12 @@ genotypes:
     one of C. Chronic back pain here means back pain written in a health record at least twice, with at least 90
     days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
     of 553,601 United States military veterans, 294,723 of whom had it, each copy of CA (the longer of the two
-    versions here) went with 1.025 times the odds of chronic back pain (P = 3.404e-09) — about 2.5 % higher odds per
-    copy. That is a small difference, and it is typical of this study: every one of its 87 findings is small. CA is
-    on about 59 % of chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and
-    they were veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve
-    Hispanic. This is an average difference between large groups and cannot tell you whether your back will hurt:
-    age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this one each add
-    a little.
+    versions here) went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per copy. That is a
+    small difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 % of
+    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
+    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
+    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
+    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Back pain: 0 CA copies'
@@ -70,13 +69,13 @@ genotypes:
     version this study measured. Chronic back pain here means back pain written in a health record at least twice,
     with at least 90 days between the two entries, which is the usual line between long-lasting and short-lived back
     pain. In a study of 553,601 United States military veterans, 294,723 of whom had it, each copy of CA (the longer
-    of the two versions here) went with 1.025 times the odds of chronic back pain (P = 3.404e-09) — about 2.5 %
-    higher odds per copy. You carry none of that version, so nothing is added or taken away here. That is a small
-    difference, and it is typical of this study: every one of its 87 findings is small. CA is on about 59 % of
-    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
-    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
-    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
-    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
+    of the two versions here) went with 1.025 times the odds of chronic back pain — about 2.5 % higher odds per
+    copy. You carry none of that version, so nothing is added or taken away here. That is a small difference, and it
+    is typical of this study: every one of its 87 findings is small. CA is on about 59 % of chromosomes in the
+    study. The people studied were almost all men — 504,527 of the 553,601 — and they were veterans, about seven in
+    ten of European ancestry, one in five of African ancestry and one in twelve Hispanic. This is an average
+    difference between large groups and cannot tell you whether your back will hurt: age, injury, work, weight and
+    mood all matter more than any one spot, and dozens of spots like this one each add a little.
 flags:
 - token: heterogeneous_cohorts
   cites:

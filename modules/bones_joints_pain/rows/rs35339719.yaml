@@ -37,12 +37,11 @@ genotypes:
     At this spot in or beside the REST gene you carry two copies of G. Breaking a hip is the fracture that matters
     most in old age: it usually needs an operation, and recovery is slow. Most hip fractures happen when an older
     person with thinner bone falls. In five European biobanks pooled together, 11516 people who had broken a hip
-    against 723838 who had not, each copy of G went with 1.11 times the odds of breaking a hip (P = 1.8e-9, with a
-    range of 1.07 to 1.14). That is about 11 % higher odds per copy. G is on about 74 % of chromosomes in the study.
-    Everyone studied was of White European ancestry, which the authors name as a major limitation of their work, so
-    the figure may read differently elsewhere. Bone strength, eyesight, balance, medicines that cause dizziness and
-    the hazards of a home bear on this far more than any one spot, and a bone scan measures the risk directly, which
-    no DNA file can do.
+    against 723838 who had not, each copy of G went with 1.11 times the odds of breaking a hip. That is about 11 %
+    higher odds per copy. G is on about 74 % of chromosomes in the study. Everyone studied was of White European
+    ancestry, which the authors name as a major limitation of their work, so the figure may read differently
+    elsewhere. Bone strength, eyesight, balance, medicines that cause dizziness and the hazards of a home bear on
+    this far more than any one spot, and a bone scan measures the risk directly, which no DNA file can do.
 - genotype: A/G
   state: risk
   phenotype: 'Hip fracture: 1 G (1.11×/copy)'
@@ -50,12 +49,12 @@ genotypes:
     At this spot in or beside the REST gene you carry one copy of G and one of A. Breaking a hip is the fracture
     that matters most in old age: it usually needs an operation, and recovery is slow. Most hip fractures happen
     when an older person with thinner bone falls. In five European biobanks pooled together, 11516 people who had
-    broken a hip against 723838 who had not, each copy of G went with 1.11 times the odds of breaking a hip (P =
-    1.8e-9, with a range of 1.07 to 1.14). That is about 11 % higher odds per copy. G is on about 74 % of
-    chromosomes in the study. Everyone studied was of White European ancestry, which the authors name as a major
-    limitation of their work, so the figure may read differently elsewhere. Bone strength, eyesight, balance,
-    medicines that cause dizziness and the hazards of a home bear on this far more than any one spot, and a bone
-    scan measures the risk directly, which no DNA file can do.
+    broken a hip against 723838 who had not, each copy of G went with 1.11 times the odds of breaking a hip. That is
+    about 11 % higher odds per copy. G is on about 74 % of chromosomes in the study. Everyone studied was of White
+    European ancestry, which the authors name as a major limitation of their work, so the figure may read
+    differently elsewhere. Bone strength, eyesight, balance, medicines that cause dizziness and the hazards of a
+    home bear on this far more than any one spot, and a bone scan measures the risk directly, which no DNA file can
+    do.
 - genotype: A/A
   state: neutral
   phenotype: 'Hip fracture: 0 G copies'
@@ -64,12 +63,12 @@ genotypes:
     measured. Breaking a hip is the fracture that matters most in old age: it usually needs an operation, and
     recovery is slow. Most hip fractures happen when an older person with thinner bone falls. In five European
     biobanks pooled together, 11516 people who had broken a hip against 723838 who had not, each copy of G went with
-    1.11 times the odds of breaking a hip (P = 1.8e-9, with a range of 1.07 to 1.14). That is about 11 % higher odds
-    per copy. G is on about 74 % of chromosomes in the study. You carry none of that version, so nothing is added or
-    taken away here. Everyone studied was of White European ancestry, which the authors name as a major limitation
-    of their work, so the figure may read differently elsewhere. Bone strength, eyesight, balance, medicines that
-    cause dizziness and the hazards of a home bear on this far more than any one spot, and a bone scan measures the
-    risk directly, which no DNA file can do.
+    1.11 times the odds of breaking a hip. That is about 11 % higher odds per copy. G is on about 74 % of
+    chromosomes in the study. You carry none of that version, so nothing is added or taken away here. Everyone
+    studied was of White European ancestry, which the authors name as a major limitation of their work, so the
+    figure may read differently elsewhere. Bone strength, eyesight, balance, medicines that cause dizziness and the
+    hazards of a home bear on this far more than any one spot, and a bone scan measures the risk directly, which no
+    DNA file can do.
 studies:
 - note: pmid-36260985
   quote: q11

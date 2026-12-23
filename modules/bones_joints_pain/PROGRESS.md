@@ -4,6 +4,23 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The reader-text faults the substitute review found, 2026-12-23 (654293167).** A reviewer of the module seat's
+  read both reports in a browser under D32 and found five faults that block and a list that should be fixed. Three
+  of the five and the whole list are reader's words, so they are the curator's. Done in this pass: the p-value
+  removed from the 2,295 conclusions a reader meets, since "(P = 2.13e-42)" is the kind of jargon that makes a
+  sentence unreadable and the figure already sits in the study details; the dangling ", more." on eight frailty
+  rows; "in or beside the an unnamed long RNA gene gene"; the weak-grip headlines, which printed a multiplier
+  without saying it was odds; the frailty headlines, which said only "higher" and now print the source study's
+  own untransformed effect in health problems, which needed that column recorded in the rows first, as a second
+  study entry per row, because a headline number the row cannot give is refused by `check rows` and rightly so;
+  the three osteoarthritis section names, which never said what the disease is; and every heritability note that
+  made a reader decode "liability scale", a "standard error" or a "confidence interval".
+  Left for the module seat, whose file it is, with the exact wording in `drafts/README_READER_FIXES_2026-12-23.md`:
+  the README's section labels, its two bullets that point at a neighbouring section, and its heritability table.
+  One of those is a real error rather than a vagueness: the table says common spots see "about a tenth" of
+  migraine's inherited share, where 11 % of 40 to 60 % is nearer a fifth.
+
+
 - **The 292 osteoarthritis rows are written, 2026-12-21.** What the writing settled, each checked before it was
   written down:
 

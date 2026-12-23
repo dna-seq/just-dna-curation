@@ -32,29 +32,28 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Frailty: 2 A (higher)'
+  phenotype: 'Frailty: 2 A (+0.086 problems/copy)'
   conclusion: >-
     At this spot in or beside the HTT gene you carry two copies of A. Frailty here is a count: how many of 49 health
     problems a person has, from aches and poor sleep to diagnosed illnesses. A higher count goes with being slower,
     weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people of the UK Biobank
-    aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems (P = 3.1e-10). In
-    the British half, each copy of A went with about 0.09 of one extra health problem out of the 49 counted, more. A
-    is on about 68 % of chromosomes in the study. Everyone studied was of European descent, most of them between 60
-    and 70, so the figure belongs to older European people. What a person does, what they have had, and where they
-    live shape this count far more than any one spot, and dozens of spots like this one each add a very little.
+    aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems. In the British
+    half, each copy of A went with about 0.09 of one extra health problem out of the 49 counted. A is on about 68 %
+    of chromosomes in the study. Everyone studied was of European descent, most of them between 60 and 70, so the
+    figure belongs to older European people. What a person does, what they have had, and where they live shape this
+    count far more than any one spot, and dozens of spots like this one each add a very little.
 - genotype: A/C
   state: risk
-  phenotype: 'Frailty: 1 A (higher)'
+  phenotype: 'Frailty: 1 A (+0.086 problems/copy)'
   conclusion: >-
     At this spot in or beside the HTT gene you carry one copy of A and one of C. Frailty here is a count: how many
     of 49 health problems a person has, from aches and poor sleep to diagnosed illnesses. A higher count goes with
     being slower, weaker and more likely to fall ill or be admitted to hospital. In a study of 164,610 people of the
-    UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems (P =
-    3.1e-10). In the British half, each copy of A went with about 0.09 of one extra health problem out of the 49
-    counted, more. A is on about 68 % of chromosomes in the study. Everyone studied was of European descent, most of
-    them between 60 and 70, so the figure belongs to older European people. What a person does, what they have had,
-    and where they live shape this count far more than any one spot, and dozens of spots like this one each add a
-    very little.
+    UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a higher count of health problems. In the
+    British half, each copy of A went with about 0.09 of one extra health problem out of the 49 counted. A is on
+    about 68 % of chromosomes in the study. Everyone studied was of European descent, most of them between 60 and
+    70, so the figure belongs to older European people. What a person does, what they have had, and where they live
+    shape this count far more than any one spot, and dozens of spots like this one each add a very little.
 - genotype: C/C
   state: neutral
   phenotype: 'Frailty: 0 A copies'
@@ -63,12 +62,11 @@ genotypes:
     Frailty here is a count: how many of 49 health problems a person has, from aches and poor sleep to diagnosed
     illnesses. A higher count goes with being slower, weaker and more likely to fall ill or be admitted to hospital.
     In a study of 164,610 people of the UK Biobank aged 60 to 70 and 10,616 Swedish twins, this spot went with a
-    higher count of health problems (P = 3.1e-10). In the British half, each copy of A went with about 0.09 of one
-    extra health problem out of the 49 counted, more. A is on about 68 % of chromosomes in the study. You carry none
-    of that version, so nothing is added or taken away here. Everyone studied was of European descent, most of them
-    between 60 and 70, so the figure belongs to older European people. What a person does, what they have had, and
-    where they live shape this count far more than any one spot, and dozens of spots like this one each add a very
-    little.
+    higher count of health problems. In the British half, each copy of A went with about 0.09 of one extra health
+    problem out of the 49 counted. A is on about 68 % of chromosomes in the study. You carry none of that version,
+    so nothing is added or taken away here. Everyone studied was of European descent, most of them between 60 and
+    70, so the figure belongs to older European people. What a person does, what they have had, and where they live
+    shape this count far more than any one spot, and dozens of spots like this one each add a very little.
 studies:
 - note: pmid-34431594
   quote: q12
@@ -91,5 +89,26 @@ studies:
   statistical_test: >-
     fixed-effect meta-analysis of the UK Biobank and TwinGene scans; Table 2
   sample_size: 175226
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-34431594
+  quote: q12
+  role: other
+  trait: frailty_index
+  population: >-
+    the UK Biobank half alone, 164,610 people aged 60 to 70
+  ancestry:
+  - EUR
+  effect_allele: A
+  effect_size: 0.086
+  effect_measure: beta
+  effect_unit: >-
+    health problems out of the 49 counted, per copy of the effect allele, before the index was
+    stretched into a normal distribution
+  study_design: gwas
+  statistical_test: >-
+    the same Table 2 row's untransformed column, which the table's key calls the effect on the
+    frailty index in total points, in the UK Biobank only; its standard error is 0.013
+  sample_size: 164610
   sample_unit: individuals
   curator: claude-opus-5

@@ -36,11 +36,11 @@ genotypes:
     At this spot in or beside the CRPPA gene you carry two copies of A. Carpal tunnel syndrome is pressure on the
     nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
     often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
-    without it, each copy of A went with 1.049 times the odds of having it (P = 4.94e-12). That is about 4.9 %
-    higher odds per copy. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in Iceland, the
-    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
-    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
-    no DNA file can do.
+    without it, each copy of A went with 1.049 times the odds of having it. That is about 4.9 % higher odds per
+    copy. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom,
+    Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid
+    disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can
+    do.
 - genotype: A/G
   state: risk
   phenotype: 'Carpal tunnel: 1 A (1.049× odds/copy)'
@@ -48,11 +48,11 @@ genotypes:
     At this spot in or beside the CRPPA gene you carry one copy of A and one of G. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
     in the hand, often worst at night. In a study of four national datasets, 48,843 people with the condition and
-    1,190,837 without it, each copy of A went with 1.049 times the odds of having it (P = 4.94e-12). That is about
-    4.9 % higher odds per copy. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in Iceland,
-    the United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work,
-    pregnancy, weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve
-    directly, which no DNA file can do.
+    1,190,837 without it, each copy of A went with 1.049 times the odds of having it. That is about 4.9 % higher
+    odds per copy. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in Iceland, the United
+    Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight,
+    thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA
+    file can do.
 - genotype: G/G
   state: neutral
   phenotype: 'Carpal tunnel: 0 A copies'
@@ -61,11 +61,11 @@ genotypes:
     measured. Carpal tunnel syndrome is pressure on the nerve that passes through a narrow channel in the wrist. It
     causes numbness, tingling and pain in the hand, often worst at night. In a study of four national datasets,
     48,843 people with the condition and 1,190,837 without it, each copy of A went with 1.049 times the odds of
-    having it (P = 4.94e-12). That is about 4.9 % higher odds per copy. You carry none of that version, so nothing
-    is added or taken away here. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in
-    Iceland, the United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work,
-    pregnancy, weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve
-    directly, which no DNA file can do.
+    having it. That is about 4.9 % higher odds per copy. You carry none of that version, so nothing is added or
+    taken away here. A is on about 44.3 % of chromosomes in the study. Everyone studied lived in Iceland, the United
+    Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight,
+    thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA
+    file can do.
 studies:
 - note: pmid-35332129
   quote: q34

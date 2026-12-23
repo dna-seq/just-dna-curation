@@ -38,12 +38,12 @@ genotypes:
     single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
     dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
     common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom had
-    migraine, each copy of C went with 1.112 times the odds of migraine (P = 5.87e-42). That is about 11.2 % higher
-    odds per copy. C is on about 12 % of chromosomes in the study. Everyone studied was of European ancestry, and in
-    four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
-    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
-    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
-    sleep, stress, hormones and many other spots like this one each add a little.
+    migraine, each copy of C went with 1.112 times the odds of migraine. That is about 11.2 % higher odds per copy.
+    C is on about 12 % of chromosomes in the study. Everyone studied was of European ancestry, and in four of the
+    five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read
+    differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an
+    average difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep,
+    stress, hormones and many other spots like this one each add a little.
 - genotype: C/T
   state: risk
   phenotype: 'Migraine: 1 C (1.112× odds/copy)'
@@ -52,12 +52,12 @@ genotypes:
     not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and
     with a dislike of light and sound. About one person in six has migraine at some point, and it is about three
     times as common in women as in men. In a meta-analysis of 873,341 people of European ancestry, 102,084 of whom
-    had migraine, each copy of C went with 1.112 times the odds of migraine (P = 5.87e-42). That is about 11.2 %
-    higher odds per copy. C is on about 12 % of chromosomes in the study. Everyone studied was of European ancestry,
-    and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure
-    may read differently elsewhere. The difference is small, and every one of this study's 123 findings is small.
-    This is an average difference between large groups, and it cannot tell you whether you will have migraine
-    attacks: sleep, stress, hormones and many other spots like this one each add a little.
+    had migraine, each copy of C went with 1.112 times the odds of migraine. That is about 11.2 % higher odds per
+    copy. C is on about 12 % of chromosomes in the study. Everyone studied was of European ancestry, and in four of
+    the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may read
+    differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This is an
+    average difference between large groups, and it cannot tell you whether you will have migraine attacks: sleep,
+    stress, hormones and many other spots like this one each add a little.
 - genotype: T/T
   state: neutral
   phenotype: 'Migraine: 0 C copies'
@@ -67,12 +67,12 @@ genotypes:
     sided throbbing pain, often with nausea and with a dislike of light and sound. About one person in six has
     migraine at some point, and it is about three times as common in women as in men. In a meta-analysis of 873,341
     people of European ancestry, 102,084 of whom had migraine, each copy of C went with 1.112 times the odds of
-    migraine (P = 5.87e-42). That is about 11.2 % higher odds per copy. You carry none of that version, so nothing
-    is added or taken away here. C is on about 12 % of chromosomes in the study. Everyone studied was of European
-    ancestry, and in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so
-    the figure may read differently elsewhere. The difference is small, and every one of this study's 123 findings
-    is small. This is an average difference between large groups, and it cannot tell you whether you will have
-    migraine attacks: sleep, stress, hormones and many other spots like this one each add a little.
+    migraine. That is about 11.2 % higher odds per copy. You carry none of that version, so nothing is added or
+    taken away here. C is on about 12 % of chromosomes in the study. Everyone studied was of European ancestry, and
+    in four of the five collections migraine was self-reported rather than diagnosed in a clinic, so the figure may
+    read differently elsewhere. The difference is small, and every one of this study's 123 findings is small. This
+    is an average difference between large groups, and it cannot tell you whether you will have migraine attacks:
+    sleep, stress, hormones and many other spots like this one each add a little.
 flags:
 - token: 'heterogeneous_cohorts'
   cites:

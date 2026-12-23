@@ -38,12 +38,12 @@ genotypes:
     two copies of the A version. Osteoarthritis is joint disease: the smooth cartilage that cushions a joint wears
     away, and the joint becomes painful and stiff. In the largest study of it so far, 87 datasets pooled, 95,984
     people with hip osteoarthritis and 1,021,475 people without, each copy of the A version went with 1.034 times
-    the odds of hip osteoarthritis (P = 1.082e-09) — about 3.4 % higher odds per copy. That is a small difference,
-    and it is typical of this study: none of its hundreds of findings is large. The A version is the less common
-    one, on about 36 % of chromosomes in the study. The study pooled people of several ancestries and is about
-    seven in eight European. This is an average difference between large groups and cannot tell you whether you
-    will develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than any
-    one spot, and hundreds of spots like this one each add a little.
+    the odds of hip osteoarthritis — about 3.4 % higher odds per copy. That is a small difference, and it is typical
+    of this study: none of its hundreds of findings is large. The A version is the less common one, on about 36 % of
+    chromosomes in the study. The study pooled people of several ancestries and is about seven in eight European.
+    This is an average difference between large groups and cannot tell you whether you will develop osteoarthritis
+    in the hip: age, weight, injury and the work a joint has done matter more than any one spot, and hundreds of
+    spots like this one each add a little.
 - genotype: A/C
   state: risk
   phenotype: 'Hip osteoarthritis: 1 A (1.034× odds/copy)'
@@ -51,28 +51,28 @@ genotypes:
     At this spot on chromosome 2, with no gene close by — the nearest, VRK2, is about 232 kilobases away you carry
     one copy of the A version and one of the C version. Osteoarthritis is joint disease: the smooth cartilage that
     cushions a joint wears away, and the joint becomes painful and stiff. In the largest study of it so far, 87
-    datasets pooled, 95,984 people with hip osteoarthritis and 1,021,475 people without, each copy of the A
-    version went with 1.034 times the odds of hip osteoarthritis (P = 1.082e-09) — about 3.4 % higher odds per
-    copy. That is a small difference, and it is typical of this study: none of its hundreds of findings is large.
-    The A version is the less common one, on about 36 % of chromosomes in the study. The study pooled people of
-    several ancestries and is about seven in eight European. This is an average difference between large groups
-    and cannot tell you whether you will develop osteoarthritis in the hip: age, weight, injury and the work a
-    joint has done matter more than any one spot, and hundreds of spots like this one each add a little.
+    datasets pooled, 95,984 people with hip osteoarthritis and 1,021,475 people without, each copy of the A version
+    went with 1.034 times the odds of hip osteoarthritis — about 3.4 % higher odds per copy. That is a small
+    difference, and it is typical of this study: none of its hundreds of findings is large. The A version is the
+    less common one, on about 36 % of chromosomes in the study. The study pooled people of several ancestries and is
+    about seven in eight European. This is an average difference between large groups and cannot tell you whether
+    you will develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than
+    any one spot, and hundreds of spots like this one each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Hip osteoarthritis: 0 A copies'
   conclusion: >-
     At this spot on chromosome 2, with no gene close by — the nearest, VRK2, is about 232 kilobases away you carry
-    two copies of the C version, and none of the A version this study measured. Osteoarthritis is joint disease:
-    the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest
-    study of it so far, 87 datasets pooled, 95,984 people with hip osteoarthritis and 1,021,475 people without,
-    each copy of the A version went with 1.034 times the odds of hip osteoarthritis (P = 1.082e-09) — about 3.4 %
-    higher odds per copy. You carry none of that version, so nothing is added or taken away here. That is a small
-    difference, and it is typical of this study: none of its hundreds of findings is large. The A version is the
-    less common one, on about 36 % of chromosomes in the study. The study pooled people of several ancestries and
-    is about seven in eight European. This is an average difference between large groups and cannot tell you
-    whether you will develop osteoarthritis in the hip: age, weight, injury and the work a joint has done matter
-    more than any one spot, and hundreds of spots like this one each add a little.
+    two copies of the C version, and none of the A version this study measured. Osteoarthritis is joint disease: the
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. In the largest study
+    of it so far, 87 datasets pooled, 95,984 people with hip osteoarthritis and 1,021,475 people without, each copy
+    of the A version went with 1.034 times the odds of hip osteoarthritis — about 3.4 % higher odds per copy. You
+    carry none of that version, so nothing is added or taken away here. That is a small difference, and it is
+    typical of this study: none of its hundreds of findings is large. The A version is the less common one, on about
+    36 % of chromosomes in the study. The study pooled people of several ancestries and is about seven in eight
+    European. This is an average difference between large groups and cannot tell you whether you will develop
+    osteoarthritis in the hip: age, weight, injury and the work a joint has done matter more than any one spot, and
+    hundreds of spots like this one each add a little.
 studies:
 - note: pmid-40205036
   quote: q69

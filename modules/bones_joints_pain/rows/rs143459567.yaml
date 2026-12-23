@@ -30,29 +30,28 @@ effect:
 genotypes:
 - genotype: T/T
   state: risk
-  phenotype: 'Weak grip: 2 T (1.126×/copy)'
+  phenotype: 'Weak grip: 2 T (1.126× odds/copy)'
   conclusion: >-
     At this spot in or beside the RBBP6 gene you carry two copies of T. A weak grip in later life means the hand
     squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman. Doctors read it
     as a sign that muscle has been lost with age, and it goes with poorer health later on. In a pooled study of
     256,523 people aged 60 and over, 48,596 of whom gripped weakly, each copy of T went with 1.126 times the odds of
-    gripping weakly (P = 3.4e-10). That is about 12.6 % higher odds per copy. T is on about 4 % of chromosomes in
-    the study. Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently in
-    younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more
-    than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
+    gripping weakly. That is about 12.6 % higher odds per copy. T is on about 4 % of chromosomes in the study.
+    Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently in younger
+    people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more than any
+    one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
 - genotype: C/T
   state: risk
-  phenotype: 'Weak grip: 1 T (1.126×/copy)'
+  phenotype: 'Weak grip: 1 T (1.126× odds/copy)'
   conclusion: >-
     At this spot in or beside the RBBP6 gene you carry one copy of T and one of C. A weak grip in later life means
     the hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman.
     Doctors read it as a sign that muscle has been lost with age, and it goes with poorer health later on. In a
     pooled study of 256,523 people aged 60 and over, 48,596 of whom gripped weakly, each copy of T went with 1.126
-    times the odds of gripping weakly (P = 3.4e-10). That is about 12.6 % higher odds per copy. T is on about 4 % of
-    chromosomes in the study. Everyone studied was of European ancestry and aged 60 or over, so the figure may read
-    differently in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on
-    this far more than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can
-    do.
+    times the odds of gripping weakly. That is about 12.6 % higher odds per copy. T is on about 4 % of chromosomes
+    in the study. Everyone studied was of European ancestry and aged 60 or over, so the figure may read differently
+    in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on this far more
+    than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
 - genotype: C/C
   state: neutral
   phenotype: 'Weak grip: 0 T copies'
@@ -61,12 +60,12 @@ genotypes:
     measured. A weak grip in later life means the hand squeezes with less force than a set mark, under 30 kilograms
     for a man and under 20 for a woman. Doctors read it as a sign that muscle has been lost with age, and it goes
     with poorer health later on. In a pooled study of 256,523 people aged 60 and over, 48,596 of whom gripped
-    weakly, each copy of T went with 1.126 times the odds of gripping weakly (P = 3.4e-10). That is about 12.6 %
-    higher odds per copy. T is on about 4 % of chromosomes in the study. You carry none of that version, so nothing
-    is added or taken away here. Everyone studied was of European ancestry and aged 60 or over, so the figure may
-    read differently in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear
-    on this far more than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file
-    can do.
+    weakly, each copy of T went with 1.126 times the odds of gripping weakly. That is about 12.6 % higher odds per
+    copy. T is on about 4 % of chromosomes in the study. You carry none of that version, so nothing is added or
+    taken away here. Everyone studied was of European ancestry and aged 60 or over, so the figure may read
+    differently in younger people or elsewhere. What you eat, how much you move, and illnesses of old age bear on
+    this far more than any one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can
+    do.
 studies:
 - note: pmid-33510174
   quote: q16

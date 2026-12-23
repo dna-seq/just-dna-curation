@@ -36,13 +36,13 @@ genotypes:
     At this spot in or beside the CPXM2 gene you carry two copies of T. Chronic back pain here means back pain
     written in a health record at least twice, with at least 90 days between the two entries, which is the usual
     line between long-lasting and short-lived back pain. In a study of 553,601 United States military veterans,
-    294,723 of whom had it, each copy of T went with 0.972 times the odds of chronic back pain (P = 1.33e-09) —
-    about 2.8 % lower odds per copy. That is a small difference, and it is typical of this study: every one of its
-    87 findings is small. T is on about 22 % of chromosomes in the study. The people studied were almost all men —
-    504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African
-    ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell you
-    whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of
-    spots like this one each add a little.
+    294,723 of whom had it, each copy of T went with 0.972 times the odds of chronic back pain — about 2.8 % lower
+    odds per copy. That is a small difference, and it is typical of this study: every one of its 87 findings is
+    small. T is on about 22 % of chromosomes in the study. The people studied were almost all men — 504,527 of the
+    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
+    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
+    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
+    one each add a little.
 - genotype: C/T
   state: protective
   phenotype: 'Back pain: 1 T (0.972× odds/copy)'
@@ -50,13 +50,13 @@ genotypes:
     At this spot in or beside the CPXM2 gene you carry one copy of T and one of C. Chronic back pain here means back
     pain written in a health record at least twice, with at least 90 days between the two entries, which is the
     usual line between long-lasting and short-lived back pain. In a study of 553,601 United States military
-    veterans, 294,723 of whom had it, each copy of T went with 0.972 times the odds of chronic back pain (P =
-    1.33e-09) — about 2.8 % lower odds per copy. That is a small difference, and it is typical of this study: every
-    one of its 87 findings is small. T is on about 22 % of chromosomes in the study. The people studied were almost
-    all men — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five
-    of African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot
-    tell you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
-    dozens of spots like this one each add a little.
+    veterans, 294,723 of whom had it, each copy of T went with 0.972 times the odds of chronic back pain — about 2.8
+    % lower odds per copy. That is a small difference, and it is typical of this study: every one of its 87 findings
+    is small. T is on about 22 % of chromosomes in the study. The people studied were almost all men — 504,527 of
+    the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry
+    and one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your
+    back will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like
+    this one each add a little.
 - genotype: C/C
   state: neutral
   phenotype: 'Back pain: 0 T copies'
@@ -65,13 +65,13 @@ genotypes:
     measured. Chronic back pain here means back pain written in a health record at least twice, with at least 90
     days between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study
     of 553,601 United States military veterans, 294,723 of whom had it, each copy of T went with 0.972 times the
-    odds of chronic back pain (P = 1.33e-09) — about 2.8 % lower odds per copy. You carry none of that version, so
-    nothing is added or taken away here. That is a small difference, and it is typical of this study: every one of
-    its 87 findings is small. T is on about 22 % of chromosomes in the study. The people studied were almost all men
-    — 504,527 of the 553,601 — and they were veterans, about seven in ten of European ancestry, one in five of
-    African ancestry and one in twelve Hispanic. This is an average difference between large groups and cannot tell
-    you whether your back will hurt: age, injury, work, weight and mood all matter more than any one spot, and
-    dozens of spots like this one each add a little.
+    odds of chronic back pain — about 2.8 % lower odds per copy. You carry none of that version, so nothing is added
+    or taken away here. That is a small difference, and it is typical of this study: every one of its 87 findings is
+    small. T is on about 22 % of chromosomes in the study. The people studied were almost all men — 504,527 of the
+    553,601 — and they were veterans, about seven in ten of European ancestry, one in five of African ancestry and
+    one in twelve Hispanic. This is an average difference between large groups and cannot tell you whether your back
+    will hurt: age, injury, work, weight and mood all matter more than any one spot, and dozens of spots like this
+    one each add a little.
 studies:
 - note: pmid-39934103
   quote: q90

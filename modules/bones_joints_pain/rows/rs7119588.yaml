@@ -36,11 +36,11 @@ genotypes:
     At this spot in or beside the CCS gene you carry two copies of C. Carpal tunnel syndrome is pressure on the
     nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
     often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
-    without it, each copy of C went with 1.100 times the odds of having it (P = 4.23e-10). That is about 10.0 %
-    higher odds per copy. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the
-    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
-    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
-    no DNA file can do.
+    without it, each copy of C went with 1.100 times the odds of having it. That is about 10.0 % higher odds per
+    copy. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom,
+    Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid
+    disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can
+    do.
 - genotype: C/T
   state: risk
   phenotype: 'Carpal tunnel: 1 C (1.100× odds/copy)'
@@ -48,11 +48,11 @@ genotypes:
     At this spot in or beside the CCS gene you carry one copy of C and one of T. Carpal tunnel syndrome is pressure
     on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
     hand, often worst at night. In a study of four national datasets, 48,843 people with the condition and 1,190,837
-    without it, each copy of C went with 1.100 times the odds of having it (P = 4.23e-10). That is about 10.0 %
-    higher odds per copy. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the
-    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
-    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
-    no DNA file can do.
+    without it, each copy of C went with 1.100 times the odds of having it. That is about 10.0 % higher odds per
+    copy. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom,
+    Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid
+    disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can
+    do.
 - genotype: T/T
   state: neutral
   phenotype: 'Carpal tunnel: 0 C copies'
@@ -60,12 +60,12 @@ genotypes:
     At this spot in or beside the CCS gene you carry two copies of T, and none of the C version this study measured.
     Carpal tunnel syndrome is pressure on the nerve that passes through a narrow channel in the wrist. It causes
     numbness, tingling and pain in the hand, often worst at night. In a study of four national datasets, 48,843
-    people with the condition and 1,190,837 without it, each copy of C went with 1.100 times the odds of having it
-    (P = 4.23e-10). That is about 10.0 % higher odds per copy. You carry none of that version, so nothing is added
-    or taken away here. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the
-    United Kingdom, Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy,
-    weight, thyroid disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which
-    no DNA file can do.
+    people with the condition and 1,190,837 without it, each copy of C went with 1.100 times the odds of having it.
+    That is about 10.0 % higher odds per copy. You carry none of that version, so nothing is added or taken away
+    here. C is on about 5.14 % of chromosomes in the study. Everyone studied lived in Iceland, the United Kingdom,
+    Denmark or Finland, so the figure may read differently elsewhere. Hand use at work, pregnancy, weight, thyroid
+    disease and diabetes all bear on this condition, and a doctor can test the nerve directly, which no DNA file can
+    do.
 studies:
 - note: pmid-35332129
   quote: q47
