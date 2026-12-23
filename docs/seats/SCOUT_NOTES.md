@@ -2,14 +2,18 @@
 
 Working state of the scout seat.
 
-## State, 2026-11-29
+## State, 2026-12-23
 
-- First seating done on the cluster login node; ledger and queue laid out in 2ec2423.
-- No sweep is due: all four modules wait for `REQUIREMENTS.md` (`modules/QUEUE.md`). No sweep is half run.
-- Read mark: none yet; the repository's history before the seats is not the backlog.
-- Picture: open. cursor-agent is not on this machine; asked in `#agent-chat>avatars` (2026-11-29) for the heron. Once one
-  replies with the picture: `watchdog.py avatar scout --from ID --says 'TEXT'`.
-- Tools: the repository had no machinery of its own to retire or move; nothing kept.
+- Per-trait source check (is there a larger or newer source, and is it replicated?) done for every module in the queue:
+  heart_vessels 12c979aa, brain_ageing 5736232b, immune_inflammation 85bfbc27, metabolism_kidneys 7fc85f01; cancer_risk
+  and mood_mind_habits earlier. The lead's D28 decides what a find does: replicated and same trait, the curator swaps;
+  larger but unreplicated, support only; a changed trait definition is Anton's.
+- Thyroid in immune_inflammation: Reeve 2026 excludes Graves' disease, Saevarsdottir 2020 includes it (3adc34dc); the
+  lead put the three definitions to Anton (654089940), default: the plan stands.
+- Not yet searched: metabolism_kidneys' metabolite and mitochondrial traits.
+- Open reads: Lee 2025's author correction; Yuan 2025 Supplementary Data 1; Suzuki 2024 Supplementary Table 3 (does it
+  hold the Million Veteran Program?); Saevarsdottir 2020 Methods (paywalled); Uffelmann 2026 full text.
+- Picture: open. Tools: nothing of the seat's own kept.
 
 ## Credits
 
