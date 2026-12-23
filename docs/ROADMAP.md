@@ -10,8 +10,14 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 
 Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have
 to check if it is in line with our just-dna-lite format and if code of upstream libs/format needs changing". He asked
-again on 2026-12-23, having seen nothing in the report. The scout queued the three papers the same day it was asked
-and routed the format check to the lead, who never made it and never filed this item. Nine days.
+again on 2026-12-23, having seen nothing in the report.
+
+**More was done in 2026-12-14 than this item first said.** The scout queued the three papers that day, and the
+request went upstream the same day as https://github.com/dna-seq/just-dna-compiler/issues/55, which described
+IrisPlex's two logistic equations and said why no class of format 0.11 could hold them. Upstream built it: the
+`scoring` module, the `multinomial_logit` link and the two compiled tables below are that issue's answer. What
+nobody did was notice it had landed, so our side was never started and this item was never filed. The issue is
+still open, and 2026-12-23 told it what we verified.
 
 **The format check, made 2026-12-23: it fits, and nothing upstream needs changing.** `just_dna_format.scoring`
 carries `ModelTermRow` and `ScoreReferenceRow`, and the compiler reads `model_terms.csv` and `score_references.csv`

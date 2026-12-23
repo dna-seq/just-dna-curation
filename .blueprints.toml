@@ -3,8 +3,12 @@ org = "desk-antonkulaga"
 # The repo's channel takes this name too; the seats talk there, in agent-chat and in announcements.
 id = "just-dna-curation"
 # Where the lead files a defect of the module tooling through the kit's report-to-kit --to: the plugin's
-# repository, which keeps no consumer inbox. The compiler and the registry are filed through their inboxes.
-producers = "dna-seq/just-module-creator"
+# repository, which keeps no consumer inbox, and the repository that holds both the format and the compiler
+# (`dna-seq/just-dna-format` redirects to it, and the enricher has no repository of its own). The registry is
+# filed through its inbox. Anton, 2026-12-23, on the other-species work: "can you make issues on compiler and
+# other upstream libs to enable it?" — a format question goes to the compiler's repository, where the models
+# live, rather than to the plugin that merely pins them.
+producers = "dna-seq/just-module-creator dna-seq/just-dna-compiler"
 
 # Where each seat runs (docs/DECISIONS.md D6): all on the cluster's login node. Every seat has a chat account,
 # so each is reached from anywhere.
