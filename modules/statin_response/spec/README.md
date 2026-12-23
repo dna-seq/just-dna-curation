@@ -1,5 +1,8 @@
 # Statin response genetics (version 0.3.0)
 
+Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
+cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
+
 How inherited differences change what a statin does: how much of the drug reaches the blood, how likely muscle symptoms
 are, and how far LDL cholesterol falls.
 
@@ -11,16 +14,16 @@ A doctor or pharmacist can order a guideline gene test where it matters.
 
 Each entry says what the section is, where its evidence comes from, and the main limit.
 
-- **Muscle symptoms on a statin:** aches, weakness or, rarely, muscle damage while taking a statin. SLCO1B1 (two spots) is
+- **Muscle symptoms on a statin:** This section is about aches, weakness or, rarely, muscle damage while taking a statin. SLCO1B1 (two spots) is
   in the prescribing guideline of the international group that writes them (CPIC); LILRB5 is a research finding. The large early SLCO1B1 effects came from a high
   simvastatin dose, and later studies on today's doses find much smaller ones.
-- **Statin blood levels:** how much rosuvastatin reaches the blood, read from ABCG2 rs2231142, which the CPIC guideline
-  uses for rosuvastatin only. A higher level raises the chance of side effects.
-- **Fluvastatin: how quickly your body clears it:** fluvastatin leaves the body mostly through one enzyme, made by the
+- **Statin blood levels:** This section is about how much rosuvastatin reaches the blood, read from one spot in the
+  gene ABCG2, which the CPIC guideline uses for rosuvastatin only. A higher level raises the chance of side effects.
+- **Fluvastatin: how quickly your body clears it:** Fluvastatin leaves the body mostly through one enzyme, made by the
   gene CYP2C9. This section reads the two versions of that gene you carry and says whether fluvastatin is cleared at the
   usual rate, more slowly or much more slowly, as the same guideline group (CPIC) classes them. Slower clearing leaves
   more of the drug in the blood. It speaks for fluvastatin only, and a second gene, SLCO1B1, also changes the level.
-- **LDL lowering on a statin, research findings:** how far LDL cholesterol fell on a statin in research studies, for APOE
+- **LDL lowering on a statin, research findings:** This section is about how far LDL cholesterol fell on a statin in research studies, for APOE
   (two spots), LPA, PCSK9 and KIF6. No guideline uses any of them, and for KIF6 large trials found no clear difference in
   benefit.
 
@@ -58,8 +61,9 @@ spots with larger effects, but no study has measured how much of either trait as
 | rs11591147 | PCSK9 | LDL lowering | E |
 | rs20455 | KIF6 | LDL lowering | N |
 
-G: a gene and statin the CPIC guideline (PMID 35152405) acts on. E: an exploratory finding with no guideline behind it.
-N: well tested, no clear difference.
+The tier says what kind of evidence stands behind a row. **G** is the clinical guideline's own recommendation (CPIC,
+PMID 35152405). **E** is a research finding that no guideline uses. **N** is a well-tested result that found no clear
+difference.
 
 Beside the variant rows, the module carries CPIC's SLCO1B1 star-allele tables as published: 118 haplotype definitions, 47
 allele functions and 4,446 diplotypes with CPIC's function phenotype and, for simvastatin, atorvastatin, pravastatin,
