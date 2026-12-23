@@ -36,7 +36,7 @@ genotypes:
     At this spot in or beside the HOXB3 gene your file reads two copies of G. Migraine is a headache disorder, not a
     single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
     dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. **The study's result cannot be lined up with your letters here.** The two versions at
+    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
     this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
     the two versions going with 1.032 times the odds of migraine, and which of them you carry cannot be said, so no
@@ -47,7 +47,7 @@ genotypes:
     hormones and many other spots like this one each add a little.
 - genotype: C/G
   state: risk
-  phenotype: 'Migraine: 1 G (1.032× odds/copy)'
+  phenotype: 'Migraine: 1 copy (1.032× odds)'
   conclusion: >-
     At this spot in or beside the HOXB3 gene your file reads one copy of G and one of C. Migraine is a headache
     disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with
@@ -69,7 +69,7 @@ genotypes:
     At this spot in or beside the HOXB3 gene your file reads two copies of C. Migraine is a headache disorder, not a
     single headache: attacks of moderate to severe, usually one- sided throbbing pain, often with nausea and with a
     dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. **The study's result cannot be lined up with your letters here.** The two versions at
+    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
     this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
     the two versions going with 1.032 times the odds of migraine, and which of them you carry cannot be said, so no

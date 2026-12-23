@@ -35,7 +35,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the MRTFA gene your file reads two copies of T. Carpal tunnel syndrome is pressure on
     the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
-    often worst at night. **The study's result cannot be lined up with your letters here.** The two versions at this
+    often worst at night. The study's result cannot be lined up with your letters here. The two versions at this
     spot are T and A, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's T is the T in your file or the A. The study found one of the two
     versions going with 1.049 times the odds of having it, and which of them you carry cannot be said, so no result
@@ -44,7 +44,7 @@ genotypes:
     bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: A/T
   state: risk
-  phenotype: 'Carpal tunnel: 1 T (1.049× odds/copy)'
+  phenotype: 'Carpal tunnel: 1 copy (1.049× odds)'
   conclusion: >-
     At this spot in or beside the MRTFA gene your file reads one copy of T and one of A. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
@@ -62,7 +62,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the MRTFA gene your file reads two copies of A. Carpal tunnel syndrome is pressure on
     the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the hand,
-    often worst at night. **The study's result cannot be lined up with your letters here.** The two versions at this
+    often worst at night. The study's result cannot be lined up with your letters here. The two versions at this
     spot are T and A, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's T is the T in your file or the A. The study found one of the two
     versions going with 1.049 times the odds of having it, and which of them you carry cannot be said, so no result

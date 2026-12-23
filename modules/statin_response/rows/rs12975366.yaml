@@ -25,21 +25,21 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Muscle pain: no clear statin effect'
+  phenotype: 'Pain against placebo: no clear difference'
   conclusion: >-
     You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. Two
-    copies is the common result in most populations. **In the trial, a statin made no clear difference to muscle
-    pain for people with your result**: those given rosuvastatin reported it about as often as those given a
+    copies is the common result in most populations. In the trial, a statin made no clear difference to muscle
+    pain for people with your result: those given rosuvastatin reported it about as often as those given a
     dummy pill, 0.87 times as often with a range running from 0.67 to 1.12, which includes no difference at all.
     What the same trial did find is that people with two copies report more muscle pain than other people
     whether or not they take a statin, 1.35 times the odds. So this result goes with more muscle pain in
     general, and not with more muscle pain caused by the drug. This is a research finding: no guideline uses it.
 - genotype: C/T
   state: neutral
-  phenotype: 'Muscle pain: 1.23x on rosuvastatin'
+  phenotype: 'Pain against placebo: 1.23x, C carriers'
   conclusion: >-
-    You carry one copy of the T version at rs12975366, in LILRB5, and one copy of C. **In the trial, the muscle
-    pain a statin itself brings on was seen in people who carry a C**: those given rosuvastatin reported it 1.23
+    You carry one copy of the T version at rs12975366, in LILRB5, and one copy of C. In the trial, the muscle
+    pain a statin itself brings on was seen in people who carry a C: those given rosuvastatin reported it 1.23
     times as often as those given a dummy pill, with a range from 1.01 to 1.50, which only just clears no
     difference at all. That figure covers everyone with at least one C, so one copy and two copies were not told
     apart, and no estimate exists for one copy on its own. This is a research finding: no guideline uses it, and
@@ -47,10 +47,10 @@ genotypes:
     alone.
 - genotype: C/C
   state: neutral
-  phenotype: 'Muscle pain: 1.23x on rosuvastatin'
+  phenotype: 'Pain against placebo: 1.23x, C carriers'
   conclusion: >-
-    You carry two copies of the C version at rs12975366, in LILRB5, and no copy of T. **In the trial, the muscle
-    pain a statin itself brings on was seen in people who carry a C**: those given rosuvastatin reported it 1.23
+    You carry two copies of the C version at rs12975366, in LILRB5, and no copy of T. In the trial, the muscle
+    pain a statin itself brings on was seen in people who carry a C: those given rosuvastatin reported it 1.23
     times as often as those given a dummy pill, with a range from 1.01 to 1.50, which only just clears no
     difference at all. That figure covers everyone with at least one C, so two copies and one copy were not told
     apart, and no estimate exists for two copies on its own. This is a research finding: no guideline uses it,

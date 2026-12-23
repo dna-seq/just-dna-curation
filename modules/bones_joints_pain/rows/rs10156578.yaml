@@ -38,8 +38,8 @@ genotypes:
     At this spot in or beside the RP11-373A6.1 gene your file reads two copies of C. Migraine is a headache
     disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with
     nausea and with a dislike of light and sound. About one person in six has migraine at some point, and it is
-    about three times as common in women as in men. **The study's result cannot be lined up with your letters
-    here.** The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
+    about three times as common in women as in men. The study's result cannot be lined up with your letters
+    here. The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
     the DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G.
     The study found one of the two versions going with 1.037 times the odds of migraine, and which of them you carry
     cannot be said, so no result is shown for you at this spot. Everyone studied was of European ancestry, and in
@@ -49,7 +49,7 @@ genotypes:
     sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: C/G
   state: risk
-  phenotype: 'Migraine: 1 C (1.037× odds/copy)'
+  phenotype: 'Migraine: 1 copy (1.037× odds)'
   conclusion: >-
     At this spot in or beside the RP11-373A6.1 gene your file reads one copy of C and one of G. Migraine is a
     headache disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often
@@ -71,8 +71,8 @@ genotypes:
     At this spot in or beside the RP11-373A6.1 gene your file reads two copies of G. Migraine is a headache
     disorder, not a single headache: attacks of moderate to severe, usually one- sided throbbing pain, often with
     nausea and with a dislike of light and sound. About one person in six has migraine at some point, and it is
-    about three times as common in women as in men. **The study's result cannot be lined up with your letters
-    here.** The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
+    about three times as common in women as in men. The study's result cannot be lined up with your letters
+    here. The two versions at this spot are C and G, which swap places when a laboratory reads the other strand of
     the DNA, and both are common, so there is no way to tell whether the study's C is the C in your file or the G.
     The study found one of the two versions going with 1.037 times the odds of migraine, and which of them you carry
     cannot be said, so no result is shown for you at this spot. Everyone studied was of European ancestry, and in

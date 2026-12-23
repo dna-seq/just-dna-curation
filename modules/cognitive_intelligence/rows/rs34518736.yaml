@@ -26,8 +26,8 @@ genotypes:
   phenotype: 'Thinking tests: 2 C, direction unsettled'
   conclusion: >-
     At this spot in the gene RBFOX1 you carry two copies of the C version. One study of about 257,000 people
-    found this spot associated with scores on tests of thinking, but **which of the two versions goes with the
-    lower score cannot be told** from what was published: C and G trade places when a laboratory reads the other
+    found this spot associated with scores on tests of thinking, but which of the two versions goes with the
+    lower score cannot be told from what was published: C and G trade places when a laboratory reads the other
     strand of the DNA, and the two are equally common, so there is no way to check which reading the study used.
     The difference either way was about one or two hundredths of a standard step per copy, which is far too
     small to mean anything for one person. Everyone in that study was of European ancestry.
@@ -37,7 +37,7 @@ genotypes:
   conclusion: >-
     At this spot in the gene RBFOX1 you carry one copy of the C version and one of G, which is the commonest
     pairing here. One study of about 257,000 people found this spot associated with scores on tests of thinking,
-    but **which of the two versions goes with the lower score cannot be told** from what was published, because
+    but which of the two versions goes with the lower score cannot be told from what was published, because
     C and G trade places when a laboratory reads the other strand of the DNA. Carrying one of each, you would
     sit in the middle whichever way it turns out. Everyone in that study was of European ancestry.
 - genotype: G/G
@@ -45,8 +45,8 @@ genotypes:
   phenotype: 'Thinking tests: 2 G, direction unsettled'
   conclusion: >-
     At this spot in the gene RBFOX1 you carry two copies of the G version. One study of about 257,000 people
-    found this spot associated with scores on tests of thinking, but **which of the two versions goes with the
-    lower score cannot be told** from what was published: C and G trade places when a laboratory reads the other
+    found this spot associated with scores on tests of thinking, but which of the two versions goes with the
+    lower score cannot be told from what was published: C and G trade places when a laboratory reads the other
     strand of the DNA, and the two are equally common. The difference either way was about one or two hundredths
     of a standard step per copy, which is far too small to mean anything for one person. Everyone in that study
     was of European ancestry.

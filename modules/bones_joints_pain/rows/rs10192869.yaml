@@ -37,8 +37,8 @@ genotypes:
   conclusion: >-
     At this spot in or beside the RNA5SP87 gene your file reads two copies of A. Chronic back pain here means back
     pain written in a health record at least twice, with at least 90 days between the two entries, which is the
-    usual line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your
-    letters here.** The two versions at this spot are A and T, which swap places when a laboratory reads the other
+    usual line between long-lasting and short-lived back pain. The study's result cannot be lined up with your
+    letters here. The two versions at this spot are A and T, which swap places when a laboratory reads the other
     strand of the DNA, and both are common, so there is no way to tell whether the study's A is the A in your file
     or the T. The study found one of the two versions going with 1.023 times the odds of chronic back pain, and
     which of them you carry cannot be said, so no result is shown for you at this spot. That is a small difference,
@@ -49,7 +49,7 @@ genotypes:
     spots like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Back pain: 1 A (1.023× odds/copy)'
+  phenotype: 'Back pain: 1 copy (1.023× odds)'
   conclusion: >-
     At this spot in or beside the RNA5SP87 gene your file reads one copy of A and one of T. Chronic back pain here
     means back pain written in a health record at least twice, with at least 90 days between the two entries, which
@@ -69,8 +69,8 @@ genotypes:
   conclusion: >-
     At this spot in or beside the RNA5SP87 gene your file reads two copies of T. Chronic back pain here means back
     pain written in a health record at least twice, with at least 90 days between the two entries, which is the
-    usual line between long-lasting and short-lived back pain. **The study's result cannot be lined up with your
-    letters here.** The two versions at this spot are A and T, which swap places when a laboratory reads the other
+    usual line between long-lasting and short-lived back pain. The study's result cannot be lined up with your
+    letters here. The two versions at this spot are A and T, which swap places when a laboratory reads the other
     strand of the DNA, and both are common, so there is no way to tell whether the study's A is the A in your file
     or the T. The study found one of the two versions going with 1.023 times the odds of chronic back pain, and
     which of them you carry cannot be said, so no result is shown for you at this spot. That is a small difference,

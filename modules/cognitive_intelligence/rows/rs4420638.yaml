@@ -27,7 +27,7 @@ genotypes:
     At this spot in the gene APOC1 you carry two copies of the G version. In about 7,000 older people, each copy
     of G went with a lower memory score, about 0.12 of one standard step, so two copies come to about 0.23. Two
     further studies, of 19,910 and of several hundred thousand people, found the same version going the same way
-    on other tests. **This spot sits beside APOE and mostly carries the same information**: the module's APOE row
+    on other tests. This spot sits beside APOE and mostly carries the same information: the module's APOE row
     is the one to read, and this row should not be counted as a separate finding on top of it. Two copies of G
     is uncommon, since G is carried on about 19 in 100 chromosomes.
 - genotype: A/G
@@ -36,8 +36,8 @@ genotypes:
   conclusion: >-
     At this spot in the gene APOC1 you carry one copy of the G version and one of A. In about 7,000 older
     people, each copy of G went with a lower memory score, about 0.12 of one standard step, and two further
-    studies found the same version going the same way on other tests. **This spot sits beside APOE and mostly
-    carries the same information**: the module's APOE row is the one to read, and this row should not be counted
+    studies found the same version going the same way on other tests. This spot sits beside APOE and mostly
+    carries the same information: the module's APOE row is the one to read, and this row should not be counted
     as a separate finding on top of it.
 - genotype: A/A
   state: neutral

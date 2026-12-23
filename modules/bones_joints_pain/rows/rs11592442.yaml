@@ -34,8 +34,8 @@ genotypes:
   phenotype: 'Osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot near the ADO gene your file reads two copies of A. Osteoarthritis is joint disease: the smooth
-    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result cannot
-    be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The study's result cannot
+    be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's A is the A in your file or the T. The study found one of the two versions going with 1.020 times the
     odds of osteoarthritis in any joint, and which of them you carry cannot be said, so no result is shown for you
@@ -48,7 +48,7 @@ genotypes:
     like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Osteoarthritis: 1 A (1.020× odds/copy)'
+  phenotype: 'Osteoarthritis: 1 copy (1.020× odds)'
   conclusion: >-
     At this spot near the ADO gene your file reads one copy of A and one of T. Osteoarthritis is joint disease: the
     smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two versions at
@@ -68,8 +68,8 @@ genotypes:
   phenotype: 'Osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot near the ADO gene your file reads two copies of T. Osteoarthritis is joint disease: the smooth
-    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result cannot
-    be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The study's result cannot
+    be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's A is the A in your file or the T. The study found one of the two versions going with 1.020 times the
     odds of osteoarthritis in any joint, and which of them you carry cannot be said, so no result is shown for you

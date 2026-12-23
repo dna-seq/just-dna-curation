@@ -40,7 +40,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the WWP2 gene your file reads two copies of C. Trigger finger is a finger or thumb
     that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
-    sheath at the base of the finger. **The study's result cannot be lined up with your letters here.** The two
+    sheath at the base of the finger. The study's result cannot be lined up with your letters here. The two
     versions at this spot are C and G, which swap places when a laboratory reads the other strand of the DNA, and
     both are common, so there is no way to tell whether the study's C is the C in your file or the G. The study
     found one of the two versions going with 0.87 times the odds of trigger finger, and which of them you carry
@@ -50,7 +50,7 @@ genotypes:
     condition, and a doctor can see a catching finger directly, which no DNA file can do.
 - genotype: C/G
   state: protective
-  phenotype: 'Trigger finger: 1 C (0.87× odds/copy)'
+  phenotype: 'Trigger finger: 1 copy (0.87× odds)'
   conclusion: >-
     At this spot in or beside the WWP2 gene your file reads one copy of C and one of G. Trigger finger is a finger
     or thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely
@@ -69,7 +69,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the WWP2 gene your file reads two copies of G. Trigger finger is a finger or thumb
     that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely through its
-    sheath at the base of the finger. **The study's result cannot be lined up with your letters here.** The two
+    sheath at the base of the finger. The study's result cannot be lined up with your letters here. The two
     versions at this spot are C and G, which swap places when a laboratory reads the other strand of the DNA, and
     both are common, so there is no way to tell whether the study's C is the C in your file or the G. The study
     found one of the two versions going with 0.87 times the odds of trigger finger, and which of them you carry

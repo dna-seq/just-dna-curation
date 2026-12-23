@@ -38,7 +38,7 @@ genotypes:
     At this spot, whose nearest gene is the SOST gene, 32,244 bases away your file reads two copies of G. A fracture
     is a broken bone. In this study someone counted as a case either because a hospital recorded a fracture or
     because they said they had broken a bone in the past five years; breaks of the skull, face, hands and feet were
-    left out. **The study's result cannot be lined up with your letters here.** The two versions at this spot are G
+    left out. The study's result cannot be lined up with your letters here. The two versions at this spot are G
     and C, which swap places when a laboratory reads the other strand of the DNA, and both are common, so there is
     no way to tell whether the study's G is the G in your file or the C. The study found one of the two versions
     going with 1.054 times the odds of a fracture, and which of them you carry cannot be said, so no result is shown
@@ -47,7 +47,7 @@ genotypes:
     whether a bone breaks than any single spot does, and only a doctor can say why a bone broke.
 - genotype: C/G
   state: risk
-  phenotype: 'Fracture: 1 G (1.054× odds/copy)'
+  phenotype: 'Fracture: 1 copy (1.054× odds)'
   conclusion: >-
     At this spot, whose nearest gene is the SOST gene, 32,244 bases away your file reads one copy of G and one of C.
     A fracture is a broken bone. In this study someone counted as a case either because a hospital recorded a
@@ -67,7 +67,7 @@ genotypes:
     At this spot, whose nearest gene is the SOST gene, 32,244 bases away your file reads two copies of C. A fracture
     is a broken bone. In this study someone counted as a case either because a hospital recorded a fracture or
     because they said they had broken a bone in the past five years; breaks of the skull, face, hands and feet were
-    left out. **The study's result cannot be lined up with your letters here.** The two versions at this spot are G
+    left out. The study's result cannot be lined up with your letters here. The two versions at this spot are G
     and C, which swap places when a laboratory reads the other strand of the DNA, and both are common, so there is
     no way to tell whether the study's G is the G in your file or the C. The study found one of the two versions
     going with 1.054 times the odds of a fracture, and which of them you carry cannot be said, so no result is shown

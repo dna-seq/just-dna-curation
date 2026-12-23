@@ -30,7 +30,7 @@ genotypes:
     At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over
     years, each copy of C went with a lower memory score, about 0.32 of one standard step, so two copies come to
     about 0.65. That is twenty times the size of anything else in this module, and the gap grew as people aged.
-    **This spot is the one that defines the APOE ε4 type**, which is the best known inherited risk factor for
+    This spot is the one that defines the APOE ε4 type, which is the best known inherited risk factor for
     Alzheimer's disease; two copies is the ε4/ε4 pairing. This module measures memory scores and does not
     measure that risk, and reading your APOE type in full needs a second spot as well, which this module does
     not carry. If what you want to know is your risk of dementia, this row is not the place to find it, and that
@@ -41,7 +41,7 @@ genotypes:
   conclusion: >-
     At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people
     followed over years, each copy of C went with a lower memory score, about 0.32 of one standard step, and the
-    gap grew as people aged. **This spot is the one that defines the APOE ε4 type**, which is the best known
+    gap grew as people aged. This spot is the one that defines the APOE ε4 type, which is the best known
     inherited risk factor for Alzheimer's disease; one copy of C is one copy of ε4. This module measures memory
     scores and does not measure that risk, and reading your APOE type in full needs a second spot as well, which
     this module does not carry. A third of a standard step is small against the spread between people, and many

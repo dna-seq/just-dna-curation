@@ -34,8 +34,8 @@ genotypes:
   phenotype: 'Knee osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the ZCCHC7 gene your file reads two copies of A. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result
-    cannot be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The study's result
+    cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's A is the A in your file or the T. The study found one of the two versions going with 1.027 times the
     odds of knee osteoarthritis, and which of them you carry cannot be said, so no result is shown for you at this
@@ -46,7 +46,7 @@ genotypes:
     has done matter more than any one spot, and hundreds of spots like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Knee osteoarthritis: 1 A (1.027× odds/copy)'
+  phenotype: 'Knee osteoarthritis: 1 copy (1.027× odds)'
   conclusion: >-
     At this spot in or beside the ZCCHC7 gene your file reads one copy of A and one of T. Osteoarthritis is joint
     disease: the smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two
@@ -65,8 +65,8 @@ genotypes:
   phenotype: 'Knee osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the ZCCHC7 gene your file reads two copies of T. Osteoarthritis is joint disease: the
-    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. **The study's result
-    cannot be lined up with your letters here.** The two versions at this spot are A and T, which swap places when a
+    smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The study's result
+    cannot be lined up with your letters here. The two versions at this spot are A and T, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's A is the A in your file or the T. The study found one of the two versions going with 1.027 times the
     odds of knee osteoarthritis, and which of them you carry cannot be said, so no result is shown for you at this

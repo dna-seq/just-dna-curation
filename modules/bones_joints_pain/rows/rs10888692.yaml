@@ -40,7 +40,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the FAF1 gene your file reads two copies of C. This study counted how many of seven
     body sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach, the hip
-    and the knee. **The study's result cannot be lined up with your letters here.** The two versions at this spot
+    and the knee. The study's result cannot be lined up with your letters here. The two versions at this spot
     are C and G, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's C is the C in your file or the G. The study found one of the two
     versions going with 0.0143 fewer painful sites, and which of them you carry cannot be said, so no result is
@@ -51,7 +51,7 @@ genotypes:
     and a doctor, not a DNA file, works out why something hurts.
 - genotype: C/G
   state: protective
-  phenotype: 'Multisite pain: 1 C (-0.0143 sites/copy)'
+  phenotype: 'Multisite pain: 1 copy (-0.0143 sites)'
   conclusion: >-
     At this spot in or beside the FAF1 gene your file reads one copy of C and one of G. This study counted how many
     of seven body sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach,
@@ -70,7 +70,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the FAF1 gene your file reads two copies of G. This study counted how many of seven
     body sites had hurt in the past month: the head, the face, the neck or shoulder, the back, the stomach, the hip
-    and the knee. **The study's result cannot be lined up with your letters here.** The two versions at this spot
+    and the knee. The study's result cannot be lined up with your letters here. The two versions at this spot
     are C and G, which swap places when a laboratory reads the other strand of the DNA, and both are common, so
     there is no way to tell whether the study's C is the C in your file or the G. The study found one of the two
     versions going with 0.0143 fewer painful sites, and which of them you carry cannot be said, so no result is

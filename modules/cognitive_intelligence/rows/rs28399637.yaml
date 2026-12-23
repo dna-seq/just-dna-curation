@@ -27,8 +27,8 @@ genotypes:
   phenotype: 'Memory score: 2 A, -0.15 lower'
   conclusion: >-
     At this spot in the gene BCAM you carry two copies of the A version. In 24,200 older people, each copy of A
-    went with a lower memory score, about 0.07 of one standard step, so two copies come to about 0.15. **This
-    spot sits beside APOE and mostly carries the same information**: the module's APOE row is the one to read,
+    went with a lower memory score, about 0.07 of one standard step, so two copies come to about 0.15. This
+    spot sits beside APOE and mostly carries the same information: the module's APOE row is the one to read,
     and this row should not be counted as a separate finding on top of it. The paper this module first cited for
     this spot measured years of schooling and found nothing here, which is why the row now rests on a study of
     memory instead.
@@ -37,8 +37,8 @@ genotypes:
   phenotype: 'Memory score: 1 A, -0.07 lower'
   conclusion: >-
     At this spot in the gene BCAM you carry one copy of the A version and one of G. In 24,200 older people, each
-    copy of A went with a lower memory score, about 0.07 of one standard step. **This spot sits beside APOE and
-    mostly carries the same information**: the module's APOE row is the one to read, and this row should not be
+    copy of A went with a lower memory score, about 0.07 of one standard step. This spot sits beside APOE and
+    mostly carries the same information: the module's APOE row is the one to read, and this row should not be
     counted as a separate finding on top of it. The paper this module first cited for this spot measured years
     of schooling and found nothing here.
 - genotype: G/G

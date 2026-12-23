@@ -37,7 +37,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the TAB2 gene your file reads two copies of A. Dupuytren's disease thickens the tissue
     just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. **The study's result cannot be lined up with your letters here.** The two versions at this spot are
+    straighten. The study's result cannot be lined up with your letters here. The two versions at this spot are
     A and T, which swap places when a laboratory reads the other strand of the DNA, and both are common, so there is
     no way to tell whether the study's A is the A in your file or the T. The study found one of the two versions
     going with 1.17 times the odds of having it, and which of them you carry cannot be said, so no result is shown
@@ -46,7 +46,7 @@ genotypes:
     looking at and feeling the palm, which no DNA file can do.
 - genotype: A/T
   state: risk
-  phenotype: 'Dupuytren: 1 A (1.17× odds/copy)'
+  phenotype: 'Dupuytren: 1 copy (1.17× odds)'
   conclusion: >-
     At this spot in or beside the TAB2 gene your file reads one copy of A and one of T. Dupuytren's disease thickens
     the tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and
@@ -64,7 +64,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the TAB2 gene your file reads two copies of T. Dupuytren's disease thickens the tissue
     just under the skin of the palm, so that over years one or more fingers curl towards the palm and will not
-    straighten. **The study's result cannot be lined up with your letters here.** The two versions at this spot are
+    straighten. The study's result cannot be lined up with your letters here. The two versions at this spot are
     A and T, which swap places when a laboratory reads the other strand of the DNA, and both are common, so there is
     no way to tell whether the study's A is the A in your file or the T. The study found one of the two versions
     going with 1.17 times the odds of having it, and which of them you carry cannot be said, so no result is shown

@@ -38,8 +38,8 @@ genotypes:
   conclusion: >-
     At this spot in or beside the CTNNB1 gene your file reads two copies of G. A forearm fracture is a break in the
     radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an
-    adult to hospital, and it usually happens in a fall onto an outstretched hand. **The study's result cannot be
-    lined up with your letters here.** The two versions at this spot are G and C, which swap places when a
+    adult to hospital, and it usually happens in a fall onto an outstretched hand. The study's result cannot be
+    lined up with your letters here. The two versions at this spot are G and C, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's G is the G in your file or the C. The study found one of the two versions going with 1.06 times the odds
     of breaking a forearm, and which of them you carry cannot be said, so no result is shown for you at this spot.
@@ -48,7 +48,7 @@ genotypes:
     any single spot does, and only a doctor can say why a bone broke.
 - genotype: C/G
   state: risk
-  phenotype: 'Forearm fracture: 1 G (1.06× odds/copy)'
+  phenotype: 'Forearm fracture: 1 copy (1.06× odds)'
   conclusion: >-
     At this spot in or beside the CTNNB1 gene your file reads one copy of G and one of C. A forearm fracture is a
     break in the radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that
@@ -67,8 +67,8 @@ genotypes:
   conclusion: >-
     At this spot in or beside the CTNNB1 gene your file reads two copies of C. A forearm fracture is a break in the
     radius or ulna, the two bones between the elbow and the wrist. It is the commonest broken bone that brings an
-    adult to hospital, and it usually happens in a fall onto an outstretched hand. **The study's result cannot be
-    lined up with your letters here.** The two versions at this spot are G and C, which swap places when a
+    adult to hospital, and it usually happens in a fall onto an outstretched hand. The study's result cannot be
+    lined up with your letters here. The two versions at this spot are G and C, which swap places when a
     laboratory reads the other strand of the DNA, and both are common, so there is no way to tell whether the
     study's G is the G in your file or the C. The study found one of the two versions going with 1.06 times the odds
     of breaking a forearm, and which of them you carry cannot be said, so no result is shown for you at this spot.

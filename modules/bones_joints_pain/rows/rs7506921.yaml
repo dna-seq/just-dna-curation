@@ -36,7 +36,7 @@ genotypes:
     At this spot in or beside the RBBP8 gene your file reads two copies of A. Migraine is a headache disorder, not a
     single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with nausea and with a
     dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. **The study's result cannot be lined up with your letters here.** The two versions at
+    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
     this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one of
     the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so no
@@ -47,7 +47,7 @@ genotypes:
     hormones and many other spots like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Migraine: 1 A (1.04× odds/copy)'
+  phenotype: 'Migraine: 1 copy (1.04× odds)'
   conclusion: >-
     At this spot in or beside the RBBP8 gene your file reads one copy of A and one of T. Migraine is a headache
     disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with
@@ -69,7 +69,7 @@ genotypes:
     At this spot in or beside the RBBP8 gene your file reads two copies of T. Migraine is a headache disorder, not a
     single headache: attacks of moderate to severe, usually one- sided throbbing pain, often with nausea and with a
     dislike of light and sound. About one person in six has migraine at some point, and it is about three times as
-    common in women as in men. **The study's result cannot be lined up with your letters here.** The two versions at
+    common in women as in men. The study's result cannot be lined up with your letters here. The two versions at
     this spot are A and T, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's A is the A in your file or the T. The study found one of
     the two versions going with 1.04 times the odds of migraine, and which of them you carry cannot be said, so no

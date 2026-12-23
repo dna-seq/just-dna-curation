@@ -36,7 +36,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the R3HCC1L gene your file reads two copies of G. Carpal tunnel syndrome is pressure
     on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
-    hand, often worst at night. **The study's result cannot be lined up with your letters here.** The two versions
+    hand, often worst at night. The study's result cannot be lined up with your letters here. The two versions
     at this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
     the two versions going with 0.941 times the odds of having it, and which of them you carry cannot be said, so no
@@ -45,7 +45,7 @@ genotypes:
     all bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: C/G
   state: protective
-  phenotype: 'Carpal tunnel: 1 G (0.941× odds/copy)'
+  phenotype: 'Carpal tunnel: 1 copy (0.941× odds)'
   conclusion: >-
     At this spot in or beside the R3HCC1L gene your file reads one copy of G and one of C. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
@@ -63,7 +63,7 @@ genotypes:
   conclusion: >-
     At this spot in or beside the R3HCC1L gene your file reads two copies of C. Carpal tunnel syndrome is pressure
     on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain in the
-    hand, often worst at night. **The study's result cannot be lined up with your letters here.** The two versions
+    hand, often worst at night. The study's result cannot be lined up with your letters here. The two versions
     at this spot are G and C, which swap places when a laboratory reads the other strand of the DNA, and both are
     common, so there is no way to tell whether the study's G is the G in your file or the C. The study found one of
     the two versions going with 0.941 times the odds of having it, and which of them you carry cannot be said, so no
