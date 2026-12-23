@@ -1345,6 +1345,9 @@ rs4149056,35152405,pmid-35152405,q1,full_text,located,pmid-35152405.txt
 rs4149056,39488449,pmid-39488449,q1,abstract,located,pmid-39488449.txt
 rs10455872,25350695,pmid-25350695,q1,full_text,located,pmid-25350695.txt
 rs11591147,22331829,pmid-22331829,q1,abstract,located,pmid-22331829.txt
-rs12975366,29020356,pmid-29020356,q2,full_text,located,pmid-29020356.txt
+rs12975366,29020356,pmid-29020356,q3,full_text,located,pmid-29020356.txt
+rs12975366,29020356,pmid-29020356,q6,full_text,located,pmid-29020356.txt
+rs12975366,29020356,pmid-29020356,q8,full_text,located,pmid-29020356.txt
+rs12975366,29020356,pmid-29020356,q9,full_text,located,pmid-29020356.txt
 rs59502379,35152405,pmid-35152405,q2,full_text,located,pmid-35152405.txt
 rs59502379,40047317,pmid-40047317,q1,full_text,located,pmid-40047317.txt
