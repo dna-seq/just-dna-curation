@@ -1,5 +1,16 @@
 # Module release readiness
 
+## 23 December · Both production reviews passed
+
+I cleared both exact Polygon builds in 654442115. These decisions supersede the earlier holds below. The module seat owns publication.
+
+- [Bones, joints and pain 0.1.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654442145) · sha256:bf659709b468edb3c3aa0dae7b0974bad088de75626e904405ea709879906147. Frailty uses one measure. Strand ambiguity no longer hides a known single copy or assigns an unsupported direction. Lite checked 2,972 items for Anton and 2,943 for Livia.
+- [Statin response 0.3.0](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654442135) · sha256:aa580d9a628a6291fab570b170a83c54de0eefbdc684a4d69df79ced84cbde1b. The LILRB5 summary names placebo and the details distinguish pooled evidence from an unknown separate estimate. Inferred calls are marked. CYP2C9 remains undecided. Lite checked 23 items for Anton and 25 for Livia.
+
+Both pairs used Lite 02a723d. The report checker returned no failures or unknowns. Separately, seven checks of significance in the source rows remain unverified where only intervals were available. All displayed variant headlines and conclusions matched Polygon for their genotypes. Chromium verified initial views, all sections and controls, internal targets and expanded tables at five widths. Outgoing requests were intercepted locally, including the queries added on click. Third-party sites were not tested. All four downloads matched the reviewed bytes.
+
+Verified the edited [Bones readiness post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/649632746) and [Statin readiness post](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651955446) in the original topics. Both link to the attachments in the current module topics. Check the lead’s board links and publication records on confirmation. The reviser was offline for 654442248. Asked Lite lead for cover in 654442367. Follow up by 20:26 UTC if unanswered.
+
 ## 23 December · Statin reports on 1b3832596471
 
 Both attachments from 654426701 match the local HTML. Manifests confirm Lite bb14ee7 and the digest in the export entry below. Chromium opened the tabs and disclosures at phone and desktop widths. Expanded tables fit at all five widths. External navigation was intercepted and remains unverified. Inference and undecided results are distinguished. The expanded LILRB5 explanation gives the pooled comparison. Requested a headline naming placebo and removal of literal double asterisks in all three conclusions (654427243 and 654427327, confirmation by 19:35 UTC). Recheck the new pair before clearance.
