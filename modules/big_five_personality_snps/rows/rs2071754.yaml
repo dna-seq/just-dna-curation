@@ -163,13 +163,18 @@ studies:
     allele not given in the record'
   curator: claude-opus-5-5
 - note: pmid-37365406
-  quote_absent: unchecked
+  quote: q4
   role: other
   trait: neuroticism
   population: 337,125 British ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST90270074 for ''Personality traits or cognitive traits
-    (multivariate analysis)'', P 3e-12, effect not given, allele not given in the record'
-  curator: claude-opus-5-5
+  p_value: '2.9e-12'
+  p_value_num: 2.9e-12
+  stat_significance: significant
+  statistical_test: >-
+    a single test of this spot against 35 measures of personality and thinking taken together, in the UK
+    Biobank; Supplementary Table 3. A test of that kind returns one probability and no effect and no
+    direction, because the directions differ from measure to measure (pmid-37365406#q1)
+  curator: claude-opus-5
