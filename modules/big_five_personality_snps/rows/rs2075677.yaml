@@ -73,13 +73,19 @@ studies:
     not individuals
   curator: claude-opus-5-5
 - note: pmid-35589828
-  quote_absent: unchecked
+  quote: q11
   role: other
   trait: wellbeing
-  population: 110,919 Korean ancestry individuals, 563,176 European ancestry individuals, as the seed records it
+  population: Kim 2022 meta-analysis combining the Korean and European samples, Supplementary Table 1,
+    the columns for the current study
   ancestry:
+  - EAS
   - EUR
-  study_design: gwas
-  statistical_test: 'not read: the seed''s GWAS Catalog record GCST90128421 for ''Subjective well-being'', P 4e-10, effect
-    0.013317, allele A'
-  curator: claude-opus-5-5
+  p_value: '4.095e-10'
+  p_value_num: 4.095e-10
+  stat_significance: significant
+  effect_allele: A
+  study_design: gwas_meta_analysis
+  statistical_test: 'inverse-variance meta-analysis, Supplementary Table 1, the trans-ethnic columns; beta
+    0.0133 for A on the well-being score'
+  curator: claude-opus-5

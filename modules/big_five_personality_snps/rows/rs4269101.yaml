@@ -54,16 +54,19 @@ flags:
 - token: source_table_missing:kim2022_crossancestry_table
 studies:
 - note: pmid-35589828
-  quote_absent: unchecked
+  quote: q8
   role: other
   trait: wellbeing
-  population: Kim 2022, about 674,000 people of Korean and European ancestry (as the GWAS Catalog records it)
+  population: Kim 2022 meta-analysis combining the Korean and European samples, Table 2
   ancestry:
   - EAS
   - EUR
-  stat_significance: unknown
-  study_design: gwas
-  statistical_test: >-
-    not read: Kim 2022 cross-ancestry loci table: the main text is cached as the abstract only (no PMC copy); its Supplementary
-    Tables 1-18 list the European loci, not these
-  curator: claude-opus-5-5
+  p_value: '7.98e-10'
+  p_value_num: 7.98e-10
+  stat_significance: significant
+  effect_allele: T
+  study_design: gwas_meta_analysis
+  statistical_test: 'inverse-variance meta-analysis, Table 2, row All; beta 0.014 for T on the well-being score'
+  sample_size: 468561
+  sample_unit: individuals
+  curator: claude-opus-5
