@@ -1,0 +1,68 @@
+# Heart and vessels, version 0.1.0
+
+A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
+says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
+one very large study. **Every effect here is tiny.** The largest moves a reading by about a third of a millimetre of
+mercury per copy, while a reading itself changes by more than that from one minute to the next. Nothing in this
+module tells a person what their blood pressure is or will be. Not a diagnosis. A blood pressure cuff tells a reader
+where they stand in a minute, and weight, salt, alcohol and exercise move blood pressure far more than any spot
+listed here.
+
+This is the module's first release, and it reports blood pressure only. Its plan also covers heart rhythm, the heart
+muscle and its valves, and the blood vessels; those sections wait for their studies to be read, and will arrive in
+later versions.
+
+Curated in just-dna-curation from `modules/heart_vessels/`: what the module reports and what counts as evidence are
+in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
+
+## What each trait is
+
+Each entry says what the section is, which study the rows come from, and the main limit. The report lists one section
+per entry.
+
+- **Blood pressure: the upper number:** the higher of the two numbers in a reading, the pressure in the arteries
+  while the heart squeezes. The rows come from a study of up to 1,028,980 people of European ancestry, which found
+  113 places in the DNA not reported before; 40 of them are listed here, where this number is the one they move most.
+- **Blood pressure: the lower number:** the lower of the two numbers, the pressure between beats while the heart
+  rests. From the same study; 42 of its new places are listed here.
+- **Blood pressure: the gap between the two numbers:** the upper number minus the lower one. A wider gap usually
+  means stiffer arteries, which is common with age. From the same study; 31 of its new places are listed here.
+
+The study ran no separate replication of its own, so every row rests on that one study, and the module grades all
+of them as single-study findings. A spot that also moves one of the other two numbers is listed once, under the number
+it moves most, and its row says which other number it touches.
+
+## How heritable is it
+
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Share explained by common DNA spots** says how much of it spots like the ones in this
+module can see. Both figures describe differences across a population: neither says how much one spot, or this
+module, tells about one person. "Not yet found" means no estimate has been published, or none has been read yet, for
+that exact measure: it never means that no DNA spots were found.
+
+| Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
+|---|---|---|---|
+| Blood pressure: the upper number | 44 to 57 % (daytime readings worn on the arm, in 535 twins and 257 of their siblings) | not yet found | Moderate: about half of the differences between people in this number come from genes |
+| Blood pressure: the lower number | 46 to 63 % (the same twins and siblings) | not yet found | Moderate to high |
+| Blood pressure: the gap between the two numbers | 50 to 64 % (the nearest published figures, from 308 European-American and 226 African-American twin pairs about 15 years old; the study gives the gap no figure of its own) | not yet found | Moderate to high, measured in young people |
+
+These are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
+each move a reading by so little that together they still explain only a small part of it.
+
+## What changed in 0.1.0
+
+The first release: 113 places in the DNA, in three sections, from one study.
+
+## How the rows were chosen, for anyone checking the module's work
+
+- **Source.** Keaton 2024 (PMID 38689001), the main-text Tables 1 to 3: the 113 loci the paper reports as new,
+  each under the trait it calls primary. The 1,723 signals it reports as known (Supplementary Table 4) wait for a
+  later version.
+- **Tiers.** All 113 rows are tier B: a lead of the source study, significant there only, because the study has no
+  replication stage. The flag `stricter_threshold` marks the spots that also clear the paper's own stricter line for
+  a single-stage study.
+- **Effect alleles are not re-oriented.** The effect allele is exactly the one the paper prints. Re-orienting by an
+  Ensembl frequency would fill a value from the same source that `curate check alleles` checks it against.
+- **Strand.** Five A/T or C/G spots at a frequency near one half carry `strand_unconfirmed`: for them, a reader with
+  two copies of one letter is told the study's letters cannot be lined up with theirs, and is given no result.
+- **Sample size.** "Up to 1,028,980 people" is the study's largest effective sample size; each spot's own is smaller.

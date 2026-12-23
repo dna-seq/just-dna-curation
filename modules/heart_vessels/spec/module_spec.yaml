@@ -3,6 +3,8 @@ module:
   name: heart_vessels
   title: Heart and vessels
   report_title: Heart and vessels
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  description: Spots in the DNA tied to blood pressure, read as its two numbers and the gap between them,
+    from the largest published study of blood pressure, about a million people. Every effect is tiny,
+    under half a millimetre of mercury per copy, and a cuff tells a person far more than any spot here.
   version: 0.1.0
 genome_build: GRCh38
