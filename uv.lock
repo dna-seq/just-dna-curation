@@ -426,9 +426,9 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "just-dna-compiler", specifier = ">=0.12.3" },
-    { name = "just-dna-enricher", specifier = ">=0.12.3" },
-    { name = "just-dna-format", specifier = ">=0.12.3" },
+    { name = "just-dna-compiler", specifier = ">=0.12.3,<0.13" },
+    { name = "just-dna-enricher", specifier = ">=0.12.3,<0.13" },
+    { name = "just-dna-format", specifier = ">=0.12.3,<0.13" },
     { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "typer", specifier = ">=0.27.3" },
 ]
