@@ -1,5 +1,6 @@
 ## 2026-12-23
 
+- Reviewers check that inferred results stay visible and carry a clear label in the Overview and the details (D34).
 - **`curate fetch` exits 4 when all it could get was the abstract**, instead of 0. The text is cached either way,
   but a caller reading success had to open the `.source.json` sidecar to learn it held two thousand characters
   rather than a paper; three agents hit that in one morning chasing coefficient tables. 4 is this repository's code

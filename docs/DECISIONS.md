@@ -358,3 +358,11 @@ tell the reader their result is undetermined rather than let silence read as a u
 
 **Also rejected:** letting any declared reason clear the check, which would have made the file a way to silence a
 refusal rather than a way to record a fact.
+
+## D34 — Keep inferred results visible and mark them where they appear (2026-12-23)
+
+Anton, in [the discussion of the statin Overview](https://longevity-genie.zulipchat.com/#narrow/near/654306961), asked “Why do we exclude inferred results?” He wants readers to see which findings deserve less weight.
+
+Review the Overview and the detailed result together. Both should identify an inferred result beside the finding. Explain what was assumed and why it is less certain. An unresolved result stays unresolved.
+
+Excluding inferred findings from the Overview would hide information that readers want. Listing them under an introduction that promises only direct observations would make the evidence sound stronger than it is.
