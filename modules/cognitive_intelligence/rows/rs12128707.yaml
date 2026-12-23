@@ -1,0 +1,76 @@
+rsid: rs12128707
+gene: NEGR1
+group: thinking_lead
+trait: intelligence
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  A lead of the genome-wide scans of thinking tests, same allele and direction in each: Savage 2018 in 257,955
+  people (pmid-29942086#q6) and the fluid intelligence analysis of Pardinas 2025 in 254,641, which prints a beta
+  (pmid-40374629#q3). Tier B rather than A for the reason that governs this whole module: the scans share the UK
+  Biobank, so the repeat is largely the same people again, not an independent sample. The seed gave no tier, no
+  probability and no effect.
+tier:
+  value: B
+  cites:
+  - pmid-40374629#q3
+  - pmid-29942086#q6
+flags:
+- single_study
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Reasoning score: 2 A, -0.05 lower'
+  conclusion: >-
+    At this spot near the gene NEGR1 you carry two copies of the A version. In 254,641 people, each copy of A
+    went with a slightly lower score on a short reasoning test, about 0.025 of one standard step, so two copies
+    come to about 0.05. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Reasoning score: 1 A, -0.02 lower'
+  conclusion: >-
+    At this spot near the gene NEGR1 you carry one copy of the A version and one of G. In 254,641 people, each
+    copy of A went with a slightly lower score on a short reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Reasoning score: no A copies'
+  conclusion: >-
+    At this spot near the gene NEGR1 you carry two copies of G and none of the A version these studies measured.
+    Each copy of A went with a slightly lower score on a short reasoning test, by about 0.025 of one standard
+    step. You carry none of it, and the difference is tiny either way. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+studies:
+- note: pmid-40374629
+  quote: q3
+  role: anchor
+  trait: intelligence
+  population: 254,641 people of the UK Biobank, scored on the study's fluid intelligence test
+  ancestry:
+  - EUR
+  p_value: '1.196e-16'
+  p_value_num: 1.196e-16
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.0249611
+  effect_measure: beta
+  effect_unit: change in the standardised fluid intelligence score per copy of A
+  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  sample_size: 254641
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-29942086
+  quote: q6
+  role: other
+  trait: intelligence
+  population: 257,955 people in a meta-analysis of intelligence
+  ancestry:
+  - EUR
+  p_value: '4.247e-18'
+  p_value_num: 4.247e-18
+  stat_significance: significant
+  effect_allele: A
+  statistical_test: >-
+    Table S6, which gives a z score of -8.672 rather than an effect size; its sample overlaps the anchor's, so
+    this is the same finding seen again rather than an independent repeat
+  sample_size: 257955
+  sample_unit: individuals
+  curator: claude-opus-5

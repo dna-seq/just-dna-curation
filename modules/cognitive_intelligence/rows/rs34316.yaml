@@ -1,0 +1,99 @@
+rsid: rs34316
+gene: MEF2C
+group: schooling_lead
+trait: educational_attainment
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  A lead of the largest scan of years of schooling there is: Okbay 2022, three million people, the A version
+  going with more years at a probability of 7e-53 (pmid-35361970#q6). Lee 2018's joint analysis of schooling with
+  cognitive tests carries the same allele and direction in 1,094,453 people (pmid-30038396#q2). Tier B and not A,
+  for the module's standing reason: the two overlap heavily, so this is one finding seen twice rather than a
+  repeat in an independent sample. **What the row must not do is call this intelligence.** The measure is how
+  many years a person stayed in education, which is a social fact as much as a biological one, and the row's
+  words say that where the reader meets them. The seed filed it under brain development and gave no statistic.
+tier:
+  value: B
+  cites:
+  - pmid-35361970#q6
+  - pmid-30038396#q2
+flags:
+- single_study
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Schooling: 2 A, +0.03 steps'
+  conclusion: >-
+    At this spot near the gene MEF2C you carry two copies of the A version. In three million people, each copy of
+    A went with very slightly more time spent in education, about 0.016 of one standard step, so two copies come
+    to about 0.03. How long someone stays in education depends on the country and the century they were born in,
+    on money, on family and on whether school was there at all, and a spot like this one is a rounding error
+    beside any of that. Everyone in these studies was of European ancestry. Nothing here measures ability, and
+    nothing here belongs in a decision about anybody's education or work.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Schooling: 1 A, +0.02 steps'
+  conclusion: >-
+    At this spot near the gene MEF2C you carry one copy of the A version and one of C. In three million people,
+    each copy of A went with very slightly more time spent in education, about 0.016 of one standard step. How
+    long someone stays in education depends on the country and the century they were born in, on money, on family
+    and on whether school was there at all, and a spot like this one is a rounding error beside any of that.
+    Everyone in these studies was of European ancestry. Nothing here measures ability, and nothing here belongs
+    in a decision about anybody's education or work.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Schooling: no A copies'
+  conclusion: >-
+    At this spot near the gene MEF2C you carry two copies of C and none of the A version these studies measured.
+    Each copy of A went with very slightly more time spent in education, about 0.016 of one standard step, and
+    you carry none of it. How long someone stays in education depends on the country and the century they were
+    born in, on money, on family and on whether school was there at all. Everyone in these studies was of
+    European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
+    education or work.
+studies:
+- note: pmid-35361970
+  quote: q6
+  role: anchor
+  trait: educational_attainment
+  population: >-
+    3,000,071 people in the study's additive scan of years of schooling
+  ancestry:
+  - EUR
+  p_value: '6.577e-53'
+  p_value_num: 6.577e-53
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0162889
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's standardised measure of years of schooling per copy of A, with a standard error of
+    0.00106395
+  statistical_test: >-
+    Supplementary Table 1, the independent spots reaching genome-wide significance in the additive scan of years
+    of schooling; the table also records that the effect differs between the contributing studies, at a
+    heterogeneity probability of 0.0067
+  sample_size: 3000071
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-30038396
+  quote: q2
+  role: other
+  trait: educational_attainment
+  population: >-
+    1,094,453 people in a joint analysis of years of schooling with two cognitive measures
+  ancestry:
+  - EUR
+  p_value: '4.731e-43'
+  p_value_num: 4.731e-43
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.0185
+  effect_measure: beta
+  effect_unit: >-
+    change in the joint analysis's standardised measure per copy of A, with a standard error of 0.0013
+  statistical_test: >-
+    sheet 15 of the supplement, the joint analysis; its sample overlaps the anchor's, so this is the same finding
+    seen again rather than an independent repeat
+  sample_size: 1094453
+  sample_unit: individuals
+  curator: claude-opus-5

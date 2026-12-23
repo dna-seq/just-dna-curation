@@ -1,0 +1,80 @@
+rsid: rs9384679
+gene: FOXO3
+group: thinking_lead
+trait: intelligence
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  A lead of the scans of thinking tests, with the same allele and direction in Savage 2018 (pmid-29942086#q11),
+  Lam 2017 (pmid-29186694#q2) and Pardinas 2025 (pmid-40374629#q3). Tier B, not A: the large scans share the UK
+  Biobank. **The gene name needs saying carefully.** The seed calls this spot FOXO3 and files it under longevity
+  and stress response; Savage's own table calls it intergenic, 7,802 bases from a gene with no name of its own.
+  So the row keeps the seed's label, which is the nearest named gene, and the reader's text says the spot sits
+  between genes rather than inside one. Naming the nearest gene as the gene is the commonest mistake in this
+  field and we should not make it in our own words.
+tier:
+  value: B
+  cites:
+  - pmid-40374629#q3
+  - pmid-29942086#q11
+flags:
+- single_study
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Reasoning score: 2 T, -0.05 lower'
+  conclusion: >-
+    At this spot you carry two copies of the T version. The spot lies between genes rather than inside one; the
+    nearest named gene is FOXO3. In 254,641 people, each copy of T went with a slightly lower score on a short
+    reasoning test, about 0.025 of one standard step, so two copies come to about 0.05. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Reasoning score: 1 T, -0.02 lower'
+  conclusion: >-
+    At this spot you carry one copy of the T version and one of C. The spot lies between genes rather than inside
+    one; the nearest named gene is FOXO3. In 254,641 people, each copy of T went with a slightly lower score on a
+    short reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Reasoning score: no T copies'
+  conclusion: >-
+    At this spot you carry two copies of C and none of the T version these studies measured. The spot lies
+    between genes rather than inside one; the nearest named gene is FOXO3. Each copy of T went with a slightly
+    lower score on a short reasoning test, by about 0.025 of one standard step, and you carry none of it. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+studies:
+- note: pmid-40374629
+  quote: q3
+  role: anchor
+  trait: intelligence
+  population: 254,641 people of the UK Biobank, scored on the study's fluid intelligence test
+  ancestry:
+  - EUR
+  p_value: '5.75e-20'
+  p_value_num: 5.75e-20
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.0249768
+  effect_measure: beta
+  effect_unit: >-
+    change in the standardised fluid intelligence score per copy of T; the paper prints 0.0249768 for C, the
+    other version, and this row states it for T with the sign turned round
+  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  sample_size: 254641
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-29942086
+  quote: q11
+  role: other
+  trait: intelligence
+  population: 269,078 people in a meta-analysis of intelligence
+  ancestry:
+  - EUR
+  p_value: '7.936e-22'
+  p_value_num: 7.936e-22
+  stat_significance: significant
+  effect_allele: T
+  statistical_test: >-
+    Table S6, a z score of -9.601 rather than an effect size, in a sample that overlaps the anchor's
+  sample_size: 269078
+  sample_unit: individuals
+  curator: claude-opus-5
