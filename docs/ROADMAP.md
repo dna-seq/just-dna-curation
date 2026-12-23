@@ -66,12 +66,15 @@ on blue against brown. Two further free sets help: ENA PRJEB35224, 286 people wi
 pigmentation genes and expert photograph-graded labels, which is the best label quality obtainable openly and the
 only open source covering MC1R properly; and a Kazakh set of 515 under CC BY, useful for the brown end.
 
-**What would change the project, and it is Anton's to decide** (asked 2026-12-23): the Estonian Biobank, about
-200,000 genotyped people, and **it records eye colour where UK Biobank does not** — UK Biobank carries hair, skin
-and tanning and has no eye-colour field at all. Per-person data fees are zero for a public EU institution; the cost
-is about €6,020 to apply plus €1,250 for their secure environment, and a signature. Separately and free: two dbGaP
-melanoma studies would add about 4,600 Europeans with eye, hair and skin, needing a permanent independent
-researcher plus an institutional signing official.
+**The Estonian Biobank is decided and the answer is no.** It holds about 200,000 genotyped people and records eye
+colour where UK Biobank does not — UK Biobank carries hair, skin and tanning and has no eye-colour field at all —
+but it costs about €6,020 to apply plus €1,250 for their secure environment. Anton, 2026-12-23: "we have no money
+for that". So we train on openSNP and the free sets, and **where our accuracy lands below theirs the report says
+so** rather than quietly hoping. That cost was named before the question was asked and it is not renegotiated now.
+
+**Still open and free:** two dbGaP melanoma studies would add about 4,600 Europeans with eye, hair and skin,
+roughly quadrupling the training set. They need a signature rather than money — a permanent independent
+researcher plus an institutional signing official. Asked; nothing waits on it.
 
 **Not obtainable by anyone, so nobody should look:** CANDELA, with instrument-measured skin pigmentation and
 photograph-measured iris colour in 6,236 people, whose ethics approval forbids release in the authors' own words;
