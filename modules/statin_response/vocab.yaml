@@ -89,6 +89,20 @@ phenotypes:
       effect on the enzyme is not agreed. This is not the same as a usual-rate result and it is not a sign that
       anything is wrong: it means this particular question has no answer from your data.
     cites: ["pmid-35152405#q16"]
+    # SLCO1B1 carries the same label and needs its own words: the guideline defines the label separately
+    # for each gene, and SLCO1B1's definition covers a normal copy beside an uncertain one, which CYP2C9's
+    # does not (pmid-35152405#q37). Until this entry existed, 368 SLCO1B1 lines of the report told a reader
+    # about an enzyme they were never asked about (the module seat, 654310189).
+    genes:
+      SLCO1B1:
+        headline: "SLCO1B1 cannot be classed"
+        conclusion: >-
+          We cannot say how your two SLCO1B1 copies work together, because at least one of them is a version
+          whose effect nobody has settled. One of your copies may well work normally; the guideline's rule for
+          this result covers a working copy beside an uncertain one as well as two uncertain ones. This is not
+          a result saying that anything is wrong, and it is not the same as a usual result: it means this one
+          question has no answer from your data, so the guideline offers prescribers no statin advice on it.
+        cites: ["pmid-35152405#q37"]
 
   # SLCO1B1's five, read from Table 1 and from the prose that repeats it (the 2026-12-23 reading of
   # pmid-35152405). SLCO1B1 is a transporter rather than an enzyme: it carries statins out of the blood

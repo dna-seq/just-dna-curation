@@ -16,7 +16,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'SLCO1B1 c.521T>C: 2 copies'
+  phenotype: '2 copies: less statin cleared'
   conclusion: >-
     You carry two copies of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
     statins out of the blood; with this change less statin leaves the blood. Two copies usually mean poor SLCO1B1 function.
@@ -27,7 +27,7 @@ genotypes:
     is not advice about any medicine: do not start, stop or change a statin on this result; a prescriber can weigh it.
 - genotype: C/T
   state: neutral
-  phenotype: 'SLCO1B1 c.521T>C: 1 copy'
+  phenotype: '1 copy: less statin cleared'
   conclusion: >-
     You carry one copy of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
     statins out of the blood; with this change less statin leaves the blood. The clinical guideline for genes and statins
@@ -38,7 +38,7 @@ genotypes:
     not start, stop or change a statin on this result; a prescriber can weigh it.
 - genotype: T/T
   state: neutral
-  phenotype: 'SLCO1B1 c.521T>C: not carried'
+  phenotype: 'Not carried: this site clears normally'
   conclusion: >-
     Your result at rs4149056 is T/T: you do not carry c.521T>C, the best-known change in SLCO1B1, the gene for a liver pump
     that takes statins out of the blood. SLCO1B1 has other, rarer changes at other sites, so this one site does not show on
