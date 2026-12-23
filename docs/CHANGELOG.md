@@ -1,5 +1,14 @@
 ## 2026-12-23
 
+- **How the colour model will be judged, fixed before it exists** (`docs/COLOUR_VALIDATION.md`, RM38). A third
+  held out and read once; the split made by person after near-duplicate genotypes are collapsed, since one
+  person with two accounts on both sides of a split would flatter us; per-class AUC, the whole confusion matrix
+  and calibration, which no pigmentation model we found reports; the share of people the model refuses to call,
+  because accuracy bought by declining to answer is not accuracy. It also names the one honest head-to-head —
+  running our held-out people through the authors' own public tool, which reproduces nothing — and says that
+  sending even public-domain genotypes to someone else's server is Anton's call, not ours. And it writes down
+  in advance what would make us throw the model away.
+
 - **The colour model's labelling rule, written before any model exists** (RM38): `colour_labels.classify` turns
   one of openSNP's 53 free-text eye-colour answers into blue, intermediate, brown, or a refusal, with
   `docs/COLOUR_LABELS.md` giving the reason for each part and `tests/test_colour_labels.py` pinning it against

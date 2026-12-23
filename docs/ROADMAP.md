@@ -85,8 +85,8 @@ polygenic score for it in the PGS Catalog, while hair and skin have several unde
 2. The method as the papers describe it, read for what it does rather than for its numbers: which variants, which
    outcome classes, which link, how the classes were defined from photographs or self-report, and how accuracy was
    measured. None of that is secret; only the fitted parameters are.
-3. Our own fit, with the held-out set decided before it is run, and accuracy stated per class rather than as one
-   number. A multinomial regression over forty variants in a few thousand people is seconds of computation, so the
+3. Our own fit, judged by `docs/COLOUR_VALIDATION.md`, which fixes the split, the measures, the comparison and
+   what would make us throw the model away — all written before any model exists, as the labelling rule was. A multinomial regression over forty variants in a few thousand people is seconds of computation, so the
    cost here is the data and the discipline, not the machine.
 4. The model written as `model_terms.csv` and `score_references.csv`, which is RM34 — so RM34 stops being a writer
    with nothing to write and becomes this item's last step.
