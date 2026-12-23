@@ -71,6 +71,31 @@ one with a figure of zero, which is the whole point of the "not yet found" and "
 already enforces. And a single figure, "about 43 %", is not an interval: it is written as a point, never as a bar
 with invented ends.
 
+## RM32 — The rows that hold a number but not the right to scale it
+**State:** unattended
+**Owner:** curator
+
+Anton, 2026-12-23, of odds printed as text where he expected a bar: "I think the lead was fucking lazy for those
+moduels". He is right for several of them. A bar needs a measured effect per copy; a row that does not state the
+model gives the report nothing to scale, so it falls back to words.
+
+Measured across all 6,839 curated rows: 4,950 can carry a bar, 1,889 cannot. By module, worst first: thrombophilia
+1 %, coronary 36 %, gut_liver_teeth 48 %, skin_looks 63 %, sleep_rhythm_quirks 68 %, big_five 79 %.
+
+Three causes, and only the first is work we have not done:
+
+- **736 rows state `effect_model: unknown`** while holding a size. Thrombophilia 140, gut_liver_teeth 306,
+  skin_looks 129, sleep 121. Where the paper does give an effect per copy, the row should say so and the bar
+  appears. Where it does not, the row keeps saying so: **a bar whose length we invented is worse than text.**
+- **1,070 rows carry no effect block at all**, mostly legacy rows taken from a seed list rather than read by
+  hand. That is re-curation, not a bar.
+- **The medicine modules are at 0 % and should be**: statin_response, drug_response and lactose_tolerance read a
+  result from a pair of gene versions, which has no per-copy size. What those need is a tier or a phenotype with
+  an icon, which is the same complaint he made about a bare "1A" the same night.
+
+Order: thrombophilia and coronary first, both in production and both read on his and Livia's genomes; then
+gut_liver_teeth, skin_looks, sleep. Report the before and after count per module rather than a claim of done.
+
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator
