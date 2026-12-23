@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: '2 R46L: lower starting LDL'
+  phenotype: '2 copies: naturally lower LDL cholesterol'
   conclusion: >-
     You carry two copies of the T version at rs11591147, the change R46L in PCSK9, a gene that controls how many LDL receptors
     the liver keeps. R46L partly switches PCSK9 off, so LDL cholesterol tends to run lower to begin with. In a large trial
@@ -22,7 +22,7 @@ genotypes:
     uses it, and the size is small next to the dose and the statin chosen.
 - genotype: G/T
   state: neutral
-  phenotype: '1 R46L: lower starting LDL'
+  phenotype: '1 copy: naturally lower LDL cholesterol'
   conclusion: >-
     You carry one copy of the T version at rs11591147, the change R46L in PCSK9, a gene that controls how many LDL receptors
     the liver keeps. R46L partly switches PCSK9 off, so LDL cholesterol tends to run lower to begin with. In a large trial
@@ -30,7 +30,7 @@ genotypes:
     uses it, and the size is small next to the dose and the statin chosen.
 - genotype: G/G
   state: neutral
-  phenotype: 'No R46L: usual starting LDL'
+  phenotype: 'No copies: usual LDL to start'
   conclusion: 'Your result at rs11591147 is G/G: you do not carry R46L, the change that partly switches off PCSK9.'
 studies:
 - note: pmid-22331829

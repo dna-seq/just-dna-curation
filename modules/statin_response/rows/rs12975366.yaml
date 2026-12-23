@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: '2 Asp247: muscle symptoms 1.81x odds'
+  phenotype: 'Muscle symptoms: 1.81x odds, 2 copies'
   conclusion: >-
     You carry two copies of the Asp247 version of LILRB5 (T at rs12975366), an immune-cell gene; this is the common result
     in most populations. In a Scottish study, confirmed in another group, people with two copies were more likely to stop
@@ -22,13 +22,13 @@ genotypes:
     is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: '1 Asp247: no measured odds change'
+  phenotype: 'Muscle symptoms: no figure for one'
   conclusion: >-
     You carry one copy of the Asp247 version of LILRB5 (T at rs12975366). The link with statin intolerance was found for two
     copies, so this result is not the one linked to it.
 - genotype: C/C
   state: neutral
-  phenotype: 'No Asp247: no measured odds change'
+  phenotype: 'Muscle symptoms: no figure for none'
   conclusion: >-
     You carry no copy of the Asp247 version of LILRB5 (C/C at rs12975366), the result furthest from the one linked to statin
     intolerance.

@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: '2 T: cannot tell LDL fall'
+  phenotype: 'Larger LDL fall if e2 type'
   conclusion: >-
     You carry two copies of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. A T here is part
     of the e2 type only together with a T at rs429358; this site alone cannot tell the APOE type. If you do have e2: in a
@@ -23,7 +23,7 @@ genotypes:
     chosen.
 - genotype: C/T
   state: neutral
-  phenotype: '1 T: cannot tell LDL fall'
+  phenotype: 'Larger LDL fall if e2 type'
   conclusion: >-
     You carry one copy of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. A T here is part
     of the e2 type only together with a T at rs429358; this site alone cannot tell the APOE type. If you do have e2: in a
@@ -32,7 +32,7 @@ genotypes:
     chosen.
 - genotype: C/C
   state: neutral
-  phenotype: 'No T: cannot tell LDL fall'
+  phenotype: 'No e2 type at this site'
   conclusion: >-
     Your result at rs7412 is C/C: no T at this APOE site, so no e2 here. The APOE type is read from two sites, this one and
     rs429358.

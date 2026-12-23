@@ -32,7 +32,7 @@ genotypes:
     it directly.
 - genotype: A/A
   state: neutral
-  phenotype: 'No G: LDL falls as usual'
+  phenotype: 'No G: nothing added here'
   conclusion: >-
     Your result at rs10455872 is A/A: no copy of the version that marks high lipoprotein(a) at this site. Other sites also
     set lipoprotein(a); a blood test measures it directly.
