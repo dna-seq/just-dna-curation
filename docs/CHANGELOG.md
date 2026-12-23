@@ -23,9 +23,11 @@ Newest first.
 - Re-deriving `resolution.csv` on 0.12.3 did what the release notes said it would. Chromosome 3, position
   124763647 carried two rows under `rs150512726`, one reading as an insertion and one as a deletion; it now
   carries one, keyed by coordinate as `3:124763647:TTTGTTGAAC:T`, and the enricher names the old row as dropped.
-- The AlphaGenome variant-impact check did not run and is recorded as skipped for want of a reference: no impact
-  snapshot is provisioned on this machine, and the published one is about 30 GB. A check that could not run is
-  not a check that passed.
+- The AlphaGenome variant-impact check ran after all. It was recorded as skipped while no impact snapshot was
+  provisioned here; the published snapshot, release 2026-08-27, is now pulled (28.4 GB, on `/data` rather than
+  the home quota) and the check decides 744 of the module's 765 variant labels with no disagreement. The other
+  807 rows are absent from the snapshot, which is not a low score and not a pass. The record rides with the next
+  publish; the version on the polygon keeps the honest "skipped", because a published version is immutable.
 
 - Statin response: the reference base and the callability claim are written on all 302 haplotype lines, which is
   why a whole genome came back with SLCO1B1's function unknown. A plain file lists only the differences, so with
