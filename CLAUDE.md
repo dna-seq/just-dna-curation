@@ -505,3 +505,7 @@ machine and this project that reading the code does not reveal.
   coefficients, read the tool's own licence and disclaimer first**: a day of fetching went to three papers when two
   sentences on the authors' download page held the answer. Filed for Anton as desk
   https://github.com/longevity-genie/desk/issues/243.
+- Anton, 2026-12-24: "I think so far I want to make a default Anton+Livia+o-family cohort on module releases instead
+  of individial anton and livia reports" (D37). A module version on the polygon is run as one cohort report over
+  Anton, Livia and the O family, which replaces the two single-genome reports; that report is reviewed, attached in
+  the module's topic and linked on the board.

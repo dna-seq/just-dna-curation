@@ -440,3 +440,24 @@ published from a 0.12 client to a 0.13 registry is worse than a module published
 exists to catch would have been routed around rather than resolved, and nobody downstream would know. Two cleared
 versions wait instead, and the release is asked for at
 https://github.com/dna-seq/just-module-creator/issues/18.
+
+## D37 — A module release is reported on the default cohort, not on two single genomes (2026-12-24)
+
+Anton, 2026-12-24: "I think so far I want to make a default Anton+Livia+o-family cohort on module releases instead
+of individial anton and livia reports".
+
+**The call.** Each module version, once on the polygon, is run by just-dna-lite as one cohort report over the
+default cohort: Anton, Livia and the O family. That report replaces the two single-genome reports D16 and the
+2026-12-13 rule asked for. It is what gets reviewed before production and what is attached in the module's topic
+and linked on the board.
+
+**Why.** The cohort report shows a module across several people at once, which is how Anton reads them, and it is
+the report the earlier faults of this week were found in (drug_response's CYP2C19 `*2`, thrombophilia's neutral
+rows).
+
+**The alternative rejected:** keep the two single reports and add a cohort report beside them. That triples the
+rendering and the review for every version and splits a reviewer's attention across three files that mostly repeat
+each other.
+
+**What it does not change.** The review still reads the rendered report at 390 px, clicks every control, and says
+unknown where it could not exercise something, before anything is posted to Anton.
