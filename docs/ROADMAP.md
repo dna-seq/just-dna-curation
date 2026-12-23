@@ -462,3 +462,34 @@ previous build.
 **What done means.** The line says what is actually known about how heritable LDL is, in words, with the
 uncertainty kept rather than dropped: "we could not tell" is an honest answer and "not significant" is not a
 reader's sentence. It ships with RM41 in 0.3.1.
+
+## RM43 — A reader is shown a tier letter and given nothing to read it with
+**State:** unattended
+**Owner:** curator, with the lead on where the text lives
+
+**What a reader actually meets.** The report's tier column is ours. Each row ships `flags: tier:B`, and 17 of our
+modules define those letters. A reader sees `B` in a results table beside their own genotype.
+
+**Where the explanation is, and why it does not count.** Two places, neither of them usable as it stands. The
+`holds` line in `vocab.yaml` is the real definition — "a lead of the source GWAS (P < 5e-8), genome-wide
+significant there only" — and `vocab.yaml` is not shipped at all: it sits beside the spec in this repository and
+never reaches a published module. The shipped `module_spec.yaml` carries a shorter version in its `method` field,
+in the same register: "a lead of the source GWAS that replicated in an independent sample, same allele and
+direction".
+
+**Why this is a fault rather than a marked methods section.** Our own rule allows a technical section where
+three things hold: it says who it is for, it comes after everything written for the reader, and nothing in it is
+needed to understand a result. The third fails here. The letter is printed in the results table, so decoding it
+is not optional reading — a reader cannot tell whether `B` means "we are confident" or "we are hedging" without
+it, and those are opposite messages about their own genotype. This is the fault pattern the 2026-12-21 entry
+names: the jargon did not come through a tool, it came from us, out of text written for a curator.
+
+**What done means.** Each tier gets a reader's sentence, written from scratch rather than cut down from `holds`,
+saying what the evidence behind the row actually is in plain words and how much weight to put on it. The letters
+stay for anyone checking our work. Then the lead settles where that text lives so it reaches a published module
+at all, since today nothing shipped explains them in a reader's register.
+
+**Asked for by Anton on 2026-12-23**, who proposed naming the column "Evidence tier" rather than "Tier" and
+putting an information button beside it. Both are right, and the second needs this text to exist before anything
+can be wired to it: an information button with the `holds` line behind it would ship the jargon to a reader
+rather than remove it.
