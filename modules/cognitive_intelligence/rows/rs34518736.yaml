@@ -1,0 +1,77 @@
+rsid: rs34518736
+gene: RBFOX1
+group: thinking_lead
+trait: cognitive_performance
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  One result, and it is not a plain scan: Lee 2018's joint analysis, which borrows strength from years of
+  schooling and two measures of mathematics to sharpen the cognitive performance scan, where the C version
+  carries a fall of 0.016 (pmid-30038396#q14). Tier B, and nothing has repeated it. **The direction cannot be
+  attached to a spelling here.** The two versions at this spot are C and G, which swap places when a laboratory
+  reads the other strand of the DNA, and they are near enough equally common in Europeans at 0.45, so the usual
+  way out, picking the commoner version, does not work either. The paper publishes no way to tell which reading
+  it used. So the row carries the flag for that, prints no direction against a version, and says as much to the
+  reader. The seed filed the spot under brain development, with no statistic and no tier. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-30038396#q14
+flags:
+- single_study
+- token: strand_unconfirmed
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Thinking tests: 2 C, direction unsettled'
+  conclusion: >-
+    At this spot in the gene RBFOX1 you carry two copies of the C version. One study of about 257,000 people
+    found this spot associated with scores on tests of thinking, but **which of the two versions goes with the
+    lower score cannot be told** from what was published: C and G trade places when a laboratory reads the other
+    strand of the DNA, and the two are equally common, so there is no way to check which reading the study used.
+    The difference either way was about one or two hundredths of a standard step per copy, which is far too
+    small to mean anything for one person. Everyone in that study was of European ancestry.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Thinking tests: 1 C, direction unsettled'
+  conclusion: >-
+    At this spot in the gene RBFOX1 you carry one copy of the C version and one of G, which is the commonest
+    pairing here. One study of about 257,000 people found this spot associated with scores on tests of thinking,
+    but **which of the two versions goes with the lower score cannot be told** from what was published, because
+    C and G trade places when a laboratory reads the other strand of the DNA. Carrying one of each, you would
+    sit in the middle whichever way it turns out. Everyone in that study was of European ancestry.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Thinking tests: 2 G, direction unsettled'
+  conclusion: >-
+    At this spot in the gene RBFOX1 you carry two copies of the G version. One study of about 257,000 people
+    found this spot associated with scores on tests of thinking, but **which of the two versions goes with the
+    lower score cannot be told** from what was published: C and G trade places when a laboratory reads the other
+    strand of the DNA, and the two are equally common. The difference either way was about one or two hundredths
+    of a standard step per copy, which is far too small to mean anything for one person. Everyone in that study
+    was of European ancestry.
+studies:
+- note: pmid-30038396
+  quote: q14
+  role: anchor
+  trait: cognitive_performance
+  population: >-
+    256,809 people in a joint analysis of cognitive performance with years of schooling and two measures of
+    mathematics
+  ancestry:
+  - EUR
+  p_value: '1.159e-12'
+  p_value_num: 1.159e-12
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.0164
+  effect_measure: beta
+  effect_unit: >-
+    change in the joint analysis's standardised score per copy of the version the sheet calls C, with a standard
+    error of 0.0023; whether that C is the one a reader's own file calls C cannot be settled, as the row says
+  statistical_test: >-
+    sheet 15 of the supplement, the joint analysis; the plain cognitive performance scan does not carry this spot
+    among its leads
+  sample_size: 256809
+  sample_unit: individuals
+  curator: claude-opus-5

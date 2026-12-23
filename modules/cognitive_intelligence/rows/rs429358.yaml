@@ -1,0 +1,130 @@
+rsid: rs429358
+gene: APOE
+group: memory_lead
+trait: episodic_memory
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  **The module's first tier A, and the only spot here whose effect a person could notice.** Kang 2023 scored
+  memory repeatedly in 23,066 older Americans of five cohorts and found the C version going with a much lower
+  score, 0.323 of a standard step per copy, at a probability below anything this module holds
+  (pmid-37349795#q6); the same table shows the gap widening with age (pmid-37349795#q6), and the paper's own
+  text reads the C version as lowering every cognitive domain it measured (pmid-37349795#q8). Schoeler 2025 then
+  found the same version going the same way in 404,449 UK Biobank participants (pmid-40374629#q15). **Those two
+  samples share nobody**: Kang's five cohorts are American and none of them is the UK Biobank
+  (pmid-37349795#q9). That is what tier A asks for, and no other spot in this module has it. Archer 2024's
+  cross-ancestry memory scan is a third sighting (pmid-37985223#q7). **The catalogue's sample size for Kang is
+  wrong**: its 60,296 is a count of visits in part of the study, while the people number 23,066
+  (pmid-37349795#q10). The seed gave this spot no tier, no probability and no effect. No weight.
+tier:
+  value: A
+  cites:
+  - pmid-37349795#q6
+  - pmid-40374629#q15
+flags: []
+genotypes:
+- genotype: C/C
+  state: risk
+  phenotype: 'Memory score: 2 C, -0.65 lower'
+  conclusion: >-
+    At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over
+    years, each copy of C went with a lower memory score, about 0.32 of one standard step, so two copies come to
+    about 0.65. That is twenty times the size of anything else in this module, and the gap grew as people aged.
+    **This spot is the one that defines the APOE ε4 type**, which is the best known inherited risk factor for
+    Alzheimer's disease; two copies is the ε4/ε4 pairing. This module measures memory scores and does not
+    measure that risk, and reading your APOE type in full needs a second spot as well, which this module does
+    not carry. If what you want to know is your risk of dementia, this row is not the place to find it, and that
+    question is worth taking to a doctor rather than to a report.
+- genotype: C/T
+  state: risk
+  phenotype: 'Memory score: 1 C, -0.32 lower'
+  conclusion: >-
+    At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people
+    followed over years, each copy of C went with a lower memory score, about 0.32 of one standard step, and the
+    gap grew as people aged. **This spot is the one that defines the APOE ε4 type**, which is the best known
+    inherited risk factor for Alzheimer's disease; one copy of C is one copy of ε4. This module measures memory
+    scores and does not measure that risk, and reading your APOE type in full needs a second spot as well, which
+    this module does not carry. A third of a standard step is small against the spread between people, and many
+    people carrying this version keep their memory well into old age.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Memory score: no C copies'
+  conclusion: >-
+    At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured.
+    Each copy of C went with a lower memory score, about 0.32 of one standard step, and you carry none of it.
+    The C version is the one that defines the APOE ε4 type, the best known inherited risk factor for Alzheimer's
+    disease, and you do not carry it here. That is one risk factor absent rather than a clean bill of health:
+    most people who develop dementia do not carry it either.
+studies:
+- note: pmid-37349795
+  quote: q6
+  role: anchor
+  trait: episodic_memory
+  population: >-
+    23,066 older people of five American cohorts, scored for memory at every visit, 103,796 visits in all
+  ancestry:
+  - EUR
+  p_value: '2.16e-298'
+  p_value_num: 2.16e-298
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.323
+  effect_measure: beta
+  effect_unit: >-
+    change in the harmonised memory score per copy of C, with a standard error of 0.008; the table also gives a
+    further change of -0.017 per copy for each year of age, at a probability of 2.19e-76
+  statistical_test: >-
+    Table 2, the memory row of the rs429358 block, for all cohorts together; the table's footnote names C as the
+    minor allele, and the paper's text reads that allele as lowering every domain
+  sample_size: 23066
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-40374629
+  quote: q15
+  role: replication
+  trait: cognitive_performance
+  population: >-
+    404,449 people of the UK Biobank, on the study's summary score over several cognitive tests
+  ancestry:
+  - EUR
+  p_value: '3.172e-11'
+  p_value_num: 3.172e-11
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 0.0160754
+  effect_measure: beta
+  effect_unit: >-
+    change in the standardised cognitive summary score per copy of T, with a standard error of 0.00242159; T is
+    the version the anchor's C is measured against, so a rise for T is a fall for C
+  statistical_test: >-
+    Supplementary Data 3, the cross-sectional result at the study's first visit; this sample shares nobody with
+    the anchor's five American cohorts, which is what makes it a repeat rather than a second look
+  sample_size: 404449
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-37985223
+  quote: q7
+  role: replication
+  trait: episodic_memory
+  population: >-
+    7,647 people of four ageing cohorts, of European and of African ancestry together, scored for memory
+  ancestry:
+  - EUR
+  - AFR
+  p_value: '1.78e-33'
+  p_value_num: 1.78e-33
+  stat_significance: significant
+  effect_allele: C
+  effect_size: -0.126411
+  effect_measure: beta
+  effect_unit: >-
+    change in the memory score per copy of C, with a standard error of 0.010478; the sheet names C as its
+    reference version and T as the other, and gives the first version's frequency as 0.16, but it does not say
+    in words which of the two its number belongs to, so the direction here is read from the frequency and from
+    the anchor
+  statistical_test: >-
+    Supplemental Table 8, the cross-ancestry memory scan of people without other illnesses; the contributing
+    studies agree, at a heterogeneity probability of 0.09
+  sample_size: 7647
+  sample_unit: individuals
+  curator: claude-opus-5

@@ -1,0 +1,87 @@
+rsid: rs7594645
+gene: FASTKD2
+group: memory_lead
+trait: episodic_memory
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  Ramanan 2015 scanned episodic memory in older Americans and found this spot for immediate recall, the G
+  version going with better memory (pmid-25385369#q1, pmid-25385369#q2). Tier B. The authors did look again, in
+  7,761 further people, and the direction held in every cohort but one, at a probability of 0.013
+  (pmid-25385369#q3): that is support, and it is a long way from the genome-wide line, so it is not the
+  independent repeat tier A asks for. **The paper publishes no effect size for this spot in the text read**,
+  only how much of the differences between people it accounts for, which is half of one per cent; the seed
+  carries a size of 0.072 from the catalogue, which this curation could not find in the paper, so the row gives
+  the share and not the size. The seed gave no tier. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-25385369#q1
+  - pmid-25385369#q2
+flags:
+- single_study
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Memory recall: 2 G, better'
+  conclusion: >-
+    At this spot in the gene FASTKD2 you carry two copies of the G version. In a study of 14,781 older
+    Americans, the G version went with better immediate recall. **How much better is not published**: what the
+    authors do report is that the spot accounts for half of one per cent of the differences in memory between
+    people, which leaves the other ninety-nine and a half per cent elsewhere. A second look in 7,761 people
+    pointed the same way, though not strongly enough to settle it. Everyone in the main study was of European
+    ancestry.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Memory recall: 1 G, better'
+  conclusion: >-
+    At this spot in the gene FASTKD2 you carry one copy of the G version and one of A. In a study of 14,781
+    older Americans, the G version went with better immediate recall. **How much better is not published**: the
+    authors report that the spot accounts for half of one per cent of the differences in memory between people.
+    A second look in 7,761 people pointed the same way, though not strongly enough to settle it. Everyone in the
+    main study was of European ancestry.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Memory recall: no G copies'
+  conclusion: >-
+    At this spot in the gene FASTKD2 you carry two copies of A and none of the G version this study measured.
+    The G version went with better immediate recall, by an amount the paper does not publish; it accounts for
+    half of one per cent of the differences in memory between people. Everyone in the main study was of
+    European ancestry.
+studies:
+- note: pmid-25385369
+  quote: q1
+  role: anchor
+  trait: episodic_memory
+  population: >-
+    older Americans of a study of 14,781 people, scored on an immediate recall test
+  ancestry:
+  - EUR
+  p_value: '3.11e-9'
+  p_value_num: 3.11e-09
+  stat_significance: significant
+  effect_allele: G
+  statistical_test: >-
+    the results text, which gives the probability for immediate recall and names G as the version going with
+    better memory; it states the share of the differences between people that the spot accounts for, half of one
+    per cent, and no effect size
+  sample_size: 14781
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-25385369
+  quote: q3
+  role: replication
+  trait: episodic_memory
+  population: 7,761 people of the study's further cohorts
+  ancestry:
+  - EUR
+  p_value: '0.013'
+  p_value_num: 0.013
+  stat_significance: not_significant
+  effect_allele: G
+  statistical_test: >-
+    the replication meta-analysis, where the direction held in every contributing cohort but one; it is far
+    short of the genome-wide line, so this row does not count it as an independent repeat
+  sample_size: 7761
+  sample_unit: individuals
+  curator: claude-opus-5

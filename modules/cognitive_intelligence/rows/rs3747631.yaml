@@ -1,0 +1,99 @@
+rsid: rs3747631
+gene: LRRN2
+group: schooling_lead
+trait: educational_attainment
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  A lead of the largest scan of years of schooling, Okbay 2022 in three million people, where the C version went
+  with slightly more years (pmid-35361970#q7). Lee 2018 names the same version and the same direction
+  (pmid-30038396#q15), and so does Lam 2019, which pooled schooling with cognitive ability and schizophrenia
+  (pmid-31374203#q4). Tier B: Lee's sample sits inside Okbay's and Lam's is built from the same published
+  figures, so none of this is an independent repeat. The measure is years of schooling, not ability, and the
+  reader's text says so. The seed filed the spot under brain development with no statistic and no tier. No
+  weight.
+tier:
+  value: B
+  cites:
+  - pmid-35361970#q7
+  - pmid-30038396#q15
+flags:
+- single_study
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Schooling: 2 C, +0.04 steps'
+  conclusion: >-
+    At this spot in the gene LRRN2 you carry two copies of the C version. In three million people, each copy of C
+    went with very slightly more time spent in education, about 0.020 of one standard step, so two copies come to
+    about 0.04. C is the less common version here, on about 21 in 100 chromosomes. How long someone stays in
+    education depends on the country and the century they were born in, on money, on family and on whether school
+    was there at all, and a spot like this one is a rounding error beside any of that. Everyone in these studies
+    was of European ancestry. Nothing here measures ability, and nothing here belongs in a decision about
+    anybody's education or work.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Schooling: 1 C, +0.02 steps'
+  conclusion: >-
+    At this spot in the gene LRRN2 you carry one copy of the C version and one of G. In three million people,
+    each copy of C went with very slightly more time spent in education, about 0.020 of one standard step. How
+    long someone stays in education depends on the country and the century they were born in, on money, on family
+    and on whether school was there at all, and a spot like this one is a rounding error beside any of that.
+    Everyone in these studies was of European ancestry. Nothing here measures ability, and nothing here belongs
+    in a decision about anybody's education or work.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Schooling: no C copies'
+  conclusion: >-
+    At this spot in the gene LRRN2 you carry two copies of G and none of the C version these studies measured.
+    Each copy of C went with very slightly more time spent in education, about 0.020 of one standard step, and
+    you carry none of it. How long someone stays in education depends on the country and the century they were
+    born in, on money, on family and on whether school was there at all. Everyone in these studies was of
+    European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
+    education or work.
+studies:
+- note: pmid-35361970
+  quote: q7
+  role: anchor
+  trait: educational_attainment
+  population: 3,037,499 people in the study's scan of years of schooling
+  ancestry:
+  - EUR
+  p_value: '7.165e-58'
+  p_value_num: 7.165e-58
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0204311
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's standardised measure of years of schooling per copy of C, with a standard error of
+    0.0012741
+  statistical_test: >-
+    Supplementary Table 1, the independent leads by clumping; the contributing studies agree well, at a
+    heterogeneity probability of 0.41
+  sample_size: 3037499
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-30038396
+  quote: q15
+  role: other
+  trait: cognitive_performance
+  population: >-
+    257,693 people in a joint analysis of cognitive performance with years of schooling and two measures of
+    mathematics
+  ancestry:
+  - EUR
+  p_value: '2.935e-18'
+  p_value_num: 2.935e-18
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0245
+  effect_measure: beta
+  effect_unit: >-
+    change in the joint analysis's standardised score per copy of C, with a standard error of 0.0028
+  statistical_test: >-
+    sheet 15 of the supplement, the joint analysis; this sample lies inside the anchor's, so it is not an
+    independent repeat
+  sample_size: 257693
+  sample_unit: individuals
+  curator: claude-opus-5

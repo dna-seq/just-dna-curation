@@ -36,9 +36,59 @@ The curator's order of work for this module, and why that order.
   because the only share available answers a different question; the module says that in the reader's own words
   instead.
 
+- **All 24 genome-wide spots now have rows, written 2026-12-23** (32 rows in all). `check rows` passes with
+  nothing to fix, `check alleles` exits 0, and the module's notes carry 167 located quotes. What the writing
+  found:
+
+  **Two rows reach tier A and thirty do not.** Tier A here asks for the spot to be seen again at genome-wide
+  significance in a sample that shares nobody with the first, with the version named both times. Only
+  `rs429358` (APOE, memory, Kang 2023 in five American cohorts, repeated by Schoeler 2025 in the UK Biobank)
+  and `rs4420638` (Lahti 2022 in European cohorts, repeated by de la Fuente 2021 in the UK Biobank) meet it.
+  Everything else rests on scans that share the UK Biobank, so a repeat there is largely the same people seen
+  again.
+
+  **`rs429358` is the only spot in the module whose effect a person could notice**: a third of a standard step
+  of memory per copy, widening with age, against hundredths of a step everywhere else. It is the spot that
+  defines the APOE e4 type, and the row says so, says this module does not measure dementia risk, and says that
+  reading APOE in full needs a second spot the module does not carry.
+
+  **Five rows sit within a few hundred thousand bases of APOE** (`rs429358`, `rs2075650`, `rs6857`, `rs4420638`,
+  `rs28399637`). They are largely one signal, and each row tells the reader to read the APOE row rather than
+  count five findings.
+
+  **`rs28399637` is the module's second wrong citation.** The seed carried it as a schooling result citing
+  Kulminski 2022; that paper gives schooling a probability of 0.157, and the figures the catalogue stored are a
+  joint statistic of schooling with Alzheimer's disease. The row now rests on Archer 2024's memory scan and
+  carries `cited_paper_mismatch`.
+
+  **Three spots are spelt wrongly in the seed**: `rs12448902` (A against C, where every paper measured C
+  against G), `rs2726513` (C against G, where the papers measured G against T) and `rs62140599` (A against G,
+  where the papers measured A against T). Each row reads the versions the studies read, which is also what
+  Ensembl's record for the position carries.
+
+  **`rs34518736` cannot be given a direction at all.** Its two versions are C and G, which swap under a strand
+  flip, and they are equally common, so no reading settles which one the study's C was. The row carries
+  `strand_unconfirmed`, prints no direction, and says so to the reader; a new flag of that name went into the
+  vocabulary with it.
+
+  **`rs73485231` is the only non-European row in the module**, from 1,887 adults of a rural South African
+  community, and its version is carried by about 2 in 100 chromosomes outside Africa. Its effect is ten times
+  anything else here, which is what a small study looks like rather than a large effect, and the row says that.
+
+  **Three rows can give a direction and no size**, because the papers publish a z score or a share of variance
+  and no effect: `rs56116382`, `rs7594645` and, for memory itself, the Lahti results. Those rows say the size
+  is not published rather than borrowing one.
+
+  **Archer 2024's sheet never says which version its effect belongs to.** Its column named effect allele
+  frequency matches the version it lists first in every case, and the independent studies agree on direction,
+  so four rows read it that way and declare the reading in the field where the number sits.
+
+  **The catalogue's sample size for Kang 2023 is not a count of people**: its 60,296 is a count of visits in
+  part of the study, where the people number 23,066.
+
 ## Next
 
-- **The other 24 spots, which are the module's real content.** 81 study lines, every one a genome-wide scan with
+- **~~The other 24 spots~~, done 2026-12-23.** Formerly: 81 study lines, every one a genome-wide scan with
   a probability recorded and most with an effect size. The scout is fetching and noting their 24 papers
   (654305955); `pmid-30595370` is already in the corpus from big_five. Rows follow the notes.
 - **The 60 hand-set weights come out**, as D9 did for the four older modules. None is written into the eight

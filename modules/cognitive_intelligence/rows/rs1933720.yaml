@@ -1,0 +1,112 @@
+rsid: rs1933720
+gene: MIR2113
+group: thinking_lead
+trait: intelligence
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  Four analyses of thinking tests name the T version and send it the same way: Hill 2018 (pmid-29326435#q8),
+  Davies 2018 (pmid-29844566#q6), Savage 2018 (pmid-29942086#q8) and Demange 2021 (pmid-33414549#q8). Tier B,
+  not A: all four draw on the UK Biobank, so this is one finding seen four times rather than four independent
+  sightings. **The size had to be taken from a joint analysis.** The two plain meta-analyses of intelligence
+  print a z score for this spot and no effect size at all, so the only published quantity is Hill's, from an
+  analysis that pooled intelligence with years of schooling; the row says so where the number appears. The seed
+  gave no tier and no probability, and filed the spot under gene regulation. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-29326435#q8
+  - pmid-29942086#q8
+flags:
+- single_study
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Thinking tests: 2 T, -0.05 lower'
+  conclusion: >-
+    At this spot you carry two copies of the T version; the nearest named gene is the small RNA gene MIR2113. In
+    a study of about 248,000 people that pooled intelligence tests with years of schooling, each copy of T went
+    with a slightly lower score, about 0.023 of one standard step, so two copies come to about 0.05. The two
+    plain scans of intelligence tests saw the same version go the same way, but published no size for it.
+    Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The
+    effect is far too small to say anything about one person: it describes a tiny average difference between
+    large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Thinking tests: 1 T, -0.02 lower'
+  conclusion: >-
+    At this spot you carry one copy of the T version and one of C; the nearest named gene is the small RNA gene
+    MIR2113. In a study of about 248,000 people that pooled intelligence tests with years of schooling, each copy
+    of T went with a slightly lower score, about 0.023 of one standard step. The two plain scans of intelligence
+    tests saw the same version go the same way, but published no size for it. Everyone in these studies was of
+    European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
+    anything about one person: it describes a tiny average difference between large groups, and schooling,
+    health, age and hundreds of other spots matter more.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Thinking tests: no T copies'
+  conclusion: >-
+    At this spot you carry two copies of C and none of the T version these studies measured; the nearest named
+    gene is the small RNA gene MIR2113. T is the commoner version here, carried on about 64 in 100 chromosomes,
+    and each copy of it went with a slightly lower score, about 0.023 of one standard step. Everyone in these
+    studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too
+    small to say anything about one person: it describes a tiny average difference between large groups, and
+    schooling, health, age and hundreds of other spots matter more.
+studies:
+- note: pmid-29326435
+  quote: q8
+  role: anchor
+  trait: intelligence
+  population: >-
+    248,482 people's worth of information, from a joint analysis of intelligence tests with years of schooling in
+    UK Biobank participants of British ancestry
+  ancestry:
+  - EUR
+  p_value: '1.636e-14'
+  p_value_num: 1.636e-14
+  stat_significance: significant
+  effect_allele: T
+  effect_size: -0.023376068422
+  effect_measure: beta
+  effect_unit: >-
+    change in the joint analysis's standardised score per copy of T, with a standard error of 0.00304517451113;
+    the sheet states no unit of its own
+  statistical_test: >-
+    Supplementary Table 2, the lead spots, where this variant is both the independent and the tagged spot
+  sample_size: 248482
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-29942086
+  quote: q8
+  role: other
+  trait: intelligence
+  population: 262,383 people in a meta-analysis of intelligence test scores
+  ancestry:
+  - EUR
+  p_value: '1.02e-15'
+  p_value_num: 1.02e-15
+  stat_significance: significant
+  effect_allele: T
+  statistical_test: >-
+    Table S6, a meta-analysis z score of -8.024 rather than an effect size, in a sample that overlaps the
+    anchor's
+  sample_size: 262383
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-29844566
+  quote: q6
+  role: other
+  trait: intelligence
+  population: 271,373 people in a meta-analysis of general cognitive function
+  ancestry:
+  - EUR
+  p_value: '9.169e-16'
+  p_value_num: 9.169e-16
+  stat_significance: significant
+  effect_allele: T
+  statistical_test: >-
+    Supplementary Data 1, a meta-analysis z score of -8.037 rather than an effect size; this sample overlaps the
+    other two
+  sample_size: 271373
+  sample_unit: individuals
+  curator: claude-opus-5

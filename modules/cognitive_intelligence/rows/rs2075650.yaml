@@ -1,0 +1,95 @@
+rsid: rs2075650
+gene: TOMM40
+group: memory_lead
+trait: episodic_memory
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  Two scans of memory find this spot, and the G version is the one that goes with the lower score: Lahti 2022
+  on a paragraph-recall test in 19,910 people, which names the version and gives a z score of -6.538 and no
+  effect size (pmid-35974141#q6), and Archer 2024 on a harmonised memory score, which gives a size of -0.106 and
+  does not say in words which version it belongs to (pmid-37985223#q5). Archer's frequency column matches the G
+  version at about 15 in 100, as Lahti's does, and the two directions agree, so this row reads Archer's number
+  as the fall per copy of G and says so where the number appears. Tier B: only one of the two names its version,
+  so the repeat cannot be checked for direction on its own terms. **This spot is one of five in this module
+  within a few hundred thousand bases of APOE**, and they are largely one signal rather than five, which the
+  reader's text says. The seed gave no tier and no probability. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-35974141#q6
+  - pmid-37985223#q5
+flags:
+- single_study
+genotypes:
+- genotype: G/G
+  state: risk
+  phenotype: 'Memory recall: 2 G, -0.21 lower'
+  conclusion: >-
+    At this spot in the gene TOMM40 you carry two copies of the G version. In about 7,000 older people, each
+    copy of G went with a lower memory score, about 0.11 of one standard step, so two copies come to about 0.21.
+    A second study of 19,910 people found the same version going the same way, without publishing a size. **This
+    spot sits beside APOE and mostly carries the same information**: the module's APOE row is the one to read,
+    and this row should not be counted as a separate finding on top of it. Two copies of G here is uncommon,
+    since G is carried on about 15 in 100 chromosomes.
+- genotype: A/G
+  state: risk
+  phenotype: 'Memory recall: 1 G, -0.11 lower'
+  conclusion: >-
+    At this spot in the gene TOMM40 you carry one copy of the G version and one of A. In about 7,000 older
+    people, each copy of G went with a lower memory score, about 0.11 of one standard step. A second study of
+    19,910 people found the same version going the same way, without publishing a size. **This spot sits beside
+    APOE and mostly carries the same information**: the module's APOE row is the one to read, and this row should
+    not be counted as a separate finding on top of it.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Memory recall: no G copies'
+  conclusion: >-
+    At this spot in the gene TOMM40 you carry two copies of A and none of the G version these studies measured.
+    Each copy of G went with a lower memory score, about 0.11 of one standard step, and you carry none of it.
+    This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to
+    read.
+studies:
+- note: pmid-35974141
+  quote: q6
+  role: replication
+  trait: episodic_memory
+  population: >-
+    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does
+    not restate their ancestry
+  ancestry:
+  - EUR
+  p_value: '6.216e-11'
+  p_value_num: 6.216e-11
+  stat_significance: significant
+  effect_allele: G
+  statistical_test: >-
+    Supplementary Table S1, the verbal short-term memory section, combined discovery and replication, where the
+    result is a z score of -6.538 and no effect size is given; the discovery sample alone reached 1.7e-07
+  sample_size: 19910
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-37985223
+  quote: q5
+  role: anchor
+  trait: episodic_memory
+  population: 7,056 older people of three ageing cohorts, scored for memory
+  ancestry:
+  - EUR
+  p_value: '5.37e-20'
+  p_value_num: 5.37e-20
+  stat_significance: significant
+  effect_allele: G
+  effect_size: -0.105662
+  effect_measure: beta
+  effect_unit: >-
+    change in the memory score per copy of G, with a standard error of 0.011532; the sheet names G as its
+    reference version and gives that version's frequency as 0.15, but does not say in words which version its
+    number belongs to, so this row reads it as the fall per copy of G, on the frequency and on the anchor's
+    direction
+  statistical_test: >-
+    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies
+    disagree markedly, at a heterogeneity probability of 1.3e-11
+  sample_size: 7056
+  sample_unit: individuals
+  curator: claude-opus-5

@@ -1,0 +1,95 @@
+rsid: rs28399637
+gene: BCAM
+group: memory_lead
+trait: episodic_memory
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  **One of the module's two citations that do not measure what the row claimed.** The seed carries this spot as
+  a result about years of schooling, citing Kulminski 2022 with a probability near 1e-67 and an effect of 318.
+  Read, that paper's own table gives schooling a probability of 0.157, nowhere near significant, and the figures
+  the catalogue stored are the statistic of a joint test of schooling with Alzheimer's disease
+  (pmid-34743297#q7). So that citation supports nothing about this spot and cognition, and the row says so. What
+  does support it is Archer 2024, where the spot reaches 1.6e-28 against a harmonised memory score
+  (pmid-37985223#q6); that sheet gives a size without saying in words which version it belongs to, and its
+  frequency column matches the A version at about 34 in 100, as Kulminski's does. Tier B on that single scan.
+  **This spot is one of five in this module within a few hundred thousand bases of APOE.** No weight.
+tier:
+  value: B
+  cites:
+  - pmid-37985223#q6
+flags:
+- single_study
+- cited_paper_mismatch
+genotypes:
+- genotype: A/A
+  state: risk
+  phenotype: 'Memory score: 2 A, -0.15 lower'
+  conclusion: >-
+    At this spot in the gene BCAM you carry two copies of the A version. In 24,200 older people, each copy of A
+    went with a lower memory score, about 0.07 of one standard step, so two copies come to about 0.15. **This
+    spot sits beside APOE and mostly carries the same information**: the module's APOE row is the one to read,
+    and this row should not be counted as a separate finding on top of it. The paper this module first cited for
+    this spot measured years of schooling and found nothing here, which is why the row now rests on a study of
+    memory instead.
+- genotype: A/G
+  state: risk
+  phenotype: 'Memory score: 1 A, -0.07 lower'
+  conclusion: >-
+    At this spot in the gene BCAM you carry one copy of the A version and one of G. In 24,200 older people, each
+    copy of A went with a lower memory score, about 0.07 of one standard step. **This spot sits beside APOE and
+    mostly carries the same information**: the module's APOE row is the one to read, and this row should not be
+    counted as a separate finding on top of it. The paper this module first cited for this spot measured years
+    of schooling and found nothing here.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Memory score: no A copies'
+  conclusion: >-
+    At this spot in the gene BCAM you carry two copies of G and none of the A version this study measured. Each
+    copy of A went with a lower memory score, about 0.07 of one standard step, and you carry none of it. This
+    spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to read.
+studies:
+- note: pmid-37985223
+  quote: q6
+  role: anchor
+  trait: episodic_memory
+  population: 24,200 older people of four ageing cohorts, scored for memory
+  ancestry:
+  - EUR
+  p_value: '1.63e-28'
+  p_value_num: 1.63e-28
+  stat_significance: significant
+  effect_allele: A
+  effect_size: -0.074735
+  effect_measure: beta
+  effect_unit: >-
+    change in the memory score per copy of A, with a standard error of 0.006743; the sheet names A as its
+    reference version and gives that version's frequency as 0.34, but does not say in words which version its
+    number belongs to, so this row reads it as the fall per copy of A, on that frequency
+  statistical_test: >-
+    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies
+    disagree markedly, at a heterogeneity probability of 3.8e-14
+  sample_size: 24200
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-34743297
+  quote: q7
+  role: 'null'
+  trait: educational_attainment
+  population: >-
+    people of the published summary results of earlier scans of education and of Alzheimer's disease; the paper
+    states no new sample
+  ancestry:
+  - EUR
+  p_value: '0.1571'
+  p_value_num: 0.1571
+  stat_significance: not_significant
+  effect_allele: A
+  effect_size: 0.004
+  effect_measure: beta
+  effect_unit: >-
+    change in the education measure per copy of A, which the paper reports as not significant
+  statistical_test: >-
+    Table S2, the education columns; the catalogue's record for this paper stored instead the joint statistic of
+    education with Alzheimer's disease, which is why the module first carried this spot as a schooling result
+  curator: claude-opus-5

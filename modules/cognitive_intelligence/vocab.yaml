@@ -94,6 +94,7 @@ flags:
   - single_study          # one study, with no independent repeat of its own result
   - candidate_gene        # the spot was chosen for its biology before it was tested, not found by a scan
   - cited_paper_mismatch  # the module's own citation does not measure what the row claimed
+  - strand_unconfirmed   # the two versions read the same on either strand, so the spelling cannot be checked
 
 # No heritability figure is quoted yet. The only share this module could cite today is the 3.4 % of
 # performance IQ that one 2006 study attributes to one spot, which answers a different question from how

@@ -1,0 +1,81 @@
+rsid: rs56116382
+gene: BSN
+group: thinking_lead
+trait: intelligence
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  Savage 2018 found this spot in a meta-analysis of intelligence tests in 264,998 people, with the A version
+  going the lower way (pmid-29942086#q10), and Williams 2023 found it again in UK Biobank participants
+  (pmid-36378351#q5). Tier B: Williams reads the same cohort as much of Savage, and its own file names no
+  version and no effect size, so the repeat cannot be checked for direction. **No published effect size exists
+  for this spot in either paper**: Savage prints a z score, and Williams prints nothing but a probability. So
+  this row's reader text gives a direction and no size, and says that the size is unknown rather than inventing
+  one. The seed filed it under synaptic structure with no tier. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-29942086#q10
+flags:
+- single_study
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Intelligence test: 2 A, lower'
+  conclusion: >-
+    At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests
+    in 264,998 people, the A version went with a slightly lower score. **How much lower is not published**:
+    the study reports only how certain the direction is, not the size of the step, and no other study of this
+    spot prints a size either. A is much the commoner version, on about 81 in 100 chromosomes, so most people
+    carry two copies, which tells you how small any such difference must be. Everyone in this study was of
+    European ancestry.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Intelligence test: 1 A, lower'
+  conclusion: >-
+    At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
+    intelligence tests in 264,998 people, the A version went with a slightly lower score. **How much lower is
+    not published**: the study reports only how certain the direction is, not the size of the step. Everyone in
+    this study was of European ancestry, so the finding may not hold for other ancestries.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Intelligence test: no A copies'
+  conclusion: >-
+    At this spot in the gene BSN you carry two copies of C and none of the A version this study measured. The A
+    version went with a slightly lower score on intelligence tests, by an amount the study does not publish. C is
+    the rarer version, on about 19 in 100 chromosomes. Everyone in this study was of European ancestry, so the
+    finding may not hold for other ancestries.
+studies:
+- note: pmid-29942086
+  quote: q10
+  role: anchor
+  trait: intelligence
+  population: 264,998 people in a meta-analysis of intelligence test scores
+  ancestry:
+  - EUR
+  p_value: '1.212e-13'
+  p_value_num: 1.212e-13
+  stat_significance: significant
+  effect_allele: A
+  statistical_test: >-
+    Table S6, where the result is a meta-analysis z score of -7.416 for A and no effect size is given; the paper
+    publishes standardised effect sizes for its most impactful variants only
+  sample_size: 264998
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-36378351
+  quote: q5
+  role: replication
+  trait: intelligence
+  population: 223,731 UK Biobank participants of British ancestry, on a general intelligence factor
+  ancestry:
+  - EUR
+  p_value: '2.47e-13'
+  p_value_num: 2.47e-13
+  stat_significance: significant
+  statistical_test: >-
+    the independent significant spots file of the paper's supplement, which gives no effect allele and no effect
+    size, so the direction cannot be read from it; the sample overlaps the anchor's
+  sample_size: 223731
+  sample_unit: individuals
+  curator: claude-opus-5

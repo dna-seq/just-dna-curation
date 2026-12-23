@@ -1,0 +1,73 @@
+rsid: rs660010
+gene: TCF4
+group: schooling_lead
+trait: educational_attainment
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  One genome-wide scan, Okbay 2022, where the C version went with slightly more years of schooling in three
+  million people (pmid-35361970#q9). Tier B: nothing independent has repeated it. The probability is small
+  because the sample is enormous, not because the effect is large: the effect is about two hundredths of a
+  standard step per copy. The measure is years of schooling, not ability. The seed filed the spot under brain
+  development with no statistic and no tier. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-35361970#q9
+flags:
+- single_study
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Schooling: 2 C, +0.04 steps'
+  conclusion: >-
+    At this spot in the gene TCF4 you carry two copies of the C version. In three million people, each copy of C
+    went with very slightly more time spent in education, about 0.019 of one standard step, so two copies come to
+    about 0.04. C is the less common version here, on about 14 in 100 chromosomes. How long someone stays in
+    education depends on the country and the century they were born in, on money, on family and on whether school
+    was there at all, and a spot like this one is a rounding error beside any of that. Everyone in this study was
+    of European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
+    education or work.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Schooling: 1 C, +0.02 steps'
+  conclusion: >-
+    At this spot in the gene TCF4 you carry one copy of the C version and one of G. In three million people, each
+    copy of C went with very slightly more time spent in education, about 0.019 of one standard step. How long
+    someone stays in education depends on the country and the century they were born in, on money, on family and
+    on whether school was there at all, and a spot like this one is a rounding error beside any of that. Everyone
+    in this study was of European ancestry. Nothing here measures ability, and nothing here belongs in a decision
+    about anybody's education or work.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Schooling: no C copies'
+  conclusion: >-
+    At this spot in the gene TCF4 you carry two copies of G and none of the C version this study measured. Each
+    copy of C went with very slightly more time spent in education, about 0.019 of one standard step, and you
+    carry none of it. How long someone stays in education depends on the country and the century they were born
+    in, on money, on family and on whether school was there at all. Everyone in this study was of European
+    ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's education or
+    work.
+studies:
+- note: pmid-35361970
+  quote: q9
+  role: anchor
+  trait: educational_attainment
+  population: about 3,037,499 people in the study's scan of years of schooling
+  ancestry:
+  - EUR
+  p_value: '3.244e-35'
+  p_value_num: 3.244e-35
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0186287
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's standardised measure of years of schooling per copy of C, with a standard error of
+    0.0015044
+  statistical_test: >-
+    Supplementary Table 1, the independent leads by clumping; the contributing studies agree closely, at a
+    heterogeneity probability of 0.85
+  sample_size: 3037499
+  sample_unit: individuals
+  curator: claude-opus-5

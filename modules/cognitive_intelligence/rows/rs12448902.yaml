@@ -1,0 +1,95 @@
+rsid: rs12448902
+gene: SH2B1
+group: thinking_lead
+trait: cognitive_performance
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  Two analyses of cognitive test scores name the C version and send it the same way: Lee 2018, in 257,210 people
+  (pmid-30038396#q9), and Demange 2021, which separates the part of education that tracks test scores, in a
+  sample of the same size (pmid-33414549#q6). Tier B, because Demange is built from Lee's own summary figures, so
+  this is one finding seen twice. **The seed spells the spot's versions wrongly.** Its rows offer A and C, while
+  both papers measured C against G, and Ensembl's record for this position carries all four letters. The row
+  therefore reads C against G, as the studies did. The seed gave no tier and no probability. No weight.
+tier:
+  value: B
+  cites:
+  - pmid-30038396#q9
+  - pmid-33414549#q6
+flags:
+- single_study
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Thinking tests: 2 C, +0.05 higher'
+  conclusion: >-
+    At this spot in the gene SH2B1 you carry two copies of the C version. In 257,210 people, each copy of C went
+    with a slightly higher score on tests of thinking, about 0.026 of one standard step, so two copies come to
+    about 0.05. C is the commoner version here, on about 61 in 100 chromosomes. Everyone in these studies was of
+    European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
+    anything about one person: it describes a tiny average difference between large groups, and schooling,
+    health, age and hundreds of other spots matter more.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Thinking tests: 1 C, +0.03 higher'
+  conclusion: >-
+    At this spot in the gene SH2B1 you carry one copy of the C version and one of G. In 257,210 people, each copy
+    of C went with a slightly higher score on tests of thinking, about 0.026 of one standard step. Everyone in
+    these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
+    too small to say anything about one person: it describes a tiny average difference between large groups, and
+    schooling, health, age and hundreds of other spots matter more.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Thinking tests: no C copies'
+  conclusion: >-
+    At this spot in the gene SH2B1 you carry two copies of G and none of the C version these studies measured. G
+    is the less common version, on about 39 in 100 chromosomes. Each copy of C went with a slightly higher score
+    on tests of thinking, by about 0.026 of one standard step, and you carry none of it. Everyone in these
+    studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too
+    small to say anything about one person: it describes a tiny average difference between large groups, and
+    schooling, health, age and hundreds of other spots matter more.
+studies:
+- note: pmid-30038396
+  quote: q9
+  role: anchor
+  trait: cognitive_performance
+  population: 257,210 people scored on tests of cognitive performance
+  ancestry:
+  - EUR
+  p_value: '5.12e-19'
+  p_value_num: 5.12e-19
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.026
+  effect_measure: beta
+  effect_unit: >-
+    change in the study's standardised cognitive performance score per copy of C, with a standard error of 0.0029
+  statistical_test: >-
+    sheet 13 of the supplement, the lead spots of the cognitive performance scan; the sheet records that the
+    contributing studies agree well, at a heterogeneity probability of 0.29
+  sample_size: 257210
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-33414549
+  quote: q6
+  role: other
+  trait: cognitive_performance
+  population: >-
+    257,700 people in an analysis that separates the part of education that tracks cognitive test scores
+  ancestry:
+  - EUR
+  p_value: '1.428e-18'
+  p_value_num: 1.428e-18
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 0.0601245237693194
+  effect_measure: beta
+  effect_unit: >-
+    change in the cognitive part of education per copy of C, with a standard error of 0.00683605762438511; the
+    scale is the authors' own and is not the same as the anchor's
+  statistical_test: >-
+    Supplementary Table 3, the independent leads of the cognitive part; it is computed from the anchor's own
+    summary figures, so it is not an independent repeat
+  sample_size: 257700
+  sample_unit: individuals
+  curator: claude-opus-5

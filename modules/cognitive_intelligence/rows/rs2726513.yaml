@@ -1,0 +1,88 @@
+rsid: rs2726513
+gene: TET2-AS1
+group: thinking_lead
+trait: intelligence
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  A lead of four analyses of thinking tests, all pointing the same way: Schoeler 2025 on a reasoning test in
+  254,641 people (pmid-40374629#q14), Davies 2018 (pmid-29844566#q7), Lee 2018 (pmid-30038396#q12) and Demange
+  2021 (pmid-33414549#q9). Tier B and not A, for the module's standing reason: these samples overlap heavily, so
+  a repeat here is largely the same people seen again. **The seed spells the spot's versions wrongly**, offering
+  C against G where every paper measured G against T, which is also what Ensembl's record for this position
+  carries. The row reads G against T. The seed also told a story about DNA methylation and memory in mice, which
+  is a mechanism rather than a measurement, and gave this spot a weight. No weight here.
+tier:
+  value: B
+  cites:
+  - pmid-40374629#q14
+  - pmid-29844566#q7
+flags:
+- single_study
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Reasoning score: 2 G, +0.05 higher'
+  conclusion: >-
+    At this spot you carry two copies of the G version; the nearest named gene is TET2-AS1. In 254,641 people,
+    each copy of G went with a slightly higher score on a short reasoning test, about 0.026 of one standard step,
+    so two copies come to about 0.05. G is the commoner version here, on about 59 in 100 chromosomes. Everyone in
+    these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
+    too small to say anything about one person: it describes a tiny average difference between large groups, and
+    schooling, health, age and hundreds of other spots matter more.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Reasoning score: 1 G, +0.03 higher'
+  conclusion: >-
+    At this spot you carry one copy of the G version and one of T; the nearest named gene is TET2-AS1. In 254,641
+    people, each copy of G went with a slightly higher score on a short reasoning test, about 0.026 of one
+    standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other
+    ancestries. The effect is far too small to say anything about one person: it describes a tiny average
+    difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Reasoning score: no G copies'
+  conclusion: >-
+    At this spot you carry two copies of T and none of the G version these studies measured; the nearest named
+    gene is TET2-AS1. T is the less common version, on about 41 in 100 chromosomes. Each copy of G went with a
+    slightly higher score on a short reasoning test, by about 0.026 of one standard step, and you carry none of
+    it. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The
+    effect is far too small to say anything about one person: it describes a tiny average difference between
+    large groups, and schooling, health, age and hundreds of other spots matter more.
+studies:
+- note: pmid-40374629
+  quote: q14
+  role: anchor
+  trait: intelligence
+  population: 254,641 people of the UK Biobank, scored on the study's fluid intelligence test
+  ancestry:
+  - EUR
+  p_value: '5.782e-22'
+  p_value_num: 5.782e-22
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.0259919
+  effect_measure: beta
+  effect_unit: >-
+    change in the standardised fluid intelligence score per copy of G, with a standard error of 0.00269812
+  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  sample_size: 254641
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-29844566
+  quote: q7
+  role: other
+  trait: intelligence
+  population: 298,407 people in a meta-analysis of general cognitive function
+  ancestry:
+  - EUR
+  p_value: '5.262e-18'
+  p_value_num: 5.262e-18
+  stat_significance: significant
+  effect_allele: T
+  statistical_test: >-
+    Supplementary Data 1, where the result is a meta-analysis z score of -8.648 for T rather than an effect size,
+    which is the same direction as the anchor read for G; the sample overlaps the anchor's
+  sample_size: 298407
+  sample_unit: individuals
+  curator: claude-opus-5
