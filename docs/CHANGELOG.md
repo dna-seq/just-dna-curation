@@ -1,5 +1,16 @@
 ## 2026-12-23
 
+- The whole repository was read against its vocabularies after the night's edits: 6,937 rows over 23 modules,
+  36,366 checks passed, and four rule failures, all of them star alleles the frozen seeds name and no haplotype
+  line defines. Every README's heritability table agrees with its module's `vocab.yaml`. 122 rows stay
+  unverified, which is unchanged.
+- What RM29 bought, measured rather than predicted: SLCO1B1 now places 45 of its 45 alleles and reaches 666
+  pairs, where it placed nothing before. CYP2C9 still places 1 of 93 although its reference bases were filled
+  last night, so the base alone does not unlock a gene; the callability claim does. CYP2C9 says every position
+  must be proven callable, a claim that belongs to its two deletion sites, and the format states that the flag
+  is per locus rather than per gene. Reading it position by position is open work, and the rule for it is that
+  a value changes because CPIC's claim holds at that position, never because it unlocks alleles.
+
 - Half of RM30: the allele check knows a deletion when it meets one, so two correct fills stop reading as
   contradictions. Ensembl spells a deletion as the whole reference against the shorter allele,
   `AATGGAAAGAAATGGAA/AATGGAA`; a panel writes the bases the deletion removes, `AGAAATGGAA`, which is what VCF and
