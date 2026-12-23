@@ -11,7 +11,9 @@ The curator's order of work for this module, and why that order.
   it comes from, and several gained the effect allele their catalogue record never carried.
 
   Done: Hill 2020 (14), Turley 2018 (8), Ward 2020 (5), Hindley 2023 (3), Day 2018 (3), Wendt 2023 (2),
-  Ward 2018 and Abdellaoui 2019 (1 each). Left: Shen 2020 (5, `pmid-31972866`, no text served at all),
+  Ward 2018 and Abdellaoui 2019 (1 each). Left: Shen 2020 (5, `pmid-31972866`, no text served at all: tonight `curate fetch` returned nothing,
+  the publisher answered 403 to curl, its repository copies answered 403 as well, and a headless browser met a
+  Cloudflare check, so this one is at the point where a person may be asked for the file),
   Okbay 2016 and two others with abstracts only (`pmid-30595370`, `pmid-35589828`, `pmid-23903073`), and five
   singles whose variants are in the cached text and only want a careful read.
 
