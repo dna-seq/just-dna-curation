@@ -20,6 +20,14 @@ The curator's order of work for this module, and why that order.
   `alternative-id` then `ars.els-cdn.com/content/image/1-s2.0-<id>-mmc1.pdf`; and Europe PMC's
   `supplementaryFiles` archive, which is slow enough that a short timeout truncates it silently.
 
+  **Two of the seventeen are a different shape, and should not be swept.** rs4245154 and rs527528 carry a
+  catalogue record for "worry too long after an embarrassing experience" with probabilities of 9e-09 and 4e-11.
+  The paper the record names, Bralten 2021 on sociability, prints those same two variants in its own table at
+  7.17e-09 and 4.02e-10, for its own phenotype. So either the catalogue curated a different analysis of the same
+  study, or the record is attached to the wrong paper. Checking that means reading the catalogue record itself
+  against the paper's several analyses, and it is worth doing properly: if a record is misattributed here, the
+  same could be true elsewhere in the seed.
+
   **One finding for the module seat before any republish**: until those 17 are checked, the rows carry them
   without telling a reader, and the lead has ruled that a republish either confirms them first or says plainly,
   where those results appear, that they rest on a catalogue record nobody held against the paper.
