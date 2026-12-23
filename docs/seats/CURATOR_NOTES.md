@@ -2,6 +2,28 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
+## State (2026-12-23, 05:00)
+
+- **bones_joints_pain is curated out.** Eleven conditions, fourteen sections, 765 variants; 0.1.0 is on the
+  polygon and both genomes have been run twice, the second time after the module seat replaced the build.
+  `curate check rows bones_joints_pain` passes with no rule failure. Nothing of its plan is unwritten: hip
+  fracture landed when its supplement finally came down, and falling was read and left out, with the reason in
+  `corpus/pmid-37945700.md` and in the module's PROGRESS.
+- **The pharmacogenetic blocker is answered.** CYP2D6 `*6` and CYP2C9 `*25` are written into `panel_additions/`
+  from PharmVar's own genomic records; UGT1A1 `*28`, NUDT15 `*2` and SLCO1B1 `*48` and `*49` are declared
+  undefinable, each with what was read and what would change the answer. `curate export` for the two modules
+  still refuses on those four names, and the lead is deciding between dropping the pairs and teaching the
+  checker to read a declaration.
+- **big_five's unchecked catalogue records: 37 of 54 checked**, the rest listed in that module's PROGRESS with
+  what each still needs. Every one matched; no number changed.
+- **The fallback read of both bones reports is done and posted** (654119511), opening with the line that says
+  the model-reviewer did not do it. One thing stays open there: about twenty of the module's 765 variants appear
+  on neither page and a reader is told nothing about them. That is just-dna-lite's to answer.
+- **Modules held**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain, heart_vessels. heart_vessels is
+  blocked by its own requirements until the two genome reports of its first release exist.
+- **The night's three fetch routes** are in the lessons below; they are the reason four papers that had been
+  recorded as unreachable are now rows.
+
 ## State (2026-12-16)
 
 - **Module held: skin_looks**, 349 rows, 0.4.0 in production with its 150 newest rows unreviewed (Anton: publish, then fix
