@@ -35,6 +35,21 @@ The curator's order of work for this module, and why that order.
   up marker would turn an honest unknown into a confident wrong call. What the affected reports need is a visible
   limitation saying the test cannot see a missing copy of this gene, so a reduced result can read as usual.
 
+  **Settled 2026-12-23, and the export is unblocked on three conditions.** The module seat reached the same
+  reading on its own and asked for the call, which is the curator's because this module is the curator's
+  (654276831, answered in 654277879). The two names are dropped from what the export writes. `curate export
+  statin_response` refuses on those two alone, and names 234 lines each; `seed/haplotypes.csv` holds `*48` and
+  `*49` rows for CYP2C9 and none for SLCO1B1, checked here rather than taken on report. The conditions are what
+  make this a drop and not a quiet shrinking of the panel. First, `seed/diplotypes.csv` is not edited: the drop
+  happens where the export writes, since D29 allows a frozen value to be corrected back to the pull and never
+  allows the pull's own content to be taken out. Second, the export says what it left behind on every run, with
+  the count, the two names and the reason, and the same goes into the provenance record with PharmVar's wording
+  quoted. Third, the reader is told in the part written for readers, in a sentence offered in that reply: the
+  module reads single letters of DNA, two versions of this gene are losses of the whole gene or part of it, so a
+  person who carries one will not be told so here. The checker is not changed: it is telling the truth. Whether
+  the format should carry a structural allele at all goes to just-module-creator as a question, in the shape D30
+  used, and holds nothing up. The build is the module seat's; nothing of the curator's moves.
+
 - **CYP2C9 and fluvastatin: the guideline is read, the rows wait on the tables.** 2026-12-20, appended to
   corpus/pmid-35152405.md as a second reading (q5-q14; the 2026-12-16 reading's q1-q4 are untouched). Table 4's
   three phenotype rows are quoted, with the prose that states the two dose caps and names an alternative statin as
