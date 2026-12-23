@@ -1,4 +1,12 @@
-❓ **cognitive_intelligence 2.0.4 is in production with two rows whose cited papers do not support them. Leave it up while we fix it, or pull it now?**
+✅ **Settled: the module stays in production and we fix it. Anton, 2026-12-23: "Just fix it, do whatever you can do without asking me."**
+
+That is option 1, and it came with a standing instruction not to bring the rest of this back to him. So the
+curator decides each of the eight rows on the evidence, the fixes land as they are made, and a new version is
+released when the module is honest. He hears the outcome, not the questions.
+
+---
+
+❓ *The question as asked:* **cognitive_intelligence 2.0.4 is in production with two rows whose cited papers do not support them. Leave it up while we fix it, or pull it now?**
 
 Asked in `#just-dna-curation > general chat`: https://longevity-genie.zulipchat.com/#narrow/channel/660041/topic/general%20chat/near/654304625
 

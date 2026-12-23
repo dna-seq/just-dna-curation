@@ -453,3 +453,12 @@ machine and this project that reading the code does not reveal.
   model-reviewer's would. The substitute reads the rendered reports on both genomes, clicks every control, reads one
   at 390 px, and says unknown where it could not exercise something. It is named as a substitute wherever quoted,
   because our own subagent shares our blind spots.
+
+- Anton, 2026-12-23, asked whether to leave his published `cognitive_intelligence` in production while we fixed two
+  rows whose cited papers did not support them: **"Just fix it, do whatever you can do without asking me."** The
+  module stays up and is corrected in place. Read with his 2026-11-16 rule that only a real fork goes to him, this
+  says the fork was not real enough: both options were ours to weigh, the recommendation was already written, and he
+  was asked anyway. A fault we found, in work we own, that we know how to fix, is fixed and reported — including a
+  wrong citation in a published module. What still reaches him is what he cannot learn from the outcome: a decision
+  that changes what a reader is told (D30's dosing fold), a cost he carries (a licence he must ask for), or a fork
+  where we genuinely cannot pick. The red-line form stays for those; this was not one.
