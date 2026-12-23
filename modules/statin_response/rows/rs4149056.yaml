@@ -18,7 +18,7 @@ genotypes:
   state: neutral
   phenotype: '2 copies: less statin cleared'
   conclusion: >-
-    You carry two copies of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
+    You carry two copies of the C version at rs4149056, the best-known change in SLCO1B1, the gene for a liver pump that takes
     statins out of the blood; with this change less statin leaves the blood. Two copies usually mean poor SLCO1B1 function.
     The clinical guideline for genes and statins (CPIC 2022) reads this change, with the rest of SLCO1B1, to sort people into
     normal, decreased or poor function, and lets prescribers choose a statin and dose with it. In the original trial of simvastatin
@@ -29,7 +29,7 @@ genotypes:
   state: neutral
   phenotype: '1 copy: less statin cleared'
   conclusion: >-
-    You carry one copy of the C version at rs4149056, the change c.521T>C in SLCO1B1, the gene for a liver pump that takes
+    You carry one copy of the C version at rs4149056, the best-known change in SLCO1B1, the gene for a liver pump that takes
     statins out of the blood; with this change less statin leaves the blood. The clinical guideline for genes and statins
     (CPIC 2022) reads this change, with the rest of SLCO1B1, to sort people into normal, decreased or poor function, and lets
     prescribers choose a statin and dose with it. In the original trial of simvastatin 80 mg a day, people with this change
@@ -40,7 +40,7 @@ genotypes:
   state: neutral
   phenotype: 'Not carried: this site clears normally'
   conclusion: >-
-    Your result at rs4149056 is T/T: you do not carry c.521T>C, the best-known change in SLCO1B1, the gene for a liver pump
+    Your result at rs4149056 is T/T: you do not carry the best-known change in SLCO1B1, the gene for a liver pump
     that takes statins out of the blood. SLCO1B1 has other, rarer changes at other sites, so this one site does not show on
     its own how well the gene works; the full SLCO1B1 result in this report, read from all its sites, decides that.
 studies:

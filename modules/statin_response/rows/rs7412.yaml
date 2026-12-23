@@ -14,28 +14,28 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Larger LDL fall if e2 type'
+  phenotype: 'Larger LDL fall: e2 type'
   conclusion: >-
-    You carry two copies of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. A T here is part
-    of the e2 type only together with a T at rs429358; this site alone cannot tell the APOE type. If you do have e2: in a
-    meta-analysis of 52 studies, people with e2 had a somewhat larger fall in LDL cholesterol on a statin than people with
-    the common e3 type. This is a research finding: no guideline uses it, and the size is small next to the dose and the statin
-    chosen.
+    You carry two copies of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. Two copies of
+    T here means you are of the e2/e2 type, in all but one very rare combination that would show as a C at the other APOE
+    site, rs429358, which this report reads for you on its own row. In a meta-analysis of 52 studies, people of the e2 type
+    had a somewhat larger fall in LDL cholesterol on a statin than people of the common e3 type. This is a research finding:
+    no guideline uses it, and the difference is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: 'Larger LDL fall if e2 type'
+  phenotype: 'Larger LDL fall: e2 type'
   conclusion: >-
-    You carry one copy of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. A T here is part
-    of the e2 type only together with a T at rs429358; this site alone cannot tell the APOE type. If you do have e2: in a
-    meta-analysis of 52 studies, people with e2 had a somewhat larger fall in LDL cholesterol on a statin than people with
-    the common e3 type. This is a research finding: no guideline uses it, and the size is small next to the dose and the statin
-    chosen.
+    You carry one copy of the T version at rs7412, in APOE, a gene for carrying cholesterol in the blood. One copy of T
+    here means you carry one e2, in all but one very rare combination that would show as a C at the other APOE site,
+    rs429358, which this report reads for you on its own row. In a meta-analysis of 52 studies, people of the e2 type had a
+    somewhat larger fall in LDL cholesterol on a statin than people of the common e3 type. This is a research finding: no
+    guideline uses it, and the difference is small next to the dose and the statin chosen.
 - genotype: C/C
   state: neutral
   phenotype: 'LDL fall: usual at this spot'
   conclusion: >-
-    Your result at rs7412 is C/C: no T at this APOE site, so no e2 here. The APOE type is read from two sites, this one and
-    rs429358.
+    Your result at rs7412 is C/C: no T at this site, so you carry no e2. Your APOE type is e3 or e4, which the other APOE
+    row in this report, for rs429358, tells apart.
 studies:
 - note: pmid-41702864
   quote: q2

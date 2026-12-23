@@ -16,22 +16,24 @@ genotypes:
   state: neutral
   phenotype: 'Muscle symptoms: 1.81x odds, 2 copies'
   conclusion: >-
-    You carry two copies of the Asp247 version of LILRB5 (T at rs12975366), an immune-cell gene; this is the common result
-    in most populations. In a Scottish study, confirmed in another group, people with two copies were more likely to stop
-    statins for side effects or to show raised muscle enzymes. This is a research finding: no guideline uses it, and the size
-    is small next to the dose and the statin chosen.
+    You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. Two copies is the
+    common result in most populations. In a Scottish study, confirmed in a second group, people with two copies were more
+    likely to stop a statin for side effects or to show raised muscle enzymes in the blood. This is a research finding: no
+    guideline uses it, and the difference is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: 'Muscle symptoms: only 2 copies studied'
+  phenotype: 'Muscle symptoms: no known effect'
   conclusion: >-
-    You carry one copy of the Asp247 version of LILRB5 (T at rs12975366). The link with statin intolerance was found for two
-    copies, so this result is not the one linked to it.
+    You carry one copy of the T version at rs12975366, in LILRB5. The muscle-symptom finding at this spot was for two
+    copies of T; people with one copy were part of the group it was measured against, and they showed no raised risk. So
+    your result here carries no known effect on muscle symptoms from a statin.
 - genotype: C/C
   state: neutral
-  phenotype: 'Muscle symptoms: only 2 copies studied'
+  phenotype: 'Muscle symptoms: no known effect'
   conclusion: >-
-    You carry no copy of the Asp247 version of LILRB5 (C/C at rs12975366), the result furthest from the one linked to statin
-    intolerance.
+    You carry no copy of the T version at rs12975366, in LILRB5. The muscle-symptom finding at this spot was for two copies
+    of T, which you do not have, and people without it showed no raised risk. So your result here carries no known effect
+    on muscle symptoms from a statin.
 studies:
 - note: pmid-29020356
   quote: q2

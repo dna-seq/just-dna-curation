@@ -18,7 +18,7 @@ genotypes:
   state: neutral
   phenotype: '2 copies: much less statin cleared'
   conclusion: >-
-    You carry two copies of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
+    You carry two copies of the C version at rs59502379, a rare change in SLCO1B1, the gene for a liver pump that
     takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
     The clinical guideline for genes and statins (CPIC 2022) reads SLCO1B1 from all its sites; with this change on both copies
     the gene's function is expected to be poor. In one study of Black participants, carriers had about 2.85 times the odds
@@ -28,7 +28,7 @@ genotypes:
   state: neutral
   phenotype: '1 copy: less statin cleared'
   conclusion: >-
-    You carry one copy of the C version at rs59502379, a rare change in SLCO1B1 (c.1463G>C), the gene for a liver pump that
+    You carry one copy of the C version at rs59502379, a rare change in SLCO1B1, the gene for a liver pump that
     takes statins out of the blood; this version of the pump does not work. It is found mostly in people of African ancestry.
     The clinical guideline for genes and statins (CPIC 2022) reads SLCO1B1 from all its sites; with one such copy the gene's
     function is usually decreased. In one study of Black participants, carriers had about 2.85 times the odds of muscle symptoms
@@ -38,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'Not carried: this site clears normally'
   conclusion: >-
-    Your result at rs59502379 is G/G: you do not carry the rare change c.1463G>C in SLCO1B1. SLCO1B1 has other, rarer changes
+    Your result at rs59502379 is G/G: you do not carry this rare change in SLCO1B1. SLCO1B1 has other, rarer changes
     at other sites, so this one site does not show on its own how well the gene works; the full SLCO1B1 result in this report,
     read from all its sites, decides that.
 studies:

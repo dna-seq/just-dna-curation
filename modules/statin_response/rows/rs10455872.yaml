@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: '2 G: smaller LDL fall, 5.9%/copy'
+  phenotype: 'LDL fall: 5.9% smaller per copy'
   conclusion: >-
     You carry two copies of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle
     set mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
@@ -23,7 +23,7 @@ genotypes:
     it directly.
 - genotype: A/G
   state: neutral
-  phenotype: '1 G: smaller LDL fall, 5.9%/copy'
+  phenotype: 'LDL fall: 5.9% smaller per copy'
   conclusion: >-
     You carry one copy of the G version at rs10455872, which marks high lipoprotein(a), a cholesterol-carrying particle set
     mostly by genes. The usual LDL blood test also counts the cholesterol in these particles, which statins do not lower,
