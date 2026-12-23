@@ -331,7 +331,9 @@ absence stops the line is a single point of failure, and we hold the means to re
 because it shares our blind spots. So a substitute review is named as such wherever it is quoted, and it never
 raises a module past what its evidence supports.
 
-## D32 — A gap that can close and a gap that cannot are different kinds, and only one of them clears a check (2026-12-23)
+## D33 — A gap that can close and a gap that cannot are different kinds, and only one of them clears a check (2026-12-23)
+
+*Filed as D32 and renumbered the same day: the module seat's reviewer rule took that number first, and its commit landed before this one. Commits `60c173a7` and `b71505e0`, and the issues they name, still say D32.*
 
 `curate export statin_response` refused for a day over SLCO1B1 `*48` and `*49`, named by 234 diplotype lines each and
 defined by no haplotype line. The module seat reached PharmVar through a headless browser and found why: `*48` is a

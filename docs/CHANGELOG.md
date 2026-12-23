@@ -14,7 +14,7 @@
   compiled parquet rather than from the table we wrote. The 666 CYP2C9 fluvastatin lines carry one register only,
   the curator's reader wording, which names the guideline's dose limit where the SLCO1B1 wording withholds it; that
   difference is put to the curator and the lead rather than settled here. `*48` and `*49` stay in the tables, declared
-  undefinable (D32, the lead's mechanism), and the compiler still warns that nothing can match them, which is true.
+  undefinable (D33, the lead's mechanism), and the compiler still warns that nothing can match them, which is true.
 
 ## 2026-12-23
 
@@ -22,7 +22,7 @@
   `panel_additions/UNDEFINABLE.csv` carries `gene`, `allele`, `reason`, `detail`, `source` and `checked`, and the
   reason is one of three words. `structural_variant` and `source_defines_none` clear the undefined-allele failure
   and are reported as information with the reason named; `source_unreachable` records what was tried and clears
-  nothing, because a definition we could not reach is unknown (D32). A declaration states its detail and its source
+  nothing, because a definition we could not reach is unknown (D33). A declaration states its detail and its source
   or it is refused, as any claim about a source is. The file lives in `panel_additions/` beside `SOURCES.md` and is
   explicitly skipped when that folder is read for authored definitions — it has an `allele` column, so the adder
   would otherwise have read a declared gap as a definition and satisfied the very rule it declares. A test pins
