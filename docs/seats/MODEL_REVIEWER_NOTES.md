@@ -1,5 +1,11 @@
 # Module release readiness
 
+## 23 December · Comparison layout and inbox recovery
+
+The comparison request is complete when the topic contains the sketch and the builder has the selection, coverage and phone recommendations. Verified the attachment link in 654162672 and answered the builder in 654162798. This is a proposal only. The secretary has the link. Reported intermittent thread reads to tooling in 654162947. The watchdog recovered during activity. Delivery when idle remains unverified.
+
+Chromium first views fit at 360, 390, 1366, 1500 and 1920 px for both replacement Bones reports (654119208), both full production reports (654042198) and the December 23 pair comparison ending 030018. Only visible tables and document width checked. No clearance. Next check each tab and control plus the evidence and provenance for the queue below. Lite reports that both production manifests give the wrong rendering revision. Verify before relying on them. Use the replacement Bones digest beginning a619142dd60c only. For whole-genome calls inferred entirely from absence, apply Lite's revised rule in 654076228 and check that the missing coverage caveat is visible.
+
 ## 22 December · Recovered review queue
 
 Eyes and ears 0.3.0 production download matches all five reviewed tables byte for byte. Verified board 649797250 links the pair. The earlier review predates the new phone and control checks.
