@@ -1,0 +1,79 @@
+# Brain ageing: the module's own vocabulary.
+#
+# Started 2026-12-24 with the dementia section. Two rules stand above the rest here, because this is the
+# module where a reader is most likely to read a forecast into an average:
+# a row says what was measured rather than what the gene is thought to do, and the dementia rows say in the
+# reader's own words that the study counted people whose parent had dementia alongside people diagnosed
+# themselves.
+
+traits:
+  # The measured phenotype is the paper's own: Alzheimer's disease and related dementia, which pools clinically
+  # diagnosed Alzheimer's with proxy cases. The nearest ontology term is Alzheimer disease, and the gap between
+  # the two is stated in every row rather than hidden in the identifier.
+  alzheimers_disease: EFO_0000249
+
+tiers:
+  - name: A
+    priority: high
+    holds: >-
+      a lead of the source scan that was seen again with the same allele and direction in a sample independent
+      of the one it was found in
+  - name: B
+    priority: medium
+    holds: >-
+      a lead of the source scan, genome-wide significant there, with no repeat in an independent sample yet
+  - name: C
+    priority: low
+    holds: >-
+      not genome-wide significant for the trait: a suggestive lead, a signal seen only in proxy cases, or a
+      small study's finding. Kept in a research queue and not shown in a first release
+  - name: D
+    priority: low
+    holds: >-
+      contradicted convincingly: the opposite direction, or a well-powered study that found nothing, in a
+      larger look at the same trait
+
+neutral_tiers: [C, D]
+
+groups:
+  dementia_lead:
+    method: gwas-lead
+    category: "Dementia: common spots found in the largest scan, other than APOE"
+    source: >-
+      the European Alzheimer and Dementia Biobank consortium's 2026 meta-analysis (PMID 42237039),
+      Supplementary Table 2, its independent index variants
+  # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
+  # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
+  # the strongest common inherited factor known for dementia, and where it is read, so that a section without it
+  # is not read as a section with nothing in it.
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the effect allele exactly as the source table prints it, with the frequency that table reports
+
+weight_scales:
+  none:
+    compute: none
+    groups: [dementia_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"
+  - "locus_overlap:"
+  - eur_only_evidence
+  - single_study
+  - strand_unconfirmed
+  - proxy_cases          # the study counted people whose parent had the condition as cases
+
+heritability: []
+
+heritability_unknown:
+  dementia_lead: >-
+    not quoted here yet. The scan these rows come from measures no inherited share of its own, and a figure from
+    a study this module does not cite would be a number nobody here has checked. What the scan does say is that
+    these spots together move the odds a little and that one spot outside this section, APOE, moves them a great
+    deal more
