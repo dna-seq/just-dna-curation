@@ -32,7 +32,7 @@ genotypes:
     chosen.
 - genotype: C/C
   state: neutral
-  phenotype: 'No e2 type at this site'
+  phenotype: 'LDL fall: usual at this spot'
   conclusion: >-
     Your result at rs7412 is C/C: no T at this APOE site, so no e2 here. The APOE type is read from two sites, this one and
     rs429358.

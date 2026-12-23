@@ -30,7 +30,7 @@ genotypes:
     is a research finding: no guideline uses it, and the size is small next to the dose and the statin chosen.
 - genotype: T/T
   state: neutral
-  phenotype: 'No e4 type at this site'
+  phenotype: 'LDL fall: usual at this spot'
   conclusion: >-
     Your result at rs429358 is T/T: no C at this APOE site, so no e4 here. The APOE type is read from two sites, this one
     and rs7412.
