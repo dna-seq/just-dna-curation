@@ -1,0 +1,21 @@
+rsid: rs363050
+gene: SNAP25
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped: one 2006 family study, never repeated, claiming a share no later work has seen. Posthuma 2006 genotyped
+  twelve spots in two Dutch family samples of 391 and 276 people and reports the A version going with 2.84 more points
+  of performance IQ at a probability of 0.0002, accounting for 3.4 % of the variance (pmid-16801949#q1, #q2, #q3). A
+  single common spot explaining 3.4 % of intelligence is far above anything the scans of hundreds of thousands have
+  since found for any one spot, and the GWAS Catalog holds no record of this spot for any trait, read 2026-12-23. Twenty
+  years without a repeat is the finding here. The row's text also called this "intelligence and synaptic transmission",
+  which states a mechanism no cited work measured.
+tier:
+  value: U
+  cites:
+  - pmid-16801949#q2
+  - pmid-16801949#q3
+flags:
+- candidate_gene
+- single_study

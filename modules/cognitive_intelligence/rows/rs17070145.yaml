@@ -1,0 +1,87 @@
+rsid: rs17070145
+gene: WWC1
+group: memory_candidate
+trait: episodic_memory
+verdict: re-tiered
+previous_tier: none
+verdict_reason: >-
+  The one of the eight candidate-gene spots that carries a measurement a reader can be given. Milnik 2012 pooled every
+  population study then available, 8,909 people for episodic memory and 4,696 for working memory, and found the T version
+  going with better memory in both (pmid-23065961#q1, #q2). The size is the point: the authors put it at 0.5 % of the
+  differences between people for episodic memory and 0.1 % for working memory (pmid-23065961#q3). The seed's row said
+  T/T carriers recalled 24 % more, which is the 2006 first report and not what pooling found; that claim is gone. Tier E
+  rather than B: the spot was picked for its biology before it was tested, and it has never reached genome-wide
+  significance for any trait in the GWAS Catalog, read 2026-12-23. The seed's weights are removed with every other weight
+  in this module. Checked against the module's own GWAS rows: no other row names this spot.
+tier:
+  value: E
+  cites:
+  - pmid-23065961#q2
+  - pmid-23065961#q3
+flags:
+- candidate_gene
+- single_study
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Episodic memory: 2 T copies'
+  conclusion: >-
+    You carry two copies of the T version at this spot, in the gene WWC1. Pooling seventeen studies of 8,909 people
+    found that people with T did a little better on tests of remembering events, and that this spot accounts for about
+    half of one percent of the differences between people in those tests. Half of one percent is very little: the rest
+    is everything else about a person, their health, their sleep, their schooling and hundreds of other spots. Nothing
+    here tells you how good your memory is, and a memory worry is a question for a doctor rather than for this result.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Episodic memory: 1 T copy'
+  conclusion: >-
+    You carry one copy of the T version at this spot, in the gene WWC1, and one copy of C. Pooling seventeen studies of
+    8,909 people found that people with T did a little better on tests of remembering events, and that this spot
+    accounts for about half of one percent of the differences between people in those tests. Half of one percent is very
+    little: the rest is everything else about a person, their health, their sleep, their schooling and hundreds of other
+    spots. Nothing here tells you how good your memory is, and a memory worry is a question for a doctor rather than for
+    this result.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Episodic memory: no T copies'
+  conclusion: >-
+    You carry two copies of C at this spot, in the gene WWC1, and none of the T version the studies measured. In pooled
+    results from 8,909 people, people with T did a little better on tests of remembering events, by an amount that comes
+    to about half of one percent of the differences between people. You do not carry that version, and half of one
+    percent is very little either way: nothing here tells you how good your memory is.
+studies:
+- note: pmid-23065961
+  quote: q2
+  role: anchor
+  trait: episodic_memory
+  population: >-
+    seventeen samples tested for remembering events, 8,909 people in all, and nine samples tested for holding
+    information in mind, 4,696 people
+  ancestry:
+  - EUR
+  p_value: '0.001'
+  p_value_num: 0.001
+  stat_significance: not_significant
+  effect_allele: T
+  effect_size: 0.068
+  effect_measure: beta
+  effect_unit: >-
+    the correlation between the number of T copies and the memory score, pooled across samples
+  statistical_test: >-
+    random-effects meta-analysis of every population-based study then published; episodic memory at a correlation of
+    0.068 and working memory at 0.035
+  sample_size: 8909
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-23065961
+  quote: q3
+  role: other
+  trait: episodic_memory
+  population: the same pooled samples
+  ancestry:
+  - EUR
+  statistical_test: >-
+    the authors' own statement of the share: 0.5 % of the variance for episodic memory tasks and 0.1 % for working
+    memory tasks
+  stat_significance: unknown
+  curator: claude-opus-5

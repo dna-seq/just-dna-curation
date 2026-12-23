@@ -1,0 +1,24 @@
+rsid: rs6265
+gene: BDNF
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped: the evidence is confined to people who already have amyloid in the brain, and its direction is not one
+  direction. The row claimed memory and neuroplasticity in general. Porter 2020 followed people in the Australian
+  Imaging, Biomarkers and Lifestyle study who were amyloid-positive, 238 of them cognitively normal, 80 with mild
+  impairment and 66 with Alzheimer's disease (pmid-33369083#q1). Met66 went with faster memory decline in the
+  cognitively normal and with being 1.5 times as likely to progress (pmid-33369083#q2); it had no effect at the middle
+  stage (pmid-33369083#q3); and in established disease it was the Val66 homozygotes who declined faster
+  (pmid-33369083#q4). Albuquerque 2022 found no association of this spot with executive function in 60 people
+  (pmid-36179810#q2). The GWAS Catalog holds 79 records for this spot, read 2026-12-23, none for a cognitive trait. A
+  general memory claim cannot be drawn from a stage-dependent finding in people who already have the disease process;
+  a module about Alzheimer's disease could carry it, with the stages stated.
+tier:
+  value: U
+  cites:
+  - pmid-33369083#q2
+  - pmid-33369083#q3
+  - pmid-33369083#q4
+flags:
+- candidate_gene

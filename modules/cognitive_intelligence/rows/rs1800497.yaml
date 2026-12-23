@@ -1,0 +1,18 @@
+rsid: rs1800497
+gene: ANKK1
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped: the paper the row cites tested this very spot and found nothing. The row claimed reduced receptor density and
+  dopamine-dependent learning; Albuquerque 2022 tested it against executive function in 60 people and reports "No
+  significant association was found for the other analyses (DRD2/ANKK1 and BDNF)" (pmid-36179810#q2). A null in 60
+  people is not evidence of absence, which is why this is dropped for want of evidence rather than recorded as a
+  measured null. The GWAS Catalog holds no record of this spot for any trait at all, read 2026-12-23.
+tier:
+  value: U
+  cites:
+  - pmid-36179810#q2
+flags:
+- candidate_gene
+- cited_paper_mismatch

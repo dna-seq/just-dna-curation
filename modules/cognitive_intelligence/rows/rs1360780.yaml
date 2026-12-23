@@ -1,0 +1,19 @@
+rsid: rs1360780
+gene: FKBP5
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped: the citation is a narrative review and measures nothing. The row claimed stress-dependent cognition and cites
+  Arancibia 2025, which says of itself "In this narrative review, we aim to provide an overview of the role played by
+  the single-nucleotide polymorphism rs1360780 in the FKBP5 locus in gene expression, its epigenetic regulation, and the
+  impact of early stress in its functioning" (pmid-40149476#q1). A review states no sample, no effect and no
+  probability, so the row rested on nobody's measurement. The GWAS Catalog holds no record of this spot for any trait,
+  read 2026-12-23. This is a drop for want of a measurement, not a finding that the spot does nothing.
+tier:
+  value: U
+  cites:
+  - pmid-40149476#q1
+flags:
+- candidate_gene
+- cited_paper_mismatch

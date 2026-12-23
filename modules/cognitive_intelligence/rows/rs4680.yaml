@@ -1,0 +1,22 @@
+rsid: rs4680
+gene: COMT
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped: the module's own citation measures no cognition. The row claimed executive cognition and stress resilience,
+  under the folklore names warrior and worrier, and cited Akkus 2026, whose outcome is whether a person is an elite
+  athlete (pmid-42074552#q2, #q3). What that paper supports about this spot is that the G version is a little commoner
+  in elite athletes than in controls, at odds of 1.11 (pmid-42074552#q1), which is not this module's trait. The only
+  paper in the module that tested this spot against a cognitive measure is Albuquerque 2022, where 60 people gave one
+  faster response time for Val homozygotes at rest at a probability of 0.039, and whose authors write that further
+  studies are needed to validate it (pmid-36179810#q1, #q2, #q3). The GWAS Catalog holds 39 records for this spot, read
+  2026-12-23, none of them a cognitive trait. A claim about thinking cannot stand on any of that.
+tier:
+  value: U
+  cites:
+  - pmid-42074552#q2
+  - pmid-36179810#q2
+flags:
+- candidate_gene
+- cited_paper_mismatch

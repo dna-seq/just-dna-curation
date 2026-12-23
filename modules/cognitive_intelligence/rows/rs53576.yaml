@@ -1,0 +1,21 @@
+rsid: rs53576
+gene: OXTR
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped from this module: the outcome is a questionnaire about empathy, not a cognitive measure, and no size is given
+  that a row could carry. Wu 2017 re-examined it in 1,830 people and pooled thirteen samples of 6,631, reporting that
+  people with more G versions scored better on self-reported empathy and that the association held in Europeans and in
+  Asians (pmid-28343138#q1, #q2, #q3). The abstract, which is all that is cached, states no effect size and no pooled
+  probability, so nothing here can fill a row's effect. The GWAS Catalog holds no record of this spot for any trait,
+  read 2026-12-23. If the module later reports social understanding as a trait of its own, this is the row to revisit,
+  with the full text read first.
+tier:
+  value: U
+  cites:
+  - pmid-28343138#q1
+  - pmid-28343138#q2
+flags:
+- candidate_gene
+- single_study

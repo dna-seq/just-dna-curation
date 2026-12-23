@@ -1,0 +1,22 @@
+rsid: rs7412
+gene: APOE
+group: memory_candidate
+trait: episodic_memory
+verdict: dropped
+verdict_reason: >-
+  Dropped from this module, and the spot itself is real: this is a citation and a duplication problem rather than an
+  evidence problem. The row claimed cognitive ageing and Alzheimer risk and cites Kulminski 2020, which measures how
+  strongly the spots in that region travel together rather than anyone's risk (pmid-32211503#q1, #q2). The same paper
+  states what the row left out, that the APOE type is read from this spot together with rs429358 (pmid-32211503#q2), so
+  a row on this spot alone cannot say which type a reader carries. Five other modules of ours already curate this spot
+  with their own evidence, which the joint index shows: coronary, gut_liver_teeth, lipidmetabolism, statin_response and
+  vo2max. If this module is to report APOE and memory, it needs its own anchor, a scan that reports this spot against a
+  memory measure, and the module's other rows already cite several; that is a row to write rather than this one to
+  keep.
+tier:
+  value: U
+  cites:
+  - pmid-32211503#q2
+flags:
+- candidate_gene
+- cited_paper_mismatch

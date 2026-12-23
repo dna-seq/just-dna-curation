@@ -1,0 +1,87 @@
+# Cognitive and intelligence: the module's own vocabulary.
+#
+# Written 2026-12-23 with the first eight rows. This is the trait where a reader will carry a number
+# further than it goes, so two rules sit above the rest and the tiers below are built to enforce them:
+# a row says what was measured rather than what the gene is thought to do, and a row that rests on one
+# small study says so in the reader's own words.
+
+traits:
+  intelligence: EFO_0004337
+  episodic_memory: EFO_0005036
+  cognitive_decline: EFO_0005039
+  empathy: EFO_0008354
+  executive_function: EFO_0008496
+  elite_athlete_status: EFO_0007630
+
+# The tiers. A candidate-gene study is not a weaker scan; it is a different thing, and this module
+# holds a great many of them, so the vocabulary names them rather than pretending they fit the GWAS
+# ladder. The hinge is replication in a sample nobody chose the spot in.
+tiers:
+  - name: A
+    priority: high
+    holds: >-
+      genome-wide significant for a cognitive trait in a scan, and seen again at genome-wide
+      significance in a sample independent of the one it was found in, same allele and direction
+  - name: B
+    priority: medium
+    holds: >-
+      genome-wide significant for a cognitive trait in one scan, with no independent repeat yet
+  - name: E
+    priority: low
+    holds: >-
+      a candidate-gene finding, pooled over several samples, whose own authors report how little of the
+      differences between people it accounts for: research interest, and the reader is told the size
+  - name: N
+    priority: low
+    holds: >-
+      tested against a cognitive measure and found nothing, or found something a larger and better
+      powered look did not see
+  - name: U
+    priority: low
+    holds: >-
+      no measurement of a cognitive trait exists that we could read: the citation is to a review, to a
+      different outcome, or to a paper that reports no statistic for this spot
+
+neutral_tiers: [N, U]
+
+groups:
+  memory_candidate:
+    method: candidate-gene
+    category: "Memory: a single spot studied on its own"
+    source: "Milnik 2012, PMID 23065961, the pooled estimate over 17 samples"
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the effect allele exactly as the cited paper prints it, with the frequency that paper reports where it
+  reports one. Nothing here is re-oriented to the commoner European version, because `curate check
+  alleles` reads Ensembl and orienting by Ensembl would fill a value from the source that checks it.
+
+weight_scales:
+  none:
+    compute: none
+    groups: [memory_candidate]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"            # the spot is curated in another just-dna module; value: the module
+  - eur_only_evidence     # every sample behind the row is of European ancestry
+  - single_study          # one study, with no independent repeat of its own result
+  - candidate_gene        # the spot was chosen for its biology before it was tested, not found by a scan
+  - cited_paper_mismatch  # the module's own citation does not measure what the row claimed
+
+# No heritability figure is quoted yet. The only share this module could cite today is the 3.4 % of
+# performance IQ that one 2006 study attributes to one spot, which answers a different question from how
+# much of a person's memory or intelligence is inherited, and which no later work has seen. So the
+# module reports the absence below rather than a number, and a figure goes in when one is read.
+heritability: []
+
+heritability_unknown:
+  memory_candidate: >-
+    nobody has measured how much of a person's memory is inherited in a way this module can quote yet.
+    The studies behind this section measured one spot at a time and report how little of the differences
+    between people that spot accounts for, which is a different question from how much of memory is
+    inherited at all
