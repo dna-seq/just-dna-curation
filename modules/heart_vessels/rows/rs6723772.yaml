@@ -6,7 +6,7 @@ verdict: added
 verdict_reason: >-
   A newly reported lead of Keaton 2024 for the upper number of a blood pressure reading, Table 1
   (pmid-38689001#q31): the table prints T as the effect allele at frequency 0.105, an effect of −0.227 millimetres
-  of mercury per copy with standard error 0.04, P 1.55 × 10−8, in a single-stage meta-analysis of 1,028,980 people
+  of mercury per copy with standard error 0.04, P 1.55 × 10−8, in a single-stage meta-analysis of up to 1,028,980 people
   of European ancestry (pmid-38689001#q1). Blood pressure was measured in each study and adjusted for age, sex and
   body mass index (pmid-38689001#q2). Tier B: this study has no separate replication stage, so each lead is a
   single-study finding (pmid-38689001#q2). No weight. Gene: TRIB2, the gene the paper names the locus after, a
@@ -33,36 +33,35 @@ genotypes:
   phenotype: 'Upper number: 2 T (-0.227 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the TRIB2 gene you carry two copies of T. Blood pressure is written as two numbers,
-    and this row is about the upper number. In a study of 1,028,980 people of European ancestry, each copy of T went
-    with a reading 0.227 millimetres of mercury lower on average (P = 1.55e-08). T is on about 10 % of chromosomes
-    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
-    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
-    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
-    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry, each copy of
+    T went with a reading 0.227 millimetres of mercury lower on average. T is on about 10 % of chromosomes in the
+    study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt,
+    alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a fraction of
+    a millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
+    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: C/T
   state: protective
   phenotype: 'Upper number: 1 T (-0.227 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the TRIB2 gene you carry one copy of T and one of C. Blood pressure is written as two
-    numbers, and this row is about the upper number. In a study of 1,028,980 people of European ancestry, each copy
-    of T went with a reading 0.227 millimetres of mercury lower on average (P = 1.55e-08). T is on about 10 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry, each
+    copy of T went with a reading 0.227 millimetres of mercury lower on average. T is on about 10 % of chromosomes
+    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
+    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
+    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
+    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: C/C
   state: neutral
   phenotype: 'Upper number: 0 T copies'
   conclusion: >-
     At this spot in or beside the TRIB2 gene you carry two copies of C, and none of the T version this study
-    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of
+    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of up to
     1,028,980 people of European ancestry, each copy of T went with a reading 0.227 millimetres of mercury lower on
-    average (P = 1.55e-08). You carry none of that version, so nothing is added or taken away here. T is on about 10
-    % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can
-    do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference
-    here is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the
-    next in the same person. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere.
+    average. You carry none of that version, so nothing is added or taken away here. T is on about 10 % of
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
+    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
+    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 studies:
 - note: pmid-38689001
   quote: q31

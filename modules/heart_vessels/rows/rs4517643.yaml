@@ -33,9 +33,9 @@ genotypes:
   phenotype: 'Pulse pressure: 2 C (+0.101 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the GPC6 gene you carry two copies of C. Blood pressure is written as two numbers, and
-    this row is about the gap between the two numbers. In a study of 1,028,980 people of European ancestry, each
-    copy of C went with a reading 0.101 millimetres of mercury higher on average (P = 7.47e-09). C is on about 57 %
-    of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European ancestry,
+    each copy of C went with a reading 0.101 millimetres of mercury higher on average. C is on about 57 % of
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
     and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
     is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
     in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
@@ -44,24 +44,23 @@ genotypes:
   phenotype: 'Pulse pressure: 1 C (+0.101 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the GPC6 gene you carry one copy of C and one of A. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. In a study of 1,028,980 people of European
-    ancestry, each copy of C went with a reading 0.101 millimetres of mercury higher on average (P = 7.47e-09). C is
-    on about 57 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no
-    DNA file can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot.
-    The difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
-    reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
-    differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. In a study of up to 1,028,980 people of European
+    ancestry, each copy of C went with a reading 0.101 millimetres of mercury higher on average. C is on about 57 %
+    of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
+    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
+    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: A/A
   state: neutral
   phenotype: 'Pulse pressure: 0 C copies'
   conclusion: >-
     At this spot in or beside the GPC6 gene you carry two copies of A, and none of the C version this study
     measured. Blood pressure is written as two numbers, and this row is about the gap between the two numbers. In a
-    study of 1,028,980 people of European ancestry, each copy of C went with a reading 0.101 millimetres of mercury
-    higher on average (P = 7.47e-09). You carry none of that version, so nothing is added or taken away here. C is
-    on about 57 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no
-    DNA file can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot.
-    The difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
+    study of up to 1,028,980 people of European ancestry, each copy of C went with a reading 0.101 millimetres of
+    mercury higher on average. You carry none of that version, so nothing is added or taken away here. C is on about
+    57 % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file
+    can do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
+    difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
     reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
     differently elsewhere.
 studies:

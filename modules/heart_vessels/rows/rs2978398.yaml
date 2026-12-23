@@ -34,36 +34,35 @@ genotypes:
   phenotype: 'Upper number: 2 A (-0.152 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the ZNF250 gene you carry two copies of A. Blood pressure is written as two numbers,
-    and this row is about the upper number. In a study of 1,028,980 people of European ancestry, each copy of A went
-    with a reading 0.152 millimetres of mercury lower on average (P = 9.06e-10). A is on about 42 % of chromosomes
-    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
-    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
-    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
-    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry, each copy of
+    A went with a reading 0.152 millimetres of mercury lower on average. A is on about 42 % of chromosomes in the
+    study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt,
+    alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a fraction of
+    a millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
+    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: A/G
   state: protective
   phenotype: 'Upper number: 1 A (-0.152 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the ZNF250 gene you carry one copy of A and one of G. Blood pressure is written as two
-    numbers, and this row is about the upper number. In a study of 1,028,980 people of European ancestry, each copy
-    of A went with a reading 0.152 millimetres of mercury lower on average (P = 9.06e-10). A is on about 42 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry, each
+    copy of A went with a reading 0.152 millimetres of mercury lower on average. A is on about 42 % of chromosomes
+    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
+    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
+    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
+    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: G/G
   state: neutral
   phenotype: 'Upper number: 0 A copies'
   conclusion: >-
     At this spot in or beside the ZNF250 gene you carry two copies of G, and none of the A version this study
-    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of
+    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of up to
     1,028,980 people of European ancestry, each copy of A went with a reading 0.152 millimetres of mercury lower on
-    average (P = 9.06e-10). You carry none of that version, so nothing is added or taken away here. A is on about 42
-    % of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can
-    do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference
-    here is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the
-    next in the same person. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere.
+    average. You carry none of that version, so nothing is added or taken away here. A is on about 42 % of
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
+    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
+    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 flags:
 - token: 'stricter_threshold'
   cites:
