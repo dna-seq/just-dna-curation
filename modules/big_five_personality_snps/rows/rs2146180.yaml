@@ -1,62 +1,88 @@
 rsid: rs2146180
 gene: PTPRD
-group: personality_unspecified_legacy
-trait: personality_unspecified
+group: openness_legacy
+trait: openness
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST002111, Kim 2013) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q16)
-  is cited for that provenance. The study's own table could not be reached (Kim 2013 tables: only the abstract is cached,
-  and no supplement was found), so its result, allele and direction are unverified: tier U (REQUIREMENTS; model-reviewer 649641312),
-  no effect, no direction, the same text for every genotype. The seed pair A/G is in the GRCh38 record (Ensembl 116). Not
-  D: an unreachable table is unknown, not a lack of support. The study's trait is left unspecified: the Catalog records "personality
-  dimensions", naming none of the five.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST002111, Kim 2013) with no tier, and under a record
+  that names no single personality trait ("personality dimensions"), so the row stood at tier U with no direction. The
+  study's own table was reached on 2026-12-23 from the publisher's open-access copy, and it does name a trait: Table 2
+  lists this variant under openness, minor allele G, effect minus 0.31 on the openness score, at 1.67e-08 in 1,089 young
+  Korean women (pmid-23903073#q4), and the paper's discussion of openness says the same (pmid-23903073#q5). That is
+  genome-wide significant for one of the five traits in its own earlier study, and it is not a lead variant of
+  Schwaba 2026 nor listed among a lead's independent significant SNPs: tier C (REQUIREMENTS), no weight. The finding did
+  not replicate in the paper's second sample of 2,090 women, which is said in every genotype's words. The seed pair A/G
+  is in the GRCh38 record (Ensembl 116). The study is of women of Korean ancestry alone, so nothing here is checked in
+  any other population.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q16
+  - pmid-23903073#q4
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Personality: source table unverified"
+  phenotype: "Openness: 0 G copies"
   conclusion: >-
-    At this spot near the PTPRD gene you carry two copies of the A version. Source table unverified: the GWAS Catalog
-    records an earlier study of personality (Kim 2013, 1,089 young Korean women) as reporting this spot, but we could
-    not reach the study's own table to check its result, so no direction is given here. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far
-    more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
-    about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PTPRD gene you carry two copies of the A version. In one study of 1,089 young Korean women,
+    the G version went with lower openness scores and the A version with higher ones. The same group then tested the
+    spot in 2,090 other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that
+    first sample. The newest and largest personality study, of about 1.1 million people, does not list this spot among
+    its lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Personality: source table unverified"
+  phenotype: "Lower openness: 1 G"
   conclusion: >-
-    At this spot near the PTPRD gene you carry one copy of the A version and one of the G version. Source table
-    unverified: the GWAS Catalog records an earlier study of personality (Kim 2013, 1,089 young Korean women) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is given
-    here. The newest and largest personality study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PTPRD gene you carry one copy of the G version and one of the A version. In one study of
+    1,089 young Korean women, each G copy went with a lower openness score. The same group then tested the spot in
+    2,090 other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that first
+    sample. The newest and largest personality study, of about 1.1 million people, does not list this spot among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Personality: source table unverified"
+  phenotype: "Lower openness: 2 G"
   conclusion: >-
-    At this spot near the PTPRD gene you carry two copies of the G version. Source table unverified: the GWAS Catalog
-    records an earlier study of personality (Kim 2013, 1,089 young Korean women) as reporting this spot, but we could
-    not reach the study's own table to check its result, so no direction is given here. The newest and largest
-    personality study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far
-    more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
-    about you on its own. Not a diagnosis or a psychological assessment.
-flags:
-- token: source_table_missing:kim2013_tables
+    At this spot near the PTPRD gene you carry two copies of the G version. In one study of 1,089 young Korean women,
+    the G version went with lower openness scores than the A version. The same group then tested the spot in 2,090
+    other women and found nothing, so the result stands on the first sample alone. P = 1.7e-08 in that first sample.
+    The newest and largest personality study, of about 1.1 million people, does not list this spot among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot,
+    and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 studies:
 - note: pmid-23903073
-  quote_absent: unchecked
-  role: other
-  trait: personality_unspecified
-  population: Kim 2013, 1,089 young Korean women (as the GWAS Catalog records it)
+  quote: q4
+  role: anchor
+  trait: openness
+  population: Kim 2013 genome-wide scan of the five-factor personality scores, 1,089 young Korean women
   ancestry:
   - EAS
-  stat_significance: unknown
+  p_value: '1.67e-08'
+  p_value_num: 1.67e-08
+  stat_significance: significant
+  effect_allele: G
   study_design: gwas
-  statistical_test: 'not read: Kim 2013 tables: only the abstract is cached, and no supplement was found'
-  curator: claude-opus-5-5
+  statistical_test: 'linear regression on the NEO-PI-R openness score, Table 2; beta -0.31, standard error 0.05, for
+    the minor allele G'
+  sample_size: 1089
+  sample_unit: individuals
+  curator: claude-opus-5
+- note: pmid-23903073
+  quote: q4
+  role: replication
+  trait: openness
+  population: Kim 2013 replication sample, 2,090 young Korean women, independent of the first
+  ancestry:
+  - EAS
+  independent_of_anchor: true
+  p_value: '0.14'
+  p_value_num: 0.14
+  stat_significance: not_significant
+  effect_allele: G
+  study_design: gwas
+  statistical_test: 'the same 40 variants genotyped in an independent sample, Table 2; beta -0.06, standard error 0.04,
+    for G; the paper''s own sentence prints this probability as 0.13 and the table as 0.14'
+  sample_size: 2090
+  sample_unit: individuals
+  curator: claude-opus-5
