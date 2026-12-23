@@ -21,7 +21,7 @@ from just_dna_curation.check import (
 )
 from just_dna_curation.export import (QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
 from just_dna_curation.fetch import Outcome, fetch
-from just_dna_curation.seed import SeedExists, add_to_seed, seed_module
+from just_dna_curation.seed import SeedExists, add_to_seed, seed_module, write_pull_record
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 check_app = typer.Typer(
@@ -134,6 +134,7 @@ def pull_module_folder(root: Path, namespace: str, name: str, version: str | Non
     title = manifest.get("display", {}).get("title") or name
     _write_templates(target, title)
     seed_module(target)  # the pulled tables, frozen before any row: what `curate export` writes from
+    write_pull_record(target, registry, namespace, name, version)  # where they came from, beside them (RM33)
     return target
 
 
@@ -159,7 +160,10 @@ def pull(
     namespace, _, name = module.partition("/")
     if not name:
         raise typer.BadParameter("give the module as namespace/name")
-    typer.echo(pull_module_folder(root, namespace, name, version, registry))
+    folder = pull_module_folder(root, namespace, name, version, registry)
+    typer.echo(folder)
+    typer.echo(f"{folder / 'seed' / 'PULL.json'}: records this pull. Its commit is empty until the pull is "
+               f"committed, and `curate check seed {name}` reads the commit that added that file.")
 
 
 @app.command("seed")

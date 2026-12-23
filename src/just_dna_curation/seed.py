@@ -5,13 +5,40 @@ tables it writes, so a second export reads the same input as the first. The seed
 
 from __future__ import annotations
 
+import json
 import shutil
+from datetime import UTC, datetime
 from pathlib import Path
 
 SEED_TABLES = ("variants.csv", "studies.csv")
 # a star-allele panel's tables (format 0.11 pgx): seeded where the spec has them; diplotypes.csv is what diplotype rows
 # replace lines of, the other two are carried to the export unchanged
 PANEL_TABLES = ("diplotypes.csv", "haplotypes.csv", "allele_function.csv")
+
+
+PULL_RECORD = "PULL.json"  # seed/PULL.json: where the module was pulled from, read by `curate check seed` (RM33)
+
+
+def write_pull_record(module_dir: Path, registry: str, namespace: str, name: str, version: str) -> Path:
+    """Record where this module was pulled from, beside the seed the pull froze (RM33).
+
+    The whole worth of a frozen seed is that a reader can take it for the panel's own words, and twice now it has
+    held ours instead: once a callability flag, once 3,705 lines of prose written for a reader. Neither was a lie
+    anybody told; both are what happens when a file says nothing about where its contents came from.
+
+    `commit` is left empty on purpose and is not guessed. A pull cannot know the commit it will land in, and a
+    provenance invented from a git search is worse than a stated absence, because it reads as checked. The commit
+    that added this file is the pull's commit, which is a fact git holds and nobody has to remember.
+    """
+    seed = module_dir / "seed"
+    seed.mkdir(parents=True, exist_ok=True)
+    record = {"registry": registry.rstrip("/"), "namespace": namespace, "name": name, "version": version,
+              "commit": "", "pulled_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "note": "written by `curate pull`; commit empty until this pull is committed, and it is the commit "
+                      "that added this file"}
+    path = seed / PULL_RECORD
+    path.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    return path
 
 
 class SeedExists(Exception):

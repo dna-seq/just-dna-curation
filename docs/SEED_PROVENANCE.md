@@ -21,13 +21,18 @@ Written by `curate pull` (RM33). One object, every key a string:
 | `namespace` | the namespace it was published under |
 | `name` | the module's name **in the registry**, which our folder's name need not match |
 | `version` | the version pulled |
-| `commit` | the commit the pull landed in, where `modules/<m>/spec/` holds the pulled tables |
+| `commit` | the commit the pull landed in, where `modules/<m>/spec/` holds the pulled tables; **written empty by `curate pull`**, which cannot know the commit it will land in, and then read from the commit that added this file |
 | `note` | optional: how the record was established, where the pull itself did not write it |
 
 The check reads the pull's tables with `git show <commit>:modules/<m>/spec/<table>`, falling back to that commit's
 `seed/` copy. **A module pulled before this record existed has none, and the check says so.** Nothing searches git
 for a commit that looks like a pull: a guessed provenance is worse than a stated absence, because it reads as
 checked.
+
+**An empty `commit` is resolved, not guessed.** A pull cannot know the commit it will land in, so `curate pull`
+writes the key empty and says so in `note`. The check then reads the commit that *added* `seed/PULL.json`, which
+is that pull's commit and a fact git holds, so nobody has to remember it or write it by hand. Until the pull is
+committed there is no such commit, and the check says that rather than filling anything in.
 
 A record written by hand afterwards is honest only if it carries, in `note`, how it was established and that
 `curate pull` did not write it. `modules/statin_response/seed/PULL.json` is the worked example.

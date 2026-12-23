@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import shutil
+import json
 from pathlib import Path
 
 import pytest
@@ -139,3 +140,16 @@ def test_add_refuses_half_a_variant_pair(tree: Path) -> None:
     r = runner.invoke(app, ["seed", "coronary", "--root", str(tree), "--add"])
     assert r.exit_code == 2 and "without studies.csv" in r.output
     assert sorted(p.name for p in (m / "seed").iterdir()) == ["diplotypes.csv"]
+
+
+def test_a_pull_records_where_it_came_from_and_states_rather_than_guesses_its_commit(tmp_path: Path) -> None:
+    """RM33. A frozen seed is worth having because a reader can take it for the panel's own words, and twice it
+    has held ours instead; neither time did the file say anything about where its contents came from."""
+    from just_dna_curation.seed import PULL_RECORD, write_pull_record
+    path = write_pull_record(tmp_path / "m", "https://registry.invalid/", "ns", "mod", "1.2.3")
+    assert path == tmp_path / "m" / "seed" / PULL_RECORD
+    record = json.loads(path.read_text())
+    assert (record["registry"], record["namespace"], record["name"], record["version"]) == \
+        ("https://registry.invalid", "ns", "mod", "1.2.3")
+    assert record["commit"] == "" and "commit" in record["note"]
+    assert record["pulled_at"].endswith("Z") and record["pulled_at"][:2] == "20"

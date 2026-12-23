@@ -58,27 +58,6 @@ Three causes, and only the first is work we have not done:
 Order: thrombophilia and coronary first, both in production and both read on his and Livia's genomes; then
 gut_liver_teeth, skin_looks, sleep. Report the before and after count per module rather than a claim of done.
 
-## RM33 — A pulled module records where it was pulled from, so a frozen seed can be told from our own words
-**State:** unattended
-**Owner:** lead
-
-The module seat's audit of 2026-12-23 (654130660), asked for under D29. Of the four frozen panel tables we hold,
-one differed from its pull by a flag we wrote (CYP2C9, now corrected), one differs by 3,705 lines of reader-facing
-conclusion text we wrote, and three could not be compared at all, because drug_response's seed was frozen from a
-spec that had already been edited and nothing in the module names the pull it came from.
-
-So the audit can only be run by hand, by a seat that remembers which commit did the pull. That is the same shape
-as the fault it is meant to catch: the provenance exists in git and nowhere a check can read.
-
-`curate pull` writes the source into the module: the registry, the namespace, the version, and the commit the pull
-landed in. `curate seed` records which spec tables it froze and from what. A module pulled before this change has
-no such record and says so, which is honest and is not repaired by guessing.
-
-What it then makes possible, and what the module seat builds on top of it: a comparison of every frozen seed table
-against its pull, naming every differing cell rather than counting them, with a column for what is known about
-each difference. A cell we rewrote for a reader on purpose and a cell we filled from a guess both differ from the
-pull, and only one of them is a fault; unknown is said as unknown rather than folded into either.
-
 ## RM12 — Coronary curation resumes from the scout queue
 **State:** unattended
 **Owner:** curator

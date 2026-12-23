@@ -1,5 +1,16 @@
 ## 2026-12-23
 
+- `curate pull` records where a module came from, and RM33 is closed. `modules/<m>/seed/PULL.json` carries the
+  registry, the namespace, the module's name in that registry, the version and when it was pulled, written beside
+  the seed the pull froze. The commit is left **empty on purpose**: a pull cannot know the commit it will land
+  in, and a provenance invented from a git search is worse than a stated absence because it reads as checked.
+  `curate check seed` resolves it instead from the commit that added the file, which is that pull's commit and a
+  fact git holds; before the pull is committed there is no such commit and the check says so. The module seat
+  wrote the check and `docs/SEED_PROVENANCE.md`; this is the write side it was reading for, and the resolution
+  rule that lets the two meet without anyone copying a hash by hand.
+
+## 2026-12-23
+
 - `curate export` writes `modules/<name>/heritability.csv`, and RM31 is closed. Anton, reading a report line that
   gave a trait's figures as a sentence: "we can just visualize with bar charts and even show uncertanty behind
   them". The figures were already in `vocab.yaml` as a range and a kind; what left this repository was the

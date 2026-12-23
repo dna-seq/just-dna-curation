@@ -212,3 +212,20 @@ def test_the_listing_carries_whole_values_and_says_unknown_where_nothing_declare
     assert [r["whose"] for r in rows] == ["unknown"]
     assert rows[0]["seed"] == long_text  # the terminal line shortens it; the listing never does
     assert rows[0]["pull"] == "Poor Function"
+
+
+def test_a_pull_record_left_without_a_commit_is_read_from_the_commit_that_added_it(tree: Path) -> None:
+    """RM33: `curate pull` cannot know the commit it will land in, so it writes none rather than guessing one.
+    The commit that added the record is that commit, and git holds it, so nobody has to remember it."""
+    record = tree / "modules" / MODULE / "seed" / PULL_RECORD
+    record.write_text('{"registry": "r", "namespace": "ns", "name": "m", "version": "0.1.0", "commit": ""}')
+    _git(tree, "add", "-A")
+    _git(tree, "commit", "-qm", "the seed, frozen")
+    added = subprocess.run(["git", "-C", str(tree), "log", "--diff-filter=A", "-1", "--format=%H", "--",
+                            f"modules/{MODULE}/seed/{PULL_RECORD}"],
+                           check=True, capture_output=True, text=True).stdout.strip()
+    findings, cells = check_seed(tree, [MODULE])
+    assert cells == []
+    assert Kind.NO_PULL.value not in kinds(findings)
+    assert any(added[:8] in f.where or added[:8] in (f.detail or "") for f in findings), \
+        "the resolved commit is shown, so a reader can see which pull was compared against"

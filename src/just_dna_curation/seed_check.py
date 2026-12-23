@@ -84,11 +84,27 @@ def read_pull(seed_dir: Path) -> tuple[Pull | None, str]:
         return None, f"{PULL_RECORD} does not parse: {e}"
     if not isinstance(raw, dict):
         return None, f"{PULL_RECORD} is not an object"
-    missing = [k for k in ("registry", "namespace", "name", "version", "commit") if not str(raw.get(k, "")).strip()]
+    missing = [k for k in ("registry", "namespace", "name", "version") if not str(raw.get(k, "")).strip()]
     if missing:
         return None, f"{PULL_RECORD} has no {', '.join(missing)}"
+    commit = str(raw.get("commit", "")).strip()
+    if not commit:
+        # `curate pull` cannot know the commit it will land in and does not guess one. The commit that added this
+        # file is that commit, and git holds it, so it is read rather than remembered. Before the pull is
+        # committed there is no such commit, and that is said rather than filled in (RM33).
+        commit = added_in(seed_dir, PULL_RECORD) or ""
+        if not commit:
+            return None, (f"{PULL_RECORD} names no commit and is not committed yet, so the pull it records cannot "
+                          f"be read back")
     return Pull(registry=str(raw["registry"]), namespace=str(raw["namespace"]), name=str(raw["name"]),
-                version=str(raw["version"]), commit=str(raw["commit"]), note=str(raw.get("note", ""))), ""
+                version=str(raw["version"]), commit=commit, note=str(raw.get("note", ""))), ""
+
+
+def added_in(seed_dir: Path, name: str) -> str | None:
+    """The commit that added `seed_dir/name`, or None where git cannot say (uncommitted, or not a repository)."""
+    done = subprocess.run(["git", "-C", str(seed_dir), "log", "--diff-filter=A", "-1", "--format=%H", "--", name],
+                          capture_output=True, text=True, check=False)
+    return done.stdout.strip() or None if done.returncode == 0 else None
 
 
 def git_show(root: Path, commit: str, path: str) -> str | None:
