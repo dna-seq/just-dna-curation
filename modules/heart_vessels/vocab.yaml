@@ -64,4 +64,15 @@ flags:
 heritability:
   - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
   - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
-  - {trait: "pulse pressure", kind: "twin", value: "0.50-0.64", cites: ["pmid-12719445#q2"], groups: [blood_pressure_pulse], note: "the study gives the gap between the two numbers no figure of its own: it reports 0.50 for cardiac index and 0.64 for heart rate and places the gap between them (Snieder 2003), in 308 European-American and 226 African-American twin pairs about 15 years old. A twin estimate of everything inherited, not the share these spots explain, and measured in young people"}
+
+# Snieder 2003 measures no inherited share for the gap between the two blood-pressure numbers. The figures it does
+# give, 0.50 and 0.64, belong to cardiac index and to heart rate, and the paper places the gap between them. A range
+# a reader meets under the heading "pulse pressure" would be a range nobody measured for it, so the module says the
+# figure is missing and says what exists instead.
+heritability_unknown:
+  blood_pressure_pulse: >-
+    no study quoted here measures it. The nearest work, Snieder 2003, followed 308 European-American and 226
+    African-American twin pairs of about fifteen years old and reports 50 % for cardiac index and 64 % for heart
+    rate, placing the gap between the two blood-pressure numbers somewhere between them without measuring it. Those
+    two figures belong to other measurements and to young people, so they are given here as the nearest thing known
+    and never as the inherited share of this one
