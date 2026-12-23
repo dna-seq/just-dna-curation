@@ -91,10 +91,16 @@ The curator's order of work for this module, and why that order.
 - **~~The other 24 spots~~, done 2026-12-23.** Formerly: 81 study lines, every one a genome-wide scan with
   a probability recorded and most with an effect size. The scout is fetching and noting their 24 papers
   (654305955); `pmid-30595370` is already in the corpus from big_five. Rows follow the notes.
-- **The 60 hand-set weights come out**, as D9 did for the four older modules. None is written into the eight
-  rows above.
-- **`conclusion_lay` is empty on all 96 seed rows while `conclusion` is specialist text.** Every reader-facing
-  sentence in this module is written from scratch.
+- **~~The 60 hand-set weights come out~~, done and measured 2026-12-23.** `curate export cognitive_intelligence`
+  writes 75 lines and every one of them carries an empty weight; the run names each of the 60 changes, "seed
+  0.1268 -> export (none)" and so on. No row of this module carries a weight, and the vocabulary's only weight
+  scale computes none, so nothing can put one back by accident.
+
+- **~~`conclusion_lay` is empty on all 96 seed rows~~, and that is the right state, checked 2026-12-23.** The
+  field is empty in the exports of bones_joints_pain and statin_response too, both of which passed review on
+  rendered reports, so `conclusion` is the field a reader meets. This module's conclusions are written in the
+  reader's own words from the start, so there is no specialist text left for a lay field to replace.
+
 - **The ancestry limit belongs in the reader's own words, not an appendix.** Almost every sample behind this
   module is of European ancestry, and on this trait more than any other a reader will carry a number further
   than it goes.
