@@ -5,48 +5,104 @@ trait: statin_muscle
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  LILRB5 Asp247 homozygotes: higher odds of statin intolerance in GoDARTS, replicated (pmid-29020356#q2): tier E (no guideline).
-  No weight.
+  LILRB5 Asp247: people with two copies of T had higher odds of statin intolerance in GoDARTS, repeated in two
+  further samples (pmid-29020356#q2, pmid-29020356#q4): tier E, no guideline. No weight. **Two corrections on
+  2026-12-23, both from the model-reviewer's reading.** The row carried 1.81 as odds of muscle symptoms; that
+  figure belongs to a different outcome, raised muscle enzyme together with stopping the statin
+  (pmid-29020356#q3), and the headline now carries the trial estimate for muscle pain itself, 1.35, with the
+  other figures in the study details under their own outcomes. And the row said people with one copy showed no
+  raised risk; they did not. **Every test in this paper pools one copy with none** and compares two copies
+  against that pool (pmid-29020356#q5), so no separate estimate for one copy exists, and the row now says that
+  rather than reading membership of a comparison group as a finding.
 tier:
   value: E
   cites:
   - pmid-29020356#q2
+  - pmid-29020356#q4
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Muscle symptoms: 1.81x odds, 2 copies'
+  phenotype: 'Muscle pain: 1.35x odds, 2 copies'
   conclusion: >-
-    You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. Two copies is the
-    common result in most populations. In a Scottish study, confirmed in a second group, people with two copies were more
-    likely to stop a statin for side effects or to show raised muscle enzymes in the blood. This is a research finding: no
-    guideline uses it, and the difference is small next to the dose and the statin chosen.
+    You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. Two
+    copies is the common result in most populations. In a trial of rosuvastatin in 8,749 people, those with two
+    copies had about 1.35 times the odds of developing muscle pain, judged by doctors who did not know who was
+    taking the drug. The same two copies also went with higher odds of two other outcomes, which the study
+    details on this row set out with their exact definitions. This is a research finding: no guideline uses it,
+    and the difference is small next to the dose and the statin chosen.
 - genotype: C/T
   state: neutral
-  phenotype: 'Muscle symptoms: no known effect'
+  phenotype: 'Muscle pain: not separately estimated'
   conclusion: >-
-    You carry one copy of the T version at rs12975366, in LILRB5. The muscle-symptom finding at this spot was for two
-    copies of T; people with one copy were part of the group it was measured against, and they showed no raised risk. So
-    your result here carries no known effect on muscle symptoms from a statin.
+    You carry one copy of the T version at rs12975366, in LILRB5. **The study cannot tell you about one copy.**
+    It treated the effect as needing two copies, so every comparison it ran put people with one copy and people
+    with none into a single group and measured people with two copies against that group. Nobody estimated one
+    copy on its own, so your result here is neither a raised risk nor a cleared one: it was not measured.
 - genotype: C/C
   state: neutral
-  phenotype: 'Muscle symptoms: no known effect'
+  phenotype: 'Muscle pain: not separately estimated'
   conclusion: >-
-    You carry no copy of the T version at rs12975366, in LILRB5. The muscle-symptom finding at this spot was for two copies
-    of T, which you do not have, and people without it showed no raised risk. So your result here carries no known effect
-    on muscle symptoms from a statin.
+    You carry no copy of the T version at rs12975366, in LILRB5. The raised odds of muscle pain were found in
+    people with two copies of T, which you do not have. **The study did not estimate your result on its own**:
+    it put people with one copy and people with none into a single comparison group, so what can be said is
+    that the finding was not about you, not that a difference was measured and found to be absent.
 studies:
 - note: pmid-29020356
-  quote: q2
+  quote: q4
   role: anchor
   trait: statin_muscle
-  population: GoDARTS cohort, replicated in PREDICTION-ADR and JUPITER
+  population: >-
+    8,749 people of European ancestry in the JUPITER trial of rosuvastatin, of whom 837 developed muscle pain
+  ancestry:
+  - EUR
+  study_design: rct
+  statistical_test: >-
+    the trial's replication analysis of muscle pain, judged by doctors blinded to who was taking the drug; as
+    everywhere in this paper, two copies of T are compared against one copy and none pooled together
+  stat_significance: significant
+  curator: claude-opus-5
+  effect_allele: T
+  effect_size: 1.35
+  effect_measure: OR
+  effect_unit: >-
+    odds of developing muscle pain for people with two copies of T against everyone else, 95 per cent confidence
+    interval 1.10 to 1.68
+- note: pmid-29020356
+  quote: q6
+  role: other
+  trait: statin_muscle
+  population: the GoDARTS cohort in Scotland
   ancestry:
   - EUR
   study_design: cohort
-  statistical_test: logistic regression of intolerance by genotype
-  stat_significance: unknown
-  curator: claude-opus-5-5
+  statistical_test: >-
+    Table 2, adjusted for the first statin, its dose, age, sex and other medicines taken at the same time; the
+    outcome is the study's general statin intolerance, which counts raised muscle enzyme in the blood together
+    with stopping the statin, and is not muscle pain
+  stat_significance: significant
+  curator: claude-opus-5
   effect_allele: T
-  effect_size: 1.81
+  effect_size: 1.96
   effect_measure: OR
-  effect_unit: odds ratio of statin intolerance for Asp247 homozygotes
+  effect_unit: >-
+    odds of raised muscle enzyme together with stopping the statin, for two copies of T against everyone else,
+    95 per cent confidence interval 1.25 to 3.07; the paper's abstract gives 1.81 for the same outcome in an
+    unadjusted form, which is the figure this row used to print as muscle symptoms
+- note: pmid-29020356
+  quote: q3
+  role: other
+  trait: statin_muscle
+  population: the GoDARTS cohort in Scotland
+  ancestry:
+  - EUR
+  study_design: cohort
+  statistical_test: >-
+    the second outcome, being unable to tolerate the lowest approved dose before switching to two or more other
+    statins, which does not rest on an enzyme reading at all
+  stat_significance: significant
+  curator: claude-opus-5
+  effect_allele: T
+  effect_size: 1.36
+  effect_measure: OR
+  effect_unit: >-
+    odds of being unable to tolerate the lowest approved dose, 95 per cent confidence interval 1.07 to 1.73
