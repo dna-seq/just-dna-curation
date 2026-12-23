@@ -4,6 +4,46 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM37 — Other species, from what the evidence actually supports rather than from the species list
+**State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
+do not need it are unattended
+**Owner:** lead
+
+Anton, 2026-12-23: "I remember I had a plan to add other species: cow, mice, cat, dog, horse whenever we have
+enough annotations. The work must be done ... to prepare both UI, backend and curation for them. Also, the curator
+has to download all avaliable variant annotations datasets and decide which species to start from ... if we do
+analysis on say dogs it should not run human mdules on them and vice versa we also need filters in the module
+catalog ui ... If for example for species we donot have prs- better no t to display a tab. Also, prioritize the
+species on which we have the most high quality variants data." And, on the genomes themselves: "in tersm fo
+species genomes and annotations becasue of kron-genome work we have pretty much all of them downloaded."
+
+**What five surveys found, 2026-12-23.** Counts are of curatable trait-to-variant records, not of variants in a
+reference: dog about 300 to 380 traits, cattle 303, cat 219, horse 120. Mouse has far more than any of them and is
+the wrong shape for us: its records are about inbred strains, so they describe a line rather than an individual
+animal, and a report on one animal's genome is not what they answer. **Three facts hold for every one of the four.**
+There is no GWAS catalogue, so nothing plays the part the human catalogue plays in our tiers. There are no
+published polygenic scores, so a species tab offering one would be empty, which is Anton's own point about not
+showing a tab we cannot fill. And there is no gnomAD equivalent, so no allele frequency to put a finding in context.
+
+**OMIA is the backbone for all four, and it names no licence at all.** Not a restrictive one; none. So we do not
+know whether we may carry its records, and that is a question for a person rather than a judgement for us. It is on
+Anton's desk and it blocks the curation half of this item for all four species.
+
+**What is not blocked, and is ours.** The format carries no species or taxon field anywhere, and the compiler is
+bound to GRCh38 by its own documentation, which says it resolves and reasons about coordinates as GRCh38 only. So a
+dog module could not say it was a dog module even if every row were ready, and nothing would stop a human module
+running against a dog genome. That is the backend and UI half Anton asked for, and it is upstream work, filed as
+https://github.com/dna-seq/just-module-creator/issues/17 and https://github.com/dna-seq/just-dna-compiler/issues/59.
+Our side is to say what a module of another species needs from the format, in our own terms, and to keep those two
+issues answered.
+
+**Order, when the licence clears:** dog first, then cattle, then cat, then horse. Mouse is not in that line and
+needs its own decision about what a strain record means for a reader, which nobody has made.
+
+**What this must not become.** A module that reads like a human one with the species swapped. Our evidence tiers
+rest on a catalogue, a frequency reference and a replication practice that none of these species has, so the tiers
+have to be rewritten for the evidence that exists before a single row is curated, not after.
+
 ## RM36 — The gene a variant acts on, instead of the gene it sits next to
 **State:** unattended
 **Owner:** curator
