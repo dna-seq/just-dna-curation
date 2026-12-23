@@ -9,9 +9,12 @@ verdict_reason: >-
   cuts BCRP by 30 to 40% and raises rosuvastatin levels (pmid-35152405#q3): tier G. Rosuvastatin AUC (pmid-35942816#q1). The
   seed's "equivalent of roughly double the dose" is removed (no treatment instructions, model-reviewer 651931877). No weight.
   Rewritten 2026-12-23 after Anton read the row and asked what "the change leaves less of the pump" meant and whether the
-  finding meant higher or lower (654295661, 654295371): the headline now says the direction, the protein is named as a
-  protein rather than as a pump, and the measured figure is given with the fact that it was measured in people with two
-  copies (pmid-35152405#q36), since neither source publishes one for a single copy.
+  finding meant higher or lower (654295661, 654295371): the headline now says the direction and the protein is named as a
+  protein rather than as a pump. Corrected the same hour after the model-reviewer found that Lehtisalo's Table 4 does give
+  the one-copy figure, which this row had called unpublished (654303066): one copy is 1.15 times the total exposure with a
+  90 % interval of 0.95 to 1.38 and a probability of 0.22 (pmid-35942816#q4), so the row says the level may be higher and
+  does not say it is. The two-copy figure stays the guideline's own (pmid-35152405#q36), because Lehtisalo's two-copy group
+  is five people.
 tier:
   value: G
   cites:
@@ -31,15 +34,17 @@ genotypes:
     this result; a prescriber can weigh it with everything else they know about you.
 - genotype: G/T
   state: neutral
-  phenotype: 'Rosuvastatin in blood: higher than usual'
+  phenotype: 'Rosuvastatin in blood: may be higher'
   conclusion: >-
     You carry one copy of the T version at rs2231142. This change swaps one building block of the ABCG2 protein, which sits
     in the wall of the gut and the liver and pushes rosuvastatin back out of the body. The changed protein is made in
-    smaller amounts and clears the drug less well, so more rosuvastatin stays in the blood. How much more is not published
-    for one copy. What has been measured is two copies against none, where the amount of the drug the blood sees was 144 %
-    higher; one copy sits between the two. This is about rosuvastatin alone: the clinical guideline for genes and statins
-    (CPIC 2022) uses this change for rosuvastatin and for no other statin. Nothing here is advice about a medicine. Do not
-    start, stop or change a statin on this result; a prescriber can weigh it with everything else they know about you.
+    smaller amounts and clears the drug less well. With one copy, the drug may build up a little more than usual, and the
+    study that measured it could not rule out no difference at all: people with one copy had about 15 % more of the drug in
+    the blood, and the study's own range ran from 5 % less to 38 % more. So this result is a reason to be aware rather than
+    a finding that anything is different for you. This is about rosuvastatin alone: the clinical guideline for genes and
+    statins (CPIC 2022) uses this change for rosuvastatin and for no other statin. Nothing here is advice about a medicine.
+    Do not start, stop or change a statin on this result; a prescriber can weigh it with everything else they know about
+    you.
 - genotype: G/G
   state: neutral
   phenotype: 'Rosuvastatin in blood: as usual'
@@ -75,17 +80,22 @@ studies:
   stat_significance: unknown
   curator: claude-opus-5
 - note: pmid-35942816
-  quote: q1
+  quote: q4
   role: other
   trait: statin_exposure
-  population: 159 prospective participants plus 88 from earlier studies
+  population: >-
+    247 healthy volunteers, 206 of them with no copy of the change, 36 with one copy and 5 with two
   ancestry:
   - EUR
   - EAS
   study_design: pharmacokinetic
-  statistical_test: rosuvastatin AUC by genotype
-  stat_significance: unknown
-  curator: claude-opus-5-5
+  statistical_test: >-
+    Table 4, total rosuvastatin exposure by genotype against people with no copy: one copy 1.15 times, 90 % interval
+    0.95 to 1.38, probability 0.22; two copies 2.16 times, 90 % interval 1.53 to 3.03, probability 2.6e-4
+  p_value: '0.22'
+  p_value_num: 0.22
+  stat_significance: not_significant
+  curator: claude-opus-5
 - note: pmid-22331829
   quote: q1
   role: other
