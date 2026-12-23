@@ -38,7 +38,9 @@ The curator's order of work for this module, and why that order.
   **Settled 2026-12-23, and the export is unblocked on three conditions.** The module seat reached the same
   reading on its own and asked for the call, which is the curator's because this module is the curator's
   (654276831, answered in 654277879). The two names are dropped from what the export writes. `curate export
-  statin_response` refuses on those two alone, and names 234 lines each; `seed/haplotypes.csv` holds `*48` and
+  statin_response` refuses on those two alone, and names 234 lines each, which is a count of names and not of
+  lines: 450 seed lines carry them, 18 of those naming one twice or both (the module seat, 654280551).
+  `seed/haplotypes.csv` holds `*48` and
   `*49` rows for CYP2C9 and none for SLCO1B1, checked here rather than taken on report. The conditions are what
   make this a drop and not a quiet shrinking of the panel. First, `seed/diplotypes.csv` is not edited: the drop
   happens where the export writes, since D29 allows a frozen value to be corrected back to the pull and never

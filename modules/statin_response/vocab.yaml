@@ -90,6 +90,59 @@ phenotypes:
       anything is wrong: it means this particular question has no answer from your data.
     cites: ["pmid-35152405#q16"]
 
+  # SLCO1B1's five, read from Table 1 and from the prose that repeats it (the 2026-12-23 reading of
+  # pmid-35152405). SLCO1B1 is a transporter rather than an enzyme: it carries statins out of the blood
+  # and into the liver, so weaker transport leaves more of the drug in the blood. The reader's words say
+  # that and stop there; the exposure, the muscle symptoms and every dose belong to the drug rows.
+  #
+  # The two labels that sound like good news carry the test's own limit, because a reader whose missing
+  # copy cannot be seen would otherwise read an ordinary result as the whole answer: two versions of this
+  # gene are deletions, declared in panel_additions/UNDEFINABLE.csv.
+  Increased Function:
+    says: "moves statins from the blood into the liver faster than usual"
+    headline: "SLCO1B1 works faster than usual"
+    conclusion: >-
+      Both of your SLCO1B1 copies are versions that move statins out of the blood and into the liver faster than
+      usual. This result is about the gene rather than about any medicine you take. It uses the versions of SLCO1B1
+      the test can identify, and a copy that is missing altogether cannot be seen at all.
+    cites: ["pmid-35152405#q17", "pmid-35152405#q19"]
+  Normal Function:
+    says: "moves statins from the blood into the liver at the usual rate"
+    headline: "SLCO1B1 works at the usual rate"
+    conclusion: >-
+      Your two SLCO1B1 copies together are expected to move statins out of the blood and into the liver at the usual
+      rate. SLCO1B1 is the transporter that does that work, and this result is about the gene rather than about any
+      medicine you take. It uses the versions of SLCO1B1 the test can identify, and a copy that is missing
+      altogether cannot be seen at all.
+    cites: ["pmid-35152405#q17", "pmid-35152405#q20"]
+  Decreased Function:
+    says: "moves statins from the blood into the liver more slowly than usual"
+    headline: "SLCO1B1 works more slowly than usual"
+    conclusion: >-
+      One of your two SLCO1B1 copies is a version that does not work, and the other works normally or faster than
+      usual, so together they are expected to move statins out of the blood more slowly than usual. More of the drug
+      then stays in the blood. This result is about the gene; what it means for any particular statin depends on
+      that statin, and on what your prescriber knows about you.
+    cites: ["pmid-35152405#q17", "pmid-35152405#q21"]
+  Possible Decreased Function:
+    says: "may move statins from the blood into the liver more slowly than usual"
+    headline: "SLCO1B1 may work more slowly"
+    conclusion: >-
+      One of your two SLCO1B1 copies is a version that does not work. The other is a version whose effect nobody has
+      settled, so we cannot say whether it makes up for the first. Transport into the liver may be slower than
+      usual, and we cannot tell you that it is. This result is about the gene, and the uncertainty in it is real
+      rather than a way of being careful.
+    cites: ["pmid-35152405#q17", "pmid-35152405#q22"]
+  Poor Function:
+    says: "moves statins from the blood into the liver much more slowly than usual"
+    headline: "SLCO1B1 works much more slowly"
+    conclusion: >-
+      Neither of your two SLCO1B1 copies is a working version, so statins are expected to move out of the blood and
+      into the liver much more slowly than usual, and considerably more of the drug stays in the blood. This result
+      is about the gene; what it means for any particular statin depends on that statin, and on what your prescriber
+      knows about you.
+    cites: ["pmid-35152405#q17", "pmid-35152405#q23"]
+
 # Fluvastatin's recommendation does not split by why the drug is being considered, so there is one
 # context, as the module's SLCO1B1 lines already use.
 clinical_contexts:
