@@ -1,5 +1,15 @@
 # Module release readiness
 
+## 23 December · Expanded conclusions and trial comparisons
+
+Bones and joints 0.1.0 remains held on the same 4f94ba3c4f0c artifact. Both attachments in 654414434 match local HTML from Lite 8af242a. Chromium opened the detail and table controls at phone width. Tables fit at all five widths. External links were intercepted and remain unverified. Weak grip and pain in several places retain misleading heritability text where the missing value has a qualification. Asked Lite to retain the qualification while changing the prefix (654417482).
+
+The module reviewer found two faults I missed. Confirmed and withdrew my earlier advice to leave the data unchanged in 654417714. Each file has 31 unmatched rows with personal copy wording in the expanded text despite the missing effect badge. Check the expanded conclusion, direction, summary and headline together on every unmatched row. Frailty mixes the transformed estimate and the UK count. Check units across headline, effect, total and conclusion against Atkins Table 2, keeping the populations distinct.
+
+Statins remains held. The curator fixed both earlier LILRB5 findings in a61b8177. The full [JUPITER analysis, Tables 4 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC5837247/) distinguishes a genotype comparison from a drug versus placebo comparison. The abstract interval differs from the adjusted table. Asked curator and module to correct or defer this row in 654417415. Confirmations requested by 19:00 UTC. Repeat both reviews on replacement files.
+
+The scout accepted the pilot checks in 654414237. Use the lowercase opensnp topic.
+
 ## 23 December · Statin evidence and openSNP plan
 
 Statin response 0.3.0 remains held. Both local manifests from Lite c8666fd match the publication record at 61245d12 (sha256:3b7c59e80b8d4e77d2de41032042558234d8dcdab92712ac59dc50c608e3fdb9). Chromium verified the revised Overview and heritability text, tabs and expanded tables at phone and desktop widths. External destinations remain unverified. D34 is on origin/main. The CYP2C9 decision remains open with lead and module.
