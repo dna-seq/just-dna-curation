@@ -731,3 +731,12 @@ statin_response's 118 SLCO1B1 lines, so a caller could not tell the ordinary res
 comes from the panel's own `*1` line and the genome checks it, never the other way round — the lead's first
 instruction said the opposite and withdrew it. Two faults fell out: `curate check alleles` crashed on a cached
 record another tool keeps whole, and a fills file could not carry a column that one gene already states.
+
+**The heritability sweep of 2026-12-23: every README that has one agrees with its vocabulary.** I ran
+`check_heritability_table` alone over all twenty modules, which skips the slow row pass, and no module raised a
+rule failure or an unverified. Three states came back rather than two. Fourteen modules have a vocabulary and a
+README, and every section of theirs carries the figures the vocabulary gives. Five carry no `vocab.yaml` at all
+(brain_ageing, cancer_risk, immune_inflammation, metabolism_kidneys, mood_mind_habits), so there is nothing yet
+to read a table against. heart_vessels has a vocabulary and no `spec/README.md`, because its export is still
+being written: that one is **unchecked, not passed**, and it is the one to run again once the README lands. The
+sweep script is small enough to rewrite from `check.py`, so it was not kept.
