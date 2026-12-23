@@ -84,9 +84,16 @@ Measured across all 6,839 curated rows: 4,950 can carry a bar, 1,889 cannot. By 
 
 Three causes, and only the first is work we have not done:
 
-- **736 rows state `effect_model: unknown`** while holding a size. Thrombophilia 140, gut_liver_teeth 306,
-  skin_looks 129, sleep 121. Where the paper does give an effect per copy, the row should say so and the bar
-  appears. Where it does not, the row keeps saying so: **a bar whose length we invented is worse than text.**
+- **819 rows hold a size and state no per-copy model in `effect_unit`.** gut_liver_teeth 306, thrombophilia 214,
+  skin_looks 129, sleep 121, lipidmetabolism 32. Where the paper does give an effect per copy, the row should say
+  so and the bar appears. Where it does not, the row keeps saying so: **a bar whose length we invented is worse
+  than text.** Thrombophilia is the extreme: 214 of its 223 rows are in this group, which is why it draws almost
+  no bars.
+
+  **The trigger is `effect_unit`, not `effect_model`.** just-dna-lite draws a bar where the unit states a per-copy
+  model, which is the same field our own `_states_per_copy` reads; the first measurement of this item used the
+  model and reached the same total by luck, 4,950 of 6,839, with a different split. Measure the field the renderer
+  reads, not the one that sounds right.
 - **1,070 rows carry no effect block at all**, mostly legacy rows taken from a seed list rather than read by
   hand. That is re-curation, not a bar.
 - **The medicine modules are at 0 % and should be**: statin_response, drug_response and lactose_tolerance read a
