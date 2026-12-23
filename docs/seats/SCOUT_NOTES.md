@@ -20,8 +20,9 @@ Working state of the scout seat.
   answers 297 bytes), Rao 2022 (35764056; Karger, Cloudflare). Scratch tools for this: `tools/getsupp.sh`
   (download and convert), `tools/mknote.py` + `matchlib.py` (match a seed record to its table line by rsid and
   p, write or append a note), `tools/hbdl.py` (headless download), in the session scratchpad.
-- eQTLGen (Anton, 654311969): answered 654312558; default, check whether Open Targets' colocalisation snapshot
-  already carries eQTLGen, and if not, file it with just-module-creator.
+- eQTLGen (Anton, 654311969): answered 654312558. Open Targets carries no eQTLGen study (name search, and the
+  molecular-QTL credible sets of rs13107325 and rs429358: ROSMAP, GTEx v10, UKB-PPP, Sun 2018 only); passed to
+  just-module-creator's lead as a source to consider (654323999). Done.
 
 ## Credits
 
