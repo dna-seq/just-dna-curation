@@ -56,8 +56,8 @@ exact measure: it never means that no DNA spots were found.
 
 - The memory section with one spot in KIBRA is now named by what it tells a reader rather than by how its
   evidence was gathered.
-- Three study notes and two effect units are written in plain words, and two conclusions no longer open with
-  a method or use a word grade.
+- Three study notes and one effect unit are written in plain words, and two of the three KIBRA (WWC1)
+  conclusions say "scored higher" where they said "did a little better".
 
 ## What changed in 3.0.0
 
