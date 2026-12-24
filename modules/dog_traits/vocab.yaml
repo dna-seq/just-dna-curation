@@ -42,6 +42,17 @@ groups:
     method: expert-curated
     category: "Urate stones in the bladder, from a leak the kidney cannot stop"
     source: "Bannasch 2008 (PMID 18989453), with the position and the counted dogs from Donner 2023 (PMID 36848397)"
+  early_blindness_lead:
+    method: expert-curated
+    category: "Blindness that begins in the first months of life, from the light-sensing cells failing"
+    source: >-
+      the paper that mapped each change in its own breed, with the position and the counted dogs from Donner 2023
+      (PMID 36848397)
+  drug_sensitivity_lead:
+    method: expert-curated
+    category: "Medicines reaching the brain, because the pump that keeps them out is not built"
+    source: >-
+      Mealey 2001 (PMID 11692082), with the position and the counted dogs from Donner 2023 (PMID 36848397)
 
 directions: [higher, lower, unknown]
 
@@ -52,7 +63,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [urate_stones]
+    groups: [urate_stones, early_blindness_lead, drug_sensitivity_lead]
 
 significance:
   significant: 5.0e-8
@@ -69,3 +80,9 @@ heritability_unknown:
   urate_stones: >-
     Not applicable. This is a single change that a dog either carries twice or does not, so there is no share of
     the differences between dogs to divide up, and no study of dogs has measured one
+  early_blindness_lead: >-
+    Not applicable. Each of these is a single change that a dog either carries twice or does not, so there is no
+    share of the differences between dogs to divide up
+  drug_sensitivity_lead: >-
+    Not applicable. This is a single change that a dog either carries twice or does not, so there is no share of
+    the differences between dogs to divide up
