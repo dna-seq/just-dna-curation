@@ -422,3 +422,35 @@ separately, not by my own arithmetic agreeing with itself.
   where the intelligence report was. The rows had been finished that day; the spec still held what was pulled
   from production in December, because nothing had been exported. The rows are the work, the spec is what a
   build reads, and the two had been a month apart without anything saying so.
+- **A file outside `spec/` never leaves this repository, and I inferred the opposite.** The report builder asked
+  whether a published module would carry `heritability.csv`. I reasoned that `spec/README.md` is served, so
+  moving the file into `spec/` would serve it too, and told the builder and the lead so with the one line of
+  `cli.py` to change. The module seat rehearsed it on the polygon instead: validate and compile pass with the
+  file present, the content signature is identical, and the registry serves a 404 for it at every path. The
+  upload keeps only the files the format names. The repository's own rule covers this exactly — what produced an
+  artifact is read, never inferred — and a rehearsal costs minutes where my inference cost two seats a wrong
+  plan. Figures a report needs must become a table the format knows, which is upstream.
+- **A sentence shared by several rows is a claim about each of them.** Five sleep rows carried one sentence
+  saying the study gives "not a size you would notice". Four of them move reaction steadiness by about a
+  hundredth of a standard step and the fifth by a fifth of one, twenty times more, and the shared sentence waved
+  that away for every reader who opened it. When a generator writes the same clause into a set of rows, read the
+  clause against the largest and the smallest number in the set before it ships.
+- **Six words is the real constraint on a headline, and the unit usually wins.** A reviewer asked for "0.32
+  lower on the study's own memory scale" in a headline that already used five of the six words Anton allows.
+  Where the count and the unit cannot both fit, the unit stays and the count moves to the first sentence of the
+  conclusion, because "0.32 lower" with no scale is the fault that was being reported. Where the trait name is
+  two words, it has to shrink first: "Beat synchronization" became "Keeping time", which is what the section
+  calls it anyway.
+- **A paper that classes its own findings by how well they repeated hands us the tier.** GIGASTROKE tested its
+  sixty leads in a separate set of 89,084 people and prints high, intermediate or low confidence for each.
+  Reading the tier off that class is better than judging it again here: it is the authors' judgement, it is
+  citable, and it made this the first section of brain_ageing able to carry a tier A at all. Check that the
+  replication sample really is separate before trusting the class, which is the one thing the class does not say.
+- **An insertion or deletion is not a letter, and a headline that treats it as one tells a reader nothing.**
+  Two dementia spots are a gap rather than a swap: "C" there is the name of two missing letters. Their headlines
+  count shortened copies, and the conclusion says what is missing before it gives the figure. A row like this is
+  also the one place where the genotype spelling in the file (C/CAG) and the words a reader needs diverge
+  completely.
+- **An ontology term can be obsolete while everything still points at it.** EFO's term for stroke is obsolete
+  and replaced by MONDO's "stroke disorder". `search_trait_terms` says so in its `obsolete` list, which is worth
+  reading before the `current` list rather than after.
