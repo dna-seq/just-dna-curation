@@ -98,11 +98,13 @@ def rules(path: Path) -> list[str]:
 
 
 def test_the_reader_s_cell_is_written_out_beside_the_figure(vocab_path: Path) -> None:
-    with_short(vocab_path, "Dupuytren", "twins, everything inherited")
+    # the cell this test writes is found by its text, never by being the only one in the module: every figure
+    # carries a cell since f2607f68, and counting them was an assumption about the data rather than about the code
+    cell = "twins, everything inherited"
+    with_short(vocab_path, "Dupuytren", cell)
     assert rules(vocab_path) == []
-    written = [r for r in table(vocab_path) if r["short"]]
+    written = [r for r in table(vocab_path) if r["short"] == cell]
     assert len(written) == 1
-    assert written[0]["short"] == "twins, everything inherited"
     assert written[0]["note"] != written[0]["short"], "the curator's record is not the reader's cell"
 
 
