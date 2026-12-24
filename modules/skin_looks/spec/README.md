@@ -229,8 +229,8 @@ terms apply to that text.
 
 | Table | What it holds |
 |---|---|
-| `variants.csv` | 194 variants x 3 genotypes (582 lines) |
+| `variants.csv` | 426 variants, 1278 lines |
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Built with just-dna-compiler and just-dna-enricher 0.11, strict.
+Version 0.4.6 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
