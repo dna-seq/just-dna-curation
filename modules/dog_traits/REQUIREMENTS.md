@@ -60,6 +60,19 @@ owners ask about most. They are left out because the tool cannot name their chro
 is weaker, and they are the first rows added when the wider contig set lands. The module's own text says this
 where a reader meets it, so that a missing section is not read as an absence of evidence.
 
+## Before this module is published
+
+**It is run on a real dog's file and the report is shown** (Anton, 2026-12-24: "when you will be making
+species-specific modules you have to actually annotate real files with them and attach html of the report"). Not
+a sample we made, not a check that the tables parse: an actual genome file of this species, annotated with this
+module, with the rendered report attached in the module's topic for people to read. A module nobody has run
+against a real animal is a set of tables with a hopeful title.
+
+One such file is already on this machine, a German Shorthaired Pointer called against CanFam3.1, which is the
+build these rows are written on, so nothing waits on finding data. The run and the report belong to the module
+seat and just-dna-lite; what this document asks is that neither a publish nor a release note goes out before the
+report exists.
+
 ## Seed list
 
 **There is no seed.** No dog module has been published by anyone, there is no spec to pull and no panel to
