@@ -13,35 +13,39 @@ its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `
 Each entry says what the trait is, which study the rows come from, and the main limit. The report lists one section per
 trait.
 
-- **Skin colour (European):** how light or dark a person's skin is. From the Rotterdam Study, 5,857 Dutch adults. Sun
+- **Skin colour (European):** This section is about how light or dark a person's skin is. The rows come from the Rotterdam Study, 5,857 Dutch adults. Sun
   exposure changes skin colour far more than any spot here.
-- **Skin colour (East Asian):** how light a person's skin is, in 48,433 people of East Asian ancestry in South Korea. Its
+- **Skin colour (East Asian):** This section is about how light a person's skin is, in 48,433 people of East Asian ancestry in South Korea. Its
   findings may not carry over to people of other ancestries.
-- **Tanning (European):** how easily a person's skin tans in the sun, as they reported it, in about 121,000 UK Biobank
+- **Tanning (European):** This section is about how easily a person's skin tans in the sun, as they reported it, in about 121,000 UK Biobank
   participants. Skin that tans poorly burns more easily; sun protection matters for everyone.
-- **Eye colour:** the colour of the iris, from blue to brown, as reported by about 157,000 people of European ancestry. A few
+- **Eye colour:** This section is about the colour of the iris, from blue to brown, as reported by about 157,000 people of European ancestry. A few
   spots near HERC2 and OCA2 have large effects; together they still do not predict a person's own eye colour exactly.
-- **Hair colour:** from blonde to black, as reported by about 279,000 people of European ancestry in 23andMe and UK Biobank.
+- **Hair colour:** This section is about hair colour, from blonde to black, as reported by about 279,000 people of European ancestry in 23andMe and UK Biobank.
   Hair often darkens with age.
-- **Red hair:** red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
+- **Red hair:** This section is about red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
   from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red.
-- **Melanoma:** the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
+- **Melanoma:** This section is about melanoma, the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
   meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
   family history matter more than any spot; a doctor checks a changing mole.
   Eight melanoma spots are shown under a pigment trait instead, each with its melanoma study: hair colour (TMEM38B
   rs10739220, MC1R rs1805007, DSTYK rs2369633), eye colour (TYR rs1126809, SLC45A2 rs16891982) and tanning (AHR
   rs117132860, HERC2 rs12913832, RALY rs6059655). Look there too.
-- **Atopic dermatitis (eczema):** dry, itchy, inflamed skin that often starts in childhood and comes and goes, from about
-  865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
-- **Hand eczema:** red, itchy, cracked skin on the hands, often from water, soap or chemicals at work. From 19,128 Dutch
-  Lifelines participants, 2,879 with it. The researchers report finding the link again in a separate group; the abstract
-  does not give the second group's effect size, so the row stays at tier B until those figures are checked.
-- **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
+- **Atopic dermatitis (eczema):** This section is about dry, itchy, inflamed skin that often starts in childhood and comes
+  and goes. The rows come from about 865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
+- **Hand eczema:** This section is about red, itchy, cracked skin on the hands, often from water, soap or chemicals at
+  work. The row comes from 19,128 Dutch Lifelines participants, 2,879 with it. The researchers report finding the link
+  again in a separate group, but the size of the effect there is not published, so this result counts as found in one
+  study only.
+- **Acne:** This section is about spots on the face, chest or back from blocked and inflamed skin pores, common in the
+  teens. The rows come from about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
 - **Rough scaly patches from years of sun, which can turn into a skin cancer:** This section is about actinic keratosis,
   the rough, scaly patches that years of sun leave on the face, scalp, ears and hands. A few of them turn into a skin
   cancer. The rows come from Eecen 2026, 166,553 people with the diagnosis and 1,179,021 without it. Sun exposure and
   light skin matter far more than any spot here, and a doctor looks at a patch that bleeds, grows or will not heal.
+  An evidence grade of A means the spot was tested again in people who took no part in finding it, and the link held;
+  B means it could not be confirmed that way.
   Twelve of the study's places are shown under a pigment trait instead, the strongest in IRF4, and are not repeated
   here.
 
@@ -62,7 +66,7 @@ section holds rows of more than one trait, its row names each.
 | Acne | about 85 % (twins, an upper value from twin studies) | about 9 % (liability scale, 30% prevalence assumed) | Low |
 | Hair colour | 73 to 99 % (twins, Dutch twin families; range across five hair colour comparisons) | not yet found | High (genes overall; common spots not yet found) |
 | Tanning (European) | not yet found | about 45 % (ease of tanning, UK Biobank, as cited by Visconti 2018) | Moderate |
-| Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | Very high overall; the often-quoted 53 % is what the lead spots explain, a different measure |
+| Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | High: 74 % from one stretch of chromosome 15 alone, and about 92 % with the other spots the same study counted; the often-quoted 53 % is what the lead spots explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |
@@ -70,6 +74,9 @@ section holds rows of more than one trait, its row names each.
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
 
 ## What changed in 0.4.6
+
+- Every section's introduction opens with a whole sentence saying what the trait is, and the report title says what the
+  module covers.
 
 - **A new section for the rough, scaly patches the sun leaves (actinic keratosis)**, 77 spots from Eecen 2026. Tier A, 35
   spots, means the lead spot was tested again in people who took no part in finding it, and held. Tier B, 42 spots, says
