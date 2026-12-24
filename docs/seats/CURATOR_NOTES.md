@@ -520,3 +520,11 @@ separately, not by my own arithmetic agreeing with itself.
   only honest content is the line each small study draws for itself. None of these is wrong code; each is a
   default that means something only for humans. When a module's species changes, read every field that has a
   default and ask what it means for this species, before the rows make the question urgent.
+- **An insertion or deletion is written the way a caller writes it, not the way a table prints it.** The dog
+  drug row was keyed where its source table put the deletion, three bases right of where a VCF puts it, because
+  the site is a repeat and either four letters can be deleted for the same result. A caller left-aligns, so a
+  carrier dog's file carries the leftmost spelling and our row would have matched nothing — and an affected dog
+  would have read as a dog with no copies, which is the failure shape that looks exactly like a result. The rule
+  now: take the leftmost spelling, say in the verdict what the source printed and why the two are one change.
+  This is the second time in one day that the honest-looking empty answer was the fault; the other was a
+  European-ancestry check answering "unknown" for a dog.
