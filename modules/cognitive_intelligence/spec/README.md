@@ -18,17 +18,19 @@ Curated in just-dna-curation from `modules/cognitive_intelligence/`: what the mo
 
 Each entry says what the section measures and the main limit. The report lists one section per entry.
 
-- **Scores on tests of thinking and reasoning:** results on standard tests of reasoning and problem solving, in
-  large genome-wide studies. Eleven spots. A test score is one measure on one day, and the studies compare large
+- **Scores on tests of thinking and reasoning:** This section is about results on standard tests of reasoning and
+  problem solving, from large genome-wide studies. It holds eleven spots. A test score is one measure on one day, and the studies compare large
   groups, not one person against another.
-- **Remembering events:** how well people recall things that happened, such as a list of words or a short story,
-  in genome-wide studies of memory. Seven spots.
-- **How long people stayed in education:** years of schooling. Six spots, from studies of over a million people.
+- **Remembering events:** This section is about how well people recall things that happened, such as a list of words
+  or a short story, from genome-wide studies of memory. It holds seven spots.
+- **How long people stayed in education:** This section is about how many years people spent in school and study,
+  from studies of over a million people. It holds six spots.
   How long someone stays in education depends heavily on the country, the decade and the family they grew up in,
   and the spots here say very little about any one person.
-- **How quickly people answer a simple test:** reaction time. This section has no rows in this version.
-- **Memory: a single spot studied on its own:** one spot in the gene KIBRA, studied on its own rather than found
-  by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
+- **How quickly people answer a simple test:** This section is about reaction time on a short timed test. It has no
+  rows in this version.
+- **Memory: a single spot studied on its own:** This section is about one spot in the gene KIBRA, studied on its own
+  rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
 
 ## How heritable is it
@@ -40,11 +42,11 @@ exact measure: it never means that no DNA spots were found.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| How long people stayed in education | not yet found | not yet found | Unknown: the scans here report how well a score from millions of spots predicts schooling, 11 to 13 %, which is not how much of it is inherited. The country, the decade and the family a person grew up in matter at least as much |
+| How long people stayed in education | not yet found | not yet found | Not yet found: the scans here measure how well a score predicts schooling, not how much of it is inherited, and the country, the century and the family a person is born into matter at least as much |
 | Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
-| Remembering events | not yet found | not yet found | Unknown: no estimate has been read for this module yet |
-| How quickly people answer a simple test | not yet found | not yet found | Unknown: no estimate has been read for this module yet |
-| Memory: a single spot studied on its own | not yet found | not yet found | Unknown: the study behind this section measured one spot, which is a different question from how much of memory is inherited |
+| Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
+| How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
+| Memory: a single spot studied on its own | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
 
 ## What changed in 3.0.0
 
