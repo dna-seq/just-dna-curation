@@ -19,14 +19,14 @@ tiers:
 neutral_tiers: [A, B, C, D]   # no per-variant weights (REQUIREMENTS, Decision 3): every genotype weighs 0
 
 groups:   # one per trait, so the export's category names the trait and a report can group rows by it
-  napping_lead: {method: gwas-lead, category: "Napping", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  insomnia_lead: {method: gwas-lead, category: "Insomnia", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  restless_legs_lead: {method: gwas-lead, category: "Restless legs", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  walking_pace_lead: {method: gwas-lead, category: "Walking pace", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  beat_synchronization_lead: {method: gwas-lead, category: "Beat synchronization", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
-  left_handedness_lead: {method: gwas-lead, category: "Left-handedness", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 2"}
-  ambidexterity_lead: {method: gwas-lead, category: "Ambidexterity", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 12"}
-  reaction_time_variability_lead: {method: gwas-lead, category: "Reaction time variability", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  napping_lead: {method: gwas-lead, category: "Napping: how often people said they nap during the day", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  insomnia_lead: {method: gwas-lead, category: "Insomnia: trouble sleeping, as people described it themselves", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  restless_legs_lead: {method: gwas-lead, category: "Restless legs: an urge to move the legs, from a diagnosis or a questionnaire", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  walking_pace_lead: {method: gwas-lead, category: "Walking pace: how fast people said they usually walk", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  beat_synchronization_lead: {method: gwas-lead, category: "Clapping in time: whether people said they can keep a beat", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
+  left_handedness_lead: {method: gwas-lead, category: "Left-handedness: which hand people said they write with", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 2"}
+  ambidexterity_lead: {method: gwas-lead, category: "Using both hands equally well, as people described it", source: "the trait's source GWAS (REQUIREMENTS, the table of sections), its Supplementary Table 12"}
+  reaction_time_variability_lead: {method: gwas-lead, category: "Reaction time: how steady a person was on a short timed test", source: "the trait's source GWAS (REQUIREMENTS, the table of sections)"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it; no value implied
 orientation: "as the source table prints its effect allele; direction says whether that allele goes with more or less of the trait"
