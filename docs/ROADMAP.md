@@ -554,3 +554,20 @@ declared in that module's `panel_additions/SOURCES.md` with CPIC as its source.
 **What done means.** All 31 positions written this way across both modules, each cited; statin_response and
 drug_response rebuilt and published; and the two modules' reports checked for people who now match where they
 previously read "a combination the module does not list".
+
+## RM46 — Actinic keratosis as a section of skin_looks, written from its own figures
+**State:** unattended
+**Owner:** curator
+
+**Why it is worth a section.** Rough scaly patches that can turn into a skin cancer are something a reader can
+act on, by covering up and by having a patch looked at. That is a different thing to tell someone than "your skin
+burns easily", even where the same spots carry both (the curator, 654586350, from the scout's reading at
+6caf8557).
+
+**Why it is cheap, and where that stops.** The risk runs mostly through skin colour and skin cancer, so IRF4,
+MC1R and TYR do most of the work and skin_looks already reads all three. A row cannot borrow a trait, though: the
+new trait needs this paper's own effect size for each spot. So the work is real even where the spots repeat, and
+no figure here is inferred from the skin colour row sitting beside it.
+
+**When.** After the queue's current modules. It adds a condition to a module already in production rather than
+unblocking anything, which is the curator's recommendation and the lead's call.
