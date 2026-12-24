@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- cognitive_intelligence 3.0.0 rebuilt again on the polygon (digest abf3ba86e687), on the curator's 286dccb8 (headlines say which way, study cells without sheet numbers) and the README's 98f81fe9 (what a standard step is).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bf27f26dc693, enricher 0.13.0), replacing the unpublished rehearsal e86381ada1ed: the curator's d8dfa0be (no headline spells an acronym, the PCSK9 protective carrier no longer marked risk, the three strand-unresolved spots show no direction) and the README's e717fc9b. Never in production, so the version stays 3.0.10.
 - **Two more filed with the compiler.** That a heritability figure may be a limit rather than an estimate, which
   the schema in issue 60 has to be able to hold: https://github.com/dna-seq/just-dna-compiler/issues/62. And,

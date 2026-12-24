@@ -58,5 +58,17 @@
     "content_signature": "sha256:d4e041066fdc46ad93c13659f1f4732d7c4a6d3e2dfcda52855d1ad340481a93",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T11:36:37+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/cognitive_intelligence@3.0.0",
+    "namespace": "test-just-dna-curation",
+    "name": "cognitive_intelligence",
+    "version": "3.0.0",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:abf3ba86e68778402a79feaaa72f4829feb2186570fbff8bb5e5b23d23516fb7",
+    "content_signature": "sha256:cbd6444f678419752b24e4f5037f8f77443406679cbaac788e672a2ab28eea26",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-24T13:04:35+00:00"
   }
 ]
