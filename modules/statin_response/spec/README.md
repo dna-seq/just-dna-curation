@@ -1,4 +1,4 @@
-# Statin response genetics (version 0.3.0)
+# Statin response genetics (version 0.3.2)
 
 Statins are the commonest medicines for lowering cholesterol. They are taken daily, they work by slowing how much
 cholesterol the liver makes, and the genes here change how the body handles them rather than whether anyone needs one.
@@ -77,6 +77,13 @@ defer to the full SLCO1B1 result where the genome file gives one.
 - **LPA:** carriers can look like poor responders partly because routine LDL tests count cholesterol inside Lp(a), which
   statins do not lower.
 - **KIF6** is carried to give a settled negative to anyone holding an old test report.
+
+## What changed in 0.3.2
+
+- One SLCO1B1 version, `*45`, is defined by CPIC with either of two letters at two of its places, one of them
+  rs4149056, the place this module reports. Our copy had kept only one letter, so a carrier whose file holds the
+  other got no result for the gene. Both letters are now written, as CPIC allows. (0.3.1 is a number the registry
+  used for an automatic recompile and never a release of ours.)
 
 ## What changed in 0.3.0
 
