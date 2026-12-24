@@ -31,7 +31,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Lower red-hair odds: 2 G (×0.8683/copy)'
+  phenotype: 'Less red hair: 2 G (0.87×)'
   conclusion: >-
     At this spot near the PKHD1 gene you carry two copies of the G version. In UK Biobank, comparing 15,731 people
     with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.8683 times the
@@ -43,7 +43,7 @@ genotypes:
     colour tells you more than this spot does.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lower red-hair odds: 1 G (×0.8683/copy)'
+  phenotype: 'Less red hair: 1 G (0.87×)'
   conclusion: >-
     At this spot near the PKHD1 gene you carry one copy of the G version and one of the A version. In UK Biobank,
     comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the G version went
@@ -103,7 +103,7 @@ studies:
   effect_size: -0.016
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   study_design: gwas_meta_analysis
   statistical_test: >-
     The studies pooled by how precise each one was, each testing the score against each copy of the letter

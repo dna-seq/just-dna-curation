@@ -20,8 +20,7 @@ effect:
   effect_size: 1.22
   effect_measure: OR
   effect_unit: >-
-    Odds of hand eczema per copy of the effect allele
-    paper's dosage model was not read
+    Odds of hand eczema for a carrier of the effect allele; the study does not say what two copies do
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -75,8 +74,7 @@ studies:
   effect_size: 1.22
   effect_measure: OR
   effect_unit: >-
-    Odds of hand eczema per copy of the effect allele
-    paper's dosage model was not read
+    Odds of hand eczema for a carrier of the effect allele; the study does not say what two copies do
   study_design: gwas
   statistical_test: >-
     Logistic mixed model, age and sex adjusted.2.0301

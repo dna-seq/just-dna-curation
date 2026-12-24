@@ -82,6 +82,8 @@ studies:
   effect_allele: G
   effect_size: -0.064
   effect_measure: beta
+  effect_unit: >-
+    A step on the study's eye colour scale running from blue up to dark brown, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other

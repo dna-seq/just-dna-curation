@@ -98,6 +98,8 @@ studies:
   effect_allele: A
   effect_size: 0.74
   effect_measure: OR
+  effect_unit: >-
+    Odds of tanning poorly rather than well, per copy of the effect allele
   ci: 0.72 to 0.75
   study_design: gwas
   statistical_test: >-
@@ -139,7 +141,7 @@ studies:
   effect_size: 0.00832
   effect_measure: beta
   effect_unit: >-
-    Photo-derived skin colour saturation (0 to 1) per copy of A1
+    How deep the skin colour looks in a photograph, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate additive linear regression, sex, age and, allowing for ancestry ()
@@ -182,7 +184,7 @@ studies:
   effect_size: 0.499
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   study_design: gwas_meta_analysis
   statistical_test: >-
     The studies pooled by how precise each one was, each testing the score against each copy of the letter

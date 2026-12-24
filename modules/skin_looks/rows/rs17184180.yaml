@@ -96,6 +96,8 @@ studies:
   effect_allele: T
   effect_size: 0.271
   effect_measure: beta
+  effect_unit: >-
+    A step on the study's eye colour scale running from blue up to dark brown, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other
@@ -135,7 +137,7 @@ studies:
   effect_size: -0.181
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   study_design: gwas_meta_analysis
   statistical_test: >-
     The studies pooled by how precise each one was, each testing the score against each copy of the letter

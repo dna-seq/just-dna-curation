@@ -76,6 +76,8 @@ studies:
   effect_allele: C
   effect_size: 0.87
   effect_measure: OR
+  effect_unit: >-
+    Odds of tanning poorly rather than well, per copy of the effect allele
   ci: 0.85 to 0.88
   study_design: gwas
   statistical_test: >-

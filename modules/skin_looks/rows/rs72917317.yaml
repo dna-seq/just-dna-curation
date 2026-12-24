@@ -18,7 +18,7 @@ effect:
   effect_size: 0.176
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -77,7 +77,7 @@ studies:
   effect_size: 0.176
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   study_design: gwas_meta_analysis
   statistical_test: >-
     The studies pooled by how precise each one was, each testing the score against each copy of the letter
@@ -117,6 +117,8 @@ studies:
   effect_allele: G
   effect_size: 1.18
   effect_measure: OR
+  effect_unit: >-
+    Odds of tanning poorly rather than well, per copy of the effect allele
   ci: 1.14 to 1.21
   study_design: gwas
   statistical_test: >-

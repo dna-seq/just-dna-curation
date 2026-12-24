@@ -17,7 +17,7 @@ effect:
   effect_size: 0.038
   effect_measure: beta
   effect_unit: >-
-    Standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
+    A step in how light the skin measures, in the usual spread between people
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -81,6 +81,8 @@ studies:
   effect_allele: T
   effect_size: 0.038
   effect_measure: beta
+  effect_unit: >-
+    A step in how light the skin measures, in the usual spread between people, per copy of the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
     Two groups of photographs measured the same way and pooled
@@ -102,9 +104,11 @@ studies:
   effect_allele: T
   effect_size: 0.0288
   effect_measure: beta
+  effect_unit: >-
+    A step in how light the skin measures, in the usual spread between people, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    Supplementary Data 4, replication GWAS
+    The repeat sample of that study
   sample_size: 4992
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -47,7 +47,7 @@ genotypes:
     risk, whatever your DNA says.
 - genotype: C/G
   state: neutral
-  phenotype: 'More patches: 1 C (1.05× odds)'
+  phenotype: 'More patches: 1 C (1.05× odds/copy)'
   conclusion: >-
     At this spot, in or beside the gene BACH2, you carry one copy of C and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -89,5 +89,5 @@ studies:
   effect_unit: >-
     Odds ratio per copy of C, 95 per cent confidence interval 1.04 to 1.06
   statistical_test: >-
-    Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
+    Five groups of people tested and pooled, each weighted by how precise its own estimate was
   curator: claude-opus-5

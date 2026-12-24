@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Eyes bluer: 2 T (−0.056 points/copy)'
+  phenotype: 'Bluer eyes: 2 T'
   conclusion: >-
     At this spot near the GPR157 gene you carry two copies of the T version. In a study of 157,483 people of
     European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T
@@ -38,7 +38,7 @@ genotypes:
     fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: C/T
   state: neutral
-  phenotype: 'Eyes bluer: 1 T (−0.056 points/copy)'
+  phenotype: 'Bluer eyes: 1 T'
   conclusion: >-
     At this spot near the GPR157 gene you carry one copy of the T version and one of the C version. In a study of
     157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown),
@@ -74,6 +74,8 @@ studies:
   effect_allele: T
   effect_size: -0.056
   effect_measure: beta
+  effect_unit: >-
+    A step on the study's eye colour scale running from blue up to dark brown, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other

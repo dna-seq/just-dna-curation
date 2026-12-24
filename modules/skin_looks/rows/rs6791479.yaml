@@ -48,7 +48,7 @@ genotypes:
     risk, whatever your DNA says.
 - genotype: A/T
   state: neutral
-  phenotype: 'Fewer patches: 1 A (0.94× odds)'
+  phenotype: 'Fewer patches: 1 A (0.94× odds/copy)'
   conclusion: >-
     At this spot, in or beside the gene TP63, you carry one copy of A and one of T. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -90,5 +90,5 @@ studies:
   effect_unit: >-
     Odds ratio per copy of A, 95 per cent confidence interval 0.93 to 0.95
   statistical_test: >-
-    Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
+    Five groups of people tested and pooled, each weighted by how precise its own estimate was
   curator: claude-opus-5

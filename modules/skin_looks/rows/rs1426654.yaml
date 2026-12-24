@@ -31,7 +31,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Eyes browner: 2 G (+0.684 points/copy)'
+  phenotype: 'Browner eyes: 2 G'
   conclusion: >-
     At this spot near the SLC24A5 gene you carry two copies of the G version. In a study of 157,483 people of
     European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G
@@ -45,7 +45,7 @@ genotypes:
     standard deviations compared with the G version; a plus means darker hair, a minus lighter.
 - genotype: A/G
   state: neutral
-  phenotype: 'Eyes browner: 1 G (+0.684 points/copy)'
+  phenotype: 'Browner eyes: 1 G'
   conclusion: >-
     At this spot near the SLC24A5 gene you carry one copy of the G version and one of the A version. In a study of
     157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown),
@@ -87,6 +87,8 @@ studies:
   effect_allele: G
   effect_size: 0.684
   effect_measure: beta
+  effect_unit: >-
+    A step on the study's eye colour scale running from blue up to dark brown, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other
@@ -127,7 +129,7 @@ studies:
   effect_size: -0.253
   effect_measure: beta
   effect_unit: >-
-    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
+    A step on the study's hair colour scale running from blond up to black
   study_design: gwas_meta_analysis
   statistical_test: >-
     The studies pooled by how precise each one was, each testing the score against each copy of the letter
