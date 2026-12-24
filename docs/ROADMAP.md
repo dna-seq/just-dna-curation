@@ -86,6 +86,14 @@ two, cattle, horse, mouse), so the cat module's block is a release away rather t
 The artifact is a preview and is labelled one wherever it is passed on: it was built from an unreleased branch, so
 it is a thing for just-dna-lite to run their pipeline against, never a thing to publish.
 
+**The species work reached the `0.14` branch itself at 18:12 UTC, half an hour after we measured it absent**
+(tip `537133a5`, "the person's merge-all decision, untested until the full run"; told to us in 654773892 and
+checked rather than taken). So the earlier line above, that the branch holds the human contigs alone, was true
+when measured this afternoon and is not true now. The bench was repinned to that tip and the dog module put
+through it again: `validate --strict` valid, `compile` writing the same artifact over the same three rows, digest
+`453459e0`, byte for byte what the lane produced. The merge changed nothing about what our module compiles to,
+which is the answer that matters: what is waiting is a release and the instances, not a rebuild of our work.
+
 **The list for the hour the pins move**, so that nothing here is remembered rather than written. Each line is a
 thing that is wrong today only because the released library cannot do it yet, and each is cheap once it can.
 
@@ -109,6 +117,35 @@ thing that is wrong today only because the released library cannot do it yet, an
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
 just-dna-lite has it to test their pipeline against. Not done by publishing: a module cannot state its species
 until 0.14 is released.
+
+## RM49 — The reader's fields checked before a build, not after it
+**State:** unattended
+**Owner:** lead (the check), module (the fields a review finds), just-dna-lite's report-ui-builder (the template's own list)
+
+Skin 0.4.6 went through four hold-and-rebuild rounds on 2026-12-24, and the faults were one class: text a reader
+meets, carrying a curator's words. The module seat finds them by reading a rendered report, which is the only way
+anyone finds them today, and each round costs a build.
+
+**The naive check is worthless, and this was measured before the item was filed.** Scanning skin_looks for the
+obvious patterns answers 271 study lines with no unit where the review named 18, 347 numbers of four decimals or
+more, and a citation phrase somewhere in 398 of its 426 rows. Nearly all are legitimate — a p-value has four
+decimals, and a curator's note is meant to say "five-cohort meta-analysis". The patterns read whole rows; the
+faults are in the few fields a reader meets. **So the check is worth building only against a list of those
+fields**, and a version that scans rows would be worse than nothing: it would train everyone to skim its output.
+
+**The floor, given by the module seat (654773648) as the fields two reviews saw printed on a cohort page:** the
+row headline and conclusion; `effect_unit`, `statistical_test`, population and study notes from `studies.csv`;
+the vocabulary's section names and heritability short labels; the README's section intros and tier line. The full
+list belongs to just-dna-lite's report template, asked of its builder.
+
+**Two traps the same message names.** A p-value is only a reader's field while the page prints it, and skin
+printed it two renders ago, so the rule follows the template rather than a memory of it. And `effect_unit` must
+carry neither the words "two copies" nor a first comma, because the template parses the unit on both — which is
+what held skin 0.4.6 tonight.
+
+**Done when** a run of `curate check rows` names, for a module built today, the faults that the last two reviews
+found by eye, with no finding in a field no reader meets; and when what it does not cover is written in its own
+output, since a check that implies more than it reads is the fault it is meant to prevent.
 
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended

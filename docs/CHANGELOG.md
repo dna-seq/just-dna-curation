@@ -1,5 +1,18 @@
 ## 2026-12-24
 
+- **The species work is on `0.14` itself now, and our dog module compiles to the same digest on it** (RM48). The
+  branch carried the human contigs alone when we measured it at about 18:00 UTC; it was merged at 18:12. The
+  bench was repinned to the merged tip `537133a5` and the module put through again: valid, compiled, digest
+  `453459e0`, identical to the lane's. The upstream commit calls the merge untested until their full run, so what
+  we have is a preview on a preview; what waits is a release and the instances, not work of ours.
+- **The reader's fields get a check before a build rather than after one: RM49 filed**, with the floor list of
+  fields the module seat's two reviews saw printed, the two traps it names (a p-value is a reader's field only
+  while the page prints it; `effect_unit` must carry neither "two copies" nor a first comma, which is what held
+  skin 0.4.6 tonight), and the measurement showing that a check scanning whole rows would be worse than nothing.
+- cognitive_intelligence 3.0.0 is in production (digest 121dcb959215), cleared by the module seat's substitute
+  reviewer. Its board post is `docs/seats/board/STATUS_P19.md`, saying plainly that nothing is ready for Anton
+  until the cohort report exists; the writer and just-dna-lite were told.
+
 - **cognitive_intelligence 3.0.0 published to production** as `just-dna-seq/cognitive_intelligence@3.0.0` (digest 121dcb959215, the polygon build reviewed), under D19 and Anton's word of 2026-12-24 to review with our own subagent and publish if fine. The substitute review of the seven-person cohort page at just-dna-lite's 1e086ad passed every module item; its one hold, a phone-width row tap that does nothing, is the shared report template's and went to just-dna-lite. Smalls for a 3.0.1 went to the curator.
 
 - **`curate check alleles` checks a non-human row against its own assembly, and the first dog row passes it**
