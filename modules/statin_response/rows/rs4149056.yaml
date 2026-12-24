@@ -48,42 +48,49 @@ studies:
   quote: q1
   role: anchor
   trait: statin_muscle
-  population: clinical guideline; evidence reviewed across populations
+  population: >-
+    clinical guideline; evidence reviewed across populations
   ancestry:
   - EUR
   - AFR
   - EAS
   study_design: guideline
-  statistical_test: CPIC guideline review
+  statistical_test: >-
+    CPIC guideline review
   stat_significance: unknown
   curator: claude-opus-5-5
 - note: pmid-18650507
   quote: q1
   role: other
   trait: statin_muscle
-  population: 'SEARCH trial, simvastatin 80 mg a day: 85 myopathy cases and 90 controls'
+  population: >-
+    SEARCH trial, simvastatin 80 mg a day: 85 myopathy cases and 90 controls
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: genome-wide association, case-control
+  statistical_test: >-
+    Genome-wide association, case-control
   stat_significance: significant
   curator: claude-opus-5-5
   effect_allele: C
   effect_size: 4.5
   effect_measure: OR
-  effect_unit: odds ratio of myopathy per copy of the C allele
+  effect_unit: >-
+    odds ratio of myopathy per copy of the C allele
   p_value: 4e-9
   p_value_num: 4.0e-09
 - note: pmid-39488449
   quote: q1
   role: other
   trait: statin_muscle
-  population: meta-analysis of cohort and case-control studies
+  population: >-
+    meta-analysis of cohort and case-control studies
   ancestry:
   - EUR
   - AFR
   - EAS
   study_design: meta_analysis
-  statistical_test: random-effects meta-analysis with publication-bias correction
+  statistical_test: >-
+    Random-effects meta-analysis with publication-bias correction
   stat_significance: unknown
   curator: claude-opus-5-5

@@ -57,26 +57,29 @@ studies:
   quote: q3
   role: anchor
   trait: statin_exposure
-  population: clinical guideline; evidence reviewed across populations
+  population: >-
+    clinical guideline; evidence reviewed across populations
   ancestry:
   - EUR
   - AFR
   - EAS
   study_design: guideline
-  statistical_test: CPIC guideline review
+  statistical_test: >-
+    CPIC guideline review
   stat_significance: unknown
   curator: claude-opus-5-5
 - note: pmid-35152405
   quote: q36
   role: other
   trait: statin_exposure
-  population: healthy volunteers with two copies of the change against volunteers with none
+  population: >-
+    healthy volunteers with two copies of the change against volunteers with none
   ancestry:
   - EUR
   study_design: guideline
   statistical_test: >-
-    the guideline's own statement of the measured exposure, 144 % greater in people with two copies than in people with
-    none; no figure is published for a single copy
+    The guideline's own statement of the measured exposure, 144 % greater in people with two copies than in people
+    with none; no figure is published for a single copy
   stat_significance: unknown
   curator: claude-opus-5
 - note: pmid-35942816
@@ -90,8 +93,8 @@ studies:
   - EAS
   study_design: pharmacokinetic
   statistical_test: >-
-    Table 4, total rosuvastatin exposure by genotype against people with no copy: one copy 1.15 times, 90 % interval
-    0.95 to 1.38, probability 0.22; two copies 2.16 times, 90 % interval 1.53 to 3.03, probability 2.6e-4
+    Total rosuvastatin exposure by genotype against people with no copy: one copy 1.15 times, 90 % interval 0.95 to
+    1.38, probability 0.22; two copies 2.16 times, 90 % interval 1.53 to 3.03, probability 2.6e-4
   p_value: '0.22'
   p_value_num: 0.22
   stat_significance: not_significant
@@ -100,10 +103,12 @@ studies:
   quote: q1
   role: other
   trait: statin_ldl
-  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  population: >-
+    JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: genome-wide association of LDL-C reduction
+  statistical_test: >-
+    Genome-wide association of LDL-C reduction
   stat_significance: significant
   curator: claude-opus-5-5

@@ -17,8 +17,8 @@ effect:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the dosage
-    model is not stated
+    odds ratio of irriowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
+    dosage model is not stated
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -64,7 +64,8 @@ studies:
   quote: q7
   role: anchor
   trait: ibs
-  population: UK Biobank and Bellygenes, European ancestry
+  population: >-
+    UK Biobank and Bellygenes, European ancestry
   ancestry:
   - EUR
   p_value: 1.20 × 10−9
@@ -74,10 +75,12 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the dosage
-    model is not stated
+    odds ratio of irriowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
+    dosage model is not stated
   study_design: gwas_meta_analysis
-  statistical_test: BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2
+  statistical_test: >-
+    Each group tested with a model that allows for people being related, then pooled by how precise each estimate
+    was
   sample_size: 486601
   sample_unit: individuals
   n_cases: 53400
@@ -86,7 +89,8 @@ studies:
   quote: q7
   role: replication
   trait: ibs
-  population: 23andMe research participants, European ancestry
+  population: >-
+    23andMe research participants, European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -94,7 +98,8 @@ studies:
   p_value_num: 4.9e-08
   stat_significance: significant
   study_design: replication
-  statistical_test: 23andMe association test; Table 2
+  statistical_test: >-
+    23andMe association test
   sample_size: 1589307
   sample_unit: individuals
   n_cases: 205252

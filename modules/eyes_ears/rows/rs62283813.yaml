@@ -63,7 +63,8 @@ studies:
   quote: q39
   role: anchor
   trait: glaucoma
-  population: 'Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry'
+  population: >-
+    Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry
   ancestry:
   - AFR
   - EAS
@@ -78,7 +79,7 @@ studies:
     odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
   statistical_test: >-
-    additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4
+    Each study tested on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 383500
   sample_unit: individuals
   n_cases: 34179

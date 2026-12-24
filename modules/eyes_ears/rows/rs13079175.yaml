@@ -64,7 +64,8 @@ studies:
   quote: q23
   role: anchor
   trait: corneal_thickness
-  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  population: >-
+    GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
   ancestry:
   - AFR
   - AMR
@@ -79,7 +80,8 @@ studies:
   effect_unit: >-
     micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
   study_design: gwas_meta_analysis
-  statistical_test: linear regression on additive dosage per study, fixed-effect meta-analysis; Supplementary Data 4
+  statistical_test: >-
+    A test of each copy of the letter against the measurement, per study, fixed-effect meta-analysis
   sample_size: 44039
   sample_unit: individuals
   curator: claude-opus-5-5

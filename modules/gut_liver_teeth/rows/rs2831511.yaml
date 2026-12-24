@@ -17,7 +17,8 @@ effect:
   effect_size: 0.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
+    stated
   effect_model: unknown
   oriented_from: C
   direction: lower
@@ -61,7 +62,8 @@ studies:
   quote: q134
   role: anchor
   trait: diverticular_disease
-  population: UK Biobank, FinnGen and BioVU, European ancestry
+  population: >-
+    UK Biobank, FinnGen and BioVU, European ancestry
   ancestry:
   - EUR
   p_value: '4.549e-10'
@@ -71,9 +73,11 @@ studies:
   effect_size: 1.035
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
+    stated
   study_design: gwas_meta_analysis
-  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  statistical_test: >-
+    Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 724372
   sample_unit: individuals
   n_cases: 78399

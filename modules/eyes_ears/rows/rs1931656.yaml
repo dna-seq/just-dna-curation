@@ -19,8 +19,8 @@ effect:
   effect_size: 2.76
   effect_measure: beta
   effect_unit: >-
-    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
-    of additive dosage effects
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint
+    analysis of additive dosage effects
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -73,7 +73,8 @@ studies:
   quote: q158
   role: anchor
   trait: corneal_thickness
-  population: GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
+  population: >-
+    GERA (non-Hispanic White, Hispanic/Latino, East Asian, African American) and IGGC (European, Asian)
   ancestry:
   - AFR
   - AMR
@@ -86,11 +87,11 @@ studies:
   effect_size: 2.7597
   effect_measure: beta
   effect_unit: >-
-    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint analysis
-    of additive dosage effects
+    micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint
+    analysis of additive dosage effects
   study_design: gwas_meta_analysis
   statistical_test: >-
-    conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5
+    Conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis
   sample_size: 44039
   sample_unit: individuals
   curator: claude-opus-5-5

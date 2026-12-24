@@ -18,8 +18,8 @@ effect:
   effect_size: 0.06
   effect_measure: beta
   effect_unit: >-
-    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
-    SAIGE additive model
+    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
+    allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -68,7 +68,8 @@ studies:
   quote: q11
   role: anchor
   trait: fatty_liver
-  population: GOLD (CT), UK Biobank (MRI, diagnosis codes), eMERGE and FinnGen; several ancestries
+  population: >-
+    GOLD (CT), UK Biobank (MRI, diagnosis codes), eMERGE and FinnGen; several ancestries
   ancestry:
   - EUR
   - AFR
@@ -81,12 +82,11 @@ studies:
   effect_size: 0.0550796996211
   effect_measure: beta
   effect_unit: >-
-    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
-    SAIGE additive model
+    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
+    allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    sample size and direction meta-analysis (METAL), Z and P, Table 1; beta from UK Biobank MRI liver fat, Supplementary Table
-    3
+    Studies pooled by how many people each held and which way each pointed, with the size taken from the UK Biobank
   sample_size: 691479
   sample_unit: individuals
   n_cases: 3584
@@ -95,7 +95,8 @@ studies:
   quote: q39
   role: other
   trait: gallstones
-  population: UK Biobank, European ancestry
+  population: >-
+    UK Biobank, European ancestry
   ancestry:
   - EUR
   p_value: 6.80 × 10−18
@@ -104,9 +105,11 @@ studies:
   effect_allele: C
   effect_size: 1.08
   effect_measure: OR
-  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_unit: >-
+    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
   study_design: gwas
-  statistical_test: logistic regression with batch as a random effect; Table 1
+  statistical_test: >-
+    Logistic regression with batch as a random effect
   sample_size: 377000
   sample_unit: individuals
   n_cases: 28627

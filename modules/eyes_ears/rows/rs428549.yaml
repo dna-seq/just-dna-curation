@@ -21,8 +21,7 @@ effect:
   effect_size: 1.1
   effect_measure: OR
   effect_unit: >-
-    odds ratio of vertigo per copy of the effect allele; logistic regression on an additive model per dataset,
-    fixed-effects inverse-variance meta-analysis
+    Odds of vertigo per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -80,7 +79,8 @@ studies:
   quote: q11
   role: anchor
   trait: vertigo
-  population: Iceland (deCODE), UK Biobank, Intermountain Healthcare in Utah, and FinnGen
+  population: >-
+    Iceland (deCODE), UK Biobank, Intermountain Healthcare in Utah, and FinnGen
   ancestry:
   - EUR
   p_value: 1.03e-27
@@ -90,13 +90,10 @@ studies:
   effect_size: 1.1
   effect_measure: OR
   effect_unit: >-
-    odds ratio of vertigo per copy of the effect allele; logistic regression on an additive model per dataset,
-    fixed-effects inverse-variance meta-analysis
+    Odds of vertigo per copy of the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    logistic regression assuming an additive model per dataset, combined in a fixed-effects inverse-variance
-    model; significance by a weighted Bonferroni threshold set from predicted functional impact, not a flat 5e-8;
-    Supplementary Data 1
+    Each copy of the letter counted alike in every group, and the groups pooled by how precise each estimate was
   sample_size: 942613
   sample_unit: individuals
   curator: claude-opus-5

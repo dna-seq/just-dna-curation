@@ -17,7 +17,8 @@ effect:
   effect_allele: A
   effect_size: 0.92
   effect_measure: OR
-  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_unit: >-
+    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -61,7 +62,8 @@ studies:
   quote: q86
   role: anchor
   trait: haemorrhoids
-  population: 23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
+  population: >-
+    23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
   ancestry:
   - EUR
   p_value: '2.485e-46'
@@ -70,11 +72,13 @@ studies:
   effect_allele: A
   effect_size: 0.92
   effect_measure: OR
-  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_unit: >-
+    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
   ci: 0.91-0.93
   study_design: gwas_meta_analysis
   statistical_test: >-
-    logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2
+    Each group tested on its own, with a model that allows for people being related where one was needed, and the
+    results pooled
   sample_size: 944133
   sample_unit: individuals
   n_cases: 218920
@@ -84,8 +88,8 @@ studies:
   role: other
   trait: stool_frequency
   population: >-
-    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project, TwinsUK): 167,875
-    people
+    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project,
+    TwinsUK): 167,875 people
   ancestry:
   - EUR
   p_value: '1.60e-16'
@@ -95,10 +99,12 @@ studies:
   effect_size: 0.034
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
-    allele; linear mixed model, the dosage model is not stated
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
+    effect allele; linear mixed model, the dosage model is not stated
   study_design: gwas_meta_analysis
-  statistical_test: BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1
+  statistical_test: >-
+    Each group tested with a model that allows for people being related, then pooled by how precise each estimate
+    was
   sample_size: 167875
   sample_unit: individuals
   curator: claude-opus-5-5

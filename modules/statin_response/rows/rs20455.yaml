@@ -39,21 +39,25 @@ studies:
   quote: q2
   role: anchor
   trait: statin_ldl
-  population: 18,348 Heart Protection Study participants randomised to simvastatin or placebo
+  population: >-
+    18,348 Heart Protection Study participants randomised to simvastatin or placebo
   ancestry:
   - EUR
   study_design: rct
-  statistical_test: trial subgroup by genotype
+  statistical_test: >-
+    Trial subgroup by genotype
   stat_significance: unknown
   curator: claude-opus-5-5
 - note: pmid-21493817
   quote: q2
   role: other
   trait: statin_ldl
-  population: 8,781 participants of the JUPITER primary-prevention trial
+  population: >-
+    8,781 participants of the JUPITER primary-prevention trial
   ancestry:
   - EUR
   study_design: rct
-  statistical_test: trial subgroup by genotype
+  statistical_test: >-
+    Trial subgroup by genotype
   stat_significance: unknown
   curator: claude-opus-5-5

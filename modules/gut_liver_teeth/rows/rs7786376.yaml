@@ -16,7 +16,8 @@ effect:
   effect_allele: G
   effect_size: 1.05
   effect_measure: OR
-  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_unit: >-
+    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -58,7 +59,8 @@ studies:
   quote: q18
   role: anchor
   trait: gallstones
-  population: UK Biobank, European ancestry
+  population: >-
+    UK Biobank, European ancestry
   ancestry:
   - EUR
   p_value: 4.97 × 10−08
@@ -67,9 +69,11 @@ studies:
   effect_allele: G
   effect_size: 1.05
   effect_measure: OR
-  effect_unit: odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+  effect_unit: >-
+    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
   study_design: gwas
-  statistical_test: logistic regression with batch as a random effect; Table 1
+  statistical_test: >-
+    Logistic regression with batch as a random effect
   sample_size: 377000
   sample_unit: individuals
   n_cases: 28627

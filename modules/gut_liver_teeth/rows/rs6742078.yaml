@@ -21,8 +21,8 @@ effect:
   effect_size: 0.148
   effect_measure: beta
   effect_unit: >-
-    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted for sex
-    and age
+    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted
+    for sex and age
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -69,7 +69,8 @@ studies:
   quote: q5
   role: anchor
   trait: bilirubin
-  population: 'PREDIMED-Plus participants with metabolic syndrome, Valencia, Spain: 430 people'
+  population: >-
+    PREDIMED-Plus participants with metabolic syndrome, Valencia, Spain: 430 people
   ancestry:
   - EUR
   p_value: 1.29 × 10−23
@@ -79,10 +80,11 @@ studies:
   effect_size: 0.148
   effect_measure: beta
   effect_unit: >-
-    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted for sex
-    and age
+    mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted
+    for sex and age
   study_design: gwas
-  statistical_test: linear regression, additive model, adjusted for sex and age (PLINK); Table 2
+  statistical_test: >-
+    Linear regression, additive model, adjusted for sex and age (PLINK)
   sample_size: 430
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -90,7 +92,8 @@ studies:
   quote: q2
   role: replication
   trait: bilirubin
-  population: 'Framingham Heart Study, Rotterdam Study and AGES-Reykjavik: 9,464 people'
+  population: >-
+    Framingham Heart Study, Rotterdam Study and AGES-Reykjavik: 9,464 people
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -98,7 +101,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: linear regression on log bilirubin per cohort, meta-analysis; Table 1
+  statistical_test: >-
+    Linear regression on log bilirubin per cohort, meta-analysis
   sample_size: 9464
   sample_unit: individuals
   curator: claude-opus-5-5

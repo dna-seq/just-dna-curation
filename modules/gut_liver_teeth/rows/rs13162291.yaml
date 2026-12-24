@@ -17,8 +17,8 @@ effect:
   effect_size: 0.02
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
-    allele; linear mixed model, the dosage model is not stated
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
+    effect allele; linear mixed model, the dosage model is not stated
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -62,8 +62,8 @@ studies:
   role: anchor
   trait: stool_frequency
   population: >-
-    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project, TwinsUK): 167,875
-    people
+    UK Biobank and four smaller European cohorts (LifeLines-DEEP, Genes for Good, Flemish Gut Flora Project,
+    TwinsUK): 167,875 people
   ancestry:
   - EUR
   p_value: '2.70e-08'
@@ -73,10 +73,12 @@ studies:
   effect_size: 0.02
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the effect
-    allele; linear mixed model, the dosage model is not stated
+    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
+    effect allele; linear mixed model, the dosage model is not stated
   study_design: gwas_meta_analysis
-  statistical_test: BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1
+  statistical_test: >-
+    Each group tested with a model that allows for people being related, then pooled by how precise each estimate
+    was
   sample_size: 167875
   sample_unit: individuals
   curator: claude-opus-5-5

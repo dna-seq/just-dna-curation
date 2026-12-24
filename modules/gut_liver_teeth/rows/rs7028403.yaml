@@ -17,7 +17,8 @@ effect:
   effect_size: 1.08
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not
+    stated
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -65,7 +66,8 @@ studies:
   quote: q51
   role: anchor
   trait: inguinal_hernia
-  population: UK Biobank (British ancestry), FinnGen, Estonian Biobank and two Danish cohorts
+  population: >-
+    UK Biobank (British ancestry), FinnGen, Estonian Biobank and two Danish cohorts
   ancestry:
   - EUR
   p_value: '2.787e-10'
@@ -75,10 +77,10 @@ studies:
   effect_size: 1.077
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not
+    stated
   study_design: gwas_meta_analysis
   statistical_test: >-
-    SAIGE in each group and a METAL meta-analysis across the five of them; Supplementary Data 3, sheet
-    'meta ING all', the meta-analysis columns, which are where this row's effect and p-value both come from
+    Each of five groups tested with a model built for a condition most people do not have, then pooled
   sample_unit: individuals
   curator: claude-opus-5-5

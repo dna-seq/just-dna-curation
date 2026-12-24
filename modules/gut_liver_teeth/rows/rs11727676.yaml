@@ -17,7 +17,8 @@ effect:
   effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
+    stated
   effect_model: unknown
   oriented_from: T
   direction: lower
@@ -61,7 +62,8 @@ studies:
   quote: q42
   role: anchor
   trait: diverticular_disease
-  population: UK Biobank, FinnGen and BioVU, European ancestry
+  population: >-
+    UK Biobank, FinnGen and BioVU, European ancestry
   ancestry:
   - EUR
   p_value: '3.964e-11'
@@ -71,9 +73,11 @@ studies:
   effect_size: 1.063
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
+    stated
   study_design: gwas_meta_analysis
-  statistical_test: GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6
+  statistical_test: >-
+    Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 724372
   sample_unit: individuals
   n_cases: 78399
@@ -83,8 +87,8 @@ studies:
   role: other
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and body-measure
-    score
+    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
+    body-measure score
   ancestry:
   - EUR
   p_value: '2.8e-10'
@@ -94,10 +98,10 @@ studies:
   effect_size: -0.9787
   effect_measure: beta
   effect_unit: >-
-    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
-    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3
+  statistical_test: >-
+    A model that allows for people being related, run on the diagnosis as the records give it
   sample_size: 137048
   n_cases: 28396
   sample_unit: individuals

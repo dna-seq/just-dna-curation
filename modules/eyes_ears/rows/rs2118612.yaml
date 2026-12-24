@@ -76,7 +76,8 @@ studies:
   quote: q35
   role: anchor
   trait: otosclerosis
-  population: FinnGen (Finnish), the Estonian Biobank and UK Biobank
+  population: >-
+    FinnGen (Finnish), the Estonian Biobank and UK Biobank
   ancestry:
   - EUR
   p_value: 3.34E-08
@@ -90,8 +91,7 @@ studies:
     cohort, fixed-effect meta-analysis
   study_design: gwas_meta_analysis
   statistical_test: >-
-    generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three;
-    Table 2
+    Generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three
   sample_size: 864702
   sample_unit: individuals
   curator: claude-opus-5

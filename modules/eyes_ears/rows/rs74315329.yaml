@@ -19,7 +19,8 @@ effect:
   effect_allele: A
   effect_size: 5.47
   effect_measure: OR
-  effect_unit: odds ratio of primary open-angle glaucoma for the effect allele
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma for the effect allele
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -71,7 +72,8 @@ studies:
   quote: q20
   role: anchor
   trait: glaucoma
-  population: 'Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry'
+  population: >-
+    Gharahkhani 2021 cross-ancestry meta-analysis: 21 studies of European, Asian and African ancestry
   ancestry:
   - AFR
   - EAS
@@ -82,10 +84,11 @@ studies:
   effect_allele: A
   effect_size: 5.46957
   effect_measure: OR
-  effect_unit: odds ratio of primary open-angle glaucoma for the effect allele
+  effect_unit: >-
+    odds ratio of primary open-angle glaucoma for the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4
+    Each study tested on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 383500
   sample_unit: individuals
   n_cases: 34179

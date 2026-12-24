@@ -17,8 +17,8 @@ effect:
   effect_size: 0.78
   effect_measure: OR
   effect_unit: >-
-    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per cohort,
-    meta-analysis
+    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per
+    cohort, meta-analysis
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -75,10 +75,11 @@ studies:
   effect_size: 0.78
   effect_measure: OR
   effect_unit: >-
-    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per cohort,
-    meta-analysis
+    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per
+    cohort, meta-analysis
   study_design: gwas_meta_analysis
-  statistical_test: logistic regression per cohort, METAL meta-analysis with genomic control; Table 1
+  statistical_test: >-
+    Each group tested on its own and the results pooled, with a correction for differences in ancestry
   sample_size: 12515
   n_cases: 2071
   sample_unit: individuals

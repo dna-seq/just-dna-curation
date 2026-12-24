@@ -19,8 +19,7 @@ effect:
   effect_size: -0.66
   effect_measure: beta
   effect_unit: >-
-    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
-    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
   effect_model: unknown
   direction: lower
   weight_scale: none
@@ -64,8 +63,8 @@ studies:
   role: anchor
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and body-measure
-    score
+    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
+    body-measure score
   ancestry:
   - EUR
   p_value: '4.3e-11'
@@ -75,10 +74,10 @@ studies:
   effect_size: -0.656
   effect_measure: beta
   effect_unit: >-
-    percentage points in the chance of being classed as a fatty-liver case by the blood-test score, for the effect allele
-    (BOLT-LMM linear model on the 0/1 status, BETA x 100); the dosage model is not stated
+    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3
+  statistical_test: >-
+    A model that allows for people being related, run on the diagnosis as the records give it
   sample_size: 137048
   n_cases: 28396
   sample_unit: individuals

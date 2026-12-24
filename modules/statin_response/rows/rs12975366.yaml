@@ -62,89 +62,92 @@ studies:
   role: anchor
   trait: statin_muscle
   population: >-
-    8,749 people of European ancestry in the JUPITER trial, half given rosuvastatin and half a dummy pill, of
-    whom 837 developed muscle pain
+    8,749 people of European ancestry in the JUPITER trial, half given rosuvastatin and half a dummy pill, of whom
+    837 developed muscle pain
   ancestry:
   - EUR
   study_design: rct
   statistical_test: >-
-    Table 5, the drug against the dummy pill inside each genotype group, adjusted for the last muscle enzyme
-    reading; the group carrying at least one C pools one copy with two
+    The drug against the dummy pill inside each genotype group, adjusted for the last muscle enzyme reading; the
+    group carrying at least one C pools one copy with two
   stat_significance: significant
   curator: claude-opus-5
   effect_allele: C
   effect_size: 1.23
   effect_measure: HR
   effect_unit: >-
-    how much more often muscle pain appeared on rosuvastatin than on the dummy pill, among people carrying at
-    least one C, 95 per cent confidence interval 1.01 to 1.50
+    how much more often muscle pain appeared on rosuvastatin than on the dummy pill, among people carrying at least
+    one C, 95 per cent confidence interval 1.01 to 1.50
 - note: pmid-29020356
   quote: q9
   role: 'null'
   trait: statin_muscle
-  population: the same trial, in people with two copies of T
+  population: >-
+    the same trial, in people with two copies of T
   ancestry:
   - EUR
   study_design: rct
   statistical_test: >-
-    Table 5, the drug against the dummy pill in people with two copies of T; the interval includes no difference
+    The drug against the dummy pill in people with two copies of T; the interval includes no difference
   stat_significance: not_significant
   curator: claude-opus-5
   effect_allele: T
   effect_size: 0.87
   effect_measure: HR
   effect_unit: >-
-    how much more often muscle pain appeared on rosuvastatin than on the dummy pill, among people with two
-    copies of T, 95 per cent confidence interval 0.67 to 1.12
+    how much more often muscle pain appeared on rosuvastatin than on the dummy pill, among people with two copies of
+    T, 95 per cent confidence interval 0.67 to 1.12
 - note: pmid-29020356
   quote: q8
   role: other
   trait: statin_muscle
-  population: the same trial, comparing genotypes rather than drug with dummy pill
+  population: >-
+    the same trial, comparing genotypes rather than drug with dummy pill
   ancestry:
   - EUR
   study_design: rct
   statistical_test: >-
-    Table 4's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle
-    enzyme reading; the abstract prints the same figure with a different interval, and this row follows the
-    table
+    's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme
+    reading; the abstract prints the same figure with a different interval, and this row follows the
   stat_significance: significant
   curator: claude-opus-5
   effect_allele: T
   effect_size: 1.35
   effect_measure: OR
   effect_unit: >-
-    odds of muscle pain for two copies of T against everyone else, whatever they were taking, 95 per cent
-    confidence interval 1.07 to 1.71
+    odds of muscle pain for two copies of T against everyone else, whatever they were taking, 95 per cent confidence
+    interval 1.07 to 1.71
 - note: pmid-29020356
   quote: q6
   role: other
   trait: statin_muscle
-  population: the GoDARTS cohort in Scotland
+  population: >-
+    the GoDARTS cohort in Scotland
   ancestry:
   - EUR
   study_design: cohort
   statistical_test: >-
-    Table 2, adjusted for the first statin, its dose, age, sex and other medicines taken at the same time; the
-    outcome counts raised muscle enzyme in the blood together with stopping the statin, and is not muscle pain
+    Adjusted for the first statin, its dose, age, sex and other medicines taken at the same time; the outcome counts
+    raised muscle enzyme in the blood together with stopping the statin, and is not muscle pain
   stat_significance: significant
   curator: claude-opus-5
   effect_allele: T
   effect_size: 1.96
   effect_measure: OR
   effect_unit: >-
-    odds of raised muscle enzyme together with stopping the statin, for two copies of T against everyone else,
-    95 per cent confidence interval 1.25 to 3.07
+    odds of raised muscle enzyme together with stopping the statin, for two copies of T against everyone else, 95
+    per cent confidence interval 1.25 to 3.07
 - note: pmid-29020356
   quote: q3
   role: other
   trait: statin_muscle
-  population: the GoDARTS cohort in Scotland
+  population: >-
+    the GoDARTS cohort in Scotland
   ancestry:
   - EUR
   study_design: cohort
   statistical_test: >-
-    the second outcome, being unable to tolerate the lowest approved dose before switching to two or more other
+    The second outcome, being unable to tolerate the lowest approved dose before switching to two or more other
     statins, which does not rest on an enzyme reading at all
   stat_significance: significant
   curator: claude-opus-5

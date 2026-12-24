@@ -19,7 +19,8 @@ effect:
   effect_allele: T
   effect_size: 1.04
   effect_measure: beta
-  effect_unit: the paper's "Beta" for the effect allele (scale not stated)
+  effect_unit: >-
+    the paper's "Beta" for the effect allele (scale not stated)
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -79,9 +80,11 @@ studies:
   effect_allele: T
   effect_size: 1.04
   effect_measure: beta
-  effect_unit: the paper's "Beta" for the effect allele (scale not stated)
+  effect_unit: >-
+    the paper's "Beta" for the effect allele (scale not stated)
   study_design: gwas_meta_analysis
-  statistical_test: per-biobank GWAS, fixed-effect inverse-variance meta-analysis; Table 1
+  statistical_test: >-
+    Per-biobank GWAS, fixed-effect inverse-variance meta-analysis
   sample_size: 487020
   sample_unit: individuals
   curator: claude-opus-5-5

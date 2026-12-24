@@ -17,7 +17,8 @@ effect:
   effect_allele: G
   effect_size: 1.37
   effect_measure: OR
-  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_unit: >-
+    odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
   effect_model: unknown
   oriented_from: A
   direction: higher
@@ -61,7 +62,8 @@ studies:
   quote: q22
   role: anchor
   trait: fuchs_dystrophy
-  population: Million Veteran Program (European, African ancestry) and Afshari 2017 (European)
+  population: >-
+    Million Veteran Program (European, African ancestry) and Afshari 2017 (European)
   ancestry:
   - EUR
   - AFR
@@ -71,11 +73,13 @@ studies:
   effect_allele: A
   effect_size: 0.73
   effect_measure: OR
-  effect_unit: odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
+  effect_unit: >-
+    odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
   ci: 0.69-0.77
   study_design: gwas_meta_analysis
   statistical_test: >-
-    mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2
+    Each group tested with a model built for a condition most people do not have, then pooled by how precise each
+    estimate was
   sample_size: 337764
   sample_unit: individuals
   n_cases: 3970

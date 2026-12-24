@@ -18,8 +18,8 @@ effect:
   effect_size: -0.05
   effect_measure: beta
   effect_unit: >-
-    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the effect
-    allele; linear regression, additive model
+    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
+    effect allele; linear regression, additive model
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -63,7 +63,8 @@ studies:
   role: anchor
   trait: caries
   population: >-
-    GLIDE consortium, nine studies with a dental examination (European ancestry and one Hispanic/Latino study): 26,792 participants
+    GLIDE consortium, nine studies with a dental examination (European ancestry and one Hispanic/Latino study):
+    26,792 participants
   ancestry:
   - EUR
   - AMR
@@ -74,10 +75,11 @@ studies:
   effect_size: -0.052
   effect_measure: beta
   effect_unit: >-
-    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the effect
-    allele; linear regression, additive model
+    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
+    effect allele; linear regression, additive model
   study_design: gwas_meta_analysis
-  statistical_test: linear regression, additive model, meta-analysis of the GLIDE studies; Supplementary Data 3
+  statistical_test: >-
+    Linear regression, additive model, meta-analysis of the GLIDE studies
   sample_size: 26792
   sample_unit: individuals
   curator: claude-opus-5-5

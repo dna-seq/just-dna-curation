@@ -20,7 +20,8 @@ effect:
   effect_size: 0.8
   effect_measure: OR
   effect_unit: >-
-    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
+    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log
+    odds ratio
   effect_model: per_allele
   oriented_from: T
   direction: lower
@@ -68,7 +69,8 @@ studies:
   quote: q13
   role: anchor
   trait: keratoconus
-  population: 'Hardcastle 2021 final meta-analysis: European, South Asian and African ancestry'
+  population: >-
+    Hardcastle 2021 final meta-analysis: European, South Asian and African ancestry
   ancestry:
   - AFR
   - EUR
@@ -80,10 +82,11 @@ studies:
   effect_size: 1.242
   effect_measure: OR
   effect_unit: >-
-    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log odds ratio
+    odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log
+    odds ratio
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Firth or logistic regression on allele dosage per cohort, fixed-effect inverse-variance meta-analysis; Table 1
+    Each group tested on its own, with a method that copes with rare outcomes, and the results pooled
   sample_size: 121216
   sample_unit: individuals
   n_cases: 4669

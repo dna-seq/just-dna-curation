@@ -41,27 +41,32 @@ studies:
   quote: q2
   role: anchor
   trait: statin_ldl
-  population: 52 studies pooled; mixed ancestries
+  population: >-
+    52 studies pooled; mixed ancestries
   ancestry:
   - EUR
   - EAS
   - AFR
   study_design: meta_analysis
-  statistical_test: meta-analysis of mean differences in percent LDL-C change
+  statistical_test: >-
+    Meta-analysis of mean differences in percent LDL-C change
   stat_significance: unknown
   curator: claude-opus-5-5
   effect_allele: T
   effect_size: -2.98
   effect_measure: beta
-  effect_unit: mean difference in percent LDL-C change, e2 carriers against e3
+  effect_unit: >-
+    mean difference in percent LDL-C change, e2 carriers against e3
 - note: pmid-22331829
   quote: q1
   role: other
   trait: statin_ldl
-  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  population: >-
+    JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: genome-wide association of LDL-C reduction
+  statistical_test: >-
+    Genome-wide association of LDL-C reduction
   stat_significance: significant
   curator: claude-opus-5-5

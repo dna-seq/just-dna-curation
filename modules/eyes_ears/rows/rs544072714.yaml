@@ -70,7 +70,8 @@ studies:
   quote: q279
   role: anchor
   trait: corneal_resistance_factor
-  population: UK Biobank, European ancestry
+  population: >-
+    UK Biobank, European ancestry
   ancestry:
   - EUR
   p_value: 1.2e-18
@@ -82,5 +83,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
-  statistical_test: linear regression on additive dosage; corneal resistance factor, conditional and joint analysis of the UK Biobank scan; Supplementary Table 2
+  statistical_test: >-
+    A test of each copy of the letter against corneal resistance factor, with neighbouring spots held fixed so this
+    one stands on its own
   curator: claude-opus-5

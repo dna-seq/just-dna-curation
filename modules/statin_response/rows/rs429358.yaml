@@ -42,16 +42,19 @@ studies:
   quote: q1
   role: anchor
   trait: statin_ldl
-  population: 52 studies pooled; mixed ancestries
+  population: >-
+    52 studies pooled; mixed ancestries
   ancestry:
   - EUR
   - EAS
   - AFR
   study_design: meta_analysis
-  statistical_test: meta-analysis of mean differences in percent LDL-C change
+  statistical_test: >-
+    Meta-analysis of mean differences in percent LDL-C change
   stat_significance: unknown
   curator: claude-opus-5-5
   effect_allele: C
   effect_size: 10.04
   effect_measure: beta
-  effect_unit: mean difference in percent LDL-C change, e4 carriers against e3
+  effect_unit: >-
+    mean difference in percent LDL-C change, e4 carriers against e3

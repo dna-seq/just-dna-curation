@@ -19,8 +19,8 @@ effect:
   effect_size: -0.017
   effect_measure: beta
   effect_unit: >-
-    standard deviations of the combined score of DMFS and self-reported dentures (standardised regression coefficient) per
-    copy of the effect allele; z-score meta-analysis of additive models
+    A step in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces with
+    what people said about their own teeth, per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -78,12 +78,12 @@ studies:
   effect_size: -0.017
   effect_measure: beta
   effect_unit: >-
-    standard deviations of the combined score of DMFS and self-reported dentures (standardised regression coefficient) per
-    copy of the effect allele; z-score meta-analysis of additive models
+    A step in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces with
+    what people said about their own teeth, per copy of the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    z-score meta-analysis weighted by effective sample size of DMFS (GLIDE) and dentures (UK Biobank); Supplementary Data
-    3
+    Studies pooled by how many people each effectively held, measuring how many tooth surfaces were decayed, missing
+    or filled
   sample_size: 487820
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -92,7 +92,8 @@ studies:
   role: other
   trait: caries
   population: >-
-    GLIDE consortium, nine studies with a dental examination (European ancestry and one Hispanic/Latino study): 26,792 participants
+    GLIDE consortium, nine studies with a dental examination (European ancestry and one Hispanic/Latino study):
+    26,792 participants
   ancestry:
   - EUR
   - AMR
@@ -103,11 +104,11 @@ studies:
   effect_size: -0.0209
   effect_measure: beta
   effect_unit: >-
-    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the effect
-    allele; linear regression, additive model
+    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
+    effect allele; linear regression, additive model
   study_design: gwas_meta_analysis
   statistical_test: >-
-    linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3
+    Linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone)
   sample_size: 26792
   sample_unit: individuals
   curator: claude-opus-5-5

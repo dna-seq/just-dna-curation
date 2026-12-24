@@ -38,10 +38,12 @@ studies:
   quote: q1
   role: anchor
   trait: statin_ldl
-  population: JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
+  population: >-
+    JUPITER trial, 6,989 European-ancestry participants on rosuvastatin
   ancestry:
   - EUR
   study_design: gwas
-  statistical_test: genome-wide association of LDL-C reduction
+  statistical_test: >-
+    Genome-wide association of LDL-C reduction
   stat_significance: unknown
   curator: claude-opus-5-5

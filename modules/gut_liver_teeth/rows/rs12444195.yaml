@@ -18,8 +18,8 @@ effect:
   effect_size: 0.16
   effect_measure: beta
   effect_unit: >-
-    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for age, sex
-    and 20 principal components) for the effect allele; the dosage model is not stated
+    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for
+    age, sex and 20 principal components) for the effect allele; the dosage model is not stated
   effect_model: unknown
   oriented_from: A
   direction: higher
@@ -66,7 +66,8 @@ studies:
   quote: q4
   role: anchor
   trait: dental_maturation
-  population: 'Generation R Study, Rotterdam: 2,793 children, mean age 9.8 years'
+  population: >-
+    Generation R Study, Rotterdam: 2,793 children, mean age 9.8 years
   ancestry:
   - EUR
   p_value: 3.0 × 10−8
@@ -76,10 +77,11 @@ studies:
   effect_size: -0.16
   effect_measure: beta
   effect_unit: >-
-    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for age, sex
-    and 20 principal components) for the effect allele; the dosage model is not stated
+    standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for
+    age, sex and 20 principal components) for the effect allele; the dosage model is not stated
   study_design: gwas
-  statistical_test: linear regression on standardised residuals (mach2qtl); the Table
+  statistical_test: >-
+    Linear regression on standardised residuals (mach2qtl); the
   sample_size: 2793
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -87,7 +89,8 @@ studies:
   quote: q5
   role: other
   trait: dental_maturation
-  population: 'ALSPAC and NFBC1966, number of teeth in infants (a proxy): 12,012 children'
+  population: >-
+    ALSPAC and NFBC1966, number of teeth in infants (a proxy): 12,012 children
   ancestry:
   - EUR
   p_value: 2.7 × 10−5
@@ -97,12 +100,12 @@ studies:
   effect_size: -0.1
   effect_measure: beta
   effect_unit: >-
-    number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), as published by Fatemifar 2013, for the effect
-    allele
+    number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), as published by Fatemifar 2013, for the
+    effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    published number-of-teeth meta-analysis (Fatemifar 2013) as read in the Table; joint Fisher test with Generation R, Z
-    -6.1, P 1.2 × 10−9
+    Published number-of-teeth meta-analysis (Fatemifar 2013) as read in the; joint Fisher test with Generation R, Z
+    -6.1, P 1.2 × 10−9
   sample_size: 12012
   sample_unit: individuals
   curator: claude-opus-5-5

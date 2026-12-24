@@ -17,7 +17,8 @@ effect:
   effect_allele: T
   effect_size: 1.02
   effect_measure: OR
-  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_unit: >-
+    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -61,7 +62,8 @@ studies:
   quote: q19
   role: anchor
   trait: haemorrhoids
-  population: 23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
+  population: >-
+    23andMe, UK Biobank, Estonian Biobank, Michigan Genomics Initiative, GERA (European ancestry)
   ancestry:
   - EUR
   p_value: '1.036e-08'
@@ -70,11 +72,13 @@ studies:
   effect_allele: T
   effect_size: 1.02
   effect_measure: OR
-  effect_unit: odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+  effect_unit: >-
+    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
   ci: 1.02-1.03
   study_design: gwas_meta_analysis
   statistical_test: >-
-    logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2
+    Each group tested on its own, with a model that allows for people being related where one was needed, and the
+    results pooled
   sample_size: 944133
   sample_unit: individuals
   n_cases: 218920

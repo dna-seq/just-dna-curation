@@ -17,7 +17,8 @@ effect:
   effect_size: 1.77
   effect_measure: OR
   effect_unit: >-
-    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on dosage
+    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on
+    dosage
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -63,7 +64,8 @@ studies:
   quote: q8
   role: anchor
   trait: eoe
-  population: 'Four cohorts of European ancestry (CHOP-1, CHOP-2, CHOP-3, eMERGE): 1,930 cases and 13,634 controls'
+  population: >-
+    Four cohorts of European ancestry (CHOP-1, CHOP-2, CHOP-3, eMERGE): 1,930 cases and 13,634 controls
   ancestry:
   - EUR
   p_value: '2.69e-16'
@@ -73,9 +75,11 @@ studies:
   effect_size: 1.77
   effect_measure: OR
   effect_unit: >-
-    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on dosage
+    odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on
+    dosage
   study_design: gwas_meta_analysis
-  statistical_test: logistic regression, additive model on dosage, meta-analysis of four cohorts; Table II
+  statistical_test: >-
+    Logistic regression, additive model on dosage, meta-analysis of four cohortsI
   sample_size: 15564
   n_cases: 1930
   sample_unit: individuals

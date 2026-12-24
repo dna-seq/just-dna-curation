@@ -70,7 +70,8 @@ studies:
   role: anchor
   trait: barretts
   population: >-
-    Six cohorts of European origin (BEACON, Cambridge, Oxford, Bonn V1 and V2, UK Biobank): 16,790 cases and 32,476 controls
+    Six cohorts of European origin (BEACON, Cambridge, Oxford, Bonn V1 and V2, UK Biobank): 16,790 cases and 32,476
+    controls
   ancestry:
   - EUR
   p_value: '1.52e-8'
@@ -82,7 +83,8 @@ studies:
   effect_unit: >-
     odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
   study_design: gwas_meta_analysis
-  statistical_test: SNPTEST additive model on dosages per cohort, meta-analysis; Table 1
+  statistical_test: >-
+    SNPTEST additive model on dosages per cohort, meta-analysis
   sample_size: 49266
   n_cases: 16790
   sample_unit: individuals

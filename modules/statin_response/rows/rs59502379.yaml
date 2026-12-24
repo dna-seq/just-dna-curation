@@ -46,27 +46,32 @@ studies:
   quote: q2
   role: anchor
   trait: statin_muscle
-  population: clinical guideline; evidence reviewed across populations
+  population: >-
+    clinical guideline; evidence reviewed across populations
   ancestry:
   - EUR
   - AFR
   - EAS
   study_design: guideline
-  statistical_test: CPIC guideline review
+  statistical_test: >-
+    CPIC guideline review
   stat_significance: unknown
   curator: claude-opus-5-5
 - note: pmid-40047317
   quote: q1
   role: other
   trait: statin_muscle
-  population: Black participants of three health-record cohorts
+  population: >-
+    Black participants of three health-record cohorts
   ancestry:
   - AFR
   study_design: case_control
-  statistical_test: logistic regression
+  statistical_test: >-
+    Logistic regression
   stat_significance: unknown
   curator: claude-opus-5-5
   effect_allele: C
   effect_size: 2.85
   effect_measure: OR
-  effect_unit: odds ratio of statin-associated muscle symptoms for carriers of the C allele
+  effect_unit: >-
+    odds ratio of statin-associated muscle symptoms for carriers of the C allele

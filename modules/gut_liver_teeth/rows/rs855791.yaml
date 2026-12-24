@@ -17,7 +17,8 @@ effect:
   effect_size: -0.11
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed
+    model
   effect_model: per_allele
   oriented_from: G
   direction: lower
@@ -59,7 +60,8 @@ studies:
   quote: q10
   role: anchor
   trait: liver_iron
-  population: UK Biobank imaging participants of European ancestry
+  population: >-
+    UK Biobank imaging participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.3 × 10−11
@@ -69,9 +71,11 @@ studies:
   effect_size: 0.11
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed
+    model
   study_design: gwas
-  statistical_test: linear mixed model (GEMMA) on inverse-normal log liver iron; Table 2
+  statistical_test: >-
+    Linear mixed model (GEMMA) on inverse-normal log liver iron
   sample_size: 8289
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -79,7 +83,8 @@ studies:
   quote: q10
   role: replication
   trait: liver_iron
-  population: IMI DIRECT (European)
+  population: >-
+    IMI DIRECT (European)
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -90,9 +95,11 @@ studies:
   effect_size: 0.12
   effect_measure: beta
   effect_unit: >-
-    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed model
+    standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed
+    model
   study_design: replication
-  statistical_test: linear regression on inverse-normal residuals; Table 2
+  statistical_test: >-
+    Linear regression on inverse-normal residuals
   sample_size: 1513
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -18,8 +18,8 @@ effect:
   effect_size: -0.11
   effect_measure: beta
   effect_unit: >-
-    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
-    SAIGE additive model
+    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
+    allele
   effect_model: per_allele
   oriented_from: T
   direction: lower
@@ -69,7 +69,8 @@ studies:
   quote: q10
   role: anchor
   trait: fatty_liver
-  population: GOLD (CT), UK Biobank (MRI, diagnosis codes), eMERGE and FinnGen; several ancestries
+  population: >-
+    GOLD (CT), UK Biobank (MRI, diagnosis codes), eMERGE and FinnGen; several ancestries
   ancestry:
   - EUR
   - AFR
@@ -82,12 +83,11 @@ studies:
   effect_size: 0.109986345067
   effect_measure: beta
   effect_unit: >-
-    standard deviations of MRI liver fat (proton density fat fraction, inverse-normal) per copy of the effect allele; UK Biobank,
-    SAIGE additive model
+    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
+    allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    sample size and direction meta-analysis (METAL), Z and P, Table 1; beta from UK Biobank MRI liver fat, Supplementary Table
-    3
+    Studies pooled by how many people each held and which way each pointed, with the size taken from the UK Biobank
   sample_size: 691479
   sample_unit: individuals
   n_cases: 3584
