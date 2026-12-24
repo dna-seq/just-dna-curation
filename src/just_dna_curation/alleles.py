@@ -19,7 +19,8 @@ from typing import Callable
 
 import yaml
 
-from .assembly import assemblies_root, bases_at, builds, contig_accession
+from .assembly import (assemblies_root, bases_at, builds, contig_accession, contig_names, held_as,
+                       left_aligned)
 from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
@@ -522,3 +523,73 @@ def module_taxon(module_dir: Path, build: str) -> int | None:
     # the library first, since it is the one that will also write the spec's species line; our own table only
     # decides which database to ask, and that answer is checked by the base and by the record's alleles
     return assembly_taxon(build) or BUILD_TAXON.get(build)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# an indel row in its canonical spelling (RM51): a row written anywhere but leftmost matches no file ever produced
+
+SHIFT_WINDOW = 60   # how far left a row may be carried; a repeat longer than this is reported as unknown
+
+
+def indel_findings(root: Path, modules: list[str] | None) -> list[Finding]:
+    """Every indel row of the named modules, held against its own build's reference in canonical spelling.
+
+    A row that is already leftmost passes. One that is not is named with the key it should carry. A row whose
+    assembly is not on this machine is unknown, never a pass: the question cannot be answered from the row."""
+    modules_dir = root / "modules"
+    if not modules_dir.is_dir():
+        raise FileNotFoundError(f"no modules directory: {modules_dir}")
+    held = builds(assemblies_root()) if assemblies_root() is not None else {}
+    out: list[Finding] = []
+    for name in (sorted(set(modules)) if modules else module_names(root)):
+        folder = modules_dir / name
+        if not folder.is_dir():
+            out.append(Finding(Kind.NO_MODULE, name, folder, "", "no such module"))
+            continue
+        build = module_build(folder) or "GRCh38"
+        rows = []
+        for path in sorted((folder / "rows").glob("*.yaml")):
+            m = SITE.match(path.stem)
+            if m and (len(m["ref"]) > 1 or len(m["alt"]) > 1):
+                rows.append((path, m["chrom"], int(m["pos"]), m["ref"], m["alt"]))
+        for path, *_ in rows:
+            out.append(Finding(Kind.ROW, name, path))
+        if not rows:
+            continue
+        where = held_as(held, build)
+        if where is None:
+            out.append(Finding(Kind.NO_REFERENCE, name, folder, "genome_build",
+                               f"{build} is not held on this machine, so {len(rows)} indel row(s) could not be "
+                               f"held against it: unknown"))
+            continue
+        by_contig: dict[str, set[int]] = {}
+        for _path, chrom, pos, ref, _alt in rows:
+            by_contig.setdefault(chrom, set()).update(range(max(1, pos - SHIFT_WINDOW), pos + len(ref) + 1))
+        reference: dict[tuple[str, int], str] = {}
+        unplaced: set[str] = set()
+        for chrom, places in sorted(by_contig.items()):
+            names = contig_names(where.report, chrom)
+            if not names:
+                unplaced.add(chrom)
+                continue
+            for pos, base in bases_at(where.sequence, names, places).items():
+                reference[(chrom, pos)] = base
+        for chrom in sorted(unplaced):
+            out.append(Finding(Kind.NO_REFERENCE, name, folder, "genome_build",
+                               f"{build} places no chromosome {chrom}: unknown"))
+        for path, chrom, pos, ref, alt in rows:
+            if chrom in unplaced:
+                continue
+            def window(start: int, end: int, _c: str = chrom) -> str:
+                return "".join(reference.get((_c, p), "") for p in range(start, end + 1))
+            if window(pos, pos + len(ref) - 1) != ref.upper():
+                out.append(Finding(Kind.RULE, name, path, "rsid",
+                                   f"{build} {chrom}:{pos} does not read {ref}, so this row cannot be held "
+                                   f"against the assembly at all"))
+                continue
+            at, canonical_ref, canonical_alt = left_aligned(window, pos, ref, alt)
+            if (at, canonical_ref, canonical_alt) != (pos, ref.upper(), alt.upper()):
+                out.append(Finding(Kind.RULE, name, path, "rsid",
+                                   f"not leftmost: a caller writes this as {chrom}-{at}-{canonical_ref}-"
+                                   f"{canonical_alt}, so this row matches no file"))
+    return out

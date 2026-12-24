@@ -307,3 +307,65 @@ def test_the_species_is_known_from_the_build_where_nothing_else_states_it(tmp_pa
                     "source": "EVA", "start": pos}])
     computed = [f for f in check_alleles(tmp_path, ["cat"], tmp_path / "cache", get) if f.kind is Kind.COMPUTED]
     assert len(computed) == 1 and "rs777" in computed[0].detail
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# an indel row in its canonical spelling (RM51)
+
+def test_the_real_dog_case_normalises_to_what_a_caller_writes() -> None:
+    """The row that started this: `14-13726595-TATCT-T` and the public file's `13726593 GCTAT>G` are one event,
+    and only the leftmost spelling can ever match."""
+    from just_dna_curation.assembly import left_aligned
+    seq, lo = "TTTGCAAAGCTATCTGTCATGTTTCCAA", 13726585
+    window = lambda s, e: seq[s - lo:e - lo + 1]
+    assert left_aligned(window, 13726595, "TATCT", "T") == (13726593, "GCTAT", "G")
+    assert left_aligned(window, 13726593, "GCTAT", "G") == (13726593, "GCTAT", "G")   # a fixed point
+
+
+def test_a_substitution_is_left_exactly_as_it_is() -> None:
+    from just_dna_curation.assembly import left_aligned
+    seq, lo = "ACGTACGTACGT", 100
+    window = lambda s, e: seq[s - lo:e - lo + 1]
+    assert left_aligned(window, 104, "A", "G") == (104, "A", "G")
+
+
+def test_letters_both_alleles_share_are_trimmed() -> None:
+    from just_dna_curation.assembly import left_aligned
+    seq, lo = "TTTTTTTTTTGGCC", 100
+    window = lambda s, e: seq[s - lo:e - lo + 1]
+    # CTT>CT is a one-letter deletion dressed up; it says nothing with its shared letters on
+    at, ref, alt = left_aligned(window, 108, "CTT", "CT")
+    assert len(ref) == 2 and len(alt) == 1
+
+
+def test_a_shift_stops_where_the_sequence_cannot_be_read() -> None:
+    # the window is deliberately short: the row may be shiftable further left, and the answer must not pretend
+    from just_dna_curation.assembly import left_aligned
+    seq, lo = "AAAAA", 100
+    window = lambda s, e: seq[s - lo:e - lo + 1] if s >= lo else ""
+    at, ref, alt = left_aligned(window, 102, "AA", "A")
+    assert at >= lo and ref[0] == "A"
+
+
+def test_a_patch_of_the_same_assembly_answers_for_it(assemblies: Path) -> None:
+    """A patch adds scaffolds and never moves a primary chromosome's coordinates, so GRCh38.p14 answers for a
+    module written on GRCh38. Anything looser would let GRCh37 answer for GRCh38."""
+    from just_dna_curation.assembly import builds, held_as
+    _write_build(assemblies / "human", "GRCh38.p14", {"1": ("NC_000001.11", SEQ1)})
+    known = builds(assemblies)
+    assert held_as(known, "GRCh38") is not None
+    assert held_as(known, "GRCh38.p14") is not None
+    assert held_as(known, "GRCh37") is None
+    assert held_as(known, "GRCh3") is None
+
+
+def test_a_contig_is_found_under_any_name_its_report_gives(assemblies: Path, tmp_path: Path) -> None:
+    """One assembly ships under three naming conventions, and which one a file uses says where the file came
+    from rather than which assembly it is. A file that is right there must not be unreadable over a name."""
+    from just_dna_curation.assembly import bases_at, builds, contig_names
+    build = builds(assemblies)["FixtureAsm1.0"]
+    names = contig_names(build.report, "3")
+    assert "NC_006585.3" in names
+    # the sequence calls it NC_006585.3; asking with every name it may go by still reads it, in one pass
+    assert bases_at(build.sequence, names + ["chr3"], {10}) == {10: SEQ3[9]}
+    assert bases_at(build.sequence, ["chr3", "3"], {10}) == {}          # none of these is in this file

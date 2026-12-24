@@ -1,5 +1,20 @@
 ## 2026-12-24
 
+- **`curate check indels` holds every indel row against its build's reference in canonical spelling** (RM51,
+  done). A deletion in a repeat can be written at several positions; callers write the leftmost, so a row written
+  elsewhere matches no file and fails by finding nothing. The sweep reached all 24 indel rows in the repository
+  and found **two faults, both in the dog module, both now fixed**: the ABCB1 row the scout caught, and
+  `3-91747727-TGTT-T`, which a caller writes four bases left — that one came from reference bases the lead read
+  at the paper's position, which is correct VCF form and is not left-aligned. The 21 human indel rows were
+  already canonical.
+- **Two reasons the human rows were not being checked at all, both fixed and both general.** A patch release
+  names itself `GRCh38.p14` where a spec says `GRCh38`, so a patch now answers for its assembly, strictly in the
+  `.p<N>` form. And a contig is looked for under every name its report gives, because one assembly ships under
+  three naming conventions and which a file uses says where it came from rather than which assembly it is. Both
+  showed as `unknown` rather than as an error, which is the right behaviour and the reason the gap was visible.
+- The check stays its own subcommand rather than folding into `check rows`: it needs a reference folder, and a
+  check that warns on every indel row wherever one is not configured teaches everyone to ignore it.
+
 - **sleep_rhythm_quirks 1.0.11 published to production** as `just-dna-seq/sleep_rhythm_quirks@1.0.11` (digest a23978920ebe, the build reviewed as polygon 1.0.9), under D19 and Anton's word of 2026-12-24. It goes out as 1.0.11 because production's 1.0.9 and 1.0.10 are the registry's own recompiles of 1.0.8. The substitute review of the seven-person page at just-dna-lite's 7a4ad99 passed every module item; its one hold, the "(how chosen)" tooltip running off the screen at 1280 px, is the report template's and went to just-dna-lite.
 - **A reference swap is re-expressed rather than refused** (RM48, D44). Lifting a real dog file between the two
   dog builds returned about a third of its carried rows with reference and variant swapped, because two

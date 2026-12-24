@@ -405,6 +405,18 @@ def reader_cmd(
     _report(findings, verbose, root)
 
 
+@check_app.command("indels")
+def indels_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a row when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
+) -> None:
+    """Each indel row against its own build's reference in canonical spelling: a row not written leftmost matches
+    no file a variant caller ever produced, and fails by finding nothing."""
+    from just_dna_curation.alleles import indel_findings
+    _report(_run(indel_findings, root, modules or None), verbose, root)
+
+
 @check_app.command("seed")
 def seed_cmd(
     modules: list[str] = typer.Argument(None, help="Modules to check; every module with a seed when none."),

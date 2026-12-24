@@ -176,6 +176,13 @@ verdicts only.
   table — so a reader can always see which number a person read and which an arithmetic produced. The check is
   the point rather than the carrying: a lift returns a clean single mapping with no warning into the wrong
   assembly, which is how an evening was nearly lost to `canFam6` being `Dog10K_Boxer_Tasha`.
+- `uv run curate check indels [MODULE ...]`: each indel row against its own build's reference in canonical
+  spelling (RM51). A deletion inside a repeat can be written at several positions and every spelling is right
+  about the biology, but callers write the leftmost, **so a row written anywhere else matches no file ever
+  produced and fails by finding nothing** — which reads exactly like someone who does not carry it. It names the
+  key a row should carry. A build not held on this machine is unknown, never a pass. It reads `$CURATION_ASSEMBLIES`
+  as `check alleles` does, and a contig is looked for under every name its assembly report gives (`NC_000001.11`,
+  `CM000663.2`, `chr1`), since one assembly ships under three naming conventions.
 - `uv run curate check reader [MODULE ...]`: the fields just-dna-lite's report actually prints, read for a
   curator's words in a reader's place (RM49) — a citation phrase in a studies column, a method word in the words
   printed beside a figure, a unit saying "two copies" where the figure is per copy. **It reads the template's own

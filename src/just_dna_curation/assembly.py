@@ -24,8 +24,10 @@ from __future__ import annotations
 
 import gzip
 import os
+import re
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Callable
 
 REPORT_SUFFIX = "_assembly_report.txt"
 SEQUENCE_SUFFIX = "_genomic.fna.gz"
@@ -84,6 +86,29 @@ def builds(root: Path) -> dict[str, Build]:
     return found
 
 
+def contig_names(report: Path, chrom: str) -> list[str]:
+    """Every name a chromosome goes by in a sequence file of this assembly, best first: the RefSeq accession, the
+    GenBank one, and the UCSC-style name the report's last column carries.
+
+    One assembly is distributed under three naming conventions — `NC_000001.11`, `CM000663.2` and `chr1` — and
+    which one a file uses is a property of where it came from, not of the assembly. Reading only the first means
+    a file that is right there cannot be read."""
+    want = chrom[3:] if chrom.lower().startswith("chr") else chrom
+    try:
+        with report.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                if line.startswith("#"):
+                    continue
+                cells = line.rstrip("\n").split("\t")
+                if len(cells) < 7 or cells[2] != want or cells[1] != "assembled-molecule":
+                    continue
+                names = [cells[6], cells[4]] + ([cells[9]] if len(cells) > 9 else [])
+                return [n for n in names if n and n != "na"]
+    except OSError:
+        return []
+    return []
+
+
 def contig_accession(report: Path, chrom: str) -> str | None:
     """The sequence name a chromosome goes by in the sequence file (`3` -> `NC_006585.3`), or None where the report
     does not place it. The report's columns are tab separated: the assigned molecule is the third, the RefSeq
@@ -106,13 +131,14 @@ def contig_accession(report: Path, chrom: str) -> str | None:
     return None
 
 
-def bases_at(sequence: Path, accession: str, positions: set[int]) -> dict[int, str]:
+def bases_at(sequence: Path, accession: "str | list[str]", positions: set[int]) -> dict[int, str]:
     """The base at each 1-based position of that sequence, in one pass, upper-cased; a position the sequence does
     not reach is absent from the answer rather than guessed. Reading stops at the end of the record, so a contig
     early in the file costs a fraction of it.
 
     One pass per contig per run, never one per row: these files are hundreds of megabytes compressed, and a row at
     a time would read the genome once for every row."""
+    names = {accession} if isinstance(accession, str) else set(accession)
     wanted = sorted(p for p in positions if p >= 1)  # a position below 1 is not a position; it would index from
     if not wanted:                                   # the end of the line and answer a base that is not there
         return {}
@@ -127,7 +153,7 @@ def bases_at(sequence: Path, accession: str, positions: set[int]) -> dict[int, s
                 if line.startswith(">"):
                     if inside:
                         break
-                    inside = line[1:].split()[0] == accession
+                    inside = line[1:].split()[0] in names
                     continue
                 if not inside:
                     continue
@@ -142,3 +168,47 @@ def bases_at(sequence: Path, accession: str, positions: set[int]) -> dict[int, s
     except (OSError, EOFError):
         return found
     return found
+
+
+def left_aligned(bases: "Callable[[int, int], str]", position: int, ref: str, alt: str) -> tuple[int, str, str]:
+    """One variant in its canonical spelling: trimmed of the letters both alleles share, then shifted as far left
+    as the reference allows (RM51).
+
+    `bases(start, end)` returns the reference from `start` to `end`, both 1-based and inclusive, so this works
+    for any assembly without knowing where the sequence lives.
+
+    **Why this matters more than it looks.** In a repeat, one deletion can be written at several positions, and
+    every spelling is correct about the biology. Variant callers pick the leftmost, so a row written anywhere
+    else matches no file ever produced — and it fails by finding nothing, which reads exactly like a person or an
+    animal who does not carry it. Measured 2026-12-24 on a dog row: the same four-base deletion written at
+    13726596 and at 13726593, the same sequence afterwards, and only one of the two could ever match.
+    """
+    ref, alt = ref.upper(), alt.upper()
+    while len(ref) > 1 and len(alt) > 1 and ref[-1] == alt[-1]:   # a letter both alleles end with says nothing
+        ref, alt = ref[:-1], alt[:-1]
+    while ref[:1] == alt[:1] and len(ref) > 1 and len(alt) > 1:   # nor one they both start with, past the anchor
+        ref, alt, position = ref[1:], alt[1:], position + 1
+    while len(ref) == 1 or len(alt) == 1:                         # only a pure insertion or deletion can shift
+        if position <= 1 or ref[-1] != alt[-1]:
+            break
+        before = bases(position - 1, position - 1)
+        if len(before) != 1:
+            break                                                  # the sequence could not be read: stop here
+        ref, alt = before + ref[:-1], before + alt[:-1]
+        position -= 1
+    return position, ref, alt
+
+
+def held_as(known: dict[str, Build], build: str) -> Build | None:
+    """The build on this machine that answers for the one a module names, or None.
+
+    An exact name first. Failing that, **a patch of the same assembly**: `GRCh38.p14` answers for `GRCh38`,
+    because a patch release adds scaffolds and never moves a primary chromosome's coordinates, which is all this
+    module reads. A build that merely starts with the same letters is not accepted — only the `.p<N>` form — so
+    `GRCh37` never answers for `GRCh38` and `CanFam3.1` never answers for `CanFam3`.
+    """
+    exact = known.get(build)
+    if exact is not None:
+        return exact
+    patches = sorted(name for name in known if re.fullmatch(re.escape(build) + r"\.p\d+", name))
+    return known[patches[-1]] if patches else None

@@ -242,29 +242,6 @@ dog_traits.
 links its latest cohort report or says which pair is the last shared, and a planned one says what has to happen
 and at what priority. Nine to write; the tenth exists.
 
-## RM51 — An indel row is left-aligned, or it silently matches nothing
-**State:** unattended
-**Owner:** lead
-
-Found 2026-12-24 by the scout, confirmed against the assembly the same hour. Our dog row for ABCB1 was keyed
-`14-13726595-TATCT-T`; a public dog file writes the same deletion as `14:13726593 GCTAT>G`. The site is a repeat,
-both spellings leave the identical sequence, and variant callers left-align. So the row would have matched no dog
-alive **while looking perfectly correct**: a carrier's report would have said no copies, which is what a dog
-without the variant gets too.
-
-The row was re-keyed. What remains is every other indel row written before anyone thought about this: about
-twenty across the human modules, each either canonical or quietly unmatchable, and the row alone cannot say
-which.
-
-**The check:** for each row whose key is an indel, shift it leftwards against its build's reference while the
-resulting sequence is unchanged; a row that can move is not left-aligned and is named with the key it should
-carry. **Its one dependency is a reference on disk** — the question is unanswerable from the row, which is why
-this is a check rather than a review. GRCh38 is asked of the kron-fm builder; the dog and cat builds are already
-here.
-
-**Done when** the check runs in `curate check rows`, every existing indel row has been through it, and a row that
-cannot be checked says unknown rather than passing.
-
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead
