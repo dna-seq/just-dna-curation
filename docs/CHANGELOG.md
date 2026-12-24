@@ -3,7 +3,7 @@
 - **Anton's go on `bones_joints_pain`, and D40 on how its heritability figures are drawn.** He gave the go and in
   the same sentence asked that the heritability part become a bar rather than a wall of text. The figures need no
   new reading: `heritability.csv` already carries a low, a high, a kind and a status per section. Measured over the
-  five modules that have the file: 32 rows, 9 saying unknown, 6 sections carrying both a twin figure and a
+  five modules that have the file: 41 rows over 32 sections, 9 saying unknown, 6 sections carrying both a twin figure and a
   common-variants one. So a bar names its kind, and an unknown section renders as not measured, never as a bar at
   zero. The bar is just-dna-lite's to draw; the shortened wording lands as 0.1.1.
 

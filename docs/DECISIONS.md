@@ -510,7 +510,7 @@ prose on our side: every exported module writes `heritability.csv`, one row per 
 high, a kind (`twin_or_family` or `common_variants`), a status and the curator's sentence. So the bar needs no
 new curation, and the long text it replaces moves to the section that checks our work.
 
-**Measured across the five modules that carry the file today**, before anyone draws a bar: 32 rows over 32
+**Measured across the five modules that carry the file today**, before anyone draws a bar: 41 rows over 32
 sections, of which **9 say `unknown`**, and **6 sections carry two rows of different kinds** — "a weak grip in
 later life" is 4.4 % from common variants and 48 % to 55 % in twins, from the same paper.
 
