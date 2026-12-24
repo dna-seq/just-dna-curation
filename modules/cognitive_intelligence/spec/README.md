@@ -40,8 +40,8 @@ exact measure: it never means that no DNA spots were found.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| How long people stayed in education | not yet found | not yet found | Unknown: no figure is quoted here yet, and the country, the decade and the family a person grew up in matter at least as much |
-| Scores on tests of thinking and reasoning | not yet found | not yet found | Unknown: no estimate has been read for this module yet |
+| How long people stayed in education | not yet found | not yet found | Unknown: the scans here report how well a score from millions of spots predicts schooling, 11 to 13 %, which is not how much of it is inherited. The country, the decade and the family a person grew up in matter at least as much |
+| Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
 | Remembering events | not yet found | not yet found | Unknown: no estimate has been read for this module yet |
 | How quickly people answer a simple test | not yet found | not yet found | Unknown: no estimate has been read for this module yet |
 | Memory: a single spot studied on its own | not yet found | not yet found | Unknown: the study behind this section measured one spot, which is a different question from how much of memory is inherited |
