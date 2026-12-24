@@ -78,3 +78,13 @@ with its reason, never an edit.
 
 Tanning, freckling and hair colour get their rules here before they are counted, beside skin_looks' MC1R and HERC2
 rows.
+
+## Changes after the first count
+
+- 2026-12-24, how a genotype file is read, after the two scripts disagreed by one person in six cells: a line is
+  split on tabs, or on commas only when it has no tab; a row is read as VCF by its shape (ten or more fields, the
+  rsid in the third), never by the file's name, since 172 files named `23andme-exome-vcf.txt` and one named
+  `.ancestry.txt` are VCF; the id column may hold several ids separated by commas (some 23andMe files write
+  `2:136608646,rs4988235,rs4988235.1`); a file that is a zip archive is opened and its members read; a decodeme file
+  (`Name,Variation,Chromosome,Position,Strand,YourCode`) gives its genotype in the last column. No answer class
+  changed.
