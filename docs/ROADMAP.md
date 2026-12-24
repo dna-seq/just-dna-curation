@@ -116,6 +116,30 @@ qualities and recompute coordinates to them, too much headache to support oold b
 on `ROS_Cfam_1.0`, the cat's on `F.catus_Fca126_mat1.0`, and the export does the recomputing with the base check
 at the destination. The row keeps its paper's position beside the recomputed one.
 
+**A consequence of D44 found by running it, 2026-12-24** (just-dna-lite, 654811643). Lifting a dog file from
+CanFam3.1 to ROS_Cfam_1.0 carried 91.8 % of its rows, and **about a third of those came back with reference and
+variant swapped** — the two dog references are different dogs, so at those sites the newer assembly carries what
+the older one called the variant.
+
+Our export refuses a carried position whose reference base is not the row's. That is right for a bad lift and
+**wrong here**: a swap is a real difference between two references rather than an error, and refusing it would
+keep a third of our rows off the new build for ever. So the export must tell the two apart:
+
+| What the destination reads | What it means | What to do |
+|---|---|---|
+| The row's reference | The site agrees across builds | Carry it, as now |
+| The row's **alternative** | The references differ at that site | Re-express the row: reference and alternative swap |
+| Neither | The lift landed somewhere else | Refuse, as now |
+
+**The thing that must survive a swap untouched is the effect.** Which allele is called "reference" is a property
+of the assembly; which allele carries the finding is a property of the biology, and a swap that quietly flips a
+row's direction would invert its meaning for every reader. So the re-expression moves the two letters and leaves
+the effect allele, the direction and the weight exactly where they are.
+
+**The end-to-end run that found this also passed its positive control**: two real carriers of the SLC2A9 change
+read one copy, a non-carrier read none, and dog E419 — whose file lists only differences — was reported per
+position as not readable rather than as absent.
+
 **The list for the hour the pins move**, so that nothing here is remembered rather than written. Each line is a
 thing that is wrong today only because the released library cannot do it yet, and each is cheap once it can.
 
