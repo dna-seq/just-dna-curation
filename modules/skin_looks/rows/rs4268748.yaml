@@ -20,7 +20,7 @@ effect:
   effect_size: -0.00864
   effect_measure: beta
   effect_unit: >-
-    How deep the skin colour looks in a photograph, per copy of the effect allele
+    How deep the skin colour looks in a photograph per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -83,7 +83,7 @@ studies:
   effect_size: -0.00864
   effect_measure: beta
   effect_unit: >-
-    How deep the skin colour looks in a photograph, per copy of the effect allele
+    How deep the skin colour looks in a photograph per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate additive linear regression, sex, age and, allowing for ancestry ()
@@ -105,7 +105,7 @@ studies:
   effect_size: -0.0516
   effect_measure: beta
   effect_unit: >-
-    3-level perceived skin darkness per copy of A1
+    How dark the skin looks on a three-step score per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate; a discovery cohort of the same paper
@@ -127,7 +127,7 @@ studies:
   effect_size: -0.158
   effect_measure: beta
   effect_unit: >-
-    3-level perceived skin darkness per copy of A1
+    How dark the skin looks on a three-step score per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate; a discovery cohort of the same paper
@@ -149,7 +149,7 @@ studies:
   effect_size: -0.214
   effect_measure: beta
   effect_unit: >-
-    6-level Fitzpatrick scale per copy of A1
+    Where the skin falls on the six-step burning and tanning scale per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate; a discovery cohort of the same paper

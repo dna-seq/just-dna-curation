@@ -167,7 +167,7 @@ studies:
   effect_size: 0.01804
   effect_measure: beta
   effect_unit: >-
-    How deep the skin colour looks in a photograph, per copy of the effect allele
+    How deep the skin colour looks in a photograph per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate additive linear regression, sex, age and, allowing for ancestry ()
@@ -189,7 +189,7 @@ studies:
   effect_size: 0.1494
   effect_measure: beta
   effect_unit: >-
-    3-level perceived skin darkness per copy of A1
+    How dark the skin looks on a three-step score per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     Univariate; a discovery cohort of the same paper
