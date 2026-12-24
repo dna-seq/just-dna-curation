@@ -1,11 +1,11 @@
 category,kind,low,high,status,short,groups,pmid,note
-"Further spots for LDL, HDL and triglycerides",twin_or_family,0.266,0.266,found,"Good cholesterol, twin study",legacy,30498476,Chinese adult twins
-"Further spots for LDL, HDL and triglycerides",twin_or_family,0.54,0.65,found,"Blood fats, twins raised apart",legacy,32161301,"twins raised together and apart, as cited by Williams 2020"
-"Further spots for LDL, HDL and triglycerides",twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",legacy,30498476,Chinese adult twins
-HDL cholesterol,twin_or_family,0.266,0.266,found,"Good cholesterol, twin study",hdl_index,30498476,Chinese adult twins
-"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",common_variants,0.30,0.363,found,"Heart disease, from common spots",functional,35915156,"liability scale, Million Veteran Program"
-"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",twin_or_family,0.40,0.60,found,"Heart disease, twin study",functional,35915156,fatal coronary disease
-"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",functional,30498476,Chinese adult twins
-LDL cholesterol,twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",ldl_index,30498476,Chinese adult twins
-Lipoprotein(a),twin_or_family,0.94,0.94,found,"Lipoprotein(a), women twins",lpa_spot,1415225,women twins; 0.45 between twins with the same apo(a) type
-Triglycerides,twin_or_family,0.54,0.65,found,"Blood fats, twins raised apart",tg_index,32161301,"twins raised together and apart, as cited by Williams 2020"
+"Bad cholesterol, the LDL on a blood test",twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",ldl_index,30498476,Chinese adult twins
+"Blood fats, the triglycerides on a blood test",twin_or_family,0.54,0.65,found,"Blood fats, twins raised apart",tg_index,32161301,"twins raised together and apart, as cited by Williams 2020"
+"Good cholesterol, the HDL on a blood test",twin_or_family,0.266,0.266,found,"Good cholesterol, twin study",hdl_index,30498476,Chinese adult twins
+"Lipoprotein(a), a fat particle you inherit",twin_or_family,0.94,0.94,found,"Lipoprotein(a), women twins",lpa_spot,1415225,women twins; 0.45 between twins with the same apo(a) type
+More spots for cholesterol and blood fats,twin_or_family,0.266,0.266,found,"Good cholesterol, twin study",legacy,30498476,Chinese adult twins
+More spots for cholesterol and blood fats,twin_or_family,0.54,0.65,found,"Blood fats, twins raised apart",legacy,32161301,"twins raised together and apart, as cited by Williams 2020"
+More spots for cholesterol and blood fats,twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",legacy,30498476,Chinese adult twins
+Rare strong changes to cholesterol and heart risk,common_variants,0.30,0.363,found,"Heart disease, from common spots",functional,35915156,"liability scale, Million Veteran Program"
+Rare strong changes to cholesterol and heart risk,twin_or_family,0.40,0.60,found,"Heart disease, twin study",functional,35915156,fatal coronary disease
+Rare strong changes to cholesterol and heart risk,twin_or_family,0.655,0.655,found,"Bad cholesterol, twin study",functional,30498476,Chinese adult twins

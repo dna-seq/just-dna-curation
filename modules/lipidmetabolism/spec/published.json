@@ -142,5 +142,17 @@
     "published_at": "2026-12-21T12:38:54+00:00",
     "source_commit": "8f43f33d",
     "note": "republished after deleting the first 3.0.7 rehearsal: the module description and two introductions still read Lp(a). Digest and content signature are unchanged because no row changed; the registry records the new module_spec.yaml hash and a new compile at 12:38:54."
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/lipidmetabolism@3.0.10",
+    "namespace": "test-just-dna-curation",
+    "name": "lipidmetabolism",
+    "version": "3.0.10",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:e86381ada1ed859020d9b43a58aaf5f1a42f0ae04f41257d3eeb010e987738de",
+    "content_signature": "sha256:e1b81005f9342a079425dd36be79495e1b9138d45d7e0054978993154ebf4593",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-24T10:32:51+00:00"
   }
 ]

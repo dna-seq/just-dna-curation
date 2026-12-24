@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- lipidmetabolism 3.0.10 on the polygon (digest e86381ada1ed, enricher 0.13.0): every section named in words a reader knows, the module titled "Cholesterol and blood fats", section introductions as whole sentences, the README re-keyed to the curator's fda575b3 names. No row changed in what it concludes. 3.0.8 and 3.0.9 are the registry's recompiles on both instances, so 3.0.10 is the next number free on both.
 - **A paywalled paper's supplement now comes from its own publisher, and RM40 is closed.** The remaining half
   turned out not to need the browser rung at all: Crossref carries the publisher's own identifier for an article,
   and an Elsevier supplement sits beside the article under it, numbered. `curate fetch --supplement` asks that

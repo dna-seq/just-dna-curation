@@ -1,9 +1,9 @@
-# Lipid metabolism (version 3.0.7)
+# Cholesterol and blood fats (version 3.0.10)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
-This module reads places in your DNA linked to the fats in your blood: LDL cholesterol, HDL cholesterol, triglycerides and
-lipoprotein(a). Nearly every place moves a level only a little. A routine blood test, and one lipoprotein(a) test in a
+This module reads places in your DNA linked to the fats in your blood: bad cholesterol (LDL), good cholesterol (HDL), blood
+fats (triglycerides) and lipoprotein(a). Nearly every place moves a level only a little. A routine blood test, and one lipoprotein(a) test in a
 lifetime, show your actual levels, and those numbers are what a doctor acts on. Nothing here is a diagnosis.
 
 ## How heritable is it
@@ -18,12 +18,25 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Further spots for LDL, HDL and triglycerides | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
-| Triglycerides | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
-| LDL cholesterol | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
-| HDL cholesterol | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
-| Lipoprotein(a) | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
-| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
+| More spots for cholesterol and blood fats | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| Blood fats, the triglycerides on a blood test | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| Bad cholesterol, the LDL on a blood test | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
+| Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
+| Lipoprotein(a), a fat particle you inherit | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
+| Rare strong changes to cholesterol and heart risk | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
+
+## What changed in 3.0.10
+
+- **Every section is named in words a reader knows.** "LDL cholesterol" is now "Bad cholesterol, the LDL on a blood
+  test", and the good cholesterol, blood fats and lipoprotein(a) sections follow the same pattern. The section holding
+  all three lipids is "More spots for cholesterol and blood fats", and the rare-variant section is "Rare strong changes to
+  cholesterol and heart risk", without four gene names in its title. Links into the old section names stop landing.
+- **The module is called "Cholesterol and blood fats"**, where it was "Lipid Metabolism".
+- **Each section's introduction is a whole sentence**, opening with what the section is about.
+- **Each heritability bar names its trait and the kind of study**, such as "Good cholesterol, twin study", so two bars in
+  one section can be told apart.
+- No row was added, removed or changed in what it concludes. Versions 3.0.8 and 3.0.9 were the registry's own
+  recompiles of 3.0.7 and carried no change of ours.
 
 ## What changed in 3.0.7
 
@@ -94,8 +107,8 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
 |---|---|---|---|
 | Blood-fat leads | B | 1,015 | Graham 2021 (PMID 34887591): 378 LDL, 425 triglycerides, 212 HDL |
 | Lipoprotein(a) spots in the LPA gene | S 4, B 17 | 21 | Sinnott-Armstrong 2021 (PMID 33462484), UK Biobank |
-| Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP) | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
-| Further spots for LDL, HDL and triglycerides | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
+| Rare strong changes to cholesterol and heart risk | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
+| More spots for cholesterol and blood fats | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
 
 Tier S: moves a lipid by at least 0.5 standard deviations, or changes the risk of coronary disease at least 1.5-fold. B:
 genome-wide significant in one study. C: weaker evidence.
@@ -104,21 +117,25 @@ genome-wide significant in one study. C: weaker evidence.
 
 The report lists one section per entry below.
 
-- **LDL cholesterol:** the cholesterol carried in LDL particles, often called "bad" cholesterol; a high level builds up in
-  artery walls and raises the risk of heart disease. Graham 2021 measured it in up to 1.65 million people of five ancestry
-  groups.
-- **Triglycerides:** the main kind of fat carried in the blood; a high level goes with heart disease, and a very high one
-  with inflammation of the pancreas. Same study.
-- **HDL cholesterol:** the cholesterol carried in HDL particles, which take it back to the liver; a low level goes with heart
-  disease. Same study.
-- **Lipoprotein(a):** a particle like LDL whose level is set mostly by the LPA gene and changes little over life; a
-  high level raises the risk of heart disease. One blood test measures it. The spots here
-  share one signal: never add them up, however many of them your file could be read for.
-- **Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP):** single DNA changes with a large effect.
-  Nine report the odds of heart disease, one LDL cholesterol. The PCSK9, APOC3 and CETP figures are for carriers of any
-  change of that kind in the gene, not for this one change alone.
-- **Further spots for LDL, HDL and triglycerides:** 15 spots: 6 for LDL cholesterol, 4 for HDL cholesterol and 5 for
-  triglycerides. Their evidence ranges from strong (APOE rs7412, tier S) to weak (C), and each row says which.
+- **Bad cholesterol, the LDL on a blood test:** This section is about the cholesterol carried in LDL particles, often
+  called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. Graham 2021
+  measured it in up to 1.65 million people of five ancestry groups.
+- **Blood fats, the triglycerides on a blood test:** This section is about triglycerides, the main kind of fat carried
+  in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. The same
+  study measured it.
+- **Good cholesterol, the HDL on a blood test:** This section is about the cholesterol carried in HDL particles, which
+  take it back to the liver. A low level goes with heart disease. The same study measured it.
+- **Lipoprotein(a), a fat particle you inherit:** This section is about lipoprotein(a), a particle like the one that
+  carries bad cholesterol. Its level is set mostly by the LPA gene and changes little over life, and a high level raises
+  the risk of heart disease. One blood test measures it. The spots here share one signal, so never add them up, however
+  many of them your file could be read for.
+- **Rare strong changes to cholesterol and heart risk:** This section is about single DNA changes in the PCSK9, APOC3,
+  LPA and CETP genes that have a large effect. Nine report the odds of heart disease and one reports bad cholesterol.
+  The PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for this one change
+  alone.
+- **More spots for cholesterol and blood fats:** This section holds 15 further spots: 6 for bad cholesterol, 4 for good
+  cholesterol and 5 for blood fats. Their evidence ranges from strong (APOE rs7412, tier S) to weak (C), and each row
+  says which.
 
 ## Limits
 
