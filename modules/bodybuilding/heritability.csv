@@ -1,0 +1,5 @@
+category,kind,low,high,status,groups,pmid,note
+Grip strength,common_variants,0.13,0.13,found,grip_lead,29691431,
+Grip strength,twin_or_family,0.56,0.56,found,grip_lead,27882617,"meta-analysis of studies of relatives, isometric grip subgroup (95% CI 0.46-0.67); lower at older ages; the figure the grip GWAS cites"
+Lean mass,common_variants,0.486,0.486,found,lean_mass_lead,33097823,women; 0.476 in men
+Power athletes (weak evidence),twin_or_family,0.66,0.66,found,candidate_gene,18179392,"British women twins; competed at county or national level in any sport, not power sports alone"

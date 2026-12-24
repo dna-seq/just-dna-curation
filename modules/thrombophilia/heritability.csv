@@ -1,0 +1,8 @@
+category,kind,low,high,status,groups,pmid,note
+Blood clots in the veins (leg and lung clots),twin_or_family,0.52,0.52,found,anchor_lead,15099278,family study without known cancer
+"Blood clots in the veins, from a second large study",twin_or_family,0.52,0.52,found,merged_locus,15099278,family study without known cancer
+"Blood clots in the veins, from biobanks worldwide",twin_or_family,0.52,0.52,found,gbmi_novel,15099278,family study without known cancer
+"Blood clots in the veins, smaller or less certain effects",twin_or_family,0.52,0.52,found,smaller_effect,15099278,family study without known cancer
+Rare faults in the body's own clot brakes,twin_or_family,0.52,0.52,found,deficiency,15099278,family study without known cancer
+"Still sold in clotting test panels, no proven effect on clots",twin_or_family,0.52,0.52,found,legacy,15099278,family study without known cancer
+The well-known inherited clotting changes,twin_or_family,0.52,0.52,found,functional,15099278,family study without known cancer

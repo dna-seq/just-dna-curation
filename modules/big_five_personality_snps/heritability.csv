@@ -1,0 +1,13 @@
+category,kind,low,high,status,groups,pmid,note
+Agreeableness,twin_or_family,0.41,0.41,found,agreeableness_anchor_lead,8776880,NEO-PI-R twin study
+Conscientiousness,twin_or_family,0.44,0.44,found,conscientiousness_anchor_lead,8776880,NEO-PI-R twin study
+Extraversion,twin_or_family,0.53,0.53,found,extraversion_anchor_lead|extraversion_legacy,8776880,NEO-PI-R twin study
+Loneliness,common_variants,0.14,0.27,found,loneliness_affective_legacy,27629369,adults aged 50 and over
+Loneliness,twin_or_family,0.37,0.55,found,loneliness_affective_legacy,27629369,"twin and family studies, as cited by Gao 2017"
+Mood instability,common_variants,0.09,0.09,found,mood_instability_affective_legacy,31168069,UK Biobank
+Neuroticism,common_variants,0.09,0.15,found,neuroticism_anchor_lead|neuroticism_legacy,29500382,as cited by Nagel 2018
+Neuroticism,twin_or_family,0.41,0.41,found,neuroticism_anchor_lead|neuroticism_legacy,8776880,NEO-PI-R twin study
+Openness,twin_or_family,0.61,0.61,found,openness_anchor_lead|openness_legacy,8776880,NEO-PI-R twin study
+Wellbeing,common_variants,0.05,0.10,found,wellbeing_affective_legacy,25715755,"from genotyped unrelated people, as cited by Bartels 2015"
+Wellbeing,twin_or_family,0.36,0.36,found,wellbeing_affective_legacy,25715755,"meta-analysis of twin and family studies, 95% CI 0.34-0.38"
+Worry,,,,unknown,worry_affective_legacy,,"no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them"

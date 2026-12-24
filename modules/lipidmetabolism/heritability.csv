@@ -1,0 +1,11 @@
+category,kind,low,high,status,groups,pmid,note
+"Further spots for LDL, HDL and triglycerides",twin_or_family,0.266,0.266,found,legacy,30498476,Chinese adult twins
+"Further spots for LDL, HDL and triglycerides",twin_or_family,0.54,0.65,found,legacy,32161301,"twins raised together and apart, as cited by Williams 2020"
+"Further spots for LDL, HDL and triglycerides",twin_or_family,0.655,0.655,found,legacy,30498476,Chinese adult twins
+HDL cholesterol,twin_or_family,0.266,0.266,found,hdl_index,30498476,Chinese adult twins
+"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",common_variants,0.30,0.363,found,functional,35915156,"liability scale, Million Veteran Program"
+"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",twin_or_family,0.40,0.60,found,functional,35915156,fatal coronary disease
+"Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)",twin_or_family,0.655,0.655,found,functional,30498476,Chinese adult twins
+LDL cholesterol,twin_or_family,0.655,0.655,found,ldl_index,30498476,Chinese adult twins
+Lipoprotein(a),twin_or_family,0.94,0.94,found,lpa_spot,1415225,women twins; 0.45 between twins with the same apo(a) type
+Triglycerides,twin_or_family,0.54,0.65,found,tg_index,32161301,"twins raised together and apart, as cited by Williams 2020"

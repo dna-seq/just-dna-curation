@@ -1,0 +1,13 @@
+category,kind,low,high,status,groups,pmid,note
+Clapping in time: whether people said they can keep a beat,common_variants,0.13,0.16,found,beat_synchronization_lead,35710621,"liability scale, by assumed prevalence"
+"Insomnia: trouble sleeping, as people described it themselves",common_variants,0.167,0.167,found,insomnia_lead,30804566,an earlier UK Biobank estimate cited by the GWAS
+"Insomnia: trouble sleeping, as people described it themselves",twin_or_family,0.22,0.25,found,insomnia_lead,30804566,family studies cited by the insomnia GWAS
+Left-handedness: which hand people said they write with,common_variants,0.03,0.06,found,left_handedness_lead,32989287,
+Left-handedness: which hand people said they write with,twin_or_family,0.255,0.255,found,left_handedness_lead,32989287,"joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021"
+Napping: how often people said they nap during the day,common_variants,0.119,0.119,found,napping_lead,33568662,
+Napping: how often people said they nap during the day,twin_or_family,0.65,0.65,found,napping_lead,33568662,a twin study cited by the napping GWAS
+Reaction time: how steady a person was on a short timed test,common_variants,0.03,0.03,found,reaction_time_variability_lead,37864076,very low: a DNA result says very little
+Reaction time: how steady a person was on a short timed test,twin_or_family,0.28,0.50,found,reaction_time_variability_lead,37864076,
+"Restless legs: an urge to move the legs, from a diagnosis or a questionnaire",twin_or_family,0.54,0.54,found,restless_legs_lead,15607009,"self-reported symptoms, UK adult twins; 95% CI 0.44-0.63"
+"Using both hands equally well, as people described it",common_variants,0.12,0.15,found,ambidexterity_lead,32989287,"liability scale, 1% prevalence; two methods"
+Walking pace: how fast people said they usually walk,common_variants,0.132,0.132,found,walking_pace_lead,33128006,8.9% once body mass index is accounted for
