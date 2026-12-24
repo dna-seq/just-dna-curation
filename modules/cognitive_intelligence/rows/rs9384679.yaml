@@ -58,7 +58,7 @@ studies:
   effect_unit: >-
     change in the standardised fluid intelligence score per copy of T; the paper prints 0.0249768 for C, the
     other version, and this row states it for T with the sign turned round
-  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -74,7 +74,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Table S6, a z score of -9.601 rather than an effect size, in a sample that overlaps the anchor's
+    Table S6, the strength of the result and no size, in a sample that overlaps the main study's
   sample_size: 269078
   sample_unit: individuals
   curator: claude-opus-5

@@ -65,7 +65,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the standardised fluid intelligence score per copy of G, with a standard error of 0.00269812
-  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -81,8 +81,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Supplementary Data 1, where the result is a meta-analysis z score of -8.648 for T rather than an effect size,
-    which is the same direction as the anchor read for G; the sample overlaps the anchor's
+    Supplementary Data 1, where the paper gives the strength of the result and no size, which is the same direction
+    as the main study read for G; the sample overlaps the main study's
   sample_size: 298407
   sample_unit: individuals
   curator: claude-opus-5

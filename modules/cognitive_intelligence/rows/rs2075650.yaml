@@ -68,7 +68,7 @@ studies:
   effect_allele: G
   statistical_test: >-
     Supplementary Table S1, the verbal short-term memory section, combined discovery and replication, where the
-    result is a z score of -6.538 and no effect size is given; the discovery sample alone reached 1.7e-07
+    paper gives the strength of the result and no size; the discovery sample alone reached 1.7e-07
   sample_size: 19910
   sample_unit: individuals
   curator: claude-opus-5
@@ -91,8 +91,8 @@ studies:
     number belongs to, so this row reads it as the fall per copy of G, on the frequency and on the anchor's
     direction
   statistical_test: >-
-    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies
-    disagree markedly, at a heterogeneity probability of 1.3e-11
+    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies disagree
+    markedly
   sample_size: 7056
   sample_unit: individuals
   curator: claude-opus-5

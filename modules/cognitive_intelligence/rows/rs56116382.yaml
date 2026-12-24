@@ -58,8 +58,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   statistical_test: >-
-    Table S6, where the result is a meta-analysis z score of -7.416 for A and no effect size is given; the paper
-    publishes standardised effect sizes for its most impactful variants only
+    Table S6, where the paper gives the strength of the result and no size; the paper publishes standardised effect
+    sizes for its most impactful variants only
   sample_size: 264998
   sample_unit: individuals
   curator: claude-opus-5
@@ -75,7 +75,7 @@ studies:
   stat_significance: significant
   statistical_test: >-
     the independent significant spots file of the paper's supplement, which gives no effect allele and no effect
-    size, so the direction cannot be read from it; the sample overlaps the anchor's
+    size, so the direction cannot be read from it; the sample overlaps the main study's
   sample_size: 223731
   sample_unit: individuals
   curator: claude-opus-5

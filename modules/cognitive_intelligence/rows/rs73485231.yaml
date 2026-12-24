@@ -72,7 +72,7 @@ studies:
     gives the figure without naming the version, and the next sentence names the people with two copies of G as
     the lower scorers, which makes A the version the rise belongs to
   statistical_test: >-
-    the results text, from a scan of about 14 million imputed markers on an array designed for African genomes;
+    the results text, from a scan of about 14 million spots, most of them filled in from a reference panel on an array designed for African genomes;
     the authors report no successful repeat anywhere
   sample_size: 1887
   sample_unit: individuals

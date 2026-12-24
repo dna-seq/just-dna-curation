@@ -63,7 +63,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the standardised fluid intelligence score per copy of T, with a standard error of 0.00265166
-  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -85,6 +85,6 @@ studies:
   effect_unit: >-
     change in that study's score per copy of T, with a standard error of 0.003442298; the sheet states no unit
   statistical_test: >-
-    Table S14, the verbal-numerical reasoning test; the sample overlaps the anchor's, so this is the same finding
-    seen again rather than an independent repeat
+    Table S14, the verbal-numerical reasoning test; the sample overlaps the main study's, so this is the same
+    finding seen again rather than an independent repeat
   curator: claude-opus-5

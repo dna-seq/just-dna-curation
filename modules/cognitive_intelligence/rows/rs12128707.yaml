@@ -53,7 +53,7 @@ studies:
   effect_size: -0.0249611
   effect_measure: beta
   effect_unit: change in the standardised fluid intelligence score per copy of A
-  statistical_test: Supplementary Data 3, the cross-sectional analysis of the fluid intelligence score
+  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -69,8 +69,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   statistical_test: >-
-    Table S6, which gives a z score of -8.672 rather than an effect size; its sample overlaps the anchor's, so
-    this is the same finding seen again rather than an independent repeat
+    Table S6, which gives the strength of the result and no size; its sample overlaps the main study's, so this is
+    the same finding seen again rather than an independent repeat
   sample_size: 257955
   sample_unit: individuals
   curator: claude-opus-5

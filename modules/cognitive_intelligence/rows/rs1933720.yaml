@@ -88,8 +88,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Table S6, a meta-analysis z score of -8.024 rather than an effect size, in a sample that overlaps the
-    anchor's
+    Table S6, the strength of the result and no size, in a sample that overlaps the main study's
   sample_size: 262383
   sample_unit: individuals
   curator: claude-opus-5
@@ -105,8 +104,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Supplementary Data 1, a meta-analysis z score of -8.037 rather than an effect size; this sample overlaps the
-    other two
+    Supplementary Data 1, the strength of the result and no size; this sample overlaps the other two
   sample_size: 271373
   sample_unit: individuals
   curator: claude-opus-5

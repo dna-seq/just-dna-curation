@@ -24,7 +24,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Memory: 2 T, correlation 0.068'
+  phenotype: 'Memory: 2 T, spot explains 0.5%'
   conclusion: >-
     You carry two copies of the T version at this spot, in the gene WWC1. Pooling seventeen studies of 8,909 people
     found that people with T did a little better on tests of remembering events, and that this spot accounts for about
@@ -33,7 +33,7 @@ genotypes:
     here tells you how good your memory is, and a memory worry is a question for a doctor rather than for this result.
 - genotype: C/T
   state: neutral
-  phenotype: 'Memory: 1 T, correlation 0.068'
+  phenotype: 'Memory: 1 T, spot explains 0.5%'
   conclusion: >-
     You carry one copy of the T version at this spot, in the gene WWC1, and one copy of C. Pooling seventeen studies of
     8,909 people found that people with T did a little better on tests of remembering events, and that this spot
@@ -68,7 +68,7 @@ studies:
   effect_unit: >-
     the correlation between the number of T copies and the memory score, pooled across samples
   statistical_test: >-
-    random-effects meta-analysis of every population-based study then published; episodic memory at a correlation of
+    a pooling of every population study then published, allowing for real differences between them; episodic memory at a correlation of
     0.068 and working memory at 0.035
   sample_size: 8909
   sample_unit: individuals
@@ -81,7 +81,7 @@ studies:
   ancestry:
   - EUR
   statistical_test: >-
-    the authors' own statement of the share: 0.5 % of the variance for episodic memory tasks and 0.1 % for working
+    the authors' own statement of the share: 0.5 % of the differences between people for episodic memory tasks and 0.1 % for working
     memory tasks
   stat_significance: unknown
   curator: claude-opus-5

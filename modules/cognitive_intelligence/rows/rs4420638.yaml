@@ -66,7 +66,7 @@ studies:
   effect_allele: G
   statistical_test: >-
     Supplementary Table S1, the verbal short-term memory section, combined discovery and replication, where the
-    result is a z score of -8.469 and no effect size is given
+    paper gives the strength of the result and no size
   sample_size: 19910
   sample_unit: individuals
   curator: claude-opus-5
@@ -89,8 +89,8 @@ studies:
     change in that study's thinking factor per copy of A, with a standard error of 0.004223593; A is the version
     the anchor's G is measured against, so a rise for A is a fall for G
   statistical_test: >-
-    Table S8, the spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody
-    with the anchor's cohorts, which is what makes this a repeat
+    Table S8, the spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody with
+    the main study's cohorts, which is what makes this a repeat
   curator: claude-opus-5
 - note: pmid-37985223
   quote: q8
@@ -111,8 +111,8 @@ studies:
     number belongs to, so this row reads it as the fall per copy of G, on the frequency and on the other
     studies' direction
   statistical_test: >-
-    Supplemental Table 8, memory performance in people without other illnesses; the contributing studies
-    disagree markedly, at a heterogeneity probability below the sheet's resolution
+    Supplemental Table 8, memory performance in people without other illnesses; the contributing studies disagree
+    markedly
   sample_size: 7026
   sample_unit: individuals
   curator: claude-opus-5

@@ -71,8 +71,8 @@ studies:
     reference version and gives that version's frequency as 0.34, but does not say in words which version its
     number belongs to, so this row reads it as the fall per copy of A, on that frequency
   statistical_test: >-
-    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies
-    disagree markedly, at a heterogeneity probability of 3.8e-14
+    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies disagree
+    markedly
   sample_size: 24200
   sample_unit: individuals
   curator: claude-opus-5

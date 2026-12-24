@@ -97,8 +97,8 @@ studies:
     change in the standardised cognitive summary score per copy of T, with a standard error of 0.00242159; T is
     the version the anchor's C is measured against, so a rise for T is a fall for C
   statistical_test: >-
-    Supplementary Data 3, the cross-sectional result at the study's first visit; this sample shares nobody with
-    the anchor's five American cohorts, which is what makes it a repeat rather than a second look
+    Supplementary Data 3, the result at the study's first visit; this sample shares nobody with the main study's
+    five American cohorts, which is what makes it a repeat rather than a second look
   sample_size: 404449
   sample_unit: individuals
   curator: claude-opus-5
@@ -123,8 +123,8 @@ studies:
     in words which of the two its number belongs to, so the direction here is read from the frequency and from
     the anchor
   statistical_test: >-
-    Supplemental Table 8, the cross-ancestry memory scan of people without other illnesses; the contributing
-    studies agree, at a heterogeneity probability of 0.09
+    Supplemental Table 8, the memory scan across all the ancestries studied of people without other illnesses; the contributing studies
+    agree
   sample_size: 7647
   sample_unit: individuals
   curator: claude-opus-5

@@ -69,8 +69,7 @@ studies:
     change in the study's standardised measure of years of schooling per copy of C, with a standard error of
     0.0012741
   statistical_test: >-
-    Supplementary Table 1, the independent leads by clumping; the contributing studies agree well, at a
-    heterogeneity probability of 0.41
+    Supplementary Table 1, the independent leads; the contributing studies agree well
   sample_size: 3037499
   sample_unit: individuals
   curator: claude-opus-5
@@ -92,7 +91,7 @@ studies:
   effect_unit: >-
     change in the joint analysis's standardised score per copy of C, with a standard error of 0.0028
   statistical_test: >-
-    sheet 15 of the supplement, the joint analysis; this sample lies inside the anchor's, so it is not an
+    sheet 15 of the supplement, the joint analysis; this sample lies inside the main study's, so it is not an
     independent repeat
   sample_size: 257693
   sample_unit: individuals

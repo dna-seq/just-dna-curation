@@ -66,7 +66,7 @@ studies:
     change in the study's standardised cognitive performance score per copy of C, with a standard error of 0.0029
   statistical_test: >-
     sheet 13 of the supplement, the lead spots of the cognitive performance scan; the sheet records that the
-    contributing studies agree well, at a heterogeneity probability of 0.29
+    contributing studies agree well
   sample_size: 257210
   sample_unit: individuals
   curator: claude-opus-5
@@ -88,7 +88,7 @@ studies:
     change in the cognitive part of education per copy of C, with a standard error of 0.00683605762438511; the
     scale is the authors' own and is not the same as the anchor's
   statistical_test: >-
-    Supplementary Table 3, the independent leads of the cognitive part; it is computed from the anchor's own
+    Supplementary Table 3, the independent leads of the cognitive part; it is computed from the main study's own
     summary figures, so it is not an independent repeat
   sample_size: 257700
   sample_unit: individuals
