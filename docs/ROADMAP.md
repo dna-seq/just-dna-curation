@@ -55,6 +55,13 @@ do not:** `CanFam3.1` has 40 contigs and **no Y** — it was assembled from a fe
 deliberately and recorded. 0.14 reaches PyPI about 29 December at the earliest (their lead's estimate, relayed
 654692585), so the trial bench is where the wider-contig rows are checked until then.
 
+**The first row went through our whole half, measured 2026-12-24 on the pinned 0.13.0**: `check rows` exits 0
+and `export` writes the variant and study lines, each parsed by the installed just-dna-format, with the spec
+carrying `CanFam3.1`. So a dog module is checkable and exportable here today; only the publish waits. One
+oddity worth a decision later rather than a fix now: the computed `eur_only_evidence` ran on a dog row and
+answered `unknown`, which is honest but meaningless — a European-ancestry question has no sense for a dog, and
+for a non-human module it should say so rather than leave a reader of our own checks to interpret an unknown.
+
 **No licence question blocks this.** Rows are curated from the primary papers, read, as they are for humans; OMIA
 is used to find the papers. Desk https://github.com/longevity-genie/desk/issues/244 still decides whether we may
 carry OMIA's own records, which is a different and larger thing.
