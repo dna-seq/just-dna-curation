@@ -22,7 +22,7 @@ section holds rows of more than one trait, its row names each.
 | Blood fats, the triglycerides on a blood test | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | Bad cholesterol, the LDL on a blood test | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
-| Lipoprotein(a), a fat particle you inherit | about 94 % (women twins; 0.45 between twins with the same apo(a) type) | not yet found | High (genes overall; common spots not yet found) |
+| Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
 
 ## What changed in 3.0.10
@@ -134,8 +134,8 @@ The report lists one section per entry below.
   The PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for this one change
   alone.
 - **More spots for cholesterol and blood fats:** This section holds 15 further spots: 6 for bad cholesterol, 4 for good
-  cholesterol and 5 for blood fats. Their evidence ranges from strong (APOE rs7412, tier S) to weak (C), and each row
-  says which.
+  cholesterol and 5 for blood fats. Their evidence ranges from strong, for one APOE spot, to weak, and each row says
+  how strong its own evidence is.
 
 ## Limits
 
