@@ -62,8 +62,8 @@ flags:
 # the arm in 535 twins and 257 of their siblings. They are twin estimates of everything inherited, not the share
 # common spots explain, and each section says so.
 heritability:
-  - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
-  - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "systolic blood pressure", kind: "twin", value: "0.44-0.57", cites: ["pmid-15557390#q1"], groups: [blood_pressure_systolic], short: "Top blood pressure number, twins", note: "44 % to 57 % of the differences between people in daytime readings, in 535 twins and 257 of their siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
+  - {trait: "diastolic blood pressure", kind: "twin", value: "0.46-0.63", cites: ["pmid-15557390#q1"], groups: [blood_pressure_diastolic], short: "Bottom blood pressure number, twins", note: "46 % to 63 % in the same twins and siblings (Kupper 2005), with everyone included. A twin estimate of everything inherited, not the share these spots explain"}
 
 # What is known about the inherited share of the gap between the two blood-pressure numbers, and how well.
 # Our copy of Snieder 2003 is its abstract alone: `curate fetch` returns the abstract, the paper is open at no

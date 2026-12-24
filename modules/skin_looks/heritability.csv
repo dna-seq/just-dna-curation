@@ -1,13 +1,13 @@
-category,kind,low,high,status,groups,pmid,note
-Acne,common_variants,0.094,0.094,found,acne_lead,36922633,"liability scale, 30% prevalence assumed"
-Acne,twin_or_family,0.85,0.85,found,acne_lead,36922633,an upper value from twin studies
-Atopic dermatitis (eczema),common_variants,0.056,0.056,found,atopic_dermatitis_lead,37794016,
-Atopic dermatitis (eczema),twin_or_family,0.80,0.80,found,atopic_dermatitis_lead,37794016,approximate
-Eye colour,twin_or_family,0.74,0.74,found,eye_colour_lead,15169604,"74 % of the differences in eye colour among 502 twin families comes from one stretch of chromosome 15 that holds the OCA2 gene, and a further 18 % from other spots (Zhu 2004), so almost all of it is inherited. A twin-family estimate of everything inherited, not the share the module's own spots explain"
-Hair colour,twin_or_family,0.73,0.99,found,hair_colour_lead,26184321,Dutch twin families; range across five hair colour comparisons
-Hand eczema,twin_or_family,0.41,0.41,found,hand_eczema_lead,17301829,"Danish twins, after allowing for atopic dermatitis"
-Melanoma,twin_or_family,0.43,0.73,found,melanoma_lead,26746459,"Nordic twins; point estimate 58%, the range is its 95% interval"
-Red hair,twin_or_family,0.73,0.73,found,red_hair_lead,26184321,"Dutch twin families, red versus non-red, narrow sense"
-Skin colour (East Asian),common_variants,0.23,0.24,found,skin_lightness_lead,38849341,East Asian study
-Skin colour (European),,,,unknown,skin_colour_eur_lead,,"no study puts a number on it, and the one twin study of measured skin colour shows why: in 134 twin pairs the inherited share was high on the upper arm, which sees least sun, middling on the forearm, and nil on the forehead, where the differences between people came entirely from sun exposure (Clark 1981, corpus/pmid-7199888.md). A single figure would depend on which patch of skin was measured"
-Tanning (European),common_variants,0.454,0.454,found,tanning_lead,29739929,"ease of tanning, UK Biobank, as cited by Visconti 2018"
+category,kind,low,high,status,short,groups,pmid,note
+Acne,common_variants,0.094,0.094,found,"Acne, from common spots",acne_lead,36922633,"liability scale, 30% prevalence assumed"
+Acne,twin_or_family,0.85,0.85,found,"Acne, twin studies",acne_lead,36922633,an upper value from twin studies
+Atopic dermatitis (eczema),common_variants,0.056,0.056,found,"Eczema, from common spots",atopic_dermatitis_lead,37794016,
+Atopic dermatitis (eczema),twin_or_family,0.80,0.80,found,"Eczema, twin studies",atopic_dermatitis_lead,37794016,approximate
+Eye colour,twin_or_family,0.74,0.74,found,"Eye colour, twin families",eye_colour_lead,15169604,"74 % of the differences in eye colour among 502 twin families comes from one stretch of chromosome 15 that holds the OCA2 gene, and a further 18 % from other spots (Zhu 2004), so almost all of it is inherited. A twin-family estimate of everything inherited, not the share the module's own spots explain"
+Hair colour,twin_or_family,0.73,0.99,found,"Hair colour, twin families",hair_colour_lead,26184321,Dutch twin families; range across five hair colour comparisons
+Hand eczema,twin_or_family,0.41,0.41,found,"Hand eczema, twin study",hand_eczema_lead,17301829,"Danish twins, after allowing for atopic dermatitis"
+Melanoma,twin_or_family,0.43,0.73,found,"Skin melanoma, twin study",melanoma_lead,26746459,"Nordic twins; point estimate 58%, the range is its 95% interval"
+Red hair,twin_or_family,0.73,0.73,found,"Red hair, twin families",red_hair_lead,26184321,"Dutch twin families, red versus non-red, narrow sense"
+Skin colour (East Asian),common_variants,0.23,0.24,found,"Skin colour, East Asian study",skin_lightness_lead,38849341,East Asian study
+Skin colour (European),,,,unknown,,skin_colour_eur_lead,,"no study puts a number on it, and the one twin study of measured skin colour shows why: in 134 twin pairs the inherited share was high on the upper arm, which sees least sun, middling on the forearm, and nil on the forehead, where the differences between people came entirely from sun exposure (Clark 1981, corpus/pmid-7199888.md). A single figure would depend on which patch of skin was measured"
+Tanning (European),common_variants,0.454,0.454,found,"Tanning easily, from common spots",tanning_lead,29739929,"ease of tanning, UK Biobank, as cited by Visconti 2018"

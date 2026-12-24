@@ -1,12 +1,12 @@
-category,kind,low,high,status,groups,pmid,note
-Corneal thickness,common_variants,0.425,0.425,found,corneal_thickness_lead,32528159,
-Corneal thickness,twin_or_family,0.68,0.95,found,corneal_thickness_lead,32528159,broad-sense
-"Corneal thickness, second signals near known spots",common_variants,0.425,0.425,found,corneal_thickness_joint,32528159,
-"Corneal thickness, second signals near known spots",twin_or_family,0.68,0.95,found,corneal_thickness_joint,32528159,broad-sense
-Fuchs corneal dystrophy,common_variants,0.43,0.43,found,fuchs_lead,38582945,very uncertain (standard error 0.32); partly single-gene (TCF4)
-Glaucoma (open-angle),twin_or_family,0.17,0.81,found,glaucoma_lead,31229521,range across the studies in a systematic review; no pooled figure in its abstract
-"Glaucoma (open-angle), further loci from biobanks worldwide",twin_or_family,0.17,0.81,found,glaucoma_gbmi,31229521,range across the studies in a systematic review; no pooled figure in its abstract
-How the cornea responds to an air puff,twin_or_family,0.77,0.77,found,corneal_biomechanics_lead,18439682,"95% confidence interval 0.70-0.82 (Carbonaro 2008, twins); no figure was found for corneal resistance factor, so the section gives this one for hysteresis alone and says so"
-Keratoconus,,,,unknown,keratoconus_lead,,"no twin, family or common-variant estimate has been published for keratoconus itself. Related, and not a stand-in: the thickness of the cornea, the measure that most marks the disease, is 85 % inherited at the apex and 82 % at the pupil centre in 1,383 people of 382 households (Hashemi 2019, corpus/pmid-31558493.md); a thin cornea is not the disease, and most people with one never develop it"
-Otosclerosis: a stiffened ear bone that dulls hearing,common_variants,0.15,0.27,found,otosclerosis_lead,36653343,"the span across the three methods the study used, which disagree on where in the range it falls"
-Vertigo: the spinning feeling that comes from the balance organs,common_variants,0.12,0.23,found,vertigo_lead,34620984,"0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in"
+category,kind,low,high,status,short,groups,pmid,note
+Corneal thickness,common_variants,0.425,0.425,found,"Corneal thickness, from common spots",corneal_thickness_lead,32528159,
+Corneal thickness,twin_or_family,0.68,0.95,found,"Corneal thickness, twin study",corneal_thickness_lead,32528159,broad-sense
+"Corneal thickness, second signals near known spots",common_variants,0.425,0.425,found,"Corneal thickness, from common spots",corneal_thickness_joint,32528159,
+"Corneal thickness, second signals near known spots",twin_or_family,0.68,0.95,found,"Corneal thickness, twin study",corneal_thickness_joint,32528159,broad-sense
+Fuchs corneal dystrophy,common_variants,0.43,0.43,found,"Fuchs corneal dystrophy, common spots",fuchs_lead,38582945,very uncertain (standard error 0.32); partly single-gene (TCF4)
+Glaucoma (open-angle),twin_or_family,0.17,0.81,found,"Glaucoma, family studies",glaucoma_lead,31229521,range across the studies in a systematic review; no pooled figure in its abstract
+"Glaucoma (open-angle), further loci from biobanks worldwide",twin_or_family,0.17,0.81,found,"Glaucoma, family studies",glaucoma_gbmi,31229521,range across the studies in a systematic review; no pooled figure in its abstract
+How the cornea responds to an air puff,twin_or_family,0.77,0.77,found,"Corneal springiness, twin study",corneal_biomechanics_lead,18439682,"95% confidence interval 0.70-0.82 (Carbonaro 2008, twins); no figure was found for corneal resistance factor, so the section gives this one for hysteresis alone and says so"
+Keratoconus,,,,unknown,,keratoconus_lead,,"no twin, family or common-variant estimate has been published for keratoconus itself. Related, and not a stand-in: the thickness of the cornea, the measure that most marks the disease, is 85 % inherited at the apex and 82 % at the pupil centre in 1,383 people of 382 households (Hashemi 2019, corpus/pmid-31558493.md); a thin cornea is not the disease, and most people with one never develop it"
+Otosclerosis: a stiffened ear bone that dulls hearing,common_variants,0.15,0.27,found,"Otosclerosis, from common spots",otosclerosis_lead,36653343,"the span across the three methods the study used, which disagree on where in the range it falls"
+Vertigo: the spinning feeling that comes from the balance organs,common_variants,0.12,0.23,found,"Vertigo, from common spots",vertigo_lead,34620984,"0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in"

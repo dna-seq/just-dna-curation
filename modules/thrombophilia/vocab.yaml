@@ -43,4 +43,4 @@ flags:
   - dosage_model_poor         # the study's estimate is not per copy: the report shows the value as reported
 
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
-  - {trait: "venous thromboembolism", kind: "family", value: "0.52", cites: ["pmid-15099278#q1"], groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy, smaller_effect], note: "family study without known cancer"}
+  - {trait: "venous thromboembolism", kind: "family", value: "0.52", cites: ["pmid-15099278#q1"], groups: [anchor_lead, merged_locus, gbmi_novel, functional, deficiency, legacy, smaller_effect], short: "Blood clots in veins, families", note: "family study without known cancer"}
