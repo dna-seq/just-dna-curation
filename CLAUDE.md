@@ -167,6 +167,15 @@ verdicts only.
   table against `vocab.yaml` — every section a row, every figure the vocabulary's, a section with no figure saying
   so — and **reads rather than regenerates**: a generator deletes whatever it cannot reproduce, and one nearly
   dropped a limitation from a production README while leaving the table looking right.
+- **A module of another species publishes on its species' newest assembly, with coordinates recomputed** (D44).
+  Its `spec/module_spec.yaml` names the assembly it publishes on; its `vocab.yaml` names the one its rows are
+  written on, as `rows_genome_build`, where the two differ. The export then carries every exported position
+  across and **checks the reference base where it lands**: a position whose base does not read as the row's is
+  refused, and so is one that cannot be checked at all (no assemblies folder, no chain, a site that maps twice).
+  The rows do not move — they keep the position their paper states, which is what a reviewer follows back to a
+  table — so a reader can always see which number a person read and which an arithmetic produced. The check is
+  the point rather than the carrying: a lift returns a clean single mapping with no warning into the wrong
+  assembly, which is how an evening was nearly lost to `canFam6` being `Dog10K_Boxer_Tasha`.
 - `uv run curate check reader [MODULE ...]`: the fields just-dna-lite's report actually prints, read for a
   curator's words in a reader's place (RM49) — a citation phrase in a studies column, a method word in the words
   printed beside a figure, a unit saying "two copies" where the figure is per copy. **It reads the template's own

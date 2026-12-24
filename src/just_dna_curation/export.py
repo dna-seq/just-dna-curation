@@ -631,6 +631,82 @@ def check_alleles(resolution: Path, header: list[str], lines: list[list[str]], c
             f"({'/'.join(sorted(record[r]))}, spec/resolution.csv)" for r, a in sorted(refusals.items(), key=lambda x: rsid_key(x[0]))]
 
 
+def _rows_build(folder: Path) -> str | None:
+    """The assembly a module's rows are written on, from its own `vocab.yaml`, where it differs from the assembly
+    the module publishes on. The spec's `genome_build` is what the tables are published on; the rows keep the
+    build their papers state, and nothing about that is the format's business (D44)."""
+    path = folder / "vocab.yaml"
+    if not path.is_file():
+        return None
+    try:
+        loaded = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return None
+    value = loaded.get("rows_genome_build")
+    return str(value) if value else None
+
+
+def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header: list[str],
+                        s_lines: list[list[str]], rows_build: str, build: str, out: "Export") -> list[str]:
+    """Every exported position carried from the build its paper states to the build the module publishes on, each
+    one checked where it lands (D44). Returns the refusals; an empty list means every line was carried.
+
+    **The check is the point, not the carrying.** A lift returns a clean single mapping with no warning into the
+    wrong assembly: the first one made here went to `Dog10K_Boxer_Tasha` because that is what the chain nicknamed
+    `canFam6` is (2026-12-24). So a position whose reference base does not read as the row's at the destination is
+    refused rather than published, and so is one we cannot check at all."""
+    from .assembly import assemblies_root, bases_at, builds, contig_accession
+    from .species import chain_for, lift
+    root = assemblies_root()
+    if root is None:
+        return [f"this module's rows are on {rows_build} and it publishes on {build}, and CURATION_ASSEMBLIES "
+                f"names no folder of assemblies: a position cannot be carried across unchecked"]
+    held = builds(root)
+    target = held.get(build)
+    if target is None:
+        return [f"{build} is not held on this machine, so a position carried onto it could not be checked"]
+    chain = chain_for(root, rows_build, build)
+    if chain is None:
+        return [f"no chain from {rows_build} to {build} is on this machine"]
+    ci, si = v_header.index("chrom"), v_header.index("start")
+    ri = v_header.index("ref") if "ref" in v_header else None
+    sites: dict[tuple[str, str], tuple[str, int, str]] = {}   # (chrom, start) -> (chrom, pos, ref base)
+    for line in v_lines:
+        key = (line[ci], line[si])
+        if key not in sites and line[si].isdigit():
+            sites[key] = (line[ci], int(line[si]), (line[ri][:1].upper() if ri is not None else ""))
+    moved: dict[tuple[str, str], tuple[str, str]] = {}
+    refusals: list[str] = []
+    wanted: dict[str, dict[int, tuple[tuple[str, str], str]]] = {}
+    for key, (chrom, position, base) in sorted(sites.items()):
+        site = lift(chain, chrom, position)
+        if site is None:
+            refusals.append(f"{rows_build} {chrom}:{position} does not map onto {build} once and only once")
+            continue
+        wanted.setdefault(site[0], {})[site[1]] = (key, base)
+        moved[key] = (site[0], str(site[1]))
+    for contig, places in sorted(wanted.items()):
+        accession = contig_accession(target.report, contig) or contig
+        found = bases_at(target.sequence, accession, set(places))
+        for position, (key, base) in sorted(places.items()):
+            reads = found.get(position)
+            if base and reads != base:
+                refusals.append(f"{rows_build} {key[0]}:{key[1]} carried to {build} {contig}:{position} reads "
+                                f"{reads or 'nothing'} where the row's reference is {base}")
+                moved.pop(key, None)
+    if refusals:
+        return refusals
+    for header, lines in ((v_header, v_lines), (s_header, s_lines)):
+        if "chrom" not in header or "start" not in header:
+            continue
+        c, s = header.index("chrom"), header.index("start")
+        for line in lines:
+            if (place := moved.get((line[c], line[s]))) is not None:
+                line[c], line[s] = place
+    out.counts[f"positions carried from {rows_build} to {build}"] = len(moved)
+    return []
+
+
 def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     """The projection, in memory and validated. InputMissing (exit 2), Refused (exit 1). With `cache`, each exported
     quote is looked up there for `quote_sources`; without, each says no_cache."""
@@ -812,6 +888,11 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     build = "GRCh38"
     if spec_yaml.is_file():
         build = (yaml.safe_load(spec_yaml.read_text(encoding="utf-8")) or {}).get("genome_build") or build
+    rows_build = _rows_build(folder) or build
+    if rows_build != build:  # D44: the module publishes on its species' newest assembly, coordinates recomputed
+        refusals = recompute_positions(v_header, v_lines, s_header, s_lines, rows_build, build, out)
+        if refusals:
+            raise Refused(refusals)
     if has_variants:
         bad_rows = check_alleles(folder / "spec" / "resolution.csv", v_header, v_lines, set(rows), out)
         if bad_rows:

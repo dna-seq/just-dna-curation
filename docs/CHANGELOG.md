@@ -1,5 +1,11 @@
 ## 2026-12-24
 
+- **The export carries a module's positions onto the assembly it publishes on, and checks each one where it
+  lands** (D44). A module whose `vocab.yaml` names `rows_genome_build` has every exported position recomputed
+  onto the build its spec names; a position whose reference base does not read as the row's at the destination is
+  refused, as is one that cannot be checked. The rows keep their papers' positions. Fourteen tests, two
+  deliberate breaks caught: the base check skipped, and the lines not rewritten.
+
 - **The studies table no longer prints a cite marker to a reader.** `population` and `statistical_test` went into
   studies.csv verbatim, cites and all — 1,310 such cells, measured — while the same markers have long been
   stripped from the unit for the same reason. Nothing about provenance is lost: the study line carries its own
