@@ -242,3 +242,8 @@ mood_mind_habits:
   against the phenotype file); both scripts take trait-variant pairs (copies of the previous versions kept as
   count_a.v2.py, count_b.v2.py, outputs a.v2.tsv, b.v2.tsv). Count is job 7012444 on compute; next: check the two
   scripts agree, that the five earlier traits are unchanged, then post the shares in the opensnp topic.
+- Food liking lead table `scout/leads/pmid-35585065.tsv` (May-Wilson 2022 Supplementary Data 9, the 235 testable
+  associations): same direction 194, matching the paper's 82.5 %; replicated 57 with two-tailed P < 0.05 and 74 with
+  one-tailed. **Neither reproduces the paper's stated 61**, so both columns are kept and a row should use the stricter.
+  The paper does not say whether its beta belongs to A1 or A0: columns named as printed, to settle by allele frequency
+  (curate check alleles) before any row. Workbook cached as pmid-35585065.supp-41467_2022_30187_MOESM4_ESM.txt.
