@@ -516,3 +516,19 @@ def test_every_request_says_what_the_client_is(service, tmp_path: Path) -> None:
     state.cdn = {cdn_path(1, ".pdf"): b"%PDF-1.4"}
     run(base, tmp_path, supplement=True)
     assert state.agents and all(a.startswith("curate/") for a in state.agents), state.agents
+
+
+def test_a_download_that_stops_early_is_unreachable_rather_than_a_crash(monkeypatch: pytest.MonkeyPatch) -> None:
+    """The scout, 2026-12-24: `curate fetch --supplement` on three PMIDs crashed with an uncaught IncompleteRead
+    when one download broke off, where each PMID finished when run alone. IncompleteRead is an HTTPException, not
+    an OSError, so it fell through the handler that sorts a failure into what the caller should do next."""
+    import http.client
+    from just_dna_curation import fetch as mod
+
+    def breaks_off(*_args: object, **_kwargs: object) -> bytes:
+        raise http.client.IncompleteRead(b"half a table", 4096)
+
+    monkeypatch.setattr(mod, "_get", breaks_off)
+    reply = mod._request("https://example.invalid/table.xlsx", timeout=5)
+    assert reply.outcome is mod.Outcome.UNREACHABLE          # retry, never "the paper has no supplement"
+    assert "IncompleteRead" in (reply.detail or "")

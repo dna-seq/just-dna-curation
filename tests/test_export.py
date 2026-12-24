@@ -680,21 +680,35 @@ def _module_tree(tmp_path: Path, module: str) -> Path:
 def test_an_anchor_study_without_a_unit_carries_the_rows_unit_when_it_is_the_rows_estimate(tmp_path: Path) -> None:
     """The module seat, 2026-12-14: skin_looks' 165 study lines carried no effect_unit, so the report could not say
     "per copy". An anchor study whose effect allele and size are the row's effect gets the row's unit, counted."""
+    # The case is **made** here rather than looked for: this test used to require a live row whose anchor study
+    # had no unit, and it broke the evening a curator filled those units in (2026-12-24), which is curation
+    # improving rather than the rule changing. So a real row is taken and its anchor's unit removed in the copy.
     module = "skin_looks"
     tree = _module_tree(tmp_path, module)
-    rows = {p.stem: read_yaml(p) for p in sorted((tree / "modules" / module / "rows").glob("*.yaml"))}
+    paths = {p.stem: p for p in sorted((tree / "modules" / module / "rows").glob("*.yaml"))}
+    rows = {k: read_yaml(p) for k, p in paths.items()}
     eligible = {k: r for k, r in rows.items() if any(
-        s.get("role") == "anchor" and not s.get("effect_unit") and (r.get("effect") or {}).get("effect_unit")
+        s.get("role") == "anchor" and (r.get("effect") or {}).get("effect_unit")
         and s.get("effect_allele") == r["effect"].get("effect_allele") and s.get("effect_size") is not None
         and float(s["effect_size"]) == float(r["effect"].get("effect_size") or "nan") for s in r.get("studies") or [])}
-    assert eligible, "the fixture needs a row this rule applies to"
+    assert eligible, "the module needs a row whose anchor study reports the row's own estimate"
     rsid, row = next(iter(eligible.items()))
+    for study in row["studies"]:
+        if study.get("role") == "anchor":
+            study.pop("effect_unit", None)
+    paths[rsid].write_text(yaml.safe_dump(row, sort_keys=False, allow_unicode=True), encoding="utf-8")
     anchor_pmid = next(s["note"] for s in row["studies"] if s.get("role") == "anchor").removeprefix("pmid-")
     result = export_module(tree, module)
     line = next(r for r in table(result.studies) if r["rsid"] == row["rsid"] and r["pmid"] == anchor_pmid)
     assert line["effect_unit"] == unit_without_cites(row["effect"]["effect_unit"])  # the unit as the report prints it
+    # every row the rule applies to is counted, and the rule applies to whatever the tree holds after the edit
+    after = {k: r for k, r in ((k, read_yaml(q)) for k, q in paths.items()) if any(
+        s.get("role") == "anchor" and not s.get("effect_unit") and (r.get("effect") or {}).get("effect_unit")
+        and s.get("effect_allele") == r["effect"].get("effect_allele") and s.get("effect_size") is not None
+        and float(s["effect_size"]) == float(r["effect"].get("effect_size") or "nan") for s in r.get("studies") or [])}
+    assert rsid in after, "the edit above must have made exactly the case this rule is about"
     carried = dict((g, n) for g, n, *_ in result.by_reason()).get(Gap.UNIT_CARRIED)
-    assert carried is not None and carried >= len(eligible)
+    assert carried is not None and carried >= len(after)
 
     # another estimate (a different size) is not the row's: its line stays without a unit
     path = tree / "modules" / module / "rows" / f"{rsid}.yaml"

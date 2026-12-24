@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import http.client
 import json
 import logging
 import os
@@ -150,7 +151,11 @@ def _request(url: str, timeout: float, body: bytes | None = None, method: str | 
     except urllib.error.HTTPError as e:
         kind = Outcome.UNREACHABLE if e.code in RETRYABLE_HTTP else Outcome.REFUSED
         return _Reply(kind, status=e.code, detail=f"HTTP {e.code} from {url}")
-    except (OSError, TimeoutError) as e:  # URLError, a reset or a timeout while reading
+    except (OSError, TimeoutError, http.client.HTTPException) as e:
+        # URLError, a reset or a timeout while reading, and a body that stopped early: `IncompleteRead` is an
+        # HTTPException rather than an OSError, so it fell through this and crashed a run of three PMIDs that each
+        # finished when run alone (the scout, 2026-12-24). A download that broke off is the retryable case, not a
+        # refusal and not an absence.
         return _Reply(Outcome.UNREACHABLE, detail=f"{type(e).__name__}: {e}")
 
 

@@ -1,5 +1,15 @@
 ## 2026-12-24
 
+- **A supplement download that breaks off is unreachable, not a crash.** `curate fetch --supplement` on three
+  PMIDs died with an uncaught `IncompleteRead` where each PMID finished when run alone (the scout). It is an
+  `HTTPException` rather than an `OSError`, so it fell through the handler that sorts a failure into what the
+  caller should do next; now it ends as retryable, which is the honest answer and not "the paper has no
+  supplement". A test raises it and fails without the fix.
+- **A test that needed the repository to hold a fault now makes the fault itself.**
+  `test_an_anchor_study_without_a_unit...` required a live row whose anchor study carried no unit, and broke the
+  evening a curator filled those units in — curation improving read as a regression. It now takes a real row and
+  removes that unit in its own copy, so the rule is exercised whatever the modules happen to hold.
+
 - **Five modules that had no board post have one** (RM50): risk_impulsivity_snps, aggression_anger_snps,
   superhuman, smell and dog_traits. The board had slots for the queue's first sixteen rows and the queue has
   twenty-six, so a module could reach production with nothing on the board saying so — which happened this
