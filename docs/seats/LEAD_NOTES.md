@@ -66,3 +66,9 @@ has rsids. Next work comes from the person, the scout's module ideas, or a seat'
   coefficient in standard deviations shows direction only in a headline (desk 227), so `SD` leaves a headline by
   dropping the number, not by spelling the unit out: "+0.0196 standard deviations per copy" obeys the rule and
   fails its purpose. 488 headlines in bodybuilding and sleep carried it; they ride their 0.12 rebuilds.
+- 2026-12-24 09:00: just-dna-format, -compiler and -enricher 0.13.1 are on PyPI (07:44Z). **Nothing moves on our
+  side and nothing needs to.** `pyproject.toml` already admits them (`>=0.13.0,<0.14`), the lock holds 0.13.0 and
+  that is what runs here; the polygon serves `format: 0.13.0, compiler: 0.13.0, registry: 0.43.2`, read today, and
+  D36's rule is that the move is read off what the instances serve, never off a green suite. Production did not
+  answer its version endpoint at 08:55 — one unanswered read, not a finding. Move the lock when the instances do,
+  or sooner if a release note names something we need.
