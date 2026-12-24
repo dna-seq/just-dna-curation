@@ -4,17 +4,20 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **The rest of the dementia section.** Supplementary Table 2 of the source carries 91 index variants reaching
-  genome-wide significance; seven have rows. The remaining 84 are written the same way, in descending order of
-  how much they move the odds, and the 18 the paper marks as needing validation elsewhere are not written at all
-  while they stand at tier C.
-- **Stroke and epilepsy next**, in that order: the scout is noting Mishra 2022 and the 2023 epilepsy consortium
-  paper, both already cached, and then a brain-structure paper of its choice (654488468).
+- **The rest of the stroke section**: the fifteen leads of the three ischaemic subtypes and the one found in
+  incident ischaemic stroke alone, which need their own trait terms rather than the two this section now carries.
+- **Epilepsy next**, the 2023 consortium paper, already cached (654488468), then a brain-structure paper.
 - **Parkinson's has no cached text yet** for either of the two queued papers.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
 
 ## Done
+
+- **The stroke section's general leads are written, 44 rows** from GIGASTROKE 2022 (pmid-36180795): every lead of
+  its main analysis whose outcome was any stroke or ischaemic stroke of any kind. Twenty-six are tier A, thirteen
+  tier B and five tier C, read off the confidence class the paper itself prints for each place, which is the first
+  section in this module able to carry a tier A at all.
+
 
 - **The dementia section's tier 1 variants are written, 90 rows.** Every index variant the European Alzheimer and
   Dementia Biobank's 2026 meta-analysis files as tier 1 now has a row, in descending order of how much it moves the

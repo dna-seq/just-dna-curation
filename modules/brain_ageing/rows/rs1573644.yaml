@@ -1,0 +1,93 @@
+rsid: rs1573644
+gene: FURIN
+group: stroke_lead
+trait: ischaemic_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q82): the table prints C as the effect allele against T, frequency 0.3103, odds ratio 1.04 with an
+  interval of 1.03-1.06, probability 3.557e-09, in 76382 events out of 1426280. The measured outcome is ischaemic
+  stroke, the kind caused by a clot rather than a bleed. Tier B: Supplementary Table 14 gives this place a
+  confidence of intermediate (pmid-36180795#q83), which means the repeat held in one of the two follow-ups and not
+  in both. The paper marks the locus as already known. No weight. Gene: FURIN, the nearest label the paper gives,
+  never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-36180795#q83
+  - pmid-36180795#q82
+effect:
+  effect_allele: C
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of C, with a 95 per cent confidence interval of 1.03-1.06
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q82
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Ischaemic stroke: 2 C (1.04× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene FURIN, you carry two copies of C. The study measured ischaemic stroke, the
+    kind caused by a clot rather than a bleed. It compared 76382 events against the rest of 1426280 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of C
+    went with 1.04 times the odds, about 4.0% higher odds per copy. C is carried on about 31.0% of chromosomes in
+    the study. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Ischaemic stroke: 1 C (1.04× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene FURIN, you carry one copy of C and one of T. The study measured ischaemic
+    stroke, the kind caused by a clot rather than a bleed. It compared 76382 events against the rest of 1426280
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of C went with 1.04 times the odds, about 4.0% higher odds per copy. C is carried on about 31.0% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Ischaemic stroke: no copies of C'
+  conclusion: >-
+    At this spot, in or beside the gene FURIN, you carry two copies of T and none of the C version this study
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 76382
+    events against the rest of 1426280 people, in people of European, East Asian, African American, South Asian and
+    Hispanic ancestry together. Each copy of C went with 1.04 times the odds, about 4.0% higher odds per copy. C is
+    carried on about 31.0% of chromosomes in the study, and you carry none of it. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q82
+  role: anchor
+  trait: ischaemic_stroke
+  population: >-
+    76382 people who had a stroke of the kind this row reports, against the rest of 1426280, in people of European,
+    East Asian, African American, South Asian and Hispanic ancestry together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '3.557e-09'
+  p_value_num: 3.557e-09
+  stat_significance: significant
+  effect_allele: C
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of C, 95 per cent confidence interval 1.03-1.06
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

@@ -1,0 +1,93 @@
+rsid: rs35429
+gene: 12q24
+group: stroke_lead
+trait: ischaemic_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q54): the table prints A as the effect allele against G, frequency 0.6357, odds ratio 1.04 with an
+  interval of 1.02-1.05, probability 1.868e-08, in 84716 events out of 1446050. The measured outcome is ischaemic
+  stroke, the kind caused by a clot rather than a bleed. Tier A: Supplementary Table 14 gives this place a
+  confidence of high (pmid-36180795#q55), which means it was seen again in the separate set of 89,084 people the
+  authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene: 12q24, the
+  nearest label the paper gives, never a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-36180795#q55
+  - pmid-36180795#q54
+effect:
+  effect_allele: A
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 1.02-1.05
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q54
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Ischaemic stroke: 2 A (1.04× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene 12q24, you carry two copies of A. The study measured ischaemic stroke, the
+    kind caused by a clot rather than a bleed. It compared 84716 events against the rest of 1446050 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A
+    went with 1.04 times the odds, about 4.0% higher odds per copy. A is carried on about 63.6% of chromosomes in
+    the study. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Ischaemic stroke: 1 A (1.04× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene 12q24, you carry one copy of A and one of G. The study measured ischaemic
+    stroke, the kind caused by a clot rather than a bleed. It compared 84716 events against the rest of 1446050
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of A went with 1.04 times the odds, about 4.0% higher odds per copy. A is carried on about 63.6% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Ischaemic stroke: no copies of A'
+  conclusion: >-
+    At this spot, in or beside the gene 12q24, you carry two copies of G and none of the A version this study
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 84716
+    events against the rest of 1446050 people, in people of European, East Asian, African American, South Asian and
+    Hispanic ancestry together. Each copy of A went with 1.04 times the odds, about 4.0% higher odds per copy. A is
+    carried on about 63.6% of chromosomes in the study, and you carry none of it. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q54
+  role: anchor
+  trait: ischaemic_stroke
+  population: >-
+    84716 people who had a stroke of the kind this row reports, against the rest of 1446050, in people of European,
+    East Asian, African American, South Asian and Hispanic ancestry together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '1.868e-08'
+  p_value_num: 1.868e-08
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 1.02-1.05
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

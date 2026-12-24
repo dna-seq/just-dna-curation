@@ -72,6 +72,23 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
   replicates them, and their text says the study was small.
 - **A predictor score is no evidence** for a row (docs/FORMATS.md).
 
+### The stroke section reads its tier off the paper's own confidence class (curator, 2026-12-24)
+
+GIGASTROKE (PMID 36180795) did what this table's tier A asks for: it tested its sixty leads in a separate set of
+89,084 people who had a stroke, gathered mostly from biobanks, and Supplementary Table 14 prints a confidence
+class for every place. So the tier is read off that class rather than judged again here, which also keeps the
+judgement the authors' rather than ours.
+
+| The paper says | The row is | Why |
+|---|---|---|
+| high confidence | A | seen again in people who are not in the discovery set, same direction |
+| intermediate | B | the repeat held in one of the two follow-ups, not both |
+| low confidence | C | it did not repeat; kept out of the report rather than shown as a finding |
+
+Two further rules for that section. **The outcome is named in every row**: any stroke and ischaemic stroke were
+scanned apart, and a figure measured on one is never printed under the other. **A place found in one ancestry
+alone says which**, and carries `single_study`, because the other rows rest on a figure measured across all five ancestries together.
+
 ## What each row carries (for the row format)
 
 - `trait` (one of the section traits) and `tier` with its cites;

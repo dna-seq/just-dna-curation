@@ -11,6 +11,11 @@ traits:
   # diagnosed Alzheimer's with proxy cases. The nearest ontology term is Alzheimer disease, and the gap between
   # the two is stated in every row rather than hidden in the identifier.
   alzheimers_disease: EFO_0000249
+  # Stroke, for the stroke section. The paper reports any stroke and ischaemic stroke apart, and the row says
+  # which of the two its figure was measured on. "stroke disorder" is the current term: the older EFO term for
+  # stroke is obsolete and points here (checked 2026-12-24).
+  any_stroke: MONDO_0005098
+  ischaemic_stroke: MONDO_1060198
 
 tiers:
   - name: A
@@ -42,6 +47,12 @@ groups:
     source: >-
       the European Alzheimer and Dementia Biobank consortium's 2026 meta-analysis (PMID 42237039),
       Supplementary Table 2, its independent index variants
+  stroke_lead:
+    method: gwas-lead
+    category: "Stroke: a blood clot or a bleed that cuts the brain's blood supply"
+    source: >-
+      the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
+      the leads of its main analysis, with the confidence class Supplementary Table 14 gives each of them
   # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
   # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
   # the strongest common inherited factor known for dementia, and where it is read, so that a section without it
@@ -55,7 +66,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [dementia_lead]
+    groups: [dementia_lead, stroke_lead]
 
 significance:
   significant: 5.0e-8
@@ -73,7 +84,10 @@ heritability: []
 
 heritability_unknown:
   dementia_lead: >-
-    not quoted here yet. The scan these rows come from measures no inherited share of its own, and a figure from
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure from
     a study this module does not cite would be a number nobody here has checked. What the scan does say is that
     these spots together move the odds a little and that one spot outside this section, APOE, moves them a great
     deal more
+  stroke_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
