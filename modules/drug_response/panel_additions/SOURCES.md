@@ -120,3 +120,34 @@ treats a site a haplotype omits, which is the toolchain question the lead is fil
 naming for their reach: CYP2D6 `*1` and CYP2C19 `*2`, because a reference haplotype and a common no-function
 one are carried by a great many people, and SLCO1B1 `*45`, because one of its two open sites is rs4149056, the
 variant statin_response reports in production.
+
+## The open sites written out, 2026-12-24, and the two definition gaps that stop them reaching the spec
+
+The lead's RM45 showed that our haplotype table can spell "either base here" after all: the key is the
+haplotype, the position and the allele together, so two lines for one haplotype at one position are distinct
+lines rather than duplicates, and `just-dna-format` 0.13 parses them where it refuses the ambiguity codes
+themselves.
+
+Fifty-eight lines are appended here, covering every open site the sweep found in this module, read from CPIC's
+allele definition tables on 2026-12-24:
+
+| Gene | Allele | Sites | Lines |
+|---|---|---|---|
+| CYP2D6 | `*4` | 20, two of which CPIC gives no rsid, written by position | 40 |
+| CYP2D6 | `*1` | rs150163869 (A or G), rs1058164 (C or G) | 4 |
+| CYP2D6 | `*2` | rs1058164 (C or G) | 2 |
+| CYP2C19 | `*2` | rs12769205, rs58973490, rs3758581, each A or G | 6 |
+| CYP2C19 | `*4` | rs12248560 (C or T) | 2 |
+| CYP2C9 | `*36` | rs28371686 (C or G) | 2 |
+| CYP2B6 | `*18` | rs2279343 (A or G) | 2 |
+
+**They cannot reach the spec yet, and the reason is not this change.** `curate export drug_response` refuses,
+and it refused before these lines were written, which was checked by taking them out and running the check
+again: NUDT15 `*2` is named by four diplotype lines and UGT1A1 `*28` by eight, and neither is defined by any
+line of `haplotypes.csv`, so a pair naming either can never be matched. The module has therefore been
+unexportable since before tonight.
+
+Neither gap is fillable from CPIC's own interface as it stands. NUDT15 `*2` exists in its allele definition
+table and carries no position rows at all, read 2026-12-24. UGT1A1 `*28` is the promoter repeat, which CPIC
+writes as `TA(8)` at rs3064744, and a repeat count is not a spelling this table's `allele` column takes
+without deciding how to write it. Both are reported to the lead rather than guessed at here.
