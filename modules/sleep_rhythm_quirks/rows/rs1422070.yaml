@@ -31,7 +31,7 @@ genotypes:
   conclusion: >-
     At this spot near the TRIM36 gene you carry two copies of the A version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 686,000), the C version went with higher odds of being
-    left-handed rather than right-handed than the A version (1.0254 times the odds in 23andMe's participants; the
+    left-handed rather than right-handed than the A version (1.03 times the odds in 23andMe's participants; the
     paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
     result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
     alone. The C version is the less common one (on about 40 % of chromosomes in the study's participants). Which
@@ -42,7 +42,7 @@ genotypes:
   conclusion: >-
     At this spot near the TRIM36 gene you carry one copy of the C version and one of the A version. In a genetic
     study of handedness (its meta-analysis had an effective sample size of about 686,000), the C version went with
-    higher odds of being left-handed rather than right-handed than the A version (1.0254 times the odds in 23andMe's
+    higher odds of being left-handed rather than right-handed than the A version (1.03 times the odds in 23andMe's
     participants; the paper does not say how it depends on the number of copies, and we could not verify that). The
     strength of the result was measured across the combined studies, and the multiple of the odds comes from
     23andMe's participants alone. The C version is the less common one (on about 40 % of chromosomes in the study's
@@ -54,7 +54,7 @@ genotypes:
   conclusion: >-
     At this spot near the TRIM36 gene you carry two copies of the C version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 686,000), the C version went with higher odds of being
-    left-handed rather than right-handed than the A version (1.0254 times the odds in 23andMe's participants; the
+    left-handed rather than right-handed than the A version (1.03 times the odds in 23andMe's participants; the
     paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
     result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
     alone. The C version is the less common one (on about 40 % of chromosomes in the study's participants). Which
@@ -83,8 +83,8 @@ studies:
   quote: q25
   role: other
   trait: handedness
-  population: Cuellar-Partida 2021, ambidexterity, meta-analysis of 23andMe and UK Biobank (lookup of the left-handedness
-    leads)
+  population: >-
+    people in 23andMe and the UK Biobank counted together, asked whether they use both hands equally
   ancestry:
   - EUR
   p_value: '0.02327'

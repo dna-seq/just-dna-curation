@@ -82,7 +82,7 @@ studies:
   study_design: gwas
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
-    from a separate model of unrelated people only , per copy of G
+    from a separate model of unrelated people only
   sample_size: 237627
   sample_unit: individuals
   n_cases: 129270

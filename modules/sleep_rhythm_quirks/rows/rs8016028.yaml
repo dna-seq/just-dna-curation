@@ -85,8 +85,8 @@ studies:
   quote: q63
   role: other
   trait: handedness
-  population: Cuellar-Partida 2021, ambidexterity, meta-analysis of 23andMe and UK Biobank (lookup of the left-handedness
-    leads)
+  population: >-
+    people in 23andMe and the UK Biobank counted together, asked whether they use both hands equally
   ancestry:
   - EUR
   p_value: '0.02283'

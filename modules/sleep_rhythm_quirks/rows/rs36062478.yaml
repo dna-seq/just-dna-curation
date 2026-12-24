@@ -25,33 +25,33 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Ambidexterity: 0 T copies"
+  phenotype: "Both hands: 0 T copies"
   conclusion: >-
     At this spot near the PTEN gene you carry two copies of the C version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 147,000), the C version went with higher odds of reporting
-    being ambidextrous than the T version (1.0657 times the odds in 23andMe's participants; the paper does not say
+    being ambidextrous than the T version (1.07 times the odds in 23andMe's participants; the paper does not say
     how it depends on the number of copies, and we could not verify that). The strength of the result was measured
     across the combined studies, and the multiple of the odds comes from 23andMe's participants alone. The C version
     is the less common one (on about 14 % of chromosomes in the study's participants). Which hand you favour is not
     set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: "Ambidexterity: 1 T (0.94× odds)"
+  phenotype: "Both hands: 1 T (0.94× odds)"
   conclusion: >-
     At this spot near the PTEN gene you carry one copy of the C version and one of the T version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 147,000), the C version went with higher
-    odds of reporting being ambidextrous than the T version (1.0657 times the odds in 23andMe's participants; the
+    odds of reporting being ambidextrous than the T version (1.07 times the odds in 23andMe's participants; the
     paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
     result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
     alone. The C version is the less common one (on about 14 % of chromosomes in the study's participants). Which
     hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Ambidexterity: 2 T (0.94× odds)"
+  phenotype: "Both hands: 2 T (0.94× odds)"
   conclusion: >-
     At this spot near the PTEN gene you carry two copies of the T version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 147,000), the C version went with higher odds of reporting
-    being ambidextrous than the T version (1.0657 times the odds in 23andMe's participants; the paper does not say
+    being ambidextrous than the T version (1.07 times the odds in 23andMe's participants; the paper does not say
     how it depends on the number of copies, and we could not verify that). The strength of the result was measured
     across the combined studies, and the multiple of the odds comes from 23andMe's participants alone. The C version
     is the less common one (on about 14 % of chromosomes in the study's participants). Which hand you favour is not

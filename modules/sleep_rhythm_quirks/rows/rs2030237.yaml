@@ -26,33 +26,33 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Ambidexterity: 2 A (1.04× odds)"
+  phenotype: "Both hands: 2 A (1.04× odds)"
   conclusion: >-
     At this spot near the VRK2 gene you carry two copies of the A version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 147,000), the A version went with higher odds of reporting
-    being ambidextrous than the G version (1.0389 times the odds in 23andMe's participants; the paper does not say
+    being ambidextrous than the G version (1.04 times the odds in 23andMe's participants; the paper does not say
     how it depends on the number of copies, and we could not verify that). The strength of the result was measured
     across the combined studies, and the multiple of the odds comes from 23andMe's participants alone. The G version
     is the less common one (on about 42 % of chromosomes in the study's participants). Which hand you favour is not
     set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: "Ambidexterity: 1 A (1.04× odds)"
+  phenotype: "Both hands: 1 A (1.04× odds)"
   conclusion: >-
     At this spot near the VRK2 gene you carry one copy of the A version and one of the G version. In a genetic study
     of handedness (its meta-analysis had an effective sample size of about 147,000), the A version went with higher
-    odds of reporting being ambidextrous than the G version (1.0389 times the odds in 23andMe's participants; the
+    odds of reporting being ambidextrous than the G version (1.04 times the odds in 23andMe's participants; the
     paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
     result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
     alone. The G version is the less common one (on about 42 % of chromosomes in the study's participants). Which
     hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: "Ambidexterity: 0 A copies"
+  phenotype: "Both hands: 0 A copies"
   conclusion: >-
     At this spot near the VRK2 gene you carry two copies of the G version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 147,000), the A version went with higher odds of reporting
-    being ambidextrous than the G version (1.0389 times the odds in 23andMe's participants; the paper does not say
+    being ambidextrous than the G version (1.04 times the odds in 23andMe's participants; the paper does not say
     how it depends on the number of copies, and we could not verify that). The strength of the result was measured
     across the combined studies, and the multiple of the odds comes from 23andMe's participants alone. The G version
     is the less common one (on about 42 % of chromosomes in the study's participants). Which hand you favour is not
