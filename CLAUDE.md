@@ -571,6 +571,13 @@ machine and this project that reading the code does not reveal.
   stopped at the first miss found nothing), and a request that does not say what client it is gets 403 from that
   host where any ordinary name is served. **Build the rung, then run it on the paper that cost the day**: both
   faults made the first run answer "none", which reads exactly like the truth.
+- Anton, 2026-12-25, to another repository's seat after invented rows in a screenshot misled him: "if you invent
+  screenshots you have to put wiht bold and/or red 'not real data - invented' or something similar as sometimes
+  you confuse me". Said there, taken here: **anything we show that was made up says so where it is shown**, in the
+  message, the picture or the page itself rather than in a sentence beside it. That covers a mocked report, an
+  example row, a sample table in a document, and a preview artifact built from an unreleased branch. The existing
+  rule against committing a made-up example value stays; this one is about what a person sees, and the test is
+  whether someone reading only the picture could take it for a measurement.
 - Anton, 2026-12-24, on the first module of another species: "when you will be making species-specific modules you
   have to actually annotate real files with them and attach html of the report". So a non-human module is not done
   when it compiles: it is run against a real animal's genotype file, and the HTML report is attached in the module's
