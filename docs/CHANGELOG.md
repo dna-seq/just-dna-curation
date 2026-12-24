@@ -1,5 +1,15 @@
 ## 2026-12-24
 
+- **A reference swap is re-expressed rather than refused** (RM48, D44). Lifting a real dog file between the two
+  dog builds returned about a third of its carried rows with reference and variant swapped, because two
+  assemblies are two individuals and the newer one carries what the older called the variant. The export now
+  tells three cases apart: the destination reads the row's reference and the position is carried; it reads the
+  row's alternative and the two letters trade places; it reads neither and the lift is refused as before. **The
+  finding does not move with the letters** — the effect allele, the direction and the weight stay exactly as they
+  are, because which allele is called reference belongs to the assembly while which allele carries the finding
+  belongs to the biology. Sixteen tests, two deliberate breaks caught: a swap treated as agreement, and any
+  mismatch accepted as a swap.
+
 - sleep_rhythm_quirks 1.0.9 rebuilt on the polygon again (digest a23978920ebe), on the curator's 7da204ea: no bare PMID in a study population cell.
 - sleep_rhythm_quirks 1.0.9 rebuilt on the polygon (digest a1a436774920), on the curator's 6fc09dc3: the keeping-time headline with no unit that held the 0add47f review is gone.
 - **The export carries a module's positions onto the assembly it publishes on, and checks each one where it
