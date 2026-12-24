@@ -23,7 +23,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Heart disease: 0 G (1.70× odds)'
+  phenotype: 'Heart disease: no copies of G'
   conclusion: At this spot near the LPA gene you carry two copies of the A version. You do not carry the G version,
     one of the two best-known LPA changes that raise lipoprotein(a), a blood fat that raises the risk of heart
     disease. Your lipoprotein(a) can still be high for other reasons, and one blood test in a lifetime shows it.

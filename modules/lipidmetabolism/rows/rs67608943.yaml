@@ -22,7 +22,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Heart disease: 0 G (0.11× risk)'
+  phenotype: 'Heart disease: no copies of G'
   conclusion: At this spot near the PCSK9 gene you carry two copies of the C version. You do not carry PCSK9 Y142X, a rare
     change that keeps LDL cholesterol low. It is found almost only in people of African ancestry, so this is the usual result.
 - genotype: C/G

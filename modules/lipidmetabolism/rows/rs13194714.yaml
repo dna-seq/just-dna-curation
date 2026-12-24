@@ -25,7 +25,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Bad cholesterol: strand unresolved'
+  phenotype: 'Bad cholesterol: cannot be matched'
   conclusion: 'At this spot near the FRK gene your genome file shows A/A. The two versions here are mirror letters on the
     two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file with
     certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats (Graham
@@ -35,7 +35,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: A/T
   state: neutral
-  phenotype: 'Bad cholesterol: strand unresolved'
+  phenotype: 'More bad cholesterol: 1 T'
   conclusion: 'At this spot near the FRK gene your genome file shows A/T. The two versions here are mirror letters on the
     two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file with
     certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats (Graham
@@ -45,7 +45,7 @@ genotypes:
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: T/T
   state: neutral
-  phenotype: 'Bad cholesterol: strand unresolved'
+  phenotype: 'Bad cholesterol: cannot be matched'
   conclusion: 'At this spot near the FRK gene your genome file shows T/T. The two versions here are mirror letters on the
     two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file with
     certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats (Graham

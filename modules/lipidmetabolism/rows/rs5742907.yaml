@@ -24,7 +24,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Heart disease: 0 A (0.70× odds)'
+  phenotype: 'Heart disease: no copies of A'
   conclusion: At this spot near the CETP gene you carry two copies of the G version. The A version is a change that switches
     off one copy of the CETP gene, found almost only in people of Japanese ancestry. Carriers of any such CETP change had
     HDL cholesterol 22.6 mg/dL higher and 0.7 times the odds of coronary heart disease. The figure
