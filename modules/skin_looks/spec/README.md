@@ -38,6 +38,12 @@ trait.
   does not give the second group's effect size, so the row stays at tier B until those figures are checked.
 - **Acne:** spots on the face, chest or back from blocked and inflamed skin pores, common in the teens. From about 399,000
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
+- **Rough scaly patches from years of sun, which can turn into a skin cancer:** This section is about actinic keratosis,
+  the rough, scaly patches that years of sun leave on the face, scalp, ears and hands. A few of them turn into a skin
+  cancer. The rows come from Eecen 2026, 166,553 people with the diagnosis and 1,179,021 without it. Sun exposure and
+  light skin matter far more than any spot here, and a doctor looks at a patch that bleeds, grows or will not heal.
+  Twelve of the study's places are shown under a pigment trait instead, the strongest in IRF4, and are not repeated
+  here.
 
 ## How heritable is it
 
@@ -61,6 +67,14 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
+
+## What changed in 0.4.4
+
+- **A new section for the rough, scaly patches the sun leaves (actinic keratosis)**, 77 spots from Eecen 2026. Tier A, 35
+  spots, means the lead spot was tested again in people who took no part in finding it, and held. Tier B, 42 spots, says
+  which of three things happened instead: a neighbouring spot stood in for it, the link did not hold, or it could not be
+  tested. No inherited share has been found for it yet. Every other section is unchanged.
 
 ## What changed in 0.4.3
 
