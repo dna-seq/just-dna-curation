@@ -92,3 +92,21 @@ Three things for whoever builds the next rung (RM47):
   about which table it holds. The command says so; a row citing one opens the file.
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
+
+## Where it stands, 2026-12-25
+
+- **Dog module (RM48):** five rows, four genes, CanFam3.1, unpublished until format 0.14 ships. The PDE6B Irish
+  Setter row is one base off its paper (91747714, not 91747713; 654830197), the curator's to settle. just-dna-lite
+  ran the preview on real dogs; its artifact must be rebuilt after that row. D44's export is not switched on: the
+  spec still says CanFam3.1 and `vocab.yaml` carries no `rows_genome_build`.
+- **Waiting on others:** report links for four board posts (longevitymap, bodybuilding, statin_response,
+  drug_response; asked of the module seat, RM50), and upstream issues 63 (species enrichment) and 64 (breed).
+- **Next of mine, unattended:** RM39 (openSNP check; the scout's shortlist is `scout/opensnp/CHECK_CANDIDATES.md`,
+  handedness, migraine and irritable bowel first), then RM52, then RM38.
+- `CURATION_ASSEMBLIES` needs a folder of builds; the lead's is a folder of links that adds the human sequence.
+- The trial toolchain bench is the worktree `species-preview`, pinned to upstream's 0.14 branch in its own
+  `pyproject.toml`, uncommitted on purpose; it goes when 0.14 ships.
+
+**What the night taught, for whoever holds this seat:** a test that replaces the step under test proves nothing. The
+export passed sixteen tests with a faked lift and was wrong in four ways on its first real chain. And a check answers
+only its own question: "the reference reads C" is not "this is the change the paper means".
