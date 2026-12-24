@@ -1,5 +1,14 @@
 ## 2026-12-24
 
+- **The heritability figures cannot travel with a module, and that is now upstream's to answer.** The curator's
+  one-line fix would not have shipped them: the module seat rehearsed it rather than taking the word for it, and
+  the upload keeps only the files the format names — validate and compile pass, the content signature is
+  identical, and the registry answers 404 at every path. Asked for as a named sidecar with a schema, beside
+  `sources.csv` and `licensing.csv`, at https://github.com/dna-seq/just-dna-compiler/issues/60; the silence
+  around it, two green runs over a file that will not be uploaded, at
+  https://github.com/dna-seq/just-dna-compiler/issues/61. Until one lands, the README table stays the figures'
+  only published home.
+
 - **`curate fetch` says what Europe PMC holds by way of supplementary files, and `--supplement` brings them (RM40).**
   Every line and every sidecar now carries `in_hand`, `held`, `not_in_europepmc` or `unknown`, worded so that
   Europe PMC holding none is never read as the article having none — Walsh 2014 carries `hasSuppl: N` while its
