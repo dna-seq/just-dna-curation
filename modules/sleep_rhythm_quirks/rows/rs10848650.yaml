@@ -17,7 +17,7 @@ effect:
   effect_allele: G
   effect_size: 1.05
   effect_measure: OR
-  effect_unit: "odds ratio per copy of the effect allele (pmid-35710621#q7)"
+  effect_unit: "odds ratio per copy of the effect allele"
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -77,8 +77,8 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   study_design: gwas
-  statistical_test: additive logistic regression (pmid-35710621#q7); yes answers counted as cases (pmid-35710621#q5); SE
-    0.01; Supplementary Table 2
+  statistical_test: >-
+    A test of each copy of the letter against whether a person said yes, with those who said yes counted as cases
   sample_size: 606825
   sample_unit: individuals
   n_cases: 555660

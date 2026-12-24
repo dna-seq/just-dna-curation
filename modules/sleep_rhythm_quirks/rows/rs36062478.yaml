@@ -71,6 +71,7 @@ studies:
   effect_size: 0.93839
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z -5.623 for T; OR from 23andMe (pmid-32989287#q9); Supplementary Table 12; effective
-    sample size 146536.4 (not a headcount)
+  statistical_test: >-
+    The strength of the result comes from the pooled analysis of every study, and the multiple of the odds from the
+    23andMe sample alone
   curator: claude-opus-5-5

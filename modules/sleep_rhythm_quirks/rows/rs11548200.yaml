@@ -16,7 +16,7 @@ effect:
   effect_allele: T
   effect_size: 0.0156005
   effect_measure: beta
-  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -35,7 +35,7 @@ genotypes:
     own.
 - genotype: C/T
   state: neutral
-  phenotype: "Faster walking: 1 T (+0.0156 points/copy)"
+  phenotype: "Faster walking: 1 T copy"
   conclusion: >-
     At this spot near the CCT3 gene you carry one copy of the T version and one of the C version. In a study of
     about 451,000 people, each copy of the T version went with a brisker self-reported walking pace
@@ -45,7 +45,7 @@ genotypes:
     useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Faster walking: 2 T (+0.0156 points/copy)"
+  phenotype: "Faster walking: 2 T copies"
   conclusion: >-
     At this spot near the CCT3 gene you carry two copies of the T version. In a study of about 451,000 people, each
     copy of the T version went with a brisker self-reported walking pace than the C version: about
@@ -67,9 +67,9 @@ studies:
   effect_allele: T
   effect_size: 0.0156005
   effect_measure: beta
-  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00251425; Supplementary Data 2; N 450,967 (pmid-33128006#q82)
+  statistical_test: A mixed model that allows for people being related
   sample_size: 450967
   sample_unit: individuals
   curator: claude-opus-5-5

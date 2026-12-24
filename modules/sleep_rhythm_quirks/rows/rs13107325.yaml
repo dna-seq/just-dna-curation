@@ -18,7 +18,7 @@ effect:
   effect_allele: C
   effect_size: 0.024021
   effect_measure: beta
-  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -27,7 +27,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Faster walking: 2 C (+0.024 points/copy)"
+  phenotype: "Faster walking: 2 C copies"
   conclusion: >-
     At this spot near the SLC39A8 gene you carry two copies of the C version. In a study of about 451,000 people,
     each copy of the C version went with a brisker self-reported walking pace than the T version:
@@ -37,7 +37,7 @@ genotypes:
     any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: "Faster walking: 1 C (+0.024 points/copy)"
+  phenotype: "Faster walking: 1 C copy"
   conclusion: >-
     At this spot near the SLC39A8 gene you carry one copy of the C version and one of the T version. In a study of
     about 451,000 people, each copy of the C version went with a brisker self-reported walking pace
@@ -69,9 +69,10 @@ studies:
   effect_allele: C
   effect_size: 0.024021
   effect_measure: beta
-  effect_unit: self-reported walking pace coded 0 (slow), 1 (steady/average), 2 (brisk), per copy of the effect allele (pmid-33128006#q5)
+  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM linear mixed model (pmid-33128006#q6); SE 0.00238371; Supplementary Data 2; N 450,967 (pmid-33128006#q82)
+  statistical_test: >-
+    A mixed model that allows for people being related
   sample_size: 450967
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -90,8 +91,9 @@ studies:
   effect_size: 1.05708
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z 7.542 for T; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
-    size 686367.46 (not a headcount)
+  statistical_test: >-
+    The strength of the result comes from the pooled analysis of every study, and the multiple of the odds from the
+    23andMe sample alone
   curator: claude-opus-5-5
 - note: pmid-32989287
   quote: q68
@@ -106,7 +108,8 @@ studies:
   stat_significance: suggestive
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z 4.53 for T; Supplementary Table 13
+  statistical_test: >-
+    The pooled analysis of every study, which gives the strength of the result
   curator: claude-opus-5-5
 flags:
 - token: locus_overlap:handedness

@@ -77,8 +77,9 @@ studies:
   effect_size: 1.03
   effect_measure: OR
   study_design: gwas
-  statistical_test: P from the linear mixed model in related individuals, OR from a logistic model of unrelated individuals
-    (pmid-30804566#q12), per copy of G; Supplementary Table 2
+  statistical_test: >-
+    The strength of the result comes from a model that allows for people being related, and the multiple of the odds
+    from a separate model of unrelated people only , per copy of G
   sample_size: 453379
   sample_unit: individuals
   n_cases: 345022
@@ -98,7 +99,8 @@ studies:
   effect_size: 0.98
   effect_measure: OR
   study_design: case_control
-  statistical_test: generalized mixed model (SAIGE), Supplementary Table 7 (pmid-30804566#q11); OR per copy of G
+  statistical_test: >-
+    A mixed model built for a condition most people do not have, which allows for people being related
   sample_size: 62533
   sample_unit: individuals
   n_cases: 14923
@@ -118,7 +120,8 @@ studies:
   effect_size: 1.02
   effect_measure: OR
   study_design: case_control
-  statistical_test: Supplementary Table 8; OR per copy of G
+  statistical_test: >-
+    A test of each copy of the letter against the diagnosis
   sample_size: 16457
   sample_unit: individuals
   n_cases: 2217

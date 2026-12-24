@@ -75,6 +75,7 @@ studies:
   effect_size: 0.9598
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z -7.66 for C; OR from 23andMe (pmid-32989287#q4); Supplementary Table 2; effective sample
-    size 686047.72 (not a headcount)
+  statistical_test: >-
+    The strength of the result comes from the pooled analysis of every study, and the multiple of the odds from the
+    23andMe sample alone
   curator: claude-opus-5-5

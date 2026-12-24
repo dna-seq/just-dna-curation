@@ -84,7 +84,8 @@ studies:
   effect_size: 1.89
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 1.89 (1.83–1.94)
+  statistical_test: >-
+    The first and largest sample of the study, before its repeat
   sample_size: 480982
   sample_unit: individuals
   n_cases: 10257
@@ -104,7 +105,8 @@ studies:
   effect_size: 2.16
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, literature columns; OR 2.16 (2.11–2.21)
+  statistical_test: >-
+    The earlier published studies this paper pooled, rather than its own new sample
   curator: claude-opus-5-5
 - note: pmid-30804566
   quote: q40
@@ -121,8 +123,9 @@ studies:
   effect_size: 1.2
   effect_measure: OR
   study_design: gwas
-  statistical_test: P from the linear mixed model in related individuals, OR from a logistic model of unrelated individuals
-    (pmid-30804566#q12), per copy of T; Supplementary Table 2
+  statistical_test: >-
+    The strength of the result comes from a model that allows for people being related, and the multiple of the odds
+    from a separate model of unrelated people only , per copy of T
   sample_size: 237627
   sample_unit: individuals
   n_cases: 129270
@@ -141,7 +144,8 @@ studies:
   effect_size: 1.13
   effect_measure: OR
   study_design: case_control
-  statistical_test: generalized mixed model (SAIGE), Supplementary Table 7 (pmid-30804566#q11); OR per copy of T
+  statistical_test: >-
+    A mixed model built for a condition most people do not have, which allows for people being related
   sample_size: 62533
   sample_unit: individuals
   n_cases: 14923
@@ -160,7 +164,8 @@ studies:
   effect_size: 1.28
   effect_measure: OR
   study_design: case_control
-  statistical_test: Supplementary Table 8; OR per copy of T
+  statistical_test: >-
+    A test of each copy of the letter against the diagnosis
   sample_size: 16457
   sample_unit: individuals
   n_cases: 2217
@@ -179,5 +184,6 @@ studies:
   effect_size: 1.07
   effect_measure: OR
   study_design: cohort
-  statistical_test: multinomial logistic regression, 'insomnia only' group against no disorder; OR per copy of the minor allele T; the authors read the main effect as running through restless legs (q4)
+  statistical_test: >-
+    A test that set the people with insomnia alone against those with no sleep disorder
   curator: claude-opus-5-5

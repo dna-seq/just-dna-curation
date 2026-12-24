@@ -71,7 +71,8 @@ studies:
   effect_size: 0.89
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, discovery columns (pmid-33239738#q5); OR 0.89 (0.86–0.93)
+  statistical_test: >-
+    The first and largest sample of the study, before its repeat
   sample_size: 480982
   sample_unit: individuals
   n_cases: 10257
@@ -91,5 +92,6 @@ studies:
   effect_size: 0.92
   effect_measure: OR
   study_design: case_control
-  statistical_test: Table 1, follow-up columns; OR 0.92 (0.87–0.97)
+  statistical_test: >-
+    The study's repeat sample, tested after its first
   curator: claude-opus-5-5
