@@ -9,6 +9,14 @@
   because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
   cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
   answer is unknown rather than a pass.
+- **RM48 filed: the first dog module starts, the cat one cannot yet, and two measurements say why.** Anton asked
+  twice today to go all in on other species in parallel, and just-dna-lite asked curation for a small dog and cat
+  module to test their pipeline on. Our own half runs at the pinned library, and 0.13.0 holds every row to the
+  human contigs, so what can be written is decided by where a gene sits: dog ABCB1 (chromosome 14), TYRP1 (11),
+  CBD103 (16), PDE6B (3) and SLC2A9 (3) are authorable today, while ASIP (24), MLPH (25) and SOD1 (31) are not.
+  Cat chromosomes are named `A1` to `F2`, so a cat row could name only X, Y or MT: that module waits. We author on
+  CanFam3.1, because the papers state their positions on it and a lift-over to Ensembl's current ROS_Cfam_1.0 is a
+  recorded step rather than a silent one.
 - **0.14 is not released, measured rather than assumed.** Asked whether multispecies modules could start on it:
   both instances answer `format: 0.13.1`, and 0.13.1 is the newest release of all three libraries. Upstream's
   `0.14` is a development branch, and RM652's species field is in acceptance on its own lane, merged into neither.

@@ -4,6 +4,56 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM48 — The first module of another species: dog now, cat when its contigs land
+**State:** urgent
+**Owner:** curator (the rows), lead (the plan, the upstream watch), scout (the candidate evidence)
+
+Anton, 2026-12-24, twice: "I think 0.14 is availible so you can start multispecies modules in parallel", then "go
+all inn to prepare modules for other speciesin parallel". just-dna-lite asked curation for the same thing in
+654691113: a first small module each for dog and cat, to be the thing their pipeline is tested on end to end, so
+**correct positions on a named build matter more than breadth**. The evidence rules are `docs/NON_HUMAN_MODULES.md`
+(RM37); this item is the module.
+
+**Two measurements decide its shape, both made 2026-12-24.**
+
+1. **Our own half runs at the pinned library, and 0.13.0 holds a row to the human contigs**
+   (`VALID_CHROMOSOMES`, 1-22, X, Y, MT, in `spelling.py`). So a row outside that set cannot be written, checked
+   or exported here, whatever the preview can do.
+2. **Ensembl's current dog assembly is ROS_Cfam_1.0**, and the dog genes worth a first module fall on both sides
+   of that line:
+
+   | Gene | Dog chromosome | Authorable at 0.13.0 |
+   |---|---|---|
+   | ABCB1 (MDR1), drug sensitivity | 14 | yes |
+   | TYRP1, brown coat | 11 | yes |
+   | CBD103, the K locus | 16 | yes |
+   | PDE6B, rod-cone dysplasia | 3 | yes |
+   | SLC2A9, hyperuricosuria | 3 | yes |
+   | ASIP | 24 | no |
+   | MLPH, coat dilution | 25 | no |
+   | SOD1, degenerative myelopathy | 31 | no |
+
+**So the dog module starts now, confined to chromosomes 1-22, X, Y and MT**, and says in its requirements that the
+confinement is a tool limit rather than a judgement about the evidence: the genes left out are among the
+best-established in the species and are the first rows added once the wider contig set lands.
+
+**The cat module cannot start.** Ensembl names cat chromosomes `A1`-`F2`, so at 0.13.0 a cat row could name only
+X, Y or MT. It waits on the contig set that upstream carries beside RM652, and nothing is drafted meanwhile that
+would have to be rewritten.
+
+**The build we author on is CanFam3.1**, because the papers state their positions on it and a position is never
+invented by us; Ensembl's current is ROS_Cfam_1.0, so a lift-over is a later, explicit and recorded step, never a
+silent one. Told to just-dna-lite so their file reading targets the same build.
+
+**No licence question blocks this.** Rows are curated from the primary papers, read, as they are for humans; OMIA
+is used to find the papers. Desk https://github.com/longevity-genie/desk/issues/244 still decides whether we may
+carry OMIA's own records, which is a different and larger thing.
+
+**Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
+named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
+just-dna-lite has it to test their pipeline against. Not done by publishing: a module cannot state its species
+until 0.14 is released.
+
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead
