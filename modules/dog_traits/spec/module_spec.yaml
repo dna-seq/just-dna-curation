@@ -6,4 +6,4 @@ module:
   description: What a dog's DNA says about its coat colour, an inherited blindness,
     bladder stones and a sensitivity to common medicines
   version: 0.1.0
-genome_build: GRCh38
+genome_build: CanFam3.1
