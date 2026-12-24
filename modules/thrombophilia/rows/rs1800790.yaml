@@ -36,9 +36,11 @@ studies:
 - note: pmid-29235504
   quote: q2
   role: other
-  population: 'Hu 2017: 479 atrial fibrillation patients with cardioembolic stroke and 580 without (an arterial outcome)'
+  population: >-
+    Hu 2017: 479 atrial fibrillation patients with cardioembolic stroke and 580 without (an arterial outcome)
   study_design: case_control
-  statistical_test: multivariate logistic regression (full text)
+  statistical_test: >-
+    Multivariate logistic regression (full text)
   sample_size: 1059
   sample_unit: individuals
   n_cases: 479
@@ -46,7 +48,9 @@ studies:
 - note: pmid-31354890
   quote: q1
   role: other
-  population: Coronary disease and major adverse cardiovascular events (an arterial outcome)
+  population: >-
+    Coronary disease and major adverse cardiovascular events (an arterial outcome)
   study_design: case_control
-  statistical_test: association of FGB promoter variants with coronary disease (full text)
+  statistical_test: >-
+    Association of FGB promoter variants with coronary disease (full text)
   curator: claude-opus-5-5

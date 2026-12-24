@@ -52,7 +52,8 @@ studies:
   quote: q4
   role: other
   trait: neuroticism
-  population: Wendt 2023, about 129,000 men of European ancestry (as the GWAS Catalog records it)
+  population: >-
+    Wendt 2023, about 129,000 men of European ancestry (as the GWAS Catalog records it)
   ancestry:
   - EUR
   stat_significance: unknown
@@ -66,7 +67,7 @@ studies:
   effect_unit: >-
     change in the study's neuroticism score per copy of the effect allele, in men
   statistical_test: >-
-    a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is
-    where this spot reached genome-wide significance; in women the same letter gives -0.0389795 at a probability of
-    0.00151671. The other letter is A
+    A scan of men and women apart of the supplement. The figure here is the one in men, which is where this spot
+    reached genome-wide significance; in women the same letter gives -0.0389795 at a probability of 0.00151671. The
+    other letter is A
   curator: claude-opus-5

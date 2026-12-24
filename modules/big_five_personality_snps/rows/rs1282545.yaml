@@ -60,7 +60,8 @@ studies:
   quote: q16
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '8.839e-13'
@@ -68,7 +69,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -7.147 for T; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -7.147 for T; directions --
   sample_size: 368649
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -76,14 +78,16 @@ studies:
   quote: q3
   role: other
   trait: neuroticism
-  population: Kichaev 2019 genome-wide scan of neuroticism in the UK Biobank, people of European ancestry
+  population: >-
+    Kichaev 2019 genome-wide scan of neuroticism in the UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.1e-12'
   p_value_num: 1.1e-12
   stat_significance: significant
   study_design: gwas
-  statistical_test: 'the ordinary (unweighted) scan, Supplementary Data 2, sheet 459K_all; the variant is found
-    by both that scan and the functionally weighted one; no effect allele and no effect size are printed there
-    or in the GWAS Catalog record, so the direction is not known'
+  statistical_test: >-
+    The ordinary (unweighted) scan, sheet 459K_all; the variant is found by both that scan and the functionally
+    weighted one; no effect allele and no effect size are printed there or in the GWAS Catalog record, so the
+    direction is not known'
   curator: claude-opus-5

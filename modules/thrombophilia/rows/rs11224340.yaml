@@ -48,7 +48,8 @@ studies:
 - note: pmid-40554366
   quote: q4
   role: anchor
-  population: 'GBMI VTE meta-analysis: 27,987 cases and 1,035,290 controls from 9 biobanks, several ancestries'
+  population: >-
+    GBMI VTE meta-analysis: 27,987 cases and 1,035,290 controls from 9 biobanks, several ancestries
   p_value: 3 × 10–8
   p_value_num: 3.0e-08
   stat_significance: significant
@@ -56,7 +57,8 @@ studies:
   effect_size: 1.09
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance-weighted multi-ancestry meta-analysis (pmid-40554366#q1), Table 1
+  statistical_test: >-
+    Inverse variance-weighted multi-ancestry meta-analysis
   sample_size: 1063277
   sample_unit: individuals
   n_cases: 27987

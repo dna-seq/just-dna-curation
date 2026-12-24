@@ -48,8 +48,12 @@ studies:
 - note: pmid-36154123
   quote_absent: not_found
   role: anchor
-  population: 71,771 European-ancestry VTE cases and 1,059,740 European-ancestry controls (European-ancestry combined meta-analysis)
+  population: >-
+    71,771 European-ancestry VTE cases and 1,059,740 European-ancestry controls (European-ancestry combined
+    meta-analysis)
   stat_significance: unknown
   study_design: gwas_meta_analysis
-  statistical_test: not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158 (db-gwas-catalog-2026-12-08#q18)
+  statistical_test: >-
+    Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158
+    (db-gwas-catalog-2026-12-08#q18)
   curator: claude-opus-5-5

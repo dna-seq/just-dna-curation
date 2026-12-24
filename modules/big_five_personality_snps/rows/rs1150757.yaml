@@ -53,7 +53,8 @@ studies:
   quote: q58
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '6.596e-09'
@@ -61,7 +62,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -5.801 for A; directions --?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z -5.801 for A; directions --?
   sample_size: 432064
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -69,7 +71,8 @@ studies:
   quote: q28
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -79,14 +82,15 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0190901271510073 for A; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-29942085
   quote: q59
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.022e-09'
@@ -94,7 +98,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -6.106 for A
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z -6.106 for A
   sample_size: 348174
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -102,7 +107,8 @@ studies:
   quote: q29
   role: other
   trait: wellbeing
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -111,6 +117,6 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta -0.0148389321689481 for A; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
   curator: claude-opus-5-5

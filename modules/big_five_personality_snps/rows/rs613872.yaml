@@ -66,7 +66,8 @@ studies:
   quote: q334
   role: anchor
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '1.624e-12'
@@ -74,7 +75,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 7.064 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 7.064 for T; directions ++
   sample_size: 373299
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -82,7 +84,8 @@ studies:
   quote: q335
   role: other
   trait: loneliness
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '5.255e-10'
@@ -90,7 +93,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 6.211 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.211 for T; directions ++
   sample_size: 375913
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -98,7 +102,8 @@ studies:
   quote: q7
   role: other
   trait: loneliness
-  population: 487,647 European ancestry individuals, as the seed records it
+  population: >-
+    487,647 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -111,14 +116,14 @@ studies:
   effect_unit: >-
     change in the study's loneliness measure per copy of the effect allele, from its multi-trait analysis
   statistical_test: >-
-    a multi-trait analysis of loneliness, which borrows strength from neighbouring traits; Supplementary
-    Data 1, the other letter being T
+    A multi-trait analysis of loneliness, which borrows strength from neighbouring traits, the other letter being T
   curator: claude-opus-5
 - note: pmid-31168069
   quote: q8
   role: other
   trait: mood_instability
-  population: 157,039 European ancestry cases, 206,666 European ancestry controls, as the seed records it
+  population: >-
+    157,039 European ancestry cases, 206,666 European ancestry controls, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -131,5 +136,5 @@ studies:
   effect_unit: >-
     change in the study's mood instability measure per copy of the effect allele
   statistical_test: >-
-    genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being T
+    Genome-wide association scan in the UK Biobank of the supplement, the other letter being T
   curator: claude-opus-5

@@ -68,7 +68,8 @@ studies:
   quote: q12
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '2.005e-14'
@@ -76,7 +77,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.65 for T; directions ---
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z -7.65 for T; directions ---
   sample_size: 438625
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -84,7 +86,8 @@ studies:
   quote: q14
   role: other
   trait: neuroticism
-  population: 270,059 British ancestry individuals (UK Biobank), as the seed records it
+  population: >-
+    270,059 British ancestry individuals (UK Biobank), as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -98,14 +101,15 @@ studies:
     change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
     headed odds ratio and holds a beta, which the GWAS Catalog read the same way
   statistical_test: >-
-    genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead,
-    the other letter being C
+    Genome-wide association scan in the UK Biobank; Supplementary, the line where this variant is its own lead, the
+    other letter being C
   curator: claude-opus-5
 - note: pmid-31168069
   quote: q4
   role: other
   trait: mood_instability
-  population: 157,039 cases and 206,666 controls of European ancestry (UK Biobank), as the seed records it
+  population: >-
+    157,039 cases and 206,666 controls of European ancestry (UK Biobank), as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -118,5 +122,5 @@ studies:
   effect_unit: >-
     change in the study's mood instability measure per copy of the effect allele
   statistical_test: >-
-    genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being C
+    Genome-wide association scan in the UK Biobank of the supplement, the other letter being C
   curator: claude-opus-5

@@ -61,7 +61,8 @@ studies:
   quote: q7
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.82e-13'
@@ -69,7 +70,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.361 for A; directions --?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z -7.361 for A; directions --?
   sample_size: 427345
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -77,7 +79,8 @@ studies:
   quote: q13
   role: other
   trait: wellbeing
-  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  population: >-
+    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
   ancestry:
   - EUR
   p_value: '2.2764744896446e-13'
@@ -85,6 +88,6 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -7.33146666744816 for A; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    N-weighted multivariate GWAMA, Supplementary; Z -7.33146666744816 for A; N 2370390 observations, not individuals
   curator: claude-opus-5-5

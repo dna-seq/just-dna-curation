@@ -56,7 +56,8 @@ studies:
   quote: q3
   role: anchor
   trait: wellbeing
-  population: Baselmans & Bartels 2018, UK Biobank, people of British ancestry
+  population: >-
+    Baselmans & Bartels 2018, UK Biobank, people of British ancestry
   ancestry:
   - EUR
   p_value: '2.52E-09'
@@ -64,7 +65,8 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
-  statistical_test: 'Table 1, eudaimonic well-being: Z -5.961, beta -0.033 (SE as printed) for G, EAF 0.12'
+  statistical_test: >-
+    Eudaimonic well-being: Z -5.961 (SE as printed) for G, EAF 0.12
   sample_size: 108154
   sample_unit: individuals
   curator: claude-opus-5-5

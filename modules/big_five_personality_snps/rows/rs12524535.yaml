@@ -52,7 +52,8 @@ studies:
   quote: q84
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '9.811e-09'
@@ -60,7 +61,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -5.734 for A; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -5.734 for A; directions --
   sample_size: 379945
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -68,7 +70,8 @@ studies:
   quote: q83
   role: other
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '8.058e-09'
@@ -76,7 +79,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -5.767 for A; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -5.767 for A; directions --
   sample_size: 373185
   sample_unit: individuals
   curator: claude-opus-5-5

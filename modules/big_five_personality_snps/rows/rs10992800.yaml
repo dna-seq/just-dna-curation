@@ -56,7 +56,8 @@ studies:
   quote: q353
   role: anchor
   trait: loneliness
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '3.445e-09'
@@ -64,7 +65,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z -5.909 for A; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -5.909 for A; directions --
   sample_size: 375437
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -72,7 +74,8 @@ studies:
   quote: q6
   role: other
   trait: loneliness
-  population: 487,647 European ancestry individuals, as the seed records it
+  population: >-
+    487,647 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -85,6 +88,5 @@ studies:
   effect_unit: >-
     change in the study's loneliness measure per copy of the effect allele, from its multi-trait analysis
   statistical_test: >-
-    a multi-trait analysis of loneliness, which borrows strength from neighbouring traits; Supplementary
-    Data 1, the other letter being A
+    A multi-trait analysis of loneliness, which borrows strength from neighbouring traits, the other letter being A
   curator: claude-opus-5

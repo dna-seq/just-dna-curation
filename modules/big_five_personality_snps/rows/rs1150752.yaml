@@ -53,7 +53,8 @@ studies:
   quote: q56
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '8.13e-10'
@@ -61,7 +62,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.142 for T; directions +++
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 6.142 for T; directions +++
   sample_size: 449484
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -69,7 +71,8 @@ studies:
   quote: q57
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.116e-09'
@@ -77,7 +80,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -6.092 for C
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z -6.092 for C
   sample_size: 348219
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -85,8 +89,9 @@ studies:
   quote: q27
   role: other
   trait: wellbeing
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping European-ancestry
-    samples
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
+    European-ancestry samples
   ancestry:
   - EUR
   p_value: '6.19393203733802e-13'
@@ -94,6 +99,6 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 5; beta -0.0158475698676596 for C; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
   curator: claude-opus-5-5

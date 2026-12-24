@@ -11,7 +11,8 @@ effect:
   effect_allele: TG
   effect_size: 14.0
   effect_measure: OR
-  effect_unit: odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
+  effect_unit: >-
+    odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
     variant's own)
   effect_model: carrier
   direction: higher
@@ -59,12 +60,15 @@ studies:
 - note: pmid-29452444
   quote: q1
   role: anchor
-  population: Bayesian meta-analysis of 19 studies of antithrombin deficiency and a first VTE
+  population: >-
+    Bayesian meta-analysis of 19 studies of antithrombin deficiency and a first VTE
   effect_allele: TG
   effect_size: 14.0
   effect_measure: OR
-  effect_unit: odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
+  effect_unit: >-
+    odds ratio per carrier of antithrombin deficiency, against non-carriers (gene-level, from 19 studies; not this
     variant's own)
   study_design: meta_analysis
-  statistical_test: gene-level carrier estimate (abstract), not this variant's own
+  statistical_test: >-
+    Gene-level carrier estimate (abstract), not this variant's own
   curator: claude-opus-5-5

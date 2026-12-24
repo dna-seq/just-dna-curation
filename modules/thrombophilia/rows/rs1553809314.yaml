@@ -11,8 +11,9 @@ effect:
   effect_allele: A
   effect_size: 14.01
   effect_measure: OR
-  effect_unit: odds ratio per carrier of a damaging PROS1 variant (nonsense, frameshift, essential splice), against non-carriers
-    (not this variant's own)
+  effect_unit: >-
+    odds ratio per carrier of a damaging PROS1 variant (nonsense, frameshift, essential splice), against
+    non-carriers (not this variant's own)
   effect_model: carrier
   direction: higher
   weight_scale: none
@@ -58,14 +59,17 @@ studies:
 - note: pmid-40029645
   quote: q1
   role: anchor
-  population: UK Biobank, 426,436 participants (18,011 with VTE); validated in All of Us
+  population: >-
+    UK Biobank, 426,436 participants (18,011 with VTE); validated in All of Us
   effect_allele: A
   effect_size: 14.01
   effect_measure: OR
-  effect_unit: odds ratio per carrier of a damaging PROS1 variant (nonsense, frameshift, essential splice), against non-carriers
-    (not this variant's own)
+  effect_unit: >-
+    odds ratio per carrier of a damaging PROS1 variant (nonsense, frameshift, essential splice), against
+    non-carriers (not this variant's own)
   study_design: cohort
-  statistical_test: gene-level carrier estimate (abstract), not this variant's own
+  statistical_test: >-
+    Gene-level carrier estimate (abstract), not this variant's own
   curator: claude-opus-5-5
   p_value: 9.09 × 10-11
   p_value_num: 9.09e-11

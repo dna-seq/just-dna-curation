@@ -54,7 +54,8 @@ studies:
   quote: q207
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '6.225e-14'
@@ -62,7 +63,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.503 for T; directions ++?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 7.503 for T; directions ++?
   sample_size: 432109
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -70,7 +72,8 @@ studies:
   quote: q114
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -79,8 +82,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 7.132
-    for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.034435 for G, P 1.27086669939282e-09'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 7.132 for T; directions
+    +++; UK Biobank alone (the discovery GWAS): for G, P 1.27086669939282e-09'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -88,7 +92,8 @@ studies:
   quote: q243
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -97,7 +102,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 6.497 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.497 for T; directions ++
   sample_size: 380060
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -105,7 +111,8 @@ studies:
   quote: q71
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -115,15 +122,16 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0160948207117596 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q72
   role: other
   trait: wellbeing
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping European-ancestry
-    samples
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
+    European-ancestry samples
   ancestry:
   - EUR
   p_value: '6.05220830267196e-14'
@@ -131,6 +139,6 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 5; beta -0.0131492864950104 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5

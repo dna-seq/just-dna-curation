@@ -18,8 +18,9 @@ effect:
   effect_allele: C
   effect_size: 0.023081358
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -78,8 +79,8 @@ studies:
   quote: q265
   role: anchor
   trait: extraversion
-  population: cohorts with EUR-like genomes, at most 619,416 participants (Revived Genomics of Personality Consortium; Table
-    S4, pmid-42686911#q44)
+  population: >-
+    people of European-like ancestry, at most 619,416 participants
   ancestry:
   - EUR
   p_value: '4.11e-29'
@@ -88,11 +89,12 @@ studies:
   effect_allele: C
   effect_size: 0.023081358
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 6, SE 0.00206096; sample size
-    the analysis maximum (Table S4)
+  statistical_test: >-
+    Inverse-variance weighted meta-analysis, EUR-like; Supplementary; sample size the analysis maximum ()
   sample_size: 619416
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -100,8 +102,8 @@ studies:
   quote: q266
   role: anchor
   trait: neuroticism
-  population: cohorts with EUR-like genomes, at most 1,098,209 participants (Revived Genomics of Personality Consortium;
-    Table S4, pmid-42686911#q4)
+  population: >-
+    people of European-like ancestry, at most 1,098,209 participants
   ancestry:
   - EUR
   p_value: '2.3591550250507e-12'
@@ -110,11 +112,12 @@ studies:
   effect_allele: C
   effect_size: -0.0108320510367868
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001544916; sample size
-    the analysis maximum (Table S4)
+  statistical_test: >-
+    Inverse-variance weighted meta-analysis, EUR-like; Supplementary; sample size the analysis maximum ()
   sample_size: 1098209
   sample_unit: individuals
   curator: claude-opus-5-5

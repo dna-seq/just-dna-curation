@@ -46,12 +46,14 @@ studies:
   quote: q2
   role: anchor
   trait: training_response
-  population: 'CAREGENE: 915 patients with coronary artery disease, three months of training'
+  population: >-
+    CAREGENE: 915 patients with coronary artery disease, three months of training
   p_value: '0.04'
   p_value_num: 0.04
   stat_significance: suggestive
   study_design: training study
-  statistical_test: relative change in peak VO2, CC against CT + TT
+  statistical_test: >-
+    Relative change in peak VO2, CC against CT + TT
   sample_size: 915
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -60,13 +62,15 @@ studies:
   role: replication
   independent_of_anchor: true
   trait: training_response
-  population: 'HERITAGE Whites: 400 CC, 97 CT, 6 TT; 20 weeks of training'
+  population: >-
+    HERITAGE Whites: 400 CC, 97 CT, 6 TT; 20 weeks of training
   ancestry:
   - EUR
   p_value: < 0.01
   stat_significance: suggestive
   study_design: training study
-  statistical_test: maximal VO2 gain, TT against the others
+  statistical_test: >-
+    Maximal VO2 gain, TT against the others
   sample_size: 503
   sample_unit: individuals
   curator: claude-opus-5-5

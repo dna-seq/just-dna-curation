@@ -60,7 +60,8 @@ studies:
   quote: q371
   role: anchor
   trait: loneliness
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '9.306e-09'
@@ -68,7 +69,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 5.743 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 5.743 for T; directions ++
   sample_size: 373346
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -76,7 +78,8 @@ studies:
   quote: q8
   role: other
   trait: loneliness
-  population: 487,647 European ancestry individuals, as the seed records it
+  population: >-
+    487,647 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -89,14 +92,14 @@ studies:
   effect_unit: >-
     change in the study's loneliness measure per copy of the effect allele, from its multi-trait analysis
   statistical_test: >-
-    a multi-trait analysis of loneliness, which borrows strength from neighbouring traits; Supplementary
-    Data 1, the other letter being C
+    A multi-trait analysis of loneliness, which borrows strength from neighbouring traits, the other letter being C
   curator: claude-opus-5
 - note: pmid-31518406
   quote: q6
   role: other
   trait: loneliness
-  population: 511,280 European ancestry individuals, as the seed records it
+  population: >-
+    511,280 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -109,5 +112,5 @@ studies:
   effect_unit: >-
     change in the studys loneliness measure, standardised per copy of the effect allele
   statistical_test: >-
-    Table 1 of the paper, read from the cached full text; the other letter is T
+    Of the paper, read from the cached full text; the other letter is T
   curator: claude-opus-5

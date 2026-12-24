@@ -42,14 +42,16 @@ studies:
   quote: q3
   role: anchor
   trait: training_response
-  population: 62 Polish women, 12 weeks of aerobic dance
+  population: >-
+    62 Polish women, 12 weeks of aerobic dance
   ancestry:
   - EUR
   p_value: '0.026'
   p_value_num: 0.026
   stat_significance: suggestive
   study_design: training study
-  statistical_test: training x genotype interaction, GG + AG against AA; Table 1
+  statistical_test: >-
+    Training x genotype interaction, GG + AG against AA
   sample_size: 62
   sample_unit: individuals
   curator: claude-opus-5-5

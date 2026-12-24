@@ -14,7 +14,8 @@ effect:
   effect_allele: G
   effect_size: 0.0145344
   effect_measure: beta
-  effect_unit: standard deviations of grip strength, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of grip strength, per copy of the effect allele
   effect_model: per_allele
   oriented_from: T
   direction: higher
@@ -49,7 +50,8 @@ studies:
   quote: q6
   role: anchor
   trait: grip_strength
-  population: 'Schoeler 2025, UK Biobank: hand grip strength at baseline, 404,112 people'
+  population: >-
+    Schoeler 2025, UK Biobank: hand grip strength at baseline, 404,112 people
   ancestry:
   - EUR
   p_value: '8.30041869715702e-24'
@@ -58,9 +60,11 @@ studies:
   effect_allele: T
   effect_size: -0.0145344
   effect_measure: beta
-  effect_unit: standard deviations of grip strength, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of grip strength, per copy of the effect allele
   study_design: gwas
-  statistical_test: REGENIE; SE 0.00144477; Supplementary Data 3
+  statistical_test: >-
+    REGENIE
   sample_size: 404112
   sample_unit: individuals
   curator: claude-opus-5-5

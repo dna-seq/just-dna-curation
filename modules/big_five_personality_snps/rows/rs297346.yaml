@@ -54,7 +54,8 @@ studies:
   quote: q152
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '3.264e-11'
@@ -62,7 +63,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.634 for A; directions ++-
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 6.634 for A; directions ++-
   sample_size: 447820
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -70,7 +72,8 @@ studies:
   quote: q85
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -79,8 +82,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 5.641
-    for A; directions +++; UK Biobank alone (the discovery GWAS): beta -0.031816 for G, P 1.35550149217308e-08'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 5.641 for A; directions
+    +++; UK Biobank alone (the discovery GWAS): for G, P 1.35550149217308e-08'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -88,7 +92,8 @@ studies:
   quote: q174
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -97,7 +102,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 6.53 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.53 for A; directions ++
   sample_size: 378364
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -105,7 +111,8 @@ studies:
   quote: q45
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -115,14 +122,15 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.00928772258246514 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-29500382
   quote: q173
   role: other
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '4.583e-10'
@@ -130,7 +138,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.233 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.233 for A; directions ++
   sample_size: 371632
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -138,7 +147,8 @@ studies:
   quote: q47
   role: other
   trait: wellbeing
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -147,14 +157,15 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 6; beta -0.00713029294462146 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q46
   role: other
   trait: wellbeing
-  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  population: >-
+    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
   ancestry:
   - EUR
   p_value: '6.8220562482016e-10'
@@ -162,6 +173,6 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -6.17016083520171 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    N-weighted multivariate GWAMA, Supplementary; Z -6.17016083520171 for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5

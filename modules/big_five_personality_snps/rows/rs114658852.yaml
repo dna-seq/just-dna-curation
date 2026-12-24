@@ -52,7 +52,8 @@ studies:
   quote: q14
   role: other
   trait: wellbeing
-  population: Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
+  population: >-
+    Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
   ancestry:
   - EUR
   stat_significance: unknown
@@ -66,5 +67,5 @@ studies:
   effect_unit: >-
     change in the standardised score per copy of the effect allele, as the study's table prints it
   statistical_test: >-
-    the multi-trait analysis for subjective well-being; Supplementary Table 14, panel C, the other letter being T
+    The multi-trait analysis for subjective well-being; Supplementary, panel C, the other letter being T
   curator: claude-opus-5

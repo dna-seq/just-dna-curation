@@ -41,33 +41,38 @@ studies:
   quote: q2
   role: anchor
   trait: athlete_status
-  population: 'Meta-analysis of 90 articles, 16,439 athletes and 36,349 controls: endurance athletes'
+  population: >-
+    Meta-analysis of 90 articles, 16,439 athletes and 36,349 controls: endurance athletes
   stat_significance: not_significant
   effect_allele: T
   effect_size: 0.95
   effect_measure: OR
   ci: 0.86-1.04
   study_design: meta_analysis
-  statistical_test: endurance athletes against controls (abstract)
+  statistical_test: >-
+    Endurance athletes against controls (abstract)
   curator: claude-opus-5-5
 - note: pmid-40845214
   quote: q3
   role: other
   trait: athlete_status
-  population: 'The same meta-analysis: power athletes'
+  population: >-
+    The same meta-analysis: power athletes
   stat_significance: unknown
   effect_allele: T
   effect_size: 0.71
   effect_measure: OR
   ci: 0.65-0.79
   study_design: meta_analysis
-  statistical_test: power athletes against controls (abstract)
+  statistical_test: >-
+    Power athletes against controls (abstract)
   curator: claude-opus-5-5
 - note: pmid-38609671
   quote: q3
   role: other
   trait: athlete_status
-  population: 'Meta-analysis of 25 studies, 14,541 participants: power athletes against controls'
+  population: >-
+    Meta-analysis of 25 studies, 14,541 participants: power athletes against controls
   p_value: < 0.00001
   stat_significance: suggestive
   effect_allele: C
@@ -75,7 +80,8 @@ studies:
   effect_measure: OR
   ci: 1.19–1.38
   study_design: meta_analysis
-  statistical_test: R allele against X allele
+  statistical_test: >-
+    R allele against X allele
   sample_size: 14541
   sample_unit: individuals
   curator: claude-opus-5-5

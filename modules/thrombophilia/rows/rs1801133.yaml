@@ -45,16 +45,19 @@ studies:
 - note: pmid-23900608
   quote: q2
   role: 'null'
-  population: 'Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239
-    cases and 21,521 controls'
+  population: >-
+    Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239 cases
+    and 21,521 controls'
   stat_significance: not_significant
   effect_allele: A
   effect_size: 1.38
   effect_measure: OR
-  effect_unit: odds ratio per carrier of two copies (homozygotes), against the others (recessive model)
+  effect_unit: >-
+    odds ratio per carrier of two copies (homozygotes), against the others (recessive model)
   ci: 0.98-1.93
   study_design: meta_analysis
-  statistical_test: random-effects pooled analysis of individual data, recessive model for C677T (pmid-23900608#q1)
+  statistical_test: >-
+    Random-effects pooled analysis of individual data, recessive model for C677T
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -62,8 +65,10 @@ studies:
 - note: pmid-30466296
   quote: q1
   role: other
-  population: Meta-analysis of 99 published genetic association studies of MTHFR and VTE
+  population: >-
+    Meta-analysis of 99 published genetic association studies of MTHFR and VTE
   stat_significance: significant
   study_design: meta_analysis
-  statistical_test: pooled published odds ratios, dominant, recessive and allele models (abstract only)
+  statistical_test: >-
+    Pooled published odds ratios, dominant, recessive and allele models (abstract only)
   curator: claude-opus-5-5

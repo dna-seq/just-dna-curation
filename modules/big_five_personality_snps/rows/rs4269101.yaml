@@ -57,7 +57,8 @@ studies:
   quote: q8
   role: other
   trait: wellbeing
-  population: Kim 2022 meta-analysis combining the Korean and European samples, Table 2
+  population: >-
+    Kim 2022 meta-analysis combining the Korean and European samples
   ancestry:
   - EAS
   - EUR
@@ -66,7 +67,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'inverse-variance meta-analysis, Table 2, row All; beta 0.014 for T on the well-being score'
+  statistical_test: >-
+    Inverse-variance meta-analysis, row All for T on the well-being score
   sample_size: 468561
   sample_unit: individuals
   curator: claude-opus-5

@@ -53,7 +53,8 @@ studies:
   quote: q99
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '6.159e-18'
@@ -61,8 +62,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -8.63
-    for A; directions ---; UK Biobank alone (the discovery GWAS): beta -0.043141 for A, P 1.74582215292051e-14'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -8.63 for A; directions
+    ---; UK Biobank alone (the discovery GWAS): for A, P 1.74582215292051e-14'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -70,7 +72,8 @@ studies:
   quote: q60
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -80,14 +83,15 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0178906540431601 for A; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q61
   role: other
   trait: wellbeing
-  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  population: >-
+    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
   ancestry:
   - EUR
   p_value: '1.47056747248553e-13'
@@ -95,6 +99,6 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -7.38979374529126 for A; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    N-weighted multivariate GWAMA, Supplementary; Z -7.38979374529126 for A; N 2370390 observations, not individuals
   curator: claude-opus-5-5

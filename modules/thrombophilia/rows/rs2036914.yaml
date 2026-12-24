@@ -14,7 +14,9 @@ studies:
 - note: pmid-19583818
   quote: q1
   role: other
-  population: LETS (443 DVT cases, 453 controls) and MEGA (2,712 DVT cases, 4,634 controls)
+  population: >-
+    LETS (443 DVT cases, 453 controls) and MEGA (2,712 DVT cases, 4,634 controls)
   study_design: case_control
-  statistical_test: logistic regression, risk vs non-risk homozygotes (abstract)
+  statistical_test: >-
+    Logistic regression, risk vs non-risk homozygotes (abstract)
   curator: claude-opus-5-5

@@ -70,7 +70,8 @@ studies:
   quote: q98
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '5.292e-22'
@@ -78,8 +79,9 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.642
-    for C; directions +++; UK Biobank alone (the discovery GWAS): beta -0.050646 for G, P 1.67880401812257e-19'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 9.642 for C; directions
+    +++; UK Biobank alone (the discovery GWAS): for G, P 1.67880401812257e-19'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -87,7 +89,8 @@ studies:
   quote: q59
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -97,6 +100,6 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta -0.0184167678560707 for G; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
   curator: claude-opus-5-5

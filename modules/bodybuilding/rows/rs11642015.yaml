@@ -15,7 +15,8 @@ effect:
   effect_allele: C
   effect_size: 0.004
   effect_measure: beta
-  effect_unit: kg of grip per kg of body weight, per copy of the effect allele
+  effect_unit: >-
+    kg of grip per kg of body weight, per copy of the effect allele
   effect_model: per_allele
   oriented_from: T
   direction: higher
@@ -53,7 +54,8 @@ studies:
   quote: q7
   role: anchor
   trait: relative_grip_strength
-  population: Tikkanen 2018, UK Biobank, discovery and replication combined
+  population: >-
+    Tikkanen 2018, UK Biobank, discovery and replication combined
   ancestry:
   - EUR
   p_value: '7.5e-49'
@@ -62,9 +64,11 @@ studies:
   effect_allele: T
   effect_size: -0.004
   effect_measure: beta
-  effect_unit: kg of grip per kg of body weight, per copy of the effect allele
+  effect_unit: >-
+    kg of grip per kg of body weight, per copy of the effect allele
   study_design: gwas
-  statistical_test: linear regression, additive (pmid-29691431#q2)
+  statistical_test: >-
+    Linear regression, additive
   sample_size: 334925
   sample_unit: individuals
   curator: claude-opus-5-5

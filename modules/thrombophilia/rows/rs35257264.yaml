@@ -55,7 +55,8 @@ studies:
 - note: pmid-36658437
   quote: q60
   role: anchor
-  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+  population: >-
+    Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
     FinnGen, Million Veteran Program, UK Biobank)'
   p_value: '5.34e-11'
   p_value_num: 5.34e-11
@@ -64,8 +65,9 @@ studies:
   effect_size: 1.1156
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); beta 0.1094 (SE
-    0.0167) for T, OR = exp(beta); Supplementary Table 2
+  statistical_test: >-
+    Six groups of people pooled, each weighted by how precise its own estimate was () for T, OR = exp(beta);
+    Supplementary
   sample_size: 1500861
   sample_unit: individuals
   n_cases: 81190

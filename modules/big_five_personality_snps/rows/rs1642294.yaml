@@ -68,7 +68,8 @@ studies:
   quote: q310
   role: anchor
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '2.555e-11'
@@ -76,7 +77,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -6.67 for C; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -6.67 for C; directions --
   sample_size: 371468
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -84,7 +86,8 @@ studies:
   quote: q311
   role: other
   trait: loneliness
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '9.934e-10'
@@ -92,7 +95,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z -6.11 for C; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -6.11 for C; directions --
   sample_size: 374063
   sample_unit: individuals
   curator: claude-opus-5-5

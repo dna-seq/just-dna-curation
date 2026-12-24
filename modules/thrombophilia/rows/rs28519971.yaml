@@ -49,9 +49,12 @@ studies:
 - note: pmid-36154123
   quote_absent: not_found
   role: anchor
-  population: 81,669 VTE cases (71,771 European, 7,482 African, 1,720 Hispanic, 507 East Asian, 189 South Asian ancestry)
-    and 1,426,717 controls; combined discovery+replication cross-ancestry meta-analysis
+  population: >-
+    81,669 VTE cases (71,771 European, 7,482 African, 1,720 Hispanic, 507 East Asian, 189 South Asian ancestry) and
+    1,426,717 controls; combined discovery+replication cross-ancestry meta-analysis
   stat_significance: unknown
   study_design: gwas_meta_analysis
-  statistical_test: not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305 (db-gwas-catalog-2026-12-08#q29)
+  statistical_test: >-
+    Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305
+    (db-gwas-catalog-2026-12-08#q29)
   curator: claude-opus-5-5

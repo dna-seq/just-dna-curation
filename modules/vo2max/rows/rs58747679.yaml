@@ -13,7 +13,8 @@ effect:
   effect_allele: T
   effect_size: 0.081
   effect_measure: beta
-  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  effect_unit: >-
+    ml O2 per min per kg fat-free mass, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -61,7 +62,8 @@ studies:
   quote: q140
   role: anchor
   trait: fitness
-  population: 'Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry'
+  population: >-
+    Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry
   ancestry:
   - EUR
   p_value: '0.039'
@@ -70,9 +72,11 @@ studies:
   effect_allele: T
   effect_size: 0.081
   effect_measure: beta
-  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  effect_unit: >-
+    ml O2 per min per kg fat-free mass, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM, additive model (pmid-37400433#q1); SE 0.038; Supplementary Data
+  statistical_test: >-
+    A mixed model that counts each copy of the letter alike and allows for people being related
   sample_size: 69416
   sample_unit: individuals
   curator: claude-opus-5-5

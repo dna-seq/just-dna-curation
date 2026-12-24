@@ -64,7 +64,8 @@ studies:
   quote: q133
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '3.82e-12'
@@ -72,7 +73,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -6.944 for A; directions --?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z -6.944 for A; directions --?
   sample_size: 426106
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -80,7 +82,8 @@ studies:
   quote: q74
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -89,8 +92,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -6.996
-    for A; directions ?--; UK Biobank alone (the discovery GWAS): beta -0.037847 for A, P 1.21618600064637e-11'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -6.996 for A; directions
+    ?--; UK Biobank alone (the discovery GWAS): for A, P 1.21618600064637e-11'
   sample_size: 389027
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -98,7 +102,8 @@ studies:
   quote: q148
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -107,7 +112,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -6.886 for A; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -6.886 for A; directions --
   sample_size: 373934
   sample_unit: individuals
   curator: claude-opus-5-5

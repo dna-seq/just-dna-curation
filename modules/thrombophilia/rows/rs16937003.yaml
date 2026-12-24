@@ -48,7 +48,8 @@ studies:
 - note: pmid-36154123
   quote: q5
   role: anchor
-  population: 'Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries'
+  population: >-
+    Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries
   p_value: '1.07E-08'
   p_value_num: 1.07e-08
   stat_significance: significant
@@ -56,14 +57,16 @@ studies:
   effect_size: 1.15
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)
+  statistical_test: >-
+    Cross-ancestry GWAS meta-analysis
   n_cases: 81669
   curator: claude-opus-5-5
 - note: pmid-36154123
   quote: q5
   role: replication
   independent_of_anchor: true
-  population: 'Thibord 2022 replication: Million Veteran Program and FinnGen samples outside the discovery'
+  population: >-
+    Thibord 2022 replication: Million Veteran Program and FinnGen samples outside the discovery
   p_value: '2.11E-11'
   p_value_num: 2.11e-11
   stat_significance: significant
@@ -71,5 +74,6 @@ studies:
   effect_size: 1.11
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: replication, Table 1
+  statistical_test: >-
+    Replication
   curator: claude-opus-5-5

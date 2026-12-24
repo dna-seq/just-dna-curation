@@ -22,8 +22,9 @@ effect:
   effect_allele: G
   effect_size: -0.016894755357181
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -78,7 +79,8 @@ studies:
   quote: q14
   role: anchor
   trait: neuroticism
-  population: 45 cohorts with EUR-like genomes, at most 1,098,209 participants (Revived Genomics of Personality Consortium)
+  population: >-
+    45 people of European-like ancestry, at most 1,098,209 participants (Revived Genomics of Personality Consortium)
   ancestry:
   - EUR
   p_value: '6.7206511486322e-29'
@@ -87,11 +89,12 @@ studies:
   effect_allele: G
   effect_size: -0.016894755357181
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001514458; sample size
-    the analysis maximum (Table S4)
+  statistical_test: >-
+    Inverse-variance weighted meta-analysis, EUR-like; Supplementary; sample size the analysis maximum ()
   sample_size: 1098209
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -99,7 +102,8 @@ studies:
   quote: q17
   role: replication
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -108,7 +112,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.71 for A; directions ++?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 8.71 for A; directions ++?
   sample_size: 417842
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -116,7 +121,8 @@ studies:
   quote: q10
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -125,8 +131,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.723 for
-    A; directions +++
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 8.723 for A; directions +++
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

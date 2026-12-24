@@ -47,17 +47,20 @@ studies:
   quote: q3
   role: anchor
   trait: athlete_status
-  population: 'Meta-analysis of 25 studies, 14,541 participants: power athletes against controls'
+  population: >-
+    Meta-analysis of 25 studies, 14,541 participants: power athletes against controls
   p_value: '0.00001'
   p_value_num: 1.0e-05
   stat_significance: suggestive
   effect_allele: C
   effect_size: 1.28
   effect_measure: OR
-  effect_unit: odds ratio per R allele (C), allele frequency in athletes against controls
+  effect_unit: >-
+    odds ratio per R allele (C), allele frequency in athletes against controls
   ci: 1.19–1.38
   study_design: meta_analysis
-  statistical_test: R allele against X allele; the paper prints p < 0.00001
+  statistical_test: >-
+    R allele against X allele; the paper prints p < 0.00001
   sample_size: 14541
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -66,12 +69,14 @@ studies:
   role: replication
   independent_of_anchor: false
   trait: athlete_status
-  population: 'Meta-analysis of 90 articles: power athletes'
+  population: >-
+    Meta-analysis of 90 articles: power athletes
   stat_significance: unknown
   effect_allele: T
   effect_size: 0.71
   effect_measure: OR
   ci: 0.65-0.79
   study_design: meta_analysis
-  statistical_test: power athletes against controls (abstract)
+  statistical_test: >-
+    Power athletes against controls (abstract)
   curator: claude-opus-5-5

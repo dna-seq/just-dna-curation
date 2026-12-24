@@ -14,7 +14,8 @@ effect:
   effect_allele: T
   effect_size: 0.0201
   effect_measure: beta
-  effect_unit: standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -54,7 +55,8 @@ studies:
   quote: q107
   role: anchor
   trait: lean_mass
-  population: 'Pei 2020, UK Biobank: 205,513 men and 244,730 women of White background'
+  population: >-
+    Pei 2020, UK Biobank: 205,513 men and 244,730 women of White background
   ancestry:
   - EUR
   p_value: '1.571e-26'
@@ -63,9 +65,11 @@ studies:
   effect_allele: T
   effect_size: 0.0201
   effect_measure: beta
-  effect_unit: standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: BOLT-LMM, additive, men and women combined; SE 0.0019; Supplementary Data 2
+  statistical_test: >-
+    BOLT-LMM, additive, men and women combined
   sample_size: 450243
   sample_unit: individuals
   curator: claude-opus-5-5

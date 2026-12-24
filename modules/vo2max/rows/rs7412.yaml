@@ -50,11 +50,13 @@ studies:
   quote: q1
   role: anchor
   trait: training_response
-  population: 120 adults, 40 of each APOE type E2/3, E3/3 and E3/4, six months of training
+  population: >-
+    120 adults, 40 of each APOE type E2/3, E3/3 and E3/4, six months of training
   p_value: < .01
   stat_significance: suggestive
   study_design: training study
-  statistical_test: gain in VO2max by APOE type (abstract)
+  statistical_test: >-
+    Gain in VO2max by APOE type (abstract)
   sample_size: 120
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -63,14 +65,16 @@ studies:
   role: replication
   independent_of_anchor: true
   trait: training_response
-  population: 360 Chinese young adults, exercise training
+  population: >-
+    360 Chinese young adults, exercise training
   ancestry:
   - EAS
   p_value: '0.03'
   p_value_num: 0.03
   stat_significance: suggestive
   study_design: training study
-  statistical_test: gain in VO2max, E2/E3 carriers, men and women apart (the women's P)
+  statistical_test: >-
+    Gain in VO2max, E2/E3 carriers, men and women apart (the women's P)
   sample_size: 360
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -78,7 +82,8 @@ studies:
   quote: q145
   role: anchor
   trait: fitness
-  population: 'Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry'
+  population: >-
+    Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry
   ancestry:
   - EUR
   p_value: '0.044'
@@ -87,9 +92,11 @@ studies:
   effect_allele: C
   effect_size: 0.126
   effect_measure: beta
-  effect_unit: ml O2 per min per kg fat-free mass, per copy of the effect allele
+  effect_unit: >-
+    ml O2 per min per kg fat-free mass, per copy of the effect allele
   study_design: gwas
-  statistical_test: BOLT-LMM, additive model (pmid-37400433#q1); SE 0.064; Supplementary Data
+  statistical_test: >-
+    A mixed model that counts each copy of the letter alike and allows for people being related
   sample_size: 69416
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -47,7 +47,8 @@ studies:
 - note: pmid-36154123
   quote: q27
   role: anchor
-  population: 'Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries'
+  population: >-
+    Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries
   p_value: '2.52E-08'
   p_value_num: 2.52e-08
   stat_significance: significant
@@ -55,6 +56,7 @@ studies:
   effect_size: 1.037
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: cross-ancestry GWAS meta-analysis, Table 2 (pmid-36154123#q3)
+  statistical_test: >-
+    Cross-ancestry GWAS meta-analysis
   n_cases: 81669
   curator: claude-opus-5-5

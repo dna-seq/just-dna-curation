@@ -44,11 +44,13 @@ studies:
   quote: q1
   role: anchor
   trait: training_response
-  population: 120 adults, 40 of each APOE type E2/3, E3/3 and E3/4, six months of training
+  population: >-
+    120 adults, 40 of each APOE type E2/3, E3/3 and E3/4, six months of training
   p_value: < .01
   stat_significance: suggestive
   study_design: training study
-  statistical_test: gain in VO2max by APOE type (abstract)
+  statistical_test: >-
+    Gain in VO2max by APOE type (abstract)
   sample_size: 120
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -57,14 +59,16 @@ studies:
   role: replication
   independent_of_anchor: true
   trait: training_response
-  population: 360 Chinese young adults, exercise training
+  population: >-
+    360 Chinese young adults, exercise training
   ancestry:
   - EAS
   p_value: '0.02'
   p_value_num: 0.02
   stat_significance: suggestive
   study_design: training study
-  statistical_test: gain in VO2max, E3/E4 carriers, men and women apart
+  statistical_test: >-
+    Gain in VO2max, E3/E4 carriers, men and women apart
   sample_size: 360
   sample_unit: individuals
   curator: claude-opus-5-5

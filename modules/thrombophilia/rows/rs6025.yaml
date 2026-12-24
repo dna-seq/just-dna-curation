@@ -11,7 +11,8 @@ effect:
   effect_allele: T
   effect_size: 4.22
   effect_measure: OR
-  effect_unit: odds ratio per carrier of one copy (heterozygotes), against non-carriers
+  effect_unit: >-
+    odds ratio per carrier of one copy (heterozygotes), against non-carriers
   effect_model: carrier
   direction: higher
   weight_scale: none
@@ -52,14 +53,17 @@ studies:
 - note: pmid-23900608
   quote: q2
   role: anchor
-  population: 'Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239
-    cases and 21,521 controls'
+  population: >-
+    Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239 cases
+    and 21,521 controls'
   effect_allele: T
   effect_size: 4.22
   effect_measure: OR
-  effect_unit: odds ratio per carrier of one copy (heterozygotes), against non-carriers
+  effect_unit: >-
+    odds ratio per carrier of one copy (heterozygotes), against non-carriers
   study_design: meta_analysis
-  statistical_test: random-effects pooled analysis of individual data (pmid-23900608#q1)
+  statistical_test: >-
+    Random-effects pooled analysis of individual data
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -67,14 +71,17 @@ studies:
 - note: pmid-23900608
   quote: q2
   role: other
-  population: 'Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239
-    cases and 21,521 controls'
+  population: >-
+    Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239 cases
+    and 21,521 controls'
   effect_allele: T
   effect_size: 11.45
   effect_measure: OR
-  effect_unit: odds ratio per carrier of two copies (homozygotes), against non-carriers
+  effect_unit: >-
+    odds ratio per carrier of two copies (homozygotes), against non-carriers
   study_design: meta_analysis
-  statistical_test: random-effects pooled analysis of individual data (pmid-23900608#q1)
+  statistical_test: >-
+    Random-effects pooled analysis of individual data
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -83,7 +90,8 @@ studies:
   quote: q11
   role: replication
   independent_of_anchor: unknown
-  population: 'Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
+  population: >-
+    Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
     FinnGen, Million Veteran Program, UK Biobank)'
   p_value: '2.17E-916'
   stat_significance: significant
@@ -91,8 +99,8 @@ studies:
   effect_size: 2.2837
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); Supplementary
-    Table 2
+  statistical_test: >-
+    Six groups of people pooled, each weighted by how precise its own estimate was; Supplementary
   sample_size: 1500861
   sample_unit: individuals
   n_cases: 81190

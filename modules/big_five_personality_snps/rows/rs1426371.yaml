@@ -52,7 +52,8 @@ studies:
   quote: q6
   role: anchor
   trait: extraversion
-  population: Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
+  population: >-
+    Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: 2.09×10−11
@@ -61,7 +62,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 2.09×10−11, N 122,886; betas on cohort scales
+    Discovery meta-analysis (23andMe and GPC, sample-size based): P 2.09×10−11, N 122,886; betas on cohort scales
     (GPC -0.023 for A); final analysis with 23andMe replication, deCODE and UK Biobank P 9.54×10−15, N 169,507
   sample_size: 122886
   sample_unit: individuals
@@ -70,7 +71,8 @@ studies:
   quote: q307
   role: other
   trait: worry
-  population: Nagel 2018 meta-analysis of UK Biobank and 23andMe, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank and 23andMe, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.615e-08'
@@ -79,8 +81,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary Table 26, worry: beta 0.01565 for A, frequency 0.2557; the worry lead of its locus (Supplementary Table
-    27)
+    Supplementary, worry: for A, frequency 0.2557; the worry lead of its locus (Supplementary)
   sample_size: 337603
   sample_unit: individuals
   curator: claude-opus-5-5

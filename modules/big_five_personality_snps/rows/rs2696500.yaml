@@ -55,7 +55,8 @@ studies:
   quote: q140
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry; at this SNP only UK
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry; at this SNP only UK
     Biobank contributed (directions +??, N 357,680)
   ancestry:
   - EUR
@@ -64,7 +65,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 11.04 for T; directions +??
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 11.04 for T; directions +??
   sample_size: 357680
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -72,8 +74,9 @@ studies:
   quote: q77
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry; at this SNP only
-    UK Biobank contributed (directions ??+, N 329,821)
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry; at this SNP only UK
+    Biobank contributed (directions ??+, N 329,821)
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -82,8 +85,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.908
-    for T; directions ??+; UK Biobank alone (the discovery GWAS): beta 0.054747 for T, P 3.84591782045354e-23'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 9.908 for T; directions
+    ??+; UK Biobank alone (the discovery GWAS): for T, P 3.84591782045354e-23'
   sample_size: 329821
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -91,7 +95,8 @@ studies:
   quote: q159
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -100,7 +105,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 11.206 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 11.206 for T; directions ++
   sample_size: 364513
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -108,7 +114,8 @@ studies:
   quote: q158
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '2.187e-09'
@@ -116,7 +123,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 5.983 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 5.983 for T; directions ++
   sample_size: 357198
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -124,7 +132,8 @@ studies:
   quote: q141
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.167e-13'
@@ -132,7 +141,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z 7.421 for T
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z 7.421 for T
   sample_size: 334000
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -140,7 +150,8 @@ studies:
   quote: q157
   role: other
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '2.254e-18'
@@ -148,7 +159,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 8.744 for T; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 8.744 for T; directions ++
   sample_size: 358049
   sample_unit: individuals
   curator: claude-opus-5-5

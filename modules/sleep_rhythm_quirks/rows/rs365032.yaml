@@ -87,7 +87,7 @@ studies:
   quote: q26
   role: replication
   trait: restless_legs
-  population: the earlier literature (15,126 cases, 95,725 controls; PMID 29029846)
+  population: 15,126 people with the condition against 95,725 without it, in the studies published before this one
   ancestry:
   - EUR
   independent_of_anchor: false

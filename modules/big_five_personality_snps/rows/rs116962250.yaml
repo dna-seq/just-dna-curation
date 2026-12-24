@@ -57,7 +57,8 @@ studies:
   quote: q69
   role: anchor
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '5.583e-09'
@@ -65,7 +66,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 5.829 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 5.829 for A; directions ++
   sample_size: 370143
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -73,7 +75,8 @@ studies:
   quote: q65
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '3.387e-08'
@@ -81,7 +84,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z 5.52 for A
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z 5.52 for A
   sample_size: 346077
   sample_unit: individuals
   curator: claude-opus-5-5

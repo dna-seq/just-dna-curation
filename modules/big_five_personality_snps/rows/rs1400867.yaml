@@ -70,8 +70,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    MTAG, Supplementary Table 14 Panel C (subjective well-being): beta 0.0168324221705 for A (effect/other A/G), effect-allele
-    frequency 0.1267
+    MTAG, Supplementary Panel C (subjective well-being): for A (effect/other A/G), effect-allele frequency 0.1267
   sample_size: 388538
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -89,7 +88,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    MTAG, Supplementary Table 14 Panel B (neuroticism): beta -0.0249642799297 for A (effect/other A/G)
+    MTAG, Supplementary Panel B (neuroticism): for A (effect/other A/G)
   sample_size: 165002
   sample_unit: individuals
   curator: claude-opus-5-5

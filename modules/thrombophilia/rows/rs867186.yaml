@@ -12,7 +12,8 @@ effect:
   effect_allele: G
   effect_size: 1.15
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -52,7 +53,8 @@ studies:
 - note: pmid-38561338
   quote: q5
   role: anchor
-  population: 'He 2024, UK Biobank exomes: 14,723 VTE cases and 334,315 controls, unrelated White British'
+  population: >-
+    He 2024, UK Biobank exomes: 14,723 VTE cases and 334,315 controls, unrelated White British
   ancestry:
   - EUR
   p_value: 1.87 × 10−12
@@ -61,10 +63,12 @@ studies:
   effect_allele: G
   effect_size: 1.15
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.11–1.20
   study_design: exome_association
-  statistical_test: logistic regression, additive model, PLINK2 (pmid-38561338#q1); Table 2
+  statistical_test: >-
+    Logistic regression, additive model, PLINK2
   sample_size: 349038
   sample_unit: individuals
   n_cases: 14723
@@ -73,7 +77,8 @@ studies:
   quote: q5
   role: replication
   independent_of_anchor: true
-  population: FinnGen, VTE (Table 2's FinnGen columns)
+  population: >-
+    FinnGen, VTE ('s FinnGen columns)
   ancestry:
   - EUR
   p_value: 1.08 × 10−13
@@ -83,5 +88,6 @@ studies:
   effect_size: 1.13
   effect_measure: OR
   study_design: gwas
-  statistical_test: FinnGen VTE estimate as Table 2 prints it
+  statistical_test: >-
+    FinnGen VTE estimate as prints it
   curator: claude-opus-5-5

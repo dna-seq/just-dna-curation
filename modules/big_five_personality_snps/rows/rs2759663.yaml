@@ -52,7 +52,8 @@ studies:
   quote: q146
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.418e-10'
@@ -60,7 +61,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.414 for C; directions ++-
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 6.414 for C; directions ++-
   sample_size: 448747
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -68,7 +70,8 @@ studies:
   quote: q166
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '2.874e-12'
@@ -76,7 +79,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 6.984 for C; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.984 for C; directions ++
   sample_size: 371696
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -84,7 +88,8 @@ studies:
   quote: q147
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '2.715e-08'
@@ -92,7 +97,8 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z -5.559 for G
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z -5.559 for G
   sample_size: 347522
   sample_unit: individuals
   curator: claude-opus-5-5

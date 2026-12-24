@@ -59,7 +59,8 @@ studies:
   quote: q246
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '2.538e-23'
@@ -67,7 +68,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -9.949 for T; directions --?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z -9.949 for T; directions --?
   sample_size: 428001
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -75,7 +77,8 @@ studies:
   quote: q136
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -84,8 +87,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -9.54
-    for T; directions ---; UK Biobank alone (the discovery GWAS): beta -0.047133 for T, P 1.25025903021772e-16'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -9.54 for T; directions
+    ---; UK Biobank alone (the discovery GWAS): for T, P 1.25025903021772e-16'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -93,7 +97,8 @@ studies:
   quote: q302
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -102,7 +107,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -9.422 for T; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -9.422 for T; directions --
   sample_size: 375860
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -110,7 +116,8 @@ studies:
   quote: q301
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '1.058e-09'
@@ -118,7 +125,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z -6.1 for T; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -6.1 for T; directions --
   sample_size: 368321
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -126,7 +134,8 @@ studies:
   quote: q247
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.564e-10'
@@ -134,7 +143,8 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z 6.399 for C
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z 6.399 for C
   sample_size: 344397
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -142,7 +152,8 @@ studies:
   quote: q300
   role: other
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '8.743e-12'
@@ -150,7 +161,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -6.826 for T; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -6.826 for T; directions --
   sample_size: 369170
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -158,7 +170,8 @@ studies:
   quote: q379
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '9.138e-09'
@@ -166,7 +179,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -5.746 for T; directions --
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z -5.746 for T; directions --
   sample_size: 363244
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -174,7 +188,8 @@ studies:
   quote: q77
   role: other
   trait: wellbeing
-  population: Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+  population: >-
+    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
   ancestry:
   - EUR
   p_value: '6.51218608442943e-19'
@@ -182,14 +197,15 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: N-weighted multivariate GWAMA, Supplementary Table 4; Z -8.88293014345387 for T; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    N-weighted multivariate GWAMA, Supplementary; Z -8.88293014345387 for T; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-29292387
   quote: q7
   role: other
   trait: neuroticism
-  population: 168,105 European ancestry individuals, as the seed records it
+  population: >-
+    168,105 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -202,13 +218,14 @@ studies:
   effect_unit: >-
     change in the standardised score per copy of the effect allele, as the study's table prints it
   statistical_test: >-
-    the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being T
+    The multi-trait analysis for neuroticism; Supplementary, panel B, the other letter being T
   curator: claude-opus-5
 - note: pmid-35898629
   quote: q3
   role: other
   trait: neuroticism
-  population: 64,717 decaffeinated coffee drinking cases, 380,060 individuals with neuroticism measurements, 264,954 controls,
+  population: >-
+    64,717 decaffeinated coffee drinking cases, 380,060 individuals with neuroticism measurements, 264,954 controls,
     as the seed records it
   ancestry:
   - EUR
@@ -217,7 +234,7 @@ studies:
   p_value_num: 7.16e-21
   stat_significance: significant
   statistical_test: >-
-    a joint analysis of neuroticism with decaffeinated coffee drinking; Table 2 of the paper. On its own,
-    neuroticism gives 4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's.
-    The table prints the two letters, C and T, and no effect size, so this entry carries a probability alone
+    A joint analysis of neuroticism with decaffeinated coffee drinking of the paper. On its own, neuroticism gives
+    4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. The table prints the two
+    letters, C and T, and no effect size, so this entry carries a probability alone
   curator: claude-opus-5

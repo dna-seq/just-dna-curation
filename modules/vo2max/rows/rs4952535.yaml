@@ -45,14 +45,16 @@ studies:
   quote: q16
   role: anchor
   trait: training_response
-  population: 'HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training'
+  population: >-
+    HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training
   ancestry:
   - EUR
   p_value: 1.01 × 10−4
   p_value_num: 0.000101
   stat_significance: suggestive
   study_design: gwas
-  statistical_test: gain in VO2max adjusted for age, sex and baseline VO2max; Table 1
+  statistical_test: >-
+    Gain in VO2max adjusted for age, sex and baseline VO2max
   sample_size: 473
   sample_unit: individuals
   curator: claude-opus-5-5

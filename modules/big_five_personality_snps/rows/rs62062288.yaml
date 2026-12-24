@@ -56,7 +56,8 @@ studies:
   quote: q304
   role: anchor
   trait: neuroticism
-  population: Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+  population: >-
+    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
   ancestry:
   - EUR
   p_value: '7.885e-31'
@@ -64,7 +65,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 11.544 for A; directions ++?
+  statistical_test: >-
+    Weighted z-score meta-analysis (METAL), Supplementary; Z 11.544 for A; directions ++?
   sample_size: 423155
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -72,7 +74,8 @@ studies:
   quote: q171
   role: replication
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -81,8 +84,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.364
-    for A; directions ?++; UK Biobank alone (the discovery GWAS): beta 0.056714 for A, P 1.0447202192208e-24'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 10.364 for A; directions
+    ?++; UK Biobank alone (the discovery GWAS): for A, P 1.0447202192208e-24'
   sample_size: 389027
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -90,7 +94,8 @@ studies:
   quote: q370
   role: replication
   trait: neuroticism
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -99,7 +104,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 11.766 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 11.766 for A; directions ++
   sample_size: 370937
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -107,7 +113,8 @@ studies:
   quote: q369
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '1.207e-09'
@@ -115,7 +122,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 6.079 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.079 for A; directions ++
   sample_size: 363482
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -123,7 +131,8 @@ studies:
   quote: q305
   role: other
   trait: worry
-  population: Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+  population: >-
+    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '8.49e-15'
@@ -131,7 +140,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
-  statistical_test: linear regression (PLINK), Supplementary Table 26; Z 7.76 for A
+  statistical_test: >-
+    Linear regression (PLINK), Supplementary; Z 7.76 for A
   sample_size: 339851
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -139,7 +149,8 @@ studies:
   quote: q368
   role: other
   trait: mood_instability
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '1.062e-18'
@@ -147,7 +158,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 8.828 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 8.828 for A; directions ++
   sample_size: 364323
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -155,7 +167,8 @@ studies:
   quote: q414
   role: other
   trait: worry
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '3.822e-08'
@@ -163,7 +176,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 5.499 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 5.499 for A; directions ++
   sample_size: 358504
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -171,7 +185,8 @@ studies:
   quote: q5
   role: other
   trait: neuroticism
-  population: 129,229 European ancestry men, as the seed records it
+  population: >-
+    129,229 European ancestry men, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -184,7 +199,7 @@ studies:
   effect_unit: >-
     change in the study's neuroticism score per copy of the effect allele, in men
   statistical_test: >-
-    a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is
-    where this spot reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of
-    1.4982e-10. The other letter is A
+    A scan of men and women apart of the supplement. The figure here is the one in men, which is where this spot
+    reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of 1.4982e-10. The
+    other letter is A
   curator: claude-opus-5

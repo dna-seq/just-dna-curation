@@ -52,7 +52,8 @@ studies:
   quote: q36
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '7.673e-28'
@@ -60,8 +61,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.937
-    for A; directions +++; UK Biobank alone (the discovery GWAS): beta 0.055492 for A, P 5.66239289038253e-23'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 10.937 for A; directions
+    +++; UK Biobank alone (the discovery GWAS): for A, P 5.66239289038253e-23'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -69,7 +71,8 @@ studies:
   quote: q4
   role: other
   trait: neuroticism
-  population: 270,059 British ancestry individuals, as the seed records it
+  population: >-
+    270,059 British ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -83,6 +86,6 @@ studies:
     change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
     headed odds ratio and holds a beta, which the GWAS Catalog read the same way
   statistical_test: >-
-    genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead,
-    the other letter being A
+    Genome-wide association scan in the UK Biobank; Supplementary, the line where this variant is its own lead, the
+    other letter being A
   curator: claude-opus-5

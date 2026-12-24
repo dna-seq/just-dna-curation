@@ -61,7 +61,8 @@ studies:
   quote: q13
   role: anchor
   trait: loneliness
-  population: Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+  population: >-
+    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
   ancestry:
   - EUR
   p_value: '6.602e-11'
@@ -69,7 +70,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 6.529 for A; directions ++
+  statistical_test: >-
+    METAL meta-analysis of two UK Biobank samples; Z 6.529 for A; directions ++
   sample_size: 373555
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -77,13 +79,14 @@ studies:
   quote: q3
   role: other
   trait: loneliness
-  population: Abdellaoui 2019 loneliness GWAS meta-analysis, UK Biobank among its samples
+  population: >-
+    Abdellaoui 2019 loneliness GWAS meta-analysis, UK Biobank among its samples
   ancestry:
   - EUR
   p_value: 5.88E–14
   p_value_num: 5.88e-14
   stat_significance: significant
   study_design: gwas_meta_analysis
-  statistical_test: 'Table 1: A1/A2 A/G, standardised beta -0.03 (SE 0.004); the paper does not say which allele the beta
-    is for'
+  statistical_test: >-
+    : A1/A2 A/G, standardised (); the paper does not say which allele the beta is for'
   curator: claude-opus-5-5

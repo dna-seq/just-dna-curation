@@ -54,7 +54,8 @@ studies:
   quote: q173
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '3.006e-29'
@@ -62,8 +63,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 11.227
-    for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.05752 for C, P 1.11429453359173e-24'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 11.227 for T; directions
+    +++; UK Biobank alone (the discovery GWAS): for C, P 1.11429453359173e-24'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -71,7 +73,8 @@ studies:
   quote: q1
   role: other
   trait: neuroticism
-  population: Smith 2016 neuroticism GWAS meta-analysis of UK Biobank, GS:SFHS and QIMR (combined N 106,716), people of
+  population: >-
+    Smith 2016 neuroticism GWAS meta-analysis of UK Biobank, GS:SFHS and QIMR (combined N 106,716), people of
     European ancestry
   ancestry:
   - EUR
@@ -81,11 +84,12 @@ studies:
   effect_allele: T
   effect_size: 0.115
   effect_measure: beta
-  effect_unit: neuroticism score (EPQ-R-S, as each cohort scored it) per copy of T, from additive linear regression, meta-analysed
-    (pmid-27067015#q4)
+  effect_unit: >-
+    neuroticism score (EPQ-R-S, as each cohort scored it) per copy of T, from additive linear regression,
+    meta-analysed
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis of UK Biobank, GS:SFHS and QIMR, Table 2A; beta 0.115 (SE 0.014) for A1 T, directions
-    +++
+  statistical_test: >-
+    Meta-analysis of UK Biobank, GS:SFHS and QIMR () for A1 T, directions +++
   sample_size: 106716
   sample_unit: individuals
   curator: claude-opus-5-5

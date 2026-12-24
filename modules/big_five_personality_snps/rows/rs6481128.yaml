@@ -51,7 +51,8 @@ studies:
   quote: q5
   role: anchor
   trait: extraversion
-  population: Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
+  population: >-
+    Lo 2017 discovery meta-analysis of 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: 4.15×10−8
@@ -60,7 +61,7 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 4.15×10−8, N 122,886; betas on cohort scales
+    Discovery meta-analysis (23andMe and GPC, sample-size based): P 4.15×10−8, N 122,886; betas on cohort scales
     (GPC 0.018 for G); final analysis with 23andMe replication, deCODE and UK Biobank P 5.44×10−10, N 169,507
   sample_size: 122886
   sample_unit: individuals

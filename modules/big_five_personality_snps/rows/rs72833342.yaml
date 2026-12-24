@@ -57,7 +57,8 @@ studies:
   quote: q3
   role: anchor
   trait: loneliness
-  population: Schoeler 2023, UK Biobank, people of European ancestry
+  population: >-
+    Schoeler 2023, UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: '3.2837e-08'
@@ -66,8 +67,8 @@ studies:
   effect_allele: T
   study_design: gwas
   statistical_test: >-
-    Supplementary Table 4, participation-weighted GWA: beta -0.02913 for T (A2 G), effective N 100,928; standard GWA beta
-    -0.012127, P 0.000184 (N 279,941)
+    Supplementary, participation-weighted GWA: for T (A2 G), effective N 100,928; standard GWA, P 0.000184 (N
+    279,941)
   sample_size: 100928
   sample_unit: individuals
   curator: claude-opus-5-5

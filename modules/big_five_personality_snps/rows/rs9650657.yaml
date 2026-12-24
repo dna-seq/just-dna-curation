@@ -51,7 +51,8 @@ studies:
   quote: q129
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.764e-23'
@@ -59,8 +60,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 9.986
-    for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.050764 for T, P 1.0471285480509e-19'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 9.986 for T; directions
+    +++; UK Biobank alone (the discovery GWAS): for T, P 1.0471285480509e-19'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

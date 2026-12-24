@@ -53,7 +53,8 @@ studies:
   quote: q172
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '2.144e-32'
@@ -61,8 +62,9 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 11.85
-    for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.054139 for T, P 4.70977326396951e-22'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 11.85 for T; directions
+    +++; UK Biobank alone (the discovery GWAS): for T, P 4.70977326396951e-22'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -70,7 +72,8 @@ studies:
   quote: q80
   role: replication
   trait: neuroticism
-  population: Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
+  population: >-
+    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
     samples
   ancestry:
   - EUR
@@ -80,14 +83,15 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: model-averaging GWAMA, Supplementary Table 7; beta 0.021959105091198 for T; N 2370390 observations,
-    not individuals
+  statistical_test: >-
+    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
   curator: claude-opus-5-5
 - note: pmid-27918536
   quote: q9
   role: other
   trait: neuroticism
-  population: 122,867 European ancestry individuals, as the seed records it
+  population: >-
+    122,867 European ancestry individuals, as the seed records it
   ancestry:
   - EUR
   study_design: gwas
@@ -100,5 +104,5 @@ studies:
   effect_unit: >-
     change in the study's neuroticism score per copy of the effect allele
   statistical_test: >-
-    Table 1 of the paper, the combined analysis of both its stages in 260,861 people; the other letter is C
+    Of the paper, the combined analysis of both its stages in 260,861 people; the other letter is C
   curator: claude-opus-5

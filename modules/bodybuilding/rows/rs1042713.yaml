@@ -37,8 +37,10 @@ studies:
   quote: q2
   role: other
   trait: athlete_status
-  population: Systematic review of 204 studies of genetics in athletic performance, nine of them on this variant
+  population: >-
+    Systematic review of 204 studies of genetics in athletic performance, nine of them on this variant
   stat_significance: unknown
   study_design: systematic_review
-  statistical_test: narrative review, no pooled estimate
+  statistical_test: >-
+    Narrative review, no pooled estimate
   curator: claude-opus-5-5

@@ -37,14 +37,17 @@ studies:
 - note: pmid-8598867
   quote: q2
   role: other
-  population: 'Weiss 1996: 71 patients with myocardial infarction or unstable angina, 68 controls (a coronary outcome)'
+  population: >-
+    Weiss 1996: 71 patients with myocardial infarction or unstable angina, 68 controls (a coronary outcome)
   stat_significance: significant
   effect_size: 2.8
   effect_measure: OR
-  effect_unit: odds ratio per carrier of PlA2, against non-carriers
+  effect_unit: >-
+    odds ratio per carrier of PlA2, against non-carriers
   ci: 1.2 to 6.4
   study_design: case_control
-  statistical_test: case-control comparison (abstract)
+  statistical_test: >-
+    Case-control comparison (abstract)
   sample_size: 139
   sample_unit: individuals
   n_cases: 71

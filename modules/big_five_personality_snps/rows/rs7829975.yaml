@@ -65,7 +65,8 @@ studies:
   quote: q174
   role: anchor
   trait: neuroticism
-  population: Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+  population: >-
+    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.298e-24'
@@ -73,8 +74,9 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: 'N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.241
-    for A; directions +++; UK Biobank alone (the discovery GWAS): beta 0.054532 for A, P 2.54097270554931e-22'
+  statistical_test: >-
+    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 10.241 for A; directions
+    +++; UK Biobank alone (the discovery GWAS): for A, P 2.54097270554931e-22'
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -82,7 +84,8 @@ studies:
   quote: q1
   role: other
   trait: mood_instability
-  population: Ward 2017 GWAS of mood instability in UK Biobank, people of European ancestry
+  population: >-
+    Ward 2017 GWAS of mood instability in UK Biobank, people of European ancestry
   ancestry:
   - EUR
   p_value: 1.8 × 10−9
@@ -91,11 +94,12 @@ studies:
   effect_allele: A
   effect_size: 0.051
   effect_measure: beta
-  effect_unit: log odds of mood instability (yes to the mood-swings item, cases against controls) per copy of A, from additive
-    logistic regression (pmid-29187730#q7, pmid-29187730#q8)
+  effect_unit: >-
+    log odds of mood instability (yes to the mood-swings item, cases against controls) per copy of A, from additive
+    logistic regression
   study_design: gwas
-  statistical_test: GWAS of mood instability in UK Biobank, Table 2 (index SNPs); beta 0.051 (SE 0.0085) for the risk allele
-    A, RAF 0.516
+  statistical_test: >-
+    GWAS of mood instability in UK Biobank (index SNPs) () for the risk allele A, RAF 0.516
   sample_size: 113968
   sample_unit: individuals
   curator: claude-opus-5-5

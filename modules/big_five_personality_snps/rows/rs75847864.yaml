@@ -17,8 +17,9 @@ effect:
   effect_allele: C
   effect_size: 0.0170028755053135
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -73,8 +74,8 @@ studies:
   quote: q388
   role: anchor
   trait: neuroticism
-  population: samples with EUR-like and AFR-like genomes, at most 1,136,711 participants (Revived Genomics of Personality
-    Consortium; Table S4, pmid-42686911#q5)
+  population: >-
+    people of European-like and African-like ancestry together, at most 1,136,711 participants
   ancestry:
   - EUR
   - AFR
@@ -84,11 +85,12 @@ studies:
   effect_allele: C
   effect_size: 0.0170028755053135
   effect_measure: beta
-  effect_unit: personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not
-    stated in the paper's main text (pmid-42686911#q1)
+  effect_unit: >-
+    personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
+    what one point of that scale means
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted meta-analysis, Transancestry; Supplementary Table 9, SE 0.003107826; sample
-    size the analysis maximum (Table S4)
+  statistical_test: >-
+    Inverse-variance weighted meta-analysis, Transancestry; Supplementary; sample size the analysis maximum ()
   sample_size: 1136711
   sample_unit: individuals
   curator: claude-opus-5-5

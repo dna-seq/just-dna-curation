@@ -11,8 +11,9 @@ effect:
   effect_allele: A
   effect_size: 6.5
   effect_measure: OR
-  effect_unit: odds ratio per carrier of DNA-confirmed protein C deficiency, against non-carriers (gene-level; not this variant's
-    own)
+  effect_unit: >-
+    odds ratio per carrier of DNA-confirmed protein C deficiency, against non-carriers (gene-level; not this
+    variant's own)
   effect_model: carrier
   direction: higher
   weight_scale: none
@@ -58,12 +59,15 @@ studies:
 - note: pmid-7742536
   quote: q2
   role: anchor
-  population: 'Leiden Thrombophilia Study: 474 outpatients after a first venous thrombosis and 474 matched controls'
+  population: >-
+    Leiden Thrombophilia Study: 474 outpatients after a first venous thrombosis and 474 matched controls
   effect_allele: A
   effect_size: 6.5
   effect_measure: OR
-  effect_unit: odds ratio per carrier of DNA-confirmed protein C deficiency, against non-carriers (gene-level; not this variant's
-    own)
+  effect_unit: >-
+    odds ratio per carrier of DNA-confirmed protein C deficiency, against non-carriers (gene-level; not this
+    variant's own)
   study_design: case_control
-  statistical_test: gene-level carrier estimate (abstract), not this variant's own
+  statistical_test: >-
+    Gene-level carrier estimate (abstract), not this variant's own
   curator: claude-opus-5-5

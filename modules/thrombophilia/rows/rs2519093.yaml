@@ -15,7 +15,8 @@ effect:
   effect_allele: T
   effect_size: 1.68
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -58,7 +59,8 @@ studies:
 - note: pmid-21463476
   quote: q4
   role: anchor
-  population: 'Heit 2011: 2,927 people of European ancestry (VTE cases and age- and sex-matched controls)'
+  population: >-
+    Heit 2011: 2,927 people of European ancestry (VTE cases and age- and sex-matched controls)
   ancestry:
   - EUR
   p_value: '8.08E-16'
@@ -67,10 +69,12 @@ studies:
   effect_allele: T
   effect_size: 1.68
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.48–1.91
   study_design: case_control
-  statistical_test: PLINK, additive model (pmid-21463476#q1); Table 3, minor allele A on the gene strand
+  statistical_test: >-
+    PLINK, additive model, minor allele A on the gene strand
   sample_size: 2907
   sample_unit: individuals
   curator: claude-opus-5-5
