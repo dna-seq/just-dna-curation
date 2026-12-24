@@ -363,3 +363,28 @@ def test_the_command_does_not_tell_a_run_that_asked_to_ask_again(
     out = CliRunner().invoke(app, ["fetch", "--supplement", str(PMID)])
     assert "supplement:held" in out.stdout
     assert "would not serve them" in out.stdout and "--supplement brings them" not in out.stdout
+
+
+def test_a_reading_that_stops_at_the_abstract_is_given_the_next_rung(
+        service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # the whole cost of RM40 was a ladder that stopped with no step in front of it
+    state, base = service
+    state.search = search([{**HIT, "isOpenAccess": "N", "hasSuppl": "N", "doi": "10.1016/j.fsigen.2013.12.006"}])
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: fetch(p, cache, base=base + "/rest",
+                                                                 ncbi=base + "/efetch", supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", str(PMID)])
+    assert out.exit_code == 4  # the abstract alone, as before
+    assert "https://doi.org/10.1016/j.fsigen.2013.12.006" in out.stdout and "browser step" in out.stdout
+
+
+def test_a_full_text_run_is_not_sent_to_the_publisher(service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "doi": "10.1000/x"}]), (200, JATS.encode())
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: fetch(p, cache, base=base + "/rest",
+                                                                 ncbi=base + "/efetch", supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", str(PMID)])
+    assert out.exit_code == 0 and "doi.org" not in out.stdout

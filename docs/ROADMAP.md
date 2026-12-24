@@ -44,6 +44,19 @@ full text: the landing metadata that names its supplementary files. Crossref doe
 this paper: its `link` entries are text-mining copies of the article, nothing else), so this means reading what
 the publisher declares, which the headless browser step already reaches.
 
+**Why that route is not a plain GET, measured on this paper 2026-12-24.** Its DOI resolves to a JavaScript
+redirect shell of 2.7 kB with no article and no supplement in it, so a scrape of what a GET returns finds
+nothing — this is why the ladder's browser rung exists rather than being a nicety. The same page declares
+`tdm-reservation: 1` with a policy URL, which is the publisher's machine-readable reservation against text and
+data mining. **So the remaining work is not "scrape the landing page".** It is: read what the publisher
+declares, including that reservation; fetch a named supplementary file a curator is going after, as a person
+would; and never walk a publisher's pages in bulk. A tool that mined every landing page it met would be both
+rude and, here, told not to.
+
+**Landed meanwhile:** a run that stops at the abstract now prints the article's own DOI link and says the next
+rung is the publisher's page through the browser step. The ladder's cost was never the missing route; it was
+stopping with nothing in front of the reader.
+
 **What it should do.** For an article with no open full text, ask what supplementary files it has and try them,
 and say in the result what was found: no text and no supplement is a different answer from no text but a
 supplement in hand. Europe PMC exposes a supplementary-files endpoint for anything it holds, and a publisher's

@@ -77,6 +77,7 @@ class Fetched:
     detail: str = ""
     supplement: Supplement = Supplement.UNKNOWN
     supplement_files: tuple[str, ...] = ()  # the names inside the fetched archive, listed and never extracted
+    doi: str | None = None  # the article's own identifier, so a reading that stops here is told where to go next
 
     def __bool__(self) -> bool:
         return self.outcome is Outcome.FETCHED
@@ -234,7 +235,8 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
     if text is None and abstract.strip():
         text, source, url, via = abstract, Source.ABSTRACT, search, "europepmc"
     if text is None or source is None:
-        return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files)
+        return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files,
+                       doi=hit.get("doi"))
     sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
@@ -242,4 +244,5 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
                "supplement": supp.value, "supplement_files": list(supp_files)}
     _write(cache / f"{key}.txt", text)
     _write(cache / f"{key}.source.json", json.dumps(sidecar, indent=2) + "\n")
-    return Fetched(Outcome.FETCHED, key, source, hit.get("title"), supplement=supp, supplement_files=supp_files)
+    return Fetched(Outcome.FETCHED, key, source, hit.get("title"), supplement=supp, supplement_files=supp_files,
+                   doi=hit.get("doi"))

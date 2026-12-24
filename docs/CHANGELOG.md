@@ -1,5 +1,12 @@
 ## 2026-12-24
 
+- **A fetch that stops at the abstract now says where to go next.** It prints the article's own DOI link and
+  names the browser step, rather than leaving a reading at a dead end — which is what the day RM40 was written
+  about actually cost. Measured while building it: that paper's DOI resolves to a 2.7 kB JavaScript redirect
+  shell, so the publisher route genuinely needs the browser rung, and the same page declares a text-and-data-mining
+  reservation, so the rest of RM40 is reading what a publisher declares and fetching a named file a curator is
+  going after, never walking its pages in bulk.
+
 - **The heritability figures cannot travel with a module, and that is now upstream's to answer.** The curator's
   one-line fix would not have shipped them: the module seat rehearsed it rather than taking the word for it, and
   the upload keeps only the files the format names — validate and compile pass, the content signature is

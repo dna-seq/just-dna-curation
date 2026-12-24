@@ -434,6 +434,12 @@ def fetch_cmd(
                    f"supplement:{r.supplement.value}  {r.title or r.detail}".rstrip())
         for name in r.supplement_files:
             typer.echo(f"             {cache / (r.key + '.supplement.zip')} holds {name}")
+        # a reading that stops at the abstract stops with the next step in front of it, not with a dead end: the
+        # publisher commonly serves a supplement its paywall does not cover, and that is the ladder's next rung.
+        # The DOI is the article's own identifier, never a path guessed from it (RM40)
+        if r.source is Source.ABSTRACT and r.supplement is not Supplement.IN_HAND and r.doi:
+            typer.echo(f"             next, for what the abstract does not say: https://doi.org/{r.doi} — the "
+                       f"publisher's own page, through the browser step, where a supplement may be served openly")
         if r.supplement is Supplement.HELD:
             # with the flag already given, "run it with the flag" is the one thing this line must not say: the
             # store was asked and would not serve, which is a different answer and sends the reader to the ladder
