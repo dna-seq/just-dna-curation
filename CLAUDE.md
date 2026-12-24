@@ -167,6 +167,14 @@ verdicts only.
   table against `vocab.yaml` — every section a row, every figure the vocabulary's, a section with no figure saying
   so — and **reads rather than regenerates**: a generator deletes whatever it cannot reproduce, and one nearly
   dropped a limitation from a production README while leaving the table looking right.
+- `uv run curate check reader [MODULE ...]`: the fields just-dna-lite's report actually prints, read for a
+  curator's words in a reader's place (RM49) — a citation phrase in a studies column, a method word in the words
+  printed beside a figure, a unit saying "two copies" where the figure is per copy. **It reads the template's own
+  list of printed fields, not whole rows**: the first shape of it flagged 751 things in one module because
+  "meta-analysis" in the Analysis column is the honest answer to what analysis was done, and a check whose output
+  must be skimmed teaches everyone to skim it. It prints what it does not read, since a check that implies more
+  coverage than it has is the fault it exists to prevent. A rule resting on an unanswered question about the
+  template is a warning rather than a failure.
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes

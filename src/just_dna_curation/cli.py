@@ -390,6 +390,21 @@ def rows_cmd(
     _report(_run(check_rows, root, modules or None), verbose, root)
 
 
+@check_app.command("reader")
+def reader_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a row when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
+) -> None:
+    """The fields the report prints, read for a curator's words in a reader's place: a citation phrase in a
+    studies column, method words where the figure's own words are printed, a unit saying "two copies" where the
+    figure is per copy."""
+    from just_dna_curation.reader import COVERAGE, reader_findings
+    findings = _run(reader_findings, root, modules or None)
+    typer.echo(COVERAGE)
+    _report(findings, verbose, root)
+
+
 @check_app.command("seed")
 def seed_cmd(
     modules: list[str] = typer.Argument(None, help="Modules to check; every module with a seed when none."),

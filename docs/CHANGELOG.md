@@ -1,5 +1,23 @@
 ## 2026-12-24
 
+- **`curate check reader` reads the fields the report prints, and its first run caught two rows in a module that
+  had been swept by hand an hour earlier** (RM49). In skin_looks: a hand-eczema unit still carrying the "two
+  copies" wording that held 0.4.6, and a unit whose "per copy" sat after the comma the template cuts at, so a
+  reader would meet the figure with no dose. The curator fixed both in 4293c0e7 and the module now reports
+  nothing.
+- **Four shapes of that check were wrong before this one, each discarded on a measurement.** Flagging a curator's
+  words anywhere: 751 findings in one module, because the Analysis column is where a method word belongs.
+  Flagging every comma in a unit: 377, because the short form is meant to be the part before it. Flagging method
+  words anywhere in a unit: 128, because the long form prints under *How it was measured*. Reading the raw unit:
+  1,248 rows called faulty for carrying their own cites, which the export strips before a reader sees them.
+- **What the check then measured across every module: the fault is pervasive, and most of it is not a sweep.**
+  Of the reader-facing study cells, 1,310 carry only a cite marker, which one export change would hide as it
+  already hides them in units; 5,761 name a supplementary table in prose, which is curation; 233 do both; 13,195
+  are clean. Counted before anyone is sent to fix anything.
+- **One rule is a warning rather than a failure on purpose.** A unit whose dose falls after the cut fires on 1,672
+  rows and rests on a question the template's builder has not answered — whether the reader is shown the dose
+  elsewhere beside the figure. A failure on that scale, if wrong, is a sweep through every module for nothing.
+
 - **A supplement download that breaks off is unreachable, not a crash.** `curate fetch --supplement` on three
   PMIDs died with an uncaught `IncompleteRead` where each PMID finished when run alone (the scout). It is an
   `HTTPException` rather than an `OSError`, so it fell through the handler that sorts a failure into what the
