@@ -28,6 +28,8 @@ First sweep, 2026-11-30, from 2023 (after the anchors Aragam 2022 and Tcheandjie
 | 2026-11-30 | coronary artery disease[Title] AND (genome-wide[Title] OR GWAS[Title]), 2023-2026 | PubMed | 21 | 2 | de Vries 2025 (preprint), Jain 2024 queued; the rest MR, reviews, cross-trait |
 | 2026-11-30 | (coronary OR "myocardial infarction") AND (multi-ancestry OR trans-ancestry OR "Million Veteran") AND genome-wide AND loci, 2023-2026 | PubMed | 85 | 1 | first 20 read; Kavousi 2023 queued; no new CAD GWAS that would replace the anchor |
 | 2026-12-13 | both 2026-11-30 queries rerun, PubMed entry date 2026-11-30 to 2026-12-13 | PubMed | 0 | 0 | nothing new |
+| 2026-12-24 | both 2026-11-30 queries rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 2 | 0 | a gallstone GWAS (Lim 2026, queued 2026-12-22) and an eQTL map; nothing on coronary disease |
+| 2026-12-24 | (coronary artery disease[tiab] OR myocardial infarction[tiab]) AND (genome-wide association[tiab] OR GWAS[tiab]) AND (loci[tiab] OR cases[tiab]) NOT mendelian randomization[ti], PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 1 | 0 | new query, the lead's title-and-abstract rule (653228177): the title-only query can miss a GWAS; one postoperative-complications GWAS |
 
 ## lipidmetabolism
 
@@ -39,6 +41,7 @@ First sweep, 2026-11-30, from mid-2022 (after the anchor Graham 2021):
 | 2026-11-30 | (PCSK9 OR APOC3 OR ANGPTL3 OR LPA OR CETP) AND (loss-of-function OR carriers) AND (cohort OR biobank) AND (LDL OR triglyceride OR "lipoprotein(a)" OR coronary), 2022-2026 | PubMed | 83 | 4 | first 8 read; Lacaze 2022, Trudsø 2023, Bourgault 2025, Gobeil 2024 queued |
 | 2026-12-13 | both 2026-11-30 queries rerun, PubMed entry date 2026-11-30 to 2026-12-13 | PubMed | 0 | 0 | nothing new |
 | 2026-12-16 | (lipid* OR cholesterol OR triglyceride*)[ti] AND GWAS[ti] AND (MVP OR Biobank Japan OR East Asian OR African), 2017-2026, not MR; (lipid levels OR blood lipids OR plasma lipids)[ti] AND (exome* OR sequenc* OR rare variant*)[ti], 2019-2026; Genetics of blood lipids AND Million Veteran Program[ti]; two Lp(a) title searches | PubMed E-utilities | 2 + 12 + 1 + 3 | 5 | the lead's ask (650654987), sources ahead of curation; Koyama 2026 (1.16 million) the main find; no new Lp(a) GWAS beyond Sinnott-Armstrong 2021 |
+| 2026-12-24 | both 2026-11-30 queries rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 1 | 0 | a soybean seed-oil GWAS; nothing on human lipids |
 
 ## thrombophilia
 
@@ -49,6 +52,7 @@ First sweep, 2026-11-30, from 2023 (the anchor Ghouse 2023 and later):
 | 2026-11-30 | ("venous thromboembolism"[Title] OR "venous thrombosis"[Title] OR "pulmonary embolism"[Title]) AND (genome-wide OR GWAS OR "whole-genome" OR exome) AND (loci OR variants), 2023-2026 | PubMed | 69 | 3 | first 20 read; Hasser 2024, Zhang 2023, Seyerle 2023 queued; the rest MR or cancer |
 | 2026-11-30 | ("factor V Leiden" OR "prothrombin G20210A" OR "antithrombin deficiency" OR "protein C deficiency" OR "protein S deficiency") AND (risk OR penetrance) AND (cohort OR biobank OR "population-based"), 2023-2026 | PubMed | 87 | 3 | first 8 read; Ryu 2024, Caiano 2023, Shibeeb 2024 queued |
 | 2026-12-13 | both 2026-11-30 queries rerun, PubMed entry date 2026-11-30 to 2026-12-13 | PubMed | 1 | 1 | Sagoo 2026 (SERPINC1, from the second query) queued |
+| 2026-12-24 | both 2026-11-30 queries rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 1 | 0 | a protein C testing review, no risk estimate |
 
 ## vo2max
 
@@ -58,6 +62,7 @@ First sweep, 2026-11-30, from mid-2023 (after the anchor Cai 2023):
 |---|---|---|---|---|---|
 | 2026-11-30 | ("cardiorespiratory fitness" OR VO2max OR "maximal oxygen uptake" OR "aerobic capacity" OR "exercise capacity") AND (genome-wide OR GWAS), 2023-06 to 2026 | PubMed | 21 | 5 | Øvretveit 2025, Joensuu 2026, Semenova 2023, Terekhov 2025, Yang 2023 queued; the rest MR or off topic; no larger fitness GWAS than the anchor |
 | 2026-12-13 | the 2026-11-30 query rerun, PubMed entry date 2026-11-30 to 2026-12-13 | PubMed | 0 | 0 | nothing new |
+| 2026-12-24 | the 2026-11-30 query rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 0 | 0 | nothing new |
 
 ## sleep_rhythm_quirks
 
@@ -67,6 +72,7 @@ First sweep, 2026-12-13, PubMed entry date from 2025-01-01 (after the newest sou
 |---|---|---|---|---|---|
 | 2026-12-13 | (napping OR insomnia OR "restless legs" OR "REM sleep behavior" OR "sleep quality" OR chronotype) AND (genome-wide[Title] OR GWAS[Title]) | PubMed | 72 | 2 | titles filtered by trait keyword, then read; Akçimen 2026 (RLS) and Zimmerman 2026 (insomnia at MEIS1, BTBD9) queued; the rest sleep apnoea, cross-trait, MR or other species |
 | 2026-12-13 | (handedness OR "walking pace" OR "reaction time" OR "beat synchronization" OR rhythm) AND (genome-wide[Title] OR GWAS[Title]) | PubMed | 51 | 0 | titles filtered by trait keyword, then read; Scartozzi 2026 (prosody perception, HGG Adv) is speech rhythm, not beat synchronization: not queued |
+| 2026-12-24 | both 2026-12-13 queries rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 1 | 0 | a sleep apnoea cross-trait analysis, not a source GWAS |
 
 ## big_five_personality_snps
 
@@ -75,6 +81,7 @@ First sweep, 2026-12-13, PubMed entry date from 2026-01-01 (the anchor Schwaba 2
 | Date | Query | Sources | Hits | New | Note |
 |---|---|---|---|---|---|
 | 2026-12-13 | (personality OR neuroticism OR extraversion OR agreeableness OR conscientiousness OR openness) AND (genome-wide[Title] OR GWAS[Title]) | PubMed | 551 | 0 | titles read by keyword filter; "openness" pulls in plant and animal genome papers, so rerun without it; no new Big Five GWAS |
+| 2026-12-24 | the 2026-12-13 query rerun, PubMed entry date 2026-12-13 to 2026-12-24 | PubMed | 14 | 0 | no personality paper; Eecen 2026 (actinic keratosis) queued for skin_looks from this sweep's noise |
 
 ## Requests outside a module's sweep
 
