@@ -4,7 +4,15 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Epilepsy next**, the 2023 consortium paper, already cached (654488468), then a brain-structure paper.
+- **Epilepsy is on hold, and the reason is in the paper rather than in us.** The 2023 consortium paper
+  (pmid-37653029) publishes no effect size for its leads: Table 1 prints a Z score and a frequency, and the
+  summary statistics the authors deposited say so in their own metadata, "beta column represents Z-values",
+  because the meta-analysis weighted by sample size rather than by effect. A table of odds ratios exists for
+  four of the twenty-six places, from a separate subset analysis, and it disagrees with Table 1 about which
+  letter carries the risk at the one place both describe. So a row from this paper would have either no figure
+  or a figure nobody can line up with its letter. The section waits on an epilepsy scan that publishes odds
+  ratios, asked of the scout.
+- **A brain-structure paper next**, then Parkinson's.
 - **Parkinson's has no cached text yet** for either of the two queued papers.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
