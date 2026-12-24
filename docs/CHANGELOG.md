@@ -1,5 +1,12 @@
 ## 2026-12-24
 
+- **Five modules that had no board post have one** (RM50): risk_impulsivity_snps, aggression_anger_snps,
+  superhuman, smell and dog_traits. The board had slots for the queue's first sixteen rows and the queue has
+  twenty-six, so a module could reach production with nothing on the board saying so — which happened this
+  evening. Four published modules are still missing a post deliberately: a post for a module in production must
+  link its latest reports, those links are the module seat's, and a post saying reports exist somewhere in a topic
+  is the fault Anton complained about rather than a fix for it.
+
 - cognitive_intelligence 3.0.1 built on the polygon (digest 1d709a9cb138), on the curator's c1220929: the one-spot memory section renamed "Memory: one more spot, which explains half a percent of the differences between people" in vocab and README alike, and three study notes, two effect units and two conclusions in plain words.
 - **`curate check alleles` gives a non-human row its identity, and the dog row's is `rs1152388406`** (RM48). For a
   module on another species' build it lifts the site to the assembly that species' records are keyed on, checks
