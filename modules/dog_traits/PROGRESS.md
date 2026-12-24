@@ -4,12 +4,14 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **The five rows**, once the scout's candidate list names the primary paper, the breed and the number of dogs
-  for each: ABCB1 on chromosome 14, TYRP1 on 11, CBD103 on 16, PDE6B on 3 and SLC2A9 on 3. Each position is read
-  from that paper's own table on CanFam3.1 and checked by hand, because the allele check has no dog record to
-  read.
-- **The vocabulary** after the first paper is read, so its sections and headline words are written from what the
-  rows actually say rather than guessed.
+- **A dog that should read two copies.** E419, the dog on this machine, carries none of these changes, and so
+  does the one Collie with an aligned file in the public set. Until a dog that truly carries one reads as
+  carrying one, nothing has been shown to work. The raw reads for such dogs exist and need aligning, which is
+  not this seat's work; the scout named them.
+- **The other two indel rows may have the same alignment fault as the drug row did**: the lead is writing the
+  check that finds mis-aligned rows across every module, and its findings for rows of mine come to me.
+- **TYRP1 and CBD103** when a position on a build exists for them. The scout has exhausted the routes; the
+  module ships as four genes.
 - **The three genes above the chromosome limit** (ASIP, MLPH, SOD1) are the first rows added when the wider
   contig set lands upstream. Nothing is drafted for them meanwhile: a row that cannot be checked is not a draft,
   it is a guess.
@@ -23,3 +25,17 @@ The curator's order of work for this module, and why that order.
   evidence.
 - **The module folder exists** with an empty seed, which is correct here: no dog module has been published by
   anyone, so there is no spec to pull and no panel to freeze.
+
+- **Five rows across four genes, 2026-12-24.** Urate stones (SLC2A9, tier S), the drug-sensitivity deletion
+  (ABCB1, tier F), and three changes in PDE6B: the Irish Setter blindness (tier F) and two more at tier B. Every
+  position stands on bases the lead read from CanFam3.1, and every row names two papers, one for the evidence
+  and one for the position.
+
+  **The drug row is the one to read twice.** Its dose depends on the drug: one copy behaved like none for the
+  wormer and the sedative, and one copy was already enough for the cancer drug, so the row says that rather than
+  calling one copy a carrier. It was also keyed three bases wrong until the scout checked it against a real
+  file; an indel row now takes the spelling a caller writes.
+
+  **Two defaults in this module were human and are not any more:** the build it was scaffolded with, and the
+  significance bars. A third, the European-ancestry check answering "unknown" for a dog, is the lead's to fix
+  upstream.
