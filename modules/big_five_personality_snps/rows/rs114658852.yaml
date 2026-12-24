@@ -65,7 +65,7 @@ studies:
   effect_size: -0.0195619614264
   effect_measure: beta
   effect_unit: >-
-    change in the standardised score per copy of the effect allele, as the study's table prints it
+    A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
   statistical_test: >-
-    The multi-trait analysis for subjective well-being; Supplementary, panel C, the other letter being T
+    The multi-trait analysis for subjective well-being, panel C, the other letter being T
   curator: claude-opus-5

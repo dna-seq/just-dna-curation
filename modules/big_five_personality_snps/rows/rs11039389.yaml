@@ -63,7 +63,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z 6.519 for T; directions ++?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 431959
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -72,7 +72,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -82,8 +82,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 6.781 for T; directions
-    +++; UK Biobank alone (the discovery GWAS): for C, P 4.88877443894144e-09'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -102,7 +101,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 6.27 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379908
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -120,7 +119,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -5.522 for C
+    A test of each copy of the letter against the score
   sample_size: 348078
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -138,7 +137,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 5.968 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 375762
   sample_unit: individuals
   curator: claude-opus-5-5

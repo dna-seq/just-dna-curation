@@ -65,7 +65,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -6.898 for T; directions ---
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 449484
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -74,7 +74,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -84,8 +84,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -7.142 for T; directions
-    ---; UK Biobank alone (the discovery GWAS): for T, P 2.02301917867827e-11'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -104,7 +103,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -6.151 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 380060
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -113,8 +112,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -124,7 +122,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-29500382
   quote: q354
@@ -140,7 +138,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -5.917 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 372434
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -158,7 +156,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z 6.428 for C
+    A test of each copy of the letter against the score
   sample_size: 348219
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -175,9 +173,8 @@ studies:
   stat_significance: significant
   study_design: gwas
   statistical_test: >-
-    The ordinary (unweighted) scan, sheet 459K_all; the variant is found by both that scan and the functionally
-    weighted one; no effect allele and no effect size are printed there or in the GWAS Catalog record, so the
-    direction is not known'
+    A scan of the whole genome that treats every spot alike; the spot is found by it and by the scan that weights
+    spots by what they do, and neither prints which version was counted or how large the effect is
   curator: claude-opus-5
 - note: pmid-37365406
   quote: q4
@@ -192,7 +189,7 @@ studies:
   p_value_num: 2.9e-12
   stat_significance: significant
   statistical_test: >-
-    A single test of this spot against 35 measures of personality and thinking taken together, in the UK Biobank;
-    Supplementary. A test of that kind returns one probability and no effect and no direction, because the
-    directions differ from measure to measure
+    One test of this spot against thirty-five measures of personality and thinking taken together, in the UK
+    Biobank. A test of that kind returns one probability and no effect and no direction, because the directions
+    differ from measure to measure
   curator: claude-opus-5

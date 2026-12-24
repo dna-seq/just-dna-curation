@@ -59,8 +59,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   p_value: '5.15186020835749e-14'
@@ -69,15 +68,14 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q57
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and positive affect
   ancestry:
   - EUR
   p_value: '1.23384742241264e-13'
@@ -86,14 +84,14 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q56
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together across the wellbeing traits
   ancestry:
   - EUR
   p_value: '4.75432639166264e-14'
@@ -102,5 +100,5 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted multivariate GWAMA, Supplementary; Z -7.53849323521003 for C; N 2370390 observations, not individuals
+    Studies pooled by how many people each held, counting several traits together
   curator: claude-opus-5-5

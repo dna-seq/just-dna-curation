@@ -65,7 +65,7 @@ studies:
   effect_size: -0.022145375765
   effect_measure: beta
   effect_unit: >-
-    change in the standardised score per copy of the effect allele, as the study's table prints it
+    A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
   statistical_test: >-
-    The multi-trait analysis for neuroticism; Supplementary, panel B, the other letter being T
+    The multi-trait analysis for neuroticism, panel B, the other letter being T
   curator: claude-opus-5

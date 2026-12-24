@@ -58,8 +58,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   p_value: '1.77162502196945e-12'
@@ -68,5 +67,5 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

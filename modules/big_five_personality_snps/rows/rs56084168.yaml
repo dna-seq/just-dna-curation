@@ -72,7 +72,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -8.195 for T; directions --?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 431037
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -81,7 +81,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -91,8 +91,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -7.634 for T; directions
-    ---; UK Biobank alone (the discovery GWAS): for T, P 5.30884444230988e-11'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -111,7 +110,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.184 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 378968
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -129,7 +128,7 @@ studies:
   effect_allele: T
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -6.346 for T
+    A test of each copy of the letter against the score
   sample_size: 347207
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -146,7 +145,7 @@ studies:
   p_value_num: 1.41e-12
   stat_significance: significant
   statistical_test: >-
-    A single test of this spot against 35 measures of personality and thinking taken together, in the UK Biobank;
-    Supplementary. A test of that kind returns one probability and no effect and no direction, because the
-    directions differ from measure to measure
+    One test of this spot against thirty-five measures of personality and thinking taken together, in the UK
+    Biobank. A test of that kind returns one probability and no effect and no direction, because the directions
+    differ from measure to measure
   curator: claude-opus-5

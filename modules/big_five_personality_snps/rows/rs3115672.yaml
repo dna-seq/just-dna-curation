@@ -64,7 +64,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -5.583 for T; directions --?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 432099
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -73,8 +73,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -84,7 +83,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-29942085
   quote: q156
@@ -100,7 +99,7 @@ studies:
   effect_allele: T
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -5.924 for T
+    A test of each copy of the letter against the score
   sample_size: 348211
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -109,8 +108,7 @@ studies:
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and positive affect
   ancestry:
   - EUR
   p_value: '3.62750889644108e-15'
@@ -119,15 +117,14 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q49
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
-    European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and life satisfaction
   ancestry:
   - EUR
   p_value: '4.66551622263048e-14'
@@ -136,5 +133,5 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for T; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

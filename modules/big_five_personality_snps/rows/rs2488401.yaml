@@ -63,7 +63,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -7.29 for T; directions --+
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 439499
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -82,7 +82,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -6.027 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 369901
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -100,7 +100,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.064 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 362485
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -118,7 +118,7 @@ studies:
   effect_allele: T
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -5.924 for T
+    A test of each copy of the letter against the score
   sample_size: 338886
   sample_unit: individuals
   curator: claude-opus-5-5

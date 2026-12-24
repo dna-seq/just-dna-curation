@@ -70,7 +70,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.147 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 368649
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -87,7 +87,6 @@ studies:
   stat_significance: significant
   study_design: gwas
   statistical_test: >-
-    The ordinary (unweighted) scan, sheet 459K_all; the variant is found by both that scan and the functionally
-    weighted one; no effect allele and no effect size are printed there or in the GWAS Catalog record, so the
-    direction is not known'
+    A scan of the whole genome that treats every spot alike; the spot is found by it and by the scan that weights
+    spots by what they do, and neither prints which version was counted or how large the effect is
   curator: claude-opus-5

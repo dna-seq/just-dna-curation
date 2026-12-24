@@ -65,7 +65,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z 8.351 for T; directions ++?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 429101
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -74,7 +74,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -84,8 +84,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 7.926 for T; directions
-    +++; UK Biobank alone (the discovery GWAS): for G, P 3.53183169791957e-15'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -104,7 +103,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 8.413 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 376982
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -122,7 +121,7 @@ studies:
   effect_allele: G
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -5.681 for G
+    A test of each copy of the letter against the score
   sample_size: 345401
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -140,7 +139,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 6.549 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370266
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -158,7 +157,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 5.825 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 364327
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -61,8 +61,7 @@ studies:
   role: anchor
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and positive affect
   ancestry:
   - EUR
   p_value: '2.45116169532668e-14'
@@ -71,15 +70,14 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-35589828
   quote: q11
   role: other
   trait: wellbeing
   population: >-
-    Kim 2022 meta-analysis combining the Korean and European samples, Supplementary, the columns for the current
-    study
+    Kim 2022 meta-analysis combining the Korean and European samples, the columns for the current study
   ancestry:
   - EAS
   - EUR
@@ -89,5 +87,5 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse-variance meta-analysis, Supplementary, the trans-ethnic columns for A on the well-being score'
+    Inverse-variance meta-analysis, the trans-ethnic columns for A on the well-being score'
   curator: claude-opus-5

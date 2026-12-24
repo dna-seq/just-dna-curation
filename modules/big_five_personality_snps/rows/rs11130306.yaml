@@ -75,7 +75,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -6.593 for A; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370427
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -93,7 +93,7 @@ studies:
   effect_allele: G
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z 6.412 for G
+    A test of each copy of the letter against the score
   sample_size: 346353
   sample_unit: individuals
   curator: claude-opus-5-5

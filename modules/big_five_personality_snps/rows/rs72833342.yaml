@@ -67,8 +67,7 @@ studies:
   effect_allele: T
   study_design: gwas
   statistical_test: >-
-    Supplementary, participation-weighted GWA: for T (A2 G), effective N 100,928; standard GWA, P 0.000184 (N
-    279,941)
+    Participation-weighted GWA: for T (A2 G), effective N 100,928; standard GWA, P 0.000184 (N 279,941)
   sample_size: 100928
   sample_unit: individuals
   curator: claude-opus-5-5

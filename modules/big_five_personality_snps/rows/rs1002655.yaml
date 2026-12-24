@@ -79,7 +79,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z 7.222 for C; directions +++
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 443935
   sample_unit: individuals
   curator: claude-opus-5-5

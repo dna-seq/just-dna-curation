@@ -59,8 +59,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   p_value: '9.44945849687541e-11'
@@ -69,15 +68,14 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q53
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and positive affect
   ancestry:
   - EUR
   p_value: '1.3482052098926e-11'
@@ -86,15 +84,14 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q52
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
-    European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and life satisfaction
   ancestry:
   - EUR
   p_value: '1.18693627041715e-10'
@@ -103,5 +100,5 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for A; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

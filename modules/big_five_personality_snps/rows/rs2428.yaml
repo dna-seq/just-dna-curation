@@ -76,7 +76,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -5.508 for T; directions ---
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 444458
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -85,7 +85,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -95,8 +95,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -11.145 for T; directions
-    ---; UK Biobank alone (the discovery GWAS): for T, P 2.91742701400117e-25'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -119,6 +118,6 @@ studies:
     change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
     headed odds ratio and holds a beta, which the GWAS Catalog read the same way
   statistical_test: >-
-    Genome-wide association scan in the UK Biobank; Supplementary, the line where this variant is its own lead, the
-    other letter being T
+    Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
+    being T
   curator: claude-opus-5

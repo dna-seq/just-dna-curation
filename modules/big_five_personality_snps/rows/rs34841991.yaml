@@ -57,7 +57,7 @@ studies:
   role: anchor
   trait: wellbeing
   population: >-
-    Baselmans & Bartels 2018, UK Biobank, people of British ancestry
+    UK Biobank participants of British ancestry
   ancestry:
   - EUR
   p_value: '1.92E-10'
@@ -66,7 +66,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Hedonic well-being (multivariate): Z 6.367 (SE as printed) for C, EAF 0.24
+    A test against hedonic wellbeing, which gives the strength of the result and no size
   sample_size: 221575
   sample_unit: individuals
   curator: claude-opus-5-5

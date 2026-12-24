@@ -66,7 +66,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -7.815 for T; directions --?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 431604
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -75,7 +75,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -85,8 +85,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -7.076 for T; directions
-    ?--; UK Biobank alone (the discovery GWAS): for C, P 3.01995172040202e-11'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 389027
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -105,7 +104,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.491 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379546
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -123,7 +122,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.397 for T; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 371932
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -141,7 +140,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z 7.427 for C
+    A test of each copy of the letter against the score
   sample_size: 347747
   sample_unit: individuals
   curator: claude-opus-5-5

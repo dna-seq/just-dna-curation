@@ -65,7 +65,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -9.188 for A; directions --+
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 448611
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -74,7 +74,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -84,8 +84,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z -8.296 for A; directions
-    ---; UK Biobank alone (the discovery GWAS): for C, P 3.28851630875983e-17'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -104,7 +103,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -9.625 for A; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379167
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -122,7 +121,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z 5.932 for C
+    A test of each copy of the letter against the score
   sample_size: 347410
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -140,7 +139,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.532 for A; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 372429
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -163,6 +162,6 @@ studies:
     change in the score for the general factor of neuroticism per copy of the effect allele; the table's column is
     headed odds ratio and holds a beta, which the GWAS Catalog read the same way
   statistical_test: >-
-    Genome-wide association scan in the UK Biobank; Supplementary, the line where this variant is its own lead, the
-    other letter being C
+    Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
+    being C
   curator: claude-opus-5

@@ -94,7 +94,7 @@ studies:
     what one point of that scale means
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse-variance weighted meta-analysis, EUR-like; Supplementary; sample size the analysis maximum ()
+    Groups of European-like ancestry pooled, each weighted by how precise its own estimate was
   sample_size: 1098209
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -113,7 +113,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z 8.71 for A; directions ++?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 417842
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -122,7 +122,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -132,7 +132,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 8.723 for A; directions +++
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5

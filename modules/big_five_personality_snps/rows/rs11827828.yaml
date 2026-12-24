@@ -63,7 +63,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary, European meta-analysis, all cohorts: for A (A1/A2 A/G), A1 frequency 0.147
+    European meta-analysis, all cohorts: for A (A1/A2 A/G), A1 frequency 0.147
   sample_size: 562459
   sample_unit: individuals
   curator: claude-opus-5-5

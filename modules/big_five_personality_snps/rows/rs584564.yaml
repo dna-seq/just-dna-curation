@@ -71,7 +71,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -6.248 for A; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 371704
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -89,7 +89,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -5.462 for A; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 374307
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -98,8 +98,7 @@ studies:
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
-    European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and life satisfaction
   ancestry:
   - EUR
   p_value: '1.02189881154935e-11'
@@ -108,5 +107,5 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for G; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

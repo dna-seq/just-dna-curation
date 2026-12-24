@@ -70,7 +70,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 7.165 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 372190
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -88,7 +88,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -7.132 for C
+    A test of each copy of the letter against the score
   sample_size: 347990
   sample_unit: individuals
   curator: claude-opus-5-5

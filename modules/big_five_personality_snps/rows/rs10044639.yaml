@@ -85,7 +85,7 @@ studies:
     what one point of that scale means
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse-variance weighted meta-analysis, AFR-like; Supplementary; sample size the analysis maximum ()
+    Inverse-variance weighted meta-analysis, AFR-like
   sample_size: 43201
   sample_unit: individuals
   curator: claude-opus-5-5

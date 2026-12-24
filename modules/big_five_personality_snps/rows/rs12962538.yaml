@@ -55,7 +55,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   p_value: '5.761e-09'
@@ -64,8 +64,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 5.824 for T; directions
-    +++; UK Biobank alone (the discovery GWAS): for C, P 2.39772846996382e-08'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -74,8 +73,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -85,7 +83,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-29500382
   quote: q89
@@ -101,7 +99,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 5.994 for T; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370381
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -110,8 +108,7 @@ studies:
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, positive affect; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and positive affect
   ancestry:
   - EUR
   p_value: '6.07920931630722e-13'
@@ -120,14 +117,14 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q34
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together across the wellbeing traits
   ancestry:
   - EUR
   p_value: '4.24828479093007e-13'
@@ -136,15 +133,14 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted multivariate GWAMA, Supplementary; Z -7.24740619369103 for C; N 2370390 observations, not individuals
+    Studies pooled by how many people each held, counting several traits together
   curator: claude-opus-5-5
 - note: pmid-30643256
   quote: q35
   role: other
   trait: wellbeing
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, life satisfaction; overlapping
-    European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and life satisfaction
   ancestry:
   - EUR
   p_value: '1.29963055441847e-12'
@@ -153,5 +149,5 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

@@ -57,7 +57,7 @@ studies:
   role: anchor
   trait: wellbeing
   population: >-
-    Baselmans 2019 N-weighted multivariate GWAMA of the well-being spectrum; overlapping European-ancestry samples
+    people of European ancestry, in overlapping samples analysed together across the wellbeing traits
   ancestry:
   - EUR
   p_value: '6.48351170048707e-21'
@@ -66,5 +66,5 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted multivariate GWAMA, Supplementary; Z -9.38183380715987 for G; N 2370390 observations, not individuals
+    Studies pooled by how many people each held, counting several traits together
   curator: claude-opus-5-5

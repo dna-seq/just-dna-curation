@@ -64,7 +64,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z 9.709 for A; directions ++?
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 422739
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -73,7 +73,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Luciano 2018 meta-analysis of UK Biobank with 23andMe and GPC, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, all of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -83,8 +83,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary; Z 9.475 for A; directions
-    +++; UK Biobank alone (the discovery GWAS): for C, P 4.36515832240167e-16'
+    Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -103,7 +102,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 9.079 for A; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370489
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -112,8 +111,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -123,7 +121,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-29500382
   quote: q110
@@ -139,7 +137,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 5.66 for A; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 363048
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -157,7 +155,7 @@ studies:
   effect_allele: A
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z 6.07 for A
+    A test of each copy of the letter against the score
   sample_size: 339508
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -175,7 +173,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z 6.608 for A; directions ++
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 363896
   sample_unit: individuals
   curator: claude-opus-5-5

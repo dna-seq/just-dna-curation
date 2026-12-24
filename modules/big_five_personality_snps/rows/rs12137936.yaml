@@ -62,7 +62,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -5.54 for C; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379828
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -80,7 +80,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -6.058 for C; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 373069
   sample_unit: individuals
   curator: claude-opus-5-5

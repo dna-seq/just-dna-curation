@@ -64,7 +64,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Weighted z-score meta-analysis (METAL), Supplementary; Z -7.031 for C; directions --+
+    Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 447659
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -83,7 +83,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -5.668 for C; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 378193
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -92,8 +92,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Baselmans 2019 model-averaging GWAMA of the well-being spectrum, neuroticism; overlapping European-ancestry
-    samples
+    people of European ancestry, in overlapping samples analysed together for wellbeing and neuroticism
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -103,7 +102,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Model-averaging GWAMA, Supplementary for C; N 2370390 observations, not individuals
+    Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
 - note: pmid-29500382
   quote: q149
@@ -119,7 +118,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    METAL meta-analysis of two UK Biobank samples; Z -7.161 for C; directions --
+    Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370615
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -137,7 +136,7 @@ studies:
   effect_allele: C
   study_design: gwas
   statistical_test: >-
-    Linear regression (PLINK), Supplementary; Z -5.883 for C
+    A test of each copy of the letter against the score
   sample_size: 346532
   sample_unit: individuals
   curator: claude-opus-5-5

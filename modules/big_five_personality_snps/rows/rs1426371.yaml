@@ -81,7 +81,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary, worry: for A, frequency 0.2557; the worry lead of its locus (Supplementary)
+    Worry: for A, frequency 0.2557; the worry lead of its locus ()
   sample_size: 337603
   sample_unit: individuals
   curator: claude-opus-5-5
