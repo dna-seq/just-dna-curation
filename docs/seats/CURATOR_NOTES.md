@@ -399,3 +399,26 @@ separately, not by my own arithmetic agreeing with itself.
   headless Chromium run returned an empty document, and a curl presenting a browser's own identity was refused
   on this machine as working around a block. That last refusal is right and is not routed around; the next step
   is a person with a library login, asked where they read, with the exact URL and the exact row wanted.
+- **A unit in a reader's text is a claim, and it needs a source like any other.** Five memory rows of
+  cognitive_intelligence said an effect was "of one standard step". The two papers behind them each build a
+  factor score across cohorts and neither says what one unit of it means, so the unit was my inference on the
+  module's largest effect. Where the source states "standardised", "rank-normalised" or "z-score", standard
+  steps is the paper's own word; where it says only "the memory score", the row gives the number on the study's
+  own scale and says the scale is undefined. The same applies to a headline: naming a unit there is the same
+  claim in fewer words.
+- **A rule enforced by the check is not an unset default, and the fastest way to tell is to break it.** Anton
+  read 518 of 666 thrombophilia rows marked neutral and asked whether anyone had considered it. Marking three
+  genotypes as risk returned six rule failures saying "tier B is neutral", which answered the question in one
+  run: `vocab.yaml`'s `neutral_tiers` carries the decision and `check rows` holds it. What was missing was not
+  the rule but its record where a person would look, which is the module's requirements.
+- **A star-allele panel can lose a distinction rather than a row, and absence then reads as the reference.**
+  CPIC defines CYP2C19 `*2` with an ambiguity code at three sites, meaning either base fits. Our table holds one
+  defining allele per line and has no way to say "either", so the sites were dropped and a consumer read their
+  absence as requiring the reference base: four of five genomes in one family got no answer. The sweep across
+  both panel modules found 8 of 162 haplotypes in that state, 31 positions, CYP2D6 `*4` worst at twenty. The
+  query is three calls to CPIC's own tables, `allele_definition`, `allele_location_value` and
+  `sequence_location`, joined on the location id.
+- **Before answering "why does the report not show X", look at `spec/` rather than at `rows/`.** Anton asked
+  where the intelligence report was. The rows had been finished that day; the spec still held what was pulled
+  from production in December, because nothing had been exported. The rows are the work, the spec is what a
+  build reads, and the two had been a month apart without anything saying so.
