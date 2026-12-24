@@ -50,6 +50,7 @@ studies:
   p_value_num: 8.0e-05
   stat_significance: significant
   study_design: candidate_gene
+  analysis_note: "Fisher exact test, allele counts in lactose digesters against nondigesters; Table 1"
   statistical_test: >-
     Fisher exact test, allele counts in lactose digesters against nondigesters
   sample_size: 356

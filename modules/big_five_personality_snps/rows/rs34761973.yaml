@@ -66,6 +66,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
+  analysis_note: "the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being T"
   statistical_test: >-
     The multi-trait analysis for neuroticism, panel B, the other letter being T
   curator: claude-opus-5

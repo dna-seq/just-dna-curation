@@ -90,6 +90,7 @@ studies:
     odds ratio of otosclerosis per copy of the effect allele; generalized mixed model on allele dosage in each
     cohort, fixed-effect meta-analysis
   study_design: gwas_meta_analysis
+  analysis_note: "generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three; Table 2"
   statistical_test: >-
     Generalized mixed model with saddlepoint approximation per cohort, fixed-effect meta-analysis of the three
   sample_size: 864702

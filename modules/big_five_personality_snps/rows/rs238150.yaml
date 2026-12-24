@@ -63,6 +63,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 3, European meta-analysis, all cohorts: beta 0.016 for T (A1/A2 T/C), A1 frequency 0.784"
   statistical_test: >-
     European meta-analysis, all cohorts: for T (A1/A2 T/C), A1 frequency 0.784
   sample_size: 553164

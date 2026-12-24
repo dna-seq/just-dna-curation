@@ -67,6 +67,7 @@ studies:
   ancestry:
   - EUR
   study_design: rct
+  analysis_note: "Table 5, the drug against the dummy pill inside each genotype group, adjusted for the last muscle enzyme reading; the group carrying at least one C pools one copy with two"
   statistical_test: >-
     The drug against the dummy pill inside each genotype group, adjusted for the last muscle enzyme reading; the
     group carrying at least one C pools one copy with two
@@ -87,6 +88,7 @@ studies:
   ancestry:
   - EUR
   study_design: rct
+  analysis_note: "Table 5, the drug against the dummy pill in people with two copies of T; the interval includes no difference"
   statistical_test: >-
     The drug against the dummy pill in people with two copies of T; the interval includes no difference
   stat_significance: not_significant
@@ -106,6 +108,7 @@ studies:
   ancestry:
   - EUR
   study_design: rct
+  analysis_note: "Table 4's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme reading; the abstract prints the same figure with a different interval, and this row follows the table"
   statistical_test: >-
     's adjusted model, which accounts for which arm of the trial a person was in and for the last muscle enzyme
     reading; the abstract prints the same figure with a different interval, and this row follows the
@@ -126,6 +129,7 @@ studies:
   ancestry:
   - EUR
   study_design: cohort
+  analysis_note: "Table 2, adjusted for the first statin, its dose, age, sex and other medicines taken at the same time; the outcome counts raised muscle enzyme in the blood together with stopping the statin, and is not muscle pain"
   statistical_test: >-
     Adjusted for the first statin, its dose, age, sex and other medicines taken at the same time; the outcome counts
     raised muscle enzyme in the blood together with stopping the statin, and is not muscle pain
@@ -146,6 +150,7 @@ studies:
   ancestry:
   - EUR
   study_design: cohort
+  analysis_note: "the second outcome, being unable to tolerate the lowest approved dose before switching to two or more other statins, which does not rest on an enzyme reading at all"
   statistical_test: >-
     The second outcome, being unable to tolerate the lowest approved dose before switching to two or more other
     statins, which does not rest on an enzyme reading at all

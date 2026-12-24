@@ -69,6 +69,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 6; Z 5.743 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 373346
@@ -91,6 +92,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the study's loneliness measure per copy of the effect allele, from its multi-trait analysis
+  analysis_note: "a multi-trait analysis of loneliness, which borrows strength from neighbouring traits; Supplementary Data 1, the other letter being C"
   statistical_test: >-
     A multi-trait analysis of loneliness, which borrows strength from neighbouring traits, the other letter being C
   curator: claude-opus-5
@@ -111,6 +113,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the studys loneliness measure, standardised per copy of the effect allele
+  analysis_note: "Table 1 of the paper, read from the cached full text; the other letter is T"
   statistical_test: >-
     Of the paper, read from the cached full text; the other letter is T
   curator: claude-opus-5

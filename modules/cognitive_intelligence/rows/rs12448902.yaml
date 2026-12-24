@@ -65,6 +65,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     Change in the study's standardised cognitive performance score per copy of C
+  analysis_note: "The lead spots of the cognitive performance scan; the studies pooled agree well"
   statistical_test: >-
     The spots that stand on their own in a scan of thinking test scores; the studies pooled agree well
   sample_size: 257210

@@ -66,6 +66,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.397 for A; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688

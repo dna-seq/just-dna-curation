@@ -68,6 +68,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -9.949 for T; directions --?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 428001
@@ -87,6 +88,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -9.54 for T; directions ---; UK Biobank alone (the discovery GWAS): beta -0.047133 for T, P 1.25025903021772e-16"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -106,6 +108,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -9.422 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 375860
@@ -124,6 +127,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z -6.1 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 368321
@@ -142,6 +146,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 6.399 for C"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 344397
@@ -160,6 +165,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -6.826 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 369170
@@ -178,6 +184,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z -5.746 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 363244
@@ -196,6 +203,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted multivariate GWAMA, Supplementary Table 4; Z -8.88293014345387 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   curator: claude-opus-5-5
@@ -216,6 +224,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
+  analysis_note: "the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being T"
   statistical_test: >-
     The multi-trait analysis for neuroticism, panel B, the other letter being T
   curator: claude-opus-5
@@ -232,6 +241,7 @@ studies:
   p_value: '7.16e-21'
   p_value_num: 7.16e-21
   stat_significance: significant
+  analysis_note: "a joint analysis of neuroticism with decaffeinated coffee drinking; Table 2 of the paper. On its own, neuroticism gives 4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. The table prints the two letters, C and T, and no effect size, so this entry carries a probability alone"
   statistical_test: >-
     A joint analysis of neuroticism with decaffeinated coffee drinking of the paper. On its own, neuroticism gives
     4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. Therints the two letters, C

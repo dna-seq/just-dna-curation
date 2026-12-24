@@ -66,6 +66,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 0.979 to 1.040
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
   statistical_test: >-
     Fixed effects, per risk allele as theames it
   sample_size: 84005
@@ -86,6 +87,7 @@ studies:
   effect_measure: OR
   ci: 1.34 to 1.95
   study_design: gwas
+  analysis_note: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's P; trend P 6.90e-6"
   statistical_test: >-
     Two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's
     P; trend P 6.90e-6
@@ -107,6 +109,7 @@ studies:
   effect_measure: HR
   ci: 0.84, 1.43
   study_design: prospective_cohort
+  analysis_note: "unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
   statistical_test: >-
     Unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test names C the risk
     allele with MAF 0.33, an allele the row does not rely on

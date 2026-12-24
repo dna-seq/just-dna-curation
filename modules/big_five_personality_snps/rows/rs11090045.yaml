@@ -93,6 +93,7 @@ studies:
     personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
     what one point of that scale means
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted meta-analysis, EUR-like; Supplementary Table 9, SE 0.001514458; sample size the analysis maximum (Table S4)"
   statistical_test: >-
     Groups of European-like ancestry pooled, each weighted by how precise its own estimate was
   sample_size: 1098209
@@ -112,6 +113,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.71 for A; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 417842
@@ -131,6 +133,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.723 for A; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688

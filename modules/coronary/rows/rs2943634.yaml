@@ -83,6 +83,7 @@ studies:
     odds ratio per copy of the effect allele, for the proxy lead's allele
   ci: 0.9535069139886431 to 0.9733197799439393
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this row's A"
   statistical_test: >-
     The anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this
     row's A
@@ -104,6 +105,7 @@ studies:
   effect_measure: HR
   ci: 1.04 to 1.11
   study_design: cohort
+  analysis_note: "Table 3, Cox, coded allele C"
   statistical_test: >-
     Cox, coded allele C
   sample_size: 12316
@@ -125,6 +127,7 @@ studies:
   effect_measure: OR
   ci: 1.11 to 1.33
   study_design: gwas
+  analysis_note: "Table 2, WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004"
   statistical_test: >-
     WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004
   curator: claude-opus-5-5
@@ -143,6 +146,7 @@ studies:
   effect_measure: OR
   ci: 1.00 to 1.09
   study_design: case_control
+  analysis_note: "Table 2, pooled, CAD, per risk allele C; corrected P 0.419"
   statistical_test: >-
     Pooled, CAD, per risk allele C; corrected P 0.419
   sample_size: 22755
@@ -164,6 +168,7 @@ studies:
   effect_measure: HR
   ci: 0.82 to 1.28
   study_design: cohort
+  analysis_note: "additive, adjusted for age and sex; myocardial infarction"
   statistical_test: >-
     Additive, adjusted for age and sex; myocardial infarction
   n_cases: 211
@@ -179,6 +184,7 @@ studies:
   p_value_num: 0.5508
   stat_significance: not_significant
   study_design: cohort
+  analysis_note: "Table 1; heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the table's risk allele C, whose labelling is unclear"
   statistical_test: >-
     Heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the's risk allele C, whose labelling is
     unclear

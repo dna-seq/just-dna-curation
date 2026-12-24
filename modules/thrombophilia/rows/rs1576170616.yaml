@@ -67,6 +67,7 @@ studies:
   effect_unit: >-
     odds ratio per carrier of a less damaging PROS1 missense variant, against non-carriers (not this variant's own)
   study_design: cohort
+  analysis_note: "gene-level carrier estimate (abstract), not this variant's own"
   statistical_test: >-
     Gene-level carrier estimate (abstract), not this variant's own
   curator: claude-opus-5-5

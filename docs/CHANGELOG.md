@@ -19,6 +19,11 @@
   where a record with the same letters lies within a codon of a row.
 - **An indel's own record is found**: Ensembl writes a deletion one position on and without its anchor letter, so
   the lookup answered "0 records" for two dog deletions it holds, `rs1152388414` and `rs3508198172`.
+- **The sweeps that wrote the Analysis column for readers took the curator's figures with them, and they are back.**
+  RM49's check asked for reader words in `statistical_test`, which was also the only place a study's Z, standard error
+  and source table stood: 7,803 cells were rewritten, and 903 Big Five studies lost their only direction, which
+  `curate validate` reads. A study now has `analysis_note`, never exported, and every original wording is restored
+  there from b42692f7 beside the reader's text. The suite caught it, through one test over one of those rows.
 - **Correction to the RM51 entry below: "all 24 indel rows in the repository" was the position-keyed ones.** Another
   42 rows named by rsid carry an insertion or deletion genotype, and `curate check indels` does not read them, so
   whether they are leftmost is unknown. Filed as RM52.

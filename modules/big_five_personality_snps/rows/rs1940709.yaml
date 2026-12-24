@@ -61,6 +61,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.061 for A; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 448850
@@ -80,6 +81,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 6.384 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379419

@@ -68,6 +68,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.264 for A; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 445502
@@ -87,6 +88,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 7.899 for A; directions +++; UK Biobank alone (the discovery GWAS): beta -0.043967 for G, P 3.80189396320561e-15"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -106,6 +108,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 8.42 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 375994
@@ -124,6 +127,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z -5.669 for G"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 344510
@@ -142,6 +146,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.509 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 369290
@@ -160,6 +165,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 5.87 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 363366
@@ -178,6 +184,7 @@ studies:
   p_value_num: 8.92356e-09
   stat_significance: significant
   study_design: gwas
+  analysis_note: "linear regression (PLINK 2.0) on the single question, Supplementary Table 4, column Q3; no effect allele and no effect size are printed there or in the GWAS Catalog record GCST012111, so the direction is not known"
   statistical_test: >-
     A test of each copy of the letter against the answer to one question, which names neither the version counted
     nor a size
@@ -197,6 +204,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "linear regression (PLINK 2.0), Table 1; beta 0.01236 for G on the four-point sociability score"
   statistical_test: >-
     Linear regression (PLINK 2.0) for G on the four-point sociability score'
   sample_size: 342461

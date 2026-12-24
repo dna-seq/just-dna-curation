@@ -56,6 +56,7 @@ studies:
     odds ratio per carrier of two copies (homozygotes), against the others (recessive model)
   ci: 0.98-1.93
   study_design: meta_analysis
+  analysis_note: "random-effects pooled analysis of individual data, recessive model for C677T (pmid-23900608#q1)"
   statistical_test: >-
     Random-effects pooled analysis of individual, recessive model for C677T
   sample_size: 32760
@@ -69,6 +70,7 @@ studies:
     Meta-analysis of 99 published genetic association studies of MTHFR and VTE
   stat_significance: significant
   study_design: meta_analysis
+  analysis_note: "pooled published odds ratios, dominant, recessive and allele models (abstract only)"
   statistical_test: >-
     Pooled published odds ratios, dominant, recessive and allele models (abstract only)
   curator: claude-opus-5-5

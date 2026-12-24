@@ -43,6 +43,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "genome-wide association of LDL-C reduction"
   statistical_test: >-
     Genome-wide association of LDL-C reduction
   stat_significance: unknown

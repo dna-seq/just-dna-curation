@@ -64,6 +64,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "linear regression on the NEO-PI-R openness score, Table 2; beta -0.31, standard error 0.05, for the minor allele G"
   statistical_test: >-
     Linear regression on the NEO-PI-R openness score, standard error 0.05, for the minor allele G'
   sample_size: 1089
@@ -83,6 +84,7 @@ studies:
   stat_significance: not_significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "the same 40 variants genotyped in an independent sample, Table 2; beta -0.06, standard error 0.04, for G; the paper's own sentence prints this probability as 0.13 and the table as 0.14"
   statistical_test: >-
     The same 40 variants genotyped in an independent sample, standard error 0.04, for G; the paper''s own sentence
     prints this probability as 0.13 and thes 0.14'

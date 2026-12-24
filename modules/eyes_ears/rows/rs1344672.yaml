@@ -95,6 +95,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal hysteresis per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression on additive dosage; corneal hysteresis, conditional and joint analysis of the UK Biobank scan; Supplementary Table 1"
   statistical_test: >-
     A test of each copy of the letter against corneal hysteresis, with neighbouring spots held fixed so this one
     stands on its own
@@ -115,6 +116,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal hysteresis per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression on additive dosage; corneal hysteresis, replication of the independent spots; Supplementary Table 7"
   statistical_test: >-
     A test of each copy of the letter against corneal hysteresis, in the sample the study kept back for a repeat
   curator: claude-opus-5
@@ -135,6 +137,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression on additive dosage; corneal resistance factor, conditional and joint analysis of the UK Biobank scan; Supplementary Table 2"
   statistical_test: >-
     A test of each copy of the letter against corneal resistance factor, with neighbouring spots held fixed so this
     one stands on its own
@@ -155,6 +158,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal resistance factor per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression on additive dosage; corneal resistance factor, replication of the independent spots; Supplementary Table 8"
   statistical_test: >-
     A test of each copy of the letter against corneal resistance factor, in the sample the study kept back for a
     repeat

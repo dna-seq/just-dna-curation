@@ -64,6 +64,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 0.993 to 1.079
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
   statistical_test: >-
     Fixed effects, per risk allele as theames it
   sample_size: 84091
@@ -81,6 +82,7 @@ studies:
   stat_significance: suggestive
   effect_allele: T
   study_design: gwas
+  analysis_note: "Table 4, trend test; risk allele T, minor allele C (control frequency 0.134, case 0.108); the genotype ORs are not used, their reference unclear"
   statistical_test: >-
     Trend test; risk allele T, minor allele C (control frequency 0.134, case 0.108); the genotype ORs are not used,
     their reference unclear
@@ -96,6 +98,7 @@ studies:
   p_value_num: 0.3286
   stat_significance: not_significant
   study_design: cohort
+  analysis_note: "Table 1; heterozygote HR 1.20 (0.83 to 1.73), homozygote 1.44 (0.69 to 2.99) for the table's risk allele C, whose labelling is unclear"
   statistical_test: >-
     Heterozygote HR 1.20 (0.83 to 1.73), homozygote 1.44 (0.69 to 2.99) for the's risk allele C, whose labelling is
     unclear

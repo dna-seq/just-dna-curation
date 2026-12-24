@@ -62,6 +62,7 @@ studies:
   p_value_num: 6.438e-12
   stat_significance: significant
   effect_allele: T
+  analysis_note: "The verbal short-term memory section, combined discovery and replication, where the paper gives the strength of the result and no size"
   statistical_test: >-
     A test of holding words in mind for a moment, the first sample and the repeat counted together, where the paper gives the strength of
     the result and no size

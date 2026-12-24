@@ -65,6 +65,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "Supplementary Data 1, MTAG of three loneliness measures: beta -0.0206 for G, z -6.04; single loneliness variable (BOLT-LMM) beta -0.0079, P 4.8e-9"
   statistical_test: >-
     Three measures of loneliness analysed together, with the single question tested on its own as well
   sample_size: 452302
@@ -83,6 +84,7 @@ studies:
   p_value_num: 1.43e-09
   stat_significance: significant
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1: A1/A2 A/G, standardised beta -0.03 (SE 0.005); the paper does not say which allele the beta is for"
   statistical_test: >-
     : A1/A2 A/G, standardised (); the paper does not say which allele the beta is for
   curator: claude-opus-5-5

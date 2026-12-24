@@ -65,6 +65,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted multivariate GWAMA, Supplementary Table 4; Z -9.38183380715987 for G; N 2370390 observations, not individuals"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   curator: claude-opus-5-5

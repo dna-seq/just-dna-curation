@@ -64,6 +64,7 @@ studies:
   - AFR
   - EAS
   study_design: guideline
+  analysis_note: "CPIC guideline review"
   statistical_test: >-
     The prescribing guideline's own review of the evidence
   stat_significance: unknown
@@ -77,6 +78,7 @@ studies:
   ancestry:
   - EUR
   study_design: guideline
+  analysis_note: "the guideline's own statement of the measured exposure, 144 % greater in people with two copies than in people with none; no figure is published for a single copy"
   statistical_test: >-
     The guideline's own statement of the measured exposure, 144 % greater in people with two copies than in people
     with none; no figure is published for a single copy
@@ -92,6 +94,7 @@ studies:
   - EUR
   - EAS
   study_design: pharmacokinetic
+  analysis_note: "Table 4, total rosuvastatin exposure by genotype against people with no copy: one copy 1.15 times, 90 % interval 0.95 to 1.38, probability 0.22; two copies 2.16 times, 90 % interval 1.53 to 3.03, probability 2.6e-4"
   statistical_test: >-
     Total rosuvastatin exposure by genotype against people with no copy: one copy 1.15 times, 90 % interval 0.95 to
     1.38, probability 0.22; two copies 2.16 times, 90 % interval 1.53 to 3.03, probability 2.6e-4
@@ -108,6 +111,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "genome-wide association of LDL-C reduction"
   statistical_test: >-
     Genome-wide association of LDL-C reduction
   stat_significance: significant

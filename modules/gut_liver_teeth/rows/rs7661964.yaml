@@ -86,6 +86,7 @@ studies:
     A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
     allele
   study_design: gwas_meta_analysis
+  analysis_note: "sample size and direction meta-analysis (METAL), Z and P, Table 1; beta from UK Biobank MRI liver fat, Supplementary Table 3"
   statistical_test: >-
     Studies pooled by how many people each held and which way each pointed, with the size taken from the UK Biobank
   sample_size: 691479

@@ -39,6 +39,7 @@ studies:
   population: >-
     Hu 2017: 479 atrial fibrillation patients with cardioembolic stroke and 580 without (an arterial outcome)
   study_design: case_control
+  analysis_note: "multivariate logistic regression (full text)"
   statistical_test: >-
     Multivariate logistic regression (full text)
   sample_size: 1059
@@ -51,6 +52,7 @@ studies:
   population: >-
     Coronary disease and major adverse cardiovascular events (an arterial outcome)
   study_design: case_control
+  analysis_note: "association of FGB promoter variants with coronary disease (full text)"
   statistical_test: >-
     Association of FGB promoter variants with coronary disease (full text)
   curator: claude-opus-5-5

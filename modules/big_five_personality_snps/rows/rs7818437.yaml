@@ -77,6 +77,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -7.65 for T; directions ---"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 438625
@@ -100,6 +101,7 @@ studies:
   effect_unit: >-
     change in the score for the general factor of neuroticism per copy of the effect allele; the's column is headed
     odds ratio and holds a beta, which the GWAS Catalog read the same way
+  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C"
   statistical_test: >-
     Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
     being C
@@ -121,6 +123,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the study's mood instability measure per copy of the effect allele
+  analysis_note: "genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being C"
   statistical_test: >-
     Genome-wide association scan in the UK Biobank of the supplement, the other letter being C
   curator: claude-opus-5

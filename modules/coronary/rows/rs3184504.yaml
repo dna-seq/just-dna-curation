@@ -76,6 +76,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7"
   statistical_test: >-
     (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed
     combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7
@@ -96,6 +97,7 @@ studies:
   effect_measure: OR
   ci: 1.04 to 1.10
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele"
   statistical_test: >-
     Per risk allele
   sample_size: 67746
@@ -117,6 +119,7 @@ studies:
   effect_measure: OR
   ci: 1.0477209762360074 to 1.0689119838281382
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with this row's T"
   statistical_test: >-
     The anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with
     this row's T
@@ -143,6 +146,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.04 to 1.09
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, additive, per effect allele; rs3184504 is the paper's own lead at SH2B3"
   statistical_test: >-
     Additive, per effect allele; rs3184504 is the paper's own lead at SH2B3
   curator: claude-opus-5-5

@@ -60,6 +60,7 @@ studies:
   effect_unit: >-
     odds ratio per carrier of one copy (heterozygotes), against non-carriers
   study_design: meta_analysis
+  analysis_note: "random-effects pooled analysis of individual data (pmid-23900608#q1)"
   statistical_test: >-
     Random-effects pooled analysis of individual
   sample_size: 32760
@@ -78,6 +79,7 @@ studies:
   effect_unit: >-
     odds ratio per carrier of two copies (homozygotes), against non-carriers
   study_design: meta_analysis
+  analysis_note: "random-effects pooled analysis of individual data (pmid-23900608#q1)"
   statistical_test: >-
     Random-effects pooled analysis of individual
   sample_size: 32760
@@ -97,6 +99,7 @@ studies:
   effect_size: 1.7044
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); Supplementary Table 2"
   statistical_test: >-
     Six groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1500861

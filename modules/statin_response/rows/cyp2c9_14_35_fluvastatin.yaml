@@ -50,6 +50,7 @@ studies:
   population: >-
     The evidence the guideline reviewed for CYP2C9 and fluvastatin exposure
   study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 4 (fluvastatin dosing by CYP2C9 phenotype in adults), 2022"
   statistical_test: >-
     The prescribing guideline's own graded advice on fluvastatin dosing by CYP2C9 phenotype in adults, as it stood
     in 2022
@@ -61,6 +62,7 @@ studies:
   population: >-
     people taking statins other than fluvastatin
   study_design: clinical_guideline
+  analysis_note: "CPIC's statement that CYP2C9 does not affect the other statins' pharmacokinetics or pharmacodynamics, 2022"
   statistical_test: >-
     The prescribing guideline's statement that CYP2C9 does not affect the other statins' pharmacokinetics or
     pharmacodynamics, as it stood in 2022

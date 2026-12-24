@@ -65,6 +65,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas
+  analysis_note: "Table 1, hedonic well-being (multivariate): Z 6.367, beta 0.022 (SE as printed) for C, EAF 0.24"
   statistical_test: >-
     A test against hedonic wellbeing, which gives the strength of the result and no size
   sample_size: 221575

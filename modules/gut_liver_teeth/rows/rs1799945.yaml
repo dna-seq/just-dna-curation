@@ -76,6 +76,7 @@ studies:
     standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed
     model
   study_design: gwas
+  analysis_note: "linear mixed model (GEMMA) on inverse-normal log liver iron; Table 2"
   statistical_test: >-
     Linear mixed model (GEMMA) on inverse-normal log liver iron
   sample_size: 8289
@@ -100,6 +101,7 @@ studies:
     standard deviations of liver iron (log-transformed, inverse-normal) per copy of the effect allele; linear mixed
     model
   study_design: replication
+  analysis_note: "linear regression on inverse-normal residuals; Table 2"
   statistical_test: >-
     Linear regression on inverse-normal residuals
   sample_size: 1513

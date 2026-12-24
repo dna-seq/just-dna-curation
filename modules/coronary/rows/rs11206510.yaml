@@ -81,6 +81,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.05 to 1.11
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, additive, per effect allele; rs11206510 is the paper's own lead at PCSK9"
   statistical_test: >-
     Additive, per effect allele; rs11206510 is the paper's own lead at PCSK9
   curator: claude-opus-5-5
@@ -100,6 +101,7 @@ studies:
   effect_measure: OR
   ci: 1.05 to 1.11
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference study's OR 1.15 (1.10 to 1.21) in the last column"
   statistical_test: >-
     Per risk allele; the reference study's OR 1.15 (1.10 to 1.21) in the last column
   sample_size: 102352
@@ -121,6 +123,7 @@ studies:
   effect_measure: OR
   ci: 0.9372922485888869 to 0.9589869109847764
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs34232196 (T lower-risk), r2 0.55 with this row's variant in Europeans; its T pairs with this row's C"
   statistical_test: >-
     The anchor's lead rs34232196 (T lower-risk), r2 0.55 with this row's variant in Europeans; its T pairs with this
     row's C

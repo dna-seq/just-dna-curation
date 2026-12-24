@@ -83,6 +83,7 @@ studies:
   effect_unit: >-
     millimetres of mercury of corneal hysteresis per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression on additive dosage; corneal hysteresis, conditional and joint analysis of the UK Biobank scan; Supplementary Table 1"
   statistical_test: >-
     A test of each copy of the letter against corneal hysteresis, with neighbouring spots held fixed so this one
     stands on its own

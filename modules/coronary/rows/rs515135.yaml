@@ -74,6 +74,7 @@ studies:
   effect_measure: OR
   ci: 0.9316140786057685 to 0.9556314324279492
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10"
   statistical_test: >-
     Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1122820
@@ -94,6 +95,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
+  analysis_note: "Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C, the anchor's common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10"
   statistical_test: >-
     Combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in
     stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C,
@@ -108,6 +110,7 @@ studies:
   - SAS
   stat_significance: not_significant
   study_design: candidate_gene_case_control
+  analysis_note: "association with familial hypercholesterolaemia, not coronary disease"
   statistical_test: >-
     Association with familial hypercholesterolaemia, not coronary disease
   sample_size: 240

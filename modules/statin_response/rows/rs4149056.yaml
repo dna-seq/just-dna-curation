@@ -55,6 +55,7 @@ studies:
   - AFR
   - EAS
   study_design: guideline
+  analysis_note: "CPIC guideline review"
   statistical_test: >-
     The prescribing guideline's own review of the evidence
   stat_significance: unknown
@@ -68,6 +69,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "genome-wide association, case-control"
   statistical_test: >-
     Genome-wide association, case-control
   stat_significance: significant
@@ -90,6 +92,7 @@ studies:
   - AFR
   - EAS
   study_design: meta_analysis
+  analysis_note: "random-effects meta-analysis with publication-bias correction"
   statistical_test: >-
     Random-effects meta-analysis with publication-bias correction
   stat_significance: unknown

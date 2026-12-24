@@ -63,6 +63,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 0.986 to 1.060
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
   statistical_test: >-
     Fixed effects, per risk allele as theames it
   sample_size: 81100
@@ -83,6 +84,7 @@ studies:
   effect_measure: OR
   ci: 1.05 to 1.86
   study_design: gwas
+  analysis_note: "Table 4, two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's P; trend P 9.12e-6"
   statistical_test: >-
     Two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's
     P; trend P 9.12e-6

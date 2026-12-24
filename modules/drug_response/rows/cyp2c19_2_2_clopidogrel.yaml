@@ -102,6 +102,7 @@ studies:
   - EUR
   - SAS
   study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2 (cardiovascular) and Table 3 (neurovascular), 2022 update"
   statistical_test: >-
     The prescribing guideline's own graded advice on cardiovascular and neurovascular, as it stood in 2022
   curator: claude-opus-5
@@ -112,6 +113,7 @@ studies:
     People carrying CYP2C19 no-function alleles given raised clopidogrel doses in dose-escalation studies the
     guideline reviews
   study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the evidence does not support a dose-escalation strategy based on CYP2C19 genotype, 2022 update"
   statistical_test: >-
     The prescribing guideline's statement that the evidence does not support a dose-escalation strategy based on
     CYP2C19 genotype, 2022 update

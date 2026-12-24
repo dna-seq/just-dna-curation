@@ -68,6 +68,7 @@ studies:
   effect_unit: >-
     kg of grip per kg of body weight, per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression, additive (pmid-29691431#q2)"
   statistical_test: >-
     Linear regression, additive
   sample_size: 223315
@@ -90,6 +91,7 @@ studies:
   effect_unit: >-
     kg of grip per kg of body weight, per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression, additive (pmid-29691431#q2)"
   statistical_test: >-
     Linear regression, additive
   sample_size: 111610
@@ -113,6 +115,7 @@ studies:
   effect_unit: >-
     standard deviations of grip strength, per copy of the effect allele
   study_design: gwas
+  analysis_note: "REGENIE; SE 0.00271944; Supplementary Data 3"
   statistical_test: >-
     REGENIE
   sample_size: 404112

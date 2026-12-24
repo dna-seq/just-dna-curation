@@ -61,6 +61,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 5.978 for T; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 430115
@@ -79,6 +80,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 5; beta -0.0166124652251688 for C; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

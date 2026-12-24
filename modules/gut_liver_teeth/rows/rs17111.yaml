@@ -75,6 +75,7 @@ studies:
     odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
     stated
   study_design: gwas_meta_analysis
+  analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-
     Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 724372
@@ -99,6 +100,7 @@ studies:
     odds ratio of inguinal hernia for the effect allele, exp of the meta-analysed log odds; the dosage model is not
     stated
   study_design: gwas_meta_analysis
+  analysis_note: "SAIGE in each group and a METAL meta-analysis across the five of them; Supplementary Data 3, sheet 'meta ING all', the meta-analysis columns, which are where this row's effect and p-value both come from"
   statistical_test: >-
     Each of five groups tested with a model built for a condition most people do not have, then pooled
   sample_unit: individuals

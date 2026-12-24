@@ -73,6 +73,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.176791468 to 1.206882224
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 9, the combined (both sexes) estimate"
   statistical_test: >-
     The combined (both sexes) estimate
   sample_size: 618861
@@ -93,6 +94,7 @@ studies:
   effect_size: 0.8400633275886263
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G"
   statistical_test: >-
     The anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G
   sample_size: 1192790
@@ -113,6 +115,7 @@ studies:
   effect_measure: OR
   ci: 1.04–1.34
   study_design: meta_analysis
+  analysis_note: "random-effects meta-analysis, allelic model"
   statistical_test: >-
     Random-effects meta-analysis, allelic model
   sample_size: 12005
@@ -127,6 +130,7 @@ studies:
   - EUR
   stat_significance: unknown
   study_design: gwas
+  analysis_note: "the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show"
   statistical_test: >-
     The abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show
   curator: claude-opus-5-5
@@ -146,6 +150,7 @@ studies:
   effect_measure: OR
   ci: 1.23 to 1.36
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column"
   statistical_test: >-
     Per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column
   sample_size: 84256
@@ -163,6 +168,7 @@ studies:
   p_value_num: 6.04e-10
   stat_significance: significant
   study_design: meta_analysis
+  analysis_note: "the same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's replication"
   statistical_test: >-
     The same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's
     replication

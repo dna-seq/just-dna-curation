@@ -67,6 +67,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 9.579 for T; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 430845
@@ -86,6 +87,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.984 for T; directions ?++; UK Biobank alone (the discovery GWAS): beta 0.049632 for T, P 3.97191549469441e-19"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 389027
@@ -105,6 +107,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 9.721 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 378765
@@ -123,6 +126,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 6.034 for T"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 347038
@@ -141,6 +145,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 7.563 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 372024
@@ -164,6 +169,7 @@ studies:
   effect_unit: >-
     change in the score for the general factor of neuroticism per copy of the effect allele; the's column is headed
     odds ratio and holds a beta, which the GWAS Catalog read the same way
+  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being T"
   statistical_test: >-
     Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
     being T

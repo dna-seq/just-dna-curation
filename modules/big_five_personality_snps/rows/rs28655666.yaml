@@ -66,6 +66,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z -6.2 for A; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 373299
@@ -88,6 +89,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the study's mood instability measure per copy of the effect allele
+  analysis_note: "genome-wide association scan in the UK Biobank; Table S1 of the supplement, the other letter being A"
   statistical_test: >-
     Genome-wide association scan in the UK Biobank of the supplement, the other letter being A
   curator: claude-opus-5

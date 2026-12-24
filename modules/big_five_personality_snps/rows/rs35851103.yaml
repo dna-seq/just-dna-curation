@@ -72,6 +72,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.742 for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.04243 for G, P 3.9627803425544e-14"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688

@@ -91,6 +91,7 @@ studies:
   effect_unit: >-
     millimetres of mercury per copy of the effect allele
   study_design: gwas
+  analysis_note: "inverse-variance weighted single-stage meta-analysis of the lower number of a blood pressure reading; Table 2, the new loci whose strongest trait is this one"
   statistical_test: >-
     Groups pooled in one step, each weighted by how precise its estimate was, for the lower blood pressure number
   sample_size: 1028980

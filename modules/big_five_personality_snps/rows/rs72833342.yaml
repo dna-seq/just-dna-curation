@@ -66,6 +66,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "Supplementary Table 4, participation-weighted GWA: beta -0.02913 for T (A2 G), effective N 100,928; standard GWA beta -0.012127, P 0.000184 (N 279,941)"
   statistical_test: >-
     Participation-weighted GWA: for T (A2 G), effective N 100,928; standard GWA, P 0.000184 (N 279,941)
   sample_size: 100928

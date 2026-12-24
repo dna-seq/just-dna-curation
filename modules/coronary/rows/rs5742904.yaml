@@ -71,6 +71,7 @@ studies:
   effect_measure: OR
   ci: 2.2 to 22
   study_design: case_control
+  analysis_note: "heterozygote odds ratio, ischemic heart disease patients against the general population"
   statistical_test: >-
     Heterozygote odds ratio, ischemic heart disease patients against the general population
   sample_size: 10203
@@ -91,6 +92,7 @@ studies:
   effect_measure: OR
   ci: 2.69-7.21
   study_design: family_based_cohort
+  analysis_note: "carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own (the variant's association with calcium: P < 10^-6 in each sample)"
   statistical_test: >-
     Carriers against non-carriers, odds of detecoronary artery calcium; the abstract gives this OR no P of its own
     (the variant's association with calcium: P < 10^-6 in each sample)

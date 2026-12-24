@@ -76,6 +76,7 @@ studies:
     odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
   ci: 1.08-1.16
   study_design: gwas_meta_analysis
+  analysis_note: "logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2"
   statistical_test: >-
     Each group tested on its own, with a model that allows for people being related where one was needed, and the
     results pooled

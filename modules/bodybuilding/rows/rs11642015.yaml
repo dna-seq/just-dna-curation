@@ -67,6 +67,7 @@ studies:
   effect_unit: >-
     kg of grip per kg of body weight, per copy of the effect allele
   study_design: gwas
+  analysis_note: "linear regression, additive (pmid-29691431#q2)"
   statistical_test: >-
     Linear regression, additive
   sample_size: 334925

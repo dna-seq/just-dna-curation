@@ -93,6 +93,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '(1.05-1.08)'
   study_design: gwas
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary Table 3a"
   statistical_test: >-
     Five groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 872294
@@ -115,6 +116,7 @@ studies:
   p_value_num: 2.79e-08
   stat_significance: significant
   study_design: gwas
+  analysis_note: "lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which prints a p-value only"
   statistical_test: >-
     Spots found by earlier work, read again in a study of military veterans, which prints a probability and no size
   sample_size: 433010

@@ -90,6 +90,7 @@ studies:
     micrometres of central corneal thickness per copy of the effect allele, given the region's other signals; joint
     analysis of additive dosage effects
   study_design: gwas_meta_analysis
+  analysis_note: "conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5"
   statistical_test: >-
     Conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis
   sample_size: 44039

@@ -83,6 +83,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.08 to 1.15
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column"
   statistical_test: >-
     Per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column
   sample_size: 83873
@@ -101,6 +102,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: meta_analysis
+  analysis_note: "pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract"
   statistical_test: >-
     Pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the
     abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract
@@ -121,6 +123,7 @@ studies:
   effect_measure: OR
   ci: 0.8983615126118826 to 0.9196299817414015
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this row's G"
   statistical_test: >-
     The anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this
     row's G
@@ -143,6 +146,7 @@ studies:
   effect_measure: OR
   ci: 0.56 to 0.92
   study_design: case_control
+  analysis_note: "Table 3, additive model, adjusted for age, sex and BMI"
   statistical_test: >-
     Additive model, adjusted for age, sex and BMI
   sample_size: 907
@@ -164,6 +168,7 @@ studies:
   effect_measure: OR
   ci: 0.63 to 0.96
   study_design: case_control
+  analysis_note: "carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common homozygotes; not significant after adjusting for LDL cholesterol (q2)"
   statistical_test: >-
     Carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common
     homozygotes; not significant after adjusting for LDL cholesterol (q2)

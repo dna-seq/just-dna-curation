@@ -161,6 +161,9 @@ One per variant of the module's seed list, named by its rsid (`rs4977574.yaml`).
     `study_design`, `statistical_test`, `proxy_rsid` (the variant the study reported, where the row's rsid is its
     proxy), `sample_size`, `sample_unit` (just-dna-format's `individuals` or `lives`, and nothing else),
     `n_cases`;
+  - `analysis_note`, optional: the curator's own record of the analysis, with its table, standard error, Z and cites.
+    It is exported nowhere, so `statistical_test` can be written for a reader without losing a figure `curate
+    validate` reads (a Z is written `Z 7.222 for C`);
   - `curator`, who located the quote: a name or a model id.
 
 A cite is `<note key>#<quote id>`: `pmid-36474045#q3`.

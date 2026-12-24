@@ -74,6 +74,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.241 for A; directions +++; UK Biobank alone (the discovery GWAS): beta 0.054532 for A, P 2.54097270554931e-22"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -97,6 +98,7 @@ studies:
     log odds of mood instability (yes to the mood-swings item, cases against controls) per copy of A, from additive
     logistic regression
   study_design: gwas
+  analysis_note: "GWAS of mood instability in UK Biobank, Table 2 (index SNPs); beta 0.051 (SE 0.0085) for the risk allele A, RAF 0.516"
   statistical_test: >-
     GWAS of mood instability in UK Biobank (index SNPs) () for the risk allele A, RAF 0.516
   sample_size: 113968

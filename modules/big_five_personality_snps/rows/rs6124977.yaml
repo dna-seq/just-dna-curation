@@ -66,6 +66,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
+  analysis_note: "the single-trait meta-analysis for subjective well-being; Supplementary Table 9, panel C, the other letter being G"
   statistical_test: >-
     The single-trait meta-analysis for subjective well-being, panel C, the other letter being G
   curator: claude-opus-5

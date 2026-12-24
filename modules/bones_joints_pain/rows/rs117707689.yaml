@@ -87,6 +87,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '0.63-0.77'
   study_design: gwas
+  analysis_note: "fixed-effects inverse-variance weighted meta-analysis of the six studies; the odds ratio, its interval and the p-value are the one set printed in Supplementary Data 3"
   statistical_test: >-
     Six studies pooled, each weighted by how precise its own estimate was
   sample_size: 58343

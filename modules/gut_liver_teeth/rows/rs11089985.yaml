@@ -73,6 +73,7 @@ studies:
   effect_unit: >-
     odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
   study_design: gwas
+  analysis_note: "logistic regression with batch as a random effect; Table 1"
   statistical_test: >-
     Logistic regression with batch as a random effect
   sample_size: 377000

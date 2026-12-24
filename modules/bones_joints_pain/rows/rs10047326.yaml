@@ -98,6 +98,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '0.9568 to 0.9785'
   study_design: gwas
+  analysis_note: "inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint analysis for independent signals; Supplementary Table 3"
   statistical_test: >-
     Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
     fixed so each signal stands on its own

@@ -97,6 +97,7 @@ studies:
   effect_unit: >-
     change in the number of painful body sites, out of seven, per copy of the effect allele
   study_design: gwas
+  analysis_note: "genome-wide scan of the UK Biobank under a linear mixed model with BOLT-LMM, adjusted for age, sex and genotyping array, the columns of Table 1; the effect size and the p-value here are that one pair"
   statistical_test: >-
     A scan of the whole genome in the UK Biobank, with a model that allows for people being related, adjusted for
     age, sex and the chip used
@@ -125,6 +126,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '0.9711 to 0.9845'
   study_design: gwas
+  analysis_note: "inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and joint analysis for independent signals; Supplementary Table 3"
   statistical_test: >-
     Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
     fixed so each signal stands on its own
@@ -154,6 +156,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '0.9482 to 0.9727'
   study_design: gwas
+  analysis_note: "inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint analysis for independent signals; Supplementary Table 3"
   statistical_test: >-
     Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
     fixed so each signal stands on its own

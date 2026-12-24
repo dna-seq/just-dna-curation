@@ -59,6 +59,7 @@ studies:
   - EUR
   stat_significance: unknown
   study_design: gwas
+  analysis_note: "not read: Okbay 2016 Supplementary Tables: Europe PMC lists them with no URL a script can fetch; the main text does not name it"
   statistical_test: >-
     Not read: Okbay 2016: Europe PMC lists them with no URL a script can fetch; the main text does not name it
   curator: claude-opus-5-5

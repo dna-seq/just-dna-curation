@@ -38,6 +38,7 @@ studies:
     Meta-analysis of 48 case-control studies of PAI-1 rs1799889 and VTE, 14,806 participants
   stat_significance: not_significant
   study_design: meta_analysis
+  analysis_note: "pooled odds ratios (abstract only; no estimate printed)"
   statistical_test: >-
     Pooled odds ratios (abstract only; no estimate printed)
   sample_size: 14806

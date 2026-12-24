@@ -81,6 +81,7 @@ studies:
   effect_size: 0.9178380482072837
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 0.008963, not genome-wide (q54; q55 the footnote on the starred leads)"
   statistical_test: >-
     The main analysis, pooling the contributing studies with a Japanese biobank
   curator: claude-opus-5-5

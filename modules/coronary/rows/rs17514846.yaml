@@ -77,6 +77,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in stage 1, 1.05 in stage 2); stage 3 OR 1.04, P 0.30; all stages P 9.33e-11"
   statistical_test: >-
     Combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in
     stage 1, 1.05 in stage 2); stage 3 OR 1.04, P 0.30; all stages P 9.33e-11
@@ -99,6 +100,7 @@ studies:
     odds ratio per copy of the effect allele, for the proxy lead's allele
   ci: 1.051834113610887 to 1.0727454299987265
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs7183988 (T higher-risk), r2 0.89 with this row's variant in Europeans; its T pairs with this row's A"
   statistical_test: >-
     The anchor's lead rs7183988 (T higher-risk), r2 0.89 with this row's variant in Europeans; its T pairs with this
     row's A

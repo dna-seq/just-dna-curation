@@ -68,6 +68,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 6; beta -0.0142541402833386 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

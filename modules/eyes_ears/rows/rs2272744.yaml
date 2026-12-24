@@ -89,6 +89,7 @@ studies:
   effect_unit: >-
     Odds of vertigo per copy of the effect allele
   study_design: gwas_meta_analysis
+  analysis_note: "logistic regression assuming an additive model per dataset, combined in a fixed-effects inverse-variance model; significance by a weighted Bonferroni threshold set from predicted functional impact, not a flat 5e-8; Supplementary Data 1"
   statistical_test: >-
     Each copy of the letter counted alike in every group, and the groups pooled by how precise each estimate was
   sample_size: 942613

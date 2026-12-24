@@ -62,6 +62,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 7.412 for T; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 443629
@@ -81,6 +82,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 6.97 for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.036357 for T, P 7.81627804588331e-11"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -100,6 +102,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 7.053 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 374082
@@ -118,6 +121,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 5.936 for T"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 342752

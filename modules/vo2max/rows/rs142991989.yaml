@@ -76,6 +76,7 @@ studies:
   effect_unit: >-
     ml O2 per min per kg fat-free mass, per copy of the effect allele
   study_design: gwas
+  analysis_note: "BOLT-LMM, additive model (pmid-37400433#q1); SE 0.13; Supplementary Data"
   statistical_test: >-
     A mixed model that counts each copy of the letter alike and allows for people being related
   sample_size: 69416

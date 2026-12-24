@@ -64,6 +64,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.835 for T; directions +++"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 449484
@@ -83,6 +84,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 8.547 for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.036618 for T, P 6.66806769213622e-11"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -102,6 +104,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 7.005 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 380060
@@ -120,6 +123,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 6.307 for T"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 348219
@@ -138,6 +142,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.192 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 373299
@@ -155,6 +160,7 @@ studies:
   p_value: '1.78e-16'
   p_value_num: 1.78e-16
   stat_significance: significant
+  analysis_note: "a single test of this spot against 35 measures of personality and thinking taken together, in the UK Biobank; Supplementary Table 3. A test of that kind returns one probability and no effect and no direction, because the directions differ from measure to measure (pmid-37365406#q1)"
   statistical_test: >-
     One test of this spot against thirty-five measures of personality and thinking taken together, in the UK
     Biobank. A test of that kind returns one probability and no effect and no direction, because the directions

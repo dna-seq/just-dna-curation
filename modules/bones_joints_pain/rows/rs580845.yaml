@@ -92,6 +92,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '(1.02-1.04)'
   study_design: gwas
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary Table 3a"
   statistical_test: >-
     Five groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 872294

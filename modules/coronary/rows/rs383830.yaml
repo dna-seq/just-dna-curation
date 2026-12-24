@@ -65,6 +65,7 @@ studies:
   effect_measure: OR
   ci: 1.40 to 2.63
   study_design: gwas
+  analysis_note: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's P; trend P 5.72e-6"
   statistical_test: >-
     Two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's
     P; trend P 5.72e-6
@@ -84,6 +85,7 @@ studies:
   effect_measure: OR
   ci: 1.004 to 1.598
   study_design: case_control
+  analysis_note: "men only; no association in the whole sample"
   statistical_test: >-
     Men only; no association in the whole sample
   curator: claude-opus-5-5
@@ -104,6 +106,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 0.994 to 1.064
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele"
   statistical_test: >-
     Fixed effects, per risk allele
   sample_size: 83548

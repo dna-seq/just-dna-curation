@@ -52,6 +52,7 @@ studies:
   p_value_num: 0.04
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "relative change in peak VO2, CC against CT + TT"
   statistical_test: >-
     Relative change in peak VO2, CC against CT + TT
   sample_size: 915
@@ -69,6 +70,7 @@ studies:
   p_value: < 0.01
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "maximal VO2 gain, TT against the others"
   statistical_test: >-
     Maximal VO2 gain, TT against the others
   sample_size: 503

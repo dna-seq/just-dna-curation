@@ -48,6 +48,7 @@ studies:
   - EAS
   - AFR
   study_design: meta_analysis
+  analysis_note: "meta-analysis of mean differences in percent LDL-C change"
   statistical_test: >-
     Meta-analysis of mean differences in percent LDL-C change
   stat_significance: unknown
@@ -66,6 +67,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "genome-wide association of LDL-C reduction"
   statistical_test: >-
     Genome-wide association of LDL-C reduction
   stat_significance: significant

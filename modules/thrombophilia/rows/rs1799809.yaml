@@ -61,6 +61,7 @@ studies:
   effect_size: 0.9388
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance-weighted fixed-effects meta-analysis of six cohorts (pmid-36658437#q4); beta -0.0631 (SE 0.0054) for A, OR = exp(beta); Supplementary Table 2"
   statistical_test: >-
     Six groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1500861

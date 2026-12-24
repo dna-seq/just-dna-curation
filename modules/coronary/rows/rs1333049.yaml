@@ -91,6 +91,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.20 to 1.29
   study_design: meta_analysis
+  analysis_note: "per-allele meta-analysis; the seven new studies pooled: OR 1.29 (1.22 to 1.37)"
   statistical_test: >-
     Per-allele meta-analysis; the seven new studies pooled: OR 1.29 (1.22 to 1.37)
   sample_size: 40953
@@ -112,6 +113,7 @@ studies:
   effect_size: 0.8400633275886263
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs2891168 (A lower-risk), r2 0.88 with this row's variant in Europeans"
   statistical_test: >-
     The anchor's lead rs2891168 (A lower-risk), r2 0.88 with this row's variant in Europeans
   sample_size: 1192790

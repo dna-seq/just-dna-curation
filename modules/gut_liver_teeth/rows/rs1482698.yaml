@@ -86,6 +86,7 @@ studies:
     A step in the usual spread between people, in a score combining decayed, missing and filled tooth surfaces with
     what people said about their own teeth, per copy of the effect allele
   study_design: gwas_meta_analysis
+  analysis_note: "z-score meta-analysis weighted by effective sample size of DMFS (GLIDE) and dentures (UK Biobank); Supplementary Data 3"
   statistical_test: >-
     Studies pooled by how many people each effectively held, measuring how many tooth surfaces were decayed, missing
     or filled
@@ -112,6 +113,7 @@ studies:
     standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
     effect allele; linear regression, additive model
   study_design: gwas_meta_analysis
+  analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3"
   statistical_test: >-
     Linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone)
   sample_size: 26792

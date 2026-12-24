@@ -79,6 +79,7 @@ studies:
     odds ratio of irriowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
     dosage model is not stated
   study_design: gwas_meta_analysis
+  analysis_note: "BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2"
   statistical_test: >-
     Each group tested with a model that allows for people being related, then pooled by how precise each estimate
     was
@@ -99,6 +100,7 @@ studies:
   p_value_num: 1.18e-08
   stat_significance: significant
   study_design: replication
+  analysis_note: "23andMe association test; Table 2"
   statistical_test: >-
     23andMe association test
   sample_size: 1589307

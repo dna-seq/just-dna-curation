@@ -70,6 +70,7 @@ studies:
   effect_measure: OR
   ci: 0.95 to 1.04
   study_design: case_control
+  analysis_note: "Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521"
   statistical_test: >-
     Pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521
   sample_size: 22755
@@ -90,6 +91,7 @@ studies:
   p_value_num: 0.009
   stat_significance: suggestive
   study_design: gwas_meta_analysis
+  analysis_note: "main text; no allele or OR given for rs17228212"
   statistical_test: >-
     Main text; no allele or OR given for rs17228212
   curator: claude-opus-5-5
@@ -108,6 +110,7 @@ studies:
   effect_measure: OR
   ci: 1.13 to 1.30
   study_design: gwas
+  analysis_note: "Table 3, combined analysis, per risk allele C; WTCCC 1.19, German 1.26"
   statistical_test: >-
     Combined analysis, per risk allele C; WTCCC 1.19, German 1.26
   curator: claude-opus-5-5
@@ -122,6 +125,7 @@ studies:
   p_value_num: 0.7781
   stat_significance: not_significant
   study_design: cohort
+  analysis_note: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
   statistical_test: >-
     Heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the's risk allele C
   n_cases: 137
@@ -133,6 +137,7 @@ studies:
     Small Iranian case-control study
   stat_significance: not_significant
   study_design: candidate_gene_case_control
+  analysis_note: "no significant association; figures in split table cells, not quoted"
   statistical_test: >-
     No significant association; figures in splitells, not quoted
   curator: claude-opus-5-5
@@ -148,6 +153,7 @@ studies:
   effect_measure: OR
   ci: 1.05 to 1.17
   study_design: meta_analysis
+  analysis_note: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
   statistical_test: >-
     Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
   curator: claude-opus-5-5
@@ -166,6 +172,7 @@ studies:
   effect_measure: HR
   ci: 0.94 to 1.00
   study_design: cohort
+  analysis_note: "Table 3, Cox, coded allele T"
   statistical_test: >-
     Cox, coded allele T
   sample_size: 12404
@@ -189,6 +196,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 0.983 to 1.046
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele"
   statistical_test: >-
     Fixed effects, per risk allele
   sample_size: 84169

@@ -83,6 +83,7 @@ studies:
   effect_measure: OR
   effect_unit: >-
     Odds ratio per copy of T, 95 per cent confidence interval 1.04 to 1.06
+  analysis_note: "Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate"
   statistical_test: >-
     Five groups of people tested and pooled, each weighted by how precise its own estimate was
   curator: claude-opus-5

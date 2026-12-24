@@ -70,6 +70,7 @@ studies:
   effect_measure: OR
   ci: 1.6046043960686 to 1.7533228447817928
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted fixed-effect meta-analysis of per-allele log-odds; Supplementary Tables 3 and 10"
   statistical_test: >-
     Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1034280

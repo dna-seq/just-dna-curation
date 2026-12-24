@@ -65,6 +65,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "Table 1, eudaimonic well-being: Z -5.961, beta -0.033 (SE as printed) for G, EAF 0.12"
   statistical_test: >-
     A test against eudaimonic wellbeing, which gives the strength of the result and no size
   sample_size: 108154

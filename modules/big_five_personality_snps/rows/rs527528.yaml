@@ -67,6 +67,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.829 for T; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 431662
@@ -86,6 +87,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 6.477 for T; directions +++; UK Biobank alone (the discovery GWAS): beta 0.034036 for T, P 1.04351813272862e-09"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -105,6 +107,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 6.256 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 379607
@@ -123,6 +126,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 6.648 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 366847
@@ -137,6 +141,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "not read: the seed's GWAS Catalog record GCST010123 for 'Sensitivity to environmental stress and adversity', P 7e-14, effect 0.01856, allele T"
   statistical_test: >-
     Not read: the seed''s GWAS Catalog record GCST010123 for ''Sensitivity to environmental stress and adversity'',
     P 7e-14, effect 0.01856, allele T'
@@ -154,6 +159,7 @@ studies:
   p_value_num: 3.49997e-11
   stat_significance: significant
   study_design: gwas
+  analysis_note: "linear regression (PLINK 2.0) on the single question, Supplementary Table 4, column Q3; no effect allele and no effect size are printed there or in the GWAS Catalog record GCST012111, so the direction is not known"
   statistical_test: >-
     A test of each copy of the letter against the answer to one question, which names neither the version counted
     nor a size
@@ -173,6 +179,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "linear regression (PLINK 2.0), Table 1; beta -0.01405 for T on the four-point sociability score"
   statistical_test: >-
     Linear regression (PLINK 2.0) for T on the four-point sociability score'
   sample_size: 342461

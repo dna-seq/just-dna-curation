@@ -81,6 +81,7 @@ studies:
   effect_unit: >-
     odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
   study_design: gwas_meta_analysis
+  analysis_note: "SNPTEST additive model on dosages per cohort, meta-analysis; Table 1"
   statistical_test: >-
     SNPTEST additive model on dosages per cohort, meta-analysis
   sample_size: 49266

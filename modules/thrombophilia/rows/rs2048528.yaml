@@ -57,6 +57,7 @@ studies:
   effect_size: 0.966
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "cross-ancestry GWAS meta-analysis, Table 2 (pmid-36154123#q3)"
   statistical_test: >-
     Cross-ancestry GWAS meta-analysis
   n_cases: 81669

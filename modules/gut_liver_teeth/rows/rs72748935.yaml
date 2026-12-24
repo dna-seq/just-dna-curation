@@ -78,6 +78,7 @@ studies:
     standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
     effect allele; linear regression, additive model
   study_design: gwas_meta_analysis
+  analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies; Supplementary Data 3"
   statistical_test: >-
     Linear regression, additive model, meta-analysis of the GLIDE studies
   sample_size: 26792

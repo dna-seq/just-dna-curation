@@ -73,6 +73,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.48–1.91
   study_design: case_control
+  analysis_note: "PLINK, additive model (pmid-21463476#q1); Table 3, minor allele A on the gene strand"
   statistical_test: >-
     PLINK, additive model, minor allele A on the gene strand
   sample_size: 2907

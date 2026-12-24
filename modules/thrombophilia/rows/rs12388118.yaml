@@ -53,6 +53,7 @@ studies:
     meta-analysis)
   stat_significance: unknown
   study_design: gwas_meta_analysis
+  analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158 (db-gwas-catalog-2026-12-08#q60)"
   statistical_test: >-
     Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158
     (db-gwas-catalog-2026-12-08#q60)

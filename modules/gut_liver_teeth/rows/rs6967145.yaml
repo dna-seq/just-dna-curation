@@ -87,6 +87,7 @@ studies:
     standard deviations of radiographic dental development (Demirjian method; standardised residuals adjusted for
     age, sex and 20 principal components) for the effect allele; the dosage model is not stated
   study_design: gwas
+  analysis_note: "linear regression on standardised residuals (mach2qtl); the Table"
   statistical_test: >-
     Linear regression on standardised residuals (mach2qtl); the
   sample_size: 2793
@@ -110,6 +111,7 @@ studies:
     number of teeth in infants (ALSPAC at 15 months, NFBC1966 at 12 months), as published by Fatemifar 2013, for the
     effect allele
   study_design: gwas_meta_analysis
+  analysis_note: "published number-of-teeth meta-analysis (Fatemifar 2013) as read in the Table; joint Fisher test with Generation R, Z -5.5, P 3.2 × 10−8"
   statistical_test: >-
     Published number-of-teeth meta-analysis (Fatemifar 2013) as read in the; joint Fisher test with Generation R, Z
     -5.5, P 3.2 × 10−8

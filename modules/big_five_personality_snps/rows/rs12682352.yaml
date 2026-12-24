@@ -63,6 +63,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 11.227 for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.05752 for C, P 1.11429453359173e-24"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -87,6 +88,7 @@ studies:
     neuroticism score (EPQ-R-S, as each cohort scored it) per copy of T, from additive linear regression,
     meta-analysed
   study_design: gwas_meta_analysis
+  analysis_note: "meta-analysis of UK Biobank, GS:SFHS and QIMR, Table 2A; beta 0.115 (SE 0.014) for A1 T, directions +++"
   statistical_test: >-
     Meta-analysis of UK Biobank, GS:SFHS and QIMR () for A1 T
   sample_size: 106716

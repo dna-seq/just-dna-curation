@@ -64,6 +64,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -6.898 for T; directions ---"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 449484
@@ -83,6 +84,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -7.142 for T; directions ---; UK Biobank alone (the discovery GWAS): beta -0.038319 for T, P 2.02301917867827e-11"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -102,6 +104,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z -6.151 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 380060
@@ -121,6 +124,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 7; beta -0.014018577948566 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
@@ -137,6 +141,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z -5.917 for T; directions --"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 372434
@@ -155,6 +160,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 6.428 for C"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 348219
@@ -172,6 +178,7 @@ studies:
   p_value_num: 9.35e-13
   stat_significance: significant
   study_design: gwas
+  analysis_note: "the ordinary (unweighted) scan, Supplementary Data 2, sheet 459K_all; the variant is found by both that scan and the functionally weighted one; no effect allele and no effect size are printed there or in the GWAS Catalog record, so the direction is not known"
   statistical_test: >-
     A scan of the whole genome that treats every spot alike; the spot is found by it and by the scan that weights
     spots by what they do, and neither prints which version was counted or how large the effect is
@@ -188,6 +195,7 @@ studies:
   p_value: '2.9e-12'
   p_value_num: 2.9e-12
   stat_significance: significant
+  analysis_note: "a single test of this spot against 35 measures of personality and thinking taken together, in the UK Biobank; Supplementary Table 3. A test of that kind returns one probability and no effect and no direction, because the directions differ from measure to measure (pmid-37365406#q1)"
   statistical_test: >-
     One test of this spot against thirty-five measures of personality and thinking taken together, in the UK
     Biobank. A test of that kind returns one probability and no effect and no direction, because the directions

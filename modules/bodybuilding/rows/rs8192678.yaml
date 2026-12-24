@@ -93,6 +93,7 @@ studies:
   p_value_num: 0.042
   stat_significance: suggestive
   study_design: association study
+  analysis_note: "fibre-type proportion, A/A (here T/T) against the others"
   statistical_test: >-
     Fibre-type proportion, A/A (here T/T) against the others
   sample_size: 214

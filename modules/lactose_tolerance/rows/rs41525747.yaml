@@ -51,6 +51,7 @@ studies:
   p_value_num: 1.91e-16
   stat_significance: significant
   study_design: candidate_gene
+  analysis_note: "Fisher exact test, allele counts in lactose digesters against nondigesters; Table 1"
   statistical_test: >-
     Fisher exact test, allele counts in lactose digesters against nondigesters
   sample_size: 356
@@ -68,6 +69,7 @@ studies:
   p_value_num: 0.001
   stat_significance: suggestive
   study_design: candidate_gene
+  analysis_note: "meta-analysis of combined P over subpopulations, not significant after Bonferroni correction"
   statistical_test: >-
     Meta-analysis of combined P over subpopulations, not significant after Bonferroni correction
   sample_size: 470

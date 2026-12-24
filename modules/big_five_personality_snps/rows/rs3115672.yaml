@@ -63,6 +63,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z -5.583 for T; directions --?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 432099
@@ -82,6 +83,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 7; beta -0.0187335386789122 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
@@ -98,6 +100,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z -5.924 for T"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 348211
@@ -116,6 +119,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 6; beta -0.0145191616556943 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
@@ -132,6 +136,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 5; beta -0.0154311746199278 for T; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5

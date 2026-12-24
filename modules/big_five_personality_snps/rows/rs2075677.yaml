@@ -69,6 +69,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
+  analysis_note: "model-averaging GWAMA, Supplementary Table 6; beta 0.018964553257384 for G; N 2370390 observations, not individuals"
   statistical_test: >-
     Several traits analysed together, averaging over the ways they might be related
   curator: claude-opus-5-5
@@ -86,6 +87,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance meta-analysis, Supplementary Table 1, the trans-ethnic columns; beta 0.0133 for A on the well-being score"
   statistical_test: >-
     Groups of several ancestries pooled for the wellbeing score, each weighted by how precise its estimate was
   curator: claude-opus-5

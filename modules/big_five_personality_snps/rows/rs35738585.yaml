@@ -64,6 +64,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 8.351 for T; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 429101
@@ -83,6 +84,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 7.926 for T; directions +++; UK Biobank alone (the discovery GWAS): beta -0.044018 for G, P 3.53183169791957e-15"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -102,6 +104,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 8.413 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 376982
@@ -120,6 +123,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z -5.681 for G"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 345401
@@ -138,6 +142,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 6.549 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370266
@@ -156,6 +161,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 5.825 for T; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 364327
@@ -170,6 +176,7 @@ studies:
   ancestry:
   - EUR
   study_design: gwas
+  analysis_note: "not read: the seed's GWAS Catalog record GCST010123 for 'Sensitivity to environmental stress and adversity', P 5e-16, effect -0.01911, allele G"
   statistical_test: >-
     Not read: the seed''s GWAS Catalog record GCST010123 for ''Sensitivity to environmental stress and adversity'',
     P 5e-16, effect -0.01911, allele G'

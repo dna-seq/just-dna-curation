@@ -76,6 +76,7 @@ studies:
     odds ratio of Fuchs endothelial corneal dystrophy for the effect allele
   ci: 0.52-0.72
   study_design: gwas_meta_analysis
+  analysis_note: "mixed-model logistic regression (SAIGE) per cohort, fixed-effect inverse-variance meta-analysis; Table 2"
   statistical_test: >-
     Each group tested with a model built for a condition most people do not have, then pooled by how precise each
     estimate was

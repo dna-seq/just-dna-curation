@@ -53,6 +53,7 @@ studies:
   p_value_num: 7.17e-05
   stat_significance: suggestive
   study_design: gwas
+  analysis_note: "gain in VO2max adjusted for age, sex and baseline VO2max; Table 1"
   statistical_test: >-
     Gain in VO2max adjusted for age, sex and baseline VO2max
   sample_size: 473
@@ -66,6 +67,7 @@ studies:
   population: >-
     HERITAGE Blacks, 247 adults, tested at the stand-in variant rs17581162
   study_design: replication cohort
+  analysis_note: "gain in VO2max by genotype"
   statistical_test: >-
     Gain in VO2max by genotype
   sample_size: 247

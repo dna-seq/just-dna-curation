@@ -83,6 +83,7 @@ studies:
     personality trait score per copy of the effect allele, as each cohort scored the trait; the paper never says
     what one point of that scale means
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance weighted meta-analysis, Transancestry; Supplementary Table 8, SE 0.001948762; sample size the analysis maximum (Table S4)"
   statistical_test: >-
     Groups of several ancestries pooled, each weighted by how precise its own estimate was
   sample_size: 641167

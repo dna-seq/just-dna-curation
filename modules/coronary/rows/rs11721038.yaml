@@ -90,6 +90,7 @@ studies:
   effect_size: 1.0460232469360264
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis alone P 1.079e-06, not genome-wide"
   statistical_test: >-
     The main analysis, pooling the contributing studies with a Japanese biobank
   curator: claude-opus-5-5
@@ -115,6 +116,7 @@ studies:
   effect_unit: >-
     log odds of CAD per copy of the effect allele
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 3, multi-population Metal meta-analysis, beta as printed (log odds); lead rs16853198, r2 with this row's variant in db-ensembl-116#q319"
   statistical_test: >-
     Groups of several ancestries pooled; the figure is for the nearby spot rs16853198, which travels with this one
   curator: claude-opus-5-5

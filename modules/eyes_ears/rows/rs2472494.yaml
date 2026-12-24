@@ -77,6 +77,7 @@ studies:
   effect_unit: >-
     odds ratio of primary open-angle glaucoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
+  analysis_note: "additive logistic regression per study, fixed-effect inverse-variance meta-analysis; Supplementary Data 4"
   statistical_test: >-
     Each study tested on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 383500

@@ -110,6 +110,7 @@ studies:
   stat_significance: suggestive
   effect_allele: C
   study_design: gwas_meta_analysis
+  analysis_note: "Z-score meta-analysis of nine cohorts"
   statistical_test: >-
     Nine groups of people pooled by how many each held, which gives the strength of the result and no size
   sample_size: 35501

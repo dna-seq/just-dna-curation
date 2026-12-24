@@ -65,6 +65,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 11.544 for A; directions ++?"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 423155
@@ -84,6 +85,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z 10.364 for A; directions ?++; UK Biobank alone (the discovery GWAS): beta 0.056714 for A, P 1.0447202192208e-24"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 389027
@@ -103,6 +105,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 17; Z 11.766 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 370937
@@ -121,6 +124,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 6.079 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 363482
@@ -139,6 +143,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z 7.76 for A"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 339851
@@ -157,6 +162,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 8; Z 8.828 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 364323
@@ -175,6 +181,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 15; Z 5.499 for A; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 358504
@@ -197,6 +204,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the study's neuroticism score per copy of the effect allele, in men
+  analysis_note: "a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is where this spot reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of 1.4982e-10. The other letter is A"
   statistical_test: >-
     A scan of men and women apart of the supplement. The figure here is the one in men, which is where this spot
     reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of 1.4982e-10. The

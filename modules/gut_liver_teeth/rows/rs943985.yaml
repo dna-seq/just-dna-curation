@@ -84,6 +84,7 @@ studies:
     odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
     stated
   study_design: gwas_meta_analysis
+  analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-
     Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 724372

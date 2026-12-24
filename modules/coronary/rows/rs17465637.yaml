@@ -76,6 +76,7 @@ studies:
   effect_measure: OR
   ci: 1.0601513986076028 to 1.0833590796262715
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs17163363 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's C"
   statistical_test: >-
     The anchor's lead rs17163363 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with
     this row's C
@@ -100,6 +101,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.09 to 1.20
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference study's OR 1.20 in the last column"
   statistical_test: >-
     Per risk allele; the reference study's OR 1.20 in the last column
   sample_size: 25197
@@ -119,6 +121,7 @@ studies:
   effect_measure: OR
   ci: 1.04 to 1.32
   study_design: case_control
+  analysis_note: "carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract"
   statistical_test: >-
     Carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract
   curator: claude-opus-5-5
@@ -132,6 +135,7 @@ studies:
   p_value: P<1.3x10(-6)
   stat_significance: suggestive
   study_design: gwas
+  analysis_note: "combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele"
   statistical_test: >-
     Combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele
   sample_size: 7383

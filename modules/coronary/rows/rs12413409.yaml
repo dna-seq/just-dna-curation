@@ -79,6 +79,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.08 to 1.16
   study_design: gwas_meta_analysis
+  analysis_note: "Table 2, combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4"
   statistical_test: >-
     Combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4
   sample_size: 129741
@@ -100,6 +101,7 @@ studies:
   effect_measure: OR
   ci: 0.9180422913629226 to 0.9497850533687122
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs77787671 (T lower-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's A"
   statistical_test: >-
     The anchor's lead rs77787671 (T lower-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this
     row's A

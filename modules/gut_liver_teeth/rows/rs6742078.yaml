@@ -83,6 +83,7 @@ studies:
     mg/dL of total serum bilirubin per copy of the minor allele; additive model on genotype dosage (PLINK), adjusted
     for sex and age
   study_design: gwas
+  analysis_note: "linear regression, additive model, adjusted for sex and age (PLINK); Table 2"
   statistical_test: >-
     Linear regression, additive model, adjusted for sex and age (PLINK)
   sample_size: 430
@@ -101,6 +102,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "linear regression on log bilirubin per cohort, meta-analysis; Table 1"
   statistical_test: >-
     Linear regression on log bilirubin per cohort, meta-analysis
   sample_size: 9464

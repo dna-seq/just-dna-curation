@@ -62,6 +62,7 @@ studies:
   effect_measure: OR
   ci: 1.56 to 3.17
   study_design: gwas
+  analysis_note: "Table 4, two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's P; trend P 9.73e-6"
   statistical_test: >-
     Two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's
     P; trend P 9.73e-6
@@ -77,6 +78,7 @@ studies:
   p_value_num: 0.1045
   stat_significance: not_significant
   study_design: cohort
+  analysis_note: "Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling is unclear"
   statistical_test: >-
     Heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the's risk allele T, whose labelling is
     unclear
@@ -99,6 +101,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.004 to 1.075
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele"
   statistical_test: >-
     Fixed effects, per risk allele
   sample_size: 80936

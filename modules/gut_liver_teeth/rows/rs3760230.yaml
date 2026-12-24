@@ -82,6 +82,7 @@ studies:
   effect_unit: >-
     Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
   study_design: gwas
+  analysis_note: "BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3"
   statistical_test: >-
     A model that allows for people being related, run on the diagnosis as the records give it
   sample_size: 137048

@@ -46,6 +46,7 @@ studies:
     odds ratio per carrier of PlA2, against non-carriers
   ci: 1.2 to 6.4
   study_design: case_control
+  analysis_note: "case-control comparison (abstract)"
   statistical_test: >-
     Case-control comparison (abstract)
   sample_size: 139

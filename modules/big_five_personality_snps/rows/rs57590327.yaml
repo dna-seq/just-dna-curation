@@ -60,6 +60,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, discovery meta-analysis (23andMe and GPC, sample-size based): P 1.61×10−9, N 122,886; betas on cohort scales (GPC 0.026 for T); final analysis with 23andMe replication, deCODE and UK Biobank P 1.26×10−9, N 169,507"
   statistical_test: >-
     Discovery meta-analysis (23andMe and GPC, sample-size based): P 1.61×10−9, N 122,886; betas on cohort scales
     (GPC 0.026 for T); final analysis with 23andMe replication, deCODE and UK Biobank P 1.26×10−9, N 169,507

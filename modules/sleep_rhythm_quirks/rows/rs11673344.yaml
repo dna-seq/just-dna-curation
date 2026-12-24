@@ -76,6 +76,7 @@ studies:
   effect_size: 1.04
   effect_measure: OR
   study_design: gwas
+  analysis_note: "The strength of the result comes from a model that allows for people being related, and the multiple of the odds from a separate model of unrelated people only , per copy of G"
   statistical_test: >-
     The strength of the result comes from a model that allows for people being related, and the multiple of the odds
     from a separate model of unrelated people only

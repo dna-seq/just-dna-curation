@@ -86,6 +86,7 @@ studies:
     change in the frailty index per copy of the effect allele, the index first stretched into a
     normal distribution
   study_design: gwas
+  analysis_note: "fixed-effect meta-analysis of the UK Biobank and TwinGene scans; Table 2"
   statistical_test: >-
     The UK Biobank and a Swedish twin study pooled
   sample_size: 175226
@@ -106,6 +107,7 @@ studies:
     health problems out of the 49 counted, per copy of the effect allele, before the index was
     stretched into a normal distribution
   study_design: gwas
+  analysis_note: "the same Table 2 row's untransformed column, which the table's key calls the effect on the frailty index in total points, in the UK Biobank only; give or take 0.012"
   statistical_test: >-
     The same row's untransformed column, which the's key calls the effect on the frailty index in total points, in
     the UK Biobank only; give or take 0.012

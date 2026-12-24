@@ -70,6 +70,7 @@ studies:
   effect_measure: OR
   ci: 1.09 to 1.18
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column"
   statistical_test: >-
     Per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column
   sample_size: 49693
@@ -95,6 +96,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.05 to 1.10
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, additive, per effect allele, for the published SNP"
   statistical_test: >-
     Additive, per effect allele, for the published SNP
   curator: claude-opus-5-5
@@ -112,6 +114,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6"
   statistical_test: >-
     (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed
     combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6
@@ -132,6 +135,7 @@ studies:
   effect_measure: OR
   ci: 0.8776445618164093 to 0.9062859491250062
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly separate signal; its T sits with this row's T"
   statistical_test: >-
     The anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly
     separate signal; its T sits with this row's T
@@ -168,6 +172,7 @@ studies:
   effect_measure: OR
   ci: 1.48 to 2.97
   study_design: meta_analysis
+  analysis_note: "pooled; the genetic model and P are not in the abstract"
   statistical_test: >-
     Pooled; the genetic model and P are not in the abstract
   curator: claude-opus-5-5
@@ -182,6 +187,7 @@ studies:
   p_value: P<0.05
   stat_significance: unknown
   study_design: meta_analysis
+  analysis_note: "associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract"
   statistical_test: >-
     Associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract
   curator: claude-opus-5-5

@@ -43,6 +43,7 @@ studies:
   ancestry:
   - EUR
   study_design: family_association
+  analysis_note: "association with biochemically verified lactase status, 229 of 236"
   statistical_test: >-
     Association with biochemically verified lactase status, 229 of 236
   curator: claude-opus-5-5

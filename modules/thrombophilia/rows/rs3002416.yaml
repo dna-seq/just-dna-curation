@@ -60,6 +60,7 @@ studies:
   effect_size: 0.95
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)"
   statistical_test: >-
     Cross-ancestry GWAS meta-analysis
   n_cases: 81669
@@ -77,6 +78,7 @@ studies:
   effect_size: 0.93
   effect_measure: OR
   study_design: gwas_meta_analysis
+  analysis_note: "replication, Table 1"
   statistical_test: >-
     Replication
   curator: claude-opus-5-5

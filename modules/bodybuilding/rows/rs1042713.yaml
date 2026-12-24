@@ -41,6 +41,7 @@ studies:
     Systematic review of 204 studies of genetics in athletic performance, nine of them on this variant
   stat_significance: unknown
   study_design: systematic_review
+  analysis_note: "narrative review, no pooled estimate"
   statistical_test: >-
     Narrative review, no pooled estimate
   curator: claude-opus-5-5

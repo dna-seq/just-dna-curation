@@ -53,6 +53,7 @@ studies:
   p_value_num: 0.000101
   stat_significance: suggestive
   study_design: gwas
+  analysis_note: "gain in VO2max adjusted for age, sex and baseline VO2max; Table 1"
   statistical_test: >-
     Gain in VO2max adjusted for age, sex and baseline VO2max
   sample_size: 473

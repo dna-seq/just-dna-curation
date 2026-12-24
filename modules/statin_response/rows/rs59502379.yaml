@@ -53,6 +53,7 @@ studies:
   - AFR
   - EAS
   study_design: guideline
+  analysis_note: "CPIC guideline review"
   statistical_test: >-
     The prescribing guideline's own review of the evidence
   stat_significance: unknown
@@ -66,6 +67,7 @@ studies:
   ancestry:
   - AFR
   study_design: case_control
+  analysis_note: "logistic regression"
   statistical_test: >-
     Logistic regression
   stat_significance: unknown

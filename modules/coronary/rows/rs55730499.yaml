@@ -90,6 +90,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.31 to 1.44
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, coronary artery disease columns, per effect allele"
   statistical_test: >-
     Coronary artery disease columns, per effect allele
   sample_size: 174820
@@ -112,6 +113,7 @@ studies:
   effect_measure: OR
   ci: 0.7229473854618376 to 0.7531452550444065
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs10455872 (A lower-risk, G higher-risk), r2 0.97 with this row's variant in Europeans; its G pairs with this row's T"
   statistical_test: >-
     The anchor's lead rs10455872 (A lower-risk, G higher-risk), r2 0.97 with this row's variant in Europeans; its G
     pairs with this row's T

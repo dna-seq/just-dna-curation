@@ -86,6 +86,7 @@ studies:
   - EUR
   - SAS
   study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2 (cardiovascular) and Table 3 (neurovascular), 2022 update"
   statistical_test: >-
     The prescribing guideline's own graded advice on cardiovascular and neurovascular, as it stood in 2022
   curator: claude-opus-5
@@ -96,6 +97,7 @@ studies:
     People given clopidogrel for a cardiovascular reason that is neither an acute coronary syndrome nor a
     percutaneous coronary intervention
   study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the data are insufficient to recommend for this phenotype in this indication, 2022 update"
   statistical_test: >-
     The prescribing guideline's statement that there insufficient to recommend for this phenotype in this
     indication, 2022 update

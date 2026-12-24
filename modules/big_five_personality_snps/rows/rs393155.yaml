@@ -61,6 +61,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "N-weighted meta-analysis of UK Biobank and the replication cohorts, Supplementary Table 6; Z -10.661 for A; directions ---; UK Biobank alone (the discovery GWAS): beta -0.052117 for A, P 1.31522483219224e-20"
   statistical_test: >-
     Studies pooled by how many people each held, counting several traits together
   sample_size: 452688
@@ -84,6 +85,7 @@ studies:
   effect_unit: >-
     change in the score for the general factor of neuroticism per copy of the effect allele; the's column is headed
     odds ratio and holds a beta, which the GWAS Catalog read the same way
+  analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being A"
   statistical_test: >-
     Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
     being A

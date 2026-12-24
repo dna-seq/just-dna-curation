@@ -61,6 +61,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
+  analysis_note: "weighted z-score meta-analysis (METAL), Supplementary Table 2; Z 6.414 for C; directions ++-"
   statistical_test: >-
     Studies pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 448747
@@ -79,6 +80,7 @@ studies:
   stat_significance: significant
   effect_allele: C
   study_design: gwas_meta_analysis
+  analysis_note: "METAL meta-analysis of two UK Biobank samples, Supplementary Data 11; Z 6.984 for C; directions ++"
   statistical_test: >-
     Two samples of the UK Biobank pooled, which gives the strength of the result and no size
   sample_size: 371696
@@ -97,6 +99,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas
+  analysis_note: "linear regression (PLINK), Supplementary Table 26; Z -5.559 for G"
   statistical_test: >-
     A test of each copy of the letter against the score
   sample_size: 347522

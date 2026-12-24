@@ -49,6 +49,7 @@ studies:
   effect_measure: OR
   ci: 0.86-1.04
   study_design: meta_analysis
+  analysis_note: "endurance athletes against controls (abstract)"
   statistical_test: >-
     Endurance athletes against controls (abstract)
   curator: claude-opus-5-5
@@ -64,6 +65,7 @@ studies:
   effect_measure: OR
   ci: 0.65-0.79
   study_design: meta_analysis
+  analysis_note: "power athletes against controls (abstract)"
   statistical_test: >-
     Power athletes against controls (abstract)
   curator: claude-opus-5-5

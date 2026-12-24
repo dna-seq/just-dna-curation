@@ -68,6 +68,7 @@ studies:
     odds ratio per carrier of DNA-confirmed protein C deficiency, against non-carriers (gene-level; not this
     variant's own)
   study_design: case_control
+  analysis_note: "gene-level carrier estimate (abstract), not this variant's own"
   statistical_test: >-
     Gene-level carrier estimate (abstract), not this variant's own
   curator: claude-opus-5-5

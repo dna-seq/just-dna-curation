@@ -67,6 +67,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
+  analysis_note: "inverse-variance meta-analysis, Table 2, row All; beta 0.014 for T on the well-being score"
   statistical_test: >-
     Every group pooled for the wellbeing score, each weighted by how precise its estimate was
   sample_size: 468561

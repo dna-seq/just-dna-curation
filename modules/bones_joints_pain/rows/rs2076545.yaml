@@ -93,6 +93,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '1.0225 to 1.0394'
   study_design: gwas
+  analysis_note: "inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint analysis for independent signals; Supplementary Table 3"
   statistical_test: >-
     Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
     fixed so each signal stands on its own
@@ -122,6 +123,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: '1.0120 to 1.0240'
   study_design: gwas
+  analysis_note: "inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and joint analysis for independent signals; Supplementary Table 3"
   statistical_test: >-
     Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
     fixed so each signal stands on its own

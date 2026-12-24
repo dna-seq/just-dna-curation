@@ -79,6 +79,7 @@ studies:
     odds ratio of eosinophilic oesophagitis per copy of the effect allele; logistic regression, additive model on
     dosage
   study_design: gwas_meta_analysis
+  analysis_note: "logistic regression, additive model on dosage, meta-analysis of four cohorts; Table II"
   statistical_test: >-
     Logistic regression, additive model on dosage, meta-analysis of four cohortsI
   sample_size: 15564

@@ -67,6 +67,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.11–1.20
   study_design: exome_association
+  analysis_note: "logistic regression, additive model, PLINK2 (pmid-38561338#q1); Table 2"
   statistical_test: >-
     Logistic regression, additive model, PLINK2
   sample_size: 349038
@@ -88,6 +89,7 @@ studies:
   effect_size: 1.13
   effect_measure: OR
   study_design: gwas
+  analysis_note: "FinnGen VTE estimate as Table 2 prints it"
   statistical_test: >-
     FinnGen VTE estimate as prints it
   curator: claude-opus-5-5

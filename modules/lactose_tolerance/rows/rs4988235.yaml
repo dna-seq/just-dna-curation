@@ -50,6 +50,7 @@ studies:
   ancestry:
   - EUR
   study_design: family_association
+  analysis_note: "linkage disequilibrium and association with biochemically verified lactase status"
   statistical_test: >-
     Linkage disequilibrium and association with biochemically verified lactase status
   curator: claude-opus-5-5
@@ -60,6 +61,7 @@ studies:
     Caco-2 cells (in vitro)
   ancestry: []
   study_design: functional_assay
+  analysis_note: "luciferase reporter assay of the LCT promoter"
   statistical_test: >-
     Luciferase reporter assay of the LCT promoter
   curator: claude-opus-5-5
@@ -72,6 +74,7 @@ studies:
   - EUR
   independent_of_anchor: true
   study_design: diagnostic_concordance
+  analysis_note: "agreement of genotype with a lactose tolerance test (glucose rise > 1.4 mmol/L)"
   statistical_test: >-
     Agreement of genotype with a lactose tolerance test (glucose rise > 1.4 mmol/L)
   sample_size: 603

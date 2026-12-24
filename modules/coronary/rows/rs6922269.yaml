@@ -74,6 +74,7 @@ studies:
   effect_measure: OR
   ci: 1.13 to 1.35
   study_design: gwas
+  analysis_note: "Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001"
   statistical_test: >-
     WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001
   curator: claude-opus-5-5
@@ -92,6 +93,7 @@ studies:
   effect_measure: OR
   ci: 1.01 to 1.10
   study_design: case_control
+  analysis_note: "Table 2, pooled, CAD, per risk allele A; corrected P 0.255"
   statistical_test: >-
     Pooled, CAD, per risk allele A; corrected P 0.255
   sample_size: 22755
@@ -133,6 +135,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.0150517349612742 to 1.036113421855257
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn"
   statistical_test: >-
     (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its
     linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn
@@ -151,6 +154,7 @@ studies:
   effect_measure: OR
   ci: 1.03 to 1.16
   study_design: meta_analysis
+  analysis_note: "fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read"
   statistical_test: >-
     Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
   curator: claude-opus-5-5
@@ -169,6 +173,7 @@ studies:
   effect_measure: HR
   ci: 1.07 to 1.15
   study_design: cohort
+  analysis_note: "Table 3, Cox, coded allele A"
   statistical_test: >-
     Cox, coded allele A
   sample_size: 12394
@@ -191,6 +196,7 @@ studies:
   effect_measure: OR
   ci: 1.031 to 1.095
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 5, fixed effects, per risk allele"
   statistical_test: >-
     Fixed effects, per risk allele
   sample_size: 83946
@@ -208,6 +214,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
+  analysis_note: "combined analysis of the two studies, as the Results state; no combined OR printed"
   statistical_test: >-
     Combined analysis of the two studies, as the Results state; no combined OR printed
   curator: claude-opus-5-5

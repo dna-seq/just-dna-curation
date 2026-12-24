@@ -55,6 +55,7 @@ studies:
   p_value: < .01
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "gain in VO2max by APOE type (abstract)"
   statistical_test: >-
     Gain in VO2max by APOE type (abstract)
   sample_size: 120
@@ -73,6 +74,7 @@ studies:
   p_value_num: 0.03
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "gain in VO2max, E2/E3 carriers, men and women apart (the women's P)"
   statistical_test: >-
     Gain in VO2max, E2/E3 carriers, men and women apart (the women's P)
   sample_size: 360
@@ -95,6 +97,7 @@ studies:
   effect_unit: >-
     ml O2 per min per kg fat-free mass, per copy of the effect allele
   study_design: gwas
+  analysis_note: "BOLT-LMM, additive model (pmid-37400433#q1); SE 0.064; Supplementary Data"
   statistical_test: >-
     A mixed model that counts each copy of the letter alike and allows for people being related
   sample_size: 69416

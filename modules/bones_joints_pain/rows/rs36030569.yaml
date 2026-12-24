@@ -102,6 +102,7 @@ studies:
   effect_unit: >-
     odds ratio per copy of the effect allele
   study_design: gwas
+  analysis_note: "inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program; Supplementary Data 13"
   statistical_test: >-
     Three groups of different ancestry pooled, each weighted by how precise its own estimate was
   sample_size: 553601
@@ -126,6 +127,7 @@ studies:
   effect_unit: >-
     odds ratio per copy of the effect allele
   study_design: gwas
+  analysis_note: "meta-analysis of the record-defined spinal pain phenotype; Supplementary Data 7, the variants that replicate at the nominal threshold"
   statistical_test: >-
     People whose back pain came from their health records, pooled across studies
   sample_size: 1028947

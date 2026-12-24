@@ -68,6 +68,7 @@ studies:
   effect_unit: >-
     standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
   study_design: gwas_meta_analysis
+  analysis_note: "BOLT-LMM, additive, men and women combined; SE 0.0029; Supplementary Data 2"
   statistical_test: >-
     A model that allows for people being related, counting each copy of the letter alike, with men and women
     together

@@ -80,6 +80,7 @@ studies:
   effect_unit: >-
     micrometres of central corneal thickness per copy of the effect allele; linear regression on additive dosage
   study_design: gwas_meta_analysis
+  analysis_note: "linear regression on additive dosage per study, fixed-effect meta-analysis; Supplementary Data 4"
   statistical_test: >-
     A test of each copy of the letter against the measurement, per study, fixed-effect meta-analysis
   sample_size: 44039
@@ -105,6 +106,7 @@ studies:
     odds ratio of keratoconus per copy of the effect allele; regression on allele dosage, exp of the printed log
     odds ratio
   study_design: gwas_meta_analysis
+  analysis_note: "Firth or logistic regression on allele dosage per cohort, fixed-effect inverse-variance meta-analysis; Table 1"
   statistical_test: >-
     Each group tested on its own, with a method that copes with rare outcomes, and the results pooled
   sample_size: 121216

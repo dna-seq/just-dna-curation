@@ -52,6 +52,7 @@ studies:
   p_value_num: 2.9e-07
   stat_significance: significant
   study_design: candidate_gene
+  analysis_note: "meta-analysis of combined P over subpopulations; Kenya P = 0.0002, Tanzania P = 0.0002 (chi-square)"
   statistical_test: >-
     Meta-analysis of combined P over subpopulations; Kenya P = 0.0002, Tanzania P = 0.0002 (chi-square)
   sample_size: 470
@@ -68,6 +69,7 @@ studies:
   p_value_num: 0.076
   stat_significance: not_significant
   study_design: candidate_gene
+  analysis_note: "Fisher exact test, allele counts; Table 1"
   statistical_test: >-
     Fisher exact test, allele counts
   sample_size: 356

@@ -92,6 +92,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.06 to 1.11
   study_design: gwas_meta_analysis
+  analysis_note: "Supplementary Table 2, additive, per effect allele, for the published SNP"
   statistical_test: >-
     Additive, per effect allele, for the published SNP
   curator: claude-opus-5-5
@@ -109,6 +110,7 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P 7.13e-5; the paper's A, printed on the other strand, is the forward T"
   statistical_test: >-
     Combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P
     7.13e-5; the paper's A, printed on the other strand, is the forward T
@@ -130,6 +132,7 @@ studies:
   effect_measure: OR
   ci: 1.07 to 1.13
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T); the reference study's OR 1.33 (1.20 to 1.48) in the last column"
   statistical_test: >-
     Per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T);
     the reference study's OR 1.33 (1.20 to 1.48) in the last column
@@ -152,6 +155,7 @@ studies:
   effect_measure: OR
   ci: 0.913509724409142 to 0.94039155554329
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this row's C"
   statistical_test: >-
     The anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this
     row's C
@@ -173,6 +177,7 @@ studies:
   effect_measure: OR
   ci: 1.05 to 1.18
   study_design: case_control
+  analysis_note: "Table 2, pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)"
   statistical_test: >-
     Pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)
   sample_size: 22755
@@ -211,6 +216,7 @@ studies:
   effect_measure: OR
   ci: 1.20 to 1.48
   study_design: gwas
+  analysis_note: "Table 3, combined analysis, per risk allele T (minor allele C); WTCCC 1.24, German 1.54"
   statistical_test: >-
     Combined analysis, per risk allele T (minor allele C); WTCCC 1.24, German 1.54
   curator: claude-opus-5-5
@@ -229,6 +235,7 @@ studies:
   effect_measure: HR
   ci: 1.06 to 1.15
   study_design: cohort
+  analysis_note: "Table 3, Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)"
   statistical_test: >-
     Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)
   sample_size: 15591

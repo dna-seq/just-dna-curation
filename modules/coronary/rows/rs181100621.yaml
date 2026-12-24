@@ -57,6 +57,7 @@ studies:
     effect_measure: OR
     ci: "1.555 to 3.136"
     study_design: gwas
+    analysis_note: "Table S4, discovery GWAS in the hypertension group, logistic regression with covariates"
     statistical_test: >-
       Discovery GWAS in the hypertension group, logistic regression with covariates
     curator: claude-opus-5-5

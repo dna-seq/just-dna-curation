@@ -49,6 +49,7 @@ studies:
   p_value: < .01
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "gain in VO2max by APOE type (abstract)"
   statistical_test: >-
     Gain in VO2max by APOE type (abstract)
   sample_size: 120
@@ -67,6 +68,7 @@ studies:
   p_value_num: 0.02
   stat_significance: suggestive
   study_design: training study
+  analysis_note: "gain in VO2max, E3/E4 carriers, men and women apart"
   statistical_test: >-
     Gain in VO2max, E3/E4 carriers, men and women apart
   sample_size: 360

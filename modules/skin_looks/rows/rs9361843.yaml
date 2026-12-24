@@ -107,6 +107,7 @@ studies:
   effect_unit: >-
     A step in how light the skin measures, in the usual spread between people, per copy of the effect allele
   study_design: gwas
+  analysis_note: "Supplementary Data 4, replication GWAS"
   statistical_test: >-
     The repeat sample of that study
   sample_size: 4992

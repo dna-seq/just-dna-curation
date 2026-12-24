@@ -63,6 +63,7 @@ studies:
   effect_unit: >-
     standard deviations of grip strength, per copy of the effect allele
   study_design: gwas
+  analysis_note: "REGENIE; SE 0.00144477; Supplementary Data 3"
   statistical_test: >-
     REGENIE
   sample_size: 404112

@@ -78,6 +78,7 @@ studies:
     odds ratio per copy of the effect allele
   ci: 1.09 to 1.19
   study_design: gwas_meta_analysis
+  analysis_note: "Table 1, per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column"
   statistical_test: >-
     Per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column
   sample_size: 77954
@@ -99,6 +100,7 @@ studies:
   effect_measure: OR
   ci: 1.1038609005079065 to 1.1374808721394494
   study_design: gwas_meta_analysis
+  analysis_note: "the anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's C"
   statistical_test: >-
     The anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with
     this row's C
@@ -112,6 +114,7 @@ studies:
     101 angiography-positive coronary artery disease patients and 98 controls (91 in), Iran
   stat_significance: not_significant
   study_design: candidate_gene_case_control
+  analysis_note: "genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90 %) do not match European frequencies, so no effect allele is given here"
   statistical_test: >-
     Genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90
     %) do not match European frequencies, so no effect allele is given here
