@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- cognitive_intelligence 3.0.0 rebuilt on the polygon (digest 7e1cac94d8c8, enricher 0.13.0), replacing the unpublished rehearsal 25f95fb26d3a: the curator's 9e951b58 memory headlines give the direction only where their study defines no unit, and the description and README no longer say every effect is a few hundredths of a standard step, nor "slightly". Never in production, so the version stays 3.0.0.
 - skin_looks 0.4.6 on the polygon (digest 7940dfb8fc1b, enricher 0.13.0): the curator's sun-patch section (actinic keratosis, 77 spots, Eecen 2026), its README heritability row and whole-sentence introduction. 0.4.4 and 0.4.5 are the registry's recompiles on both instances.
 - **The openSNP dump was already unpacked, and the roadmap said it was not.** RM39 still read "not yet unpacked,
   and nothing has read a byte of it"; the scout's own extraction job had done it some time before. I read my own

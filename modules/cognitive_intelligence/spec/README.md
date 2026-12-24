@@ -2,9 +2,10 @@
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
-average, with a slightly higher or lower result among the participants of a large study. **Every effect here is
-tiny**: a few hundredths of a standard step per copy, where a standard step is the usual spread of scores between
-people. Nothing in this module tells a person how well they think, learn or remember. Upbringing, schooling,
+average, with a higher or lower result among the participants of a large study. **Every effect here is
+small.** Where a study gives its unit, the effect is a few hundredths of a standard step per copy, where a standard
+step is the usual spread of scores between people. The memory study behind five spots near the APOE gene does not
+say what one unit of its score means, so those rows give the direction only. Nothing in this module tells a person how well they think, learn or remember. Upbringing, schooling,
 health, sleep and practice shape all three far more than any spot listed here.
 
 This is a new version of the module once published as "Cognitive & Intelligence". It was rewritten from the papers
@@ -49,6 +50,9 @@ exact measure: it never means that no DNA spots were found.
 | Memory: a single spot studied on its own | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
 
 ## What changed in 3.0.0
+
+- Five memory results near the APOE gene give the direction only, because their study does not say what one unit
+  of its memory score means.
 
 - The module was rewritten from its source papers and renamed for what it measures.
 - Seven single-gene rows were dropped, each with its reason in the row: their papers measured something else, a

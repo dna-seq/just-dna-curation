@@ -4,8 +4,8 @@ module:
   title: Thinking, memory and schooling
   description: Spots in the DNA tied to scores on tests of thinking and reasoning, to remembering
     events, and to how long people stayed in education, each read from a large published study of
-    that measure. Every effect is tiny, a few hundredths of a standard step per copy, and none of them
-    tells a person how well they think. A research preview.
+    that measure. Every effect is small, and none of them tells a person how well they think.
+    A research preview.
   report_title: Your genes and thinking, memory and schooling (a research preview)
   icon: brain
   color: '#a333c8'
