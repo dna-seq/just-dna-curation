@@ -526,3 +526,33 @@ evidence's.
 
 The bar is just-dna-lite's to build; the two numbers, the kind and the status are ours to supply, for every
 module rather than the five that have the file.
+
+## D41 — A share of what is inherited is a third kind of heritability figure, not a common-variants one (2026-12-24)
+
+D40 settled that a heritability bar names which kind of study its figure came from. Writing the figures out for
+that bar showed that one of them could not say what it was. `vocab.yaml` admitted three words for `kind` — `twin`,
+`family`, `snp` — and `heritability.csv` wrote two: everything inherited, and the share of the differences between
+people that common variants explain.
+
+**The row that did not fit.** `bones_joints_pain` carries Dupuytren's disease at 0.67 under `common_variants`,
+while the note beside it says "common variants account for 67 % of everything inherited". Those are different
+quantities with different denominators, and the paper's figure for the one the column claims is up to 38.1 %. A
+bar drawn from `kind`, `low` and `high` would have printed the larger number against the wrong denominator —
+wrong by about twice — and the only thing saying otherwise was prose that no chart reads. The curator caught it
+while shortening the cells for the bar, as the third of three warnings.
+
+**So `kind` gains a fourth value**, `of_heritable` in the vocabulary and `share_of_heritable` in the exported
+table: the share of what is inherited that common variants explain, whose denominator is the twin figure rather
+than the population. The checker still refuses any word outside the list, and `tests/test_heritability_kind.py`
+holds both halves — the new kind accepted and written, an invented one refused. Swept across the five modules
+that carry the file: this was the only such row, so the exposure is in the twelve files being written now rather
+than behind us.
+
+**The alternative rejected:** leave the row as `common_variants` and let the note carry the correction, as it has
+until now. That was survivable while the figures were read by people in a README and is not survivable the moment
+a bar reads the columns — which is exactly the shape of fault the export's own comment warned about, in a case it
+did not anticipate.
+
+**The general rule it earns:** where our data has no value for what a source actually measured, the figure does
+not go into the nearest value with a sentence explaining it away. Either the vocabulary gains the value, or the
+figure is not written.

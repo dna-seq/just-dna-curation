@@ -506,9 +506,11 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   `category`, `kind`, `low`, `high`, `status`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
   section as the report names it, from each group's `category` in `vocab.yaml`; a module whose groups carry no
   category reports one section and the entry's own trait stands in its place. `groups` and `pmid` are lists
-  separated by `|`. `kind` is `twin_or_family`, everything inherited, or `common_variants`, the share these spots
-  explain: the two measure different things, and a chart that puts them on one axis says something neither
-  estimate says. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
+  separated by `|`. `kind` is `twin_or_family`, everything inherited, `common_variants`, the share of the
+  differences between people these spots explain, or `share_of_heritable`, the share of what is inherited that
+  they explain, whose denominator is the twin figure rather than the population: the three measure different
+  things, and a chart that puts them on one axis says something none of the estimates says. In `vocab.yaml` the
+  three are written `twin` or `family`, `snp`, and `of_heritable`. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
   **equal where the vocabulary states a point**: a single figure is a point, never an interval with invented ends.
   `status` is `found`, or which absence it is where no figure exists: `not_yet_found` (nobody has published one),
   `not_applicable` (the section reads one person's pair of gene versions, where how much a trait varies across a

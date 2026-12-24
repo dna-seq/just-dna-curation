@@ -218,7 +218,7 @@ class Vocab:
     seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
     study_ancestry: list[tuple[str, str, list[str]]] = field(default_factory=list)  # (pmid, population, codes)
-    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | snp), value, cites, groups[, note]}
+    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | family | snp | of_heritable), value, cites, groups[, note]}
     heritability_unknown: dict[str, str] = field(default_factory=dict)  # group -> why its heritability is not known
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
     phenotypes: dict[str, str] = field(default_factory=dict)  # a diplotype row's phenotype -> its `says` line
@@ -303,7 +303,9 @@ PRIORITIES = ("high", "medium", "low")
 # a guideline's strength for a pair in a context; none: the source declined to advise, a finding of its own, exported
 # as just-dna-format's no_recommendation
 RECOMMENDATION_STRENGTHS = ("strong", "moderate", "optional", "none")
-HERITABILITY_KINDS = ("twin", "family", "snp")  # twin or family studies: all genetic variation; snp: what common variants explain
+HERITABILITY_KINDS = ("twin", "family", "snp", "of_heritable")  # twin or family studies: all genetic variation;
+# snp: the share of the differences between people that common variants explain; of_heritable: the share of what is
+# inherited that common variants explain, whose denominator is the twin figure rather than the population (D41)
 TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives", "statistical_test")  # the seed's prose columns a text fix may touch (statistical_test: studies.csv)  # the published seeds' values of variants.csv's priority
 
 

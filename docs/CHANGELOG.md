@@ -1,5 +1,13 @@
 ## 2026-12-24
 
+- **`heritability.csv` gains a third kind, `share_of_heritable` (D41).** Writing the figures out for the bar Anton
+  asked for showed one that could not say what it was: Dupuytren's disease is stored as `common_variants` at 0.67
+  while its note says the 67 % is of everything inherited, and the paper's figure for the column's own claim is up
+  to 38.1 %. A bar reading the columns would have been wrong by about twice, corrected only by prose. `vocab.yaml`
+  now takes `of_heritable`, the export writes `share_of_heritable`, an unknown kind is still refused, and
+  `tests/test_heritability_kind.py` holds both. The sweep found no other such row in the five modules that have
+  the file.
+
 - **bones_joints_pain 0.1.0 is in production**, `just-dna-seq/bones_joints_pain`, digest `sha256:27a774816b61`, producer
   just-dna-enricher 0.13.0, on Anton's go ("I think it is fine"). Cleared by the model-reviewer on the 0.12 build and by the
   module seat's substitute reviewer on the 0.13 render. Its heritability cells are long sentences where the report now

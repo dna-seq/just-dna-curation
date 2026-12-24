@@ -57,9 +57,13 @@ QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "fil
 # export ran without $CURATION_CACHE: unknown), quote_absent (the study cites no quote).
 HERITABILITY = "heritability.csv"
 HERITABILITY_COLUMNS = ("category", "kind", "low", "high", "status", "groups", "pmid", "note")
-# kind: twin_or_family (everything inherited) or common_variants (the share these spots explain); the two measure
-# different things and a chart that puts them on one axis says something neither estimate says.
-HERITABILITY_KIND = {"twin": "twin_or_family", "family": "twin_or_family", "snp": "common_variants"}
+# kind: twin_or_family (everything inherited), common_variants (the share of the differences between people these
+# spots explain), or share_of_heritable (the share of what is inherited that they explain, a different denominator).
+# The three measure different things and a chart that puts them on one axis says something none of the estimates
+# says; share_of_heritable exists because a figure of that third shape was written as common_variants for want of a
+# value, and only its prose note said otherwise (D41).
+HERITABILITY_KIND = {"twin": "twin_or_family", "family": "twin_or_family", "snp": "common_variants",
+                     "of_heritable": "share_of_heritable"}
 HERITABILITY_SEP = "|"  # a list cell: the groups a line covers, the pmids that state it
 # the two absences the README wording rule already separates, as a status a report can branch on
 NOT_FOUND_STATUS, NOT_APPLICABLE_STATUS = "not_yet_found", "not_applicable"
