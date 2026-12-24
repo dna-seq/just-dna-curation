@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.8
+# Sleep, rhythm and quirks, version 1.0.9
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -21,6 +21,12 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 `Lower odds`, `More napping`), with the endpoint in the category; handedness is split into left-handedness and
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
+
+## What changed in 1.0.9
+
+- **Each section says who did the measuring.** Seven of the eight traits are people describing themselves (how often
+  they nap, which hand they write with), so the section names now say so; only reaction time was a test someone gave.
+- Reaction-time headlines give their size in standard steps rather than an abbreviation. Same variants and tiers as 1.0.8.
 
 ## What changed in 1.0.8
 
