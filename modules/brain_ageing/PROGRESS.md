@@ -16,16 +16,17 @@ The curator's order of work for this module, and why that order.
 
 ## Done
 
-- **The dementia section's tier 1 variants are written, 88 rows.** Every index variant the European Alzheimer and
+- **The dementia section's tier 1 variants are written, 90 rows.** Every index variant the European Alzheimer and
   Dementia Biobank's 2026 meta-analysis files as tier 1 now has a row, in descending order of how much it moves the
-  odds, except three that are held back on purpose.
+  odds, except APOE.
 
   **APOE's rs429358 is the largest of them and stays out**: reading the type needs two spots rather than one, a
   single-spot row would have to hedge both ways, and `antonkulaga/apoe_epsilon` reads it properly in production.
 
-  **Two are insertions rather than letters**, rs35228710 beside UBFD1 and rs5827412 beside LRRC25. A row whose
-  second version is several letters long needs its own reading, because the headline, the genotype spelling and the
-  allele check all assume single letters.
+  **Two are written and are not letter swaps**, rs35228710 beside UBFD1 and rs5827412 beside LRRC25. At each, some
+  people's DNA is missing a stretch of letters, two at the first and nine at the second, and the study measured that
+  shortened version. Their headlines count shortened copies rather than letters, because "2 C" would tell a reader
+  nothing when C is the name of a gap.
 
   **Two spots cannot be matched for a person carrying the same letter twice**, rs5011439 beside TMEM106B and
   rs13346658 beside LILRB1. Both read the same on either strand and neither letter is rare, so a file saying two
