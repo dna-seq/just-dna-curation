@@ -1,5 +1,13 @@
 ## 2026-12-24
 
+- **A non-human module is not enriched until it can state its species** (`docs/NON_HUMAN_MODULES.md`). Measured on
+  0.14's merged branch: with the species stated, the enricher declines Ensembl, ClinVar, gnomAD, dbSNP, PGS
+  Catalog, CIViC, PubMind, the GRCh38 reference and IPD-IMGT/HLA. The refusal depends entirely on that line, which
+  our pinned library forbids — so today's toolchain cannot tell a dog module from a human one, and a dog position
+  would be answered by a human variant at the same coordinates. The module seat was told not to enrich
+  `dog_traits` before the pins move. The same run prints `fully_resolved: True` over `rows: 0`, which is honest
+  beside its refusal and a trap for anything reading the flag alone.
+
 - skin_looks 0.4.6 rebuilt on the polygon (digest 4e3c40cea965), on the curator's 4e466c94: the hair colour unit no longer reads as a two-copy figure, which held the 1e086ad review. Never in production, so the version stays 0.4.6.
 - **The species work is on `0.14` itself now, and our dog module compiles to the same digest on it** (RM48). The
   branch carried the human contigs alone when we measured it at about 18:00 UTC; it was merged at 18:12. The

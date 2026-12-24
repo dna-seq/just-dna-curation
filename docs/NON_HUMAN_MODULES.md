@@ -101,6 +101,18 @@ Measured against the commands as they stand:
   and never the thing the evidence is attached to. Moving a row onto a newer build would turn a transcription we
   checked into one we did not, and would do it silently.
 
+- **The enrichment step refuses human sources for a module that states its species, and that refusal is woven
+  from the species line.** Measured 2026-12-24 on 0.14's merged branch, with `species: 9615` in the spec:
+  "Resolver declined human links. enrich cannot use Ensembl, ClinVar, gnomAD, dbSNP, PGS Catalog, CIViC, PubMind,
+  GRCh38 reference sequence and IPD-IMGT/HLA for stated species 9615." Every one of those describes people, and
+  before this a dog position would have been looked up in them as a person's, answering with a human identifier
+  or a human disease label on a dog row. **So a non-human module is not enriched until it can state its species**:
+  on the pinned library the key is refused, the enricher cannot know, and the protection is absent exactly when
+  the module looks ready. Nothing is lost by waiting, since those sources hold nothing about a dog.
+- **Read what a refusal prints, not the flag beside it.** The same run reports `fully_resolved: True` with
+  `rows: 0` and `sources: []`. True in its context and a trap out of it: anything downstream reading the flag
+  alone calls an empty answer a success.
+
 ## What the format still has to gain, in our terms
 
 1. **A module must be able to say which species it is for**, or a dog module cannot be kept off a human genome and
