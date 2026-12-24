@@ -508,7 +508,14 @@ machine and this project that reading the code does not reveal.
   would give unpublished numbers from the model we were told not to reproduce. **Before chasing a published model's
   coefficients, read the tool's own licence and disclaimer first**: a day of fetching went to three papers when two
   sentences on the authors' download page held the answer. Filed for Anton as desk
-  https://github.com/longevity-genie/desk/issues/243.
+  https://github.com/longevity-genie/desk/issues/243. **Half of the tool's side of this landed 2026-12-24**
+  (RM40): `curate fetch` says what Europe PMC holds by way of supplementary files, `--supplement` brings a held
+  archive, and a run that stops at the abstract prints the article's DOI and names the browser step as what comes
+  next. What is still true is the part that cost the day: Europe PMC serves supplements only for what it calls
+  open access, so for a paywalled paper the publisher's own page is the route, and that page is reached with the
+  browser rung rather than a GET — one such page is a 2.7 kB JavaScript shell that also declares a
+  text-and-data-mining reservation, so a named file a curator is going after is fetched, and a publisher's pages
+  are never walked in bulk.
 - Anton, 2026-12-24: "I think so far I want to make a default Anton+Livia+o-family cohort on module releases instead
   of individial anton and livia reports" (D37). A module version on the polygon is run as one cohort report over
   Anton, Livia and the O family, which replaces the two single-genome reports; that report is reviewed, attached in
