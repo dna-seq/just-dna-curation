@@ -242,6 +242,14 @@ here.
 cannot be checked says unknown rather than passing.
 
 ## RM39 — Check a shipped module against what people say about themselves
+**Anton, 2026-12-24, raising its priority and its bar:** "I think the validatio code must be in one of our repo and
+must be more or less production quality (just have a folder path configurable) so we can rely on it and will make
+our reviwers happy. At least we can validate some modules where we have phenotypes". So it is a subcommand of
+`curate` rather than a script — `curate check phenotypes MODULE`, the dump read from a folder an environment
+variable names, as `$CURATION_CACHE` and `$CURATION_ASSEMBLIES` already are, with no volunteer data in the
+repository. **It reports three numbers, not one:** agreement, disagreement, and the people it could not call at
+all, because a check that silently drops everyone it cannot genotype reports a flattering figure on the
+remainder.
 **State:** unattended
 **Owner:** lead
 
