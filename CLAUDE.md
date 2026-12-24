@@ -141,7 +141,12 @@ verdicts only.
   build is a silent mislabel, not an error**: the first dog module was scaffolded before this option existed and
   said `GRCh38` while every row of it was a dog's. Where the installed just-dna-format names a set of assemblies,
   a build it does not name is refused; where it names none, the build is written as given and is unknown here
-  rather than decided here.
+  rather than decided here. **The species follows the build, where the library states both.** Where the installed
+  just-dna-format gives that assembly's taxon and its spec declares a `species` field, a non-human build writes
+  `species: <taxon>` too; the binomial is not written, because the library states a taxon and no name. Where
+  either is missing, nothing is written, and the asking is not optional: the spec forbids a key it does not
+  declare, so on the pinned 0.13.x a `species:` line refuses the whole spec and takes every check and export of
+  that module with it (measured 2026-12-24).
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's

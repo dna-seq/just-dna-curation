@@ -73,3 +73,49 @@ def test_where_the_library_names_no_assembly_the_build_is_unknown_rather_than_re
     monkeypatch.setattr(cli, "known_assemblies", lambda: None)
     target = new_module_folder(tmp_path, "dog_test", "Dog test", "", "CanFam3.1")
     assert yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())["genome_build"] == "CanFam3.1"
+
+
+# the species a non-human module states (RM48): the library states the taxon, the spec declares the field,
+# and on the pinned 0.13.x the key is forbidden outright rather than ignored
+
+def _scaffold(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, taxon: int | None, takes: bool,
+              build: str = "CanFam3.1") -> dict:
+    import just_dna_curation.cli as cli
+    monkeypatch.setattr(cli, "assembly_taxon", lambda _build: taxon)
+    monkeypatch.setattr(cli, "spec_takes_species", lambda: takes)
+    target = new_module_folder(tmp_path, "dog_test", "Dog test", "", build)
+    return yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())
+
+
+def test_a_non_human_module_states_the_taxon_the_library_gives(tmp_path: Path,
+                                                               monkeypatch: pytest.MonkeyPatch) -> None:
+    spec = _scaffold(tmp_path, monkeypatch, taxon=9615, takes=True)
+    assert spec["species"] == 9615
+    assert spec["genome_build"] == "CanFam3.1"
+    assert "species_name" not in spec  # the library states a taxon and no binomial; one invented here is ours
+
+
+def test_a_human_module_states_no_species(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    spec = _scaffold(tmp_path, monkeypatch, taxon=9606, takes=True, build="GRCh38")
+    assert "species" not in spec
+
+
+def test_the_species_is_withheld_where_the_spec_forbids_the_key(tmp_path: Path,
+                                                                monkeypatch: pytest.MonkeyPatch) -> None:
+    # the pinned 0.13.x: ModuleSpecConfig forbids extras, so a species line refuses the whole spec
+    spec = _scaffold(tmp_path, monkeypatch, taxon=9615, takes=False)
+    assert "species" not in spec
+
+
+def test_no_species_where_the_library_states_no_taxon(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    spec = _scaffold(tmp_path, monkeypatch, taxon=None, takes=True)
+    assert "species" not in spec
+
+
+def test_the_pinned_library_decides_this_rather_than_the_test(tmp_path: Path) -> None:
+    # no monkeypatching: whatever is installed, a scaffolded spec validates against it
+    import just_dna_curation.cli as cli
+    from just_dna_format.spec import ModuleSpecConfig
+    build = "CanFam3.1" if (cli.known_assemblies() or set()) >= {"CanFam3.1"} else "GRCh38"
+    target = new_module_folder(tmp_path, "dog_test", "Dog test", "One line", build)
+    ModuleSpecConfig(**yaml.safe_load((target / "spec" / "module_spec.yaml").read_text()))

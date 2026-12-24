@@ -1,5 +1,13 @@
 ## 2026-12-24
 
+- **`curate new-module` states the species as well as the build, where the library states both** (RM48). A
+  non-human build writes `species: <taxon>` into the spec, read from the assembly table rather than inferred from
+  the build's name; the binomial is not written, because the library gives a taxon and no name, and one invented
+  here would be ours wearing the format's authority. Both conditions are asked rather than assumed: the module
+  spec forbids a key it does not declare, so on the pinned 0.13.x the line does not sit harmlessly, it refuses the
+  whole spec. Five tests, each checked by breaking the code it guards; measured on both toolchains, where the
+  same command writes no species at the pin and `species: 9615` on the preview lane.
+
 - **A dog module compiles: the whole producer side was run on 0.14's species lane, not read** (RM48). Anton:
   "For 0.14 there must be at least preview branch". There is one, and the species work is not on it — the `0.14`
   branch still holds the human contigs alone, while the species field and the wider contig table sit on

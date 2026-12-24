@@ -84,6 +84,9 @@ def _write_templates(target: Path, title: str) -> None:
     (target / "PROGRESS.md").write_text(PROGRESS_TEMPLATE.format(title=title))
 
 
+HUMAN_TAXON = 9606
+
+
 def known_assemblies() -> frozenset[str] | None:
     """The assemblies the installed just-dna-format names, or None where it names none (it holds the human
     contigs alone, and then which build a spec may carry is unknown here rather than decided here)."""
@@ -92,12 +95,37 @@ def known_assemblies() -> frozenset[str] | None:
     return frozenset(table) if table else None
 
 
+def assembly_taxon(build: str) -> int | None:
+    """The NCBI taxon the installed just-dna-format gives that assembly, or None where it gives none (an
+    older library that names no assemblies, or a build it does not know). Unknown, never a guess: the taxon
+    is the library's to state, and nothing here infers one from an assembly's name."""
+    from just_dna_format import spelling
+    table = getattr(spelling, "ASSEMBLIES", None)
+    entry = table.get(build) if table else None
+    return getattr(entry, "taxon", None)
+
+
+def spec_takes_species() -> bool:
+    """Whether the installed just-dna-format's module spec declares a `species` field (0.14's RM652).
+
+    It is asked rather than assumed because the spec forbids a key it does not declare: on the pinned 0.13.x
+    a `species:` line is not ignored, it refuses the whole spec, and every check and export of that module
+    then fails (measured 2026-12-24)."""
+    from just_dna_format.spec import ModuleSpecConfig
+    return "species" in ModuleSpecConfig.model_fields
+
+
 def new_module_folder(root: Path, name: str, title: str, description: str, build: str = "GRCh38") -> Path:
     """Create modules/<name>/ with an empty spec, templates and rows/.
 
     `build` is written into the spec as it is given. A module of another species carries its own assembly
     (`CanFam3.1`, `Felis_catus_9.0`), and the default is human only because most modules here are: a dog module
     scaffolded before this parameter existed said `GRCh38` while every row of it was a dog's (RM48).
+
+    Where the library states that assembly's taxon and its spec declares the field, the taxon is written as
+    `species` too, so a non-human module says which species it is rather than leaving a reader to infer it from
+    the build. `species_name`, the binomial, is not written: the library states a taxon and no name, and a name
+    invented here would be ours wearing the format's authority.
     """
     known = known_assemblies()
     if known is not None and build not in known:
@@ -111,6 +139,9 @@ def new_module_folder(root: Path, name: str, title: str, description: str, build
         "module": {"name": name, "title": title, "report_title": title, "description": description, "version": "0.1.0"},
         "genome_build": build,
     }
+    taxon = assembly_taxon(build)
+    if taxon is not None and taxon != HUMAN_TAXON and spec_takes_species():
+        spec["species"] = taxon
     (spec_dir / "module_spec.yaml").write_text(yaml.safe_dump(spec, sort_keys=False))
     _write_templates(target, title)
     from just_dna_curation.seed import empty_seed
