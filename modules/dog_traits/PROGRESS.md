@@ -39,3 +39,15 @@ The curator's order of work for this module, and why that order.
   **Two defaults in this module were human and are not any more:** the build it was scaffolded with, and the
   significance bars. A third, the European-ancestry check answering "unknown" for a dog, is the lead's to fix
   upstream.
+
+- **Test genomes, and how to read them without downloading them (scout, 2026-12-24).**
+  - **Dogs, CanFam3.1:** the public variant file of 219 dogs is EVA project PRJEB24066, analysis ERZ483497. It is
+    53 GB with a tabix index. Its carriers at our sites: one copy at SLC2A9 in a Black Russian Terrier, a Weimaraner
+    and a Chinese indigenous dog. None carries two copies, none carries ABCB1, none carries the PDE6B changes.
+  - **Readers:** `tbi_range.py` reads chosen positions from that file by HTTP byte range, because a tabix seek
+    fails through the cluster proxy. `bai_range.py` does the same for an indexed BAM, such as the Collie CL013
+    (ERR2759436, no copies at ABCB1 or SLC2A9). Both scripts are in the scout's tools folder, outside the clone.
+  - **Dogs that should test positive exist only as raw reads:** Dalmatians SRR5161902 and SRR7120157, and Collies
+    SRR5190659 to SRR5190663.
+  - **Cats, F.catus_Fca126_mat1.0 (the build D44 picks):** one VCF per Russian Blue cat in ENA project PRJEB87525,
+    analysis ERZ25073591.
