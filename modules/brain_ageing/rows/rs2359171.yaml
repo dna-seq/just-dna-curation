@@ -1,0 +1,96 @@
+rsid: rs2359171
+gene: ZFHX3
+group: stroke_cardioembolic_lead
+trait: cardioembolic_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q104): the table prints A as the effect allele against T, frequency 0.1944, odds ratio 1.17 with an
+  interval of 1.13-1.21, probability 7.52e-18, in 12601 events out of 699746. The measured outcome is a stroke
+  caused by a clot that travelled to the brain from the heart. Tier A: Supplementary Table 14 gives this place a
+  confidence of high (pmid-36180795#q105), which means it was seen again in the separate set of 89,084 people the
+  authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene: ZFHX3, the
+  nearest label the paper gives, never a claim about cause. Supplementary Table 4A prints the identifier as
+  rs235917, which names a spot on chromosome 1 and not the one the table describes; Supplementary Table 14 names the
+  same position, 16:73053022, with the same allele pair and the same gene, as rs2359171, and that is the identifier
+  this row carries.
+tier:
+  value: A
+  cites:
+  - pmid-36180795#q105
+  - pmid-36180795#q104
+effect:
+  effect_allele: A
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 1.13-1.21
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q104
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Heart-clot stroke: 2 A (1.17× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene ZFHX3, you carry two copies of A. The study measured a stroke caused by a
+    clot that travelled to the brain from the heart. It compared 12601 events against the rest of 699746 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A
+    went with 1.17 times the odds, about 17.0% higher odds per copy. A is carried on about 19.4% of chromosomes in
+    the study. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Heart-clot stroke: 1 A (1.17× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene ZFHX3, you carry one copy of A and one of T. The study measured a stroke
+    caused by a clot that travelled to the brain from the heart. It compared 12601 events against the rest of 699746
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of A went with 1.17 times the odds, about 17.0% higher odds per copy. A is carried on about 19.4% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Heart-clot stroke: no copies of A'
+  conclusion: >-
+    At this spot, in or beside the gene ZFHX3, you carry two copies of T and none of the A version this study
+    measured. The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared
+    12601 events against the rest of 699746 people, in people of European, East Asian, African American, South Asian
+    and Hispanic ancestry together. Each copy of A went with 1.17 times the odds, about 17.0% higher odds per copy.
+    A is carried on about 19.4% of chromosomes in the study, and you carry none of it. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q104
+  role: anchor
+  trait: cardioembolic_stroke
+  population: >-
+    12601 people who had a stroke caused by a clot that travelled to the brain from the heart, against the rest of
+    699746, in people of European, East Asian, African American, South Asian and Hispanic ancestry together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '7.52e-18'
+  p_value_num: 7.52e-18
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.17
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 1.13-1.21
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

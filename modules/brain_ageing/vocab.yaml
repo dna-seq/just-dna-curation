@@ -16,6 +16,11 @@ traits:
   # stroke is obsolete and points here (checked 2026-12-24).
   any_stroke: MONDO_0005098
   ischaemic_stroke: MONDO_1060198
+  # The three kinds of clot-caused stroke the paper reports apart, by where the clot came from. Each term was
+  # checked as current on 2026-12-24; the older EFO term for large artery stroke is obsolete and points here.
+  large_artery_stroke: MONDO_0005490
+  cardioembolic_stroke: EFO_1001976
+  small_vessel_stroke: EFO_1001504
 
 tiers:
   - name: A
@@ -53,6 +58,24 @@ groups:
     source: >-
       the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
       the leads of its main analysis, with the confidence class Supplementary Table 14 gives each of them
+  stroke_large_artery_lead:
+    method: gwas-lead
+    category: "Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head"
+    source: >-
+      the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
+      the leads measured on large artery stroke alone
+  stroke_cardioembolic_lead:
+    method: gwas-lead
+    category: "Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw"
+    source: >-
+      the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
+      the leads measured on cardioembolic stroke alone
+  stroke_small_vessel_lead:
+    method: gwas-lead
+    category: "Stroke in one of the brain's smallest vessels, which leaves a small deep scar"
+    source: >-
+      the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
+      the leads measured on small vessel stroke alone
   # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
   # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
   # the strongest common inherited factor known for dementia, and where it is read, so that a section without it
@@ -66,7 +89,8 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [dementia_lead, stroke_lead]
+    groups: [dementia_lead, stroke_lead, stroke_large_artery_lead, stroke_cardioembolic_lead,
+             stroke_small_vessel_lead]
 
 significance:
   significant: 5.0e-8
@@ -89,5 +113,14 @@ heritability_unknown:
     these spots together move the odds a little and that one spot outside this section, APOE, moves them a great
     deal more
   stroke_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
+  stroke_large_artery_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
+  stroke_cardioembolic_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
+  stroke_small_vessel_lead: >-
     Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
     a study this module does not cite would be a number nobody here has checked

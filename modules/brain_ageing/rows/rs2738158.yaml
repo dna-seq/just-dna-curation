@@ -1,0 +1,93 @@
+rsid: rs2738158
+gene: DEFB1
+group: stroke_cardioembolic_lead
+trait: cardioembolic_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q124): the table prints G as the effect allele against A, frequency 0.20999999999999996, odds ratio
+  1.14 with an interval of 1.09-1.19, probability 6.616e-09, in 11979 events out of 687587. The measured outcome is
+  a stroke caused by a clot that travelled to the brain from the heart. Tier C: Supplementary Table 14 gives this
+  place a confidence of low (pmid-36180795#q125), which means it did not repeat; the row is kept out of the report
+  rather than shown as a finding. The paper marks the locus as new. No weight. Gene: DEFB1, the nearest label the
+  paper gives, never a claim about cause.
+tier:
+  value: C
+  cites:
+  - pmid-36180795#q125
+  - pmid-36180795#q124
+effect:
+  effect_allele: G
+  effect_size: 1.14
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of G, with a 95 per cent confidence interval of 1.09-1.19
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q124
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Heart-clot stroke: 2 G (1.14× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene DEFB1, you carry two copies of G. The study measured a stroke caused by a
+    clot that travelled to the brain from the heart. It compared 11979 events against the rest of 687587 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of G
+    went with 1.14 times the odds, about 14.0% higher odds per copy. G is carried on about 21.0% of chromosomes in
+    the study. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Heart-clot stroke: 1 G (1.14× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene DEFB1, you carry one copy of G and one of A. The study measured a stroke
+    caused by a clot that travelled to the brain from the heart. It compared 11979 events against the rest of 687587
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of G went with 1.14 times the odds, about 14.0% higher odds per copy. G is carried on about 21.0% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Heart-clot stroke: no copies of G'
+  conclusion: >-
+    At this spot, in or beside the gene DEFB1, you carry two copies of A and none of the G version this study
+    measured. The study measured a stroke caused by a clot that travelled to the brain from the heart. It compared
+    11979 events against the rest of 687587 people, in people of European, East Asian, African American, South Asian
+    and Hispanic ancestry together. Each copy of G went with 1.14 times the odds, about 14.0% higher odds per copy.
+    G is carried on about 21.0% of chromosomes in the study, and you carry none of it. This is an average difference
+    between large groups and does not say whether you will have a stroke. The things that matter most are blood
+    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
+    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
+    ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q124
+  role: anchor
+  trait: cardioembolic_stroke
+  population: >-
+    11979 people who had a stroke caused by a clot that travelled to the brain from the heart, against the rest of
+    687587, in people of European, East Asian, African American, South Asian and Hispanic ancestry together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '6.616e-09'
+  p_value_num: 6.616e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.14
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of G, 95 per cent confidence interval 1.09-1.19
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

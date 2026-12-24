@@ -1,0 +1,94 @@
+rsid: rs9515201
+gene: COL4A2
+group: stroke_small_vessel_lead
+trait: small_vessel_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q114): the table prints A as the effect allele against C, frequency 0.25, odds ratio 1.11 with an
+  interval of 1.07-1.15, probability 2.119e-08, in 12248 events out of 632950. The measured outcome is a stroke in
+  one of the brain's smallest vessels, which leaves a small deep scar. Tier A: Supplementary Table 14 gives this
+  place a confidence of high (pmid-36180795#q115), which means it was seen again in the separate set of 89,084
+  people the authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene:
+  COL4A2, the nearest label the paper gives, never a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-36180795#q115
+  - pmid-36180795#q114
+effect:
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 1.07-1.15
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q114
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Small-vessel stroke: 2 A (1.11× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene COL4A2, you carry two copies of A. The study measured a stroke in one of the
+    brain's smallest vessels, which leaves a small deep scar. It compared 12248 events against the rest of 632950
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of A went with 1.11 times the odds, about 11.0% higher odds per copy. A is carried on about 25.0% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Small-vessel stroke: 1 A (1.11× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene COL4A2, you carry one copy of A and one of C. The study measured a stroke in
+    one of the brain's smallest vessels, which leaves a small deep scar. It compared 12248 events against the rest
+    of 632950 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of A went with 1.11 times the odds, about 11.0% higher odds per copy. A is carried on about
+    25.0% of chromosomes in the study. This is an average difference between large groups and does not say whether
+    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Small-vessel stroke: no copies of A'
+  conclusion: >-
+    At this spot, in or beside the gene COL4A2, you carry two copies of C and none of the A version this study
+    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar. It
+    compared 12248 events against the rest of 632950 people, in people of European, East Asian, African American,
+    South Asian and Hispanic ancestry together. Each copy of A went with 1.11 times the odds, about 11.0% higher
+    odds per copy. A is carried on about 25.0% of chromosomes in the study, and you carry none of it. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q114
+  role: anchor
+  trait: small_vessel_stroke
+  population: >-
+    12248 people who had a stroke in one of the brain's smallest vessels, which leaves a small deep scar, against
+    the rest of 632950, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '2.119e-08'
+  p_value_num: 2.119e-08
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 1.07-1.15
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

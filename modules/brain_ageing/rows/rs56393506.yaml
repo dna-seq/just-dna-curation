@@ -1,0 +1,93 @@
+rsid: rs56393506
+gene: LPA
+group: stroke_large_artery_lead
+trait: large_artery_stroke
+verdict: added
+verdict_reason: >-
+  A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
+  (pmid-36180795#q106): the table prints T as the effect allele against C, frequency 0.1562, odds ratio 1.16 with an
+  interval of 1.10-1.22, probability 2.078e-08, in 8352 events out of 572427. The measured outcome is a stroke
+  caused by a clot on a furred-up large artery feeding the brain. Tier A: Supplementary Table 14 gives this place a
+  confidence of high (pmid-36180795#q107), which means it was seen again in the separate set of 89,084 people the
+  authors gathered, in the same direction. The paper marks the locus as new. No weight. Gene: LPA, the nearest label
+  the paper gives, never a claim about cause.
+tier:
+  value: A
+  cites:
+  - pmid-36180795#q107
+  - pmid-36180795#q106
+effect:
+  effect_allele: T
+  effect_size: 1.16
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of T, with a 95 per cent confidence interval of 1.10-1.22
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-36180795#q106
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Large-artery stroke: 2 T (1.16× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene LPA, you carry two copies of T. The study measured a stroke caused by a clot
+    on a furred-up large artery feeding the brain. It compared 8352 events against the rest of 572427 people, in
+    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of T
+    went with 1.16 times the odds, about 16.0% higher odds per copy. T is carried on about 15.6% of chromosomes in
+    the study. This is an average difference between large groups and does not say whether you will have a stroke.
+    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Large-artery stroke: 1 T (1.16× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene LPA, you carry one copy of T and one of C. The study measured a stroke
+    caused by a clot on a furred-up large artery feeding the brain. It compared 8352 events against the rest of
+    572427 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together.
+    Each copy of T went with 1.16 times the odds, about 16.0% higher odds per copy. T is carried on about 15.6% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
+    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
+    speech that will not come is an emergency: call an ambulance at once.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Large-artery stroke: no copies of T'
+  conclusion: >-
+    At this spot, in or beside the gene LPA, you carry two copies of C and none of the T version this study
+    measured. The study measured a stroke caused by a clot on a furred-up large artery feeding the brain. It
+    compared 8352 events against the rest of 572427 people, in people of European, East Asian, African American,
+    South Asian and Hispanic ancestry together. Each copy of T went with 1.16 times the odds, about 16.0% higher
+    odds per copy. T is carried on about 15.6% of chromosomes in the study, and you carry none of it. This is an
+    average difference between large groups and does not say whether you will have a stroke. The things that matter
+    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
+    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
+    emergency: call an ambulance at once.
+studies:
+- note: pmid-36180795
+  quote: q106
+  role: anchor
+  trait: large_artery_stroke
+  population: >-
+    8352 people who had a stroke caused by a clot on a furred-up large artery feeding the brain, against the rest of
+    572427, in people of European, East Asian, African American, South Asian and Hispanic ancestry together
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas
+  p_value: '2.078e-08'
+  p_value_num: 2.078e-08
+  stat_significance: significant
+  effect_allele: T
+  effect_size: 1.16
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of T, 95 per cent confidence interval 1.10-1.22
+  statistical_test: >-
+    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+  curator: claude-opus-5

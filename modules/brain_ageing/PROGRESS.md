@@ -4,14 +4,22 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **The rest of the stroke section**: the fifteen leads of the three ischaemic subtypes and the one found in
-  incident ischaemic stroke alone, which need their own trait terms rather than the two this section now carries.
 - **Epilepsy next**, the 2023 consortium paper, already cached (654488468), then a brain-structure paper.
 - **Parkinson's has no cached text yet** for either of the two queued papers.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
 
 ## Done
+
+- **The three kinds of clot-caused stroke have sections of their own, 16 rows.** The paper scanned stroke by where
+  the clot came from, and those leads are now written: six in the brain's smallest vessels, six from a clot that
+  travelled from the heart, three from a furred-up large artery, and one more in the main stroke section, found in
+  people followed from the start rather than asked afterwards. Eleven are tier A, two tier B and three tier C.
+  `check rows`, `check alleles` and `check quotes` all pass on 150 rows, with 224 quotes located.
+
+  **One identifier in the paper is wrong and the row says so.** Supplementary Table 4A prints the ZFHX3 lead as
+  rs235917, which is a spot on chromosome 1 rather than the place the table describes. Supplementary Table 14
+  names the same position with the same two letters as rs2359171, in that gene, and that is what the row carries.
 
 - **The stroke section's general leads are written, 44 rows** from GIGASTROKE 2022 (pmid-36180795): every lead of
   its main analysis whose outcome was any stroke or ischaemic stroke of any kind. Twenty-six are tier A, thirteen

@@ -85,9 +85,24 @@ judgement the authors' rather than ours.
 | intermediate | B | the repeat held in one of the two follow-ups, not both |
 | low confidence | C | it did not repeat; kept out of the report rather than shown as a finding |
 
-Two further rules for that section. **The outcome is named in every row**: any stroke and ischaemic stroke were
-scanned apart, and a figure measured on one is never printed under the other. **A place found in one ancestry
-alone says which**, and carries `single_study`, because the other rows rest on a figure measured across all five ancestries together.
+Two further rules for that section. **The outcome is named in every row**: the paper scanned stroke as a whole,
+ischaemic stroke, and the three kinds of clot-caused stroke apart, and a figure measured on one is never printed
+under another. **A place found in one ancestry alone says which**, and carries `single_study`, because the other
+rows rest on a figure measured across all five ancestries together.
+
+### A kind of stroke the paper scanned apart gets a section of its own (curator, 2026-12-24)
+
+The paper reports fifteen leads measured on one kind of clot-caused stroke rather than on stroke as a whole, and
+the three kinds differ in where the clot came from: a furred-up large artery, the heart, or one of the brain's
+smallest vessels. Each is a section, because a reader whose result sits under a heart clot is told something
+different from a reader whose result sits under a small deep stroke, and because the three have different causes
+to act on. The one lead measured on a first stroke among people followed from the start stays in the main stroke
+section; its rows say that the count was taken forwards in time rather than afterwards.
+
+**An identifier a table prints is checked against the place the table describes.** Supplementary Table 4A prints
+the ZFHX3 lead as rs235917, which is a spot on chromosome 1; Supplementary Table 14 names the same position with
+the same allele pair as rs2359171, in that gene, and the current assembly puts rs2359171 there. The row carries
+rs2359171 and says why in its verdict.
 
 ## What each row carries (for the row format)
 
