@@ -1,5 +1,18 @@
 ## 2026-12-24
 
+- **`curate check alleles` gives a non-human row its identity, and the dog row's is `rs1152388406`** (RM48). For a
+  module on another species' build it lifts the site to the assembly that species' records are keyed on, checks
+  the base at the destination, and asks that species' Ensembl for a record carrying the row's pair. On
+  `dog_traits`: `rs1152388406 in EVA carries the same pair, missense_variant`. Twenty-one tests, three deliberate
+  breaks each caught: the lift's base guard removed, allele matching made order-blind, a species we hold no
+  database for asked anyway. Which species a build belongs to is our own small table, stated as ours, used only to
+  decide which database to ask and never to write a spec's species line — the answer it leads to is checked by the
+  base and by the record's alleles, so a wrong entry yields no record rather than a confident one.
+- **The guard caught the first version of that code.** The real run answered unknown, saying the base at the
+  lifted site was unreadable: the chain names its target by accession (`NC_051807.1`) and the code was asking the
+  assembly report to place it as a chromosome. Without the base check it would have looked up a position it could
+  not verify and printed an identifier with nothing behind it. Fixed to accept either naming.
+
 - **A dog variant has an identity after all, and the first row's is `rs1152388406`** (RM48). Ensembl's dog
   variation database is fed by EVA, the dbSNP archive, DGVa and OMIA; EVA holds what dbSNP dropped when it became
   human-only. The SLC2A9 row's site, lifted to the current build, returns that record with the same alleles and a

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import gzip
 import textwrap
+from typing import Callable
 from pathlib import Path
 
 import pytest
@@ -44,44 +45,44 @@ def _write_build(folder: Path, assembly_name: str, contigs: dict[str, tuple[str,
 def assemblies(tmp_path: Path) -> Path:
     root = tmp_path / "assemblies"
     # the folder is named nothing like the assembly, so a build matched by folder name would fail here
-    _write_build(root / "some_folder", "CanFam3.1", {"3": ("NC_006585.3", SEQ3), "1": ("NC_006583.3", SEQ1)})
+    _write_build(root / "some_folder", "FixtureAsm1.0", {"3": ("NC_006585.3", SEQ3), "1": ("NC_006583.3", SEQ1)})
     return root
 
 
 def test_a_build_is_known_by_the_name_its_report_states_not_its_folder(assemblies: Path) -> None:
     found = builds(assemblies)
-    assert set(found) == {"CanFam3.1"}
-    assert found["CanFam3.1"].sequence.name.endswith("_genomic.fna.gz")
+    assert set(found) == {"FixtureAsm1.0"}
+    assert found["FixtureAsm1.0"].sequence.name.endswith("_genomic.fna.gz")
 
 
 def test_a_folder_missing_either_file_is_left_out_rather_than_guessed(assemblies: Path, tmp_path: Path) -> None:
     (assemblies / "half").mkdir()
     (assemblies / "half" / "GCF_1_x_assembly_report.txt").write_text("# Assembly name:  Felis_catus_9.0\n")
-    assert set(builds(assemblies)) == {"CanFam3.1"}
+    assert set(builds(assemblies)) == {"FixtureAsm1.0"}
 
 
 def test_a_chromosome_is_mapped_to_the_name_the_sequence_goes_by(assemblies: Path) -> None:
-    report = builds(assemblies)["CanFam3.1"].report
+    report = builds(assemblies)["FixtureAsm1.0"].report
     assert contig_accession(report, "3") == "NC_006585.3"
     assert contig_accession(report, "chr3") == "NC_006585.3"
     assert contig_accession(report, "31") is None  # a chromosome this build does not place
 
 
 def test_every_asked_base_comes_back_and_matches_the_fixture(assemblies: Path) -> None:
-    sequence = builds(assemblies)["CanFam3.1"].sequence
+    sequence = builds(assemblies)["FixtureAsm1.0"].sequence
     asked = {1, 59, 60, 61, 120, 137, len(SEQ3)}  # the ends of lines, where an off-by-one would show
     got = bases_at(sequence, "NC_006585.3", asked)
     assert got == {p: SEQ3[p - 1] for p in asked}
 
 
 def test_a_position_past_the_end_is_absent_rather_than_guessed(assemblies: Path) -> None:
-    sequence = builds(assemblies)["CanFam3.1"].sequence
+    sequence = builds(assemblies)["FixtureAsm1.0"].sequence
     got = bases_at(sequence, "NC_006585.3", {10, len(SEQ3) + 1})
     assert got == {10: SEQ3[9]}
 
 
 def test_the_contigs_do_not_bleed_into_one_another(assemblies: Path) -> None:
-    sequence = builds(assemblies)["CanFam3.1"].sequence
+    sequence = builds(assemblies)["FixtureAsm1.0"].sequence
     assert bases_at(sequence, "NC_006583.3", {5}) == {5: SEQ1[4]}
     assert bases_at(sequence, "NC_000000.1", {5}) == {}  # a contig the file does not hold
 
@@ -89,11 +90,12 @@ def test_the_contigs_do_not_bleed_into_one_another(assemblies: Path) -> None:
 # ---------------------------------------------------------------------------------------------------------------
 # the route through check alleles
 
-def _module(root: Path, name: str, build: str, stems: list[str]) -> Path:
+def _module(root: Path, name: str, build: str, stems: list[str], species: int | None = None) -> Path:
     d = root / "modules" / name
     (d / "rows").mkdir(parents=True)
     (d / "spec").mkdir()
-    (d / "spec" / "module_spec.yaml").write_text(yaml.safe_dump({"genome_build": build}))
+    spec = {"genome_build": build} | ({"species": species} if species else {})
+    (d / "spec" / "module_spec.yaml").write_text(yaml.safe_dump(spec))
     (d / "vocab.yaml").write_text("{}\n")
     for stem in stems:
         (d / "rows" / f"{stem}.yaml").write_text(yaml.safe_dump({"rsid": stem}))
@@ -110,7 +112,7 @@ def test_a_row_whose_reference_base_is_the_assemblys_passes(tmp_path: Path, asse
                                                             monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
     pos = 137
-    _module(tmp_path, "dog", "CanFam3.1", [f"3-{pos}-{SEQ3[pos - 1]}-T"])
+    _module(tmp_path, "dog", "FixtureAsm1.0", [f"3-{pos}-{SEQ3[pos - 1]}-T"])
     found = _check(tmp_path, "dog")
     assert [f.kind for f in found] == [Kind.ROW]
 
@@ -120,7 +122,7 @@ def test_a_row_whose_reference_base_is_not_the_assemblys_is_a_failure_naming_bot
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
     pos = 137
     wrong = "A" if SEQ3[pos - 1] != "A" else "C"
-    _module(tmp_path, "dog", "CanFam3.1", [f"3-{pos}-{wrong}-T"])
+    _module(tmp_path, "dog", "FixtureAsm1.0", [f"3-{pos}-{wrong}-T"])
     rules = [f for f in _check(tmp_path, "dog") if f.kind is Kind.RULE]
     assert len(rules) == 1
     assert wrong in rules[0].detail and SEQ3[pos - 1] in rules[0].detail
@@ -129,7 +131,7 @@ def test_a_row_whose_reference_base_is_not_the_assemblys_is_a_failure_naming_bot
 def test_with_no_assemblies_configured_the_answer_is_unknown_once(tmp_path: Path,
                                                                   monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("CURATION_ASSEMBLIES", raising=False)
-    _module(tmp_path, "dog", "CanFam3.1", ["3-137-A-T", "3-50-C-G"])
+    _module(tmp_path, "dog", "FixtureAsm1.0", ["3-137-A-T", "3-50-C-G"])
     found = _check(tmp_path, "dog")
     unknown = [f for f in found if f.kind is Kind.NO_REFERENCE]
     assert len(unknown) == 1 and "2 row(s)" in unknown[0].detail
@@ -142,13 +144,13 @@ def test_a_build_nobody_holds_is_unknown_and_says_what_is_held(tmp_path: Path, a
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
     _module(tmp_path, "cat", "Felis_catus_9.0", ["A1-10-A-T"])
     unknown = [f for f in _check(tmp_path, "cat") if f.kind is Kind.NO_REFERENCE]
-    assert len(unknown) == 1 and "CanFam3.1" in unknown[0].detail
+    assert len(unknown) == 1 and "FixtureAsm1.0" in unknown[0].detail
 
 
 def test_a_chromosome_the_build_does_not_place_is_unknown_rather_than_a_failure(
         tmp_path: Path, assemblies: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
-    _module(tmp_path, "dog", "CanFam3.1", ["31-10-A-T"])
+    _module(tmp_path, "dog", "FixtureAsm1.0", ["31-10-A-T"])
     found = _check(tmp_path, "dog")
     assert [f.kind for f in found if f.kind is not Kind.ROW] == [Kind.NO_REFERENCE]
     assert "31" in [f for f in found if f.kind is Kind.NO_REFERENCE][0].detail
@@ -170,8 +172,8 @@ def test_a_human_module_still_takes_the_human_route(tmp_path: Path, assemblies: 
 
 
 def test_the_build_is_read_from_the_spec(tmp_path: Path) -> None:
-    d = _module(tmp_path, "dog", "CanFam3.1", [])
-    assert module_build(d) == "CanFam3.1"
+    d = _module(tmp_path, "dog", "FixtureAsm1.0", [])
+    assert module_build(d) == "FixtureAsm1.0"
     assert module_build(tmp_path / "modules" / "nothing") is None
 
 
@@ -190,7 +192,118 @@ def test_rows_are_checked_in_one_pass_over_the_sequence(assemblies: Path, tmp_pa
     opened: list[str] = []
     real = mod.bases_at
     monkeypatch.setattr(mod, "bases_at", lambda seq, acc, pos: (opened.append(acc), real(seq, acc, pos))[1])
-    d = _module(tmp_path, "dog", "CanFam3.1", [f"3-{p}-{SEQ3[p - 1]}-T" for p in (10, 137, 200)])
-    found = non_human_findings(d, "dog", "CanFam3.1", assemblies)
+    d = _module(tmp_path, "dog", "FixtureAsm1.0", [f"3-{p}-{SEQ3[p - 1]}-T" for p in (10, 137, 200)])
+    found = non_human_findings(d, "dog", "FixtureAsm1.0", assemblies)
     assert opened == ["NC_006585.3"]
     assert not [f for f in found if f.kind is not Kind.ROW]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# the species' own record for a row's site (RM48): no network in any of these; `get` is given by the test
+
+def _cat_build(assemblies: Path) -> None:
+    """A second build on disk, named as the one Ensembl keys its cat records on, so no lift is needed."""
+    _write_build(assemblies / "cat_folder", "Felis_catus_9.0", {"A1": ("NC_058368.1", SEQ3)})
+
+
+def _answer(records: list[dict]) -> Callable[[str], bytes]:
+    import json
+    def get(_url: str) -> bytes:
+        return json.dumps(records).encode()
+    return get
+
+
+def test_a_record_with_the_rows_pair_is_reported_with_its_name(tmp_path: Path, assemblies: Path,
+                                                               monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    _cat_build(assemblies)
+    pos, ref = 137, SEQ3[136]
+    alt = "T" if ref != "T" else "A"
+    d = _module(tmp_path, "cat", "Felis_catus_9.0", [f"A1-{pos}-{ref}-{alt}"], species=9685)
+    get = _answer([{"id": "rs999", "alleles": [ref, alt], "consequence_type": "missense_variant",
+                    "source": "EVA", "start": pos}])
+    found = check_alleles(tmp_path, ["cat"], tmp_path / "cache", get)
+    computed = [f for f in found if f.kind is Kind.COMPUTED]
+    assert len(computed) == 1
+    assert "rs999" in computed[0].detail and "EVA" in computed[0].detail and "missense" in computed[0].detail
+
+
+def test_records_at_the_site_that_do_not_carry_the_pair_are_said_so_rather_than_claimed(
+        tmp_path: Path, assemblies: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    _cat_build(assemblies)
+    pos, ref = 137, SEQ3[136]
+    alt = "T" if ref != "T" else "A"
+    other = "C" if ref != "C" and alt != "C" else "G"
+    d = _module(tmp_path, "cat", "Felis_catus_9.0", [f"A1-{pos}-{ref}-{alt}"], species=9685)
+    get = _answer([{"id": "rs111", "alleles": [ref, other], "consequence_type": "intron_variant",
+                    "source": "EVA", "start": pos}])
+    computed = [f for f in check_alleles(tmp_path, ["cat"], tmp_path / "cache", get) if f.kind is Kind.COMPUTED]
+    assert len(computed) == 1 and "rs111" not in computed[0].detail
+    assert "none carrying" in computed[0].detail
+
+
+def test_a_lookup_that_could_not_be_made_is_unknown_once(tmp_path: Path, assemblies: Path,
+                                                         monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    _cat_build(assemblies)
+    stems = [f"A1-{p}-{SEQ3[p - 1]}-T" for p in (10, 137)]
+    _module(tmp_path, "cat", "Felis_catus_9.0", stems, species=9685)
+
+    def get(_url: str) -> bytes:
+        raise OSError("no network in a test")
+
+    found = check_alleles(tmp_path, ["cat"], tmp_path / "cache", get)
+    unknown = [f for f in found if f.kind is Kind.NO_REFERENCE]
+    assert len(unknown) == 1 and "2 row(s)" in unknown[0].detail
+    assert not [f for f in found if f.kind is Kind.COMPUTED]
+
+
+def test_a_species_with_no_such_database_is_not_a_finding(tmp_path: Path, assemblies: Path,
+                                                          monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    pos = 137
+    _module(tmp_path, "bird", "FixtureAsm1.0", [f"3-{pos}-{SEQ3[pos - 1]}-T"], species=9031)
+
+    def get(_url: str) -> bytes:
+        raise AssertionError("a species Ensembl is not asked about must not be asked about")
+
+    assert [f.kind for f in check_alleles(tmp_path, ["bird"], tmp_path / "cache", get)] == [Kind.ROW]
+
+
+def test_a_lift_landing_on_another_base_is_refused_rather_than_used(tmp_path: Path, assemblies: Path,
+                                                                    monkeypatch: pytest.MonkeyPatch) -> None:
+    # the lesson of 2026-12-24: a lift returns a clean single mapping into the wrong assembly without complaining,
+    # so the base at the destination is the guard, and a mismatch stops the lookup
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    _cat_build(assemblies)
+    import just_dna_curation.species as sp
+    monkeypatch.setattr(sp, "chain_for", lambda root, build, target: assemblies / "pretend.chain.gz")
+    monkeypatch.setattr(sp, "lift", lambda chain, chrom, pos: ("A1", 11))   # 11 holds a different base than 10
+    pos = 10
+    assert SEQ3[10] != SEQ3[9], "the fixture must differ at those two places for this test to mean anything"
+    _module(tmp_path, "cat", "FixtureAsm1.0", [f"3-{pos}-{SEQ3[pos - 1]}-T"], species=9685)
+
+    def get(_url: str) -> bytes:
+        raise AssertionError("a lift that failed its base check must not be followed by a lookup")
+
+    found = check_alleles(tmp_path, ["cat"], tmp_path / "cache", get)
+    refused = [f for f in found if f.kind is Kind.NO_REFERENCE]
+    assert len(refused) == 1 and "the lift is not used" in refused[0].detail
+
+
+def test_the_species_is_known_from_the_build_where_nothing_else_states_it(tmp_path: Path, assemblies: Path,
+                                                                         monkeypatch: pytest.MonkeyPatch) -> None:
+    # the pinned library names no assemblies and the spec cannot carry a species, so a dog module would otherwise
+    # have no database to ask; our own table decides which one, and the answer is still checked by base and alleles
+    monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
+    _write_build(assemblies / "cat2", "Felis_catus_9.0", {"A1": ("NC_058368.1", SEQ3)})
+    import just_dna_curation.cli as cli
+    monkeypatch.setattr(cli, "assembly_taxon", lambda _build: None)
+    pos, ref = 137, SEQ3[136]
+    alt = "T" if ref != "T" else "A"
+    _module(tmp_path, "cat", "Felis_catus_9.0", [f"A1-{pos}-{ref}-{alt}"])   # no species in the spec
+    get = _answer([{"id": "rs777", "alleles": [ref, alt], "consequence_type": "missense_variant",
+                    "source": "EVA", "start": pos}])
+    computed = [f for f in check_alleles(tmp_path, ["cat"], tmp_path / "cache", get) if f.kind is Kind.COMPUTED]
+    assert len(computed) == 1 and "rs777" in computed[0].detail

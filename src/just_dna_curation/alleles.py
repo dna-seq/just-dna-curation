@@ -326,7 +326,7 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
         build = module_build(d)
         if build is not None and build not in HUMAN_BUILDS:
             # a human record says nothing about a dog's position, so the question is asked of the assembly instead
-            findings += non_human_findings(d, name, build, root_assemblies)
+            findings += non_human_findings(d, name, build, root_assemblies, cache, get)
             continue
         wanted: set[tuple[str, str]] = set()  # (gene, haplotype) a diplotype row of this module names
         for path in sorted((d / "rows").glob("*.yaml")):
@@ -385,7 +385,9 @@ def reference_findings(ref: str, found: str | None, where: str, module: str, pat
     return []
 
 
-def non_human_findings(module_dir: Path, module: str, build: str, root: Path | None) -> list[Finding]:
+def non_human_findings(module_dir: Path, module: str, build: str, root: Path | None,
+                       cache: Path | None = None,
+                       get: Callable[[str], bytes] | None = None) -> list[Finding]:
     """Every position-keyed row of a module on another species' assembly, checked against that assembly's sequence.
 
     Each row is counted as read, as the human route counts one, so a dog module does not report "nothing checked".
@@ -429,5 +431,94 @@ def non_human_findings(module_dir: Path, module: str, build: str, root: Path | N
     for path, chrom, pos, ref in sites:
         if chrom in unplaced:
             continue
-        out += reference_findings(ref, bases.get((chrom, pos)), f"{build} {chrom}:{pos}", module, path)
-    return out
+        found = bases.get((chrom, pos))
+        out += reference_findings(ref, found, f"{build} {chrom}:{pos}", module, path)
+        if found == ref.upper():  # only a row whose base is the assembly's is worth an identity
+            out += identity_findings(module_dir, module, path, build, chrom, pos, ref, known, root,
+                                     cache, get)
+    return _folded(out, module, module_dir)
+
+
+def _folded(findings: list[Finding], module: str, module_dir: Path) -> list[Finding]:
+    """One line per reason for the unknowns that are the module's setup rather than one row's: a reader told the
+    same thing once per row stops reading it."""
+    kept = [f for f in findings if not (f.kind is Kind.NO_REFERENCE and f.where == "identity")]
+    reasons: dict[str, int] = {}
+    for f in findings:
+        if f.kind is Kind.NO_REFERENCE and f.where == "identity":
+            reasons[f.detail] = reasons.get(f.detail, 0) + 1
+    for reason, count in sorted(reasons.items()):
+        kept.append(Finding(Kind.NO_REFERENCE, module, module_dir, "identity",
+                            f"{reason} ({count} row(s) got no record)"))
+    return kept
+
+
+def identity_findings(module_dir: Path, module: str, path: Path, build: str, chrom: str, pos: int, ref: str,
+                      known: dict, root: Path, cache: Path | None,
+                      get: Callable[[str], bytes] | None) -> list[Finding]:
+    """The species' own record for one row's site, where the species has one and the site can be reached on the
+    assembly its records are keyed on (RM48; Anton, 2026-12-24: a dog is searched in dog databases).
+
+    Every step that cannot be taken is said as unknown and none is guessed past: a species Ensembl is not asked
+    about, no chain to its assembly, a lift that does not map or maps twice, a destination whose base is not the
+    row's, a lookup that could not be made."""
+    from .species import chain_for, ensembl_of, lift, matching, records_at
+    alt = str(path.stem).rsplit("-", 1)[-1]
+    taxon = module_taxon(module_dir, build)
+    named = ensembl_of(taxon)
+    if named is None or get is None or cache is None:
+        return []  # a species with no such database is not a finding; it is the ordinary case
+    species, target = named
+    where = f"{species} {build} {chrom}:{pos}"
+    if build == target:
+        site: tuple[str, int] | None = (chrom, pos)
+    else:
+        chain = chain_for(root, build, target)
+        if chain is None:
+            return [Finding(Kind.NO_REFERENCE, module, path, "identity",
+                            f"{species} keeps its records on {target}, and no chain to it is on this machine: "
+                            f"unknown")]
+        site = lift(chain, chrom, pos)
+        if site is None:
+            return [Finding(Kind.NO_REFERENCE, module, path, "rsid",
+                            f"{where}: the site does not map to {target} once and only once, so no record was "
+                            f"looked for: unknown")]  # row-specific: this site, not the module's setup
+        held = known.get(target)
+        # a chain names its target either as a chromosome (`chr3`) or as the accession itself (`NC_051807.1`);
+        # the report places the first, and the second is already what the sequence calls it
+        moved = bases_at(held.sequence, contig_accession(held.report, site[0]) or site[0], {site[1]}) if held else {}
+        if moved.get(site[1]) != ref.upper():
+            # a lift returns a clean mapping into the wrong assembly without complaining; the base is the guard
+            return [Finding(Kind.NO_REFERENCE, module, path, "rsid",
+                            f"{where}: lifted to {target} {site[0]}:{site[1]} the base is "
+                            f"{moved.get(site[1]) or 'unreadable'} where the row reads {ref.upper()}, so the lift "
+                            f"is not used and no record was looked for: unknown")]
+    records = records_at(species, site[0], site[1], cache, get)
+    if records is None:
+        return [Finding(Kind.NO_REFERENCE, module, path, "identity",
+                        f"{species} records could not be read: unknown")]
+    hit = matching(records, ref, alt)
+    if hit is not None:
+        return [Finding(Kind.COMPUTED, module, path, "rsid",
+                        f"{where}: {hit['id']} in {hit.get('source') or 'Ensembl'} carries the same pair"
+                        + (f", {hit['consequence']}" if hit.get("consequence") else ""))]
+    return [Finding(Kind.COMPUTED, module, path, "rsid",
+                    f"{where}: {len(records)} record(s) at that site, none carrying {ref.upper()}/{alt.upper()}")]
+
+
+def module_taxon(module_dir: Path, build: str) -> int | None:
+    """Which species a module is for: the taxon its spec states, else the one the installed library gives that
+    assembly. None is unknown, and nothing infers a species from a module's name or its build's spelling."""
+    spec = module_dir / "spec" / "module_spec.yaml"
+    if spec.is_file():
+        try:
+            stated = (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("species")
+        except yaml.YAMLError:
+            stated = None
+        if isinstance(stated, int):
+            return stated
+    from .cli import assembly_taxon
+    from .species import BUILD_TAXON
+    # the library first, since it is the one that will also write the spec's species line; our own table only
+    # decides which database to ask, and that answer is checked by the base and by the record's alleles
+    return assembly_taxon(build) or BUILD_TAXON.get(build)

@@ -143,6 +143,22 @@ printed it two renders ago, so the rule follows the template rather than a memor
 carry neither the words "two copies" nor a first comma, because the template parses the unit on both — which is
 what held skin 0.4.6 tonight.
 
+**The template's own answer, from just-dna-lite's report-ui-builder (654777503), at template `bdc8d81`**
+(`longevity_report.html.j2`, macros `variant_rows`, `compare_rows`, `studies_table`; single and cohort pages
+share it). This replaces the floor above as the list the rule is written against.
+
+| Where a reader is | What they are shown |
+|---|---|
+| The row closed | `phenotype` whole; `category`; the effect bar built from `effect_size`, `effect_measure`, `effect_allele`, `effect_unit`; `tier`; the Evidence cell from the studies' `ancestry`, else a shortened `population` |
+| Each table's head | `effect_unit` twice — short form up to its first comma or semicolon in the key, whole without its dose clause under *How it was measured*; the README's section intro; the heritability label, figure, `short` and `note` |
+| The row opened | `conclusion_lay`, else `conclusion`; then per study the PMID, `population`, `study_design`, `statistical_test` (headed *Analysis*), `confidence` with its unit, the study's `conclusion` |
+| Folded under *Technical details* | ref and alt, effect size, measure and unit, `stat_significance`, `p_value`, the row's `population`, `method`, `priority`, `phenotype_category`, `trait_efo_id`, `flags` |
+| Gene-pair and model modules | the pair row's `conclusion_lay`, `conclusion`, `conclusion_concise`, `notes`, and the README's *How this works* and *How accurate is it* |
+
+Two things that settle arguments rather than open them. **A p-value still prints, inside the closed fold**, so it
+is a reader's field with a weaker rule rather than none — which is a better answer than either guess. And
+**`provenance_quote` is printed nowhere**, so it is a curator's field and may keep a curator's words.
+
 **Done when** a run of `curate check rows` names, for a module built today, the faults that the last two reviews
 found by eye, with no finding in a field no reader meets; and when what it does not cover is written in its own
 output, since a check that implies more than it reads is the fault it is meant to prevent.
