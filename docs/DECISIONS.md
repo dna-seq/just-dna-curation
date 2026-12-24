@@ -474,3 +474,30 @@ keeps one home, which the joint index already expects.
 
 **The alternative rejected:** move the three variants into the new module. That would take a published row out of
 two modules, each of which has its own readers and its own review.
+
+## D39 — A polygenic score that ranks people against each other is not shipped, and a child is never ranked at all (2026-12-24)
+
+The first cohort report of `cognitive_intelligence` 3.0.0 gave each of seven people — four of them children — a
+percentile on "Intelligence quotient" and "Fluid intelligence score", from three polygenic scores the pulled 2.0.4
+carried in `spec/pgs.csv` and the export passed straight through. The module seat held the report and removed the
+file. That call is confirmed and generalised here, because the next pulled module will carry the same thing.
+
+**The evidence that settles it is in the output.** The two fluid-intelligence scores disagreed with each other by
+about 95 against 36 for the same person. A measure that contradicts itself on one genome is not measuring that
+person; and their own papers put the share of differences explained at a few percent, so the percentile's
+precision is an artefact of ranking, not of knowledge. Printing "you are at the 95th percentile" from it tells a
+reader something we do not know.
+
+**Two rules, and the second has no exception.** A polygenic score whose output is a rank against other people is
+not shipped in a report unless its own source states the variance it explains and the report prints that beside
+the rank. And **a report never ranks a child on a cognitive trait**, whatever the score's quality: the reader of
+that line is a parent, the number cannot be acted on, and it cannot be unseen. Where a cohort includes children,
+the trait is reported for adults or not at all.
+
+**The alternative rejected:** keep the scores behind a disclosure, as a "research preview". It fails on the same
+ground as D9's tiers — a number a reader can open is a number a reader will read, and the frame does not travel
+with the screenshot they send to somebody else.
+
+**What this does not touch:** the per-variant rows. Those carry their own effect sizes and are curated; the fault
+was in a table of ranks that no curator here wrote. `pgs.csv` stays out of the spec until a module needs one and
+can meet the first rule.
