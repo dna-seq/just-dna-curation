@@ -40,61 +40,59 @@ genotypes:
   state: neutral
   phenotype: 'Tans worse: 2 A, 1.69× odds/copy'
   conclusion: >-
-    At this spot near the RALY gene you carry two copies of the A version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
-    prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link, though which way each of them pointed is in a table not read here. The less common version at this
-    spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
-    does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
-    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The
-    same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
-    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
-    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
-    of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot is also linked to red
-    hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the
-    A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most red hair comes
-    from the MC1R gene, not from here.
+    At this spot near the RALY gene you carry two copies of the A version. In a study of 121,296 people of European
+    ancestry in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never
+    tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above
+    1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though
+    which way each of them pointed is in a table not read here. The less common version at this spot is on about 10
+    % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun
+    protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
+    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy
+    on a 0 to 1 scale), and the same people were rated lighter on a three-step skin darkness scale. The same spot is
+    also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with
+    a score -0.182 standard deviations compared with the G version; a plus means darker hair, a minus lighter. The
+    same spot is also linked to red hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with
+    black or brown hair, each copy of the A version went with 1.879 times the odds of red hair compared with the G
+    version. Most red hair comes from the MC1R gene, not from here.
 - genotype: A/G
   state: neutral
   phenotype: 'Tans worse: 1 A, 1.69× odds/copy'
   conclusion: >-
-    At this spot near the RALY gene you carry one copy of the A version and one of the G version. In a study of 121,296 people
-    of European ancestry in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never
-    tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below
-    1e-300; the paper prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of
-    55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The less
-    common version at this spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you
-    more than this spot does; sun protection matters whatever your result. The same spot is also linked to skin colour in
-    Europeans. In a Dutch study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013
-    per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
-    UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it
-    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot
-    is also linked to red hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair,
-    each copy of the A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most
-    red hair comes from the MC1R gene, not from here.
+    At this spot near the RALY gene you carry one copy of the A version and one of the G version. In a study of
+    121,296 people of European ancestry in the UK Biobank, each copy of the A version went with 1.69 times the odds
+    of tanning poorly (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning
+    moderately or well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people
+    confirmed the link, though which way each of them pointed is in a table not read here. The less common version
+    at this spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more
+    than this spot does; sun protection matters whatever your result. The same spot is also linked to skin colour in
+    Europeans. In a Dutch study of 5,857 adults, each copy of the A version went with lower photo saturation of the
+    skin (-0.013 per copy on a 0 to 1 scale), and the same people were rated lighter on a three-step skin darkness
+    scale. The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe
+    and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
+    A version went with a score -0.182 standard deviations compared with the G version; a plus means darker hair, a
+    minus lighter. The same spot is also linked to red hair. In UK Biobank, comparing 15,731 people with red hair
+    against 283,920 with black or brown hair, each copy of the A version went with 1.879 times the odds of red hair
+    compared with the G version. Most red hair comes from the MC1R gene, not from here.
 - genotype: G/G
   state: neutral
   phenotype: 'Tanning response: 0 A copies'
   conclusion: >-
-    At this spot near the RALY gene you carry two copies of the G version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
-    prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link, though which way each of them pointed is in a table not read here. The less common version at this
-    spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
-    does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
-    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The
-    same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
-    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
-    -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
-    of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot is also linked to red
-    hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the
-    A version went with 1.879 times the odds of red hair compared with the G version (P below 1e-300). Most red hair comes
-    from the MC1R gene, not from here.
+    At this spot near the RALY gene you carry two copies of the G version. In a study of 121,296 people of European
+    ancestry in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never
+    tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above
+    1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though
+    which way each of them pointed is in a table not read here. The less common version at this spot is on about 10
+    % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun
+    protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
+    study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy
+    on a 0 to 1 scale), and the same people were rated lighter on a three-step skin darkness scale. The same spot is
+    also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with
+    a score -0.182 standard deviations compared with the G version; a plus means darker hair, a minus lighter. The
+    same spot is also linked to red hair. In UK Biobank, comparing 15,731 people with red hair against 283,920 with
+    black or brown hair, each copy of the A version went with 1.879 times the odds of red hair compared with the G
+    version. Most red hair comes from the MC1R gene, not from here.
 studies:
 - note: pmid-29739929
   quote: q24
@@ -112,7 +110,8 @@ studies:
   ci: 1.65 to 1.74
   study_design: gwas
   statistical_test: >-
-    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+    People who tan poorly set against people who tan well, counting each copy of the letter alike and allowing for
+    sex and ancestry
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -130,7 +129,7 @@ studies:
   stat_significance: significant
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
+    Five groups pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -152,7 +151,7 @@ studies:
     Photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2)
+    Univariate additive linear regression, sex, age and, allowing for ancestry ()
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -174,7 +173,7 @@ studies:
     3-level perceived skin darkness per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate, Table S2; a discovery cohort of the same paper
+    Univariate; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -192,10 +191,10 @@ studies:
   effect_size: -0.182
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
+    The studies pooled by how precise each one was, each testing the score against each copy of the letter
   sample_size: 282464
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -216,7 +215,7 @@ studies:
     Odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
-    Logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+    Logistic regression, red against black plus brown hair, 15 principal components and batch
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -239,7 +238,7 @@ studies:
     Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Additive logistic regression per study, random-effects meta-analysis; Table 1
+    Additive logistic regression per study, random-effects meta-analysis
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

@@ -30,41 +30,41 @@ genotypes:
   state: neutral
   phenotype: 'Skin lightness: cannot be matched'
   conclusion: >-
-    Your file reads T twice at this spot, in or beside the gene PISRT1. The two letters here read the same whichever
+    This result reads T twice at this spot, in or beside the gene PISRT1. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 48,433 people of East Asian ancestry living in South Korea, each copy of the T version went
     with a skin lightness score +0.039 standard deviations (a measure of how much lightness varied in the study
-    group) per copy compared with the A version. Lightness was measured from photographs of sun-exposed
-    skin; in the study population a higher score means lighter skin. The T version is on about 41 % of chromosomes
-    in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy, P
-    = 0.13). These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    group) per copy compared with the A version. Lightness was measured from photographs of sun-exposed skin; in the
+    study population a higher score means lighter skin. The T version is on about 41 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: A/T
   state: neutral
-  phenotype: 'Skin lightness: 1 T, more'
+  phenotype: 'Lighter skin: 1 T'
   conclusion: >-
     At this spot near the PISRT1 gene you carry one copy of the T version and one of the A version. In a study of
-    48,433 people of East Asian ancestry living in South Korea, each copy of the T version went with a skin lightness
-    score +0.039 standard deviations (a measure of how much lightness varied in the study group) per copy compared
-    with the A version. Lightness was measured from photographs of sun-exposed skin; in the study
-    population a higher score means lighter skin. The T version is on about 41 % of chromosomes in that study. In the
-    study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy, P = 0.13). Caution: T and
-    A read the same on either DNA strand, so your file may name these two versions the other way round from the study,
+    48,433 people of East Asian ancestry living in South Korea, each copy of the T version went with a skin
+    lightness score +0.039 standard deviations (a measure of how much lightness varied in the study group) per copy
+    compared with the A version. Lightness was measured from photographs of sun-exposed skin; in the study
+    population a higher score means lighter skin. The T version is on about 41 % of chromosomes in that study. In
+    the study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy). Caution: T and A
+    read the same on either DNA strand, so your file may name these two versions the other way round from the study,
     so no direction is given for you. These results come from people of East Asian ancestry and cannot predict your
     own skin tone.
 - genotype: A/A
   state: neutral
   phenotype: 'Skin lightness: cannot be matched'
   conclusion: >-
-    Your file reads A twice at this spot, in or beside the gene PISRT1. The two letters here read the same whichever
+    This result reads A twice at this spot, in or beside the gene PISRT1. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 48,433 people of East Asian ancestry living in South Korea, each copy of the T version went
     with a skin lightness score +0.039 standard deviations (a measure of how much lightness varied in the study
-    group) per copy compared with the A version. Lightness was measured from photographs of sun-exposed
-    skin; in the study population a higher score means lighter skin. The T version is on about 41 % of chromosomes
-    in that study. In the study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy, P
-    = 0.13). These results come from people of East Asian ancestry and cannot predict your own skin tone.
+    group) per copy compared with the A version. Lightness was measured from photographs of sun-exposed skin; in the
+    study population a higher score means lighter skin. The T version is on about 41 % of chromosomes in that study.
+    In the study's replication group (4,992 people) the result was inconclusive (+0.0312 per copy). These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -84,7 +84,7 @@ studies:
   effect_measure: beta
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Linear regression, meta-analysis of two camera groups, Table 1
+    Two groups of photographs measured the same way and pooled
   sample_size: 48433
   sample_unit: individuals
   curator: claude-opus-5-5

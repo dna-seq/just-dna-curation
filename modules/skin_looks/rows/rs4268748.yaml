@@ -31,40 +31,40 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Lower photo saturation: 2 C (−0.0086/copy)'
+  phenotype: 'Lighter skin: 2 C'
   conclusion: >-
-    At this spot near the MC1R gene you carry two copies of the C version. In a Dutch study of 5,857 adults, each copy of
-    the C version went with lower photo saturation of the skin (-0.0086 per copy on a 0 to 1 scale, P = 3.3e-15), and the
-    same people were rated lighter on a three-step skin darkness scale. The study group's saturation averaged
-    0.52, with a standard deviation of 0.063. In an Australian cohort the same version went with skin rated lighter
-    and in a British twin cohort with more sun-sensitive skin; both were part of the same discovery. The paper
-    reports replication in a British cohort (NCDS) but does not give the direction there. The C version is on about 28 % of
-    chromosomes in that study. The nearby MC1R spot reported for tanning is a separate variant. Your own skin tells you more
-    about your colour than this spot does.
+    At this spot near the MC1R gene you carry two copies of the C version. In a Dutch study of 5,857 adults, each
+    copy of the C version went with lower photo saturation of the skin (-0.0086 per copy on a 0 to 1 scale), and the
+    same people were rated lighter on a three-step skin darkness scale. The study group's saturation averaged 0.52,
+    with a standard deviation of 0.063. In an Australian cohort the same version went with skin rated lighter and in
+    a British twin cohort with more sun-sensitive skin; both were part of the same discovery. The paper reports
+    replication in a British cohort (NCDS) but does not give the direction there. The C version is on about 28 % of
+    chromosomes in that study. The nearby MC1R spot reported for tanning is a separate variant. Your own skin tells
+    you more about your colour than this spot does.
 - genotype: C/T
   state: neutral
-  phenotype: 'Lower photo saturation: 1 C (−0.0086/copy)'
+  phenotype: 'Lighter skin: 1 C'
   conclusion: >-
-    At this spot near the MC1R gene you carry one copy of the C version and one of the T version. In a Dutch study of 5,857
-    adults, each copy of the C version went with lower photo saturation of the skin (-0.0086 per copy on a 0 to 1 scale, P
-    = 3.3e-15), and the same people were rated lighter on a three-step skin darkness scale. The study group's
-    saturation averaged 0.52, with a standard deviation of 0.063. In an Australian cohort the same version went with skin
-    rated lighter and in a British twin cohort with more sun-sensitive skin; both were part of
-    the same discovery. The paper reports replication in a British cohort (NCDS) but does not give the direction there. The
-    C version is on about 28 % of chromosomes in that study. The nearby MC1R spot reported for tanning is a separate variant.
-    Your own skin tells you more about your colour than this spot does.
+    At this spot near the MC1R gene you carry one copy of the C version and one of the T version. In a Dutch study
+    of 5,857 adults, each copy of the C version went with lower photo saturation of the skin (-0.0086 per copy on a
+    0 to 1 scale), and the same people were rated lighter on a three-step skin darkness scale. The study group's
+    saturation averaged 0.52, with a standard deviation of 0.063. In an Australian cohort the same version went with
+    skin rated lighter and in a British twin cohort with more sun-sensitive skin; both were part of the same
+    discovery. The paper reports replication in a British cohort (NCDS) but does not give the direction there. The C
+    version is on about 28 % of chromosomes in that study. The nearby MC1R spot reported for tanning is a separate
+    variant. Your own skin tells you more about your colour than this spot does.
 - genotype: T/T
   state: neutral
   phenotype: 'Skin colour: 0 C copies'
   conclusion: >-
-    At this spot near the MC1R gene you carry two copies of the T version. In a Dutch study of 5,857 adults, each copy of
-    the C version went with lower photo saturation of the skin (-0.0086 per copy on a 0 to 1 scale, P = 3.3e-15), and the
-    same people were rated lighter on a three-step skin darkness scale. The study group's saturation averaged
-    0.52, with a standard deviation of 0.063. In an Australian cohort the same version went with skin rated lighter
-    and in a British twin cohort with more sun-sensitive skin; both were part of the same discovery. The paper
-    reports replication in a British cohort (NCDS) but does not give the direction there. The C version is on about 28 % of
-    chromosomes in that study. The nearby MC1R spot reported for tanning is a separate variant. Your own skin tells you more
-    about your colour than this spot does.
+    At this spot near the MC1R gene you carry two copies of the T version. In a Dutch study of 5,857 adults, each
+    copy of the C version went with lower photo saturation of the skin (-0.0086 per copy on a 0 to 1 scale), and the
+    same people were rated lighter on a three-step skin darkness scale. The study group's saturation averaged 0.52,
+    with a standard deviation of 0.063. In an Australian cohort the same version went with skin rated lighter and in
+    a British twin cohort with more sun-sensitive skin; both were part of the same discovery. The paper reports
+    replication in a British cohort (NCDS) but does not give the direction there. The C version is on about 28 % of
+    chromosomes in that study. The nearby MC1R spot reported for tanning is a separate variant. Your own skin tells
+    you more about your colour than this spot does.
 flags:
 - token: locus_overlap:tanning
 studies:
@@ -86,7 +86,7 @@ studies:
     Photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2)
+    Univariate additive linear regression, sex, age and, allowing for ancestry ()
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -108,7 +108,7 @@ studies:
     3-level perceived skin darkness per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate, Table S2; a discovery cohort of the same paper
+    Univariate; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -130,7 +130,7 @@ studies:
     3-level perceived skin darkness per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate, Table S2; a discovery cohort of the same paper
+    Univariate; a discovery cohort of the same paper
   sample_size: 3456
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -152,7 +152,7 @@ studies:
     6-level Fitzpatrick scale per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate, Table S2; a discovery cohort of the same paper
+    Univariate; a discovery cohort of the same paper
   sample_size: 2868
   sample_unit: individuals
   curator: claude-opus-5-5

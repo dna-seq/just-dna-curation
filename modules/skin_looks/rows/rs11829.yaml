@@ -38,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads C twice at this spot, in or beside the gene RP11-3L8.3. The label beside this spot is a
+    This result reads C twice at this spot, in or beside the gene RP11-3L8.3. The label beside this spot is a
     catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding gene
     sits close enough for the paper to name one. The two letters here read the same whichever strand of the DNA was
     read, and both are common, so nobody can tell whether your C is the version the study measured. A person
@@ -50,7 +50,7 @@ genotypes:
     says.
 - genotype: C/G
   state: neutral
-  phenotype: 'More sun patches: 1 C (1.05×)'
+  phenotype: 'More patches: 1 C (1.05× odds)'
   conclusion: >-
     At this spot, in or beside the gene RP11-3L8.3, you carry one copy of C and one of G. The label beside this spot
     is a catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding
@@ -65,7 +65,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads G twice at this spot, in or beside the gene RP11-3L8.3. The label beside this spot is a
+    This result reads G twice at this spot, in or beside the gene RP11-3L8.3. The label beside this spot is a
     catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding gene
     sits close enough for the paper to name one. The two letters here read the same whichever strand of the DNA was
     read, and both are common, so nobody can tell whether your G is the version the study measured. A person

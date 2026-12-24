@@ -31,31 +31,35 @@ genotypes:
   state: neutral
   phenotype: 'Eyes browner: 2 T (+0.048 points/copy)'
   conclusion: >-
-    At this spot near the SEMA3A gene you carry two copies of the T version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    +0.048 points compared with the C version; on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    At this spot near the SEMA3A gene you carry two copies of the T version. In a study of 157,483 people of
+    European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T
+    version went with a score +0.048 points compared with the C version; on that scale a plus means browner eyes and
+    a minus bluer eyes. The T version is on about 51 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near
+    the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour.
 - genotype: C/T
   state: neutral
   phenotype: 'Eyes browner: 1 T (+0.048 points/copy)'
   conclusion: >-
-    At this spot near the SEMA3A gene you carry one copy of the T version and one of the C version. In a study of 157,483
-    people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
-    T version went with a score +0.048 points compared with the C version; on that scale a plus means browner
-    eyes and a minus bluer eyes. The T version is on about 51 % of chromosomes in that study. A replication in 35,501 other
-    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot
-    near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
-    eye colour.
+    At this spot near the SEMA3A gene you carry one copy of the T version and one of the C version. In a study of
+    157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown),
+    each copy of the T version went with a score +0.048 points compared with the C version; on that scale a plus
+    means browner eyes and a minus bluer eyes. The T version is on about 51 % of chromosomes in that study. A
+    replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown
+    eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour
+    itself is the best guide to your eye colour.
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: 0 T copies'
   conclusion: >-
-    At this spot near the SEMA3A gene you carry two copies of the C version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    +0.048 points compared with the C version; on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
+    At this spot near the SEMA3A gene you carry two copies of the C version. In a study of 157,483 people of
+    European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T
+    version went with a score +0.048 points compared with the C version; on that scale a plus means browner eyes and
+    a minus bluer eyes. The T version is on about 51 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near
+    the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour.
 studies:
 - note: pmid-33692100
   quote: q28
@@ -73,7 +77,7 @@ studies:
   effect_measure: beta
   study_design: gwas
   statistical_test: >-
-    Linear regression on the 0-6 eye colour scale, Table 1
+    A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -92,7 +96,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Z-score meta-analysis of nine cohorts, Z 3.93 for the same reference allele; table ST4
+    Z-score meta-analysis of nine cohorts
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'More sun patches: 2 A (1.16×)'
+  phenotype: 'More patches: 2 A (1.16× odds)'
   conclusion: >-
     At this spot, in or beside the gene CPVL, you carry two copies of A. The study measured actinic keratosis, the
     rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
@@ -40,7 +40,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: A/G
   state: neutral
-  phenotype: 'More sun patches: 1 A (1.16×)'
+  phenotype: 'More patches: 1 A (1.16× odds)'
   conclusion: >-
     At this spot, in or beside the gene CPVL, you carry one copy of A and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which

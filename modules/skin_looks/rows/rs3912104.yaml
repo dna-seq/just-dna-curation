@@ -29,40 +29,43 @@ genotypes:
   state: neutral
   phenotype: 'Eye colour: cannot be matched'
   conclusion: >-
-    Your file reads T twice at this spot, in or beside the gene CCDC13. The two letters here read the same whichever
+    This result reads T twice at this spot, in or beside the gene CCDC13. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue)
-    to 6 (dark brown), each copy of the T version went with a score +0.045 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 54 % of
-    chromosomes in that study. A replication in 35,501 other Europeans pointed the same way but did not reach the
-    study's own bar for confirmation; inconclusive. Most of the difference between blue and brown eyes
-    comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself
-    is the best guide to your eye colour.
+    to 6 (dark brown), each copy of the T version went with a score +0.045 points compared with the A version; on
+    that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 54 % of chromosomes in
+    that study. A replication in 35,501 other Europeans pointed the same way but did not reach the study's own bar
+    for confirmation; inconclusive. Most of the difference between blue and brown eyes comes from one spot near the
+    HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye
+    colour.
 - genotype: A/T
   state: neutral
-  phenotype: 'Eye colour: 1 T, more'
+  phenotype: 'Darker eyes: 1 T'
   conclusion: >-
-    At this spot near the CCDC13 gene you carry one copy of the T version and one of the A version. In a study of 157,483
-    people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
-    T version went with a score +0.045 points compared with the A version; on that scale a plus means browner
-    eyes and a minus bluer eyes. The T version is on about 54 % of chromosomes in that study. A replication in 35,501 other
-    Europeans pointed the same way but did not reach the study's own bar for confirmation; inconclusive. Most of
-    the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction
-    of that. Caution: T and A read the same on either DNA strand, so your file may name these two versions the other way round
-    from the study, and no direction is given for you. Your eye colour itself is the best guide to your eye colour.
+    At this spot near the CCDC13 gene you carry one copy of the T version and one of the A version. In a study of
+    157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown),
+    each copy of the T version went with a score +0.045 points compared with the A version; on that scale a plus
+    means browner eyes and a minus bluer eyes. The T version is on about 54 % of chromosomes in that study. A
+    replication in 35,501 other Europeans pointed the same way but did not reach the study's own bar for
+    confirmation; inconclusive. Most of the difference between blue and brown eyes comes from one spot near the
+    HERC2 gene; this one moves the score by a fraction of that. Caution: T and A read the same on either DNA strand,
+    so your file may name these two versions the other way round from the study, and no direction is given for you.
+    Your eye colour itself is the best guide to your eye colour.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: cannot be matched'
   conclusion: >-
-    Your file reads A twice at this spot, in or beside the gene CCDC13. The two letters here read the same whichever
+    This result reads A twice at this spot, in or beside the gene CCDC13. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue)
-    to 6 (dark brown), each copy of the T version went with a score +0.045 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 54 % of
-    chromosomes in that study. A replication in 35,501 other Europeans pointed the same way but did not reach the
-    study's own bar for confirmation; inconclusive. Most of the difference between blue and brown eyes
-    comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself
-    is the best guide to your eye colour.
+    to 6 (dark brown), each copy of the T version went with a score +0.045 points compared with the A version; on
+    that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 54 % of chromosomes in
+    that study. A replication in 35,501 other Europeans pointed the same way but did not reach the study's own bar
+    for confirmation; inconclusive. Most of the difference between blue and brown eyes comes from one spot near the
+    HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye
+    colour.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -82,7 +85,7 @@ studies:
   effect_measure: beta
   study_design: gwas
   statistical_test: >-
-    Linear regression on the 0-6 eye colour scale, Table 1
+    A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -101,7 +104,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Z-score meta-analysis of nine cohorts, Z 0.58 for the same reference allele; table ST4
+    Z-score meta-analysis of nine cohorts
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

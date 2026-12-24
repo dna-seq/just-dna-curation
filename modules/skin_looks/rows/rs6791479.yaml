@@ -38,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads A twice at this spot, in or beside the gene TP63. The two letters here read the same whichever
+    This result reads A twice at this spot, in or beside the gene TP63. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face, scalp,
@@ -48,7 +48,7 @@ genotypes:
     risk, whatever your DNA says.
 - genotype: A/T
   state: neutral
-  phenotype: 'Fewer sun patches: 1 A (0.94×)'
+  phenotype: 'Fewer patches: 1 A (0.94× odds)'
   conclusion: >-
     At this spot, in or beside the gene TP63, you carry one copy of A and one of T. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -62,7 +62,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads T twice at this spot, in or beside the gene TP63. The two letters here read the same whichever
+    This result reads T twice at this spot, in or beside the gene TP63. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face, scalp,

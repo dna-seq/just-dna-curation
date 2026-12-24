@@ -32,33 +32,35 @@ genotypes:
   state: neutral
   phenotype: 'Tans worse: 2 T, 1.06× odds/copy'
   conclusion: >-
-    At this spot near the SLC24A4 gene you carry two copies of the T version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means
-    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which
-    way each of them pointed is in a table not read here. The less common version at this spot is on about 45 % of chromosomes
-    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
+    At this spot near the SLC24A4 gene you carry two copies of the T version. In a study of 121,296 people of
+    European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly
+    (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or
+    well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the
+    link, though which way each of them pointed is in a table not read here. The less common version at this spot is
+    on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
+    does; sun protection matters whatever your result.
 - genotype: C/T
   state: neutral
   phenotype: 'Tans worse: 1 T, 1.06× odds/copy'
   conclusion: >-
-    At this spot near the SLC24A4 gene you carry one copy of the T version and one of the C version. In a study of 121,296
-    people of European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly
-    (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The less common version at this spot
-    is on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does;
-    sun protection matters whatever your result.
+    At this spot near the SLC24A4 gene you carry one copy of the T version and one of the C version. In a study of
+    121,296 people of European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds
+    of tanning poorly (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning
+    moderately or well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people
+    confirmed the link, though which way each of them pointed is in a table not read here. The less common version
+    at this spot is on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more
+    than this spot does; sun protection matters whatever your result.
 - genotype: C/C
   state: neutral
   phenotype: 'Tanning response: 0 T copies'
   conclusion: >-
-    At this spot near the SLC24A4 gene you carry two copies of the C version. In a study of 121,296 people of European ancestry
-    in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means
-    poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which
-    way each of them pointed is in a table not read here. The less common version at this spot is on about 45 % of chromosomes
-    in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
-    your result.
+    At this spot near the SLC24A4 gene you carry two copies of the C version. In a study of 121,296 people of
+    European ancestry in the UK Biobank, each copy of the T version went with 1.06 times the odds of tanning poorly
+    (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or
+    well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the
+    link, though which way each of them pointed is in a table not read here. The less common version at this spot is
+    on about 45 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
+    does; sun protection matters whatever your result.
 studies:
 - note: pmid-29739929
   quote: q21
@@ -77,7 +79,8 @@ studies:
   ci: 1.05 to 1.08
   study_design: gwas
   statistical_test: >-
-    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+    People who tan poorly set against people who tan well, counting each copy of the letter alike and allowing for
+    sex and ancestry
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -95,7 +98,7 @@ studies:
   stat_significance: not_significant
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
+    Five groups pooled by how many people each held, which gives the strength of the result and no size
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5

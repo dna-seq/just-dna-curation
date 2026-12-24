@@ -30,31 +30,31 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Acne risk: 2 T, 1.08× odds'
+  phenotype: 'More acne: 2 T (1.08× odds)'
   conclusion: >-
-    At this spot near the RASSF10 gene you carry two copies of the T version. In three European studies together (34,422 people
-    with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C version;
-    the study does not state how two copies compare with one. The less common version here, T, is on about 35 % of chromosomes
-    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
-    not a DNA file, assesses acne.
+    At this spot near the RASSF10 gene you carry two copies of the T version. In three European studies together
+    (34,422 people with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C
+    version; the study does not state how two copies compare with one. The less common version here, T, is on about
+    35 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age
+    matter far more, and a doctor, not a DNA file, assesses acne.
 - genotype: C/T
   state: neutral
-  phenotype: 'Acne risk: 1 T, 1.08× odds'
+  phenotype: 'More acne: 1 T (1.08× odds)'
   conclusion: >-
-    At this spot near the RASSF10 gene you carry one copy of the T version and one of the C version. In three European studies
-    together (34,422 people with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the
-    C version; the study does not state how two copies compare with one. The less common version here, T, is
-    on about 35 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age matter
-    far more, and a doctor, not a DNA file, assesses acne.
+    At this spot near the RASSF10 gene you carry one copy of the T version and one of the C version. In three
+    European studies together (34,422 people with acne and 364,991 without), the T version went with 1.08 times the
+    odds of acne against the C version; the study does not state how two copies compare with one. The less common
+    version here, T, is on about 35 % of chromosomes in those studies. One spot changes the odds only a little;
+    hormones, skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
 - genotype: C/C
   state: neutral
   phenotype: 'Acne: 0 T copies'
   conclusion: >-
-    At this spot near the RASSF10 gene you carry two copies of the C version. In three European studies together (34,422 people
-    with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C version;
-    the study does not state how two copies compare with one. The less common version here, T, is on about 35 % of chromosomes
-    in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
-    not a DNA file, assesses acne.
+    At this spot near the RASSF10 gene you carry two copies of the C version. In three European studies together
+    (34,422 people with acne and 364,991 without), the T version went with 1.08 times the odds of acne against the C
+    version; the study does not state how two copies compare with one. The less common version here, T, is on about
+    35 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age
+    matter far more, and a doctor, not a DNA file, assesses acne.
 studies:
 - note: pmid-36922633
   quote: q19
@@ -75,7 +75,7 @@ studies:
   ci: 1.06 to 1.10
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
+    Each cohort tested with a model that allows for people being related, and the results pooled
   sample_size: 399413
   sample_unit: individuals
   n_cases: 34422

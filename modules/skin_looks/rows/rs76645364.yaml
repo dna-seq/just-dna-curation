@@ -31,30 +31,32 @@ genotypes:
   state: neutral
   phenotype: 'Lower red-hair odds: 2 G (×0.905/copy)'
   conclusion: >-
-    At this spot near the POMC gene you carry two copies of the G version. In UK Biobank, comparing 15,731 people with red
-    hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the odds of red hair compared
-    with the A version; above 1 means red hair was more common, below 1 less common. The study did not check
-    this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts the odds only
-    a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more than this spot does.
+    At this spot near the POMC gene you carry two copies of the G version. In UK Biobank, comparing 15,731 people
+    with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the
+    odds of red hair compared with the A version; above 1 means red hair was more common, below 1 less common. The
+    study did not check this link in a second group of people. Most red hair comes from variants in the MC1R gene;
+    this spot shifts the odds only a little, so it cannot tell you whether you have red hair. Your own hair colour
+    tells you more than this spot does.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower red-hair odds: 1 G (×0.905/copy)'
   conclusion: >-
-    At this spot near the POMC gene you carry one copy of the G version and one of the A version. In UK Biobank, comparing
-    15,731 people with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times
-    the odds of red hair compared with the A version; above 1 means red hair was more common, below 1 less common.
-    The study did not check this link in a second group of people. Most red hair comes from variants in the MC1R gene; this
-    spot shifts the odds only a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more
-    than this spot does.
+    At this spot near the POMC gene you carry one copy of the G version and one of the A version. In UK Biobank,
+    comparing 15,731 people with red hair against 283,920 with black or brown hair, each copy of the G version went
+    with 0.905 times the odds of red hair compared with the A version; above 1 means red hair was more common, below
+    1 less common. The study did not check this link in a second group of people. Most red hair comes from variants
+    in the MC1R gene; this spot shifts the odds only a little, so it cannot tell you whether you have red hair. Your
+    own hair colour tells you more than this spot does.
 - genotype: A/A
   state: neutral
   phenotype: 'Red hair: 0 G copies'
   conclusion: >-
-    At this spot near the POMC gene you carry two copies of the A version. In UK Biobank, comparing 15,731 people with red
-    hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the odds of red hair compared
-    with the A version; above 1 means red hair was more common, below 1 less common. The study did not check
-    this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts the odds only
-    a little, so it cannot tell you whether you have red hair. Your own hair colour tells you more than this spot does.
+    At this spot near the POMC gene you carry two copies of the A version. In UK Biobank, comparing 15,731 people
+    with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.905 times the
+    odds of red hair compared with the A version; above 1 means red hair was more common, below 1 less common. The
+    study did not check this link in a second group of people. Most red hair comes from variants in the MC1R gene;
+    this spot shifts the odds only a little, so it cannot tell you whether you have red hair. Your own hair colour
+    tells you more than this spot does.
 studies:
 - note: pmid-30531825
   quote: q24
@@ -74,7 +76,7 @@ studies:
     Odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
-    Logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+    Logistic regression, red against black plus brown hair, 15 principal components and batch
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5

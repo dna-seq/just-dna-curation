@@ -17,7 +17,7 @@ effect:
   effect_size: 0.034
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -30,7 +30,7 @@ genotypes:
   state: neutral
   phenotype: 'Hair colour: cannot be matched'
   conclusion: >-
-    Your file reads C twice at this spot, in or beside the gene ZMIZ1. The two letters here read the same whichever
+    This result reads C twice at this spot, in or beside the gene ZMIZ1. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your C is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 282,410 people of European ancestry (23andMe and UK Biobank) who reported their natural
@@ -40,20 +40,21 @@ genotypes:
     other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 - genotype: C/G
   state: neutral
-  phenotype: 'Hair colour: 1 C, more'
+  phenotype: 'Darker hair: 1 C'
   conclusion: >-
-    At this spot near the ZMIZ1 gene you carry one copy of the C version and one of the G version. In a study of 282,410 people
-    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
-    to black (highest), the C version went with a score +0.034 standard deviations compared with the G version; a plus means darker hair,
-    a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans found the same direction. Caution: C and G read the same on
-    either DNA strand, so your file may name these two versions the other way round from the study, and no direction is given
-    for you. Your own hair colour tells you more than this spot does.
+    At this spot near the ZMIZ1 gene you carry one copy of the C version and one of the G version. In a study of
+    282,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded
+    from blond (lowest) to black (highest), the C version went with a score +0.034 standard deviations compared with
+    the G version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
+    without saying where, so this result is not about red hair. A replication in 27,865 other Europeans found the
+    same direction. Caution: C and G read the same on either DNA strand, so your file may name these two versions
+    the other way round from the study, and no direction is given for you. Your own hair colour tells you more than
+    this spot does.
 - genotype: G/G
   state: neutral
   phenotype: 'Hair colour: cannot be matched'
   conclusion: >-
-    Your file reads G twice at this spot, in or beside the gene ZMIZ1. The two letters here read the same whichever
+    This result reads G twice at this spot, in or beside the gene ZMIZ1. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your G is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. In a study of 282,410 people of European ancestry (23andMe and UK Biobank) who reported their natural
@@ -79,10 +80,10 @@ studies:
   effect_size: 0.034
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
+    The studies pooled by how precise each one was, each testing the score against each copy of the letter
   sample_size: 282410
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -101,7 +102,7 @@ studies:
   effect_allele: C
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Meta-analysis Z 3.06 for the same allele, Supplementary Table 2
+    Meta-analysis
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5

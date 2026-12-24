@@ -39,54 +39,54 @@ genotypes:
   state: neutral
   phenotype: 'Eyes bluer: 2 G (−0.654 points/copy)'
   conclusion: >-
-    At this spot near the SLC45A2 gene you carry two copies of the G version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
-    -0.654 points compared with the C version; on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
-    to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly.
-    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the C version
-    went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale, P = 4.1e-9), and the same people were
-    rated darker on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study
-    of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
-    blond (lowest) to black (highest), the C version went with a score +0.436 standard deviations compared with the G version
-    (P below 1e-100; the paper does not say how it depends on the number of copies, and we could not verify that); a plus
-    means darker hair, a minus lighter.
+    At this spot near the SLC45A2 gene you carry two copies of the G version. In a study of 157,483 people of
+    European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G
+    version went with a score -0.654 points compared with the C version; on that scale a plus means browner eyes and
+    a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near
+    the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with
+    0.40 times the odds of tanning poorly. The same spot is also linked to skin colour in Europeans. In a Dutch
+    study of 5,857 adults, each copy of the C version went with higher photo saturation of the skin (+0.018 per copy
+    on a 0 to 1 scale), and the same people were rated darker on a three-step skin darkness scale. The same spot is
+    also linked to hair colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the C version went with
+    a score +0.436 standard deviations compared with the G version; a plus means darker hair, a minus lighter.
 - genotype: C/G
   state: neutral
   phenotype: 'Eyes bluer: 1 G (−0.654 points/copy)'
   conclusion: >-
-    At this spot near the SLC45A2 gene you carry one copy of the G version and one of the C version. In a study of 157,483
-    people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
-    G version went with a score -0.654 points compared with the C version; on that scale a plus means browner
-    eyes and a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other
-    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot
-    near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
-    eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with 0.40 times
-    the odds of tanning poorly. The same spot is also linked to skin colour in Europeans. In a Dutch study of
-    5,857 adults, each copy of the C version went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale,
-    P = 4.1e-9), and the same people were rated darker on a three-step skin darkness scale. The same spot is
-    also linked to hair colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their
-    natural adult hair colour, coded from blond (lowest) to black (highest), the C version went with a score +0.436 standard
-    deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number of copies,
-    and we could not verify that); a plus means darker hair, a minus lighter.
+    At this spot near the SLC45A2 gene you carry one copy of the G version and one of the C version. In a study of
+    157,483 people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown),
+    each copy of the G version went with a score -0.654 points compared with the C version; on that scale a plus
+    means browner eyes and a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. A
+    replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown
+    eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour
+    itself is the best guide to your eye colour. The same spot is also linked to tanning: in a UK Biobank study each
+    copy of the C version went with 0.40 times the odds of tanning poorly. The same spot is also linked to skin
+    colour in Europeans. In a Dutch study of 5,857 adults, each copy of the C version went with higher photo
+    saturation of the skin (+0.018 per copy on a 0 to 1 scale), and the same people were rated darker on a
+    three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 283,410 people of
+    European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond
+    (lowest) to black (highest), the C version went with a score +0.436 standard deviations compared with the G
+    version; a plus means darker hair, a minus lighter.
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: 0 G copies'
   conclusion: >-
-    At this spot near the SLC45A2 gene you carry two copies of the C version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
-    -0.654 points compared with the C version; on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also linked
-    to tanning: in a UK Biobank study each copy of the C version went with 0.40 times the odds of tanning poorly.
-    The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the C version
-    went with higher photo saturation of the skin (+0.018 per copy on a 0 to 1 scale, P = 4.1e-9), and the same people were
-    rated darker on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study
-    of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
-    blond (lowest) to black (highest), the C version went with a score +0.436 standard deviations compared with the G version
-    (P below 1e-100; the paper does not say how it depends on the number of copies, and we could not verify that); a plus
-    means darker hair, a minus lighter.
+    At this spot near the SLC45A2 gene you carry two copies of the C version. In a study of 157,483 people of
+    European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G
+    version went with a score -0.654 points compared with the C version; on that scale a plus means browner eyes and
+    a minus bluer eyes. The G version is on about 96 % of chromosomes in that study. A replication in 35,501 other
+    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near
+    the HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your
+    eye colour. The same spot is also linked to tanning: in a UK Biobank study each copy of the C version went with
+    0.40 times the odds of tanning poorly. The same spot is also linked to skin colour in Europeans. In a Dutch
+    study of 5,857 adults, each copy of the C version went with higher photo saturation of the skin (+0.018 per copy
+    on a 0 to 1 scale), and the same people were rated darker on a three-step skin darkness scale. The same spot is
+    also linked to hair colour. In a study of 283,410 people of European ancestry (23andMe and UK Biobank) who
+    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the C version went with
+    a score +0.436 standard deviations compared with the G version; a plus means darker hair, a minus lighter.
 studies:
 - note: pmid-33692100
   quote: q20
@@ -104,7 +104,7 @@ studies:
   effect_measure: beta
   study_design: gwas
   statistical_test: >-
-    Linear regression on the 0-6 eye colour scale, Table 1
+    A test of each copy of the letter against eye colour, scored from blue at one end to dark brown at the other
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -123,7 +123,7 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Z-score meta-analysis of nine cohorts, Z -7.019 for the same reference allele; table ST4
+    Z-score meta-analysis of nine cohorts
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -143,8 +143,8 @@ studies:
   effect_measure: OR
   study_design: gwas
   statistical_test: >-
-    Logistic regression, low against high tan response; Table 1 (its printed interval does not contain the OR, so it
-    is left out)
+    People who tan poorly set against people who tan well, counting each copy of the letter alike and allowing for
+    sex and ancestry
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -166,7 +166,7 @@ studies:
     Photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2)
+    Univariate additive linear regression, sex, age and, allowing for ancestry ()
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -188,7 +188,7 @@ studies:
     3-level perceived skin darkness per copy of A1
   study_design: gwas
   statistical_test: >-
-    Univariate, Table S2; a discovery cohort of the same paper
+    Univariate; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -206,10 +206,10 @@ studies:
   effect_size: 0.436
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
+    The studies pooled by how precise each one was, each testing the score against each copy of the letter
   sample_size: 283410
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -232,7 +232,7 @@ studies:
     Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Additive logistic regression per study, random-effects meta-analysis; Table 1
+    Additive logistic regression per study, random-effects meta-analysis
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

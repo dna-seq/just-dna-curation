@@ -19,7 +19,7 @@ effect:
   effect_size: -0.356
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   effect_model: unknown
   direction: lower
   weight_scale: none
@@ -34,37 +34,37 @@ genotypes:
   state: neutral
   phenotype: 'Lighter hair: 2 T'
   conclusion: >-
-    At this spot near the MC1R gene you carry two copies of the T version. In a study of 283,410 people of European ancestry
-    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    T version went with a score -0.356 standard deviations compared with the C version (P below 1e-100; the paper does not
-    say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
-    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank
-    the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
+    At this spot near the MC1R gene you carry two copies of the T version. In a study of 283,410 people of European
+    ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to
+    black (highest), the T version went with a score -0.356 standard deviations compared with the C version; a plus
+    means darker hair, a minus lighter. The paper places red hair somewhere on that scale without saying where, so
+    this result is not about red hair. A replication in 27,865 other Europeans found the same direction. Your own
+    hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank the T
+    version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
     MC1R variants.
 - genotype: C/T
   state: neutral
   phenotype: 'Lighter hair: 1 T'
   conclusion: >-
-    At this spot near the MC1R gene you carry one copy of the T version and one of the C version. In a study of 283,410 people
-    of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
-    to black (highest), the T version went with a score -0.356 standard deviations compared with the C version (P below 1e-100;
-    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
-    a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to red
+    At this spot near the MC1R gene you carry one copy of the T version and one of the C version. In a study of
+    283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded
+    from blond (lowest) to black (highest), the T version went with a score -0.356 standard deviations compared with
+    the C version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
+    without saying where, so this result is not about red hair. A replication in 27,865 other Europeans found the
+    same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to red
     hair: in UK Biobank the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before
     adjusting for other MC1R variants.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
   conclusion: >-
-    At this spot near the MC1R gene you carry two copies of the C version. In a study of 283,410 people of European ancestry
-    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    T version went with a score -0.356 standard deviations compared with the C version (P below 1e-100; the paper does not
-    say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
-    The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank
-    the T version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
+    At this spot near the MC1R gene you carry two copies of the C version. In a study of 283,410 people of European
+    ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to
+    black (highest), the T version went with a score -0.356 standard deviations compared with the C version; a plus
+    means darker hair, a minus lighter. The paper places red hair somewhere on that scale without saying where, so
+    this result is not about red hair. A replication in 27,865 other Europeans found the same direction. Your own
+    hair colour tells you more than this spot does. The same spot is also linked to red hair: in UK Biobank the T
+    version (R151C) went with an odds ratio of 10.98 for red against black or brown hair, before adjusting for other
     MC1R variants.
 studies:
 - note: pmid-29662168
@@ -81,10 +81,10 @@ studies:
   effect_size: -0.356
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
+    The studies pooled by how precise each one was, each testing the score against each copy of the letter
   sample_size: 283410
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -103,7 +103,7 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Meta-analysis Z -14.39 for the same allele, Supplementary Table 2
+    Meta-analysis
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -123,7 +123,7 @@ studies:
     Odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
   study_design: gwas
   statistical_test: >-
-    Red against black plus brown hair GWAS, Table 2 initial OR, the study printing no probability for it
+    Red against black plus brown hair GWAS, the study printing no probability for it
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -146,7 +146,7 @@ studies:
     Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Additive logistic regression per study, random-effects meta-analysis; Table 1
+    Additive logistic regression per study, random-effects meta-analysis
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

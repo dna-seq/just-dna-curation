@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Fewer sun patches: 2 C (0.96×)'
+  phenotype: 'Fewer patches: 2 C (0.96× odds)'
   conclusion: >-
     At this spot, in or beside the gene RN7SL499P, you carry two copies of C. The study measured actinic keratosis,
     the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn
@@ -41,7 +41,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: C/G
   state: neutral
-  phenotype: 'Fewer sun patches: 1 C (0.96×)'
+  phenotype: 'Fewer patches: 1 C (0.96× odds)'
   conclusion: >-
     At this spot, in or beside the gene RN7SL499P, you carry one copy of C and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which

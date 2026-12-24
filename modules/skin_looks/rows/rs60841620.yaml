@@ -15,7 +15,7 @@ effect:
   effect_size: -0.032
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   effect_model: unknown
   direction: lower
   weight_scale: none
@@ -28,30 +28,32 @@ genotypes:
   state: neutral
   phenotype: 'Lighter hair: 2 A'
   conclusion: >-
-    At this spot near the MRPL39 gene you carry two copies of the A version. In a study of 282,798 people of European ancestry
-    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    A version went with a score -0.032 standard deviations compared with the G version; a plus means darker hair, a minus lighter. The
-    paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans was inconclusive. Your own hair colour tells you more than this spot does.
+    At this spot near the MRPL39 gene you carry two copies of the A version. In a study of 282,798 people of
+    European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond
+    (lowest) to black (highest), the A version went with a score -0.032 standard deviations compared with the G
+    version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale without
+    saying where, so this result is not about red hair. A replication in 27,865 other Europeans was inconclusive.
+    Your own hair colour tells you more than this spot does.
 - genotype: A/G
   state: neutral
   phenotype: 'Lighter hair: 1 A'
   conclusion: >-
-    At this spot near the MRPL39 gene you carry one copy of the A version and one of the G version. In a study of 282,798
-    people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
-    to black (highest), the A version went with a score -0.032 standard deviations compared with the G version; a plus means darker hair,
-    a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans was inconclusive. Your own hair colour tells you more than this
-    spot does.
+    At this spot near the MRPL39 gene you carry one copy of the A version and one of the G version. In a study of
+    282,798 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded
+    from blond (lowest) to black (highest), the A version went with a score -0.032 standard deviations compared with
+    the G version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
+    without saying where, so this result is not about red hair. A replication in 27,865 other Europeans was
+    inconclusive. Your own hair colour tells you more than this spot does.
 - genotype: G/G
   state: neutral
   phenotype: 'Hair colour: 0 A copies'
   conclusion: >-
-    At this spot near the MRPL39 gene you carry two copies of the G version. In a study of 282,798 people of European ancestry
-    (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    A version went with a score -0.032 standard deviations compared with the G version; a plus means darker hair, a minus lighter. The
-    paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans was inconclusive. Your own hair colour tells you more than this spot does.
+    At this spot near the MRPL39 gene you carry two copies of the G version. In a study of 282,798 people of
+    European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond
+    (lowest) to black (highest), the A version went with a score -0.032 standard deviations compared with the G
+    version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale without
+    saying where, so this result is not about red hair. A replication in 27,865 other Europeans was inconclusive.
+    Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-29662168
   quote: q127
@@ -68,10 +70,10 @@ studies:
   effect_size: -0.032
   effect_measure: beta
   effect_unit: >-
-    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+    In the usual spread of that scale (blond lowest, black highest), with no stated rule for what two copies do
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
+    The studies pooled by how precise each one was, each testing the score against each copy of the letter
   sample_size: 282798
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -90,7 +92,7 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Meta-analysis Z -1.37 for the same allele, Supplementary Table 2
+    Meta-analysis
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -38,7 +38,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads C twice at this spot, in or beside the gene TP73. The two letters here read the same whichever
+    This result reads C twice at this spot, in or beside the gene TP73. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your C is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face, scalp,
@@ -48,7 +48,7 @@ genotypes:
     risk, whatever your DNA says.
 - genotype: C/G
   state: neutral
-  phenotype: 'Fewer sun patches: 1 C (0.97×)'
+  phenotype: 'Fewer patches: 1 C (0.97× odds)'
   conclusion: >-
     At this spot, in or beside the gene TP73, you carry one copy of C and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -62,7 +62,7 @@ genotypes:
   state: neutral
   phenotype: 'Sun patches: cannot be matched'
   conclusion: >-
-    Your file reads G twice at this spot, in or beside the gene TP73. The two letters here read the same whichever
+    This result reads G twice at this spot, in or beside the gene TP73. The two letters here read the same whichever
     strand of the DNA was read, and both are common, so nobody can tell whether your G is the version the study
     measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
     read. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face, scalp,

@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Fewer sun patches: 2 T (0.95×)'
+  phenotype: 'Fewer patches: 2 T (0.95× odds)'
   conclusion: >-
     At this spot, in or beside the gene KIAA0930, you carry two copies of T. The study measured actinic keratosis,
     the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn
@@ -41,7 +41,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: C/T
   state: neutral
-  phenotype: 'Fewer sun patches: 1 T (0.95×)'
+  phenotype: 'Fewer patches: 1 T (0.95× odds)'
   conclusion: >-
     At this spot, in or beside the gene KIAA0930, you carry one copy of T and one of C. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which

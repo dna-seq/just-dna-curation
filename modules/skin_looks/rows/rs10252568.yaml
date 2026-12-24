@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Fewer sun patches: 2 A (0.96×)'
+  phenotype: 'Fewer patches: 2 A (0.96× odds)'
   conclusion: >-
     At this spot, in or beside the gene AC092657.2, you carry two copies of A. The label beside this spot is a
     catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding gene
@@ -42,7 +42,7 @@ genotypes:
     Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: A/G
   state: neutral
-  phenotype: 'Fewer sun patches: 1 A (0.96×)'
+  phenotype: 'Fewer patches: 1 A (0.96× odds)'
   conclusion: >-
     At this spot, in or beside the gene AC092657.2, you carry one copy of A and one of G. The label beside this spot
     is a catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding

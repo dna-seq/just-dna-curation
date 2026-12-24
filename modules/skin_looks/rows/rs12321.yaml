@@ -32,36 +32,37 @@ genotypes:
   state: neutral
   phenotype: 'Acne: cannot be matched'
   conclusion: >-
-    Your file reads G twice at this spot, in or beside the gene ZNRF3-C22orf31-KREMEN1. The two letters here read
+    This result reads G twice at this spot, in or beside the gene ZNRF3-C22orf31-KREMEN1. The two letters here read
     the same whichever strand of the DNA was read, and both are common, so nobody can tell whether your G is the
     version the study measured. A person carrying one of each is told the figure, because one copy is one copy
     whichever strand was read. In three European studies together (34,422 people with acne and 364,991 without), the
-    G version went with 1.06 times the odds of acne against the C version; the study does not state how
-    two copies compare with one. The less common version here, C, is on about 36 % of chromosomes in those studies.
-    One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA
-    file, assesses acne.
+    G version went with 1.06 times the odds of acne against the C version; the study does not state how two copies
+    compare with one. The less common version here, C, is on about 36 % of chromosomes in those studies. One spot
+    changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA file,
+    assesses acne.
 - genotype: C/G
   state: neutral
   phenotype: 'More acne: 1 G (1.06× odds)'
   conclusion: >-
-    At this spot near the ZNRF3 gene you carry one copy of the G version and one of the C version. In three European studies
-    together (34,422 people with acne and 364,991 without), the G version went with 1.06 times the odds of acne against the
-    C version; the study does not state how two copies compare with one. The less common version here, C, is
-    on about 36 % of chromosomes in those studies. Caution: G and C read the same on either DNA strand, so your file may name
-    these two versions the other way round from the study, and no direction is given for you. One spot changes the odds only
-    a little; hormones, skin care and age matter far more, and a doctor, not a DNA file, assesses acne.
+    At this spot near the ZNRF3 gene you carry one copy of the G version and one of the C version. In three European
+    studies together (34,422 people with acne and 364,991 without), the G version went with 1.06 times the odds of
+    acne against the C version; the study does not state how two copies compare with one. The less common version
+    here, C, is on about 36 % of chromosomes in those studies. Caution: G and C read the same on either DNA strand,
+    so your file may name these two versions the other way round from the study, and no direction is given for you.
+    One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA
+    file, assesses acne.
 - genotype: C/C
   state: neutral
   phenotype: 'Acne: cannot be matched'
   conclusion: >-
-    Your file reads C twice at this spot, in or beside the gene ZNRF3-C22orf31-KREMEN1. The two letters here read
+    This result reads C twice at this spot, in or beside the gene ZNRF3-C22orf31-KREMEN1. The two letters here read
     the same whichever strand of the DNA was read, and both are common, so nobody can tell whether your C is the
     version the study measured. A person carrying one of each is told the figure, because one copy is one copy
     whichever strand was read. In three European studies together (34,422 people with acne and 364,991 without), the
-    G version went with 1.06 times the odds of acne against the C version; the study does not state how
-    two copies compare with one. The less common version here, C, is on about 36 % of chromosomes in those studies.
-    One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA
-    file, assesses acne.
+    G version went with 1.06 times the odds of acne against the C version; the study does not state how two copies
+    compare with one. The less common version here, C, is on about 36 % of chromosomes in those studies. One spot
+    changes the odds only a little; hormones, skin care and age matter far more, and a doctor, not a DNA file,
+    assesses acne.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -84,7 +85,7 @@ studies:
   ci: 1.04 to 1.08
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
+    Each cohort tested with a model that allows for people being related, and the results pooled
   sample_size: 399413
   sample_unit: individuals
   n_cases: 34422

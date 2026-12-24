@@ -30,33 +30,35 @@ genotypes:
   state: neutral
   phenotype: 'Skin darker: 2 T'
   conclusion: >-
-    At this spot near the GLIS1 gene you carry two copies of the T version. In a study of 48,433 people of East Asian
-    ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.045 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
-    lighter skin. The T version is on about 23 % of chromosomes in that study. In the study's replication group (4,992
-    people) the same comparison gave -0.0509 per copy, measured through 1:54198925:C:T. These results come
-    from people of East Asian ancestry and cannot predict your own skin tone.
+    At this spot near the GLIS1 gene you carry two copies of the T version. In a study of 48,433 people of East
+    Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.045
+    standard deviations (a measure of how much lightness varied in the study group) per copy compared with the C
+    version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The T version is on about 23 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the same comparison gave -0.0509 per copy, measured through 1:54198925:C:T. These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/T
   state: neutral
   phenotype: 'Skin darker: 1 T'
   conclusion: >-
     At this spot near the GLIS1 gene you carry one copy of the T version and one of the C version. In a study of
-    48,433 people of East Asian ancestry living in South Korea, each copy of the T version went with a skin lightness
-    score -0.045 standard deviations (a measure of how much lightness varied in the study group) per copy compared
-    with the C version. Lightness was measured from photographs of sun-exposed skin; in the study
-    population a higher score means lighter skin. The T version is on about 23 % of chromosomes in that study. In the
-    study's replication group (4,992 people) the same comparison gave -0.0509 per copy, measured through
+    48,433 people of East Asian ancestry living in South Korea, each copy of the T version went with a skin
+    lightness score -0.045 standard deviations (a measure of how much lightness varied in the study group) per copy
+    compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study
+    population a higher score means lighter skin. The T version is on about 23 % of chromosomes in that study. In
+    the study's replication group (4,992 people) the same comparison gave -0.0509 per copy, measured through
     1:54198925:C:T. These results come from people of East Asian ancestry and cannot predict your own skin tone.
 - genotype: C/C
   state: neutral
   phenotype: 'Skin lightness: 0 T copies'
   conclusion: >-
-    At this spot near the GLIS1 gene you carry two copies of the C version. In a study of 48,433 people of East Asian
-    ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.045 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
-    lighter skin. The T version is on about 23 % of chromosomes in that study. In the study's replication group (4,992
-    people) the same comparison gave -0.0509 per copy, measured through 1:54198925:C:T. These results come
-    from people of East Asian ancestry and cannot predict your own skin tone.
+    At this spot near the GLIS1 gene you carry two copies of the C version. In a study of 48,433 people of East
+    Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.045
+    standard deviations (a measure of how much lightness varied in the study group) per copy compared with the C
+    version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    means lighter skin. The T version is on about 23 % of chromosomes in that study. In the study's replication
+    group (4,992 people) the same comparison gave -0.0509 per copy, measured through 1:54198925:C:T. These results
+    come from people of East Asian ancestry and cannot predict your own skin tone.
 studies:
 - note: pmid-38849341
   quote: q6
@@ -74,7 +76,7 @@ studies:
   effect_measure: beta
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Linear regression, meta-analysis of two camera groups, Table 1
+    Two groups of photographs measured the same way and pooled
   sample_size: 48433
   sample_unit: individuals
   curator: claude-opus-5-5
