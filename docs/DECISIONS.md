@@ -501,3 +501,28 @@ with the screenshot they send to somebody else.
 **What this does not touch:** the per-variant rows. Those carry their own effect sizes and are curated; the fault
 was in a table of ranks that no curator here wrote. `pgs.csv` stays out of the spec until a module needs one and
 can meet the first rule.
+
+## D40 — A heritability bar carries its kind, and unknown is never a bar at zero (2026-12-24)
+
+Anton gave his go on `bones_joints_pain` and asked, in the same sentence, that the heritability part become
+"progress-bar like visualizaiton instead of huge texts" (654529917). The figures are already data rather than
+prose on our side: every exported module writes `heritability.csv`, one row per report section with a low, a
+high, a kind (`twin_or_family` or `common_variants`), a status and the curator's sentence. So the bar needs no
+new curation, and the long text it replaces moves to the section that checks our work.
+
+**Measured across the five modules that carry the file today**, before anyone draws a bar: 32 rows over 32
+sections, of which **9 say `unknown`**, and **6 sections carry two rows of different kinds** — "a weak grip in
+later life" is 4.4 % from common variants and 48 % to 55 % in twins, from the same paper.
+
+**So two rules bind the bar, and both are about what it must not imply.** A section whose status is `unknown`
+renders as not measured — never a bar at zero, which says we looked and found nothing inherited, the opposite of
+what unknown means. And a bar names its kind beside the figure, because the two kinds are different quantities:
+a section with both would otherwise show two bars that read as a contradiction rather than as the honest gap
+between what twins show and what common variants explain.
+
+**The alternative rejected:** pick one kind per section so each gets a single bar. That throws away the most
+informative thing in those six sections, and the choice of which kind to keep would be ours rather than the
+evidence's.
+
+The bar is just-dna-lite's to build; the two numbers, the kind and the status are ours to supply, for every
+module rather than the five that have the file.

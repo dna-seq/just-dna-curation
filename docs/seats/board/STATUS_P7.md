@@ -1,5 +1,5 @@
-🟡 **#7 Bones, joints and pain — 0.1.0 on the polygon, reports to come**
-Published 23 December: [its page](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/bones_joints_pain). Eleven conditions in fourteen sections over 765 variants, from eight studies. just-dna-lite runs it on both genomes next, then the model-reviewer reads the pair, then your go.
+🟢 **#7 Bones, joints and pain — your go is in; production publish is the only step left**
+You gave it on 24 December, with one change asked for: the heritability part becomes a bar rather than a wall of text. On the polygon since 23 December: [its page](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/bones_joints_pain). Eleven conditions in fourteen sections over 765 variants, from eight studies. The reviewer has read it and passed it.
 
 📊 **What it reports:** osteoarthritis of the hip, of the knee and overall, chronic back pain, migraine, carpal tunnel syndrome, Dupuytren's disease, breaking a bone in the forearm, pain in several places at once, frailty, muscle weakness and trigger finger. Every section says how heritable its trait is, or that no figure has been found.
 
@@ -15,6 +15,8 @@ Published 23 December: [its page](https://module-polygon.just-dna.life/ui/#/m/te
 
 **The one uncertain spot is resolved.** rs5800113 read as both an insertion and a deletion at the same place; the curator keyed the row on the event itself, 12:93748410 AT to A, rather than on an identifier covering both. Every warning that the row asserted nothing has gone with it.
 
-So the page now serves a different artifact, digest sha256:a619142dd60c, and the reports built an hour ago describe rows we no longer ship. just-dna-lite is running both genomes again.
+📄 **Reports:** the page serves artifact `sha256:a619142dd60c`, and the reports the reviewer passed were built on that same artifact and are attached in this module's topic in #just-dna-curation. From the next version they come as one cohort report over you, Livia and the O family rather than as two single-genome ones (D37), and its link replaces this line here.
 
-➡️ **Next:** both genomes, the reviewer's read, then your go. 📄 Reports: none yet.
+🧬 **The heritability bar you asked for lands as 0.1.1**, and it needs no new reading: every section's figures are already a row in the module's own table, with a low, a high and which kind of study it came from. Fourteen sections, five of which carry both a twin figure and a common-variants one, and one with no figure at all. The curator shortens the sentences; the bar is just-dna-lite's to draw. One section says unknown, and it must render as not measured rather than as a bar at zero (D40).
+
+➡️ **Next:** the module seat publishes 0.1.0 to production as soon as the plugin's server reconnects here, then 0.1.1 with the shortened wording.
