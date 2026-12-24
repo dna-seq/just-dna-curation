@@ -3,8 +3,9 @@
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
 average, with a higher or lower result among the participants of a large study. **Every effect here is
-small.** Where a study gives its unit, the effect is a few hundredths of a standard step per copy, where a standard
-step is the usual spread of scores between people. The memory study behind five spots near the APOE gene does not
+small.** Where a study gives its unit, the effect is measured in standard steps per copy, where a standard step is the
+usual spread of scores between people: mostly a few hundredths of a step, and at most about a quarter of one, for
+one memory spot. The memory study behind five spots near the APOE gene does not
 say what one unit of its score means, so those rows give the direction only. Nothing in this module tells a person how well they think, learn or remember. Upbringing, schooling,
 health, sleep and practice shape all three far more than any spot listed here.
 
@@ -20,17 +21,19 @@ Curated in just-dna-curation from `modules/cognitive_intelligence/`: what the mo
 Each entry says what the section measures and the main limit. The report lists one section per entry.
 
 - **Scores on tests of thinking and reasoning:** This section is about results on standard tests of reasoning and
-  problem solving, from large genome-wide studies. It holds eleven spots. A test score is one measure on one day, and the studies compare large
+  problem solving, from large genome-wide studies. It holds eleven spots. Each effect is given in standard steps, where
+  one standard step is the usual spread of test scores between people. A test score is one measure on one day, and the studies compare large
   groups, not one person against another.
 - **Remembering events:** This section is about how well people recall things that happened, such as a list of words
   or a short story, from genome-wide studies of memory. It holds seven spots.
 - **How long people stayed in education:** This section is about how many years people spent in school and study,
-  from studies of over a million people. It holds six spots.
+  from studies of over a million people. It holds six spots. Each effect is given in standard steps, where one standard
+  step is the usual spread in years of schooling between people.
   How long someone stays in education depends heavily on the country, the decade and the family they grew up in,
   and the spots here say very little about any one person.
 - **How quickly people answer a simple test:** This section is about reaction time on a short timed test. It has no
   rows in this version.
-- **Memory: a single spot studied on its own:** This section is about one spot in the gene KIBRA, studied on its own
+- **Memory: a single spot studied on its own:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
   rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
 
