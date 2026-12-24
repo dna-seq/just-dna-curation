@@ -75,7 +75,8 @@ studies:
 - note: pmid-26343387
   quote: q13
   role: replication
-  population: CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
+  population: >-
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
   ancestry:
   - EUR
   - SAS
@@ -87,15 +88,18 @@ studies:
   effect_allele: T
   effect_size: 1.08
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.06 to 1.11
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 2, additive, per effect allele, for the published SNP
+  statistical_test: >-
+    Additive, per effect allele, for the published SNP
   curator: claude-opus-5-5
 - note: pmid-23202125
   quote: q12
   role: replication
-  population: CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
+  population: >-
+    CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -106,13 +110,14 @@ studies:
   effect_allele: A
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1, combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P
+    Combined P by Fisher's method (q10), so no OR is paired with it; printed combined OR 1.07, stage 2 OR 1.06, P
     7.13e-5; the paper's A, printed on the other strand, is the forward T
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q10
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 136,416 people for rs1746048, this row's proxy
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 136,416 people for rs1746048, this row's proxy
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -126,7 +131,7 @@ studies:
   ci: 1.07 to 1.13
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1, per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T);
+    Per risk allele, for rs1746048 (r2 0.99 with this row's variant in Europeans; its C pairs with this row's T);
     the reference study's OR 1.33 (1.20 to 1.48) in the last column
   sample_size: 136416
   sample_unit: individuals
@@ -148,14 +153,16 @@ studies:
   ci: 0.913509724409142 to 0.94039155554329
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this row's C
+    The anchor's lead rs494207 (A lower-risk), r2 0.71 with this row's variant in Europeans; its A pairs with this
+    row's C
   sample_size: 1145540
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-19164808
   quote: q9
   role: other
-  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  population: >-
+    Nine European case-control studies, 11,550 cases and 11,205 controls
   ancestry:
   - EUR
   p_value: 4.34×10−4
@@ -166,7 +173,8 @@ studies:
   effect_measure: OR
   ci: 1.05 to 1.18
   study_design: case_control
-  statistical_test: Table 2, pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)
+  statistical_test: >-
+    Pooled, CAD, per risk allele T (alleles T/C, C the minor); MI OR 1.15 (1.07 to 1.24)
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -174,7 +182,8 @@ studies:
 - note: pmid-19955471
   quote: q1
   role: other
-  population: ARIC, white participants, 1,362 incident coronary heart disease cases over 17 years, US
+  population: >-
+    ARIC, white participants, 1,362 incident coronary heart disease cases over 17 years, US
   ancestry:
   - EUR
   p_value: '0.030'
@@ -183,13 +192,15 @@ studies:
   effect_size: 1.14
   effect_measure: HR
   study_design: cohort
-  statistical_test: Cox, additive, adjusted for age and sex; the abstract names no allele
+  statistical_test: >-
+    Cox, additive, adjusted for age and sex; the abstract names no allele
   n_cases: 1362
   curator: claude-opus-5-5
 - note: pmid-17634449
   quote: q13
   role: other
-  population: WTCCC, UK, with the German MI Family Study
+  population: >-
+    WTCCC, UK, with the German MI Family Study
   ancestry:
   - EUR
   p_value: 9.46×10−8
@@ -200,12 +211,14 @@ studies:
   effect_measure: OR
   ci: 1.20 to 1.48
   study_design: gwas
-  statistical_test: Table 3, combined analysis, per risk allele T (minor allele C); WTCCC 1.24, German 1.54
+  statistical_test: >-
+    Combined analysis, per risk allele T (minor allele C); WTCCC 1.24, German 1.54
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q7
   role: other
-  population: PAGE, WHI and CHS white participants, 5,117 incident coronary events among 15,591
+  population: >-
+    PAGE, WHI and CHS white participants, 5,117 incident coronary events among 15,591
   ancestry:
   - EUR
   p_value: 1.4 × 10−6
@@ -217,7 +230,7 @@ studies:
   ci: 1.06 to 1.15
   study_design: cohort
   statistical_test: >-
-    Table 3, Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)
+    Cox, coded allele A, printed on the other strand: the forward T (coded-allele frequency 0.86)
   sample_size: 15591
   sample_unit: individuals
   n_cases: 5117

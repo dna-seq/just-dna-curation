@@ -92,9 +92,9 @@ studies:
   quote: q12
   role: anchor
   population: >-
-    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
-    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
-    stroke and transient ischaemic attack
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and implementation
+    cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention, stroke and
+    transient ischaemic attack
   ancestry:
   - AFR
   - AMR
@@ -103,7 +103,7 @@ studies:
   - SAS
   study_design: clinical_guideline
   statistical_test: >-
-    CPIC's graded recommendation, Table 2 (cardiovascular) and Table 3 (neurovascular), 2022 update
+    The prescribing guideline's own graded advice on cardiovascular and neurovascular, as it stood in 2022
   curator: claude-opus-5
 - note: pmid-35034351
   quote: q9
@@ -113,6 +113,6 @@ studies:
     guideline reviews
   study_design: clinical_guideline
   statistical_test: >-
-    CPIC's statement that the evidence does not support a dose-escalation strategy based on CYP2C19 genotype, 2022
-    update
+    The prescribing guideline's statement that the evidence does not support a dose-escalation strategy based on
+    CYP2C19 genotype, 2022 update
   curator: claude-opus-5

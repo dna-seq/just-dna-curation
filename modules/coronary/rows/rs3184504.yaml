@@ -65,7 +65,8 @@ studies:
 - note: pmid-23202125
   quote: q6
   role: replication
-  population: CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
+  population: >-
+    CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -76,13 +77,14 @@ studies:
   effect_allele: T
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed combined
-    OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7
+    (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed
+    combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q9
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 67,746 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 67,746 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -94,7 +96,8 @@ studies:
   effect_measure: OR
   ci: 1.04 to 1.10
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele
+  statistical_test: >-
+    Per risk allele
   sample_size: 67746
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -115,15 +118,16 @@ studies:
   ci: 1.0477209762360074 to 1.0689119838281382
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with this row's
-    T
+    The anchor's lead rs10774625 (A higher-risk), r2 0.95 with this row's variant in Europeans; its A pairs with
+    this row's T
   sample_size: 1109120
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-26343387
   quote: q7
   role: replication
-  population: CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
+  population: >-
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
   ancestry:
   - EUR
   - SAS
@@ -135,8 +139,10 @@ studies:
   effect_allele: T
   effect_size: 1.07
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.04 to 1.09
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 2, additive, per effect allele; rs3184504 is the paper's own lead at SH2B3
+  statistical_test: >-
+    Additive, per effect allele; rs3184504 is the paper's own lead at SH2B3
   curator: claude-opus-5-5

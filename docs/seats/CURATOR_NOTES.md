@@ -528,3 +528,14 @@ separately, not by my own arithmetic agreeing with itself.
   now: take the leftmost spelling, say in the verdict what the source printed and why the two are one change.
   This is the second time in one day that the honest-looking empty answer was the fault; the other was a
   European-ancestry check answering "unknown" for a dog.
+- **A figure belongs to the reader it was measured on, and three of one evening's four faults were that.** The
+  carriers' odds shown to a person with no copies; a per-copy number on a row whose paper states no per-copy
+  model; a matched figure on a spot that cannot be matched. Each is valid data in the wrong cell, so no check of
+  ours sees it, and each tells one reader something false about themselves. Before a figure goes in a cell, ask
+  who is reading that cell and whether the study measured them.
+- **A table that gives a position is not evidence about which base a paper meant.** The dog blindness row was
+  keyed from a screening table at one base, while its own paper named the stop codon and the letters: TGG to TAG
+  is the middle base, TGG to TGA is the third, and the two are different changes that ontologies hold as
+  separate records. Read the paper's own words for the base, use the table only for the build, and where they
+  disagree the paper wins because it is the evidence. The counts that came with the table's position left the
+  row with it: a count of the wrong base printed as this change would look like evidence rather than an error.

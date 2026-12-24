@@ -58,14 +58,16 @@ studies:
   quote: q1
   role: other
   population: >-
-    WTCCC, 1,926 coronary artery disease cases and 2,938 controls, UK; German MI Family Study, 875 cases and 1,644 controls
+    WTCCC, 1,926 coronary artery disease cases and 2,938 controls, UK; German MI Family Study, 875 cases and 1,644
+    controls
   ancestry:
   - EUR
   p_value: 1.80x10(-14)
   p_value_num: 1.8e-14
   stat_significance: significant
   study_design: gwas
-  statistical_test: WTCCC scan; replication in the German study P 3.40x10(-6); the abstract names no allele
+  statistical_test: >-
+    WTCCC scan; replication in the German study P 3.40x10(-6); the abstract names no allele
   sample_size: 7383
   sample_unit: individuals
   n_cases: 2801
@@ -74,8 +76,8 @@ studies:
   quote: q3
   role: replication
   population: >-
-    Seven case-control studies (4,645 cases, 5,177 controls) and a meta-analysis with published samples, 12,004 cases and
-    28,949 controls; European
+    Seven case-control studies (4,645 cases, 5,177 controls) and a meta-analysis with published samples, 12,004
+    cases and 28,949 controls; European
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -85,10 +87,12 @@ studies:
   effect_allele: C
   effect_size: 1.24
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.20 to 1.29
   study_design: meta_analysis
-  statistical_test: 'per-allele meta-analysis; the seven new studies pooled: OR 1.29 (1.22 to 1.37)'
+  statistical_test: >-
+    Per-allele meta-analysis; the seven new studies pooled: OR 1.29 (1.22 to 1.37)
   sample_size: 40953
   sample_unit: individuals
   n_cases: 12004
@@ -108,7 +112,8 @@ studies:
   effect_size: 0.8400633275886263
   effect_measure: OR
   study_design: gwas_meta_analysis
-  statistical_test: the anchor's lead rs2891168 (A lower-risk), r2 0.88 with this row's variant in Europeans
+  statistical_test: >-
+    The anchor's lead rs2891168 (A lower-risk), r2 0.88 with this row's variant in Europeans
   sample_size: 1192790
   sample_unit: individuals
   curator: claude-opus-5-5

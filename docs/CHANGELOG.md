@@ -25,6 +25,8 @@
 
 ## 2026-12-24
 
+- lipidmetabolism 3.0.10 rebuilt on the polygon (digest 094a04c6595c), on the curator's c3144e94: nine no-copy headlines no longer carry the carriers' figure, and no HDL in a headline.
+- **skin_looks 0.4.6 published to production** as `just-dna-seq/skin_looks@0.4.6` (digest b6be1e391587, the polygon build reviewed), under D19 and Anton's word of 2026-12-24. The substitute review of the seven-person page at just-dna-lite's 501debf cleared it with fixes to follow: the Hair colour two-copy fault that held 0.4.6 twice is gone, and all 426 positions show. Follow-ups for 0.4.7 went to the curator (Analysis-column prose, hand eczema's carrier wording, hair colour's dosage contradiction) and to just-dna-lite (the clipped tooltip, "your DNA file").
 - bones_joints_pain 0.1.1 rebuilt on the polygon (digest 952667b380e9), on the curator's 5f9c2df0: the Analysis column says what was done rather than which table it sat in.
 - **`curate check indels` holds every indel row against its build's reference in canonical spelling** (RM51,
   done). A deletion in a repeat can be written at several positions; callers write the leftmost, so a row written

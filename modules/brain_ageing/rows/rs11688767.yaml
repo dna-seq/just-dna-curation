@@ -28,7 +28,7 @@ effect:
   effect_size: 1.075
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A in FinnGen's Finnish data, with a 95 per cent confidence interval of 1.004-1.150
+    odds ratio per copy of A in FinnGen's Finnish, with a 95 per cent confidence interval of 1.004-1.150
   effect_model: per_allele
   direction: higher
   weight_scale: none

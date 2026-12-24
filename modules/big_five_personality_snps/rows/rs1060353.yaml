@@ -85,7 +85,7 @@ studies:
     what one point of that scale means
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse-variance weighted meta-analysis, AFR-like
+    Groups of African-like ancestry pooled, each weighted by how precise its own estimate was
   sample_size: 43482
   sample_unit: individuals
   curator: claude-opus-5-5

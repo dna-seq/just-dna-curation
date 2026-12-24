@@ -68,7 +68,8 @@ studies:
 - note: pmid-21378990
   quote: q5
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 83,873 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 83,873 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -78,10 +79,12 @@ studies:
   effect_allele: A
   effect_size: 1.11
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.08 to 1.15
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column
+  statistical_test: >-
+    Per risk allele; the reference study's OR 1.29 (1.18 to 1.40) in the last column
   sample_size: 83873
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -89,8 +92,8 @@ studies:
   quote: q1
   role: other
   population: >-
-    Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of coronary artery
-    disease; European
+    Four German case-control studies (4,287 cases, 7,572 controls), pooled with earlier genome-wide studies of
+    coronary artery disease; European
   ancestry:
   - EUR
   p_value: 2.18 x 10(-9)
@@ -99,8 +102,8 @@ studies:
   effect_allele: G
   study_design: meta_analysis
   statistical_test: >-
-    pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the abstract; its
-    own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract
+    Pooled meta-analysis, a 13 % decrease of CAD risk per G (90 % CI 10 to 17 %), the measure not named in the
+    abstract; its own four samples 9 % (90 % CI 4 to 14 %), P not in the abstract
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q17
@@ -119,15 +122,16 @@ studies:
   ci: 0.8983615126118826 to 0.9196299817414015
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this row's
-    G
+    The anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this
+    row's G
   sample_size: 1185600
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-32858814
   quote: q2
   role: replication
-  population: 394 coronary artery disease cases and 513 controls, Mexico City
+  population: >-
+    394 coronary artery disease cases and 513 controls, Mexico City
   ancestry:
   - AMR
   independent_of_anchor: true
@@ -139,7 +143,8 @@ studies:
   effect_measure: OR
   ci: 0.56 to 0.92
   study_design: case_control
-  statistical_test: Table 3, additive model, adjusted for age, sex and BMI
+  statistical_test: >-
+    Additive model, adjusted for age, sex and BMI
   sample_size: 907
   sample_unit: individuals
   n_cases: 394
@@ -147,7 +152,8 @@ studies:
 - note: pmid-19380133
   quote: q1
   role: other
-  population: 1,610 consecutive patients undergoing coronary angiography, Austria; stenosis of 50 % or more
+  population: >-
+    1,610 consecutive patients undergoing coronary angiography, Austria; stenosis of 50 % or more
   ancestry:
   - EUR
   p_value: '0.019'
@@ -159,8 +165,8 @@ studies:
   ci: 0.63 to 0.96
   study_design: case_control
   statistical_test: >-
-    carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common homozygotes;
-    not significant after adjusting for LDL cholesterol (q2)
+    Carriers of the rare allele (G by its 1000 Genomes European frequency, db-ensembl-116#q236) against common
+    homozygotes; not significant after adjusting for LDL cholesterol (q2)
   sample_size: 1610
   sample_unit: individuals
   curator: claude-opus-5-5

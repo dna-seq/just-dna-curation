@@ -18,7 +18,8 @@ effect:
   effect_allele: G
   effect_size: 0.9596796961859863
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   direction: protective
   weight_scale: log_odds
@@ -65,7 +66,8 @@ studies:
 - note: pmid-36474045
   quote: q48
   role: anchor
-  population: Aragam 2022 meta-analysis, 985,081 participants in this signal's analysis; mostly European ancestry
+  population: >-
+    Aragam 2022 meta-analysis, 985,081 participants in this signal's analysis; mostly European ancestry
   ancestry:
   - EUR
   p_value: '8.19593e-13'
@@ -76,7 +78,8 @@ studies:
   effect_measure: OR
   ci: 0.9489253257221405 to 0.9705559481940786
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
   sample_size: 985081
   sample_unit: individuals
   curator: claude-opus-5-5

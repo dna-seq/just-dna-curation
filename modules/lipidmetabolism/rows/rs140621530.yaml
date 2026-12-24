@@ -24,7 +24,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Heart disease: 0 T (0.60× odds)'
+  phenotype: 'Heart disease: no copies of T'
   conclusion: At this spot near the APOC3 gene you carry two copies of the G version. You do not carry APOC3 IVS3+1G→T, a
     rare change that keeps triglycerides low. About 1 in 150 people carry one of the four changes of this kind, so this is
     the usual result.

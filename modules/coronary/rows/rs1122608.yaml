@@ -57,7 +57,8 @@ studies:
 - note: pmid-21378990
   quote: q11
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 49,693 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 49,693 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -69,14 +70,16 @@ studies:
   effect_measure: OR
   ci: 1.09 to 1.18
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column
+  statistical_test: >-
+    Per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column
   sample_size: 49693
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-26343387
   quote: q11
   role: replication
-  population: CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
+  population: >-
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
   ancestry:
   - EUR
   - SAS
@@ -88,15 +91,18 @@ studies:
   effect_allele: G
   effect_size: 1.08
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.05 to 1.10
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 2, additive, per effect allele, for the published SNP
+  statistical_test: >-
+    Additive, per effect allele, for the published SNP
   curator: claude-opus-5-5
 - note: pmid-23202125
   quote: q11
   role: replication
-  population: CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
+  population: >-
+    CARDIoGRAMplusC4D 2013, stages 1 and 2 combined; European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -107,8 +113,8 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed combined
-    OR 1.10, stage 2 alone OR 1.06, P 3.72e-6
+    (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed
+    combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q40
@@ -127,21 +133,23 @@ studies:
   ci: 0.8776445618164093 to 0.9062859491250062
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly separate signal;
-    its T sits with this row's T
+    The anchor's nearest lead rs55997232 (T lower-risk), r2 0.20 with this row's variant in Europeans, a mostly
+    separate signal; its T sits with this row's T
   sample_size: 1132580
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-20810930
   quote: q1
   role: other
-  population: 692 angiography-confirmed coronary patients and 291 without, Verona, Italy
+  population: >-
+    692 angiography-confirmed coronary patients and 291 without, Verona, Italy
   ancestry:
   - EUR
   stat_significance: unknown
   effect_allele: T
   study_design: case_control
-  statistical_test: T with decreased coronary prevalence; the abstract gives no OR or P for this variant
+  statistical_test: >-
+    T with decreased coronary prevalence; the abstract gives no OR or P for this variant
   sample_size: 983
   sample_unit: individuals
   n_cases: 692
@@ -149,7 +157,8 @@ studies:
 - note: pmid-27664493
   quote: q1
   role: other
-  population: Meta-analysis of five case-control studies, Asian and European
+  population: >-
+    Meta-analysis of five case-control studies, Asian and European
   ancestry:
   - EAS
   - EUR
@@ -159,12 +168,14 @@ studies:
   effect_measure: OR
   ci: 1.48 to 2.97
   study_design: meta_analysis
-  statistical_test: pooled; the genetic model and P are not in the abstract
+  statistical_test: >-
+    Pooled; the genetic model and P are not in the abstract
   curator: claude-opus-5-5
 - note: pmid-23380588
   quote: q1
   role: other
-  population: Han Chinese case-control study (290 cases) and a meta-analysis of seven studies, 20,456 participants
+  population: >-
+    Han Chinese case-control study (290 cases) and a meta-analysis of seven studies, 20,456 participants
   ancestry:
   - EAS
   - EUR
@@ -172,5 +183,5 @@ studies:
   stat_significance: unknown
   study_design: meta_analysis
   statistical_test: >-
-    associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract
+    Associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract
   curator: claude-opus-5-5

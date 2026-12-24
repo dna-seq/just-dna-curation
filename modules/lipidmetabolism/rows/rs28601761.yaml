@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Blood fat: strand unresolved'
+  phenotype: 'Blood fat: cannot be matched'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows G/G. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats
@@ -39,7 +39,7 @@ genotypes:
     not this result, is what a doctor acts on.'
 - genotype: C/G
   state: neutral
-  phenotype: 'Blood fat: strand unresolved'
+  phenotype: 'More blood fat: 1 C'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats
@@ -50,7 +50,7 @@ genotypes:
     not this result, is what a doctor acts on.'
 - genotype: C/C
   state: neutral
-  phenotype: 'Blood fat: strand unresolved'
+  phenotype: 'Blood fat: cannot be matched'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/C. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats

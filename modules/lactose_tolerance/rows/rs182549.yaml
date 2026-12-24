@@ -38,9 +38,11 @@ studies:
 - note: pmid-11788828
   quote: q2
   role: anchor
-  population: Finnish families and 236 people from four populations
+  population: >-
+    Finnish families and 236 people from four populations
   ancestry:
   - EUR
   study_design: family_association
-  statistical_test: association with biochemically verified lactase status, 229 of 236
+  statistical_test: >-
+    Association with biochemically verified lactase status, 229 of 236
   curator: claude-opus-5-5

@@ -64,10 +64,12 @@ studies:
   effect_allele: C
   effect_size: 0.9434018001334233
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 0.930665547790076 to 0.9563123493808934
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1145480
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -87,14 +89,16 @@ studies:
   effect_measure: OR
   ci: 1.10 to 1.16
   study_design: gwas_meta_analysis
-  statistical_test: Table 2, combined discovery and replication, per risk allele
+  statistical_test: >-
+    Combined discovery and replication, per risk allele
   sample_size: 135492
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-26343387
   quote: q14
   role: replication
-  population: CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
+  population: >-
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed); mostly European, with South and East Asian samples
   ancestry:
   - EUR
   - SAS
@@ -108,5 +112,6 @@ studies:
   effect_measure: OR
   ci: 1.03 to 1.08
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 2, additive, per effect allele
+  statistical_test: >-
+    Additive, per effect allele
   curator: claude-opus-5-5

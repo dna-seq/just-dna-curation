@@ -62,7 +62,8 @@ studies:
 - note: pmid-17634449
   quote: q8
   role: other
-  population: WTCCC, UK; replicated in the German MI Family Study (q9)
+  population: >-
+    WTCCC, UK; replicated in the German MI Family Study (q9)
   ancestry:
   - EUR
   p_value: 6.33×10−6
@@ -73,12 +74,14 @@ studies:
   effect_measure: OR
   ci: 1.13 to 1.35
   study_design: gwas
-  statistical_test: Table 2, WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001
+  statistical_test: >-
+    WTCCC, per risk allele (trend test); German OR 1.24 (1.09 to 1.41), P 0.001
   curator: claude-opus-5-5
 - note: pmid-19164808
   quote: q8
   role: other
-  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  population: >-
+    Nine European case-control studies, 11,550 cases and 11,205 controls
   ancestry:
   - EUR
   p_value: 1.96×10−2
@@ -89,7 +92,8 @@ studies:
   effect_measure: OR
   ci: 1.01 to 1.10
   study_design: case_control
-  statistical_test: Table 2, pooled, CAD, per risk allele A; corrected P 0.255
+  statistical_test: >-
+    Pooled, CAD, per risk allele A; corrected P 0.255
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -97,7 +101,8 @@ studies:
 - note: pmid-22216278
   quote: q4
   role: other
-  population: Lebanese catheterisation cohort, about 2,000 patients
+  population: >-
+    Lebanese catheterisation cohort, about 2,000 patients
   p_value: p=0.0035
   p_value_num: 0.0035
   stat_significance: suggestive
@@ -107,14 +112,15 @@ studies:
   ci: 0.53 to 0.88
   study_design: cross_sectional
   statistical_test: >-
-    Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract rounds
-    to 0.68); a retrospective cross-sectional design (q5); the opposite direction
+    Results, additive model on the published risk allele's count, adjusted, myocardial infarction (q4; the abstract
+    rounds to 0.68); a retrospective cross-sectional design (q5); the opposite direction
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q42
   role: other
   population: >-
-    Aragam 2022 meta-analysis, 1,205,520 participants for rs803463, a different MTHFD1L variant; mostly European ancestry
+    Aragam 2022 meta-analysis, 1,205,520 participants for rs803463, a different MTHFD1L variant; mostly European
+    ancestry
   ancestry:
   - EUR
   p_value: '1.49736e-06'
@@ -123,19 +129,21 @@ studies:
   effect_allele: A
   effect_size: 1.0255285108034984
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.0150517349612742 to 1.036113421855257
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at
-    MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn
+    (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its
+    linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn
   sample_size: 1205520
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-21804106
   quote: q1
   role: other
-  population: Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
+  population: >-
+    Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
   ancestry:
   - EUR
   stat_significance: unknown
@@ -144,12 +152,13 @@ studies:
   ci: 1.03 to 1.16
   study_design: meta_analysis
   statistical_test: >-
-    fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+    Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q4
   role: other
-  population: PAGE, WHI white participants, 3,995 incident coronary events among 12,394
+  population: >-
+    PAGE, WHI white participants, 3,995 incident coronary events among 12,394
   ancestry:
   - EUR
   p_value: 5.1 ×10−10
@@ -160,7 +169,8 @@ studies:
   effect_measure: HR
   ci: 1.07 to 1.15
   study_design: cohort
-  statistical_test: Table 3, Cox, coded allele A
+  statistical_test: >-
+    Cox, coded allele A
   sample_size: 12394
   sample_unit: individuals
   n_cases: 3995
@@ -169,8 +179,8 @@ studies:
   quote: q24
   role: other
   population: >-
-    CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant (it pools WTCCC and the German MI Family
-    Study)
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 83,946 people for this variant (it pools WTCCC and the German
+    MI Family Study)
   ancestry:
   - EUR
   p_value: '7.38E-05'
@@ -181,14 +191,16 @@ studies:
   effect_measure: OR
   ci: 1.031 to 1.095
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  statistical_test: >-
+    Fixed effects, per risk allele
   sample_size: 83946
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-17634449
   quote: q15
   role: other
-  population: WTCCC with the German MI Family Study, combined
+  population: >-
+    WTCCC with the German MI Family Study, combined
   ancestry:
   - EUR
   p_value: 2.90×10−8
@@ -196,5 +208,6 @@ studies:
   stat_significance: significant
   effect_allele: A
   study_design: gwas
-  statistical_test: combined analysis of the two studies, as the Results state; no combined OR printed
+  statistical_test: >-
+    Combined analysis of the two studies, as the Results state; no combined OR printed
   curator: claude-opus-5-5

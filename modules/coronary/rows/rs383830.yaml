@@ -53,7 +53,8 @@ studies:
 - note: pmid-17554300
   quote: q4
   role: other
-  population: WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
+  population: >-
+    WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
   ancestry:
   - EUR
   p_value: 1.34 × 10-05
@@ -65,13 +66,14 @@ studies:
   ci: 1.40 to 2.63
   study_design: gwas
   statistical_test: >-
-    Table 4, two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's
+    Two copies of risk allele T against none (genotype OR; one copy 1.60, 1.16 to 2.21), with the genotypic test's
     P; trend P 5.72e-6
   curator: claude-opus-5-5
 - note: pmid-26436499
   quote: q1
   role: other
-  population: 783 Han Chinese coronary patients and 737 controls; the association in men only
+  population: >-
+    783 Han Chinese coronary patients and 737 controls; the association in men only
   ancestry:
   - EAS
   p_value: P = 0.046
@@ -82,12 +84,14 @@ studies:
   effect_measure: OR
   ci: 1.004 to 1.598
   study_design: case_control
-  statistical_test: men only; no association in the whole sample
+  statistical_test: >-
+    Men only; no association in the whole sample
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q23
   role: 'null'
-  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 83,548 people for this variant
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 83,548 people for this variant
   ancestry:
   - EUR
   p_value: '1.02E-01'
@@ -96,10 +100,12 @@ studies:
   effect_allele: T
   effect_size: 1.029
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 0.994 to 1.064
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  statistical_test: >-
+    Fixed effects, per risk allele
   sample_size: 83548
   sample_unit: individuals
   curator: claude-opus-5-5

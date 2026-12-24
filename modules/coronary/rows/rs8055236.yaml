@@ -50,7 +50,8 @@ studies:
 - note: pmid-17554300
   quote: q6
   role: other
-  population: WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
+  population: >-
+    WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
   ancestry:
   - EUR
   p_value: 5.60 × 10-06
@@ -62,13 +63,14 @@ studies:
   ci: 1.56 to 3.17
   study_design: gwas
   statistical_test: >-
-    Table 4, two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's
+    Two copies of risk allele G against none (genotype OR; one copy 1.91, 1.33 to 2.74), with the genotypic test's
     P; trend P 9.73e-6
   curator: claude-opus-5-5
 - note: pmid-20017983
   quote: q6
   role: 'null'
-  population: Framingham, 137 incident coronary heart disease events
+  population: >-
+    Framingham, 137 incident coronary heart disease events
   ancestry:
   - EUR
   p_value: '0.1045'
@@ -76,14 +78,15 @@ studies:
   stat_significance: not_significant
   study_design: cohort
   statistical_test: >-
-    Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling
-    is unclear
+    Heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the's risk allele T, whose labelling is
+    unclear
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q26
   role: other
-  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 80,936 people for this variant (it pools WTCCC)
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 80,936 people for this variant (it pools WTCCC)
   ancestry:
   - EUR
   p_value: '2.73E-02'
@@ -92,10 +95,12 @@ studies:
   effect_allele: G
   effect_size: 1.039
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.004 to 1.075
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  statistical_test: >-
+    Fixed effects, per risk allele
   sample_size: 80936
   sample_unit: individuals
   curator: claude-opus-5-5

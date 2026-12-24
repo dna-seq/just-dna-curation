@@ -4,13 +4,16 @@ trait: early_blindness
 verdict: added
 verdict_reason: >-
   An early blindness, in which the eye's light-sensing cells die in the first months of life, read for this module
-  from pmid-8387203 (pmid-8387203#q1). Tier F: Tier F: the paper shows the change doing something, the rod enzyme's
-  activity absent and its protein missing in affected dogs, and the change travels with the trait in the dogs it
-  reports. The position, chr3:91747713C>T on CanFam3.1, comes from Donner 2023's Supplementary Table 1
-  (pmid-36848397#q3), which states the build on the line; the paper that did the work prints its change in the
-  gene's own numbering and never on a build, so the position and the evidence come from different papers and the row
-  names both. The counts a reader meets come from Donner's screen of 1,054,293 dogs (pmid-36848397#q1), not from the
-  study that found the change. No weight: this is one change a dog either carries twice or does not.
+  from pmid-8387203 (pmid-8387203#q1). Tier F: the paper shows the change doing something, the rod enzyme's
+  activity absent and its protein missing in affected dogs (pmid-8387203#q1), and the change travels with the
+  trait in the dogs it reports. The position is read from the paper's own words rather than from a table: it names
+  the stop at codon 807 and prints the change as TGG becoming TAG (pmid-8387203#q2), which is the middle base of
+  that codon, and the lead read where that codon sits on CanFam3.1, chr3:91747714, reference C. Donner 2023's
+  Supplementary Table 1 lists a change one base along, chr3:91747713 C>T, which spells a different stop, TGG to
+  TGA; Ensembl holds the two as separate records. So this row carries no counts from that screen, because
+  nobody can say whether that table tested this base or misprinted it, and a count of the wrong base printed as
+  this change would be worse than no count at all. No weight: this is one change a dog either carries twice or
+  does not.
 tier:
   value: F
   cites:
@@ -20,12 +23,6 @@ flags:
 - token: 'breed_limited'
   cites:
   - pmid-8387203#q1
-- token: 'counted_elsewhere'
-  cites:
-  - pmid-36848397#q3
-- token: 'position_from_elsewhere'
-  cites:
-  - pmid-36848397#q3
 genotypes:
 - genotype: T/T
   state: risk
@@ -35,21 +32,21 @@ genotypes:
     in Irish Setters. The change cuts the protein short, and without it the rod cells cannot work: in affected dogs
     the enzyme's activity is absent altogether. Sight fails from about 25 days old and is gone by about a year.
     There is no treatment that stops it, so what this result is for is knowing early, keeping the dog's surroundings
-    predictable, and not breeding from it. In a later screen of 1,054,293 dogs, 2 carried two copies.
+    predictable, and not breeding from it.
 - genotype: C/T
   state: neutral
   phenotype: 'Early blindness: one copy'
   conclusion: >-
     Your dog carries one copy of the stop version and one ordinary copy in the gene PDE6B. One copy is a carrier:
     the blindness needs two, and a carrier sees normally. What one copy changes is breeding, because two carriers
-    bred together can have affected puppies. In that same screen, 90 dogs carried one copy.
+    bred together can have affected puppies.
 - genotype: C/C
   state: neutral
   phenotype: 'Early blindness: no copies'
   conclusion: >-
     Your dog carries two ordinary copies in the gene PDE6B and none of the version that causes this blindness. Dogs
     can lose their sight for many other reasons, several of them inherited, so this result rules out one cause
-    rather than all of them. In that screen, 1054198 of the 1,054,293 dogs carried none of it, as your dog does.
+    rather than all of them.
 studies:
 - note: pmid-8387203
   quote: q2

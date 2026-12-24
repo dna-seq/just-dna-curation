@@ -69,7 +69,8 @@ studies:
     standard deviations of lean mass adjusted for fat mass, per copy of the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    BOLT-LMM, additive, men and women combined
+    A model that allows for people being related, counting each copy of the letter alike, with men and women
+    together
   sample_size: 450243
   sample_unit: individuals
   curator: claude-opus-5-5

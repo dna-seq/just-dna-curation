@@ -46,7 +46,8 @@ studies:
   - note: pmid-33632238
     quote: q3
     role: other
-    population: "KoGES_HEXA City Cohort, Korean adults with hypertension (CAD analysis)"
+    population: >-
+      KoGES_HEXA City Cohort, Korean adults with hypertension (CAD analysis)
     ancestry: [EAS]
     p_value: "9.612e-06"
     p_value_num: 9.612e-6
@@ -56,5 +57,6 @@ studies:
     effect_measure: OR
     ci: "1.555 to 3.136"
     study_design: gwas
-    statistical_test: "Table S4, discovery GWAS in the hypertension group, logistic regression with covariates"
+    statistical_test: >-
+      Discovery GWAS in the hypertension group, logistic regression with covariates
     curator: claude-opus-5-5

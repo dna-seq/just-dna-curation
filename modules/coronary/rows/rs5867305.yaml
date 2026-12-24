@@ -18,7 +18,8 @@ effect:
   effect_allele: C
   effect_size: 1.034031109302804
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   oriented_from: CA
   direction: risk
@@ -67,7 +68,8 @@ studies:
 - note: pmid-36474045
   quote: q53
   role: anchor
-  population: Aragam 2022 meta-analysis combined with Biobank Japan; mostly European ancestry
+  population: >-
+    Aragam 2022 meta-analysis combined with Biobank Japan; mostly European ancestry
   ancestry:
   - EUR
   - EAS
@@ -79,6 +81,5 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis
-    alone P 0.001357, not genome-wide
+    The main analysis, pooling the contributing studies with a Japanese biobank
   curator: claude-opus-5-5

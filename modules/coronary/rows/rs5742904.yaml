@@ -22,7 +22,8 @@ effect:
   effect_allele: T
   effect_size: 7.0
   effect_measure: OR
-  effect_unit: odds ratio for carriers of the effect allele against non-carriers
+  effect_unit: >-
+    odds ratio for carriers of the effect allele against non-carriers
   effect_model: carrier
   direction: risk
   weight_scale: log_odds_capped
@@ -58,7 +59,8 @@ studies:
 - note: pmid-9603795
   quote: q2
   role: anchor
-  population: Danish general population (9,255) and 948 patients with ischemic heart disease, Denmark
+  population: >-
+    Danish general population (9,255) and 948 patients with ischemic heart disease, Denmark
   ancestry:
   - EUR
   p_value: '0.003'
@@ -69,7 +71,8 @@ studies:
   effect_measure: OR
   ci: 2.2 to 22
   study_design: case_control
-  statistical_test: heterozygote odds ratio, ischemic heart disease patients against the general population
+  statistical_test: >-
+    Heterozygote odds ratio, ischemic heart disease patients against the general population
   sample_size: 10203
   sample_unit: individuals
   n_cases: 948
@@ -89,7 +92,7 @@ studies:
   ci: 2.69-7.21
   study_design: family_based_cohort
   statistical_test: >-
-    carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own
+    Carriers against non-carriers, odds of detecoronary artery calcium; the abstract gives this OR no P of its own
     (the variant's association with calcium: P < 10^-6 in each sample)
   sample_size: 1018
   sample_unit: individuals

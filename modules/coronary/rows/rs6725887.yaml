@@ -63,7 +63,8 @@ studies:
 - note: pmid-21378990
   quote: q7
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 77,954 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 77,954 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -73,10 +74,12 @@ studies:
   effect_allele: C
   effect_size: 1.14
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.09 to 1.19
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column
+  statistical_test: >-
+    Per risk allele; the reference study's OR 1.16 (1.10 to 1.22) in the last column
   sample_size: 77954
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -97,20 +100,21 @@ studies:
   ci: 1.1038609005079065 to 1.1374808721394494
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with this row's
-    C
+    The anchor's lead rs148812085 (T higher-risk), r2 1.00 with this row's variant in Europeans; its T pairs with
+    this row's C
   sample_size: 1150260
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-26629484
   quote: q3
   role: 'null'
-  population: 101 angiography-positive coronary artery disease patients and 98 controls (91 in Table 2), Iran
+  population: >-
+    101 angiography-positive coronary artery disease patients and 98 controls (91 in), Iran
   stat_significance: not_significant
   study_design: candidate_gene_case_control
   statistical_test: >-
-    genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90 %) do not
-    match European frequencies, so no effect allele is given here
+    Genotype and allele frequencies compared by logistic regression; the paper's allele labels (C common, about 90
+    %) do not match European frequencies, so no effect allele is given here
   sample_size: 199
   sample_unit: individuals
   n_cases: 101

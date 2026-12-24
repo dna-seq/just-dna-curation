@@ -49,7 +49,8 @@ studies:
 - note: pmid-21378990
   quote: q27
   role: 'null'
-  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 81,100 people for this variant
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 81,100 people for this variant
   ancestry:
   - EUR
   p_value: '2.24E-01'
@@ -58,17 +59,20 @@ studies:
   effect_allele: G
   effect_size: 1.023
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 0.986 to 1.060
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele as the table names it
+  statistical_test: >-
+    Fixed effects, per risk allele as theames it
   sample_size: 81100
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-17554300
   quote: q7
   role: other
-  population: WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
+  population: >-
+    WTCCC, about 2,000 UK coronary cases and 3,000 shared controls
   ancestry:
   - EUR
   p_value: 2.50 × 10-05
@@ -80,13 +84,14 @@ studies:
   ci: 1.05 to 1.86
   study_design: gwas
   statistical_test: >-
-    Table 4, two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's
+    Two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's
     P; trend P 9.12e-6
   curator: claude-opus-5-5
 - note: pmid-19955471
   quote: q1
   role: other
-  population: ARIC, African American participants, 397 incident coronary heart disease cases
+  population: >-
+    ARIC, African American participants, 397 incident coronary heart disease cases
   ancestry:
   - AFR
   p_value: P = 0.05
@@ -95,6 +100,7 @@ studies:
   effect_size: 1.6
   effect_measure: HR
   study_design: cohort
-  statistical_test: Cox, additive, adjusted for age and sex; the abstract names no allele
+  statistical_test: >-
+    Cox, additive, adjusted for age and sex; the abstract names no allele
   n_cases: 397
   curator: claude-opus-5-5

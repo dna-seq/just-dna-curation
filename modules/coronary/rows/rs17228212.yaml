@@ -58,7 +58,8 @@ studies:
 - note: pmid-19164808
   quote: q10
   role: 'null'
-  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  population: >-
+    Nine European case-control studies, 11,550 cases and 11,205 controls
   ancestry:
   - EUR
   p_value: '0.893'
@@ -70,7 +71,7 @@ studies:
   ci: 0.95 to 1.04
   study_design: case_control
   statistical_test: >-
-    Table 2, pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521
+    Pooled, CAD, per risk allele C (the bracketed corrected P 1.000); MI OR 1.02 (0.97 to 1.07), P 0.521
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -79,7 +80,8 @@ studies:
   quote: q10
   role: other
   population: >-
-    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), about 185,000 people; mostly European, with South and East Asian samples
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), about 185,000 people; mostly European, with South and East Asian
+    samples
   ancestry:
   - EUR
   - SAS
@@ -88,12 +90,14 @@ studies:
   p_value_num: 0.009
   stat_significance: suggestive
   study_design: gwas_meta_analysis
-  statistical_test: main text; no allele or OR given for rs17228212
+  statistical_test: >-
+    Main text; no allele or OR given for rs17228212
   curator: claude-opus-5-5
 - note: pmid-17634449
   quote: q14
   role: other
-  population: WTCCC, UK, with the German MI Family Study
+  population: >-
+    WTCCC, UK, with the German MI Family Study
   ancestry:
   - EUR
   p_value: 1.98×10−7
@@ -104,12 +108,14 @@ studies:
   effect_measure: OR
   ci: 1.13 to 1.30
   study_design: gwas
-  statistical_test: Table 3, combined analysis, per risk allele C; WTCCC 1.19, German 1.26
+  statistical_test: >-
+    Combined analysis, per risk allele C; WTCCC 1.19, German 1.26
   curator: claude-opus-5-5
 - note: pmid-20017983
   quote: q5
   role: 'null'
-  population: Framingham, 137 incident coronary heart disease events
+  population: >-
+    Framingham, 137 incident coronary heart disease events
   ancestry:
   - EUR
   p_value: '0.7781'
@@ -117,21 +123,24 @@ studies:
   stat_significance: not_significant
   study_design: cohort
   statistical_test: >-
-    Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C
+    Heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the's risk allele C
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-35768776
   quote: q1
   role: 'null'
-  population: Small Iranian case-control study
+  population: >-
+    Small Iranian case-control study
   stat_significance: not_significant
   study_design: candidate_gene_case_control
-  statistical_test: no significant association; figures in split table cells, not quoted
+  statistical_test: >-
+    No significant association; figures in splitells, not quoted
   curator: claude-opus-5-5
 - note: pmid-21804106
   quote: q1
   role: other
-  population: Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
+  population: >-
+    Cardiovascular Biomarker Genetics Collaboration, prospective cohorts; European
   ancestry:
   - EUR
   stat_significance: unknown
@@ -140,12 +149,13 @@ studies:
   ci: 1.05 to 1.17
   study_design: meta_analysis
   statistical_test: >-
-    fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
+    Fixed-effects meta-analysis of CHD events; which allele the OR counts is not settled in the text read
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q6
   role: 'null'
-  population: PAGE, WHI white participants, 4,003 events among 12,404
+  population: >-
+    PAGE, WHI white participants, 4,003 events among 12,404
   ancestry:
   - EUR
   p_value: '0.09'
@@ -156,7 +166,8 @@ studies:
   effect_measure: HR
   ci: 0.94 to 1.00
   study_design: cohort
-  statistical_test: Table 3, Cox, coded allele T
+  statistical_test: >-
+    Cox, coded allele T
   sample_size: 12404
   sample_unit: individuals
   n_cases: 4003
@@ -164,7 +175,8 @@ studies:
 - note: pmid-21378990
   quote: q25
   role: 'null'
-  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 84,169 people for this variant
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 84,169 people for this variant
   ancestry:
   - EUR
   p_value: '3.82E-01'
@@ -173,10 +185,12 @@ studies:
   effect_allele: C
   effect_size: 1.014
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 0.983 to 1.046
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele
+  statistical_test: >-
+    Fixed effects, per risk allele
   sample_size: 84169
   sample_unit: individuals
   curator: claude-opus-5-5

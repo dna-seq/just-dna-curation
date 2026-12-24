@@ -82,7 +82,7 @@ studies:
   role: anchor
   trait: osteoarthritis
   population: >-
-    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+    the Hatzikotoulas 2025 meta-analysis of 87ts, multi-ancestry and 87.31 % European
   ancestry:
   - EUR
   - EAS
@@ -111,7 +111,7 @@ studies:
   role: other
   trait: hip_osteoarthritis
   population: >-
-    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+    the Hatzikotoulas 2025 meta-analysis of 87ts, multi-ancestry and 87.31 % European
   ancestry:
   - EUR
   - EAS
@@ -140,7 +140,7 @@ studies:
   role: other
   trait: knee_osteoarthritis
   population: >-
-    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
+    the Hatzikotoulas 2025 meta-analysis of 87ts, multi-ancestry and 87.31 % European
   ancestry:
   - EUR
   - EAS

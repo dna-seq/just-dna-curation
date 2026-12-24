@@ -56,8 +56,7 @@ studies:
   quote: q50
   role: anchor
   population: >-
-    Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
-    FinnGen, Million Veteran Program, UK Biobank)'
+    People with a blood clot in a vein against people without one, in six groups counted together
   p_value: '1.28e-435'
   stat_significance: significant
   effect_allele: T
@@ -65,8 +64,7 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Six groups of people pooled, each weighted by how precise its own estimate was () for T, OR = exp(beta);
-    Supplementary
+    Six groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1500861
   sample_unit: individuals
   n_cases: 81190

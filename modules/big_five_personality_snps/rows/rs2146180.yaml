@@ -85,7 +85,7 @@ studies:
   study_design: gwas
   statistical_test: >-
     The same 40 variants genotyped in an independent sample, standard error 0.04, for G; the paper''s own sentence
-    prints this probability as 0.13 and the table as 0.14'
+    prints this probability as 0.13 and thes 0.14'
   sample_size: 2090
   sample_unit: individuals
   curator: claude-opus-5

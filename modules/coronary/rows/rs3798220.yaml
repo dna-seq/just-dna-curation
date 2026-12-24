@@ -50,8 +50,8 @@ studies:
   quote: q1
   role: other
   population: >-
-    3,145 coronary disease cases and 3,352 controls, replicated in 4,846 cases and 4,594 controls (PROCARDIS and three further
-    populations)
+    3,145 coronary disease cases and 3,352 controls, replicated in 4,846 cases and 4,594 controls (PROCARDIS and
+    three further populations)
   ancestry:
   - EUR
   stat_significance: unknown
@@ -65,7 +65,8 @@ studies:
 - note: pmid-21378990
   quote: q1
   role: replication
-  population: CARDIoGRAM replication samples genotyped directly, 32,584 people of European ancestry
+  population: >-
+    CARDIoGRAM replication samples genotyped directly, 32,584 people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -75,7 +76,8 @@ studies:
   effect_allele: C
   effect_size: 1.54
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.36 to 1.74
   study_design: gwas_replication
   sample_size: 32584
@@ -96,7 +98,7 @@ studies:
   ci: 1.39 to 3.52
   study_design: prospective_cohort_in_trial
   statistical_test: >-
-    age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years
+    Age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years
   sample_size: 25131
   sample_unit: individuals
   curator: claude-opus-5-5
