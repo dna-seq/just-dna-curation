@@ -1,0 +1,65 @@
+gene: PDE6B
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  An inherited blindness of the Sloughi, in which the eye's light-sensing cells die early, read for this module from
+  pmid-11124530 (pmid-11124530#q1). Tier B: The paper shows the insertion travelling with the disease in one large
+  family and counts no dogs in its abstract, so the rung that holds without counts is tier B. The position,
+  chr3:91747685_91747686insACTTCAGG on CanFam3.1, comes from Donner 2023's Supplementary Table 1 (pmid-36848397#q5),
+  which states the build on the line; the paper that did the work prints its change in the gene's own numbering and
+  never on a build, so the position and the evidence come from different papers and the row names both. The counts a
+  reader meets come from Donner's screen of 1,054,293 dogs (pmid-36848397#q1), not from the study that found the
+  change. No weight: this is one change a dog either carries twice or does not. Tier B is neutral here, so the report shows no warning colour: what the paper states is in the row's own words instead, and the colour follows once a study we can read counts the dogs.
+tier:
+  value: B
+  cites:
+  - pmid-11124530#q1
+  - pmid-11124530#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-11124530#q1
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-36848397#q5
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q5
+genotypes:
+- genotype: TACTTCAGG/TACTTCAGG
+  state: neutral
+  phenotype: 'Early blindness: two copies'
+  conclusion: >-
+    Your dog carries two copies of the lengthened version in the gene PDE6B. In Sloughis, this is the pair that goes
+    with an inherited blindness: eight extra letters land in the middle of the gene and the protein the rod cells
+    need is not built properly. The same work looked for this change in eleven other breeds with a similar blindness
+    and found that it is not the answer there, so what it means for a dog that is not a Sloughi is much less
+    certain. In a later screen of 1,054,293 dogs, 0 carried two copies.
+- genotype: T/TACTTCAGG
+  state: neutral
+  phenotype: 'Early blindness: one copy'
+  conclusion: >-
+    Your dog carries one copy of the lengthened version and one ordinary copy in the gene PDE6B. One copy is a
+    carrier: the blindness this change causes needs two, and a carrier sees normally. It matters for breeding rather
+    than for the dog. In that same screen, 19 dogs carried one copy.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Early blindness: no copies'
+  conclusion: >-
+    Your dog carries two ordinary copies in the gene PDE6B and none of the lengthened version. This one cause of
+    inherited blindness is ruled out; others are not. In that screen, 1053864 of the 1,054,293 dogs carried none of
+    it, as your dog does.
+studies:
+- note: pmid-11124530
+  quote: q2
+  role: anchor
+  trait: early_blindness
+  population: >-
+    Sloughis affected with the disease and their obligate carriers, in one large family, with the number of dogs not
+    stated in the abstract this row rests on
+  study_design: segregation
+  statistical_test: >-
+    Following the change through a family, affected dogs and known carriers, after screening the gene in fourteen
+    breeds
+  curator: claude-opus-5

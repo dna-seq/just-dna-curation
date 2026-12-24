@@ -1,0 +1,65 @@
+gene: PDE6B
+group: early_blindness_lead
+trait: early_blindness
+verdict: added
+verdict_reason: >-
+  An early blindness of the American Staffordshire Terrier, in which the eye's light-sensing cells form badly, read
+  for this module from pmid-24045995 (pmid-24045995#q1). Tier B: A scan of the whole genome pointed at this part of
+  chromosome 3 and the gene there carries the deletion in affected dogs; the abstract gives no genotype counts, so
+  the rung that holds is tier B. The position, chr3:91747728_91747730del on CanFam3.1, comes from Donner 2023's
+  Supplementary Table 1 (pmid-36848397#q6), which states the build on the line; the paper that did the work prints
+  its change in the gene's own numbering and never on a build, so the position and the evidence come from different
+  papers and the row names both. The counts a reader meets come from Donner's screen of 1,054,293 dogs
+  (pmid-36848397#q1), not from the study that found the change. No weight: this is one change a dog either carries
+  twice or does not.
+tier:
+  value: B
+  cites:
+  - pmid-24045995#q1
+  - pmid-24045995#q2
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-24045995#q1
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-36848397#q6
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q6
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Early blindness: two copies'
+  conclusion: >-
+    Your dog carries two copies of the shortened version in the gene PDE6B. In American Staffordshire Terriers, this
+    is the pair that goes with an early blindness: three letters are missing from the gene, and the eye's
+    light-sensing cells are already malformed at eleven weeks old. There is no treatment that stops it; what the
+    result is for is knowing early and not breeding from the dog. In a later screen of 1,054,293 dogs, 81 carried
+    two copies.
+- genotype: T/TGTT
+  state: neutral
+  phenotype: 'Early blindness: one copy'
+  conclusion: >-
+    Your dog carries one copy of the shortened version and one ordinary copy in the gene PDE6B. One copy is a
+    carrier: this blindness needs two, and a carrier sees normally. It matters for breeding. In that same screen,
+    3305 dogs carried one copy.
+- genotype: TGTT/TGTT
+  state: neutral
+  phenotype: 'Early blindness: no copies'
+  conclusion: >-
+    Your dog carries two ordinary copies in the gene PDE6B and none of the shortened version this study measured.
+    This one cause is ruled out; a dog losing its sight still needs a vet. In that screen, 1050893 of the 1,054,293
+    dogs carried none of it, as your dog does.
+studies:
+- note: pmid-24045995
+  quote: q2
+  role: anchor
+  trait: early_blindness
+  population: >-
+    American Staffordshire Terriers affected with this blindness and unaffected relatives, with the number of dogs
+    not stated in the abstract this row rests on
+  study_design: segregation
+  statistical_test: >-
+    A scan of the whole genome in affected and unaffected dogs, then reading the genes where it pointed
+  curator: claude-opus-5

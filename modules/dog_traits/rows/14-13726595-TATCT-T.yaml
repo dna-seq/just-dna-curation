@@ -1,0 +1,69 @@
+gene: ABCB1
+group: drug_sensitivity_lead
+trait: drug_sensitivity
+verdict: added
+verdict_reason: >-
+  Medicines crossing into the brain because the pump that keeps them out is cut short, read for this module from
+  pmid-11692082 (pmid-11692082#q1). Tier B: The abstract states which genotypes showed the sensitivity and counts no
+  dogs, and this module does not read a sentence as a count, so the rung that holds is the one below: tier B until
+  the full text is read. The position, chr14:13726596_13726599del on CanFam3.1, comes from Donner 2023's
+  Supplementary Table 1 (pmid-36848397#q4), which states the build on the line; the paper that did the work prints
+  its change in the gene's own numbering and never on a build, so the position and the evidence come from different
+  papers and the row names both. The counts a reader meets come from Donner's screen of 1,054,293 dogs
+  (pmid-36848397#q1), not from the study that found the change. No weight: this is one change a dog either carries
+  twice or does not.
+tier:
+  value: B
+  cites:
+  - pmid-11692082#q1
+  - pmid-11692082#q3
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-11692082#q1
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-36848397#q4
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Drug sensitivity: two copies'
+  conclusion: >-
+    Your dog carries two copies of the shortened version in the gene ABCB1. In the paper that found it, dogs
+    carrying it twice were the ones poisoned by an ordinary dose of ivermectin, a common wormer, while dogs with one
+    copy or none were not more sensitive than other dogs. The gene builds a pump that keeps medicines out of the
+    brain, and the deletion stops that pump being built. This is the one result in this module to take to your vet
+    before any treatment: several common medicines, wormers and some sedatives and anti-sickness drugs among them,
+    are the ones it matters for, and a vet who knows can pick another drug or a smaller dose. In a later screen of
+    1,054,293 dogs, 1115 carried two copies.
+- genotype: T/TATCT
+  state: neutral
+  phenotype: 'Drug sensitivity: one copy'
+  conclusion: >-
+    Your dog carries one copy of the shortened version and one ordinary copy in the gene ABCB1. In the paper that
+    found it, dogs with one copy were not more sensitive to ivermectin than dogs with none. One copy still matters
+    for breeding, because two carriers bred together can have puppies with two. Some vets are more careful with high
+    doses in a dog with one copy, which is a conversation worth having rather than a warning. In that same screen,
+    17285 dogs carried one copy.
+- genotype: TATCT/TATCT
+  state: neutral
+  phenotype: 'Drug sensitivity: no copies'
+  conclusion: >-
+    Your dog carries two ordinary copies in the gene ABCB1 and none of the shortened version this paper measured.
+    The pump that keeps medicines out of the brain is built as usual. A dog can still react badly to a drug for
+    other reasons, so an unusual reaction is still a reason to call the vet. In that screen, 1035792 of the
+    1,054,293 dogs carried none of it, as your dog does.
+studies:
+- note: pmid-11692082
+  quote: q3
+  role: anchor
+  trait: drug_sensitivity
+  population: >-
+    collies, affected and unaffected, with the number of dogs not stated in the abstract this row rests on
+  study_design: segregation
+  statistical_test: >-
+    Comparing the gene's sequence between collies that were poisoned by ivermectin and collies that were not
+  curator: claude-opus-5
