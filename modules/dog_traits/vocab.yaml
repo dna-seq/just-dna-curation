@@ -1,0 +1,71 @@
+# Dog: vocabulary (docs/FORMATS.md), written from REQUIREMENTS.md and docs/NON_HUMAN_MODULES.md. The tiers are
+# the non-human ladder's, not the human one's: they ask how much of the animal's own trait a variant is shown to
+# explain, and in which animals. Trait ids are searched in OLS4 like any other; a trait with no term is null and
+# says so.
+
+traits:
+  # Human-named conditions do not fit a dog, and most of these have no ontology term at all. A trait id is given
+  # only where a term genuinely names the dog's condition; otherwise it is null and the row's words carry it.
+  hyperuricosuria: null        # urate in the urine and the stones it forms; no term names the canine condition
+  drug_sensitivity: null       # medicines crossing into the brain because the pump that keeps them out is broken
+  early_blindness: null        # the retina's rods and cones failing in the first months of life
+  coat_colour: null            # brown rather than black, and solid black rather than patterned
+
+tiers:
+  - name: F
+    priority: high
+    holds: >-
+      the change is shown to do something in function, in protein, expression or an animal, and it travels with
+      the trait in the dogs the paper reports
+  - name: S
+    priority: high
+    holds: >-
+      it travels with the trait in the mapped dogs, with the genotype counts given, and holds in a second,
+      independently sampled set: another breed, another cohort, another group
+  - name: A
+    priority: medium
+    holds: >-
+      one mapping study, with the genotype counts given, and no independent set
+  - name: B
+    priority: low
+    holds: >-
+      association only, or no genotype counts, or a comparison across breeds where the breed itself could carry
+      the signal
+  - name: D
+    priority: low
+    holds: >-
+      contradicted: a later study finds it in unaffected dogs at an appreciable rate, or absent in affected ones
+neutral_tiers: [B, D]
+
+groups:
+  urate_stones:
+    method: expert-curated
+    category: "Urate stones in the bladder, from a leak the kidney cannot stop"
+    source: "Bannasch 2008 (PMID 18989453), with the position and the counted dogs from Donner 2023 (PMID 36848397)"
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the version as the paper's own table prints it on the build that table names, with the genomic strand said
+  where the paper writes the coding strand instead
+
+weight_scales:
+  none:
+    compute: none
+    groups: [urate_stones]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - breed_limited          # the evidence comes from one breed, which is a closed population
+  - counted_elsewhere      # the genotype counts a reader meets come from a later screen, not the mapping study
+  - position_from_elsewhere  # the position comes from a paper other than the one that did the work
+
+heritability: []
+
+heritability_unknown:
+  urate_stones: >-
+    Not applicable. This is a single change that a dog either carries twice or does not, so there is no share of
+    the differences between dogs to divide up, and no study of dogs has measured one

@@ -1,0 +1,77 @@
+gene: SLC2A9
+group: urate_stones
+trait: hyperuricosuria
+verdict: added
+verdict_reason: >-
+  The change that makes a dog pass urate in its urine and form stones from it, found by Bannasch 2008 in
+  Dalmatians (pmid-18989453#q1, #q2). Tier S, the ladder of docs/NON_HUMAN_MODULES.md: it travelled with the
+  trait in the dogs that paper counted, carried twice by all 247 Dalmatians tested and by none of 378 dogs from
+  58 other breeds (pmid-18989453#q3, #q4), and it held in a second set sampled independently, two affected dogs
+  each from Bulldogs and Black Russian Terriers (pmid-18989453#q5). Not tier F: the function that paper measures
+  belongs to two changes in the gene's switch region, not to this one. The position, chr3:69456869 G to T on
+  CanFam3.1, comes from Donner 2023's Supplementary Table 1 (pmid-36848397#q2), which states the build on the
+  line; Bannasch 2008 prints the change as a protein change and in the gene's own numbering, never on a build,
+  so the position and the evidence come from different papers and the row names both. The same change is written
+  two ways in the one paper, "G616T;C188F" in its summary and "G563T;Cys188Phe" in its results, because the
+  numbering starts in different places. The counts a reader meets come from Donner's screen of 1,054,293 dogs
+  (pmid-36848397#q1), not from the mapping study. No weight: this is one change a dog either carries twice or
+  does not.
+tier:
+  value: S
+  cites:
+  - pmid-18989453#q3
+  - pmid-18989453#q4
+  - pmid-18989453#q5
+flags:
+- token: 'breed_limited'
+  cites:
+  - pmid-18989453#q3
+- token: 'counted_elsewhere'
+  cites:
+  - pmid-36848397#q2
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-36848397#q2
+genotypes:
+- genotype: T/T
+  state: risk
+  phenotype: 'Urate stones: two copies'
+  conclusion: >-
+    Your dog carries two copies of the T version in the gene SLC2A9, which is the pair that causes the condition.
+    Dogs with two copies pass uric acid in their urine instead of breaking it down, and that is what forms urate
+    stones in the bladder. It works through two copies: one copy does nothing on its own. In the study that found
+    it, every one of 247 Dalmatians carried two copies, and so did affected dogs of two other breeds, while none
+    of 378 dogs from 58 other breeds carried it at all. In a later screen of 1,054,293 dogs, 2,179 carried two
+    copies. Not every dog with two copies forms a stone, and what changes whether one does is water, diet and how
+    often the dog empties its bladder, so this is worth raising with your vet rather than acting on alone. A dog
+    straining to pass urine, or passing none, is an emergency.
+- genotype: G/T
+  state: neutral
+  phenotype: 'Urate stones: one copy'
+  conclusion: >-
+    Your dog carries one copy of the T version and one of the G version in the gene SLC2A9. One copy is a carrier:
+    the condition needs two, and a carrier passes urine like any other dog. What one copy does matter for is
+    breeding, because two carriers bred together can have affected puppies. In the study that found this change,
+    every affected Dalmatian carried two copies rather than one. In a later screen of 1,054,293 dogs, 35,139
+    carried one copy.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Urate stones: no copies'
+  conclusion: >-
+    Your dog carries two copies of the G version in the gene SLC2A9, which is the ordinary pair, and none of the
+    version that causes urate stones. In a later screen of 1,054,293 dogs, 1,016,949 carried none of it, as your
+    dog does. Dogs without this change can still form stones of other kinds, so a dog that strains to pass urine
+    still needs a vet.
+studies:
+- note: pmid-18989453
+  quote: q3
+  role: anchor
+  trait: hyperuricosuria
+  population: >-
+    247 Dalmatians and 378 dogs of 58 other breeds, with the mapping done in a family bred from a Dalmatian and a
+    Pointer, and two affected dogs each from Bulldogs and Black Russian Terriers tested after
+  study_design: segregation
+  statistical_test: >-
+    Counting which dogs carried the change and which had the condition, after mapping it to dog chromosome 3 in a
+    cross between two breeds
+  curator: claude-opus-5
