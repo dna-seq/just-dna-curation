@@ -454,3 +454,34 @@ separately, not by my own arithmetic agreeing with itself.
 - **An ontology term can be obsolete while everything still points at it.** EFO's term for stroke is obsolete
   and replaced by MONDO's "stroke disorder". `search_trait_terms` says so in its `obsolete` list, which is worth
   reading before the `current` list rather than after.
+- **A paper that publishes Z scores publishes no effect, and the deposited data says so out loud.** The 2023
+  epilepsy consortium prints a Z score and a frequency for each of its twenty-six places, because the
+  meta-analysis weighted each study by how many people it had rather than by how big the effect was. Its
+  summary statistics carry the note "beta column represents Z-values". Nothing in our row format can hold that,
+  and the one supplementary table of odds ratios disagrees with the main table about which letter carries the
+  risk. The answer was not to pick: it was to take the places from the paper and the figures from a cohort that
+  took no part in finding them, which is better practice anyway because a figure measured where a place was
+  found is inflated by the search that found it.
+- **A table of figures from a database is ours until the native columns are beside it.** The scout's FinnGen
+  table gave every odds ratio already turned to the paper's allele. That is useful and it is not quotable: the
+  number is our arithmetic, not the record's. Ask for the source's own effect allele, frequency and figure
+  beside the turned one, so the row quotes the record and says that we turned it. The lead put the cost in one
+  line: a figure silently turned the wrong way prints a protective finding as a risk.
+- **A sweep that reports "agrees on every row" is checked on its own worst row.** The same table said the
+  Finnish frequencies agreed with the paper everywhere; at one spot the paper says 5 per cent and FinnGen 47,
+  at a site whose record carries four letters rather than two. One disagreement of that size is not a
+  population difference, it is two sources meaning different things, and the place leaves the section.
+- **A probability can be too small for the format, and the honest field is the empty one.** 1.16e-353 is zero
+  in a double, and the format refuses a zero probability. The row keeps the figure as the paper prints it in
+  `p_value` and carries no `p_value_num`, which makes its significance label `unverified`: this repository's
+  way of saying nothing compared the two. Filling a floor like 1e-300 instead would be a number nobody checked.
+- **The reader's cell beside a bar is written from scratch, and two bars in one section may never read alike.**
+  The lipid module showed a reader two bars both reading "Chinese adult twins", one of them the good
+  cholesterol and one the blood fats, because the curator's note was doing a reader's job. Every figure now
+  carries a `short` that names the trait and the kind of study. A note is for whoever checks our work; a cell
+  is for whoever reads the report.
+- **A section's name is read by someone who has never heard of us, and so is every label in it.** Six lipid
+  sections carried acronyms; one page showed a reader four names for a single section (Reasoning, Thinking,
+  Thinking tests, Intelligence). Both faults came from writing the label once per row rather than once per
+  section. The vocabulary's `category` and the headline's first word are the same promise to a reader, and the
+  README's heritability table quotes the category, so the two move in one version or the module stops checking.
