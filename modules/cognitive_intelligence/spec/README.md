@@ -53,6 +53,9 @@ exact measure: it never means that no DNA spots were found.
   review that measures nothing, a different group of people, or nothing at all for that spot.
 - 24 rows from genome-wide studies were added, each read from its paper's own tables.
 - The hand-set weights of the earlier version are gone; no row adds to a total.
+- The three polygenic scores of the earlier version are gone. They placed each reader on a percentile of
+  "intelligence", which they explain only a few percent of, and two of them disagreed with each other for the
+  same person.
 
 ## How the rows were chosen, for anyone checking the module's work
 
