@@ -415,7 +415,12 @@ machine and this project that reading the code does not reveal.
   fault on just-dna-lite's side, reported to them in 654032897.
 - The person, 2026-12-20: "why do not I see module status topic? You renamed old one but did not create a new one": the
   board's posts are edited in place, which Zulip never marks as new, so each round of board edits ends with one short
-  new post at the bottom of `#just-dna-curation > module status` saying what changed.
+  new post at the bottom of `#just-dna-curation > module status` saying what changed. **Superseded 2026-12-24**, when
+  the accumulated announcements became the complaint: "we have a lot of clutter like changelog announcement. Just make
+  a message per module with attached cohort report and current state and clean everything else from the topic". So
+  `#just-dna-curation > module status` holds **one post per module and nothing else** — its state, what is next, and
+  its cohort report attached — and no post announces that the board changed. A seat that finds the old rule here
+  follows this one: the two were written against opposite faults, and this is the later.
 - Anton, 2026-12-22, correcting how his readability complaint was read: "what posts? I meant that html reports must
   have a way to be read on phone as well". The 14 rules below were applied to chat messages, board posts and
   milestones, which was not what he asked for. **Every module's HTML report on both genomes must be readable on a
