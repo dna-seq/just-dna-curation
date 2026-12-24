@@ -523,3 +523,30 @@ multiplication done on the percentage gives 52 when the answer is 46. Several bo
 
 **Cost, honestly:** about a working day for bones' 14 sections, well under one for statin's 3, and statin's are
 the weaker because drug response sections have no population rate the way a condition does.
+
+## RM45 — The 31 ambiguous panel positions, written in the spelling that validates
+**State:** unattended
+**Owner:** curator
+
+**Why it is work and not a one-line fix.** CPIC marks some positions of a star allele with an IUPAC ambiguity
+code: either base is consistent with that allele. Our panel copies keep only the determinative positions, and the
+matcher requires the reference base at any position a haplotype does not list. So "either" became "the reference",
+and a real carrier can be refused or misassigned. The curator's sweep found 8 haplotypes with 31 such positions
+across both panel modules; `*45` of SLCO1B1 is one, on rs4149056, the variant the statin guideline turns on.
+
+**The spelling, verified end to end rather than reasoned about.** `just-dna-format` 0.13 refuses `R`, `Y` and `N`
+in `allele`: it takes nucleotides or a symbolic allele. But the haplotype table's identity key is
+`(haplotype_name, variant_key, allele)`, so two rows for one haplotype at one position with different letters are
+distinct rows, not duplicates. Built on SLCO1B1 `*45` and run through our own commands: `check rows` exit 0,
+`export` exit 0, the export reporting each line parsed by just-dna-format 0.13.0. just-dna-lite's caller folds two
+such lines into "either" as of their commit 41688ae.
+
+**The trap, found by walking into it.** Putting the rows in `spec/haplotypes.csv` does nothing: the export writes
+a panel module's haplotype table from the frozen seed and **still exits 0**, so the edit disappears silently. They
+go in `panel_additions/haplotypes.csv`, which exists for definitions a pulled panel never carried; the export then
+names each one it appended. The frozen seed stays the panel's own words, as D29 requires, and each added line is
+declared in that module's `panel_additions/SOURCES.md` with CPIC as its source.
+
+**What done means.** All 31 positions written this way across both modules, each cited; statin_response and
+drug_response rebuilt and published; and the two modules' reports checked for people who now match where they
+previously read "a combination the module does not list".
