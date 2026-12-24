@@ -86,14 +86,14 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Insomnia | 22 to 25 % (family studies cited by the insomnia GWAS) | about 17 % (an earlier UK Biobank estimate cited by the GWAS) | Low to moderate |
-| Left-handedness | about 26 % (twins, joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021) | 3 to 6 % | Low |
-| Beat synchronization | not yet found | 13 to 16 % (liability scale, by assumed prevalence) | Low to moderate |
-| Walking pace | not yet found | about 13 % (8.9% once body mass index is accounted for) | Low to moderate |
-| Napping | about 65 % (twins, a twin study cited by the napping GWAS) | about 12 % | Low to moderate |
-| Restless legs | about 54 % (self-reported symptoms, UK adult twins; 95% CI 0.44-0.63) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Reaction time variability | 28 to 50 % (twins) | about 3 % | Low |
-| Ambidexterity | not yet found | 12 to 15 % (liability scale, 1% prevalence; two methods) | Low to moderate |
+| Insomnia: trouble sleeping, as people described it themselves | 22 to 25 % (family studies cited by the insomnia GWAS) | about 17 % (an earlier UK Biobank estimate cited by the GWAS) | Low to moderate |
+| Left-handedness: which hand people said they write with | about 26 % (twins, joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021) | 3 to 6 % | Low |
+| Clapping in time: whether people said they can keep a beat | not yet found | 13 to 16 % (liability scale, by assumed prevalence) | Low to moderate |
+| Walking pace: how fast people said they usually walk | not yet found | about 13 % (8.9% once body mass index is accounted for) | Low to moderate |
+| Napping: how often people said they nap during the day | about 65 % (twins, a twin study cited by the napping GWAS) | about 12 % | Low to moderate |
+| Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 54 % (self-reported symptoms, UK adult twins; 95% CI 0.44-0.63) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Reaction time: how steady a person was on a short timed test | 28 to 50 % (twins) | about 3 % | Low |
+| Using both hands equally well, as people described it | not yet found | 12 to 15 % (liability scale, 1% prevalence; two methods) | Low to moderate |
 
 ## No weights
 
