@@ -28,38 +28,40 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher odds: 2 A, 1.04×"
+  phenotype: "Insomnia: 2 A (1.04× odds)"
   conclusion: >-
-    At this spot in the PPIP5K2 gene you carry two copies of the A version. In a study of about 238,000 people, the A
-    version went with higher odds of frequent insomnia symptoms than the G version (odds ratio 1.04; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 2.1e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The G version
-    is the less common one (on about 31 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
-    habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot in the PPIP5K2 gene you carry two copies of the A version. In a study of about 238,000 people, the
+    A version went with higher odds of frequent insomnia symptoms than the G version (1.04 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The G version is the less common one (on about 31 % of chromosomes in the UK
+    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
+    sleeping is for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Higher odds: 1 A, 1.04×"
+  phenotype: "Insomnia: 1 A (1.04× odds)"
   conclusion: >-
-    At this spot in the PPIP5K2 gene you carry one copy of the A version and one of the G version. In a study of about
-    238,000 people, the A version went with higher odds of frequent insomnia symptoms than the G version (odds ratio
-    1.04; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 2.1e-8, is from
-    the study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated
-    participants. The G version is the less common one (on about 31 % of chromosomes in the UK Biobank participants).
-    Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result
-    says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to
-    assess.
+    At this spot in the PPIP5K2 gene you carry one copy of the A version and one of the G version. In a study of
+    about 238,000 people, the A version went with higher odds of frequent insomnia symptoms than the G version (1.04
+    times the odds; the paper does not say how it depends on the number of copies, and we could not verify that).
+    The strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
+    separate one that used unrelated participants only. The G version is the less common one (on about 31 % of
+    chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
+    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
+    persistent trouble sleeping is for a doctor to assess.
 - genotype: G/G
   state: neutral
   phenotype: "Insomnia: 0 A copies"
   conclusion: >-
-    At this spot in the PPIP5K2 gene you carry two copies of the G version. In a study of about 238,000 people, the A
-    version went with higher odds of frequent insomnia symptoms than the G version (odds ratio 1.04; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 2.1e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The G version
-    is the less common one (on about 31 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
-    habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot in the PPIP5K2 gene you carry two copies of the G version. In a study of about 238,000 people, the
+    A version went with higher odds of frequent insomnia symptoms than the G version (1.04 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The G version is the less common one (on about 31 % of chromosomes in the UK
+    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
+    sleeping is for a doctor to assess.
 studies:
 - note: pmid-30804566
   quote: q112

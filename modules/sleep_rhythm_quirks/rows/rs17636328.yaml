@@ -36,33 +36,36 @@ genotypes:
   conclusion: >-
     At this spot near the CCDC167 gene you carry two copies of the A version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the G
-    version (odds ratio 1.1; the paper does not say how it depends on the number of copies, and we could not verify that). P = 7.6e-8.
-    In this study the link was only nominal; an earlier study found it more clearly. The G version is the less common
-    one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low
-    iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have
-    it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    version (1.1 times the odds; the paper does not say how it depends on the number of copies, and we could not
+    verify that). In this study the link did not reach the strength a scan of the whole genome demands; an earlier
+    study found it more clearly. The G version is the less common one (on about 20 % of chromosomes in the study's
+    participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring
+    it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Lower odds: 1 G, 0.9×"
+  phenotype: "Restless legs: 1 G (0.90× odds)"
   conclusion: >-
     At this spot near the CCDC167 gene you carry one copy of the A version and one of the G version. In a study of
     about 481,000 people (10,257 with restless legs syndrome), the A version went with higher odds of restless legs
-    syndrome than the G version (odds ratio 1.1; the paper does not say how it depends on the number of copies, and
-    we could not verify that). P = 7.6e-8. In this study the link was only nominal; an earlier study found it more clearly. The G
-    version is the less common one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome
-    is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA
-    spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    syndrome than the G version (1.1 times the odds; the paper does not say how it depends on the number of copies,
+    and we could not verify that). In this study the link did not reach the strength a scan of the whole genome
+    demands; an earlier study found it more clearly. The G version is the less common one (on about 20 % of
+    chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and
+    some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
+    Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Lower odds: 2 G, 0.9×"
+  phenotype: "Restless legs: 2 G (0.90× odds)"
   conclusion: >-
     At this spot near the CCDC167 gene you carry two copies of the G version. In a study of about 481,000 people
     (10,257 with restless legs syndrome), the A version went with higher odds of restless legs syndrome than the G
-    version (odds ratio 1.1; the paper does not say how it depends on the number of copies, and we could not verify that). P = 7.6e-8.
-    In this study the link was only nominal; an earlier study found it more clearly. The G version is the less common
-    one (on about 20 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low
-    iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you have
-    it or will get it. Not a diagnosis: troublesome symptoms are for a doctor to assess.
+    version (1.1 times the odds; the paper does not say how it depends on the number of copies, and we could not
+    verify that). In this study the link did not reach the strength a scan of the whole genome demands; an earlier
+    study found it more clearly. The G version is the less common one (on about 20 % of chromosomes in the study's
+    participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring
+    it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 studies:
 - note: pmid-33239738
   quote: q20

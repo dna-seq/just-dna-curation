@@ -27,37 +27,37 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Beat synchronization: 0 G copies"
+  phenotype: "Keeping time: 0 G copies"
   conclusion: >-
     At this spot near the MAPK3 gene you carry two copies of the C version. In a study of about 607,000 people, each
-    copy of the C version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
-    than the G version: about 5 % per copy. P = 2.4e-13. The less common of the two is on about 46 % of chromosomes in
-    the study's participants (the table does not say which). Caution: G and C swap names when the DNA is read from its
-    other strand, so your file may name these two versions the other way round from the study; this result is uncertain
-    for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this result says
-    nothing useful about you on its own.
+    copy of the C version went with higher odds of answering yes to "Can you clap in time with a musical
+    beat?" than the G version: about 5 % per copy. The less common of the two is on about 46 % of chromosomes in the
+    study's participants (the table does not say which). Caution: G and C swap names when the DNA is read from its
+    other strand, so your file may name these two versions the other way round from the study; this result is
+    uncertain for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this
+    result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
-  phenotype: "Lower odds: 1 G, 0.95×/copy"
+  phenotype: "Keeping time: 1 G (0.95× odds/copy)"
   conclusion: >-
-    At this spot near the MAPK3 gene you carry one copy of the C version and one of the G version. In a study of about
-    607,000 people, each copy of the C version went with slightly higher odds of answering yes to "Can you clap in time
-    with a musical beat?" than the G version: about 5 % per copy. P = 2.4e-13. The less common of the two is on about 46
-    % of chromosomes in the study's participants (the table does not say which). Caution: G and C swap names when the
-    DNA is read from its other strand, so a file may name them the other way round from the study; with one of each, as
-    you carry, that makes no difference. A single DNA spot like this says very little about any one person's sense of
-    rhythm, and this result says nothing useful about you on its own.
+    At this spot near the MAPK3 gene you carry one copy of the C version and one of the G version. In a study of
+    about 607,000 people, each copy of the C version went with higher odds of answering yes to "Can you
+    clap in time with a musical beat?" than the G version: about 5 % per copy. The less common of the two is on
+    about 46 % of chromosomes in the study's participants (the table does not say which). Caution: G and C swap
+    names when the DNA is read from its other strand, so a file may name them the other way round from the study;
+    with one of each, as you carry, that makes no difference. A single DNA spot like this says very little about any
+    one person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: "Lower odds: 2 G, 0.95×/copy"
+  phenotype: "Keeping time: 2 G (0.95× odds/copy)"
   conclusion: >-
     At this spot near the MAPK3 gene you carry two copies of the G version. In a study of about 607,000 people, each
-    copy of the C version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
-    than the G version: about 5 % per copy. P = 2.4e-13. The less common of the two is on about 46 % of chromosomes in
-    the study's participants (the table does not say which). Caution: G and C swap names when the DNA is read from its
-    other strand, so your file may name these two versions the other way round from the study; this result is uncertain
-    for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this result says
-    nothing useful about you on its own.
+    copy of the C version went with higher odds of answering yes to "Can you clap in time with a musical
+    beat?" than the G version: about 5 % per copy. The less common of the two is on about 46 % of chromosomes in the
+    study's participants (the table does not say which). Caution: G and C swap names when the DNA is read from its
+    other strand, so your file may name these two versions the other way round from the study; this result is
+    uncertain for you. A single DNA spot like this says very little about any one person's sense of rhythm, and this
+    result says nothing useful about you on its own.
 flags:
 - token: strand_unconfirmed
   cites:

@@ -33,33 +33,33 @@ genotypes:
   conclusion: >-
     At this spot, whose nearest gene is ZNF804B, you carry two copies of the A version. In a study of about 481,000
     people (10,257 with restless legs syndrome), the G version went with higher odds of restless legs syndrome than
-    the A version (odds ratio 1.13; the paper does not say how it depends on the number of copies, and we could not verify that). P =
-    1.9e-9. The G version is the less common one (on about 13 % of chromosomes in the study's participants). Restless
-    legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and
-    no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
-    to assess.
+    the A version (1.13 times the odds; the paper does not say how it depends on the number of copies, and we could
+    not verify that). The G version is the less common one (on about 13 % of chromosomes in the study's
+    participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring
+    it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 - genotype: A/G
   state: neutral
-  phenotype: "Higher odds: 1 G, 1.13×"
+  phenotype: "Restless legs: 1 G (1.13× odds)"
   conclusion: >-
     At this spot, whose nearest gene is ZNF804B, you carry one copy of the G version and one of the A version. In a
     study of about 481,000 people (10,257 with restless legs syndrome), the G version went with higher odds of
-    restless legs syndrome than the A version (odds ratio 1.13; the paper does not say how it depends on the number
-    of copies, and we could not verify that). P = 1.9e-9. The G version is the less common one (on about 13 % of chromosomes in the
-    study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can
-    bring it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
-    troublesome symptoms are for a doctor to assess.
+    restless legs syndrome than the A version (1.13 times the odds; the paper does not say how it depends on the
+    number of copies, and we could not verify that). The G version is the less common one (on about 13 % of
+    chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron, pregnancy and
+    some medicines can bring it on or make it worse, and no single DNA spot says whether you have it or will get it.
+    Not a diagnosis: troublesome symptoms are for a doctor to assess.
 - genotype: G/G
   state: neutral
-  phenotype: "Higher odds: 2 G, 1.13×"
+  phenotype: "Restless legs: 2 G (1.13× odds)"
   conclusion: >-
     At this spot, whose nearest gene is ZNF804B, you carry two copies of the G version. In a study of about 481,000
     people (10,257 with restless legs syndrome), the G version went with higher odds of restless legs syndrome than
-    the A version (odds ratio 1.13; the paper does not say how it depends on the number of copies, and we could not verify that). P =
-    1.9e-9. The G version is the less common one (on about 13 % of chromosomes in the study's participants). Restless
-    legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring it on or make it worse, and
-    no single DNA spot says whether you have it or will get it. Not a diagnosis: troublesome symptoms are for a doctor
-    to assess.
+    the A version (1.13 times the odds; the paper does not say how it depends on the number of copies, and we could
+    not verify that). The G version is the less common one (on about 13 % of chromosomes in the study's
+    participants). Restless legs syndrome is a medical condition; low iron, pregnancy and some medicines can bring
+    it on or make it worse, and no single DNA spot says whether you have it or will get it. Not a diagnosis:
+    troublesome symptoms are for a doctor to assess.
 studies:
 - note: pmid-33239738
   quote: q13

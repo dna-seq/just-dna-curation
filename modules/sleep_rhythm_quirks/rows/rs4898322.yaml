@@ -27,35 +27,35 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Beat synchronization: 0 T copies"
+  phenotype: "Keeping time: 0 T copies"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that one
-    copy. At this spot, whose nearest gene is SAT1, you carry two copies of the A version. In a study of about 607,000
-    people, each copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a
-    musical beat?" than the T version: about 5 % per copy. P = 5.9e-9. The less common of the two is on about 14 % of
-    chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very little
-    about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot, whose nearest gene is SAT1, you carry two copies of the A version. In a study of about
+    607,000 people, each copy of the A version went with higher odds of answering yes to "Can you clap in
+    time with a musical beat?" than the T version: about 5 % per copy. The less common of the two is on about 14 %
+    of chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very
+    little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: "Lower odds: 1 T, 0.95×/copy"
+  phenotype: "Keeping time: 1 T (0.95× odds/copy)"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that one
-    copy. At this spot, whose nearest gene is SAT1, you carry one copy of the A version and one of the T version. In a
-    study of about 607,000 people, each copy of the A version went with slightly higher odds of answering yes to "Can
-    you clap in time with a musical beat?" than the T version: about 5 % per copy. P = 5.9e-9. The less common of the
-    two is on about 14 % of chromosomes in the study's participants (the table does not say which). A single DNA spot
-    like this says very little about any one person's sense of rhythm, and this result says nothing useful about you on
-    its own.
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot, whose nearest gene is SAT1, you carry one copy of the A version and one of the T
+    version. In a study of about 607,000 people, each copy of the A version went with higher odds of
+    answering yes to "Can you clap in time with a musical beat?" than the T version: about 5 % per copy. The less
+    common of the two is on about 14 % of chromosomes in the study's participants (the table does not say which). A
+    single DNA spot like this says very little about any one person's sense of rhythm, and this result says nothing
+    useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "Lower odds: 2 T, 0.95×/copy"
+  phenotype: "Keeping time: 2 T (0.95× odds/copy)"
   conclusion: >-
-    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that one
-    copy. At this spot, whose nearest gene is SAT1, you carry two copies of the T version. In a study of about 607,000
-    people, each copy of the A version went with slightly higher odds of answering yes to "Can you clap in time with a
-    musical beat?" than the T version: about 5 % per copy. P = 5.9e-9. The less common of the two is on about 14 % of
-    chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very little
-    about any one person's sense of rhythm, and this result says nothing useful about you on its own.
+    This spot is on the X chromosome, of which men carry one copy: in a man's file two same letters stand for that
+    one copy. At this spot, whose nearest gene is SAT1, you carry two copies of the T version. In a study of about
+    607,000 people, each copy of the A version went with higher odds of answering yes to "Can you clap in
+    time with a musical beat?" than the T version: about 5 % per copy. The less common of the two is on about 14 %
+    of chromosomes in the study's participants (the table does not say which). A single DNA spot like this says very
+    little about any one person's sense of rhythm, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-35710621
   quote: q97

@@ -27,37 +27,38 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher odds: 2 A, 1.0236×"
+  phenotype: "Left-handedness: 2 A (1.02× odds)"
   conclusion: >-
     At this spot near the ROBO2 gene you carry two copies of the A version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 669,000), the A version went with higher odds of being
-    left-handed rather than right-handed than the C version (odds ratio 1.0236 in 23andMe's participants; the paper
-    does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.9e-8, is from the
-    meta-analysis; the odds ratio is from 23andMe's participants alone. The A version is the less common one (on about
-    37 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA spot, and
-    this result says nothing useful about you on its own.
+    left-handed rather than right-handed than the C version (1.0236 times the odds in 23andMe's participants; the
+    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
+    result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
+    alone. The A version is the less common one (on about 37 % of chromosomes in the study's participants). Which
+    hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: A/C
   state: neutral
-  phenotype: "Higher odds: 1 A, 1.0236×"
+  phenotype: "Left-handedness: 1 A (1.02× odds)"
   conclusion: >-
-    At this spot near the ROBO2 gene you carry one copy of the A version and one of the C version. In a genetic study
-    of handedness (its meta-analysis had an effective sample size of about 669,000), the A version went with higher
-    odds of being left-handed rather than right-handed than the C version (odds ratio 1.0236 in 23andMe's
-    participants; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.9e-8,
-    is from the meta-analysis; the odds ratio is from 23andMe's participants alone. The A version is the less common
-    one (on about 37 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA
-    spot, and this result says nothing useful about you on its own.
+    At this spot near the ROBO2 gene you carry one copy of the A version and one of the C version. In a genetic
+    study of handedness (its meta-analysis had an effective sample size of about 669,000), the A version went with
+    higher odds of being left-handed rather than right-handed than the C version (1.0236 times the odds in 23andMe's
+    participants; the paper does not say how it depends on the number of copies, and we could not verify that). The
+    strength of the result was measured across the combined studies, and the multiple of the odds comes from
+    23andMe's participants alone. The A version is the less common one (on about 37 % of chromosomes in the study's
+    participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
+    about you on its own.
 - genotype: C/C
   state: neutral
   phenotype: "Left-handedness: 0 A copies"
   conclusion: >-
     At this spot near the ROBO2 gene you carry two copies of the C version. In a genetic study of handedness (its
     meta-analysis had an effective sample size of about 669,000), the A version went with higher odds of being
-    left-handed rather than right-handed than the C version (odds ratio 1.0236 in 23andMe's participants; the paper
-    does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.9e-8, is from the
-    meta-analysis; the odds ratio is from 23andMe's participants alone. The A version is the less common one (on about
-    37 % of chromosomes in the study's participants). Which hand you favour is not set by any single DNA spot, and
-    this result says nothing useful about you on its own.
+    left-handed rather than right-handed than the C version (1.0236 times the odds in 23andMe's participants; the
+    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
+    result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
+    alone. The A version is the less common one (on about 37 % of chromosomes in the study's participants). Which
+    hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-32989287
   quote: q56

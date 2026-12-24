@@ -30,29 +30,29 @@ genotypes:
   state: neutral
   phenotype: "More napping: 2 C (+0.0084 points/copy)"
   conclusion: >-
-    At this spot near the NOL4 gene you carry two copies of the C version. In a study of about 453,000 people, each copy
-    of the C version went with very slightly more frequent daytime napping than the T version: about 0.008 of a step
-    between the answers never/rarely, sometimes and usually. P = 3.7e-8. The C version is the less common one (on about
-    20 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    At this spot near the NOL4 gene you carry two copies of the C version. In a study of about 453,000 people, each
+    copy of the C version went with more frequent daytime napping than the T version: about 0.008 of a
+    step between the answers never/rarely, sometimes and usually. The C version is the less common one (on about 20
+    % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
     health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: "More napping: 1 C (+0.0084 points/copy)"
   conclusion: >-
-    At this spot near the NOL4 gene you carry one copy of the C version and one of the T version. In a study of about
-    453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the T version:
-    about 0.008 of a step between the answers never/rarely, sometimes and usually. P = 3.7e-8. The C version is the less
-    common one (on about 20 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
-    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own. Not
-    a diagnosis.
+    At this spot near the NOL4 gene you carry one copy of the C version and one of the T version. In a study of
+    about 453,000 people, each copy of the C version went with more frequent daytime napping than the
+    T version: about 0.008 of a step between the answers never/rarely, sometimes and usually. The C version is the
+    less common one (on about 20 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
+    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
+    on its own. Not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: "Napping: 0 C copies"
   conclusion: >-
-    At this spot near the NOL4 gene you carry two copies of the T version. In a study of about 453,000 people, each copy
-    of the C version went with very slightly more frequent daytime napping than the T version: about 0.008 of a step
-    between the answers never/rarely, sometimes and usually. P = 3.7e-8. The C version is the less common one (on about
-    20 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
+    At this spot near the NOL4 gene you carry two copies of the T version. In a study of about 453,000 people, each
+    copy of the C version went with more frequent daytime napping than the T version: about 0.008 of a
+    step between the answers never/rarely, sometimes and usually. The C version is the less common one (on about 20
+    % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
     health than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662

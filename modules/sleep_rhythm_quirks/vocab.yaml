@@ -50,15 +50,15 @@ study_units:   # a paper's stated model, written on its OR study lines without e
   - {pmid: "35710621", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-35710621#q7]}   # logistic regression under an additive genetic model
 
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
-  - {trait: "daytime napping", kind: "twin", value: "0.65", cites: ["pmid-33568662#q241"], groups: [napping_lead], note: "a twin study cited by the napping GWAS"}
-  - {trait: "daytime napping", kind: "snp", value: "0.119", cites: ["pmid-33568662#q242"], groups: [napping_lead]}
-  - {trait: "insomnia symptoms", kind: "family", value: "0.22–0.25", cites: ["pmid-30804566#q184"], groups: [insomnia_lead], note: "family studies cited by the insomnia GWAS"}
-  - {trait: "insomnia symptoms", kind: "snp", value: "0.167", cites: ["pmid-30804566#q185"], groups: [insomnia_lead], note: "an earlier UK Biobank estimate cited by the GWAS"}
-  - {trait: "walking pace", kind: "snp", value: "0.132", cites: ["pmid-33128006#q83"], groups: [walking_pace_lead], note: "8.9% once body mass index is accounted for"}
-  - {trait: "musical beat synchronization", kind: "snp", value: "0.13–0.16", cites: ["pmid-35710621#q149"], groups: [beat_synchronization_lead], note: "liability scale, by assumed prevalence"}
-  - {trait: "reaction time variability", kind: "twin", value: "0.28–0.50", cites: ["pmid-37864076#q10"], groups: [reaction_time_variability_lead]}
-  - {trait: "reaction time variability", kind: "snp", value: "0.03", cites: ["pmid-37864076#q11"], groups: [reaction_time_variability_lead], note: "very low: a DNA result says very little"}
-  - {trait: "left-handedness", kind: "twin", value: "0.255", cites: ["pmid-32989287#q69"], groups: [left_handedness_lead], note: "joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021"}
-  - {trait: "left-handedness", kind: "snp", value: "0.03–0.06", cites: ["pmid-32989287#q70"], groups: [left_handedness_lead]}
-  - {trait: "ambidexterity", kind: "snp", value: "0.12–0.15", cites: ["pmid-32989287#q71"], groups: [ambidexterity_lead], note: "liability scale, 1% prevalence; two methods"}
-  - {trait: "restless legs", kind: "twin", value: "0.54", cites: ["pmid-15607009#q1"], groups: [restless_legs_lead], note: "self-reported symptoms, UK adult twins; 95% CI 0.44-0.63"}
+  - {trait: "daytime napping", kind: "twin", value: "0.65", cites: ["pmid-33568662#q241"], groups: [napping_lead], note: "from a twin study, which the napping scan quotes rather than measures itself"}
+  - {trait: "daytime napping", kind: "snp", value: "0.119", cites: ["pmid-33568662#q242"], groups: [napping_lead], note: "the share the common spots account for, measured in the napping scan itself"}
+  - {trait: "insomnia symptoms", kind: "family", value: "0.22–0.25", cites: ["pmid-30804566#q184"], groups: [insomnia_lead], note: "from family studies, which the insomnia scan quotes rather than measures itself"}
+  - {trait: "insomnia symptoms", kind: "snp", value: "0.167", cites: ["pmid-30804566#q185"], groups: [insomnia_lead], note: "the share the common spots account for, from an earlier reading of UK Biobank that the scan quotes"}
+  - {trait: "walking pace", kind: "snp", value: "0.132", cites: ["pmid-33128006#q83"], groups: [walking_pace_lead], note: "the share the common spots account for; it falls to about 9 % once body weight is taken into account"}
+  - {trait: "musical beat synchronization", kind: "snp", value: "0.13–0.16", cites: ["pmid-35710621#q149"], groups: [beat_synchronization_lead], note: "the share the common spots account for, measured on the underlying risk of the trait rather than on who has it, so it moves with how common the trait is assumed to be"}
+  - {trait: "reaction time variability", kind: "twin", value: "0.28–0.50", cites: ["pmid-37864076#q10"], groups: [reaction_time_variability_lead], note: "from twin studies"}
+  - {trait: "reaction time variability", kind: "snp", value: "0.03", cites: ["pmid-37864076#q11"], groups: [reaction_time_variability_lead], note: "the share the common spots account for, small enough that a DNA result says very little about one person"}
+  - {trait: "left-handedness", kind: "twin", value: "0.255", cites: ["pmid-32989287#q69"], groups: [left_handedness_lead], note: "from thirty-five twin studies read together, as Cuellar-Partida 2021 quotes them"}
+  - {trait: "left-handedness", kind: "snp", value: "0.03–0.06", cites: ["pmid-32989287#q70"], groups: [left_handedness_lead], note: "the share the common spots account for"}
+  - {trait: "ambidexterity", kind: "snp", value: "0.12–0.15", cites: ["pmid-32989287#q71"], groups: [ambidexterity_lead], note: "the share the common spots account for, measured on the underlying risk rather than on who has it, assuming one person in a hundred, and by two methods"}
+  - {trait: "restless legs", kind: "twin", value: "0.54", cites: ["pmid-15607009#q1"], groups: [restless_legs_lead], note: "from British adult twins who described their own symptoms, with a range of uncertainty running from 44 % to 63 %"}

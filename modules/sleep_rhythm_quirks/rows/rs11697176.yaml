@@ -32,10 +32,10 @@ genotypes:
     At this spot near the MAVS gene you carry two copies of the C version. In a study of about 404,000 people, each
     copy of the C version went with more variable reaction times on a simple computer task than the T version. The
     study ranks everyone who took the test and measures the gap in standard steps, where one step is the usual
-    spread between people, and one copy would come to about 0.021 of a step. P = 1.9e-8. The less common of the two
-    is on about 11 % of chromosomes in a European reference panel (the study does not say which). How steady your
-    reactions are depends far more on sleep, attention, age and practice than on any single DNA spot, and this
-    result says nothing useful about you on its own.
+    spread between people, and one copy would come to about 0.021 of a step. The less common of the two is on about
+    11 % of chromosomes in a European reference panel (the study does not say which). How steady your reactions are
+    depends far more on sleep, attention, age and practice than on any single DNA spot, and this result says nothing
+    useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: "Steadier reactions: 0.021 standard steps"
@@ -44,10 +44,10 @@ genotypes:
     about 404,000 people, each copy of the C version went with more variable reaction times on a simple computer
     task than the T version. The study ranks everyone who took the test and measures the gap in standard steps,
     where one step is the usual spread between people, and your 1 copy come to about 0.021 of a step against a
-    person carrying two copies of the other version. P = 1.9e-8. The less common of the two is on about 11 % of
-    chromosomes in a European reference panel (the study does not say which). How steady your reactions are depends
-    far more on sleep, attention, age and practice than on any single DNA spot, and this result says nothing useful
-    about you on its own.
+    person carrying two copies of the other version. The less common of the two is on about 11 % of chromosomes in a
+    European reference panel (the study does not say which). How steady your reactions are depends far more on
+    sleep, attention, age and practice than on any single DNA spot, and this result says nothing useful about you on
+    its own.
 - genotype: T/T
   state: neutral
   phenotype: "Steadier reactions: 0.042 standard steps"
@@ -56,10 +56,9 @@ genotypes:
     copy of the C version went with more variable reaction times on a simple computer task than the T version. The
     study ranks everyone who took the test and measures the gap in standard steps, where one step is the usual
     spread between people, and your 2 copies come to about 0.042 of a step against a person carrying two copies of
-    the other version. P = 1.9e-8. The less common of the two is on about 11 % of chromosomes in a European
-    reference panel (the study does not say which). How steady your reactions are depends far more on sleep,
-    attention, age and practice than on any single DNA spot, and this result says nothing useful about you on its
-    own.
+    the other version. The less common of the two is on about 11 % of chromosomes in a European reference panel (the
+    study does not say which). How steady your reactions are depends far more on sleep, attention, age and practice
+    than on any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-37864076
   quote: q4

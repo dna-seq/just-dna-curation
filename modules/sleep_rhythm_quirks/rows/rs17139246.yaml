@@ -26,38 +26,40 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Higher odds: 2 C, 1.03×"
+  phenotype: "Insomnia: 2 C (1.03× odds)"
   conclusion: >-
-    At this spot near the RBFOX1 gene you carry two copies of the C version. In a study of about 238,000 people, the C
-    version went with higher odds of frequent insomnia symptoms than the T version (odds ratio 1.03; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 4.1e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The C version
-    is the less common one (on about 39 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
-    habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot near the RBFOX1 gene you carry two copies of the C version. In a study of about 238,000 people, the
+    C version went with higher odds of frequent insomnia symptoms than the T version (1.03 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The C version is the less common one (on about 39 % of chromosomes in the UK
+    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
+    sleeping is for a doctor to assess.
 - genotype: C/T
   state: neutral
-  phenotype: "Higher odds: 1 C, 1.03×"
+  phenotype: "Insomnia: 1 C (1.03× odds)"
   conclusion: >-
     At this spot near the RBFOX1 gene you carry one copy of the C version and one of the T version. In a study of
-    about 238,000 people, the C version went with higher odds of frequent insomnia symptoms than the T version (odds
-    ratio 1.03; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.1e-8, is
-    from the study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated
-    participants. The C version is the less common one (on about 39 % of chromosomes in the UK Biobank participants).
-    Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot, and this result
-    says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to
-    assess.
+    about 238,000 people, the C version went with higher odds of frequent insomnia symptoms than the T version (1.03
+    times the odds; the paper does not say how it depends on the number of copies, and we could not verify that).
+    The strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
+    separate one that used unrelated participants only. The C version is the less common one (on about 39 % of
+    chromosomes in the UK Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings
+    than by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
+    persistent trouble sleeping is for a doctor to assess.
 - genotype: T/T
   state: neutral
   phenotype: "Insomnia: 0 C copies"
   conclusion: >-
-    At this spot near the RBFOX1 gene you carry two copies of the T version. In a study of about 238,000 people, the C
-    version went with higher odds of frequent insomnia symptoms than the T version (odds ratio 1.03; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 4.1e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The C version
-    is the less common one (on about 39 % of chromosomes in the UK Biobank participants). Sleep is shaped far more by
-    habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot near the RBFOX1 gene you carry two copies of the T version. In a study of about 238,000 people, the
+    C version went with higher odds of frequent insomnia symptoms than the T version (1.03 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The C version is the less common one (on about 39 % of chromosomes in the UK
+    Biobank participants). Sleep is shaped far more by habits, stress, health and surroundings than by any single
+    DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble
+    sleeping is for a doctor to assess.
 studies:
 - note: pmid-30804566
   quote: q76

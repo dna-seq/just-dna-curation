@@ -29,35 +29,35 @@ genotypes:
   state: neutral
   phenotype: 'Napping: possibly 2 C (+0.00702 points/copy)'
   conclusion: 'At this spot near the PRKCA gene you carry two copies of the C version. In a study of about 453,000 people,
-    each copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of
-    a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
-    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
-    health than by any single DNA spot, and this result says nothing useful about you on its own. Caution: C and G read
-    the same on either DNA strand, and both are common (42 % and 58 % of chromosomes in Europeans), so your file may name
-    the two versions the other way round from the study. That is why this result says "possibly": the count could be the
-    other way about.'
+    each copy of the C version went with more frequent daytime napping than the G version: about
+    0.007 of a step between the answers never/rarely, sometimes and usually. The C version is the less common
+    one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
+    own. Caution: C and G read the same on either DNA strand, and both are common (42 % and 58 % of chromosomes
+    in Europeans), so your file may name the two versions the other way round from the study. That is why this
+    result says "possibly": the count could be the other way about.'
 - genotype: C/G
   state: neutral
   phenotype: 'More napping: 1 C (+0.00702 points/copy)'
-  conclusion: 'At this spot near the PRKCA gene you carry one copy of the C version and one of the G version. In a study
-    of about 453,000 people, each copy of the C version went with very slightly more frequent daytime napping than the G
-    version: about 0.007 of a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is
-    the less common one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age,
-    work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its own.
-    Not a diagnosis. Caution: C and G read the same on either DNA strand, so your file may name the two versions the other
-    way round from the study. This result is the one that is unaffected: with one of each version it reads the same either
-    way, so it needs no "possibly".'
+  conclusion: 'At this spot near the PRKCA gene you carry one copy of the C version and one of the G version. In a study of
+    about 453,000 people, each copy of the C version went with more frequent daytime napping than
+    the G version: about 0.007 of a step between the answers never/rarely, sometimes and usually. The C version
+    is the less common one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far
+    more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis. Caution: C and G read the same on either DNA strand, so your
+    file may name the two versions the other way round from the study. This result is the one that is
+    unaffected: with one of each version it reads the same either way, so it needs no "possibly".'
 - genotype: G/G
   state: neutral
   phenotype: 'Napping: possibly 0 C copies'
   conclusion: 'At this spot near the PRKCA gene you carry two copies of the G version. In a study of about 453,000 people,
-    each copy of the C version went with very slightly more frequent daytime napping than the G version: about 0.007 of
-    a step between the answers never/rarely, sometimes and usually. P = 1.8e-8. The C version is the less common one (on
-    about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night and
-    health than by any single DNA spot, and this result says nothing useful about you on its own. Caution: C and G read
-    the same on either DNA strand, and both are common (42 % and 58 % of chromosomes in Europeans), so your file may name
-    the two versions the other way round from the study. That is why this result says "possibly": the count could be the
-    other way about.'
+    each copy of the C version went with more frequent daytime napping than the G version: about
+    0.007 of a step between the answers never/rarely, sometimes and usually. The C version is the less common
+    one (on about 39 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work,
+    sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
+    own. Caution: C and G read the same on either DNA strand, and both are common (42 % and 58 % of chromosomes
+    in Europeans), so your file may name the two versions the other way round from the study. That is why this
+    result says "possibly": the count could be the other way about.'
 flags:
 - token: strand_unconfirmed
   cites:

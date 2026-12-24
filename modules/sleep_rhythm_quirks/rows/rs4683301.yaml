@@ -29,41 +29,42 @@ genotypes:
   state: neutral
   phenotype: "Insomnia: 0 T copies"
   conclusion: >-
-    At this spot near the PTHR1 gene you carry two copies of the A version. In a study of about 238,000 people, the T
-    version went with higher odds of frequent insomnia symptoms than the A version (odds ratio 1.04; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 4.6e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The A version
-    is the less common one (on about 40 % of chromosomes in the UK Biobank participants). Caution: T and A swap names
-    when the DNA is read from its other strand, so your file may name these two versions the other way round from the
-    study; this result is uncertain for you. Sleep is shaped far more by habits, stress, health and surroundings than
-    by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
-    persistent trouble sleeping is for a doctor to assess.
+    At this spot near the PTHR1 gene you carry two copies of the A version. In a study of about 238,000 people, the
+    T version went with higher odds of frequent insomnia symptoms than the A version (1.04 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The A version is the less common one (on about 40 % of chromosomes in the UK
+    Biobank participants). Caution: T and A swap names when the DNA is read from its other strand, so your file may
+    name these two versions the other way round from the study; this result is uncertain for you. Sleep is shaped
+    far more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing
+    useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 - genotype: A/T
   state: neutral
-  phenotype: "Higher odds: 1 T, 1.04×"
+  phenotype: "Insomnia: 1 T (1.04× odds)"
   conclusion: >-
-    At this spot near the PTHR1 gene you carry one copy of the T version and one of the A version. In a study of about
-    238,000 people, the T version went with higher odds of frequent insomnia symptoms than the A version (odds ratio
-    1.04; the paper does not say how it depends on the number of copies, and we could not verify that). Its P value, 4.6e-8, is from
-    the study's main (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated
-    participants. The A version is the less common one (on about 40 % of chromosomes in the UK Biobank participants).
-    Caution: T and A swap names when the DNA is read from its other strand, so a file may name them the other way
-    round from the study; with one of each, as you carry, that makes no difference. Sleep is shaped far more by
-    habits, stress, health and surroundings than by any single DNA spot, and this result says nothing useful about
-    your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
+    At this spot near the PTHR1 gene you carry one copy of the T version and one of the A version. In a study of
+    about 238,000 people, the T version went with higher odds of frequent insomnia symptoms than the A version (1.04
+    times the odds; the paper does not say how it depends on the number of copies, and we could not verify that).
+    The strength of the result was measured in the study's main analysis, and the multiple of the odds comes from a
+    separate one that used unrelated participants only. The A version is the less common one (on about 40 % of
+    chromosomes in the UK Biobank participants). Caution: T and A swap names when the DNA is read from its other
+    strand, so a file may name them the other way round from the study; with one of each, as you carry, that makes
+    no difference. Sleep is shaped far more by habits, stress, health and surroundings than by any single DNA spot,
+    and this result says nothing useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is
+    for a doctor to assess.
 - genotype: T/T
   state: neutral
-  phenotype: "Higher odds: 2 T, 1.04×"
+  phenotype: "Insomnia: 2 T (1.04× odds)"
   conclusion: >-
-    At this spot near the PTHR1 gene you carry two copies of the T version. In a study of about 238,000 people, the T
-    version went with higher odds of frequent insomnia symptoms than the A version (odds ratio 1.04; the paper does
-    not say how it depends on the number of copies, and we could not verify that). Its P value, 4.6e-8, is from the study's main
-    (mixed-model) analysis; the odds ratio is from a separate logistic model of unrelated participants. The A version
-    is the less common one (on about 40 % of chromosomes in the UK Biobank participants). Caution: T and A swap names
-    when the DNA is read from its other strand, so your file may name these two versions the other way round from the
-    study; this result is uncertain for you. Sleep is shaped far more by habits, stress, health and surroundings than
-    by any single DNA spot, and this result says nothing useful about your sleep on its own. Not a diagnosis:
-    persistent trouble sleeping is for a doctor to assess.
+    At this spot near the PTHR1 gene you carry two copies of the T version. In a study of about 238,000 people, the
+    T version went with higher odds of frequent insomnia symptoms than the A version (1.04 times the odds; the paper
+    does not say how it depends on the number of copies, and we could not verify that). The strength of the result
+    was measured in the study's main analysis, and the multiple of the odds comes from a separate one that used
+    unrelated participants only. The A version is the less common one (on about 40 % of chromosomes in the UK
+    Biobank participants). Caution: T and A swap names when the DNA is read from its other strand, so your file may
+    name these two versions the other way round from the study; this result is uncertain for you. Sleep is shaped
+    far more by habits, stress, health and surroundings than by any single DNA spot, and this result says nothing
+    useful about your sleep on its own. Not a diagnosis: persistent trouble sleeping is for a doctor to assess.
 flags:
 - token: strand_unconfirmed
   cites:

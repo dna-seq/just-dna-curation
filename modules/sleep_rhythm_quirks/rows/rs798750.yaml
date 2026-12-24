@@ -27,9 +27,9 @@ genotypes:
   state: neutral
   phenotype: "Walking pace: 0 G copies"
   conclusion: >-
-    At this spot near the TMEM129 gene you carry two copies of the A version. In a study of about 451,000 people, each
-    copy of the G version went with a very slightly brisker self-reported walking pace than the A version: about 0.007
-    of a step between the answers slow, steady and brisk. P = 1.8e-8. The less common of the two is on about 38 % of
+    At this spot near the TMEM129 gene you carry two copies of the A version. In a study of about 451,000 people,
+    each copy of the G version went with a brisker self-reported walking pace than the A version:
+    about 0.007 of a step between the answers slow, steady and brisk. The less common of the two is on about 38 % of
     chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped far more by
     fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you on its
     own.
@@ -37,19 +37,19 @@ genotypes:
   state: neutral
   phenotype: "Faster walking: 1 G (+0.00719 points/copy)"
   conclusion: >-
-    At this spot near the TMEM129 gene you carry one copy of the G version and one of the A version. In a study of about
-    451,000 people, each copy of the G version went with a very slightly brisker self-reported walking pace than the A
-    version: about 0.007 of a step between the answers slow, steady and brisk. P = 1.8e-8. The less common of the two is
-    on about 38 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped
-    far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about
-    you on its own.
+    At this spot near the TMEM129 gene you carry one copy of the G version and one of the A version. In a study of
+    about 451,000 people, each copy of the G version went with a brisker self-reported walking pace
+    than the A version: about 0.007 of a step between the answers slow, steady and brisk. The less common of the two
+    is on about 38 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace is
+    shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says nothing
+    useful about you on its own.
 - genotype: G/G
   state: neutral
   phenotype: "Faster walking: 2 G (+0.00719 points/copy)"
   conclusion: >-
-    At this spot near the TMEM129 gene you carry two copies of the G version. In a study of about 451,000 people, each
-    copy of the G version went with a very slightly brisker self-reported walking pace than the A version: about 0.007
-    of a step between the answers slow, steady and brisk. P = 1.8e-8. The less common of the two is on about 38 % of
+    At this spot near the TMEM129 gene you carry two copies of the G version. In a study of about 451,000 people,
+    each copy of the G version went with a brisker self-reported walking pace than the A version:
+    about 0.007 of a step between the answers slow, steady and brisk. The less common of the two is on about 38 % of
     chromosomes in the UK Biobank participants (the study does not say which). Walking pace is shaped far more by
     fitness, health, age and habit than by any single DNA spot, and this result says nothing useful about you on its
     own.

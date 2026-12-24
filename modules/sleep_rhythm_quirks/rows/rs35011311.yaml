@@ -30,30 +30,30 @@ genotypes:
   state: neutral
   phenotype: "More napping: 2 G (+0.00908 points/copy)"
   conclusion: >-
-    At this spot near the ALG10B gene you carry two copies of the G version. In a study of about 453,000 people, each
-    copy of the G version went with very slightly more frequent daytime napping than the T version: about 0.009 of a
-    step between the answers never/rarely, sometimes and usually. P = 4.4e-11. The T version is the less common one (on
-    about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
-    and health than by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the ALG10B gene you carry two copies of the G version. In a study of about 453,000 people,
+    each copy of the G version went with more frequent daytime napping than the T version: about 0.009
+    of a step between the answers never/rarely, sometimes and usually. The T version is the less common one (on
+    about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at
+    night and health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: G/T
   state: neutral
   phenotype: "More napping: 1 G (+0.00908 points/copy)"
   conclusion: >-
-    At this spot near the ALG10B gene you carry one copy of the G version and one of the T version. In a study of about
-    453,000 people, each copy of the G version went with very slightly more frequent daytime napping than the T version:
-    about 0.009 of a step between the answers never/rarely, sometimes and usually. P = 4.4e-11. The T version is the
-    less common one (on about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age,
-    work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you on its
-    own.
+    At this spot near the ALG10B gene you carry one copy of the G version and one of the T version. In a study of
+    about 453,000 people, each copy of the G version went with more frequent daytime napping than the
+    T version: about 0.009 of a step between the answers never/rarely, sometimes and usually. The T version is the
+    less common one (on about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
+    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
+    on its own.
 - genotype: T/T
   state: neutral
   phenotype: "Napping: 0 G copies"
   conclusion: >-
-    At this spot near the ALG10B gene you carry two copies of the T version. In a study of about 453,000 people, each
-    copy of the G version went with very slightly more frequent daytime napping than the T version: about 0.009 of a
-    step between the answers never/rarely, sometimes and usually. P = 4.4e-11. The T version is the less common one (on
-    about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at night
-    and health than by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the ALG10B gene you carry two copies of the T version. In a study of about 453,000 people,
+    each copy of the G version went with more frequent daytime napping than the T version: about 0.009
+    of a step between the answers never/rarely, sometimes and usually. The T version is the less common one (on
+    about 27 % of chromosomes in the UK Biobank participants). Napping is shaped far more by age, work, sleep at
+    night and health than by any single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q147

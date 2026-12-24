@@ -26,34 +26,37 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Beat synchronization: possibly 0 T'
+  phenotype: "Keeping time: perhaps 0 T copies"
   conclusion: 'At this spot near the ANP32B gene you carry two copies of the A version. In a study of about 607,000 people,
-    each copy of the T version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
-    than the A version: about 5 % per copy. P = 1.7e-11. The less common of the two is on about 37 % of chromosomes in the
-    study''s participants (the table does not say which). A single DNA spot like this says very little about any one person''s
-    sense of rhythm, and this result says nothing useful about you on its own. Caution: T and A read the same on either
-    DNA strand, and both are common (40 % and 60 % of chromosomes in Europeans), so your file may name the two versions
-    the other way round from the study. That is why this result says "possibly": the count could be the other way about.'
+    each copy of the T version went with higher odds of answering yes to "Can you clap in time with a
+    musical beat?" than the A version: about 5 % per copy. The less common of the two is on about 37 % of
+    chromosomes in the study''s participants (the table does not say which). A single DNA spot like this says
+    very little about any one person''s sense of rhythm, and this result says nothing useful about you on its
+    own. Caution: T and A read the same on either DNA strand, and both are common (40 % and 60 % of chromosomes
+    in Europeans), so your file may name the two versions the other way round from the study. That is why this
+    result says "possibly": the count could be the other way about.'
 - genotype: A/T
   state: neutral
-  phenotype: 'Higher odds: 1 T, 1.05×/copy'
+  phenotype: "Keeping time: 1 T (1.05× odds/copy)"
   conclusion: 'At this spot near the ANP32B gene you carry one copy of the T version and one of the A version. In a study
-    of about 607,000 people, each copy of the T version went with slightly higher odds of answering yes to "Can you clap
-    in time with a musical beat?" than the A version: about 5 % per copy. P = 1.7e-11. The less common of the two is on
-    about 37 % of chromosomes in the study''s participants (the table does not say which). A single DNA spot like this says
-    very little about any one person''s sense of rhythm, and this result says nothing useful about you on its own. Caution:
-    T and A read the same on either DNA strand, so your file may name the two versions the other way round from the study.
-    This result is the one that is unaffected: with one of each version it reads the same either way, so it needs no "possibly".'
+    of about 607,000 people, each copy of the T version went with higher odds of answering yes to "Can
+    you clap in time with a musical beat?" than the A version: about 5 % per copy. The less common of the two is
+    on about 37 % of chromosomes in the study''s participants (the table does not say which). A single DNA spot
+    like this says very little about any one person''s sense of rhythm, and this result says nothing useful
+    about you on its own. Caution: T and A read the same on either DNA strand, so your file may name the two
+    versions the other way round from the study. This result is the one that is unaffected: with one of each
+    version it reads the same either way, so it needs no "possibly".'
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher odds: possibly 2 T, 1.05×/copy'
+  phenotype: "Keeping time: perhaps 2 T (1.05×)"
   conclusion: 'At this spot near the ANP32B gene you carry two copies of the T version. In a study of about 607,000 people,
-    each copy of the T version went with slightly higher odds of answering yes to "Can you clap in time with a musical beat?"
-    than the A version: about 5 % per copy. P = 1.7e-11. The less common of the two is on about 37 % of chromosomes in the
-    study''s participants (the table does not say which). A single DNA spot like this says very little about any one person''s
-    sense of rhythm, and this result says nothing useful about you on its own. Caution: T and A read the same on either
-    DNA strand, and both are common (40 % and 60 % of chromosomes in Europeans), so your file may name the two versions
-    the other way round from the study. That is why this result says "possibly": the count could be the other way about.'
+    each copy of the T version went with higher odds of answering yes to "Can you clap in time with a
+    musical beat?" than the A version: about 5 % per copy. The less common of the two is on about 37 % of
+    chromosomes in the study''s participants (the table does not say which). A single DNA spot like this says
+    very little about any one person''s sense of rhythm, and this result says nothing useful about you on its
+    own. Caution: T and A read the same on either DNA strand, and both are common (40 % and 60 % of chromosomes
+    in Europeans), so your file may name the two versions the other way round from the study. That is why this
+    result says "possibly": the count could be the other way about.'
 flags:
 - token: strand_unconfirmed
   cites:
