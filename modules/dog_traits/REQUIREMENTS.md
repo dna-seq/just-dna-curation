@@ -127,6 +127,17 @@ build at all, and whoever reaches one should meet that sentence here rather than
 today does not match a position read from these papers, which is exactly why the two are kept apart and both are
 carried.
 
+### An insertion or a deletion is written the way a caller writes it (curator and lead, 2026-12-24)
+
+A deletion inside a repeat can be spelled from either end and mean the same event. A file never shows both: a
+caller aligns an indel to the left, so a carrier dog's line carries the leftmost spelling. **A row therefore
+takes the leftmost spelling too**, whatever the paper or the table it came from printed, and its verdict says
+what the source printed and why the two are one change.
+
+This is not a tidiness rule. A row keyed on the other spelling matches nothing, and a dog that carries the
+change reads as a dog that does not — an empty answer that looks exactly like a result. The drug-sensitivity row
+was written that way and would have told the owner of an affected dog that it had no copies.
+
 ## What each row carries (for the row format)
 
 - `gene` and the trait, with its tier and the quotes the tier rests on;

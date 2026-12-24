@@ -13,9 +13,13 @@ verdict_reason: >-
   thirty-four dogs treated with vincristine for lymphoma, where one copy or two went with more harm to the blood
   counts (pmid-18537875#q1, #q2). Those two disagree about one copy, and the disagreement is the finding rather
   than a fault: the dose depends on the drug, so the row says so for each drug rather than calling one copy a
-  carrier. The position, chr14:13726595 with the reference TATCT and the alternative T, is Donner 2023's
-  Supplementary Table 1 (pmid-36848397#q4) for the position and the lead's reading of CanFam3.1 for the letters,
-  which that table does not carry. The counts a reader meets for how common it is come from Donner's screen of
+  carrier. The position is written as a caller writes it: chr14:13726593 with the reference
+  GCTAT and the alternative G, which is the leftmost way to spell this deletion. Donner 2023's Supplementary
+  Table 1 (pmid-36848397#q4) gives it as 13726596 to 13726599 deleted, three bases to the right; the site is a
+  repeat, reading GCAAAG CTATCTG TCATG, so deleting either four letters leaves the same sequence and the two
+  notations are one event. The row takes the leftmost spelling because that is what every caller writes into a
+  file, and a row keyed on the other one matches no dog at all while looking like a dog with no copies. The
+  letters are the lead's reading of CanFam3.1, which that table does not carry. The counts a reader meets for how common it is come from Donner's screen of
   1,054,293 dogs (pmid-36848397#q1). No weight: this is one change a dog either carries, once or twice, or does
   not.
 tier:
@@ -35,7 +39,7 @@ flags:
   cites:
   - pmid-36848397#q4
 genotypes:
-- genotype: T/T
+- genotype: G/G
   state: risk
   phenotype: 'Drug sensitivity: two copies'
   conclusion: >-
@@ -47,7 +51,7 @@ genotypes:
     This is the one result in this module to put in front of your vet before any treatment, because a vet who
     knows can choose another drug or a smaller dose, and the drugs it covers are ones a dog meets routinely. In a
     later screen of 1,054,293 dogs, 1,115 carried two copies.
-- genotype: T/TATCT
+- genotype: G/GCTAT
   state: risk
   phenotype: 'Drug sensitivity: one copy'
   conclusion: >-
@@ -59,7 +63,7 @@ genotypes:
     before chemotherapy, and worth mentioning before a high dose of anything in this family. One copy also matters
     for breeding, because two dogs with one copy each can have puppies with two. In a later screen of 1,054,293
     dogs, 17,285 carried one copy.
-- genotype: TATCT/TATCT
+- genotype: GCTAT/GCTAT
   state: neutral
   phenotype: 'Drug sensitivity: no copies'
   conclusion: >-
