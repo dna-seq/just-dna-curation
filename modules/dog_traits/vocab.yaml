@@ -66,8 +66,12 @@ weight_scales:
     groups: [urate_stones, early_blindness_lead, drug_sensitivity_lead]
 
 significance:
-  significant: 5.0e-8
-  suggestive: 1.0e-5
+  # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
+  # dozen animals. These are the line each of these papers draws itself, and a row carries a label only where
+  # its paper states one (docs/NON_HUMAN_MODULES.md, "No borrowed threshold"). The format requires this block,
+  # so a module that would rather state none cannot yet say so (reported to the lead, 2026-12-24).
+  significant: 0.05
+  suggestive: 0.1
 
 flags:
   - breed_limited          # the evidence comes from one breed, which is a closed population

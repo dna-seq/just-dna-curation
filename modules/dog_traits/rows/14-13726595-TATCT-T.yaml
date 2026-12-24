@@ -3,24 +3,31 @@ group: drug_sensitivity_lead
 trait: drug_sensitivity
 verdict: added
 verdict_reason: >-
-  Medicines crossing into the brain because the pump that keeps them out is cut short, read for this module from
-  pmid-11692082 (pmid-11692082#q1). Tier B: The abstract states which genotypes showed the sensitivity and counts no
-  dogs, and this module does not read a sentence as a count, so the rung that holds is the one below: tier B until
-  the full text is read. The position, chr14:13726596_13726599del on CanFam3.1, comes from Donner 2023's
-  Supplementary Table 1 (pmid-36848397#q4), which states the build on the line; the paper that did the work prints
-  its change in the gene's own numbering and never on a build, so the position and the evidence come from different
-  papers and the row names both. The counts a reader meets come from Donner's screen of 1,054,293 dogs
-  (pmid-36848397#q1), not from the study that found the change. No weight: this is one change a dog either carries
-  twice or does not.
+  The four-base deletion that stops a dog building the pump which keeps medicines out of the brain, found by
+  Mealey 2001 in collies poisoned by an ordinary dose of ivermectin (pmid-11692082#q1, #q3). Tier F, the top rung
+  of the ladder in docs/NON_HUMAN_MODULES.md: the change is shown doing something, because no P-glycoprotein at
+  all was found in dogs carrying it twice (pmid-12559367#q2), and it travels with the trait in the dogs reported.
+  The genotype counts the first paper's abstract does not give come from two later studies that counted dogs by
+  genotype against what a drug did to them: twenty-nine collies sedated with acepromazine, where two copies went
+  with deeper and longer sedation and one copy was no different from none (pmid-26822006#q1, #q2, #q3), and
+  thirty-four dogs treated with vincristine for lymphoma, where one copy or two went with more harm to the blood
+  counts (pmid-18537875#q1, #q2). Those two disagree about one copy, and the disagreement is the finding rather
+  than a fault: the dose depends on the drug, so the row says so for each drug rather than calling one copy a
+  carrier. The position, chr14:13726595 with the reference TATCT and the alternative T, is Donner 2023's
+  Supplementary Table 1 (pmid-36848397#q4) for the position and the lead's reading of CanFam3.1 for the letters,
+  which that table does not carry. The counts a reader meets for how common it is come from Donner's screen of
+  1,054,293 dogs (pmid-36848397#q1). No weight: this is one change a dog either carries, once or twice, or does
+  not.
 tier:
-  value: B
+  value: F
   cites:
-  - pmid-11692082#q1
-  - pmid-11692082#q3
+  - pmid-12559367#q2
+  - pmid-26822006#q2
+  - pmid-18537875#q2
 flags:
 - token: 'breed_limited'
   cites:
-  - pmid-11692082#q1
+  - pmid-26822006#q1
 - token: 'counted_elsewhere'
   cites:
   - pmid-36848397#q4
@@ -29,33 +36,39 @@ flags:
   - pmid-36848397#q4
 genotypes:
 - genotype: T/T
-  state: neutral
+  state: risk
   phenotype: 'Drug sensitivity: two copies'
   conclusion: >-
-    Your dog carries two copies of the shortened version in the gene ABCB1. In the paper that found it, dogs
-    carrying it twice were the ones poisoned by an ordinary dose of ivermectin, a common wormer, while dogs with one
-    copy or none were not more sensitive than other dogs. The gene builds a pump that keeps medicines out of the
-    brain, and the deletion stops that pump being built. This is the one result in this module to take to your vet
-    before any treatment: several common medicines, wormers and some sedatives and anti-sickness drugs among them,
-    are the ones it matters for, and a vet who knows can pick another drug or a smaller dose. In a later screen of
-    1,054,293 dogs, 1115 carried two copies.
+    Your dog carries two copies of the shortened version in the gene ABCB1, and in dogs carrying it twice no trace
+    of the pump this gene builds has been found. That pump is what keeps many ordinary medicines out of the brain.
+    Collies carrying it twice were the dogs poisoned by an ordinary dose of ivermectin, a common wormer, and in a
+    study of twenty-nine collies they were also sedated more deeply and for longer by acepromazine, a sedative
+    many practices use. The same change goes with more harm to the blood counts from vincristine, a cancer drug.
+    This is the one result in this module to put in front of your vet before any treatment, because a vet who
+    knows can choose another drug or a smaller dose, and the drugs it covers are ones a dog meets routinely. In a
+    later screen of 1,054,293 dogs, 1,115 carried two copies.
 - genotype: T/TATCT
-  state: neutral
+  state: risk
   phenotype: 'Drug sensitivity: one copy'
   conclusion: >-
-    Your dog carries one copy of the shortened version and one ordinary copy in the gene ABCB1. In the paper that
-    found it, dogs with one copy were not more sensitive to ivermectin than dogs with none. One copy still matters
-    for breeding, because two carriers bred together can have puppies with two. Some vets are more careful with high
-    doses in a dog with one copy, which is a conversation worth having rather than a warning. In that same screen,
-    17285 dogs carried one copy.
+    Your dog carries one copy of the shortened version and one ordinary copy in the gene ABCB1, and what one copy
+    does depends on the drug. For ivermectin, the wormer this change was found through, dogs with one copy were
+    not more sensitive than dogs with none, and the same held for the sedative acepromazine in a study of
+    twenty-nine collies. For vincristine, a cancer drug, dogs with one copy or two were more likely to suffer
+    harm to their blood counts than dogs with none. So one copy is not simply a carrier: it is worth telling a vet
+    before chemotherapy, and worth mentioning before a high dose of anything in this family. One copy also matters
+    for breeding, because two dogs with one copy each can have puppies with two. In a later screen of 1,054,293
+    dogs, 17,285 carried one copy.
 - genotype: TATCT/TATCT
   state: neutral
   phenotype: 'Drug sensitivity: no copies'
   conclusion: >-
-    Your dog carries two ordinary copies in the gene ABCB1 and none of the shortened version this paper measured.
-    The pump that keeps medicines out of the brain is built as usual. A dog can still react badly to a drug for
-    other reasons, so an unusual reaction is still a reason to call the vet. In that screen, 1035792 of the
-    1,054,293 dogs carried none of it, as your dog does.
+    Your dog carries two ordinary copies in the gene ABCB1 and none of the shortened version, so the pump that
+    keeps medicines out of the brain is built as usual. In the studies behind this row, dogs with no copies were
+    the comparison group: they were not sedated unusually by acepromazine and suffered less harm from vincristine
+    than dogs carrying the change. A dog can still react badly to a drug for other reasons, and some breeds are
+    sensitive to some drugs without this change at all, so an unusual reaction is still a reason to call the vet.
+    In that screen of 1,054,293 dogs, 1,035,792 carried none of it, as your dog does.
 studies:
 - note: pmid-11692082
   quote: q3
@@ -66,4 +79,34 @@ studies:
   study_design: segregation
   statistical_test: >-
     Comparing the gene's sequence between collies that were poisoned by ivermectin and collies that were not
+  curator: claude-opus-5
+- note: pmid-26822006
+  quote: q2
+  role: replication
+  trait: drug_sensitivity
+  population: >-
+    twenty-nine rough-coated collies, grouped by how many copies of the change they carried, sedated with
+    acepromazine and scored over the hours after it
+  independent_of_anchor: true
+  p_value: '.028'
+  p_value_num: 0.028
+  stat_significance: significant
+  study_design: cohort
+  statistical_test: >-
+    Comparing how deep and how long the sedation was between the three genotypes
+  curator: claude-opus-5
+- note: pmid-18537875
+  quote: q2
+  role: replication
+  trait: drug_sensitivity
+  population: >-
+    thirty-four dogs with lymphoma treated with vincristine, genotyped from cheek swabs, with the genotype kept
+    from the oncologists until the first harm report was filed
+  independent_of_anchor: true
+  p_value: '.0005'
+  p_value_num: 0.0005
+  stat_significance: significant
+  study_design: cohort
+  statistical_test: >-
+    Comparing how often the blood counts fell between dogs carrying the change and dogs carrying none
   curator: claude-opus-5
