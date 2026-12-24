@@ -15,6 +15,7 @@ import logging
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from dataclasses import dataclass
@@ -39,6 +40,22 @@ RETRYABLE_HTTP = frozenset({408, 425, 429, 500, 502, 503, 504})
 # `includeInlineImage=false` keeps the article's own figures out of the archive: without it one paper's
 # supplement came as three megabytes of gifs and jpgs with two real files among them (PMC3258128, measured)
 SUPPLEMENTARY = "{base}/{pmcid}/supplementaryFiles?includeInlineImage=false"
+# The publisher's own route, for the paywalled article Europe PMC will not serve a supplement for — the case RM40
+# was written about. The path is built from the publisher's own identifier for the article, which Crossref carries
+# as `alternative-id` (Elsevier's PII), never from anything we invent: the host keys an article's supplementary
+# files by that identifier, so a file answering under it is that article's, and a path with the wrong index or the
+# wrong extension answers 404 rather than something else's file.
+CROSSREF = "https://api.crossref.org/works"
+ELSEVIER_CDN = "https://ars.els-cdn.com/content/image"
+PUBLISHER_BY_PREFIX = {"10.1016": "elsevier"}  # by DOI prefix, which is exact, rather than by a publisher's name
+SUPPLEMENT_EXTENSIONS = (".pdf", ".xlsx", ".xls", ".docx", ".doc", ".zip")
+# The numbering has gaps: Walsh 2014's files are mmc4 to mmc7 while mmc1 to mmc3 answer 404, so a scan that
+# stopped at the first miss would find nothing at all. Nothing in the numbering says where it ends either, so the
+# whole small range is asked and no miss is read as the end. That is at most ten indices for one article a curator
+# is going after, each index stopping at the extension that answers: one article's own files, never a crawl.
+SUPPLEMENT_INDICES = 10
+SUPPLEMENT_MAX_BYTES = 64 * 1024 * 1024
+USER_AGENT = "curate/1 (just-dna-curation; one article at a time)"
 
 
 class Source(StrEnum):
@@ -77,6 +94,8 @@ class Fetched:
     detail: str = ""
     supplement: Supplement = Supplement.UNKNOWN
     supplement_files: tuple[str, ...] = ()  # the names inside the fetched archive, listed and never extracted
+    supplement_from: str | None = None  # which host served them: "europepmc", or "publisher" for the publisher's own
+    supplement_detail: str = ""  # why the publisher's route found none, where it was asked and found none
     doi: str | None = None  # the article's own identifier, so a reading that stops here is told where to go next
 
     def __bool__(self) -> bool:
@@ -109,17 +128,25 @@ def jats_to_text(xml: str) -> str:
     return strip_tags(xml)
 
 
-def _get(url: str, timeout: float, body: bytes | None = None) -> bytes:
-    """A GET, or with `body` a POST of JSON (a GraphQL API that answers no GET)."""
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"} if body is not None else {})
+def _get(url: str, timeout: float, body: bytes | None = None, method: str | None = None) -> bytes:
+    """A GET, or with `body` a POST of JSON (a GraphQL API that answers no GET); `method` for a HEAD.
+
+    Every request says what the client is. The library's own default (`Python-urllib/3.13`) is refused 403 by the
+    publisher's static host, where the same request with any ordinary name is served (measured 2026-12-24), so a
+    silent client made the supplement rung find nothing at all on the paper it was written for. The name says the
+    tool and nothing about the person running it."""
+    headers = {"User-Agent": USER_AGENT}
+    if body is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=body, method=method, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def _request(url: str, timeout: float, body: bytes | None = None) -> _Reply:
-    """One GET (or POST of `body`), its failure sorted by what the caller should do next."""
+def _request(url: str, timeout: float, body: bytes | None = None, method: str | None = None) -> _Reply:
+    """One GET (or POST of `body`, or a HEAD), its failure sorted by what the caller should do next."""
     try:
-        return _Reply(None, _get(url, timeout) if body is None else _get(url, timeout, body))
+        return _Reply(None, _get(url, timeout, body, method) if body is not None else _get(url, timeout, method=method))
     except urllib.error.HTTPError as e:
         kind = Outcome.UNREACHABLE if e.code in RETRYABLE_HTTP else Outcome.REFUSED
         return _Reply(kind, status=e.code, detail=f"HTTP {e.code} from {url}")
@@ -167,8 +194,63 @@ def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wan
     return Supplement.IN_HAND, names
 
 
+def _publisher_identifier(doi: str, timeout: float, crossref: str) -> tuple[str | None, str]:
+    """The publisher's own identifier for this article, from Crossref's record of it, with why not when there is none."""
+    reply = _request(f"{crossref.rstrip('/')}/{urllib.parse.quote(doi)}", timeout)
+    if reply.outcome is not None:
+        return None, f"Crossref did not answer ({reply.detail})"
+    try:
+        message = json.loads(reply.body.decode("utf-8"))["message"]
+    except (UnicodeDecodeError, json.JSONDecodeError, KeyError, TypeError) as e:
+        return None, f"Crossref's answer: {type(e).__name__}"
+    ident = next((str(i) for i in (message.get("alternative-id") or []) if i), None)
+    return (ident, "") if ident else (None, "Crossref's record carries no publisher identifier for it")
+
+
+def _publisher_supplement(doi: str | None, key: str, cache: Path, timeout: float, crossref: str,
+                          cdn: str) -> tuple[tuple[str, ...], str]:
+    """The supplementary files the publisher itself serves for this article, into the cache; the names and why not.
+
+    This is the rung the HIrisPlex day was lost for: the article is paywalled, Europe PMC has no copy of it, and
+    the publisher serves its supplementary files openly from a static host all the same. The names say which file
+    of the article's each one is and nothing about which table it holds — that only the file itself says."""
+    if not doi:
+        return (), "the record carries no DOI, so nothing identifies the article to its publisher"
+    publisher = PUBLISHER_BY_PREFIX.get(doi.split("/")[0])
+    if publisher != "elsevier":  # the only pattern measured; another publisher's is unknown, not absent
+        return (), f"no supplementary-file pattern is known for the publisher of {doi}"
+    ident, why = _publisher_identifier(doi, timeout, crossref)
+    if not ident:
+        return (), why
+    names: list[str] = []
+    for n in range(1, SUPPLEMENT_INDICES + 1):
+        found = None
+        for ext in SUPPLEMENT_EXTENSIONS:
+            url = f"{cdn.rstrip('/')}/1-s2.0-{ident}-mmc{n}{ext}"
+            head = _request(url, timeout, method="HEAD")
+            if head.outcome is None:
+                found = (url, f"mmc{n}{ext}")
+                break
+        if found is None:
+            continue  # a miss is a gap, never the end: the files of the paper this item was written for start at 4
+        url, name = found
+        body = _request(url, timeout)
+        if body.outcome is not None:
+            log.info("%s: %s answered a HEAD and not a GET (%s)", key, name, body.detail)
+            continue
+        if len(body.body) > SUPPLEMENT_MAX_BYTES:
+            log.info("%s: %s is %d bytes, past the limit; not written", key, name, len(body.body))
+            continue
+        path = cache / f"{key}.suppl-{name}"
+        tmp = path.with_name(path.name + ".part")
+        tmp.write_bytes(body.body)
+        os.replace(tmp, path)
+        names.append(name)
+    return tuple(names), "" if names else f"the publisher's host serves no numbered supplement for {ident}"
+
+
 def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH,
-          supplement: bool = False) -> Fetched:
+          supplement: bool = False, crossref: str = CROSSREF, cdn: str = ELSEVIER_CDN) -> Fetched:
     """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
@@ -231,18 +313,26 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
         if text is None:
             log.info("%s: no full text from NCBI for %s (%s); the abstract instead", key, pmcid, pmc.detail or "no body")
     supp, supp_files = _supplement(hit, key, cache, timeout, base, supplement)
+    supp_from = "europepmc" if supp is Supplement.IN_HAND else None
+    supp_detail = ""
+    if supplement and supp is not Supplement.IN_HAND:
+        # Europe PMC would not serve one, which says nothing about the publisher: its own host is the next rung,
+        # and the one this item was written for, since it is the paywalled article that lands here (RM40)
+        found, supp_detail = _publisher_supplement(hit.get("doi"), key, cache, timeout, crossref, cdn)
+        if found:
+            supp, supp_files, supp_from, supp_detail = Supplement.IN_HAND, found, "publisher", ""
     abstract = strip_tags(hit.get("abstractText") or "")
     if text is None and abstract.strip():
         text, source, url, via = abstract, Source.ABSTRACT, search, "europepmc"
     if text is None or source is None:
         return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files,
-                       doi=hit.get("doi"))
+                       doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail)
     sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
                "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
                # what Europe PMC holds by way of supplementary files, never what the article has (RM40)
-               "supplement": supp.value, "supplement_files": list(supp_files)}
+               "supplement": supp.value, "supplement_files": list(supp_files), "supplement_from": supp_from}
     _write(cache / f"{key}.txt", text)
     _write(cache / f"{key}.source.json", json.dumps(sidecar, indent=2) + "\n")
     return Fetched(Outcome.FETCHED, key, source, hit.get("title"), supplement=supp, supplement_files=supp_files,
-                   doi=hit.get("doi"))
+                   doi=hit.get("doi"), supplement_from=supp_from, supplement_detail=supp_detail)

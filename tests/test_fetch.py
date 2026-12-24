@@ -36,7 +36,10 @@ class Service:
         self.full: tuple[int, bytes] = (404, b"")
         self.ncbi: tuple[int, bytes] = (404, b"")  # NCBI's efetch of the PMC copy
         self.supplementary: tuple[int, bytes] = (404, b"")  # Europe PMC's archive of supplementary files
+        self.crossref: tuple[int, bytes] = (404, b"")  # the publisher's own record of the article
+        self.cdn: dict[str, bytes] = {}  # the publisher's static host, by path; anything else answers 404
         self.requests: list[str] = []
+        self.agents: set[str] = set()  # the User-Agent of each request, so a silent client is seen
 
 
 @pytest.fixture()
@@ -46,15 +49,29 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
     state = Service()
 
     class Handler(BaseHTTPRequestHandler):
-        def do_GET(self) -> None:  # noqa: N802
+        def answer(self) -> tuple[int, bytes]:
             state.requests.append(self.path)
-            status, body = (state.full if self.path.endswith("/fullTextXML") else
-                            state.supplementary if "/supplementaryFiles" in self.path else
-                            state.ncbi if self.path.startswith("/efetch") else state.search)
+            state.agents.add(self.headers.get("User-Agent", ""))
+            if "-mmc" in self.path:  # the publisher's static host: only the paths it was given
+                body = state.cdn.get(self.path)
+                return (200, body) if body is not None else (404, b"")
+            return (state.full if self.path.endswith("/fullTextXML") else
+                    state.supplementary if "/supplementaryFiles" in self.path else
+                    state.crossref if self.path.startswith("/crossref") else
+                    state.ncbi if self.path.startswith("/efetch") else state.search)
+
+        def do_GET(self) -> None:  # noqa: N802
+            status, body = self.answer()
             self.send_response(status)
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
+
+        def do_HEAD(self) -> None:  # noqa: N802
+            status, body = self.answer()
+            self.send_response(status)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
 
         def log_message(self, *args) -> None:
             pass
@@ -388,3 +405,114 @@ def test_a_full_text_run_is_not_sent_to_the_publisher(service, tmp_path: Path, m
                                                                  ncbi=base + "/efetch", supplement=supplement))
     out = CliRunner().invoke(app, ["fetch", str(PMID)])
     assert out.exit_code == 0 and "doi.org" not in out.stdout
+
+
+# The publisher's own route (RM40): the paywalled article Europe PMC has no copy of, whose supplementary files its
+# publisher serves openly. Measured on Walsh 2014 (PMID 24528593, DOI 10.1016/j.fsigen.2013.12.006, Crossref's
+# alternative-id S1872497313002536): mmc1 to mmc3 answer 404 and mmc4 to mmc7 are served, mmc7.xls the 60,928-byte
+# Excel tool whose macro sheet holds the HIrisPlex coefficients.
+DOI = "10.1016/j.fsigen.2013.12.006"
+IDENT = "S1872497313002536"
+PAYWALLED = {"title": "A title.", "abstractText": "An abstract.", "isOpenAccess": "N", "hasSuppl": "N", "doi": DOI}
+
+
+def crossref(ident: str | None) -> tuple[int, bytes]:
+    message: dict = {"DOI": DOI, "publisher": "Elsevier BV"}
+    if ident:
+        message["alternative-id"] = [ident]
+    return 200, json.dumps({"message": message}).encode()
+
+
+def cdn_path(n: int, ext: str) -> str:
+    return f"/cdn/1-s2.0-{IDENT}-mmc{n}{ext}"
+
+
+def run(base: str, tmp_path: Path, **kw):
+    return fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", crossref=base + "/crossref",
+                 cdn=base + "/cdn", **kw)
+
+
+def test_the_publisher_serves_a_supplement_for_an_article_europe_pmc_has_no_copy_of(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([PAYWALLED])
+    state.crossref = crossref(IDENT)
+    state.cdn = {cdn_path(4, ".xls"): b"\xd0\xcf first", cdn_path(7, ".xls"): b"\xd0\xcf coefficients"}
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "publisher")
+    assert got.supplement_files == ("mmc4.xls", "mmc7.xls"), "the gap at mmc1 to mmc3 is not the end of the numbering"
+    assert (tmp_path / f"pmid-{PMID}.suppl-mmc7.xls").read_bytes() == b"\xd0\xcf coefficients"
+    assert json.loads((tmp_path / f"pmid-{PMID}.source.json").read_text())["supplement_from"] == "publisher"
+
+
+def test_a_miss_in_the_numbering_is_a_gap_and_never_the_end_of_it(service, tmp_path: Path) -> None:
+    # Walsh 2014's first three indices answer 404 and its files are four to seven, so a scan that read a miss as
+    # the end would find nothing; nothing in the numbering says where it stops, so the whole range is asked
+    state, base = service
+    state.search, state.crossref = search([PAYWALLED]), crossref(IDENT)
+    state.cdn = {cdn_path(2, ".pdf"): b"%PDF-1.4", cdn_path(9, ".xlsx"): b"PK data"}
+    assert run(base, tmp_path, supplement=True).supplement_files == ("mmc2.pdf", "mmc9.xlsx")
+    asked = [r for r in state.requests if "-mmc" in r]
+    assert len({r.split("-mmc")[1].split(".")[0] for r in asked}) == 10, "ten indices, and no more than ten"
+    assert sum(1 for r in asked if "-mmc2." in r) == 2, "an index stops at the extension that answers: a HEAD, a GET"
+
+
+def test_the_publisher_is_not_asked_unless_the_supplement_was(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.crossref = search([PAYWALLED]), crossref(IDENT)
+    state.cdn = {cdn_path(1, ".xls"): b"\xd0\xcf first"}
+    got = run(base, tmp_path)
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC and got.supplement_files == ()
+    assert not any("/crossref" in r or "-mmc" in r for r in state.requests)
+
+
+def test_a_publisher_whose_pattern_is_unknown_is_said_so_rather_than_guessed_at(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**PAYWALLED, "doi": "10.1038/ng.3021"}])
+    got = run(base, tmp_path, supplement=True)
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC
+    assert "no supplementary-file pattern is known" in got.supplement_detail
+    assert not any("/crossref" in r or "-mmc" in r for r in state.requests), "nothing is probed on a guess"
+
+
+def test_no_publisher_identifier_means_no_path_is_built(service, tmp_path: Path) -> None:
+    # the identifier is the publisher's own, from its own record of the article; with none, there is no path to
+    # ask for, and a path invented from the DOI that happened to answer would be worse than a miss (RM40)
+    state, base = service
+    state.search, state.crossref = search([PAYWALLED]), crossref(None)
+    got = run(base, tmp_path, supplement=True)
+    assert got.supplement_files == () and "no publisher identifier" in got.supplement_detail
+    assert not any("-mmc" in r for r in state.requests)
+
+
+def test_an_archive_from_europe_pmc_means_the_publisher_is_left_alone(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "doi": DOI, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary, state.crossref = (200, archive()), crossref(IDENT)
+    got = run(base, tmp_path, supplement=True)
+    assert (got.supplement, got.supplement_from) == (Supplement.IN_HAND, "europepmc")
+    assert not any("/crossref" in r or "-mmc" in r for r in state.requests)
+
+
+def test_the_command_says_where_the_publishers_file_landed(
+        service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    state, base = service
+    state.search, state.crossref = search([PAYWALLED]), crossref(IDENT)
+    state.cdn = {cdn_path(7, ".xls"): b"\xd0\xcf coefficients"}
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: run(base, cache, supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", "--supplement", str(PMID)])
+    assert out.exit_code == 4  # the abstract alone is still not the full text
+    assert "suppl-mmc7.xls" in out.stdout and "the publisher's file mmc7.xls" in out.stdout
+    assert "browser step" not in out.stdout, "a supplement in hand is not a dead end to be sent onward from"
+
+
+def test_every_request_says_what_the_client_is(service, tmp_path: Path) -> None:
+    # measured: the library's default name is refused 403 by the publisher's static host and any ordinary one is
+    # served, so a silent client found nothing on the very paper this rung was built for
+    state, base = service
+    state.agents.clear()
+    state.search, state.crossref = search([PAYWALLED]), crossref(IDENT)
+    state.cdn = {cdn_path(1, ".pdf"): b"%PDF-1.4"}
+    run(base, tmp_path, supplement=True)
+    assert state.agents and all(a.startswith("curate/") for a in state.agents), state.agents
