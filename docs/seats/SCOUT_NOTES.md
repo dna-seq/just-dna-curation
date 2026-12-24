@@ -53,6 +53,10 @@ Working state of the scout seat.
   nutrition module, "Food, drink and vitamins" (curator agrees, 654508871); HFE and folate sources still to add. Next:
   lead tables for motion sickness and mosquito, the curiosity module's REQUIREMENTS draft is the lead's to assign.
 
+- openSNP final shares, both scripts identical after the reader fix (d3d90a0a), posted in the opensnp topic. Next:
+  tanning, freckling, hair beside skin_looks (write their class rules first); lead tables for motion sickness and
+  mosquito. Handoff draft: the scout-tools folder, HANDOFF-2026-12-24.md (its openSNP section is now resolved).
+
 ## Credits
 
 - The maintainer, 2026-11-29: "I also, think it is better not to go all modules curation in parallel as it may such all
