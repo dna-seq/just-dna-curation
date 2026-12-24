@@ -96,11 +96,13 @@ Three things for whoever builds the next rung (RM47):
 ## Where it stands, 2026-12-25
 
 - **Dog module (RM48):** five rows, four genes, CanFam3.1, unpublished until format 0.14 ships. The PDE6B Irish
-  Setter row is one base off its paper (91747714, not 91747713; 654830197), the curator's to settle. just-dna-lite
-  ran the preview on real dogs; its artifact must be rebuilt after that row. D44's export is not switched on: the
+  Setter row was one base off its paper and is fixed (91747714). just-dna-lite has the rebuilt preview (digest 11935d31)
+  and is asked to rerun the dogs and replace the reports. D44's export is not switched on: the
   spec still says CanFam3.1 and `vocab.yaml` carries no `rows_genome_build`.
 - **Waiting on others:** report links for four board posts (longevitymap, bodybuilding, statin_response,
   drug_response; asked of the module seat, RM50), and upstream issues 63 (species enrichment) and 64 (breed).
+- **Urgent, Anton 2026-12-25: PRSes in every module (RM53, D45).** The curator matches scores to sections
+  (`drafts/PRS_CANDIDATES.md`), the module seat builds lipids then bones, just-prs is asked for missing labels.
 - **Next of mine, unattended:** RM39 (openSNP check; the scout's shortlist is `scout/opensnp/CHECK_CANDIDATES.md`,
   handedness, migraine and irritable bowel first), then RM52, then RM38.
 - `CURATION_ASSEMBLIES` needs a folder of builds; the lead's is a folder of links that adds the human sequence.

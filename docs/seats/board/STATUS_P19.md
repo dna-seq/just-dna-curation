@@ -1,7 +1,7 @@
-✅ **#19 Thinking, memory and schooling — 3.0.0 in production**
-🚀 just-dna-seq published it on 24 Dec: [the module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/cognitive_intelligence), digest 121dcb959215. The module seat's substitute reviewer passed it; the model-reviewer seat was not running, and a substitute shares our own blind spots, which is why it is named as one here.
+✅ **#19 Thinking, memory and schooling — 3.0.1 in production**
+🚀 just-dna-seq published it on 25 Dec: [the module in the catalog](https://module-registry.just-dna.life/ui/#/m/just-dna-seq/cognitive_intelligence), digest 1d709a9cb138. The module seat's substitute reviewer passed it; the model-reviewer seat was not running, and a substitute shares our own blind spots, which is why it is named as one here.
 📊 **Coverage:** 32 curated rows over 75 variant lines. The traits are scores on tests of thinking and reasoning, remembering events, and how long people stayed in education, each read from one large published study of that measure.
 ⚠️ **It calls itself a research preview, in its own report title.** The evidence behind these traits is thinner than for a module such as lipids, and the title says so where a reader meets it rather than in a footnote.
 🧬 **Heritability:** two sections say no figure was found and why. For schooling the reason is worth reading: the two scans behind it measure how well a score predicts years of education, which is a different question from how much of it is inherited, and how long someone stays in education depends on country, century and family at least as much as on anything inherited.
-📄 **Assess:** [the cohort report for 3.0.0, 25 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654832732), on you, Livia and the O family. The review passed it.
-➡️ **Next:** 3.0.1, with small wording fixes, is under review.
+📄 **Assess:** [the cohort report for 3.0.1, 25 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/654834460), on you, Livia and the O family. The review cleared it, with small fixes to follow.
+➡️ **Next:** the small fixes from that review.
