@@ -8,13 +8,17 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 **State:** unattended
 **Owner:** lead
 
-**The archive is down and whole, 2026-12-24T03:20Z:** 33,376,559,758 bytes on disk, matching the
-size the server declared, so this item and RM38 are no longer waiting on the download. **Unpacking it is SLURM
-job 7015457, started 2026-12-24T11:21Z on the cluster's CPU partition** (`unpack.sbatch`, kept beside the
-data and outside the repository): the archive declares 156,125,383,051 bytes in 7,580 files, which is heavy work and
-does not belong on a shared login node. The job lists the archive beside the data, refuses any entry that would
-land outside its own directory, and unpacks into an empty one; nothing in it is ever run. Until it finishes,
-nothing here has read a byte of the data, and whole is not the same as usable.
+**The data is unpacked and checked, 2026-12-24:** 7,580 files holding 156,125,383,051 bytes, which is byte for
+byte what the archive declares, beside the phenotype tables. **It was already unpacked before this line was
+written** — the scout's own extraction job had done it, and this item still said "not yet unpacked, and nothing
+has read a byte of it". The lead read its own stale sentence, submitted a second extraction job, and cancelled it
+two minutes later on finding the files. The sentence was the fault, not the job: **an item that states the world
+is checked against the world before anything is run on it.** That is the third time in two days this repository
+has paid for not looking at what the team already holds (the HIrisPlex coefficients in our own compiler, the
+publisher route in the curator's own notes, this).
+
+So nothing here waits on the data any more. The next step is the lactose check itself, over the phenotype table
+and the genotype files.
 
 **The colour traits are not this item's to use (D43).** Tanning, freckling and hair colour go to RM38 as
 training data with a held-out split; this check runs on traits no model of ours trains on — lactose tolerance,

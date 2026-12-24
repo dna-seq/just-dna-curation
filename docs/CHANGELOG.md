@@ -1,19 +1,13 @@
 ## 2026-12-24
 
-- **The openSNP dump is being unpacked, as a SLURM job rather than on the login node.** Job 7015457 on
-  `compute`: the archive declares 156,125,383,051 bytes in 7,580 files, and the machine's own seat had just
-  flagged the shared login node at a load of 43 on its 16 cores, so this one goes where heavy work goes. The
-  script lives beside the
-  data rather than in the repository, lists the archive before touching it, refuses any entry that would land
-  outside its own directory, and runs nothing it unpacks. RM39 and RM38 wait on it.
+- **The openSNP dump was already unpacked, and the roadmap said it was not.** RM39 still read "not yet unpacked,
+  and nothing has read a byte of it"; the scout's own extraction job had done it some time before. I read my own
+  stale sentence, submitted a second job for 156 GB, found the files two minutes later and cancelled it. Checked
+  what is actually there: 7,580 files holding 156,125,383,051 bytes, byte for byte what the archive declares. The
+  item now says so. **An item that states the world is checked against the world before anything runs on it**, and
+  this is the third time in two days we have paid for not looking at what the team already holds — the HIrisPlex
+  coefficients sat in our own compiler repository, the publisher's supplement route sat in the curator's notes.
 
-- **Filed upstream: the plugin's own supplement prober stops at the first gap.**
-  `list_supplementary` answers `not_determinable` for the Elsevier article whose files we fetched this morning,
-  because its guess runs from index one and reads a miss as the end. The measurement went with it, and so did the
-  client-name trap, in case the prober shares it:
-  https://github.com/dna-seq/just-module-creator/issues/20
-
-- lipidmetabolism 3.0.10 on the polygon (digest e86381ada1ed, enricher 0.13.0): every section named in words a reader knows, the module titled "Cholesterol and blood fats", section introductions as whole sentences, the README re-keyed to the curator's fda575b3 names. No row changed in what it concludes. 3.0.8 and 3.0.9 are the registry's recompiles on both instances, so 3.0.10 is the next number free on both.
 - **A paywalled paper's supplement now comes from its own publisher, and RM40 is closed.** The remaining half
   turned out not to need the browser rung at all: Crossref carries the publisher's own identifier for an article,
   and an Elsevier supplement sits beside the article under it, numbered. `curate fetch --supplement` asks that
