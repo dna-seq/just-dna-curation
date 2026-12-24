@@ -1,0 +1,98 @@
+rsid: rs739431
+gene: CACNA2D2
+group: generalised_epilepsy_lead
+trait: generalised_epilepsy
+verdict: added
+verdict_reason: >-
+  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q11):
+  the table prints A against G at a frequency of 0.84, with a Z score of 6.23 and a probability of 4.82x10−10. That
+  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
+  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
+  (db-finngen-r12#q22): 1690 cases of generalised epilepsy, where a seizure takes in the whole brain from the start
+  against 484697 controls, odds ratio 1.020 per copy of A with an interval of 0.927-1.121, probability 0.687535.
+  FinnGen counts its figure for G, the other letter at this spot, so the odds ratio was turned over to A, the letter
+  the paper counts; both numbers are in the record this row cites. Tier B: FinnGen points the same way as the scan
+  but does not reach a probability under 0.05, so the place rests on the scan that found it. The figure was measured
+  in Finland alone and the diagnosis comes from national health registers rather than from a specialist's
+  classification, which is why the row carries `single_study` and says both in the reader's own words. No weight.
+  Gene: CACNA2D2, the nearest label the paper gives, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - db-finngen-r12#q22
+  - pmid-37653029#q11
+effect:
+  effect_allele: A
+  effect_size: 1.020
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A in FinnGen's Finnish data, with a 95 per cent confidence interval of 0.927-1.121
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - db-finngen-r12#q22
+flags:
+- token: 'single_study'
+  cites:
+  - db-finngen-r12#q22
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Generalised seizures: 2 A (1.02× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene CACNA2D2, you carry two copies of A. A scan of nearly thirty thousand people
+    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
+    here was measured separately in Finland. There, 1690 people with generalised epilepsy, where a seizure takes in
+    the whole brain from the start were compared with 484697 people without it. Each copy of A went with 1.020 times
+    the odds, about 2.0% higher odds per copy. Finnish families are more closely related to one another than most
+    European populations are, and the diagnosis was read from health registers, so the figure may be larger or
+    smaller elsewhere. This is an average difference between large groups and says nothing about whether you have
+    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start,
+    stop or change any treatment.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Generalised seizures: 1 A (1.02× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene CACNA2D2, you carry one copy of A and one of G. A scan of nearly thirty
+    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the odds,
+    so the figure here was measured separately in Finland. There, 1690 people with generalised epilepsy, where a
+    seizure takes in the whole brain from the start were compared with 484697 people without it. Each copy of A went
+    with 1.020 times the odds, about 2.0% higher odds per copy. Finnish families are more closely related to one
+    another than most European populations are, and the diagnosis was read from health registers, so the figure may
+    be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Generalised seizures: no copies of A'
+  conclusion: >-
+    At this spot, in or beside the gene CACNA2D2, you carry two copies of G and none of the A version. A scan of
+    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
+    moves the odds, so the figure here was measured separately in Finland. There, 1690 people with generalised
+    epilepsy, where a seizure takes in the whole brain from the start were compared with 484697 people without it.
+    Each copy of A went with 1.020 times the odds, about 2.0% higher odds per copy. Finnish families are more
+    closely related to one another than most European populations are, and the diagnosis was read from health
+    registers, so the figure may be larger or smaller elsewhere. This is an average difference between large groups
+    and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after
+    seizures. Nothing here is a reason to start, stop or change any treatment.
+studies:
+- note: pmid-37653029
+  quote: q11
+  role: anchor
+  trait: generalised_epilepsy
+  population: >-
+    29,944 people with epilepsy against 52,538 controls, 92 per cent of them of European descent, with smaller
+    African and Asian groups
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: gwas
+  p_value: '4.82x10−10'
+  p_value_num: 4.82e-10
+  stat_significance: significant
+  statistical_test: >-
+    A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
+    strength of the result and no size
+  curator: claude-opus-5

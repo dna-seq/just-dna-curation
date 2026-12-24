@@ -104,6 +104,24 @@ the ZFHX3 lead as rs235917, which is a spot on chromosome 1; Supplementary Table
 the same allele pair as rs2359171, in that gene, and the current assembly puts rs2359171 there. The row carries
 rs2359171 and says why in its verdict.
 
+### Where a paper has no figure, the place and the figure may come from different studies (curator, 2026-12-24)
+
+The 2023 epilepsy scan publishes a Z score and no effect size, because it weighted each contributing study by
+how many people it had. A row may then take its place from that scan and its odds ratio from another source,
+under four conditions, all of which the epilepsy section meets.
+
+- The other source measured the same spot in people who took **no part** in finding it, so the figure is not
+  inflated by the search that found it.
+- The row says **which letter each figure is counted for**, and where the two sources count different letters it
+  says that the figure was turned over, with both numbers in the record it cites.
+- The row says **where the figure was measured and how the condition was decided**, in the reader's own words,
+  and carries `single_study` when it rests on one population.
+- The two sources **agree on the frequency** of the letter. Where they do not, as at one place where one says
+  5 per cent and the other 47, which version each means is unknown and the place is left out.
+
+Tier A in such a section means the second source points the same way at a probability under 0.05: the place has
+been seen again outside the scan that found it. Tier B means the place rests on that scan alone.
+
 ## What each row carries (for the row format)
 
 - `trait` (one of the section traits) and `tier` with its cites;

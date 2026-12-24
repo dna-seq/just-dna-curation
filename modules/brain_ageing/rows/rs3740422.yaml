@@ -1,0 +1,97 @@
+rsid: rs3740422
+gene: KCNIP2
+group: epilepsy_lead
+trait: epilepsy
+verdict: added
+verdict_reason: >-
+  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q4):
+  the table prints C against G at a frequency of 0.33, with a Z score of 6.04 and a probability of 1.52x10−9. That
+  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
+  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
+  (db-finngen-r12#q7): 15645 cases of epilepsy of any kind, which means repeated seizures a doctor has diagnosed
+  against 374605 controls, odds ratio 1.014 per copy of C with an interval of 0.991-1.039, probability 0.236352.
+  FinnGen counts its figure for the same letter the paper counts, so nothing was turned. Tier B: FinnGen points the
+  same way as the scan but does not reach a probability under 0.05, so the place rests on the scan that found it.
+  The figure was measured in Finland alone and the diagnosis comes from national health registers rather than from a
+  specialist's classification, which is why the row carries `single_study` and says both in the reader's own words.
+  No weight. Gene: KCNIP2, the nearest label the paper gives, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - db-finngen-r12#q7
+  - pmid-37653029#q4
+effect:
+  effect_allele: C
+  effect_size: 1.014
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of C in FinnGen's Finnish data, with a 95 per cent confidence interval of 0.991-1.039
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - db-finngen-r12#q7
+flags:
+- token: 'single_study'
+  cites:
+  - db-finngen-r12#q7
+genotypes:
+- genotype: C/C
+  state: neutral
+  phenotype: 'Epilepsy: 2 C (1.01× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene KCNIP2, you carry two copies of C. A scan of nearly thirty thousand people
+    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
+    here was measured separately in Finland. There, 15645 people with epilepsy of any kind, which means repeated
+    seizures a doctor has diagnosed were compared with 374605 people without it. Each copy of C went with 1.014
+    times the odds, about 1.4% higher odds per copy. Finnish families are more closely related to one another than
+    most European populations are, and the diagnosis was read from health registers, so the figure may be larger or
+    smaller elsewhere. This is an average difference between large groups and says nothing about whether you have
+    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start,
+    stop or change any treatment.
+- genotype: C/G
+  state: neutral
+  phenotype: 'Epilepsy: 1 C (1.01× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene KCNIP2, you carry one copy of C and one of G. A scan of nearly thirty
+    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the odds,
+    so the figure here was measured separately in Finland. There, 15645 people with epilepsy of any kind, which
+    means repeated seizures a doctor has diagnosed were compared with 374605 people without it. Each copy of C went
+    with 1.014 times the odds, about 1.4% higher odds per copy. Finnish families are more closely related to one
+    another than most European populations are, and the diagnosis was read from health registers, so the figure may
+    be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Epilepsy: no copies of C'
+  conclusion: >-
+    At this spot, in or beside the gene KCNIP2, you carry two copies of G and none of the C version. A scan of
+    nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
+    moves the odds, so the figure here was measured separately in Finland. There, 15645 people with epilepsy of any
+    kind, which means repeated seizures a doctor has diagnosed were compared with 374605 people without it. Each
+    copy of C went with 1.014 times the odds, about 1.4% higher odds per copy. Finnish families are more closely
+    related to one another than most European populations are, and the diagnosis was read from health registers, so
+    the figure may be larger or smaller elsewhere. This is an average difference between large groups and says
+    nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures.
+    Nothing here is a reason to start, stop or change any treatment.
+studies:
+- note: pmid-37653029
+  quote: q4
+  role: anchor
+  trait: epilepsy
+  population: >-
+    29,944 people with epilepsy against 52,538 controls, 92 per cent of them of European descent, with smaller
+    African and Asian groups
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: gwas
+  p_value: '1.52x10−9'
+  p_value_num: 1.52e-9
+  stat_significance: significant
+  statistical_test: >-
+    A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
+    strength of the result and no size
+  curator: claude-opus-5

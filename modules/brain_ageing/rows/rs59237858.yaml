@@ -1,0 +1,98 @@
+rsid: rs59237858
+gene: SCN1A
+group: epilepsy_lead
+trait: epilepsy
+verdict: added
+verdict_reason: >-
+  A lead of the International League Against Epilepsy consortium's 2023 meta-analysis, Table 1 (pmid-37653029#q2):
+  the table prints T against C at a frequency of 0.23, with a Z score of -6.89 and a probability of 5.75x10−12. That
+  scan weighted each contributing study by how many people it had rather than by how large the effect was, so it
+  publishes no effect size at all, and the figure here comes instead from FinnGen's public results, release R12
+  (db-finngen-r12#q3): 15645 cases of epilepsy of any kind, which means repeated seizures a doctor has diagnosed
+  against 374605 controls, odds ratio 0.949 per copy of T with an interval of 0.922-0.976, probability 0.000283002.
+  FinnGen counts its figure for the same letter the paper counts, so nothing was turned. Tier A: FinnGen points the
+  same way as the scan and reaches a probability under 0.05, so the place has been seen again in people who took no
+  part in finding it. The figure was measured in Finland alone and the diagnosis comes from national health
+  registers rather than from a specialist's classification, which is why the row carries `single_study` and says
+  both in the reader's own words. No weight. Gene: SCN1A, the nearest label the paper gives, never a claim about
+  cause.
+tier:
+  value: A
+  cites:
+  - db-finngen-r12#q3
+  - pmid-37653029#q2
+effect:
+  effect_allele: T
+  effect_size: 0.949
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of T in FinnGen's Finnish data, with a 95 per cent confidence interval of 0.922-0.976
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - db-finngen-r12#q3
+flags:
+- token: 'single_study'
+  cites:
+  - db-finngen-r12#q3
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Epilepsy: 2 T (0.95× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene SCN1A, you carry two copies of T. A scan of nearly thirty thousand people
+    with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
+    here was measured separately in Finland. There, 15645 people with epilepsy of any kind, which means repeated
+    seizures a doctor has diagnosed were compared with 374605 people without it. Each copy of T went with 0.949
+    times the odds, about 5.1% lower odds per copy. Finnish families are more closely related to one another than
+    most European populations are, and the diagnosis was read from health registers, so the figure may be larger or
+    smaller elsewhere. This is an average difference between large groups and says nothing about whether you have
+    epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason to start,
+    stop or change any treatment.
+- genotype: C/T
+  state: neutral
+  phenotype: 'Epilepsy: 1 T (0.95× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene SCN1A, you carry one copy of T and one of C. A scan of nearly thirty
+    thousand people with epilepsy found this place, and it published no figure for how much the spot moves the odds,
+    so the figure here was measured separately in Finland. There, 15645 people with epilepsy of any kind, which
+    means repeated seizures a doctor has diagnosed were compared with 374605 people without it. Each copy of T went
+    with 0.949 times the odds, about 5.1% lower odds per copy. Finnish families are more closely related to one
+    another than most European populations are, and the diagnosis was read from health registers, so the figure may
+    be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
+- genotype: C/C
+  state: neutral
+  phenotype: 'Epilepsy: no copies of T'
+  conclusion: >-
+    At this spot, in or beside the gene SCN1A, you carry two copies of C and none of the T version. A scan of nearly
+    thirty thousand people with epilepsy found this place, and it published no figure for how much the spot moves
+    the odds, so the figure here was measured separately in Finland. There, 15645 people with epilepsy of any kind,
+    which means repeated seizures a doctor has diagnosed were compared with 374605 people without it. Each copy of T
+    went with 0.949 times the odds, about 5.1% lower odds per copy. Finnish families are more closely related to one
+    another than most European populations are, and the diagnosis was read from health registers, so the figure may
+    be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
+    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a
+    reason to start, stop or change any treatment.
+studies:
+- note: pmid-37653029
+  quote: q2
+  role: anchor
+  trait: epilepsy
+  population: >-
+    29,944 people with epilepsy against 52,538 controls, 92 per cent of them of European descent, with smaller
+    African and Asian groups
+  ancestry:
+  - EUR
+  - AFR
+  - EAS
+  study_design: gwas
+  p_value: '5.75x10−12'
+  p_value_num: 5.75e-12
+  stat_significance: significant
+  statistical_test: >-
+    A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
+    strength of the result and no size
+  curator: claude-opus-5

@@ -4,20 +4,32 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **Epilepsy is on hold, and the reason is in the paper rather than in us.** The 2023 consortium paper
-  (pmid-37653029) publishes no effect size for its leads: Table 1 prints a Z score and a frequency, and the
-  summary statistics the authors deposited say so in their own metadata, "beta column represents Z-values",
-  because the meta-analysis weighted by sample size rather than by effect. A table of odds ratios exists for
-  four of the twenty-six places, from a separate subset analysis, and it disagrees with Table 1 about which
-  letter carries the risk at the one place both describe. So a row from this paper would have either no figure
-  or a figure nobody can line up with its letter. The section waits on an epilepsy scan that publishes odds
-  ratios, asked of the scout.
 - **A brain-structure paper next**, then Parkinson's.
 - **Parkinson's has no cached text yet** for either of the two queued papers.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
 
 ## Done
+
+- **The epilepsy section is written, 24 rows**, four for epilepsy of any kind and twenty for generalised
+  epilepsy. Thirteen are tier A and eleven tier B.
+
+  **The places and the figures come from different studies, on purpose.** The 2023 consortium scan found the
+  places and publishes no effect size at all: it weighted each contributing study by how many people it had
+  rather than by how large the effect was, and the summary statistics the authors deposited say so in their own
+  metadata. Each row's odds ratio therefore comes from FinnGen's public results, measured in people who took no
+  part in finding the place, which also means the figure is not inflated by the search that found it. Every row
+  says which letter each figure is counted for, whether the figure had to be turned over to the paper's letter,
+  that it was measured in Finland alone, and that the diagnosis came from health registers.
+
+  **Tier A is FinnGen agreeing**: the same direction at a probability under 0.05, which is a place seen again
+  outside the scan that found it. Tier B is a place that rests on the scan.
+
+  **Six places are left out and the corpus note says why**: one FinnGen's quality control dropped, one where the
+  two sources disagree so far on the frequency that which version each means is unknown, and four found in
+  childhood absence or juvenile myoclonic epilepsy, for which FinnGen measures no matching endpoint.
+
+  `check rows`, `check alleles` and `check quotes` all pass on 174 rows, with 306 quotes located.
 
 - **The three kinds of clot-caused stroke have sections of their own, 16 rows.** The paper scanned stroke by where
   the clot came from, and those leads are now written: six in the brain's smallest vessels, six from a clot that

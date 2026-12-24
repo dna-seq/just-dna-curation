@@ -21,6 +21,11 @@ traits:
   large_artery_stroke: MONDO_0005490
   cardioembolic_stroke: EFO_1001976
   small_vessel_stroke: EFO_1001504
+  # Epilepsy, for the epilepsy section. The places come from the 2023 consortium scan and the figures from
+  # FinnGen, whose two endpoints are epilepsy of any kind and generalised epilepsy. Both terms checked current
+  # on 2026-12-24.
+  epilepsy: MONDO_0005027
+  generalised_epilepsy: MONDO_0100574
 
 tiers:
   - name: A
@@ -76,6 +81,18 @@ groups:
     source: >-
       the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4,
       the leads measured on small vessel stroke alone
+  epilepsy_lead:
+    method: gwas-lead
+    category: "Epilepsy of any kind: repeated seizures a doctor diagnoses"
+    source: >-
+      the International League Against Epilepsy consortium's 2023 meta-analysis (PMID 37653029), Table 1, with the
+      odds ratio read from FinnGen's public results (db-finngen-r12), because the paper publishes none
+  generalised_epilepsy_lead:
+    method: gwas-lead
+    category: "Generalised epilepsy: seizures that take in the whole brain from the start"
+    source: >-
+      the International League Against Epilepsy consortium's 2023 meta-analysis (PMID 37653029), Table 1, its
+      generalised-epilepsy leads, with the odds ratio read from FinnGen's public results (db-finngen-r12)
   # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
   # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
   # the strongest common inherited factor known for dementia, and where it is read, so that a section without it
@@ -90,7 +107,7 @@ weight_scales:
   none:
     compute: none
     groups: [dementia_lead, stroke_lead, stroke_large_artery_lead, stroke_cardioembolic_lead,
-             stroke_small_vessel_lead]
+             stroke_small_vessel_lead, epilepsy_lead, generalised_epilepsy_lead]
 
 significance:
   significant: 5.0e-8
@@ -122,5 +139,11 @@ heritability_unknown:
     Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
     a study this module does not cite would be a number nobody here has checked
   stroke_small_vessel_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
+  epilepsy_lead: >-
+    Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
+    a study this module does not cite would be a number nobody here has checked
+  generalised_epilepsy_lead: >-
     Not yet found. The scan these rows come from measures no inherited share of its own, and a figure taken from
     a study this module does not cite would be a number nobody here has checked
