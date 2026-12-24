@@ -240,7 +240,7 @@ def test_records_at_the_site_that_do_not_carry_the_pair_are_said_so_rather_than_
                     "source": "EVA", "start": pos}])
     computed = [f for f in check_alleles(tmp_path, ["cat"], tmp_path / "cache", get) if f.kind is Kind.COMPUTED]
     assert len(computed) == 1 and "rs111" not in computed[0].detail
-    assert "none carrying" in computed[0].detail
+    assert "no record is this change" in computed[0].detail
 
 
 def test_a_lookup_that_could_not_be_made_is_unknown_once(tmp_path: Path, assemblies: Path,

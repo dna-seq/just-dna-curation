@@ -453,7 +453,7 @@ def identity_findings(module_dir: Path, module: str, path: Path, build: str, chr
     Every step that cannot be taken is said as unknown and none is guessed past: a species Ensembl is not asked
     about, no chain to its assembly, a lift that does not map or maps twice, a destination whose base is not the
     row's, a lookup that could not be made."""
-    from .species import chain_for, ensembl_of, lift, matching, records_at
+    from .species import chain_for, ensembl_of, lift, matching, neighbours, records_at
     alt = str(path.stem).rsplit("-", 1)[-1]
     taxon = module_taxon(module_dir, build)
     named = ensembl_of(taxon)
@@ -485,17 +485,20 @@ def identity_findings(module_dir: Path, module: str, path: Path, build: str, chr
                             f"{where}: lifted to {target} {place or site[0]}:{site[1]}, {why}, so the lift is not "
                             f"used and no record was looked for: unknown")]
         at = (place, site[1])
-    records = records_at(species, at[0], at[1], cache, get)
+    records = records_at(species, at[0], at[1], cache, get, len(ref))
     if records is None:
         return [Finding(Kind.NO_REFERENCE, module, path, "identity",
                         f"{species} records could not be read: unknown")]
-    hit = matching(records, ref, alt)
-    if hit is not None:
-        return [Finding(Kind.COMPUTED, module, path, "rsid",
-                        f"{where}: {hit['id']} in {hit.get('source') or 'Ensembl'} carries the same pair"
-                        + (f", {hit['consequence']}" if hit.get("consequence") else ""))]
-    return [Finding(Kind.COMPUTED, module, path, "rsid",
-                    f"{where}: {len(records)} record(s) at that site, none carrying {ref.upper()}/{alt.upper()}")]
+    hit = matching(records, at[1], ref, alt)
+    said = (f"{hit['id']} in {hit.get('source') or 'Ensembl'} is this change"
+            + (f", {hit['consequence']}" if hit.get("consequence") else "")) if hit else "no record is this change"
+    out = [Finding(Kind.COMPUTED, module, path, "rsid", f"{where}: {said}")]
+    if near := neighbours(records, at[1], ref, alt):
+        names = ", ".join(f"{r['id']} at {target} {at[0]}:{r['start']}" for r in near)
+        out.append(Finding(Kind.UNVERIFIED, module, path, "rsid",
+                           f"{where}: {names} carries the same letters within a codon of this row, so the reference "
+                           f"base cannot say which one the paper means: read its codon or its coding position"))
+    return out
 
 
 def module_taxon(module_dir: Path, build: str) -> int | None:

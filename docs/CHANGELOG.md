@@ -11,6 +11,14 @@
   ROS_Cfam_1.0 with their reference letters agreeing. The module itself is not switched over by this change.
 - **`curate check alleles` called correct deletion rows wrong**: it held a four-letter reference against one base, so
   two of the dog module's rows read as failures and got no identity lookup. It reads the whole stretch now.
+- **The dog module's PDE6B row stands one base off its paper, and every check had passed it.** Two papers state the
+  Irish Setter change as TGG to TAG, coding position 2420 (pmid-8387203, pmid-8261797), which is CanFam3.1
+  3:91747714. The row took 3:91747713 from Donner's table, which is 2421, TGG to TGA. The reference reads C at both,
+  so the base check could not tell them apart, and the lead had called the row right on that check alone. The row is
+  the curator's to settle, with the dog counts, which come from the same table. `curate check alleles` now warns
+  where a record with the same letters lies within a codon of a row.
+- **An indel's own record is found**: Ensembl writes a deletion one position on and without its anchor letter, so
+  the lookup answered "0 records" for two dog deletions it holds, `rs1152388414` and `rs3508198172`.
 - **Correction to the RM51 entry below: "all 24 indel rows in the repository" was the position-keyed ones.** Another
   42 rows named by rsid carry an insertion or deletion genotype, and `curate check indels` does not read them, so
   whether they are leftmost is unknown. Filed as RM52.

@@ -100,31 +100,33 @@ def lift(chain: Path, chrom: str, position: int) -> tuple[str, int, str] | None:
     return target, zero_based + 1, strand
 
 
-def _cached(cache: Path, species: str, chrom: str, position: int) -> Path:
-    return cache / "ensembl-species" / f"{species}-{chrom}-{position}.json"
+NEAR = 3   # how far either side of a site its records are read: one codon
 
 
-def records_at(species: str, chrom: str, position: int, cache: Path,
-               get: Callable[[str], bytes]) -> list[dict] | None:
-    """Every variant Ensembl records at that one position of that species, kept under the cache; None where it
-    could not be asked (no network, a refusal, an answer that is not the shape it should be), which is unknown
-    rather than none recorded."""
-    held = _cached(cache, species, chrom, position)
+def records_at(species: str, chrom: str, position: int, cache: Path, get: Callable[[str], bytes],
+               length: int = 1) -> list[dict] | None:
+    """Every variant Ensembl records within a codon of that stretch, kept under the cache; None where it could not
+    be asked (no network, a refusal, an answer that is not the shape it should be), which is unknown rather than
+    none recorded.
+
+    The neighbours are read because the site alone is not enough. Ensembl writes a deletion one position on and
+    without its anchor letter, so an exact look answered "0 records" for two dog deletions it holds; and a change
+    one base along can carry the same two letters (`matching`, `neighbours`)."""
+    held = cache / "ensembl-species" / f"{species}-{chrom}-{position}-{length}-near{NEAR}.json"
     if held.is_file():
         try:
             return json.loads(held.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             return None
     try:
-        raw = get(REGION.format(species=species, chrom=chrom, lo=position, hi=position))
-        answer = json.loads(raw)
+        answer = json.loads(get(REGION.format(species=species, chrom=chrom, lo=max(1, position - NEAR),
+                                              hi=position + length - 1 + NEAR)))
     except (urllib.error.URLError, OSError, ValueError, TimeoutError):
         return None
     if not isinstance(answer, list):
         return None
     kept = [{"id": v.get("id"), "alleles": v.get("alleles"), "consequence": v.get("consequence_type"),
-             "source": v.get("source"), "start": v.get("start")}
-            for v in answer if isinstance(v, dict) and v.get("start") == position]
+             "source": v.get("source"), "start": v.get("start")} for v in answer if isinstance(v, dict)]
     try:
         held.parent.mkdir(parents=True, exist_ok=True)
         held.write_text(json.dumps(kept), encoding="utf-8")
@@ -133,12 +135,30 @@ def records_at(species: str, chrom: str, position: int, cache: Path,
     return kept
 
 
-def matching(records: list[dict], ref: str, alt: str) -> dict | None:
-    """The record whose alleles are the row's pair, or None where none is. Order is not compared: a record may
-    print the pair either way round, and both say the same thing about the site."""
-    want = {ref.upper(), alt.upper()}
-    for record in records:
-        alleles = {str(a).upper() for a in record.get("alleles") or []}
-        if alleles == want:
-            return record
-    return None
+def _event(position: int, a: str, b: str) -> tuple[int, frozenset[str]]:
+    """One change as where it starts and its two alleles, the letters both begin with taken off: `GCTAT>G` at 6 and
+    Ensembl's `CTAT/-` at 7 are the same event."""
+    a, b = a.upper().replace("-", ""), b.upper().replace("-", "")
+    while a and b and a[0] == b[0] and a != b:
+        a, b, position = a[1:], b[1:], position + 1
+    return position, frozenset({a, b})
+
+
+def _events(record: dict) -> set[tuple[int, frozenset[str]]]:
+    alleles = [str(x) for x in record.get("alleles") or []]
+    start = record.get("start")
+    return {_event(start, alleles[0], x) for x in alleles[1:]} if isinstance(start, int) and alleles else set()
+
+
+def matching(records: list[dict], position: int, ref: str, alt: str) -> dict | None:
+    """The record that is this very change, by its place and its letters, or None."""
+    want = _event(position, ref, alt)
+    return next((r for r in records if want in _events(r)), None)
+
+
+def neighbours(records: list[dict], position: int, ref: str, alt: str) -> list[dict]:
+    """The records within a codon that carry the same letters at another place. **Reading the reference cannot tell
+    these from the row's own change.** The dog module's PDE6B row stood one base off its paper's (`TGG>TGA` for
+    `TGG>TAG`): both sites read C, both are C>T, both end the protein at the same codon, and every check passed."""
+    at, letters = _event(position, ref, alt)
+    return [r for r in records if any(x == letters and p != at for p, x in _events(r))]

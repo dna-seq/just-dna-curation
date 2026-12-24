@@ -132,8 +132,21 @@ def test_check_alleles_reads_a_whole_deletion_and_finds_its_record(tmp_path: Pat
 
     def get(url: str) -> bytes:
         asked.append(url)
-        return json.dumps([{"id": "rs5", "alleles": [ref, ref[0]], "source": "EVA", "start": pos + SHIFT}]).encode()
+        return json.dumps([{"id": "rs5", "alleles": [ref[1:], "-"], "source": "EVA", "start": pos + SHIFT + 1}]).encode()
 
     found = check_alleles(tmp_path, ["dog"], tmp_path / "cache", get)
     assert [f.kind for f in found] == [Kind.ROW, Kind.COMPUTED] and "rs5" in found[1].detail
-    assert f"/3:{pos + SHIFT}-" in asked[0]
+    assert f"/3:{pos + SHIFT - 3}-" in asked[0]
+
+
+def test_the_same_letters_one_base_along_are_said_rather_than_missed() -> None:
+    """Ensembl's own two records at the dog's PDE6B codon 807: the row stood on the first, its paper's change
+    (TGG to TAG, coding position 2420) is the second, and the reference reads C at both."""
+    from just_dna_curation.species import matching, neighbours
+    records = [{"id": "rs3508198495", "alleles": ["C", "T"], "start": 92747207},
+               {"id": "rs1152388409", "alleles": ["C", "T"], "start": 92747208},
+               {"id": "rs3508198172", "alleles": ["TGT", "-"], "start": 92747218}]
+    assert matching(records, 92747207, "C", "T")["id"] == "rs3508198495"
+    assert [r["id"] for r in neighbours(records, 92747207, "C", "T")] == ["rs1152388409"]
+    assert matching(records, 92747217, "CTGT", "C")["id"] == "rs3508198172"
+    assert neighbours(records, 92747217, "CTGT", "C") == []
