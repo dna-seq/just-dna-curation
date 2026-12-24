@@ -9,6 +9,13 @@
   because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
   cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
   answer is unknown rather than a pass.
+- **The dog literature states almost no position, so the ladder gained a rule for where a position may come
+  from.** The scout's candidate table for the first five genes found that the primary papers print a codon or a
+  cDNA position, and the hyperuricosuria paper names an assembly two generations old. A position may therefore be
+  read from a later paper that names its build on the line, while the evidence stays with the paper that did the
+  work, and the row names both separately. Where the two print different bases, the gene's strand decides: PDE6B
+  sits on the minus strand, so a coding `G>A` and a genomic `C>T` are the same change, and the row records which
+  is which. Also added: dose is read from counted genotypes, never from the word "dominant" in an abstract.
 - **The 0.14 preview was run, not quoted, on a trial bench that touches nothing pinned.** A worktree at the
   compiler's `242dc246` holds a row to its own module's build: dog `31` passes on `CanFam3.1` and is refused on
   the cat build, cat `A1` the other way round, and both are refused on `GRCh38`. The spec takes `species` as a

@@ -51,6 +51,17 @@ Rules that go with it:
   frequency tables **absent** rather than empty (passed upstream, RM37).
 - **The index is not the source.** A record in a species database points to the paper; the row cites the paper,
   read. Whether we may carry such a database's own records at all is the open licence question.
+- **The position may come from a different paper than the evidence, and the row says which.** Measured on the
+  first five dog genes (2026-12-24): almost no primary paper in this literature states a genomic position on a
+  build we can name — they print a codon or a cDNA position, and one states an assembly two generations old. So a
+  position may be taken from a later paper that names its build on the line it is read from, while the evidence
+  stays with the paper that did the work. The row names both, separately, because they are two different claims:
+  what the variant does, and where it is. They must agree on the allele; where they print different bases, the
+  gene's strand is checked and the row records which base is genomic and which is coding, since a coding `G>A` on
+  a minus-strand gene is a genomic `C>T` and the disagreement is then only apparent.
+- **Dose is read from genotypes, never from a word.** Where one paper calls a variant dominant and another reports
+  that only animals with two copies were affected, the row carries what each actually counted, and the reader is
+  told what their own genotype has been seen to do. A word in an abstract does not settle it.
 
 ## What our own checks can and cannot do for a non-human variant
 
