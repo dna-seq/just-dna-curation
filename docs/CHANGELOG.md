@@ -10,6 +10,12 @@
   because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
   cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
   answer is unknown rather than a pass.
+- **The queue carries the dog module and today's rebuilds.** `dog_traits` enters at priority 26 with what binds
+  it: the non-human ladder rather than the human one, positions on CanFam3.1, chromosomes 1-22 until the wider
+  contig set ships, and no publish until a module can state its species. Sleep, skin and lipid carry their
+  polygon rebuilds of today, each with the reason its page is still held. The board's posts are deliberately not
+  refreshed yet: three of those pages are held by the reviewer this hour, and a board written now would be stale
+  before the person read it.
 - **`curate new-module` takes the build, because the first dog module said `GRCh38`.** The scaffold hardcoded
   the human assembly, so `modules/dog_traits/spec/module_spec.yaml` claimed a human build while every row of it
   will be a dog's — a mislabel nothing would have refused, since our own export reads the build from that file and
