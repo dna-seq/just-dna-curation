@@ -67,8 +67,9 @@ studies:
   quote: q100
   role: anchor
   trait: insomnia
-  population: Lane 2019, any insomnia symptoms, UK Biobank GWAS (345,022 cases, 108,357 controls), UK Biobank participants
-    of European ancestry
+  population: >-
+    345,022 people in the UK Biobank who reported any trouble sleeping against 108,357 who did not,
+    all of European ancestry
   ancestry:
   - EUR
   p_value: 5.90x10-9

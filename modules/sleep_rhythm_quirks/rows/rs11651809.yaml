@@ -66,8 +66,9 @@ studies:
   quote: q46
   role: anchor
   trait: insomnia
-  population: Lane 2019, frequent insomnia symptoms, UK Biobank GWAS (129,270 cases, 108,357 controls), UK Biobank participants
-    of European ancestry
+  population: >-
+    129,270 people in the UK Biobank who reported frequent trouble sleeping against 108,357 who did not,
+    all of European ancestry
   ancestry:
   - EUR
   p_value: 2.10x10-15

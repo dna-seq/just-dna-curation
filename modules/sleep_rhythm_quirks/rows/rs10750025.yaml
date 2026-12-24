@@ -16,7 +16,7 @@ effect:
   effect_allele: C
   effect_size: 0.00864861
   effect_measure: beta
-  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
+  effect_unit: a step on the three answers slow steady or brisk, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -67,7 +67,7 @@ studies:
   effect_allele: C
   effect_size: 0.00864861
   effect_measure: beta
-  effect_unit: a step between the answers slow, steady and brisk, per copy of the effect allele
+  effect_unit: a step on the three answers slow steady or brisk, per copy of the effect allele
   study_design: gwas
   statistical_test: A mixed model that allows for people being related
   sample_size: 450967

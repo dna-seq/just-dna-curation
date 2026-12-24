@@ -20,7 +20,7 @@ effect:
   effect_size: 0.00684147
   effect_measure: beta
   effect_unit: >-
-    a step between the answers never or rarely, sometimes and usually, per copy of the effect allele
+    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -70,7 +70,7 @@ studies:
   effect_size: 0.00684147
   effect_measure: beta
   effect_unit: >-
-    a step between the answers never or rarely, sometimes and usually, per copy of the effect allele
+    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A mixed model that counts each copy of the letter alike and allows for people being related
@@ -92,7 +92,7 @@ studies:
   effect_size: 0.0057484266
   effect_measure: beta
   effect_unit: >-
-    a step between napping never or rarely, sometimes and usually, per copy of the effect allele
+    a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A test of each copy of the letter against the score
