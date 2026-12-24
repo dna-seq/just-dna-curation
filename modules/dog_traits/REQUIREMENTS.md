@@ -1,0 +1,123 @@
+# Dog: coat, eyes, stones and a drug to avoid: requirements
+
+The person's document. The curator reads it whole before the first row and never settles what it
+leaves open; that goes to the person.
+
+**Read `docs/NON_HUMAN_MODULES.md` first.** This module does not use the ladder the human modules use, and the
+reasons are measured there rather than argued here. What follows is this module's own version of it.
+
+## What the module reports
+
+Five things a dog's owner can act on, from the dog's own DNA:
+
+| What it says | Why an owner wants it |
+|---|---|
+| whether the dog carries a change that lets common medicines reach the brain | a single dose of some wormers and sedatives can be dangerous to a dog with two copies, and a vet who knows can choose another drug |
+| whether the coat is brown rather than black | a plain, visible thing the DNA explains almost completely, and the row a reader can check against the dog in front of them |
+| whether the dog carries the version that makes a coat solid black | the same, and it is the other half of how coat colour is decided |
+| whether the dog carries an inherited blindness that begins in the first weeks of life | it is recessive, so a carrier is healthy, and two carriers bred together are not |
+| whether the dog forms stones in the bladder from an inherited leak of uric acid | diet and water change what happens, and a stone is an emergency when it blocks |
+
+Everything the module reports is read from a paper that genotyped named dogs of a named breed. **The reader is
+told the breed and the number of dogs every time**, because a breed is a closed population: a variant can track
+the breed rather than the trait, and a result in Collies is not a result in dogs.
+
+**Who it is for.** The owner of one dog, reading a report about that dog. Not a breeder's tool and not a
+clinical test: where a result changes what a vet should do, the row says to take it to the vet, with what to
+say.
+
+## What the module does not report, and why
+
+- **No frequency word.** There is no gnomAD for dogs, so "rare" and "common" are claims nothing here can
+  support. A row gives a count in a named group of dogs, or says nothing about how common the version is.
+- **No score and no risk percentage.** These do not exist for the species, and a report should find those tables
+  absent rather than empty.
+- **Nothing lifted over by us.** Positions are read from the paper's own table on the build the paper names. A
+  variant whose paper states another build waits until someone lifts it deliberately and records it.
+- **No record from a species database.** An index points to the paper; the row cites the paper, read. Whether we
+  may carry such a database's own records is a question open with the person
+  (https://github.com/longevity-genie/desk/issues/244), and this module does not depend on the answer.
+
+## The chromosome limit, which is a tool limit and not a judgement
+
+The library this repository is pinned at holds a row to the human set of chromosome names: 1 to 22, X, Y and MT.
+A dog has 38 autosomes. So a dog gene on chromosome 23 or above **cannot be written, checked or exported here**,
+whatever its evidence.
+
+| Gene | Dog chromosome | Writable today |
+|---|---|---|
+| ABCB1 (MDR1), medicines reaching the brain | 14 | yes |
+| TYRP1, brown coat | 11 | yes |
+| CBD103, solid black coat | 16 | yes |
+| PDE6B, blindness from the first weeks | 3 | yes |
+| SLC2A9, uric acid and bladder stones | 3 | yes |
+| ASIP, the coat's pattern | 24 | no |
+| MLPH, the diluted blue or fawn coat | 25 | no |
+| SOD1, degenerative myelopathy | 31 | no |
+
+**The three left out are among the best-established findings in the species**, and SOD1 in particular is one
+owners ask about most. They are left out because the tool cannot name their chromosome, not because the evidence
+is weaker, and they are the first rows added when the wider contig set lands. The module's own text says this
+where a reader meets it, so that a missing section is not read as an absence of evidence.
+
+## Seed list
+
+**There is no seed.** No dog module has been published by anyone, there is no spec to pull and no panel to
+freeze, so `seed/` stays as `curate new-module` left it and every row is written from its paper. The scout's
+candidate list for the five genes (the primary paper, the breed, how many animals were genotyped, whether a
+second independent set exists) is what the rows are written from, and each row names its paper.
+
+## What counts as evidence
+
+The ladder of `docs/NON_HUMAN_MODULES.md`, which asks how much of the animal's own trait a variant is shown to
+explain, and in which animals.
+
+| Tier | Holds when |
+|---|---|
+| F | the change is shown to do something in function — protein, expression or a model — **and** it segregates with the trait in the dogs reported |
+| S | it segregates with the trait in the mapped dogs, with the genotype counts given, **and** holds in a second, independently sampled set: another breed, another cohort, another group |
+| A | one mapping study, genotype counts given, no independent set |
+| B | association only, or no genotype counts, or a comparison across breeds where the breed itself could carry the signal |
+| D | contradicted: a later study finds it in unaffected dogs at an appreciable rate, or absent in affected ones |
+
+Rules that go with it:
+
+- **No borrowed threshold.** A probability of 5e-8 belongs to a human scan of a million tests. A study's own
+  statistic is recorded as the study prints it, and a row never carries a significance label the paper did not
+  state.
+- **The number of dogs is on every row**, in the reader's own words. Twelve dogs is an ordinary study here, and a
+  reader who is not told reads a breed's anecdote as a fact about dogs.
+- **The breed is on every row**, in the reader's words as well as the curator's. A result in one breed says so.
+- **Recessive is said as recessive.** Four of the five things this module reports do nothing with one copy, and
+  the row says which way it works rather than hedging both ways: one copy means a healthy carrier, two copies
+  mean the dog is affected, and the row says which the reader's dog has.
+- **A position is checked against the paper by hand**, because `curate check alleles` reads a human record and
+  has nothing to read for a dog. Its answer for these rows is unknown, never a pass, and the row says the
+  position was checked against the paper's own table on the build the paper names.
+
+## The build
+
+**CanFam3.1**, because that is the build the papers state their positions on. Ensembl's current dog assembly is
+ROS_Cfam_1.0, so a position read from Ensembl today would not match a position read from these papers. Every row
+names the build it is keyed on. A lift-over is a later step somebody takes on purpose and records; it is never
+done quietly inside a row.
+
+## What each row carries (for the row format)
+
+- `gene` and the trait, with its tier and the quotes the tier rests on;
+- the genotype counts the paper gives, in the reader's text: how many affected dogs carried two copies, how many
+  unaffected dogs carried none;
+- the breed and the number of dogs, in the reader's text;
+- the build and the position as the paper prints them, in the verdict;
+- no weight, no frequency, no significance label the paper did not print.
+
+## Decisions left to the module's author
+
+1. **Whether the module may name its species at all.** Until the format carries a species field, nothing stops a
+   dog module from being run against a human file. Drafted and checked here; not publishable until that lands,
+   which the lead watches.
+2. **Whether the three genes above the chromosome limit get a placeholder section** saying they are coming, or
+   nothing at all. This file says nothing is better than an empty section; the person may disagree.
+3. **What a report should say for a dog whose breed is not one of those studied.** The honest answer is that the
+   result is unknown for that dog, and the rows say so now; whether a report should show such a row at all is
+   the person's call.
