@@ -1,5 +1,17 @@
 ## 2026-12-24
 
+- **A dog row's reference base is checked against the assembly, and the first one passes.** The kron-fm builder
+  fetched CanFam3.1, ROS_Cfam_1.0 and Felis_catus_9.0 from NCBI this evening on Anton's word, with annotations and
+  checksums, after our ask in 654756079; they held none of them before, their own dog and cat genomes being newer
+  assemblies on other coordinates. The SLC2A9 row claims the reference base G at dog chromosome 3, position
+  69,456,869; read out of CanFam3.1 it is **G**. That question answered `unknown` until this evening, because
+  `curate check alleles` reads human records. A position transcribed from a supplementary table is the easiest
+  thing in a row to get wrong and the hardest to catch by reading, so every dog row now gets this check before
+  review. One trap for whoever opens those files: the sequences name chromosomes by RefSeq accession
+  (`NC_006585.3`), not `3`, and a position looked up under the wrong name is a different chromosome rather than an
+  error. No per-animal variant calls exist there for dog, cat, cow or horse, so the ladder's frequency rule stands:
+  no frequency word without a counted cohort from a paper.
+
 - **`curate new-module` states the species as well as the build, where the library states both** (RM48). A
   non-human build writes `species: <taxon>` into the spec, read from the assembly table rather than inferred from
   the build's name; the binomial is not written, because the library gives a taxon and no name, and one invented
