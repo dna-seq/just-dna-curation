@@ -41,6 +41,12 @@ Working state of the scout seat.
   asparagus 95, photic sneeze 193, coriander 229). Extraction is job 7008543 (the first, 7008509, ran out of memory at 8G);
   output goes to the genotypes/ folder there. Next: run both scripts, compare, lactose first.
 
+- 2026-12-24, Anton's three asks, answered: openSNP state (654507640: lactose passes the check, first shares by one
+  script); curiosity modules (654507937: 1 senses and body quirks, 2 food likes from May-Wilson 2022; mostly 23andMe-only,
+  replication to check per trait); nutrition (654508042: the 2026-11-29 "Food and drink" idea never reached the queue).
+  Defaults said to him: gather Food and drink's sources first (caffeine CYP1A2, alcohol flush ALDH2/ADH1B, coeliac
+  HLA-DQ2/DQ8, vitamin D GC, B12 FUT2), then curiosity module 1. The lead says who curates.
+
 ## Credits
 
 - The maintainer, 2026-11-29: "I also, think it is better not to go all modules curation in parallel as it may such all
