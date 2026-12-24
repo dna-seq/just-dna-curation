@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.3
+# Skin and looks, version 0.4.6
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -69,12 +69,13 @@ section holds rows of more than one trait, its row names each.
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
 
-## What changed in 0.4.4
+## What changed in 0.4.6
 
 - **A new section for the rough, scaly patches the sun leaves (actinic keratosis)**, 77 spots from Eecen 2026. Tier A, 35
   spots, means the lead spot was tested again in people who took no part in finding it, and held. Tier B, 42 spots, says
   which of three things happened instead: a neighbouring spot stood in for it, the link did not hold, or it could not be
   tested. No inherited share has been found for it yet. Every other section is unchanged.
+- Versions 0.4.4 and 0.4.5 were the registry's own recompiles of 0.4.3 and carried no change of ours.
 
 ## What changed in 0.4.3
 
@@ -173,7 +174,8 @@ Two European sections join the East Asian skin lightness pilot of 0.1.0: eye col
 | acne | Teder-Laving 2023, PMID 36922633 | 23 | | 23 |
 | hand eczema | Rosenberg 2024, PMID 38924601 | 1 | | 1 |
 | melanoma | Landi 2020, PMID 32341527, Table 2 | 45 | | 45 |
-| all | | 349 | 162 | 187 |
+| rough scaly patches from sun (actinic keratosis) | Eecen 2026, PMID 43218619, Supplementary Data 2 and 3 | 77 | 35 | 42 |
+| all | | 426 | 197 | 229 |
 
 - **Eye colour** is on the paper's own scale, self-rated from 0 (blue) to 6 (dark brown): a negative number per copy
   means bluer, a positive one browner. Tier A: replicated in the paper's own independent sample (VisiGen, its table

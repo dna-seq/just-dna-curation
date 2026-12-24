@@ -3,14 +3,14 @@ module:
   name: skin_looks
   title: Skin and looks
   description: 'Common DNA variants linked to how skin, hair and eyes look and to some skin conditions: eye colour,
-    hair colour, red hair, tanning, skin colour, eczema, acne, hand eczema and melanoma, each from the largest genome-wide
+    hair colour, red hair, tanning, skin colour, eczema, acne, hand eczema, melanoma and the rough, scaly patches years of sun leave on the skin, each from the largest genome-wide
     study found. Most effects are small. Melanoma and eczema results say whether odds are higher or lower, never
     that you have or will get the condition. Not a diagnosis.'
   report_title: Skin and looks
   icon: sun
   color: '#f2711c'
   icon_set: fomantic
-  version: 0.4.3
+  version: 0.4.6
 defaults:
   curator: just-dna-curation curator seat
   method: lead variants of the source GWAS, read from its own tables

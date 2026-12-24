@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- skin_looks 0.4.6 on the polygon (digest 7940dfb8fc1b, enricher 0.13.0): the curator's sun-patch section (actinic keratosis, 77 spots, Eecen 2026), its README heritability row and whole-sentence introduction. 0.4.4 and 0.4.5 are the registry's recompiles on both instances.
 - **The openSNP dump was already unpacked, and the roadmap said it was not.** RM39 still read "not yet unpacked,
   and nothing has read a byte of it"; the scout's own extraction job had done it some time before. I read my own
   stale sentence, submitted a second job for 156 GB, found the files two minutes later and cancelled it. Checked
