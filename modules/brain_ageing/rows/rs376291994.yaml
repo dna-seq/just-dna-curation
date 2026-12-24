@@ -1,0 +1,102 @@
+rsid: rs376291994
+gene: ADGRL3
+group: dementia_lead
+trait: alzheimers_disease
+verdict: added
+verdict_reason: >-
+  An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
+  (pmid-42237039#q13): the table prints G as the effect allele against A, frequency 0.00349999999999995, odds ratio
+  1.52 with an interval of 1.32-1.76, probability 5.721e-09. Tier B: it is genome-wide significant in that scan and
+  the earlier studies that found this locus share samples with it, so the requirements' rule holds and an upgrade
+  waits while independence is unknown. The paper marks the locus as new in European samples. The study pools people
+  with a diagnosis and people reporting a parent with dementia (pmid-42237039#q1), which the reader's text says. No
+  weight. Gene: ADGRL3, the nearest label the paper gives, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-42237039#q13
+effect:
+  effect_allele: G
+  effect_size: 1.52
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of G, with a 95 per cent confidence interval of 1.32-1.76
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-42237039#q13
+flags:
+- token: 'proxy_cases'
+  cites:
+  - pmid-42237039#q1
+genotypes:
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dementia: 2 G (1.52× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene ADGRL3, you carry two copies of G. Dementia here is Alzheimer's disease or a
+    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
+    diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of G went with 1.52
+    times the odds, about 52.0% higher odds per copy. Two copies of G is very rare: it is carried on about 3.5 in
+    1,000 chromosomes, so almost nobody has two, and the study's figure is in practice what one copy does. Everyone
+    studied was of European ancestry, so the figure may read differently elsewhere. This is an average difference
+    between large groups and does not say whether you will develop dementia. Age is by far the largest factor, and
+    the ones a person can move are blood pressure, hearing, physical activity, smoking and education. The strongest
+    inherited factor known for dementia, the APOE type, is not in this section: reading it needs two spots rather
+    than one, and a separate module does that. Worries about memory go to a doctor, who can test things a DNA file
+    cannot.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Dementia: 1 G (1.52× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene ADGRL3, you carry one copy of G and one of A. Dementia here is Alzheimer's
+    disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
+    diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
+    rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of G went
+    with 1.52 times the odds, about 52.0% higher odds per copy. G is carried on about 0.3% of chromosomes in the
+    study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far the
+    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
+    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
+    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can
+    test things a DNA file cannot.
+- genotype: A/A
+  state: neutral
+  phenotype: 'Dementia: 0 G copies'
+  conclusion: >-
+    At this spot, in or beside the gene ADGRL3, you carry two copies of A and none of the G version this study
+    measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure from
+    it describes that mixed group rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833
+    controls, each copy of G went with 1.52 times the odds, about 52.0% higher odds per copy. G is carried on about
+    0.3% of chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the
+    figure may read differently elsewhere. This is an average difference between large groups and does not say
+    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
+    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
+    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+studies:
+- note: pmid-42237039
+  quote: q13
+  role: anchor
+  trait: alzheimers_disease
+  population: >-
+    128,681 people who had Alzheimer's disease or a related dementia, or who reported a parent with one, against
+    849,833 controls, themselves partly reported rather than examined
+  ancestry:
+  - EUR
+  study_design: gwas
+  p_value: '5.721e-09'
+  p_value_num: 5.721e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 1.52
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of G, 95 per cent confidence interval 1.32-1.76
+  statistical_test: >-
+    Supplementary Table 2, the main meta-analysis, where the contributing studies disagree at a heterogeneity
+    probability of 0.8626
+  curator: claude-opus-5
