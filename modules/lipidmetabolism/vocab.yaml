@@ -27,12 +27,12 @@ tiers:
 neutral_tiers: []
 
 groups:
-  ldl_index: {method: gwas-lead, category: "LDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
-  tg_index: {method: gwas-lead, category: "Triglycerides", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
-  hdl_index: {method: gwas-lead, category: "HDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
-  lpa_spot: {method: gwas-lead, category: "Lipoprotein(a)", source: "Sinnott-Armstrong 2021, PMID 33462484"}
-  functional: {method: published-or, category: "Heart disease and cholesterol: rare strong changes (PCSK9, APOC3, LPA, CETP)", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
-  legacy: {method: expert-curated, category: "Further spots for LDL, HDL and triglycerides", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
+  ldl_index: {method: gwas-lead, category: "Bad cholesterol, the LDL on a blood test", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  tg_index: {method: gwas-lead, category: "Blood fats, the triglycerides on a blood test", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  hdl_index: {method: gwas-lead, category: "Good cholesterol, the HDL on a blood test", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}
+  lpa_spot: {method: gwas-lead, category: "Lipoprotein(a), a fat particle you inherit", source: "Sinnott-Armstrong 2021, PMID 33462484"}
+  functional: {method: published-or, category: "Rare strong changes to cholesterol and heart risk", source: "PCSK9, APOC3, LPA and CETP carrier studies"}
+  legacy: {method: expert-curated, category: "More spots for cholesterol and blood fats", source: "the 2.0 rebuild's legacy rows (Olga Borysova)"}
 
 directions: [higher, lower, unknown]   # on the trait
 orientation: "trait-raising: the allele that goes with a higher level of the fat, or with higher odds of coronary disease"

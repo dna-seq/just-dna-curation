@@ -48,7 +48,7 @@ neutral_tiers: [C, D]
 groups:
   dementia_lead:
     method: gwas-lead
-    category: "Dementia: common spots found in the largest scan, other than APOE"
+    category: "Dementia: common spots, not counting the APOE gene"
     source: >-
       the European Alzheimer and Dementia Biobank consortium's 2026 meta-analysis (PMID 42237039),
       Supplementary Table 2, its independent index variants
