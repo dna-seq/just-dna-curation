@@ -248,5 +248,8 @@ mood_mind_habits:
   The paper does not say whether its beta belongs to A1 or A0: columns named as printed, to settle by allele frequency
   (curate check alleles) before any row. Workbook cached as pmid-35585065.supp-41467_2022_30187_MOESM4_ESM.txt.
 - openSNP pigmentation shares posted (654602532): both scripts identical, earlier traits unchanged, every pair in the
-  papers' direction. Waits, like the rest, on the lead's rule for citing a volunteer tally. Actinic keratosis: the
+  papers' direction. **Settled, D43 (494e85c4, 654610915):** a tally trains a model or checks one, never both,
+  and reaches no reader. Colour traits are RM38 training labels (held-out split before any fit, not mine to cut);
+  the eight comparisons are a direction read, never validation of skin_looks. RM39's checks: lactose, blood type,
+  earwax. A tally appears only in a marked methods appendix or as rows of the openSNP curiosity module. Actinic keratosis: the
   curator recommends a skin_looks section after the current queue, rows from Eecen 2026's own figures (654586350); the lead decides.

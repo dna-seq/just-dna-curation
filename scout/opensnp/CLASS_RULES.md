@@ -78,6 +78,11 @@ with its reason, never an edit.
 
 ## Tanning, freckling and hair colour, described beside skin_looks' rows (written 2026-12-24, before any count)
 
+**Settled after the count (D43, 494e85c4):** these three traits are RM38's training labels, not a check of
+skin_looks. The tally below was run over the whole dump, so it is a direction read only: it says each variant goes
+the papers' way among these volunteers, never that skin_looks' rows are right. It is quoted as such or not at all,
+and it never reaches a reader-facing report.
+
 Each trait is counted once for each variant below, as its own pair; nothing is combined across variants. Forward-strand
 alleles are those of skin_looks' rows, which passed `curate check alleles`; none of the four is a palindrome, so a
 strand flip is never ambiguous. The counted allele is the row's effect allele.
