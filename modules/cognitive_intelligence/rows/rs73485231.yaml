@@ -44,7 +44,7 @@ genotypes:
     rather than a settled one: first findings in small samples usually shrink when a larger study repeats them.
 - genotype: G/G
   state: neutral
-  phenotype: 'Memory score: no copies of A'
+  phenotype: 'Memory: no copies of A'
   conclusion: >-
     At this spot you carry two copies of G and none of the A version this study measured; the spot lies between
     genes, and the nearest named gene is HTR2A. In that study the people with two copies of G scored lower on a

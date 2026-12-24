@@ -23,8 +23,8 @@ flags:
 - single_study
 genotypes:
 - genotype: G/G
-  state: risk
-  phenotype: 'Memory score: 2 copies, -0.21 lower'
+  state: neutral
+  phenotype: 'Memory score: 2 copies, 0.21 lower'
   conclusion: >-
     At this spot in the gene TOMM40 you carry two copies of the G version. In about 7,000 older people, each copy of
     G went with a lower memory score, about 0.11 on the study's own memory scale, so two copies come to about 0.21.
@@ -34,8 +34,8 @@ genotypes:
     on about 15 in 100 chromosomes. The study does not say what one unit of its memory scale means, so what is solid
     here is the direction and not the size.
 - genotype: A/G
-  state: risk
-  phenotype: 'Memory score: 1 copy, -0.11 lower'
+  state: neutral
+  phenotype: 'Memory score: 1 copy, 0.11 lower'
   conclusion: >-
     At this spot in the gene TOMM40 you carry one copy of the G version and one of A. In about 7,000 older people,
     each copy of G went with a lower memory score, about 0.11 on the study's own memory scale. A second study of

@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Intelligence test: 2 A, lower'
+  phenotype: 'Intelligence: 2 A, size not published'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests
     in 264,998 people, the A version went with a slightly lower score. How much lower is not published:
@@ -31,7 +31,7 @@ genotypes:
     European ancestry.
 - genotype: A/C
   state: neutral
-  phenotype: 'Intelligence test: 1 A, lower'
+  phenotype: 'Intelligence: 1 A, size not published'
   conclusion: >-
     At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
     intelligence tests in 264,998 people, the A version went with a slightly lower score. How much lower is
@@ -39,7 +39,7 @@ genotypes:
     this study was of European ancestry, so the finding may not hold for other ancestries.
 - genotype: C/C
   state: neutral
-  phenotype: 'Intelligence test: no A copies'
+  phenotype: 'Intelligence: no copies of A'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of C and none of the A version this study measured. The A
     version went with a slightly lower score on intelligence tests, by an amount the study does not publish. C is
