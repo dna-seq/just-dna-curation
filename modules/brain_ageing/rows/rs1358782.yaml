@@ -1,0 +1,101 @@
+rsid: rs1358782
+gene: RBCK1
+group: dementia_lead
+trait: alzheimers_disease
+verdict: added
+verdict_reason: >-
+  An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
+  (pmid-42237039#q66): the table prints A as the effect allele against G, frequency 0.2378, odds ratio 0.95 with an
+  interval of 0.94-0.97, probability 1.174e-10. Tier B: it is genome-wide significant in that scan and the earlier
+  studies that found this locus share samples with it, so the requirements' rule holds and an upgrade waits while
+  independence is unknown. The paper marks the locus as already known. The study pools people with a diagnosis and
+  people reporting a parent with dementia (pmid-42237039#q1), which the reader's text says. No weight. Gene: RBCK1,
+  the nearest label the paper gives, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-42237039#q66
+effect:
+  effect_allele: A
+  effect_size: 0.95
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 0.94-0.97
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-42237039#q66
+flags:
+- token: 'proxy_cases'
+  cites:
+  - pmid-42237039#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Dementia: 2 A (0.95× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene RBCK1, you carry two copies of A. Dementia here is Alzheimer's disease or a
+    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
+    diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of A went with 0.95
+    times the odds, about 5.0% lower odds per copy. A is carried on about 23.8% of chromosomes in the study.
+    Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an average
+    difference between large groups and does not say whether you will develop dementia. Age is by far the largest
+    factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and education.
+    The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it needs two
+    spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can test things
+    a DNA file cannot.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Dementia: 1 A (0.95× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene RBCK1, you carry one copy of A and one of G. Dementia here is Alzheimer's
+    disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
+    diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
+    rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of A went
+    with 0.95 times the odds, about 5.0% lower odds per copy. A is carried on about 23.8% of chromosomes in the
+    study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far the
+    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
+    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
+    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can
+    test things a DNA file cannot.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Dementia: 0 A copies'
+  conclusion: >-
+    At this spot, in or beside the gene RBCK1, you carry two copies of G and none of the A version this study
+    measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure from
+    it describes that mixed group rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833
+    controls, each copy of A went with 0.95 times the odds, about 5.0% lower odds per copy. A is carried on about
+    23.8% of chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the
+    figure may read differently elsewhere. This is an average difference between large groups and does not say
+    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
+    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
+    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+studies:
+- note: pmid-42237039
+  quote: q66
+  role: anchor
+  trait: alzheimers_disease
+  population: >-
+    128,681 people who had Alzheimer's disease or a related dementia, or who reported a parent with one, against
+    849,833 controls, themselves partly reported rather than examined
+  ancestry:
+  - EUR
+  study_design: gwas
+  p_value: '1.174e-10'
+  p_value_num: 1.174e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 0.95
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 0.94-0.97
+  statistical_test: >-
+    Supplementary Table 2, the main meta-analysis, where the contributing studies disagree at a heterogeneity
+    probability of 0.2347
+  curator: claude-opus-5
