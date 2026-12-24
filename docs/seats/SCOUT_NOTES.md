@@ -247,3 +247,6 @@ mood_mind_habits:
   one-tailed. **Neither reproduces the paper's stated 61**, so both columns are kept and a row should use the stricter.
   The paper does not say whether its beta belongs to A1 or A0: columns named as printed, to settle by allele frequency
   (curate check alleles) before any row. Workbook cached as pmid-35585065.supp-41467_2022_30187_MOESM4_ESM.txt.
+- openSNP pigmentation shares posted (654602532): both scripts identical, earlier traits unchanged, every pair in the
+  papers' direction. Waits, like the rest, on the lead's rule for citing a volunteer tally. Actinic keratosis: the
+  curator recommends a skin_looks section after the current queue, rows from Eecen 2026's own figures (654586350); the lead decides.
