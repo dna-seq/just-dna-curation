@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- sleep_rhythm_quirks 1.0.9 rebuilt on the polygon (digest a1a436774920), on the curator's 6fc09dc3: the keeping-time headline with no unit that held the 0add47f review is gone.
 - **The export carries a module's positions onto the assembly it publishes on, and checks each one where it
   lands** (D44). A module whose `vocab.yaml` names `rows_genome_build` has every exported position recomputed
   onto the build its spec names; a position whose reference base does not read as the row's at the destination is
