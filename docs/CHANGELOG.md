@@ -1,5 +1,10 @@
 ## 2026-12-24
 
+- **`curate export --out` moves the spec tables only.** It also moved `quote_sources.csv` and `heritability.csv`,
+  against what `export.py`'s own docstring says, so an export aimed at a scratch folder left the module's own pair
+  stale while the run looked done; the curator hit it writing the heritability files and copied them back by hand
+  (654535336). Both files now always go to the module folder, and both paths are printed, so nothing is silent.
+
 - **`heritability.csv` gains a third kind, `share_of_heritable` (D41).** Writing the figures out for the bar Anton
   asked for showed one that could not say what it was: Dupuytren's disease is stored as `common_variants` at 0.67
   while its note says the 67 % is of everything inherited, and the paper's figure for the column's own claim is up

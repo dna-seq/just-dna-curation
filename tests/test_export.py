@@ -402,7 +402,10 @@ def test_quote_sources_says_unknown_without_a_cache_or_a_cached_text(tree: Path,
     res = run(tree, out)
     assert res.exit_code == 0, res.output
     assert "each says no_cache" in res.output
-    assert table((out / "quote_sources.csv").read_text()) == table(export_module(tree, MODULE).quote_sources)
+    # --out moves the spec tables only: the module's own record of where its quotes came from stays in the module
+    # folder, where whoever checks our work reads it (the curator, 654535336)
+    assert not (out / "quote_sources.csv").exists()
+    assert table((folder(tree) / "quote_sources.csv").read_text()) == table(export_module(tree, MODULE).quote_sources)
 
 
 def test_quote_sources_leaves_out_a_dropped_row_and_flags_a_missing_quote(tree: Path) -> None:
@@ -914,3 +917,20 @@ def test_a_module_with_neither_rows_nor_a_vocabulary_says_so_rather_than_writing
     result = export_module(tree, MODULE)
     assert result.heritability == ""
     assert [d for (gap, d) in result.gaps if gap is Gap.HERITABILITY_NO_VOCAB] == ["the module has no vocab.yaml"]
+
+
+def test_out_moves_the_spec_tables_and_leaves_the_two_source_files_with_the_module(tree: Path, tmp_path: Path) -> None:
+    """`--out` is for the tables the compiler reads. `quote_sources.csv` and `heritability.csv` are the module's own
+    record of where its quotes and its figures came from, and an export that wrote them beside a scratch copy left
+    the module's own pair stale while the run looked done (the curator, 654535336)."""
+    out = tmp_path / "elsewhere"
+    res = run(tree, out)
+    assert res.exit_code == 0, res.output
+
+    assert (out / "variants.csv").is_file() and (out / "studies.csv").is_file()
+    assert not (folder(tree) / "spec" / "variants.csv").exists()
+
+    for name in ("quote_sources.csv", "heritability.csv"):
+        assert (folder(tree) / name).is_file(), name
+        assert not (out / name).exists(), name
+        assert str(folder(tree) / name) in res.output, f"{name}: the path it was written to is not printed"

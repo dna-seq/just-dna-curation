@@ -19,7 +19,7 @@ from just_dna_curation.check import (
     FAILING, INFO, INPUT_MISSING, UNKNOWN, WARNING, Finding, Kind, check_quotes, check_rows, cited_notes, exit_code,
     ordered, summary,
 )
-from just_dna_curation.export import (QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
+from just_dna_curation.export import (HERITABILITY, QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
 from just_dna_curation.fetch import Outcome, Source, fetch
 from just_dna_curation.seed import SeedExists, add_to_seed, seed_module, write_pull_record
 
@@ -226,7 +226,11 @@ def export_cmd(
         typer.echo("nothing written")
         raise typer.Exit(1) from e
     target = out if out is not None else root / "modules" / module / "spec"
-    sources_dir = out if out is not None else root / "modules" / module
+    # --out moves the spec tables only. quote_sources.csv and heritability.csv are the module's own record of where
+    # its quotes and its figures came from, read from the module folder by whoever checks our work, so they always
+    # go there; a run that wrote them beside a scratch export left the module's copies stale while looking done
+    # (the curator, 654535336). Both paths are printed below, so nothing about this is silent.
+    sources_dir = root / "modules" / module
     write(result, target, sources_dir)
     c = result.counts
     typer.echo(f"{module}: rows kept {c['kept']}, re-tiered {c['re-tiered']}, dropped {c['dropped']}, "
@@ -249,6 +253,7 @@ def export_cmd(
                    + "".join(f"; carried {target / t} unchanged" for t in sorted(result.carried)))
     results = Counter(r["result"] for r in csv.DictReader(io.StringIO(result.quote_sources)))
     typer.echo(f"wrote {sources_dir / QUOTE_SOURCES}: " + (", ".join(f"{k} {n}" for k, n in sorted(results.items())) or "no quotes"))
+    typer.echo(f"wrote {sources_dir / HERITABILITY}: {c['heritability lines written']} lines")
     if cache is None and results:
         typer.echo(f"CURATION_CACHE names no directory ({env!r}): no quote was looked up, each says no_cache")
     for reason, n, details in result.by_reason():
