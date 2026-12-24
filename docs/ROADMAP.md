@@ -124,7 +124,11 @@ thing that is wrong today only because the released library cannot do it yet, an
 2. `curate new-module` is re-run against the new library once, to check it writes the taxon by itself for a
    non-human build and still writes none for a human one (the tests cover both, with the library's answer faked;
    this is the unfaked run).
-3. The cat module starts, on `Felis_catus_9.0`; its first rows are the ones the contig set now allows.
+3. The cat module starts, on **`F.catus_Fca126_mat1.0`** rather than `Felis_catus_9.0`, which D44 settles and
+   three other things agree with: the public single-cat files the scout found (ENA PRJEB87525, one VCF per cat,
+   Russian Blues) are called on it; kron-fm hold its reference already as their training cat genome; and
+   upstream's 0.14 species enrichment supports exactly that build and declines older ones by name. The
+   `Felis_catus_9.0` fetch is surplus rather than the thing we needed.
 4. The dog rows held back by the human contig set are written: ASIP, MLPH, SOD1 and the rest beyond chromosome 22.
 5. `export.py`'s position pattern is widened on both axes: it reads a chromosome as digits, X, Y or MT, so a cat
    contig such as `A1` is refused by our own code even after the format accepts it; and it admits only `[ACGTN]`
