@@ -1,3 +1,20 @@
+## 2026-12-25
+
+- **The D44 export was wrong when it landed, and nothing had been published through it.** Run on the real chain for
+  the first time, it wrote the target's accession (`NC_051807.1`) into the chromosome cell, dropped the strand
+  (8,615 of the chain file's 19,803 chains run the other way, where `G>T` is `C>A`), checked only the first letter of
+  a deletion, and treated two variants at one position as one. Its tests had replaced the lift with a function
+  answering a tidy chromosome, so all sixteen passed. Fixed: a line carries a chromosome or is refused, a reversed
+  sequence is refused rather than complemented, every reference letter is read, an indel must be leftmost on the
+  target, and a study line no variant line covers is refused. The tests now parse a real chain file and read a real
+  sequence; four deliberate breaks each fail. Run on `dog_traits` in a throwaway copy, all five rows land on
+  ROS_Cfam_1.0 with their reference letters agreeing. The module itself is not switched over by this change.
+- **`curate check alleles` called correct deletion rows wrong**: it held a four-letter reference against one base, so
+  two of the dog module's rows read as failures and got no identity lookup. It reads the whole stretch now.
+- **Correction to the RM51 entry below: "all 24 indel rows in the repository" was the position-keyed ones.** Another
+  42 rows named by rsid carry an insertion or deletion genotype, and `curate check indels` does not read them, so
+  whether they are leftmost is unknown. Filed as RM52.
+
 ## 2026-12-24
 
 - bones_joints_pain 0.1.1 rebuilt on the polygon (digest 952667b380e9), on the curator's 5f9c2df0: the Analysis column says what was done rather than which table it sat in.

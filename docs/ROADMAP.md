@@ -242,6 +242,18 @@ dog_traits.
 links its latest cohort report or says which pair is the last shared, and a planned one says what has to happen
 and at what priority. Nine to write; the tenth exists.
 
+## RM52 — The 42 indel rows named by rsid, which `curate check indels` never reads
+**State:** unattended
+**Owner:** lead
+
+RM51's check reads a row's place and letters from its file name, so it sees the 24 position-keyed indel rows and none
+of the 42 named by rsid whose genotypes are an insertion or deletion (thrombophilia 16, coronary 7, vo2max 6, bones 3,
+eyes 3, lipids 3, brain 2, gut 2; counted 2026-12-25 from the genotype cells). Their place comes from the seed or from
+enrichment, so the check has to read the exported line rather than the file name.
+
+**Done when** those rows are held against GRCh38 in canonical spelling, a row whose place is not known here says
+unknown, and the command's output states how many indel rows it did not read.
+
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead

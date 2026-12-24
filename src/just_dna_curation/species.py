@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import json
 import urllib.error
+from functools import lru_cache
 from pathlib import Path
 from typing import Callable
 
@@ -73,24 +74,30 @@ def chain_for(root: Path, build: str, target: str) -> Path | None:
     return path if path.is_file() else None
 
 
-def lift(chain: Path, chrom: str, position: int) -> tuple[str, int] | None:
-    """The same site on the chain's target assembly, or None where it does not map or maps more than once.
+@lru_cache(maxsize=4)
+def _chain(path: str):
+    """A chain file parsed once: parsing it takes seconds and a module asks about every one of its rows."""
+    from pyliftover import LiftOver
+    return LiftOver(path)
+
+
+def lift(chain: Path, chrom: str, position: int) -> tuple[str, int, str] | None:
+    """The same site on the chain's target assembly as (sequence name, position, strand), or None where it does
+    not map or maps more than once.
 
     More than one mapping is not a position: it is a region the two assemblies disagree about, and picking the
-    first would answer confidently from a disagreement."""
-    try:
-        from pyliftover import LiftOver
-    except ImportError:
-        return None
+    first would answer confidently from a disagreement. **The strand is returned because it changes the letters**:
+    where the target runs the other way, `G>T` there is `C>A`, and a caller that drops it can read an A/T or C/G
+    site as agreeing when it does not."""
     name = chrom if chrom.lower().startswith("chr") else f"chr{chrom}"
     try:
-        mapped = LiftOver(str(chain)).convert_coordinate(name, position - 1)  # pyliftover counts from zero
+        mapped = _chain(str(chain)).convert_coordinate(name, position - 1)  # pyliftover counts from zero
     except (OSError, ValueError):
         return None
     if not mapped or len(mapped) != 1:
         return None
-    target, zero_based, _strand, _score = mapped[0]
-    return (target[3:] if target.lower().startswith("chr") else target), zero_based + 1
+    target, zero_based, strand, _score = mapped[0]
+    return target, zero_based + 1, strand
 
 
 def _cached(cache: Path, species: str, chrom: str, position: int) -> Path:

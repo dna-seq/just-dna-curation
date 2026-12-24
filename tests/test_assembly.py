@@ -188,13 +188,13 @@ def test_rows_are_checked_in_one_pass_over_the_sequence(assemblies: Path, tmp_pa
     # three rows on one chromosome must open the sequence once, not once per row: these files are hundreds of
     # megabytes, and a read per row is the difference between seconds and an hour
     monkeypatch.setenv("CURATION_ASSEMBLIES", str(assemblies))
-    import just_dna_curation.alleles as mod
+    import just_dna_curation.assembly as mod
     opened: list[str] = []
     real = mod.bases_at
     monkeypatch.setattr(mod, "bases_at", lambda seq, acc, pos: (opened.append(acc), real(seq, acc, pos))[1])
     d = _module(tmp_path, "dog", "FixtureAsm1.0", [f"3-{p}-{SEQ3[p - 1]}-T" for p in (10, 137, 200)])
     found = non_human_findings(d, "dog", "FixtureAsm1.0", assemblies)
-    assert opened == ["NC_006585.3"]
+    assert len(opened) == 1 and "NC_006585.3" in opened[0]
     assert not [f for f in found if f.kind is not Kind.ROW]
 
 
@@ -279,7 +279,7 @@ def test_a_lift_landing_on_another_base_is_refused_rather_than_used(tmp_path: Pa
     _cat_build(assemblies)
     import just_dna_curation.species as sp
     monkeypatch.setattr(sp, "chain_for", lambda root, build, target: assemblies / "pretend.chain.gz")
-    monkeypatch.setattr(sp, "lift", lambda chain, chrom, pos: ("A1", 11))   # 11 holds a different base than 10
+    monkeypatch.setattr(sp, "lift", lambda chain, chrom, pos: ("A1", 11, "+"))   # 11 holds a different base than 10
     pos = 10
     assert SEQ3[10] != SEQ3[9], "the fixture must differ at those two places for this test to mean anything"
     _module(tmp_path, "cat", "FixtureAsm1.0", [f"3-{pos}-{SEQ3[pos - 1]}-T"], species=9685)

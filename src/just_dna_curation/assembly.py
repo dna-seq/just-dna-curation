@@ -131,6 +131,44 @@ def contig_accession(report: Path, chrom: str) -> str | None:
     return None
 
 
+def chromosome_of(report: Path, name: str) -> str | None:
+    """The chromosome a sequence name stands for (`NC_051807.1` -> `3`), or None where the report places none.
+
+    The way back from `contig_names`: a chain may name its target by accession, and a table must never carry
+    one, since a chromosome cell reading `NC_051807.1` is a chromosome no reader's file has."""
+    try:
+        with report.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                cells = line.rstrip("\n").split("\t")
+                if line.startswith("#") or len(cells) < 7 or cells[1] != "assembled-molecule":
+                    continue
+                bare = name[3:] if name.lower().startswith("chr") else name
+                if cells[2] == bare or name in (cells[6], cells[4], cells[9] if len(cells) > 9 else ""):
+                    return cells[2]
+    except OSError:
+        return None
+    return None
+
+
+def stretches(build: "Build", asks: set[tuple[str, int, int]]) -> dict[tuple[str, int, int], str]:
+    """The sequence of each (chromosome, first position, length), one pass per chromosome. A stretch the assembly
+    does not hold whole is absent rather than short: a deletion's reference is every letter of it, not its first."""
+    by_chrom: dict[str, set[tuple[str, int, int]]] = {}
+    for ask in asks:
+        by_chrom.setdefault(ask[0], set()).add(ask)
+    found: dict[tuple[str, int, int], str] = {}
+    for chrom, wanted in sorted(by_chrom.items()):
+        names = contig_names(build.report, chrom)
+        if not names:
+            continue
+        bases = bases_at(build.sequence, names, {q for _, at, n in wanted for q in range(at, at + n)})
+        for ask in wanted:
+            text = "".join(bases.get(q, "") for q in range(ask[1], ask[1] + ask[2]))
+            if len(text) == ask[2]:
+                found[ask] = text
+    return found
+
+
 def bases_at(sequence: Path, accession: "str | list[str]", positions: set[int]) -> dict[int, str]:
     """The base at each 1-based position of that sequence, in one pass, upper-cased; a position the sequence does
     not reach is absent from the answer rather than guessed. Reading stops at the end of the record, so a contig

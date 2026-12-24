@@ -655,79 +655,87 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
     wrong assembly: the first one made here went to `Dog10K_Boxer_Tasha` because that is what the chain nicknamed
     `canFam6` is (2026-12-24). So a position whose reference base does not read as the row's at the destination is
     refused rather than published, and so is one we cannot check at all."""
-    from .assembly import assemblies_root, bases_at, builds, contig_accession
+    from .assembly import assemblies_root, builds, chromosome_of, held_as, left_aligned, stretches
     from .species import chain_for, lift
     root = assemblies_root()
     if root is None:
         return [f"this module's rows are on {rows_build} and it publishes on {build}, and CURATION_ASSEMBLIES "
                 f"names no folder of assemblies: a position cannot be carried across unchecked"]
-    held = builds(root)
-    target = held.get(build)
+    target = held_as(builds(root), build)
     if target is None:
         return [f"{build} is not held on this machine, so a position carried onto it could not be checked"]
     chain = chain_for(root, rows_build, build)
     if chain is None:
         return [f"no chain from {rows_build} to {build} is on this machine"]
-    ci, si = v_header.index("chrom"), v_header.index("start")
-    ri = v_header.index("ref") if "ref" in v_header else None
+    if not {"chrom", "start", "ref"} <= set(v_header):
+        return ["variants.csv has no chrom, start and ref columns, so no position in it can be carried"]
+    ci, si, ri = (v_header.index(c) for c in ("chrom", "start", "ref"))
     ai = v_header.index("alts") if "alts" in v_header else None
-    sites: dict[tuple[str, str], tuple[str, int, str, str]] = {}  # (chrom, start) -> chrom, pos, ref, the one alt
+    # a variant is its place and its letters: two at one position are two sites, each checked and swapped alone
+    sites: dict[tuple[str, str, str], set[str]] = {}
     for line in v_lines:
-        key = (line[ci], line[si])
-        if key not in sites and line[si].isdigit():
-            alts = [a for a in re.split(r"[,/|]", line[ai]) if a] if ai is not None else []
-            sites[key] = (line[ci], int(line[si]), (line[ri].upper() if ri is not None else ""),
-                          alts[0].upper() if len(alts) == 1 else "")
-    moved: dict[tuple[str, str], tuple[str, str]] = {}
-    swapped: dict[tuple[str, str], tuple[str, str]] = {}   # key -> (new reference, new alternative)
+        if line[si]:
+            alts = re.split(r"[,/|]", line[ai].upper()) if ai is not None else []
+            sites.setdefault((line[ci], line[si], line[ri].upper()), set()).update(a for a in alts if a)
     refusals: list[str] = []
-    wanted: dict[str, dict[int, tuple[tuple[str, str], str, str]]] = {}
-    for key, (chrom, position, ref, alt) in sorted(sites.items()):
-        site = lift(chain, chrom, position)
+    placed: dict[tuple[str, str, str], tuple[str, int]] = {}
+    for key in sorted(sites):
+        chrom, start, ref = key
+        said = f"{rows_build} {chrom}:{start}"
+        site = lift(chain, chrom, int(start)) if start.isdigit() and ref else None
         if site is None:
-            refusals.append(f"{rows_build} {chrom}:{position} does not map onto {build} once and only once")
-            continue
-        wanted.setdefault(site[0], {})[site[1]] = (key, ref, alt)
-        moved[key] = (site[0], str(site[1]))
-    for contig, places in sorted(wanted.items()):
-        accession = contig_accession(target.report, contig) or contig
-        found = bases_at(target.sequence, accession, set(places))
-        for position, (key, ref, alt) in sorted(places.items()):
-            reads = found.get(position)
-            if not ref or reads == ref[:1]:
-                continue                       # the site agrees across the two builds
-            if alt and reads == alt[:1] and len(ref) == 1 and len(alt) == 1:
-                # **A reference swap is not a failed lift.** Two assemblies are two individuals, so at some sites
-                # the newer one carries what the older called the variant: measured on a real dog file, about a
-                # third of its carried rows (just-dna-lite, 2026-12-24). Refusing those would keep a third of a
-                # module off the build it publishes on. The two letters trade places and nothing else moves —
-                # which allele is called reference belongs to the assembly, which allele carries the finding
-                # belongs to the biology, so the effect allele, direction and weight stay exactly as they are.
-                swapped[key] = (alt, ref)
-                continue
-            refusals.append(f"{rows_build} {key[0]}:{key[1]} carried to {build} {contig}:{position} reads "
-                            f"{reads or 'nothing'}, which is neither the row's reference {ref} nor its "
-                            f"alternative {alt or '(none stated)'}")
-            moved.pop(key, None)
+            refusals.append(f"{said} does not map onto {build} once and only once")
+        elif site[2] != "+":
+            refusals.append(f"{said} lands on {build} where the sequence runs the other way, so its letters would "
+                            f"have to be complemented in every cell that names one: not done here")
+        elif (place := chromosome_of(target.report, site[0])) is None:
+            refusals.append(f"{said} lands on {site[0]}, which {build} places on no chromosome")
+        else:
+            placed[key] = (place, site[1])
+    margin = 60  # how far left an indel is looked at, as `curate check indels` does
+    asks = {k: (c, max(1, at - margin), at - max(1, at - margin) + len(k[2])) for k, (c, at) in placed.items()}
+    read = stretches(target, set(asks.values()))
+    swapped: dict[tuple[str, str, str], str] = {}
+    for key, (place, at) in sorted(placed.items()):
+        chrom, start, ref = key
+        alts, text, first = sites[key], read.get(asks[key], ""), asks[key][1]
+        here = text[at - first:]
+        said = f"{rows_build} {chrom}:{start} carried to {build} {place}:{at}"
+        only = next(iter(alts)) if len(alts) == 1 else ""
+        if here == ref:
+            for alt in sorted(a for a in alts if len(ref) != len(a) and set(a) <= set("ACGTN")):
+                if left_aligned(lambda s, e: text[s - first:e - first + 1] if s >= first else "", at, ref, alt) \
+                        != (at, ref, alt):
+                    refusals.append(f"{said} is not where a caller writes {ref}>{alt} on that assembly")
+        elif len(ref) == 1 and len(only) == 1 and here == only:
+            # **A reference swap is not a failed lift.** Two assemblies are two individuals, so at some sites the
+            # newer one carries what the older called the variant. The two letters trade places and nothing else
+            # moves: which allele is called reference belongs to the assembly, which carries the finding belongs
+            # to the biology, so the genotypes, effect allele, direction and weight stay exactly as they are.
+            swapped[key] = only
+        else:
+            refusals.append(f"{said} reads {here or 'nothing'}, which is neither the row's reference {ref} nor its "
+                            f"alternative {'/'.join(sorted(alts)) or '(none stated)'}")
+    studies = {"chrom", "start", "ref"} <= set(s_header)
+    if studies:  # a study line with a place no variant line has would be left behind on the old build
+        sc, ss, sr = (s_header.index(c) for c in ("chrom", "start", "ref"))
+        refusals += sorted({f"a study line at {rows_build} {x[sc]}:{x[ss]} {x[sr]} belongs to no variant line"
+                            for x in s_lines if x[ss] and (x[sc], x[ss], x[sr].upper()) not in sites})
     if refusals:
         return refusals
-    for header, lines in ((v_header, v_lines), (s_header, s_lines)):
-        if "chrom" not in header or "start" not in header:
-            continue
-        c, s = header.index("chrom"), header.index("start")
-        r = header.index("ref") if "ref" in header else None
+    for header, lines in ((v_header, v_lines), (s_header, s_lines)) if studies else ((v_header, v_lines),):
+        c, s, r = (header.index(x) for x in ("chrom", "start", "ref"))
         a = header.index("alts") if "alts" in header else None
         for line in lines:
-            key = (line[c], line[s])
-            if (place := moved.get(key)) is None:
+            key = (line[c], line[s], line[r].upper())
+            if not line[s]:
                 continue
-            if (trade := swapped.get(key)) is not None:
-                if r is not None:
-                    line[r] = trade[0]
+            line[c], line[s] = placed[key][0], str(placed[key][1])
+            if key in swapped:
+                line[r] = swapped[key]
                 if a is not None:
-                    line[a] = trade[1]
-            line[c], line[s] = place
-    out.counts[f"positions carried from {rows_build} to {build}"] = len(moved)
+                    line[a] = key[2]
+    out.counts[f"positions carried from {rows_build} to {build}"] = len(placed)
     if swapped:
         out.counts[f"of those, re-expressed because {build} carries the other allele"] = len(swapped)
     return []

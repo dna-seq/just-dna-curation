@@ -19,8 +19,8 @@ from typing import Callable
 
 import yaml
 
-from .assembly import (assemblies_root, bases_at, builds, contig_accession, contig_names, held_as,
-                       left_aligned)
+from .assembly import (assemblies_root, bases_at, builds, chromosome_of, contig_names, held_as, left_aligned,
+                       stretches)
 from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
@@ -409,30 +409,20 @@ def non_human_findings(module_dir: Path, module: str, build: str, root: Path | N
                               f"{build}: CURATION_ASSEMBLIES names no folder of assemblies, so no reference base "
                               f"was read for {len(sites)} row(s): unknown")]
     known = builds(root)
-    held = known.get(build)
+    held = held_as(known, build)
     if held is None:
         return out + [Finding(Kind.NO_REFERENCE, module, module_dir, "genome_build",
                               f"{build}: no assembly of that name is held ({', '.join(sorted(known)) or 'none'}), so "
                               f"no reference base was read for {len(sites)} row(s): unknown")]
-    by_contig: dict[str, set[int]] = {}
-    for _path, chrom, pos, _ref in sites:
-        by_contig.setdefault(chrom, set()).add(pos)
-    bases: dict[tuple[str, int], str] = {}
-    unplaced: set[str] = set()
-    for chrom, positions in sorted(by_contig.items()):
-        accession = contig_accession(held.report, chrom)
-        if accession is None:
-            unplaced.add(chrom)
-            continue
-        for pos, base in bases_at(held.sequence, accession, positions).items():
-            bases[(chrom, pos)] = base
+    unplaced = {chrom for _path, chrom, _pos, _ref in sites if not contig_names(held.report, chrom)}
+    reads = stretches(held, {(chrom, pos, len(ref)) for _path, chrom, pos, ref in sites if chrom not in unplaced})
     for chrom in sorted(unplaced):
         out.append(Finding(Kind.NO_REFERENCE, module, module_dir, "genome_build",
                            f"{build} places no chromosome {chrom}, so its rows' bases were not read: unknown"))
     for path, chrom, pos, ref in sites:
         if chrom in unplaced:
             continue
-        found = bases.get((chrom, pos))
+        found = reads.get((chrom, pos, len(ref)))  # every letter of a deletion, not its first
         out += reference_findings(ref, found, f"{build} {chrom}:{pos}", module, path)
         if found == ref.upper():  # only a row whose base is the assembly's is worth an identity
             out += identity_findings(module_dir, module, path, build, chrom, pos, ref, known, root,
@@ -472,7 +462,7 @@ def identity_findings(module_dir: Path, module: str, path: Path, build: str, chr
     species, target = named
     where = f"{species} {build} {chrom}:{pos}"
     if build == target:
-        site: tuple[str, int] | None = (chrom, pos)
+        at: tuple[str, int] = (chrom, pos)
     else:
         chain = chain_for(root, build, target)
         if chain is None:
@@ -484,17 +474,18 @@ def identity_findings(module_dir: Path, module: str, path: Path, build: str, chr
             return [Finding(Kind.NO_REFERENCE, module, path, "rsid",
                             f"{where}: the site does not map to {target} once and only once, so no record was "
                             f"looked for: unknown")]  # row-specific: this site, not the module's setup
-        held = known.get(target)
-        # a chain names its target either as a chromosome (`chr3`) or as the accession itself (`NC_051807.1`);
-        # the report places the first, and the second is already what the sequence calls it
-        moved = bases_at(held.sequence, contig_accession(held.report, site[0]) or site[0], {site[1]}) if held else {}
-        if moved.get(site[1]) != ref.upper():
-            # a lift returns a clean mapping into the wrong assembly without complaining; the base is the guard
+        held = held_as(known, target)
+        place = chromosome_of(held.report, site[0]) if held else None
+        read = stretches(held, {(place, site[1], len(ref))}).get((place, site[1], len(ref))) if place else None
+        if read != ref.upper() or site[2] != "+":
+            # a lift returns a clean mapping into the wrong assembly without complaining; the letters are the guard
+            why = (f"the assembly reads {read or 'nothing'} where the row reads {ref.upper()}" if read != ref.upper()
+                   else "the assembly runs the other way there, so the letters are not comparable as written")
             return [Finding(Kind.NO_REFERENCE, module, path, "rsid",
-                            f"{where}: lifted to {target} {site[0]}:{site[1]} the base is "
-                            f"{moved.get(site[1]) or 'unreadable'} where the row reads {ref.upper()}, so the lift "
-                            f"is not used and no record was looked for: unknown")]
-    records = records_at(species, site[0], site[1], cache, get)
+                            f"{where}: lifted to {target} {place or site[0]}:{site[1]}, {why}, so the lift is not "
+                            f"used and no record was looked for: unknown")]
+        at = (place, site[1])
+    records = records_at(species, at[0], at[1], cache, get)
     if records is None:
         return [Finding(Kind.NO_REFERENCE, module, path, "identity",
                         f"{species} records could not be read: unknown")]
