@@ -461,3 +461,16 @@ each other.
 
 **What it does not change.** The review still reads the rendered report at 390 px, clicks every control, and says
 unknown where it could not exercise something, before anything is posted to Anton.
+
+## D38 — The food and drink module cross-references iron and folate rather than moving them (2026-12-24)
+
+Anton asked for one nutrition module (654508354), and the curator named it "Food, drink and vitamins". Two of the
+traits a reader expects in it already live in other modules' seeds: HFE C282Y (rs1800562) and H63D (rs1799945), for
+iron, in gut_liver_teeth, and MTHFR (rs1801133), for folate, in thrombophilia. Asked whether to move or
+cross-reference them (654510560), Anton answered: "cross-referencing is fine" (654511481).
+
+**So** the new module points the reader to those rows in their modules and carries no copy of them. Each variant
+keeps one home, which the joint index already expects.
+
+**The alternative rejected:** move the three variants into the new module. That would take a published row out of
+two modules, each of which has its own readers and its own review.
