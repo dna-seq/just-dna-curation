@@ -76,8 +76,74 @@ with its reason, never an edit.
 - Variant rs72921001 (OR6A2, Eriksson 2012). Forward alleles C/A; A, the minor version (35.7 % in Europeans), lowers
   the odds of tasting soap, odds ratio 0.81 per A.
 
-Tanning, freckling and hair colour get their rules here before they are counted, beside skin_looks' MC1R and HERC2
-rows.
+## Tanning, freckling and hair colour, described beside skin_looks' rows (written 2026-12-24, before any count)
+
+Each trait is counted once for each variant below, as its own pair; nothing is combined across variants. Forward-strand
+alleles are those of skin_looks' rows, which passed `curate check alleles`; none of the four is a palindrome, so a
+strand flip is never ambiguous. The counted allele is the row's effect allele.
+
+| variant | gene | forward alleles | counted | skin_looks row |
+|---|---|---|---|---|
+| rs1805007 | MC1R R151C | C/T | T | hair colour (lighter); red hair, odds 10.98 |
+| rs1805008 | MC1R R160W | C/T | T | red hair, odds 4.16 per copy |
+| rs12913832 | HERC2 | A/G | A | tanning, odds 0.74 per copy for a poor tan |
+| rs12203592 | IRF4 | C/T | T | tanning, odds 1.74 per copy for a poor tan |
+
+Pairs counted: tanning with rs12203592, rs12913832 and rs1805007; freckling with rs1805007, rs1805008 and rs12203592;
+hair colour with rs1805007, rs1805008, rs12913832 and rs12203592.
+
+### Tanning (column `Ability to Tan`)
+
+Two classes, matching the papers' split of a poor tan response from the rest.
+
+- tans: `yes`, `moderate`, `burn then tan`, `easily deeply tan & rarely burn`, `tan well with careful exposure`,
+  `i burn at first, then tan, with light freckling`, `i stay dark year round`
+- poor: `poor`, `no`, `burn`, `none`, `no tan, just freckles`, `freckled, burn very quickly, a bit of tan`,
+  `fitzpatrick type 2` (by that scale's definition, burns easily and tans minimally), `pink up, then next day slight
+  tan`, `slightly better than poor`
+- dropped, unclear: `sun sensitivity with history of sun poisoning`, `i burn in some places and tan in others`,
+  `no problem with tanning after i corrected vit. d deficiency`, `had melanoma`, `i don't tan or burn`
+
+### Freckling (column `Freckling`)
+
+Three classes; a share is shown for each.
+
+- none: `none`, `no`
+- light: `light`, `some`, `slight`, `tiny amount`, `light, more as a child`, `freckles only with sun`, `very few
+  freckles and the ones i do have are not visible`, `light freckles all over, more when exposed to sun.`, `light
+  reddish freckling with sun`, `i haven´t ,only in hand light`, `very few unless i get a tan, then i have them on the
+  tops of my cheeks and some on my chest/shoulders`
+- moderate or heavy: `moderate`, `medium`, `heavy`, `extensive`, `light on face, moderate on arms`, `heavy on face,
+  light on shoulders`, `freckles extensive, gotten lighter with age`, `none on face many on shoulders`, `across face,
+  across arms, some light on shoulders. had more in childhood.`
+- dropped, unclear: `extensive as child, faded in adulthood` (no adult amount), `not the cute kinds`
+- dropped, cites genetics: `ct`, `rs1540771`, `rs1805007`
+
+### Hair colour (column `Hair Color`)
+
+Four classes. **The adult colour decides** where an answer names a child's and an adult's colour, since the papers ask
+for natural adult hair colour. Highlights do not change the class of the base colour. An answer naming both dark
+blond and light brown is brown. Red is broad: it takes auburn and strawberry blond as well as red, which is wider
+than the papers' red (red against black or brown hair).
+
+- blond: `blonde`, `blond`, `dark blonde`, `dirt blonde`, `blond as a child. dark blond as an adult.`, `light blonde
+  as a child and medium blonde as an adult.`, `blonde as child, ash blonde as adult, early white`, `dark ash blonde,
+  lightens in sun very easily. platinum blonde as child`, `dark blonde with a little of every colour but black.`
+- brown: `brown`, `dark brown`, `light to medium brown`, `dark blonde (light brown)`, `medium brown`, `blond born,
+  today dark brown`, `light brown`, `dark brown; red highlights`, `blond as a child and light brown as an adult`,
+  `medium brown with highlights`, `blonde to light brown as child, medium brown as adult with blonde highlights from
+  sun`, `dirty blonde, light brown, something?`, `blonde as a child, to brown as an adult`, `light ashy brown`, `dirt
+  brown`, `medium brown, red highlights`, `dark blonde as a child, dark brown as an adult`, `hair darkening with age,
+  starting blonde, ending dark brown`, `dark brown; blonde highlights`, `blonde as a child, light brown as an adult`,
+  `brown and silver`, `chestnut brown`, `dark blonde as a child, chestnut brown as an adult`
+- black: `black`, `brown black`, `darkest brown to black`, `blackish brown`
+- red: `red`, `auburn (reddish brown)`, `auburn`, `reddish brown`, `strawberry blonde`, `strawberry brown`, `red (gone
+  blond grey)`, `strawberry blond as a child, now dark auburn brown`, `bright copper ginger into my 40s. light auburn
+  with grey temples as i age.`
+- dropped, cites genetics: `cc`; dropped, unclear: `blue`
+
+The column `Red Hair` is not used: most of its answers state carrier status (`red hair carrier (rr)`, `val60leu`,
+`have it and carry it`), which may have been read off the person's own genotype (rule 4).
 
 ## Changes after the first count
 
