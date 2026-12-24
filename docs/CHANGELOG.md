@@ -1,5 +1,14 @@
 ## 2026-12-24
 
+- **Two more filed with the compiler.** That a heritability figure may be a limit rather than an estimate, which
+  the schema in issue 60 has to be able to hold: https://github.com/dna-seq/just-dna-compiler/issues/62. And,
+  measured with just-dna-lite rather than filed: a module's README is deliberately outside both `artifact.digest`
+  and `content_signature`, so reader-facing prose can change under one digest — but `ModuleManifest.readme`
+  carries its sha256 and `verify_artifact(check_readme=True)` checks it. Their two downloads of one bones digest
+  held two different README hashes, each matching its own file, so the field works and the gap was on the
+  consumer side; they now record the publisher's hash beside the digest. It is a second reason the heritability
+  figures should travel as a table: while they live in the README they sit outside the digest too.
+
 - **The first check of a shipped module against what people say about themselves, and it passes.** RM39's
   lactose run over 486 openSNP contributors: of the people the module calls lactase-persistent, 78 % say they
   tolerate milk; of those it does not, 53 % say they do not. No flip, no backwards call. The finding, its method
