@@ -12,12 +12,14 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import urllib.error
 from pathlib import Path
 from typing import Callable
 
 import yaml
 
+from .assembly import assemblies_root, bases_at, builds, contig_accession
 from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
@@ -315,10 +317,16 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
              + sorted({r[2] for lines in panels.values() for r in lines})
              + sorted({rsid for n in names if (modules_dir / n).is_dir()
                        for rsid, _ in fill_findings(modules_dir / n, n)}), cache, post)
+    root_assemblies = assemblies_root()
     for name in names:
         d = modules_dir / name
         if not d.is_dir():
             findings.append(Finding(Kind.NO_MODULE, name, d, "", "no such module"))
+            continue
+        build = module_build(d)
+        if build is not None and build not in HUMAN_BUILDS:
+            # a human record says nothing about a dog's position, so the question is asked of the assembly instead
+            findings += non_human_findings(d, name, build, root_assemblies)
             continue
         wanted: set[tuple[str, str]] = set()  # (gene, haplotype) a diplotype row of this module names
         for path in sorted((d / "rows").glob("*.yaml")):
@@ -343,3 +351,83 @@ def check_alleles(root: Path, modules: list[str] | None, cache: Path, get: Calla
         for row, path in seeds.get(name, []):
             findings += row_findings(row, record(row["rsid"], cache, get), name, path)
     return findings
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# a row of another species: the reference base read from the assembly on this machine, rather than a human record
+# that does not exist for a dog (RM48)
+
+HUMAN_BUILDS = frozenset({"GRCh38", "GRCh37", "T2T-CHM13"})
+SITE = re.compile(r"^(?:chr)?(?P<chrom>[0-9A-Za-z]+)-(?P<pos>\d+)-(?P<ref>[ACGTN]+)-(?P<alt>[ACGTN]+)$")
+
+
+def module_build(module_dir: Path) -> str | None:
+    """The assembly a module's spec says its positions are read on, or None where it says none."""
+    spec = module_dir / "spec" / "module_spec.yaml"
+    if not spec.is_file():
+        return None
+    try:
+        loaded = yaml.safe_load(spec.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return None
+    build = loaded.get("genome_build")
+    return str(build) if build else None
+
+
+def reference_findings(ref: str, found: str | None, where: str, module: str, path: Path) -> list[Finding]:
+    """One row's reference base against the assembly (None: unknown, never a pass)."""
+    if found is None:
+        return [Finding(Kind.NO_REFERENCE, module, path, "rsid",
+                        f"{where}: the assembly holds no base to read there: unknown")]
+    if found != ref.upper():
+        return [Finding(Kind.RULE, module, path, "rsid",
+                        f"{where}: the row calls the reference {ref.upper()} and the assembly reads {found}")]
+    return []
+
+
+def non_human_findings(module_dir: Path, module: str, build: str, root: Path | None) -> list[Finding]:
+    """Every position-keyed row of a module on another species' assembly, checked against that assembly's sequence.
+
+    Each row is counted as read, as the human route counts one, so a dog module does not report "nothing checked".
+    Where the assembly cannot be reached — no folder configured, no such build, no such contig — the answer is
+    unknown for every row of it, said once per reason rather than per row."""
+    rows = sorted((module_dir / "rows").glob("*.yaml"))
+    sites: list[tuple[Path, str, int, str]] = []
+    out: list[Finding] = []
+    for path in rows:
+        out.append(Finding(Kind.ROW, module, path))
+        m = SITE.match(path.stem)
+        if m:
+            sites.append((path, m["chrom"], int(m["pos"]), m["ref"]))
+    if not sites:
+        return out
+    if root is None:
+        return out + [Finding(Kind.NO_REFERENCE, module, module_dir, "genome_build",
+                              f"{build}: CURATION_ASSEMBLIES names no folder of assemblies, so no reference base "
+                              f"was read for {len(sites)} row(s): unknown")]
+    known = builds(root)
+    held = known.get(build)
+    if held is None:
+        return out + [Finding(Kind.NO_REFERENCE, module, module_dir, "genome_build",
+                              f"{build}: no assembly of that name is held ({', '.join(sorted(known)) or 'none'}), so "
+                              f"no reference base was read for {len(sites)} row(s): unknown")]
+    by_contig: dict[str, set[int]] = {}
+    for _path, chrom, pos, _ref in sites:
+        by_contig.setdefault(chrom, set()).add(pos)
+    bases: dict[tuple[str, int], str] = {}
+    unplaced: set[str] = set()
+    for chrom, positions in sorted(by_contig.items()):
+        accession = contig_accession(held.report, chrom)
+        if accession is None:
+            unplaced.add(chrom)
+            continue
+        for pos, base in bases_at(held.sequence, accession, positions).items():
+            bases[(chrom, pos)] = base
+    for chrom in sorted(unplaced):
+        out.append(Finding(Kind.NO_REFERENCE, module, module_dir, "genome_build",
+                           f"{build} places no chromosome {chrom}, so its rows' bases were not read: unknown"))
+    for path, chrom, pos, ref in sites:
+        if chrom in unplaced:
+            continue
+        out += reference_findings(ref, bases.get((chrom, pos)), f"{build} {chrom}:{pos}", module, path)
+    return out

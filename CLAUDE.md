@@ -173,7 +173,14 @@ verdicts only.
   European frequencies (Ensembl, kept under `$CURATION_CACHE/ensembl-curate/`, ours alone; `ensembl/` is another
   tool's folder, read where it already holds a record and never written to); a record not read is unknown (exit 4). A
   diplotype row carries no rsid, so its alleles are checked through the sites its panel's `haplotypes.csv` defines,
-  and only for the haplotypes its rows actually name.
+  and only for the haplotypes its rows actually name. **A module whose spec names a non-human build takes another
+  route entirely**, because Ensembl's human record says nothing about a dog's position: each position-keyed row is
+  held against the sequence of its own assembly, read from the folder `$CURATION_ASSEMBLIES` names (one folder per
+  build as NCBI publishes it, a `*_genomic.fna.gz` beside its `*_assembly_report.txt`; the variable is set on the
+  machine and never written here). A build is matched by the name its own report states, never by its folder's
+  name, and a chromosome is read under the accession that report gives it (`3` is `NC_006585.3`), since a position
+  read under the wrong name lands on another chromosome without looking like an error. No folder configured, no
+  such build, no such contig: unknown, said once per reason rather than per row, and never a pass.
 - `uv run curate check seed [MODULE ...] [--csv FILE]`: each module's frozen `seed/` against the pull it came from,
   **naming every differing cell rather than counting them**, with what is known about each: declared as ours in
   `seed/DECLARED.csv` with its reason, or unknown. A module whose `seed/PULL.json` says nothing (one pulled before

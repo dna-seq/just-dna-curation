@@ -51,6 +51,7 @@ class Kind(StrEnum):
     NO_TEXT = "no_text"  # no cached text for the note: unknown, not checked
     SHALLOW_TEXT = "shallow_text"  # not in the cached text, which its sidecar says is only the abstract: unknown
     NO_RECORD = "no_record"  # the variant's GRCh38 record could not be read (check alleles): unknown, not checked
+    NO_REFERENCE = "no_reference"  # a non-human row's assembly could not be read (check alleles): unknown, not checked
     SEED_TABLE = "seed_table"  # a frozen table was compared against its pull (check seed)
     SEED_OURS = "seed_ours"  # a differing cell the module declares as ours, with its reason
     SEED_UNDECLARED = "seed_undeclared"  # a differing cell, and nothing says whose words it holds: unknown

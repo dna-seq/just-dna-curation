@@ -1,0 +1,144 @@
+"""The reference base at a position, read from an assembly kept on this machine (ROADMAP RM48).
+
+For a human row the reference comes from Ensembl's record for the rsid (`alleles.py`). A dog or a cat has no such
+record, so until this module existed every non-human row's alleles answered `unknown` — honest, and useless. Here
+the question is asked of the sequence itself: is the base this row calls the reference the base the assembly holds
+at that position.
+
+`$CURATION_ASSEMBLIES` names a folder holding one folder per build, each as NCBI publishes it: a gzipped
+`*_genomic.fna.gz` beside its `*_assembly_report.txt`. The variable is set on the machine and never written into
+this repository. **Nothing here guesses a build from a folder's name**: the report states its assembly's name on a
+`# Assembly name:` line, and that is what a build is matched against.
+
+Two things a reader of these files gets wrong once. The sequences name a chromosome by its RefSeq accession,
+`NC_006585.3` rather than `3` or `chr3`, and the report is where that mapping lives, so a position read under the
+wrong name lands on another chromosome without looking like an error. And a position lifted from one build to
+another is checked here again at its destination: a lift returns a clean single mapping into the wrong genome
+without complaining (measured 2026-12-24, `docs/NON_HUMAN_MODULES.md`).
+
+Every answer here can be unknown, and unknown is said rather than folded into a no: no folder configured, no such
+build, no such contig, a position past the end of the sequence, an unreadable file.
+"""
+
+from __future__ import annotations
+
+import gzip
+import os
+from dataclasses import dataclass
+from pathlib import Path
+
+REPORT_SUFFIX = "_assembly_report.txt"
+SEQUENCE_SUFFIX = "_genomic.fna.gz"
+ASSEMBLY_NAME = "# Assembly name:"
+
+
+@dataclass(frozen=True)
+class Build:
+    """One assembly on this machine: the name its own report states, and the two files it is read from."""
+    name: str
+    report: Path
+    sequence: Path
+
+
+def assemblies_root() -> Path | None:
+    """The folder `$CURATION_ASSEMBLIES` names, or None where it is unset or names no directory. None is unknown:
+    no reference check runs, and nothing falls back to another place."""
+    value = os.environ.get("CURATION_ASSEMBLIES", "")
+    if not value:
+        return None
+    path = Path(value)
+    return path if path.is_dir() else None
+
+
+def _named_file(folder: Path, suffix: str) -> Path | None:
+    hits = sorted(p for p in folder.iterdir() if p.name.endswith(suffix))
+    return hits[0] if len(hits) == 1 else None
+
+
+def _declared_name(report: Path) -> str | None:
+    """The assembly's name as its own report states it, never the folder's name."""
+    try:
+        with report.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                if line.startswith(ASSEMBLY_NAME):
+                    return line[len(ASSEMBLY_NAME):].strip() or None
+                if not line.startswith("#"):
+                    return None
+    except OSError:
+        return None
+    return None
+
+
+def builds(root: Path) -> dict[str, Build]:
+    """Every build under that folder, by the name its report states. A folder missing either file, or whose report
+    names no assembly, is left out rather than guessed at."""
+    found: dict[str, Build] = {}
+    for folder in sorted(p for p in root.iterdir() if p.is_dir()):
+        report = _named_file(folder, REPORT_SUFFIX)
+        sequence = _named_file(folder, SEQUENCE_SUFFIX)
+        if report is None or sequence is None:
+            continue
+        name = _declared_name(report)
+        if name and name not in found:
+            found[name] = Build(name, report, sequence)
+    return found
+
+
+def contig_accession(report: Path, chrom: str) -> str | None:
+    """The sequence name a chromosome goes by in the sequence file (`3` -> `NC_006585.3`), or None where the report
+    does not place it. The report's columns are tab separated: the assigned molecule is the third, the RefSeq
+    accession the seventh, the GenBank accession the fifth where RefSeq has none."""
+    want = chrom[3:] if chrom.lower().startswith("chr") else chrom
+    try:
+        with report.open(encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                if line.startswith("#"):
+                    continue
+                cells = line.rstrip("\n").split("\t")
+                if len(cells) < 7 or cells[2] != want or cells[1] != "assembled-molecule":
+                    continue
+                for cell in (cells[6], cells[4]):
+                    if cell and cell != "na":
+                        return cell
+                return None
+    except OSError:
+        return None
+    return None
+
+
+def bases_at(sequence: Path, accession: str, positions: set[int]) -> dict[int, str]:
+    """The base at each 1-based position of that sequence, in one pass, upper-cased; a position the sequence does
+    not reach is absent from the answer rather than guessed. Reading stops at the end of the record, so a contig
+    early in the file costs a fraction of it.
+
+    One pass per contig per run, never one per row: these files are hundreds of megabytes compressed, and a row at
+    a time would read the genome once for every row."""
+    wanted = sorted(p for p in positions if p >= 1)  # a position below 1 is not a position; it would index from
+    if not wanted:                                   # the end of the line and answer a base that is not there
+        return {}
+    last = wanted[-1]
+    at = 0  # the first wanted position not yet passed; the scan walks it forward, never over the whole list a line
+    found: dict[int, str] = {}
+    try:
+        with gzip.open(sequence, "rt") as fh:
+            inside = False
+            seen = 0
+            for line in fh:
+                if line.startswith(">"):
+                    if inside:
+                        break
+                    inside = line[1:].split()[0] == accession
+                    continue
+                if not inside:
+                    continue
+                text = line.strip()
+                start = seen + 1
+                seen += len(text)
+                while at < len(wanted) and wanted[at] <= seen:
+                    found[wanted[at]] = text[wanted[at] - start].upper()
+                    at += 1
+                if seen >= last:
+                    break
+    except (OSError, EOFError):
+        return found
+    return found

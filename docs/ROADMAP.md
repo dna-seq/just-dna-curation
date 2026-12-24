@@ -100,9 +100,10 @@ thing that is wrong today only because the released library cannot do it yet, an
    `A1` would be refused by our own code even after the format accepts it.
 6. The computed `eur_only_evidence` answers `unknown` on a non-human row, where it should answer that the question
    does not apply; an unknown there reads as work waiting and is not.
-7. `curate check alleles` learns the non-human route it now has the material for: the reference base read from
-   the assembly on this machine, rather than an Ensembl record that does not exist for a dog. Done by hand for the
-   SLC2A9 row on 2026-12-24, which passed; a row-by-row habit is not a check until the command does it.
+7. ~~`curate check alleles` learns the non-human route~~ — **done the same evening**, rather than waiting for the
+   pins: it needed the assemblies on disk, not the new library. The dog row is checked against CanFam3.1 by the
+   command now. What is still owed here is the lifted coordinate: the check reads the build the row states, and a
+   row serving an animal on a newer assembly wants its lifted position checked at the far end too.
 
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and

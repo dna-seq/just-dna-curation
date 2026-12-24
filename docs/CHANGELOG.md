@@ -1,5 +1,17 @@
 ## 2026-12-24
 
+- **`curate check alleles` checks a non-human row against its own assembly, and the first dog row passes it**
+  (RM48, item 7 of the pin-move list, done early). Until now every dog row answered `no_record ... unknown`,
+  because that command reads Ensembl's human record. A module whose spec names a non-human build now takes the
+  other route: each position-keyed row is held against the sequence of its own build, read from the folder
+  `$CURATION_ASSEMBLIES` names. Run on `dog_traits` against the CanFam3.1 the kron-fm builder fetched this
+  evening: `row: 1`, no failure and no unknown, where this morning it was an unknown. The build is matched by the
+  name its own report states rather than its folder's, the chromosome read under the accession that report gives
+  it, and one pass is made over a contig for every row on it rather than one per row — these files are hundreds of
+  megabytes compressed. Fifteen tests over a real gzipped fixture, each checked by breaking the code it guards:
+  an off-by-one in the base read, a build matched by folder name, a missing assembly folded into a pass, and the
+  route not taken at all.
+
 - **Liftover works for the dog, and the lift is checked by reading the base at the far end** (RM48,
   `docs/NON_HUMAN_MODULES.md`). The SLC2A9 row's site lifts from CanFam3.1 chromosome 3 at 69,456,869 to
   ROS_Cfam_1.0 at 70,212,531, `G` at both ends with the same eleven bases around it. The first attempt went to the
