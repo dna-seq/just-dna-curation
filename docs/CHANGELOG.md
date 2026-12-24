@@ -1,3 +1,14 @@
+## 2026-12-24
+
+- **This clone could still load the plugin at 0.48.33, which builds at format 0.11, and a seat's enrichment did.**
+  The pin in `.claude/settings.json` and the user-scope install were both moved to a 0.13 generation last night,
+  but `installed_plugins.json` holds a **project-scope** record for this clone that wins over the user-scope one,
+  and it still named 0.48.33. So a seat that reloaded fell back to 0.11 silently; its `cognitive_intelligence`
+  enrichment wrote `producer: just-dna-enricher 0.11.0`. Nothing was published from it, and bones and statin were
+  built before that reload and read 0.13.0. The project-scope install is now 0.48.57 and the pin says the same.
+  **The producer line is what caught it**, exactly as the 2026-12-21 entry says to use it: the pin named the new
+  version while the running server was two generations behind, and no other signal differed.
+
 ## 2026-12-23
 
 - **statin_response 0.3.0 is in production**, `just-dna-seq/statin_response`, digest `sha256:5ce962830cb4`,
