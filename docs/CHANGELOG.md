@@ -9,6 +9,12 @@
   because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
   cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
   answer is unknown rather than a pass.
+- **The 0.14 preview was run, not quoted, on a trial bench that touches nothing pinned.** A worktree at the
+  compiler's `242dc246` holds a row to its own module's build: dog `31` passes on `CanFam3.1` and is refused on
+  the cat build, cat `A1` the other way round, and both are refused on `GRCh38`. The spec takes `species` as a
+  taxon id with the binomial beside it. The table also settles a question the papers leave open: `CanFam3.1`
+  carries no Y contig, having been assembled from a female dog, while `ROS_Cfam_1.0` does. Our five genes are
+  autosomal, so the build choice stands, and a Y-linked row would be a deliberate, recorded move.
 - **RM48 filed: the first dog module starts, the cat one cannot yet, and two measurements say why.** Anton asked
   twice today to go all in on other species in parallel, and just-dna-lite asked curation for a small dog and cat
   module to test their pipeline on. Our own half runs at the pinned library, and 0.13.0 holds every row to the

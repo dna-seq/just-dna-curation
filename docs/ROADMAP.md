@@ -45,6 +45,16 @@ would have to be rewritten.
 invented by us; Ensembl's current is ROS_Cfam_1.0, so a lift-over is a later, explicit and recorded step, never a
 silent one. Told to just-dna-lite so their file reading targets the same build.
 
+**The preview was run rather than quoted, 2026-12-24, in `.worktrees/species-preview` at commit `242dc246`.**
+Nothing of it reaches the pinned environment. It does what upstream says and a little more that matters to us:
+a row is held to its own module's build, so `31` passes on `CanFam3.1` and is refused on `Felis_catus_9.0`, `A1`
+passes on `Felis_catus_9.0` and is refused on `CanFam3.1`, and both are refused on `GRCh38`. The spec carries
+`species` as a positive taxon id with `species_name` beside it. **And the build table says something the papers
+do not:** `CanFam3.1` has 40 contigs and **no Y** — it was assembled from a female dog — while `ROS_Cfam_1.0` has
+41 and carries one. Our five genes are autosomal, so CanFam3.1 stands; a Y-linked row would have to move build,
+deliberately and recorded. 0.14 reaches PyPI about 29 December at the earliest (their lead's estimate, relayed
+654692585), so the trial bench is where the wider-contig rows are checked until then.
+
 **No licence question blocks this.** Rows are curated from the primary papers, read, as they are for humans; OMIA
 is used to find the papers. Desk https://github.com/longevity-genie/desk/issues/244 still decides whether we may
 carry OMIA's own records, which is a different and larger thing.
