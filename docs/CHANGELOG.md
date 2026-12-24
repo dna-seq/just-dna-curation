@@ -1,5 +1,12 @@
 ## 2026-12-24
 
+- **bones_joints_pain 0.1.0 is in production**, `just-dna-seq/bones_joints_pain`, digest `sha256:27a774816b61`, producer
+  just-dna-enricher 0.13.0, on Anton's go ("I think it is fine"). Cleared by the model-reviewer on the 0.12 build and by the
+  module seat's substitute reviewer on the 0.13 render. Its heritability cells are long sentences where the report now
+  draws a bar; Anton asked for them to be improved, and that comes as 0.1.1.
+
+## 2026-12-24
+
 - **Anton's go on `bones_joints_pain`, and D40 on how its heritability figures are drawn.** He gave the go and in
   the same sentence asked that the heritability part become a bar rather than a wall of text. The figures need no
   new reading: `heritability.csv` already carries a low, a high, a kind and a status per section. Measured over the
