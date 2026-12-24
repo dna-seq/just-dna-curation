@@ -6,7 +6,9 @@
   publisher serves Supplementary Table 3 openly, which is the paper a day was lost to. Measured while building it:
   the endpoint serves an archive only for an article Europe PMC calls open access, so it reaches the papers whose
   full text we already have. The paywalled case needs the publisher's own landing metadata, and RM40 stays open
-  for it.
+  for it. Two further measurements changed the code: the archive carries the article's own figures unless the
+  request excludes inline images, and Europe PMC's index and its store disagree about which articles have
+  supplements, so a run that asks for the archive asks the store.
 
 - **Two figures under one report section may not carry the same `short`.** The section draws a bar for each, one
   under the other, and the cell is the only text telling them apart: lipidmetabolism showed a reader two bars both

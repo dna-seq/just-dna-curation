@@ -49,7 +49,7 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
         def do_GET(self) -> None:  # noqa: N802
             state.requests.append(self.path)
             status, body = (state.full if self.path.endswith("/fullTextXML") else
-                            state.supplementary if self.path.endswith("/supplementaryFiles") else
+                            state.supplementary if "/supplementaryFiles" in self.path else
                             state.ncbi if self.path.startswith("/efetch") else state.search)
             self.send_response(status)
             self.send_header("Content-Length", str(len(body)))
@@ -271,7 +271,7 @@ def test_europe_pmc_holding_none_is_not_written_down_as_the_article_having_none(
     got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
     assert got.supplement is Supplement.NOT_IN_EUROPEPMC
     assert cached(tmp_path)[1]["supplement"] == "not_in_europepmc"
-    assert not any(r.endswith("/supplementaryFiles") for r in state.requests)
+    assert not any("/supplementaryFiles" in r for r in state.requests)
 
 
 def test_a_held_supplement_is_reported_and_not_fetched_unasked(service, tmp_path: Path) -> None:
@@ -280,7 +280,7 @@ def test_a_held_supplement_is_reported_and_not_fetched_unasked(service, tmp_path
     state.supplementary = (200, archive())
     got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
     assert (got.supplement, got.supplement_files) == (Supplement.HELD, ())
-    assert not any(r.endswith("/supplementaryFiles") for r in state.requests)
+    assert not any("/supplementaryFiles" in r for r in state.requests)
     assert not list(tmp_path.glob("*.zip"))
 
 
@@ -294,8 +294,35 @@ def test_the_supplement_asked_for_lands_in_the_cache_with_its_names(service, tmp
     held = tmp_path / f"pmid-{PMID}.supplement.zip"
     assert zipfile.ZipFile(held).namelist()  # the archive itself, written and never unpacked
     assert cached(tmp_path)[1]["supplement_files"] == ["Methods_S1.pdf", "Table_S3.xlsx"]
-    assert any(r.endswith(f"/{PMCID}/supplementaryFiles") for r in state.requests)
+    assert any(r.startswith(f"/rest/{PMCID}/supplementaryFiles") for r in state.requests)
     assert not list(tmp_path.glob("*.part"))
+
+
+def test_an_article_europe_pmc_has_no_copy_of_is_said_so_without_a_request(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search = search([{**HIT, "pmcid": None, "isOpenAccess": "N", "hasSuppl": "Y"}])
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", supplement=True)
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC
+    assert not any("/supplementaryFiles" in r for r in state.requests)
+
+
+def test_the_store_is_asked_rather_than_its_index_when_the_archive_is_wanted(service, tmp_path: Path) -> None:
+    # PMC5334499 is the measured case the other way round: hasSuppl N, and the endpoint answers for itself
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "N"}]), (200, JATS.encode())
+    state.supplementary = (200, archive())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", supplement=True)
+    assert got.supplement is Supplement.IN_HAND
+    assert any(r.endswith("/supplementaryFiles?includeInlineImage=false") for r in state.requests), \
+        "the article's own figures are not its supplement"
+
+
+def test_an_empty_answer_is_none_held_and_an_error_bean_is_held(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary = (200, b'<?xml version="1.0"?><ns4:fullTextXMLBean/>')  # nothing to serve
+    assert fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch",
+                 supplement=True).supplement is Supplement.NOT_IN_EUROPEPMC
 
 
 def test_an_answer_that_is_not_an_archive_leaves_nothing_behind(service, tmp_path: Path) -> None:

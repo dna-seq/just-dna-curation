@@ -36,7 +36,9 @@ RETRYABLE_HTTP = frozenset({408, 425, 429, 500, 502, 503, 504})
 # Europe PMC serves an open-access article's supplementary files as one archive, under the PMC id alone: neither
 # `MED/<pmid>` nor `PMC/<pmcid>` is that path (both answer 404), and an article it holds but does not call open
 # access answers 200 with an XML error in place of the archive, so the body is what says whether a fetch worked
-SUPPLEMENTARY = "{base}/{pmcid}/supplementaryFiles"
+# `includeInlineImage=false` keeps the article's own figures out of the archive: without it one paper's
+# supplement came as three megabytes of gifs and jpgs with two real files among them (PMC3258128, measured)
+SUPPLEMENTARY = "{base}/{pmcid}/supplementaryFiles?includeInlineImage=false"
 
 
 class Source(StrEnum):
@@ -137,16 +139,20 @@ def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wan
     none", because the publisher of a paywalled paper commonly serves its supplement openly all the same (RM40)."""
     held = hit.get("hasSuppl")
     pmcid = hit.get("pmcid")
-    if held != "Y" or not pmcid:
-        return (Supplement.NOT_IN_EUROPEPMC if held == "N" else Supplement.UNKNOWN), ()
+    if not pmcid:  # Europe PMC serves supplementary files from its own PMC copy, and it has none of this article
+        return Supplement.NOT_IN_EUROPEPMC, ()
     if not wanted:
-        return Supplement.HELD, ()
+        return (Supplement.HELD if held == "Y" else
+                Supplement.NOT_IN_EUROPEPMC if held == "N" else Supplement.UNKNOWN), ()
+    # asked for, so the store is asked rather than its index: the two can disagree, and one request settles it
     reply = _request(SUPPLEMENTARY.format(base=base.rstrip("/"), pmcid=pmcid), timeout)
     if reply.outcome is not None or not reply.body.startswith(b"PK"):
-        # 200 with an XML error bean where the article is not open access: held, and not ours to take
-        log.info("%s: Europe PMC holds supplementary files for %s but did not serve them (%s)",
-                 key, pmcid, reply.detail or "not an archive")
-        return Supplement.HELD, ()
+        # two different 200s that are not an archive: an error bean where the article is not open access, which
+        # says it is held and not ours to take; and an empty bean where there is nothing to serve (measured on
+        # PMC5334499, whose only files were the article's own figures)
+        served = reply.outcome is None and b"errorBean" not in reply.body
+        log.info("%s: no supplementary archive for %s (%s)", key, pmcid, reply.detail or "not an archive")
+        return (Supplement.NOT_IN_EUROPEPMC if served else Supplement.HELD), ()
     path = cache / f"{key}.supplement.zip"
     tmp = path.with_name(path.name + ".part")
     tmp.write_bytes(reply.body)

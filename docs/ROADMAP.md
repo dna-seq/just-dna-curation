@@ -28,6 +28,12 @@ already have, and not the paywalled ones this item was written for. Worse, the s
 a different question than it appears to: Walsh 2014 (PMID 24528593) carries `hasSuppl: N` while the publisher
 serves its Supplementary Table 3 openly to anyone who asks.
 
+**Two more measurements, each of which changed the code.** The archive carries the article's own figures unless
+the request says `includeInlineImage=false`: one paper's supplement arrived as three megabytes of gifs and jpgs
+with two real files among them (PMC3258128). And the index and the store disagree — PMC5334499 is recorded as
+`hasSuppl: N` and the endpoint answers for it all the same — so a run that asks for the archive asks the store
+rather than trusting the index, which costs one request and settles it.
+
 **Done so far.** `curate fetch` now reports what Europe PMC holds on every line and writes it into the sidecar,
 in words that cannot be misread as the article having none: `in_hand`, `held`, `not_in_europepmc`, `unknown`.
 `fetch --supplement` brings a held archive into the cache beside the text and lists its member names without
