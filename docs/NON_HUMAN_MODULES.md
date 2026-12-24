@@ -113,6 +113,15 @@ Measured against the commands as they stand:
   `rows: 0` and `sources: []`. True in its context and a trap out of it: anything downstream reading the flag
   alone calls an empty answer a success.
 
+- **A dog variant has an identity, and we were wrong to treat the species as having no records at all.** Ensembl
+  keeps a dog variation database fed by five sources: EVA, the dbSNP archive, DGVa and OMIA. EVA is where NCBI
+  moved non-human variation when dbSNP became human-only, so "dbSNP has no dog" is true and "there is no record
+  for a dog variant" is not. Measured 2026-12-24 on the SLC2A9 row: lifted to ROS_Cfam_1.0 and asked of Ensembl's
+  dog data, its site returns `rs1152388406`, alleles G and T, from EVA, consequence `missense_variant` — matching
+  the row's alleles and the paper's reading of the change. **What this does not give** is a frequency in a breed
+  or a catalogue of trait associations: identity only. The ladder's counting rule is untouched, and no frequency
+  word goes in a row without a counted cohort from a paper.
+
 ## What the format still has to gain, in our terms
 
 1. **A module must be able to say which species it is for**, or a dog module cannot be kept off a human genome and

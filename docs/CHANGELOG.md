@@ -1,5 +1,14 @@
 ## 2026-12-24
 
+- **A dog variant has an identity after all, and the first row's is `rs1152388406`** (RM48). Ensembl's dog
+  variation database is fed by EVA, the dbSNP archive, DGVa and OMIA; EVA holds what dbSNP dropped when it became
+  human-only. The SLC2A9 row's site, lifted to the current build, returns that record with the same alleles and a
+  protein-changing consequence, so three independent things now agree on the row: the reference base read from the
+  assembly, the lift, and a record written by someone who never saw it. Identity only — no breed frequency, no
+  association catalogue — so the ladder's counting rule stands. Filed upstream, in Anton's words, as
+  https://github.com/dna-seq/just-dna-compiler/issues/63: for a stated species Ensembl serves, the enricher should
+  use that species' route rather than declining every source.
+
 - **A non-human module is not enriched until it can state its species** (`docs/NON_HUMAN_MODULES.md`). Measured on
   0.14's merged branch: with the species stated, the enricher declines Ensembl, ClinVar, gnomAD, dbSNP, PGS
   Catalog, CIViC, PubMind, the GRCh38 reference and IPD-IMGT/HLA. The refusal depends entirely on that line, which
