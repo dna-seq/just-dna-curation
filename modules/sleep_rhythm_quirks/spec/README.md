@@ -154,4 +154,4 @@ terms still apply to their text.
 | `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Built with just-dna-compiler and just-dna-enricher 0.11, strict.
+Version 1.0.9 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
