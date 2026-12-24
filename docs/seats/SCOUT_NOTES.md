@@ -273,3 +273,13 @@ mood_mind_habits:
   open variant lists by hand (654782922); default, the module ships four genes. `curate fetch` IncompleteRead crash
   told to the lead. openSNP curiosity module: Anton asked if published (654778669): not built; the share floor and
   the seat that builds it are the lead's, asked there.
+- 2026-12-24 evening, test genomes for the species modules (Anton 654797616):
+  - Dogs: the public 219-dog CanFam3.1 VCF (EVA PRJEB24066, ERZ483497, 53 GB) is read by byte range with
+    `tbi_range.py` in my tools folder outside the clone, because pysam seeks fail through the proxy. A Collie BAM (CL013,
+    ERR2759436) is read with `bai_range.py`; recompress the output with pysam.tabix_compress before pysam reads it.
+  - ABCB1: the VCF left-aligns the deletion at 14:13726593 GCTAT>G, while our row used Donner's right-aligned
+    spelling. The lead proved they are the same event (654800158); the row must be keyed the way callers write it.
+  - No public positive control yet: the Dalmatians and Collies exist only as reads (SRR5161902, SRR7120157,
+    SRR5190659-63).
+  - Cats: PRJEB87525 (ERZ25073591) has one VCF per Russian Blue cat, but on Fca126_mat1.0 (NC_0583xx contigs), not
+    Felis_catus_9.0. No 99 Lives VCF was found in EVA or ENA.
