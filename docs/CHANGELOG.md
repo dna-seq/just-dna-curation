@@ -1,5 +1,20 @@
 ## 2026-12-24
 
+- **A fifth heritability kind, `one_region` (D42).** The curator's sweep for the D41 fault found eleven entries
+  whose source speaks of a share "of what is inherited"; ten are honest twin estimates. The eleventh is
+  `skin_looks`' eye colour, stored as `twin` at 0.74 while its note says the 74 % comes from one stretch of
+  chromosome 15, with a further 18 % from other spots. The denominator is right and the kind's claim is not, and
+  the error runs downwards, where it is least likely to be questioned. `vocab.yaml` now takes `region`; adding the
+  two figures to make a true twin estimate of 92 % was rejected as our arithmetic wearing the paper's authority.
+
+- **A heritability entry may carry `short`, the few words a reader meets beside the bar.** The vocabulary's `note`
+  is the curator's record of where a figure came from and goes to whoever checks our work; the reader's cell was
+  being retyped into each README by hand, with nothing holding it against the figure (the curator, 654535336).
+  `short` is optional, is written as its own column in `heritability.csv`, and is **refused when it prints a share
+  the entry's own `value` does not state** — Dupuytren's note states 38.1 %, a real figure from the paper and not
+  that entry's, and a reader's cell saying so would be a number nobody checked. Existing `heritability.csv` files
+  gain the empty column at their next export.
+
 - **`curate export --out` moves the spec tables only.** It also moved `quote_sources.csv` and `heritability.csv`,
   against what `export.py`'s own docstring says, so an export aimed at a scratch folder left the module's own pair
   stale while the run looked done; the curator hit it writing the heritability files and copied them back by hand

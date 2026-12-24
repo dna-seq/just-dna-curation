@@ -56,14 +56,17 @@ QUOTE_SOURCE_COLUMNS = ("rsid", "pmid", "note", "quote", "depth", "result", "fil
 # no_text and shallow_text (unknown: the file it was read in is not cached, or only its abstract is), no_cache (the
 # export ran without $CURATION_CACHE: unknown), quote_absent (the study cites no quote).
 HERITABILITY = "heritability.csv"
-HERITABILITY_COLUMNS = ("category", "kind", "low", "high", "status", "groups", "pmid", "note")
+HERITABILITY_COLUMNS = ("category", "kind", "low", "high", "status", "short", "groups", "pmid", "note")
+# short: the few words a reader meets beside the bar, written for a reader; note stays the curator's record of where
+# the figure came from, for whoever checks our work. The two are never the same text (D41, the curator 654535336).
 # kind: twin_or_family (everything inherited), common_variants (the share of the differences between people these
 # spots explain), or share_of_heritable (the share of what is inherited that they explain, a different denominator).
 # The three measure different things and a chart that puts them on one axis says something none of the estimates
 # says; share_of_heritable exists because a figure of that third shape was written as common_variants for want of a
-# value, and only its prose note said otherwise (D41).
+# value, and only its prose note said otherwise (D41). one_region is the share of the differences between people
+# that one named stretch of the genome explains: the same denominator as a twin figure, a smaller numerator (D42).
 HERITABILITY_KIND = {"twin": "twin_or_family", "family": "twin_or_family", "snp": "common_variants",
-                     "of_heritable": "share_of_heritable"}
+                     "of_heritable": "share_of_heritable", "region": "one_region"}
 HERITABILITY_SEP = "|"  # a list cell: the groups a line covers, the pmids that state it
 # the two absences the README wording rule already separates, as a status a report can branch on
 NOT_FOUND_STATUS, NOT_APPLICABLE_STATUS = "not_yet_found", "not_applicable"
@@ -512,7 +515,7 @@ def heritability_table(vocab: Vocab, groups: dict[str, dict], out: Export) -> st
     def figure(category: str, covered: list[str], h: dict) -> None:
         low, high = _bounds(h.get("value"))
         lines.append({"category": category, "kind": HERITABILITY_KIND.get(str(h.get("kind")), str(h.get("kind"))),
-                      "low": low, "high": high, "status": "found",
+                      "low": low, "high": high, "status": "found", "short": str(h.get("short") or ""),
                       "groups": HERITABILITY_SEP.join(covered), "pmid": _pmids(h.get("cites")),
                       "note": str(h.get("note") or "")})
 
@@ -541,7 +544,7 @@ def heritability_table(vocab: Vocab, groups: dict[str, dict], out: Export) -> st
             for status, covered in sorted(by_status.items()):
                 note = "; ".join(sorted({str(vocab.heritability_unknown.get(g) or "") for g in covered} - {""}))
                 lines.append({"category": category, "kind": "", "low": "", "high": "", "status": status,
-                              "groups": HERITABILITY_SEP.join(covered), "pmid": "", "note": note})
+                              "short": "", "groups": HERITABILITY_SEP.join(covered), "pmid": "", "note": note})
     lines.sort(key=lambda l: tuple(l[c] for c in HERITABILITY_COLUMNS))
     out.counts["heritability lines written"] += len(lines)
     buf = io.StringIO()

@@ -556,3 +556,30 @@ did not anticipate.
 **The general rule it earns:** where our data has no value for what a source actually measured, the figure does
 not go into the nearest value with a sentence explaining it away. Either the vocabulary gains the value, or the
 figure is not written.
+
+## D42 — A figure for one stretch of the genome is a fifth kind, not a twin estimate (2026-12-24)
+
+Sweeping the repository for the fault D41 names, the curator found eleven entries whose source speaks of a share
+"of what is inherited". Ten are twin estimates whose notes explain what a twin estimate is. The eleventh does not
+fit any kind we have: `skin_looks` stores eye colour as `twin` at 0.74, and its note says that 74 % of the
+differences in eye colour among 502 twin families comes from **one stretch of chromosome 15**, with a further
+18 % from other spots (Zhu 2004).
+
+**Its denominator is right and its numerator is not.** The share is of the differences between people, as a twin
+figure is, so a bar drawn from it is not wrong by a factor as Dupuytren's would have been. What is wrong is the
+claim the kind makes: that 0.74 is everything inherited, when it is one region's part of it. Beside a true twin
+figure for another trait, a reader reads the two as the same thing — and for this trait the true figure is higher,
+so the error runs downwards, which is the direction least likely to be questioned.
+
+**So `kind` gains `region`, written out as `one_region`:** the share of the differences between people that one
+named stretch of the genome explains. Like `share_of_heritable`, it does not share a scale with the others.
+
+**Two alternatives rejected, and the second is the tempting one.** Leaving it as `twin` while the note explains
+it is what D41 was written against one day earlier: a sentence no chart reads does not correct a column a chart
+does. And adding 74 % and 18 % to make a true twin estimate of 92 % would be our arithmetic wearing the paper's
+authority — the study decomposes the variance, it does not publish that total, and D29's rule about our prose in
+a frozen seed is the same rule.
+
+**What it leaves open, filed rather than hidden:** we still carry no curated figure for how heritable eye colour
+is overall, which is a thing the literature does answer. Until one is read, the section shows one region's share,
+labelled as that. The fifth kind is not a substitute for that figure.

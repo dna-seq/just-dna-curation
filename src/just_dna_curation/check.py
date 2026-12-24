@@ -218,7 +218,7 @@ class Vocab:
     seed_values: dict | None = None  # {prefix, outcome, reason[, higher, lower]}: kept seed lines' headline and a sentence from their effect
     study_units: dict[tuple[str, str], str] = field(default_factory=dict)  # (pmid, measure) -> the unit the paper states
     study_ancestry: list[tuple[str, str, list[str]]] = field(default_factory=list)  # (pmid, population, codes)
-    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | family | snp | of_heritable), value, cites, groups[, note]}
+    heritability: list[dict] = field(default_factory=list)  # {trait, kind (twin | family | snp | of_heritable | region), value, cites, groups[, short, note]}
     heritability_unknown: dict[str, str] = field(default_factory=dict)  # group -> why its heritability is not known
     headline: dict[str, dict] = field(default_factory=dict)  # trait -> {name, unit, higher, lower}: export-written headlines
     phenotypes: dict[str, str] = field(default_factory=dict)  # a diplotype row's phenotype -> its `says` line
@@ -303,9 +303,10 @@ PRIORITIES = ("high", "medium", "low")
 # a guideline's strength for a pair in a context; none: the source declined to advise, a finding of its own, exported
 # as just-dna-format's no_recommendation
 RECOMMENDATION_STRENGTHS = ("strong", "moderate", "optional", "none")
-HERITABILITY_KINDS = ("twin", "family", "snp", "of_heritable")  # twin or family studies: all genetic variation;
+HERITABILITY_KINDS = ("twin", "family", "snp", "of_heritable", "region")  # twin or family studies: all genetic variation;
 # snp: the share of the differences between people that common variants explain; of_heritable: the share of what is
-# inherited that common variants explain, whose denominator is the twin figure rather than the population (D41)
+# inherited that common variants explain, whose denominator is the twin figure rather than the population (D41);
+# region: the share of the differences between people that one named stretch of the genome explains (D42)
 TEXT_FIX_FIELDS = ("conclusion", "phenotype", "negatives", "statistical_test")  # the seed's prose columns a text fix may touch (statistical_test: studies.csv)  # the published seeds' values of variants.csv's priority
 
 
@@ -430,13 +431,13 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     heritability: list[dict] = []
     raw_h = raw.get("heritability") or []
     if not isinstance(raw_h, list):
-        rule("heritability", "a list of {trait, kind, value, cites, groups[, note]}")
+        rule("heritability", "a list of {trait, kind, value, cites, groups[, short, note]}")
         raw_h = []
     for i, h in enumerate(raw_h):
         where = f"heritability[{i}]"
         if not isinstance(h, dict) or not {"trait", "kind", "value", "cites"} <= set(h) \
-                or set(h) - {"trait", "kind", "value", "cites", "groups", "note"}:
-            rule(where, "a map of trait, kind, value, cites, groups and optionally note, nothing else")
+                or set(h) - {"trait", "kind", "value", "cites", "groups", "short", "note"}:
+            rule(where, "a map of trait, kind, value, cites, groups and optionally short and note, nothing else")
         elif not isinstance(h["trait"], str) or not h["trait"].strip():
             rule(f"{where}.trait", "the trait as the report names it")
         elif h["kind"] not in HERITABILITY_KINDS:
@@ -448,6 +449,12 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         elif "groups" in h and (not isinstance(h["groups"], list) or not h["groups"]
                                 or not all(isinstance(g, str) for g in h["groups"])):
             rule(f"{where}.groups", "the report sections (groups) the value is shown under, a non-empty list")
+        elif "short" in h and (not isinstance(h["short"], str) or not h["short"].strip()):
+            rule(f"{where}.short", "the few words a reader meets beside the bar, written for a reader")
+        elif "short" in h and _invented(str(h["short"]), h["value"]):
+            # the note is the curator's record and may carry any number the paper states; `short` is the reader's
+            # cell, so a figure in it that `value` does not state is a number nobody checked (the curator, 654535336)
+            rule(f"{where}.short", f"{h['short']!r} states a share that value ({h['value']}) does not")
         else:
             heritability.append({k: h[k] for k in h})
     raw_hu = raw.get("heritability_unknown") or {}
@@ -1163,6 +1170,14 @@ def _table_rows(text: str) -> list[list[str]] | None:
     rows = [ln.strip() for ln in body.splitlines() if ln.strip().startswith("|")]
     rows = [r for r in rows if not set(r) <= set("|-: ")]  # the separator line
     return [[c.strip() for c in r.strip("|").split("|")] for r in rows[1:]] if len(rows) > 1 else []
+
+
+def _invented(short: str, value: object) -> bool:
+    """Whether the reader's cell states a share the vocabulary's own value does not. A cell with no number at all is
+    fine ("twins, quoted from earlier work"); one that prints a share prints one of the entry's own."""
+    figures = _figures(value)
+    said = [float(n) for n in re.findall(r"(\d+(?:\.\d+)?)\s*%", short)]
+    return bool(said) and bool(figures) and any(not any(abs(n - f) <= 0.5 for f in figures) for n in said)
 
 
 def _figures(value: object) -> list[float]:

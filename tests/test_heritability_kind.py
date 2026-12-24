@@ -30,13 +30,19 @@ def vocab_path(tmp_path: Path) -> Path:
     return p
 
 
-def retyped(path: Path, trait_contains: str, kind: str) -> dict:
-    """The module's own vocabulary with one heritability entry's kind changed, written back."""
-    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+def entry(raw: dict, trait_contains: str, value: str) -> dict:
+    """The one heritability entry for that trait at that value. Keyed on both rather than on its kind, because the
+    kind is what these tests move and the module's own file may already hold either."""
     hits = [h for h in raw["heritability"] if trait_contains.lower() in str(h.get("trait", "")).lower()
-            and h.get("kind") == "snp"]
-    assert hits, f"no snp entry whose trait names {trait_contains}"
-    hits[0]["kind"] = kind
+            and str(h.get("value")).strip() == value]
+    assert len(hits) == 1, f"{trait_contains} at {value}: {len(hits)} entries"
+    return hits[0]
+
+
+def retyped(path: Path, trait_contains: str, kind: str, value: str = "0.67") -> dict:
+    """The module's own vocabulary with that entry's kind set, written back."""
+    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    entry(raw, trait_contains, value)["kind"] = kind
     path.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False), encoding="utf-8")
     return raw
 
@@ -55,6 +61,7 @@ def test_the_vocabulary_admits_the_third_kind() -> None:
 
 
 def test_a_share_of_what_is_inherited_is_not_written_as_a_share_of_the_differences(vocab_path: Path) -> None:
+    retyped(vocab_path, "Dupuytren", "snp")  # as it was written before the kind existed, whatever the file says now
     before = {(r["category"], r["kind"]): (r["low"], r["high"]) for r in table(vocab_path)}
     retyped(vocab_path, "Dupuytren", "of_heritable")
     after = table(vocab_path)
@@ -74,3 +81,50 @@ def test_a_kind_the_vocabulary_does_not_name_is_still_refused(vocab_path: Path) 
     retyped(vocab_path, "Dupuytren", "of_what_is_inherited")
     _, bad = load_vocab(vocab_path, MODULE)
     assert [f for f in bad if f.kind is Kind.RULE and f.where.endswith(".kind")], "an unknown kind must be refused"
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# `short`: the reader's cell beside the bar (the curator, 654535336)
+
+def with_short(path: Path, trait_contains: str, short: str, value: str = "0.67") -> None:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    entry(raw, trait_contains, value)["short"] = short
+    path.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def rules(path: Path) -> list[str]:
+    _, bad = load_vocab(path, MODULE)
+    return [f"{f.where}: {f.detail}" for f in bad if f.kind is Kind.RULE]
+
+
+def test_the_reader_s_cell_is_written_out_beside_the_figure(vocab_path: Path) -> None:
+    with_short(vocab_path, "Dupuytren", "twins, everything inherited")
+    assert rules(vocab_path) == []
+    written = [r for r in table(vocab_path) if r["short"]]
+    assert len(written) == 1
+    assert written[0]["short"] == "twins, everything inherited"
+    assert written[0]["note"] != written[0]["short"], "the curator's record is not the reader's cell"
+
+
+def test_a_cell_with_no_number_passes_and_a_cell_inventing_one_is_refused(vocab_path: Path) -> None:
+    # Dupuytren's own note states 38.1 %, which is a real figure from the paper and not this entry's value
+    with_short(vocab_path, "Dupuytren", "common spots explain 38.1 %")
+    assert any(".short" in r for r in rules(vocab_path)), "a share the value does not state must be refused"
+
+
+def test_a_share_the_entry_states_is_allowed_in_the_cell(vocab_path: Path) -> None:
+    raw = yaml.safe_load(vocab_path.read_text(encoding="utf-8"))
+    figure = float(str(entry(raw, "Dupuytren", "0.67")["value"]).split("-")[0]) * 100
+    with_short(vocab_path, "Dupuytren", f"{figure:g} % of what is inherited")
+    assert rules(vocab_path) == []
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# `region`: one stretch of the genome, not everything inherited (D42)
+
+def test_one_region_is_not_written_as_a_twin_estimate(vocab_path: Path) -> None:
+    retyped(vocab_path, "Dupuytren", "region", value="0.80")  # the entry that is a true twin figure today
+    written = [r for r in table(vocab_path) if r["low"] == "0.80"]
+    assert len(written) == 1
+    assert written[0]["kind"] == "one_region"
+    assert all(r["kind"] != "twin_or_family" or r["low"] != "0.80" for r in table(vocab_path))

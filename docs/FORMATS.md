@@ -503,14 +503,15 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
 
 - **`heritability.csv`**, beside `spec/` in the module folder (into `--out` when given; the compiler never reads
   it, because the published format has no column for any of this): one line per report section and estimate,
-  `category`, `kind`, `low`, `high`, `status`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
+  `category`, `kind`, `low`, `high`, `status`, `short`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
   section as the report names it, from each group's `category` in `vocab.yaml`; a module whose groups carry no
   category reports one section and the entry's own trait stands in its place. `groups` and `pmid` are lists
   separated by `|`. `kind` is `twin_or_family`, everything inherited, `common_variants`, the share of the
-  differences between people these spots explain, or `share_of_heritable`, the share of what is inherited that
-  they explain, whose denominator is the twin figure rather than the population: the three measure different
-  things, and a chart that puts them on one axis says something none of the estimates says. In `vocab.yaml` the
-  three are written `twin` or `family`, `snp`, and `of_heritable`. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
+  differences between people these spots explain, `share_of_heritable`, the share of what is inherited that
+  they explain, whose denominator is the twin figure rather than the population, or `one_region`, the share of the
+  differences between people that one named stretch of the genome explains: the four measure different things, and
+  a chart that puts them on one axis says something none of the estimates says. In `vocab.yaml` the four are
+  written `twin` or `family`, `snp`, `of_heritable`, and `region`. `short` is the few words a reader meets beside the bar, written for a reader rather than cut down from `note`, which stays the curator's record of where the figure came from; it is optional, and a `short` that prints a share the entry's `value` does not state is refused, because a figure nobody checked is worse in the reader's cell than in the curator's. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
   **equal where the vocabulary states a point**: a single figure is a point, never an interval with invented ends.
   `status` is `found`, or which absence it is where no figure exists: `not_yet_found` (nobody has published one),
   `not_applicable` (the section reads one person's pair of gene versions, where how much a trait varies across a
