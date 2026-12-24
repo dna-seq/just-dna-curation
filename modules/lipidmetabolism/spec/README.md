@@ -18,12 +18,12 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| More spots for cholesterol and blood fats | LDL cholesterol: about 66 % (Chinese adult twins); HDL cholesterol: about 27 % (Chinese adult twins); triglycerides: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
+| More spots for cholesterol and blood fats | bad cholesterol: about 66 % (Chinese adult twins); good cholesterol: about 27 % (Chinese adult twins); blood fats: 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | Blood fats, the triglycerides on a blood test | 54 to 65 % (twins raised together and apart, as cited by Williams 2020) | not yet found | High (genes overall; common spots not yet found) |
 | Bad cholesterol, the LDL on a blood test | about 66 % (Chinese adult twins) | not yet found | High (genes overall; common spots not yet found) |
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
-| Rare strong changes to cholesterol and heart risk | LDL cholesterol: about 66 % (Chinese adult twins); coronary artery disease: 40 to 60 % (twins, fatal coronary disease) | coronary artery disease: 30 to 36 % (liability scale, Million Veteran Program) | Moderate |
+| Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
 
 ## What changed in 3.0.10
 
@@ -110,7 +110,7 @@ Every row was re-read against its source, and each claim rests on a verbatim quo
 | Rare strong changes to cholesterol and heart risk | S 8, B 1, C 1 | 10 | PMIDs 16554528, 29020353, 24941081, 20032323, 28506971, 33462484 |
 | More spots for cholesterol and blood fats | S 1, B 12, C 2 | 15 | Graham 2021 and PMIDs 33462484, 19060906, 18193044, 19060911 |
 
-Tier S: moves a lipid by at least 0.5 standard deviations, or changes the risk of coronary disease at least 1.5-fold. B:
+Tier S: moves a lipid by at least half the usual spread between people, or changes the risk of coronary disease at least 1.5-fold. B:
 genome-wide significant in one study. C: weaker evidence.
 
 ## What each section is
