@@ -48,7 +48,7 @@ trait.
   B means it could not be confirmed that way.
   Twelve of the study's places are shown under another trait of this module instead and are not repeated here: tanning
   (IRF4 rs12203592, the strongest; AHR rs117132860; RALY rs6059655), eye colour (TYR rs1126809, SLC24A5 rs1426654,
-  SLC45A2 rs16891982, TPCN2 rs72928978), hair colour (BNC2 rs12350739, ATXN7L1 rs2529369), skin lightness (OCA2
+  SLC45A2 rs16891982, TPCN2 rs72928978), hair colour (BNC2 rs12350739, ATXN7L1 rs2529369), skin colour in East Asians (OCA2
   rs74653330), melanoma (TP53 rs78378222) and acne (ERRFI1 rs80293268). Those rows carry the study of their own trait.
 
 ## How heritable is it
@@ -64,11 +64,11 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Melanoma | 43 to 73 % (Nordic twins; point estimate 58%, the range is its 95% interval) | not yet found | High (genes overall; common spots not yet found) |
-| Atopic dermatitis (eczema) | about 80 % (twins, approximate) | about 6 % | Low |
-| Acne | about 85 % (twins, an upper value from twin studies) | about 9 % (liability scale, 30% prevalence assumed) | Low |
+| Atopic dermatitis (eczema) | about 80 % (twins, approximate) | about 6 % | High from twins, low from common spots: the spots here see little of what is inherited |
+| Acne | at most 85 % (twins; the highest value twin studies give) | about 9 % (a share of the underlying risk, if 30 % of people have acne) | High from twins, low from common spots: the spots here see little of what is inherited |
 | Hair colour | 73 to 99 % (twins, Dutch twin families; range across five hair colour comparisons) | not yet found | High (genes overall; common spots not yet found) |
 | Tanning (European) | not yet found | about 45 % (ease of tanning, UK Biobank, as cited by Visconti 2018) | Moderate |
-| Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | High: 74 % from one stretch of chromosome 15 alone, and about 92 % with the other spots the same study counted; the often-quoted 53 % is what the lead spots explain, a different measure |
+| Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | High: 74 % from one stretch of chromosome 15 alone, and more with other spots; the often-quoted 53 % is what the lead spots explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |
