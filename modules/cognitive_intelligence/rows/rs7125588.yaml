@@ -23,31 +23,31 @@ genotypes:
   phenotype: 'Schooling: 2 copies, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene DRD2 you carry two copies of the A version. In three million people, each copy of A
-    went with less time spent in education, about 0.010 of one standard step, so two copies come to
-    about 0.02. That is the smallest difference in this module, and it shows up at all only because the study is
-    enormous. How long someone stays in education depends on the country and the century they were born in, on
-    money, on family and on whether school was there at all. Everyone in this study was of European ancestry.
-    Nothing here measures ability, and nothing here belongs in a decision about anybody's education or work.
+    went with less time spent in education, about 0.010 of one standard step, so two copies come to about 0.02. That
+    is the smallest difference in this module, and it shows up at all only because the study is enormous. How long
+    someone stays in education depends on the country and the century they were born in, on money, on family and on
+    whether school was there at all. Everyone in this study was of European ancestry. Nothing here measures ability,
+    and nothing here belongs in a decision about anybody's education or work.
 - genotype: A/G
   state: neutral
   phenotype: 'Schooling: 1 copy, -0.01 standard steps'
   conclusion: >-
     At this spot in the gene DRD2 you carry one copy of the A version and one of G. In three million people, each
-    copy of A went with less time spent in education, about 0.010 of one standard step. That is the
-    smallest difference in this module, and it shows up at all only because the study is enormous. How long
-    someone stays in education depends on the country and the century they were born in, on money, on family and
-    on whether school was there at all. Everyone in this study was of European ancestry. Nothing here measures
-    ability, and nothing here belongs in a decision about anybody's education or work.
+    copy of A went with less time spent in education, about 0.010 of one standard step. That is the smallest
+    difference in this module, and it shows up at all only because the study is enormous. How long someone stays in
+    education depends on the country and the century they were born in, on money, on family and on whether school
+    was there at all. Everyone in this study was of European ancestry. Nothing here measures ability, and nothing
+    here belongs in a decision about anybody's education or work.
 - genotype: G/G
   state: neutral
   phenotype: 'Schooling: no copies of A'
   conclusion: >-
-    At this spot in the gene DRD2 you carry two copies of G and none of the A version this study measured. Each
-    copy of A went with less time spent in education, about 0.010 of one standard step, and you
-    carry none of it. That is the smallest difference in this module. How long someone stays in education depends
-    on the country and the century they were born in, on money, on family and on whether school was there at all.
-    Everyone in this study was of European ancestry. Nothing here measures ability, and nothing here belongs in a
-    decision about anybody's education or work.
+    At this spot in the gene DRD2 you carry two copies of G and none of the A version this study measured. Each copy
+    of A went with less time spent in education, about 0.010 of one standard step, and you carry none of it. That is
+    the smallest difference in this module. How long someone stays in education depends on the country and the
+    century they were born in, on money, on family and on whether school was there at all. Everyone in this study
+    was of European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
+    education or work.
 studies:
 - note: pmid-35361970
   quote: q10
@@ -64,7 +64,7 @@ studies:
   effect_size: -0.00996078
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of A
+    Change in the study's standardised measure of years of schooling per copy of A
   statistical_test: >-
     A scan of the whole genome, keeping the spots that stand on their own; the studies pooled here agree well
   sample_size: 3033353

@@ -25,31 +25,31 @@ genotypes:
   state: neutral
   phenotype: 'Thinking: 2 C copies, direction unknown'
   conclusion: >-
-    At this spot in the gene RBFOX1 you carry two copies of the C version. One study of about 257,000 people
-    found this spot associated with scores on tests of thinking, but which of the two versions goes with the
-    lower score cannot be told from what was published: C and G trade places when a laboratory reads the other
-    strand of the DNA, and the two are equally common, so there is no way to check which reading the study used.
-    The difference either way was about one or two hundredths of a standard step per copy, which is far too
-    small to mean anything for one person. Everyone in that study was of European ancestry.
+    At this spot in the gene RBFOX1 you carry two copies of the C version. One study of about 257,000 people found
+    this spot associated with scores on tests of thinking, but which of the two versions goes with the lower score
+    cannot be told from what was published: C and G trade places when a laboratory reads the other strand of the
+    DNA, and the two are equally common, so there is no way to check which reading the study used. The difference
+    either way was about one or two hundredths of a standard step per copy, which is far too small to mean anything
+    for one person. Everyone in that study was of European ancestry.
 - genotype: C/G
   state: neutral
   phenotype: 'Thinking: 1 C copy, direction unknown'
   conclusion: >-
-    At this spot in the gene RBFOX1 you carry one copy of the C version and one of G, which is the commonest
-    pairing here. One study of about 257,000 people found this spot associated with scores on tests of thinking,
-    but which of the two versions goes with the lower score cannot be told from what was published, because
-    C and G trade places when a laboratory reads the other strand of the DNA. Carrying one of each, you would
-    sit in the middle whichever way it turns out. Everyone in that study was of European ancestry.
+    At this spot in the gene RBFOX1 you carry one copy of the C version and one of G, which is the commonest pairing
+    here. One study of about 257,000 people found this spot associated with scores on tests of thinking, but which
+    of the two versions goes with the lower score cannot be told from what was published, because C and G trade
+    places when a laboratory reads the other strand of the DNA. Carrying one of each, you would sit in the middle
+    whichever way it turns out. Everyone in that study was of European ancestry.
 - genotype: G/G
   state: neutral
   phenotype: 'Thinking: no C copies, direction unknown'
   conclusion: >-
-    At this spot in the gene RBFOX1 you carry two copies of the G version. One study of about 257,000 people
-    found this spot associated with scores on tests of thinking, but which of the two versions goes with the
-    lower score cannot be told from what was published: C and G trade places when a laboratory reads the other
-    strand of the DNA, and the two are equally common. The difference either way was about one or two hundredths
-    of a standard step per copy, which is far too small to mean anything for one person. Everyone in that study
-    was of European ancestry.
+    At this spot in the gene RBFOX1 you carry two copies of the G version. One study of about 257,000 people found
+    this spot associated with scores on tests of thinking, but which of the two versions goes with the lower score
+    cannot be told from what was published: C and G trade places when a laboratory reads the other strand of the
+    DNA, and the two are equally common. The difference either way was about one or two hundredths of a standard
+    step per copy, which is far too small to mean anything for one person. Everyone in that study was of European
+    ancestry.
 studies:
 - note: pmid-30038396
   quote: q14
@@ -67,7 +67,7 @@ studies:
   effect_size: -0.0164
   effect_measure: beta
   effect_unit: >-
-    change in the joint analysis's standardised score per copy of the version the study calls C
+    Change in the joint analysis's standardised score per copy of the version the study calls C
   statistical_test: >-
     A joint analysis of several tests together; the scan of test scores alone does not carry this spot among the
     places it found

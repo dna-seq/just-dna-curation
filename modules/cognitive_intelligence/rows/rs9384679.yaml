@@ -25,31 +25,31 @@ genotypes:
   phenotype: 'Thinking: 2 copies, -0.05 standard steps'
   conclusion: >-
     At this spot you carry two copies of the T version. The spot lies between genes rather than inside one; the
-    nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a short
-    reasoning test, about 0.025 of one standard step, so two copies come to about 0.05. Everyone in these studies
-    was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
-    anything about one person: it describes a tiny average difference between large groups, and schooling, health,
-    age and hundreds of other spots matter more.
+    nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a short reasoning
+    test, about 0.025 of one standard step, so two copies come to about 0.05. Everyone in these studies was of
+    European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything
+    about one person: it describes a tiny average difference between large groups, and schooling, health, age and
+    hundreds of other spots matter more.
 - genotype: C/T
   state: neutral
   phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot you carry one copy of the T version and one of C. The spot lies between genes rather than inside
-    one; the nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a
-    short reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so
-    the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it
+    one; the nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a short
+    reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so the
+    figure may not hold for other ancestries. The effect is far too small to say anything about one person: it
     describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots
     matter more.
 - genotype: C/C
   state: neutral
   phenotype: 'Thinking: no copies of T'
   conclusion: >-
-    At this spot you carry two copies of C and none of the T version these studies measured. The spot lies
-    between genes rather than inside one; the nearest named gene is FOXO3. Each copy of T went with a slightly
-    lower score on a short reasoning test, by about 0.025 of one standard step, and you carry none of it. Everyone
-    in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
-    too small to say anything about one person: it describes a tiny average difference between large groups, and
-    schooling, health, age and hundreds of other spots matter more.
+    At this spot you carry two copies of C and none of the T version these studies measured. The spot lies between
+    genes rather than inside one; the nearest named gene is FOXO3. Each copy of T went with a lower score
+    on a short reasoning test, by about 0.025 of one standard step, and you carry none of it. Everyone in these
+    studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small
+    to say anything about one person: it describes a tiny average difference between large groups, and schooling,
+    health, age and hundreds of other spots matter more.
 studies:
 - note: pmid-40374629
   quote: q3
@@ -66,8 +66,8 @@ studies:
   effect_size: -0.0249768
   effect_measure: beta
   effect_unit: >-
-    change in the standardised fluid intelligence score per copy of T; the paper prints 0.0249768 for C, the other
-    version, and this row states it for T with the sign turned round
+    Change in the standardised fluid intelligence score per copy of T; counted for the other version, with the sign
+    turned round
   statistical_test: >-
     The analysis at one visit of the fluid intelligence score
   sample_size: 254641

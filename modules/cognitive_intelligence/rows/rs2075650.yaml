@@ -27,39 +27,36 @@ genotypes:
   phenotype: 'Memory: 2 copies, lower'
   conclusion: >-
     At this spot in the gene TOMM40 you carry two copies of the G version. In about 7,000 older people, each copy of
-    G went with a lower memory score, about 0.11 on the study's own memory scale, so two copies come to about 0.21.
-    A second study of 19,910 people found the same version going the same way, without publishing a size. This spot
-    sits beside APOE and mostly carries the same information: the module's APOE row is the one to read, and this row
-    should not be counted as a separate finding on top of it. Two copies of G here is uncommon, since G is carried
-    on about 15 in 100 chromosomes. The study does not say what one unit of its memory scale means, so what is solid
-    here is the direction and not the size.
+    G went with a lower memory score. A second study of 19,910 people found the same version going the same way,
+    without publishing a size. This spot sits beside APOE and mostly carries the same information: the module's APOE
+    row is the one to read, and this row should not be counted as a separate finding on top of it. Two copies of G
+    here is uncommon, since G is carried on about 15 in 100 chromosomes. The study does not say what one unit of its
+    memory scale means, so what is solid here is the direction and not the size.
 - genotype: A/G
   state: neutral
   phenotype: 'Memory: 1 copy, lower'
   conclusion: >-
     At this spot in the gene TOMM40 you carry one copy of the G version and one of A. In about 7,000 older people,
-    each copy of G went with a lower memory score, about 0.11 on the study's own memory scale. A second study of
-    19,910 people found the same version going the same way, without publishing a size. This spot sits beside APOE
-    and mostly carries the same information: the module's APOE row is the one to read, and this row should not be
-    counted as a separate finding on top of it. The study does not say what one unit of its memory scale means, so
-    what is solid here is the direction and not the size.
+    each copy of G went with a lower memory score. A second study of 19,910 people found the same version going the
+    same way, without publishing a size. This spot sits beside APOE and mostly carries the same information: the
+    module's APOE row is the one to read, and this row should not be counted as a separate finding on top of it. The
+    study does not say what one unit of its memory scale means, so what is solid here is the direction and not the
+    size.
 - genotype: A/A
   state: neutral
   phenotype: 'Memory: no copies of G'
   conclusion: >-
     At this spot in the gene TOMM40 you carry two copies of A and none of the G version these studies measured. Each
-    copy of G went with a lower memory score, about 0.11 on the study's own memory scale, and you carry none of it.
-    This spot sits beside APOE and mostly carries the same information, so the module's APOE row is the one to read.
-    The study does not say what one unit of its memory scale means, so what is solid here is the direction and not
-    the size.
+    copy of G went with a lower memory score, and you carry none of it. This spot sits beside APOE and mostly
+    carries the same information, so the module's APOE row is the one to read. The study does not say what one unit
+    of its memory scale means, so what is solid here is the direction and not the size.
 studies:
 - note: pmid-35974141
   quote: q6
   role: replication
   trait: episodic_memory
   population: >-
-    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does not
-    restate their ancestry
+    19,910 people in the combined discovery and replication analysis of a paragraph-recall test
   ancestry:
   - EUR
   p_value: '6.216e-11'
@@ -87,7 +84,7 @@ studies:
   effect_size: -0.105662
   effect_measure: beta
   effect_unit: >-
-    change in the memory score per copy of G
+    Change in the memory score per copy of G
   statistical_test: >-
     Memory performance in non-Hispanic white participants; the studies pooled disagree markedly
   sample_size: 7056

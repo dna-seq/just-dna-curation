@@ -24,30 +24,30 @@ genotypes:
   phenotype: 'Thinking: 2 copies, +0.05 standard steps'
   conclusion: >-
     At this spot in the gene SH2B1 you carry two copies of the C version. In 257,210 people, each copy of C went
-    with a higher score on tests of thinking, about 0.026 of one standard step, so two copies come to
-    about 0.05. C is the commoner version here, on about 61 in 100 chromosomes. Everyone in these studies was of
-    European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
-    anything about one person: it describes a tiny average difference between large groups, and schooling,
-    health, age and hundreds of other spots matter more.
+    with a higher score on tests of thinking, about 0.026 of one standard step, so two copies come to about 0.05. C
+    is the commoner version here, on about 61 in 100 chromosomes. Everyone in these studies was of European
+    ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one
+    person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of
+    other spots matter more.
 - genotype: C/G
   state: neutral
   phenotype: 'Thinking: 1 copy, +0.03 standard steps'
   conclusion: >-
-    At this spot in the gene SH2B1 you carry one copy of the C version and one of G. In 257,210 people, each copy
-    of C went with a higher score on tests of thinking, about 0.026 of one standard step. Everyone in
-    these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
-    too small to say anything about one person: it describes a tiny average difference between large groups, and
-    schooling, health, age and hundreds of other spots matter more.
+    At this spot in the gene SH2B1 you carry one copy of the C version and one of G. In 257,210 people, each copy of
+    C went with a higher score on tests of thinking, about 0.026 of one standard step. Everyone in these studies was
+    of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
+    anything about one person: it describes a tiny average difference between large groups, and schooling, health,
+    age and hundreds of other spots matter more.
 - genotype: G/G
   state: neutral
   phenotype: 'Thinking: no copies of C'
   conclusion: >-
-    At this spot in the gene SH2B1 you carry two copies of G and none of the C version these studies measured. G
-    is the less common version, on about 39 in 100 chromosomes. Each copy of C went with a higher score
-    on tests of thinking, by about 0.026 of one standard step, and you carry none of it. Everyone in these
-    studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too
-    small to say anything about one person: it describes a tiny average difference between large groups, and
-    schooling, health, age and hundreds of other spots matter more.
+    At this spot in the gene SH2B1 you carry two copies of G and none of the C version these studies measured. G is
+    the less common version, on about 39 in 100 chromosomes. Each copy of C went with a higher score on tests of
+    thinking, by about 0.026 of one standard step, and you carry none of it. Everyone in these studies was of
+    European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything
+    about one person: it describes a tiny average difference between large groups, and schooling, health, age and
+    hundreds of other spots matter more.
 studies:
 - note: pmid-30038396
   quote: q9
@@ -64,7 +64,7 @@ studies:
   effect_size: 0.026
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised cognitive performance score per copy of C
+    Change in the study's standardised cognitive performance score per copy of C
   statistical_test: >-
     The lead spots of the cognitive performance scan; the studies pooled agree well
   sample_size: 257210
@@ -85,7 +85,7 @@ studies:
   effect_size: 0.0601245237693194
   effect_measure: beta
   effect_unit: >-
-    change in the cognitive part of education per copy of C, on the authors' own scale
+    Change in the cognitive part of education per copy of C, on the authors' own scale
   statistical_test: >-
     The spots that stand on their own in the thinking part of the scan; it is worked out from the main study's own
     figures, so it is not an independent repeat

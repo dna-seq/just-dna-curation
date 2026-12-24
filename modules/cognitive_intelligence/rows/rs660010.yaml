@@ -22,39 +22,37 @@ genotypes:
   phenotype: 'Schooling: 2 copies, +0.04 standard steps'
   conclusion: >-
     At this spot in the gene TCF4 you carry two copies of the C version. In three million people, each copy of C
-    went with more time spent in education, about 0.019 of one standard step, so two copies come to
-    about 0.04. C is the less common version here, on about 14 in 100 chromosomes. How long someone stays in
-    education depends on the country and the century they were born in, on money, on family and on whether school
-    was there at all, and a spot like this one is a rounding error beside any of that. Everyone in this study was
-    of European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
-    education or work.
+    went with more time spent in education, about 0.019 of one standard step, so two copies come to about 0.04. C is
+    the less common version here, on about 14 in 100 chromosomes. How long someone stays in education depends on the
+    country and the century they were born in, on money, on family and on whether school was there at all, and a
+    spot like this one is a rounding error beside any of that. Everyone in this study was of European ancestry.
+    Nothing here measures ability, and nothing here belongs in a decision about anybody's education or work.
 - genotype: C/G
   state: neutral
   phenotype: 'Schooling: 1 copy, +0.02 standard steps'
   conclusion: >-
     At this spot in the gene TCF4 you carry one copy of the C version and one of G. In three million people, each
-    copy of C went with more time spent in education, about 0.019 of one standard step. How long
-    someone stays in education depends on the country and the century they were born in, on money, on family and
-    on whether school was there at all, and a spot like this one is a rounding error beside any of that. Everyone
-    in this study was of European ancestry. Nothing here measures ability, and nothing here belongs in a decision
-    about anybody's education or work.
+    copy of C went with more time spent in education, about 0.019 of one standard step. How long someone stays in
+    education depends on the country and the century they were born in, on money, on family and on whether school
+    was there at all, and a spot like this one is a rounding error beside any of that. Everyone in this study was of
+    European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's
+    education or work.
 - genotype: G/G
   state: neutral
   phenotype: 'Schooling: no copies of C'
   conclusion: >-
-    At this spot in the gene TCF4 you carry two copies of G and none of the C version this study measured. Each
-    copy of C went with more time spent in education, about 0.019 of one standard step, and you
-    carry none of it. How long someone stays in education depends on the country and the century they were born
-    in, on money, on family and on whether school was there at all. Everyone in this study was of European
-    ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's education or
-    work.
+    At this spot in the gene TCF4 you carry two copies of G and none of the C version this study measured. Each copy
+    of C went with more time spent in education, about 0.019 of one standard step, and you carry none of it. How
+    long someone stays in education depends on the country and the century they were born in, on money, on family
+    and on whether school was there at all. Everyone in this study was of European ancestry. Nothing here measures
+    ability, and nothing here belongs in a decision about anybody's education or work.
 studies:
 - note: pmid-35361970
   quote: q9
   role: anchor
   trait: educational_attainment
   population: >-
-    about 3,037,499 people in the study's scan of years of schooling
+    About 3,037,499 people in the study's scan of years of schooling
   ancestry:
   - EUR
   p_value: '3.244e-35'
@@ -64,7 +62,7 @@ studies:
   effect_size: 0.0186287
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of C
+    Change in the study's standardised measure of years of schooling per copy of C
   statistical_test: >-
     The spots that stand on their own; the size of the effect differs somewhat between the studies pooled
   sample_size: 3037499

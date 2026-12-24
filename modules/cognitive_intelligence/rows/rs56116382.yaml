@@ -23,28 +23,27 @@ genotypes:
   state: neutral
   phenotype: 'Thinking: 2 copies of A, lower'
   conclusion: >-
-    At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests
-    in 264,998 people, the A version went with a lower score. How much lower is not published:
-    the study reports only how certain the direction is, not the size of the step, and no other study of this
-    spot prints a size either. A is much the commoner version, on about 81 in 100 chromosomes, so most people
-    carry two copies, which tells you how small any such difference must be. Everyone in this study was of
-    European ancestry.
+    At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests in
+    264,998 people, the A version went with a lower score. How much lower is not published: the study reports only
+    how certain the direction is, not the size of the step, and no other study of this spot prints a size either. A
+    is much the commoner version, on about 81 in 100 chromosomes, so most people carry two copies, which tells you
+    how small any such difference must be. Everyone in this study was of European ancestry.
 - genotype: A/C
   state: neutral
   phenotype: 'Thinking: 1 copy of A, lower'
   conclusion: >-
     At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
-    intelligence tests in 264,998 people, the A version went with a lower score. How much lower is
-    not published: the study reports only how certain the direction is, not the size of the step. Everyone in
-    this study was of European ancestry, so the finding may not hold for other ancestries.
+    intelligence tests in 264,998 people, the A version went with a lower score. How much lower is not published:
+    the study reports only how certain the direction is, not the size of the step. Everyone in this study was of
+    European ancestry, so the finding may not hold for other ancestries.
 - genotype: C/C
   state: neutral
   phenotype: 'Thinking: no copies of A'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of C and none of the A version this study measured. The A
-    version went with a lower score on intelligence tests, by an amount the study does not publish. C is
-    the rarer version, on about 19 in 100 chromosomes. Everyone in this study was of European ancestry, so the
-    finding may not hold for other ancestries.
+    version went with a lower score on intelligence tests, by an amount the study does not publish. C is the rarer
+    version, on about 19 in 100 chromosomes. Everyone in this study was of European ancestry, so the finding may not
+    hold for other ancestries.
 studies:
 - note: pmid-29942086
   quote: q10
@@ -59,8 +58,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   statistical_test: >-
-    Where the paper gives the strength of the result and no size; the paper publishes standardised effect sizes for
-    its most impactful variants only
+    Where the paper gives the strength of the result and no size; the paper publishes a size for its strongest spots
+    only
   sample_size: 264998
   sample_unit: individuals
   curator: claude-opus-5
@@ -76,7 +75,7 @@ studies:
   p_value_num: 2.47e-13
   stat_significance: significant
   statistical_test: >-
-    Which gives no effect allele and no effect size, so the direction cannot be read from it; the sample overlaps
+    Which names neither the version counted nor a size, so the direction cannot be read from it; the sample overlaps
     the main study's
   sample_size: 223731
   sample_unit: individuals

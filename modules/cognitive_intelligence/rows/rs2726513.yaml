@@ -24,31 +24,31 @@ genotypes:
   state: neutral
   phenotype: 'Thinking: 2 copies, +0.05 standard steps'
   conclusion: >-
-    At this spot you carry two copies of the G version; the nearest named gene is TET2-AS1. In 254,641 people,
-    each copy of G went with a higher score on a short reasoning test, about 0.026 of one standard step,
-    so two copies come to about 0.05. G is the commoner version here, on about 59 in 100 chromosomes. Everyone in
-    these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
-    too small to say anything about one person: it describes a tiny average difference between large groups, and
-    schooling, health, age and hundreds of other spots matter more.
+    At this spot you carry two copies of the G version; the nearest named gene is TET2-AS1. In 254,641 people, each
+    copy of G went with a higher score on a short reasoning test, about 0.026 of one standard step, so two copies
+    come to about 0.05. G is the commoner version here, on about 59 in 100 chromosomes. Everyone in these studies
+    was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
+    anything about one person: it describes a tiny average difference between large groups, and schooling, health,
+    age and hundreds of other spots matter more.
 - genotype: G/T
   state: neutral
   phenotype: 'Thinking: 1 copy, +0.03 standard steps'
   conclusion: >-
     At this spot you carry one copy of the G version and one of T; the nearest named gene is TET2-AS1. In 254,641
-    people, each copy of G went with a higher score on a short reasoning test, about 0.026 of one
-    standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other
-    ancestries. The effect is far too small to say anything about one person: it describes a tiny average
-    difference between large groups, and schooling, health, age and hundreds of other spots matter more.
+    people, each copy of G went with a higher score on a short reasoning test, about 0.026 of one standard step.
+    Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect
+    is far too small to say anything about one person: it describes a tiny average difference between large groups,
+    and schooling, health, age and hundreds of other spots matter more.
 - genotype: T/T
   state: neutral
   phenotype: 'Thinking: no copies of G'
   conclusion: >-
-    At this spot you carry two copies of T and none of the G version these studies measured; the nearest named
-    gene is TET2-AS1. T is the less common version, on about 41 in 100 chromosomes. Each copy of G went with a
-    higher score on a short reasoning test, by about 0.026 of one standard step, and you carry none of
-    it. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The
-    effect is far too small to say anything about one person: it describes a tiny average difference between
-    large groups, and schooling, health, age and hundreds of other spots matter more.
+    At this spot you carry two copies of T and none of the G version these studies measured; the nearest named gene
+    is TET2-AS1. T is the less common version, on about 41 in 100 chromosomes. Each copy of G went with a higher
+    score on a short reasoning test, by about 0.026 of one standard step, and you carry none of it. Everyone in
+    these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too
+    small to say anything about one person: it describes a tiny average difference between large groups, and
+    schooling, health, age and hundreds of other spots matter more.
 studies:
 - note: pmid-40374629
   quote: q14
@@ -65,7 +65,7 @@ studies:
   effect_size: 0.0259919
   effect_measure: beta
   effect_unit: >-
-    change in the standardised fluid intelligence score per copy of G
+    Change in the standardised fluid intelligence score per copy of G
   statistical_test: >-
     The analysis at one visit of the fluid intelligence score
   sample_size: 254641
