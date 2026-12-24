@@ -127,5 +127,17 @@
     "content_signature": "sha256:fea444f195f75b010b4f0e70347050d448a64ddcd8afdd060a3bbeb0983fafaa",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T07:25:01+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/sleep_rhythm_quirks@1.0.9",
+    "namespace": "test-just-dna-curation",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.9",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:02d6099c1a144d137658e35c28cb7655832c578ac4d5ff06d9b6bb05dd40c387",
+    "content_signature": "sha256:c6119224c7b4b6b7f02e8ea0aa9f3126ad608a66f1bb314c4a57e1729fe30890",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-24T11:48:51+00:00"
   }
 ]

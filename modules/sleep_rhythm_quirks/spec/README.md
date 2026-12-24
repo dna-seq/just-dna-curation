@@ -27,7 +27,11 @@ and makes no per-copy claim; same variants and values.
 - **Each section says who did the measuring.** Seven of the eight traits are people describing themselves (how often
   they nap, which hand they write with), so the section names now say so; only reaction time was a test someone gave.
 - Each section's description opens with a full sentence saying what the trait is.
-- Reaction-time headlines give their size in standard steps rather than an abbreviation. Same variants and tiers as 1.0.8.
+- **Headlines give the direction and the number of copies**, never a raw figure on a made-up scale. The napping and
+  walking figures stay in each result's text, in the words it already used; reaction-time headlines now count the copies.
+- The section on keeping a beat is called "Keeping time", which is what its headlines say.
+- The heritability notes and the study notes are written in plain words rather than a curator's shorthand.
+- Same variants and tiers as 1.0.8.
 
 ## What changed in 1.0.8
 
@@ -76,12 +80,13 @@ The report lists one section per entry below. Every effect is small; none of the
 - **Walking pace: how fast people said they usually walk:** This section is about whether people describe their usual
   walking pace as slow, steady or brisk, in about 451,000 UK Biobank participants (Timmins 2020). A step on that scale is
   not a measured speed.
-- **Clapping in time: whether people said they can keep a beat:** This section is about answering yes to "Can you clap
+- **Keeping time: whether people said they can keep a beat:** This section is about answering yes to "Can you clap
   in time with a musical beat?", asked of about 607,000 customers of the 23andMe testing company (Niarchou 2022).
 - **Left-handedness: which hand people said they write with:** This section is about being left-handed rather than
   right-handed, as people reported it (Cuellar-Partida 2021).
 - **Using both hands equally well, as people described it:** This section is about saying you can use either hand
-  equally well, from the same study of handedness.
+  equally well, as people reported it in the study of handedness described under left-handedness (Cuellar-Partida
+  2021).
 - **Reaction time: how steady a person was on a short timed test:** This section is about how much a person's reaction
   times vary from one try to the next on a simple computer task, in about 404,000 UK Biobank participants (Wootton
   2023). It is the spread of the times, not the average speed.
@@ -98,14 +103,14 @@ section holds rows of more than one trait, its row names each.
 
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
-| Insomnia: trouble sleeping, as people described it themselves | 22 to 25 % (family studies cited by the insomnia GWAS) | about 17 % (an earlier UK Biobank estimate cited by the GWAS) | Low to moderate |
-| Left-handedness: which hand people said they write with | about 26 % (twins, joint analysis of 35 twin studies, as cited by Cuellar-Partida 2021) | 3 to 6 % | Low |
-| Clapping in time: whether people said they can keep a beat | not yet found | 13 to 16 % (liability scale, by assumed prevalence) | Low to moderate |
-| Walking pace: how fast people said they usually walk | not yet found | about 13 % (8.9% once body mass index is accounted for) | Low to moderate |
-| Napping: how often people said they nap during the day | about 65 % (twins, a twin study cited by the napping GWAS) | about 12 % | Low to moderate |
-| Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 54 % (self-reported symptoms, UK adult twins; 95% CI 0.44-0.63) | not yet found | Moderate (genes overall; common spots not yet found) |
+| Insomnia: trouble sleeping, as people described it themselves | 22 to 25 % (family studies, which the insomnia study quotes rather than measures) | about 17 % (an earlier reading of UK Biobank, which the insomnia study quotes) | Low to moderate |
+| Left-handedness: which hand people said they write with | about 26 % (thirty-five twin studies read together, as the handedness study quotes them) | 3 to 6 % | Low |
+| Keeping time: whether people said they can keep a beat | not yet found | 13 to 16 % (a share of the underlying tendency, which depends on how common the trait is taken to be) | Low to moderate |
+| Walking pace: how fast people said they usually walk | not yet found | about 13 % (about 9 % once body weight is taken into account) | Low to moderate |
+| Napping: how often people said they nap during the day | about 65 % (a twin study, which the napping study quotes rather than measures) | about 12 % | Low to moderate |
+| Restless legs: an urge to move the legs, from a diagnosis or a questionnaire | about 54 % (British adult twins who described their own symptoms; the range of uncertainty runs from 44 to 63 %) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Reaction time: how steady a person was on a short timed test | 28 to 50 % (twins) | about 3 % | Low |
-| Using both hands equally well, as people described it | not yet found | 12 to 15 % (liability scale, 1% prevalence; two methods) | Low to moderate |
+| Using both hands equally well, as people described it | not yet found | 12 to 15 % (a share of the underlying tendency, from two methods) | Low to moderate |
 
 ## No weights
 
