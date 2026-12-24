@@ -18,7 +18,8 @@ effect:
   effect_allele: TA
   effect_size: 0.967274651068735
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   oriented_from: T
   direction: protective
@@ -78,7 +79,8 @@ studies:
   effect_measure: OR
   ci: 1.0230410835131438 to 1.044737809566755
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1006330
   sample_unit: individuals
   curator: claude-opus-5-5

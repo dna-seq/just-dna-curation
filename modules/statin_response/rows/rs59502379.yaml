@@ -54,7 +54,7 @@ studies:
   - EAS
   study_design: guideline
   statistical_test: >-
-    CPIC guideline review
+    The prescribing guideline's own review of the evidence
   stat_significance: unknown
   curator: claude-opus-5-5
 - note: pmid-40047317

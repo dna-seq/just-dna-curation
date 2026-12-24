@@ -96,6 +96,5 @@ studies:
   effect_unit: >-
     odds ratio per copy of T, 95 per cent confidence interval 0.94-0.97
   statistical_test: >-
-    Supplementary Table 2, the main meta-analysis, where the contributing studies disagree at a heterogeneity
-    probability of 0.2043
+    The main analysis, which pools the contributing studies by how precise each estimate was
   curator: claude-opus-5

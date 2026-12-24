@@ -24,7 +24,8 @@ effect:
   effect_allele: T
   effect_size: 0.9435463403607025
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   direction: protective
   weight_scale: log_odds
@@ -73,7 +74,8 @@ studies:
   effect_measure: OR
   ci: 0.9316140786057685 to 0.9556314324279492
   study_design: gwas_meta_analysis
-  statistical_test: inverse-variance weighted fixed-effect meta-analysis; Supplementary Tables 3 and 10
+  statistical_test: >-
+    Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1122820
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -81,8 +83,8 @@ studies:
   quote: q1
   role: replication
   population: >-
-    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by Table 2's header (q8), not counting the CHARGE
-    cohorts (q9); European and South Asian ancestry
+    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by's header (q8), not counting the
+    CHARGE cohorts (q9); European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -93,19 +95,21 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07
-    in stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C, the anchor's
-    common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10
+    Combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.07 in
+    stage 1, 1.08 in stage 2); the paper's effect allele G, printed on the other strand, is the forward-strand C,
+    the anchor's common allele; stage 3 OR 1.03, P 0.40; all stages P 2.56e-10
   curator: claude-opus-5-5
 - note: pmid-30507093
   quote: q2
   role: 'null'
-  population: 120 familial hypercholesterolaemia cases and 120 controls, Iran
+  population: >-
+    120 familial hypercholesterolaemia cases and 120 controls, Iran
   ancestry:
   - SAS
   stat_significance: not_significant
   study_design: candidate_gene_case_control
-  statistical_test: association with familial hypercholesterolaemia, not coronary disease
+  statistical_test: >-
+    Association with familial hypercholesterolaemia, not coronary disease
   sample_size: 240
   sample_unit: individuals
   n_cases: 120

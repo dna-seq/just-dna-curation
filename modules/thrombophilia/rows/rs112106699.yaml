@@ -65,7 +65,7 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Inverse variance-weighted multi-ancestry meta-analysis
+    Groups of several ancestries pooled, each weighted by how precise its own estimate was
   sample_size: 1063277
   sample_unit: individuals
   n_cases: 27987

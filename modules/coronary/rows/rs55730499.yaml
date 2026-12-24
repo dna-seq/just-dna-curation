@@ -73,8 +73,8 @@ studies:
   quote: q3
   role: replication
   population: >-
-    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), 55,317 cases and 119,503 controls for this variant; mostly European, with
-    South and East Asian samples
+    CARDIoGRAMplusC4D 2015 (1000 Genomes imputed), 55,317 cases and 119,503 controls for this variant; mostly
+    European, with South and East Asian samples
   ancestry:
   - EUR
   - SAS
@@ -86,10 +86,12 @@ studies:
   effect_allele: T
   effect_size: 1.37
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.31 to 1.44
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, coronary artery disease columns, per effect allele
+  statistical_test: >-
+    Coronary artery disease columns, per effect allele
   sample_size: 174820
   sample_unit: individuals
   n_cases: 55317
@@ -111,15 +113,16 @@ studies:
   ci: 0.7229473854618376 to 0.7531452550444065
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs10455872 (A lower-risk, G higher-risk), r2 0.97 with this row's variant in Europeans; its G pairs
-    with this row's T
+    The anchor's lead rs10455872 (A lower-risk, G higher-risk), r2 0.97 with this row's variant in Europeans; its G
+    pairs with this row's T
   sample_size: 1043110
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-24776095
   quote: q1
   role: other
-  population: 1,394 consecutive patients undergoing coronary angiography, Brazil
+  population: >-
+    1,394 consecutive patients undergoing coronary angiography, Brazil
   ancestry:
   - AMR
   proxy_rsid: rs10455872
@@ -131,7 +134,8 @@ studies:
   effect_measure: OR
   ci: 1.10 to 3.72
   study_design: case_control
-  statistical_test: G carriers (AG or GG) against AA, adjusted; coronary lesions against normal arteries
+  statistical_test: >-
+    G carriers (AG or GG) against AA, adjusted; coronary lesions against normal arteries
   sample_size: 1394
   sample_unit: individuals
   curator: claude-opus-5-5

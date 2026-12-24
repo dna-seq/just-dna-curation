@@ -74,11 +74,12 @@ studies:
   effect_allele: C
   effect_size: 1.0656297084853932
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele, for the proxy lead's allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele, for the proxy lead's allele
   ci: 1.0522530234673693 to 1.0791764435751021
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs3796587, r2 1.00 with this row's variant in Europeans; its C pairs with this row's G
+    The anchor's lead rs3796587, r2 1.00 with this row's variant in Europeans; its C pairs with this row's G
   sample_size: 1122920
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -86,8 +87,8 @@ studies:
   quote: q3
   role: replication
   population: >-
-    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by Table 2's header (q8), not counting the CHARGE
-    cohorts (q9); European and South Asian ancestry
+    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by's header (q8), not counting the
+    CHARGE cohorts (q9); European and South Asian ancestry
   ancestry:
   - EUR
   - SAS
@@ -98,6 +99,6 @@ studies:
   effect_allele: G
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Table 2, combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.08
-    in stage 1, 1.06 in stage 2); stage 3 (5,055 cases, 5,617 controls) OR 1.13, P 5.47e-4; all stages P 2.65e-11
+    Combined stages 1 and 2 by Fisher's method on the two stages' P values (q10; no combined OR printed; OR 1.08 in
+    stage 1, 1.06 in stage 2); stage 3 (5,055 cases, 5,617 controls) OR 1.13, P 5.47e-4; all stages P 2.65e-11
   curator: claude-opus-5-5

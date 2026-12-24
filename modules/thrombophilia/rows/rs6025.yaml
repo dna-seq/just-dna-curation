@@ -54,8 +54,8 @@ studies:
   quote: q2
   role: anchor
   population: >-
-    Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239 cases
-    and 21,521 controls'
+    Simone 2013: pooled individualf 31 case-control and cohort studies of a first VTE in adults, 11,239 cases and
+    21,521 controls'
   effect_allele: T
   effect_size: 4.22
   effect_measure: OR
@@ -63,7 +63,7 @@ studies:
     odds ratio per carrier of one copy (heterozygotes), against non-carriers
   study_design: meta_analysis
   statistical_test: >-
-    Random-effects pooled analysis of individual data
+    Random-effects pooled analysis of individual
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -72,8 +72,8 @@ studies:
   quote: q2
   role: other
   population: >-
-    Simone 2013: pooled individual data of 31 case-control and cohort studies of a first VTE in adults, 11,239 cases
-    and 21,521 controls'
+    Simone 2013: pooled individualf 31 case-control and cohort studies of a first VTE in adults, 11,239 cases and
+    21,521 controls'
   effect_allele: T
   effect_size: 11.45
   effect_measure: OR
@@ -81,7 +81,7 @@ studies:
     odds ratio per carrier of two copies (homozygotes), against non-carriers
   study_design: meta_analysis
   statistical_test: >-
-    Random-effects pooled analysis of individual data
+    Random-effects pooled analysis of individual
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239
@@ -91,8 +91,7 @@ studies:
   role: replication
   independent_of_anchor: unknown
   population: >-
-    Ghouse 2023, VTE: 81,190 cases and 1,419,671 controls from six cohorts (CHB-CVDC/DBDS, deCODE, Intermountain,
-    FinnGen, Million Veteran Program, UK Biobank)'
+    People with a blood clot in a vein against people without one, in six groups counted together
   p_value: '2.17E-916'
   stat_significance: significant
   effect_allele: T
@@ -100,7 +99,7 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Six groups of people pooled, each weighted by how precise its own estimate was; Supplementary
+    Six groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1500861
   sample_unit: individuals
   n_cases: 81190

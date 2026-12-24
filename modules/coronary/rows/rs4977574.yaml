@@ -69,10 +69,12 @@ studies:
   effect_allele: G
   effect_size: 1.191741878
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.176791468 to 1.206882224
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 9, the combined (both sexes) estimate
+  statistical_test: >-
+    The combined (both sexes) estimate
   sample_size: 618861
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -92,14 +94,15 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G
+    The anchor's lead rs2891168 (A lower-risk), r2 1.00 with this row's variant; its G pairs with this row's G
   sample_size: 1192790
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-30278588
   quote: q2
   role: other
-  population: Six case-control studies, 12,005 people, Asian (mostly Chinese)
+  population: >-
+    Six case-control studies, 12,005 people, Asian (mostly Chinese)
   ancestry:
   - EAS
   p_value: '.010'
@@ -110,24 +113,28 @@ studies:
   effect_measure: OR
   ci: 1.04–1.34
   study_design: meta_analysis
-  statistical_test: random-effects meta-analysis, allelic model
+  statistical_test: >-
+    Random-effects meta-analysis, allelic model
   sample_size: 12005
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-17478681
   quote: q1
   role: other
-  population: six samples, more than 23,000 participants, four Caucasian populations
+  population: >-
+    six samples, more than 23,000 participants, four Caucasian populations
   ancestry:
   - EUR
   stat_significance: unknown
   study_design: gwas
-  statistical_test: the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show
+  statistical_test: >-
+    The abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q8
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 84,256 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 84,256 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -139,14 +146,16 @@ studies:
   effect_measure: OR
   ci: 1.23 to 1.36
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column
+  statistical_test: >-
+    Per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column
   sample_size: 84256
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-18362232
   quote: q3
   role: other
-  population: Schunkert 2008 meta-analysis of the 9p21 signal, European ancestry
+  population: >-
+    Schunkert 2008 meta-analysis of the 9p21 signal, European ancestry
   ancestry:
   - EUR
   proxy_rsid: rs1333049
@@ -155,5 +164,6 @@ studies:
   stat_significance: significant
   study_design: meta_analysis
   statistical_test: >-
-    the same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's replication
+    The same 9p21 signal through rs1333049 and proxies (r2 0.88 with this row's variant); context, not this row's
+    replication
   curator: claude-opus-5-5

@@ -86,5 +86,5 @@ studies:
   effect_unit: >-
     odds ratio per copy of A, 95 per cent confidence interval 1.04-1.09
   statistical_test: >-
-    Supplementary Table 4A, the main meta-analysis that pools the contributing studies by the precision of each
+    The main analysis, which pools the contributing studies by how precise each estimate was
   curator: claude-opus-5

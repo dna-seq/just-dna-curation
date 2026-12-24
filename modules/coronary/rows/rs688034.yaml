@@ -52,7 +52,8 @@ studies:
 - note: pmid-21378990
   quote: q28
   role: 'null'
-  population: CARDIoGRAM 2011 meta-analysis, European ancestry; 84,005 people for this variant
+  population: >-
+    CARDIoGRAM 2011 meta-analysis, European ancestry; 84,005 people for this variant
   ancestry:
   - EUR
   p_value: '5.62E-01'
@@ -61,17 +62,20 @@ studies:
   effect_allele: C
   effect_size: 1.009
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 0.979 to 1.040
   study_design: gwas_meta_analysis
-  statistical_test: Supplementary Table 5, fixed effects, per risk allele as the table names it
+  statistical_test: >-
+    Fixed effects, per risk allele as theames it
   sample_size: 84005
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-17554300
   quote: q8
   role: other
-  population: 1,926 coronary artery disease cases and 2,938 controls, UK (as the seed records it)
+  population: >-
+    1,926 coronary artery disease cases and 2,938 controls, UK (as the seed records it)
   ancestry:
   - EUR
   p_value: 3.75 × 10-06
@@ -83,7 +87,7 @@ studies:
   ci: 1.34 to 1.95
   study_design: gwas
   statistical_test: >-
-    Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's
+    Two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's
     P; trend P 6.90e-6
   sample_size: 4864
   sample_unit: individuals
@@ -92,7 +96,8 @@ studies:
 - note: pmid-20017983
   quote: q3
   role: 'null'
-  population: Framingham Heart Study Offspring Cohort, USA, 137 incident coronary events
+  population: >-
+    Framingham Heart Study Offspring Cohort, USA, 137 incident coronary events
   ancestry:
   - EUR
   p_value: '0.4971'
@@ -103,14 +108,15 @@ studies:
   ci: 0.84, 1.43
   study_design: prospective_cohort
   statistical_test: >-
-    unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk
+    Unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test names C the risk
     allele with MAF 0.33, an allele the row does not rely on
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-19956433
   quote_absent: unchecked
   role: other
-  population: a review; no sample of its own
+  population: >-
+    a review; no sample of its own
   stat_significance: unknown
   study_design: review
   curator: claude-opus-5-5

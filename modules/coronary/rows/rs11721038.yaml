@@ -23,7 +23,8 @@ effect:
   effect_allele: C
   effect_size: 0.956001697791291
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   oriented_from: T
   direction: protective
@@ -77,7 +78,8 @@ studies:
 - note: pmid-36474045
   quote: q58
   role: anchor
-  population: Aragam 2022 meta-analysis combined with Biobank Japan; mostly European ancestry
+  population: >-
+    Aragam 2022 meta-analysis combined with Biobank Japan; mostly European ancestry
   ancestry:
   - EUR
   - EAS
@@ -89,14 +91,14 @@ studies:
   effect_measure: OR
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary Table 17, primary meta-analysis with Biobank Japan (fixed effect), OR as exp(beta); the primary analysis
-    alone P 1.079e-06, not genome-wide
+    The main analysis, pooling the contributing studies with a Japanese biobank
   curator: claude-opus-5-5
 - note: pmid-35915156
   quote: q5
   role: replication
   population: >-
-    Tcheandjieu 2022: Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and Biobank Japan
+    Tcheandjieu 2022: Million Veteran Program (white, Black, Hispanic) with UK Biobank, CARDIoGRAMplusC4D and
+    Biobank Japan
   ancestry:
   - EUR
   - AFR
@@ -110,9 +112,9 @@ studies:
   effect_allele: A
   effect_size: 0.04
   effect_measure: beta
-  effect_unit: log odds of CAD per copy of the effect allele
+  effect_unit: >-
+    log odds of CAD per copy of the effect allele
   study_design: gwas_meta_analysis
   statistical_test: >-
-    Supplementary Table 3, multi-population Metal meta-analysis, beta as printed (log odds); lead rs16853198, r2 with this
-    row's variant in db-ensembl-116#q319
+    Groups of several ancestries pooled; the figure is for the nearby spot rs16853198, which travels with this one
   curator: claude-opus-5-5

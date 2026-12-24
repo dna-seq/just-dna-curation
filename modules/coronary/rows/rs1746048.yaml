@@ -66,7 +66,8 @@ studies:
 - note: pmid-21378990
   quote: q10
   role: replication
-  population: CARDIoGRAM 2011, European ancestry; 136,416 people for this variant
+  population: >-
+    CARDIoGRAM 2011, European ancestry; 136,416 people for this variant
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -76,10 +77,12 @@ studies:
   effect_allele: C
   effect_size: 1.09
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   ci: 1.07 to 1.13
   study_design: gwas_meta_analysis
-  statistical_test: Table 1, per risk allele; the reference study's OR 1.33 (1.20 to 1.48) in the last column
+  statistical_test: >-
+    Per risk allele; the reference study's OR 1.33 (1.20 to 1.48) in the last column
   sample_size: 136416
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -100,14 +103,16 @@ studies:
   ci: 0.913509724409142 to 0.94039155554329
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs494207 (A lower-risk), r2 0.70 with this row's variant in Europeans; its A pairs with this row's T
+    The anchor's lead rs494207 (A lower-risk), r2 0.70 with this row's variant in Europeans; its A pairs with this
+    row's T
   sample_size: 1145540
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-28614256
   quote: q1
   role: other
-  population: Meta-analysis of 12 published studies, 48,852 cases and 64,386 controls; Asian and European ancestry
+  population: >-
+    Meta-analysis of 12 published studies, 48,852 cases and 64,386 controls; Asian and European ancestry
   ancestry:
   - EUR
   - EAS
@@ -118,7 +123,8 @@ studies:
   effect_measure: OR
   ci: 1.09 to 1.14
   study_design: meta_analysis
-  statistical_test: allele model, pooled; P printed only as below .005
+  statistical_test: >-
+    Allele model, pooled; P printed only as below .005
   sample_size: 113238
   sample_unit: individuals
   n_cases: 48852
@@ -126,7 +132,8 @@ studies:
 - note: pmid-23531450
   quote: q1
   role: replication
-  population: Han Chinese case-control study; sample size not in the abstract
+  population: >-
+    Han Chinese case-control study; sample size not in the abstract
   ancestry:
   - EAS
   independent_of_anchor: unknown
@@ -135,5 +142,6 @@ studies:
   stat_significance: suggestive
   effect_allele: C
   study_design: case_control
-  statistical_test: allele chi-square test, 1 df; no OR for the whole sample in the abstract
+  statistical_test: >-
+    Allele chi-square test, 1 df; no OR for the whole sample in the abstract
   curator: claude-opus-5-5

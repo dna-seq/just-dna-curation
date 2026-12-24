@@ -18,7 +18,8 @@ effect:
   effect_allele: T
   effect_size: 1.677
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele
   effect_model: per_allele
   direction: risk
   weight_scale: log_odds
@@ -57,8 +58,8 @@ studies:
   quote: q3
   role: anchor
   population: >-
-    Meta-analysis of 11 studies, 1,034,280 participants in this signal's analysis; mostly European ancestry (UK Biobank, CARDIoGRAMplusC4D,
-    EPIC-CVD, GerMIFS, deCODE, HUNT, MGB Biobank, TIMI and others)
+    Meta-analysis of 11 studies, 1,034,280 participants in this signal's analysis; mostly European ancestry (UK
+    Biobank, CARDIoGRAMplusC4D, EPIC-CVD, GerMIFS, deCODE, HUNT, MGB Biobank, TIMI and others)
   ancestry:
   - EUR
   p_value: '8.53898e-116'
@@ -70,7 +71,7 @@ studies:
   ci: 1.6046043960686 to 1.7533228447817928
   study_design: gwas_meta_analysis
   statistical_test: >-
-    inverse-variance weighted fixed-effect meta-analysis of per-allele log-odds; Supplementary Tables 3 and 10
+    Groups pooled, each weighted by how precise its own estimate was
   sample_size: 1034280
   sample_unit: individuals
   curator: claude-opus-5-5

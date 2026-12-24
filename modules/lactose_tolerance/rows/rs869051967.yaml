@@ -42,14 +42,16 @@ studies:
 - note: pmid-23993196
   quote: q3
   role: anchor
-  population: Ethiopian volunteers with a breath-hydrogen lactose tolerance test
+  population: >-
+    Ethiopian volunteers with a breath-hydrogen lactose tolerance test
   ancestry:
   - AFR
   p_value: '0.00008'
   p_value_num: 8.0e-05
   stat_significance: significant
   study_design: candidate_gene
-  statistical_test: Fisher exact test, allele counts in lactose digesters against nondigesters; Table 1
+  statistical_test: >-
+    Fisher exact test, allele counts in lactose digesters against nondigesters
   sample_size: 356
   sample_unit: individuals
   curator: claude-opus-5-5

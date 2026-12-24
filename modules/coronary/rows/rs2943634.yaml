@@ -79,18 +79,21 @@ studies:
   effect_allele: A
   effect_size: 0.9633624134760763
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele, for the proxy lead's allele
+  effect_unit: >-
+    odds ratio per copy of the effect allele, for the proxy lead's allele
   ci: 0.9535069139886431 to 0.9733197799439393
   study_design: gwas_meta_analysis
   statistical_test: >-
-    the anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this row's A
+    The anchor's lead rs952227 (A lower-risk), r2 1.00 with this row's variant in Europeans; its A pairs with this
+    row's A
   sample_size: 1150790
   sample_unit: individuals
   curator: claude-opus-5-5
 - note: pmid-22042884
   quote: q5
   role: other
-  population: PAGE, WHI white participants, 3,963 incident coronary events among 12,316
+  population: >-
+    PAGE, WHI white participants, 3,963 incident coronary events among 12,316
   ancestry:
   - EUR
   p_value: 6.7 × 10−6
@@ -101,7 +104,8 @@ studies:
   effect_measure: HR
   ci: 1.04 to 1.11
   study_design: cohort
-  statistical_test: Table 3, Cox, coded allele C
+  statistical_test: >-
+    Cox, coded allele C
   sample_size: 12316
   sample_unit: individuals
   n_cases: 3963
@@ -109,7 +113,8 @@ studies:
 - note: pmid-17634449
   quote: q6
   role: other
-  population: WTCCC, UK; replicated in the German MI Family Study (q7)
+  population: >-
+    WTCCC, UK; replicated in the German MI Family Study (q7)
   ancestry:
   - EUR
   p_value: 1.19×10−5
@@ -120,12 +125,14 @@ studies:
   effect_measure: OR
   ci: 1.11 to 1.33
   study_design: gwas
-  statistical_test: Table 2, WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004
+  statistical_test: >-
+    WTCCC, per risk allele C (minor allele A); German OR 1.20 (1.06 to 1.35), P 0.004
   curator: claude-opus-5-5
 - note: pmid-19164808
   quote: q7
   role: other
-  population: Nine European case-control studies, 11,550 cases and 11,205 controls
+  population: >-
+    Nine European case-control studies, 11,550 cases and 11,205 controls
   ancestry:
   - EUR
   p_value: 3.22×10−2
@@ -136,7 +143,8 @@ studies:
   effect_measure: OR
   ci: 1.00 to 1.09
   study_design: case_control
-  statistical_test: Table 2, pooled, CAD, per risk allele C; corrected P 0.419
+  statistical_test: >-
+    Pooled, CAD, per risk allele C; corrected P 0.419
   sample_size: 22755
   sample_unit: individuals
   n_cases: 11550
@@ -144,7 +152,8 @@ studies:
 - note: pmid-22207032
   quote: q1
   role: 'null'
-  population: 'EPIC-Potsdam case-cohort, Germany: a subcohort of 1,891 and 211 incident myocardial infarctions'
+  population: >-
+    EPIC-Potsdam case-cohort, Germany: a subcohort of 1,891 and 211 incident myocardial infarctions
   ancestry:
   - EUR
   p_value: '0.83'
@@ -155,13 +164,15 @@ studies:
   effect_measure: HR
   ci: 0.82 to 1.28
   study_design: cohort
-  statistical_test: additive, adjusted for age and sex; myocardial infarction
+  statistical_test: >-
+    Additive, adjusted for age and sex; myocardial infarction
   n_cases: 211
   curator: claude-opus-5-5
 - note: pmid-20017983
   quote: q4
   role: 'null'
-  population: Framingham, 137 incident coronary events
+  population: >-
+    Framingham, 137 incident coronary events
   ancestry:
   - EUR
   p_value: '0.5508'
@@ -169,7 +180,7 @@ studies:
   stat_significance: not_significant
   study_design: cohort
   statistical_test: >-
-    Table 1; heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the table's risk allele C, whose labelling
-    is unclear
+    Heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the's risk allele C, whose labelling is
+    unclear
   n_cases: 137
   curator: claude-opus-5-5
