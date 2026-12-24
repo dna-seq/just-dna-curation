@@ -336,3 +336,26 @@ production and the one the guideline turns on. CPIC writes an ambiguity code the
 is consistent with that haplotype, while our copy carries no line for it — and a consumer that reads a missing
 line as "the reference base is required" will refuse `*45` to some people who have it. Whether it does read it
 that way is the toolchain question the lead is filing; nothing in this module's own rows is wrong.
+
+## SLCO1B1 `*45`: the two open sites written out, 2026-12-24
+
+The sweep above found that CPIC defines `*45` with an ambiguity code at two positions our copy did not carry, and
+that our table has no way to write "either base here". The lead then found that it does, by a route the table
+already allows: the key is the haplotype, the position and the allele together, so **two lines for one haplotype
+at one position, one per base, are distinct lines rather than duplicates**, and that is "either" spelled in
+letters the format accepts (RM45; `just-dna-format` 0.13 refuses the ambiguity codes themselves, and
+just-dna-lite's caller folds the pair back into "either" as of its 41688ae).
+
+Appended here, from CPIC's allele definition tables read 2026-12-24
+(`allele_definition`, `allele_location_value` and `sequence_location`, joined on the location id):
+
+| Site | CPIC's code | Means | Lines written |
+|---|---|---|---|
+| rs2306283, 12:21176804 (35230A>G) | `R` | A or G | one for A, one for G |
+| rs4149056, 12:21178615 (37041T>C) | `Y` | C or T | one for T, one for C |
+
+rs4149056 is the variant this module reports in production and the one the guideline turns on, which is why
+`*45` was taken first of the eight. `curate export statin_response` appends the four lines and names them,
+`check rows` exits 0, and each line is parsed by just-dna-format 0.13.0. The two rule failures `check alleles`
+still reports are the frozen seed's own reverse-strand spellings for CYP2C9 `*23` and `*38`, which predate this
+and are not touched by it.
