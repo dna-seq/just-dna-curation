@@ -266,6 +266,9 @@ here.
 cannot be checked says unknown rather than passing.
 
 ## RM39 — Check a shipped module against what people say about themselves
+**State:** unattended
+**Owner:** lead
+
 **Anton, 2026-12-24, raising its priority and its bar:** "I think the validatio code must be in one of our repo and
 must be more or less production quality (just have a folder path configurable) so we can rely on it and will make
 our reviwers happy. At least we can validate some modules where we have phenotypes". So it is a subcommand of
@@ -274,8 +277,6 @@ variable names, as `$CURATION_CACHE` and `$CURATION_ASSEMBLIES` already are, wit
 repository. **It reports three numbers, not one:** agreement, disagreement, and the people it could not call at
 all, because a check that silently drops everyone it cannot genotype reports a flattering figure on the
 remainder.
-**State:** unattended
-**Owner:** lead
 
 **The data is unpacked and checked, 2026-12-24:** 7,580 files holding 156,125,383,051 bytes, which is byte for
 byte what the archive declares, beside the phenotype tables. **It was already unpacked before this line was
