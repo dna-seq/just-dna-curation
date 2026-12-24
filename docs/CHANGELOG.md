@@ -1,5 +1,17 @@
 ## 2026-12-24
 
+- **A paywalled paper's supplement now comes from its own publisher, and RM40 is closed.** The remaining half
+  turned out not to need the browser rung at all: Crossref carries the publisher's own identifier for an article,
+  and an Elsevier supplement sits beside the article under it, numbered. `curate fetch --supplement` asks that
+  host for an article Europe PMC will not serve one for. Live, on the paper that cost 2026-12-23: four files
+  down, `mmc7.xls` among them, the 60,928-byte Excel tool holding the HIrisPlex coefficients that three subagents
+  and the lead had decided were unobtainable. Two measurements the code rests on, each of which first made it
+  fail: the numbering has gaps, so a scan that read a miss as the end found nothing on that very paper (its files
+  are mmc4 to mmc7 while mmc1 to mmc3 answer 404); and the library's default client name is refused 403 by that
+  host, where any ordinary name is served, so the first live run came back empty for that alone. Every request
+  now says what the tool is and nothing about who runs it. What the route cannot say is which table a file holds,
+  and the command says so. The publishers still unmeasured are RM47.
+
 - **A fetch that stops at the abstract now says where to go next.** It prints the article's own DOI link and
   names the browser step, rather than leaving a reading at a dead end — which is what the day RM40 was written
   about actually cost. Measured while building it: that paper's DOI resolves to a 2.7 kB JavaScript redirect

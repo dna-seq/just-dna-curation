@@ -176,10 +176,14 @@ verdicts only.
   the paper says beyond its abstract unknown — a supplement, a coefficient table and a methods figure are all out of
   reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
   morning read that as success. Every line also says what Europe PMC holds by way of supplementary files, and
-  `--supplement` fetches a held archive into the cache beside the text. **`not_in_europepmc` is not "the article has
-  no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh 2014 carries
-  `hasSuppl: N` while its publisher serves Supplementary Table 3 to anyone who asks. A paywalled paper's supplement
-  is still reached by the ladder's later steps, never by reading that word as an answer (RM40).
+  `--supplement` fetches a held archive into the cache beside the text, and where Europe PMC will not serve one,
+  asks the article's own publisher: Crossref gives the publisher's identifier for the article and its static host
+  is asked for the files numbered under it, which lands them as `<key>.suppl-mmc<N>.<ext>`. **`not_in_europepmc` is
+  not "the article has no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh
+  2014 carries `hasSuppl: N` while its publisher serves its supplementary files to anyone who asks — four of them,
+  fetched this way 2026-12-24. **A file's name says which of the article's files it is and never which table it
+  holds**, so the file itself is opened before a row cites it. Only Elsevier's pattern is measured; another
+  publisher answers `no supplementary-file pattern is known`, which is unknown rather than none (RM47).
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
 needs an interactive terminal: then hand over the exact line.
@@ -508,14 +512,18 @@ machine and this project that reading the code does not reveal.
   would give unpublished numbers from the model we were told not to reproduce. **Before chasing a published model's
   coefficients, read the tool's own licence and disclaimer first**: a day of fetching went to three papers when two
   sentences on the authors' download page held the answer. Filed for Anton as desk
-  https://github.com/longevity-genie/desk/issues/243. **Half of the tool's side of this landed 2026-12-24**
-  (RM40): `curate fetch` says what Europe PMC holds by way of supplementary files, `--supplement` brings a held
-  archive, and a run that stops at the abstract prints the article's DOI and names the browser step as what comes
-  next. What is still true is the part that cost the day: Europe PMC serves supplements only for what it calls
-  open access, so for a paywalled paper the publisher's own page is the route, and that page is reached with the
-  browser rung rather than a GET — one such page is a 2.7 kB JavaScript shell that also declares a
-  text-and-data-mining reservation, so a named file a curator is going after is fetched, and a publisher's pages
-  are never walked in bulk.
+  https://github.com/longevity-genie/desk/issues/243. **The tool's side of this landed 2026-12-24** (RM40), and
+  the lost day is now one command: `curate fetch --supplement 24528593` brings those files down. `curate fetch`
+  says what Europe PMC holds by way of supplementary files; where Europe PMC will not serve one, the article's own
+  publisher is asked, by the identifier Crossref carries for it; and a run that still ends at the abstract prints
+  the article's DOI and names the browser step. **The landing page was never the route.** It is a 2.7 kB
+  JavaScript shell that also declares a text-and-data-mining reservation, while the publisher's static host serves
+  the supplementary files openly beside the paywalled article: so a named file a curator is going after is
+  fetched, and a publisher's pages are never walked in bulk. Two faults in that rung were found by running it
+  rather than by reasoning about it — the numbering has gaps (this paper's files start at four, and a scan that
+  stopped at the first miss found nothing), and a request that does not say what client it is gets 403 from that
+  host where any ordinary name is served. **Build the rung, then run it on the paper that cost the day**: both
+  faults made the first run answer "none", which reads exactly like the truth.
 - Anton, 2026-12-24: "I think so far I want to make a default Anton+Livia+o-family cohort on module releases instead
   of individial anton and livia reports" (D37). A module version on the polygon is run as one cohort report over
   Anton, Livia and the O family, which replaces the two single-genome reports; that report is reviewed, attached in

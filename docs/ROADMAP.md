@@ -4,69 +4,26 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM40 — `curate fetch` stops at the article and never looks at its supplement
+## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** unattended
 **Owner:** lead
 
-**What it cost, measured rather than imagined.** On 2026-12-23 three subagents and the lead spent a day deciding
-that the HIrisPlex eye and hair coefficients were unobtainable. They are in Supplementary Table 3 of Walsh 2014
-(PMID 24528593), the authors' own Excel prediction tool, and the publisher serves that file openly although the
-paper is paywalled: a plain GET to the CDN returns it, 200 and sixty kilobytes, verified that day. The ladder had
-asked Europe PMC whether the article was open access, been told no, and stopped.
+RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
+`alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
+static host with no paywall in front of them. `curate fetch --supplement` now asks that host for an article
+Europe PMC will not serve.
 
-**The fault.** `fetch` treats "is the article open?" as "is anything of this paper reachable?". Those are
-different questions, and for a supplement they are often answered differently — supplementary files are commonly
-served from a publisher's static host with no paywall in front of them, because the paywall sits on the article
-page. A reading that needs a coefficient table, a methods figure or a data file is exactly the reading that needs
-the supplement rather than the article, which is also why exit 4 exists.
+Every other publisher is `no supplementary-file pattern is known`, which is said out loud and is not the same as
+the article having none. What is left is to measure the next ones the corpus actually needs, one at a time and
+each against a paper we have: the module-creator plugin's `list_supplementary` already probes Springer, BMC,
+Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
+shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
 
-**Measured 2026-12-24, and it narrows this item rather than closing it.** Europe PMC's supplementary-files
-endpoint is `{base}/<PMC id>/supplementaryFiles` — neither `MED/<pmid>` nor `PMC/<pmcid>` is that path, both
-answer 404 — and it serves an archive **only for an article it calls open access**: one it holds otherwise
-answers 200 with an XML error in place of the archive. So this route reaches the articles whose full text we
-already have, and not the paywalled ones this item was written for. Worse, the search record's `hasSuppl` answers
-a different question than it appears to: Walsh 2014 (PMID 24528593) carries `hasSuppl: N` while the publisher
-serves its Supplementary Table 3 openly to anyone who asks.
-
-**Two more measurements, each of which changed the code.** The archive carries the article's own figures unless
-the request says `includeInlineImage=false`: one paper's supplement arrived as three megabytes of gifs and jpgs
-with two real files among them (PMC3258128). And the index and the store disagree — PMC5334499 is recorded as
-`hasSuppl: N` and the endpoint answers for it all the same — so a run that asks for the archive asks the store
-rather than trusting the index, which costs one request and settles it.
-
-**Done so far.** `curate fetch` now reports what Europe PMC holds on every line and writes it into the sidecar,
-in words that cannot be misread as the article having none: `in_hand`, `held`, `not_in_europepmc`, `unknown`.
-`fetch --supplement` brings a held archive into the cache beside the text and lists its member names without
-unpacking it. A reading can no longer conclude "unobtainable" with a supplement sitting in Europe PMC unmentioned.
-
-**What is left, and it is the part that cost the day.** The publisher's own route for an article with no open
-full text: the landing metadata that names its supplementary files. Crossref does not carry them (checked for
-this paper: its `link` entries are text-mining copies of the article, nothing else), so this means reading what
-the publisher declares, which the headless browser step already reaches.
-
-**Why that route is not a plain GET, measured on this paper 2026-12-24.** Its DOI resolves to a JavaScript
-redirect shell of 2.7 kB with no article and no supplement in it, so a scrape of what a GET returns finds
-nothing — this is why the ladder's browser rung exists rather than being a nicety. The same page declares
-`tdm-reservation: 1` with a policy URL, which is the publisher's machine-readable reservation against text and
-data mining. **So the remaining work is not "scrape the landing page".** It is: read what the publisher
-declares, including that reservation; fetch a named supplementary file a curator is going after, as a person
-would; and never walk a publisher's pages in bulk. A tool that mined every landing page it met would be both
-rude and, here, told not to.
-
-**Landed meanwhile:** a run that stops at the abstract now prints the article's own DOI link and says the next
-rung is the publisher's page through the browser step. The ladder's cost was never the missing route; it was
-stopping with nothing in front of the reader.
-
-**What it should do.** For an article with no open full text, ask what supplementary files it has and try them,
-and say in the result what was found: no text and no supplement is a different answer from no text but a
-supplement in hand. Europe PMC exposes a supplementary-files endpoint for anything it holds, and a publisher's
-own landing metadata names them for much of what it does not.
-
-**What it must not do.** Guess a CDN path from a DOI, or present a file as the paper's supplement without having
-been told it is one. A fabricated URL that happens to 200 is worse than a miss.
-
-**And it does not relax the ladder.** A supplement reached this way is still a machine route; a person is asked
-only after curl, the literature tools, the supplement route and a browser have all failed.
+**The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
+article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
+which of the article's files it is, never which table it holds. One article's files, for a curator going after
+them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
+against text and data mining, as the HIrisPlex publisher's does.
 
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
