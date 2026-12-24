@@ -163,5 +163,29 @@
     "content_signature": "sha256:44a66dfe7dcac23ad98b1658e86093cf8e0c6abdf0451b9efae954df9820b247",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T21:54:33+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/sleep_rhythm_quirks@1.0.11",
+    "namespace": "test-just-dna-curation",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.11",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:a23978920ebe3d266d5d6baadc08decf573e39b7e7a583803c46082e1f30edf3",
+    "content_signature": "sha256:44a66dfe7dcac23ad98b1658e86093cf8e0c6abdf0451b9efae954df9820b247",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-24T22:51:48+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/sleep_rhythm_quirks@1.0.11",
+    "namespace": "just-dna-seq",
+    "name": "sleep_rhythm_quirks",
+    "version": "1.0.11",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:a23978920ebe3d266d5d6baadc08decf573e39b7e7a583803c46082e1f30edf3",
+    "content_signature": "sha256:44a66dfe7dcac23ad98b1658e86093cf8e0c6abdf0451b9efae954df9820b247",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-24T22:52:37+00:00"
   }
 ]

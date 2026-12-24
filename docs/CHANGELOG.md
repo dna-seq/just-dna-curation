@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- **sleep_rhythm_quirks 1.0.11 published to production** as `just-dna-seq/sleep_rhythm_quirks@1.0.11` (digest a23978920ebe, the build reviewed as polygon 1.0.9), under D19 and Anton's word of 2026-12-24. It goes out as 1.0.11 because production's 1.0.9 and 1.0.10 are the registry's own recompiles of 1.0.8. The substitute review of the seven-person page at just-dna-lite's 7a4ad99 passed every module item; its one hold, the "(how chosen)" tooltip running off the screen at 1280 px, is the report template's and went to just-dna-lite.
 - **A reference swap is re-expressed rather than refused** (RM48, D44). Lifting a real dog file between the two
   dog builds returned about a third of its carried rows with reference and variant swapped, because two
   assemblies are two individuals and the newer one carries what the older called the variant. The export now

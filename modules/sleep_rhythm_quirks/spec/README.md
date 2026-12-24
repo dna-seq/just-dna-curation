@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.9
+# Sleep, rhythm and quirks, version 1.0.11
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -22,7 +22,9 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
 
-## What changed in 1.0.9
+## What changed in 1.0.11
+
+Versions 1.0.9 and 1.0.10 in production are the registry's own recompiles of 1.0.8 to newer formats, with its content unchanged. 1.0.11 carries these changes:
 
 - **Each section says who did the measuring.** Seven of the eight traits are people describing themselves (how often
   they nap, which hand they write with), so the section names now say so; only reaction time was a test someone gave.
@@ -154,4 +156,4 @@ terms still apply to their text.
 | `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 1.0.9 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+Version 1.0.11 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
