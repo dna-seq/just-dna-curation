@@ -264,3 +264,12 @@ mood_mind_habits:
   corpus/db-finngen-r12.md (cache db-finngen-r12.txt, 58 record lines, quotes all located). Curator's plan: 4 broad +
   20 generalised places, tier A where FinnGen P < 0.05 same direction; JME and CAE leads stay out. GGE leads in GE: 19 of 21 same direction, 11 at P < 0.05.
   Script: scout-tools/leads_finngen_epi.py. FinnGen R6 was in ILAE 2023's replication set only, not discovery.
+
+- 2026-12-24, RM48 dog (lead 654692462): `scout/leads/rm48-dog-candidates.tsv` (1ebd7c5b, f50b109e). CanFam3.1
+  positions from Donner 2023 S1 (36848397) for ABCB1, SLC2A9 and three PDE6B variants; the lead's rule (aa2417e4)
+  lets a position come from a later paper naming its build, the evidence staying with the primary paper. TYRP1 and
+  CBD103 have none: Wiley pages and the PMC/Springer supplement hosts answer scripts with a bot check, and waiting one
+  out in the browser was refused by the classifier as unauthorised access (not to be worked around). Asked for the two
+  open variant lists by hand (654782922); default, the module ships four genes. `curate fetch` IncompleteRead crash
+  told to the lead. openSNP curiosity module: Anton asked if published (654778669): not built; the share floor and
+  the seat that builds it are the lead's, asked there.
