@@ -92,8 +92,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted meta-analysis of the four datasets, the combined columns of Supplementary Data 2;
-    the effect size and the p-value here are that one pair
+    Four groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1239680
   sample_unit: individuals
   n_cases: 48843

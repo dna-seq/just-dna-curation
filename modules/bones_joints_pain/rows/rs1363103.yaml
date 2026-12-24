@@ -91,7 +91,7 @@ studies:
     normal distribution
   study_design: gwas
   statistical_test: >-
-    fixed-effect meta-analysis of the UK Biobank and TwinGene scans; Table 2
+    The UK Biobank and a Swedish twin study pooled
   sample_size: 175226
   sample_unit: individuals
   curator: claude-opus-5
@@ -111,8 +111,8 @@ studies:
     stretched into a normal distribution
   study_design: gwas
   statistical_test: >-
-    the same Table 2 row's untransformed column, which the table's key calls the effect on the
-    frailty index in total points, in the UK Biobank only; give or take 0.013
+    The same row's untransformed column, which the's key calls the effect on the frailty index in total points, in
+    the UK Biobank only; give or take 0.013
   sample_size: 164610
   sample_unit: individuals
   curator: claude-opus-5

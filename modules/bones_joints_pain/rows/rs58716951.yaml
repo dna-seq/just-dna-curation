@@ -83,8 +83,7 @@ studies:
   ci: '1.21-1.36'
   study_design: gwas
   statistical_test: >-
-    fixed-effects inverse-variance weighted meta-analysis of the six studies; the odds ratio, its interval and
-    the p-value are the one set printed in Supplementary Data 3
+    Six studies pooled, each weighted by how precise its own estimate was
   sample_size: 58343
   sample_unit: individuals
   n_cases: 11320
@@ -109,7 +108,7 @@ studies:
     log odds per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    a lookup of this variant in the FinnGen study's own association results; the paper counts it as replicated
-    only below a p-value of 5.88e-04, which allows for all 85 lookups
+    The same spot read in a separate Finnish study, where the paper counted it as holding only at a probability
+    small enough to allow for every spot it looked up
   sample_unit: individuals
   curator: claude-opus-5

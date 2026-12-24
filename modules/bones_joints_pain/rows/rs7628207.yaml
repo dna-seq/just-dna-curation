@@ -91,8 +91,8 @@ studies:
     change in the number of painful body sites, out of seven, per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    genome-wide scan of the UK Biobank under a linear mixed model with BOLT-LMM, adjusted for age, sex and
-    genotyping array, the columns of Table 1; the effect size and the p-value here are that one pair
+    A scan of the whole genome in the UK Biobank, with a model that allows for people being related, adjusted for
+    age, sex and the chip used
   sample_size: 387649
   sample_unit: individuals
   curator: claude-opus-5

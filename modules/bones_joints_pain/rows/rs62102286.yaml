@@ -84,7 +84,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    fixed-effects meta-analysis of 22 cohorts; Table 1, the lead variant of each place
+    Fixed-effects meta-analysis of 22 cohorts, the lead variant of each place
   sample_size: 256523
   sample_unit: individuals
   n_cases: 48596

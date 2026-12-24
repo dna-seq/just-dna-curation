@@ -93,8 +93,7 @@ studies:
   ci: '(1.02-1.05)'
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
-    Table 3a
+    Five groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 860898
   sample_unit: individuals
   n_cases: 102084

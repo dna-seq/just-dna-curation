@@ -87,7 +87,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted meta-analysis of the four datasets; Supplementary Data 1
+    Four groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 1239680
   sample_unit: individuals
   n_cases: 48843

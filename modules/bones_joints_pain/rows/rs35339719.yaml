@@ -89,7 +89,7 @@ studies:
   ci: '1.07 to 1.14'
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted meta-analysis of five biobanks; supplementary Table S5
+    Five biobanks pooled, each weighted by how precise its own estimate was
   sample_size: 735354
   sample_unit: individuals
   n_cases: 11516

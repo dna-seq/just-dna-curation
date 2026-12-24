@@ -94,8 +94,8 @@ studies:
   ci: '1.0252 to 1.0521'
   study_design: gwas
   statistical_test: >-
-    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
-    analysis for independent signals; Supplementary Table 3
+    Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
+    fixed so each signal stands on its own
   sample_size: 1182692
   sample_unit: individuals
   n_cases: 166454

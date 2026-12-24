@@ -89,8 +89,7 @@ studies:
   ci: '1.06-1.09'
   study_design: gwas
   statistical_test: >-
-    meta-analysis of the five discovery cohorts, the discovery columns of Table 1; the odds ratio, its interval
-    and the p-value here are that one set
+    The five groups that found the spot, pooled; the figure and its strength are that one set
   sample_size: 1020094
   sample_unit: individuals
   n_cases: 50471
@@ -116,8 +115,8 @@ studies:
   ci: '1.03-1.06'
   study_design: gwas
   statistical_test: >-
-    meta-analysis of the two replication cohorts, the replication columns of Table 1; the paper counts a signal
-    replicated when the p-value is below 0.05 and the effect points the same way as in the discovery scan
+    The two groups the spot was tested in afterwards, pooled; the paper counted it as holding when it pointed the
+    same way at a probability under 0.05
   sample_size: 669915
   sample_unit: individuals
   n_cases: 49555

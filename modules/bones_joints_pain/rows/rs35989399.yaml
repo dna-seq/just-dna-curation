@@ -88,9 +88,8 @@ studies:
   ci: '0.9335-0.9661'
   study_design: gwas
   statistical_test: >-
-    genome-wide scan of the UK Biobank under a linear mixed model with BOLT-LMM, adjusted for age, sex,
-    genotyping array, assessment centre and twenty principal components, the mixed-model columns of Supplementary
-    Table 4; the odds ratio, its interval and the p-value here are that one set
+    A scan of the whole genome in the UK Biobank, with a model that allows for people being related, adjusted for
+    age, sex and the chip used
   sample_size: 426795
   sample_unit: individuals
   n_cases: 53184
@@ -115,9 +114,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    lookup of the variant in the 23andMe cohort's own association results, adjusted for age, sex, five principal
-    components and the genotyping platform, the replication columns of Supplementary Table 4; the odds ratio and
-    the p-value here are that one pair
+    The same spot read in the 23andMe participants, allowing for age, sex, ancestry and the chip used
   sample_size: 731819
   sample_unit: individuals
   n_cases: 367900

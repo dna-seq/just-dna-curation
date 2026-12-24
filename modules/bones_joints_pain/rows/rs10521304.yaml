@@ -85,7 +85,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    genome-wide association scan in the UK Biobank; appendix Table 3, the lead variant of each locus
+    A scan of the whole genome in the UK Biobank, keeping the strongest spot of each place
   sample_size: 439487
   sample_unit: individuals
   n_cases: 2908

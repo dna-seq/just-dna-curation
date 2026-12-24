@@ -98,8 +98,7 @@ studies:
   ci: '(1.04-1.06)'
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted fixed-effect meta-analysis of migraine across five European collections; Supplementary
-    Table 3a
+    Five groups of people pooled, each weighted by how precise its own estimate was
   sample_size: 872293
   sample_unit: individuals
   n_cases: 102084
@@ -121,8 +120,7 @@ studies:
   stat_significance: not_significant
   study_design: gwas
   statistical_test: >-
-    lookup of previously reported migraine variants in the veterans meta-analysis; Supplementary Table 8, which
-    prints a p-value only
+    Spots found by earlier work, read again in a study of military veterans, which prints a probability and no size
   sample_size: 433010
   sample_unit: individuals
   n_cases: 87859

@@ -95,8 +95,8 @@ studies:
   ci: '0.8847-0.9400'
   study_design: gwas
   statistical_test: >-
-    approximate conditional and joint analysis with GCTA at the FGFRL1 locus, the joint columns of Supplementary
-    Table 4; the odds ratio, its interval and the p-value here are that one set
+    Approximate conditional and joint analysis with GCTA at the FGFRL1 locus, the joint columns of; the odds ratio,
+    its interval and the p-value here are that one set
   sample_size: 428752
   sample_unit: individuals
   n_cases: 53184
@@ -121,9 +121,7 @@ studies:
     odds ratio per copy of the effect allele
   study_design: gwas
   statistical_test: >-
-    lookup of the variant in the 23andMe cohort's own association results, adjusted for age, sex, five principal
-    components and the genotyping platform, the replication columns of Supplementary Table 4; the odds ratio and
-    the p-value here are that one pair
+    The same spot read in the 23andMe participants, allowing for age, sex, ancestry and the chip used
   sample_size: 731819
   sample_unit: individuals
   n_cases: 367900

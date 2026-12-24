@@ -104,8 +104,8 @@ studies:
   ci: '1.0305 to 1.0463'
   study_design: gwas
   statistical_test: >-
-    inverse-variance fixed-effect meta-analysis of osteoarthritis in any joint across 87 datasets, conditional and
-    joint analysis for independent signals; Supplementary Table 3
+    Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
+    fixed so each signal stands on its own
   sample_size: 1873232
   sample_unit: individuals
   n_cases: 475557
@@ -133,8 +133,8 @@ studies:
   ci: '1.0441 to 1.0744'
   study_design: gwas
   statistical_test: >-
-    inverse-variance fixed-effect meta-analysis of hip osteoarthritis across 87 datasets, conditional and joint
-    analysis for independent signals; Supplementary Table 3
+    Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
+    fixed so each signal stands on its own
   sample_size: 1103374
   sample_unit: individuals
   n_cases: 96529
@@ -162,8 +162,8 @@ studies:
   ci: '1.0507 to 1.0778'
   study_design: gwas
   statistical_test: >-
-    inverse-variance fixed-effect meta-analysis of knee osteoarthritis across 87 datasets, conditional and joint
-    analysis for independent signals; Supplementary Table 3
+    Many groups of people pooled, each weighted by how precise its own estimate was, with neighbouring spots held
+    fixed so each signal stands on its own
   sample_size: 913177
   sample_unit: individuals
   n_cases: 142783
@@ -187,7 +187,7 @@ studies:
   ci: '1.10 to 1.19'
   study_design: gwas
   statistical_test: >-
-    inverse-variance weighted meta-analysis of five biobanks; supplementary Table S5
+    Five biobanks pooled, each weighted by how precise its own estimate was
   sample_size: 735354
   sample_unit: individuals
   n_cases: 11516
