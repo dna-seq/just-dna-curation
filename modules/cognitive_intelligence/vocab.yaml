@@ -69,7 +69,7 @@ groups:
     source: "the genome-wide scans of reaction time this module cites"
   memory_candidate:
     method: candidate-gene
-    category: "Memory: a single spot studied on its own"
+    category: "Memory: one more spot, which explains half a percent of the differences between people"
     source: "Milnik 2012, PMID 23065961, the pooled estimate over 17 samples"
 
 directions: [higher, lower, unknown]

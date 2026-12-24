@@ -61,7 +61,7 @@ studies:
   stat_significance: significant
   effect_allele: G
   statistical_test: >-
-    The verbal short-term memory section, combined discovery and replication, where the paper gives the strength of
+    A test of holding words in mind for a moment, the first sample and the repeat counted together, where the paper gives the strength of
     the result and no size
   sample_size: 19910
   sample_unit: individuals
@@ -84,7 +84,7 @@ studies:
     Change in that study's thinking factor per copy of A; A is the version the main study's G is measured against,
     so a rise for A is a fall for G
   statistical_test: >-
-    The spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody with the main
+    The spots that reached the line a scan of the whole genome demands, for the measure that combines several thinking tests; the UK Biobank shares nobody with the main
     study's cohorts, which is what makes this a repeat
   curator: claude-opus-5
 - note: pmid-37985223

@@ -68,7 +68,7 @@ studies:
   effect_size: 0.24
   effect_measure: beta
   effect_unit: >-
-    Change in the rank-normalised episodic memory score per copy of A; the text gives the figure without naming the
+    A step in a score for remembering events, ranked across everyone tested, per copy of A; the text gives the figure without naming the
     version it is counted for
   statistical_test: >-
     A scan of about 14 million spots, most of them filled in from a reference panel on an array designed for African

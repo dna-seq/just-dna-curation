@@ -63,7 +63,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    The verbal short-term memory section, combined discovery and replication, where the paper gives the strength of
+    A test of holding words in mind for a moment, the first sample and the repeat counted together, where the paper gives the strength of
     the result and no size
   sample_size: 19910
   sample_unit: individuals
