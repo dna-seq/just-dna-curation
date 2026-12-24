@@ -24,7 +24,7 @@ genotypes:
   phenotype: 'Reasoning: 2 copies, -0.04 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of the T version. In 254,641 people, each copy of T went
-    with a slightly lower score on a short reasoning test, about 0.020 of one standard step, so two copies come
+    with a lower score on a short reasoning test, about 0.020 of one standard step, so two copies come
     to about 0.04. The two versions here are near enough equally common. Everyone in these studies was of
     European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say
     anything about one person: it describes a tiny average difference between large groups, and schooling,
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Reasoning: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry one copy of the T version and one of C. In 254,641 people, each
-    copy of T went with a slightly lower score on a short reasoning test, about 0.020 of one standard step.
+    copy of T went with a lower score on a short reasoning test, about 0.020 of one standard step.
     Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The
     effect is far too small to say anything about one person: it describes a tiny average difference between
     large groups, and schooling, health, age and hundreds of other spots matter more.
@@ -43,7 +43,7 @@ genotypes:
   phenotype: 'Reasoning: no copies of T'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of C and none of the T version these studies measured.
-    Each copy of T went with a slightly lower score on a short reasoning test, about 0.020 of one standard step,
+    Each copy of T went with a lower score on a short reasoning test, about 0.020 of one standard step,
     and you carry none of it. Everyone in these studies was of European ancestry, so the figure may not hold for
     other ancestries. The effect is far too small to say anything about one person: it describes a tiny average
     difference between large groups, and schooling, health, age and hundreds of other spots matter more.

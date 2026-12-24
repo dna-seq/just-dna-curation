@@ -5,7 +5,7 @@ trait: cognitive_performance
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  One genome-wide scan, Schoeler 2025, where the T version went with a slightly lower score in 404,449 people
+  One genome-wide scan, Schoeler 2025, where the T version went with a lower score in 404,449 people
   (pmid-40374629#q12). Tier B: nothing has repeated it in a sample independent of the UK Biobank. **The trait
   needed correcting.** The catalogue files this record under a term this module's vocabulary reads as reaction
   time; the paper's own column calls it a summary score over several cognitive tests, taken once at the start of
@@ -24,7 +24,7 @@ genotypes:
   phenotype: 'Thinking: 2 copies, -0.04 standard steps'
   conclusion: >-
     At this spot in the gene MAPT you carry two copies of the T version. In 404,449 people, each copy of T went
-    with a slightly lower summary score across several thinking tests, about 0.021 of one standard step, so two
+    with a lower summary score across several thinking tests, about 0.021 of one standard step, so two
     copies come to about 0.04. T is the commoner version here, carried on about 82 in 100 chromosomes. Everyone
     in this study was of European ancestry, so the figure may not hold for other ancestries. The effect is far
     too small to say anything about one person: it describes a tiny average difference between large groups, and
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene MAPT you carry one copy of the T version and one of C. In 404,449 people, each copy
-    of T went with a slightly lower summary score across several thinking tests, about 0.021 of one standard
+    of T went with a lower summary score across several thinking tests, about 0.021 of one standard
     step. Everyone in this study was of European ancestry, so the figure may not hold for other ancestries. The
     effect is far too small to say anything about one person: it describes a tiny average difference between
     large groups, and schooling, health, age and hundreds of other spots matter more.
@@ -43,7 +43,7 @@ genotypes:
   phenotype: 'Thinking: no copies of T'
   conclusion: >-
     At this spot in the gene MAPT you carry two copies of C and none of the T version this study measured. C is
-    the less common version, on about 18 in 100 chromosomes. Each copy of T went with a slightly lower summary
+    the less common version, on about 18 in 100 chromosomes. Each copy of T went with a lower summary
     score across several thinking tests, by about 0.021 of one standard step, and you carry none of it. Everyone
     in this study was of European ancestry, so the figure may not hold for other ancestries. The effect is far
     too small to say anything about one person: it describes a tiny average difference between large groups, and

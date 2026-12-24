@@ -25,7 +25,7 @@ genotypes:
   phenotype: 'Reasoning: 2 copies, +0.05 standard steps'
   conclusion: >-
     At this spot you carry two copies of the G version; the nearest named gene is TET2-AS1. In 254,641 people,
-    each copy of G went with a slightly higher score on a short reasoning test, about 0.026 of one standard step,
+    each copy of G went with a higher score on a short reasoning test, about 0.026 of one standard step,
     so two copies come to about 0.05. G is the commoner version here, on about 59 in 100 chromosomes. Everyone in
     these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far
     too small to say anything about one person: it describes a tiny average difference between large groups, and
@@ -35,7 +35,7 @@ genotypes:
   phenotype: 'Reasoning: 1 copy, +0.03 standard steps'
   conclusion: >-
     At this spot you carry one copy of the G version and one of T; the nearest named gene is TET2-AS1. In 254,641
-    people, each copy of G went with a slightly higher score on a short reasoning test, about 0.026 of one
+    people, each copy of G went with a higher score on a short reasoning test, about 0.026 of one
     standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other
     ancestries. The effect is far too small to say anything about one person: it describes a tiny average
     difference between large groups, and schooling, health, age and hundreds of other spots matter more.
@@ -45,7 +45,7 @@ genotypes:
   conclusion: >-
     At this spot you carry two copies of T and none of the G version these studies measured; the nearest named
     gene is TET2-AS1. T is the less common version, on about 41 in 100 chromosomes. Each copy of G went with a
-    slightly higher score on a short reasoning test, by about 0.026 of one standard step, and you carry none of
+    higher score on a short reasoning test, by about 0.026 of one standard step, and you carry none of
     it. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The
     effect is far too small to say anything about one person: it describes a tiny average difference between
     large groups, and schooling, health, age and hundreds of other spots matter more.

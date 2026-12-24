@@ -5,7 +5,7 @@ trait: educational_attainment
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  A lead of Okbay 2022, three million people, where the A version went with slightly more years of schooling
+  A lead of Okbay 2022, three million people, where the A version went with more years of schooling
   (pmid-35361970#q8); Lee 2018 names the same version and direction in 1,131,810 people (pmid-30038396#q19).
   Tier B: Lee's sample lies inside Okbay's. **The seed spells the spot's versions wrongly**, offering A against
   G where both papers measured A against T, which Ensembl's record also carries. The row reads A against T. The
@@ -23,7 +23,7 @@ genotypes:
   phenotype: 'Schooling: 2 copies, +0.03 standard steps'
   conclusion: >-
     At this spot in the gene NRXN1 you carry two copies of the A version. In three million people, each copy of A
-    went with very slightly more time spent in education, about 0.016 of one standard step, so two copies come to
+    went with more time spent in education, about 0.016 of one standard step, so two copies come to
     about 0.03. A is the commoner version here, on about 78 in 100 chromosomes. How long someone stays in
     education depends on the country and the century they were born in, on money, on family and on whether school
     was there at all, and a spot like this one is a rounding error beside any of that. Everyone in these studies
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Schooling: 1 copy, +0.02 standard steps'
   conclusion: >-
     At this spot in the gene NRXN1 you carry one copy of the A version and one of T. In three million people,
-    each copy of A went with very slightly more time spent in education, about 0.016 of one standard step. How
+    each copy of A went with more time spent in education, about 0.016 of one standard step. How
     long someone stays in education depends on the country and the century they were born in, on money, on family
     and on whether school was there at all, and a spot like this one is a rounding error beside any of that.
     Everyone in these studies was of European ancestry. Nothing here measures ability, and nothing here belongs
@@ -44,7 +44,7 @@ genotypes:
   phenotype: 'Schooling: no copies of A'
   conclusion: >-
     At this spot in the gene NRXN1 you carry two copies of T and none of the A version these studies measured.
-    Each copy of A went with very slightly more time spent in education, about 0.016 of one standard step, and
+    Each copy of A went with more time spent in education, about 0.016 of one standard step, and
     you carry none of it. How long someone stays in education depends on the country and the century they were
     born in, on money, on family and on whether school was there at all. Everyone in these studies was of
     European ancestry. Nothing here measures ability, and nothing here belongs in a decision about anybody's

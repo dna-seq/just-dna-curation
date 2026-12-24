@@ -24,7 +24,7 @@ genotypes:
   phenotype: 'Intelligence: 2 A, size not published'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests
-    in 264,998 people, the A version went with a slightly lower score. How much lower is not published:
+    in 264,998 people, the A version went with a lower score. How much lower is not published:
     the study reports only how certain the direction is, not the size of the step, and no other study of this
     spot prints a size either. A is much the commoner version, on about 81 in 100 chromosomes, so most people
     carry two copies, which tells you how small any such difference must be. Everyone in this study was of
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Intelligence: 1 A, size not published'
   conclusion: >-
     At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
-    intelligence tests in 264,998 people, the A version went with a slightly lower score. How much lower is
+    intelligence tests in 264,998 people, the A version went with a lower score. How much lower is
     not published: the study reports only how certain the direction is, not the size of the step. Everyone in
     this study was of European ancestry, so the finding may not hold for other ancestries.
 - genotype: C/C
@@ -42,7 +42,7 @@ genotypes:
   phenotype: 'Intelligence: no copies of A'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of C and none of the A version this study measured. The A
-    version went with a slightly lower score on intelligence tests, by an amount the study does not publish. C is
+    version went with a lower score on intelligence tests, by an amount the study does not publish. C is
     the rarer version, on about 19 in 100 chromosomes. Everyone in this study was of European ancestry, so the
     finding may not hold for other ancestries.
 studies:

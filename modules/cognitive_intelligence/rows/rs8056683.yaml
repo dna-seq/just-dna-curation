@@ -5,7 +5,7 @@ trait: cognitive_performance
 verdict: re-tiered
 previous_tier: none
 verdict_reason: >-
-  One genome-wide scan, Schoeler 2025, where the C version went with a slightly lower summary score across
+  One genome-wide scan, Schoeler 2025, where the C version went with a lower summary score across
   several thinking tests in 404,449 people (pmid-40374629#q17). Tier B, and the weakest result among this
   module's genome-wide rows: its probability is 3e-09, which clears the usual line of 5e-08 by less than a
   factor of twenty, in a single sample. **The trait needed correcting**, as for the other summary-score records
@@ -24,7 +24,7 @@ genotypes:
   phenotype: 'Thinking: 2 copies, -0.03 standard steps'
   conclusion: >-
     At this spot in the gene GRIN2A you carry two copies of the C version. In 404,449 people, each copy of C went
-    with a slightly lower summary score across several thinking tests, about 0.016 of one standard step, so two
+    with a lower summary score across several thinking tests, about 0.016 of one standard step, so two
     copies come to about 0.03. C is much the commoner version, on about 88 in 100 chromosomes, so most people
     carry two copies. This is the least certain of this module's genome-wide findings, and nobody has seen it
     again in another sample. Everyone in this study was of European ancestry. The effect is far too small to say
@@ -34,7 +34,7 @@ genotypes:
   phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene GRIN2A you carry one copy of the C version and one of T. In 404,449 people, each
-    copy of C went with a slightly lower summary score across several thinking tests, about 0.016 of one standard
+    copy of C went with a lower summary score across several thinking tests, about 0.016 of one standard
     step. This is the least certain of this module's genome-wide findings, and nobody has seen it again in
     another sample. Everyone in this study was of European ancestry. The effect is far too small to say anything
     about one person: it describes a tiny average difference between large groups, and schooling, health, age and
@@ -45,7 +45,7 @@ genotypes:
   conclusion: >-
     At this spot in the gene GRIN2A you carry two copies of T and none of the C version this study measured. T is
     the rarer version, on about 12 in 100 chromosomes, so two copies of it are uncommon. Each copy of C went with
-    a slightly lower summary score across several thinking tests, about 0.016 of one standard step, and you carry
+    a lower summary score across several thinking tests, about 0.016 of one standard step, and you carry
     none of it. This is the least certain of this module's genome-wide findings. Everyone in this study was of
     European ancestry. The effect is far too small to say anything about one person.
 studies:
