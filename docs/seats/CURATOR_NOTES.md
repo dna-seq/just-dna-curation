@@ -539,3 +539,10 @@ separately, not by my own arithmetic agreeing with itself.
   separate records. Read the paper's own words for the base, use the table only for the build, and where they
   disagree the paper wins because it is the evidence. The counts that came with the table's position left the
   row with it: a count of the wrong base printed as this change would look like evidence rather than an error.
+- **Before you sweep a field, find out what reads it.** I rewrote 7,803 Analysis cells into reader's words in
+  one evening, and in 903 of them the clause I deleted was the only record of which allele a figure was counted
+  for and of its Z value, which `curate validate` reads. The reader text was right and the deletion was wrong:
+  a cell can be a reader's sentence and a record's only copy of a number at the same time. The repair is a
+  second field for the curator's wording, never exported, which is what should have existed before the first
+  sweep. Two faults of this shape in one evening, the per-copy phrase and this: both were me tidying text
+  without asking what depended on it.
