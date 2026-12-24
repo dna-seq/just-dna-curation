@@ -118,5 +118,17 @@
     "content_signature": "sha256:e31cf079853c9f98422136cded1ec3128739582f67f4dadc6c01aa186d063800",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T11:39:16+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/bones_joints_pain@0.1.1",
+    "namespace": "test-just-dna-curation",
+    "name": "bones_joints_pain",
+    "version": "0.1.1",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:952667b380e9c5db76dbc34210ac521e12ea03ffb38dea902dcc0852c3ac0018",
+    "content_signature": "sha256:14ebb914c5d275b2fa775e5a3d84cf421b158732dda4c34ba73491e4d97db57c",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-24T23:07:55+00:00"
   }
 ]

@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- bones_joints_pain 0.1.1 rebuilt on the polygon (digest 952667b380e9), on the curator's 5f9c2df0: the Analysis column says what was done rather than which table it sat in.
 - **`curate check indels` holds every indel row against its build's reference in canonical spelling** (RM51,
   done). A deletion in a repeat can be written at several positions; callers write the leftmost, so a row written
   elsewhere matches no file and fails by finding nothing. The sweep reached all 24 indel rows in the repository
