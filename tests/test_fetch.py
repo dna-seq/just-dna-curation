@@ -347,3 +347,19 @@ def test_the_command_says_what_is_held_rather_than_leaving_it_in_the_sidecar(
     out = CliRunner().invoke(app, ["fetch", str(PMID)])
     assert out.exit_code == 0
     assert "supplement:held" in out.stdout and "--supplement" in out.stdout
+
+
+def test_the_command_does_not_tell_a_run_that_asked_to_ask_again(
+        service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # measured on PMID 21672959: asked for, held, and not served — saying "fetch --supplement brings them" there
+    # sends the reader round the same loop instead of on to the ladder's next step
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary = (200, b"<errorBean><errMsg>not open access one</errMsg></errorBean>")
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: fetch(p, cache, base=base + "/rest",
+                                                                 ncbi=base + "/efetch", supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", "--supplement", str(PMID)])
+    assert "supplement:held" in out.stdout
+    assert "would not serve them" in out.stdout and "--supplement brings them" not in out.stdout

@@ -435,7 +435,11 @@ def fetch_cmd(
         for name in r.supplement_files:
             typer.echo(f"             {cache / (r.key + '.supplement.zip')} holds {name}")
         if r.supplement is Supplement.HELD:
-            typer.echo(f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
+            # with the flag already given, "run it with the flag" is the one thing this line must not say: the
+            # store was asked and would not serve, which is a different answer and sends the reader to the ladder
+            typer.echo(f"             Europe PMC holds supplementary files for {r.key} and would not serve them"
+                       if supplement else
+                       f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
     if any(r.outcome is Outcome.UNREACHABLE for r in results):
         raise typer.Exit(3)
     if not all(results):
