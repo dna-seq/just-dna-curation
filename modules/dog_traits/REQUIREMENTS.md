@@ -97,7 +97,10 @@ Rules that go with it:
 
 ## The build
 
-**CanFam3.1**, because that is the build the papers state their positions on. Ensembl's current dog assembly is
+**CanFam3.1**, because that is the build the papers state their positions on. **It has no Y chromosome**: the
+assembly was made from a female dog, and the Y arrived only with the later build. All five genes this module
+reports are on ordinary chromosomes, so nothing is lost today, but a finding on the Y cannot be written on this
+build at all, and whoever reaches one should meet that sentence here rather than discover it. Ensembl's current dog assembly is
 ROS_Cfam_1.0, so a position read from Ensembl today would not match a position read from these papers. Every row
 names the build it is keyed on. A lift-over is a later step somebody takes on purpose and records; it is never
 done quietly inside a row.
