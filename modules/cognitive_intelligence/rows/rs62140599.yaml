@@ -54,7 +54,8 @@ studies:
   quote: q8
   role: anchor
   trait: educational_attainment
-  population: 3,037,499 people in the study's scan of years of schooling
+  population: >-
+    3,037,499 people in the study's scan of years of schooling
   ancestry:
   - EUR
   p_value: '1.261e-35'
@@ -64,8 +65,7 @@ studies:
   effect_size: 0.0158461
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of A, with a standard error of
-    0.00127196
+    change in the study's standardised measure of years of schooling per copy of A
   statistical_test: >-
     A scan of the whole genome, keeping the spots that stand on their own; the studies pooled here agree well
   sample_size: 3037499
@@ -75,7 +75,8 @@ studies:
   quote: q19
   role: other
   trait: educational_attainment
-  population: 1,131,810 people in the earlier scan of years of schooling
+  population: >-
+    1,131,810 people in the earlier scan of years of schooling
   ancestry:
   - EUR
   p_value: '1.306e-16'
@@ -85,12 +86,11 @@ studies:
   effect_size: 0.0141
   effect_measure: beta
   effect_unit: >-
-    change in that study's standardised measure of years of schooling per copy of A, with a standard error of
-    0.0017
+    change in that study's standardised measure of years of schooling per copy of A
   statistical_test: >-
-    The conditional analysis of the schooling scan, where this spot is a primary signal. The effect size and the
-    probability are both read from that one line of that one sheet, so they come from the same analysis rather than
-    from the conditional and the marginal fits mixed. The sample lies inside the main study's
+    An analysis of the schooling scan that holds the neighbouring spots fixed, where this spot stands as a signal of
+    its own; the size and the strength of the result come from that same analysis, and the people are the main
+    study's
   sample_size: 1131810
   sample_unit: individuals
   curator: claude-opus-5

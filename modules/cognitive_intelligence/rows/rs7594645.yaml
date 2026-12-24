@@ -23,7 +23,7 @@ flags:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Memory: 2 G, size not published'
+  phenotype: 'Memory: 2 copies of G, lower'
   conclusion: >-
     At this spot in the gene FASTKD2 you carry two copies of the G version. In a study of 14,781 older
     Americans, the G version went with better immediate recall. How much better is not published: what the
@@ -33,7 +33,7 @@ genotypes:
     ancestry.
 - genotype: A/G
   state: neutral
-  phenotype: 'Memory: 1 G, size not published'
+  phenotype: 'Memory: 1 copy of G, lower'
   conclusion: >-
     At this spot in the gene FASTKD2 you carry one copy of the G version and one of A. In a study of 14,781
     older Americans, the G version went with better immediate recall. How much better is not published: the
@@ -62,9 +62,9 @@ studies:
   stat_significance: significant
   effect_allele: G
   statistical_test: >-
-    the results text, which gives the probability for immediate recall and names G as the version going with
-    better memory; it states the share of the differences between people that the spot accounts for, half of one
-    per cent, and no effect size
+    the results text, which gives the probability for immediate recall and names G as the version going with better
+    memory; it states the share of the differences between people that the spot accounts for, half of one per cent,
+    and no effect size
   sample_size: 14781
   sample_unit: individuals
   curator: claude-opus-5
@@ -72,7 +72,8 @@ studies:
   quote: q3
   role: replication
   trait: episodic_memory
-  population: 7,761 people of the study's further cohorts
+  population: >-
+    7,761 people of the study's further cohorts
   ancestry:
   - EUR
   p_value: '0.013'
@@ -80,8 +81,8 @@ studies:
   stat_significance: not_significant
   effect_allele: G
   statistical_test: >-
-    the replication meta-analysis, where the direction held in every contributing cohort but one; it is far
-    short of the genome-wide line, so this row does not count it as an independent repeat
+    the replication meta-analysis, where the direction held in every contributing cohort but one; it is far short of
+    the genome-wide line, so this row does not count it as an independent repeat
   sample_size: 7761
   sample_unit: individuals
   curator: claude-opus-5

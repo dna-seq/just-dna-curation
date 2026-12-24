@@ -64,7 +64,7 @@ studies:
   effect_size: -0.0162253
   effect_measure: beta
   effect_unit: >-
-    change in the standardised cognitive summary score per copy of C, with a standard error of 0.00274549
+    change in the standardised cognitive summary score per copy of C
   statistical_test: >-
     The result for the cognitive summary score at the study's first visit
   sample_size: 404449

@@ -57,8 +57,8 @@ studies:
   role: anchor
   trait: episodic_memory
   population: >-
-    1,887 genotyped adults of a rural South African community, on a verbal episodic memory test standardised
-    within that population
+    1,887 genotyped adults of a rural South African community, on a verbal episodic memory test standardised within
+    that population
   ancestry:
   - AFR
   p_value: '7.70e-9'
@@ -68,12 +68,12 @@ studies:
   effect_size: 0.24
   effect_measure: beta
   effect_unit: >-
-    change in the rank-normalised episodic memory score per copy of A, with a standard error of 0.04; the text
-    gives the figure without naming the version, and the next sentence names the people with two copies of G as
-    the lower scorers, which makes A the version the rise belongs to
+    change in the rank-normalised episodic memory score per copy of A; the text gives the figure without naming the
+    version, and the next sentence names the people with two copies of G as the lower scorers, which makes A the
+    version the rise belongs to
   statistical_test: >-
-    the results text, from a scan of about 14 million spots, most of them filled in from a reference panel on an array designed for African genomes;
-    the authors report no successful repeat anywhere
+    the results text, from a scan of about 14 million spots, most of them filled in from a reference panel on an
+    array designed for African genomes; the authors report no successful repeat anywhere
   sample_size: 1887
   sample_unit: individuals
   curator: claude-opus-5

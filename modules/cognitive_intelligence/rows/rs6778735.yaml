@@ -52,7 +52,8 @@ studies:
   quote: q16
   role: anchor
   trait: intelligence
-  population: 254,641 people of the UK Biobank, scored on the study's fluid intelligence test
+  population: >-
+    254,641 people of the UK Biobank, scored on the study's fluid intelligence test
   ancestry:
   - EUR
   p_value: '2.781e-14'
@@ -62,8 +63,9 @@ studies:
   effect_size: -0.0201742
   effect_measure: beta
   effect_unit: >-
-    change in the standardised fluid intelligence score per copy of T, with a standard error of 0.00265166
-  statistical_test: The analysis at one visit of the fluid intelligence score
+    change in the standardised fluid intelligence score per copy of T
+  statistical_test: >-
+    The analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -72,8 +74,8 @@ studies:
   role: other
   trait: intelligence
   population: >-
-    UK Biobank participants scored on a verbal-numerical reasoning test; the sheet states no sample size for the
-    line
+    UK Biobank participants scored on a verbal-numerical reasoning test, where the study prints no number of people
+    for this line
   ancestry:
   - EUR
   p_value: '5.729e-11'
@@ -83,7 +85,7 @@ studies:
   effect_size: -0.02254927
   effect_measure: beta
   effect_unit: >-
-    change in that study's score per copy of T, with a standard error of 0.003442298; the sheet states no unit
+    change in that study's score per copy of T; the study prints no unit
   statistical_test: >-
     The verbal-numerical reasoning test; the sample overlaps the main study's, so this is the same finding seen
     again rather than an independent repeat

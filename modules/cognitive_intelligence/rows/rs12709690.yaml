@@ -52,7 +52,8 @@ studies:
   quote: q5
   role: anchor
   trait: educational_attainment
-  population: 3,037,499 people in the study's scan of years of schooling
+  population: >-
+    3,037,499 people in the study's scan of years of schooling
   ancestry:
   - EUR
   p_value: '9.282e-65'
@@ -62,10 +63,9 @@ studies:
   effect_size: -0.0185836
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of T, with a standard error of
-    0.00109364
+    change in the study's standardised measure of years of schooling per copy of T
   statistical_test: >-
-    The independent leads; the size of the effect differs somewhat between the studies pooled
+    The spots that stand on their own; the size of the effect differs somewhat between the studies pooled
   sample_size: 3037499
   sample_unit: individuals
   curator: claude-opus-5

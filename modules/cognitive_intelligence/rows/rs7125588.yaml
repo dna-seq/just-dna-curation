@@ -53,7 +53,8 @@ studies:
   quote: q10
   role: anchor
   trait: educational_attainment
-  population: 3,033,353 people in the study's scan of years of schooling
+  population: >-
+    3,033,353 people in the study's scan of years of schooling
   ancestry:
   - EUR
   p_value: '4.122e-21'
@@ -63,8 +64,7 @@ studies:
   effect_size: -0.00996078
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of A, with a standard error of
-    0.00105635
+    change in the study's standardised measure of years of schooling per copy of A
   statistical_test: >-
     A scan of the whole genome, keeping the spots that stand on their own; the studies pooled here agree well
   sample_size: 3033353

@@ -58,8 +58,8 @@ studies:
   role: anchor
   trait: intelligence
   population: >-
-    248,482 people's worth of information, from a joint analysis of intelligence tests with years of schooling in
-    UK Biobank participants of British ancestry
+    248,482 people's worth of information, from a joint analysis of intelligence tests with years of schooling in UK
+    Biobank participants of British ancestry
   ancestry:
   - EUR
   p_value: '1.636e-14'
@@ -69,10 +69,9 @@ studies:
   effect_size: -0.023376068422
   effect_measure: beta
   effect_unit: >-
-    change in the joint analysis's standardised score per copy of T, with a standard error of 0.00304517451113;
-    the sheet states no unit of its own
+    change in the joint analysis's standardised score per copy of T
   statistical_test: >-
-    The lead spots, where this variant is both the independent and the tagged spot
+    The spots that stand on their own, this one among them in its own right
   sample_size: 248482
   sample_unit: individuals
   curator: claude-opus-5
@@ -80,7 +79,8 @@ studies:
   quote: q8
   role: other
   trait: intelligence
-  population: 262,383 people in a meta-analysis of intelligence test scores
+  population: >-
+    262,383 people in a meta-analysis of intelligence test scores
   ancestry:
   - EUR
   p_value: '1.02e-15'
@@ -96,7 +96,8 @@ studies:
   quote: q6
   role: other
   trait: intelligence
-  population: 271,373 people in a meta-analysis of general cognitive function
+  population: >-
+    271,373 people in a meta-analysis of general cognitive function
   ancestry:
   - EUR
   p_value: '9.169e-16'

@@ -54,7 +54,8 @@ studies:
   quote: q14
   role: anchor
   trait: intelligence
-  population: 254,641 people of the UK Biobank, scored on the study's fluid intelligence test
+  population: >-
+    254,641 people of the UK Biobank, scored on the study's fluid intelligence test
   ancestry:
   - EUR
   p_value: '5.782e-22'
@@ -64,8 +65,9 @@ studies:
   effect_size: 0.0259919
   effect_measure: beta
   effect_unit: >-
-    change in the standardised fluid intelligence score per copy of G, with a standard error of 0.00269812
-  statistical_test: The analysis at one visit of the fluid intelligence score
+    change in the standardised fluid intelligence score per copy of G
+  statistical_test: >-
+    The analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -73,7 +75,8 @@ studies:
   quote: q7
   role: other
   trait: intelligence
-  population: 298,407 people in a meta-analysis of general cognitive function
+  population: >-
+    298,407 people in a meta-analysis of general cognitive function
   ancestry:
   - EUR
   p_value: '5.262e-18'

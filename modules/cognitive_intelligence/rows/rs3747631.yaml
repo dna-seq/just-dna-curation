@@ -56,7 +56,8 @@ studies:
   quote: q7
   role: anchor
   trait: educational_attainment
-  population: 3,037,499 people in the study's scan of years of schooling
+  population: >-
+    3,037,499 people in the study's scan of years of schooling
   ancestry:
   - EUR
   p_value: '7.165e-58'
@@ -66,8 +67,7 @@ studies:
   effect_size: 0.0204311
   effect_measure: beta
   effect_unit: >-
-    change in the study's standardised measure of years of schooling per copy of C, with a standard error of
-    0.0012741
+    change in the study's standardised measure of years of schooling per copy of C
   statistical_test: >-
     A scan of the whole genome, keeping the spots that stand on their own; the studies pooled here agree well
   sample_size: 3037499
@@ -89,10 +89,10 @@ studies:
   effect_size: 0.0245
   effect_measure: beta
   effect_unit: >-
-    change in the joint analysis's standardised score per copy of C, with a standard error of 0.0028
+    change in the joint analysis's standardised score per copy of C
   statistical_test: >-
-    A joint analysis of several tests together, in the same people as the main study, so it is a second look
-    rather than an independent repeat
+    A joint analysis of several tests together, in the same people as the main study, so it is a second look rather
+    than an independent repeat
   sample_size: 257693
   sample_unit: individuals
   curator: claude-opus-5

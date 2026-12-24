@@ -23,7 +23,7 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Thinking: 2 copies of C, unsettled'
+  phenotype: 'Thinking: 2 C copies, direction unknown'
   conclusion: >-
     At this spot in the gene RBFOX1 you carry two copies of the C version. One study of about 257,000 people
     found this spot associated with scores on tests of thinking, but which of the two versions goes with the
@@ -33,7 +33,7 @@ genotypes:
     small to mean anything for one person. Everyone in that study was of European ancestry.
 - genotype: C/G
   state: neutral
-  phenotype: 'Thinking: 1 copy of C, unsettled'
+  phenotype: 'Thinking: 1 C copy, direction unknown'
   conclusion: >-
     At this spot in the gene RBFOX1 you carry one copy of the C version and one of G, which is the commonest
     pairing here. One study of about 257,000 people found this spot associated with scores on tests of thinking,
@@ -42,7 +42,7 @@ genotypes:
     sit in the middle whichever way it turns out. Everyone in that study was of European ancestry.
 - genotype: G/G
   state: neutral
-  phenotype: 'Thinking: 2 copies of G, unsettled'
+  phenotype: 'Thinking: no C copies, direction unknown'
   conclusion: >-
     At this spot in the gene RBFOX1 you carry two copies of the G version. One study of about 257,000 people
     found this spot associated with scores on tests of thinking, but which of the two versions goes with the
@@ -67,8 +67,7 @@ studies:
   effect_size: -0.0164
   effect_measure: beta
   effect_unit: >-
-    change in the joint analysis's standardised score per copy of the version the sheet calls C, with a standard
-    error of 0.0023; whether that C is the one a reader's own file calls C cannot be settled, as the row says
+    change in the joint analysis's standardised score per copy of the version the study calls C
   statistical_test: >-
     A joint analysis of several tests together; the scan of test scores alone does not carry this spot among the
     places it found

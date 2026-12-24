@@ -56,8 +56,8 @@ studies:
   role: replication
   trait: episodic_memory
   population: >-
-    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does
-    not restate their ancestry
+    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does not
+    restate their ancestry
   ancestry:
   - EUR
   p_value: '2.484e-17'
@@ -75,8 +75,8 @@ studies:
   role: replication
   trait: cognitive_performance
   population: >-
-    UK Biobank participants scored on seven cognitive tests combined into one factor; the sheet states no sample
-    size for the line
+    UK Biobank participants scored on seven thinking tests combined into one measure, where the study prints no
+    number of people for this line
   ancestry:
   - EUR
   p_value: '9.043e-12'
@@ -86,8 +86,8 @@ studies:
   effect_size: 0.02880899
   effect_measure: beta
   effect_unit: >-
-    change in that study's thinking factor per copy of A, with a standard error of 0.004223593; A is the version
-    the anchor's G is measured against, so a rise for A is a fall for G
+    change in that study's thinking factor per copy of A; A is the version the main study's G is measured against, so a
+    rise for A is a fall for G
   statistical_test: >-
     The spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody with the main
     study's cohorts, which is what makes this a repeat
@@ -96,7 +96,8 @@ studies:
   quote: q8
   role: anchor
   trait: episodic_memory
-  population: 7,026 older people of three ageing cohorts, scored for memory
+  population: >-
+    7,026 older people of three ageing cohorts, scored for memory
   ancestry:
   - EUR
   p_value: '3.32e-29'
@@ -106,10 +107,7 @@ studies:
   effect_size: -0.117258
   effect_measure: beta
   effect_unit: >-
-    change in the memory score per copy of G, with a standard error of 0.010446; the sheet names G as its
-    reference version and gives that version's frequency as 0.19, but does not say in words which version its
-    number belongs to, so this row reads it as the fall per copy of G, on the frequency and on the other
-    studies' direction
+    change in the memory score per copy of G
   statistical_test: >-
     Memory performance in people without other illnesses; the studies pooled disagree markedly
   sample_size: 7026

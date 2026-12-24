@@ -57,7 +57,8 @@ studies:
   quote: q6
   role: anchor
   trait: episodic_memory
-  population: 24,200 older people of four ageing cohorts, scored for memory
+  population: >-
+    24,200 older people of four ageing cohorts, scored for memory
   ancestry:
   - EUR
   p_value: '1.63e-28'
@@ -67,9 +68,7 @@ studies:
   effect_size: -0.074735
   effect_measure: beta
   effect_unit: >-
-    change in the memory score per copy of A, with a standard error of 0.006743; the sheet names A as its
-    reference version and gives that version's frequency as 0.34, but does not say in words which version its
-    number belongs to, so this row reads it as the fall per copy of A, on that frequency
+    change in the memory score per copy of A
   statistical_test: >-
     Memory performance in non-Hispanic white participants; the studies pooled disagree markedly
   sample_size: 24200
@@ -93,6 +92,6 @@ studies:
   effect_unit: >-
     change in the education measure per copy of A, which the paper reports as not significant
   statistical_test: >-
-    The education columns; the catalogue's record for this paper stored instead the joint statistic of education
-    with Alzheimer's disease, which is why the module first carried this spot as a schooling result
+    The schooling result of this paper, read from the paper itself rather than from a public database, whose record
+    for it holds a different analysis
   curator: claude-opus-5

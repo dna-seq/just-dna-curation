@@ -57,8 +57,8 @@ studies:
   role: replication
   trait: episodic_memory
   population: >-
-    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does
-    not restate their ancestry
+    19,910 people in the combined discovery and replication analysis of a paragraph-recall test; the table does not
+    restate their ancestry
   ancestry:
   - EUR
   p_value: '6.438e-12'
@@ -75,7 +75,8 @@ studies:
   quote: q9
   role: anchor
   trait: episodic_memory
-  population: 7,057 older people of three ageing cohorts, scored for memory
+  population: >-
+    7,057 older people of three ageing cohorts, scored for memory
   ancestry:
   - EUR
   p_value: '2.45e-25'
@@ -85,10 +86,7 @@ studies:
   effect_size: -0.112181
   effect_measure: beta
   effect_unit: >-
-    change in the memory score per copy of T, with a standard error of 0.010779; the sheet names T as its
-    reference version and gives that version's frequency as 0.18, but does not say in words which version its
-    number belongs to, so this row reads it as the fall per copy of T, on the frequency and on the anchor's
-    direction
+    change in the memory score per copy of T
   statistical_test: >-
     Memory performance in non-Hispanic white participants; the studies pooled disagree markedly
   sample_size: 7057
