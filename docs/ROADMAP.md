@@ -17,8 +17,22 @@ is checked against the world before anything is run on it.** That is the third t
 has paid for not looking at what the team already holds (the HIrisPlex coefficients in our own compiler, the
 publisher route in the curator's own notes, this).
 
-So nothing here waits on the data any more. The next step is the lactose check itself, over the phenotype table
-and the genotype files.
+**Lactose is checked, 2026-12-24, and the finding is in `docs/SELF_REPORT_CHECKS.md`:** nothing contradicts the
+module. 486 people with both an answer and a readable file; of those it calls persistent, 78 % say they tolerate
+milk, and of those it does not, 53 % say they do not. What the run did find is about coverage rather than calls:
+of the module's six variants, two carry the call in practice, and one, rs869051967, is on none of the 486 files.
+So the open question is what a report says where a site is simply absent from a file — RM29's fault in another
+module, and it bites hardest for the readers those rows were added for.
+
+**Blood type and earwax were named next and neither can be run, measured 2026-12-24.** A check needs a module
+that makes the call, and no module of ours reports earwax at all — `rs17822931` is in no row in the repository —
+while the ABO rows we do ship (`gut_liver_teeth`, `eyes_ears`) are about stomach and glaucoma risk, not blood
+group. This item named three traits on the strength of openSNP having many answers for them, which is only half
+of what a check needs.
+
+**So the real next step is the intersection, and it belongs with the scout**, who holds the trait sweep: which
+openSNP questions with enough answers correspond to a call a shipped module actually makes. Until that list
+exists, lactose is the only one that was ever runnable, and it is done.
 
 **The colour traits are not this item's to use (D43).** Tanning, freckling and hair colour go to RM38 as
 training data with a held-out split; this check runs on traits no model of ours trains on — lactose tolerance,

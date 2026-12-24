@@ -1,5 +1,21 @@
 ## 2026-12-24
 
+- **The first check of a shipped module against what people say about themselves, and it passes.** RM39's
+  lactose run over 486 openSNP contributors: of the people the module calls lactase-persistent, 78 % say they
+  tolerate milk; of those it does not, 53 % say they do not. No flip, no backwards call. The finding, its method
+  and what it cannot show are in `docs/SELF_REPORT_CHECKS.md`, which is where these checks will live. **No
+  accuracy figure and no tuning**: a module is never fitted to a self-reported label.
+  What the run did turn up is a coverage question rather than a call fault: the module ships six variants, two of
+  which carry the call in these files, while rs869051967 appears in none of the 486 and rs145946881 in 14 %. The
+  rows are right and rarely reached, which makes "absent from the file" versus "you do not carry it" the thing to
+  settle — RM29's fault in another module, asked of the module seat and just-dna-lite.
+
+- **A heritability figure may now say it is a limit: `bound`.** `at_most` or `at_least` beside the value in
+  `vocab.yaml`, and a `bound` column in `heritability.csv`, empty for an estimate. A paper saying a trait is under
+  20 % heritable gave neither 20 % nor the range 0 to 20 %, and the curator hit exactly that on bones_joints_pain:
+  the check rightly refused the invented lower end, leaving a ceiling drawn as a measurement with the truth only
+  in the cell's words. A bound states one figure, so a range may not carry one, and that is refused too.
+
 - sleep_rhythm_quirks 1.0.9 rebuilt on the polygon (digest 02d6099c1a14, enricher 0.13.0), replacing the unpublished rehearsal ef59e7ca1444: the curator's 79586e2d headlines (direction and copies, never a raw figure on a made-up scale; "Keeping time"), and the README's heritability notes and handedness introduction in plain words. Never in production, so the version stays 1.0.9.
 - bones_joints_pain 0.1.1 rebuilt on the polygon (digest 4d51d95e6c0f, enricher 0.13.0), replacing the unpublished rehearsal 27a774816b61: the curator's 5bf3ab8b (the at-most-20 % cell, a hip headline in odds per copy) and three README introductions naming the study their rows come from (d924f4a0). Never in production, so the version stays 0.1.1.
 - cognitive_intelligence 3.0.0 rebuilt on the polygon (digest 7e1cac94d8c8, enricher 0.13.0), replacing the unpublished rehearsal 25f95fb26d3a: the curator's 9e951b58 memory headlines give the direction only where their study defines no unit, and the description and README no longer say every effect is a few hundredths of a standard step, nor "slightly". Never in production, so the version stays 3.0.0.
