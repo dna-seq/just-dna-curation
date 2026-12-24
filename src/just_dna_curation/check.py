@@ -526,6 +526,20 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
             rule(f"heritability_unknown.{g}", f"heritability[{named[g]}] gives {g!r} a value")
     for g in sorted(set(groups) - set(named) - set(heritability_unknown)):
         rule(f"heritability.{g}", f"no heritability entry names group {g!r} and heritability_unknown does not say why")
+    # a section carrying several figures draws several bars, one under the other, and `short` is the only text
+    # telling them apart: lipidmetabolism showed a reader two bars both reading "Chinese adult twins", one of them
+    # HDL and one triglycerides, with nothing on the page saying which (just-dna-lite/report-ui-builder, 654595170)
+    for g in sorted(groups):
+        seen: dict[str, int] = {}
+        for k, h in enumerate(heritability):
+            if g not in (h.get("groups") or []) or "short" not in h:
+                continue
+            cell = " ".join(str(h["short"]).lower().split())
+            if cell in seen:
+                rule(f"heritability[{k}].short", f"{h['short']!r} is also heritability[{seen[cell]}]'s cell "
+                                                 f"in section {g!r}: two bars there would read the same")
+            else:
+                seen[cell] = k
     flags = raw.get("flags") or []
     if not isinstance(flags, list) or not all(isinstance(f, str) and f.strip(":") for f in flags):
         rule("flags", "a list of tokens; a token ending in ':' takes a value")

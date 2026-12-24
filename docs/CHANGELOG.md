@@ -1,5 +1,11 @@
 ## 2026-12-24
 
+- **Two figures under one report section may not carry the same `short`.** The section draws a bar for each, one
+  under the other, and the cell is the only text telling them apart: lipidmetabolism showed a reader two bars both
+  reading "Chinese adult twins", one of them HDL and one triglycerides (just-dna-lite/report-ui-builder, 654595170).
+  `check rows` now refuses that. Writing the trait into the cell where a section carries several figures stays a
+  guideline, because only the curator knows which bar is which.
+
 - **A volunteer tally trains a model or checks one, never both (D43).** The scout's openSNP tally on tanning,
   freckling and hair colour ran in the papers' direction on all eight comparisons and stopped to ask how such a
   tally may be cited. It had met a collision between two of our own roadmap items: RM39 would check a shipped

@@ -128,3 +128,19 @@ def test_one_region_is_not_written_as_a_twin_estimate(vocab_path: Path) -> None:
     assert len(written) == 1
     assert written[0]["kind"] == "one_region"
     assert all(r["kind"] != "twin_or_family" or r["low"] != "0.80" for r in table(vocab_path))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# two bars in one section never read the same (just-dna-lite/report-ui-builder, 654595170)
+
+def test_two_figures_in_one_section_may_not_carry_the_same_cell(vocab_path: Path) -> None:
+    # Dupuytren's section carries two figures, so the report draws two bars one under the other
+    with_short(vocab_path, "Dupuytren", "twin study", value="0.67")
+    with_short(vocab_path, "Dupuytren", "twin study", value="0.80")
+    assert any(".short" in r for r in rules(vocab_path)), "two bars reading the same tell a reader nothing"
+
+
+def test_two_figures_in_one_section_with_their_own_cells_are_fine(vocab_path: Path) -> None:
+    with_short(vocab_path, "Dupuytren", "of what is inherited, common spots", value="0.67")
+    with_short(vocab_path, "Dupuytren", "twins, everything inherited", value="0.80")
+    assert rules(vocab_path) == []
