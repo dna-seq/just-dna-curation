@@ -641,3 +641,19 @@ same strand, no warning, into a different dog assembly entirely, because the cha
 `Dog10K_Boxer_Tasha`. Only the base at the far end showed it. And the row keeps the position its paper states,
 beside the recomputed one, so a reader or a reviewer can always see which number came from a person and which
 from an arithmetic.
+
+## D45 — A module carries the curated catalogue's high and moderate scores for its traits; amends D39 (2026-12-25)
+
+Anton: "where are PRSes? Also, I noticed that many of our modules do not have PRSes despite having high and medium
+quality PRSes in our curated PRS catalog". D39 was the lead's rule, not his, and its last line kept `pgs.csv` out of
+every spec until a module asked for one. That default is reversed: each module section takes the scores that
+just-prs's curated catalogue holds in scope for its trait and labels High or Moderate.
+
+**What replaces D39's first rule.** A score no longer waits for its source to state the variance it explains. Where a
+performance figure is stated it is printed beside the result; where none is, the report says none is stated.
+
+**What stands from D39:** nobody under age is ranked on a cognitive trait, and scores that contradict each other on
+one person, as the two fluid-intelligence scores did, are not shown side by side as findings.
+
+**The alternative rejected:** keep D39 and add only scores that state their variance. It is what left most modules
+with none. A score with no quality label is unknown rather than low: it is listed for labelling and not shipped.

@@ -4,6 +4,29 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
+## RM53 — Every module carries its polygenic scores
+**State:** urgent
+**Owner:** curator (which score belongs to which section), module (`pgs.csv` and the builds), lead (the plan)
+
+Anton, 2026-12-25 (D45). Three modules carry scores today: personality 11, bodybuilding 9, coronary 3. Counted the
+same day over just-prs's curated traits and its quality table, High and Moderate together:
+
+| Module | Scores ready to add |
+|---|---|
+| bones_joints_pain | gout 15, rheumatoid arthritis 15, bone density 2 |
+| lipidmetabolism | HDL 11, total cholesterol 3, LDL 2, triglycerides 1 |
+| gut_liver_teeth | liver 10 |
+| eyes_ears | eye 3 |
+| skin_looks | melanoma 2 |
+| sleep_rhythm_quirks | sleep duration 1 |
+
+**The limit is the labels.** The quality table covers 604 scores, and most in-scope scores have none, lipoprotein(a),
+insomnia, chronotype, hair colour and tanning among them. Labelling those is just-prs's work, asked of its lead.
+Several matching scores for one trait are not several findings: the catalogue's anchor goes first where it is labelled.
+
+**Done when** each built module's sections carry their High and Moderate scores, a cohort report shows them, and a
+section with none says whether no score exists or none is labelled yet.
+
 ## RM48 — The first module of another species: dog now, cat when its contigs land
 **State:** urgent
 **Owner:** curator (the rows), lead (the plan, the upstream watch), scout (the candidate evidence)
