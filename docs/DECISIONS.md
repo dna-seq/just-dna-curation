@@ -618,3 +618,26 @@ or a headline in a module we ship.
 agreement is pleasant to report. That would spend our only labelled colour data on a weak check and leave RM38
 with nothing to train on — and the check is weak precisely because self-report is noisy, which is the same reason
 the training split needs all of it.
+
+## D44 — A module of another species is published on that species' newest assembly, with coordinates recomputed (2026-12-24)
+
+Anton, asked which way the dog module should go once the compiler team said its species-specific enrichment
+would work only on each species' newest build: **"let's just use latest highest qualities and recompute
+coordinates to them, too much headache to support oold builds"**.
+
+So a non-human module is published on the newest assembly the format names for that species — `ROS_Cfam_1.0` for
+the dog, `F.catus_Fca126_mat1.0` for the cat — and the positions its papers state on an older build are
+recomputed onto it.
+
+**The alternative, rejected:** publishing on the build the papers use (`CanFam3.1` for nearly every placeable dog
+paper), so that every published position is one a paper printed. Its cost was decisive: the compiler declines an
+older build by name, so such a module gets no species-specific enrichment, and a dog's own file on a modern
+build never meets the module without someone lifting first. Two builds in circulation is the headache he named.
+
+**What the decision does not license.** A recomputed position is checked at its destination before it is
+published: the reference base there must be the base the row claims, and a lift that cannot be checked is not
+used. This is not caution for its own sake — the first lift made on 2026-12-24 returned a clean single mapping,
+same strand, no warning, into a different dog assembly entirely, because the chain nicknamed `canFam6` is
+`Dog10K_Boxer_Tasha`. Only the base at the far end showed it. And the row keeps the position its paper states,
+beside the recomputed one, so a reader or a reviewer can always see which number came from a person and which
+from an arithmetic.

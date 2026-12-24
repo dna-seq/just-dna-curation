@@ -111,7 +111,10 @@ reads the same base with the same eleven letters around it, and the one wrong li
 exactly that check. What makes it defensible is the check, not the lift: a lift nobody verifies is a guess with a
 decimal point on it, and a published module of guesses is worse than a published module nobody can enrich.
 
-Not built, and not tonight: the curator owns the rows and should weigh it, and nothing is blocked while it waits.
+**Settled the same evening by Anton, before the curator had to weigh it** (D44): "let's just use latest highest
+qualities and recompute coordinates to them, too much headache to support oold builds". So the module publishes
+on `ROS_Cfam_1.0`, the cat's on `F.catus_Fca126_mat1.0`, and the export does the recomputing with the base check
+at the destination. The row keeps its paper's position beside the recomputed one.
 
 **The list for the hour the pins move**, so that nothing here is remembered rather than written. Each line is a
 thing that is wrong today only because the released library cannot do it yet, and each is cheap once it can.
