@@ -110,8 +110,9 @@ thing that is wrong today only because the released library cannot do it yet, an
    does not apply; an unknown there reads as work waiting and is not.
 7. ~~`curate check alleles` learns the non-human route~~ — **done the same evening**, rather than waiting for the
    pins: it needed the assemblies on disk, not the new library. The dog row is checked against CanFam3.1 by the
-   command now. What is still owed here is the lifted coordinate: the check reads the build the row states, and a
-   row serving an animal on a newer assembly wants its lifted position checked at the far end too.
+   command now, and so is the lifted coordinate: the site is carried to the assembly the species' records are
+   keyed on, the base checked there before the lift is used, and the species' own Ensembl asked for a record
+   carrying the row's pair. Nothing of this item is owed.
 
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
