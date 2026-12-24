@@ -82,5 +82,17 @@
     "content_signature": "sha256:285e98fc05d255115cdbb1edc15569628152e8da1c0d157d56506001630cf20a",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T14:58:14+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/cognitive_intelligence@3.0.0",
+    "namespace": "just-dna-seq",
+    "name": "cognitive_intelligence",
+    "version": "3.0.0",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:121dcb95921513fd63cde5e919cd9161d6f3ea601e69fdc80551fa5d20a502d2",
+    "content_signature": "sha256:285e98fc05d255115cdbb1edc15569628152e8da1c0d157d56506001630cf20a",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-24T18:52:07+00:00"
   }
 ]

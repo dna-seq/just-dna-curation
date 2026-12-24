@@ -1,5 +1,7 @@
 ## 2026-12-24
 
+- **cognitive_intelligence 3.0.0 published to production** as `just-dna-seq/cognitive_intelligence@3.0.0` (digest 121dcb959215, the polygon build reviewed), under D19 and Anton's word of 2026-12-24 to review with our own subagent and publish if fine. The substitute review of the seven-person cohort page at just-dna-lite's 1e086ad passed every module item; its one hold, a phone-width row tap that does nothing, is the shared report template's and went to just-dna-lite. Smalls for a 3.0.1 went to the curator.
+
 - **`curate check alleles` checks a non-human row against its own assembly, and the first dog row passes it**
   (RM48, item 7 of the pin-move list, done early). Until now every dog row answered `no_record ... unknown`,
   because that command reads Ensembl's human record. A module whose spec names a non-human build now takes the
