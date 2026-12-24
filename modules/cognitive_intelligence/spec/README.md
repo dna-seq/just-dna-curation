@@ -1,4 +1,4 @@
-# Thinking, memory and schooling, version 3.0.0
+# Thinking, memory and schooling, version 3.0.1
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -33,7 +33,7 @@ Each entry says what the section measures and the main limit. The report lists o
   and the spots here say very little about any one person.
 - **How quickly people answer a simple test:** This section is about reaction time on a short timed test. It has no
   rows in this version.
-- **Memory: a single spot studied on its own:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
+- **Memory: one more spot, which explains half a percent of the differences between people:** This section is about one spot in the gene KIBRA (also called WWC1), studied on its own
   rather than found by a genome-wide search, pooled over seventeen samples. Its own authors report that it accounts for about half of
   one percent of the differences between people.
 
@@ -50,7 +50,14 @@ exact measure: it never means that no DNA spots were found.
 | Scores on tests of thinking and reasoning | not yet found | 19 to 22 % (the share common spots account for, in 269,867 people; Savage 2018, PMID 29942086) | Low: common spots together explain about a fifth of the differences, and the spots in this module far less |
 | Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
 | How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
-| Memory: a single spot studied on its own | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+| Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+
+## What changed in 3.0.1
+
+- The memory section with one spot in KIBRA is now named by what it tells a reader rather than by how its
+  evidence was gathered.
+- Three study notes and two effect units are written in plain words, and two conclusions no longer open with
+  a method or use a word grade.
 
 ## What changed in 3.0.0
 
