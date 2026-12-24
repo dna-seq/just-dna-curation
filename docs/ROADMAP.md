@@ -94,6 +94,25 @@ through it again: `validate --strict` valid, `compile` writing the same artifact
 `453459e0`, byte for byte what the lane produced. The merge changed nothing about what our module compiles to,
 which is the answer that matters: what is waiting is a release and the instances, not a rebuild of our work.
 
+**A fork the upstream plan opened this evening, and it is the module's biggest open question** (correspondence,
+654794015). The compiler team now plans species-specific enrichment for 0.14, but **only on the newest build of
+each species**: `ROS_Cfam_1.0` for the dog, and a module on `CanFam3.1` is declined by name with nothing lifted
+for it. Our rows are on CanFam3.1 because that is the build every placeable dog paper states.
+
+| Way | What it costs |
+|---|---|
+| Rows stay on the paper's build, the module publishes on CanFam3.1 | No species enrichment at 0.14; a dog file on a modern build does not meet the module without someone lifting first |
+| The module publishes on ROS_Cfam_1.0, rows lifted at export | Every published position is one we computed rather than one a paper printed, which is a real change in what a reader is trusting |
+
+**The recommendation, and it keeps both halves honest:** the row keeps the position its paper states, and the
+export lifts to the module's published build, checking the reference base at the destination and recording the
+source position beside it. The machinery for that exists and was verified tonight — the lift to ROS_Cfam_1.0
+reads the same base with the same eleven letters around it, and the one wrong lift of the evening was caught by
+exactly that check. What makes it defensible is the check, not the lift: a lift nobody verifies is a guess with a
+decimal point on it, and a published module of guesses is worse than a published module nobody can enrich.
+
+Not built, and not tonight: the curator owns the rows and should weigh it, and nothing is blocked while it waits.
+
 **The list for the hour the pins move**, so that nothing here is remembered rather than written. Each line is a
 thing that is wrong today only because the released library cannot do it yet, and each is cheap once it can.
 
