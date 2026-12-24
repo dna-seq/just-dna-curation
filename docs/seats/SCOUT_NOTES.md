@@ -238,3 +238,7 @@ mood_mind_habits:
   table (rs5756391, chromosome 2 for band 22q12.3). Already in our index: rs12055445 (itch, HLA) in big_five_personality_snps,
   rs12133641 (sub-threshold bite size) in skin_looks. Script: scout-tools/leads_23andme.py. Next: tanning, freckling and
   hair class rules for openSNP.
+- openSNP tanning, freckling, hair colour: class rules 728a9f77 (every answer in the three columns covered, checked
+  against the phenotype file); both scripts take trait-variant pairs (copies of the previous versions kept as
+  count_a.v2.py, count_b.v2.py, outputs a.v2.tsv, b.v2.tsv). Count is job 7012444 on compute; next: check the two
+  scripts agree, that the five earlier traits are unchanged, then post the shares in the opensnp topic.
