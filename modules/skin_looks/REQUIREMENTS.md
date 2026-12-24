@@ -69,6 +69,27 @@ taken from its tables or supplement, never from memory or the GWAS Catalog alone
   replicates them, and their text says the study was small.
 - **A predictor score is no evidence** for a row (docs/FORMATS.md).
 
+### The sun-patch section, and what its tier reads (curator, 2026-12-24)
+
+Actinic keratosis is reported as its own section, because rough scaly patches that can turn into a skin cancer
+are something a reader can act on, and that is a different thing to tell someone than how easily their skin
+burns. Its source is Eecen 2026 (PMID 43218619), 166,553 people with the diagnosis against 1,179,021 without it,
+all of European ancestry.
+
+**Tier A needs the lead spot itself.** The paper tested its places again in the All of Us cohort, which took no
+part in finding them, and counted a place as replicated when the lead spot, a close neighbour or another
+independent spot in the same place reached at least nominal significance in the same direction. This module is
+stricter: tier A only where the lead spot itself was tested, held at a probability under 0.05 and pointed the
+same way. Where All of Us tested a neighbour instead, where the link did not hold, or where the spot could not
+be tested at all, the row is tier B and says which of the three it was, because those are three different
+things to know.
+
+**A place the module already reads is not read twice.** Twelve of the paper's eighty-nine leads already have a
+row here under pigmentation or skin cancer, among them the strongest one, in IRF4. They stay where they are and
+this section leaves them out, so that no reader meets the same spot twice under two names. The section's own
+text says that the paper finds the risk running largely through skin colour and skin cancer, which is why so
+many of its places are the ones this module already reads.
+
 ## What each row carries (for the row format)
 
 - `trait` (one of the section traits) and `tier` with its cites;

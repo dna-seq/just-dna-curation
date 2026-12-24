@@ -13,6 +13,7 @@ traits:
   hand_eczema: EFO_0022959          # hand eczema (EFO, as the GWAS Catalog labels it); Rosenberg 2024
   acne: MONDO_0011438               # acne (MONDO; EFO_0003894 is obsolete, replaced by it); Teder-Laving 2023
   atopic_dermatitis: MONDO_0004980  # atopic eczema (MONDO; EFO_0000274 is obsolete, replaced by it); Budu-Aggrey 2023, ever had it
+  actinic_keratosis: MONDO_0005173  # actinic keratosis (MONDO; EFO_0002496 is obsolete, replaced by it, checked 2026-12-24); Eecen 2026
 
 tiers:
   - {name: S, priority: high, holds: "an effect large enough to read on its own: the eye colour spots the source reports as predicting colour, robustly replicated"}
@@ -33,6 +34,7 @@ groups:   # one per trait, so the export's category names it
   hand_eczema_lead: {method: gwas-lead, category: "Hand eczema", source: "Rosenberg 2024, PMID 38924601, summary statistics GCST90429795"}
   acne_lead: {method: gwas-lead, category: "Acne", source: "Teder-Laving 2023, PMID 36922633, Table 1"}
   atopic_dermatitis_lead: {method: gwas-lead, category: "Atopic dermatitis (eczema)", source: "Budu-Aggrey 2023, PMID 37794016, Tables 1 and 2"}
+  actinic_keratosis_lead: {method: gwas-lead, category: "Rough scaly patches from years of sun, which can turn into a skin cancer", source: "Eecen 2026, PMID 43218619, Supplementary Data 2 and 3"}
 
 directions: [higher, lower, unknown]   # on the trait as the study scored it
 orientation: "as the source table prints its effect allele (A1), melanoma for the less common allele (oriented_from names the printed one); direction says whether that allele goes with more or less of the trait"
@@ -40,7 +42,8 @@ orientation: "as the source table prints its effect allele (A1), melanoma for th
 weight_scales:
   none:
     compute: none
-    groups: [skin_lightness_lead, eye_colour_lead, tanning_lead, skin_colour_eur_lead, hair_colour_lead, red_hair_lead, atopic_dermatitis_lead, acne_lead, hand_eczema_lead, melanoma_lead]
+    groups: [skin_lightness_lead, eye_colour_lead, tanning_lead, skin_colour_eur_lead, hair_colour_lead, red_hair_lead, atopic_dermatitis_lead, acne_lead, hand_eczema_lead, melanoma_lead,
+             actinic_keratosis_lead]
 
 significance:
   significant: 5.0e-8
@@ -67,5 +70,9 @@ heritability:   # how heritable each reported trait is: twin/family = genetic at
   - {trait: "tanning (European)", kind: "snp", value: "0.454", cites: ["pmid-29739929#q26"], groups: [tanning_lead], short: "Tanning easily, from common spots", note: "ease of tanning, UK Biobank, as cited by Visconti 2018"}
   - {trait: "eye colour", kind: "twin", value: "0.74", cites: ["pmid-15169604#q2"], groups: [eye_colour_lead], short: "Eye colour, twin families", note: "74 % of the differences in eye colour among 502 twin families comes from one stretch of chromosome 15 that holds the OCA2 gene, and a further 18 % from other spots (Zhu 2004), so almost all of it is inherited. A twin-family estimate of everything inherited, not the share the module's own spots explain"}
 heritability_unknown:   # groups with no figure, and why (scout)
+  actinic_keratosis_lead: >-
+    Not yet found. The meta-analysis these rows come from measures no inherited share of its own, and a figure
+    taken from a study this module does not cite would be a number nobody here has checked. What the paper does
+    say is that the risk runs largely through skin colour and skin cancer, which this module reports beside it
   skin_colour_eur_lead: "no study puts a number on it, and the one twin study of measured skin colour shows why: in 134 twin pairs the inherited share was high on the upper arm, which sees least sun, middling on the forearm, and nil on the forehead, where the differences between people came entirely from sun exposure (Clark 1981, corpus/pmid-7199888.md). A single figure would depend on which patch of skin was measured"
 

@@ -1,0 +1,86 @@
+rsid: rs3087243
+gene: CTLA4
+group: actinic_keratosis_lead
+trait: actinic_keratosis
+verdict: added
+verdict_reason: >-
+  A lead of Eecen 2026's meta-analysis of actinic keratosis across five cohorts, Supplementary Data 2
+  (pmid-43218619#q39): the table prints A as the effect allele against G, frequency 0.4342, odds ratio 1.05 with an
+  interval of 1.04 to 1.06, probability 5.992e-21, in 166,553 cases and 1,179,021 controls of European ancestry
+  (pmid-43218619#q1). Tier B: the same spot was tested again in the All of Us cohort and the link did not hold there
+  (Supplementary Data 3, pmid-43218619#q40; what the authors required of a replication is pmid-43218619#q3 and
+  pmid-43218619#q4). No weight. Gene: CTLA4, the nearest label the paper gives, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-43218619#q40
+  - pmid-43218619#q39
+effect:
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 1.04 to 1.06
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-43218619#q39
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Sun patches: 2 A (1.05× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene CTLA4, you carry two copies of A. The study measured actinic keratosis, the
+    rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
+    skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of European
+    ancestry. Each copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is carried on about
+    43.4% of chromosomes in the study. Rough scaly patches from years of sun are common after middle age and most
+    never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is
+    worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Sun patches: 1 A (1.05× odds/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene CTLA4, you carry one copy of A and one of G. The study measured actinic
+    keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
+    can turn into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all
+    of European ancestry. Each copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is
+    carried on about 43.4% of chromosomes in the study. Rough scaly patches from years of sun are common after
+    middle age and most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or
+    will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever
+    your DNA says.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Sun patches: no copies of A'
+  conclusion: >-
+    At this spot, in or beside the gene CTLA4, you carry two copies of G and none of the A version this study
+    measured. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face,
+    scalp, ears, forearms and hands, which can turn into a skin cancer. It compared 166,553 people who had the
+    diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of A went with 1.05 times the odds,
+    about 5.0% higher odds per copy. A is carried on about 43.4% of chromosomes in the study, and you carry none of
+    it. Rough scaly patches from years of sun are common after middle age and most never turn into anything, but a
+    few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering
+    up, shade and sunscreen are what change this risk, whatever your DNA says.
+studies:
+- note: pmid-43218619
+  quote: q39
+  role: anchor
+  trait: actinic_keratosis
+  population: >-
+    166,553 people with a diagnosis of actinic keratosis against 1,179,021 without one, all of European ancestry,
+    from five cohorts
+  ancestry:
+  - EUR
+  study_design: gwas
+  p_value: '5.992e-21'
+  p_value_num: 5.992e-21
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.05
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 1.04 to 1.06
+  statistical_test: >-
+    Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
+  curator: claude-opus-5

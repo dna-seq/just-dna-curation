@@ -4,6 +4,11 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The sun-patch section waits on the README**, which is the module seat's: `curate check rows skin_looks` fails
+  on one line until its heritability table gains a row for the new section, and `curate export` refuses with it.
+  Nothing else in the module is held by that.
+
+
 - Facial wrinkles, Hamer 2018 (PMID 29555444), read 2026-12-16 (corpus/pmid-29555444.md): one genome-wide spot,
   rs10476781, and only in the meta-analysis of 4,112 people (replication P 0.08, minor allele 6 %, imputation 0.5). **Decided
   2026-12-16: no wrinkles section**, the default asked of the model-reviewer (650557217), who had not answered by the
@@ -113,3 +118,15 @@ The curator's order of work for this module, and why that order.
 - Plan review. First scope: eye colour and pigmentation, the population named; acne only after its correction is checked; melanoma apart from the curiosity summary, direct melanoma evidence only; wound microbiome out.
 - All four (model-reviewer's plan review, 649633018, 2026-12-13, accepted): the displayed trait follows the release question, never the smaller P across traits, and no tier passes between traits; D only on convincing contrary evidence, inconclusive findings recorded apart; first release: direct genome-wide leads only, C and MTAG-only findings in a research queue; A upgrades wait while independence is unknown. These amend REQUIREMENTS.md's rules where they differ; to fold into the draft at its first row.
 ## Done
+
+- **Actinic keratosis is a section, 77 rows** from Eecen 2026 (pmid-43218619), the largest scan of it: 166,553
+  people with the diagnosis against 1,179,021 without one. Thirty-five are tier A, where the lead spot itself was
+  tested again in the All of Us cohort and held; forty-two are tier B, and each says whether a neighbour stood in
+  for it, whether the link failed there, or whether it could not be tested. Five carry `strand_unconfirmed` and
+  give no figure to a person with two copies of one letter.
+
+  **Twelve of the paper's places already had a row here** under pigmentation or skin cancer, the strongest among
+  them in IRF4. They stay where they are and this section leaves them out, so that nobody meets one spot twice
+  under two names. That is written into the requirements and said in the corpus note.
+
+  `check rows` passes on everything but the README line above, `check quotes` located 695, `check alleles` was run.
