@@ -35,6 +35,10 @@ only after curl, the literature tools, the supplement route and a browser have a
 **State:** unattended
 **Owner:** lead
 
+**The archive is down and whole, 2026-12-24T03:20Z:** 33,376,559,758 bytes on disk, matching the
+size the server declared, so this item and RM38 are no longer waiting on the download. It is not yet unpacked,
+and nothing has read a byte of it: whole is not the same as usable, and the 7z extraction is the next step.
+
 Anton, 2026-12-23, on the recovered openSNP archive: "If openSNP archive can be downloaded can you actually check
 what is there and how we can use it in our modules". The trait sweep is the scout's; this item is the use.
 
