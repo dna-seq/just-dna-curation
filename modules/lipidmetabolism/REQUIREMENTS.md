@@ -64,6 +64,23 @@ The rebuild's tier ladder, kept as it is. The tier never changes `weight`.
   a causal claim; `also_in:<module>` (29 now);
 - a verbatim quote for every claim the row's conclusion makes about its effect.
 
+## Which genotypes are marked, and which stay grey
+
+Added 2026-12-24 on Anton's reading of the cohort report: "for bad stuff we should give red". Rows reading
+"Higher LDL" were showing grey, because the module marked every genotype neutral below its top tier.
+
+- **A genotype is marked by the direction its variant pushes the measurement, never by how much.** Raising LDL
+  cholesterol, triglycerides or lipoprotein(a) is the unhelpful direction at any size, so a genotype carrying
+  the raising version is `risk` and one carrying a lowering version is `protective`. The genotype with no copy
+  of the effect allele stays neutral. 833 rows and 1,666 genotypes were marked this way.
+- **HDL rows stay neutral, and that is a judgment rather than an omission.** Raising HDL has repeatedly failed
+  to show benefit when it has been tested, so neither end of that measurement is the bad one. Colouring it
+  would tell a reader something nobody has shown. 216 rows.
+- **Tier C and D rows stay neutral**: a row that is sub-threshold or contradicted has no direction worth
+  colouring.
+- **The mark is not a weight and cannot become one.** The module's only scale computes none, so nothing here
+  can be summed into a score, and the mark says one thing: this version pushes the measure the unhelpful way.
+
 ## Order of curation
 
 1. The ten S rows and the Tier B rows: the large effects.

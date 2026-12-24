@@ -32,7 +32,7 @@ genotypes:
     (P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not a warning. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: G/T
-  state: neutral
+  state: risk
   phenotype: 'Higher LDL: 1 G'
   conclusion: 'At this spot near the PCSK9 gene you carry one copy of the G version and one of the T version. This is PCSK9
     R46L. The T version keeps LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782
@@ -40,7 +40,7 @@ genotypes:
     of coronary heart disease (P = 7 × 10−6). Most people carry two G copies, so that is the usual result and not
     a warning. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: G/G
-  state: neutral
+  state: risk
   phenotype: 'Higher LDL: 2 G'
   conclusion: 'At this spot near the PCSK9 gene you carry two copies of the G version. This is PCSK9 R46L. The T version keeps
     LDL cholesterol low for life: in UK Biobank, the common G version went with higher LDL (+0.4782 standard deviations).

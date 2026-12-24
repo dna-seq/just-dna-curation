@@ -16,7 +16,15 @@ tiers:
   - {name: B, priority: medium, holds: "genome-wide significant in the anchor GWAS only"}
   - {name: C, priority: low, holds: "not genome-wide significant for a lipid trait"}
   - {name: D, priority: low, holds: "contradicted, or null in a large GWAS or meta-analysis"}
-neutral_tiers: [A, B, C, D]   # no per-variant weights: every genotype weighs 0; S rows may say risk or protective, still unweighted
+# A genotype here is marked by the direction its variant pushes a measurement whose harmful end is not in
+# doubt, never by how much: raising LDL cholesterol, triglycerides or lipoprotein(a) is the unhelpful
+# direction at any size, and a reader asked for that to show (Anton, 2026-12-24, "for bad stuff we should
+# give red"). Weights stay off regardless: the only scale computes none, so no mark here can be summed.
+# HDL rows stay neutral on purpose. Raising it has repeatedly failed to show benefit when it has been tested,
+# so neither end of that measurement is the bad one, and colouring it would tell a reader something nobody
+# has shown. Tier C and D rows stay neutral too: a contradicted or sub-threshold row has no direction worth
+# colouring.
+neutral_tiers: []
 
 groups:
   ldl_index: {method: gwas-lead, category: "LDL cholesterol", source: "Graham 2021, PMID 34887591, Supplementary Table 5"}

@@ -32,7 +32,7 @@ genotypes:
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/G
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 1 C'
   conclusion: At this spot near the MISO1 gene you carry one copy of the C version and one of the G version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
@@ -41,7 +41,7 @@ genotypes:
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: C/C
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 2 C'
   conclusion: At this spot near the MISO1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides, a

@@ -34,7 +34,7 @@ genotypes:
     people carry this version, so having it is the usual result and not a warning. A routine blood test shows your actual
     level, and that number, not this result, is what a doctor acts on.
 - genotype: A/C
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 1 A'
   conclusion: At this spot near the CEP164 gene you carry one copy of the A version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
@@ -44,7 +44,7 @@ genotypes:
     other spots count too. Most people carry this version, so having it is the usual result and not a warning. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 2 A'
   conclusion: At this spot near the CEP164 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides,

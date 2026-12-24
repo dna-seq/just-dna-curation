@@ -37,7 +37,7 @@ genotypes:
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.'
 - genotype: C/G
-  state: neutral
+  state: risk
   phenotype: 'Triglycerides: strand unresolved'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
@@ -48,7 +48,7 @@ genotypes:
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.'
 - genotype: C/C
-  state: neutral
+  state: risk
   phenotype: 'Triglycerides: strand unresolved'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/C. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file

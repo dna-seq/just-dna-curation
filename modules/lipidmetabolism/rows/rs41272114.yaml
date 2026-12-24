@@ -32,7 +32,7 @@ genotypes:
     lie close together and overlap, so their effects must not be added up. Diet hardly changes lipoprotein(a), and one
     blood test in a lifetime shows your actual level; that number, not this result, is what a doctor acts on.
 - genotype: C/T
-  state: neutral
+  state: risk
   phenotype: 'Higher lipoprotein(a): 1 C'
   conclusion: At this spot near the LPA gene you carry one copy of the C version and one of the T version.
     Lipoprotein(a) is a blood fat set almost entirely by the LPA gene; a high level raises the risk of heart disease.
@@ -42,7 +42,7 @@ genotypes:
     hardly changes lipoprotein(a), and one blood test in a lifetime shows your actual level; that number, not this
     result, is what a doctor acts on.
 - genotype: C/C
-  state: neutral
+  state: risk
   phenotype: 'Higher lipoprotein(a): 2 C'
   conclusion: At this spot near the LPA gene you carry two copies of the C version. Lipoprotein(a) is a blood fat set
     almost entirely by the LPA gene; a high level raises the risk of heart disease. In UK Biobank, the C version went

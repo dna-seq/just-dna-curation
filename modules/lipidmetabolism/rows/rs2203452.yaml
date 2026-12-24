@@ -34,7 +34,7 @@ genotypes:
     many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
     a doctor acts on.
 - genotype: A/G
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 1 G'
   conclusion: At this spot, about 501 thousand letters from the nearest gene (IRS1), you carry one copy of the G version and
     one of the A version. In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups),
@@ -43,7 +43,7 @@ genotypes:
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: G/G
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 2 G'
   conclusion: At this spot, about 501 thousand letters from the nearest gene (IRS1), you carry two copies of the G version.
     In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the

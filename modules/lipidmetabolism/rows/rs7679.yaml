@@ -29,7 +29,7 @@ genotypes:
     food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 - genotype: C/T
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 1 C'
   conclusion: At this spot near the PCIF1 gene you carry one copy of the C version and one of the T version. In a genetic
     study of blood fats in up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard
@@ -37,7 +37,7 @@ genotypes:
     level only a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual
     level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
-  state: neutral
+  state: risk
   phenotype: 'Higher triglycerides: 2 C'
   conclusion: At this spot near the PCIF1 gene you carry two copies of the C version. In a genetic study of blood fats in
     up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard deviations per C copy,
