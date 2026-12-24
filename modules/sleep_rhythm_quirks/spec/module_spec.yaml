@@ -2,11 +2,10 @@ schema_version: '1.0'
 module:
   name: sleep_rhythm_quirks
   title: Sleep, rhythm and quirks
-  description: Common DNA variants associated with everyday traits of sleep, timing and small oddities
-    (daytime napping, insomnia symptoms, restless legs, walking pace, musical beat synchronization,
-    left-handedness and ambidexterity, reaction time variability), each from the lead variants of
-    the largest genome-wide study of that trait. Each row shows direction and evidence tier only; no
-    per-variant weights. Every effect is small; not a diagnosis.
+  description: How often you nap, how well you sleep, restless legs, how fast you walk, whether you can clap in
+    time, which hand you write with and how steady your reactions are, each read from the largest study of that
+    trait. Most of these traits are people describing themselves. Every effect is small, and none of them is a
+    diagnosis.
   report_title: Sleep, rhythm and quirks
   icon: moon
   color: '#2185d0'

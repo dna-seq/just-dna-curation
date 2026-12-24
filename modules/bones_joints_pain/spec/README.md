@@ -22,60 +22,60 @@ evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the or
 Each entry says what the condition is, which study the rows come from, and the main limit. The report lists one
 section per entry.
 
-- **Osteoarthritis in any joint: joint wear that brings pain and stiffness:** the common form of joint disease, in which the smooth cartilage covering the
+- **Osteoarthritis in any joint: joint wear that brings pain and stiffness:** This section is about the common form of joint disease, in which the smooth cartilage covering the
   ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
   million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
   Because that count pools every joint, a spot here may act at one joint and not at another.
-- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** osteoarthritis counted only at the hip, in the same study of about a million people. Hip osteoarthritis
+- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the same study of about a million people. Hip osteoarthritis
   is the kind most often ending in a joint replacement.
-- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** osteoarthritis counted only at the knee, in the same study of about a million people. Carrying extra
+- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the same study of about a million people. Carrying extra
   weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
-- **Long-lasting back pain:** back pain that has lasted three months or more. The rows come from a study of more
+- **Long-lasting back pain:** This section is about back pain that has lasted three months or more. The rows come from a study of more
   than a million United States veterans, of whom 119,100 had such pain. Back pain has many causes, most of them
   nothing to do with genes, and a doctor assesses new or worsening pain.
-- **Carpal tunnel syndrome: a squeezed nerve at the wrist:** pressure on the nerve that passes through a narrow
+- **Carpal tunnel syndrome: a squeezed nerve at the wrist:** This section is about pressure on the nerve that passes through a narrow
   channel in the wrist, causing numbness, tingling and pain in the hand, often worst at night. The rows come from a
   study across Iceland, the United Kingdom, Denmark and Finland, in which 48,843 people had the condition. Repetitive
   hand work, pregnancy, diabetes and thyroid disease all raise the risk, and a doctor assesses numbness that persists.
-- **Migraine headaches:** recurring headaches, often on one side and often with sickness or a dislike of light.
+- **Migraine headaches:** This section is about recurring headaches, often on one side and often with sickness or a dislike of light.
   Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
   873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
   subtype rather than the other; the rest make no distinction.
-- **Breaking a bone:** any bone broken at any site, as the records of a large volunteer study hold it. The rows
+- **Breaking a bone:** This section is about any bone broken at any site, as the records of a large volunteer study hold it. The rows
   come from a study of the UK Biobank in which 53,184 people had broken a bone and 373,661 had not, and each
   spot was then tested again in a separate cohort. The study also measured bone density, which this module does
   not report. A broken bone is mostly a matter of a fall, an injury, age and bone strength.
-- **Pain in several places at once:** how many of seven body sites hurt — the head, the face, the neck or
+- **Pain in several places at once:** This section is about how many of seven body sites hurt — the head, the face, the neck or
   shoulder, the back, the stomach, the hip and the knee. The rows come from one study of 387,649 people in the
   UK Biobank, which had no second sample to test its signals in, so every row here says the evidence rests on
   that one cohort. The effect is counted in painful sites, and it is very small: a copy of one of these versions
   goes with between 0.012 and 0.033 of a site, so a whole extra painful place would take dozens of copies.
-- **Breaking a bone in the forearm:** a break of the radius, the ulna or the wrist, the commonest break of all
+- **Breaking a bone in the forearm:** This section is about a break of the radius, the ulna or the wrist, the commonest break of all
   and often the first one a person has. The rows come from a study that first looked in the UK Biobank and then
   tested every signal again in Iceland and in Denmark, so each row here passed that second test. A spot that
   leads both this section and the section on breaking any bone is kept here when the evidence for the forearm is the stronger,
   which is why the all-site section holds fewer rows than its source study reports. A forearm break usually
   follows a fall on an outstretched hand, and thin bones make it likelier.
-- **How many health problems add up with age:** a count of how many of 49 health problems a person has, from
+- **How many health problems add up with age:** This section is about a count of how many of 49 health problems a person has, from
   symptoms and disabilities to diagnosed diseases, which is the usual way of measuring frailty. The rows come
   from a study of 164,610 people in the UK Biobank and 10,616 Swedish twins. The scan itself ran on that count
   after it had been stretched into a normal shape, which nobody can picture, so every row gives the plain
   figure instead: the effect on the count of problems out of 49. The largest is about 0.15 of one problem per
   copy, at the immune stretch of chromosome 6.
-- **Breaking a hip:** a broken hip, the break that most often ends an older person's independence. The rows
+- **Breaking a hip:** This section is about a broken hip, the break that most often ends an older person's independence. The rows
   come from a study of the UK Biobank and Iceland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
   variants of its own. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
-- **A weak grip in later life:** a hand grip weak enough to count as weakness at 60 and over, measured with a
+- **A weak grip in later life:** This section is about a hand grip weak enough to count as weakness at 60 and over, measured with a
   gauge that the person squeezes. It is read as a sign of how the muscles are faring with age rather than as a
   disease of the hand. The rows come from a study of 256,523 people in that age group. A weak grip follows
   from illness, inactivity and age far more than from any spot here.
-- **A finger that catches or locks:** a finger that sticks as it bends and then snaps straight, because the
+- **A finger that catches or locks:** This section is about a finger that sticks as it bends and then snaps straight, because the
   cord that moves it no longer slides freely through its sheath. The rows come from one study of the UK
   Biobank, in which 2,908 people had been treated for it and 436,579 had not; two of the five spots were
   confirmed in Finland and three were not. Diabetes and repeated gripping both raise the risk, and a hand
   surgeon treats a finger that locks.
-- **Dupuytren's disease: fingers that slowly curl into the palm:** a thickening of the tissue just under the
+- **Dupuytren's disease: fingers that slowly curl into the palm:** This section is about a thickening of the tissue just under the
   skin of the palm, which over years pulls one or more fingers towards the palm so that they will not
   straighten. The rows come from six studies read together, with 11,320 people who had the condition and 47,023
   who did not, all of European ancestry. Age, being male, diabetes, smoking and heavy drinking all bear on it,
@@ -114,6 +114,7 @@ comparable with each other.
 
 Each heritability figure now comes with a few words instead of its whole source, so the report can show it as a bar.
 The sourcing is kept in full in the section for anyone checking the module's work.
+Each section's description now opens with a full sentence saying what the condition is.
 
 ## What changed in 0.1.0
 

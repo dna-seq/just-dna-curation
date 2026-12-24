@@ -26,6 +26,7 @@ and makes no per-copy claim; same variants and values.
 
 - **Each section says who did the measuring.** Seven of the eight traits are people describing themselves (how often
   they nap, which hand they write with), so the section names now say so; only reaction time was a test someone gave.
+- Each section's description opens with a full sentence saying what the trait is.
 - Reaction-time headlines give their size in standard steps rather than an abbreviation. Same variants and tiers as 1.0.8.
 
 ## What changed in 1.0.8
@@ -63,22 +64,27 @@ module), the Ebbinghaus illusion (its one study is paywalled; https://github.com
 
 The report lists one section per entry below. Every effect is small; none of these says anything useful about one person.
 
-- **Napping:** how often people say they nap during the day, answered on a three-step scale (never or rarely, sometimes,
-  usually) in about 453,000 UK Biobank participants (Dashti 2021). A step on that scale, not a number of naps or days
-  per week.
-- **Insomnia:** frequent trouble falling asleep or waking in the night, as people reported it, in about 238,000 UK
-  Biobank participants (Lane 2019). Insomnia is a health complaint a doctor assesses.
-- **Restless legs:** an urge to move the legs, mostly in the evening or at night, in about 481,000 people, 10,257 of them
-  with restless legs syndrome (Didriksen 2020). A doctor diagnoses it.
-- **Walking pace:** whether people describe their usual walking pace as slow, steady or brisk, in about 451,000 UK Biobank
-  participants (Timmins 2020). A step on that scale, not a measured speed.
-- **Beat synchronization:** answering yes to "Can you clap in time with a musical beat?", in about 607,000 23andMe
-  participants (Niarchou 2022).
-- **Left-handedness:** being left-handed rather than right-handed, as people reported it (Cuellar-Partida 2021).
-- **Ambidexterity:** reporting being able to use either hand equally, from the same study of handedness.
-- **Reaction time variability:** how much a person's reaction times vary from one try to the next on a simple computer
-  task, in about 404,000 UK Biobank participants (Wootton 2023). It is the spread of the times, not the average speed;
-  the study gives the direction of each link, not a size you would notice.
+- **Napping: how often people said they nap during the day:** This section is about how often people say they nap
+  during the day, answered on a three-step scale (never or rarely, sometimes, usually) by about 453,000 participants of
+  the UK Biobank study (Dashti 2021). A step on that scale is not a number of naps or days per week.
+- **Insomnia: trouble sleeping, as people described it themselves:** This section is about frequent trouble falling
+  asleep or waking in the night, as about 238,000 UK Biobank participants reported it (Lane 2019). Insomnia itself is a
+  health complaint that a doctor assesses.
+- **Restless legs: an urge to move the legs, from a diagnosis or a questionnaire:** This section is about an urge to
+  move the legs, mostly in the evening or at night, studied in about 481,000 people, 10,257 of them with restless legs
+  syndrome (Didriksen 2020). A doctor diagnoses the syndrome.
+- **Walking pace: how fast people said they usually walk:** This section is about whether people describe their usual
+  walking pace as slow, steady or brisk, in about 451,000 UK Biobank participants (Timmins 2020). A step on that scale is
+  not a measured speed.
+- **Clapping in time: whether people said they can keep a beat:** This section is about answering yes to "Can you clap
+  in time with a musical beat?", asked of about 607,000 customers of the 23andMe testing company (Niarchou 2022).
+- **Left-handedness: which hand people said they write with:** This section is about being left-handed rather than
+  right-handed, as people reported it (Cuellar-Partida 2021).
+- **Using both hands equally well, as people described it:** This section is about saying you can use either hand
+  equally well, from the same study of handedness.
+- **Reaction time: how steady a person was on a short timed test:** This section is about how much a person's reaction
+  times vary from one try to the next on a simple computer task, in about 404,000 UK Biobank participants (Wootton
+  2023). It is the spread of the times, not the average speed.
 
 ## How heritable is it
 
