@@ -118,7 +118,8 @@ def _our_side(row: dict, study: dict) -> tuple[str, str]:
     sign = _sign(study.get("effect_measure"), study.get("effect_size"))
     if sign:
         return allele, sign
-    z = Z_FOR.search(str(study.get("statistical_test") or ""))
+    # the curator's note first: `statistical_test` is a reader's cell, and a Z in one is a figure nobody can read
+    z = Z_FOR.search(str(study.get("analysis_note") or "")) or Z_FOR.search(str(study.get("statistical_test") or ""))
     if z:  # a study that reports a Z only: its sign, for the allele it names
         return z.group(2), "-" if z.group(1)[0] in "-−" else "+"
     word = WORD_SIGN.get(str(effect.get("direction") or ""), "")

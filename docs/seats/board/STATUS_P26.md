@@ -1,6 +1,6 @@
-🟡 **#26 Dog traits — the first module of another species, being written now**
-📊 **Coverage:** one row finished, four being written: coat colour, an inherited blindness, bladder stones, and a sensitivity to common medicines. Evidence follows a ladder written for species with no catalogue, not the human one.
-🔬 **The first row is checked three ways**, which is new tonight: the base it calls the reference is the one the dog assembly holds; carried to the current assembly it is the same base again; and the site carries a recorded variant with the same two letters, which an animal-genetics database wrote without ever seeing our row.
-🧪 **It compiles.** The whole build runs on the coming format release, and the artifact has been handed to just-dna-lite to test their pipeline against. It is a preview, not something anyone can install.
-🔴 **It cannot be published yet, and not for any reason of ours:** a module cannot state which species it is for until the format release lands, and without that line nothing downstream can keep a dog module off a human genome.
-➡️ **Next:** the remaining four rows, then publication the week the release reaches the registry.
+🔴 **#26 Dog traits — five rows written, publishing waits for the next format release**
+📊 **Coverage:** five changes in three genes. They cover an early blindness (three changes, one per breed), bladder stones, and a sensitivity to common medicines. Coat colour is out: no open paper gives its two genes a position we can use.
+🔬 **Tested on real dogs:** two dogs known to carry the bladder-stone change read one copy, and a dog without it read none.
+📄 **Reports:** [five dog reports from a preview build, 24 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/topic/dog_traits/near/654811643). They predate a correction: one blindness row stood one letter away from the change its paper describes. It is fixed in the rows, and the reports are run again on a new build.
+🔴 **Why it cannot be published yet:** a module cannot say which species it is for until format 0.14 is released.
+➡️ **Next:** a new preview build with the corrected row, fresh dog reports, then publication once 0.14 is out.

@@ -716,6 +716,7 @@ ROW_FIELDS = frozenset({"rsid", "gene", "group", "trait", "verdict", "verdict_re
 STUDY_FIELDS = frozenset({"note", "quote", "quote_absent", "role", "trait", "population", "ancestry",
                           "independent_of_anchor", "p_value", "p_value_num", "stat_significance", "effect_allele",
                           "effect_size", "effect_measure", "effect_unit", "ci", "study_design", "statistical_test",
+                          "analysis_note",  # the curator's own record of the analysis: read here, exported nowhere
                           "proxy_rsid", "sample_size", "sample_unit", "n_cases", "curator"})
 EFFECT_FIELDS = frozenset({"effect_allele", "effect_size", "effect_measure", "effect_unit", "effect_model",
                            "oriented_from", "direction", "weight_scale", "cites"})

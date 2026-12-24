@@ -812,15 +812,20 @@ def test_a_statistical_test_fix_rewrites_the_kept_seed_study_lines_only(tree: Pa
 
 
 def test_an_effect_unit_is_written_without_the_cites_a_row_keeps_in_it() -> None:
-    """Every effect_unit of the repository's rows that names a cite: the written unit names none, and keeps every other
-    word of the row's unit, in order."""
+    """A unit that names a cite is written without it, and keeps every other word of the row's unit, in order.
+
+    The units are fixed here. They were read from the repository's own rows until 2026-12-25, when the last row
+    that kept a cite in its unit was cleaned and the test failed for want of a fault."""
     import re
     from just_dna_curation.export import UNIT_CITE, unit_without_cites
 
-    units = {str(s.get("effect_unit")) for p in sorted(REPO.glob("modules/*/rows/*.yaml"))
-             for s in [*(yaml.safe_load(p.read_text()).get("studies") or []), yaml.safe_load(p.read_text()).get("effect") or {}]
-             if isinstance(s, dict) and UNIT_CITE.search(str(s.get("effect_unit") or ""))}
-    assert units
+    units = [  # the first is big_five's rs1002048 as it stood on 2026-12-24
+        "personality trait score per copy of the effect allele, as each cohort scored the trait; the scale is not "
+        "stated in the paper's main text (pmid-42686911#q1)",
+        "odds ratio per copy (pmid-42686911#q1, pmid-36848397#q3)",
+        "odds ratio per copy, pmid-42686911#q1; adjusted for age",
+    ]
+    assert all(UNIT_CITE.search(u) for u in units)
     words = lambda t: [w for w in re.findall(r"[^\s(),;]+", t) if not UNIT_CITE.fullmatch(w)]
     for unit in units:
         out = unit_without_cites(unit)

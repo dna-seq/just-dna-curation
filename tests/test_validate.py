@@ -50,6 +50,10 @@ def test_the_opposite_direction_for_the_same_allele_is_a_disagreement() -> None:
 def test_a_study_reporting_a_z_only_takes_its_sign_for_the_allele_it_names() -> None:
     r = row("big_five_personality_snps", "rs1002655")
     study = next(s for s in cited_studies(r) if s["note"] == "pmid-29942085")
+    # the figure stands in the curator's note and the reader's cell holds none (2026-12-25: a sweep that wrote the
+    # reader's cell in plain words took 903 studies' only direction with it)
+    study = study | {"analysis_note": "Weighted z-score meta-analysis (METAL); Z 7.222 for C; directions +++",
+                     "statistical_test": "Studies pooled by how many people each held"}
     got = compare_study(r, study, [NEUROTICISM])
     assert (got.status, got.our_direction) == (Status.AGREES, "+")
     assert compare_study(r, study, [{**NEUROTICISM, "beta": "7.222 z score decrease"}]).status is Status.DIRECTION_DIFFERS
