@@ -485,3 +485,22 @@ separately, not by my own arithmetic agreeing with itself.
   Thinking tests, Intelligence). Both faults came from writing the label once per row rather than once per
   section. The vocabulary's `category` and the headline's first word are the same promise to a reader, and the
   README's heritability table quotes the category, so the two move in one version or the module stops checking.
+- **Read a commit id back before you send it; never type one from memory.** Twice in one afternoon I named a
+  commit in a message by typing what I thought it was, and twice it was wrong, so a colleague looking it up
+  would have found nothing. It is the same fault as quoting a tool's answer from memory, in small: `git log
+  --oneline -1` costs nothing and the message is read by people who cannot see my terminal.
+- **A reviewer that reads a rendered page finds a whole class of fault no check of ours can see.** In one
+  afternoon the substitute reviewer held four cohort pages, and every fault in our rows was one of two kinds: a
+  number whose unit a reader cannot picture (a coefficient on a study's own scale, "0.32 lower", beside another
+  row's standard steps), or a cell written for a curator reaching a reader (a standard error, a sheet name, a
+  citation key, a database's record). Neither is visible to `check rows`, because both are perfectly valid data.
+  The lesson for writing rows, not only for fixing them: every field that reaches a page is written for whoever
+  reads the page, and the curator's record goes in the verdict, which is the field written for us.
+- **A protective version counted the wrong way round paints the whole population red.** PCSK9's row carried its
+  figure for the common version, so a carrier of the rare protective letter met a red badge saying higher bad
+  cholesterol, and so did everybody else, because two common copies were marked a risk as well. Count a figure
+  for the version the study measured and the states fall out right: carriers helped, the usual pair neutral.
+  The row's own conclusion had said so in words all along, which is how the fault survived three releases.
+- **A row that says it cannot tell a reader which version they carry must not colour them.** Three
+  strand-unresolved lipid rows still carried `state: risk`, so the page drew a bar and a risk badge over a row
+  whose text says the direction is unknown. Unknown is a third answer in the state column too.
