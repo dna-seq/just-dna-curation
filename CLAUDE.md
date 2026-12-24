@@ -564,6 +564,11 @@ machine and this project that reading the code does not reveal.
   stopped at the first miss found nothing), and a request that does not say what client it is gets 403 from that
   host where any ordinary name is served. **Build the rung, then run it on the paper that cost the day**: both
   faults made the first run answer "none", which reads exactly like the truth.
+- Anton, 2026-12-24, on the first module of another species: "when you will be making species-specific modules you
+  have to actually annotate real files with them and attach html of the report". So a non-human module is not done
+  when it compiles: it is run against a real animal's genotype file, and the HTML report is attached in the module's
+  own topic, exactly as a human module's cohort report is. A module nobody has run on a real animal is a research
+  object, and saying so is not a substitute for running it.
 - Anton, 2026-12-24: "I think so far I want to make a default Anton+Livia+o-family cohort on module releases instead
   of individial anton and livia reports" (D37). A module version on the polygon is run as one cohort report over
   Anton, Livia and the O family, which replaces the two single-genome reports; that report is reviewed, attached in

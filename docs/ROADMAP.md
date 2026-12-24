@@ -138,7 +138,13 @@ thing that is wrong today only because the released library cannot do it yet, an
 
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
-just-dna-lite has it to test their pipeline against. Not done by publishing: a module cannot state its species
+**the module has been run against a real dog's genotype file with its HTML report attached in the module's topic**
+(Anton, 2026-12-24: "you have to actually annotate real files with them and attach html of the report"). One such
+file is on this machine — sample E419, a German Shorthaired Pointer, called against CanFam3.1, the build the rows
+are on — so this waits on a pipeline run rather than on data. **The build caveat:** that sample is CanFam3.1 while
+D44 publishes the module on ROS_Cfam_1.0, so the end-to-end run proves the pipeline and the published module needs
+either a dog sequenced on the newer build or the sample lifted. A mismatch there fails quietly, the positions
+simply never meeting, which is the worst way for a test to pass. Not done by publishing: a module cannot state its species
 until 0.14 is released.
 
 ## RM49 — The reader's fields checked before a build, not after it
