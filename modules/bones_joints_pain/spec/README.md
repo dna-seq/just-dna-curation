@@ -26,12 +26,12 @@ section per entry.
   ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
   million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
   Because that count pools every joint, a spot here may act at one joint and not at another.
-- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the same study of about a million people. Hip osteoarthritis
+- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the study of about a million people described under osteoarthritis in any joint. Hip osteoarthritis
   is the kind most often ending in a joint replacement.
-- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the same study of about a million people. Carrying extra
+- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the study of about a million people described under osteoarthritis in any joint. Carrying extra
   weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
-- **Long-lasting back pain:** This section is about back pain that has lasted three months or more. The rows come from a study of more
-  than a million United States veterans, of whom 119,100 had such pain. Back pain has many causes, most of them
+- **Long-lasting back pain:** This section is about back pain that has lasted three months or more. The rows come from a study of 553,601
+  United States veterans, almost all of them men, of whom 294,723 had such pain. Back pain has many causes, most of them
   nothing to do with genes, and a doctor assesses new or worsening pain.
 - **Carpal tunnel syndrome: a squeezed nerve at the wrist:** This section is about pressure on the nerve that passes through a narrow
   channel in the wrist, causing numbness, tingling and pain in the hand, often worst at night. The rows come from a
@@ -51,7 +51,8 @@ section per entry.
   that one cohort. The effect is counted in painful sites, and it is very small: a copy of one of these versions
   goes with between 0.012 and 0.033 of a site, so a whole extra painful place would take dozens of copies.
 - **Breaking a bone in the forearm:** This section is about a break of the radius, the ulna or the wrist, the commonest break of all
-  and often the first one a person has. The rows come from a study that first looked in the UK Biobank and then
+  and often the first one a person has. The rows come from a study of 50,471 people with such a break and 969,623
+  without one, in five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom, which then
   tested every signal again in Iceland and in Denmark, so each row here passed that second test. A spot that
   leads both this section and the section on breaking any bone is kept here when the evidence for the forearm is the stronger,
   which is why the all-site section holds fewer rows than its source study reports. A forearm break usually
@@ -63,7 +64,8 @@ section per entry.
   figure instead: the effect on the count of problems out of 49. The largest is about 0.15 of one problem per
   copy, at the immune stretch of chromosome 6.
 - **Breaking a hip:** This section is about a broken hip, the break that most often ends an older person's independence. The rows
-  come from a study of the UK Biobank and Iceland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
+  come from a study of 11,516 people with a broken hip and 723,838 without one, in five biobanks in Norway,
+  Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
   variants of its own. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
 - **A weak grip in later life:** This section is about a hand grip weak enough to count as weakness at 60 and over, measured with a
