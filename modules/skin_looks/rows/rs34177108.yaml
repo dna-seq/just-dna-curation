@@ -9,7 +9,10 @@ verdict_reason: >-
   interval of 1.24 to 1.27, probability 1.16E-353, in 166,553 cases and 1,179,021 controls of European ancestry
   (pmid-43218619#q1). Tier A: the same spot was tested again in the All of Us cohort, which took no part in finding
   it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q146; what the authors required
-  of a replication is pmid-43218619#q3 and pmid-43218619#q4). No weight. Gene: SPIRE2, the nearest label the paper
+  of a replication is pmid-43218619#q3 and pmid-43218619#q4). The probability the paper prints is smaller than a computer's
+  ordinary number can hold, which is about one in ten to the three hundred and eighth, so this row carries the
+  figure as the paper writes it and no machine-readable copy of it; the checks then call the label unverified,
+  which is this repository's way of saying that nothing compared the two. No weight. Gene: SPIRE2, the nearest label the paper
   gives, never a claim about cause.
 tier:
   value: A
@@ -75,7 +78,6 @@ studies:
   - EUR
   study_design: gwas
   p_value: '1.16E-353'
-  p_value_num: 1.16E-353
   stat_significance: significant
   effect_allele: A
   effect_size: 1.26
