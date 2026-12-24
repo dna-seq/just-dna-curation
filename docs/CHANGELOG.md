@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- skin_looks 0.4.6 rebuilt on the polygon again (digest b6be1e391587), on the curator's 4293c0e7: the two rows `curate check reader` caught (hand eczema rs6011058's "two copies", skin colour rs4268748's per-copy cut at the comma).
 - **`curate check reader` reads the fields the report prints, and its first run caught two rows in a module that
   had been swept by hand an hour earlier** (RM49). In skin_looks: a hand-eczema unit still carrying the "two
   copies" wording that held 0.4.6, and a unit whose "per copy" sat after the comma the template cuts at, so a
