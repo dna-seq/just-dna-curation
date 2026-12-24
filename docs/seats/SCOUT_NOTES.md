@@ -258,5 +258,9 @@ mood_mind_habits:
   variants with FinnGen R12's odds ratio per A1 copy, all epilepsy (G6_EPLEPSY, 15,645 cases) and generalised (GE, 1,690),
   read from FinnGen's full public summary files (kept at the datasets area's finngen-r12/; the PheWeb variant API drops
   weak results, so it cannot say "not reported"). rs4596374 failed FinnGen QC (ExcessHet), absent. Allele frequencies
-  agree with ILAE's Freq1 on every row, so no strand flip. GGE leads in GE: 19 of 21 same direction, 11 at P < 0.05.
+  agree with ILAE's Freq1 on every row but one: **rs62014006 does not** (T 0.47 in FinnGen, 0.05 in the paper, a
+  four-allele site), which my first report missed; the table now carries a freq_check column (gap over 0.15 flagged) and
+  FinnGen's own record (ref, alt = effect allele, beta, sebeta, P, af_alt, cases, controls). Cited through
+  corpus/db-finngen-r12.md (cache db-finngen-r12.txt, 58 record lines, quotes all located). Curator's plan: 4 broad +
+  20 generalised places, tier A where FinnGen P < 0.05 same direction; JME and CAE leads stay out. GGE leads in GE: 19 of 21 same direction, 11 at P < 0.05.
   Script: scout-tools/leads_finngen_epi.py. FinnGen R6 was in ILAE 2023's replication set only, not discovery.
