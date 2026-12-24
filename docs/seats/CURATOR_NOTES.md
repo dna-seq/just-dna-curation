@@ -504,3 +504,19 @@ separately, not by my own arithmetic agreeing with itself.
 - **A row that says it cannot tell a reader which version they carry must not colour them.** Three
   strand-unresolved lipid rows still carried `state: risk`, so the page drew a bar and a risk badge over a row
   whose text says the direction is unknown. Unknown is a third answer in the state column too.
+- **Never type a commit id: read it back, every time.** Three times in one day I named a commit in a message
+  from memory and three times it was wrong, each needing a correction post. The rule now is mechanical: the
+  message is written after `git log --oneline -1`, and the id is pasted from that line. A colleague who looks up
+  a wrong id finds nothing and has no way to tell a typo from a claim about work that does not exist.
+- **A disagreement between two counted studies can be the most useful sentence a row has.** The dog drug row
+  looked like a dose question to settle: one paper said dominant, two said only dogs with two copies reacted.
+  Counted properly, both are right and the answer depends on the drug — one copy behaves like none for the
+  wormer and the sedative, and one copy is already enough for the cancer drug. The row says that, so a dog with
+  one copy is not called a carrier before chemotherapy. The instinct to resolve a disagreement into one line is
+  the thing to resist when the disagreement is itself the finding.
+- **A module for another species inherits human defaults nobody notices until a row trips over them.** The dog
+  module was scaffolded with `genome_build: GRCh38`, carries human chromosome names in the library, answers the
+  European-ancestry question as "unknown" rather than "not applicable", and requires a significance block whose
+  only honest content is the line each small study draws for itself. None of these is wrong code; each is a
+  default that means something only for humans. When a module's species changes, read every field that has a
+  default and ask what it means for this species, before the rows make the question urgent.
