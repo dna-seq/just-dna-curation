@@ -20,20 +20,20 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Reasoning: 2 copies, -0.05 standard steps'
+  phenotype: 'Thinking: 2 copies, -0.05 standard steps'
   conclusion: >-
     At this spot near the gene NEGR1 you carry two copies of the A version. In 254,641 people, each copy of A
     went with a lower score on a short reasoning test, about 0.025 of one standard step, so two copies
     come to about 0.05. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: A/G
   state: neutral
-  phenotype: 'Reasoning: 1 copy, -0.02 standard steps'
+  phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot near the gene NEGR1 you carry one copy of the A version and one of G. In 254,641 people, each
     copy of A went with a lower score on a short reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: G/G
   state: neutral
-  phenotype: 'Reasoning: no copies of A'
+  phenotype: 'Thinking: no copies of A'
   conclusion: >-
     At this spot near the gene NEGR1 you carry two copies of G and none of the A version these studies measured.
     Each copy of A went with a lower score on a short reasoning test, by about 0.025 of one standard
@@ -53,7 +53,7 @@ studies:
   effect_size: -0.0249611
   effect_measure: beta
   effect_unit: change in the standardised fluid intelligence score per copy of A
-  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
+  statistical_test: The analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -69,8 +69,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   statistical_test: >-
-    Table S6, which gives the strength of the result and no size; its sample overlaps the main study's, so this is
-    the same finding seen again rather than an independent repeat
+    Which gives the strength of the result and no size; its sample overlaps the main study's, so this is the same
+    finding seen again rather than an independent repeat
   sample_size: 257955
   sample_unit: individuals
   curator: claude-opus-5

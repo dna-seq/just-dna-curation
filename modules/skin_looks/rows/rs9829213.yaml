@@ -1,4 +1,4 @@
-rsid: rs150234348
+rsid: rs9829213
 gene: FAM172BP
 group: actinic_keratosis_lead
 trait: actinic_keratosis
@@ -9,7 +9,9 @@ verdict_reason: >-
   interval of 1.03 to 1.05, probability 2.914e-11, in 166,553 cases and 1,179,021 controls of European ancestry
   (pmid-43218619#q1). Tier A: the same spot was tested again in the All of Us cohort, which took no part in finding
   it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q54; what the authors required of
-  a replication is pmid-43218619#q3 and pmid-43218619#q4). No weight. Gene: FAM172BP, the nearest label the paper
+  a replication is pmid-43218619#q3 and pmid-43218619#q4). The paper prints this spot as rs150234348, which dbSNP has since merged into
+  rs9829213, the same place in the genome with the same two letters; the row carries the identifier that is still
+  current. No weight. Gene: FAM172BP, the nearest label the paper
   gives, never a claim about cause.
 tier:
   value: A

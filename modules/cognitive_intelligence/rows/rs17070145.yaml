@@ -24,7 +24,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Memory: 2 T, spot explains 0.5%'
+  phenotype: 'Memory: 2 copies of T, 0.5%'
   conclusion: >-
     You carry two copies of the T version at this spot, in the gene WWC1. Pooling seventeen studies of 8,909 people
     found that people with T did a little better on tests of remembering events, and that this spot accounts for about
@@ -33,7 +33,7 @@ genotypes:
     here tells you how good your memory is, and a memory worry is a question for a doctor rather than for this result.
 - genotype: C/T
   state: neutral
-  phenotype: 'Memory: 1 T, spot explains 0.5%'
+  phenotype: 'Memory: 1 copy of T, 0.5%'
   conclusion: >-
     You carry one copy of the T version at this spot, in the gene WWC1, and one copy of C. Pooling seventeen studies of
     8,909 people found that people with T did a little better on tests of remembering events, and that this spot

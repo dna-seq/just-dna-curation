@@ -69,8 +69,8 @@ studies:
     change in the study's standardised measure of years of schooling per copy of A, with a standard error of
     0.00106395
   statistical_test: >-
-    Supplementary Table 1, the independent spots reaching genome-wide significance in the additive scan of years of
-    schooling; the table also records that the effect differs between the contributing studies
+    A scan of the whole genome for years of schooling, counting each copy alike and keeping the spots that stand on
+    their own; the size of the effect differs between the studies pooled
   sample_size: 3000071
   sample_unit: individuals
   curator: claude-opus-5
@@ -91,8 +91,8 @@ studies:
   effect_unit: >-
     change in the joint analysis's standardised measure per copy of A, with a standard error of 0.0013
   statistical_test: >-
-    sheet 15 of the supplement, the joint analysis; its sample overlaps the main study's, so this is the same
-    finding seen again rather than an independent repeat
+    A joint analysis of several tests together, in people the main study also used, so this is the same finding seen
+    again rather than an independent repeat
   sample_size: 1094453
   sample_unit: individuals
   curator: claude-opus-5

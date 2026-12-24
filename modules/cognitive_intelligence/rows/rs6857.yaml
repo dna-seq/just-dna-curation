@@ -23,7 +23,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Memory score: 2 copies, 0.22 lower'
+  phenotype: 'Memory: 2 copies, lower'
   conclusion: >-
     At this spot in the gene NECTIN2 you carry two copies of the T version. In about 7,000 older people, each copy
     of T went with a lower memory score, about 0.11 on the study's own memory scale, so two copies come to about
@@ -34,7 +34,7 @@ genotypes:
     is solid here is the direction and not the size.
 - genotype: C/T
   state: neutral
-  phenotype: 'Memory score: 1 copy, 0.11 lower'
+  phenotype: 'Memory: 1 copy, lower'
   conclusion: >-
     At this spot in the gene NECTIN2 you carry one copy of the T version and one of C. In about 7,000 older people,
     each copy of T went with a lower memory score, about 0.11 on the study's own memory scale. A second study of
@@ -44,7 +44,7 @@ genotypes:
     what is solid here is the direction and not the size.
 - genotype: C/C
   state: neutral
-  phenotype: 'Memory score: no copies of T'
+  phenotype: 'Memory: no copies of T'
   conclusion: >-
     At this spot in the gene NECTIN2 you carry two copies of C and none of the T version these studies measured.
     Each copy of T went with a lower memory score, about 0.11 on the study's own memory scale, and you carry none of
@@ -66,8 +66,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Supplementary Table S1, the verbal short-term memory section, combined discovery and replication, where the
-    paper gives the strength of the result and no size
+    The verbal short-term memory section, combined discovery and replication, where the paper gives the strength of
+    the result and no size
   sample_size: 19910
   sample_unit: individuals
   curator: claude-opus-5
@@ -90,8 +90,7 @@ studies:
     number belongs to, so this row reads it as the fall per copy of T, on the frequency and on the anchor's
     direction
   statistical_test: >-
-    Supplemental Table 8, memory performance in non-Hispanic white participants; the contributing studies disagree
-    markedly
+    Memory performance in non-Hispanic white participants; the studies pooled disagree markedly
   sample_size: 7057
   sample_unit: individuals
   curator: claude-opus-5

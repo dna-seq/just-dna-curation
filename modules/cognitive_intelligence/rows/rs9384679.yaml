@@ -22,21 +22,21 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Reasoning: 2 copies, -0.05 standard steps'
+  phenotype: 'Thinking: 2 copies, -0.05 standard steps'
   conclusion: >-
     At this spot you carry two copies of the T version. The spot lies between genes rather than inside one; the
     nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a short
     reasoning test, about 0.025 of one standard step, so two copies come to about 0.05. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: C/T
   state: neutral
-  phenotype: 'Reasoning: 1 copy, -0.02 standard steps'
+  phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot you carry one copy of the T version and one of C. The spot lies between genes rather than inside
     one; the nearest named gene is FOXO3. In 254,641 people, each copy of T went with a lower score on a
     short reasoning test, about 0.025 of one standard step. Everyone in these studies was of European ancestry, so the figure may not hold for other ancestries. The effect is far too small to say anything about one person: it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: C/C
   state: neutral
-  phenotype: 'Reasoning: no copies of T'
+  phenotype: 'Thinking: no copies of T'
   conclusion: >-
     At this spot you carry two copies of C and none of the T version these studies measured. The spot lies
     between genes rather than inside one; the nearest named gene is FOXO3. Each copy of T went with a slightly
@@ -58,7 +58,7 @@ studies:
   effect_unit: >-
     change in the standardised fluid intelligence score per copy of T; the paper prints 0.0249768 for C, the
     other version, and this row states it for T with the sign turned round
-  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
+  statistical_test: The analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -74,7 +74,7 @@ studies:
   stat_significance: significant
   effect_allele: T
   statistical_test: >-
-    Table S6, the strength of the result and no size, in a sample that overlaps the main study's
+    The strength of the result and no size, in a sample that overlaps the main study's
   sample_size: 269078
   sample_unit: individuals
   curator: claude-opus-5

@@ -8,7 +8,7 @@ verdict_reason: >-
   Three analyses of thinking tests name the T version and send it the same way: Schoeler 2025 on a reasoning
   test in 254,641 people (pmid-40374629#q16), Davies 2018 (pmid-29844566#q8) and de la Fuente 2021 on a
   verbal-numerical reasoning test (pmid-32895543#q8). Tier B and not A: all three draw on the UK Biobank, so
-  this is one finding seen three times. Davies records that the contributing studies disagree more than usual
+  this is one finding seen three times. Davies records that the studies pooled disagree more than usual
   here, at a heterogeneity probability of 0.004, which is worth keeping beside the result. The seed filed the
   spot under brain development with no statistic and no tier. No weight.
 tier:
@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Reasoning: 2 copies, -0.04 standard steps'
+  phenotype: 'Thinking: 2 copies, -0.04 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of the T version. In 254,641 people, each copy of T went
     with a lower score on a short reasoning test, about 0.020 of one standard step, so two copies come
@@ -31,7 +31,7 @@ genotypes:
     health, age and hundreds of other spots matter more.
 - genotype: C/T
   state: neutral
-  phenotype: 'Reasoning: 1 copy, -0.02 standard steps'
+  phenotype: 'Thinking: 1 copy, -0.02 standard steps'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry one copy of the T version and one of C. In 254,641 people, each
     copy of T went with a lower score on a short reasoning test, about 0.020 of one standard step.
@@ -40,7 +40,7 @@ genotypes:
     large groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: C/C
   state: neutral
-  phenotype: 'Reasoning: no copies of T'
+  phenotype: 'Thinking: no copies of T'
   conclusion: >-
     At this spot in the gene NT5DC2 you carry two copies of C and none of the T version these studies measured.
     Each copy of T went with a lower score on a short reasoning test, about 0.020 of one standard step,
@@ -63,7 +63,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the standardised fluid intelligence score per copy of T, with a standard error of 0.00265166
-  statistical_test: Supplementary Data 3, the analysis at one visit of the fluid intelligence score
+  statistical_test: The analysis at one visit of the fluid intelligence score
   sample_size: 254641
   sample_unit: individuals
   curator: claude-opus-5
@@ -85,6 +85,6 @@ studies:
   effect_unit: >-
     change in that study's score per copy of T, with a standard error of 0.003442298; the sheet states no unit
   statistical_test: >-
-    Table S14, the verbal-numerical reasoning test; the sample overlaps the main study's, so this is the same
-    finding seen again rather than an independent repeat
+    The verbal-numerical reasoning test; the sample overlaps the main study's, so this is the same finding seen
+    again rather than an independent repeat
   curator: claude-opus-5

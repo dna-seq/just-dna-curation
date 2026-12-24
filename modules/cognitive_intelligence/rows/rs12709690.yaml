@@ -65,8 +65,7 @@ studies:
     change in the study's standardised measure of years of schooling per copy of T, with a standard error of
     0.00109364
   statistical_test: >-
-    Supplementary Table 1, the independent leads; the table records that the effect differs somewhat between the
-    contributing studies
+    The independent leads; the size of the effect differs somewhat between the studies pooled
   sample_size: 3037499
   sample_unit: individuals
   curator: claude-opus-5

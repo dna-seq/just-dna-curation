@@ -25,30 +25,31 @@ flags: []
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Memory score: 2 copies, 0.65 lower'
+  phenotype: 'Memory: 2 copies, lower'
   conclusion: >-
     At this spot in the gene APOE you carry two copies of the C version. In 23,066 older people followed over
-    years, each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, so two copies come to
-    about 0.65. That is twenty times the size of anything else in this module, and the gap grew as people aged.
-    This spot is the one that defines the APOE ε4 type, which is the best known inherited risk factor for
+    years, each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, so two copies
+    come to about 0.65 on that scale. The gap grew as people aged. This spot is the one that defines the APOE ε4
+    type, which is the best known inherited risk factor for
     Alzheimer's disease; two copies is the ε4/ε4 pairing. This module measures memory scores and does not
     measure that risk, and reading your APOE type in full needs a second spot as well, which this module does
     not carry. If what you want to know is your risk of dementia, this row is not the place to find it, and that
     question is worth taking to a doctor rather than to a report.
 - genotype: C/T
   state: neutral
-  phenotype: 'Memory score: 1 copy, 0.32 lower'
+  phenotype: 'Memory: 1 copy, lower'
   conclusion: >-
     At this spot in the gene APOE you carry one copy of the C version and one of T. In 23,066 older people
     followed over years, each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, and the
     gap grew as people aged. This spot is the one that defines the APOE ε4 type, which is the best known
     inherited risk factor for Alzheimer's disease; one copy of C is one copy of ε4. This module measures memory
     scores and does not measure that risk, and reading your APOE type in full needs a second spot as well, which
-    this module does not carry. The study does not say what one unit of its memory scale means, so the size cannot be put in everyday terms; many
+    this module does not carry. The study does not say what one unit of its memory scale means, so the size cannot
+    be put in everyday terms; many
     people carrying this version keep their memory well into old age.
 - genotype: T/T
   state: neutral
-  phenotype: 'Memory score: no copies of C'
+  phenotype: 'Memory: no copies of C'
   conclusion: >-
     At this spot in the gene APOE you carry two copies of T and none of the C version these studies measured.
     Each copy of C went with a lower memory score, about 0.32 on the study's own memory scale, and you carry none of it.
@@ -74,8 +75,8 @@ studies:
     change in the harmonised memory score per copy of C, with a standard error of 0.008; the table also gives a
     further change of -0.017 per copy for each year of age, at a probability of 2.19e-76
   statistical_test: >-
-    Table 2, the memory row of the rs429358 block, for all cohorts together; the table's footnote names C as the
-    minor allele, and the paper's text reads that allele as lowering every domain
+    The memory result for all the groups of people studied together; the paper reads the C version as lowering every
+    kind of score
   sample_size: 23066
   sample_unit: individuals
   curator: claude-opus-5
@@ -97,8 +98,8 @@ studies:
     change in the standardised cognitive summary score per copy of T, with a standard error of 0.00242159; T is
     the version the anchor's C is measured against, so a rise for T is a fall for C
   statistical_test: >-
-    Supplementary Data 3, the result at the study's first visit; this sample shares nobody with the main study's
-    five American cohorts, which is what makes it a repeat rather than a second look
+    The result at a separate study's first visit, in people who are in none of the five American groups the main
+    study used, which is what makes it a repeat rather than a second look
   sample_size: 404449
   sample_unit: individuals
   curator: claude-opus-5
@@ -123,7 +124,7 @@ studies:
     in words which of the two its number belongs to, so the direction here is read from the frequency and from
     the anchor
   statistical_test: >-
-    Supplemental Table 8, the memory scan across all the ancestries studied of people without other illnesses; the contributing studies
+    The memory scan across all the ancestries studied of people without other illnesses; the studies pooled
     agree
   sample_size: 7647
   sample_unit: individuals

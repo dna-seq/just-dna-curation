@@ -22,7 +22,7 @@ flags: []
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Memory score: 2 copies, 0.23 lower'
+  phenotype: 'Memory: 2 copies, lower'
   conclusion: >-
     At this spot in the gene APOC1 you carry two copies of the G version. In about 7,000 older people, each copy of
     G went with a lower memory score, about 0.12 on the study's own memory scale, so two copies come to about 0.23.
@@ -33,7 +33,7 @@ genotypes:
     means, so what is solid here is the direction and not the size.
 - genotype: A/G
   state: neutral
-  phenotype: 'Memory score: 1 copy, 0.12 lower'
+  phenotype: 'Memory: 1 copy, lower'
   conclusion: >-
     At this spot in the gene APOC1 you carry one copy of the G version and one of A. In about 7,000 older people,
     each copy of G went with a lower memory score, about 0.12 on the study's own memory scale, and two further
@@ -43,7 +43,7 @@ genotypes:
     the direction and not the size.
 - genotype: A/A
   state: neutral
-  phenotype: 'Memory score: no copies of G'
+  phenotype: 'Memory: no copies of G'
   conclusion: >-
     At this spot in the gene APOC1 you carry two copies of A and none of the G version these studies measured. Each
     copy of G went with a lower memory score, about 0.12 on the study's own memory scale, and you carry none of it.
@@ -65,8 +65,8 @@ studies:
   stat_significance: significant
   effect_allele: G
   statistical_test: >-
-    Supplementary Table S1, the verbal short-term memory section, combined discovery and replication, where the
-    paper gives the strength of the result and no size
+    The verbal short-term memory section, combined discovery and replication, where the paper gives the strength of
+    the result and no size
   sample_size: 19910
   sample_unit: individuals
   curator: claude-opus-5
@@ -89,8 +89,8 @@ studies:
     change in that study's thinking factor per copy of A, with a standard error of 0.004223593; A is the version
     the anchor's G is measured against, so a rise for A is a fall for G
   statistical_test: >-
-    Table S8, the spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody with
-    the main study's cohorts, which is what makes this a repeat
+    The spots reaching genome-wide significance for the thinking factor; the UK Biobank shares nobody with the main
+    study's cohorts, which is what makes this a repeat
   curator: claude-opus-5
 - note: pmid-37985223
   quote: q8
@@ -111,8 +111,7 @@ studies:
     number belongs to, so this row reads it as the fall per copy of G, on the frequency and on the other
     studies' direction
   statistical_test: >-
-    Supplemental Table 8, memory performance in people without other illnesses; the contributing studies disagree
-    markedly
+    Memory performance in people without other illnesses; the studies pooled disagree markedly
   sample_size: 7026
   sample_unit: individuals
   curator: claude-opus-5

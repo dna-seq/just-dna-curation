@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Intelligence: 2 A, size not published'
+  phenotype: 'Thinking: 2 copies of A'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of the A version. In a meta-analysis of intelligence tests
     in 264,998 people, the A version went with a lower score. How much lower is not published:
@@ -31,7 +31,7 @@ genotypes:
     European ancestry.
 - genotype: A/C
   state: neutral
-  phenotype: 'Intelligence: 1 A, size not published'
+  phenotype: 'Thinking: 1 copy of A'
   conclusion: >-
     At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
     intelligence tests in 264,998 people, the A version went with a lower score. How much lower is
@@ -39,7 +39,7 @@ genotypes:
     this study was of European ancestry, so the finding may not hold for other ancestries.
 - genotype: C/C
   state: neutral
-  phenotype: 'Intelligence: no copies of A'
+  phenotype: 'Thinking: no copies of A'
   conclusion: >-
     At this spot in the gene BSN you carry two copies of C and none of the A version this study measured. The A
     version went with a lower score on intelligence tests, by an amount the study does not publish. C is
@@ -58,8 +58,8 @@ studies:
   stat_significance: significant
   effect_allele: A
   statistical_test: >-
-    Table S6, where the paper gives the strength of the result and no size; the paper publishes standardised effect
-    sizes for its most impactful variants only
+    Where the paper gives the strength of the result and no size; the paper publishes standardised effect sizes for
+    its most impactful variants only
   sample_size: 264998
   sample_unit: individuals
   curator: claude-opus-5
@@ -74,8 +74,8 @@ studies:
   p_value_num: 2.47e-13
   stat_significance: significant
   statistical_test: >-
-    the independent significant spots file of the paper's supplement, which gives no effect allele and no effect
-    size, so the direction cannot be read from it; the sample overlaps the main study's
+    Which gives no effect allele and no effect size, so the direction cannot be read from it; the sample overlaps
+    the main study's
   sample_size: 223731
   sample_unit: individuals
   curator: claude-opus-5
