@@ -86,6 +86,21 @@ two, cattle, horse, mouse), so the cat module's block is a release away rather t
 The artifact is a preview and is labelled one wherever it is passed on: it was built from an unreleased branch, so
 it is a thing for just-dna-lite to run their pipeline against, never a thing to publish.
 
+**The list for the hour the pins move**, so that nothing here is remembered rather than written. Each line is a
+thing that is wrong today only because the released library cannot do it yet, and each is cheap once it can.
+
+1. `modules/dog_traits/spec/module_spec.yaml` gains `species: 9615` and the binomial; the curator writes the
+   binomial, since the library states a taxon and no name. Today the line refuses the whole spec.
+2. `curate new-module` is re-run against the new library once, to check it writes the taxon by itself for a
+   non-human build and still writes none for a human one (the tests cover both, with the library's answer faked;
+   this is the unfaked run).
+3. The cat module starts, on `Felis_catus_9.0`; its first rows are the ones the contig set now allows.
+4. The dog rows held back by the human contig set are written: ASIP, MLPH, SOD1 and the rest beyond chromosome 22.
+5. `export.py`'s position pattern is widened: it reads a chromosome as digits, X, Y or MT, so a cat contig such as
+   `A1` would be refused by our own code even after the format accepts it.
+6. The computed `eur_only_evidence` answers `unknown` on a non-human row, where it should answer that the question
+   does not apply; an unknown there reads as work waiting and is not.
+
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
 just-dna-lite has it to test their pipeline against. Not done by publishing: a module cannot state its species
