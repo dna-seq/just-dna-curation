@@ -1,5 +1,19 @@
 ## 2026-12-24
 
+- **The evidence ladder for other species is written before any row of one: `docs/NON_HUMAN_MODULES.md`** (RM37's
+  unblocked half). Dog, cattle, cat and horse have no GWAS catalogue, no frequency reference and no published
+  score, so the human tiers — genome-wide significance in an anchor study, replication looked up in a catalogue —
+  name events that mostly do not happen in that literature. The ladder replaces them with what those papers do
+  show: function plus segregation, segregation confirmed in a second independently sampled set, one mapping study,
+  association that breed alone could explain, contradicted. Every row carries its breed and its number of animals,
+  because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
+  cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
+  answer is unknown rather than a pass.
+- **0.14 is not released, measured rather than assumed.** Asked whether multispecies modules could start on it:
+  both instances answer `format: 0.13.1`, and 0.13.1 is the newest release of all three libraries. Upstream's
+  `0.14` is a development branch, and RM652's species field is in acceptance on its own lane, merged into neither.
+  So such a module can be drafted and checked here and cannot yet state its species; the curation half still waits
+  on the licence question, desk https://github.com/longevity-genie/desk/issues/244.
 - cognitive_intelligence 3.0.0 rebuilt again on the polygon (digest abf3ba86e687), on the curator's 286dccb8 (headlines say which way, study cells without sheet numbers) and the README's 98f81fe9 (what a standard step is).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bf27f26dc693, enricher 0.13.0), replacing the unpublished rehearsal e86381ada1ed: the curator's d8dfa0be (no headline spells an acronym, the PCSK9 protective carrier no longer marked risk, the three strand-unresolved spots show no direction) and the README's e717fc9b. Never in production, so the version stays 3.0.10.
 - **Two more filed with the compiler.** That a heritability figure may be a limit rather than an estimate, which

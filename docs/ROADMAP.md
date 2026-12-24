@@ -247,8 +247,19 @@ disagree, and a warning for an unknown build. It does not wait on multi-build re
 https://github.com/dna-seq/just-dna-compiler/issues/59, is the same ask and is asked to be closed as a duplicate so
 one item is tracked rather than two.
 
-Our side is now to say what a module of another species needs from the format in our own terms, and to watch RM652
-rather than to file again. One thing already passed to them: for all four species there are no published scores and
+**Our side of it is written: `docs/NON_HUMAN_MODULES.md`** (2026-12-24). The evidence ladder for a species with no
+catalogue, no frequency reference and no published score; the breed and the number of animals on every row,
+because a breed is a closed population and can carry a signal by itself; what our own checks cannot do for a
+non-human variant (`curate check alleles` reads human records, so its answer is unknown rather than a pass); and
+what the format must gain before such a module can honestly be published.
+
+**0.14 is not out, measured 2026-12-24.** Anton asked whether we could start on it. Both instances answer
+`/api/v1/version` with `format: 0.13.1`, and 0.13.1 is the newest release of all three libraries, published that
+morning. Upstream's `0.14` is a development branch; RM652's species field is written and in acceptance on its own
+lane, merged into neither 0.14 nor a release. So a module of another species can be drafted and checked here, and
+cannot yet say which species it is for.
+
+Our side is now to watch RM652 rather than to file again. One thing already passed to them: for all four species there are no published scores and
 no frequency reference, so a consumer reading a module's species should expect those tables **absent** rather than
 empty, which is Anton's own point about not showing a tab we cannot fill.
 

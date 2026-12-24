@@ -1,0 +1,87 @@
+# Modules for other species: what the evidence supports, and what it cannot
+
+RM37's unblocked half. A module for a dog, a cow, a cat or a horse is **not a human module with the species
+swapped**, and this file exists so that is settled before the first row rather than argued after it. It holds the
+evidence ladder those species' literature can actually carry, what every row of such a module must say, what our
+own checks cannot do for a non-human variant, and what the format still has to gain. Nothing here is a plan to
+curate: the curation half waits on the licence question (https://github.com/longevity-genie/desk/issues/244).
+
+## Why the human ladder cannot be reused
+
+Our tiers rest on three things, and for dog, cattle, cat and horse **none of the three exists** (surveyed
+2026-12-23, RM37):
+
+| What a human tier rests on | For these four species |
+|---|---|
+| a GWAS catalogue, so replication can be looked up | none; replication is read paper by paper |
+| a frequency reference such as gnomAD | none; no allele frequency to put a finding in context |
+| published polygenic scores | none; a score tab would be empty |
+
+And one thing is present that human curation rarely meets: most of this literature is **monogenic within one
+breed**, mapped in tens of animals rather than thousands, by linkage or homozygosity mapping with functional
+follow-up. So the human ladder's rungs — genome-wide significance in an anchor study, confirmation in a second
+publication drawn from a different cohort — name events that mostly do not happen here, and a ladder built on
+them would put nearly every real finding at the bottom.
+
+## The ladder for a species with no catalogue
+
+The question each rung answers is not "how significant", but **how much of the animal's own trait this variant
+is shown to explain, and in which animals**.
+
+| Tier | Holds when |
+|---|---|
+| F | the variant's effect is shown in function (protein, expression, a model) **and** it segregates with the trait in the animals reported |
+| S | it segregates with the trait in the mapped animals, with genotype counts given, **and** holds in a second, independently sampled set: another breed, another cohort, another group |
+| A | one mapping study, genotype counts given, no independent set |
+| B | association only, or no genotype counts, or a comparison across breeds where breed itself could carry the signal |
+| D | contradicted: a later study finds it in unaffected animals at an appreciable rate, or absent in affected ones |
+
+Rules that go with it:
+
+- **No borrowed threshold.** `5e-8` belongs to a million-test human scan. A study's own statistic is recorded as
+  the study prints it, and a row never carries a significance label the paper did not state.
+- **The number of animals is on every row.** Twelve dogs is an ordinary study here, and a reader who is not told
+  that reads a breed anecdote as a population finding.
+- **The breed is on every row and in the reader's text.** "In Labrador Retrievers" is the non-human counterpart of
+  ancestry, and it is stronger: a variant can track a breed rather than a trait, because a breed is a closed
+  population. A result in one breed is not a result in the species, and the row says which it is.
+- **No frequency word without a counted cohort.** With no gnomAD of any kind, "rare" and "common" are claims we
+  cannot support; a row gives a count in a named group or says nothing.
+- **No score, and no empty tab.** These modules carry no polygenic score, and a consumer should find the score and
+  frequency tables **absent** rather than empty (passed upstream, RM37).
+- **The index is not the source.** A record in a species database points to the paper; the row cites the paper,
+  read. Whether we may carry such a database's own records at all is the open licence question.
+
+## What our own checks can and cannot do for a non-human variant
+
+Measured against the commands as they stand:
+
+- `curate check alleles` reads Ensembl's **human** record and 1000 Genomes European frequencies. For a dog variant
+  it has nothing to read, so its answer is **unknown**, never a pass. Until it learns a species route, a non-human
+  module's alleles are checked by hand against the paper and the assembly, and the row says so.
+- `curate check rows`, `check quotes`, `export` and the corpus are species-neutral: they read our own files.
+- Allele identity (GA4GH VRS) is GRCh38-only upstream, so rows are keyed by coordinate on a named assembly, and
+  the compile says so rather than guessing (measured upstream 2026-12-23).
+
+## What the format still has to gain, in our terms
+
+1. **A module must be able to say which species it is for**, or a dog module cannot be kept off a human genome and
+   a human module cannot be kept off a dog's — which is the whole point of the ask. Upstream has this as RM652, an
+   optional NCBI taxon id with the binomial beside it, decided for their 0.14; the field is written and in
+   acceptance on its own lane, not yet merged and not yet released (read 2026-12-24).
+2. **The contigs of the species' own assembly.** A dog has 38 autosomes and a cat's are named `A1`, `B2` and so
+   on; today a row is held to the human set, so most of a dog module's rows could not be written at all. Upstream
+   carries this beside RM652, for the same release.
+3. **Absent rather than empty** for the tables these species have no data for.
+
+Until 1 and 2 are released, a non-human module can be drafted and checked here but not honestly published.
+
+## What is blocked, and on whom
+
+- **The licence.** OMIA, the backbone for all four species, names no licence at all — not a restrictive one, none.
+  Whether we may carry its records is a question for a person, open as desk
+  https://github.com/longevity-genie/desk/issues/244 since 2026-12-23. It blocks curating rows **from OMIA's own
+  records**; it does not block curating from the primary papers, which is how we curate for humans anyway.
+- **The order, when it clears:** dog, then cattle, then cat, then horse, by curatable trait records (about 300 to
+  380, 303, 219, 120). Mouse is not in that line: its records describe inbred strains, so they describe a line
+  rather than an animal, and nobody has decided what that means for a reader.
