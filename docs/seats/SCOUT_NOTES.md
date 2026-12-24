@@ -283,3 +283,10 @@ mood_mind_habits:
     SRR5190659-63).
   - Cats: PRJEB87525 (ERZ25073591) has one VCF per Russian Blue cat, but on Fca126_mat1.0 (NC_0583xx contigs), not
     Felis_catus_9.0. No 99 Lives VCF was found in EVA or ENA.
+- 2026-12-25, a reference base that matches proves nothing when its neighbour is the same letter: the Irish Setter
+  PDE6B position I took from Donner's table was one base off (654830197). **Every coding position is checked by codon
+  and protein change against the primary paper**, and a position no paper prints is marked as derived by the scout.
+- 2026-12-25, cat table `scout/leads/rm48-cat-candidates.tsv`: 33 variants with copy counts by breed from 11,036 cats.
+  Wrong or doubtful in the survey's own list: TRPV4, FGF5 c.474delT, ALX1 length, T c.998delT. FelCat9's own cat carries
+  the cinnamon and CEP290 letters, Fca126 the chocolate, blood type b1 and long-hair c.475 letters, so those five swap
+  reference on the way across. Cat test files (PRJEB87525, Russian Blues) should read two copies for dilute and solid.
