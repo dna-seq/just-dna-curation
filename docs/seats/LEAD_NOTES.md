@@ -72,3 +72,23 @@ has rsids. Next work comes from the person, the scout's module ideas, or a seat'
   D36's rule is that the move is read off what the instances serve, never off a green suite. Production did not
   answer its version endpoint at 08:55 — one unanswered read, not a finding. Move the lock when the instances do,
   or sooner if a release note names something we need.
+
+## RM40, closed 2026-12-24, and what it changed about how I read a dead end
+
+The item was written as "the publisher's page needs the browser rung". That was my reading of one measurement —
+the DOI resolving to a 2.7 kB JavaScript shell — and it was wrong about where the files are. The landing page is
+a shell; the files sit on a static host beside the article, keyed by the publisher's own identifier, which
+Crossref hands over in one call. The curator had the route in their notes since 2026-12-22 and had been running
+it by hand. **Read the team's own notes before deciding a route does not exist**, which is the same lesson the
+HIrisPlex day already taught about the team's own repositories, now taught again about its notes.
+
+Three things for whoever builds the next rung (RM47):
+
+- **Run it on the paper that cost the day, not on a paper that works.** Both faults in my first build — the
+  numbering starting above one, and the 403 to a client that gives no name — made the run answer "none", which
+  is exactly what the truth would have looked like. A rung that reports absence is only as good as the run that
+  proved it can report presence.
+- **A supplement's file name is not its title.** `mmc7.xls` says it is the article's seventh file and nothing
+  about which table it holds. The command says so; a row citing one opens the file.
+- **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
+  browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
