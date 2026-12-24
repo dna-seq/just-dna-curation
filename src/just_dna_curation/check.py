@@ -303,6 +303,10 @@ PRIORITIES = ("high", "medium", "low")
 # a guideline's strength for a pair in a context; none: the source declined to advise, a finding of its own, exported
 # as just-dna-format's no_recommendation
 RECOMMENDATION_STRENGTHS = ("strong", "moderate", "optional", "none")
+# a figure the study states as a limit rather than as an estimate: "under 20 %" is not 20 %, and it is not the
+# range 0 to 20 % either, because zero appears in no quote. Written as the figure plus which side it bounds, so a
+# bar can be drawn as a ceiling instead of as a measurement (the curator on bones_joints_pain, 654664334)
+HERITABILITY_BOUNDS = ("at_most", "at_least")
 HERITABILITY_KINDS = ("twin", "family", "snp", "of_heritable", "region")  # twin or family studies: all genetic variation;
 # snp: the share of the differences between people that common variants explain; of_heritable: the share of what is
 # inherited that common variants explain, whose denominator is the twin figure rather than the population (D41);
@@ -436,8 +440,8 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
     for i, h in enumerate(raw_h):
         where = f"heritability[{i}]"
         if not isinstance(h, dict) or not {"trait", "kind", "value", "cites"} <= set(h) \
-                or set(h) - {"trait", "kind", "value", "cites", "groups", "short", "note"}:
-            rule(where, "a map of trait, kind, value, cites, groups and optionally short and note, nothing else")
+                or set(h) - {"trait", "kind", "value", "cites", "groups", "short", "note", "bound"}:
+            rule(where, "a map of trait, kind, value, cites, groups and optionally short, note and bound, nothing else")
         elif not isinstance(h["trait"], str) or not h["trait"].strip():
             rule(f"{where}.trait", "the trait as the report names it")
         elif h["kind"] not in HERITABILITY_KINDS:
@@ -449,6 +453,13 @@ def load_vocab(path: Path, module: str) -> tuple[Vocab | None, list[Finding]]:
         elif "groups" in h and (not isinstance(h["groups"], list) or not h["groups"]
                                 or not all(isinstance(g, str) for g in h["groups"])):
             rule(f"{where}.groups", "the report sections (groups) the value is shown under, a non-empty list")
+        elif "bound" in h and h["bound"] not in HERITABILITY_BOUNDS:
+            rule(f"{where}.bound", f"one of {', '.join(HERITABILITY_BOUNDS)}, for a figure that is a ceiling or a "
+                                   f"floor rather than an estimate")
+        elif "bound" in h and re.search(r"[–-]", str(h["value"]).strip().lstrip("-")):
+            # "at most 0.3 to 0.5" names no single thing: a bound is one-ended by construction, and a study that
+            # reports an interval has reported an estimate, not a bound (the curator, 654664334)
+            rule(f"{where}.bound", f"a bound states one figure; {h['value']!r} is a range")
         elif "short" in h and (not isinstance(h["short"], str) or not h["short"].strip()):
             rule(f"{where}.short", "the few words a reader meets beside the bar, written for a reader")
         elif "short" in h and _invented(str(h["short"]), h["value"]):

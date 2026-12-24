@@ -503,7 +503,7 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
 
 - **`heritability.csv`**, beside `spec/` in the module folder (into `--out` when given; the compiler never reads
   it, because the published format has no column for any of this): one line per report section and estimate,
-  `category`, `kind`, `low`, `high`, `status`, `short`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
+  `category`, `kind`, `low`, `high`, `bound`, `status`, `short`, `groups`, `pmid`, `note`, sorted by those columns. `category` is the
   section as the report names it, from each group's `category` in `vocab.yaml`; a module whose groups carry no
   category reports one section and the entry's own trait stands in its place. `groups` and `pmid` are lists
   separated by `|`. `kind` is `twin_or_family`, everything inherited, `common_variants`, the share of the
@@ -513,6 +513,14 @@ no module folder, no `seed/` (`curate seed` first), rows and no vocabulary.
   a chart that puts them on one axis says something none of the estimates says. In `vocab.yaml` the four are
   written `twin` or `family`, `snp`, `of_heritable`, and `region`. `short` is the few words a reader meets beside the bar, written for a reader rather than cut down from `note`, which stays the curator's record of where the figure came from; it is optional, and a `short` that prints a share the entry's `value` does not state is refused, because a figure nobody checked is worse in the reader's cell than in the curator's. **Two figures shown under one report section may not carry the same `short`**, and that is refused too: the section draws a bar for each, one under the other, and the cell is the only text telling them apart (lipidmetabolism printed two bars both reading "Chinese adult twins", one of them HDL and one triglycerides). Where a section carries several figures, write the trait into the cell — "HDL, Chinese adult twins" — which no check can enforce, because only the curator knows which bar is which. `low` and `high` are the vocabulary's own unit, a share of variance from 0 to 1, and they are
   **equal where the vocabulary states a point**: a single figure is a point, never an interval with invented ends.
+  `bound` is empty for an estimate, and `at_most` or `at_least` where the study states a limit rather than a
+  measurement — written `bound` in `vocab.yaml`, beside the value. A paper saying a trait is **under 20 %
+  heritable** has given neither 20 % nor the range 0 to 20 %: the figure alone, drawn as a bar, claims a
+  measurement the paper did not make, and the range invents a lower end that appears in no quote
+  (bones_joints_pain, 2026-12-24). **A bound states one figure, so a range may not carry one** and that is
+  refused: a study reporting an interval has reported an estimate. A reader-facing renderer draws a bounded
+  figure as a ceiling or a floor, never as a point; until one does, the cell says it in words ("Breaking a bone,
+  twins, at most 20 %").
   `status` is `found`, or which absence it is where no figure exists: `not_yet_found` (nobody has published one),
   `not_applicable` (the section reads one person's pair of gene versions, where how much a trait varies across a
   population is a question that does not apply), or `unknown` where the vocabulary's reason says neither, which is

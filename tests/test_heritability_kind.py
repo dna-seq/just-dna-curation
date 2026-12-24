@@ -146,3 +146,38 @@ def test_two_figures_in_one_section_with_their_own_cells_are_fine(vocab_path: Pa
     with_short(vocab_path, "Dupuytren", "of what is inherited, common spots", value="0.67")
     with_short(vocab_path, "Dupuytren", "twins, everything inherited", value="0.80")
     assert rules(vocab_path) == []
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# `bound`: a figure the study states as a limit (the curator on bones_joints_pain, 654664334)
+
+def with_key(path: Path, trait_contains: str, key: str, value, at: str = "0.67") -> None:
+    raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+    entry(raw, trait_contains, at)[key] = value
+    path.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False), encoding="utf-8")
+
+
+def test_a_ceiling_is_carried_as_a_bound_rather_than_as_an_estimate(vocab_path: Path) -> None:
+    # "under 20 %" is neither 20 % nor the range 0 to 20 %: zero appears in no quote, so the lower end would be
+    # invented, and a bar drawn from the figure alone reads as a measurement
+    with_key(vocab_path, "Dupuytren", "bound", "at_most")
+    assert rules(vocab_path) == []
+    rows = [r for r in table(vocab_path) if r["bound"]]
+    assert len(rows) == 1 and rows[0]["bound"] == "at_most"
+    assert (rows[0]["low"], rows[0]["high"]) == ("0.67", "0.67"), "the figure itself is unchanged by the bound"
+    assert all(r["bound"] == "" for r in table(vocab_path) if r is not rows[0] and r["low"] != "0.67"), \
+        "an estimate carries no bound"
+
+
+def test_a_bound_the_vocabulary_does_not_name_is_refused(vocab_path: Path) -> None:
+    with_key(vocab_path, "Dupuytren", "bound", "under")
+    assert any(".bound" in r for r in rules(vocab_path))
+
+
+def test_a_range_cannot_be_a_bound(vocab_path: Path) -> None:
+    # a study that reported an interval reported an estimate; "at most 0.3 to 0.5" names no single thing
+    raw = yaml.safe_load(vocab_path.read_text(encoding="utf-8"))
+    e = entry(raw, "Dupuytren", "0.67")
+    e["value"], e["bound"] = "0.60-0.67", "at_most"
+    vocab_path.write_text(yaml.safe_dump(raw, allow_unicode=True, sort_keys=False), encoding="utf-8")
+    assert any(".bound" in r for r in rules(vocab_path))
