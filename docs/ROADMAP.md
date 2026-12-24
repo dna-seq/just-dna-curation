@@ -126,8 +126,12 @@ thing that is wrong today only because the released library cannot do it yet, an
    this is the unfaked run).
 3. The cat module starts, on `Felis_catus_9.0`; its first rows are the ones the contig set now allows.
 4. The dog rows held back by the human contig set are written: ASIP, MLPH, SOD1 and the rest beyond chromosome 22.
-5. `export.py`'s position pattern is widened: it reads a chromosome as digits, X, Y or MT, so a cat contig such as
-   `A1` would be refused by our own code even after the format accepts it.
+5. `export.py`'s position pattern is widened on both axes: it reads a chromosome as digits, X, Y or MT, so a cat
+   contig such as `A1` is refused by our own code even after the format accepts it; and it admits only `[ACGTN]`
+   as an alternative, so a **structural allele is refused too**. The format already carries those — a symbolic
+   allele with its length, `<DEL:1500>`, in `alts`, `effect_allele` and a genotype, read 2026-12-24 from the
+   installed spec. So on structural variants the format is ahead of our tooling, and one pattern is the blocker
+   for both species and structure.
 6. The computed `eur_only_evidence` answers `unknown` on a non-human row, where it should answer that the question
    does not apply; an unknown there reads as work waiting and is not.
 7. ~~`curate check alleles` learns the non-human route~~ — **done the same evening**, rather than waiting for the
