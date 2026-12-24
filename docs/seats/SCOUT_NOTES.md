@@ -230,3 +230,11 @@ mood_mind_habits:
   - {trait: "age at first birth", kind: "snp", value: "0.10–0.22", cites: ["pmid-34211149#q1"], note: "varies by birth cohort"}
 
 ```
+
+- 2026-12-24, lead tables for the curiosity module: `scout/leads/pmid-25628336.tsv` (Hromatka 2015, all 35 motion
+  sickness index variants, effect = the alphabetically second allele, positive = more motion sick) and
+  `scout/leads/pmid-28199695.tsv` (Jones 2017, Tables 2-4, 47 variants of which 19 genome-wide; itch is scored so that
+  positive means less itch, and attractiveness's cases are the "less attractive" group). One misprint flagged in the
+  table (rs5756391, chromosome 2 for band 22q12.3). Already in our index: rs12055445 (itch, HLA) in big_five_personality_snps,
+  rs12133641 (sub-threshold bite size) in skin_looks. Script: scout-tools/leads_23andme.py. Next: tanning, freckling and
+  hair class rules for openSNP.
