@@ -1,5 +1,13 @@
 ## 2026-12-24
 
+- **`curate fetch` says what Europe PMC holds by way of supplementary files, and `--supplement` brings them (RM40).**
+  Every line and every sidecar now carries `in_hand`, `held`, `not_in_europepmc` or `unknown`, worded so that
+  Europe PMC holding none is never read as the article having none — Walsh 2014 carries `hasSuppl: N` while its
+  publisher serves Supplementary Table 3 openly, which is the paper a day was lost to. Measured while building it:
+  the endpoint serves an archive only for an article Europe PMC calls open access, so it reaches the papers whose
+  full text we already have. The paywalled case needs the publisher's own landing metadata, and RM40 stays open
+  for it.
+
 - **Two figures under one report section may not carry the same `short`.** The section draws a bar for each, one
   under the other, and the cell is the only text telling them apart: lipidmetabolism showed a reader two bars both
   reading "Chinese adult twins", one of them HDL and one triglycerides (just-dna-lite/report-ui-builder, 654595170).

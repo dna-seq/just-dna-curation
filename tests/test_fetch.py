@@ -5,8 +5,10 @@ Europe PMC itself, skipped when the network does not answer."""
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import threading
+import zipfile
 from collections.abc import Iterator
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -16,7 +18,7 @@ from typer.testing import CliRunner
 
 from just_dna_curation.check import load_note
 from just_dna_curation.cli import app
-from just_dna_curation.fetch import Fetched, Outcome, Source, fetch, jats_to_text, strip_tags
+from just_dna_curation.fetch import Fetched, Outcome, Source, Supplement, fetch, jats_to_text, strip_tags
 
 REPO = Path(__file__).resolve().parent.parent
 PMID = 24941081
@@ -33,6 +35,7 @@ class Service:
         self.search: tuple[int, bytes] = (200, b"")
         self.full: tuple[int, bytes] = (404, b"")
         self.ncbi: tuple[int, bytes] = (404, b"")  # NCBI's efetch of the PMC copy
+        self.supplementary: tuple[int, bytes] = (404, b"")  # Europe PMC's archive of supplementary files
         self.requests: list[str] = []
 
 
@@ -46,6 +49,7 @@ def service(monkeypatch: pytest.MonkeyPatch) -> Iterator[tuple[Service, str]]:
         def do_GET(self) -> None:  # noqa: N802
             state.requests.append(self.path)
             status, body = (state.full if self.path.endswith("/fullTextXML") else
+                            state.supplementary if self.path.endswith("/supplementaryFiles") else
                             state.ncbi if self.path.startswith("/efetch") else state.search)
             self.send_response(status)
             self.send_header("Content-Length", str(len(body)))
@@ -247,3 +251,72 @@ def test_one_abstract_among_full_texts_still_says_so(monkeypatch: pytest.MonkeyP
     """A batch is only as fetched as its weakest article; a caller reading 0 would miss the one that is thin."""
     result = _invoke(monkeypatch, tmp_path, Source.FULL_TEXT, Source.ABSTRACT, Source.FULL_TEXT)
     assert result.exit_code == 4
+
+
+# ------------------------------------------------------------------------------------------------------------
+# Supplementary files: what Europe PMC holds, which is never what the article has (RM40)
+
+def archive() -> bytes:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("Table_S3.xlsx", b"coefficients")
+        z.writestr("Methods_S1.pdf", b"%PDF-1.4")
+    return buf.getvalue()
+
+
+def test_europe_pmc_holding_none_is_not_written_down_as_the_article_having_none(service, tmp_path: Path) -> None:
+    # Walsh 2014 is the measured case: Europe PMC answers hasSuppl N, and the publisher serves its Table 3 openly
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "N"}]), (200, JATS.encode())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert got.supplement is Supplement.NOT_IN_EUROPEPMC
+    assert cached(tmp_path)[1]["supplement"] == "not_in_europepmc"
+    assert not any(r.endswith("/supplementaryFiles") for r in state.requests)
+
+
+def test_a_held_supplement_is_reported_and_not_fetched_unasked(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary = (200, archive())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch")
+    assert (got.supplement, got.supplement_files) == (Supplement.HELD, ())
+    assert not any(r.endswith("/supplementaryFiles") for r in state.requests)
+    assert not list(tmp_path.glob("*.zip"))
+
+
+def test_the_supplement_asked_for_lands_in_the_cache_with_its_names(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary = (200, archive())
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", supplement=True)
+    assert got.supplement is Supplement.IN_HAND
+    assert got.supplement_files == ("Methods_S1.pdf", "Table_S3.xlsx")  # sorted, so two runs say the same
+    held = tmp_path / f"pmid-{PMID}.supplement.zip"
+    assert zipfile.ZipFile(held).namelist()  # the archive itself, written and never unpacked
+    assert cached(tmp_path)[1]["supplement_files"] == ["Methods_S1.pdf", "Table_S3.xlsx"]
+    assert any(r.endswith(f"/{PMCID}/supplementaryFiles") for r in state.requests)
+    assert not list(tmp_path.glob("*.part"))
+
+
+def test_an_answer_that_is_not_an_archive_leaves_nothing_behind(service, tmp_path: Path) -> None:
+    # measured against the live service: an article it holds but does not call open access answers 200 with an
+    # XML error bean in place of the archive
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    state.supplementary = (200, b'<?xml version="1.0"?><errorBean><errMsg>not open access one</errMsg></errorBean>')
+    got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", supplement=True)
+    assert (got.supplement, got.supplement_files) == (Supplement.HELD, ())
+    assert not list(tmp_path.glob("*.zip"))
+
+
+def test_the_command_says_what_is_held_rather_than_leaving_it_in_the_sidecar(
+        service, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    monkeypatch.setenv("CURATION_CACHE", str(tmp_path))
+    monkeypatch.setattr("just_dna_curation.cli.fetch",
+                        lambda p, cache, supplement=False: fetch(p, cache, base=base + "/rest",
+                                                                 ncbi=base + "/efetch", supplement=supplement))
+    out = CliRunner().invoke(app, ["fetch", str(PMID)])
+    assert out.exit_code == 0
+    assert "supplement:held" in out.stdout and "--supplement" in out.stdout

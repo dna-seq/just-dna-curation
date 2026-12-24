@@ -16,6 +16,7 @@ import os
 import re
 import urllib.error
 import urllib.request
+import zipfile
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from enum import StrEnum
@@ -32,11 +33,28 @@ FULLTEXT = "{base}/{pmcid}/fullTextXML"
 NCBI_EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
 PMC_EFETCH = "{ncbi}?db=pmc&id={number}"
 RETRYABLE_HTTP = frozenset({408, 425, 429, 500, 502, 503, 504})
+# Europe PMC serves an open-access article's supplementary files as one archive, under the PMC id alone: neither
+# `MED/<pmid>` nor `PMC/<pmcid>` is that path (both answer 404), and an article it holds but does not call open
+# access answers 200 with an XML error in place of the archive, so the body is what says whether a fetch worked
+SUPPLEMENTARY = "{base}/{pmcid}/supplementaryFiles"
 
 
 class Source(StrEnum):
     FULL_TEXT = "full_text"
     ABSTRACT = "abstract"
+
+
+class Supplement(StrEnum):
+    """What is known about the article's supplementary files, which is never the same as whether it has any (RM40).
+
+    `NOT_IN_EUROPEPMC` is the one that misleads if it is read as "no supplement": Europe PMC answers `hasSuppl: N`
+    for Walsh 2014 (PMID 24528593), whose Supplementary Table 3 the publisher serves openly to anyone who asks for
+    it. The field says what Europe PMC holds, and nothing about the publisher."""
+
+    IN_HAND = "in_hand"  # fetched into the cache beside the text
+    HELD = "held"  # Europe PMC holds supplementary files for this article; `fetch --supplement` brings them
+    NOT_IN_EUROPEPMC = "not_in_europepmc"  # Europe PMC holds none; the publisher may still serve one
+    UNKNOWN = "unknown"  # nothing was asked, or the answer did not say
 
 
 class Outcome(StrEnum):
@@ -55,6 +73,8 @@ class Fetched:
     source: Source | None = None
     title: str | None = None
     detail: str = ""
+    supplement: Supplement = Supplement.UNKNOWN
+    supplement_files: tuple[str, ...] = ()  # the names inside the fetched archive, listed and never extracted
 
     def __bool__(self) -> bool:
         return self.outcome is Outcome.FETCHED
@@ -110,7 +130,38 @@ def _write(path: Path, text: str) -> None:
     os.replace(tmp, path)
 
 
-def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH) -> Fetched:
+def _supplement(hit: dict, key: str, cache: Path, timeout: float, base: str, wanted: bool) -> tuple[Supplement, tuple[str, ...]]:
+    """What is known about this article's supplementary files, and with `wanted` the archive itself in the cache.
+
+    Says what Europe PMC holds and never what the article has: `hasSuppl: N` is written down as "Europe PMC holds
+    none", because the publisher of a paywalled paper commonly serves its supplement openly all the same (RM40)."""
+    held = hit.get("hasSuppl")
+    pmcid = hit.get("pmcid")
+    if held != "Y" or not pmcid:
+        return (Supplement.NOT_IN_EUROPEPMC if held == "N" else Supplement.UNKNOWN), ()
+    if not wanted:
+        return Supplement.HELD, ()
+    reply = _request(SUPPLEMENTARY.format(base=base.rstrip("/"), pmcid=pmcid), timeout)
+    if reply.outcome is not None or not reply.body.startswith(b"PK"):
+        # 200 with an XML error bean where the article is not open access: held, and not ours to take
+        log.info("%s: Europe PMC holds supplementary files for %s but did not serve them (%s)",
+                 key, pmcid, reply.detail or "not an archive")
+        return Supplement.HELD, ()
+    path = cache / f"{key}.supplement.zip"
+    tmp = path.with_name(path.name + ".part")
+    tmp.write_bytes(reply.body)
+    os.replace(tmp, path)
+    try:  # the names only: an archive from outside is listed, never extracted here
+        with zipfile.ZipFile(path) as z:
+            names = tuple(sorted(z.namelist()))
+    except zipfile.BadZipFile:
+        path.unlink(missing_ok=True)
+        return Supplement.HELD, ()
+    return Supplement.IN_HAND, names
+
+
+def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_PMC, ncbi: str = NCBI_EFETCH,
+          supplement: bool = False) -> Fetched:
     """Fetch one article's text into the cache; the open full text when Europe PMC has one, else PMC's own copy at
     NCBI where the article is in PMC (the sidecar's `via` says which), else the abstract.
     A full text Europe PMC does not serve (404) falls back to the abstract; a busy or failing service does not
@@ -172,14 +223,17 @@ def fetch(pmid: int | str, cache: Path, timeout: float = 60, base: str = EUROPE_
             return Fetched(failing.outcome, key, title=hit.get("title"), detail=failing.detail)
         if text is None:
             log.info("%s: no full text from NCBI for %s (%s); the abstract instead", key, pmcid, pmc.detail or "no body")
+    supp, supp_files = _supplement(hit, key, cache, timeout, base, supplement)
     abstract = strip_tags(hit.get("abstractText") or "")
     if text is None and abstract.strip():
         text, source, url, via = abstract, Source.ABSTRACT, search, "europepmc"
     if text is None or source is None:
-        return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"))
+        return Fetched(Outcome.NO_TEXT, key, title=hit.get("title"), supplement=supp, supplement_files=supp_files)
     sidecar = {"key": key, "pmid": None if preprint else pmid, "preprint": pmid if preprint else None, "pmcid": pmcid, "source": source.value, "via": via, "url": url,
                "title": hit.get("title"), "fetched": datetime.now(UTC).isoformat(timespec="seconds"),
-               "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()}
+               "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+               # what Europe PMC holds by way of supplementary files, never what the article has (RM40)
+               "supplement": supp.value, "supplement_files": list(supp_files)}
     _write(cache / f"{key}.txt", text)
     _write(cache / f"{key}.source.json", json.dumps(sidecar, indent=2) + "\n")
-    return Fetched(Outcome.FETCHED, key, source, hit.get("title"))
+    return Fetched(Outcome.FETCHED, key, source, hit.get("title"), supplement=supp, supplement_files=supp_files)

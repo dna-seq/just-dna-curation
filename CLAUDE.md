@@ -175,7 +175,11 @@ verdicts only.
   `$CURATION_CACHE` (exit 3: unreachable, retry; **exit 4: it arrived as the abstract alone**, cached, with whatever
   the paper says beyond its abstract unknown — a supplement, a coefficient table and a methods figure are all out of
   reach at exit 4, so a reading that needs one is not done). It once exited 0 for an abstract, and three agents in one
-  morning read that as success.
+  morning read that as success. Every line also says what Europe PMC holds by way of supplementary files, and
+  `--supplement` fetches a held archive into the cache beside the text. **`not_in_europepmc` is not "the article has
+  no supplement"**: Europe PMC serves an archive only for what it calls open access, and Walsh 2014 carries
+  `hasSuppl: N` while its publisher serves Supplementary Table 3 to anyone who asks. A paywalled paper's supplement
+  is still reached by the ladder's later steps, never by reading that word as an answer (RM40).
 
 **Run the commands yourself** rather than telling the person to run them, except where a command
 needs an interactive terminal: then hand over the exact line.

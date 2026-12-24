@@ -20,7 +20,7 @@ from just_dna_curation.check import (
     ordered, summary,
 )
 from just_dna_curation.export import (HERITABILITY, QUOTE_SOURCES, InputMissing, Refused, export_module, format_version, write)
-from just_dna_curation.fetch import Outcome, Source, fetch
+from just_dna_curation.fetch import Outcome, Source, Supplement, fetch
 from just_dna_curation.seed import SeedExists, add_to_seed, seed_module, write_pull_record
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
@@ -415,15 +415,27 @@ def index_cmd(
 
 
 @app.command("fetch")
-def fetch_cmd(pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch")) -> None:
+def fetch_cmd(
+    pmids: list[str] = typer.Argument(..., help="PMIDs, or preprints' Europe PMC ids (PPR...), to fetch"),
+    supplement: bool = typer.Option(False, "--supplement", help="Also fetch the supplementary files Europe PMC holds."),
+) -> None:
     """Fetch articles into $CURATION_CACHE: Europe PMC's open full text where there is one, else the abstract, with
     a <key>.source.json sidecar. Exit 0 all fetched as full text, 1 one has no record, no text, was refused or
     answered malformed, 3 the service did not answer (retry), 4 everything asked for arrived but at least one came
-    as the abstract alone: the article is cached and what it says beyond its abstract is unknown."""
+    as the abstract alone: the article is cached and what it says beyond its abstract is unknown.
+
+    Every line says what Europe PMC holds by way of supplementary files, which is a different question from
+    whether the article has any: `not_in_europepmc` means Europe PMC holds none, and the publisher of a paywalled
+    paper commonly serves its supplement openly all the same (RM40)."""
     cache = _cache()
-    results = [fetch(int(p) if p.isdigit() else p, cache) for p in pmids]
+    results = [fetch(int(p) if p.isdigit() else p, cache, supplement=supplement) for p in pmids]
     for r in results:
-        typer.echo(f"{r.outcome.value:12} {r.key}  {r.source.value if r.source else ''}  {r.title or r.detail}".rstrip())
+        typer.echo(f"{r.outcome.value:12} {r.key}  {r.source.value if r.source else ''}  "
+                   f"supplement:{r.supplement.value}  {r.title or r.detail}".rstrip())
+        for name in r.supplement_files:
+            typer.echo(f"             {cache / (r.key + '.supplement.zip')} holds {name}")
+        if r.supplement is Supplement.HELD:
+            typer.echo(f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
     if any(r.outcome is Outcome.UNREACHABLE for r in results):
         raise typer.Exit(3)
     if not all(results):

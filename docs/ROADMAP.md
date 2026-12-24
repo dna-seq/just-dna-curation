@@ -20,6 +20,24 @@ served from a publisher's static host with no paywall in front of them, because 
 page. A reading that needs a coefficient table, a methods figure or a data file is exactly the reading that needs
 the supplement rather than the article, which is also why exit 4 exists.
 
+**Measured 2026-12-24, and it narrows this item rather than closing it.** Europe PMC's supplementary-files
+endpoint is `{base}/<PMC id>/supplementaryFiles` — neither `MED/<pmid>` nor `PMC/<pmcid>` is that path, both
+answer 404 — and it serves an archive **only for an article it calls open access**: one it holds otherwise
+answers 200 with an XML error in place of the archive. So this route reaches the articles whose full text we
+already have, and not the paywalled ones this item was written for. Worse, the search record's `hasSuppl` answers
+a different question than it appears to: Walsh 2014 (PMID 24528593) carries `hasSuppl: N` while the publisher
+serves its Supplementary Table 3 openly to anyone who asks.
+
+**Done so far.** `curate fetch` now reports what Europe PMC holds on every line and writes it into the sidecar,
+in words that cannot be misread as the article having none: `in_hand`, `held`, `not_in_europepmc`, `unknown`.
+`fetch --supplement` brings a held archive into the cache beside the text and lists its member names without
+unpacking it. A reading can no longer conclude "unobtainable" with a supplement sitting in Europe PMC unmentioned.
+
+**What is left, and it is the part that cost the day.** The publisher's own route for an article with no open
+full text: the landing metadata that names its supplementary files. Crossref does not carry them (checked for
+this paper: its `link` entries are text-mining copies of the article, nothing else), so this means reading what
+the publisher declares, which the headless browser step already reaches.
+
 **What it should do.** For an article with no open full text, ask what supplementary files it has and try them,
 and say in the result what was found: no text and no supplement is a different answer from no text but a
 supplement in hand. Europe PMC exposes a supplementary-files endpoint for anything it holds, and a publisher's
