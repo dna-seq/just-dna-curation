@@ -253,3 +253,10 @@ mood_mind_habits:
   the eight comparisons are a direction read, never validation of skin_looks. RM39's checks: lactose, blood type,
   earwax. A tally appears only in a marked methods appendix or as rows of the openSNP curiosity module. Actinic keratosis: the
   curator recommends a skin_looks section after the current queue, rows from Eecen 2026's own figures (654586350); the lead decides.
+- Epilepsy effect sizes (the curator, 654649576; answered 654651200): ILAE 2023 and 2018 print Z scores only, and no
+  large scan prints a per-copy odds ratio. Lead table `scout/leads/pmid-37653029-finngen-r12.tsv`: the 30 Table 1 lead
+  variants with FinnGen R12's odds ratio per A1 copy, all epilepsy (G6_EPLEPSY, 15,645 cases) and generalised (GE, 1,690),
+  read from FinnGen's full public summary files (kept at the datasets area's finngen-r12/; the PheWeb variant API drops
+  weak results, so it cannot say "not reported"). rs4596374 failed FinnGen QC (ExcessHet), absent. Allele frequencies
+  agree with ILAE's Freq1 on every row, so no strand flip. GGE leads in GE: 19 of 21 same direction, 11 at P < 0.05.
+  Script: scout-tools/leads_finngen_epi.py. FinnGen R6 was in ILAE 2023's replication set only, not discovery.
