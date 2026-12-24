@@ -6,7 +6,10 @@ verdict_reason: >-
   An early blindness of the American Staffordshire Terrier, in which the eye's light-sensing cells form badly, read
   for this module from pmid-24045995 (pmid-24045995#q1). Tier B: A scan of the whole genome pointed at this part of
   chromosome 3 and the gene there carries the deletion in affected dogs; the abstract gives no genotype counts, so
-  the rung that holds is tier B. The position, chr3:91747728_91747730del on CanFam3.1, comes from Donner 2023's
+  the rung that holds is tier B. The position is written as a caller writes it: chr3:91747723 with the reference
+  CTGT and the alternative
+  C, the leftmost way to spell this deletion at a site that repeats. The source position, chr3:91747728_91747730del
+  on CanFam3.1, comes from Donner 2023's
   Supplementary Table 1 (pmid-36848397#q6), which states the build on the line; the paper that did the work prints
   its change in the gene's own numbering and never on a build, so the position and the evidence come from different
   papers and the row names both. The counts a reader meets come from Donner's screen of 1,054,293 dogs
@@ -28,7 +31,7 @@ flags:
   cites:
   - pmid-36848397#q6
 genotypes:
-- genotype: T/T
+- genotype: C/C
   state: neutral
   phenotype: 'Early blindness: two copies'
   conclusion: >-
@@ -37,14 +40,14 @@ genotypes:
     light-sensing cells are already malformed at eleven weeks old. There is no treatment that stops it; what the
     result is for is knowing early and not breeding from the dog. In a later screen of 1,054,293 dogs, 81 carried
     two copies.
-- genotype: T/TGTT
+- genotype: C/CTGT
   state: neutral
   phenotype: 'Early blindness: one copy'
   conclusion: >-
     Your dog carries one copy of the shortened version and one ordinary copy in the gene PDE6B. One copy is a
     carrier: this blindness needs two, and a carrier sees normally. It matters for breeding. In that same screen,
     3305 dogs carried one copy.
-- genotype: TGTT/TGTT
+- genotype: CTGT/CTGT
   state: neutral
   phenotype: 'Early blindness: no copies'
   conclusion: >-
