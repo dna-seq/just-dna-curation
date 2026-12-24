@@ -1,5 +1,13 @@
 ## 2026-12-24
 
+- **Liftover works for the dog, and the lift is checked by reading the base at the far end** (RM48,
+  `docs/NON_HUMAN_MODULES.md`). The SLC2A9 row's site lifts from CanFam3.1 chromosome 3 at 69,456,869 to
+  ROS_Cfam_1.0 at 70,212,531, `G` at both ends with the same eleven bases around it. The first attempt went to the
+  wrong genome and said nothing: the chain nicknamed `canFam6` is `Dog10K_Boxer_Tasha`, not the current build, and
+  it returned one clean mapping on the same strand into unrelated sequence. So a destination is named by its
+  accession, and a lifted position with no base check is not a position. Rows keep the position their paper
+  states; the lifted coordinate stays derived.
+
 - **A dog row's reference base is checked against the assembly, and the first one passes.** The kron-fm builder
   fetched CanFam3.1, ROS_Cfam_1.0 and Felis_catus_9.0 from NCBI this evening on Anton's word, with annotations and
   checksums, after our ask in 654756079; they held none of them before, their own dog and cat genomes being newer

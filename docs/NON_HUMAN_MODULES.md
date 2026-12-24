@@ -88,6 +88,19 @@ Measured against the commands as they stand:
   both states that assembly's taxon and declares the field, and a module scaffolded today carries none; adding it
   is part of moving the pins, listed with them.
 
+- **A position is checked against the assembly, and a lifted position is checked again at its destination.**
+  Measured 2026-12-24 on the SLC2A9 row, with both builds on this machine: CanFam3.1 chromosome 3 at 69,456,869
+  reads `G`, which the row claims, and the same site lifted to ROS_Cfam_1.0 at 70,212,531 reads `G` with the same
+  eleven bases around it. **A lift never says it went to the wrong place.** The first attempt that evening used
+  the chain whose nickname is `canFam6`, taken for the current dog build; UCSC names that assembly
+  `Dog10K_Boxer_Tasha`. It returned one mapping on the same strand and no warning, in a different genome, and only
+  reading the base at the destination showed it: `C`, in unrelated sequence. So the destination build is named by
+  its accession rather than its nickname (`canFam3ToGCF_014441545.1`, not `canFam3ToCanFam6`), and a lifted
+  position with no base check is not a position.
+- **A row keeps the position its paper states.** The lifted coordinate is derived: recomputable, re-verifiable,
+  and never the thing the evidence is attached to. Moving a row onto a newer build would turn a transcription we
+  checked into one we did not, and would do it silently.
+
 ## What the format still has to gain, in our terms
 
 1. **A module must be able to say which species it is for**, or a dog module cannot be kept off a human genome and
