@@ -47,6 +47,12 @@ Working state of the scout seat.
   Defaults said to him: gather Food and drink's sources first (caffeine CYP1A2, alcohol flush ALDH2/ADH1B, coeliac
   HLA-DQ2/DQ8, vitamin D GC, B12 FUT2), then curiosity module 1. The lead says who curates.
 
+- Anton 654508198 "implement them please", 23andMe-only rows marked for caution: sources queued 4113a565 (Hromatka 2015
+  motion sickness, Jones 2017 mosquito, May-Wilson 2022 food liking). Pickrell 2016 (monobrow, chin dimple) is behind a
+  PMC reCAPTCHA; asked Anton for the files (654510426), default: module 1 goes without those two. Anton 654508354: one
+  nutrition module, "Food, drink and vitamins" (curator agrees, 654508871); HFE and folate sources still to add. Next:
+  lead tables for motion sickness and mosquito, the curiosity module's REQUIREMENTS draft is the lead's to assign.
+
 ## Credits
 
 - The maintainer, 2026-11-29: "I also, think it is better not to go all modules curation in parallel as it may such all
