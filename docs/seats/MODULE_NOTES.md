@@ -837,3 +837,10 @@ Lessons of the day:
   plugin's pool sizing as https://github.com/dna-seq/just-module-creator/issues/21.
 - `src/just_dna_curation/export.py` lines 807 and 822 print "just-dna-format 0.11 refuses" as a literal; told the lead.
 - Review pages and reviewer scratch stay outside git, in the audits folder beside the clone (`cohort_<report commit>/`).
+
+## 2026-12-24, evening — Anton on species modules
+
+Anton, 2026-12-24 (654798085): "when you will be making species-specific modules you have to actually annotate real
+files with them and attach html of the report". So a dog or cat module is not done at a compile: before any publish
+it is run on a real genome file of that species (the dog file staged on this machine, sample E419, per the curator's
+654797921) and the HTML report is attached in the module's topic, as D37 does for human modules.
