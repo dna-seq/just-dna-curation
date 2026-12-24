@@ -1,5 +1,17 @@
 ## 2026-12-24
 
+- **A volunteer tally trains a model or checks one, never both (D43).** The scout's openSNP tally on tanning,
+  freckling and hair colour ran in the papers' direction on all eight comparisons and stopped to ask how such a
+  tally may be cited. It had met a collision between two of our own roadmap items: RM39 would check a shipped
+  module against these answers and RM38 would train our colour model on them, on the same people and the same
+  three traits. The colour traits go to RM38 with a held-out split; RM39's independent check runs on lactose,
+  blood type and earwax, which no model of ours trains on. A volunteer tally never sets a figure, a tier or a
+  headline in a module we ship.
+
+- **RM46, actinic keratosis as a section of `skin_looks`.** Worth its own section because what it tells a reader
+  is a different thing from "your skin burns easily"; cheap because IRF4, MC1R and TYR are already read. Filed
+  after the queue's current modules, and the item records that a row never borrows a trait from the row beside it.
+
 - **A fifth heritability kind, `one_region` (D42).** The curator's sweep for the D41 fault found eleven entries
   whose source speaks of a share "of what is inherited"; ten are honest twin estimates. The eleventh is
   `skin_looks`' eye colour, stored as `twin` at 0.74 while its note says the 74 % comes from one stretch of

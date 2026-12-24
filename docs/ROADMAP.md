@@ -39,6 +39,11 @@ only after curl, the literature tools, the supplement route and a browser have a
 size the server declared, so this item and RM38 are no longer waiting on the download. It is not yet unpacked,
 and nothing has read a byte of it: whole is not the same as usable, and the 7z extraction is the next step.
 
+**The colour traits are not this item's to use (D43).** Tanning, freckling and hair colour go to RM38 as
+training data with a held-out split; this check runs on traits no model of ours trains on — lactose tolerance,
+blood type, earwax. The scout's eight direction comparisons on the colour variants (728a9f77) are quoted as a
+direction read, never as validation of `skin_looks`.
+
 Anton, 2026-12-23, on the recovered openSNP archive: "If openSNP archive can be downloaded can you actually check
 what is there and how we can use it in our modules". The trait sweep is the scout's; this item is the use.
 
@@ -91,6 +96,10 @@ Anton, 2026-12-23, answering the question of what to do about the colour model w
 nothing blocks us for researching the patent , so please reproduce it, learn how they did it and the train a
 proper machine learning model that will put them to dust by its accuracy". That closes desk
 https://github.com/longevity-genie/desk/issues/243 with a fourth answer none of our three options held.
+
+**The labels are openSNP's, and they are this item's alone (D43):** tanning, freckling and hair colour from the
+volunteers' own answers, with a split held out before any fitting and unread until the model is finished. A
+held-out split measures generalisation within openSNP and is never reported as an independent check of our rows.
 
 **Why this is not what D9 removed.** D9 took a score out of four modules because its weights were ours and chosen.
 This is the opposite and must stay the opposite: a model fitted to data, held out, validated, with its accuracy

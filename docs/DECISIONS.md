@@ -583,3 +583,38 @@ a frozen seed is the same rule.
 **What it leaves open, filed rather than hidden:** we still carry no curated figure for how heritable eye colour
 is overall, which is a thing the literature does answer. Until one is read, the section shows one region's share,
 labelled as that. The fifth kind is not a substitute for that figure.
+
+## D43 — A volunteer tally trains a model or checks one, never both, and it reaches no reader (2026-12-24)
+
+The scout tallied openSNP volunteers' own answers on tanning, freckling and hair colour against the variants
+`skin_looks` reads, and all eight comparisons ran in the direction the papers found (728a9f77, 654602532). The
+seat then stopped and asked how such a tally may be cited, which was the right place to stop.
+
+**The collision nobody had noticed is between two of our own items.** RM39 proposes checking a shipped module
+against what people say about themselves. RM38 proposes training our own eye, hair and skin colour model, and
+openSNP is the only labelled colour data we have. Those are the same people, the same answers and the same three
+traits. RM39 already forbids testing a trait with this data and describing it from the same data; this is that
+rule meeting a case where both halves were wanted.
+
+**The colour traits go to RM38 as training data,** with a split held out before any model is fitted and never
+read until the model is finished. A held-out split measures whether a model generalises within openSNP. It is not
+an independent check of our rows, because it shares the selection and the self-report noise of the data it came
+from, and no result from it is ever described as one.
+
+**So RM39's independent check uses traits no model of ours trains on** — lactose tolerance, blood type, earwax —
+which is what that item already names first. The honest statement of what each gives us: the colour split says
+our model generalises to volunteers it did not see; the lactose check says a shipped module is not backwards.
+
+**The scout's eight comparisons therefore stand as a direction read, not as validation of `skin_looks`,** and we
+say so wherever they are quoted. They came from the whole dataset, so they are now part of what RM38 trains on.
+
+**And a volunteer tally is not evidence in a reader-facing report.** It cites no paper; it is our own arithmetic
+over a public dump of other people's genomes and answers. It may appear in a methods appendix, marked as written
+for whoever checks our work, or as rows of the openSNP-structured curiosity module RM39 describes, which say "of
+the contributors with your two copies, this share said that" and claim no effect. It never sets a figure, a tier
+or a headline in a module we ship.
+
+**The alternative rejected:** keeping the colour traits as RM39's check, because the tally already exists and the
+agreement is pleasant to report. That would spend our only labelled colour data on a weak check and leave RM38
+with nothing to train on — and the check is weak precisely because self-report is noisy, which is the same reason
+the training split needs all of it.
