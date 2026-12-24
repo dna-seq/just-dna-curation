@@ -808,3 +808,32 @@ reads `trait_efo_id`, `disease_id` and `phenotype_id` as `PREFIX:accession`, so 
 differently (RM545 in the library's docstring: "only the dump changes"). Both cleared modules kept their module hash
 and lost their signature on 2026-12-23. Across a toolchain move, compare the exported spec bytes before enrichment
 (git shows no change) and re-review the rendered reports; never rest a clearance on the signature.
+
+## 2026-12-24, midday — six modules on the polygon, every cohort page held once, renders from c1d4f53 under way
+
+Where each stands. None has gone to production today; every page reviewed was held at least once, the shared cause
+being just-dna-lite's trait links landing short (fixed in their builder's c1d4f53, branch only, desk #249 holds main).
+
+| Module | Polygon version | Digest | Next |
+|---|---|---|---|
+| cognitive_intelligence | 3.0.0 (rebuilt) | 7e1cac94d8c8 | review the c1d4f53 render |
+| bones_joints_pain | 0.1.1 (rebuilt) | 4d51d95e6c0f | review the c1d4f53 render |
+| sleep_rhythm_quirks | 1.0.9 (rebuilt) | 02d6099c1a14 | review the c1d4f53 render |
+| skin_looks | 0.4.6 (new section) | 7940dfb8fc1b | review the c1d4f53 render |
+| lipidmetabolism | 3.0.10 (rebuilt) | bf27f26dc693 | review the c1d4f53 render |
+| statin_response | 0.3.2 | f8a6cf6e921d | cleared; prod blocked by the classifier (kit #1682); curator to rename "LDL lowering on a statin…" then 0.3.3 |
+
+Lessons of the day:
+- **A rebuild of a version never in production reuses its number**: delete the polygon rehearsal, republish. Only a
+  production version, or a number the registry's auto-recompile took, forces the next one (lipid 3.0.10: prod had
+  auto 3.0.7/3.0.8, polygon auto 3.0.8/3.0.9; skin 0.4.6: both had auto 0.4.4/0.4.5).
+- **A section rename is two halves**: the curator's vocab.yaml and my README's heritability table; `check rows`
+  fails and `curate export` refuses until both agree. Re-key the README the same hour.
+- **just-dna-lite rendered from a stale downloaded copy once** (bones 03:27); their records now carry `readme_sha256`.
+- **heritability.csv is not in the artifact** (the registry serves only format-named files): the report falls back to
+  the README table and dropped the first trait's name. They now read it from our trunk; the format question is upstream.
+- **Build logs travel with a publish** (`spec/logs/trace/*.jsonl`, hash traces, no paths): commit them beside the spec.
+- **One enrichment at a time, `nice -n 15` on exports**: a 45-worker pool loaded the shared login node at 12:03; the lead filed the
+  plugin's pool sizing as https://github.com/dna-seq/just-module-creator/issues/21.
+- `src/just_dna_curation/export.py` lines 807 and 822 print "just-dna-format 0.11 refuses" as a literal; told the lead.
+- Review pages and reviewer scratch stay outside git, in the audits folder beside the clone (`cohort_<report commit>/`).
