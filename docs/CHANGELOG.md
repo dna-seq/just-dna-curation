@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- skin_looks 0.4.6 rebuilt on the polygon (digest 4e3c40cea965), on the curator's 4e466c94: the hair colour unit no longer reads as a two-copy figure, which held the 1e086ad review. Never in production, so the version stays 0.4.6.
 - **The species work is on `0.14` itself now, and our dog module compiles to the same digest on it** (RM48). The
   branch carried the human contigs alone when we measured it at about 18:00 UTC; it was merged at 18:12. The
   bench was repinned to the merged tip `537133a5` and the module put through again: valid, compiled, digest
