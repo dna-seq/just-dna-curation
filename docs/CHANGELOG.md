@@ -1,5 +1,6 @@
 ## 2026-12-24
 
+- skin_looks 0.4.6 rebuilt on the polygon (digest 36ecf09271ad, enricher 0.13.0), replacing the 7940dfb8fc1b rehearsal: the curator's ffe19882 (no "strand unresolved" headline, acne's heritability a ceiling, no probabilities or citation keys in reader text), whole-sentence intros, the twelve places shown under other traits named, and the report title "Your genes and your skin, hair and eye colour, and some skin conditions".
 - **The evidence ladder for other species is written before any row of one: `docs/NON_HUMAN_MODULES.md`** (RM37's
   unblocked half). Dog, cattle, cat and horse have no GWAS catalogue, no frequency reference and no published
   score, so the human tiers — genome-wide significance in an anchor study, replication looked up in a catalogue —

@@ -46,8 +46,10 @@ trait.
   light skin matter far more than any spot here, and a doctor looks at a patch that bleeds, grows or will not heal.
   An evidence grade of A means the spot was tested again in people who took no part in finding it, and the link held;
   B means it could not be confirmed that way.
-  Twelve of the study's places are shown under a pigment trait instead, the strongest in IRF4, and are not repeated
-  here.
+  Twelve of the study's places are shown under another trait of this module instead and are not repeated here: tanning
+  (IRF4 rs12203592, the strongest; AHR rs117132860; RALY rs6059655), eye colour (TYR rs1126809, SLC24A5 rs1426654,
+  SLC45A2 rs16891982, TPCN2 rs72928978), hair colour (BNC2 rs12350739, ATXN7L1 rs2529369), skin lightness (OCA2
+  rs74653330), melanoma (TP53 rs78378222) and acne (ERRFI1 rs80293268). Those rows carry the study of their own trait.
 
 ## How heritable is it
 
