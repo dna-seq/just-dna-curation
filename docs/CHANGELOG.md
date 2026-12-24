@@ -1,5 +1,12 @@
 ## 2026-12-24
 
+- **The openSNP dump is being unpacked, as a SLURM job rather than on the login node.** Job 7015457 on
+  `compute`: the archive declares 156,125,383,051 bytes in 7,580 files, and the machine's own seat had just
+  flagged the shared login node at a load of 43 on its 16 cores, so this one goes where heavy work goes. The
+  script lives beside the
+  data rather than in the repository, lists the archive before touching it, refuses any entry that would land
+  outside its own directory, and runs nothing it unpacks. RM39 and RM38 wait on it.
+
 - **Filed upstream: the plugin's own supplement prober stops at the first gap.**
   `list_supplementary` answers `not_determinable` for the Elsevier article whose files we fetched this morning,
   because its guess runs from index one and reads a miss as the end. The measurement went with it, and so did the

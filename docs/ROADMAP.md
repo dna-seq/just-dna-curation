@@ -4,34 +4,17 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 (the seats kit's plan grammar: `unattended`, `urgent`, `building`, `waits until YYYY-MM-DD`, `after <ID>`,
 `blocked: desk #N`).
 
-## RM47 — The other publishers' supplement routes, measured rather than guessed
-**State:** unattended
-**Owner:** lead
-
-RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
-`alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
-static host with no paywall in front of them. `curate fetch --supplement` now asks that host for an article
-Europe PMC will not serve.
-
-Every other publisher is `no supplementary-file pattern is known`, which is said out loud and is not the same as
-the article having none. What is left is to measure the next ones the corpus actually needs, one at a time and
-each against a paper we have: the module-creator plugin's `list_supplementary` already probes Springer, BMC,
-Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
-shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
-
-**The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
-article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
-which of the article's files it is, never which table it holds. One article's files, for a curator going after
-them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
-against text and data mining, as the HIrisPlex publisher's does.
-
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead
 
 **The archive is down and whole, 2026-12-24T03:20Z:** 33,376,559,758 bytes on disk, matching the
-size the server declared, so this item and RM38 are no longer waiting on the download. It is not yet unpacked,
-and nothing has read a byte of it: whole is not the same as usable, and the 7z extraction is the next step.
+size the server declared, so this item and RM38 are no longer waiting on the download. **Unpacking it is SLURM
+job 7015457, started 2026-12-24T11:21Z on the cluster's CPU partition** (`unpack.sbatch`, kept beside the
+data and outside the repository): the archive declares 156,125,383,051 bytes in 7,580 files, which is heavy work and
+does not belong on a shared login node. The job lists the archive beside the data, refuses any entry that would
+land outside its own directory, and unpacks into an empty one; nothing in it is ever run. Until it finishes,
+nothing here has read a byte of the data, and whole is not the same as usable.
 
 **The colour traits are not this item's to use (D43).** Tanning, freckling and hair colour go to RM38 as
 training data with a held-out split; this check runs on traits no model of ours trains on — lactose tolerance,
@@ -183,6 +166,27 @@ polygenic score for it in the PGS Catalog, while hair and skin have several unde
 **What must be stated wherever the result appears.** Which data it was trained on, its ancestry composition, how
 the colour categories were decided, and the accuracy per class. A model that beats theirs on a European set and is
 untested elsewhere says exactly that.
+
+## RM47 — The other publishers' supplement routes, measured rather than guessed
+**State:** unattended
+**Owner:** lead
+
+RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
+`alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
+static host with no paywall in front of them. `curate fetch --supplement` now asks that host for an article
+Europe PMC will not serve.
+
+Every other publisher is `no supplementary-file pattern is known`, which is said out loud and is not the same as
+the article having none. What is left is to measure the next ones the corpus actually needs, one at a time and
+each against a paper we have: the module-creator plugin's `list_supplementary` already probes Springer, BMC,
+Nature and PLOS, so the question for those is whether to call it rather than to rebuild it. Wiley is recorded as
+shut: its library answers a Cloudflare check to a headless browser as well as to curl (the curator, 2026-12-22).
+
+**The rules RM40 earned, and they carry over.** A path is built from the publisher's own identifier for the
+article, never invented from a DOI. A miss in the numbering is a gap and never the end of it. A file's name says
+which of the article's files it is, never which table it holds. One article's files, for a curator going after
+them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
+against text and data mining, as the HIrisPlex publisher's does.
 
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
 **State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
