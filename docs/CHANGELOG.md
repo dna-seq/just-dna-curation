@@ -1,5 +1,21 @@
 ## 2026-12-24
 
+- **A dog module compiles: the whole producer side was run on 0.14's species lane, not read** (RM48). Anton:
+  "For 0.14 there must be at least preview branch". There is one, and the species work is not on it — the `0.14`
+  branch still holds the human contigs alone, while the species field and the wider contig table sit on
+  `build/014-rm652`. The trial bench was repinned to that lane's head and the real `dog_traits` export put
+  through it: `validate --strict` answers valid, `compile` writes an artifact over three variant rows, fully
+  resolved, digest `453459e0`, its manifest carrying `genome_build: CanFam3.1`. The lane names 15 assemblies over
+  six species, so the cat module waits on a release rather than on a decision. Three answers only running gave:
+  the compiler does not treat a dog position as human, it keys those rows by coordinate and says they will never
+  join human-keyed data; a species contradicting its build is caught by strict validation, both ways; an assembly
+  the library does not name is not caught at all, though our own `new-module` refuses it. The artifact is a
+  preview, built from an unreleased branch, and is called one wherever it is passed on.
+- **A non-human study's ancestry cell stays empty, and the warning that asks for it is expected output**
+  (`docs/NON_HUMAN_MODULES.md`). The compile asks for 1000 Genomes superpopulation codes on a cohort of 247
+  Dalmatians; those codes describe human populations, the warning itself allows an uncoded cohort, and filling
+  one in to quieten a check would be inventing the answer.
+
 - skin_looks 0.4.6 rebuilt on the polygon (digest c8f748e2cc4e), on the curator's 2b35ea81: no probability in a sentence, no camera unit in a headline, plain study cells.
 - cognitive_intelligence 3.0.0 rebuilt on the polygon (digest 121dcb959215), on the curator's 8cce212f: memory conclusions give direction without a size on an undefined scale, study cells in plain words.
 - skin_looks 0.4.6 rebuilt on the polygon (digest 36ecf09271ad, enricher 0.13.0), replacing the 7940dfb8fc1b rehearsal: the curator's ffe19882 (no "strand unresolved" headline, acne's heritability a ceiling, no probabilities or citation keys in reader text), whole-sentence intros, the twelve places shown under other traits named, and the report title "Your genes and your skin, hair and eye colour, and some skin conditions".

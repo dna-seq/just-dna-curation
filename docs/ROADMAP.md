@@ -66,6 +66,26 @@ for a non-human module it should say so rather than leave a reader of our own ch
 is used to find the papers. Desk https://github.com/longevity-genie/desk/issues/244 still decides whether we may
 carry OMIA's own records, which is a different and larger thing.
 
+**The whole producer side was run on the preview lane, 2026-12-24, and a dog module compiles.** Anton, the same
+evening, on being told 0.14 is not released: "For 0.14 there must be at least preview branch". There is one, and
+it is not where this work lives: the `0.14` branch still holds the human contigs alone and no species field, while
+the species field and the wider contig table sit together on their own lane, `build/014-rm652`. Our trial bench
+was repinned to that lane's head and the real `dog_traits` export put through it: `validate --strict` answers
+**valid**, and `compile` writes an artifact, three variant rows, fully resolved, digest `453459e0`, manifest
+carrying `genome_build: CanFam3.1`. The lane now names 15 assemblies over six species (human, dog three ways, cat
+two, cattle, horse, mouse), so the cat module's block is a release away rather than a design question.
+
+**Three things the run settled that reading could not.**
+
+| Question | What running it answered |
+|---|---|
+| Does the compiler quietly treat a dog position as human? | No. It keys those rows by coordinate and warns that they will never join human-keyed data |
+| Is a species that contradicts its build caught? | Yes, by `validate --strict`, both ways; the model alone accepts it |
+| Is an assembly the library does not name caught? | No. An invented build passes strict validation, which our own `new-module` refuses |
+
+The artifact is a preview and is labelled one wherever it is passed on: it was built from an unreleased branch, so
+it is a thing for just-dna-lite to run their pipeline against, never a thing to publish.
+
 **Done when** the dog module's rows stand with their evidence at the ladder's tiers, every position read from a
 named paper's own table on CanFam3.1, each row carrying its breed and the number of animals behind it, and
 just-dna-lite has it to test their pipeline against. Not done by publishing: a module cannot state its species

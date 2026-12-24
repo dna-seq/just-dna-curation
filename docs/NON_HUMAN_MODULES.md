@@ -74,6 +74,20 @@ Measured against the commands as they stand:
 - Allele identity (GA4GH VRS) is GRCh38-only upstream, so rows are keyed by coordinate on a named assembly, and
   the compile says so rather than guessing (measured upstream 2026-12-23).
 
+- **A human-shaped field a non-human cohort cannot fill stays empty, and nobody fills it to make a warning go
+  away.** Measured 2026-12-24, compiling the first dog module on the preview lane: the compile warns that a study
+  row states a population without an ancestry code, and asks for the 1000 Genomes superpopulation codes. Those
+  codes describe human populations; a cohort of 247 Dalmatians has none, and writing `EUR` because the dogs were
+  European would be inventing an answer to quieten a check. The warning itself allows this — "a cohort no
+  superpopulation covers stays uncoded by design and needs no edit" — so the breed goes in the population text,
+  the ancestry cell stays empty, and the warning is expected output rather than work waiting.
+- **The species is stated the hour the toolchain allows it, and not before.** Measured 2026-12-24: the released
+  library's module spec forbids a key it does not declare, so a `species: 9615` line does not sit harmlessly in a
+  dog spec, it refuses the whole spec and takes every check and export of that module with it. On the preview lane
+  the same line is asked for by name. So `curate new-module` writes the taxon only where the installed library
+  both states that assembly's taxon and declares the field, and a module scaffolded today carries none; adding it
+  is part of moving the pins, listed with them.
+
 ## What the format still has to gain, in our terms
 
 1. **A module must be able to say which species it is for**, or a dog module cannot be kept off a human genome and
