@@ -1,5 +1,18 @@
 ## 2026-12-24
 
+- **The studies table no longer prints a cite marker to a reader.** `population` and `statistical_test` went into
+  studies.csv verbatim, cites and all — 1,310 such cells, measured — while the same markers have long been
+  stripped from the unit for the same reason. Nothing about provenance is lost: the study line carries its own
+  `pmid`, `doi` and quote. The export suite passes, 46 of 46.
+- **A rule that fired on 1,672 rows was withdrawn rather than promoted, and that is the result.** A unit whose
+  dose falls after the comma the template cuts at looked like a mislabelled figure. It is not: the template's
+  builder answered that the collapsed row also carries a *How it was measured* column reading the whole unit, and
+  that the bar's own words count the copies. It shipped as a warning for one hour, the question was asked, and the
+  rule was deleted. Had it shipped as a failure, a curator would have rewritten a tenth of our units for nothing.
+  The measurement that followed is equally negative and worth the same: of the units naming a dose in words the
+  column does not recognise, all ten distinct phrasings say outright that the dosage model is not stated, which is
+  honest rather than faulty.
+
 - skin_looks 0.4.6 rebuilt on the polygon again (digest b6be1e391587), on the curator's 4293c0e7: the two rows `curate check reader` caught (hand eczema rs6011058's "two copies", skin colour rs4268748's per-copy cut at the comma).
 - **`curate check reader` reads the fields the report prints, and its first run caught two rows in a module that
   had been swept by hand an hour earlier** (RM49). In skin_looks: a hand-eczema unit still carrying the "two

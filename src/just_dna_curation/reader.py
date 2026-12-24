@@ -53,11 +53,13 @@ METHOD = re.compile(r"\binverse[- ]normal\b|\btransformed\b|\bresiduals?\b|\bfix
 # the unit is parsed by the template: its short form is everything up to the first comma or semicolon, and a
 # dose clause is cut from the long form. A unit carrying either reads as a different thing in the two places.
 UNIT_PARSED = re.compile(r"[,;]")
-# A comma is not a fault on its own: the short form is *meant* to be the part before it, and "Odds ratio per copy
-# of T, ..." cuts to something a reader can read. The fault is a cut that hides the dose, so the key beside the
-# bar reads as a figure for a different number of copies than the one measured. Measured on skin_looks: flagging
-# every comma gave 377 findings in one module, almost all of them good short forms.
-UNIT_DOSE_AFTER = re.compile(r"\bper (?:copy|allele)\b|\bcopies\b|\bhomozygo|\bcarrier", re.I)
+# **There is deliberately no rule about a dose lost to that cut**, and the reason is worth keeping. The key beside
+# the bar does drop everything after the first comma, so a unit reading "...adjusted for fat mass, per copy of A"
+# shows a figure labelled without its dose — which looked like a fault on 1,672 rows. It is not one: the template's
+# builder answered (654791838) that the same collapsed row carries a *How it was measured* column reading the whole
+# unit, and the bar's own words count the copies ("+0.08, 2 copies (+0.04 each)"). The rule shipped as a warning
+# for exactly this hour and was deleted when the answer came. A check may not invent a fault out of a template it
+# cannot render.
 UNIT_DOSE = re.compile(r"\btwo copies\b", re.I)
 
 
@@ -95,16 +97,6 @@ def _row_findings(row: dict, module: str, path: Path) -> list[Finding]:
             out.append(Finding(Kind.RULE, module, path, "effect.effect_unit",
                                "the unit says 'two copies', and the report prints it where the figure is per "
                                "copy: it reads as if the figure were for two"))
-        if UNIT_PARSED.search(unit):
-            short, rest = UNIT_PARSED.split(unit, 1)
-            if UNIT_DOSE_AFTER.search(rest) and not UNIT_DOSE_AFTER.search(short):
-                # a warning rather than a failure until the template's builder answers one question: whether the
-                # reader is shown the dose anywhere else beside the figure. It fires on 1,672 rows, so being wrong
-                # about it would send a curator through every module for nothing (asked 2026-12-24)
-                out.append(Finding(Kind.UNVERIFIED, module, path, "effect.effect_unit",
-                                   f"the template cuts the unit at its first comma, so the key beside the bar "
-                                   f"would read {short.strip()!r} and the part saying how many copies the figure "
-                                   f"is for would not be printed there"))
     for index, study in enumerate(row.get("studies") or []):
         if not isinstance(study, dict):
             continue

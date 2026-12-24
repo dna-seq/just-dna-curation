@@ -78,6 +78,18 @@ POSITION = re.compile(r"^(?:chr)?(?P<chrom>[0-9XYMT]+)-(?P<start>\d+)-(?P<ref>[A
 UNIT_CITE = re.compile(r"(?:pmid|doi|db)-[^#\s,;()]+#q\d+")
 
 
+def _reader_cell(value: object) -> object:
+    """A study column a reader meets, with the cites the curator keeps in it taken out.
+
+    The report prints `population` and `statistical_test` in the studies table, and both carried cite markers
+    straight through to the reader: 1,310 such cells across the modules, measured 2026-12-24 by
+    `curate check reader`. This is the rule `unit_without_cites` already applies to the unit, for the same reason
+    and with the same safety — the study line carries its own `pmid`, `doi` and `provenance_quote`, so nothing
+    about where the claim came from is lost by taking the marker out of a sentence a reader reads.
+    """
+    return unit_without_cites(value) if isinstance(value, str) and value else value
+
+
 def unit_without_cites(unit: str) -> str:
     """An effect_unit with the cites a row keeps beside it taken out: a parenthesis holding only cites goes whole, a
     cite inside other words goes alone; the report prints the unit to the reader, and the study line carries its own
@@ -427,11 +439,12 @@ def study_lines(row: dict, ctx: _Context, header: list[str], path: Path | None =
                 out.gap(reason, str(s[key]) if key != "ci" else "")
         values = {
             "rsid": row.get("rsid") or "", **locus, "pmid": str(pmid) if pmid else "NONE",
-            "doi": None if pmid else head.get("doi"), "population": s.get("population"),
+            "doi": None if pmid else head.get("doi"), "population": _reader_cell(s.get("population")),
             "p_value": s.get("p_value"), "study_design": s.get("study_design"),
             "stat_significance": s.get("stat_significance"), "effect_size": _number(s.get("effect_size")),
             "effect_measure": s.get("effect_measure"), "effect_allele": s.get("effect_allele"),
-            "trait_efo_id": ctx.trait_ids[s.get("trait")], "statistical_test": s.get("statistical_test"),
+            "trait_efo_id": ctx.trait_ids[s.get("trait")],
+            "statistical_test": _reader_cell(s.get("statistical_test")),
             "provenance_quote": quote, "curator": s.get("curator"), "p_value_num": _number(s.get("p_value_num")),
             "sample_size": s.get("sample_size"), "sample_unit": s.get("sample_unit"), "n_cases": s.get("n_cases"),
             "ancestry": s.get("ancestry"), "proxy_rsid": s.get("proxy_rsid"), "effect_unit": _study_unit(row, s, out),

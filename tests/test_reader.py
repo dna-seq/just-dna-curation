@@ -73,12 +73,12 @@ def test_a_unit_saying_two_copies_is_a_failure_where_the_figure_is_per_copy(tmp_
     assert len(found) == 1 and "two copies" in found[0].detail
 
 
-def test_a_dose_lost_to_the_cut_is_a_warning_rather_than_a_failure(tmp_path: Path) -> None:
-    # it fires on 1,672 rows and rests on a question the template's builder has not answered: whether the reader
-    # is shown the dose elsewhere beside the figure. A failure on that scale, if wrong, is a sweep for nothing.
+def test_a_dose_after_the_units_comma_is_not_a_fault(tmp_path: Path) -> None:
+    """It looked like one on 1,672 rows: the key beside the bar keeps only the first clause. The template's
+    builder answered that the collapsed row also carries *How it was measured*, which reads the whole unit, and
+    that the bar's own words count the copies. So the rule was deleted rather than promoted (654791838)."""
     _module(tmp_path, {"rs1": {"effect": {"effect_unit": "standard deviations of lean mass, per copy"}}})
-    found = reader_findings(tmp_path, ["m"])
-    assert [f.kind for f in found if f.kind is not Kind.ROW] == [Kind.UNVERIFIED]
+    assert [f.kind for f in reader_findings(tmp_path, ["m"]) if f.kind is not Kind.ROW] == []
 
 
 def test_a_field_the_template_prints_nowhere_is_not_read(tmp_path: Path) -> None:
@@ -89,3 +89,16 @@ def test_a_field_the_template_prints_nowhere_is_not_read(tmp_path: Path) -> None
 def test_every_row_is_counted_as_read(tmp_path: Path) -> None:
     _module(tmp_path, {"rs1": {}, "rs2": {}})
     assert len([f for f in reader_findings(tmp_path, ["m"]) if f.kind is Kind.ROW]) == 2
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# the export's side of the same rule (RM49)
+
+def test_the_studies_table_does_not_print_a_cite_to_a_reader() -> None:
+    """A cite marker in `population` or `statistical_test` reached the reader, where the same marker in a unit has
+    been stripped since the unit rule was written. Measured across the modules: 1,310 such cells."""
+    from just_dna_curation.export import _reader_cell
+    assert _reader_cell("EUR adults (pmid-42686911#q4)") == "EUR adults"
+    assert _reader_cell("meta-analysis; SE 0.0017 (pmid-1#q1)") == "meta-analysis; SE 0.0017"
+    assert _reader_cell("adults, no cite here") == "adults, no cite here"   # untouched
+    assert _reader_cell(None) is None                                      # an empty cell stays empty
