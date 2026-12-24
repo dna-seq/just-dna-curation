@@ -21,7 +21,7 @@ effect:
   effect_size: 1.04
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of T, with a 95 per cent confidence interval of 1.03 to 1.06
+    Odds ratio per copy of T, with a 95 per cent confidence interval of 1.03 to 1.06
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Sun patches: 2 T (1.04× odds/copy)'
+  phenotype: 'More sun patches: 2 T (1.04×)'
   conclusion: >-
     At this spot, in or beside the gene SEC16A, you carry two copies of T. The study measured actinic keratosis, the
     rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
@@ -41,7 +41,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: C/T
   state: neutral
-  phenotype: 'Sun patches: 1 T (1.04× odds/copy)'
+  phenotype: 'More sun patches: 1 T (1.04×)'
   conclusion: >-
     At this spot, in or beside the gene SEC16A, you carry one copy of T and one of C. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -81,7 +81,7 @@ studies:
   effect_size: 1.04
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of T, 95 per cent confidence interval 1.03 to 1.06
+    Odds ratio per copy of T, 95 per cent confidence interval 1.03 to 1.06
   statistical_test: >-
     Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
   curator: claude-opus-5

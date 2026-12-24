@@ -19,8 +19,8 @@ effect:
   effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
-    logistic regressions on allele dosage
+    Odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of
+    within-cohort logistic regressions on allele dosage
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -37,7 +37,7 @@ genotypes:
   conclusion: >-
     At this spot near the CD207 gene you carry two copies of the G version. In 40 European studies together (60,653 people
     who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not), each copy of the G
-    version went with 0.94 times the odds of having had it (P = 5.5e-9); above 1 means higher odds, below 1 lower. A separate
+    version went with 0.94 times the odds of having had it; above 1 means higher odds, below 1 lower. A separate
     23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 0.96 per copy, P = 1.3e-21).
     The less common version here, G, is on about 12 % of chromosomes in Europeans. The effect of one spot is small, and most
     eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care
@@ -48,7 +48,7 @@ genotypes:
   conclusion: >-
     At this spot near the CD207 gene you carry one copy of the G version and one of the A version. In 40 European studies
     together (60,653 people who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not),
-    each copy of the G version went with 0.94 times the odds of having had it (P = 5.5e-9); above 1 means higher odds, below
+    each copy of the G version went with 0.94 times the odds of having had it; above 1 means higher odds, below
     1 lower. A separate 23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 0.96
     per copy, P = 1.3e-21). The less common version here, G, is on about 12 % of chromosomes in Europeans. The effect of one
     spot is small, and most eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses
@@ -59,7 +59,7 @@ genotypes:
   conclusion: >-
     At this spot near the CD207 gene you carry two copies of the A version. In 40 European studies together (60,653 people
     who had atopic dermatitis, the itchy skin condition often called eczema, and 804,329 who had not), each copy of the G
-    version went with 0.94 times the odds of having had it (P = 5.5e-9); above 1 means higher odds, below 1 lower. A separate
+    version went with 0.94 times the odds of having had it; above 1 means higher odds, below 1 lower. A separate
     23andMe study of 2.9 million people of European ancestry found the same direction (odds ratio 0.96 per copy, P = 1.3e-21).
     The less common version here, G, is on about 12 % of chromosomes in Europeans. The effect of one spot is small, and most
     eczema comes from many genes and the environment together. A doctor, not a DNA file, diagnoses eczema, and good skin care
@@ -69,7 +69,8 @@ studies:
   quote: q21
   role: anchor
   trait: atopic_dermatitis
-  population: Budu-Aggrey 2023 European discovery, 40 cohorts
+  population: >-
+    Budu-Aggrey 2023 European discovery, 40 cohorts
   ancestry:
   - EUR
   p_value: 5.50E−09
@@ -79,11 +80,12 @@ studies:
   effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
-    logistic regressions on allele dosage
+    Odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of
+    within-cohort logistic regressions on allele dosage
   ci: 0.92 to 0.96
   study_design: gwas_meta_analysis
-  statistical_test: fixed-effect meta-analysis (GWAMA) of within-cohort logistic regressions on allele dosage; Table 1
+  statistical_test: >-
+    Fixed-effect meta-analysis (GWAMA) of within-cohort logistic regressions on allele dosage; Table 1
   sample_size: 864982
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -91,7 +93,8 @@ studies:
   quote: q21
   role: replication
   trait: atopic_dermatitis
-  population: 23andMe research participants of European ancestry
+  population: >-
+    23andMe research participants of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -102,11 +105,12 @@ studies:
   effect_size: 0.96
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of within-cohort
-    logistic regressions on allele dosage
+    Odds ratio per copy of the effect allele for ever having atopic dermatitis; fixed-effect meta-analysis of
+    within-cohort logistic regressions on allele dosage
   ci: 0.95 to 0.97
   study_design: gwas
-  statistical_test: logistic regression, additive model, likelihood ratio test; replicated at Bonferroni P < 6e-4
+  statistical_test: >-
+    Logistic regression, additive model, likelihood ratio test; replicated at Bonferroni
   sample_size: 2904664
   sample_unit: individuals
   curator: claude-opus-5-5

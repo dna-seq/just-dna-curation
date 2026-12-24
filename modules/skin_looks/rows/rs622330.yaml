@@ -18,7 +18,8 @@ effect:
   effect_allele: G
   effect_size: 0.111
   effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
+  effect_unit: >-
+    Points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -32,9 +33,8 @@ genotypes:
   conclusion: >-
     At this spot near the SIK1 gene you carry two copies of the G version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
-    +0.111 points compared with the A version (P = 3.9e-49); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
-    (P = 4.7e-8). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    +0.111 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes.
+    The G version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
     the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: A/G
   state: neutral
@@ -42,9 +42,9 @@ genotypes:
   conclusion: >-
     At this spot near the SIK1 gene you carry one copy of the G version and one of the A version. In a study of 157,483 people
     of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version
-    went with a score +0.111 points compared with the A version (P = 3.9e-49); on that scale a plus means browner eyes and
+    went with a score +0.111 points compared with the A version; on that scale a plus means browner eyes and
     a minus bluer eyes. The G version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans
-    found the same direction (P = 4.7e-8). Most of the difference between blue and brown eyes comes from one spot near the
+    found the same direction. Most of the difference between blue and brown eyes comes from one spot near the
     HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
 - genotype: A/A
   state: neutral
@@ -52,16 +52,16 @@ genotypes:
   conclusion: >-
     At this spot near the SIK1 gene you carry two copies of the A version. In a study of 157,483 people of European ancestry
     who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the G version went with a score
-    +0.111 points compared with the A version (P = 3.9e-49); on that scale a plus means browner eyes and a minus bluer eyes.
-    The G version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
-    (P = 4.7e-8). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
+    +0.111 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes.
+    The G version is on about 51 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
     the score by a fraction of that. Your eye colour itself is the best guide to your eye colour.
 studies:
 - note: pmid-33692100
   quote: q53
   role: anchor
   trait: eye_colour
-  population: Simcoe 2021 discovery, 23andMe research participants of European ancestry
+  population: >-
+    Simcoe 2021 discovery, 23andMe research participants of European ancestry
   ancestry:
   - EUR
   p_value: 3.87 × 10−49
@@ -71,7 +71,8 @@ studies:
   effect_size: 0.111
   effect_measure: beta
   study_design: gwas
-  statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.0075
+  statistical_test: >-
+    Linear regression on the 0-6 eye colour scale, Table 1
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -79,7 +80,8 @@ studies:
   quote: q104
   role: replication
   trait: eye_colour
-  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  population: >-
+    Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -88,7 +90,8 @@ studies:
   stat_significance: significant
   effect_allele: G
   study_design: gwas_meta_analysis
-  statistical_test: Z-score meta-analysis of nine cohorts, Z 5.461 for the same reference allele; table ST4
+  statistical_test: >-
+    Z-score meta-analysis of nine cohorts, Z 5.461 for the same reference allele; table ST4
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

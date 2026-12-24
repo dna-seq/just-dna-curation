@@ -15,7 +15,8 @@ effect:
   effect_allele: A
   effect_size: 0.097
   effect_measure: beta
-  effect_unit: standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
+  effect_unit: >-
+    Standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -29,8 +30,7 @@ genotypes:
   conclusion: >-
     At this spot near the RAB32 gene you carry two copies of the A version. In a study of 48,433 people of East Asian
     ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.097 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the G version (P =
-    9.6e-14). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the G version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
     means lighter skin. The A version is on about 7 % of chromosomes in that study. The study's replication group gave
     no result for it (follow-up missing). These results come from people of East Asian ancestry and cannot predict
     your own skin tone.
@@ -41,7 +41,7 @@ genotypes:
     At this spot near the RAB32 gene you carry one copy of the A version and one of the G version. In a study of
     48,433 people of East Asian ancestry living in South Korea, each copy of the A version went with a skin lightness
     score +0.097 standard deviations (a measure of how much lightness varied in the study group) per copy compared
-    with the G version (P = 9.6e-14). Lightness was measured from photographs of sun-exposed skin; in the study
+    with the G version. Lightness was measured from photographs of sun-exposed skin; in the study
     population a higher score means lighter skin. The A version is on about 7 % of chromosomes in that study. The
     study's replication group gave no result for it (follow-up missing). These results come from people of East Asian
     ancestry and cannot predict your own skin tone.
@@ -51,8 +51,7 @@ genotypes:
   conclusion: >-
     At this spot near the RAB32 gene you carry two copies of the G version. In a study of 48,433 people of East Asian
     ancestry living in South Korea, each copy of the A version went with a skin lightness score +0.097 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the G version (P =
-    9.6e-14). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the G version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score
     means lighter skin. The A version is on about 7 % of chromosomes in that study. The study's replication group gave
     no result for it (follow-up missing). These results come from people of East Asian ancestry and cannot predict
     your own skin tone.
@@ -61,7 +60,8 @@ studies:
   quote: q13
   role: anchor
   trait: skin_lightness
-  population: Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
+  population: >-
+    Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
   ancestry:
   - EAS
   p_value: 9.64 × 10−14
@@ -71,7 +71,8 @@ studies:
   effect_size: 0.097
   effect_measure: beta
   study_design: gwas_meta_analysis
-  statistical_test: linear regression, meta-analysis of two camera groups, Table 1; SE 0.013
+  statistical_test: >-
+    Linear regression, meta-analysis of two camera groups, Table 1
   sample_size: 48433
   sample_unit: individuals
   curator: claude-opus-5-5

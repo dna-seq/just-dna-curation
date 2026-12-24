@@ -18,7 +18,8 @@ effect:
   effect_allele: T
   effect_size: -2.605
   effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
+  effect_unit: >-
+    Points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -61,7 +62,8 @@ studies:
   quote: q44
   role: anchor
   trait: eye_colour
-  population: Simcoe 2021 discovery, 23andMe research participants of European ancestry
+  population: >-
+    Simcoe 2021 discovery, 23andMe research participants of European ancestry
   ancestry:
   - EUR
   p_value: <1 × 10−330
@@ -70,7 +72,8 @@ studies:
   effect_size: -2.605
   effect_measure: beta
   study_design: gwas
-  statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.0058
+  statistical_test: >-
+    Linear regression on the 0-6 eye colour scale, Table 1
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -78,7 +81,8 @@ studies:
   quote: q95
   role: replication
   trait: eye_colour
-  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  population: >-
+    Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -86,7 +90,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: Z-score meta-analysis of nine cohorts, Z -45.881 for the same reference allele; table ST4
+  statistical_test: >-
+    Z-score meta-analysis of nine cohorts, Z -45.881 for the same reference allele; table ST4
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5

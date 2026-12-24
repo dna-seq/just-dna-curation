@@ -20,8 +20,8 @@ effect:
   effect_size: 1.22
   effect_measure: OR
   effect_unit: >-
-    odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics; the paper's
-    dosage model was not read
+    Odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics;
+    the paper's dosage model was not read
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -36,8 +36,7 @@ genotypes:
   phenotype: 'Hand eczema: 2 T, 1.22× odds'
   conclusion: >-
     At this spot near the ZGPAT gene you carry two copies of the T version. In a Dutch study of 2,879 people with hand eczema
-    and 16,249 without, the T version went with about 1.22 times the odds of hand eczema against the C version (P = 3e-11;
-    the odds are computed from the study's published summary statistics). The authors report that the link held in a second group of 7,619
+    and 16,249 without, the T version went with about 1.22 times the odds of hand eczema against the C version. The authors report that the link held in a second group of 7,619
     people, without figures we could read. The T version is the more common one, on about 66 % of chromosomes there. Wet work,
     detergents and allergies matter far more for hand eczema than this spot, and a doctor, not a DNA file, diagnoses it.
 - genotype: C/T
@@ -46,7 +45,7 @@ genotypes:
   conclusion: >-
     At this spot near the ZGPAT gene you carry one copy of the T version and one of the C version. In a Dutch study of 2,879
     people with hand eczema and 16,249 without, the T version went with about 1.22 times the odds of hand eczema against the
-    C version (P = 3e-11; the odds are computed from the study's published summary statistics). The authors report that the link held in
+    C version. The authors report that the link held in
     a second group of 7,619 people, without figures we could read. The T version is the more common one, on about 66 % of
     chromosomes there. Wet work, detergents and allergies matter far more for hand eczema than this spot, and a doctor, not
     a DNA file, diagnoses it.
@@ -55,8 +54,7 @@ genotypes:
   phenotype: 'Hand eczema: 0 T copies'
   conclusion: >-
     At this spot near the ZGPAT gene you carry two copies of the C version. In a Dutch study of 2,879 people with hand eczema
-    and 16,249 without, the T version went with about 1.22 times the odds of hand eczema against the C version (P = 3e-11;
-    the odds are computed from the study's published summary statistics). The authors report that the link held in a second group of 7,619
+    and 16,249 without, the T version went with about 1.22 times the odds of hand eczema against the C version. The authors report that the link held in a second group of 7,619
     people, without figures we could read. The T version is the more common one, on about 66 % of chromosomes there. Wet work,
     detergents and allergies matter far more for hand eczema than this spot, and a doctor, not a DNA file, diagnoses it.
 studies:
@@ -64,7 +62,8 @@ studies:
   quote: q7
   role: anchor
   trait: hand_eczema
-  population: Rosenberg 2024 discovery, Dutch Lifelines participants
+  population: >-
+    Rosenberg 2024 discovery, Dutch Lifelines participants
   ancestry:
   - EUR
   p_value: '2.957e-11'
@@ -74,8 +73,8 @@ studies:
   effect_size: 1.22
   effect_measure: OR
   effect_unit: >-
-    odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics; the paper's
-    dosage model was not read
+    Odds ratio of hand eczema for the effect allele, computed as exp(beta) of the study's SAIGE summary statistics;
+    the paper's dosage model was not read
   study_design: gwas
   statistical_test: >-
     SAIGE logistic mixed model, age and sex adjusted; OR computed as exp(beta), beta 0.2, standard error 0.0301

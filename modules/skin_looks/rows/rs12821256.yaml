@@ -16,7 +16,8 @@ effect:
   effect_allele: T
   effect_size: 0.197
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -34,8 +35,7 @@ genotypes:
     T version went with a score +0.197 standard deviations compared with the C version (P below 1e-100; the paper does not
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 7.9e-51, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 - genotype: C/T
   state: neutral
   phenotype: 'Darker hair: 1 T'
@@ -45,8 +45,7 @@ genotypes:
     to black (highest), the T version went with a score +0.197 standard deviations compared with the C version (P below 1e-100;
     the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
     a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans found the same direction (P = 7.9e-51, strong enough to pass the study's
-    strict bar for many tests). Your own hair colour tells you more than this spot does.
+    hair. A replication in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
@@ -56,14 +55,14 @@ genotypes:
     T version went with a score +0.197 standard deviations compared with the C version (P below 1e-100; the paper does not
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 7.9e-51, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-29662168
   quote: q104
   role: anchor
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: <E-100
@@ -71,9 +70,11 @@ studies:
   effect_allele: T
   effect_size: 0.197
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 283410
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -81,7 +82,8 @@ studies:
   quote: q104
   role: replication
   trait: hair_colour
-  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  population: >-
+    Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -90,7 +92,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z 15.0 for the same allele, Supplementary Table 2
+  statistical_test: >-
+    Meta-analysis Z 15.0 for the same allele, Supplementary Table 2
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -17,7 +17,8 @@ effect:
   effect_allele: T
   effect_size: 0.176
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -35,8 +36,7 @@ genotypes:
     T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100; the paper does not
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is
     kept with this result.
 - genotype: G/T
   state: neutral
@@ -47,8 +47,7 @@ genotypes:
     to black (highest), the T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100;
     the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
     a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's
-    strict bar for many tests). Your own hair colour tells you more than this spot does. The same spot is also linked to tanning;
+    hair. A replication in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to tanning;
     that study is kept with this result.
 - genotype: G/G
   state: neutral
@@ -59,8 +58,7 @@ genotypes:
     T version went with a score +0.176 standard deviations compared with the G version (P below 1e-100; the paper does not
     say how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
     The paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 4.1e-25, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does. The same spot is also linked to tanning; that study is
     kept with this result.
 flags:
 - token: locus_overlap:tanning
@@ -69,7 +67,8 @@ studies:
   quote: q97
   role: anchor
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: <E-100
@@ -77,9 +76,11 @@ studies:
   effect_allele: T
   effect_size: 0.176
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 278274
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -87,7 +88,8 @@ studies:
   quote: q97
   role: replication
   trait: hair_colour
-  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  population: >-
+    Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -96,7 +98,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z 10.35 for the same allele, Supplementary Table 2
+  statistical_test: >-
+    Meta-analysis Z 10.35 for the same allele, Supplementary Table 2
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -104,7 +107,8 @@ studies:
   quote: q17
   role: anchor
   trait: tanning
-  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  population: >-
+    Visconti 2018 discovery, UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.02 × 10−29
@@ -115,7 +119,8 @@ studies:
   effect_measure: OR
   ci: 1.14 to 1.21
   study_design: gwas
-  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  statistical_test: >-
+    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -123,7 +128,8 @@ studies:
   quote: q17
   role: replication
   trait: tanning
-  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  population: >-
+    Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -131,7 +137,8 @@ studies:
   p_value_num: 1.31e-08
   stat_significance: significant
   study_design: gwas_meta_analysis
-  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  statistical_test: >-
+    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5

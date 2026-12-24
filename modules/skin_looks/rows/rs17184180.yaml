@@ -20,7 +20,8 @@ effect:
   effect_allele: T
   effect_size: 0.271
   effect_measure: beta
-  effect_unit: points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
+  effect_unit: >-
+    Points on a self-rated 0 (blue) to 6 (dark brown) eye colour scale per copy
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -32,28 +33,29 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Eye colour: strand unresolved'
+  phenotype: 'Eye colour: cannot be matched'
   conclusion: >-
-    At this spot near the SLC24A4 gene you carry two copies of the T version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    +0.271 points compared with the A version (P = 1.3e-284); on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 57 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
-    (P = 8.1e-50). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Caution: T and A read the same on either DNA strand, so your file may name these two
-    versions the other way round from the study, and no direction is given for you. Your eye colour itself is the best guide
-    to your eye colour. The same spot is also linked to hair colour. In a study of 281,197 people of European ancestry (23andMe
-    and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it
-    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
+    Your file reads T twice at this spot, in or beside the gene SLC24A4. The two letters here read the same
+    whichever strand of the DNA was read, and both are common, so nobody can tell whether your T is the version the
+    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand
+    was read. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0
+    (blue) to 6 (dark brown), each copy of the T version went with a score +0.271 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 57 %
+    of chromosomes in that study. A replication in 35,501 other Europeans found the same direction.
+    Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the
+    score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also
+    linked to hair colour. In a study of 281,197 people of European ancestry (23andMe and UK Biobank) who reported
+    their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
+    -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it depends on
+    the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 - genotype: A/T
   state: neutral
-  phenotype: 'Eye colour: strand unresolved'
+  phenotype: 'Eye colour: 1 T, more'
   conclusion: >-
     At this spot near the SLC24A4 gene you carry one copy of the T version and one of the A version. In a study of 157,483
     people of European ancestry who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the
-    T version went with a score +0.271 points compared with the A version (P = 1.3e-284); on that scale a plus means browner
+    T version went with a score +0.271 points compared with the A version; on that scale a plus means browner
     eyes and a minus bluer eyes. The T version is on about 57 % of chromosomes in that study. A replication in 35,501 other
-    Europeans found the same direction (P = 8.1e-50). Most of the difference between blue and brown eyes comes from one spot
+    Europeans found the same direction. Most of the difference between blue and brown eyes comes from one spot
     near the HERC2 gene; this one moves the score by a fraction of that. Caution: T and A read the same on either DNA strand,
     so your file may name these two versions the other way round from the study, and no direction is given for you. Your eye
     colour itself is the best guide to your eye colour. The same spot is also linked to hair colour. In a study of 281,197
@@ -63,19 +65,20 @@ genotypes:
     a minus lighter.
 - genotype: A/A
   state: neutral
-  phenotype: 'Eye colour: strand unresolved'
+  phenotype: 'Eye colour: cannot be matched'
   conclusion: >-
-    At this spot near the SLC24A4 gene you carry two copies of the A version. In a study of 157,483 people of European ancestry
-    who rated their own eye colour on a scale from 0 (blue) to 6 (dark brown), each copy of the T version went with a score
-    +0.271 points compared with the A version (P = 1.3e-284); on that scale a plus means browner eyes and a minus bluer eyes.
-    The T version is on about 57 % of chromosomes in that study. A replication in 35,501 other Europeans found the same direction
-    (P = 8.1e-50). Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves
-    the score by a fraction of that. Caution: T and A read the same on either DNA strand, so your file may name these two
-    versions the other way round from the study, and no direction is given for you. Your eye colour itself is the best guide
-    to your eye colour. The same spot is also linked to hair colour. In a study of 281,197 people of European ancestry (23andMe
-    and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
-    went with a score -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it
-    depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
+    Your file reads A twice at this spot, in or beside the gene SLC24A4. The two letters here read the same
+    whichever strand of the DNA was read, and both are common, so nobody can tell whether your A is the version the
+    study measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand
+    was read. In a study of 157,483 people of European ancestry who rated their own eye colour on a scale from 0
+    (blue) to 6 (dark brown), each copy of the T version went with a score +0.271 points compared with the A version; on that scale a plus means browner eyes and a minus bluer eyes. The T version is on about 57 %
+    of chromosomes in that study. A replication in 35,501 other Europeans found the same direction.
+    Most of the difference between blue and brown eyes comes from one spot near the HERC2 gene; this one moves the
+    score by a fraction of that. Your eye colour itself is the best guide to your eye colour. The same spot is also
+    linked to hair colour. In a study of 281,197 people of European ancestry (23andMe and UK Biobank) who reported
+    their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
+    -0.181 standard deviations compared with the T version (P below 1e-100; the paper does not say how it depends on
+    the number of copies, and we could not verify that); a plus means darker hair, a minus lighter.
 flags:
 - token: strand_unconfirmed
 - token: locus_overlap:hair_colour
@@ -84,7 +87,8 @@ studies:
   quote: q42
   role: anchor
   trait: eye_colour
-  population: Simcoe 2021 discovery, 23andMe research participants of European ancestry
+  population: >-
+    Simcoe 2021 discovery, 23andMe research participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.34 × 10−284
@@ -94,7 +98,8 @@ studies:
   effect_size: 0.271
   effect_measure: beta
   study_design: gwas
-  statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.0075
+  statistical_test: >-
+    Linear regression on the 0-6 eye colour scale, Table 1
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -102,7 +107,8 @@ studies:
   quote: q93
   role: replication
   trait: eye_colour
-  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  population: >-
+    Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -111,7 +117,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: Z-score meta-analysis of nine cohorts, Z 14.84 for the same reference allele; table ST4
+  statistical_test: >-
+    Z-score meta-analysis of nine cohorts, Z 14.84 for the same reference allele; table ST4
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -119,7 +126,8 @@ studies:
   quote: q112
   role: other
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: <E-100
@@ -127,9 +135,11 @@ studies:
   effect_allele: A
   effect_size: -0.181
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 281197
   sample_unit: individuals
   curator: claude-opus-5-5

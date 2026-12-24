@@ -18,7 +18,8 @@ effect:
   effect_allele: G
   effect_size: 0.8683
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for red against black or brown hair
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -34,11 +35,11 @@ genotypes:
   conclusion: >-
     At this spot near the PKHD1 gene you carry two copies of the G version. In UK Biobank, comparing 15,731 people with red
     hair against 283,920 with black or brown hair, each copy of the G version went with 0.8683 times the odds of red hair
-    compared with the A version (P = 2.8e-28); above 1 means red hair was more common, below 1 less common. The study did
+    compared with the A version; above 1 means red hair was more common, below 1 less common. The study did
     not check this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts
     the odds only a little, so it cannot tell you whether you have red hair. The same spot is also linked to hair colour from
     blond to black: in a study of 273,443 people of European ancestry the A version went with a score -0.016 standard deviations
-    compared with the G version (P = 2.7e-8), a minus meaning lighter hair. Your own hair colour tells you more than this
+    compared with the G version, a minus meaning lighter hair. Your own hair colour tells you more than this
     spot does.
 - genotype: A/G
   state: neutral
@@ -46,11 +47,11 @@ genotypes:
   conclusion: >-
     At this spot near the PKHD1 gene you carry one copy of the G version and one of the A version. In UK Biobank, comparing
     15,731 people with red hair against 283,920 with black or brown hair, each copy of the G version went with 0.8683 times
-    the odds of red hair compared with the A version (P = 2.8e-28); above 1 means red hair was more common, below 1 less common.
+    the odds of red hair compared with the A version; above 1 means red hair was more common, below 1 less common.
     The study did not check this link in a second group of people. Most red hair comes from variants in the MC1R gene; this
     spot shifts the odds only a little, so it cannot tell you whether you have red hair. The same spot is also linked to hair
     colour from blond to black: in a study of 273,443 people of European ancestry the A version went with a score -0.016 standard
-    deviations compared with the G version (P = 2.7e-8), a minus meaning lighter hair. Your own hair colour tells you more
+    deviations compared with the G version, a minus meaning lighter hair. Your own hair colour tells you more
     than this spot does.
 - genotype: A/A
   state: neutral
@@ -58,18 +59,19 @@ genotypes:
   conclusion: >-
     At this spot near the PKHD1 gene you carry two copies of the A version. In UK Biobank, comparing 15,731 people with red
     hair against 283,920 with black or brown hair, each copy of the G version went with 0.8683 times the odds of red hair
-    compared with the A version (P = 2.8e-28); above 1 means red hair was more common, below 1 less common. The study did
+    compared with the A version; above 1 means red hair was more common, below 1 less common. The study did
     not check this link in a second group of people. Most red hair comes from variants in the MC1R gene; this spot shifts
     the odds only a little, so it cannot tell you whether you have red hair. The same spot is also linked to hair colour from
     blond to black: in a study of 273,443 people of European ancestry the A version went with a score -0.016 standard deviations
-    compared with the G version (P = 2.7e-8), a minus meaning lighter hair. Your own hair colour tells you more than this
+    compared with the G version, a minus meaning lighter hair. Your own hair colour tells you more than this
     spot does.
 studies:
 - note: pmid-30531825
   quote: q25
   role: anchor
   trait: red_hair
-  population: Morgan 2018, UK Biobank participants of white British ancestry
+  population: >-
+    Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
   p_value: '2.83E-28'
@@ -78,10 +80,11 @@ studies:
   effect_allele: G
   effect_size: 0.8683
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
-    logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+    Logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -89,7 +92,8 @@ studies:
   quote: q59
   role: other
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: '2.67E-08'
@@ -98,9 +102,11 @@ studies:
   effect_allele: A
   effect_size: -0.016
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 273443
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -108,7 +114,8 @@ studies:
   quote: q59
   role: other
   trait: hair_colour
-  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  population: >-
+    Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
   ancestry:
   - EUR
   p_value: '0.02'
@@ -116,7 +123,8 @@ studies:
   stat_significance: not_significant
   effect_allele: A
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z -2.29 for the same allele, Supplementary Table 2
+  statistical_test: >-
+    Meta-analysis Z -2.29 for the same allele, Supplementary Table 2
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5

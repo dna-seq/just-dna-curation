@@ -20,7 +20,7 @@ effect:
   effect_size: 2.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
+    Odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -68,7 +68,8 @@ studies:
   quote: q32
   role: anchor
   trait: red_hair
-  population: Morgan 2018, UK Biobank participants of white British ancestry
+  population: >-
+    Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
   stat_significance: unknown
@@ -76,9 +77,10 @@ studies:
   effect_size: 2.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
+    Odds ratio per copy of the effect allele for red against black or brown hair, unconditioned; log-additive model
   study_design: gwas
-  statistical_test: red against black plus brown hair GWAS, Table 2 initial OR; its P is not given
+  statistical_test: >-
+    Red against black plus brown hair GWAS, Table 2 initial OR, the study printing no probability for it
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -86,7 +88,8 @@ studies:
   quote: q33
   role: other
   trait: red_hair
-  population: Morgan 2018, UK Biobank participants of white British ancestry
+  population: >-
+    Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
   p_value: <1e-300
@@ -95,12 +98,12 @@ studies:
   effect_size: 22.55
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of the effect allele for red against black or brown hair, conditional on the preceding chromosome
-    16 signals; log-additive model
+    Odds ratio per copy of the effect allele for red against black or brown hair, conditional on the preceding
+    chromosome 16 signals; log-additive model
   study_design: gwas
   statistical_test: >-
-    serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89985918, GRCh37; 2.25E-308
-    is the table's floor)
+    Serial conditioning on chromosome 16, Supplementary Table 1 (the selection evidence; chr16:89985918, GRCh37;
+    2.25E-308 is the table's floor)
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -17,7 +17,8 @@ effect:
   effect_allele: T
   effect_size: -0.04
   effect_measure: beta
-  effect_unit: standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
+  effect_unit: >-
+    Standard deviations of inverse-normal transformed skin lightness (L*) residuals per copy of A1
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -31,8 +32,7 @@ genotypes:
   conclusion: >-
     At this spot near the CAND1.11 gene you carry two copies of the T version. In a study of 48,433 people of East
     Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.04 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version (P =
-    5.2e-9). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
     lighter skin. The T version is on about 48 % of chromosomes in that study. In the study's replication group (4,992
     people) the result was inconclusive (-0.0371 per copy, P = 0.061). These results come from people of East Asian
     ancestry and cannot predict your own skin tone.
@@ -43,7 +43,7 @@ genotypes:
     At this spot near the CAND1.11 gene you carry one copy of the T version and one of the C version. In a study of
     48,433 people of East Asian ancestry living in South Korea, each copy of the T version went with a skin lightness
     score -0.04 standard deviations (a measure of how much lightness varied in the study group) per copy compared with
-    the C version (P = 5.2e-9). Lightness was measured from photographs of sun-exposed skin; in the study population a
+    the C version. Lightness was measured from photographs of sun-exposed skin; in the study population a
     higher score means lighter skin. The T version is on about 48 % of chromosomes in that study. In the study's
     replication group (4,992 people) the result was inconclusive (-0.0371 per copy, P = 0.061). These results come
     from people of East Asian ancestry and cannot predict your own skin tone.
@@ -53,8 +53,7 @@ genotypes:
   conclusion: >-
     At this spot near the CAND1.11 gene you carry two copies of the C version. In a study of 48,433 people of East
     Asian ancestry living in South Korea, each copy of the T version went with a skin lightness score -0.04 standard
-    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version (P =
-    5.2e-9). Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
+    deviations (a measure of how much lightness varied in the study group) per copy compared with the C version. Lightness was measured from photographs of sun-exposed skin; in the study population a higher score means
     lighter skin. The T version is on about 48 % of chromosomes in that study. In the study's replication group (4,992
     people) the result was inconclusive (-0.0371 per copy, P = 0.061). These results come from people of East Asian
     ancestry and cannot predict your own skin tone.
@@ -63,7 +62,8 @@ studies:
   quote: q10
   role: anchor
   trait: skin_lightness
-  population: Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
+  population: >-
+    Kim 2024 discovery meta-analysis, 48,433 people of East Asian ancestry in South Korea
   ancestry:
   - EAS
   p_value: 5.21 × 10−9
@@ -73,7 +73,8 @@ studies:
   effect_size: -0.04
   effect_measure: beta
   study_design: gwas_meta_analysis
-  statistical_test: linear regression, meta-analysis of two camera groups, Table 1; SE 0.007
+  statistical_test: >-
+    Linear regression, meta-analysis of two camera groups, Table 1
   sample_size: 48433
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -81,7 +82,8 @@ studies:
   quote: q25
   role: replication
   trait: skin_lightness
-  population: Kim 2024 replication group, 4,992 people of East Asian ancestry in South Korea
+  population: >-
+    Kim 2024 replication group, 4,992 people of East Asian ancestry in South Korea
   ancestry:
   - EAS
   independent_of_anchor: unknown
@@ -92,7 +94,8 @@ studies:
   effect_size: -0.0371
   effect_measure: beta
   study_design: gwas
-  statistical_test: Supplementary Data 4, replication GWAS; SE 0.0198
+  statistical_test: >-
+    Supplementary Data 4, replication GWAS
   sample_size: 4992
   sample_unit: individuals
   curator: claude-opus-5-5

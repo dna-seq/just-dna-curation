@@ -21,7 +21,7 @@ effect:
   effect_size: 1.36
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, with a 95 per cent confidence interval of 1.27 to 1.46
+    Odds ratio per copy of A, with a 95 per cent confidence interval of 1.27 to 1.46
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -30,7 +30,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Sun patches: 2 A (1.36× odds/copy)'
+  phenotype: 'More sun patches: 2 A (1.36×)'
   conclusion: >-
     At this spot, in or beside the gene CHEK2, you carry two copies of A. The study measured actinic keratosis, the
     rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a
@@ -41,7 +41,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: A/G
   state: neutral
-  phenotype: 'Sun patches: 1 A (1.36× odds/copy)'
+  phenotype: 'More sun patches: 1 A (1.36×)'
   conclusion: >-
     At this spot, in or beside the gene CHEK2, you carry one copy of A and one of G. The study measured actinic
     keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
@@ -81,7 +81,7 @@ studies:
   effect_size: 1.36
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, 95 per cent confidence interval 1.27 to 1.46
+    Odds ratio per copy of A, 95 per cent confidence interval 1.27 to 1.46
   statistical_test: >-
     Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
   curator: claude-opus-5

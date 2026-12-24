@@ -16,7 +16,8 @@ effect:
   effect_allele: G
   effect_size: 0.94
   effect_measure: OR
-  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_unit: >-
+    Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -27,35 +28,39 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Melanoma: strand unresolved'
+  phenotype: 'Melanoma: cannot be matched'
   conclusion: >-
-    At this spot near the MCF2L gene you carry two copies of the G version. In a study of 36,760 people with melanoma, a skin
-    cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.94 times the odds of
-    melanoma (P = 6.3e-12); above 1 means higher odds, below 1 lower. The G version is the less common one, on about 49 %
-    of chromosomes. Caution: G and C read the same on either DNA strand, so your file may name these two versions the other
-    way round from the study, and no direction is given for you. This is not a diagnosis: skin type, sunburns and many other
-    spots count too. Protect your skin from the sun and show a new or changing mole to a doctor, whatever your result.
+    Your file reads G twice at this spot, in or beside the gene MCF2L. The two letters here read the same whichever
+    strand of the DNA was read, and both are common, so nobody can tell whether your G is the version the study
+    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
+    read. In a study of 36,760 people with melanoma, a skin cancer, and 375,188 without, mostly of European
+    ancestry, each copy of the G version went with 0.94 times the odds of melanoma; above 1 means
+    higher odds, below 1 lower. The G version is the less common one, on about 49 % of chromosomes. This is not a
+    diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the sun and show a new or
+    changing mole to a doctor, whatever your result.
 - genotype: C/G
   state: neutral
-  phenotype: 'Melanoma: strand unresolved'
+  phenotype: 'Fewer melanoma: 1 G (0.94× odds)'
   conclusion: >-
     At this spot near the MCF2L gene you carry one copy of the G version and one of the C version. In a study of 36,760 people
     with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.94
-    times the odds of melanoma (P = 6.3e-12); above 1 means higher odds, below 1 lower. The G version is the less common one,
+    times the odds of melanoma; above 1 means higher odds, below 1 lower. The G version is the less common one,
     on about 49 % of chromosomes. Caution: G and C read the same on either DNA strand, so your file may name these two versions
     the other way round from the study, and no direction is given for you. This is not a diagnosis: skin type, sunburns and
     many other spots count too. Protect your skin from the sun and show a new or changing mole to a doctor, whatever your
     result.
 - genotype: C/C
   state: neutral
-  phenotype: 'Melanoma: strand unresolved'
+  phenotype: 'Melanoma: cannot be matched'
   conclusion: >-
-    At this spot near the MCF2L gene you carry two copies of the C version. In a study of 36,760 people with melanoma, a skin
-    cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.94 times the odds of
-    melanoma (P = 6.3e-12); above 1 means higher odds, below 1 lower. The G version is the less common one, on about 49 %
-    of chromosomes. Caution: G and C read the same on either DNA strand, so your file may name these two versions the other
-    way round from the study, and no direction is given for you. This is not a diagnosis: skin type, sunburns and many other
-    spots count too. Protect your skin from the sun and show a new or changing mole to a doctor, whatever your result.
+    Your file reads C twice at this spot, in or beside the gene MCF2L. The two letters here read the same whichever
+    strand of the DNA was read, and both are common, so nobody can tell whether your C is the version the study
+    measured. A person carrying one of each is told the figure, because one copy is one copy whichever strand was
+    read. In a study of 36,760 people with melanoma, a skin cancer, and 375,188 without, mostly of European
+    ancestry, each copy of the G version went with 0.94 times the odds of melanoma; above 1 means
+    higher odds, below 1 lower. The G version is the less common one, on about 49 % of chromosomes. This is not a
+    diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the sun and show a new or
+    changing mole to a doctor, whatever your result.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -64,7 +69,8 @@ studies:
   role: anchor
   trait: melanoma
   population: >-
-    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the
+    Mediterranean
   ancestry:
   - EUR
   p_value: 6.33 × 10−12
@@ -73,9 +79,11 @@ studies:
   effect_allele: G
   effect_size: 0.94
   effect_measure: OR
-  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_unit: >-
+    Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
-  statistical_test: additive logistic regression per study, fixed-effects meta-analysis; Table 2
+  statistical_test: >-
+    Additive logistic regression per study, fixed-effects meta-analysis; Table 2
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

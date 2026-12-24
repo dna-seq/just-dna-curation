@@ -20,7 +20,7 @@ effect:
   effect_size: 0.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, with a 95 per cent confidence interval of 0.96 to 0.98
+    Odds ratio per copy of A, with a 95 per cent confidence interval of 0.96 to 0.98
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -29,39 +29,44 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Sun patches: 2 A (0.97× odds/copy)'
+  phenotype: 'Fewer sun patches: 2 A (0.97×)'
   conclusion: >-
-    At this spot, in or beside the gene LINC00271, you carry two copies of A. The study measured actinic keratosis,
-    the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which can turn
-    into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of
-    European ancestry. Each copy of A went with 0.97 times the odds, about 3.0% lower odds per copy. A is carried on
-    about 30.1% of chromosomes in the study. Rough scaly patches from years of sun are common after middle age and
-    most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is
-    worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
+    At this spot, in or beside the gene LINC00271, you carry two copies of A. The label beside this spot is a
+    catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding gene
+    sits close enough for the paper to name one. The study measured actinic keratosis, the rough scaly patches that
+    years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a skin cancer. It compared
+    166,553 people who had the diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of A
+    went with 0.97 times the odds, about 3.0% lower odds per copy. A is carried on about 30.1% of chromosomes in the
+    study. Rough scaly patches from years of sun are common after middle age and most never turn into anything, but
+    a few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor.
+    Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: A/G
   state: neutral
-  phenotype: 'Sun patches: 1 A (0.97× odds/copy)'
+  phenotype: 'Fewer sun patches: 1 A (0.97×)'
   conclusion: >-
-    At this spot, in or beside the gene LINC00271, you carry one copy of A and one of G. The study measured actinic
-    keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands, which
-    can turn into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did not, all
-    of European ancestry. Each copy of A went with 0.97 times the odds, about 3.0% lower odds per copy. A is carried
-    on about 30.1% of chromosomes in the study. Rough scaly patches from years of sun are common after middle age
-    and most never turn into anything, but a few become a skin cancer, so a patch that grows, bleeds or will not
-    heal is worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA
-    says.
+    At this spot, in or beside the gene LINC00271, you carry one copy of A and one of G. The label beside this spot
+    is a catalogue name rather than a gene anyone has named, so it tells you nothing on its own: no protein-coding
+    gene sits close enough for the paper to name one. The study measured actinic keratosis, the rough scaly patches
+    that years of sun leave on the face, scalp, ears, forearms and hands, which can turn into a skin cancer. It
+    compared 166,553 people who had the diagnosis against 1,179,021 who did not, all of European ancestry. Each copy
+    of A went with 0.97 times the odds, about 3.0% lower odds per copy. A is carried on about 30.1% of chromosomes
+    in the study. Rough scaly patches from years of sun are common after middle age and most never turn into
+    anything, but a few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a
+    doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 - genotype: G/G
   state: neutral
   phenotype: 'Sun patches: no copies of A'
   conclusion: >-
     At this spot, in or beside the gene LINC00271, you carry two copies of G and none of the A version this study
-    measured. The study measured actinic keratosis, the rough scaly patches that years of sun leave on the face,
-    scalp, ears, forearms and hands, which can turn into a skin cancer. It compared 166,553 people who had the
-    diagnosis against 1,179,021 who did not, all of European ancestry. Each copy of A went with 0.97 times the odds,
-    about 3.0% lower odds per copy. A is carried on about 30.1% of chromosomes in the study, and you carry none of
-    it. Rough scaly patches from years of sun are common after middle age and most never turn into anything, but a
-    few become a skin cancer, so a patch that grows, bleeds or will not heal is worth showing to a doctor. Covering
-    up, shade and sunscreen are what change this risk, whatever your DNA says.
+    measured. The label beside this spot is a catalogue name rather than a gene anyone has named, so it tells you
+    nothing on its own: no protein-coding gene sits close enough for the paper to name one. The study measured
+    actinic keratosis, the rough scaly patches that years of sun leave on the face, scalp, ears, forearms and hands,
+    which can turn into a skin cancer. It compared 166,553 people who had the diagnosis against 1,179,021 who did
+    not, all of European ancestry. Each copy of A went with 0.97 times the odds, about 3.0% lower odds per copy. A
+    is carried on about 30.1% of chromosomes in the study, and you carry none of it. Rough scaly patches from years
+    of sun are common after middle age and most never turn into anything, but a few become a skin cancer, so a patch
+    that grows, bleeds or will not heal is worth showing to a doctor. Covering up, shade and sunscreen are what
+    change this risk, whatever your DNA says.
 studies:
 - note: pmid-43218619
   quote: q77
@@ -80,7 +85,7 @@ studies:
   effect_size: 0.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio per copy of A, 95 per cent confidence interval 0.96 to 0.98
+    Odds ratio per copy of A, 95 per cent confidence interval 0.96 to 0.98
   statistical_test: >-
     Supplementary Data 2, the five-cohort meta-analysis that pools each cohort by the precision of its estimate
   curator: claude-opus-5

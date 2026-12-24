@@ -59,7 +59,7 @@ flags:
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
   - {trait: "eye colour", kind: "snp", value: "0.532", cites: ["pmid-33692100#q106"], short: "Eye colour, from common spots", note: "variation explained by the 112 lead variants in TwinsUK, not a full SNP heritability"}
   - {trait: "skin colour (East Asian)", kind: "snp", value: "0.23–0.24", cites: ["pmid-38849341#q36"], groups: [skin_lightness_lead], short: "Skin colour, East Asian study", note: "East Asian study"}
-  - {trait: "acne", kind: "twin", value: "0.85", cites: ["pmid-36922633#q1"], groups: [acne_lead], short: "Acne, twin studies", note: "an upper value from twin studies"}
+  - {trait: "acne", kind: "twin", value: "0.85", bound: "at_most", cites: ["pmid-36922633#q1"], groups: [acne_lead], short: "Acne, twin studies, at most 85 %", note: "an upper value from twin studies, which the source states as up to 85 %"}
   - {trait: "acne", kind: "snp", value: "0.094", cites: ["pmid-36922633#q2"], groups: [acne_lead], short: "Acne, from common spots", note: "liability scale, 30% prevalence assumed"}
   - {trait: "atopic dermatitis (eczema)", kind: "twin", value: "0.80", cites: ["pmid-37794016#q93"], groups: [atopic_dermatitis_lead], short: "Eczema, twin studies", note: "approximate"}
   - {trait: "atopic dermatitis (eczema)", kind: "snp", value: "0.056", cites: ["pmid-37794016#q94"], groups: [atopic_dermatitis_lead], short: "Eczema, from common spots"}

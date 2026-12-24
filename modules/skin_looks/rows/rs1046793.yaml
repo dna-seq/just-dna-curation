@@ -18,7 +18,8 @@ effect:
   effect_allele: C
   effect_size: 0.93
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -33,8 +34,8 @@ genotypes:
   conclusion: >-
     At this spot near the ATP11A gene you carry two copies of the C version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the C version went with 0.93 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 2e-18); above 1 means poorer
-    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 2e-5), though which way
+    burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means poorer
+    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which way
     each of them pointed is in a table not read here. The less common version at this spot is on about 46 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
     your result.
@@ -44,9 +45,7 @@ genotypes:
   conclusion: >-
     At this spot near the ATP11A gene you carry one copy of the C version and one of the T version. In a study of 121,296
     people of European ancestry in the UK Biobank, each copy of the C version went with 0.93 times the odds of tanning poorly
-    (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P =
-    2e-18); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link
-    (P = 2e-5), though which way each of them pointed is in a table not read here. The less common version at this spot is
+    (never tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The less common version at this spot is
     on about 46 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot does; sun
     protection matters whatever your result.
 - genotype: T/T
@@ -55,8 +54,8 @@ genotypes:
   conclusion: >-
     At this spot near the ATP11A gene you carry two copies of the T version. In a study of 121,296 people of European ancestry
     in the UK Biobank, each copy of the C version went with 0.93 times the odds of tanning poorly (never tanning and only
-    burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P = 2e-18); above 1 means poorer
-    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link (P = 2e-5), though which way
+    burning, or tanning only mildly or occasionally, rather than tanning moderately or well); above 1 means poorer
+    tanning, below 1 better. Five other European studies of 55,382 people confirmed the link, though which way
     each of them pointed is in a table not read here. The less common version at this spot is on about 46 % of chromosomes
     in that study. How your own skin reacts to the sun tells you more than this spot does; sun protection matters whatever
     your result.
@@ -65,7 +64,8 @@ studies:
   quote: q20
   role: anchor
   trait: tanning
-  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  population: >-
+    Visconti 2018 discovery, UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: 2.00 × 10−18
@@ -76,7 +76,8 @@ studies:
   effect_measure: OR
   ci: 0.91 to 0.94
   study_design: gwas
-  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  statistical_test: >-
+    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -84,7 +85,8 @@ studies:
   quote: q20
   role: replication
   trait: tanning
-  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  population: >-
+    Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -92,7 +94,8 @@ studies:
   p_value_num: 1.97e-05
   stat_significance: not_significant
   study_design: gwas_meta_analysis
-  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  statistical_test: >-
+    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5

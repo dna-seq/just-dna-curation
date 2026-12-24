@@ -18,7 +18,8 @@ effect:
   effect_allele: G
   effect_size: 1.6
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -35,7 +36,7 @@ genotypes:
     in the UK Biobank, each copy of the G version went with 1.60 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.00 × 10−522); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 8.3e-132), though which way each of them pointed is in a table not read here. The less common version at
+    the link, though which way each of them pointed is in a table not read here. The less common version at
     this spot is on about 30 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result.
 - genotype: G/T
@@ -46,7 +47,7 @@ genotypes:
     of European ancestry in the UK Biobank, each copy of the G version went with 1.60 times the odds of tanning poorly (never
     tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below
     1e-300; the paper prints 1.00 × 10−522); above 1 means poorer tanning, below 1 better. Five other European studies of
-    55,382 people confirmed the link (P = 8.3e-132), though which way each of them pointed is in a table not read here. The
+    55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The
     less common version at this spot is on about 30 % of chromosomes in that study. How your own skin reacts to the sun tells
     you more than this spot does; sun protection matters whatever your result.
 - genotype: T/T
@@ -57,7 +58,7 @@ genotypes:
     in the UK Biobank, each copy of the G version went with 1.60 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.00 × 10−522); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 8.3e-132), though which way each of them pointed is in a table not read here. The less common version at
+    the link, though which way each of them pointed is in a table not read here. The less common version at
     this spot is on about 30 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result.
 studies:
@@ -65,7 +66,8 @@ studies:
   quote: q23
   role: anchor
   trait: tanning
-  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  population: >-
+    Visconti 2018 discovery, UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.00 × 10−522
@@ -75,7 +77,8 @@ studies:
   effect_measure: OR
   ci: 1.57 to 1.63
   study_design: gwas
-  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  statistical_test: >-
+    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -83,7 +86,8 @@ studies:
   quote: q23
   role: replication
   trait: tanning
-  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  population: >-
+    Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -91,7 +95,8 @@ studies:
   p_value_num: 8.28e-132
   stat_significance: significant
   study_design: gwas_meta_analysis
-  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  statistical_test: >-
+    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5

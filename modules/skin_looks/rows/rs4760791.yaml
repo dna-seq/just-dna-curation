@@ -18,7 +18,8 @@ effect:
   effect_allele: A
   effect_size: 1.06
   effect_measure: OR
-  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  effect_unit: >-
+    Odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -32,7 +33,7 @@ genotypes:
   phenotype: 'Acne risk: 2 A, 1.06× odds'
   conclusion: >-
     At this spot near the TSPAN8 gene you carry two copies of the A version. In three European studies together (34,422 people
-    with acne and 364,991 without), the A version went with 1.06 times the odds of acne against the G version (P = 1.1e-9);
+    with acne and 364,991 without), the A version went with 1.06 times the odds of acne against the G version;
     the study does not state how two copies compare with one. The less common version here, G, is on about 41 % of chromosomes
     in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
     not a DNA file, assesses acne.
@@ -42,7 +43,7 @@ genotypes:
   conclusion: >-
     At this spot near the TSPAN8 gene you carry one copy of the A version and one of the G version. In three European studies
     together (34,422 people with acne and 364,991 without), the A version went with 1.06 times the odds of acne against the
-    G version (P = 1.1e-9); the study does not state how two copies compare with one. The less common version here, G, is
+    G version; the study does not state how two copies compare with one. The less common version here, G, is
     on about 41 % of chromosomes in those studies. One spot changes the odds only a little; hormones, skin care and age matter
     far more, and a doctor, not a DNA file, assesses acne.
 - genotype: G/G
@@ -50,7 +51,7 @@ genotypes:
   phenotype: 'Acne: 0 A copies'
   conclusion: >-
     At this spot near the TSPAN8 gene you carry two copies of the G version. In three European studies together (34,422 people
-    with acne and 364,991 without), the A version went with 1.06 times the odds of acne against the G version (P = 1.1e-9);
+    with acne and 364,991 without), the A version went with 1.06 times the odds of acne against the G version;
     the study does not state how two copies compare with one. The less common version here, G, is on about 41 % of chromosomes
     in those studies. One spot changes the odds only a little; hormones, skin care and age matter far more, and a doctor,
     not a DNA file, assesses acne.
@@ -59,7 +60,8 @@ studies:
   quote: q24
   role: anchor
   trait: acne
-  population: 'Teder-Laving 2023 meta-analysis: Estonian Biobank, FinnGen, Lifelines'
+  population: >-
+    Teder-Laving 2023 meta-analysis: Estonian Biobank, FinnGen, Lifelines
   ancestry:
   - EUR
   p_value: 1.14 × 10−9
@@ -68,10 +70,12 @@ studies:
   effect_allele: A
   effect_size: 1.06
   effect_measure: OR
-  effect_unit: odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
+  effect_unit: >-
+    Odds ratio of acne for the risk allele against the protective allele; the dosage model is not stated
   ci: 1.04 to 1.08
   study_design: gwas_meta_analysis
-  statistical_test: mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
+  statistical_test: >-
+    Mixed-effects logistic regression per cohort (REGENIE, SAIGE), meta-analysed; Table 1
   sample_size: 399413
   sample_unit: individuals
   n_cases: 34422

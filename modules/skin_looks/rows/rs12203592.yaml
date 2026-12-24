@@ -22,7 +22,8 @@ effect:
   effect_allele: T
   effect_size: 1.74
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -42,13 +43,13 @@ genotypes:
     in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The less common version at
+    the link, though which way each of them pointed is in a table not read here. The less common version at
     this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
-    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
+    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale. The same spot is
     also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
     photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
-    a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study of 283,410 people
+    a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the T version went with a score +0.375 standard deviations compared with the C version (P below 1e-100;
     the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
@@ -61,13 +62,13 @@ genotypes:
     of European ancestry in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never
     tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below
     1e-300; the paper prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of
-    55,382 people confirmed the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The
+    55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The
     less common version at this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells
     you more than this spot does; sun protection matters whatever your result. The same spot is also linked to eye colour:
-    in another study each copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321).
+    in another study each copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale.
     The same spot is also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version
     went with lower photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were
-    rated lighter on a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study
+    rated lighter on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study
     of 283,410 people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
     blond (lowest) to black (highest), the T version went with a score +0.375 standard deviations compared with the C version
     (P below 1e-100; the paper does not say how it depends on the number of copies, and we could not verify that); a plus
@@ -80,13 +81,13 @@ genotypes:
     in the UK Biobank, each copy of the T version went with 1.74 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.05 × 10−581); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 4.4e-157), though which way each of them pointed is in a table not read here. The less common version at
+    the link, though which way each of them pointed is in a table not read here. The less common version at
     this spot is on about 22 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this
     spot does; sun protection matters whatever your result. The same spot is also linked to eye colour: in another study each
-    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale (P 1.61 × 10−321). The same spot is
+    copy of the T version went with -0.385 points on a 0 (blue) to 6 (dark brown) scale. The same spot is
     also linked to skin colour in Europeans. In a Dutch study of 5,857 adults, each copy of the T version went with lower
     photo saturation of the skin (-0.01 per copy on a 0 to 1 scale, P = 2.6e-9), and the same people were rated lighter on
-    a three-step skin darkness scale (P = 0.0007). The same spot is also linked to hair colour. In a study of 283,410 people
+    a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 283,410 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
     to black (highest), the T version went with a score +0.375 standard deviations compared with the C version (P below 1e-100;
     the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
@@ -96,7 +97,8 @@ studies:
   quote: q11
   role: anchor
   trait: tanning
-  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  population: >-
+    Visconti 2018 discovery, UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.05 × 10−581
@@ -106,7 +108,8 @@ studies:
   effect_measure: OR
   ci: 1.69 to 1.76
   study_design: gwas
-  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  statistical_test: >-
+    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -114,7 +117,8 @@ studies:
   quote: q11
   role: replication
   trait: tanning
-  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  population: >-
+    Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -122,7 +126,8 @@ studies:
   p_value_num: 4.4e-157
   stat_significance: significant
   study_design: gwas_meta_analysis
-  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  statistical_test: >-
+    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -130,7 +135,8 @@ studies:
   quote: q24
   role: anchor
   trait: eye_colour
-  population: Simcoe 2021 discovery, 23andMe research participants of European ancestry
+  population: >-
+    Simcoe 2021 discovery, 23andMe research participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.61 × 10−321
@@ -140,7 +146,8 @@ studies:
   effect_size: -0.385
   effect_measure: beta
   study_design: gwas
-  statistical_test: linear regression on the 0-6 eye colour scale, Table 1; SE 0.01
+  statistical_test: >-
+    Linear regression on the 0-6 eye colour scale, Table 1
   sample_size: 157483
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -148,7 +155,8 @@ studies:
   quote: q75
   role: replication
   trait: eye_colour
-  population: Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
+  population: >-
+    Simcoe 2021 replication, nine VisiGen cohorts of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -157,7 +165,8 @@ studies:
   stat_significance: significant
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: Z-score meta-analysis of nine cohorts, Z -8.422 for the same reference allele; table ST4
+  statistical_test: >-
+    Z-score meta-analysis of nine cohorts, Z -8.422 for the same reference allele; table ST4
   sample_size: 35501
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -165,7 +174,8 @@ studies:
   quote: q8
   role: other
   trait: skin_colour
-  population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
+  population: >-
+    Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
   ancestry:
   - EUR
   p_value: '2.57334888439308e-09'
@@ -174,10 +184,11 @@ studies:
   effect_allele: T
   effect_size: -0.01013
   effect_measure: beta
-  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1
+  effect_unit: >-
+    Photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
-    univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0017
+    Univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2)
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -185,7 +196,8 @@ studies:
   quote: q8
   role: other
   trait: skin_colour
-  population: Liu 2015, Rotterdam Study, perceived skin darkness
+  population: >-
+    Liu 2015, Rotterdam Study, perceived skin darkness
   ancestry:
   - EUR
   p_value: '0.000697869920040086'
@@ -194,9 +206,11 @@ studies:
   effect_allele: T
   effect_size: -0.0519
   effect_measure: beta
-  effect_unit: 3-level perceived skin darkness per copy of A1
+  effect_unit: >-
+    3-level perceived skin darkness per copy of A1
   study_design: gwas
-  statistical_test: univariate, Table S2; a discovery cohort of the same paper
+  statistical_test: >-
+    Univariate, Table S2; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -204,7 +218,8 @@ studies:
   quote: q55
   role: other
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: <E-100
@@ -212,9 +227,11 @@ studies:
   effect_allele: T
   effect_size: 0.375
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 283410
   sample_unit: individuals
   curator: claude-opus-5-5

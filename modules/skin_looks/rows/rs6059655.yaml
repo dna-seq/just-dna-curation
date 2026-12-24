@@ -22,7 +22,8 @@ effect:
   effect_allele: A
   effect_size: 1.69
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for a low tan response
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for a low tan response
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -43,11 +44,11 @@ genotypes:
     in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less common version at this
+    the link, though which way each of them pointed is in a table not read here. The less common version at this
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
     study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
     -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
@@ -63,12 +64,11 @@ genotypes:
     of European ancestry in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never
     tanning and only burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below
     1e-300; the paper prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of
-    55,382 people confirmed the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less
+    55,382 people confirmed the link, though which way each of them pointed is in a table not read here. The less
     common version at this spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you
     more than this spot does; sun protection matters whatever your result. The same spot is also linked to skin colour in
     Europeans. In a Dutch study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013
-    per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P
-    = 3.3e-6). The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
+    per copy on a 0 to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and
     UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version
     went with a score -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it
     depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The same spot
@@ -83,11 +83,11 @@ genotypes:
     in the UK Biobank, each copy of the A version went with 1.69 times the odds of tanning poorly (never tanning and only
     burning, or tanning only mildly or occasionally, rather than tanning moderately or well) (P far below 1e-300; the paper
     prints 1.44 × 10−315); above 1 means poorer tanning, below 1 better. Five other European studies of 55,382 people confirmed
-    the link (P = 3e-99), though which way each of them pointed is in a table not read here. The less common version at this
+    the link, though which way each of them pointed is in a table not read here. The less common version at this
     spot is on about 10 % of chromosomes in that study. How your own skin reacts to the sun tells you more than this spot
     does; sun protection matters whatever your result. The same spot is also linked to skin colour in Europeans. In a Dutch
     study of 5,857 adults, each copy of the A version went with lower photo saturation of the skin (-0.013 per copy on a 0
-    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale (P = 3.3e-6). The
+    to 1 scale, P = 4.9e-13), and the same people were rated lighter on a three-step skin darkness scale. The
     same spot is also linked to hair colour. In a study of 282,464 people of European ancestry (23andMe and UK Biobank) who
     reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with a score
     -0.182 standard deviations compared with the G version (P below 1e-100; the paper does not say how it depends on the number
@@ -100,7 +100,8 @@ studies:
   quote: q24
   role: anchor
   trait: tanning
-  population: Visconti 2018 discovery, UK Biobank participants of European ancestry
+  population: >-
+    Visconti 2018 discovery, UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: 1.44 × 10−315
@@ -110,7 +111,8 @@ studies:
   effect_measure: OR
   ci: 1.65 to 1.74
   study_design: gwas
-  statistical_test: logistic regression, low against high tan response, additive, sex and five PCs; Table 1
+  statistical_test: >-
+    Logistic regression, low against high tan response, additive, sex and five PCs; Table 1
   sample_size: 121296
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -118,7 +120,8 @@ studies:
   quote: q24
   role: replication
   trait: tanning
-  population: 'Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS'
+  population: >-
+    Visconti 2018 replication: TwinsUK, Rotterdam Study, QIMR, NHS/NHS2/HPFS
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -126,7 +129,8 @@ studies:
   p_value_num: 2.98e-99
   stat_significance: significant
   study_design: gwas_meta_analysis
-  statistical_test: sample-size weighted Z-score meta-analysis of five cohorts, replicated at P < 1.67e-3; Table 1
+  statistical_test: >-
+    Sample-size weighted Z-score meta-analysis of five cohorts, replicated at; Table 1
   sample_size: 55382
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -134,7 +138,8 @@ studies:
   quote: q12
   role: other
   trait: skin_colour
-  population: Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
+  population: >-
+    Liu 2015, Rotterdam Study, 5,857 Dutch adults of Northwestern European ancestry
   ancestry:
   - EUR
   p_value: '4.85378793548696e-13'
@@ -143,10 +148,11 @@ studies:
   effect_allele: A
   effect_size: -0.01311
   effect_measure: beta
-  effect_unit: photo-derived skin colour saturation (0 to 1) per copy of A1
+  effect_unit: >-
+    Photo-derived skin colour saturation (0 to 1) per copy of A1
   study_design: gwas
   statistical_test: >-
-    univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2; pmid-25963972#q3); SE 0.0018
+    Univariate additive linear regression, sex, age and 4 MDS dimensions (Table S2)
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -154,7 +160,8 @@ studies:
   quote: q12
   role: other
   trait: skin_colour
-  population: Liu 2015, Rotterdam Study, perceived skin darkness
+  population: >-
+    Liu 2015, Rotterdam Study, perceived skin darkness
   ancestry:
   - EUR
   p_value: '3.34494949044696e-06'
@@ -163,9 +170,11 @@ studies:
   effect_allele: A
   effect_size: -0.0759
   effect_measure: beta
-  effect_unit: 3-level perceived skin darkness per copy of A1
+  effect_unit: >-
+    3-level perceived skin darkness per copy of A1
   study_design: gwas
-  statistical_test: univariate, Table S2; a discovery cohort of the same paper
+  statistical_test: >-
+    Univariate, Table S2; a discovery cohort of the same paper
   sample_size: 5857
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -173,7 +182,8 @@ studies:
   quote: q123
   role: other
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: <E-100
@@ -181,9 +191,11 @@ studies:
   effect_allele: A
   effect_size: -0.182
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 282464
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -191,7 +203,8 @@ studies:
   quote: q28
   role: other
   trait: red_hair
-  population: Morgan 2018, UK Biobank participants of white British ancestry
+  population: >-
+    Morgan 2018, UK Biobank participants of white British ancestry
   ancestry:
   - EUR
   p_value: <1e-300
@@ -199,10 +212,11 @@ studies:
   effect_allele: A
   effect_size: 1.879
   effect_measure: OR
-  effect_unit: odds ratio per copy of the effect allele for red against black or brown hair
+  effect_unit: >-
+    Odds ratio per copy of the effect allele for red against black or brown hair
   study_design: gwas
   statistical_test: >-
-    logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
+    Logistic regression, red against black plus brown hair, 15 principal components and batch; Supplementary Table 1
   sample_size: 299651
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -211,7 +225,8 @@ studies:
   role: other
   trait: melanoma
   population: >-
-    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the
+    Mediterranean
   ancestry:
   - EUR
   p_value: 2.52 × 10−42
@@ -220,9 +235,11 @@ studies:
   effect_allele: A
   effect_size: 1.45
   effect_measure: OR
-  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_unit: >-
+    Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
-  statistical_test: additive logistic regression per study, random-effects meta-analysis; Table 1
+  statistical_test: >-
+    Additive logistic regression per study, random-effects meta-analysis; Table 1
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

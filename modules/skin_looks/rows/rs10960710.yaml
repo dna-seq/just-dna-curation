@@ -16,7 +16,8 @@ effect:
   effect_allele: G
   effect_size: 0.93
   effect_measure: OR
-  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_unit: >-
+    Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -31,7 +32,7 @@ genotypes:
   conclusion: >-
     At this spot near the TYRP1 gene you carry two copies of the G version. In a study of 36,760 people with melanoma, a skin
     cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.93 times the odds of
-    melanoma (P = 3.1e-12); above 1 means higher odds, below 1 lower. The G version is the less common one, on about 39 %
+    melanoma; above 1 means higher odds, below 1 lower. The G version is the less common one, on about 39 %
     of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the
     sun and show a new or changing mole to a doctor, whatever your result.
 - genotype: G/T
@@ -40,7 +41,7 @@ genotypes:
   conclusion: >-
     At this spot near the TYRP1 gene you carry one copy of the G version and one of the T version. In a study of 36,760 people
     with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.93
-    times the odds of melanoma (P = 3.1e-12); above 1 means higher odds, below 1 lower. The G version is the less common one,
+    times the odds of melanoma; above 1 means higher odds, below 1 lower. The G version is the less common one,
     on about 39 % of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your
     skin from the sun and show a new or changing mole to a doctor, whatever your result.
 - genotype: T/T
@@ -49,7 +50,7 @@ genotypes:
   conclusion: >-
     At this spot near the TYRP1 gene you carry two copies of the T version. In a study of 36,760 people with melanoma, a skin
     cancer, and 375,188 without, mostly of European ancestry, each copy of the G version went with 0.93 times the odds of
-    melanoma (P = 3.1e-12); above 1 means higher odds, below 1 lower. The G version is the less common one, on about 39 %
+    melanoma; above 1 means higher odds, below 1 lower. The G version is the less common one, on about 39 %
     of chromosomes. This is not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the
     sun and show a new or changing mole to a doctor, whatever your result.
 studies:
@@ -58,7 +59,8 @@ studies:
   role: anchor
   trait: melanoma
   population: >-
-    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the Mediterranean
+    Landi 2020 total meta-analysis: United Kingdom, United States, Australia, Northern and Western Europe, the
+    Mediterranean
   ancestry:
   - EUR
   p_value: 3.08 × 10−12
@@ -67,9 +69,11 @@ studies:
   effect_allele: G
   effect_size: 0.93
   effect_measure: OR
-  effect_unit: odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
+  effect_unit: >-
+    Odds ratio of cutaneous melanoma per copy of the effect allele; additive logistic regression
   study_design: gwas_meta_analysis
-  statistical_test: additive logistic regression per study, fixed-effects meta-analysis; Table 2
+  statistical_test: >-
+    Additive logistic regression per study, fixed-effects meta-analysis; Table 2
   sample_size: 411948
   sample_unit: individuals
   n_cases: 36760

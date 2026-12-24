@@ -16,7 +16,8 @@ effect:
   effect_allele: T
   effect_size: 0.064
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -31,39 +32,34 @@ genotypes:
   conclusion: >-
     At this spot near the BCAS1 gene you carry two copies of the T version. In a study of 283,008 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    T version went with a score +0.064 standard deviations compared with the C version (P = 7.1e-27; the paper does not say
-    how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The
+    T version went with a score +0.064 standard deviations compared with the C version; a plus means darker hair, a minus lighter. The
     paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 6.3e-7, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 - genotype: C/T
   state: neutral
   phenotype: 'Darker hair: 1 T'
   conclusion: >-
     At this spot near the BCAS1 gene you carry one copy of the T version and one of the C version. In a study of 283,008 people
     of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest)
-    to black (highest), the T version went with a score +0.064 standard deviations compared with the C version (P = 7.1e-27;
-    the paper does not say how it depends on the number of copies, and we could not verify that); a plus means darker hair,
+    to black (highest), the T version went with a score +0.064 standard deviations compared with the C version; a plus means darker hair,
     a minus lighter. The paper places red hair somewhere on that scale without saying where, so this result is not about red
-    hair. A replication in 27,865 other Europeans found the same direction (P = 6.3e-7, strong enough to pass the study's
-    strict bar for many tests). Your own hair colour tells you more than this spot does.
+    hair. A replication in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 - genotype: C/C
   state: neutral
   phenotype: 'Hair colour: 0 T copies'
   conclusion: >-
     At this spot near the BCAS1 gene you carry two copies of the C version. In a study of 283,008 people of European ancestry
     (23andMe and UK Biobank) who reported their natural adult hair colour, coded from blond (lowest) to black (highest), the
-    T version went with a score +0.064 standard deviations compared with the C version (P = 7.1e-27; the paper does not say
-    how it depends on the number of copies, and we could not verify that); a plus means darker hair, a minus lighter. The
+    T version went with a score +0.064 standard deviations compared with the C version; a plus means darker hair, a minus lighter. The
     paper places red hair somewhere on that scale without saying where, so this result is not about red hair. A replication
-    in 27,865 other Europeans found the same direction (P = 6.3e-7, strong enough to pass the study's strict bar for many
-    tests). Your own hair colour tells you more than this spot does.
+    in 27,865 other Europeans found the same direction. Your own hair colour tells you more than this spot does.
 studies:
 - note: pmid-29662168
   quote: q124
   role: anchor
   trait: hair_colour
-  population: Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
+  population: >-
+    Hysi 2018 meta-analysis, 23andMe and UK Biobank participants of European ancestry
   ancestry:
   - EUR
   p_value: '7.08E-27'
@@ -72,9 +68,11 @@ studies:
   effect_allele: T
   effect_size: 0.064
   effect_measure: beta
-  effect_unit: SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
+  effect_unit: >-
+    SD of the coded hair colour scale (blond lowest, black highest); dosage model unknown
   study_design: gwas_meta_analysis
-  statistical_test: inverse variance meta-analysis of linear regressions, Supplementary Table 2
+  statistical_test: >-
+    Inverse variance meta-analysis of linear regressions, Supplementary Table 2
   sample_size: 283008
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -82,7 +80,8 @@ studies:
   quote: q124
   role: replication
   trait: hair_colour
-  population: Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
+  population: >-
+    Hysi 2018 replication, VisiGen Consortium, 10 European cohorts
   ancestry:
   - EUR
   independent_of_anchor: true
@@ -91,7 +90,8 @@ studies:
   stat_significance: suggestive
   effect_allele: T
   study_design: gwas_meta_analysis
-  statistical_test: meta-analysis Z 4.98 for the same allele, Supplementary Table 2
+  statistical_test: >-
+    Meta-analysis Z 4.98 for the same allele, Supplementary Table 2
   sample_size: 27865
   sample_unit: individuals
   curator: claude-opus-5-5
