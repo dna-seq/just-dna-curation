@@ -84,15 +84,32 @@ def _write_templates(target: Path, title: str) -> None:
     (target / "PROGRESS.md").write_text(PROGRESS_TEMPLATE.format(title=title))
 
 
-def new_module_folder(root: Path, name: str, title: str, description: str) -> Path:
-    """Create modules/<name>/ with an empty spec, templates and rows/."""
+def known_assemblies() -> frozenset[str] | None:
+    """The assemblies the installed just-dna-format names, or None where it names none (it holds the human
+    contigs alone, and then which build a spec may carry is unknown here rather than decided here)."""
+    from just_dna_format import spelling
+    table = getattr(spelling, "ASSEMBLIES", None)
+    return frozenset(table) if table else None
+
+
+def new_module_folder(root: Path, name: str, title: str, description: str, build: str = "GRCh38") -> Path:
+    """Create modules/<name>/ with an empty spec, templates and rows/.
+
+    `build` is written into the spec as it is given. A module of another species carries its own assembly
+    (`CanFam3.1`, `Felis_catus_9.0`), and the default is human only because most modules here are: a dog module
+    scaffolded before this parameter existed said `GRCh38` while every row of it was a dog's (RM48).
+    """
+    known = known_assemblies()
+    if known is not None and build not in known:
+        raise typer.BadParameter(f"{build!r}: the installed just-dna-format names no such assembly "
+                                 f"({', '.join(sorted(known))})")
     target = _module_dir(root, name)
     spec_dir = target / "spec"
     spec_dir.mkdir(parents=True)
     spec = {
         "schema_version": "1.0",
         "module": {"name": name, "title": title, "report_title": title, "description": description, "version": "0.1.0"},
-        "genome_build": "GRCh38",
+        "genome_build": build,
     }
     (spec_dir / "module_spec.yaml").write_text(yaml.safe_dump(spec, sort_keys=False))
     _write_templates(target, title)
@@ -143,10 +160,12 @@ def new_module(
     name: str,
     title: str = typer.Option(..., help="The module's display title."),
     description: str = typer.Option("", help="One line on what it reports."),
+    build: str = typer.Option("GRCh38", help="The assembly its positions are read on; a module of another "
+                                             "species carries its own (CanFam3.1, Felis_catus_9.0)."),
     root: Path = typer.Option(Path("."), help="The repository root."),
 ) -> None:
     """Create an empty module folder."""
-    typer.echo(new_module_folder(root, name, title, description))
+    typer.echo(new_module_folder(root, name, title, description, build))
 
 
 @app.command("pull")

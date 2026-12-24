@@ -10,6 +10,14 @@
   because a breed is a closed population and twelve dogs is an ordinary study; no frequency word without a counted
   cohort; no score tab. Also recorded: `curate check alleles` reads human records, so for a non-human variant its
   answer is unknown rather than a pass.
+- **`curate new-module` takes the build, because the first dog module said `GRCh38`.** The scaffold hardcoded
+  the human assembly, so `modules/dog_traits/spec/module_spec.yaml` claimed a human build while every row of it
+  will be a dog's — a mislabel nothing would have refused, since our own export reads the build from that file and
+  writes it out. `--build` now carries it (`CanFam3.1`, `Felis_catus_9.0`), a build the installed library does not
+  name is refused where it names any, and the build stays unknown rather than decided where the library names
+  none. Three tests, each watched failing against the old scaffold. A second gap is recorded and not yet fixed:
+  the export's position pattern accepts digits, X, Y and MT only, so a cat contig such as `A1` would be refused by
+  our own code even once the format allows it.
 - **The dog literature states almost no position, so the ladder gained a rule for where a position may come
   from.** The scout's candidate table for the first five genes found that the primary papers print a codon or a
   cDNA position, and the hyperuricosuria paper names an assembly two generations old. A position may therefore be

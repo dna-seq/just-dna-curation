@@ -41,3 +41,35 @@ def test_a_new_modules_spec_fails_strict_validation_only_for_having_no_table_yet
     errors = [line.strip() for line in out.splitlines() if line.strip().startswith("error:")]
     assert errors == ["error: module has no recognized table: add variants.csv or a 0.4 table (e.g. "
                       "pharm_variants.csv, diplotypes.csv, pgs.csv)."]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# the build a module's positions are read on (RM48): a dog module scaffolded before this said GRCh38
+
+def test_a_module_of_another_species_carries_its_own_assembly(tmp_path: Path) -> None:
+    target = new_module_folder(tmp_path, "dog_test", "Dog test", "", "CanFam3.1")
+    spec = yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())
+    assert spec["genome_build"] == "CanFam3.1"
+
+
+def test_the_build_is_human_only_because_nothing_said_otherwise(tmp_path: Path) -> None:
+    target = new_module_folder(tmp_path, "my_trait", "My trait", "")
+    assert yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())["genome_build"] == "GRCh38"
+
+
+def test_an_assembly_the_library_does_not_name_is_refused(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import just_dna_curation.cli as cli
+    monkeypatch.setattr(cli, "known_assemblies", lambda: frozenset({"GRCh38", "CanFam3.1"}))
+    with pytest.raises(typer.BadParameter):
+        new_module_folder(tmp_path, "dog_test", "Dog test", "", "CanFam9.9")
+    assert not (tmp_path / "modules").exists()
+
+
+def test_where_the_library_names_no_assembly_the_build_is_unknown_rather_than_refused(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    # the pinned 0.13 library holds the human contigs alone and no assembly table; refusing every non-human
+    # build there would be this repository deciding what the format has not yet said
+    import just_dna_curation.cli as cli
+    monkeypatch.setattr(cli, "known_assemblies", lambda: None)
+    target = new_module_folder(tmp_path, "dog_test", "Dog test", "", "CanFam3.1")
+    assert yaml.safe_load((target / "spec" / "module_spec.yaml").read_text())["genome_build"] == "CanFam3.1"

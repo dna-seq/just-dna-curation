@@ -135,7 +135,13 @@ verdicts only.
 - The module-creator plugin (`dna-seq/just-module-creator`, marketplace `just-dna`) is enabled for every clone by
   `.claude/settings.json`, pinned at a tag; the lead moves the pin.
 - `uv run pytest`: the tests.
-- `uv run curate new-module NAME --title T`: a new module folder from scratch.
+- `uv run curate new-module NAME --title T [--build ASSEMBLY]`: a new module folder from scratch. `--build` is the
+  assembly its positions are read on, written into the spec as given; it defaults to `GRCh38` because most modules
+  here are human, and a module of another species carries its own (`CanFam3.1`, `Felis_catus_9.0`). **A wrong
+  build is a silent mislabel, not an error**: the first dog module was scaffolded before this option existed and
+  said `GRCh38` while every row of it was a dog's. Where the installed just-dna-format names a set of assemblies,
+  a build it does not name is refused; where it names none, the build is written as given and is unknown here
+  rather than decided here.
 - `uv run curate pull NAMESPACE/NAME [--version V] [--registry URL]`: a published module brought in as its
   editable spec (the test registry by default), its seed frozen at once.
 - `uv run curate seed MODULE`: the module's `spec/variants.csv` and `studies.csv` (and a star-allele panel's
