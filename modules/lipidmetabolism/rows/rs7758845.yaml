@@ -14,7 +14,8 @@ effect:
   effect_allele: A
   effect_size: 0.0116
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: C
   direction: higher
@@ -26,28 +27,28 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'HDL: 0 A copies'
+  phenotype: 'Good cholesterol: 0 A copies'
   conclusion: At this spot near the HBS1L gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0116 standard deviations per A copy, P = 1.2e-16). The A version was on about
+    often called the "good" cholesterol (+0.0116 standard deviations per A copy). The A version was on about
     71 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher HDL: 1 A'
+  phenotype: 'More good cholesterol: 1 A'
   conclusion: At this spot near the HBS1L gene you carry one copy of the A version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
-    with higher HDL cholesterol, often called the "good" cholesterol (+0.0116 standard deviations per A copy, P = 1.2e-16).
+    with higher HDL cholesterol, often called the "good" cholesterol (+0.0116 standard deviations per A copy).
     The A version was on about 71 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher HDL: 2 A'
+  phenotype: 'More good cholesterol: 2 A'
   conclusion: At this spot near the HBS1L gene you carry two copies of the A version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0116 standard deviations per A copy, P = 1.2e-16). The A version was on about
+    often called the "good" cholesterol (+0.0116 standard deviations per A copy). The A version was on about
     71 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
@@ -69,9 +70,11 @@ studies:
   effect_allele: C
   effect_size: -0.0116
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 15.93; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1548460
   sample_unit: individuals
   curator: claude-opus-5-5

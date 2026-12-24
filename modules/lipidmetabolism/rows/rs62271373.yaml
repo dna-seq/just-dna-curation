@@ -15,7 +15,8 @@ effect:
   effect_allele: A
   effect_size: 0.0351
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: T
   direction: higher
@@ -27,28 +28,28 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Triglycerides: 0 A copies'
+  phenotype: 'Blood fat: 0 A copies'
   conclusion: At this spot near the TSC22D2 gene you carry two copies of the T version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides,
-    a blood fat (+0.0351 standard deviations per A copy, P = 1.3e-31). The same version went with lower HDL cholesterol (-0.0364).
+    a blood fat (+0.0351 standard deviations per A copy). The same version went with lower HDL cholesterol (-0.0364).
     The A version was on about 5 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: A/T
   state: risk
-  phenotype: 'Higher triglycerides: 1 A'
+  phenotype: 'More blood fat: 1 A'
   conclusion: At this spot near the TSC22D2 gene you carry one copy of the A version and one of the T version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
-    with higher triglycerides, a blood fat (+0.0351 standard deviations per A copy, P = 1.3e-31). The same version went with
+    with higher triglycerides, a blood fat (+0.0351 standard deviations per A copy). The same version went with
     lower HDL cholesterol (-0.0364). The A version was on about 5 % of chromosomes in that study. One spot moves the level
     only a little; food, weight, medicines and the many other spots count together. A routine blood test shows your actual
     level, and that number, not this result, is what a doctor acts on.
 - genotype: A/A
   state: risk
-  phenotype: 'Higher triglycerides: 2 A'
+  phenotype: 'More blood fat: 2 A'
   conclusion: At this spot near the TSC22D2 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher triglycerides,
-    a blood fat (+0.0351 standard deviations per A copy, P = 1.3e-31). The same version went with lower HDL cholesterol (-0.0364).
+    a blood fat (+0.0351 standard deviations per A copy). The same version went with lower HDL cholesterol (-0.0364).
     The A version was on about 5 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
@@ -70,9 +71,11 @@ studies:
   effect_allele: T
   effect_size: -0.0351
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 30.89; SE 0.003; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1436180
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -93,9 +96,11 @@ studies:
   effect_allele: T
   effect_size: 0.0364
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 31.11; SE 0.0031; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1427800
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -27,9 +27,11 @@ studies:
   effect_allele: G
   effect_size: 0.0243
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 9.33; SE 0.0039; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1379000
   sample_unit: individuals
   curator: claude-opus-5-5

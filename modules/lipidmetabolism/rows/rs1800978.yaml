@@ -15,7 +15,8 @@ effect:
   effect_allele: C
   effect_size: 0.0248
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: G
   direction: higher
@@ -27,27 +28,27 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Triglycerides: 0 C copies'
+  phenotype: 'Blood fat: 0 C copies'
   conclusion: At this spot near the ABCA1 gene you carry two copies of the G version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides, a
-    blood fat (+0.0248 standard deviations per C copy, P = 6.1e-39). The C version was on about 87 % of chromosomes in that
+    blood fat (+0.0248 standard deviations per C copy). The C version was on about 87 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/G
   state: risk
-  phenotype: 'Higher triglycerides: 1 C'
+  phenotype: 'More blood fat: 1 C'
   conclusion: At this spot near the ABCA1 gene you carry one copy of the C version and one of the G version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
-    with higher triglycerides, a blood fat (+0.0248 standard deviations per C copy, P = 6.1e-39). The C version was on about
+    with higher triglycerides, a blood fat (+0.0248 standard deviations per C copy). The C version was on about
     87 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher triglycerides: 2 C'
+  phenotype: 'More blood fat: 2 C'
   conclusion: At this spot near the ABCA1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides, a
-    blood fat (+0.0248 standard deviations per C copy, P = 6.1e-39). The C version was on about 87 % of chromosomes in that
+    blood fat (+0.0248 standard deviations per C copy). The C version was on about 87 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
@@ -68,9 +69,11 @@ studies:
   effect_allele: G
   effect_size: -0.0248
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 38.21; SE 0.0019; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1509750
   sample_unit: individuals
   curator: claude-opus-5-5

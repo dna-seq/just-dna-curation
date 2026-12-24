@@ -15,7 +15,8 @@ effect:
   effect_allele: T
   effect_size: 0.0365
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: C
   direction: higher
@@ -27,29 +28,29 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Triglycerides: 0 T copies'
+  phenotype: 'Blood fat: 0 T copies'
   conclusion: At this spot near the SLC39A8 gene you carry two copies of the C version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
-    a blood fat (+0.0365 standard deviations per T copy, P = 1.2e-41). The same version went with lower HDL cholesterol (-0.0817).
+    a blood fat (+0.0365 standard deviations per T copy). The same version went with lower HDL cholesterol (-0.0817).
     The same version went with lower LDL cholesterol (-0.0253). The T version was on about 6 % of chromosomes in that study.
     One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher triglycerides: 1 T'
+  phenotype: 'More blood fat: 1 T'
   conclusion: At this spot near the SLC39A8 gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
-    with higher triglycerides, a blood fat (+0.0365 standard deviations per T copy, P = 1.2e-41). The same version went with
+    with higher triglycerides, a blood fat (+0.0365 standard deviations per T copy). The same version went with
     lower HDL cholesterol (-0.0817). The same version went with lower LDL cholesterol (-0.0253). The T version was on about
     6 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other spots
     count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts
     on.
 - genotype: T/T
   state: risk
-  phenotype: 'Higher triglycerides: 2 T'
+  phenotype: 'More blood fat: 2 T'
   conclusion: At this spot near the SLC39A8 gene you carry two copies of the T version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
-    a blood fat (+0.0365 standard deviations per T copy, P = 1.2e-41). The same version went with lower HDL cholesterol (-0.0817).
+    a blood fat (+0.0365 standard deviations per T copy). The same version went with lower HDL cholesterol (-0.0817).
     The same version went with lower LDL cholesterol (-0.0253). The T version was on about 6 % of chromosomes in that study.
     One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.
@@ -71,9 +72,11 @@ studies:
   effect_allele: C
   effect_size: -0.0365
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 40.92; SE 0.0027; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1423000
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -94,9 +97,11 @@ studies:
   effect_allele: C
   effect_size: 0.0817
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 200.40; SE 0.0027; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1427050
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -117,9 +122,11 @@ studies:
   effect_allele: C
   effect_size: 0.0253
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 20.14; SE 0.0027; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1408970
   sample_unit: individuals
   curator: claude-opus-5-5

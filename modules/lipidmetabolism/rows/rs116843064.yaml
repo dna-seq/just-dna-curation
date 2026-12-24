@@ -15,7 +15,8 @@ effect:
   effect_allele: G
   effect_size: 0.2381
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -26,7 +27,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Triglycerides: 0 G copies'
+  phenotype: 'Blood fat: 0 G copies'
   conclusion: At this spot near the ANGPTL4 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
     a blood fat (+0.2381 standard deviations per G copy, P below 1e-300). The same version went with lower HDL cholesterol
@@ -35,7 +36,7 @@ genotypes:
     not a warning. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher triglycerides: 1 G'
+  phenotype: 'More blood fat: 1 G'
   conclusion: At this spot near the ANGPTL4 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
     with higher triglycerides, a blood fat (+0.2381 standard deviations per G copy, P below 1e-300). The same version went
@@ -45,7 +46,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: G/G
   state: risk
-  phenotype: 'Higher triglycerides: 2 G'
+  phenotype: 'More blood fat: 2 G'
   conclusion: At this spot near the ANGPTL4 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides,
     a blood fat (+0.2381 standard deviations per G copy, P below 1e-300). The same version went with lower HDL cholesterol
@@ -69,9 +70,11 @@ studies:
   effect_allele: G
   effect_size: 0.2381
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 536.10; SE 0.0048; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1366660
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -91,9 +94,11 @@ studies:
   effect_allele: G
   effect_size: -0.2153
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 438.63; SE 0.0048; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1362780
   sample_unit: individuals
   curator: claude-opus-5-5

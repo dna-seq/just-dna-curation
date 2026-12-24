@@ -46,5 +46,6 @@ studies:
   - SAS
   stat_significance: unknown
   study_design: gwas
-  statistical_test: the text read does not name this variant
+  statistical_test: >-
+    the text read does not name this variant
   curator: claude-opus-5-5

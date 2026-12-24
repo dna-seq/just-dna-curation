@@ -14,7 +14,8 @@ effect:
   effect_allele: G
   effect_size: 0.0154
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -25,28 +26,28 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'HDL: 0 G copies'
+  phenotype: 'Good cholesterol: 0 G copies'
   conclusion: At this spot near the SH3YL1 gene you carry two copies of the C version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0154 standard deviations per G copy, P = 2.3e-32). The G version was on about
+    often called the "good" cholesterol (+0.0154 standard deviations per G copy). The G version was on about
     33 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: C/G
   state: neutral
-  phenotype: 'Higher HDL: 1 G'
+  phenotype: 'More good cholesterol: 1 G'
   conclusion: At this spot near the SH3YL1 gene you carry one copy of the G version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher HDL cholesterol, often called the "good" cholesterol (+0.0154 standard deviations per G copy, P = 2.3e-32).
+    with higher HDL cholesterol, often called the "good" cholesterol (+0.0154 standard deviations per G copy).
     The G version was on about 33 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Higher HDL: 2 G'
+  phenotype: 'More good cholesterol: 2 G'
   conclusion: At this spot near the SH3YL1 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0154 standard deviations per G copy, P = 2.3e-32). The G version was on about
+    often called the "good" cholesterol (+0.0154 standard deviations per G copy). The G version was on about
     33 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
@@ -68,9 +69,11 @@ studies:
   effect_allele: G
   effect_size: 0.0154
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 31.65; SE 0.0013; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1542710
   sample_unit: individuals
   curator: claude-opus-5-5

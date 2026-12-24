@@ -13,7 +13,8 @@ effect:
   effect_allele: T
   effect_size: 0.08
   effect_measure: beta
-  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: C
   direction: higher
@@ -22,26 +23,24 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'HDL: 0 T copies'
+  phenotype: 'Good cholesterol: 0 T copies'
   conclusion: At this spot near the TTC39B gene you carry two copies of the C version. In a genetic study of blood fats in
-    up to 40,414 people, each copy of the T version went with higher HDL cholesterol (+0.08 standard deviations per T copy,
-    P = 3 × 10-10). The C version was on about 12 % of chromosomes in that study. One spot moves the level only a little;
+    up to 40,414 people, each copy of the T version went with higher HDL cholesterol (+0.08 standard deviations per T copy). The C version was on about 12 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher HDL: 1 T'
+  phenotype: 'More good cholesterol: 1 T'
   conclusion: At this spot near the TTC39B gene you carry one copy of the T version and one of the C version. In a genetic
     study of blood fats in up to 40,414 people, each copy of the T version went with higher HDL cholesterol (+0.08 standard
-    deviations per T copy, P = 3 × 10-10). The C version was on about 12 % of chromosomes in that study. One spot moves the
+    deviations per T copy). The C version was on about 12 % of chromosomes in that study. One spot moves the
     level only a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual
     level, and that number, not this result, is what a doctor acts on.
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher HDL: 2 T'
+  phenotype: 'More good cholesterol: 2 T'
   conclusion: At this spot near the TTC39B gene you carry two copies of the T version. In a genetic study of blood fats in
-    up to 40,414 people, each copy of the T version went with higher HDL cholesterol (+0.08 standard deviations per T copy,
-    P = 3 × 10-10). The C version was on about 12 % of chromosomes in that study. One spot moves the level only a little;
+    up to 40,414 people, each copy of the T version went with higher HDL cholesterol (+0.08 standard deviations per T copy). The C version was on about 12 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 studies:
@@ -58,9 +57,11 @@ studies:
   effect_allele: C
   effect_size: -0.08
   effect_measure: beta
-  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: additive model; effect in standard deviations
+  statistical_test: >-
+    A test of each copy of the letter against the level
   sample_size: 40414
   sample_unit: individuals
   curator: claude-opus-5-5

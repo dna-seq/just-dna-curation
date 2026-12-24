@@ -14,7 +14,8 @@ effect:
   effect_allele: T
   effect_size: 0.3392
   effect_measure: beta
-  effect_unit: standard deviations of lipoprotein(a)
+  effect_unit: >-
+    standard deviations of lipoprotein(a)
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -65,7 +66,9 @@ studies:
   effect_allele: T
   effect_size: 0.3392
   effect_measure: beta
-  effect_unit: standard deviations of the level
+  effect_unit: >-
+    standard deviations of the level
   study_design: gwas
-  statistical_test: linear regression, one variant at a time; SE 0.0082; the table prints P as 0
+  statistical_test: >-
+    A test of each spot on its own against the level
   curator: claude-opus-5-5

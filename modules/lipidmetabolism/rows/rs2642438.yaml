@@ -15,7 +15,8 @@ effect:
   effect_allele: G
   effect_size: 0.0286
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -26,29 +27,29 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'LDL: 0 G copies'
+  phenotype: 'Bad cholesterol: 0 G copies'
   conclusion: At this spot near the MTARC1 gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0286 standard deviations per G copy, P = 9.3e-93). The same version went with lower triglycerides
+    the "bad" cholesterol (+0.0286 standard deviations per G copy). The same version went with lower triglycerides
     (-0.0155). The same version went with higher HDL cholesterol (+0.0280). The G version was on about 72 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher LDL: 1 G'
+  phenotype: 'More bad cholesterol: 1 G'
   conclusion: At this spot near the MTARC1 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher LDL cholesterol, the "bad" cholesterol (+0.0286 standard deviations per G copy, P = 9.3e-93). The same version
+    with higher LDL cholesterol, the "bad" cholesterol (+0.0286 standard deviations per G copy). The same version
     went with lower triglycerides (-0.0155). The same version went with higher HDL cholesterol (+0.0280). The G version was
     on about 72 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many
     other spots count together. A routine blood test shows your actual level, and that number, not this result, is what a
     doctor acts on.
 - genotype: G/G
   state: risk
-  phenotype: 'Higher LDL: 2 G'
+  phenotype: 'More bad cholesterol: 2 G'
   conclusion: At this spot near the MTARC1 gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0286 standard deviations per G copy, P = 9.3e-93). The same version went with lower triglycerides
+    the "bad" cholesterol (+0.0286 standard deviations per G copy). The same version went with lower triglycerides
     (-0.0155). The same version went with higher HDL cholesterol (+0.0280). The G version was on about 72 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
@@ -70,9 +71,11 @@ studies:
   effect_allele: G
   effect_size: 0.0286
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 92.03; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1478860
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -93,9 +96,11 @@ studies:
   effect_allele: G
   effect_size: -0.0155
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 27.76; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1506450
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -116,9 +121,11 @@ studies:
   effect_allele: G
   effect_size: 0.028
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 88.26; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1528420
   sample_unit: individuals
   curator: claude-opus-5-5

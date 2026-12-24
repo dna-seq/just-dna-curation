@@ -13,7 +13,8 @@ effect:
   effect_allele: G
   effect_size: 0.009
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -24,27 +25,27 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'LDL: 0 G copies'
+  phenotype: 'Bad cholesterol: 0 G copies'
   conclusion: At this spot near the RBFADN gene you carry two copies of the A version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0090 standard deviations per G copy, P = 1.3e-10). The G version was on about 34 % of chromosomes
+    the "bad" cholesterol (+0.0090 standard deviations per G copy). The G version was on about 34 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher LDL: 1 G'
+  phenotype: 'More bad cholesterol: 1 G'
   conclusion: At this spot near the RBFADN gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher LDL cholesterol, the "bad" cholesterol (+0.0090 standard deviations per G copy, P = 1.3e-10). The G version
+    with higher LDL cholesterol, the "bad" cholesterol (+0.0090 standard deviations per G copy). The G version
     was on about 34 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the
     many other spots count together. A routine blood test shows your actual level, and that number, not this result, is what
     a doctor acts on.
 - genotype: G/G
   state: risk
-  phenotype: 'Higher LDL: 2 G'
+  phenotype: 'More bad cholesterol: 2 G'
   conclusion: At this spot near the RBFADN gene you carry two copies of the G version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher LDL cholesterol,
-    the "bad" cholesterol (+0.0090 standard deviations per G copy, P = 1.3e-10). The G version was on about 34 % of chromosomes
+    the "bad" cholesterol (+0.0090 standard deviations per G copy). The G version was on about 34 % of chromosomes
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
@@ -65,9 +66,11 @@ studies:
   effect_allele: G
   effect_size: 0.009
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 9.89; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1358010
   sample_unit: individuals
   curator: claude-opus-5-5

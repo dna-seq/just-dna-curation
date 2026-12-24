@@ -15,7 +15,8 @@ effect:
   effect_allele: C
   effect_size: 0.1087
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -26,7 +27,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Triglycerides: 0 C copies'
+  phenotype: 'Blood fat: 0 C copies'
   conclusion: At this spot near the TM6SF2 gene you carry two copies of the T version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides,
     a blood fat (+0.1087 standard deviations per C copy, P below 1e-300). The same version went with higher LDL cholesterol
@@ -35,7 +36,7 @@ genotypes:
     not this result, is what a doctor acts on.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher triglycerides: 1 C'
+  phenotype: 'More blood fat: 1 C'
   conclusion: At this spot near the TM6SF2 gene you carry one copy of the C version and one of the T version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
     with higher triglycerides, a blood fat (+0.1087 standard deviations per C copy, P below 1e-300). The same version went
@@ -44,7 +45,7 @@ genotypes:
     actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher triglycerides: 2 C'
+  phenotype: 'More blood fat: 2 C'
   conclusion: At this spot near the TM6SF2 gene you carry two copies of the C version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher triglycerides,
     a blood fat (+0.1087 standard deviations per C copy, P below 1e-300). The same version went with higher LDL cholesterol
@@ -68,9 +69,11 @@ studies:
   effect_allele: C
   effect_size: 0.1087
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 447.20; SE 0.0024; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1511660
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -90,9 +93,11 @@ studies:
   effect_allele: C
   effect_size: 0.1033
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 404.02; SE 0.0024; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1482930
   sample_unit: individuals
   curator: claude-opus-5-5

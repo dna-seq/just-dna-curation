@@ -15,7 +15,8 @@ effect:
   effect_allele: C
   effect_size: 0.0834
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: G
   direction: higher
@@ -27,7 +28,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Triglycerides: strand unresolved'
+  phenotype: 'Blood fat: strand unresolved'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows G/G. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats
@@ -37,8 +38,8 @@ genotypes:
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.'
 - genotype: C/G
-  state: risk
-  phenotype: 'Triglycerides: strand unresolved'
+  state: neutral
+  phenotype: 'Blood fat: strand unresolved'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats
@@ -48,8 +49,8 @@ genotypes:
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.'
 - genotype: C/C
-  state: risk
-  phenotype: 'Triglycerides: strand unresolved'
+  state: neutral
+  phenotype: 'Blood fat: strand unresolved'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/C. The two versions here are mirror letters on
     the two strands of DNA and are about equally common, so which of them the study counted cannot be matched to your file
     with certainty. This result therefore says nothing about your own level. For reference only: In the study of blood fats
@@ -77,9 +78,11 @@ studies:
   effect_allele: G
   effect_size: -0.0834
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 895.62; SE 0.0013; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1509430
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -99,9 +102,11 @@ studies:
   effect_allele: G
   effect_size: -0.0584
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 439.97; SE 0.0013; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1481750
   sample_unit: individuals
   curator: claude-opus-5-5

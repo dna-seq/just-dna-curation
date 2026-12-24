@@ -14,7 +14,8 @@ effect:
   effect_allele: C
   effect_size: 0.07
   effect_measure: beta
-  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -22,26 +23,24 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Triglycerides: 0 C copies'
+  phenotype: 'Blood fat: 0 C copies'
   conclusion: At this spot near the PCIF1 gene you carry two copies of the T version. In a genetic study of blood fats in
-    up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard deviations per C copy,
-    P = 7 × 10-11). The C version was on about 19 % of chromosomes in that study. One spot moves the level only a little;
+    up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard deviations per C copy). The C version was on about 19 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher triglycerides: 1 C'
+  phenotype: 'More blood fat: 1 C'
   conclusion: At this spot near the PCIF1 gene you carry one copy of the C version and one of the T version. In a genetic
     study of blood fats in up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard
-    deviations per C copy, P = 7 × 10-11). The C version was on about 19 % of chromosomes in that study. One spot moves the
+    deviations per C copy). The C version was on about 19 % of chromosomes in that study. One spot moves the
     level only a little; food, weight, medicines and many other spots count together. A routine blood test shows your actual
     level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher triglycerides: 2 C'
+  phenotype: 'More blood fat: 2 C'
   conclusion: At this spot near the PCIF1 gene you carry two copies of the C version. In a genetic study of blood fats in
-    up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard deviations per C copy,
-    P = 7 × 10-11). The C version was on about 19 % of chromosomes in that study. One spot moves the level only a little;
+    up to 38,561 people, each copy of the C version went with higher triglycerides (+0.07 standard deviations per C copy). The C version was on about 19 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 studies:
@@ -58,9 +57,11 @@ studies:
   effect_allele: C
   effect_size: 0.07
   effect_measure: beta
-  effect_unit: standard deviations of the lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: additive model; effect in standard deviations
+  statistical_test: >-
+    A test of each copy of the letter against the level
   sample_size: 38561
   sample_unit: individuals
   curator: claude-opus-5-5

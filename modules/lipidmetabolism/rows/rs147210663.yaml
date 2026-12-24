@@ -15,7 +15,8 @@ effect:
   effect_allele: A
   effect_size: 0.6
   effect_measure: OR
-  effect_unit: odds ratio per carrier of any of four APOC3 mutations, against non-carriers (not this variant's own)
+  effect_unit: >-
+    odds ratio per carrier of any of four APOC3 mutations, against non-carriers (not this variant's own)
   effect_model: carrier
   direction: lower
   weight_scale: none
@@ -23,27 +24,25 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Coronary: 0 A, carriers 0.60× odds'
+  phenotype: 'Heart disease: 0 A (0.60× odds)'
   conclusion: At this spot near the APOC3 gene you carry two copies of the G version. You do not carry APOC3 A43T, a rare
     change that keeps triglycerides low. About 1 in 150 people carry one of the four changes of this kind, so this is the
     usual result.
 - genotype: A/G
   state: protective
-  phenotype: 'Coronary: 1 A, carriers 0.60× odds'
+  phenotype: 'Heart disease: 1 A (0.60× odds)'
   conclusion: At this spot near the APOC3 gene you carry one copy of the A version and one of the G version. This is APOC3
     A43T, a rare change that weakens a protein which slows the clearing of fat from the blood. In 14 studies (110,970 people),
-    carriers of one of four such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease
-    (P = 4×10−6). The figure is for the four together. In UK Biobank, this very change went with lower triglycerides
-    (-0.5668 standard deviations, P = 3.28e-22). A routine blood test shows your actual level, and that number, not this result,
+    carriers of one of four such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease. The figure is for the four together. In UK Biobank, this very change went with lower triglycerides
+    (-0.5668 standard deviations). A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: A/A
   state: protective
-  phenotype: 'Coronary: 2 A, carriers 0.60× odds'
+  phenotype: 'Heart disease: 2 A (0.60× odds)'
   conclusion: At this spot near the APOC3 gene you carry two copies of the A version. This is APOC3 A43T, a rare change that
     weakens a protein which slows the clearing of fat from the blood. In 14 studies (110,970 people), carriers of one of four
-    such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease (P = 4×10−6).
-    The figure is for the four together. In UK Biobank, this very change went with lower triglycerides (-0.5668 standard deviations,
-    P = 3.28e-22). A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
+    such APOC3 changes had triglycerides 39 % lower and 0.6 times the odds of coronary heart disease.
+    The figure is for the four together. In UK Biobank, this very change went with lower triglycerides (-0.5668 standard deviations). A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
     Nobody in the studies had two such changes, so two copies are unstudied.
 studies:
 - note: pmid-24941081
@@ -57,10 +56,12 @@ studies:
   effect_allele: A
   effect_size: 0.6
   effect_measure: OR
-  effect_unit: odds ratio per carrier of any of four APOC3 mutations, against non-carriers (not this variant's own)
+  effect_unit: >-
+    odds ratio per carrier of any of four APOC3 mutations, against non-carriers (not this variant's own)
   ci: 0.47 to 0.75
   study_design: meta_analysis
-  statistical_test: carriers of any of the four against non-carriers
+  statistical_test: >-
+    carriers of any of the four against non-carriers
   sample_size: 110970
   sample_unit: individuals
   n_cases: 34002
@@ -80,7 +81,9 @@ studies:
   effect_allele: A
   effect_size: -0.5668
   effect_measure: beta
-  effect_unit: standard deviations of the level
+  effect_unit: >-
+    standard deviations of the level
   study_design: gwas
-  statistical_test: linear regression, one variant at a time; SE 0.0585; the table prints P as 3.28e-22
+  statistical_test: >-
+    A test of each spot on its own against the level
   curator: claude-opus-5-5

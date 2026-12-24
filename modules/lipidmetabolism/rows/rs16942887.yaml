@@ -13,7 +13,8 @@ effect:
   effect_allele: G
   effect_size: 0.0155
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -24,27 +25,27 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Triglycerides: 0 G copies'
+  phenotype: 'Blood fat: 0 G copies'
   conclusion: At this spot near the PSKH1 gene you carry two copies of the A version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
-    blood fat (+0.0155 standard deviations per G copy, P = 3.4e-16). The G version was on about 87 % of chromosomes in that
+    blood fat (+0.0155 standard deviations per G copy). The G version was on about 87 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher triglycerides: 1 G'
+  phenotype: 'More blood fat: 1 G'
   conclusion: At this spot near the PSKH1 gene you carry one copy of the G version and one of the A version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the G version went
-    with higher triglycerides, a blood fat (+0.0155 standard deviations per G copy, P = 3.4e-16). The G version was on about
+    with higher triglycerides, a blood fat (+0.0155 standard deviations per G copy). The G version was on about
     87 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: G/G
   state: risk
-  phenotype: 'Higher triglycerides: 2 G'
+  phenotype: 'More blood fat: 2 G'
   conclusion: At this spot near the PSKH1 gene you carry two copies of the G version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the G version went with higher triglycerides, a
-    blood fat (+0.0155 standard deviations per G copy, P = 3.4e-16). The G version was on about 87 % of chromosomes in that
+    blood fat (+0.0155 standard deviations per G copy). The G version was on about 87 % of chromosomes in that
     study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine
     blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:
@@ -65,9 +66,11 @@ studies:
   effect_allele: G
   effect_size: 0.0155
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 15.47; SE 0.0019; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1505080
   sample_unit: individuals
   curator: claude-opus-5-5

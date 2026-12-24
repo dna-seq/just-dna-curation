@@ -16,7 +16,8 @@ effect:
   effect_allele: C
   effect_size: 0.0221
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -27,28 +28,28 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'HDL: 0 C copies'
+  phenotype: 'Good cholesterol: 0 C copies'
   conclusion: At this spot near the ATXN2 gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0221 standard deviations per C copy, P = 8.2e-65). The C version was on about
+    often called the "good" cholesterol (+0.0221 standard deviations per C copy). The C version was on about
     55 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher HDL: 1 C'
+  phenotype: 'More good cholesterol: 1 C'
   conclusion: At this spot near the ATXN2 gene you carry one copy of the C version and one of the T version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the C version went
-    with higher HDL cholesterol, often called the "good" cholesterol (+0.0221 standard deviations per C copy, P = 8.2e-65).
+    with higher HDL cholesterol, often called the "good" cholesterol (+0.0221 standard deviations per C copy).
     The C version was on about 55 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher HDL: 2 C'
+  phenotype: 'More good cholesterol: 2 C'
   conclusion: At this spot near the ATXN2 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the C version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0221 standard deviations per C copy, P = 8.2e-65). The C version was on about
+    often called the "good" cholesterol (+0.0221 standard deviations per C copy). The C version was on about
     55 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
@@ -70,9 +71,11 @@ studies:
   effect_allele: C
   effect_size: 0.0221
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 64.09; SE 0.0013; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1446300
   sample_unit: individuals
   curator: claude-opus-5-5

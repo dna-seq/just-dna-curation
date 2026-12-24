@@ -14,7 +14,8 @@ effect:
   effect_allele: T
   effect_size: 0.0133
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: C
   direction: higher
@@ -26,28 +27,28 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'HDL: 0 T copies'
+  phenotype: 'Good cholesterol: 0 T copies'
   conclusion: At this spot near the NEGR1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0133 standard deviations per T copy, P = 9.4e-17). The T version was on about
+    often called the "good" cholesterol (+0.0133 standard deviations per T copy). The T version was on about
     20 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher HDL: 1 T'
+  phenotype: 'More good cholesterol: 1 T'
   conclusion: At this spot near the NEGR1 gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
-    with higher HDL cholesterol, often called the "good" cholesterol (+0.0133 standard deviations per T copy, P = 9.4e-17).
+    with higher HDL cholesterol, often called the "good" cholesterol (+0.0133 standard deviations per T copy).
     The T version was on about 20 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines
     and the many other spots count together. A routine blood test shows your actual level, and that number, not this result,
     is what a doctor acts on.
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher HDL: 2 T'
+  phenotype: 'More good cholesterol: 2 T'
   conclusion: At this spot near the NEGR1 gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher HDL cholesterol,
-    often called the "good" cholesterol (+0.0133 standard deviations per T copy, P = 9.4e-17). The T version was on about
+    often called the "good" cholesterol (+0.0133 standard deviations per T copy). The T version was on about
     20 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
     acts on.
@@ -69,9 +70,11 @@ studies:
   effect_allele: C
   effect_size: -0.0133
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 16.03; SE 0.0016; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1537070
   sample_unit: individuals
   curator: claude-opus-5-5

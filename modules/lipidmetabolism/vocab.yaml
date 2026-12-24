@@ -43,9 +43,9 @@ weight_scales:
     groups: [ldl_index, tg_index, hdl_index, lpa_spot, functional, legacy]
 
 headline:
-  ldl: {name: "LDL", unit: "SD", higher: "Higher LDL", lower: "Lower LDL"}
-  triglycerides: {name: "Triglycerides", unit: "SD", higher: "Higher triglycerides", lower: "Lower triglycerides"}
-  hdl: {name: "HDL", unit: "SD", higher: "Higher HDL", lower: "Lower HDL"}
+  ldl: {name: "Bad cholesterol", unit: "SD", higher: "More bad cholesterol", lower: "Less bad cholesterol"}
+  triglycerides: {name: "Blood fat", unit: "SD", higher: "More blood fat", lower: "Less blood fat"}
+  hdl: {name: "Good cholesterol", unit: "SD", higher: "More good cholesterol", lower: "Less good cholesterol"}
   # Spelled out, never "Lp(a)": the acronym was the one form a reader actually met, because `higher` and `lower`
   # head every genotype that carries a copy while `name` heads only the no-copy one (the report-ui-builder found
   # two survivals in 3.0.7, 653509066; my sweep ef25abdc missed this block). Two words each, so six still fits.
@@ -68,6 +68,6 @@ heritability:   # how heritable each reported trait is (scout, 2026-12-16, Anton
   - {trait: "total cholesterol", kind: "twin", value: "0.614", cites: ["pmid-30498476#q1"], short: "Total cholesterol, twin study", note: "Chinese adult twins"}
   - {trait: "HDL cholesterol", kind: "twin", value: "0.266", cites: ["pmid-30498476#q2"], groups: [hdl_index, legacy], short: "Good cholesterol, twin study", note: "Chinese adult twins"}
   - {trait: "triglycerides", kind: "twin", value: "0.54–0.65", cites: ["pmid-32161301#q1"], groups: [tg_index, legacy], short: "Blood fats, twins raised apart", note: "twins raised together and apart, as cited by Williams 2020"}
-  - {trait: "lipoprotein(a)", kind: "twin", value: "0.94", cites: ["pmid-1415225#q1"], groups: [lpa_spot], short: "Lipoprotein(a), women twins", note: "women twins; 0.45 between twins with the same apo(a) type"}
+  - {trait: "lipoprotein(a)", kind: "twin", value: "0.94", cites: ["pmid-1415225#q1"], groups: [lpa_spot], short: "Lipoprotein(a), women twins", note: "women twins; 0.45 between twins whose lipoprotein(a) particles are built to the same pattern, which is itself inherited"}
   - {trait: "coronary artery disease", kind: "twin", value: "0.40–0.60", cites: ["pmid-35915156#q8"], groups: [functional], short: "Heart disease, twin study", note: "fatal coronary disease"}
   - {trait: "coronary artery disease", kind: "snp", value: "0.30–0.363", cites: ["pmid-35915156#q9"], groups: [functional], short: "Heart disease, from common spots", note: "liability scale, Million Veteran Program"}

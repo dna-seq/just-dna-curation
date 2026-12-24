@@ -16,7 +16,8 @@ effect:
   effect_allele: A
   effect_size: 0.0667
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   effect_model: per_allele
   oriented_from: C
   direction: higher
@@ -28,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'HDL: 0 A copies'
+  phenotype: 'Good cholesterol: 0 A copies'
   conclusion: At this spot near the ABCA1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0667 standard deviations per A copy, P below 1e-300). The A version was on about
@@ -37,7 +38,7 @@ genotypes:
     acts on.
 - genotype: A/C
   state: neutral
-  phenotype: 'Higher HDL: 1 A'
+  phenotype: 'More good cholesterol: 1 A'
   conclusion: At this spot near the ABCA1 gene you carry one copy of the A version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the A version went
     with higher HDL cholesterol, often called the "good" cholesterol (+0.0667 standard deviations per A copy, P below 1e-300).
@@ -46,7 +47,7 @@ genotypes:
     is what a doctor acts on.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher HDL: 2 A'
+  phenotype: 'More good cholesterol: 2 A'
   conclusion: At this spot near the ABCA1 gene you carry two copies of the A version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the A version went with higher HDL cholesterol,
     often called the "good" cholesterol (+0.0667 standard deviations per A copy, P below 1e-300). The A version was on about
@@ -70,9 +71,11 @@ studies:
   effect_allele: C
   effect_size: -0.0667
   effect_measure: beta
-  effect_unit: standard deviations of the adjusted lipid level, per copy of the effect allele
+  effect_unit: >-
+    standard deviations of the adjusted lipid level, per copy of the effect allele
   study_design: gwas_meta_analysis
-  statistical_test: METAL fixed effects, -log10 P 494.67; SE 0.0014; Supplementary Table 5
+  statistical_test: >-
+    A pooled analysis of every contributing study, weighting each by how precise its estimate was
   sample_size: 1535510
   sample_unit: individuals
   curator: claude-opus-5-5
