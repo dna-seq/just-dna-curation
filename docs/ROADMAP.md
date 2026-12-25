@@ -482,6 +482,12 @@ which of the article's files it is, never which table it holds. One article's fi
 them; a publisher's pages are never walked in bulk, the less so where the landing page declares a reservation
 against text and data mining, as the HIrisPlex publisher's does.
 
+**A route to build first, found by the curator, 2026-12-25 (8076b0dda):** PMC's open-data store lists and serves the
+supplementary files of a paper that PMC holds as open access: `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11043400`
+lists them, and `PMC11043400.1/<file>` on the same host serves one. It worked for Cho 2024 (PMID 38658550), where Europe
+PMC's archive broke off three times and then answered 500. Its place is between Europe PMC's archive and the publisher's
+host. It does not help with a paywalled paper.
+
 ## RM37 — Other species, from what the evidence actually supports rather than from the species list
 **State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
 do not need it are unattended
