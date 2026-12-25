@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.9
+# Coronary Artery Disease (coronary) — version 2.4.10
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -29,6 +29,14 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.10
+
+- **One sentence was false and is corrected.** At rs2943634, 2.4.9 said that no size was measured at the spot itself. Smaller
+  studies did measure one; the figure given comes from a nearby spot, rs952227, in over a million people.
+- Four more study details and 21 texts are in plain words.
+- The key to the letter A says where the second report was looked up.
+- No spot was added or removed, and no figure, direction or evidence letter changed.
 
 ## What changed in 2.4.9
 

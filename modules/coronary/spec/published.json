@@ -188,5 +188,17 @@
     "content_signature": "sha256:f17b320a5648d1fd70f62133d8de1ac9c5c50f471afe6abdfc626181b0ef7d57",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-25T15:50:15+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/coronary@2.4.10",
+    "namespace": "test-just-dna-curation",
+    "name": "coronary",
+    "version": "2.4.10",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:19b7bf4a8ef1c5c1d6da7a5e513cc67c0acafe23d469f20f724cb445f8e1a678",
+    "content_signature": "sha256:c0ff0e406c2555b8201c73b40817da18606eb401f40f0cbea73f353bf0c645c2",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T20:20:01+00:00"
   }
 ]

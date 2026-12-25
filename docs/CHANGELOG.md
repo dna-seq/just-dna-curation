@@ -7,6 +7,9 @@
   It also reaches 15 lines in four modules whose headline already said "effect unknown" or "direction unknown"
   (coronary, lipidmetabolism, metabolism_kidneys, cognitive_intelligence): their next build drops a figure that was
   another genotype's.
+- coronary 2.4.10 on the polygon (digest 19b7bf4a8ef1, content signature c0ff0e406c25): the curator's 414798947, so rs2943634 no longer says that no size was measured at the spot; 24 texts and 4 study cells differ from 2.4.9 and no other column. Production holds 2.4.9. Not in production.
+- bones_joints_pain 0.1.3: its page review, after the publish, found every person's result right and two false sentences in the README, both corrected here and on the polygon: the osteoarthritis study had up to 489,975 people with the condition and not "roughly 100,000", and the migraine rows do not say which subtype a spot acts in. The evidence letters are explained for a reader. **Production's README still has the two sentences.**
+- vo2max 3.0.5: the redrawn page shows every corrected README text, so the version is cleared for production.
 - **coronary: rs2943634 no longer says that no size was measured at the spot**; smaller studies measured one, and the figure given
   is from the nearby rs952227. Also from the page review of 2.4.9: four study cells in plain words, and 21 texts say "the result
   for that other spot" where they said "that row". No tier or figure changed. For 2.4.10.
