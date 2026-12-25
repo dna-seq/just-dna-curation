@@ -22,10 +22,12 @@ section holds rows of more than one trait, its row names each.
 
 ## What changed in 2.4.6
 
-- **Two whole-genome scores, both rated high quality by our curated score catalogue:** PGS001780 (Tamlander 2022,
-  tested in Finnish participants, about 1.1 million spots), shown first because the catalogue grades it highest, and PGS005296
-  (Jorda 2025). GPS_Mult (PGS003725) and metaGRS_CAD (PGS000018) are gone: they are on the catalogue's excluded list.
-  A score is for research only and places a person within a reference group; it is not a chance of getting the disease.
+- **One small polygenic score instead of three very large ones.** PGS004309 (GenoBoost, Ohta 2024) adds up 3,000
+  spots. Tested in 67,428 Europeans, it told people with coronary disease from people without it with an area under the
+  curve of 0.76, a figure that includes age and sex. The three scores of earlier versions each added up about a million
+  spots; a score that large may partly fit noise in the data it was built on, and two of them are on our curated
+  catalogue's excluded list. A score is for research only and places a person within a reference group; it is not a
+  chance of getting the disease.
 - 2.4.3 never reached production, whose 2.4.3 and 2.4.4 are the registry's own recompiles of 2.4.2; 2.4.6 carries
   2.4.3's change below.
 
