@@ -1295,3 +1295,8 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   655046602). My part is in the tree, uncommitted: the description in `modules/statin_response/spec/module_spec.yaml` no longer says
   LDL. Build 0.3.4 when the curator's rows land (a changed module_spec needs enrich, close, publish). The thrombophilia 3.0.7 page
   review runs in `cohort_pages_1630/review_thromb/`; coronary 2.4.9 and bones 0.1.3 are next.
+- **18:25: four more pages are in the audits folder's `cohort_pages_1820/`**, each checked to carry its build: `cogscores2.html`
+  (cognitive_intelligence 3.0.2, the renamed one with the score block; Anton waits for it), `metab-01523.html`, `brain-05145.html`,
+  `sleep1013.html`. Reviews of vo2max 3.0.5 and thrombophilia 3.0.7 still count as running; vo2max had written no file since 16:19
+  and was sent a message to go on. Next slots: cognitive_intelligence, coronary 2.4.9, bones 0.1.3, sleep 1.0.13, brain_ageing,
+  metabolism_kidneys, then lipid, skin, gut, heart_vessels.
