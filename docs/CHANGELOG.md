@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- statin_response: the curator's points from the page review of 0.3.3. No headline says "LDL", "e2 type" or "e4 type"; the two
+  hard headlines read "Muscle pain: likelier on a statin" and "Statin heart protection: no difference found"; each text that
+  names LDL cholesterol says what it is; the heritability note is in plain words. No tier or figure changed. For 0.3.4.
 - Twelve modules had no logo and have one now (the person, 2026-12-25: "I think some modules lack icons, work on it"): bones_joints_pain, brain_ageing, cancer_risk, cognitive_intelligence, dog_traits, drug_response, heart_vessels, immune_inflammation, lactose_tolerance, metabolism_kidneys, mood_mind_habits and statin_response, drawn in the style of the earlier ten. A logo moves no digest.
 - RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
   looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was

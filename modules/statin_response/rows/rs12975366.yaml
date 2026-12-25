@@ -25,7 +25,7 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Pain against placebo: no clear difference'
+  phenotype: 'Muscle pain: no likelier on statin'
   conclusion: >-
     You carry two copies of the T version at rs12975366, in LILRB5, a gene that works in immune cells. Two
     copies is the common result in most populations. In the trial, a statin made no clear difference to muscle
@@ -36,7 +36,7 @@ genotypes:
     general, and not with more muscle pain caused by the drug. This is a research finding: no guideline uses it.
 - genotype: C/T
   state: neutral
-  phenotype: 'Pain against placebo: 1.23x, C carriers'
+  phenotype: 'Muscle pain: likelier on a statin'
   conclusion: >-
     You carry one copy of the T version at rs12975366, in LILRB5, and one copy of C. In the trial, the muscle
     pain a statin itself brings on was seen in people who carry a C: those given rosuvastatin reported it 1.23
@@ -47,7 +47,7 @@ genotypes:
     alone.
 - genotype: C/C
   state: neutral
-  phenotype: 'Pain against placebo: 1.23x, C carriers'
+  phenotype: 'Muscle pain: likelier on a statin'
   conclusion: >-
     You carry two copies of the C version at rs12975366, in LILRB5, and no copy of T. In the trial, the muscle
     pain a statin itself brings on was seen in people who carry a C: those given rosuvastatin reported it 1.23

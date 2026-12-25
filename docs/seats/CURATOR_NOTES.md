@@ -36,7 +36,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   prints the part before the first comma beside the figure). Optional: the multisite-pain rows of bones can give each effect
   allele's frequency from `db-gla-researchdata-822`. brain_ageing 0.1.0's page review (655030707): all four points done (`brain_review/review_0_1_0b.py`, f12c3e132; "each copy" in the 13 tier A epilepsy rows after the
   lead's check change def5f9467, which accepts it where the tier cites a database record giving a per-allele figure). After a
-  rewrite, restore files whose parsed content equals HEAD, or a rewrap shows as a change. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  rewrite, restore files whose parsed content equals HEAD, or a rewrap shows as a change. statin_response 0.3.3's page review (655046602) done by `statin/review_0_3_3.py`; a headline of a row with no effect entry
+  prints no figure, and "1.23x" with a letter x had slipped past that check. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
   PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
 - **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of
