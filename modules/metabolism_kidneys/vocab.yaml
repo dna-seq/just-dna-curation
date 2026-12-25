@@ -18,7 +18,8 @@ tiers:
     holds: >-
       a lead of the source scan that replicated: in the paper's own independent replication sample, or genome-wide
       significant in a later scan of the same trait whose sample is independent of the source's, same allele and
-      direction
+      direction. For Hao 2023's kidney stone leads the replication sample is its Michigan lookup of the lead itself, read
+      at the paper's 0.05/28; the paper sets no threshold there, so that reading is the curator's
   - name: B
     priority: medium
     holds: >-

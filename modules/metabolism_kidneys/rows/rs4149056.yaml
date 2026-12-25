@@ -37,7 +37,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher urate: 2 T (+0.0231 mg/dl)'
+  phenotype: 'Higher urate: carries T (+0.023 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene SLCO1B1, you carry two copies of T. Urate is a waste product the body
     makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
@@ -51,7 +51,7 @@ genotypes:
     a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher urate: 1 T (+0.0231 mg/dl)'
+  phenotype: 'Higher urate: carries T (+0.023 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene SLCO1B1, you carry one copy of T and one of C. Urate is a waste product
     the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the

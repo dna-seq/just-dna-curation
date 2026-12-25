@@ -60,7 +60,7 @@ genotypes:
     the level too. This is not a diagnosis.
 - genotype: C/G
   state: neutral
-  phenotype: 'Higher urate: 1 C (+0.019 mg/dl)'
+  phenotype: 'Higher urate: carries C (+0.019 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene TFCP2L1, your genome file shows C/G. The two versions here are mirror
     letters on the two strands of DNA, so files can show either letter for the same version. You have one of each,

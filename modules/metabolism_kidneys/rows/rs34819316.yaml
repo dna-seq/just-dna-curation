@@ -12,9 +12,10 @@ verdict_reason: >-
   kidney or ureter; UK Biobank's field mixes hospital, primary care and death records with the person's own report
   (pmid-37980427#q6, pmid-37980427#q7), which the reader's text says. The Japanese lookup is why this region is in
   the pilot and is not a confirmation of this spot: its best variant in the region is another one, rs117970606 at
-  2.52E-04 (pmid-37980427#q16, pmid-37980427#q52), and its figures were derived from a meta-analysis that also
-  holds UK Biobank (pmid-37980427#q14). The Michigan lookup is of this lead itself, in people outside both pooled
-  collections (pmid-37980427#q18): odds ratio 0.59 (0.46–0.76), probability 7.3e-05 (Supplementary Data 5,
+  2.52E-04 (pmid-37980427#q16, pmid-37980427#q52), and its figures were inferred by taking UK Biobank's own
+  statistics out of a meta-analysis that holds it (pmid-37980427#q14). The Michigan lookup is of this lead itself,
+  in patients of an American hospital system, so outside the British and Finnish collections, which the paper does
+  not say in words (pmid-37980427#q18): odds ratio 0.59 (0.46–0.76), probability 7.3e-05 (Supplementary Data 5,
   pmid-37980427#q75). Tier A: that passes the paper's own threshold for 28 tests, 0.05/28 = 1.79e-3, in the same
   direction (pmid-37980427#q17); the paper states that threshold for its Japanese lookup and none for Michigan, so
   applying it here is the curator's reading. No weight. Gene: SLC12A1, the nearby protein-coding gene as the table
@@ -41,7 +42,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Kidney stones: 2 A (0.54× odds)'
+  phenotype: 'Kidney stones: 2 A, effect unknown'
   conclusion: >-
     At this spot, in or beside the gene SLC12A1, you carry two copies of A. Kidney stones are hard lumps of
     minerals, mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder can cause
@@ -49,17 +50,17 @@ genotypes:
     stone in the kidney or that tube on record, set against about 700,000 people without one. In the British
     collection a record could be a hospital, family doctor or death record, or the person's own report. In the
     pooled result, the A version went with 0.54 times the odds of a stone compared with the G version, about 46 %
-    lower odds. The study does not state how two copies compare with one. A is on under 1 % of chromosomes in the
-    study. Most people carry no copy of A, so two copies are uncommon. The same spot was then looked up in about
-    50,000 patients of a hospital system in Michigan, people who are in neither of the two collections, and the
-    result held there: 0.59 times the odds. A Japanese study found a signal in the same stretch of DNA, at a
-    different spot. Everyone in the pooled study was of European ancestry, so the figure may read differently
-    elsewhere. This is an average difference between large groups: it does not say whether you will get a stone.
-    Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This is not a
-    diagnosis.
+    lower odds. The study does not state how two copies compare with one, and two copies are so rare that it can
+    say nothing about them. A is on under 1 % of chromosomes in the study. Most people carry no copy of A, so two
+    copies are uncommon. The same spot was then looked up in about 50,000 patients of a hospital system in
+    Michigan, in the United States, and the result held there: 0.59 times the odds. A Japanese study found a
+    signal in the same stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry,
+    so the figure may read differently elsewhere. This is an average difference between large groups: it does not
+    say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet
+    and obesity. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Kidney stones: 1 A (0.54× odds)'
+  phenotype: 'Kidney stones: carries A (0.54× odds)'
   conclusion: >-
     At this spot, in or beside the gene SLC12A1, you carry one copy of A and one of G. Kidney stones are hard
     lumps of minerals, mostly calcium salts, that form in the kidney; one that lodges in the tube to the bladder
@@ -69,11 +70,11 @@ genotypes:
     the pooled result, the A version went with 0.54 times the odds of a stone compared with the G version, about
     46 % lower odds. The study does not state how two copies compare with one. A is on under 1 % of chromosomes in
     the study. Most people carry no copy of A. The same spot was then looked up in about 50,000 patients of a
-    hospital system in Michigan, people who are in neither of the two collections, and the result held there: 0.59
-    times the odds. A Japanese study found a signal in the same stretch of DNA, at a different spot. Everyone in
-    the pooled study was of European ancestry, so the figure may read differently elsewhere. This is an average
-    difference between large groups: it does not say whether you will get a stone. Things outside DNA matter too;
-    the authors name dehydration, a salty diet and obesity. This is not a diagnosis.
+    hospital system in Michigan, in the United States, and the result held there: 0.59 times the odds. A Japanese
+    study found a signal in the same stretch of DNA, at a different spot. Everyone in the pooled study was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between large
+    groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors name
+    dehydration, a salty diet and obesity. This is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Kidney stones: 0 A copies'
@@ -86,12 +87,12 @@ genotypes:
     record, or the person's own report. In the pooled result, the A version went with 0.54 times the odds of a
     stone compared with the G version, about 46 % lower odds. The study does not state how two copies compare with
     one. A is on under 1 % of chromosomes in the study, and you carry none of it. Most people carry no copy of A,
-    as you do. The same spot was then looked up in about 50,000 patients of a hospital system in Michigan, people
-    who are in neither of the two collections, and the result held there: 0.59 times the odds. A Japanese study
-    found a signal in the same stretch of DNA, at a different spot. Everyone in the pooled study was of European
-    ancestry, so the figure may read differently elsewhere. This is an average difference between large groups: it
-    does not say whether you will get a stone. Things outside DNA matter too; the authors name dehydration, a
-    salty diet and obesity. This is not a diagnosis.
+    as you do. The same spot was then looked up in about 50,000 patients of a hospital system in Michigan, in the
+    United States, and the result held there: 0.59 times the odds. A Japanese study found a signal in the same
+    stretch of DNA, at a different spot. Everyone in the pooled study was of European ancestry, so the figure may
+    read differently elsewhere. This is an average difference between large groups: it does not say whether you
+    will get a stone. Things outside DNA matter too; the authors name dehydration, a salty diet and obesity. This
+    is not a diagnosis.
 studies:
 - note: pmid-37980427
   quote: q44

@@ -37,7 +37,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Lower urate: 2 T (−0.0138 mg/dl)'
+  phenotype: 'Lower urate: carries T (−0.014 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene ZMIZ1, you carry two copies of T. Urate is a waste product the body makes
     as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the blood
@@ -51,7 +51,7 @@ genotypes:
     diagnosis.
 - genotype: G/T
   state: neutral
-  phenotype: 'Lower urate: 1 T (−0.0138 mg/dl)'
+  phenotype: 'Lower urate: carries T (−0.014 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene ZMIZ1, you carry one copy of T and one of G. Urate is a waste product the
     body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level

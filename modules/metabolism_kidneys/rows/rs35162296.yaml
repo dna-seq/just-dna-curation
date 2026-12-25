@@ -37,7 +37,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher urate: 2 T (+0.0624 mg/dl)'
+  phenotype: 'Higher urate: carries T (+0.062 mg/dl)'
   conclusion: >-
     At this spot, between the genes HIST1H4H and BTN3A2, you carry two copies of T. Urate is a waste product the
     body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level
@@ -51,7 +51,7 @@ genotypes:
     alcohol and some medicines move the level too. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher urate: 1 T (+0.0624 mg/dl)'
+  phenotype: 'Higher urate: carries T (+0.062 mg/dl)'
   conclusion: >-
     At this spot, between the genes HIST1H4H and BTN3A2, you carry one copy of T and one of C. Urate is a waste
     product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When
