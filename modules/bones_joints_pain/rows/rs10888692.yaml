@@ -35,7 +35,7 @@ effect:
   - pmid-31194737#q8
 genotypes:
 - genotype: C/C
-  state: protective
+  state: neutral
   phenotype: 'Multisite pain: cannot be matched'
   conclusion: >-
     At this spot in or beside the FAF1 gene your file reads two copies of C. This study counted how many of seven

@@ -7,13 +7,18 @@ verdict_reason: >-
   An independently associated spot of Simcoe 2020 for corneal hysteresis, Supplementary Table 1 (pmid-32716492#q23):
   the table prints C at frequency 0.393745, beta -0.0381483 mmHg per copy, standard error 0.00703191, P 2.3e-08, in
   UK Biobank. Re-tested in EPIC-Norfolk and TwinsUK pooled, independent of UK Biobank (pmid-32716492#q484): beta
-  -0.0668, P 0.005555, same direction at P below 0.05 but not surviving the study's own correction: tier A. No
+  -0.0668, P 0.005555, same direction at P below 0.05 but not surviving the study's own correction: tier A. A C/G
+  pair at a frequency near 0.4 reads the same on either strand, so the row is flagged strand_unconfirmed. No
   weight. Gene: the nearest one the table names, a label.
 tier:
   value: A
   cites:
   - pmid-32716492#q23
   - pmid-32716492#q484
+flags:
+- token: strand_unconfirmed
+  cites:
+  - pmid-32716492#q23
 effect:
   effect_allele: C
   effect_size: -0.0381
@@ -28,41 +33,49 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Corneal cushioning 2 C (−0.0381 mmHg/copy)'
+  phenotype: 'Corneal cushioning: cannot be matched'
   conclusion: >-
-    At this spot near the SLC38A11 gene you carry two copies of the C version. The cornea is the clear front of
-    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how
-    much of that energy it soaks up. In UK Biobank each copy of the C version went with −0.0381 millimetres of
-    mercury of corneal hysteresis (P = 2.3e-08) — the same unit as an eye pressure; in this study these readings
-    averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 39 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    At this spot near the SLC38A11 gene your genome file shows C/C. The two versions here are mirror letters
+    on the two strands of DNA and are about equally common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own cornea. The cornea
+    is the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and
+    corneal hysteresis is how much of that energy it soaks up. For reference only: in UK Biobank each copy of
+    the C version went with −0.0381 millimetres of mercury of corneal hysteresis — the same unit as an eye
+    pressure; in this study these readings averaged about 11. It was re-tested in two other groups of people,
+    EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own
+    stricter test. The C version is the less common one here, on about 39 % of chromosomes in the study. This
+    is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds.
 - genotype: C/G
   state: neutral
   phenotype: 'Corneal cushioning 1 C (−0.0381 mmHg/copy)'
   conclusion: >-
-    At this spot near the SLC38A11 gene you carry one copy of the C version and one of the G version. The cornea
-    is the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and
-    corneal hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the C version went with
-    −0.0381 millimetres of mercury of corneal hysteresis (P = 2.3e-08) — the same unit as an eye pressure; in this
-    study these readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and
-    TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C version
-    is the less common one here, on about 39 % of chromosomes in the study. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds.
+    At this spot near the SLC38A11 gene your genome file shows C/G. The two versions here are mirror letters
+    on the two strands of DNA, so files can show either letter for the same version. You have one of each, so
+    you carry one copy of the version the study counted, whichever way your file is written. The cornea is the
+    clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
+    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the C version went with
+    −0.0381 millimetres of mercury of corneal hysteresis — the same unit as an eye pressure; in this study
+    these readings averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and
+    TwinsUK, and held up there, though not strongly enough to survive the study's own stricter test. The C
+    version is the less common one here, on about 39 % of chromosomes in the study. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds.
 - genotype: G/G
   state: neutral
-  phenotype: 'Corneal cushioning: 0 C copies'
+  phenotype: 'Corneal cushioning: cannot be matched'
   conclusion: >-
-    At this spot near the SLC38A11 gene you carry two copies of the G version. The cornea is the clear front of
-    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how
-    much of that energy it soaks up. In UK Biobank each copy of the C version went with −0.0381 millimetres of
-    mercury of corneal hysteresis (P = 2.3e-08) — the same unit as an eye pressure; in this study these readings
-    averaged about 11. It was re-tested in two other groups of people, EPIC-Norfolk and TwinsUK, and held up
-    there, though not strongly enough to survive the study's own stricter test. The C version is the less common
-    one here, on about 39 % of chromosomes in the study. This is an average difference between groups: it cannot
-    tell you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds.
+    At this spot near the SLC38A11 gene your genome file shows G/G. The two versions here are mirror letters
+    on the two strands of DNA and are about equally common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own cornea. The cornea
+    is the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and
+    corneal hysteresis is how much of that energy it soaks up. For reference only: in UK Biobank each copy of
+    the C version went with −0.0381 millimetres of mercury of corneal hysteresis — the same unit as an eye
+    pressure; in this study these readings averaged about 11. It was re-tested in two other groups of people,
+    EPIC-Norfolk and TwinsUK, and held up there, though not strongly enough to survive the study's own
+    stricter test. The C version is the less common one here, on about 39 % of chromosomes in the study. This
+    is an average difference between groups: it cannot tell you your own measurement and it is not a
+    diagnosis, and an eye clinic measures this directly in seconds.
 studies:
 - note: pmid-32716492
   quote: q23

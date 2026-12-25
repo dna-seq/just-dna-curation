@@ -108,8 +108,10 @@ Three things for whoever builds the next rung (RM47):
 - **Dog module (RM48):** ten rows, unpublished until format 0.14 ships; D44's export works and is not switched on.
   Awaited: just-dna-lite's run of the invented carrier file, realigned public genomes from just-pipelines.
 - **just-prs** has not said whether its cleaning reaches the weight files, or what a coefficient of 0.001 means.
-- **Board (RM50):** posts are missing for longevitymap, bodybuilding, statin_response and drug_response.
-- **Next of mine, unattended:** RM39, then RM38, then RM50.
+- **Mirror-letter check:** on the branch `lead/mirror-letters` (9dc4fe74), suite job 7025116. It lands once the bones and
+  bodybuilding rows are fixed, because `curate export` refuses a module that fails it.
+- **Board:** every queued module has a post. None of the four newest links a cohort report: none is ready to share.
+- **Next of mine, unattended:** RM39, then RM38, then RM47.
 - `CURATION_ASSEMBLIES` is the lead's folder of links: human, dog, cat, cattle, horse.
 - The worktree `species-preview` is the 0.14 toolchain bench: its `pyproject.toml` pin is wanted, its source files are
   old copies of what is on main and are not.

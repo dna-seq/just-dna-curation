@@ -4,8 +4,23 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **A brain-structure paper next**, then Parkinson's.
-- **Parkinson's has no cached text yet** for either of the two queued papers.
+- **Parkinson's first, 38 rows from Nalls 2019** (PMID 31701892). The article is cached and its Table 1 prints the 38 new
+  signals in full, with the effect allele, odds ratio, interval and probability. No corpus note and no row exists yet.
+  - **Cases are mixed**: 37,688 cases, some of whom reported the diagnosis themselves, and 18,618 people with a parent, brother,
+    sister or child who has it. Rows carry `proxy_cases`, as the dementia rows do.
+  - **FinnGen R12 checks them in 5,861 people with a register diagnosis**, read from the full file `finngen_R12_G6_PARKINSON.gz`. Of
+    38 places it holds 36: 32 point the same way, 11 of them at P < 0.05, and 4 point the other way (rs2042477, rs55961674,
+    rs11950533, rs2904880), none of those 4 near significance. rs11578699 and rs3742785 have no record.
+  - **FinnGen's web service leaves out weak results.** `/api/variant` gave figures for those 11 alone, so agreement looked
+    complete. The full file is the source, never that page.
+  - **No tier A yet.** Nalls 2019 includes a Finnish Parkinson's study, and whether its patients are in FinnGen too is unknown.
+  - **The other 52 signals wait for Supplementary Table S2.** The publisher and PMC serve only the PDF, which describes the
+    table without holding it. The GWAS Catalog lists 107 variants for this paper where the paper keeps 90.
+- **Brain structure: PMID 39433889** (Nature Genetics 2024), volumes of the whole head and nine deep structures in 74,898
+  Europeans, 254 independent signals. The article is cached; the lead tables are in its workbook. On 2026-12-25 Springer's
+  whole site answered 503, Europe PMC would not serve the file and PMC asked for a reCAPTCHA. Try
+  `41588_2024_1951_MOESM3_ESM.xlsx` on static-content.springer.com again; the file's number is a guess.
+- **Kim 2024** (PMID 38155330, Parkinson's, several ancestries): the fetch timed out during the same outage. Try again.
 - **A heritability figure for the dementia section.** The source scan measures none, so the vocabulary says so
   rather than quoting a number from a study this module does not cite.
 

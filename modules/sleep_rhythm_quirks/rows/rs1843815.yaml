@@ -28,38 +28,40 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Napping: 0 T copies"
+  phenotype: 'Napping: cannot be matched'
   conclusion: >-
-    At this spot in the region near the DPYD, SNX7 genes you carry two copies of the A version. In a study of about
-    453,000 people, each copy of the T version went with more frequent daytime napping than the A
-    version: about 0.007 of a step between the answers never/rarely, sometimes and usually. The A version is the
-    less common one (on about 45 % of chromosomes in the UK Biobank participants). Caution: T and A swap names when
-    the DNA is read from its other strand, so your file may name these two versions the other way round from the
-    study; this result is uncertain for you. Napping is shaped far more by age, work, sleep at night and health than
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot in the region near the DPYD, SNX7 genes your genome file shows A/A. The two versions here are
+    mirror letters on the two strands of DNA and both are common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own napping. For
+    reference only: in a study of about 453,000 people, each copy of the T version went with more frequent
+    daytime napping than the A version: about 0.007 of a step between the answers never/rarely, sometimes and
+    usually. The A version is the less common one (on about 45 % of chromosomes in the UK Biobank
+    participants). Napping is shaped far more by age, work, sleep at night and health than by any single DNA
+    spot, and this result says nothing useful about you on its own.
 - genotype: A/T
   state: neutral
-  phenotype: "More napping: 1 T copy"
+  phenotype: 'More napping: 1 T copy'
   conclusion: >-
-    At this spot in the region near the DPYD, SNX7 genes you carry one copy of the T version and one of the A
-    version. In a study of about 453,000 people, each copy of the T version went with more frequent
-    daytime napping than the A version: about 0.007 of a step between the answers never/rarely, sometimes and
-    usually. The A version is the less common one (on about 45 % of chromosomes in the UK Biobank participants).
-    Caution: T and A swap names when the DNA is read from its other strand, so a file may name them the other way
-    round from the study; with one of each, as you carry, that makes no difference. Napping is shaped far more by
-    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot in the region near the DPYD, SNX7 genes your genome file shows A/T. The two versions here are
+    mirror letters on the two strands of DNA, so files can show either letter for the same version. You have
+    one of each, so you carry one copy of the version the study counted, whichever way your file is written.
+    In a study of about 453,000 people, each copy of the T version went with more frequent daytime napping
+    than the A version: about 0.007 of a step between the answers never/rarely, sometimes and usually. The A
+    version is the less common one (on about 45 % of chromosomes in the UK Biobank participants). Napping is
+    shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result says
+    nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "More napping: 2 T copies"
+  phenotype: 'Napping: cannot be matched'
   conclusion: >-
-    At this spot in the region near the DPYD, SNX7 genes you carry two copies of the T version. In a study of about
-    453,000 people, each copy of the T version went with more frequent daytime napping than the A
-    version: about 0.007 of a step between the answers never/rarely, sometimes and usually. The A version is the
-    less common one (on about 45 % of chromosomes in the UK Biobank participants). Caution: T and A swap names when
-    the DNA is read from its other strand, so your file may name these two versions the other way round from the
-    study; this result is uncertain for you. Napping is shaped far more by age, work, sleep at night and health than
-    by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot in the region near the DPYD, SNX7 genes your genome file shows T/T. The two versions here are
+    mirror letters on the two strands of DNA and both are common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own napping. For
+    reference only: in a study of about 453,000 people, each copy of the T version went with more frequent
+    daytime napping than the A version: about 0.007 of a step between the answers never/rarely, sometimes and
+    usually. The A version is the less common one (on about 45 % of chromosomes in the UK Biobank
+    participants). Napping is shaped far more by age, work, sleep at night and health than by any single DNA
+    spot, and this result says nothing useful about you on its own.
 flags:
 - token: strand_unconfirmed
   cites:

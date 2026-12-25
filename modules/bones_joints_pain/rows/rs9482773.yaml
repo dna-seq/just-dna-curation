@@ -31,7 +31,7 @@ effect:
   - pmid-37919453#q22
 genotypes:
 - genotype: G/G
-  state: risk
+  state: neutral
   phenotype: 'Forearm fracture: cannot be matched'
   conclusion: >-
     At this spot in or beside the RSPO3 gene your file reads two copies of G. A forearm fracture is a break in the

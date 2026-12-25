@@ -23,32 +23,35 @@ genotypes:
   state: neutral
   phenotype: "Neuroticism: 0 T copies"
   conclusion: >-
-    At this spot near the PLEKHM1 gene you carry two copies of the C version. In an earlier study of about 429,000
-    people, the C version went with lower neuroticism scores than the T version, on average. P = 6.6e-30. The study
-    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PLEKHM1 gene you carry two copies of the C version. In an earlier study of about
+    429,000 people, the C version went with lower neuroticism scores than the T version, on average. The study
+    reports the direction and how strong the statistical evidence is, not how large the difference is on a
+    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
   conclusion: >-
-    At this spot near the PLEKHM1 gene you carry one copy of the T version and one of the C version. In an earlier study
-    of about 429,000 people, each T copy went with higher neuroticism scores than a C copy, on average. P = 6.6e-30. The
-    study reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PLEKHM1 gene you carry one copy of the T version and one of the C version. In an
+    earlier study of about 429,000 people, each T copy went with higher neuroticism scores than a C copy, on
+    average. The study reports the direction and how strong the statistical evidence is, not how large the
+    difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
+    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher neuroticism: 2 T"
   conclusion: >-
-    At this spot near the PLEKHM1 gene you carry two copies of the T version. In an earlier study of about 429,000
-    people, the T version went with higher neuroticism scores than the C version, on average. P = 6.6e-30. The study
-    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants. Personality
-    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PLEKHM1 gene you carry two copies of the T version. In an earlier study of about
+    429,000 people, the T version went with higher neuroticism scores than the C version, on average. The
+    study reports the direction and how strong the statistical evidence is, not how large the difference is on
+    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 studies:
 - note: pmid-29942085
   quote: q191

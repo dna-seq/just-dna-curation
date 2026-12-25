@@ -4,18 +4,22 @@ group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 7.806 for A written as a beta;
-  it is Nagel 2018's Z for neuroticism (pmid-29942085#q253, Z 7.806 for A), a z-score, not a beta. The seed allele and sign
-  match it. The row rests on Nagel 2018 (pmid-29942085#q253): genome-wide significant for neuroticism there, Z 7.806 for
-  A, P 5.91e-15. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
-  Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so
-  the two are not independent. The seed's genotypes were written on A/C, a pair Nagel 2018 did not test; Ensembl 116 lists
-  the site as multi-allelic (A/C/G/T, db-ensembl-116#q72) with A and G among its alleles, so the genotypes are now the table's.
-  The record also holds the pair's other-strand reading, and the seed's labels already disagreed with the table, so nothing
-  confirms which strand the table used: the effect allele is taken as the table prints it (flag strand_unconfirmed; REQUIREMENTS'
-  drop rule). Also genome-wide significant in Luciano 2018, Nagel 2018 (item-level), the same direction once aligned to
-  one allele (if both tables use the same strand), a sample not independent of the first. Genome-wide significant for the
-  worry cluster score in Nagel 2018 (worry cluster) too, a different analysis, kept as further studies.
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 7.806 for A
+  written as a beta; it is Nagel 2018's Z for neuroticism (pmid-29942085#q253, Z 7.806 for A), a z-score, not
+  a beta. The seed allele and sign match it. The row rests on Nagel 2018 (pmid-29942085#q253): genome-wide
+  significant for neuroticism there, Z 7.806 for A, P 5.91e-15. It is not a lead variant of Schwaba 2026 nor
+  listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C (REQUIREMENTS), no
+  weight. For Nagel 2018, it shares UK Biobank and 23andMe with the anchor, so the two are not independent.
+  The seed's genotypes were written on A/C, a pair Nagel 2018 did not test; Ensembl 116 lists the site as
+  multi-allelic (A/C/G/T, db-ensembl-116#q72) with A and G among its alleles, so the genotypes are now the
+  table's. The record also holds the pair's other-strand reading, and the seed's labels already disagreed with
+  the table, so nothing confirms which strand the table used: the effect allele is taken as the table prints
+  it (flag strand_unconfirmed; REQUIREMENTS' drop rule). Also genome-wide significant in Luciano 2018, Nagel
+  2018 (item-level), the same direction once aligned to one allele (if both tables use the same strand), a
+  sample not independent of the first. Genome-wide significant for the worry cluster score in Nagel 2018
+  (worry cluster) too, a different analysis, kept as further studies. Settled 2026-12-25: 1000 Genomes
+  Europeans carry only these two letters here (A 0.19, G 0.81, Ensembl's record), so the table's pair can only
+  be the reference strand's own, and the strand_unconfirmed flag is gone.
 previous_tier: none
 tier:
   value: C
@@ -27,39 +31,35 @@ genotypes:
   state: neutral
   phenotype: "Higher neuroticism: 2 A"
   conclusion: >-
-    At this spot near the CELF4 gene you carry two copies of the A version. In an earlier study of about 448,000 people,
-    the A version went with higher neuroticism scores than the G version, on average. P = 5.9e-15. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality scale.
-    Caution: this spot also carries T and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    At this spot near the CELF4 gene you carry two copies of the A version. In an earlier study of about
+    448,000 people, the A version went with higher neuroticism scores than the G version, on average. The
+    study reports the direction and how strong the statistical evidence is, not how large the difference is on
+    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher neuroticism: 1 A"
   conclusion: >-
-    At this spot near the CELF4 gene you carry one copy of the A version and one of the G version. In an earlier study
-    of about 448,000 people, each A copy went with higher neuroticism scores than a G copy, on average. P = 5.9e-15. The
-    study reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. Caution: this spot also carries T and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
-    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    At this spot near the CELF4 gene you carry one copy of the A version and one of the G version. In an
+    earlier study of about 448,000 people, each A copy went with higher neuroticism scores than a G copy, on
+    average. The study reports the direction and how strong the statistical evidence is, not how large the
+    difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
+    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Neuroticism: 0 A copies"
   conclusion: >-
-    At this spot near the CELF4 gene you carry two copies of the G version. In an earlier study of about 448,000 people,
-    the G version went with lower neuroticism scores than the A version, on average. P = 5.9e-15. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality scale.
-    Caution: this spot also carries T and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    At this spot near the CELF4 gene you carry two copies of the G version. In an earlier study of about
+    448,000 people, the G version went with lower neuroticism scores than the A version, on average. The study
+    reports the direction and how strong the statistical evidence is, not how large the difference is on a
+    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
-flags:
-- token: strand_unconfirmed
-  cites:
-  - db-ensembl-116#q72
 studies:
 - note: pmid-29942085
   quote: q253

@@ -20,31 +20,36 @@ genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'Blood clots: 0 C copies'
-  conclusion: 'At this spot near the HLA-DQA1 gene you carry two copies of the T version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot than the T version (odds ratio 1.058, as the GWAS Catalog records it; the paper''s own
-    table does not print this variant; the paper does not say how it depends on the number of copies). Its P value is 3e-11.
-    The C version is on about 82 % of chromosomes in that study. The effect is small: age, weight, surgery, long immobility,
-    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the HLA-DQA1 gene you carry two copies of the T version. In a large genetic study of
+    blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.058, as the GWAS
+    Catalog records it; the paper's own table does not print this variant; the paper does not say how it
+    depends on the number of copies). The C version is on about 82 % of chromosomes in that study. The effect
+    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this
+    result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: 'Blood clots: 1 C, 1.058× odds'
-  conclusion: 'At this spot near the HLA-DQA1 gene you carry one copy of the C version and one of the T version. In a large
-    genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from
-    30 studies), the C version went with higher odds of a clot than the T version (odds ratio 1.058, as the GWAS Catalog records
-    it; the paper''s own table does not print this variant; the paper does not say how it depends on the number of copies).
-    Its P value is 3e-11. The C version is on about 82 % of chromosomes in that study. The effect is small: age, weight, surgery,
-    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
-    own.'
+  conclusion: >-
+    At this spot near the HLA-DQA1 gene you carry one copy of the C version and one of the T version. In a
+    large genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of
+    several ancestries, from 30 studies), the C version went with higher odds of a clot than the T version
+    (odds ratio 1.058, as the GWAS Catalog records it; the paper's own table does not print this variant; the
+    paper does not say how it depends on the number of copies). The C version is on about 82 % of chromosomes
+    in that study. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 2 C, 1.058× odds'
-  conclusion: 'At this spot near the HLA-DQA1 gene you carry two copies of the C version. In a large genetic study of blood
-    clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30 studies), the C version
-    went with higher odds of a clot than the T version (odds ratio 1.058, as the GWAS Catalog records it; the paper''s own
-    table does not print this variant; the paper does not say how it depends on the number of copies). Its P value is 3e-11.
-    The C version is on about 82 % of chromosomes in that study. The effect is small: age, weight, surgery, long immobility,
-    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the HLA-DQA1 gene you carry two copies of the C version. In a large genetic study of
+    blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
+    studies), the C version went with higher odds of a clot than the T version (odds ratio 1.058, as the GWAS
+    Catalog records it; the paper's own table does not print this variant; the paper does not say how it
+    depends on the number of copies). The C version is on about 82 % of chromosomes in that study. The effect
+    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this
+    result says nothing useful about you on its own.
 studies:
 - note: pmid-36154123
   quote_absent: not_found
@@ -54,7 +59,7 @@ studies:
     meta-analysis)
   stat_significance: unknown
   study_design: gwas_meta_analysis
-  analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158 (db-gwas-catalog-2026-12-08#q55)"
+  analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158 (db-gwas-catalog-2026-12-08#q55); P 3e-11 in that record"
   statistical_test: >-
     Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158
     (db-gwas-catalog-2026-12-08#q55)

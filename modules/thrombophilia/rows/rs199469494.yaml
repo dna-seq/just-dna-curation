@@ -27,26 +27,31 @@ genotypes:
 - genotype: C/T
   state: risk
   phenotype: 'Blood clots: 1 T, 1.977× odds'
-  conclusion: 'At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.1155+5G>A (ClinVar VCV000627212,
-    classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: PROS1-related disorder).
-    In UK Biobank, people carrying a less damaging PROS1 change (most of them single-letter missense changes) had about twice
-    the odds of a clot in the veins of people without one (odds ratio 1.977, P = 1.95 × 10-7); the most damaging PROS1 changes
-    carried far more risk, and a single change may carry more or less than this. Most carriers never have a clot; the risk
-    adds to age, surgery, long immobility, pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms
-    a deficiency; if you carry this, it is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing
-    medicine. Not a diagnosis.'
+  conclusion: >-
+    At this spot in the PROS1 gene (protein S) you carry one copy of NM_000313.4(PROS1):c.1155+5G>A (ClinVar
+    VCV000627212, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts;
+    condition: PROS1-related disorder). In UK Biobank, people carrying a less damaging PROS1 change (most of
+    them single-letter missense changes) had about twice the odds of a clot in the veins of people without one
+    (odds ratio 1.977); the most damaging PROS1 changes carried far more risk, and a single change may carry
+    more or less than this. Most carriers never have a clot; the risk adds to age, surgery, long immobility,
+    pregnancy, oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you
+    carry this, it is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing
+    medicine. Not a diagnosis.
 - genotype: T/T
   state: risk
   phenotype: 'Blood clots: 2 T, 1.977× odds'
-  conclusion: 'At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.1155+5G>A (ClinVar
-    VCV000627212, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts; condition: PROS1-related
-    disorder). The odds ratio below was measured in people carrying one copy; two copies were not studied there and can mean
-    a severe deficiency, so this needs a doctor and a clotting blood test. In UK Biobank, people carrying a less damaging
-    PROS1 change (most of them single-letter missense changes) had about twice the odds of a clot in the veins of people without
-    one (odds ratio 1.977, P = 1.95 × 10-7); the most damaging PROS1 changes carried far more risk, and a single change may
-    carry more or less than this. Most carriers never have a clot; the risk adds to age, surgery, long immobility, pregnancy,
-    oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it is worth telling
-    a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a diagnosis.'
+  conclusion: >-
+    At this spot in the PROS1 gene (protein S) you carry two copies of NM_000313.4(PROS1):c.1155+5G>A (ClinVar
+    VCV000627212, classed pathogenic/likely pathogenic, criteria provided, multiple submitters, no conflicts;
+    condition: PROS1-related disorder). The odds ratio below was measured in people carrying one copy; two
+    copies were not studied there and can mean a severe deficiency, so this needs a doctor and a clotting
+    blood test. In UK Biobank, people carrying a less damaging PROS1 change (most of them single-letter
+    missense changes) had about twice the odds of a clot in the veins of people without one (odds ratio
+    1.977); the most damaging PROS1 changes carried far more risk, and a single change may carry more or less
+    than this. Most carriers never have a clot; the risk adds to age, surgery, long immobility, pregnancy,
+    oestrogen-containing pills and cancer. A clotting blood test confirms a deficiency; if you carry this, it
+    is worth telling a doctor, especially before surgery, pregnancy or oestrogen-containing medicine. Not a
+    diagnosis.
 clinvar:
   accession: VCV000627212
   classification: Pathogenic/Likely pathogenic

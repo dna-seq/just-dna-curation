@@ -30,40 +30,45 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Glaucoma: strand unresolved'
+  phenotype: 'Glaucoma: cannot be matched'
   conclusion: >-
-    At this spot near the COL4A1 gene you carry two copies of the G version. Open-angle glaucoma slowly damages the nerve
-    of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and
-    African ancestry, each copy of the G version went with 1.06 times the odds of glaucoma (P = 1.4e-8); above 1 means higher
-    odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The G version is the less
-    common one in Europeans, on about 50 % of chromosomes. Caution: G and C read the same on either DNA strand, so your file
-    may name these two versions the other way round from the study, and no direction is given for you. This is not a diagnosis:
-    age, family history and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
-    glaucoma early whatever your result.
+    At this spot near the COL4A1 gene your genome file shows G/G. The two versions here are mirror letters on
+    the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own odds. Open-angle glaucoma
+    slowly damages the nerve of the eye, often without early signs. For reference only: in a study of 34,179
+    people with it and 349,321 without, of European, Asian and African ancestry, each copy of the G version
+    went with 1.06 times the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of
+    43,254 people with glaucoma showed the same direction. The G version is the less common one in Europeans,
+    on about 50 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your
+    result.
 - genotype: C/G
   state: neutral
-  phenotype: 'Glaucoma: strand unresolved'
+  phenotype: 'Higher glaucoma odds: 1 G (×1.06/copy)'
   conclusion: >-
-    At this spot near the COL4A1 gene you carry one copy of the G version and one of the C version. Open-angle glaucoma slowly
-    damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European,
-    Asian and African ancestry, each copy of the G version went with 1.06 times the odds of glaucoma (P = 1.4e-8); above 1
-    means higher odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The G version
-    is the less common one in Europeans, on about 50 % of chromosomes. Caution: G and C read the same on either DNA strand,
-    so your file may name these two versions the other way round from the study, and no direction is given for you. This is
-    not a diagnosis: age, family history and eye pressure count more than most single spots, and an eye pressure and optic
-    nerve check finds glaucoma early whatever your result.
+    At this spot near the COL4A1 gene your genome file shows C/G. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
+    carry one copy of the version the study counted, whichever way your file is written. Open-angle glaucoma
+    slowly damages the nerve of the eye, often without early signs. In a study of 34,179 people with it and
+    349,321 without, of European, Asian and African ancestry, each copy of the G version went with 1.06 times
+    the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of 43,254 people with
+    glaucoma showed the same direction. The G version is the less common one in Europeans, on about 50 % of
+    chromosomes. This is not a diagnosis: age, family history and eye pressure count more than most single
+    spots, and an eye pressure and optic nerve check finds glaucoma early whatever your result.
 - genotype: C/C
   state: neutral
-  phenotype: 'Glaucoma: strand unresolved'
+  phenotype: 'Glaucoma: cannot be matched'
   conclusion: >-
-    At this spot near the COL4A1 gene you carry two copies of the C version. Open-angle glaucoma slowly damages the nerve
-    of the eye, often without early signs. In a study of 34,179 people with it and 349,321 without, of European, Asian and
-    African ancestry, each copy of the G version went with 1.06 times the odds of glaucoma (P = 1.4e-8); above 1 means higher
-    odds, below 1 lower. A separate group of 43,254 people with glaucoma showed the same direction. The G version is the less
-    common one in Europeans, on about 50 % of chromosomes. Caution: G and C read the same on either DNA strand, so your file
-    may name these two versions the other way round from the study, and no direction is given for you. This is not a diagnosis:
-    age, family history and eye pressure count more than most single spots, and an eye pressure and optic nerve check finds
-    glaucoma early whatever your result.
+    At this spot near the COL4A1 gene your genome file shows C/C. The two versions here are mirror letters on
+    the two strands of DNA and are about equally common, so which of them the study counted cannot be matched
+    to your file with certainty. This result therefore says nothing about your own odds. Open-angle glaucoma
+    slowly damages the nerve of the eye, often without early signs. For reference only: in a study of 34,179
+    people with it and 349,321 without, of European, Asian and African ancestry, each copy of the G version
+    went with 1.06 times the odds of glaucoma; above 1 means higher odds, below 1 lower. A separate group of
+    43,254 people with glaucoma showed the same direction. The G version is the less common one in Europeans,
+    on about 50 % of chromosomes. This is not a diagnosis: age, family history and eye pressure count more
+    than most single spots, and an eye pressure and optic nerve check finds glaucoma early whatever your
+    result.
 flags:
 - token: strand_unconfirmed
 studies:

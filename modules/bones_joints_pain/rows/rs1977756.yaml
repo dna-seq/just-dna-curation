@@ -30,7 +30,7 @@ effect:
   - pmid-40205036#q254
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Knee osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the ZCCHC7 gene your file reads two copies of A. Osteoarthritis is joint disease: the

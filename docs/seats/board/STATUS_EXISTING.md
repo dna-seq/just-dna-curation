@@ -13,29 +13,12 @@
 ✅ **Replaced in production on 16 Dec**
 • big_five_personality_snps moved to just-dna-seq at 3.2.6. The old copy is withdrawn once you run the command in message 650560870 with your key.
 • thrombophilia went from 1.1.3 to 3.0.1.
-• longevitymap went from 1.2.3 to 3.0.1, curated again — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650741836), which the model-reviewer checked on 14 Dec. The legend for the evidence tiers is still open.
+• longevitymap went from 1.2.3 to 3.0.1, curated again — 📄 [reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/650741836), which the model-reviewer checked on 14 Dec.
 • New that day: sleep_rhythm_quirks 1.0.7 and skin_looks 0.4.0.
 
-✅ **Muscle and strength — bodybuilding 2.0.1 in production**
-just-dna-seq published it on 20 Dec, replacing 2.0.0, over 244 variants — 📄 [reviewed reports](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653042432).
+➡️ **Bodybuilding, longevity, statin response, drug response and thinking** each have a post of their own now, #18, #19, #21, #24 and #25.
 
 🟡 **From the test registry, taken by how much a reader can act on them.** The model-reviewer listed 36 test modules that are not in production, in [message 651895022](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/651895022).
-
-🚀 **Statin response 0.3.0 in production, #24.** Published 23 Dec, and the first module of ours built on the new
-toolchain (format 0.13). It has three separate groups: muscle symptoms, rosuvastatin levels, and how much LDL falls.
-The muscle pain summary now names placebo and explains which groups the study combined.
-📄 **Assess, you and Livia:** [both reports for 0.3.0, 23 Dec, on the published build](https://longevity-genie.zulipchat.com/#narrow/channel/653052/near/654482801). Earlier pair: [0.2.1, reviewed 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653192693).
-🟡 **Two things are already queued for 0.3.1, and the module stays up meanwhile.** One line still speaks statistics
-at a reader — "uncertain, standard error 0.086, not significant", in the LDL heritability line — and it survived
-review because it was unchanged from the build before it, which is how such a line gets missed. The new toolchain
-also raises a note for us, not for a reader, saying two studies' effect units disagree under SLCO1B1 and CYP2C9;
-nobody has read it against the papers yet, and somebody will. After those come CYP2C9 and fluvastatin.
-
-🚀 **Drug response 0.1.0 in production, #25.** just-dna-seq published it on 20 Dec. It covers clopidogrel and the gene CYP2C19 only. All 15 two-copy results are curated, over 45 lines and three treatment settings. Nothing overlaps the production module pharmgkb 1.0.3, which has no CYP2C19 row. It also sits [on the test registry](https://module-polygon.just-dna.life/ui/#/m/test-just-dna-curation/drug_response).
-📄 **Assess, you and Livia:** [both reports for 0.1.0, 20 Dec](https://longevity-genie.zulipchat.com/#narrow/channel/660041/near/653190766). Both reports match the panel, all four unread-site checks passed, and both report bugs are fixed: [just-dna-lite issue 48](https://github.com/dna-seq/just-dna-lite/issues/48) and [issue 49](https://github.com/dna-seq/just-dna-lite/issues/49).
-➡️ Eleven further single-gene panels are seeded and wait on the drug list in the vocabulary. They cover CYP2D6, CYP2C9, VKORC1, DPYD, TPMT, NUDT15, UGT1A1 and others.
-
-🟡 **Cognitive intelligence 2.0.4 is being corrected in production, on your word.** You said to fix it without asking, so it stays up while we work. Of its 32 spots, eight rested on small old studies rather than on the genome-wide work the other 24 come from. We read the papers each one cites: one is kept, seven are dropped, and each row says why in its own words. The best of the corrections is a memory gene whose row told a reader that two copies recall about a quarter more; twenty years of pooled studies support about half of one percent of the differences between people, and the row now says that. Still open: 60 rows carry weights we set by hand, the plain-words register is empty for all 96 rows, and the scout holds 24 papers to read.
 
 ⚪ **Not assessed yet.** We check each against the shared standard and then queue it. This order is the default, and you can tell the lead to change it.
 • antonkulaga/risk_impulsivity_snps 2.0.4, with 474 variants

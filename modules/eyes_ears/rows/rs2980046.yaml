@@ -32,47 +32,47 @@ genotypes:
   state: neutral
   phenotype: 'Corneal cushioning 2 G (+0.0707 mmHg/copy)'
   conclusion: >-
-    At this spot near the BGN gene you carry two copies of the G version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the G version went with +0.0707 millimetres of mercury of
-    corneal hysteresis (P = 4.4e-24) — the same unit as an eye pressure; in this study these readings averaged
-    about 11. It was not among the spots re-tested in the other two groups of people, so nothing is known about
-    whether it holds up elsewhere; that is not the same as its having failed. The G version is the less common one
-    here, on about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell
-    you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The
-    same spot also moves corneal resistance factor, by +0.0788 millimetres of mercury per copy of the same
-    version. That second result was not re-tested in the other two groups, so nothing is known about whether it
-    holds up elsewhere.
+    At this spot near the BGN gene you carry two copies of the G version. The cornea is the clear front of
+    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is
+    how much of that energy it soaks up. In UK Biobank each copy of the G version went with +0.0707
+    millimetres of mercury of corneal hysteresis — the same unit as an eye pressure; in this study these
+    readings averaged about 11. It was not among the spots re-tested in the other two groups of people, so
+    nothing is known about whether it holds up elsewhere; that is not the same as its having failed. The G
+    version is the less common one here, on about 24 % of chromosomes in the study. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0788
+    millimetres of mercury per copy of the same version. That second result was not re-tested in the other two
+    groups, so nothing is known about whether it holds up elsewhere.
 - genotype: A/G
   state: neutral
   phenotype: 'Corneal cushioning 1 G (+0.0707 mmHg/copy)'
   conclusion: >-
-    At this spot near the BGN gene you carry one copy of the G version and one of the A version. The cornea is the
-    clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal
-    hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the G version went with +0.0707
-    millimetres of mercury of corneal hysteresis (P = 4.4e-24) — the same unit as an eye pressure; in this study
-    these readings averaged about 11. It was not among the spots re-tested in the other two groups of people, so
-    nothing is known about whether it holds up elsewhere; that is not the same as its having failed. The G version
-    is the less common one here, on about 24 % of chromosomes in the study. This is an average difference between
-    groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye clinic measures this
-    directly in seconds. The same spot also moves corneal resistance factor, by +0.0788 millimetres of mercury per
-    copy of the same version. That second result was not re-tested in the other two groups, so nothing is known
-    about whether it holds up elsewhere.
+    At this spot near the BGN gene you carry one copy of the G version and one of the A version. The cornea is
+    the clear front of your eye; a brief puff of air in an eye test flattens it and it springs back, and
+    corneal hysteresis is how much of that energy it soaks up. In UK Biobank each copy of the G version went
+    with +0.0707 millimetres of mercury of corneal hysteresis — the same unit as an eye pressure; in this
+    study these readings averaged about 11. It was not among the spots re-tested in the other two groups of
+    people, so nothing is known about whether it holds up elsewhere; that is not the same as its having
+    failed. The G version is the less common one here, on about 24 % of chromosomes in the study. This is an
+    average difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and
+    an eye clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by
+    +0.0788 millimetres of mercury per copy of the same version. That second result was not re-tested in the
+    other two groups, so nothing is known about whether it holds up elsewhere.
 - genotype: A/A
   state: neutral
   phenotype: 'Corneal cushioning: 0 G copies'
   conclusion: >-
-    At this spot near the BGN gene you carry two copies of the A version. The cornea is the clear front of your
-    eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is how much of
-    that energy it soaks up. In UK Biobank each copy of the G version went with +0.0707 millimetres of mercury of
-    corneal hysteresis (P = 4.4e-24) — the same unit as an eye pressure; in this study these readings averaged
-    about 11. It was not among the spots re-tested in the other two groups of people, so nothing is known about
-    whether it holds up elsewhere; that is not the same as its having failed. The G version is the less common one
-    here, on about 24 % of chromosomes in the study. This is an average difference between groups: it cannot tell
-    you your own measurement and it is not a diagnosis, and an eye clinic measures this directly in seconds. The
-    same spot also moves corneal resistance factor, by +0.0788 millimetres of mercury per copy of the same
-    version. That second result was not re-tested in the other two groups, so nothing is known about whether it
-    holds up elsewhere.
+    At this spot near the BGN gene you carry two copies of the A version. The cornea is the clear front of
+    your eye; a brief puff of air in an eye test flattens it and it springs back, and corneal hysteresis is
+    how much of that energy it soaks up. In UK Biobank each copy of the G version went with +0.0707
+    millimetres of mercury of corneal hysteresis — the same unit as an eye pressure; in this study these
+    readings averaged about 11. It was not among the spots re-tested in the other two groups of people, so
+    nothing is known about whether it holds up elsewhere; that is not the same as its having failed. The G
+    version is the less common one here, on about 24 % of chromosomes in the study. This is an average
+    difference between groups: it cannot tell you your own measurement and it is not a diagnosis, and an eye
+    clinic measures this directly in seconds. The same spot also moves corneal resistance factor, by +0.0788
+    millimetres of mercury per copy of the same version. That second result was not re-tested in the other two
+    groups, so nothing is known about whether it holds up elsewhere.
 studies:
 - note: pmid-32716492
   quote: q204

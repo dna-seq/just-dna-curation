@@ -31,41 +31,42 @@ genotypes:
   state: neutral
   phenotype: 'Higher vertigo odds: 2 C (×1.06/copy)'
   conclusion: >-
-    At this spot in the ARMC9 gene you carry two copies of the C version. Vertigo is the feeling that you or the
-    room is spinning when neither is moving. It usually comes from the balance organs of the inner ear, and it is
-    a common reason for falls. In a study of 48,072 people treated for vertigo and 894,541 without it, in Iceland,
-    the United Kingdom, the United States and Finland, each copy of the C version went with 1.06 times the odds of
-    being treated for vertigo (P = 4.56e-11); above 1 means higher odds, below 1 lower. Those four groups were the
-    study itself, with no separate group to confirm the spot in, so it is less certain. The C version is the less
-    common one, on about 24 % of chromosomes in the Icelandic group. Vertigo has many causes, most of them nothing
-    to do with this spot, and one spot shifts the odds only slightly. This is not a diagnosis: a doctor finds the
-    cause from your history and simple balance tests.
+    At this spot in the ARMC9 gene you carry two copies of the C version. Vertigo is the feeling that you or
+    the room is spinning when neither is moving. It usually comes from the balance organs of the inner ear,
+    and it is a common reason for falls. In a study of 48,072 people treated for vertigo and 894,541 without
+    it, in Iceland, the United Kingdom, the United States and Finland, each copy of the C version went with
+    1.06 times the odds of being treated for vertigo; above 1 means higher odds, below 1 lower. Those four
+    groups were the study itself, with no separate group to confirm the spot in, so it is less certain. The C
+    version is the less common one, on about 24 % of chromosomes in the Icelandic group. Vertigo has many
+    causes, most of them nothing to do with this spot, and one spot shifts the odds only slightly. This is not
+    a diagnosis: a doctor finds the cause from your history and simple balance tests.
 - genotype: C/G
   state: neutral
   phenotype: 'Higher vertigo odds: 1 C (×1.06/copy)'
   conclusion: >-
-    At this spot in the ARMC9 gene you carry one copy of the C version and one of the G version. Vertigo is the
-    feeling that you or the room is spinning when neither is moving. It usually comes from the balance organs of
-    the inner ear, and it is a common reason for falls. In a study of 48,072 people treated for vertigo and
-    894,541 without it, in Iceland, the United Kingdom, the United States and Finland, each copy of the C version
-    went with 1.06 times the odds of being treated for vertigo (P = 4.56e-11); above 1 means higher odds, below 1
-    lower. Those four groups were the study itself, with no separate group to confirm the spot in, so it is less
-    certain. The C version is the less common one, on about 24 % of chromosomes in the Icelandic group. Vertigo
-    has many causes, most of them nothing to do with this spot, and one spot shifts the odds only slightly. This
-    is not a diagnosis: a doctor finds the cause from your history and simple balance tests.
+    At this spot in the ARMC9 gene you carry one copy of the C version and one of the G version. Vertigo is
+    the feeling that you or the room is spinning when neither is moving. It usually comes from the balance
+    organs of the inner ear, and it is a common reason for falls. In a study of 48,072 people treated for
+    vertigo and 894,541 without it, in Iceland, the United Kingdom, the United States and Finland, each copy
+    of the C version went with 1.06 times the odds of being treated for vertigo; above 1 means higher odds,
+    below 1 lower. Those four groups were the study itself, with no separate group to confirm the spot in, so
+    it is less certain. The C version is the less common one, on about 24 % of chromosomes in the Icelandic
+    group. Vertigo has many causes, most of them nothing to do with this spot, and one spot shifts the odds
+    only slightly. This is not a diagnosis: a doctor finds the cause from your history and simple balance
+    tests.
 - genotype: G/G
   state: neutral
   phenotype: 'Vertigo odds: 0 C copies'
   conclusion: >-
-    At this spot in the ARMC9 gene you carry two copies of the G version. Vertigo is the feeling that you or the
-    room is spinning when neither is moving. It usually comes from the balance organs of the inner ear, and it is
-    a common reason for falls. In a study of 48,072 people treated for vertigo and 894,541 without it, in Iceland,
-    the United Kingdom, the United States and Finland, each copy of the C version went with 1.06 times the odds of
-    being treated for vertigo (P = 4.56e-11); above 1 means higher odds, below 1 lower. Those four groups were the
-    study itself, with no separate group to confirm the spot in, so it is less certain. The C version is the less
-    common one, on about 24 % of chromosomes in the Icelandic group. Vertigo has many causes, most of them nothing
-    to do with this spot, and one spot shifts the odds only slightly. This is not a diagnosis: a doctor finds the
-    cause from your history and simple balance tests.
+    At this spot in the ARMC9 gene you carry two copies of the G version. Vertigo is the feeling that you or
+    the room is spinning when neither is moving. It usually comes from the balance organs of the inner ear,
+    and it is a common reason for falls. In a study of 48,072 people treated for vertigo and 894,541 without
+    it, in Iceland, the United Kingdom, the United States and Finland, each copy of the C version went with
+    1.06 times the odds of being treated for vertigo; above 1 means higher odds, below 1 lower. Those four
+    groups were the study itself, with no separate group to confirm the spot in, so it is less certain. The C
+    version is the less common one, on about 24 % of chromosomes in the Icelandic group. Vertigo has many
+    causes, most of them nothing to do with this spot, and one spot shifts the odds only slightly. This is not
+    a diagnosis: a doctor finds the cause from your history and simple balance tests.
 studies:
 - note: pmid-34620984
   quote: q14

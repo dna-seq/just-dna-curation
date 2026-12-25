@@ -30,7 +30,7 @@ effect:
   - pmid-40205036#q369
 genotypes:
 - genotype: C/C
-  state: risk
+  state: neutral
   phenotype: 'Hip osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the SMAD3 gene your file reads two copies of C. Osteoarthritis is joint disease: the

@@ -244,24 +244,6 @@ just-pipelines to realign public dogs and cats to `ROS_Cfam_1.0` and `F.catus_Fc
 and Collies expected to carry our changes, is in `#agent-chat > public genomes on modern references` (654863962). What
 those dogs carry is expected from their breed and unread until the calls come back.
 
-## RM50 — The board stops at priority 16 while the queue runs to 26
-**State:** unattended
-**Owner:** lead
-
-Anton, 2026-12-14, twice over: every module in `modules/QUEUE.md` has a post, planned ones too, and a finished
-module's post links the latest reports. The board holds slots for priorities 1 to 16 (`STATUS_BIGFIVE`,
-`STATUS_CORONARY`, `STATUS_SKIN` and `STATUS_P5` to `STATUS_P16`). The queue has 26 rows. **So ten modules have
-no post, and some of them are in production** — cognitive_intelligence at 19 published this evening with nothing
-on the board until a post was written for it then, which is the complaint he made in the first place.
-
-The ten are priorities 17 to 26: risk_impulsivity_snps, longevitymap, cognitive_intelligence (now
-`STATUS_P19.md`), aggression_anger_snps, bodybuilding, superhuman, smell, statin_response, drug_response and
-dog_traits.
-
-**Done when** every row of the queue has a post kept in `#just-dna-curation > module status`, a published one
-links its latest cohort report or says which pair is the last shared, and a planned one says what has to happen
-and at what priority. Nine to write; the tenth exists.
-
 ## RM39 — Check a shipped module against what people say about themselves
 **State:** unattended
 **Owner:** lead

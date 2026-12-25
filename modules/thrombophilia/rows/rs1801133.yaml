@@ -58,7 +58,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "random-effects pooled analysis of individual data, recessive model for C677T (pmid-23900608#q1)"
   statistical_test: >-
-    Random-effects pooled analysis of individual, recessive model for C677T
+    Random-effects pooled analysis of individual data, recessive model for C677T
   sample_size: 32760
   sample_unit: individuals
   n_cases: 11239

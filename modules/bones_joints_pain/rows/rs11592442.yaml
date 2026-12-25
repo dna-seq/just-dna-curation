@@ -30,7 +30,7 @@ effect:
   - pmid-40205036#q281
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot near the ADO gene your file reads two copies of A. Osteoarthritis is joint disease: the smooth

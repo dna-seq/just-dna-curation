@@ -1,0 +1,2 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
+PGS001322,MONDO_0005041,Glaucoma score (Tanigawa 2022): a higher score means glaucoma is more common; tested in 67425 Europeans; 655 variants,glaucoma,EUR,UK Biobank,0.5,research_only

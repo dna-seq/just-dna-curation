@@ -31,7 +31,7 @@ effect:
   - pmid-40205036#q214
 genotypes:
 - genotype: A/A
-  state: risk
+  state: neutral
   phenotype: 'Hip osteoarthritis: cannot be matched'
   conclusion: >-
     At this spot in or beside the CAHM gene your file reads two copies of A. Osteoarthritis is joint disease: the

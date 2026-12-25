@@ -5,6 +5,29 @@
   matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.
   It reads the headline and the state, not the longer text. **`curate check scores` refuses a `pgs.csv` line with a field
   too many or too few**, which only the enricher had caught.
+- thrombophilia 3.0.5 on the polygon (digest e3fc06d5efc7): two mirror-letter spots read "cannot be matched" for two of the same letter, P values are out of the texts, and rs1572088853 is placed in one direction only.
+- bodybuilding 2.0.6 on the polygon (digest 2fa0a8c28602), after review held 2.0.5: eight mirror-letter spots read "cannot be matched" for two of the same letter, grip headlines give the direction only, ACTN3's odds are per copy, P values are out of the texts, and the README no longer says that every lean mass effect is a few hundredths.
+- Study cells cut in mid-sentence are whole again: rs1801133 and rs1799963 (two cells) in thrombophilia, three tooth-number rows in
+  gut_liver_teeth, whose P values stay in the curator's note. bodybuilding's two heritability notes are in plain words.
+- eyes_ears 0.3.3 on the polygon (digest fcab2b0701c1): one small polygenic score for glaucoma, PGS001322; at 24 mirror-letter spots two of the same letter read "cannot be matched"; P values are out of the texts.
+- big_five_personality_snps: P values are out of every result text, 1,557 rows; 67 mirror-letter spots read "cannot be matched" for
+  two of the same letter. Eleven spots with four recorded letters lose the `strand_unconfirmed` flag: 1000 Genomes Europeans carry
+  only the study's own two there, so the strand is settled, and each row's verdict gives the frequencies.
+- sleep_rhythm_quirks (22 spots) and vo2max (1): two of the same mirror letter reads "cannot be matched", one of each is one copy.
+- bodybuilding, after the review that held 2.0.5: P values are out of 726 result texts; 8 mirror-letter spots read "cannot be matched"
+  for two of the same letter; the grip headlines that printed "kg/kg/copy" give the direction, and the text says what it comes to for
+  someone of 80 kg; ACTN3 says its odds are per copy; six study cells are in plain words, their originals kept in the analysis notes.
+- The status board has a post for every module in the queue (RM50, done): longevity, muscle and strength, statin response, and
+  genes and medicines were the last four. Their production versions were read from the catalog, where 2.0.2 and 2.0.3 of
+  bodybuilding, 3.0.2 and 3.0.3 of longevitymap, and 0.1.1 and 0.1.2 of drug_response hold the same content as the version before.
+- bones_joints_pain: at 31 mirror-letter spots, two of the same letter is neutral, as its headline "cannot be matched" says; it
+  was marked risk or protective at one of the two.
+- eyes_ears (24 spots) and thrombophilia (2): where a spot's two versions are mirror letters, two of the same letter now reads
+  "cannot be matched" and claims no direction; one of each is one copy and keeps its figure. rs7586187 gained the
+  `strand_unconfirmed` flag it lacked, so `curate check alleles` has no failure left in eyes_ears.
+- eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
+  study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
+  agree, moved into the curator's analysis notes, which no report prints.
 - heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
 - **`curate check indels` finds an insertion or deletion written the wrong way round, and reads the rows named by rsid**

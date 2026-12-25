@@ -31,7 +31,7 @@ effect:
   - pmid-35332129#q18
 genotypes:
 - genotype: G/G
-  state: protective
+  state: neutral
   phenotype: 'Carpal tunnel: cannot be matched'
   conclusion: >-
     At this spot in or beside the R3HCC1L gene your file reads two copies of G. Carpal tunnel syndrome is pressure

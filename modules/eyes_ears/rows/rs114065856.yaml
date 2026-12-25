@@ -30,32 +30,35 @@ genotypes:
   state: neutral
   phenotype: 'Lower Fuchs odds: 2 T (×0.61)'
   conclusion: >-
-    At this spot near the COL18A1 gene you carry two copies of the T version. Fuchs dystrophy slowly clouds the cornea, the
-    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the T version
-    went with 0.61 times the odds of the disease against the C version (P = 2.9e-9); above 1 means higher odds, below 1 lower.
-    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The T version
-    is the less common one, on about 4 % of chromosomes. The study gives no separate figure for two copies. This is not a
-    diagnosis: an eye specialist finds the disease by examining the cornea.
+    At this spot near the COL18A1 gene you carry two copies of the T version. Fuchs dystrophy slowly clouds
+    the cornea, the clear front of the eye, mostly after middle age. In a study of 3,970 people with it and
+    333,794 without, the T version went with 0.61 times the odds of the disease against the C version; above 1
+    means higher odds, below 1 lower. The link was clear only when two studies were combined, so it still
+    needs confirming. The T version is the less common one, on about 4 % of chromosomes. The study gives no
+    separate figure for two copies. This is not a diagnosis: an eye specialist finds the disease by examining
+    the cornea.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower Fuchs odds: 1 T (×0.61)'
   conclusion: >-
-    At this spot near the COL18A1 gene you carry one copy of the T version and one of the C version. Fuchs dystrophy slowly
-    clouds the cornea, the clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794
-    without, the T version went with 0.61 times the odds of the disease against the C version (P = 2.9e-9); above 1 means
-    higher odds, below 1 lower. It reached the genome-wide threshold only when two studies were combined, so it still needs
-    confirming. The T version is the less common one, on about 4 % of chromosomes. The study gives no separate figure for
-    two copies. This is not a diagnosis: an eye specialist finds the disease by examining the cornea.
+    At this spot near the COL18A1 gene you carry one copy of the T version and one of the C version. Fuchs
+    dystrophy slowly clouds the cornea, the clear front of the eye, mostly after middle age. In a study of
+    3,970 people with it and 333,794 without, the T version went with 0.61 times the odds of the disease
+    against the C version; above 1 means higher odds, below 1 lower. The link was clear only when two studies
+    were combined, so it still needs confirming. The T version is the less common one, on about 4 % of
+    chromosomes. The study gives no separate figure for two copies. This is not a diagnosis: an eye specialist
+    finds the disease by examining the cornea.
 - genotype: C/C
   state: neutral
   phenotype: 'Fuchs dystrophy odds: 0 T copies'
   conclusion: >-
-    At this spot near the COL18A1 gene you carry two copies of the C version. Fuchs dystrophy slowly clouds the cornea, the
-    clear front of the eye, mostly after middle age. In a study of 3,970 people with it and 333,794 without, the T version
-    went with 0.61 times the odds of the disease against the C version (P = 2.9e-9); above 1 means higher odds, below 1 lower.
-    It reached the genome-wide threshold only when two studies were combined, so it still needs confirming. The T version
-    is the less common one, on about 4 % of chromosomes. The study gives no separate figure for two copies. This is not a
-    diagnosis: an eye specialist finds the disease by examining the cornea.
+    At this spot near the COL18A1 gene you carry two copies of the C version. Fuchs dystrophy slowly clouds
+    the cornea, the clear front of the eye, mostly after middle age. In a study of 3,970 people with it and
+    333,794 without, the T version went with 0.61 times the odds of the disease against the C version; above 1
+    means higher odds, below 1 lower. The link was clear only when two studies were combined, so it still
+    needs confirming. The T version is the less common one, on about 4 % of chromosomes. The study gives no
+    separate figure for two copies. This is not a diagnosis: an eye specialist finds the disease by examining
+    the cornea.
 studies:
 - note: pmid-38582945
   quote: q20

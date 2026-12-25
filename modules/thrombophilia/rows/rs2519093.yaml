@@ -27,30 +27,33 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 0 T copies'
-  conclusion: 'At this spot near the ABO gene you carry two copies of the C version. In a study of 2,927 people of European
-    ancestry (people who had had a clot in the veins and matched people who had not), each copy of the T version went with
-    1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the A1 blood group; the authors
-    found its effect was not explained by the O versus non-O blood type alone. The effect is small: age, weight, surgery,
-    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
-    own.'
+  conclusion: >-
+    At this spot near the ABO gene you carry two copies of the C version. In a study of 2,927 people of
+    European ancestry (people who had had a clot in the veins and matched people who had not), each copy of
+    the T version went with 1.68 times the odds of a clot (odds ratio 1.68 per copy). The T version marks the
+    A1 blood group; the authors found its effect was not explained by the O versus non-O blood type alone. The
+    effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: 'Blood clots: 1 T, 1.68× odds/copy'
-  conclusion: 'At this spot near the ABO gene you carry one copy of the T version and one of the C version. In a study of
-    2,927 people of European ancestry (people who had had a clot in the veins and matched people who had not), each copy of
-    the T version went with 1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the
-    A1 blood group; the authors found its effect was not explained by the O versus non-O blood type alone. The effect is small:
-    age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
-    about you on its own.'
+  conclusion: >-
+    At this spot near the ABO gene you carry one copy of the T version and one of the C version. In a study of
+    2,927 people of European ancestry (people who had had a clot in the veins and matched people who had not),
+    each copy of the T version went with 1.68 times the odds of a clot (odds ratio 1.68 per copy). The T
+    version marks the A1 blood group; the authors found its effect was not explained by the O versus non-O
+    blood type alone. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and
+    hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
   phenotype: 'Blood clots: 2 T, 1.68× odds/copy'
-  conclusion: 'At this spot near the ABO gene you carry two copies of the T version. In a study of 2,927 people of European
-    ancestry (people who had had a clot in the veins and matched people who had not), each copy of the T version went with
-    1.68 times the odds of a clot (odds ratio 1.68 per copy, P = 8.08E-16). The T version marks the A1 blood group; the authors
-    found its effect was not explained by the O versus non-O blood type alone. The effect is small: age, weight, surgery,
-    long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its
-    own.'
+  conclusion: >-
+    At this spot near the ABO gene you carry two copies of the T version. In a study of 2,927 people of
+    European ancestry (people who had had a clot in the veins and matched people who had not), each copy of
+    the T version went with 1.68 times the odds of a clot (odds ratio 1.68 per copy). The T version marks the
+    A1 blood group; the authors found its effect was not explained by the O versus non-O blood type alone. The
+    effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more,
+    and this result says nothing useful about you on its own.
 flags:
 - token: locus_overlap:rs8176719
   cites:

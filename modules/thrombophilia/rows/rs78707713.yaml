@@ -24,33 +24,36 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Blood clots: 0 T copies'
-  conclusion: 'At this spot near the TSPAN15 gene you carry two copies of the C version. In the largest genetic study of blood
-    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
-    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the C
-    version (odds ratio 1.194, as the study reports it; the paper does not say how it depends on the number of copies). Its
-    P value is 1.6e-99. The T version is on about 87 % of chromosomes in the study''s participants. The effect is small: age,
-    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
-    about you on its own.'
+  conclusion: >-
+    At this spot near the TSPAN15 gene you carry two copies of the C version. In the largest genetic study of
+    blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the T version went with
+    higher odds of a clot than the C version (odds ratio 1.194, as the study reports it; the paper does not
+    say how it depends on the number of copies). The T version is on about 87 % of chromosomes in the study's
+    participants. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
   phenotype: 'Blood clots: 1 T, 1.194× odds'
-  conclusion: 'At this spot near the TSPAN15 gene you carry one copy of the T version and one of the C version. In the largest
-    genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
-    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of
-    a clot than the C version (odds ratio 1.194, as the study reports it; the paper does not say how it depends on the number
-    of copies). Its P value is 1.6e-99. The T version is on about 87 % of chromosomes in the study''s participants. The effect
-    is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says
-    nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the TSPAN15 gene you carry one copy of the T version and one of the C version. In the
+    largest genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671
+    who had not, from six cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the
+    T version went with higher odds of a clot than the C version (odds ratio 1.194, as the study reports it;
+    the paper does not say how it depends on the number of copies). The T version is on about 87 % of
+    chromosomes in the study's participants. The effect is small: age, weight, surgery, long immobility,
+    cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
   phenotype: 'Blood clots: 2 T, 1.194× odds'
-  conclusion: 'At this spot near the TSPAN15 gene you carry two copies of the T version. In the largest genetic study of blood
-    clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six cohorts in Denmark,
-    Iceland, the United States, Finland and the United Kingdom), the T version went with higher odds of a clot than the C
-    version (odds ratio 1.194, as the study reports it; the paper does not say how it depends on the number of copies). Its
-    P value is 1.6e-99. The T version is on about 87 % of chromosomes in the study''s participants. The effect is small: age,
-    weight, surgery, long immobility, cancer, pregnancy and hormones matter far more, and this result says nothing useful
-    about you on its own.'
+  conclusion: >-
+    At this spot near the TSPAN15 gene you carry two copies of the T version. In the largest genetic study of
+    blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six
+    cohorts in Denmark, Iceland, the United States, Finland and the United Kingdom), the T version went with
+    higher odds of a clot than the C version (odds ratio 1.194, as the study reports it; the paper does not
+    say how it depends on the number of copies). The T version is on about 87 % of chromosomes in the study's
+    participants. The effect is small: age, weight, surgery, long immobility, cancer, pregnancy and hormones
+    matter far more, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-36658437
   quote: q52

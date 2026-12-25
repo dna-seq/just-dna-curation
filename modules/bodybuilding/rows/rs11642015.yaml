@@ -28,27 +28,33 @@ genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'Grip strength: 0 C copies'
-  conclusion: At this spot in the FTO gene you carry two copies of the T version. In a study of 334,925 UK Biobank participants,
-    each copy of the C version went with a slightly stronger grip for a person's weight (+0.004 kg of grip per kg of body
-    weight per C copy, P = 7.5e-49). FTO is best known for body weight, and this measure is divided by weight, so the result
-    may be about weight more than about muscle. The C version is on about 60 % of chromosomes in that study. Training, age,
-    sex and body size matter far more, and this result says nothing useful about you on its own.
+  conclusion: >-
+    At this spot in the FTO gene you carry two copies of the T version. In a study of 334,925 UK Biobank
+    participants, each copy of the C version went with a slightly stronger grip for a person's weight (+0.004
+    kg of grip per kg of body weight per C copy). For someone of 80 kg that is about a third of a kilogram of grip per copy. FTO is best known for body weight, and this measure is
+    divided by weight, so the result may be about weight more than about muscle. The C version is on about 60
+    % of chromosomes in that study. Training, age, sex and body size matter far more, and this result says
+    nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Stronger grip: 1 C (+0.004 kg/kg/copy)'
-  conclusion: At this spot in the FTO gene you carry one copy of the C version and one of the T version. In a study of 334,925
-    UK Biobank participants, each copy of the C version went with a slightly stronger grip for a person's weight (+0.004 kg
-    of grip per kg of body weight per C copy, P = 7.5e-49). FTO is best known for body weight, and this measure is divided
-    by weight, so the result may be about weight more than about muscle. The C version is on about 60 % of chromosomes in
-    that study. Training, age, sex and body size matter far more, and this result says nothing useful about you on its own.
+  phenotype: 'Stronger grip: 1 C'
+  conclusion: >-
+    At this spot in the FTO gene you carry one copy of the C version and one of the T version. In a study of
+    334,925 UK Biobank participants, each copy of the C version went with a slightly stronger grip for a
+    person's weight (+0.004 kg of grip per kg of body weight per C copy). For someone of 80 kg that is about a third of a kilogram of grip per copy. FTO is best known for body weight,
+    and this measure is divided by weight, so the result may be about weight more than about muscle. The C
+    version is on about 60 % of chromosomes in that study. Training, age, sex and body size matter far more,
+    and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
-  phenotype: 'Stronger grip: 2 C (+0.004 kg/kg/copy)'
-  conclusion: At this spot in the FTO gene you carry two copies of the C version. In a study of 334,925 UK Biobank participants,
-    each copy of the C version went with a slightly stronger grip for a person's weight (+0.004 kg of grip per kg of body
-    weight per C copy, P = 7.5e-49). FTO is best known for body weight, and this measure is divided by weight, so the result
-    may be about weight more than about muscle. The C version is on about 60 % of chromosomes in that study. Training, age,
-    sex and body size matter far more, and this result says nothing useful about you on its own.
+  phenotype: 'Stronger grip: 2 C'
+  conclusion: >-
+    At this spot in the FTO gene you carry two copies of the C version. In a study of 334,925 UK Biobank
+    participants, each copy of the C version went with a slightly stronger grip for a person's weight (+0.004
+    kg of grip per kg of body weight per C copy). For someone of 80 kg that is about a third of a kilogram of grip per copy. FTO is best known for body weight, and this measure is
+    divided by weight, so the result may be about weight more than about muscle. The C version is on about 60
+    % of chromosomes in that study. Training, age, sex and body size matter far more, and this result says
+    nothing useful about you on its own.
 studies:
 - note: pmid-29691431
   quote: q7
@@ -69,7 +75,7 @@ studies:
   study_design: gwas
   analysis_note: "linear regression, additive (pmid-29691431#q2)"
   statistical_test: >-
-    Linear regression, additive
+    A test of each copy of the letter against grip strength divided by body weight
   sample_size: 334925
   sample_unit: individuals
   curator: claude-opus-5-5
