@@ -157,5 +157,17 @@
     "content_signature": "sha256:12f9a9923d8a7b89d24e962d2c7d516b95b7a01253b0e15dd1efe1885ae0e101",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-24T00:46:09+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/statin_response@0.3.3",
+    "namespace": "test-just-dna-curation",
+    "name": "statin_response",
+    "version": "0.3.3",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:5cf86eb0091c130e25711191c280cb2f50565eae1caf9064d7108fad0e969e3c",
+    "content_signature": "sha256:5fac8824cc669821c4470cd98d091136b9db54466b98c3a0cd20c6e7a27687da",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T05:50:26+00:00"
   }
 ]

@@ -1018,7 +1018,7 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 | gut_liver_teeth 0.3.7 | 82f364470eb8 | built, page asked; review what changed since 0.3.6 |
 | heart_vessels 0.1.1 | 3ccbb32a50b3 | built, page asked; review what changed since 0.1.0 |
 | skin_looks 0.4.8 | bfc1679fb854 | built, page asked |
-| statin_response 0.3.3 | | the re-export is in the tree, uncommitted: 20 study cells, wording only. Waits for the curator's new name for the "LDL lowering" section (asked in the module's topic), then README, export, build |
+| statin_response 0.3.3 | 5cf86eb0091c | built, page asked; 0.3.2 was cleared, so review the new section name and the study wording |
 | brain_ageing 0.1.0 | | first build. Description, README and score are in (963393616), written for 203 spots. Waits for the curator: nine tier C rows would be shown, and wording (654911839). Its exported tables in the tree still hold those nine: export again before building |
 
 - **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
@@ -1029,3 +1029,5 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
   `scan.py` flags heart_vessels' "Lower number" headlines as contradictions for a like reason.
 - The page jobs (7025869 to 7025874, 7025948) wait on the group's CPU cap, perhaps for days. just-dna-lite/lead has a proposal for
   starting them sooner (654912782); the jobs and the choice are theirs.
+- Pages rendered from just-dna-lite a553194 or later word the score ratings, the score direction and the "no copy" odds anew: check the
+  two score sentences on the first such page, since their builder has not seen them rendered.
