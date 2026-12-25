@@ -61,6 +61,8 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- lipidmetabolism 3.0.11 on the polygon (digest 7204a19addbc): one copy of a rarer, lowering version is no longer marked as higher risk,
+  at 133 spots, and the section texts say what a mark and a standard deviation mean.
 - heart_vessels 0.1.1 on the polygon (digest 3ccbb32a50b3), with its first review taken.
 - gut_liver_teeth 0.3.7 on the polygon (digest 82f364470eb8), with the review of 0.3.6 taken.
 - lipidmetabolism, the review of 3.0.10: the bad cholesterol score names its Hispanic training group, and the three score notes are in plain

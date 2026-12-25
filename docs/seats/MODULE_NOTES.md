@@ -1013,7 +1013,7 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 | vo2max 3.0.5 | 462deb4d8292 | built, page asked |
 | Big Five 3.2.12 | 3b2462490299 | built, page asked |
 | sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked last |
-| lipidmetabolism 3.0.10 | bbaed0887ddc held | (`cohort_7b4c64d/review_lipid/VERDICT.md`) at 20 spots people with one copy of a rarer lowering version are marked "Higher risk", and two lipoprotein(a) spots call the common version rare: with the curator (654910334). My score notes, README line and scale are in; then 3.0.11 |
+| lipidmetabolism 3.0.11 | 7204a19addbc | built, page asked; review what changed since 3.0.10 (`cohort_7b4c64d/review_lipid/VERDICT.md`), the 133 turned spots first |
 | eyes_ears 0.3.3 | fcab2b0701c1 held | (`cohort_bf60020/review_eyes/VERDICT.md`) my README, description and score note are in; five points with the curator (654909121); just-dna-lite fixed the score's rating (d60e36d); then 0.3.4 |
 | gut_liver_teeth 0.3.7 | 82f364470eb8 | built, page asked; review what changed since 0.3.6 |
 | heart_vessels 0.1.1 | 3ccbb32a50b3 | built, page asked; review what changed since 0.1.0 |

@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.10)
+# Cholesterol and blood fats (version 3.0.11)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,21 @@ section holds rows of more than one trait, its row names each.
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
+
+## What changed in 3.0.11
+
+- **People who carry a rarer, lowering version are no longer marked "Higher risk".** At 133 spots nearly everyone carries the
+  version that raises the level. Version 3.0.10 counted that version, so someone with one copy of it was marked at risk,
+  although one copy means a lower level than most people have. These spots now count the rarer version. One copy reads, for
+  example, "Less bad cholesterol: 1 T" and is marked as helpful, and two copies of the common version are neutral.
+- **Where the line is:** the raising version is on at least 88 % of chromosomes, so more than three people in four carry two
+  copies of it. Below that line a result still counts the raising version.
+- **Two lipoprotein(a) spots, rs4708871 and rs6919346, name the right letter as the rarer one.** Before, they had it the other way round.
+- **Two copies of T at rs7412, near the APOE gene, are neutral,** because this spot alone does not show the APOE type.
+- The section texts explain what a standard deviation is and what a mark means. Each study line gives the number of people read at
+  that spot. The score notes are in plain words, and the bad cholesterol score names all three groups it was built in.
+- No spot was added or removed, and no study's figure changed. Where the counted version changed, the figure is the same size
+  with the opposite sign.
 
 ## What changed in 3.0.10
 
@@ -146,15 +161,26 @@ The report lists one section per entry below.
 - **Bad cholesterol, the LDL on a blood test:** This section is about the cholesterol carried in LDL particles, often
   called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. Graham 2021
   measured it in up to 1.65 million people of five ancestry groups.
+  Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
+  people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Blood fats, the triglycerides on a blood test:** This section is about triglycerides, the main kind of fat carried
   in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. The same
   study measured it.
+  Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
+  people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Good cholesterol, the HDL on a blood test:** This section is about the cholesterol carried in HDL particles, which
   take it back to the liver. A low level goes with heart disease. The same study measured it.
+  Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. No result here carries a mark, because more of it is not clearly better.
 - **Lipoprotein(a), a fat particle you inherit:** This section is about lipoprotein(a), a particle like the one that
   carries bad cholesterol. Its level is set mostly by the LPA gene and changes little over life, and a high level raises
   the risk of heart disease. One blood test measures it. The spots here share one signal, so never add them up, however
   many of them your file could be read for.
+  Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
+  people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Rare strong changes to cholesterol and heart risk:** This section is about single DNA changes in the PCSK9, APOC3,
   LPA and CETP genes that have a large effect. Nine report the odds of heart disease and one reports bad cholesterol.
   The PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for this one change
