@@ -75,3 +75,10 @@ The curator's order of work for this module, and why that order.
   the 385 heterozygote headlines name their trait ("A/G: napping in between"; six words at most), and each trait has
   its own group in the vocabulary, so `category` exports the trait's name and a report can group rows by it. Walking
   pace and beat synchronization still have no EFO term (OLS searched again 2026-12-01: none).
+- 2026-12-25, the review of 1.0.14 (the curator's sleep_review/turn.py): 23 rows counted a version on 88 % or more of European
+  chromosomes, so nearly everyone read their headline. They count the other version now (oriented_from, sign changed or odds
+  turned over), and each text says that most people carry two copies of the common one. Which version is the less common one
+  comes from the 1000 Genomes' European frequencies (Ensembl) where the study's table gave only the smaller frequency. The
+  insomnia note quotes that people answering "sometimes" were left out of the frequent-symptoms scan (pmid-30804566#q186).
+  Not done: the walking-pace rows that were not turned still say "the study does not say which".
+

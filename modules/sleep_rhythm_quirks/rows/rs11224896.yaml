@@ -4,58 +4,63 @@ group: napping_lead
 trait: napping
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank (Supplementary
-  Data 1, pmid-33568662#q33; beta 0.0111605 for T, P 1.1e-08), added by the module's build (REQUIREMENTS, seed list). Replication
-  in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q34: beta 0.008517, P 1.39e-05, same direction, P < 0.05,
-  also past the paper's own Bonferroni threshold). Tier A (P < 0.05, same direction, REQUIREMENTS; the paper's own threshold
-  was stricter, pmid-33568662#q12), no weight (scale none).
+  Not in any earlier version: a genome-wide significant lead of Dashti 2021 for daytime napping in UK Biobank
+  (Supplementary Data 1, pmid-33568662#q33; beta 0.0111605 for T, P 1.1e-08), added by the module's build
+  (REQUIREMENTS, seed list). Replication in 23andMe, independent of UK Biobank: 23andMe (pmid-33568662#q34: beta
+  0.008517, P 1.39e-05, same direction, P < 0.05, also past the paper's own Bonferroni threshold). Tier A (P < 0.05,
+  same direction, REQUIREMENTS; the paper's own threshold was stricter, pmid-33568662#q12), no weight (scale none).
+  The row counts C, the less common version, where the study counts T: T is on about 89 % of European chromosomes in
+  the 1000 Genomes (Ensembl), so a row counting T gave nearly everyone its headline (review of 1.0.14, 2026-12-25).
+  The size is the study's turned over, its sign changed.
 tier:
   value: A
   cites:
   - pmid-33568662#q33
   - pmid-33568662#q34
 effect:
-  effect_allele: T
-  effect_size: 0.0111605
+  effect_allele: C
+  effect_size: -0.0111605
   effect_measure: beta
   effect_unit: >-
     steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   effect_model: per_allele
-  direction: higher
+  direction: lower
+  oriented_from: T
   weight_scale: none
   cites:
   - pmid-33568662#q33
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Napping: 0 T copies"
+  phenotype: "Less napping: 2 C copies"
   conclusion: >-
-    At this spot in the region near the TRPC6, ANGPTL5 genes you carry two copies of the C version. In a study of
-    about 453,000 people, each copy of the T version went with more frequent daytime napping than the
-    C version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The C version is the
-    less common one (on about 11 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
-    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot in the region near the TRPC6, ANGPTL5 genes you carry two copies of the C version. In a study
+    of about 453,000 people, each copy of the C version went with less frequent daytime napping than the T
+    version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The C version is
+    the less common one (on about 11 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of T, so two copies of C are uncommon. Napping is shaped far more by age, work, sleep at night and
+    health than by any single DNA spot, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: "More napping: 1 T copy"
+  phenotype: "Less napping: 1 C copy"
   conclusion: >-
-    At this spot in the region near the TRPC6, ANGPTL5 genes you carry one copy of the T version and one of the C
-    version. In a study of about 453,000 people, each copy of the T version went with more frequent
-    daytime napping than the C version: about 0.011 of a step between the answers never/rarely, sometimes and
-    usually. The C version is the less common one (on about 11 % of chromosomes in the UK Biobank participants).
-    Napping is shaped far more by age, work, sleep at night and health than by any single DNA spot, and this result
-    says nothing useful about you on its own.
+    At this spot in the region near the TRPC6, ANGPTL5 genes you carry one copy of the T version and one of
+    the C version. In a study of about 453,000 people, each copy of the C version went with less frequent
+    daytime napping than the T version: about 0.011 of a step between the answers never/rarely, sometimes and
+    usually. The C version is the less common one (on about 11 % of chromosomes in the UK Biobank
+    participants). Most people carry two copies of T, so one copy of C is less common. Napping is shaped far
+    more by age, work, sleep at night and health than by any single DNA spot, and this result says nothing
+    useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: "More napping: 2 T copies"
+  phenotype: "Napping: 0 C copies"
   conclusion: >-
-    At this spot in the region near the TRPC6, ANGPTL5 genes you carry two copies of the T version. In a study of
-    about 453,000 people, each copy of the T version went with more frequent daytime napping than the
-    C version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The C version is the
-    less common one (on about 11 % of chromosomes in the UK Biobank participants). Napping is shaped far more by
-    age, work, sleep at night and health than by any single DNA spot, and this result says nothing useful about you
-    on its own.
+    At this spot in the region near the TRPC6, ANGPTL5 genes you carry two copies of the T version. In a study
+    of about 453,000 people, each copy of the C version went with less frequent daytime napping than the T
+    version: about 0.011 of a step between the answers never/rarely, sometimes and usually. The C version is
+    the less common one (on about 11 % of chromosomes in the UK Biobank participants). Most people carry two
+    copies of T, as you do. Napping is shaped far more by age, work, sleep at night and health than by any
+    single DNA spot, and this result says nothing useful about you on its own.
 studies:
 - note: pmid-33568662
   quote: q33

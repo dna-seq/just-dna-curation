@@ -4,22 +4,26 @@ group: left_handedness_lead
 trait: handedness
 verdict: added
 verdict_reason: >-
-  Not in any earlier version: a lead SNP of Cuellar-Partida 2021's meta-analysis of 23andMe, UK Biobank and the International
-  Handedness Consortium for left-handedness (Supplementary Table 2, pmid-32989287#q42; Z 5.86 for A, P 4.63e-09, directions
-  ++? in the order pmid-32989287#q5), added by the module's build (REQUIREMENTS, seed list). Every cohort the paper had
-  is inside the meta-analysis, so no independent replication: tier B, no weight (scale none). The OR is the 23andMe estimate
-  (pmid-32989287#q4), not the meta-analysis's. In the ambidexterity GWAS it gives Z 2.579 for A, P 0.009897 (pmid-32989287#q43),
-  kept as a further study. The GRCh38 record lists more alleles (A/G/T); the row reads the two the study tested.
+  Not in any earlier version: a lead SNP of Cuellar-Partida 2021's meta-analysis of 23andMe, UK Biobank and the
+  International Handedness Consortium for left-handedness (Supplementary Table 2, pmid-32989287#q42; Z 5.86 for A, P
+  4.63e-09, directions ++? in the order pmid-32989287#q5), added by the module's build (REQUIREMENTS, seed list).
+  Every cohort the paper had is inside the meta-analysis, so no independent replication: tier B, no weight (scale
+  none). The OR is the 23andMe estimate (pmid-32989287#q4), not the meta-analysis's. In the ambidexterity GWAS it
+  gives Z 2.579 for A, P 0.009897 (pmid-32989287#q43), kept as a further study. The GRCh38 record lists more alleles
+  (A/G/T); the row reads the two the study tested. The row counts G, the less common version, where the study counts
+  A: A is on about 93 % of European chromosomes in the 1000 Genomes (Ensembl), so a row counting A gave nearly
+  everyone its headline (review of 1.0.14, 2026-12-25). The size is the study's turned over, 1/1.04243 = 0.96.
 tier:
   value: B
   cites:
   - pmid-32989287#q42
 effect:
-  effect_allele: A
-  effect_size: 1.04243
+  effect_allele: G
+  effect_size: 0.96
   effect_measure: OR
   effect_model: unknown
-  direction: higher
+  direction: lower
+  oriented_from: A
   weight_scale: none
   cites:
   - pmid-32989287#q42
@@ -27,38 +31,43 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Left-handedness: 2 A (1.04× odds)"
+  phenotype: "Left-handedness: 0 G copies"
   conclusion: >-
-    At this spot near the ABT1 gene you carry two copies of the A version. In a genetic study of handedness (its
-    meta-analysis had an effective sample size of about 639,000), the A version went with higher odds of being
-    left-handed rather than right-handed than the G version (1.04 times the odds in 23andMe's participants; the
-    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
-    result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
-    alone. The G version is the less common one (on about 9 % of chromosomes in the study's participants). Which
-    hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the ABT1 gene you carry two copies of the A version. In a genetic study of handedness
+    (its meta-analysis had an effective sample size of about 639,000), the G version went with lower odds of
+    being left-handed rather than right-handed than the A version (0.96 times the odds in 23andMe's
+    participants, the study's figure for A turned over; the paper does not say how it depends on the number of
+    copies, and we could not verify that). The strength of the result was measured across the combined
+    studies, and the multiple of the odds comes from 23andMe's participants alone. The G version is the less
+    common one (on about 9 % of chromosomes in the study's participants). Most people carry two copies of A,
+    as you do. Which hand you favour is not set by any single DNA spot, and this result says nothing useful
+    about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: "Left-handedness: 1 A (1.04× odds)"
+  phenotype: "Left-handedness: 1 G (0.96× odds)"
   conclusion: >-
-    At this spot near the ABT1 gene you carry one copy of the A version and one of the G version. In a genetic study
-    of handedness (its meta-analysis had an effective sample size of about 639,000), the A version went with higher
-    odds of being left-handed rather than right-handed than the G version (1.04 times the odds in 23andMe's
-    participants; the paper does not say how it depends on the number of copies, and we could not verify that). The
-    strength of the result was measured across the combined studies, and the multiple of the odds comes from
-    23andMe's participants alone. The G version is the less common one (on about 9 % of chromosomes in the study's
-    participants). Which hand you favour is not set by any single DNA spot, and this result says nothing useful
-    about you on its own.
+    At this spot near the ABT1 gene you carry one copy of the A version and one of the G version. In a genetic
+    study of handedness (its meta-analysis had an effective sample size of about 639,000), the G version went
+    with lower odds of being left-handed rather than right-handed than the A version (0.96 times the odds in
+    23andMe's participants, the study's figure for A turned over; the paper does not say how it depends on the
+    number of copies, and we could not verify that). The strength of the result was measured across the
+    combined studies, and the multiple of the odds comes from 23andMe's participants alone. The G version is
+    the less common one (on about 9 % of chromosomes in the study's participants). Most people carry two
+    copies of A, so one copy of G is less common. Which hand you favour is not set by any single DNA spot, and
+    this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: "Left-handedness: 0 A copies"
+  phenotype: "Left-handedness: 2 G (0.96× odds)"
   conclusion: >-
-    At this spot near the ABT1 gene you carry two copies of the G version. In a genetic study of handedness (its
-    meta-analysis had an effective sample size of about 639,000), the A version went with higher odds of being
-    left-handed rather than right-handed than the G version (1.04 times the odds in 23andMe's participants; the
-    paper does not say how it depends on the number of copies, and we could not verify that). The strength of the
-    result was measured across the combined studies, and the multiple of the odds comes from 23andMe's participants
-    alone. The G version is the less common one (on about 9 % of chromosomes in the study's participants). Which
-    hand you favour is not set by any single DNA spot, and this result says nothing useful about you on its own.
+    At this spot near the ABT1 gene you carry two copies of the G version. In a genetic study of handedness
+    (its meta-analysis had an effective sample size of about 639,000), the G version went with lower odds of
+    being left-handed rather than right-handed than the A version (0.96 times the odds in 23andMe's
+    participants, the study's figure for A turned over; the paper does not say how it depends on the number of
+    copies, and we could not verify that). The strength of the result was measured across the combined
+    studies, and the multiple of the odds comes from 23andMe's participants alone. The G version is the less
+    common one (on about 9 % of chromosomes in the study's participants). Most people carry two copies of A,
+    so two copies of G are uncommon. Which hand you favour is not set by any single DNA spot, and this result
+    says nothing useful about you on its own.
 studies:
 - note: pmid-32989287
   quote: q42

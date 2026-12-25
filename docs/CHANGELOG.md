@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks, the curator's points of the review of 1.0.14: 23 rows count their less common version, so "Slower walking:
+  2 A copies" no longer reaches nearly everyone; each says which version is the less common one. Not built yet.
 - coronary 2.4.11 on the polygon (digest ad34faa4041a): the wrong comparison group that held 2.4.10 is gone from seven texts, and
   rs12413409 counts its less common version. Not in production.
 - sleep_rhythm_quirks 1.0.15 on the polygon (content signature 0439e2ade4c4; tables and digest f5affe66e98d are 1.0.14's): about
