@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- heart_vessels, the first review of 0.1.0: the 31 spots for the gap between the two numbers say "Pressure gap" and "a gap … wider" or
+  "narrower", never a pulse or a reading. Nine spots name the second number the study links them to, and two say that the study's groups
+  differed on the size. Each study cell gives the number of people at its own spot, 566,609 to 1,026,530, where all said 1,028,980.
 - gut_liver_teeth, the review of 0.3.6: the 82 spots of liver fat estimated from blood tests no longer claim a figure per copy, since the
   paper never says how two copies compare with one, and their headlines give direction and copies. "EoE" is "eosinophilic oesophagitis".
   At 30 mirror-letter spots two of the same letter cannot be matched and one of each reads as one copy; three of them are new

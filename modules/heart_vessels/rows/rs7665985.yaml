@@ -33,43 +33,47 @@ genotypes:
   phenotype: 'Upper number: 2 C (-0.141 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the LINC02273 gene you carry two copies of C. Blood pressure is written as two
-    numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry, each
-    copy of C went with a reading 0.141 millimetres of mercury lower on average. C is on about 64 % of chromosomes
-    in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight,
-    salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here is a
-    fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next in
-    the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry,
+    each copy of C went with a reading 0.141 millimetres of mercury lower on average. C is on about 64 % of
+    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
+    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference
+    here is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and
+    the next in the same person. Everyone studied was of European ancestry, so the figure may read differently
+    elsewhere.
 - genotype: C/T
   state: protective
   phenotype: 'Upper number: 1 C (-0.141 mmHg/copy)'
   conclusion: >-
-    At this spot in or beside the LINC02273 gene you carry one copy of C and one of T. Blood pressure is written as
-    two numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European ancestry,
-    each copy of C went with a reading 0.141 millimetres of mercury lower on average. C is on about 64 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    At this spot in or beside the LINC02273 gene you carry one copy of C and one of T. Blood pressure is written
+    as two numbers, and this row is about the upper number. In a study of up to 1,028,980 people of European
+    ancestry, each copy of C went with a reading 0.141 millimetres of mercury lower on average. C is on about 64 %
+    of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can
+    do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
+    difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
+    reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere.
 - genotype: T/T
   state: neutral
   phenotype: 'Upper number: 0 C copies'
   conclusion: >-
     At this spot in or beside the LINC02273 gene you carry two copies of T, and none of the C version this study
-    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of up to
-    1,028,980 people of European ancestry, each copy of C went with a reading 0.141 millimetres of mercury lower on
-    average. You carry none of that version, so nothing is added or taken away here. C is on about 64 % of
-    chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can do,
-    and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The difference here
-    is a fraction of a millimetre of mercury per copy, far smaller than the change between one reading and the next
-    in the same person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
+    measured. Blood pressure is written as two numbers, and this row is about the upper number. In a study of up
+    to 1,028,980 people of European ancestry, each copy of C went with a reading 0.141 millimetres of mercury
+    lower on average. You carry none of that version, so nothing is added or taken away here. C is on about 64 %
+    of chromosomes in the study. A cuff on your arm measures the thing itself in a minute, which no DNA file can
+    do, and weight, salt, alcohol, exercise and medicines move a reading far more than any one spot. The
+    difference here is a fraction of a millimetre of mercury per copy, far smaller than the change between one
+    reading and the next in the same person. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere.
 studies:
 - note: pmid-38689001
   quote: q40
   role: anchor
   trait: systolic_blood_pressure
   population: >-
-    1,028,980 people of European ancestry, from the studies the meta-analysis combines; blood pressure measured in
-    each study and adjusted for age, sex and body mass index
+    Up to 1,028,980 people of European ancestry, from the studies the meta-analysis combines; blood pressure
+    measured in each study and adjusted for age, sex and body mass index; 954,739 at this spot, counting each
+    person by how well the spot was read
   ancestry:
   - EUR
   p_value: '3.85 × 10−8'
@@ -84,6 +88,6 @@ studies:
   analysis_note: "inverse-variance weighted single-stage meta-analysis of the upper number of a blood pressure reading; Table 1, the new loci whose strongest trait is this one"
   statistical_test: >-
     Groups pooled in one step, each weighted by how precise its estimate was, for the upper blood pressure number
-  sample_size: 1028980
+  sample_size: 954739
   sample_unit: individuals
   curator: claude-opus-5

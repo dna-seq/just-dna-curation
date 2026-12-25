@@ -31,46 +31,46 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Pulse pressure: cannot be matched'
+  phenotype: 'Pressure gap: cannot be matched'
   conclusion: >-
     At this spot in or beside the C2CD3 gene your file reads two copies of T. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with your
-    letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the other
-    strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in your file
-    or the A. The study found one of the two versions going with a reading 0.101 millimetres of mercury lower on
-    average, and which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your
-    arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
-    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
-    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with
+    your letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the
+    other strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in
+    your file or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury
+    narrower on average, and which of them you carry cannot be said, so no result is shown for you at this spot. A
+    cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
+    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
+    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
+    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: A/T
   state: protective
-  phenotype: 'Pulse pressure: 1 copy (-0.101 mmHg)'
+  phenotype: 'Pressure gap: 1 copy (-0.101 mmHg/copy)'
   conclusion: >-
     At this spot in or beside the C2CD3 gene your file reads one copy of T and one of A. Blood pressure is written
     as two numbers, and this row is about the gap between the two numbers. The two versions at this spot are T and
     A, which swap places when a laboratory reads the other strand of the DNA. That does not matter for your own
     result: carrying one of each means you carry exactly one copy of the version the study measured, whichever
     letter it wrote for it. In a study of up to 1,028,980 people of European ancestry, each copy of T went with a
-    reading 0.101 millimetres of mercury lower on average. T is on about 48 % of chromosomes in the study. A cuff on
-    your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise
-    and medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
-    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere.
+    gap 0.101 millimetres of mercury narrower on average. T is on about 48 % of chromosomes in the study. A cuff
+    on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
+    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
+    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
+    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 - genotype: A/A
   state: neutral
-  phenotype: 'Pulse pressure: cannot be matched'
+  phenotype: 'Pressure gap: cannot be matched'
   conclusion: >-
     At this spot in or beside the C2CD3 gene your file reads two copies of A. Blood pressure is written as two
-    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with your
-    letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the other
-    strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in your file
-    or the A. The study found one of the two versions going with a reading 0.101 millimetres of mercury lower on
-    average, and which of them you carry cannot be said, so no result is shown for you at this spot. A cuff on your
-    arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol, exercise and
-    medicines move a reading far more than any one spot. The difference here is a fraction of a millimetre of
-    mercury per copy, far smaller than the change between one reading and the next in the same person. Everyone
-    studied was of European ancestry, so the figure may read differently elsewhere.
+    numbers, and this row is about the gap between the two numbers. The study's result cannot be lined up with
+    your letters here. The two versions at this spot are T and A, which swap places when a laboratory reads the
+    other strand of the DNA, and both are common, so there is no way to tell whether the study's T is the T in
+    your file or the A. The study found one of the two versions going with a gap 0.101 millimetres of mercury
+    narrower on average, and which of them you carry cannot be said, so no result is shown for you at this spot. A
+    cuff on your arm measures the thing itself in a minute, which no DNA file can do, and weight, salt, alcohol,
+    exercise and medicines move a reading far more than any one spot. The difference here is a fraction of a
+    millimetre of mercury per copy, far smaller than the change between one reading and the next in the same
+    person. Everyone studied was of European ancestry, so the figure may read differently elsewhere.
 flags:
 - token: 'strand_unconfirmed'
   cites:
@@ -84,8 +84,9 @@ studies:
   role: anchor
   trait: pulse_pressure
   population: >-
-    1,028,980 people of European ancestry, from the studies the meta-analysis combines; blood pressure measured in
-    each study and adjusted for age, sex and body mass index
+    Up to 1,028,980 people of European ancestry, from the studies the meta-analysis combines; blood pressure
+    measured in each study and adjusted for age, sex and body mass index; 1,006,450 at this spot, counting each
+    person by how well the spot was read
   ancestry:
   - EUR
   p_value: '4.30 × 10−9'
@@ -101,6 +102,6 @@ studies:
   statistical_test: >-
     Groups pooled in one step, each weighted by how precise its estimate was, for the gap between the two blood
     pressure numbers
-  sample_size: 1028980
+  sample_size: 1006450
   sample_unit: individuals
   curator: claude-opus-5
