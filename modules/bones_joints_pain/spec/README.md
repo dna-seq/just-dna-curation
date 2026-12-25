@@ -89,8 +89,8 @@ section per entry.
 
 - **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
   doubles the odds or more, and was found again in a separate group of people; one spot here has it.
-  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study, with no
-  separate group to confirm it yet.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study. Either a
+  second group of people was asked and did not confirm it, or nobody has asked one yet; the text of each result says which.
 
 ## How heritable is it
 
@@ -180,14 +180,15 @@ The first release: 765 spots in fourteen sections.
   Tier D is contradicted by a larger study of the same condition and ancestry. Tier S asks for an effect at
   least twice the baseline odds together with a replication, and one row reaches it: a Dupuytren's disease spot
   whose odds ratio is 2.04 per copy. A second Dupuytren's spot has the larger effect, 2.59, and stays at tier B
-  because it did not replicate. Outside that condition the largest effect is 1.24.
+  because it did not replicate. Outside that condition the largest effect
+  is a trigger finger spot, rs10203066: 0.75 times the odds per copy, or 1.33 times for the other version.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
-  for three leads only, and those three are the module's only tier A migraine rows. The study lines of the other 116 rows say
-  what the veterans study found and that the direction there could not be checked.
-- **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, which is
-  sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
+  for three leads only, and those three are the module's only tier A migraine rows. Where a study line for the
+  veterans study is given on another row, it says what that study found and that the direction there could not be checked.
+- **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, except that a spot
+  whose counted version is on 88 % or more of chromosomes counts the rarer version, with the figure turned round. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
 - **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the
