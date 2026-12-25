@@ -925,7 +925,7 @@ tonight.
 | coronary 2.4.6 | 10804a95d62b | page in `cohort_33102af/`; review next, production is 2.4.4 |
 | bodybuilding 2.0.5 | 836b854c7b0a | page in `cohort_33102af/`; review; production still shows eight Low scores |
 | Big Five 3.2.11 | 1ea0f1671b1a | page in `cohort_d2fc420/`; review; production still shows eight Low scores |
-| skin_looks 0.4.7 | 5bf955c06b79 | page in `cohort_d2fc420/`; review |
+| skin_looks 0.4.8 | bfc1679fb854 | built, page asked; the page of 0.4.7 in `cohort_bf60020/` differs in seven study cells only |
 
 - **The score titles** (HDL, LDL, EUR, Z-Score) held lipid. Every page with a score has the same template fault, so ask
   just-dna-lite where it stands before reviewing the scores of coronary, Big Five, skin and gut.
