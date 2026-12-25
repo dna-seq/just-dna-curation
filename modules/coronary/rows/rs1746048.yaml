@@ -146,7 +146,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "allele model, pooled; P printed only as below .005"
   statistical_test: >-
-    Allele model, pooled; P printed only as below .005
+    Each copy of the version counted, studies pooled; the paper gives the probability only as below 0.005
   sample_size: 113238
   sample_unit: individuals
   n_cases: 48852

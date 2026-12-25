@@ -52,9 +52,9 @@ genotypes:
     in the MIA3 gene. An estimated 39 in 100 people of European ancestry carry this combination. Each copy of
     C was linked to higher odds of coronary artery disease, about 7 to 14 % per copy in large studies of
     European ancestry. This module also reports the same signal through rs17163363, so the two are one
-    finding, not two. Here you are compared with people who carry A/A; that row is compared with its most
-    common combination, so the two lines can point different ways for the same person. Blood pressure,
-    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    finding, not two. Here you are compared with people who carry A/A, while the result for that other spot is
+    compared with the most common combination there, so the two results can point different ways for the same
+    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
   state: risk
   phenotype: 'Higher odds: 2 C (1.14× odds/copy)'
@@ -64,9 +64,10 @@ genotypes:
     C was linked to higher odds of coronary artery disease, about 7 to 14 % per copy in large studies of
     European ancestry. In a German study, people with two copies had about 1.4 times the odds of a heart
     attack of people with none. This module also reports the same signal through rs17163363, so the two are
-    one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most
-    common combination, so the two lines can point different ways for the same person. Blood pressure,
-    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    one finding, not two. Here you are compared with people who carry A/A, while the result for that other
+    spot is compared with the most common combination there, so the two results can point different ways for
+    the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 flags:
 - token: locus_overlap:rs17163363
   cites:

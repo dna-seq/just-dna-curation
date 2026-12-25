@@ -141,7 +141,7 @@ studies:
   study_design: candidate_gene_case_control
   analysis_note: "no significant association; figures in split table cells, not quoted"
   statistical_test: >-
-    No significant association; figures in split table cells, not quoted
+    No significant association was found
   curator: claude-opus-5-5
 - note: pmid-21804106
   quote: q1

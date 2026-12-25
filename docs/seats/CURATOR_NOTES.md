@@ -41,7 +41,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   value doubled and then rounded, which the check enforces; a direction word in a headline of a row with no effect entry is
   checked by nothing, which is how rs7594645 said "lower" over a text saying better. Open: thrombophilia 3.0.8 (655084155): 72 two-copy
   headlines of the rare deficiencies print the one-copy figure; the check refuses a headline without a multiple there, asked of
-  the lead in 655089338, rows unchanged. vo2max's three points of 655085368 are done. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  the lead in 655089338, rows unchanged. vo2max's three points of 655085368 are done. coronary 2.4.9's review (655089017) done by `coronary/review_2_4_9.py`, except
+  "CAD cases" (242 population cells) and the method name "gwas-lead-tierA": both come from the frozen seed, not from a row. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
   PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
 - **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of

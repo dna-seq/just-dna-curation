@@ -49,12 +49,13 @@ genotypes:
   state: risk
   phenotype: 'Higher odds: 1 C (1.24× odds/copy)'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the C version at this 9p21 spot near the CDKN2B-AS1
-    gene, as about half of people of European ancestry do. In seven case-control studies each copy of C went with about 29
-    % higher odds of coronary artery disease. This module also reports the same signal through rs2891168, so the two are one
-    finding, not two. Here you are compared with people who carry G/G; that row is compared with its most common combination,
-    so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter
-    far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the C version at this 9p21 spot
+    near the CDKN2B-AS1 gene, as about half of people of European ancestry do. In seven case-control studies
+    each copy of C went with about 29 % higher odds of coronary artery disease. This module also reports the
+    same signal through rs2891168, so the two are one finding, not two. Here you are compared with people who
+    carry G/G, while the result for that other spot is compared with the most common combination there, so the
+    two results can point different ways for the same person. Blood pressure, cholesterol, smoking and
+    diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Coronary disease: cannot be matched'

@@ -64,9 +64,9 @@ genotypes:
     ancestry carry this combination. Each copy of T was linked to higher odds of coronary artery disease,
     about 8 % per copy in large studies, most of European ancestry. This module also reports the same signal
     through rs1746048, so the two are one finding, and a nearby signal, rs494207, that may partly overlap.
-    Here you are compared with people who carry C/C; that row is compared with its most common combination, so
-    the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and
-    diabetes matter far more. This is not a diagnosis.
+    Here you are compared with people who carry C/C, while the result for that other spot is compared with the
+    most common combination there, so the two results can point different ways for the same person. Blood
+    pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
   phenotype: 'Higher odds: 2 T (1.08× odds/copy)'
@@ -75,9 +75,10 @@ genotypes:
     near the CXCL12 gene. An estimated 73 in 100 people of European ancestry carry this combination. Each copy
     of T was linked to higher odds of coronary artery disease, about 8 % per copy in large studies, most of
     European ancestry. This module also reports the same signal through rs1746048, so the two are one finding,
-    and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C;
-    that row is compared with its most common combination, so the two lines can point different ways for the
-    same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    and a nearby signal, rs494207, that may partly overlap. Here you are compared with people who carry C/C,
+    while the result for that other spot is compared with the most common combination there, so the two
+    results can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
+    matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs494207
   cites:

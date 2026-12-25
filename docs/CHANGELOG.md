@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- **coronary: rs2943634 no longer says that no size was measured at the spot**; smaller studies measured one, and the figure given
+  is from the nearby rs952227. Also from the page review of 2.4.9: four study cells in plain words, and 21 texts say "the result
+  for that other spot" where they said "that row". No tier or figure changed. For 2.4.10.
 - cognitive_intelligence 3.0.2 rebuilt on the polygon (digest d4b0efbc729c, content signature acb02c965c04) after its page review held it: rs7594645's headlines say better, as its study does (64b6b1561; production 3.0.1 still says lower), nine spots print three decimals, an unsourced sentence on dementia is out, both score notes no longer claim that no better score exists, and the README explains the evidence letters and that five memory spots near APOE are largely one finding. Not in production.
 - coronary 2.4.9: its page review, after the publish, found no wrong direction, count or figure and one false sentence (rs2943634), for 2.4.10.
 - vo2max: three points from the second page review of 3.0.5. Six study cells lose "(abstract)", "(the women's P)", "Gly/Gly" and

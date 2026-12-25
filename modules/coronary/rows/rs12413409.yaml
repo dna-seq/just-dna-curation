@@ -42,9 +42,10 @@ genotypes:
     in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 83 in 100 people of European ancestry
     carry this combination. Each copy of G was linked to higher odds of coronary artery disease, about 7 to 12
     % per copy in large studies of mostly European ancestry. This module also reports the same signal through
-    rs77787671, so the two are one finding, not two. Here you are compared with people who carry A/A; that row
-    is compared with its most common combination, so the two lines can point different ways for the same
-    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    rs77787671, so the two are one finding, not two. Here you are compared with people who carry A/A, while
+    the result for that other spot is compared with the most common combination there, so the two results can
+    point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
+    more. This is not a diagnosis.
 - genotype: A/G
   state: risk
   phenotype: 'Higher odds: 1 G (1.12× odds/copy)'
@@ -54,9 +55,9 @@ genotypes:
     100 people of European ancestry carry this combination. Each copy of G was linked to higher odds of
     coronary artery disease, about 7 to 12 % per copy in large studies of mostly European ancestry. This
     module also reports the same signal through rs77787671, so the two are one finding, not two. Here you are
-    compared with people who carry A/A; that row is compared with its most common combination, so the two
-    lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
-    matter far more. This is not a diagnosis.
+    compared with people who carry A/A, while the result for that other spot is compared with the most common
+    combination there, so the two results can point different ways for the same person. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/A
   state: neutral
   phenotype: 'Coronary disease: 0 G copies'
