@@ -1342,9 +1342,9 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 |---|---|---|---|
 | 1 | vo2max 3.0.5 (be6f2b0f8032) | **cleared**: the redrawn page (`cohort_pages_2100/vo2max305.html`) shows every corrected text; spec kept in `cleared_specs/vo2max_3.0.5` | its production publish is asked in human decisions, kept post `publish-vo2max`; then receipt, changelog, just-dna-lite's lead and writer told |
 | 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | rebuilt on the polygon with rs7594645 the right way round; production 3.0.1 has it wrong | the page waits on just-dna-lite's change to the opening score block (655089334); read that block and rs7594645, then ask for the production publish |
-| 3 | coronary 2.4.10 | 2.4.9 in production has one false sentence (rs2943634), no wrong result | the curator's rows are in (414798947): export and build now |
+| 3 | coronary 2.4.10 (19b7bf4a8ef1) | on the polygon; 24 texts and 4 study cells differ from the reviewed 2.4.9, nothing else | page asked; read those texts on it, then the production ask |
 | 4 | bones 0.1.3 | reviewed (`cohort_pages_1630/review_bones/`): results right, two false README sentences, corrected on main and on the polygon with `registry_amend_readme` | the same call on production was refused by auto mode, 21:15; production keeps the old README until it is allowed or 0.1.4 goes out |
-| 5 | sleep 1.0.13 | in production, page `cohort_pages_1820/sleep1013.html`, no review yet | review: the 309 turned texts, three units, the tier key |
+| 5 | sleep 1.0.13 | in production; its page review runs since 21:16 (`cohort_pages_1820/review_sleep/`) | act on VERDICT.md; if there is none, start it again |
 | 6 | thrombophilia 3.0.8 | 3.0.7 cleared | 72 two-copy headlines become "not studied" with no figure: the lead's check (64f1da26a) lands first, then the curator's rows |
 | 7 | statin_response 0.3.4 (4828e842b64e) | on the polygon, page asked after just-dna-lite's two-pair fix | short review of the two holds of 0.3.3 |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
@@ -1355,3 +1355,4 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.
 - vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.
 - `readme_on_page.py PAGE README` in `module_seat_scripts/` checks that a page shows every section text, heritability cell and the tier key, and its width at 390 px: use it for a redraw where only the README changed.
+- **Kit release v0.8.6 names this seat as the one that moves this clone's kit pin** (655093990): `bin/move-to-tag.py --take v0.8.6`, then the reload. Do it when no review runs, just before a reset.
