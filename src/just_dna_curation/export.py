@@ -646,6 +646,97 @@ def _rows_build(folder: Path) -> str | None:
     return str(value) if value else None
 
 
+FLANK = 10   # letters read either side of a change whose surroundings are compared whole
+READER_TEXT = ("conclusion_lay", "conclusion_concise", "conclusion", "negatives", "phenotype")
+_TURN = str.maketrans("ACGTN", "TGCAN")
+
+
+def _names_allele(text: str, allele: str) -> bool:
+    """Whether a sentence names this allele by its letters. A lone A is also a word, so it counts only where the
+    sentence uses it as a letter."""
+    if allele == "A":
+        return bool(re.search(r"\bA\b(?=[/>]| (?:version|letter|allele|cop|base))|(?<=[/>])A\b|\b(?:the|one|two) A\b", text))
+    return bool(re.search(rf"\b{re.escape(allele)}\b", text))
+
+
+def _respelled(cell_text: str, letters: dict[str, str]) -> str:
+    """A genotype or an allele in the target's letters. An unphased genotype is sorted again, as the format asks."""
+    parts = [letters.get(x.upper(), x) for x in re.split(r"[/|]", cell_text)]
+    return "|".join(parts) if "|" in cell_text else "/".join(sorted(parts))
+
+
+def _letters_left_behind(v_header: list[str], v_lines: list[list[str]], s_header: list[str], s_lines: list[list[str]],
+                         turned: dict, build: str) -> list[str]:
+    """What rewriting the letter cells would leave wrong: a cell holding letters the change does not have, and a
+    reader's sentence naming an allele whose letters are different on the target."""
+    found: set[str] = set()
+    for header, lines in ((v_header, v_lines), (s_header, s_lines)):
+        if not {"chrom", "start", "ref"} <= set(header):
+            continue
+        c, s, r = (header.index(x) for x in ("chrom", "start", "ref"))
+        for line in lines:
+            known = turned.get((line[c], line[s], line[r].upper()))
+            if known is None:
+                continue
+            for name in sorted({"genotype", "effect_allele"} & set(header)):
+                for x in re.split(r"[/|]", line[header.index(name)].upper()):
+                    if x and x not in known[4]:
+                        found.add(f"{line[c]}:{line[s]} has {x} in {name}, which is neither letter of the change")
+            for name in sorted(set(READER_TEXT) & set(header)):
+                for x, new in sorted(known[4].items()):
+                    if x != new and _names_allele(line[header.index(name)], x):
+                        found.add(f"{line[c]}:{line[s]} is written {new} for {x} on {build}, and its {name} names {x}: "
+                                  f"the sentence has to say it without the letters")
+    return sorted(found)
+
+
+def _carried_whole(asks: dict[tuple[str, str, str], str], old: "Build", target: "Build", chain: Path,
+                   ) -> dict[tuple[str, str, str], tuple[str, int, str, str, dict[str, str], bool]]:
+    """Changes one base cannot settle: those on a sequence that runs the other way, and a deletion or insertion the
+    target assembly itself carries. `asks` maps a site to its one alternative.
+
+    The change is written out both ways with its surroundings on the old assembly, turned over where the target runs
+    the other way, and held against the target's own letters between the same two edges. Whichever it equals whole
+    is the target's reference, and the other is the change. One that equals neither is absent from the answer.
+    Returns, per site: chromosome, position, reference, alternative, old letters to new letters, whether they
+    traded places."""
+    from .assembly import chromosome_of, left_aligned, stretches
+    from .species import lift
+    edges, olds, news = {}, {}, {}
+    for key in asks:
+        first, last = int(key[1]) - FLANK, int(key[1]) + len(key[2]) - 1 + FLANK
+        a, b = (lift(chain, key[0], p) if first > 0 else None for p in (first, last))
+        if a is None or b is None or a[0] != b[0] or a[2] != b[2] or (place := chromosome_of(target.report, a[0])) is None:
+            continue
+        low, high = sorted((a[1], b[1]))
+        if (a[1] <= b[1]) != (a[2] == "+") or high - low > last - first + 1000:
+            continue
+        start = max(1, low - 60)
+        edges[key] = (place, low, high, a[2])
+        olds[key], news[key] = (key[0], first, last - first + 1), (place, start, high - start + 1)
+    was, now = stretches(old, set(olds.values())), stretches(target, set(news.values()))
+    found = {}
+    for key, (place, low, high, strand) in edges.items():
+        before, text, ref, alt = was.get(olds[key], ""), now.get(news[key], ""), key[2], asks[key]
+        if not text or before[FLANK:FLANK + len(ref)] != ref:
+            continue
+        both = {x: before[:FLANK] + x + before[FLANK + len(ref):] for x in (ref, alt)}
+        if strand == "-":
+            both = {x: whole.translate(_TURN)[::-1] for x, whole in both.items()}
+        start = news[key][1]
+        here = text[low - start:]
+        if here not in both.values():
+            continue
+        same = here == both[ref]
+        held, other = (ref, alt) if same else (alt, ref)
+        at, new_ref, new_alt = left_aligned(lambda s, e: text[s - start:e - start + 1] if s >= start else "",
+                                            low, both[held], both[other])
+        if at <= start:   # the letters repeat past what was read, so where a caller writes it is not known
+            continue
+        found[key] = (place, at, new_ref, new_alt, {held: new_ref, other: new_alt}, not same)
+    return found
+
+
 def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header: list[str],
                         s_lines: list[list[str]], rows_build: str, build: str, out: "Export") -> list[str]:
     """Every exported position carried from the build its paper states to the build the module publishes on, each
@@ -679,6 +770,7 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
             sites.setdefault((line[ci], line[si], line[ri].upper()), set()).update(a for a in alts if a)
     refusals: list[str] = []
     placed: dict[tuple[str, str, str], tuple[str, int]] = {}
+    whole: dict[tuple[str, str, str], str] = {}   # a site one base cannot settle, and what to say if nothing does
     for key in sorted(sites):
         chrom, start, ref = key
         said = f"{rows_build} {chrom}:{start}"
@@ -686,8 +778,8 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
         if site is None:
             refusals.append(f"{said} does not map onto {build} once and only once")
         elif site[2] != "+":
-            refusals.append(f"{said} lands on {build} where the sequence runs the other way, so its letters would "
-                            f"have to be complemented in every cell that names one: not done here")
+            whole[key] = (f"{said} lands on {build} where the sequence runs the other way, and the letters around it "
+                          f"there are neither the row's reference nor its alternative turned over")
         elif (place := chromosome_of(target.report, site[0])) is None:
             refusals.append(f"{said} lands on {site[0]}, which {build} places on no chromosome")
         else:
@@ -714,8 +806,13 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
             # to the biology, so the genotypes, effect allele, direction and weight stay exactly as they are.
             swapped[key] = only
         else:
-            refusals.append(f"{said} reads {here or 'nothing'}, which is neither the row's reference {ref} nor its "
-                            f"alternative {'/'.join(sorted(alts)) or '(none stated)'}")
+            whole[key] = (f"{said} reads {here or 'nothing'}, which is neither the row's reference {ref} nor its "
+                          f"alternative {'/'.join(sorted(alts)) or '(none stated)'}")
+    asked = {k: next(iter(sites[k])) for k in whole if len(sites[k]) == 1 and set("".join(sites[k])) <= set("ACGT")}
+    old = held_as(builds(root), rows_build) if asked else None
+    turned = _carried_whole(asked, old, target, chain) if old is not None else {}
+    refusals += [why for key, why in sorted(whole.items()) if key not in turned]
+    refusals += _letters_left_behind(v_header, v_lines, s_header, s_lines, turned, build)
     studies = {"chrom", "start", "ref"} <= set(s_header)
     if studies:  # a study line with a place no variant line has would be left behind on the old build
         sc, ss, sr = (s_header.index(c) for c in ("chrom", "start", "ref"))
@@ -730,14 +827,26 @@ def recompute_positions(v_header: list[str], v_lines: list[list[str]], s_header:
             key = (line[c], line[s], line[r].upper())
             if not line[s]:
                 continue
+            if key in turned:
+                line[c], at, line[r], alt, letters, _ = turned[key]
+                line[s] = str(at)
+                if a is not None:
+                    line[a] = alt
+                for name in {"genotype", "effect_allele"} & set(header):
+                    i = header.index(name)
+                    line[i] = _respelled(line[i], letters)
+                continue
             line[c], line[s] = placed[key][0], str(placed[key][1])
             if key in swapped:
                 line[r] = swapped[key]
                 if a is not None:
                     line[a] = key[2]
-    out.counts[f"positions carried from {rows_build} to {build}"] = len(placed)
-    if swapped:
-        out.counts[f"of those, re-expressed because {build} carries the other allele"] = len(swapped)
+    out.counts[f"positions carried from {rows_build} to {build}"] = len(set(placed) | set(turned))
+    traded = len(swapped) + sum(t[5] for t in turned.values())
+    if traded:
+        out.counts[f"of those, re-expressed because {build} carries the other allele"] = traded
+    if turned:
+        out.counts["of those, letters rewritten from the whole stretch around the change"] = len(turned)
     return []
 
 
