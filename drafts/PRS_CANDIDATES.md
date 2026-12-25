@@ -62,40 +62,47 @@ That is a scouting ask for just-prs rather than a gap in our modules.
 3. **No child is ranked on a cognitive trait**, whatever the grade, which is why `intelligence` is on no line
    above even though the catalog holds seven scores for it.
 
-## The lipid list, ready for `spec/pgs.csv` (curator, 2026-12-25, D45)
+## The lipid and bones lists (curator, 2026-12-25, D45 and RM53)
 
-**One correction before the list.** The lead asked for the scores "labelled High or Moderate in just-prs". That
-label does not exist in the catalogue's table: it is worked out per genome at scoring time, from how much of the
-score a file covers and how well it separates people. What the table does hold, for every score, is which figure
-its own source publishes: `T1a_auroc` (an area under the curve), `T2_or_hr` (an odds or hazard ratio),
-`T1b_beta` (a coefficient) and `T3_none` (nothing). So the list below takes the in-scope scores that publish a
-figure and leaves out those that publish none, which is what D45's "print the figure where the source states one"
-amounts to in this catalogue.
+**I was wrong in my first version of this and corrected it an hour later.** I said the catalogue holds no High or
+Moderate label; it does, in the column beside the one I read. These lists are rebuilt on the three tables the
+roadmap names: a score is in scope in its trait file, labelled High or Moderate in the quality table, and not on
+the excluded list, which holds 847 scores that put test genomes at impossible percentiles.
 
-| Section | Score | What its source publishes | Variants | Share of them a file carries |
+### Lipid metabolism
+
+| Section | Score | Label | What its source publishes | Variants |
 |---|---|---|---|---|
-| Good cholesterol | PGS004156 | a coefficient of 0.341 | 1,138,452 | about half |
-| Good cholesterol | PGS003986 | a coefficient of 0.310 | 1,138,429 | about half |
-| Bad cholesterol | PGS004981 | a coefficient of 0.292 | 1,277,825 | about half |
-| Bad cholesterol | PGS003405 | an area under the curve of 0.690 | 169 | about four in ten |
-| Blood fats | PGS003482 | a coefficient of 0.001 | 842,513 | about half |
-| Heart disease | PGS005091 | an area under the curve of 0.776 | 1,428,772 | about four in ten |
-| Heart disease | PGS005092 | an area under the curve of 0.774 | 1,279,502 | about half |
-| Lipoprotein(a) | none | fourteen scores are in scope and not one publishes a figure | | |
+| Heart disease | PGS001780 | High | an area under the curve of 0.811 | 1,090,048 |
+| Heart disease | PGS005296 | High | an area under the curve of 0.772 | 1,042,395 |
+| Heart disease | PGS005293 | High | an area under the curve of 0.772 | 1,003,984 |
+| Good cholesterol | PGS004156 | Moderate | a coefficient of 0.341 | 1,138,452 |
+| Good cholesterol | PGS004100 | Moderate | a coefficient of 0.317 | 1,103,534 |
+| Good cholesterol | PGS004086 | Moderate | a coefficient of 0.315 | 1,103,534 |
+| Total cholesterol | PGS002764 | Moderate | an odds ratio of 1.72 | 1,091,280 |
+| Bad cholesterol | PGS003474 | Moderate | a coefficient of 0.001 | 842,513 |
+| Blood fats | PGS003482 | Moderate | a coefficient of 0.001 | 842,513 |
 
-**Three things the module seat should carry into the file.** The blood-fats score publishes a coefficient of
-0.001, which is a figure and is not a finding: it belongs in the file only if the report prints it, because a
-reader meeting a rank without it would be misled. The small bad-cholesterol score reads 169 variants against its
-neighbours' million, which is a different kind of thing and should say so. And no lipoprotein(a) score can be
-shipped under D45's own sentence, because none of the fourteen states how well it performs.
+Eleven good-cholesterol scores pass the three tests and three are listed, the three with the most variants.
+**Lipoprotein(a) still gets none**: fourteen are in scope and not one is labelled.
 
-## The bones list
+**The two coefficients of 0.001 are a problem rather than a pick.** A score whose own source reports an effect of
+a thousandth is not telling a reader anything, whatever its label, and bad cholesterol and blood fats have no
+better candidate. I would ship those two sections without a score rather than with that one, and say in the
+module that no score of theirs passed. That is a judgement, so it is the lead's to overturn.
 
-| Section | Score | What its source publishes | Variants | Share a file carries |
+### Bones, joints and pain
+
+| Section | Score | Label | What its source publishes | Variants |
 |---|---|---|---|---|
-| Bone density | PGS002768 | an odds ratio of 1.31 | 1,091,549 | about half |
-| Urate and gout | PGS004160 | an area under the curve of 0.641 | 976,174 | about half |
-| Urate and gout | PGS003990 | an area under the curve of 0.628 | 1,005,456 | about half |
+| Urate and gout | PGS004047 | Moderate | an area under the curve of 0.638 | 865,644 |
+| Urate and gout | PGS004076 | Moderate | an area under the curve of 0.634 | 677,631 |
+| Rheumatoid arthritis | PGS004163 | Moderate | an area under the curve of 0.653 | 778,275 |
+| Rheumatoid arthritis | PGS004049 | Moderate | an area under the curve of 0.635 | 373,627 |
+| Bone density | PGS002768 | Moderate | an odds ratio of 1.31 | 1,091,549 |
 
-Bone density by ultrasound has thirty-seven in-scope scores and none with a published figure; osteoarthritis and
-migraine have no trait file in the catalogue at all, so the module's two largest sections get no score yet.
+**One High-labelled gout score is left out on purpose**: PGS000199 reads 29 variants, against its neighbours'
+hundreds of thousands. A score that small is a handful of spots wearing a score's name, and the module already
+reports those spots as rows.
+
+Osteoarthritis and migraine, the module's two largest sections, have no trait file in the catalogue at all.
