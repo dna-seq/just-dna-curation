@@ -4,6 +4,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
+- **Coronary, the review of 2.4.10, is done** (b788440ca, `coronary_review/review_2_4_10.py`), answered in 655114306. **Two
+  headline rules meet at a weak-evidence row**: a row with an effect must print its figure, and a headline holds six words, so
+  "weak evidence" with a figure does not fit; "Higher odds, weak: 2 A (1.026×/copy)" does. Open with the lead: older spots whose
+  own small study gives a larger figure than the large study gives their neighbour (rs17465637 at 1.14 against 1.07).
 - **Gut, liver and teeth, the review of 0.3.7, is done** (9ca3df60e, `gut_review/review_0_3_7.py`), answered in 655112221; the
   module seat builds 0.3.8. Two things it taught. **A table's own sample-size column says which groups tested a spot**: 37
   diverticular lines carried the whole study's counts where the table printed 651,548 people and two directions, the sum of
