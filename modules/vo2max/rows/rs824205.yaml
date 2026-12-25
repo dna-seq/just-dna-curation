@@ -75,7 +75,7 @@ studies:
   trait: training_response
   independent_of_anchor: true
   population: >-
-    DREW, a training study: 112 people, tested at the stand-in variant rs17117533
+    DREW, a training study: 112 people, tested at rs17117533, a neighbouring spot inherited together with this one
   study_design: replication cohort
   analysis_note: "gain in VO2max by genotype"
   statistical_test: >-

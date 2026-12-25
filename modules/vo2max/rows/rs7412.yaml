@@ -66,7 +66,7 @@ studies:
   study_design: training study
   analysis_note: "gain in VO2max by APOE type (abstract)"
   statistical_test: >-
-    Gain in VO2max by APOE type (abstract)
+    Gain in VO2max by APOE type
   sample_size: 120
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -85,7 +85,7 @@ studies:
   study_design: training study
   analysis_note: "gain in VO2max, E2/E3 carriers, men and women apart (the women's P)"
   statistical_test: >-
-    Gain in VO2max, E2/E3 carriers, men and women apart (the women's P)
+    Gain in VO2max in carriers of the E2/E3 type, men and women counted apart; the figure is the women's
   sample_size: 360
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- vo2max: three points from the second page review of 3.0.5. Six study cells lose "(abstract)", "(the women's P)", "Gly/Gly" and
+  "stand-in variant"; the training-gain headlines of rs11715829 and rs17602729 give a direction or say it is unclear; rs11715829
+  tells each reader which side of the study's comparison they are on. No tier or figure changed.
 - **cognitive_intelligence: rs7594645's headlines said "lower" where the study and the row's own text say better memory**; both
   now say "better". The fault is in production 3.0.1 and came in with 286dccb8e. Also from the page review of 3.0.2: nine rows print
   a per-copy figure to three decimals, so one copy no longer reads -0.02 beside -0.05 for two; an unsourced sentence about

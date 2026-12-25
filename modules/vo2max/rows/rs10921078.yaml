@@ -75,7 +75,7 @@ studies:
   trait: training_response
   independent_of_anchor: true
   population: >-
-    HERITAGE, a family training study: 247 Black adults, tested at the stand-in variant rs17581162
+    HERITAGE, a family training study: 247 Black adults, tested at rs17581162, a neighbouring spot inherited together with this one
   study_design: replication cohort
   analysis_note: "gain in VO2max by genotype"
   statistical_test: >-

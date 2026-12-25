@@ -63,10 +63,10 @@ studies:
   effect_allele: C
   effect_size: 1.19
   effect_measure: OR
-  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  effect_unit: odds ratio per person with two C copies, against everyone else
   ci: 1.08–1.31
   study_design: meta_analysis
-  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  statistical_test: How common two C copies are, in endurance athletes against other people
   curator: claude-opus-5-5
 - note: pmid-41574190
   quote: q3
@@ -81,10 +81,10 @@ studies:
   effect_allele: C
   effect_size: 0.92
   effect_measure: OR
-  effect_unit: odds ratio per person with two C copies (Gly/Gly), against everyone else
+  effect_unit: odds ratio per person with two C copies, against everyone else
   ci: 0.71–1.19
   study_design: meta_analysis
-  statistical_test: Gly/Gly frequency, endurance athletes against controls
+  statistical_test: How common two C copies are, in endurance athletes against other people
   curator: claude-opus-5-5
 - note: pmid-31938000
   quote: q1
