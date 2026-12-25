@@ -14,7 +14,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   variants said in words (577af724). The module seat builds from these.
 - **Open with others:** the reverse line of rs1572088853 in thrombophilia's `spec/resolution.csv` (module seat), and whether a
   report misreads it, which nobody has tested. P values still print in the result texts of seven modules, about 3,300 rows
-  (654879593): unless the lead says otherwise, each module is cleaned just before its next build.
+  (654879593). The lead agreed (654881633): each is cleaned just before its next build, none is rebuilt for this alone, and
+  personality waits for another reason. Left: thrombophilia, eyes_ears, gut_liver_teeth, bodybuilding, vo2max,
+  lactose_tolerance, big_five_personality_snps. The module seat is asked to say which is next. `lip.py` in the account's
+  curator-scripts folder, under `dog/`, counts them.
 - **A headline, its sentence and its state change together.** A sentence corrected alone left three results saying "more"
   while marked neutral, and held a build a second time.
 - **Renaming a row file:** name the old path as well as the new one in `git commit --only`, or main keeps both.
