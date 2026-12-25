@@ -60,7 +60,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "endurance athletes against controls (abstract)"
   statistical_test: >-
-    Endurance athletes against controls (abstract)
+    Endurance athletes against other people
   curator: claude-opus-5-5
 - note: pmid-40845214
   quote: q3
@@ -76,7 +76,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "power athletes against controls (abstract)"
   statistical_test: >-
-    Power athletes against controls (abstract)
+    Power athletes against other people
   curator: claude-opus-5-5
 - note: pmid-38609671
   quote: q3

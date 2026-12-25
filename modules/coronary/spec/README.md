@@ -10,8 +10,9 @@ diabetes and family history matter far more than any single spot, and nothing he
 
 - **Tiers.** The letter says how well a spot's link to coronary artery disease is supported, never how large its
   effect is. **S**: an effect large enough to matter by itself, odds at least one and a half times higher or a
-  third lower, and well supported. **A**: found in the largest study, of over a million people, and again in at
-  least one further study, with the same version and the same direction. **B**: found in one large study only.
+  third lower, and well supported. **A**: found in a very large study, and reported again by at least one
+  further study with the same version and the same direction. The second report was looked up in a public catalogue of
+  such studies, so a result may list only the first paper. **B**: found in one large study only.
   **C**: reported, but weaker than the strict standard that large studies use, so it may be chance. **D**: contradicted,
   or looked for in a large study and not found.
 

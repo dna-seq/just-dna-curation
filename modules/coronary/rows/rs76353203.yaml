@@ -70,8 +70,8 @@ studies:
   ci: 0.47 to 0.75
   study_design: case_control_meta_analysis
   statistical_test: >-
-    Cochran-Mantel-Haenszel meta-analysis of carrier status (heterozygous for any of R19X, IVS2+1G>A, IVS3+1G>T, A43T) against
-    non-carriers, 15 studies
+    Carriers of one copy of any of four changes that switch the gene off (R19X, IVS2+1G>A, IVS3+1G>T, A43T)
+    against non-carriers, 15 studies pooled
   sample_size: 110970
   sample_unit: individuals
   n_cases: 34002

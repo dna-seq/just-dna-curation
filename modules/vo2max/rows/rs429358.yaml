@@ -59,7 +59,7 @@ studies:
   study_design: training study
   analysis_note: "gain in VO2max by APOE type (abstract)"
   statistical_test: >-
-    Gain in VO2max by APOE type (abstract)
+    Gain in VO2max by APOE type
   sample_size: 120
   sample_unit: individuals
   curator: claude-opus-5-5

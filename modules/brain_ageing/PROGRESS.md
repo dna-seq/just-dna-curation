@@ -4,8 +4,7 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- **"Per copy" in the 13 tier A epilepsy rows** waits on the lead: the texts give the Finnish figure without saying it is for
-  each copy, and the row check refuses "each copy" on a row that has no effect entry (asked 2026-12-25).
+- Done 2026-12-25: the 13 tier A epilepsy rows say "each copy" for the Finnish figure, after the lead's check change (def5f9467).
 - Done 2026-12-25 (curator-scripts/brain_review/review_0_1_0b.py), from the first page review (module seat 655030707): four
   unflagged mirror-letter spots say in the row what settles the letter; no text speaks about the row; FinnGen is introduced.
   rs5011439 is flagged on a stated 0.396 although the European reference reads 0.41 for the same letter: the flag could be

@@ -4,6 +4,10 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- Done 2026-12-25 (curator-scripts/statin/review_0_3_3.py), the page review of 0.3.3 (module seat 655046602): no "LDL", "e2
+  type" or "e4 type" in a headline, the muscle-pain and KIF6 headlines in plain words, LDL cholesterol explained in each text,
+  the heritability note without its standard error. The muscle-pain headline prints no figure: the row has no effect entry,
+  and the check refuses a figure there. The README's heritability line still carries the old note, the module seat's.
 - **The undefined alleles, measured and half of them answered (2026-12-20).** Four alleles appear in the module's
   diplotype tables with no haplotype definition: SLCO1B1 `*48` and `*49` (75 distinct pairs, 450 lines, in
   production in 0.2.1) and CYP2C9 `*6` and `*25` (149 pairs, not yet shipped). Found with the lead's RM29 in mind;

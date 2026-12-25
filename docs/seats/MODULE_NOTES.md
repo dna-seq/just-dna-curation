@@ -1300,3 +1300,57 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   `sleep1013.html`. Reviews of vo2max 3.0.5 and thrombophilia 3.0.7 still count as running; vo2max had written no file since 16:19
   and was sent a message to go on. Next slots: cognitive_intelligence, coronary 2.4.9, bones 0.1.3, sleep 1.0.13, brain_ageing,
   metabolism_kidneys, then lipid, skin, gut, heart_vessels.
+
+## 2026-12-25, ~20:25 by the machine's clock — icons done; two reviews resumed after the quota
+
+- **Icons:** the twelve missing `logo.png` files are drawn, committed (6a5edeea0) and set by `registry_amend_version`: eight on the
+  polygon, five in production (that call is accepted for production, unlike `registry_publish`). The script is kept in the audits
+  folder, `module_seat_scripts/logo/mk3.py` with `sheet.py`; the picture of all 22 was posted for Anton (655081499). A title or
+  logo is outside the digest. `icon`/`color` in module_spec.yaml is a separate thing (the web page's symbol) and is still missing in
+  bones_joints_pain, cancer_risk, dog_traits, heart_vessels, immune_inflammation, metabolism_kidneys, mood_mind_habits.
+- **Reviews:** vo2max 3.0.5 and thrombophilia 3.0.7 stood still while the 5-hour window was full; both were told at 20:20 to finish
+  from their logs. Next: cognitive_intelligence 3.0.2 (`cohort_pages_1820/cogscores2.html`), coronary 2.4.9, bones 0.1.3, sleep 1.0.13.
+- **brain_ageing:** exporting from the curator's 9b7616bd7 ("each copy" in 13 epilepsy texts); then enrich, close, replace on the
+  polygon with its logo, commit, ask for the page. The page `cohort_pages_1820/brain-05145.html` is of the build before.
+- **20:40: thrombophilia 3.0.7 is reviewed and cleared** (`cohort_pages_1630/review_thromb/VERDICT.md`), so production stands; the curator
+  owes 48 two-copy headlines for 3.0.8. **statin_response 0.3.4** (4828e842b64e) and **brain_ageing 0.1.0** (5965c62156e0) are on the
+  polygon; pages asked. Reviews running: vo2max 3.0.5 and cognitive_intelligence 3.0.2 (`cohort_pages_1820/review_cog/`).
+- **A subagent that hangs when a usage window fills does not come back by a message:** the message queues for a "next tool round" that
+  never comes. Read the age of its transcript, stop it with TaskStop, then SendMessage resumes it with its context.
+- `call_statin36.py` in `module_seat_scripts/` runs CYP2C9 cases of statin_response through just-dna-lite's caller.
+- **20:42: vo2max 3.0.5** (be6f2b0f8032, digest unchanged by the README fix) was HELD by its second review for the README's heritability
+  notes only (`cohort_ced2e39/review_vo2max/VERDICT.md`); fixed and republished on the polygon, one redraw asked. When the page comes, read
+  the four heritability notes, the introductions and the tier key on it; all else is reviewed. **Then ask for its production publish
+  first of all:** 3.0.3 there tells most people they carry no copy of a version they carry twice. Reviews running: cognitive_intelligence
+  3.0.2 (`cohort_pages_1820/review_cog/`) and coronary 2.4.9 (`cohort_pages_1630/review_coronary/`).
+- **21:00: cognitive_intelligence 3.0.2 is HELD** (`cohort_pages_1820/review_cog/VERDICT.md`). (1) **rs7594645's two headlines say "lower" where
+  its text and quote say better, and production 3.0.1 has it**; the curator is asked (655087808). (2) just-dna-lite's opening score block
+  reads as a ranking by intelligence (655087826). Mine is done and uncommitted in `modules/cognitive_intelligence/spec/`: both score
+  notes (they had claimed "no better one exists", which is false), the README's tier key and its line on the five spots near APOE.
+  When the curator's row lands: export, enrich with `use=unstated`, close, replace 3.0.2 on the polygon, commit, ask for the page,
+  then ask for its production publish.
+- `module_seat_scripts/headline_vs_text.py` compares headline and text direction in every module. It compares nothing in bones, gut,
+  heart_vessels, lactose, metabolism_kidneys, statin and thrombophilia, whose texts or headlines state no direction it can read: unknown there.
+- The bones 0.1.3 page review runs in `cohort_pages_1630/review_bones/`, coronary 2.4.9 in `review_coronary/`; sleep 1.0.13 is next.
+
+## 2026-12-25, ~21:00 by the machine's clock — START HERE (what is owed, in order)
+
+Nothing goes to production from this seat: `registry_publish` with target prod was refused by auto mode in the morning and not retried since;
+the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepted there.
+
+| Order | Module | State | Next |
+|---|---|---|---|
+| 1 | vo2max 3.0.5 (be6f2b0f8032) | README fixed, on the polygon; one redraw asked, urgent (655085649) | read the four heritability notes, introductions and tier key on the new page, then ask the lead and Anton for the production publish: 3.0.3 reads three places the wrong way round |
+| 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | rebuilt on the polygon with rs7594645 the right way round; production 3.0.1 has it wrong | the page waits on just-dna-lite's change to the opening score block (655089334); read that block and rs7594645, then ask for the production publish |
+| 3 | coronary 2.4.10 | 2.4.9 in production has one false sentence (rs2943634), no wrong result (`cohort_pages_1630/review_coronary/`) | build when the curator's rows land (655089017); the README's letter A key is corrected already |
+| 4 | bones 0.1.3 | in production; its page review was running (`cohort_pages_1630/review_bones/`) | act on VERDICT.md; if there is none, start the review again |
+| 5 | sleep 1.0.13 | in production, page `cohort_pages_1820/sleep1013.html`, no review yet | review: the 309 turned texts, three units, the tier key |
+| 6 | thrombophilia 3.0.8 | 3.0.7 cleared | 72 two-copy headlines become "not studied" with no figure: the lead's check (64f1da26a) lands first, then the curator's rows |
+| 7 | statin_response 0.3.4 (4828e842b64e) | on the polygon, page asked after just-dna-lite's two-pair fix | short review of the two holds of 0.3.3 |
+| 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
+| 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | page `cohort_pages_1820/metab-01523.html` | first full review |
+| 10 | lipid 3.0.11, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/lipid10.html`, `skin13.html`; `cohort_57eb744/` for the other two | full review each |
+| 11 | Big Five 3.2.13, eyes_ears 0.3.4 | wait for the curator | build |
+
+Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.
+- vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.

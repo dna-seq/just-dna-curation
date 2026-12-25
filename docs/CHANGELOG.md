@@ -7,9 +7,31 @@
   It also reaches 15 lines in four modules whose headline already said "effect unknown" or "direction unknown"
   (coronary, lipidmetabolism, metabolism_kidneys, cognitive_intelligence): their next build drops a figure that was
   another genotype's.
+- **coronary: rs2943634 no longer says that no size was measured at the spot**; smaller studies measured one, and the figure given
+  is from the nearby rs952227. Also from the page review of 2.4.9: four study cells in plain words, and 21 texts say "the result
+  for that other spot" where they said "that row". No tier or figure changed. For 2.4.10.
+- cognitive_intelligence 3.0.2 rebuilt on the polygon (digest d4b0efbc729c, content signature acb02c965c04) after its page review held it: rs7594645's headlines say better, as its study does (64b6b1561; production 3.0.1 still says lower), nine spots print three decimals, an unsourced sentence on dementia is out, both score notes no longer claim that no better score exists, and the README explains the evidence letters and that five memory spots near APOE are largely one finding. Not in production.
+- coronary 2.4.9: its page review, after the publish, found no wrong direction, count or figure and one false sentence (rs2943634), for 2.4.10.
+- vo2max: three points from the second page review of 3.0.5. Six study cells lose "(abstract)", "(the women's P)", "Gly/Gly" and
+  "stand-in variant"; the training-gain headlines of rs11715829 and rs17602729 give a direction or say it is unclear; rs11715829
+  tells each reader which side of the study's comparison they are on. No tier or figure changed.
+- **cognitive_intelligence: rs7594645's headlines said "lower" where the study and the row's own text say better memory**; both
+  now say "better". The fault is in production 3.0.1 and came in with 286dccb8e. Also from the page review of 3.0.2: nine rows print
+  a per-copy figure to three decimals, so one copy no longer reads -0.02 beside -0.05 for two; an unsourced sentence about
+  dementia leaves rs429358; rs17070145 says which line its "not significant" mark means.
+- vo2max 3.0.5 republished on the polygon with its README corrected after the second page review held it: the heritability notes are the reader's wording that `vocab.yaml` already had, "high" is said of fitness itself and never of a section of weak evidence, the introductions stand alone, and a reader's key explains the evidence letters. The digest is unchanged (be6f2b0f8032), so the review of its rows stands. Production 3.0.3 still reads three places the wrong way round. Not in production.
+- statin_response 0.3.4 on the polygon (digest 4828e842b64e, content signature 730fb14b5a17): the curator's points from the review of 0.3.3 (47d7ac942), CYP2C9 *36 taking either letter at rs28371686 (adc134130), a description and README without "LDL" for a reader, and a logo. just-dna-lite's caller on made-up genotypes gives the same pairs as 0.3.3 for the usual, *5 and *36 cases, and a result where *36 twice with the open letter once had none. Not in production.
+- thrombophilia 3.0.7: its page review, after the publish, cleared it with fixes to follow; 48 headlines for two copies of a rare fault still print the one-copy figure (the curator's, for 3.0.8).
+- brain_ageing 0.1.0 rebuilt on the polygon (digest 5965c62156e0, content signature 442203cb4645) from the curator's 9b7616bd7: the tier A epilepsy texts say the Finnish figure is for each copy. It carries its logo. No figure, direction or headline changed. Not in production.
+- statin_response: the curator's points from the page review of 0.3.3. No headline says "LDL", "e2 type" or "e4 type"; the two
+  hard headlines read "Muscle pain: likelier on a statin" and "Statin heart protection: no difference found"; each text that
+  names LDL cholesterol says what it is; the heritability note is in plain words. No tier or figure changed. For 0.3.4.
+- Twelve modules had no logo and have one now (the person, 2026-12-25: "I think some modules lack icons, work on it"): bones_joints_pain, brain_ageing, cancer_risk, cognitive_intelligence, dog_traits, drug_response, heart_vessels, immune_inflammation, lactose_tolerance, metabolism_kidneys, mood_mind_habits and statin_response, drawn in the style of the earlier ten. A logo moves no digest.
 - RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
   looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
   moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.
+- brain_ageing: the 13 tier A epilepsy rows say that the Finnish figure is for each copy (37 texts), now that the row check
+  accepts it where the tier cites the FinnGen record (def5f9467). This closes the first page review's points for the curator.
 - RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and
   `scripts/colour_model/evaluate.py` (the one read of the held-out people) are written and were tried on made-up
   tables only; the choices they met are fixed in `docs/COLOUR_VALIDATION.md`. The trial found two faults before any

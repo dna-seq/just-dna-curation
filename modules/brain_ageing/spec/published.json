@@ -46,5 +46,17 @@
     "content_signature": "sha256:e25e2697c6055d0cf0a41bebd0fd66b4d6369827d901c7cd37f8764a69c32a1e",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T15:52:32+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/brain_ageing@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "brain_ageing",
+    "version": "0.1.0",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:5965c62156e01a04afc6403de829b9be80b70df2d5cc534ba8844928074cf19b",
+    "content_signature": "sha256:442203cb4645c2450f49f6486bb430a290d7ca4152ce5fe1ab52267e8c358198",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T19:27:40+00:00"
   }
 ]

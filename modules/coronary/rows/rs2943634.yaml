@@ -40,11 +40,12 @@ genotypes:
   conclusion: >-
     Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A
     version at this spot near the IRS1 gene. An estimated 12 in 100 people of European ancestry carry this
-    combination. The A version was linked to lower odds of coronary artery disease. No size was measured at
-    this spot itself; at rs952227, a spot nearby that is inherited together with this one, the odds were about
-    4 % lower for one copy, in over a million people of mostly European ancestry. This module also reports the
-    same signal through rs952227, so the two are one finding, not two. Blood pressure, cholesterol, smoking
-    and diabetes matter far more. This is not a diagnosis.
+    combination. The A version was linked to lower odds of coronary artery disease. Smaller studies measured a
+    size at this spot itself. The figure given here comes from rs952227, a spot nearby that is inherited
+    together with this one: there the odds were about 4 % lower for one copy, in over a million people of
+    mostly European ancestry. This module also reports the same signal through rs952227, so the two are one
+    finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 - genotype: A/C
   state: protective
   phenotype: 'Lower odds: 1 A'
@@ -52,10 +53,11 @@ genotypes:
     Genome-wide in one large study, small effect (research grade): You carry one copy of the less common A
     version and one of the C version at this spot near the IRS1 gene. An estimated 44 in 100 people of
     European ancestry carry this combination. The A version was linked to lower odds of coronary artery
-    disease. No size was measured at this spot itself; at rs952227, a spot nearby that is inherited together
-    with this one, the odds were about 4 % lower for one copy, in over a million people of mostly European
-    ancestry. This module also reports the same signal through rs952227, so the two are one finding, not two.
-    Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    disease. Smaller studies measured a size at this spot itself. The figure given here comes from rs952227, a
+    spot nearby that is inherited together with this one: there the odds were about 4 % lower for one copy, in
+    over a million people of mostly European ancestry. This module also reports the same signal through
+    rs952227, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter
+    far more. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Coronary disease: 0 A copies'
@@ -63,10 +65,10 @@ genotypes:
     Genome-wide in one large study, small effect (research grade): You carry two copies of the common C
     version at this spot near the IRS1 gene. An estimated 43 in 100 people of European ancestry carry this
     combination. You have no copy of the A version, which was linked to lower odds of coronary artery disease.
-    No size was measured at this spot itself; at the nearby spot rs952227, inherited together with it, the
-    odds were about 4 % lower for one copy. This module also reports the same signal through rs952227, so the
-    two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is
-    not a diagnosis.
+    Smaller studies measured a size at this spot itself. The figure given here comes from the nearby spot
+    rs952227, inherited together with it, where the odds were about 4 % lower for one copy. This module also
+    reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs952227
   cites:

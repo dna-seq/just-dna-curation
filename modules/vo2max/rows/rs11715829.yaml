@@ -14,28 +14,29 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Training gain: 2 T, weak evidence'
+  phenotype: 'Training gain: smaller with 2 T'
   conclusion: >-
     At this spot near the ZIC4 gene you carry two copies of the T version. In a training study called
     HERITAGE, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was
     linked with how much their fitness rose (short of the strict bar for a genetic finding). Fitness here is
     VO2max, the most oxygen the body can use per minute at full effort. People with two T copies, the common
     type, gained about 30 % less than people with at least one C copy, and the same was seen in a second group
-    of 183 people (a training study called STRRIDE). This is weak evidence: both groups were small. Training
-    works for almost everyone; this result is no reason to train more or less, and it says nothing useful
-    about you on its own.
+    of 183 people (a training study called STRRIDE). With two T copies you are in the first group. This is
+    weak evidence: both groups were small. Training works for almost everyone; this result is no reason to
+    train more or less, and it says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Training gain: 1 T, weak evidence'
+  phenotype: 'Training gain: 1 T, not smaller'
   conclusion: >-
     At this spot near the ZIC4 gene you carry one copy of the C version and one of the T version. In a
     training study called HERITAGE, 473 previously inactive White adults trained for 20 weeks in the same way,
     and this spot was linked with how much their fitness rose (short of the strict bar for a genetic finding).
     Fitness here is VO2max, the most oxygen the body can use per minute at full effort. People with two T
     copies, the common type, gained about 30 % less than people with at least one C copy, and the same was
-    seen in a second group of 183 people (a training study called STRRIDE). This is weak evidence: both groups
-    were small. Training works for almost everyone; this result is no reason to train more or less, and it
-    says nothing useful about you on its own.
+    seen in a second group of 183 people (a training study called STRRIDE). With one C copy you are in the
+    second group, the one that gained more. This is weak evidence: both groups were small. Training works for
+    almost everyone; this result is no reason to train more or less, and it says nothing useful about you on
+    its own.
 - genotype: C/C
   state: neutral
   phenotype: 'Training gain: 0 T copies'
@@ -45,9 +46,9 @@ genotypes:
     linked with how much their fitness rose (short of the strict bar for a genetic finding). Fitness here is
     VO2max, the most oxygen the body can use per minute at full effort. People with two T copies, the common
     type, gained about 30 % less than people with at least one C copy, and the same was seen in a second group
-    of 183 people (a training study called STRRIDE). This is weak evidence: both groups were small. Training
-    works for almost everyone; this result is no reason to train more or less, and it says nothing useful
-    about you on its own.
+    of 183 people (a training study called STRRIDE). With two C copies you are in the second group, the one
+    that gained more. This is weak evidence: both groups were small. Training works for almost everyone; this
+    result is no reason to train more or less, and it says nothing useful about you on its own.
 flags:
 - token: weak_evidence
 studies:

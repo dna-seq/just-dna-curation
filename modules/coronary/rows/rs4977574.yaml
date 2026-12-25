@@ -43,23 +43,26 @@ genotypes:
   state: risk
   phenotype: 'Higher odds: 1 G (1.192× odds/copy)'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in the CDKN2B-AS1
-    (ANRIL) gene, as about half of people of European ancestry do. In a study of over 600,000 people each copy of G went with
-    about 19 % higher odds of coronary artery disease, and Asian studies found the same direction. This module also reports
-    the same signal through rs2891168 and rs1333049, so they are one finding, not three. Here you are compared with people
-    who carry A/A; that row is compared with its most common combination, so the two lines can point different ways for the
-    same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the G version at this 9p21 spot in
+    the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In a study of over 600,000
+    people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found
+    the same direction. This module also reports the same signal through rs2891168 and rs1333049, so they are
+    one finding, not three. Here you are compared with people who carry A/A, while the result for that other
+    spot is compared with the most common combination there, so the two results can point different ways for
+    the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 - genotype: G/G
   state: risk
   phenotype: 'Higher odds: 2 G (1.192× odds/copy)'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot in the CDKN2B-AS1
-    (ANRIL) gene, as an estimated 24 in 100 people of European ancestry do. In a study of over 600,000 people each copy of
-    G went with about 19 % higher odds of coronary artery disease, about 1.4 times the odds for two copies if the copies add
-    up, and Asian studies found the same direction. This module also reports the same signal through rs2891168 and rs1333049,
-    so they are one finding, not three. Here you are compared with people who carry A/A; that row is compared with its most
-    common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking
-    and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot
+    in the CDKN2B-AS1 (ANRIL) gene, as an estimated 24 in 100 people of European ancestry do. In a study of
+    over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, about 1.4
+    times the odds for two copies if the copies add up, and Asian studies found the same direction. This
+    module also reports the same signal through rs2891168 and rs1333049, so they are one finding, not three.
+    Here you are compared with people who carry A/A, while the result for that other spot is compared with the
+    most common combination there, so the two results can point different ways for the same person. Blood
+    pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs2891168
   cites:
@@ -163,7 +166,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column"
   statistical_test: >-
-    Per risk allele; the reference studies' ORs 1.25 to 1.37 in the last column
+    Per copy of the risk version; the earlier studies it was compared with found 1.25 to 1.37 times the odds
   sample_size: 84256
   sample_unit: individuals
   curator: claude-opus-5-5
