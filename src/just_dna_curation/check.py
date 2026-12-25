@@ -1062,7 +1062,7 @@ def _states_per_copy(row: dict, text: str = "") -> bool:
 # for odds or a hazard as a multiple, or a beta in an everyday unit, and never asks a standard deviation back.
 HEADLINE_VALUE_KIND = Kind.RULE
 # the study could not estimate this genotype (no homozygote observed): the headline says so, and no number exists to ask for
-NO_ESTIMATE = re.compile(r"\b(unknown|not known|no estimate|not estimated|not measured|uncertain)\b", re.I)
+NO_ESTIMATE = re.compile(r"\b(unknown|not known|no estimate|not estimated|not measured|not studied|uncertain)\b", re.I)
 # A row that already says, in a field, that its number cannot be attached to a count of copies: `strand_unconfirmed`
 # leaves which allele carries the effect unsettled, and `dosage_model_poor` means one copy does not do a copy's share.
 # Both headline their genotypes without a value on purpose, and the rule reads the flag rather than the prose: the two

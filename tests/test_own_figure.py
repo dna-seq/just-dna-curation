@@ -80,3 +80,26 @@ def test_a_weighted_row_may_not_have_one() -> None:
     g = {"genotype": "T/T", "effect_size": _two_copies(row)}
     assert own_figure_problems(g, row, unweighted=True) == []
     assert len(own_figure_problems(g, row, unweighted=False)) == 1
+
+
+def test_a_genotype_no_study_measured_carries_no_figure(tree: Path) -> None:
+    """The curator, 2026-12-25: 72 rows of the rare deficiencies printed the one-copy figure for two copies, beside a text
+    saying two copies were not studied. A headline that says so passes without a multiple, and its line has no figure."""
+    row = _change(tree, lambda r: None)
+    two = _of(row, "T/T")
+    assert any(ch.isdigit() for ch in two["phenotype"].split(":", 1)[1].replace("2 T", ""))  # it prints a multiple now
+
+    def lines() -> dict[str, str]:
+        text = export_module(tree, MODULE).variants or ""
+        return {r["genotype"]: r["effect_size"] for r in csv.DictReader(io.StringIO(text)) if r["rsid"] == ROW}
+
+    def headline_faults() -> list[str]:
+        return [f.detail for f in check_rows(tree, [MODULE])
+                if f.kind in FAILING and f.path.stem == ROW and f.where.endswith("phenotype")]
+
+    _change(tree, lambda r: _of(r, "T/T").update(phenotype="Blood clots: 2 T"))
+    assert headline_faults(), "a carrier's headline with no multiple and no reason fails"
+    _change(tree, lambda r: _of(r, "T/T").update(phenotype="Blood clots: 2 T, not studied"))
+    assert headline_faults() == []
+    got = lines()
+    assert got["T/T"] == "" and got["C/T"] == str(row["effect"]["effect_size"])

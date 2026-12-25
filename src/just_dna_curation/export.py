@@ -28,7 +28,7 @@ from just_dna_format.spec import StudyRow, VariantRow
 
 from just_dna_curation.check import (
     FAILING, INPUT_MISSING, Kind, Note, Vocab, _front_matter, check_quotes, genotype_headline, check_scales, _load_row, _number, _row_scale,
-    check_rows, load_corpus, load_vocab, NOT_APPLICABLE, NOT_FOUND,
+    check_rows, load_corpus, load_vocab, NO_ESTIMATE, NOT_APPLICABLE, NOT_FOUND,
 )
 from just_dna_curation.seed import PANEL_TABLES, SEED_TABLES, authored_headers
 
@@ -399,6 +399,10 @@ def variant_lines(row: dict, path: Path, seed_for: list[dict[str, str]], ctx: _C
                   "direction": g["state"], "phenotype": g.get("phenotype") or genotype_headline(row, g, ctx.vocab), "conclusion": " ".join(str(g["conclusion"]).split())}
         if "effect_size" in g:  # this genotype's own figure in place of the row's (check.own_figure_problems)
             values["effect_size"] = _number(g["effect_size"])
+        elif g.get("phenotype") and NO_ESTIMATE.search(str(g["phenotype"])):
+            # the headline says no study measured this genotype (two copies of a rare version): the row's figure is
+            # another genotype's, and a line carrying it would print it beside "not studied" (the curator, 2026-12-25)
+            values["effect_size"] = None
         lines.append({k: cell(v) for k, v in values.items()})
     return sorted(lines, key=lambda x: x["genotype"])
 
