@@ -125,8 +125,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "the anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this row's G"
   statistical_test: >-
-    The anchor's lead rs12740374 (T lower-risk), r2 0.94 with this row's variant in Europeans; its T pairs with this
-    row's G
+    Measured on a neighbouring variant, rs12740374, which is usually inherited together with this one; its T goes
+    with the G here
   sample_size: 1185600
   sample_unit: individuals
   curator: claude-opus-5-5

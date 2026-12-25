@@ -80,7 +80,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "the anchor's lead rs3796587, r2 1.00 with this row's variant in Europeans; its C pairs with this row's G"
   statistical_test: >-
-    The anchor's lead rs3796587, r2 1.00 with this row's variant in Europeans; its C pairs with this row's G
+    Measured on a neighbouring variant, rs3796587, which is almost always inherited together with this one; its C
+    goes with the G here
   sample_size: 1122920
   sample_unit: individuals
   curator: claude-opus-5-5

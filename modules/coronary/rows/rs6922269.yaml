@@ -137,8 +137,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 10 (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn"
   statistical_test: >-
-    (associations at 1 % false-discovery rate): a different variant, rs803463, the anchor's best at MTHFD1L; its
-    linkage with this row's variant is unknown, so it is not a proxy and no allele pairing is drawn
+    Measured on a different variant near the MTHFD1L gene, rs803463; how often it is inherited together with this
+    one is unknown, so no letter of the two is matched
   sample_size: 1205520
   sample_unit: individuals
   curator: claude-opus-5-5

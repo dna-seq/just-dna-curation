@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- coronary: 19 study cells say in words how closely a neighbouring variant is linked to the row's own, where they printed r2.
+  The figures stay in `analysis_note`. `curate check reader` now passes on the module.
 - Study cells that an earlier sweep of mine had cut mid-phrase are whole again, in big_five_personality_snps, thrombophilia,
   gut_liver_teeth, skin_looks, coronary, statin_response and bones_joints_pain. rs2146180's headline now says that its result
   was not confirmed, instead of naming a direction.
