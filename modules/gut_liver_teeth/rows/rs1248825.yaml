@@ -78,8 +78,7 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
-    dosage model is not stated
+    odds ratio of irritable bowel syndrome for the effect allele; the dosage model is not stated
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2"
   statistical_test: >-
@@ -104,7 +103,7 @@ studies:
   study_design: replication
   analysis_note: "23andMe association test; Table 2"
   statistical_test: >-
-    23andMe association test
+    The same spot tested again among 23andMe's customers
   sample_size: 1589307
   sample_unit: individuals
   n_cases: 205252

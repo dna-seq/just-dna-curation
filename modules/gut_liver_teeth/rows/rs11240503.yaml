@@ -19,8 +19,8 @@ effect:
   effect_size: 0.018
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
-    effect allele; linear mixed model, the dosage model is not stated
+    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    dosage model is not stated
   effect_model: unknown
   direction: higher
   weight_scale: none
@@ -78,8 +78,8 @@ studies:
   effect_size: 0.018
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
-    effect allele; linear mixed model, the dosage model is not stated
+    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    dosage model is not stated
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1"
   statistical_test: >-
@@ -103,12 +103,12 @@ studies:
   effect_size: 0.027
   effect_measure: beta
   effect_unit: >-
-    standard deviations of stool frequency (bowel movements per day, rank-based inverse-normal transformed) for the
-    effect allele; linear mixed model, the dosage model is not stated
+    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    dosage model is not stated
   study_design: gwas
   analysis_note: "East Asian GWAS column of the multiancestry meta-analysis; Table 1"
   statistical_test: >-
-    East Asian GWAS column of the multiancestry meta-analysis
+    The East Asian part of a larger study of several ancestries
   sample_size: 100640
   sample_unit: individuals
   curator: claude-opus-5-5

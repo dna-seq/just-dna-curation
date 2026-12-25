@@ -19,7 +19,7 @@ effect:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   effect_model: per_allele
   oriented_from: G
   direction: higher
@@ -75,11 +75,12 @@ studies:
   effect_size: 0.95
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   study_design: gwas
   analysis_note: "logistic regression with batch as a random effect; Table 1"
   statistical_test: >-
-    Logistic regression with batch as a random effect
+    Each copy of the letter tested against having gallstones, allowing for the laboratory batch each sample was
+    read in
   sample_size: 377000
   sample_unit: individuals
   n_cases: 28627

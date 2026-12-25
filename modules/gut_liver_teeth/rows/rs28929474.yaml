@@ -18,7 +18,7 @@ effect:
   effect_size: 1.36
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -75,11 +75,12 @@ studies:
   effect_size: 1.36
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   study_design: gwas
   analysis_note: "logistic regression with batch as a random effect; Table 1"
   statistical_test: >-
-    Logistic regression with batch as a random effect
+    Each copy of the letter tested against having gallstones, allowing for the laboratory batch each sample was
+    read in
   sample_size: 377000
   sample_unit: individuals
   n_cases: 28627
@@ -99,8 +100,7 @@ studies:
   effect_size: 1.9
   effect_measure: OR
   effect_unit: >-
-    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele; logistic regression per
-    cohort, meta-analysis
+    odds ratio of alcohol-related cirrhosis in heavy drinkers per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression per cohort, METAL meta-analysis with genomic control; Table 1"
   statistical_test: >-

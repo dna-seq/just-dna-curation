@@ -17,7 +17,7 @@ effect:
   effect_size: 1.14
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -77,11 +77,11 @@ studies:
   effect_size: 1.137
   effect_measure: OR
   effect_unit: >-
-    odds ratio of primary biliary cholangitis per copy of the effect allele; additive logistic regression
+    odds ratio of primary biliary cholangitis per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis; Supplementary Table 1"
   statistical_test: >-
-    Logistic regression per panel (genotype coded 0, 1, 2), fixed-effect meta-analysis
+    Each copy of the letter tested against having the disease in each of five groups, and the results pooled
   sample_size: 24510
   n_cases: 8021
   sample_unit: individuals

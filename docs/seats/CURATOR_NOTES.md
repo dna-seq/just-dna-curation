@@ -21,9 +21,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **P values still to take out: lactose_tolerance alone** (4 texts), before its next build. `clean.py` in the account's curator-scripts
   folder, under `texts/`, does it: a dry run lists what it would leave and any value no study line holds, `--write` writes.
   `checks.sh MODULE...` there runs every check and a trial export.
-- **gut_liver_teeth waits for one pass with its review**: the module seat sends the 0.3.6 findings on the rows in one message (654892050).
-  Take its 27 "strand unresolved" spots in that pass: two of the same letter reads "cannot be matched", and one of each gets its count and
-  figure back, as in the seven modules done on 2026-12-25.
+- **gut_liver_teeth's review of 0.3.6 is done** (654900018), all three holding points and the rest. Its module seat rebuilds.
+- **A mirror-letter spot is judged on gnomAD's European frequency as well as 1000 Genomes'**: they part by up to 0.12, and three spots of
+  gut_liver_teeth passed on 1000 Genomes alone. Only gut_liver_teeth has been checked so; the other modules have not.
 - **A headline carries no per-copy figure in a unit nobody can picture** (the review of bodybuilding, applied to Big Five and vo2max):
   `headfig.py MODULE UNIT` there strips it. Where a headline prints an odds ratio, the row's `effect` holds the same number and letter.
 - **In hand: brain_ageing's Parkinson's section**, 38 rows, then its brain-structure section. `modules/brain_ageing/PROGRESS.md`, "Next", has

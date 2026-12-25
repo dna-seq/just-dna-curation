@@ -19,7 +19,8 @@ effect:
   effect_size: 0.71
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   effect_model: unknown
   oriented_from: T
   direction: higher
@@ -30,7 +31,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Liver-fat estimate: 2 C (+0.71 pts)'
+  phenotype: 'Higher liver-fat estimate: 2 C'
   conclusion: >-
     At this spot in a stretch of DNA with no well-known gene named for it you carry two copies of the C
     version. This finding is lower confidence: in UK Biobank, 28,396 people were classed as having fatty liver
@@ -41,7 +42,7 @@ genotypes:
     one spot. A scan or a doctor's check shows liver fat; this result does not.
 - genotype: C/T
   state: neutral
-  phenotype: 'Liver-fat estimate: 1 C (+0.71 pts)'
+  phenotype: 'Higher liver-fat estimate: 1 C'
   conclusion: >-
     At this spot in a stretch of DNA with no well-known gene named for it you carry one copy of the C version
     and one of the T version. This finding is lower confidence: in UK Biobank, 28,396 people were classed as
@@ -67,8 +68,8 @@ studies:
   role: anchor
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
-    body-measure score
+    UK Biobank, European ancestry: 28,396 people classed as having a fatty liver and 108,652 as not, by a score
+    from blood tests and body measures
   ancestry:
   - EUR
   p_value: '1.8e-13'
@@ -78,7 +79,8 @@ studies:
   effect_size: -0.7082
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   study_design: gwas
   analysis_note: "BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3"
   statistical_test: >-

@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- gut_liver_teeth, the review of 0.3.6: the 82 spots of liver fat estimated from blood tests no longer claim a figure per copy, since the
+  paper never says how two copies compare with one, and their headlines give direction and copies. "EoE" is "eosinophilic oesophagitis".
+  At 30 mirror-letter spots two of the same letter cannot be matched and one of each reads as one copy; three of them are new
+  (rs11601860, rs12419634, rs2912053: gnomAD puts them between 0.4 and 0.6). The study cells name no software and no statistics term.
 - **Words cut in half by the sweep of 2026-12-25 are whole again** in the study cells of bones_joints_pain (382 cells), gut_liver_teeth (15),
   big_five_personality_snps, coronary and thrombophilia: "87ts" is "87 datasets" once more. The sweep (e82043b3, d96a235e, 25de70a8) took
   "table" and "data" out of the middle of other words. Every cell it touched was compared with its earlier text.

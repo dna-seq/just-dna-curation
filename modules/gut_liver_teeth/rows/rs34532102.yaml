@@ -18,7 +18,7 @@ effect:
   effect_size: 0.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+    odds ratio of haemorrhoidal disease per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -76,7 +76,7 @@ studies:
   effect_size: 0.97
   effect_measure: OR
   effect_unit: >-
-    odds ratio of haemorrhoidal disease per copy of the effect allele; additive models, meta-analysed
+    odds ratio of haemorrhoidal disease per copy of the effect allele
   ci: 0.96-0.98
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression or linear mixed models on additive dosage per cohort, meta-analysed; Supplementary Table S2"

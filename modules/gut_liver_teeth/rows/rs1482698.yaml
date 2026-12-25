@@ -30,43 +30,46 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Decay/dentures: strand unresolved'
+  phenotype: 'Decay/dentures: cannot be matched'
   conclusion: >-
-    At this spot near the FGF10 gene you carry two copies of the C version. This finding is lower confidence:
-    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
-    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
-    combined score each copy of the C version went with 0.020 standard deviations more; decay counted by
-    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
-    people. The C version is the less common one, on about 38 % of chromosomes in these groups. Caution: C and
-    G read the same on either DNA strand, so your file may name these two versions the other way round from
-    the study, and no direction is given for you. Sugar in the diet, fluoride, brushing and dental visits
-    matter far more than one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the FGF10 gene your genome file shows C/C. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own teeth. What follows is the study's result,
+    for reference only. This finding is lower confidence: it comes from combining tooth decay counted by dentists
+    in 26,792 people with whether about 460,000 UK Biobank participants said they wear dentures, which also
+    reflects gum disease and tooth loss. On that combined score each copy of the C version went with 0.020
+    standard deviations more; decay counted by dentists alone did not reach the usual bar for this spot. It has
+    not been confirmed in a separate group of people. The C version is the less common one, on about 38 % of
+    chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
+    spot. This is not a diagnosis: a dental check finds decay.
 - genotype: C/G
   state: neutral
-  phenotype: 'Decay/dentures: strand unresolved'
+  phenotype: 'More decay/dentures: 1 C'
   conclusion: >-
-    At this spot near the FGF10 gene you carry one copy of the C version and one of the G version. This
-    finding is lower confidence: it comes from combining tooth decay counted by dentists in 26,792 people with
-    whether about 460,000 UK Biobank participants said they wear dentures, which also reflects gum disease and
-    tooth loss. On that combined score each copy of the C version went with 0.020 standard deviations more;
-    decay counted by dentists alone did not reach the usual bar for this spot. It has not been confirmed in a
-    separate group of people. The C version is the less common one, on about 38 % of chromosomes in these
-    groups. Caution: C and G read the same on either DNA strand, so your file may name these two versions the
-    other way round from the study, and no direction is given for you. Sugar in the diet, fluoride, brushing
-    and dental visits matter far more than one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the FGF10 gene your genome file shows C/G. The two versions here are mirror letters on the
+    two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry
+    one copy of the version the study counted, whichever way your file is written. This finding is lower
+    confidence: it comes from combining tooth decay counted by dentists in 26,792 people with whether about
+    460,000 UK Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On
+    that combined score each copy of the C version went with 0.020 standard deviations more; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The C version is the less common one, on about 38 % of chromosomes in these groups. Sugar in the diet,
+    fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a dental check
+    finds decay.
 - genotype: G/G
   state: neutral
-  phenotype: 'Decay/dentures: strand unresolved'
+  phenotype: 'Decay/dentures: cannot be matched'
   conclusion: >-
-    At this spot near the FGF10 gene you carry two copies of the G version. This finding is lower confidence:
-    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
-    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
-    combined score each copy of the C version went with 0.020 standard deviations more; decay counted by
-    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
-    people. The C version is the less common one, on about 38 % of chromosomes in these groups. Caution: C and
-    G read the same on either DNA strand, so your file may name these two versions the other way round from
-    the study, and no direction is given for you. Sugar in the diet, fluoride, brushing and dental visits
-    matter far more than one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the FGF10 gene your genome file shows G/G. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own teeth. What follows is the study's result,
+    for reference only. This finding is lower confidence: it comes from combining tooth decay counted by dentists
+    in 26,792 people with whether about 460,000 UK Biobank participants said they wear dentures, which also
+    reflects gum disease and tooth loss. On that combined score each copy of the C version went with 0.020
+    standard deviations more; decay counted by dentists alone did not reach the usual bar for this spot. It has
+    not been confirmed in a separate group of people. The C version is the less common one, on about 38 % of
+    chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
+    spot. This is not a diagnosis: a dental check finds decay.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -113,12 +116,13 @@ studies:
   effect_size: 0.023
   effect_measure: beta
   effect_unit: >-
-    standard deviations of DMFS (decayed, missing and filled tooth surfaces, transformed residuals) per copy of the
-    effect allele; linear regression, additive model
+    A step in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per copy
+    of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone); Supplementary Data 3"
   statistical_test: >-
-    Linear regression, additive model, meta-analysis of the GLIDE studies (DMFS alone)
+    Each copy of the letter tested against how many tooth surfaces were decayed, missing or filled, in each study,
+    and the results pooled
   sample_size: 26792
   sample_unit: individuals
   curator: claude-opus-5-5

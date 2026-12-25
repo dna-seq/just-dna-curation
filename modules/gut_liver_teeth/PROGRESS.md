@@ -99,3 +99,6 @@ The curator's order of work for this module, and why that order.
   (own P above 5e-8; the plan review's direct-leads rule), 4 indels coded I or D, 4 printed without an rs number, the X lead.
   Supplements came from PMC's open data store (pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<version>/mmcN.xlsx), where the
   literature tools found no host.
+- 2026-12-25, the review of 0.3.6 (the curator's gut/review_0_3_6.py): Miao 2022 names BOLT-LMM and no dosage model, so its unit says so and
+  claims nothing per copy. rs11601860, rs12419634 and rs2912053 carry strand_unconfirmed: gnomAD's European frequency is 0.48, 0.41 and 0.40
+  where 1000 Genomes has 0.37, 0.38 and 0.38, and the 0.4 to 0.6 rule is read on either.

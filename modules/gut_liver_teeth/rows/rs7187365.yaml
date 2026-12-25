@@ -20,7 +20,7 @@ effect:
   effect_size: 1.12
   effect_measure: OR
   effect_unit: >-
-    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
+    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -88,11 +88,11 @@ studies:
   effect_size: 1.123
   effect_measure: OR
   effect_unit: >-
-    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele; additive model
+    odds ratio of Barrett's oesophagus or oesophageal adenocarcinoma per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "SNPTEST additive model on dosages per cohort, meta-analysis; Table 1"
   statistical_test: >-
-    SNPTEST additive model on dosages per cohort, meta-analysis
+    Each copy of the letter tested against having the condition in each of six groups, and the results pooled
   sample_size: 49266
   n_cases: 16790
   sample_unit: individuals

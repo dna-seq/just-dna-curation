@@ -28,43 +28,45 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Irritable bowel: strand unresolved'
+  phenotype: 'Irritable bowel: cannot be matched'
   conclusion: >-
-    At this spot near the BAG6 gene you carry two copies of the C version. Irritable bowel syndrome (IBS) is a
-    common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people
-    with IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS
-    against the G version; above 1 means higher odds, below 1 lower. The study does not state how two copies
-    compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same. The C version is
-    the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction
-    is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not a
-    diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene your genome file shows C/C. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Irritable bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with
+    diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European ancestry, the C
+    version went with 1.05 times the odds of IBS against the G version; above 1 means higher odds, below 1 lower.
+    The study does not state how two copies compare with one. A separate group of 205,252 people with IBS
+    (23andMe) showed the same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank.
+    Stress, diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor
+    diagnoses IBS after ruling out other causes.
 - genotype: C/G
   state: neutral
-  phenotype: 'Irritable bowel: strand unresolved'
+  phenotype: 'Higher irritable-bowel odds: 1 C (×1.05)'
   conclusion: >-
-    At this spot near the BAG6 gene you carry one copy of the C version and one of the G version. Irritable
-    bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or
-    both. In 53,400 people with IBS and 433,201 without, of European ancestry, the C version went with 1.05
-    times the odds of IBS against the G version; above 1 means higher odds, below 1 lower. The study does not
-    state how two copies compare with one. A separate group of 205,252 people with IBS (23andMe) showed the
-    same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G
-    read the same on either DNA strand, so your file may name these two versions the other way round from the
-    study, and no direction is given for you. Stress, diet, infections and other factors matter far more than
-    one spot. This is not a diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene your genome file shows C/G. The two versions here are mirror letters on the
+    two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry
+    one copy of the version the study counted, whichever way your file is written. Irritable bowel syndrome (IBS)
+    is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people
+    with IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS against
+    the G version; above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
+    one. A separate group of 205,252 people with IBS (23andMe) showed the same. The C version is the less common
+    one, on about 48 % of chromosomes in UK Biobank. Stress, diet, infections and other factors matter far more
+    than one spot. This is not a diagnosis; a doctor diagnoses IBS after ruling out other causes.
 - genotype: G/G
   state: neutral
-  phenotype: 'Irritable bowel: strand unresolved'
+  phenotype: 'Irritable bowel: cannot be matched'
   conclusion: >-
-    At this spot near the BAG6 gene you carry two copies of the G version. Irritable bowel syndrome (IBS) is a
-    common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people
-    with IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS
-    against the G version; above 1 means higher odds, below 1 lower. The study does not state how two copies
-    compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same. The C version is
-    the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction
-    is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not a
-    diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene your genome file shows G/G. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Irritable bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with
+    diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European ancestry, the C
+    version went with 1.05 times the odds of IBS against the G version; above 1 means higher odds, below 1 lower.
+    The study does not state how two copies compare with one. A separate group of 205,252 people with IBS
+    (23andMe) showed the same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank.
+    Stress, diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor
+    diagnoses IBS after ruling out other causes.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -83,8 +85,7 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
-    dosage model is not stated
+    odds ratio of irritable bowel syndrome for the effect allele; the dosage model is not stated
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2"
   statistical_test: >-
@@ -109,7 +110,7 @@ studies:
   study_design: replication
   analysis_note: "23andMe association test; Table 2"
   statistical_test: >-
-    23andMe association test
+    The same spot tested again among 23andMe's customers
   sample_size: 1589307
   sample_unit: individuals
   n_cases: 205252

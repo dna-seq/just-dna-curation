@@ -17,8 +17,7 @@ effect:
   effect_size: 0.94
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
-    stated
+    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
   effect_model: unknown
   oriented_from: T
   direction: lower
@@ -76,8 +75,7 @@ studies:
   effect_size: 1.063
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele, exp of the printed log odds; the dosage model is not
-    stated
+    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
   study_design: gwas_meta_analysis
   analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-
@@ -91,8 +89,8 @@ studies:
   role: other
   trait: fatty_liver
   population: >-
-    UK Biobank, European ancestry: 28,396 people classed as NAFLD cases and 108,652 as controls by a blood-test and
-    body-measure score
+    UK Biobank, European ancestry: 28,396 people classed as having a fatty liver and 108,652 as not, by a score
+    from blood tests and body measures
   ancestry:
   - EUR
   p_value: '2.8e-10'
@@ -102,7 +100,8 @@ studies:
   effect_size: -0.9787
   effect_measure: beta
   effect_unit: >-
-    Percentage points in the chance of being counted as having a fatty liver, per copy of the effect allele
+    Percentage points in the chance of being counted as having a fatty liver, for the effect allele; the dosage
+    model is not stated
   study_design: gwas
   analysis_note: "BOLT-LMM linear mixed model on imputed 0/1 NAFLD status; Table S3"
   statistical_test: >-

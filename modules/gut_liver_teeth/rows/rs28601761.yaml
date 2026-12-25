@@ -17,7 +17,7 @@ effect:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -28,40 +28,40 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Gallstones: strand unresolved'
+  phenotype: 'Gallstones: cannot be matched'
   conclusion: >-
-    At this spot near the TRIB1 gene you carry two copies of the G version. Gallstones are hard lumps that
-    form in the gallbladder from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798
-    without, of European ancestry, each copy of the G version went with 1.05 times the odds of gallstones;
-    above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it
-    is less certain. The G version is the less common one, on about 41 % of chromosomes in Europeans. Caution:
-    G and C read the same on either DNA strand, so your file may name these two versions the other way round
-    from the study, and no direction is given for you. Weight, diet, age and sex matter far more than one
-    spot. This is not a diagnosis.
+    At this spot near the TRIB1 gene your genome file shows G/G. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Gallstones are hard lumps that form in the gallbladder from bile; many cause no symptoms.
+    In 43,639 people with gallstones and 506,798 without, of European ancestry, each copy of the G version went
+    with 1.05 times the odds of gallstones; above 1 means higher odds, below 1 lower. It has not been confirmed in
+    a separate group of people, so it is less certain. The G version is the less common one, on about 41 % of
+    chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
 - genotype: C/G
   state: neutral
-  phenotype: 'Gallstones: strand unresolved'
+  phenotype: 'Higher gallstone odds: 1 G (×1.05)'
   conclusion: >-
-    At this spot near the TRIB1 gene you carry one copy of the G version and one of the C version. Gallstones
-    are hard lumps that form in the gallbladder from bile; many cause no symptoms. In 43,639 people with
-    gallstones and 506,798 without, of European ancestry, each copy of the G version went with 1.05 times the
-    odds of gallstones; above 1 means higher odds, below 1 lower. It has not been confirmed in a separate
-    group of people, so it is less certain. The G version is the less common one, on about 41 % of chromosomes
-    in Europeans. Caution: G and C read the same on either DNA strand, so your file may name these two
-    versions the other way round from the study, and no direction is given for you. Weight, diet, age and sex
-    matter far more than one spot. This is not a diagnosis.
+    At this spot near the TRIB1 gene your genome file shows C/G. The two versions here are mirror letters on the
+    two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry
+    one copy of the version the study counted, whichever way your file is written. Gallstones are hard lumps that
+    form in the gallbladder from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798
+    without, of European ancestry, each copy of the G version went with 1.05 times the odds of gallstones; above 1
+    means higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less
+    certain. The G version is the less common one, on about 41 % of chromosomes in Europeans. Weight, diet, age
+    and sex matter far more than one spot. This is not a diagnosis.
 - genotype: C/C
   state: neutral
-  phenotype: 'Gallstones: strand unresolved'
+  phenotype: 'Gallstones: cannot be matched'
   conclusion: >-
-    At this spot near the TRIB1 gene you carry two copies of the C version. Gallstones are hard lumps that
-    form in the gallbladder from bile; many cause no symptoms. In 43,639 people with gallstones and 506,798
-    without, of European ancestry, each copy of the G version went with 1.05 times the odds of gallstones;
-    above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it
-    is less certain. The G version is the less common one, on about 41 % of chromosomes in Europeans. Caution:
-    G and C read the same on either DNA strand, so your file may name these two versions the other way round
-    from the study, and no direction is given for you. Weight, diet, age and sex matter far more than one
-    spot. This is not a diagnosis.
+    At this spot near the TRIB1 gene your genome file shows C/C. The two versions here are mirror letters on the
+    two strands of DNA, and both are common, so which of them the study counted cannot be matched to your file
+    with certainty. This result therefore says nothing about your own odds. What follows is the study's result,
+    for reference only. Gallstones are hard lumps that form in the gallbladder from bile; many cause no symptoms.
+    In 43,639 people with gallstones and 506,798 without, of European ancestry, each copy of the G version went
+    with 1.05 times the odds of gallstones; above 1 means higher odds, below 1 lower. It has not been confirmed in
+    a separate group of people, so it is less certain. The G version is the less common one, on about 41 % of
+    chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
 flags:
 - token: strand_unconfirmed
 studies:
@@ -80,7 +80,7 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of gallstone disease per copy of the effect allele; logistic regression on imputed dosage
+    odds ratio of gallstone disease per copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "inverse-variance fixed-effects meta-analysis; Table 1"
   statistical_test: >-
