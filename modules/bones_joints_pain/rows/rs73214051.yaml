@@ -7,12 +7,15 @@ verdict_reason: >-
   A genome-wide significant variant of Riesmeijer 2024 for Dupuytren's disease, Supplementary Data 3
   (pmid-38172110#q29): the table prints C as the effect allele, odds ratio 0.88 with an interval of 0.85-0.92, P
   8.86x10-9, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
-  its position on the current genome build, chromosome 4 at 7934027, its other allele G, the effect allele on
-  24.5 % of chromosomes, and the gene nearest it (pmid-38172110#q117). Tier A: in FinnGen, an independent cohort,
-  the effect points the same way with a p-value of 0.00657, which meets this module's rule for a replication,
-  though it is short of the stricter threshold the paper set for all 85 lookups (pmid-38172110#q117). The paper
-  marks this locus in bold as one of its 11 new loci. No weight. Gene: AFAP1, the gene the paper names as
-  nearest, a label and not a claim about cause.
+  its position on the current genome build, chromosome 4 at 7934027, its other allele G, the effect allele on 24.5
+  % of chromosomes, and the gene nearest it (pmid-38172110#q117). Tier A: in FinnGen, an independent cohort, the
+  effect points the same way with a p-value of 0.00657, which meets this module's rule for a replication, though
+  it is short of the stricter threshold the paper set for all 85 lookups (pmid-38172110#q117). The paper marks
+  this locus in bold as one of its 11 new loci. No weight. Gene: AFAP1, the gene the paper names as nearest, a
+  label and not a claim about cause. C and G mirror each other on the two strands of DNA. The study gives C a
+  frequency of 0.245; Ensembl gives the same letter 0.252 in 1000 Genomes Europeans and 0.243 in gnomAD's
+  non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the
+  genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

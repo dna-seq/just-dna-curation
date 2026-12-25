@@ -8,10 +8,13 @@ verdict_reason: >-
   (pmid-38172110#q39): the table prints C as the effect allele, odds ratio 1.15 with an interval of 0.32-4.19, P
   5.37x10-9, in a meta-analysis of six studies with 11,320 cases and 47,023 controls. Supplementary Data 5 prints
   its position on the current genome build, chromosome 7 at 542622, its other allele G, the effect allele on 63.7
-  % of chromosomes, and the gene nearest it (pmid-38172110#q127). Tier A: it replicated in FinnGen, an
-  independent cohort, at the threshold the paper set for all 85 lookups, with the same allele and the same
-  direction (pmid-38172110#q127). No weight. Gene: PRKAR1B, the gene the paper names as nearest, a label and not
-  a claim about cause.
+  % of chromosomes, and the gene nearest it (pmid-38172110#q127). Tier A: it replicated in FinnGen, an independent
+  cohort, at the threshold the paper set for all 85 lookups, with the same allele and the same direction
+  (pmid-38172110#q127). No weight. Gene: PRKAR1B, the gene the paper names as nearest, a label and not a claim
+  about cause. C and G mirror each other on the two strands of DNA. The study gives C a frequency of 0.637;
+  Ensembl gives the same letter 0.647 in 1000 Genomes Europeans and 0.637 in gnomAD's non-Finnish Europeans. All
+  are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the genome's and the row
+  carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

@@ -8,12 +8,15 @@ verdict_reason: >-
   prints A as the effect allele against T, at frequency 0.28, odds ratio 1.08 with an interval of 1.07-1.10 and P
   3.6e-24, in 50,471 cases and 969,623 controls of the discovery scan. The pair reported here is that one set.
   Tier A: the signal replicated in two further cohorts, in Iceland and in Denmark, with the same allele and the
-  same direction, odds ratio 1.05 and P 1.2e-07 (pmid-37919453#q23). That p-value meets the paper's own rule for
-  a replication, which asks only for a p-value below 0.05 in the same direction, and it is above this module's
-  bound for a significant result, so the replication entry says so. Combining discovery and replication, 100,026
-  cases and 1,589,983 controls, gives odds ratio 1.07 and P 3.3e-28. No weight. Gene: CCDC170, the closest gene
-  as the paper names it, a label and not a claim about cause. The table's positions are on the older genome
-  build, so the row is keyed on its rs number.
+  same direction, odds ratio 1.05 and P 1.2e-07 (pmid-37919453#q23). That p-value meets the paper's own rule for a
+  replication, which asks only for a p-value below 0.05 in the same direction, and it is above this module's bound
+  for a significant result, so the replication entry says so. Combining discovery and replication, 100,026 cases
+  and 1,589,983 controls, gives odds ratio 1.07 and P 3.3e-28. No weight. Gene: CCDC170, the closest gene as the
+  paper names it, a label and not a claim about cause. The table's positions are on the older genome build, so the
+  row is keyed on its rs number. A and T mirror each other on the two strands of DNA. The study gives A a
+  frequency of 0.28; Ensembl gives the same letter 0.290 in 1000 Genomes Europeans and 0.284 in gnomAD's
+  non-Finnish Europeans. All are on the same side of one half and outside 0.4 to 0.6, so the study's letter is the
+  genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: A
   cites:

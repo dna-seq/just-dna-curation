@@ -11,7 +11,10 @@ verdict_reason: >-
   (pmid-39934103#q45). Tier B: it is a lead of this study, significant by the study's own threshold, and it is not
   among the variants that replicated in the paper's independent replication sample (pmid-39934103#q6). No weight.
   Gene: NPHP3-AS1, the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about
-  cause.
+  cause. A and T mirror each other on the two strands of DNA. The study gives A a frequency of 0.7442; Ensembl
+  gives the same letter 0.713 in 1000 Genomes Europeans and 0.718 in gnomAD's non-Finnish Europeans. All are on
+  the same side of one half and outside 0.4 to 0.6, so the study's letter is the genome's and the row carries no
+  strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:

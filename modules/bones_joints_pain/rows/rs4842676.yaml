@@ -11,7 +11,10 @@ verdict_reason: >-
   migraine study of more than 433,000 United States veterans, independent of the cohorts here, the same variant
   has P = 0.3749, not significant (pmid-41420111#q113). That lookup prints no allele and no effect, so the
   direction there could not be checked, and it is support rather than a replication. No weight. Gene: ATP2B1, the
-  gene the paper names the locus after, a label and not a claim about cause.
+  gene the paper names the locus after, a label and not a claim about cause. C and G mirror each other on the two
+  strands of DNA. The study gives C a frequency of 0.8168; Ensembl gives the same letter 0.849 in 1000 Genomes
+  Europeans and 0.827 in gnomAD's non-Finnish Europeans. All are on the same side of one half and outside 0.4 to
+  0.6, so the study's letter is the genome's and the row carries no strand_unconfirmed (checked 2026-12-25).
 tier:
   value: B
   cites:
