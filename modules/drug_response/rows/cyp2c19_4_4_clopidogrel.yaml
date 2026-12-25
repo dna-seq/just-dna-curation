@@ -45,8 +45,9 @@ contexts:
     someone who has had a stroke or mini-stroke. It calls this advice strong. A larger dose does not make up for
     it: the guideline records that raising the dose is not likely to produce enough effect when both copies are
     affected. This is worth raising with whoever prescribes it, before a procedure rather than after. This test
-    reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to
-    what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist that it cannot
+    see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
 - clinical_context: other_cardiovascular
   recommendation_strength: moderate
   state: risk
@@ -65,9 +66,9 @@ contexts:
     someone who has had a stroke or mini-stroke. It calls this advice moderate rather than strong, because it
     rests on how the drug behaves rather than on outcome trials in this setting. A larger dose does not make up
     for it: the guideline records that raising the dose is not likely to produce enough effect when both copies
-    are affected. This test reads five places and can tell apart six versions of CYP2C19; others exist that it
-    cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
-    stop a medicine on your own.
+    are affected. This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others
+    exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason
+    to change or stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: moderate
   state: risk
@@ -84,8 +85,9 @@ contexts:
     clinically suitable and nothing rules it out; it calls this advice moderate. It notes that prasugrel is not an
     option for someone who has had a stroke or mini-stroke. A larger dose does not make up for it: the guideline
     records that raising the dose is not likely to produce enough effect when both copies are affected. This test
-    reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to
-    what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist that it cannot
+    see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
+    medicine on your own.
 studies:
 - note: pmid-35034351
   quote: q12

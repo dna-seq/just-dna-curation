@@ -12,8 +12,8 @@ verdict_reason: >-
   sequence (db-cpic-2026-12-25#q2), with A at rs3758581 (db-cpic-2026-12-25#q3), gives it normal function
   (db-cpic-2026-12-25#q1) and calls this pair intermediate metabolizer (db-cpic-2026-12-25#q8), the same result as
   *1/*4. The advice, its strength and the contexts are therefore those of the *1/*4 row, from the same quotes of
-  the 2022 guideline (pmid-35034351). The panel reads five sites, so this is not a reading of the whole gene (flag
-  limited_panel). Production just-dna-seq/pharmgkb 1.0.3 holds no CYP2C19 row.
+  the 2022 guideline (pmid-35034351). The panel reads only a few sites, so this is not a reading of the whole gene
+  (flag limited_panel). Production just-dna-seq/pharmgkb 1.0.3 holds no CYP2C19 row.
 tier:
   value: S
   cites:
@@ -48,9 +48,9 @@ contexts:
     out — prasugrel is not an option for someone who has had a stroke or mini-stroke. It calls this advice strong,
     raised from moderate in this version on the weight of outcome evidence. This result alone does not justify a
     higher dose. Discuss any change with your prescriber. This is worth raising with whoever prescribes it, before
-    a procedure rather than after. This test reads five places and can tell apart six versions of CYP2C19; others
-    exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason
-    to change or stop a medicine on your own.
+    a procedure rather than after. This test reads only a few places in the gene and can tell apart six versions
+    of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing
+    here is a reason to change or stop a medicine on your own.
 - clinical_context: other_cardiovascular
   recommendation_strength: none
   state: risk
@@ -68,9 +68,9 @@ contexts:
     in what we read. What your body does with the drug is the same here as in any other setting; what the
     guideline is willing to recommend from it is not, so its advice for the heart-attack and stent setting is not
     carried across. This result alone does not justify a higher dose. Discuss any change with your prescriber.
-    This test reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any
-    change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
-    your own.
+    This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist that it
+    cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
+    stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: moderate
   state: risk
@@ -86,9 +86,9 @@ contexts:
     prescriber consider a different platelet-blocking drug of the same class at its usual dose, where that is
     clinically suitable and nothing rules it out; it calls this advice moderate rather than strong. It notes that
     prasugrel is not an option for someone who has had a stroke or mini-stroke. This result alone does not justify
-    a higher dose. Discuss any change with your prescriber. This test reads five places and can tell apart six
-    versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to
-    make; nothing here is a reason to change or stop a medicine on your own.
+    a higher dose. Discuss any change with your prescriber. This test reads only a few places in the gene and can
+    tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
+    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-35034351
   quote: q11

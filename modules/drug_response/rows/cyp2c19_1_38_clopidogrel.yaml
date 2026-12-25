@@ -12,8 +12,8 @@ verdict_reason: >-
   sequence (db-cpic-2026-12-25#q2), with A at rs3758581 (db-cpic-2026-12-25#q3), gives it normal function
   (db-cpic-2026-12-25#q1) and calls this pair normal metabolizer (db-cpic-2026-12-25#q4), the same result as
   *1/*1. The advice, its strength and the contexts are therefore those of the *1/*1 row, from the same quotes of
-  the 2022 guideline (pmid-35034351). The panel reads five sites, so this is not a reading of the whole gene (flag
-  limited_panel). Production just-dna-seq/pharmgkb 1.0.3 holds no CYP2C19 row.
+  the 2022 guideline (pmid-35034351). The panel reads only a few sites, so this is not a reading of the whole gene
+  (flag limited_panel). Production just-dna-seq/pharmgkb 1.0.3 holds no CYP2C19 row.
 tier:
   value: S
   cites:
@@ -37,14 +37,14 @@ contexts:
     Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
-    Your file carries none of the four changes this test looks for, and the fifth place it reads shows the common
+    Your file carries none of the four changes this test looks for, and one more place it reads shows the common
     form on one copy and a less common one (*38) on the other. Both work as usual, so clopidogrel is expected to
     be switched on at the usual rate. For a heart attack or unstable chest pain, or a stent or balloon opening of
     a heart artery — either one on its own — the 2022 CPIC guideline's advice is the ordinary 75 mg a day, and it
-    calls that advice strong. This does not mean the gene is normal: this test reads five places and can tell
-    apart six versions of CYP2C19, and the guideline names others it cannot see, including rare ones that switch
-    the drug on poorly. A result of no tested change found is exactly that. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    calls that advice strong. This does not mean the gene is normal: this test reads only a few places in the gene
+    and can tell apart six versions of CYP2C19, and the guideline names others it cannot see, including rare ones
+    that switch the drug on poorly. A result of no tested change found is exactly that. Any change to what you
+    take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: other_cardiovascular
   recommendation_strength: strong
   state: neutral
@@ -53,15 +53,15 @@ contexts:
     Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
-    Your file carries none of the four changes this test looks for, and the fifth place it reads shows the common
+    Your file carries none of the four changes this test looks for, and one more place it reads shows the common
     form on one copy and a less common one (*38) on the other. Both work as usual, so clopidogrel is expected to
     be switched on at the usual rate. For another heart or circulation reason, with neither a heart attack nor a
     procedure on a heart artery — narrowed leg arteries, say, or a past heart attack with no procedure now — the
     2022 CPIC guideline's advice is the ordinary 75 mg a day, and this is the one result for which it calls that
-    advice strong here as well. This does not mean the gene is normal: this test reads five places and can tell
-    apart six versions of CYP2C19, and the guideline names others it cannot see, including rare ones that switch
-    the drug on poorly. A result of no tested change found is exactly that. Any change to what you take is your
-    prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
+    advice strong here as well. This does not mean the gene is normal: this test reads only a few places in the
+    gene and can tell apart six versions of CYP2C19, and the guideline names others it cannot see, including rare
+    ones that switch the drug on poorly. A result of no tested change found is exactly that. Any change to what
+    you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: strong
   state: neutral
@@ -70,14 +70,14 @@ contexts:
     Normal clopidogrel active metabolite formation; normal on-treatment platelet reactivity
   conclusion: >-
     Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
-    Your file carries none of the four changes this test looks for, and the fifth place it reads shows the common
+    Your file carries none of the four changes this test looks for, and one more place it reads shows the common
     form on one copy and a less common one (*38) on the other. Both work as usual, so clopidogrel is expected to
     be switched on at the usual rate. After a stroke or mini-stroke, or for a procedure on the arteries of the
     brain or neck, the 2022 CPIC guideline's advice is the ordinary 75 mg a day, and it calls that advice strong.
-    This does not mean the gene is normal: this test reads five places and can tell apart six versions of CYP2C19,
-    and the guideline names others it cannot see, including rare ones that switch the drug on poorly. A result of
-    no tested change found is exactly that. Any change to what you take is your prescriber's to make; nothing here
-    is a reason to change or stop a medicine on your own.
+    This does not mean the gene is normal: this test reads only a few places in the gene and can tell apart six
+    versions of CYP2C19, and the guideline names others it cannot see, including rare ones that switch the drug on
+    poorly. A result of no tested change found is exactly that. Any change to what you take is your prescriber's
+    to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-35034351
   quote: q10

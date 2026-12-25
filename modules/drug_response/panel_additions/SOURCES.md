@@ -159,6 +159,6 @@ without deciding how to write it. Both are reported to the lead rather than gues
 - **Written as:** one line, `*38` with A at rs3758581, and `normal_function` in `allele_function.csv`. The six pairs with `*1`, `*2`, `*3`,
   `*4`, `*17` and itself are rows of this module.
 - **Source:** CPIC's allele definition version 190, read 2026-12-25 (`corpus/db-cpic-2026-12-25.md`). CPIC lists 43 sites for `*38`, all with the
-  reference letter; rs3758581 is the one among this panel's five sites that tells it from `*1`.
+  reference letter; rs3758581 is the one among the sites this panel reads that tells it from `*1`.
 - **`ref` is left empty**, as on the panel's own lines at that site, and `requires_callable` is True, so a file that did not read
   rs3758581 proves nothing about `*38`.
