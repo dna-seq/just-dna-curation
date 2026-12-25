@@ -1,4 +1,4 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.6)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.7)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
@@ -9,6 +9,21 @@ spots of the largest genetic studies of these clots.
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.7
+
+- **Two copies of factor V Leiden, or of prothrombin G20210A, now show their own figure**: 11.45 and 6.74 times the
+  odds, each from the study the row cites. Until now two copies showed the one-copy figure.
+- **The 72 rare faults in antithrombin, protein C and protein S open in plain words**: which protein the gene makes,
+  that the reader carries a change, and how ClinVar classes it. The technical name closes the text, for a doctor or
+  a laboratory.
+- The study details say "blood clots in the veins" in full and describe methods in words. Twenty-three that were
+  cut short are whole again.
+- Headline figures have at most two decimals. Eight deletions read "change not carried", "1 copy" and "2 copies".
+- One factor V spot, rs4524, moved to "smaller or less certain effects", and that section's introduction says why
+  its two spots are less certain.
+- The evidence letters are explained for a reader under "How to read the evidence letter".
+- No spot was added or removed.
 
 ## What changed in 3.0.6
 
@@ -64,13 +79,13 @@ claim resting on a verbatim quote of the paper or the database record it came fr
 
 | Report section | Variants | Tier | Source |
 |---|---|---|---|
-| The well-known inherited clotting changes | 5 | S, A, C | Simone 2013 (PMID 23900608); He 2024 (PMID 38561338); Heit 2011 |
+| The well-known inherited clotting changes | 4 | S, A | Simone 2013 (PMID 23900608); He 2024 (PMID 38561338); Heit 2011 |
 | Rare faults in the body's own clot brakes | 72 | S | ClinVar, read 2026-12-16; PMIDs 29452444, 7742536, 40029645 |
 | Blood clots in the veins (leg and lung clots) | 90 | B | Ghouse 2023 (PMID 36658437), Supplementary Table 2 |
 | Blood clots in the veins, from a second large study | 48 | B | Thibord 2022 (PMID 36154123); GWAS Catalog |
 | Blood clots in the veins, from biobanks worldwide | 2 | B | PMID 40554366, Table 1 |
-| Blood clots in the veins, smaller or less certain effects | 1 | B | Heit 2011 (PMID 21463476) |
-| Still sold in clotting test panels, no proven effect on clots | 4 | D | Simone 2013; PMIDs 31948344, 8598867 |
+| Blood clots in the veins, smaller or less certain effects | 2 | B, C | Heit 2011 (PMID 21463476) |
+| Still sold in clotting test panels, no proven effect on clots | 4 | C, D | Simone 2013; PMIDs 31948344, 8598867 |
 
 Tiers: S, an effect that matters on its own; A, genome-wide significant and replicated in an independent
 sample; B, genome-wide significant in one study; C, not genome-wide significant for these clots; D, null or
@@ -81,7 +96,7 @@ contradicted.
 The report lists one section per entry below.
 
 - **The well-known inherited clotting changes:** factor V Leiden and prothrombin G20210A, the two classic inherited
-  clotting changes, with three other spots of the same kind (ABO non-O blood group, PROCR, F5 rs4524). One copy of factor V
+  clotting changes, with two other spots of the same kind (ABO non-O blood group, PROCR). One copy of factor V
   Leiden goes with about 4.22 times the odds of a clot in a vein. A clotting blood test confirms them.
 - **Rare faults in the body's own clot brakes:** rare changes in the genes for antithrombin, protein C and protein S, the
   proteins that stop blood clotting too much. Each is listed in ClinVar as disease-causing. A blood test of these proteins
@@ -92,12 +107,21 @@ The report lists one section per entry below.
   every spot in the section above.
 - **Blood clots in the veins, from biobanks worldwide:** two further spots from a study pooling biobanks on several
   continents.
-- **Blood clots in the veins, smaller or less certain effects:** a spot near the ABO blood-group gene with a measured but
-  smaller or less certain effect.
+- **Blood clots in the veins, smaller or less certain effects:** two spots. One sits in the gene for clotting factor V and
+  is not factor V Leiden; its link to clots did not meet the strict standard that large studies use. The other sits near
+  the ABO blood-group gene; its figure is larger, but it comes from one study that looked only at chosen genes, which
+  makes it less certain.
 - **Still sold in clotting test panels, no proven effect on clots:** MTHFR C677T, SERPINE1 4G/5G, FGB -455 and ITGB3 PlA2, still
   sold in commercial clotting panels and printed on old test reports, often as a risk. For MTHFR and SERPINE1, pooled studies found no
   clear overall link to clots in the veins. For FGB and ITGB3, the studies cited here looked at other outcomes (heart attack
   or stroke). They are shown so a reader holding such a report sees that answer.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to blood clots is supported, never how large its effect is.
+  **S**: an effect that matters by itself. **A**: found in a large study and found again in a separate group of
+  people. **B**: found in one large study. **C**: the link did not meet the strict standard that large studies use.
+  **D**: looked for and not found, or contradicted.
 
 ## How heritable is it
 

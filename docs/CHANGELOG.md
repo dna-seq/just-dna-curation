@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- thrombophilia 3.0.7 on the polygon (digest 8ebefaa024a6, content signature a2140dfec9d9): the curator's six points from the review of 3.0.6 (4169c6c94) and the two-copy figures of rs6025 and rs1799963 on their own lines (faf904b4e, 11.45 and 6.74). The README's section table counts rs4524 where it now stands, the introduction of "smaller or less certain effects" says why each of its two spots is less certain, and a reader's key explains the evidence letters. Enriched over the kept resolution table, whose hand-corrected line for rs1572088853 stays. Not in production; the cleared 3.0.6 still waits on the publish step.
+- Big Five: the README gains a reader's key to the evidence letters A, B, C and U, which the report prints under "How to read this section" in place of a curator's paragraph. It reaches a page with 3.2.13.
 - **metabolism_kidneys: 13 more kidney stone rows, from Cao 2025** (PMID 40216741), a scan pooling European and East Asian
   collections. Eight of its new leads held up in a separate study of United States veterans and are tier A; five are tier B.
 - metabolism_kidneys 0.1.0 rebuilt on the polygon (digest f8199dacfeac, content signature 166bef0fcebf) from the curator's 0d044e169: 390 places, 348 for urate and 42 for kidney stones, with the headlines that no longer count copies. The README says which kidney stone regions the Japanese data did not support and gives a reader's key to the evidence letters. Not in production.
