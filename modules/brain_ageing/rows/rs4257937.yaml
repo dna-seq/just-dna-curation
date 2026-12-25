@@ -5,12 +5,15 @@ trait: alzheimers_disease
 verdict: added
 verdict_reason: >-
   An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
-  (pmid-42237039#q79): the table prints G as the effect allele against C, frequency 0.3984, odds ratio 0.96 with an
-  interval of 0.95-0.98, probability 1.029e-08. Tier B: it is genome-wide significant in that scan and the earlier
-  studies that found this locus share samples with it, so the requirements' rule holds and an upgrade waits while
-  independence is unknown. The paper marks the locus as new in European samples. The study pools people with a
-  diagnosis and people reporting a parent with dementia (pmid-42237039#q1), which the reader's text says. No weight.
-  Gene: TMEM184A, the nearest label the paper gives, never a claim about cause.
+  (pmid-42237039#q79): the table prints G as the effect allele against C, frequency 0.3984, odds ratio 0.96 with
+  an interval of 0.95-0.98, probability 1.029e-08. Tier B: it is genome-wide significant in that scan and the
+  earlier studies that found this locus share samples with it, so the requirements' rule holds and an upgrade
+  waits while independence is unknown. The paper marks the locus as new in European samples. The study pools
+  people with a diagnosis and people reporting a parent with dementia (pmid-42237039#q1), which the reader's text
+  says. No weight. Gene: TMEM184A, the nearest label the paper gives, never a claim about cause. The two letters
+  are mirror letters, and the row carries no strand_unconfirmed because the frequency settles which is meant: the
+  study, of European ancestry, prints G at 0.398, the 1000 Genomes Europeans carry G on 0.38 of chromosomes and
+  gnomAD's non-Finnish Europeans on 0.40, and swapped letters would read about 0.61.
 tier:
   value: B
   cites:

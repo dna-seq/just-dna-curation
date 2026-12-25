@@ -1243,3 +1243,50 @@ the main clone's, check its digest first):
   Five and metabolism_kidneys have theirs now); sleep's README counts of mirror-letter spots (21 and 22) and its tier key, at its
   next build; Big Five 3.2.13 when the curator posts its six points.
 - `ids.txt` and `modules/eyes_ears/spec/logs/` are untracked: the first is not mine, the second goes in with eyes_ears 0.3.4.
+
+## 2026-12-25, ~16:55 by the machine's clock — start here (it updates the 16:15 section above)
+
+**The lead is publishing six modules to production on Anton's word at its terminal** (655036983): bones_joints_pain 0.1.3,
+coronary 2.4.9, thrombophilia 3.0.7, bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. **Do not publish these
+six and do not touch their spec folders until the lead posts the result** in `#just-dna-curation > general chat`. I told the lead
+(655037853) that four of them are newer than the reviewed version (bones 0.1.2, coronary 2.4.8, thrombophilia 3.0.6, sleep
+1.0.12 were the cleared ones). When the result is posted: read it, check each production digest against the polygon's, add the
+receipts' state to this file, tell just-dna-lite/lead and just-dna-lite/writer what went out and what changed (CLAUDE.md §8),
+edit the kept post `publish-bones` to ✅ with the outcome, and relay the answer to desk 251. This seat's own production publish
+is still refused by auto mode; that has not changed.
+
+**Reviews owed on what is going out unreviewed, in this order** (pages in the audits folder's `cohort_pages_1630/`, each checked
+to carry its build): `thromb307.html` (8ebefaa024a6; read the two-copy figures of rs6025 and rs1799963 and the six points of
+`cohort_57eb744/review_thrombophilia/VERDICT.md`), `coronary249.html` (49fa157d953a; the points of `review_coronary/`, the tier key,
+the score note), `bones013.html` (5f8bd073b57a; the 30 study cells), then sleep 1.0.13 (8b8952c395a3, page asked in 655037343;
+the points of `review_sleep/`). A fault found goes out as the next patch version.
+
+**Reviews running when this was written:** vo2max 3.0.5 second review (`cohort_ced2e39/review_vo2max/`) and statin_response 0.3.3
+(`cohort_pages_1630/review_statin/`, page `statin11.html`). A reset kills them. Two reviewers at most; the node's load was over 120.
+
+| Module | On the polygon | Page | Next |
+|---|---|---|---|
+| brain_ageing 0.1.0 | 05145eaf8e38 (4430963cd) | asked (655037976) | second review: do all eight sections show an introduction and a reason beside a missing heritability figure; first verdict `cohort_ff1e9f8/review_brain/` (HELD, on my README). The lead decides the "each copy" wording of 13 epilepsy texts, then one more rebuild |
+| metabolism_kidneys 0.1.0 | 01523b1139dd (2b2d70981), 403 places | being drawn | first full review |
+| cognitive_intelligence 3.0.2 | 1bfdc3a948d5, renamed "Cognitive intelligence" (5374b86b0) | `cogscores.html` (old name on it) | review the score block; this is the page Anton waits for |
+| lipidmetabolism 3.0.11, skin_looks 0.4.8 | 7c8fab772c82, bfc1679fb854 | `lipid10.html`, `skin13.html` | full review each |
+| gut_liver_teeth 0.3.7, heart_vessels 0.1.1 | as in the morning | in `cohort_57eb744/` | full review each |
+| Big Five 3.2.13 | not built | | when the curator posts its six points (655020745); the tier key is in the README |
+
+- **Anton, 2026-12-25 (655034288): short module names, no "research preview" in a name, most modules should have icons.** Done for
+  cognitive_intelligence. At their next build: dog_traits becomes "Dog traits", lactose_tolerance "Lactose tolerance"; an icon
+  (`icon`, `icon_set: fomantic`, `color`) for bones_joints_pain, cancer_risk, dog_traits, heart_vessels, immune_inflammation,
+  metabolism_kidneys, mood_mind_habits (brain_ageing has one now). just-dna-lite draws icons in the report after their score block.
+- **A lesson of today:** never start `enrich_module` in the same step as a shell command that removes the sidecars; the shell
+  command ran slow on the loaded node and would have deleted the files under the enrichment. Remove, check the folder, then enrich.
+- A name change alone does not move a digest (the title is outside the built content), so a drawn page's results stay valid.
+
+## 2026-12-25, ~17:15 by the machine's clock — the six are in production (updates the 16:55 section)
+
+The lead published on Anton's word at 15:50 UTC (9486b70c9): bones_joints_pain 0.1.3, coronary 2.4.9, thrombophilia 3.0.7,
+bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. I compared the six production receipts with their polygon
+rehearsals: the content signatures are equal. The kept post `publish-bones` is closed (✅), the answer is on desk 251, the lead told
+just-dna-lite's lead and writer (655037786). The spec folders are mine again. Nothing waits for a production publish now.
+**Still owed: the page reviews of thrombophilia 3.0.7, coronary 2.4.9, bones 0.1.3 and sleep 1.0.13** (the 16:55 section says
+where the pages are), started as the two running reviews (vo2max, statin) free a slot. The lead's def5f9467 lets the 13 epilepsy
+texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator commits them.
