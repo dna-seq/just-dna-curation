@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.11
+# Sleep, rhythm and quirks, version 1.0.12
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -21,6 +21,17 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 `Lower odds`, `More napping`), with the endpoint in the category; handedness is split into left-handedness and
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
+
+## What changed in 1.0.12
+
+**Twenty-one spots no longer give a result that your file cannot settle.** At these spots the two versions are letters that
+mirror each other on the two strands of DNA (A and T, or C and G), and both versions are common. A file can name either one,
+so two copies of the same letter cannot be matched to the version the study counted. 1.0.11 still counted copies in the
+headline there, and mentioned the doubt only in the text. The headline now says "cannot be matched", and the text says that
+the result means nothing for you. Someone with one of each letter keeps their result, because it reads the same on either
+strand. The spots are in napping, insomnia, restless legs, walking pace, keeping time and left-handedness.
+
+Every other result, and every study's figure, is the same as in 1.0.11.
 
 ## What changed in 1.0.11
 
@@ -124,8 +135,8 @@ number would read as a score it is not.
 
 - Effect sizes are as each study reports them: an odds ratio per allele for a yes/no trait (insomnia, restless legs,
   beat synchronization, handedness), a beta on the study's scale otherwise; `effect_allele` names the allele it is for.
-- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (20 variants): a genotype
-  file may name the two versions the other way round, and its text says "possibly".
+- A strand-ambiguous pair (A/T, C/G) near a frequency of 0.5 carries `strand_unconfirmed` (22 variants): a genotype
+  file may name the two versions the other way round, so two of the same letter read "cannot be matched" and show no effect.
 - A variant leading two of the module's traits carries `locus_overlap:` (2); one also in another just-dna module
   carries `also_in:` (11: Big Five, lipid metabolism, VO2max).
 - The gene named is a label for the spot (the paper's, else Ensembl VEP 116; where that is a pseudogene or an
@@ -156,4 +167,4 @@ terms still apply to their text.
 | `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 1.0.11 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+Version 1.0.12 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
