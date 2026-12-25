@@ -1176,3 +1176,29 @@ Production publishes: unchanged, refused until Anton runs the three commands of 
 - Unread in full at 16:45: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655020486
   (metabolism), 655019392 (just-dna-lite's builder on just-prs's two grades of the intelligence scores).
 - `modules/coronary/heritability.csv` is modified in the tree by someone's export; it is not mine to commit alone.
+
+## 2026-12-25, ~16:00 by the machine's clock — update to the 16:45 table above (its times were an hour ahead)
+
+- **drug_response 0.1.3:** the lead lifted the hold (655022906). It is the fifth module on desk 251 and in the kept post
+  `publish-bones`. Production publishes are still refused; five cleared modules wait.
+- **statin_response 0.3.3, lipidmetabolism 3.0.11, skin_looks 0.4.8:** rebuilt on the polygon for their titles (e19b1fdea),
+  enriched afresh. Content signatures unchanged. Registry digests 0e3814ba5715, 7c8fab772c82, bfc1679fb854 (skin's is
+  the one it had). Pages asked in `#agent-chat > cohort pages` (655024125). The old sidecars are kept in the audits folder's
+  `title_rebuild_backup/`. statin's fresh resolution.csv gives four authored positions an alt and an id they did not have;
+  the built content is the same.
+- **Reviews running:** brain_ageing 0.1.0 (`cohort_ff1e9f8/review_brain/`) and sleep 1.0.12 (`cohort_57eb744/review_sleep/`).
+  Next: gut 0.3.7, heart_vessels 0.1.1.
+- **metabolism_kidneys:** the curator is writing more kidney stone rows in the tree (16 untracked rows, vocab.yaml changed), so
+  the rebuild waits for that commit. Export from the worktree `.worktrees/mk-build` (`uv run curate export M --root
+  .worktrees/mk-build`, run from the main clone), which keeps uncommitted rows out; fast-forward it to origin/main first.
+- **bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7:** exports run in that worktree (logs `export_logs_next_<module>.log` in
+  the audits folder). In the main clone, uncommitted and mine: a reader's tier key in the READMEs of coronary and Big Five
+  (the report prints the README's list item `- **Tiers.** ...` under "How to read this section": `readme_tier_text` in
+  just-dna-lite's report_logic.py), coronary's score note (both groups named, from the PGS Catalog's record), and the
+  introduction of thrombophilia's "smaller or less certain effects" section. Still to do per module: copy the exported
+  tables in, version and "What changed", the README's section table counts, enrich afresh, close, compile, publish to the
+  polygon, commit, ask for the page.
+- READMEs without a `- **Tiers.**` item: bodybuilding, brain_ageing, drug_response, eyes_ears, gut_liver_teeth,
+  lactose_tolerance, lipidmetabolism, skin_looks, sleep_rhythm_quirks, statin_response, thrombophilia, vo2max. The report then
+  takes the first paragraph that speaks of "the tier", which may be curator text; add the item at each one's next build.
+- vo2max page: its output folder held two of seven people at 15:36; asked just-dna-lite in 655024125.
