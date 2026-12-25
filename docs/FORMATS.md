@@ -42,9 +42,8 @@ evidence. The shape:
   outcome as the text names it, and why. The export heads each kept seed line with an odds ratio and its allele
   `<prefix>: k E (x× odds/copy)`, k the allele's copies in the genotype (`<prefix>: 0 E copies` for none, the estimate
   then only in the text), x to three decimals, and adds after its
-  conclusion's first sentence `In the study, each copy of E went with x times the odds of <outcome> (P = p).`, the
-  P from its rsid's seed study where that study gives the same effect (the same allele and OR, or the other allele and
-  its reciprocal). It runs after `seed_text_fixes`. A line without an odds ratio and its allele keeps its words and is
+  conclusion's first sentence `In the study, each copy of E went with x times the odds of <outcome>.` The study's P
+  value stays in the study details. It runs after `seed_text_fixes`. A line without an odds ratio and its allele keeps its words and is
   counted as a gap. Curated rows are never touched: their headlines are their own.
   `neutral_tiers`: the tiers whose genotypes are all neutral and weigh 0, only where the requirements say so (empty
   otherwise).

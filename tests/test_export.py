@@ -583,8 +583,8 @@ def test_a_scoped_seed_text_fix_touches_only_its_rsids(tree: Path) -> None:
 
 def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_own_effect(tree: Path) -> None:
     """vocab.yaml seed_values: a kept seed line with an odds ratio and its allele gets `<prefix>: k E (x× odds/copy)`,
-    k the allele's copies in its genotype, and one sentence after its conclusion's first; its P only when its rsid's
-    seed study gives the same effect (the same allele and OR, or the other allele and its reciprocal). A curated line and a line without an OR are left as the seed has them."""
+    k the allele's copies in its genotype, and one sentence after its conclusion's first, which gives no P value: the study
+    details hold it. A curated line and a line without an OR are left as the seed has them."""
     curated = {p.stem for p in (folder(tree) / "rows").glob("*.yaml")}
     mutate_vocab(tree, lambda v: (v.pop("seed_values", None), v.update(seed_text_fixes=[])))
     before = table(export_module(tree, MODULE).variants)
@@ -593,13 +593,6 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
                                                         "lower": "Lower odds"}))
     result = export_module(tree, MODULE)
     after = table(result.variants)
-    studies = {}
-    for s in seed(tree, "studies.csv"):
-        if s["effect_measure"] == "OR" and s["rsid"] not in studies:
-            try:
-                studies[s["rsid"]] = (s["effect_allele"], float(s["effect_size"]), float(s["p_value_num"]))
-            except ValueError:
-                pass
     written = none = 0
     for b, a in zip(before, after, strict=True):
         if b["rsid"] in curated:
@@ -623,11 +616,7 @@ def test_seed_values_write_each_kept_seed_line_headline_and_sentence_from_its_ow
         added = a["conclusion"].replace(b["conclusion"][: b["conclusion"].find(". ") + 1], "", 1)
         assert added.startswith(f" In the study, each copy of {e} went with ")
         assert f" times the odds of coronary artery disease" in added
-        st = studies.get(b["rsid"])
-        same = bool(st) and (math.isclose(st[1], x, rel_tol=1e-9) if st[0] == e else math.isclose(1 / st[1], x, rel_tol=2e-3))
-        assert ("(P = " in added) == same
-        if same:
-            assert f"(P = {st[2]:.2g}".replace("e-0", "e-") in added
+        assert "(P" not in added
         assert {k2: v for k2, v in a.items() if k2 not in ("phenotype", "conclusion")} == \
             {k2: v for k2, v in b.items() if k2 not in ("phenotype", "conclusion")}
         written += 1

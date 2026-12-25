@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- The export no longer writes a P value into the text of a variant kept from the seed (`seed_values`): 298 spots of coronary
+  printed one. The value stays in the study details.
 - **`curate check rows` refuses a result that names a person's version where the letters cannot say it.** At a spot flagged
   `strand_unconfirmed` whose two letters are A and T, or C and G, two of the same letter must be neutral and say "cannot be
   matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.
