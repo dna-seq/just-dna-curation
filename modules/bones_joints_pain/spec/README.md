@@ -1,4 +1,4 @@
-# Bones, joints and pain, version 0.1.2
+# Bones, joints and pain, version 0.1.3
 
 A module about painful joints, long-lasting back pain, migraine, a squeezed nerve at the wrist, broken bones and
 fingers that curl into the palm. Each row says which version of a DNA spot went, on average, with higher or
@@ -113,6 +113,14 @@ The hip and knee figures come from one twin study of 992 women whose joints were
 estimates of everything inherited, not the share these spots explain, and the two kinds of figure are not
 comparable with each other.
 
+## What changed in 0.1.3
+
+- **The study details of 30 rows say how the study was done in plain words.** The grip rows say that 22 groups of
+  people were pooled, each weighted by how precise its own estimate was. The frailty rows say how uncertain their
+  second figure is. The row near the FGFRL1 gene names no computer program.
+- Two osteoarthritis spots, rs429358 and rs13107325, are marked as also carried by the kidney module.
+- No spot was added or removed, and no figure, direction or headline changed.
+
 ## What changed in 0.1.2
 
 - **Thirty-one results that your file cannot settle are no longer marked as raising or lowering anything.** The two letters at
@@ -122,6 +130,7 @@ comparable with each other.
 - The texts on pain in several places now say how large an effect is in plainer words: about a twentieth of a painful place per
   copy for the largest one.
 - The study details for one hip fracture spot, rs4142680, now say that three biobanks could read it.
+- The headline of one spot, rs10888692, now says that its figure is per copy.
 - No spot was added or removed, and no study's figure changed.
 
 ## What changed in 0.1.1
@@ -167,7 +176,7 @@ The first release: 765 spots in fourteen sections.
 - **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the
   chromosome, the position and both spellings instead. At several of those places the public databases file one
   rs number under two or three different events, so the position is the only name that says which event the row
-  is about.
+  is about. One more row, a single-letter change at chromosome 9, position 137,357,006, is keyed on its position too.
 - **Flags** mark a spot that leads another of this module's conditions, a spot already carried by another
   just-dna module, an A/T or C/G pair at a frequency too close to half for the strand to be certain, a study
   whose own test finds the effect differs between its cohorts, and the migraine subtype findings.

@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- bones_joints_pain 0.1.3 on the polygon (digest 5f8bd073b57a, content signature 52fb2764a343): the curator's 30 study cells in plain words (79bea16fe), two spots flagged as also in metabolism_kidneys, and the README names the one single-letter row keyed on its position. No spot, figure, direction or headline changed. Production holds 0.1.0; the cleared 0.1.2 still waits on the publish step.
 - **thrombophilia: two copies of factor V Leiden and of prothrombin G20210A carry their own figure** (11.45 and 6.74 times the
   odds, Simone 2013), so the export no longer gives those lines the one-copy figure. For thrombophilia 3.0.7.
 - **A genotype may carry its own `effect_size`**, written on its line in place of the row's: two copies of factor V Leiden are
