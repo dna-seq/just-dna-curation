@@ -17,7 +17,7 @@ effect:
   effect_allele: T
   effect_size: -0.0210441
   effect_measure: beta
-  effect_unit: standard steps (one step is the usual spread between people in how steady their reactions were), per copy of the effect allele
+  effect_unit: standard steps (one step is the usual spread between people in how much their reaction times vary), per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -73,7 +73,7 @@ studies:
   effect_allele: T
   effect_size: -0.0210441
   effect_measure: beta
-  effect_unit: standard steps (one step is the usual spread between people in how steady their reactions were), per copy of the effect allele
+  effect_unit: standard steps (one step is the usual spread between people in how much their reaction times vary), per copy of the effect allele
   study_design: gwas
   statistical_test: >-
     A scan of the whole genome in the first sample, before the repeat

@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks: the unit of the five reaction-time spots says "how much their reaction times vary", so a plus no longer
+  reads as steadier; a leftover sentence leaves rs10984506. For 1.0.14.
 - cognitive_intelligence: six rows that did not say whom their studies were in now say it, each from its own papers: three
   say everyone was of European ancestry, one says so of the study that found the spot, and two say most. This was the last
   open condition of RM35 on the curator's side.
