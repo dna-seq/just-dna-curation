@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- **lipidmetabolism 3.0.12 (15e59038656d) is in production** (just-dna-seq), cleared by an independent substitute review of that
+  build. Nine raising versions common in Europeans but not in the pooled study still carry a risk mark; asked for 3.0.13.
 - sleep_rhythm_quirks, the curator's points of the review of 1.0.14: 23 rows count their less common version, so "Slower walking:
   2 A copies" no longer reaches nearly everyone; each says which version is the less common one. Not built yet.
 - coronary 2.4.11 on the polygon (digest ad34faa4041a): the wrong comparison group that held 2.4.10 is gone from seven texts, and
