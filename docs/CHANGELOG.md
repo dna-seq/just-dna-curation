@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
+  "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
+  The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
 - **`curate check rows` refuses a result that names a person's version where the letters cannot say it.** At a spot flagged
   `strand_unconfirmed` whose two letters are A and T, or C and G, two of the same letter must be neutral and say "cannot be
   matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.

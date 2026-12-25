@@ -954,3 +954,29 @@ def test_check_rows_refuses_a_version_named_at_a_mirror_spot(tree: Path) -> None
     mutate(tree, change)
     found = {(f.where, f.kind) for f in check_rows(tree, [MODULE]) if "mirror-letter" in f.detail}
     assert found == {(f"genotypes[{i}].{field}", Kind.RULE) for i in (0, 2) for field in ("state", "phenotype")}
+
+
+def test_a_headline_and_the_result_under_it_agree() -> None:
+    from just_dna_curation.check import headline_result_problems
+    sized = {"effect": {"effect_size": 0.943}}
+    assert "marked risk" in headline_result_problems("Lower odds: 1 C, 0.943×/copy", "risk", sized)[0]         # rs964184
+    assert "marked protective" in headline_result_problems("Higher odds: 1 C, 1.09×/copy", "protective", sized)[0]  # rs1746048
+    assert "marked protective" in headline_result_problems("Higher glaucoma odds: 1 C", "protective", sized)[0]
+    for headline, state in (("Lower odds: 1 C, 0.943×/copy", "protective"), ("Higher odds: 1 G, 1.06×/copy", "risk"),
+                            ("Higher odds: 1 C, 1.09×/copy", "neutral"), ("More blood fat: 1 C", "risk")):
+        assert headline_result_problems(headline, state, sized) == [], (headline, state)
+
+
+def test_a_figure_in_a_headline_needs_a_size_in_the_row() -> None:
+    from just_dna_curation.check import headline_result_problems
+    for empty in ({}, {"effect": None}, {"effect": {"effect_size": ""}}, {"effect": {"effect_size": None}}):
+        assert "effect_size is empty" in headline_result_problems("Higher odds: 1 T, 1.08×/copy", "risk", empty)[0]
+        assert headline_result_problems("Coronary disease: 1 T", "risk", empty) == []
+
+
+def test_check_rows_refuses_a_headline_against_its_result(tree: Path) -> None:
+    def change(d: dict) -> None:
+        d["genotypes"][0].update(state="protective", phenotype="Higher odds: 1.08× odds/copy")
+    mutate(tree, change)
+    assert any(f.where == "genotypes[0].phenotype" and f.kind is Kind.RULE and "marked protective" in f.detail
+               for f in check_rows(tree, [MODULE]))

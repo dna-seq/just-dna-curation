@@ -1123,6 +1123,31 @@ def mirror_letter_problems(headline: object, state: object, row: dict, genotype:
     return out
 
 
+HEADLINE_WAY = re.compile(r"^(higher|lower)\b[^:]*\b(?:odds|risk)\b", re.I)
+AGAINST = {"higher": "protective", "lower": "risk"}
+A_MULTIPLE = re.compile(r"\d\s?×|×\s?\d")
+
+
+def headline_result_problems(headline: object, state: object, row: dict) -> list[str]:
+    """Where a headline and the result under it disagree (the review of coronary 2.4.6, 2026-12-25).
+
+    "Lower odds" on a result marked risk, or "Higher odds" on one marked protective: rs964184 counted C in its headline
+    and G in its state, and production showed both. A neutral state is left alone, since many modules mark a small
+    effect neutral on purpose. And a multiple in the headline of a row whose `effect_size` is empty: the report then
+    prints the figure and says under it that the module holds no size."""
+    if not isinstance(headline, str):
+        return []
+    out = []
+    way = HEADLINE_WAY.match(headline.strip())
+    if way and state == AGAINST[way[1].lower()]:
+        out.append(f"the headline {headline!r} says {way[1].lower()} and the result is marked {state}: count one letter in both")
+    effect = row.get("effect") if isinstance(row.get("effect"), dict) else {}
+    if A_MULTIPLE.search(headline) and _number(effect.get("effect_size")) is None:
+        out.append(f"the headline {headline!r} prints a figure and the row's effect.effect_size is empty: "
+                   "fill the size, or take the figure out")
+    return out
+
+
 def genotype_headline(row: dict, g: dict, vocab: Vocab) -> str | None:
     """The headline the export writes for a genotype the row gives none (just_dna_curation.headline)."""
     from just_dna_curation.headline import generated_headline
@@ -1706,6 +1731,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                         c.add(Kind.RULE, f"{where}phenotype", detail)
                     for detail in headline_value_problems(phenotype, row, g.get("genotype"), vocab):
                         c.add(HEADLINE_VALUE_KIND, f"{where}phenotype", detail)
+                for detail in headline_result_problems(phenotype, state, row):
+                    c.add(Kind.RULE, f"{where}phenotype", detail)
                 for field, detail in mirror_letter_problems(phenotype, state, row, gt):
                     c.add(Kind.RULE, f"{where}{field}", detail)
                 conclusion = c.need(g, "conclusion", where)
