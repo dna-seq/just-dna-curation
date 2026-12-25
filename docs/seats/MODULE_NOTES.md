@@ -1344,7 +1344,7 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 | 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | **cleared by my own check of the two holds**: the score block says it is no ranking and both scores are weak (`cohort_pages_2100/cog-d4b0e.html`), rs7594645 says better in the table; spec kept in `cleared_specs/cognitive_intelligence_3.0.2` | production publish asked in human decisions, kept post `publish-cognitive` (655094942) |
 | 3 | coronary 2.4.10 (19b7bf4a8ef1) | **cleared by my own short check** (`cohort_pages_2100/short_check/VERDICT.md`); spec in `cleared_specs/coronary_2.4.10` | its production publish, asked in human decisions, kept post `publish-coronary-statin` |
 | 4 | bones 0.1.4 (2e5292f52b53) | on the polygon; differs from the reviewed 0.1.3 in 14 study cells, README, description and icon | page asked; read those on it, then the production ask |
-| 5 | sleep 1.0.14 | 1.0.13 reviewed: results right (`cohort_pages_1820/review_sleep/`). My three false sentences are corrected on main | build when the curator's reaction-time unit lands (asked 655097693): version, "What changed", and in the README "641 study rows" is 642 and "Version 1.0.12 was enriched" is stale |
+| 5 | sleep 1.0.14 (f5affe66e98d) | on the polygon; differs from the reviewed 1.0.13 in 5 study units, one text and the README | page asked; read those on it, then the production ask |
 | 6 | thrombophilia 3.0.8 (fdc1f0e4c4b9) | on the polygon; 72 headlines and their figures differ from the reviewed 3.0.7, nothing else in the tables | page asked; read it with `short_check/`, then the production ask |
 | 7 | statin_response 0.3.4 (4828e842b64e) | **cleared by my own short check** (same file); spec in `cleared_specs/statin_response_0.3.4` | its production publish, same kept post. Its README still needs a `- **Tiers.**` item in list form |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
@@ -1364,6 +1364,6 @@ Ask every reviewer to compare each headline with its own text over the whole tab
 - The kit pin already moved to v0.8.6 (another seat did it); this session was never reloaded, a clear takes it.
 - **~22:20, after the clear.** Anton asked what blocks the releases (655098284): answered 655098867. For a cleared version it is only the missing
   publish rule: D19 needs no go from Anton per version, so do not write "waits for Anton's go" for one. Reviews running: brain_ageing
-  (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Exports running: thrombophilia and bones. The
+  (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Thrombophilia, bones and sleep are built. The
   curator's reaction-time unit for sleep 1.0.14 and six text rows for cognitive_intelligence 3.0.3 have landed.
 - `cohort_pages_2100/short_check/dump.py PAGE OUT.json` writes every row, cell and opened detail of a page; `cmp.py` beside it compares them with a build.

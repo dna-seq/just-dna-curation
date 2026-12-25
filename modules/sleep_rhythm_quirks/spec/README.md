@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.13
+# Sleep, rhythm and quirks, version 1.0.14
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -27,6 +27,16 @@ and makes no per-copy claim; same variants and values.
 - **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
   **C**: weak in this module's main study, although an earlier study had found it clearly.
+
+## What changed in 1.0.14
+
+- **Three sentences about the studies were wrong and are corrected.** About 238,000 people were asked about insomnia, and
+  129,270 of them reported it; the module gave the first number as people who have it. The evidence letter C no longer
+  says that such a spot may be chance, because an earlier study had found each of them clearly. The module no longer
+  calls its sources the largest studies, because larger ones now exist for restless legs and for insomnia.
+- The unit of five reaction-time spots says "how much their reaction times vary", so that a plus does not read as steadier.
+- One leftover sentence is gone from the text of rs10984506.
+- No figure, direction or headline changed.
 
 ## What changed in 1.0.13
 
@@ -162,14 +172,14 @@ number would read as a score it is not.
 
 ## Quotes, and what checked them
 
-The 641 study rows quote 616 distinct lines (a few rows share one), every one a line of a table, the row of a lead
-variant as its study prints it: 591 in a supplementary table, 25 in a main-text table (Didriksen 2020's Table 1). `curate check quotes` located each in the
-cached article or named supplement (`../quote_sources.csv`). The enricher's literature pass (strict, full text) found
-none of them: it reads the article's text, not its supplements, and a table row it retrieves is laid out otherwise.
-Its `verification.json` records that as a finding on each of the 641 study rows; it is the reach of the pass, not
-641 wrong quotes.
+The 642 study rows quote 617 distinct lines (a few rows share one). All but one are a line of a table, the row of a lead
+variant as its study prints it: 591 in a supplementary table, 25 in a main-text table (Didriksen 2020's Table 1). The
+last is a sentence of Zimmerman 2026. `curate check quotes` located each in the
+cached article or named supplement (`../quote_sources.csv`). The enricher's
+literature pass, run on an early version, found none of the table lines: it reads an article's text and not its
+supplements. That says how far the pass reaches, and not that the quotes are wrong. It was not run for this version.
 
-Licences: five sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
+Licences: six sources are CC BY. Two record none: Lane 2019 (an author manuscript in PMC, 171 quoted rows) and
 Cuellar-Partida 2021 (not open access, 56 quoted supplement rows). The module declares CC-BY-4.0, and the module owner keeps it
 with these quotes (2026-12-13, https://github.com/longevity-genie/desk/issues/114, option 1); the two papers' own
 terms still apply to their text.
@@ -179,7 +189,7 @@ terms still apply to their text.
 | Table | What it holds |
 |---|---|
 | `variants.csv` | 385 variants x 3 genotypes (1,155 lines) |
-| `studies.csv` | 641 study rows, each with its table, verbatim quote and ancestry |
+| `studies.csv` | 642 study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 1.0.12 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+`verification.json` names the enricher and its version, and what it checked for this version.

@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks 1.0.14 on the polygon (digest f5affe66e98d, content signature 0439e2ade4c4): the three wrong sentences
+  about its studies that production 1.0.13 still has are corrected, the unit of five reaction-time spots is clearer, and the
+  README's own counts are right (642 study rows, 617 distinct quotes). No result changed. Not in production.
 - bones_joints_pain 0.1.4 on the polygon (digest 2e5292f52b53, content signature 4f478bd43075): the two wrong README sentences
   that production 0.1.3 still has are corrected, 14 frailty study cells are in plain words, the description says "a large study"
   and no longer the largest, and the module has an icon. No result changed. Not in production.
