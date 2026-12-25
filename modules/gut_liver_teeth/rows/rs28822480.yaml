@@ -32,35 +32,38 @@ genotypes:
   state: neutral
   phenotype: 'More decay/dentures: 2 A'
   conclusion: >-
-    At this spot near the MC4R gene you carry two copies of the A version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the A version went
-    with 0.021 standard deviations more (P = 7.1e-13); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 1.4e-05). It has not been confirmed in a separate group of people. The A version is the less common one, on
-    about 29 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than
-    one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the MC4R gene you carry two copies of the A version. This finding is lower confidence:
+    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the A version went with 0.021 standard deviations more; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The A version is the less common one, on about 29 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 - genotype: A/G
   state: neutral
   phenotype: 'More decay/dentures: 1 A'
   conclusion: >-
-    At this spot near the MC4R gene you carry one copy of the A version and one of the G version. This finding is lower confidence:
-    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants
-    said they wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the A version
-    went with 0.021 standard deviations more (P = 7.1e-13); decay counted by dentists alone did not reach the usual bar for
-    this spot (P = 1.4e-05). It has not been confirmed in a separate group of people. The A version is the less common one,
-    on about 29 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more
-    than one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the MC4R gene you carry one copy of the A version and one of the G version. This finding
+    is lower confidence: it comes from combining tooth decay counted by dentists in 26,792 people with whether
+    about 460,000 UK Biobank participants said they wear dentures, which also reflects gum disease and tooth
+    loss. On that combined score each copy of the A version went with 0.021 standard deviations more; decay
+    counted by dentists alone did not reach the usual bar for this spot. It has not been confirmed in a
+    separate group of people. The A version is the less common one, on about 29 % of chromosomes in these
+    groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one spot. This is not
+    a diagnosis: a dental check finds decay.
 - genotype: G/G
   state: neutral
   phenotype: 'Decay/dentures: 0 A copies'
   conclusion: >-
-    At this spot near the MC4R gene you carry two copies of the G version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the A version went
-    with 0.021 standard deviations more (P = 7.1e-13); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 1.4e-05). It has not been confirmed in a separate group of people. The A version is the less common one, on
-    about 29 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than
-    one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the MC4R gene you carry two copies of the G version. This finding is lower confidence:
+    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the A version went with 0.021 standard deviations more; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The A version is the less common one, on about 29 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 studies:
 - note: pmid-31235808
   quote: q48

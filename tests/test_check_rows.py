@@ -248,12 +248,20 @@ def test_one_anchor_per_trait(tree: Path) -> None:
 
 # ---- the effect, the scale and the genotypes
 
+def drop_effect(row: dict) -> None:
+    """The row without its effect, and without the figure its headlines printed from it: a headline may not print a
+    size the row does not hold."""
+    row.pop("effect")
+    for g in row["genotypes"]:
+        g["phenotype"] = "Coronary disease"
+
+
 def test_effect_not_required_on_a_legacy_row(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     vocab = vocab_of(tree)
     legacy_scale = next(n for n, s in sorted(vocab.scales.items()) if s.get("formula") is None)
     legacy_group = vocab.scales[legacy_scale]["groups"][0]
-    mutate(tree, lambda r: (r.pop("effect"), r.update(group=legacy_group)))
+    mutate(tree, lambda r: (drop_effect(r), r.update(group=legacy_group)))
     found = failing(check_rows(tree, [MODULE]), row_path(tree))
     assert (Kind.MISSING, "effect") not in found
     assert (Kind.MISSING, "genotypes[0].weight") in found  # a legacy row's weights are on its genotypes
@@ -278,7 +286,7 @@ def test_no_weight_on_a_scale_that_weighs_nothing(tree: Path) -> None:
 def test_neutral_tier_needs_no_effect_and_every_genotype_neutral(tree: Path) -> None:
     tier = read(row_path(tree))["tier"]["value"]
     mutate_vocab(tree, lambda v: v.update(neutral_tiers=[tier]))
-    mutate(tree, lambda r: r.pop("effect"))
+    mutate(tree, drop_effect)
     found = failing(check_rows(tree, [MODULE]), row_path(tree))
     assert (Kind.MISSING, "effect") not in found
     states = [g["state"] for g in read(row_path(tree))["genotypes"]]

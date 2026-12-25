@@ -30,38 +30,41 @@ genotypes:
   state: neutral
   phenotype: 'Higher hernia odds: 2 A (×1.08)'
   conclusion: >-
-    At this spot in the ERC2 gene you carry two copies of the A version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the A version went with 1.08 times the odds of inguinal hernia against the
-    T version (P = 6.1e-24); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It was found in UK Biobank and confirmed in the four other groups together. The A version is the less common one,
-    on about 36 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
-    This is not a diagnosis.
+    At this spot in the ERC2 gene you carry two copies of the A version. An inguinal hernia is a bulge in the
+    groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the A version went
+    with 1.08 times the odds of inguinal hernia against the T version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It was found in UK Biobank and confirmed
+    in the four other groups together. The A version is the less common one, on about 36 % of chromosomes in
+    these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 - genotype: A/T
   state: neutral
   phenotype: 'Higher hernia odds: 1 A (×1.08)'
   conclusion: >-
-    At this spot in the ERC2 gene you carry one copy of the A version and one of the T version. An inguinal hernia is a bulge
-    in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses
-    it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more
-    people with inguinal hernia, all of European ancestry, the A version went with 1.08 times the odds of inguinal hernia
-    against the T version (P = 6.1e-24); above 1 means higher odds, below 1 lower. The study does not state how two copies
-    compare with one. It was found in UK Biobank and confirmed in the four other groups together. The A version is the less
-    common one, on about 36 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
+    At this spot in the ERC2 gene you carry one copy of the A version and one of the T version. An inguinal
+    hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more
+    common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four groups from
+    Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
+    ancestry, the A version went with 1.08 times the odds of inguinal hernia against the T version; above 1
+    means higher odds, below 1 lower. The study does not state how two copies compare with one. It was found
+    in UK Biobank and confirmed in the four other groups together. The A version is the less common one, on
+    about 36 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
     one spot. This is not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Hernia odds: 0 A copies'
   conclusion: >-
-    At this spot in the ERC2 gene you carry two copies of the T version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the A version went with 1.08 times the odds of inguinal hernia against the
-    T version (P = 6.1e-24); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It was found in UK Biobank and confirmed in the four other groups together. The A version is the less common one,
-    on about 36 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
-    This is not a diagnosis.
+    At this spot in the ERC2 gene you carry two copies of the T version. An inguinal hernia is a bulge in the
+    groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the A version went
+    with 1.08 times the odds of inguinal hernia against the T version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It was found in UK Biobank and confirmed
+    in the four other groups together. The A version is the less common one, on about 36 % of chromosomes in
+    these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 studies:
 - note: pmid-35680855
   quote: q21

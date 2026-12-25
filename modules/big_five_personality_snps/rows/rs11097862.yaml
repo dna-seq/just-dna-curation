@@ -41,7 +41,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: "Higher conscientiousness: 1 T (+0.0114 score/copy)"
+  phenotype: "Higher conscientiousness: 1 T"
   conclusion: >-
     At this spot you carry one copy of the less common T version (on about 38 % of chromosomes in people of
     European ancestry) and one of the common C version. In a study of about 608,000 people, each copy of the T
@@ -52,7 +52,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Higher conscientiousness: 2 T (+0.0114 score/copy)"
+  phenotype: "Higher conscientiousness: 2 T"
   conclusion: >-
     At this spot you carry two copies of the less common T version (on about 38 % of chromosomes in people of
     European ancestry). In a study of about 608,000 people, each copy of the T version went with a

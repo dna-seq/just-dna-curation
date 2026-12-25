@@ -1,3 +1,3 @@
-category,kind,low,high,status,short,groups,pmid,note
-coronary artery disease,common_variants,0.30,0.363,found,"Heart disease, from common spots",anchor_lead|legacy|merged_novel|rare_functional,35915156,"liability scale, across four ancestry groups in the Million Veteran Program"
-coronary artery disease,twin_or_family,0.40,0.60,found,"Heart disease, twin study",anchor_lead|legacy|merged_novel|rare_functional,35915156,fatal coronary disease
+category,kind,low,high,bound,status,short,groups,pmid,note
+coronary artery disease,common_variants,0.30,0.363,,found,"Heart disease, from common spots",anchor_lead|legacy|merged_novel|rare_functional,35915156,"liability scale, across four ancestry groups in the Million Veteran Program"
+coronary artery disease,twin_or_family,0.40,0.60,,found,"Heart disease, twin study",anchor_lead|legacy|merged_novel|rare_functional,35915156,fatal coronary disease

@@ -41,7 +41,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: "Lower neuroticism: 1 T (-0.00847 score/copy)"
+  phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot you carry one copy of the slightly less common T version (on about 49 % of chromosomes in
     people of European ancestry) and one of the common C version. In a study of about 1.1 million people, each
@@ -52,7 +52,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Lower neuroticism: 2 T (-0.00847 score/copy)"
+  phenotype: "Lower neuroticism: 2 T"
   conclusion: >-
     At this spot you carry two copies of the slightly less common T version (on about 49 % of chromosomes in
     people of European ancestry). In a study of about 1.1 million people, each copy of the T version went with

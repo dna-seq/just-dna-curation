@@ -47,7 +47,7 @@ genotypes:
     assessment.
 - genotype: A/T
   state: neutral
-  phenotype: "Higher neuroticism: 1 A (+0.0089 score/copy)"
+  phenotype: "Higher neuroticism: 1 A"
   conclusion: >-
     At this spot your genome file shows A/T. The two versions here are mirror letters on the two strands of
     DNA, so files can show either letter for the same version. You have one of each, so you carry one copy of

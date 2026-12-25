@@ -32,29 +32,30 @@ genotypes:
   state: neutral
   phenotype: 'Lower liver iron: 2 A'
   conclusion: >-
-    At this spot in the TMPRSS6 gene (V736A) you carry two copies of the A version. The liver stores the body's spare iron.
-    In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.11 standard
-    deviations less liver iron (P = 1.3e-11); a standard deviation is the usual spread between people. A separate group of
-    1,513 people showed the same. The A version is on about 44 % of chromosomes in that study. This is not a diagnosis: diet,
-    blood loss, alcohol and weight matter too.
+    At this spot in the TMPRSS6 gene (V736A) you carry two copies of the A version. The liver stores the
+    body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of
+    the A version went with 0.11 standard deviations less liver iron; a standard deviation is the usual spread
+    between people. A separate group of 1,513 people showed the same. The A version is on about 44 % of
+    chromosomes in that study. This is not a diagnosis: diet, blood loss, alcohol and weight matter too.
 - genotype: A/G
   state: neutral
   phenotype: 'Lower liver iron: 1 A'
   conclusion: >-
-    At this spot in the TMPRSS6 gene (V736A) you carry one copy of the A version and one of the G version. The liver stores
-    the body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version
-    went with 0.11 standard deviations less liver iron (P = 1.3e-11); a standard deviation is the usual spread between people.
-    A separate group of 1,513 people showed the same. The A version is on about 44 % of chromosomes in that study. This is
-    not a diagnosis: diet, blood loss, alcohol and weight matter too.
+    At this spot in the TMPRSS6 gene (V736A) you carry one copy of the A version and one of the G version. The
+    liver stores the body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by
+    MRI, each copy of the A version went with 0.11 standard deviations less liver iron; a standard deviation
+    is the usual spread between people. A separate group of 1,513 people showed the same. The A version is on
+    about 44 % of chromosomes in that study. This is not a diagnosis: diet, blood loss, alcohol and weight
+    matter too.
 - genotype: G/G
   state: neutral
   phenotype: 'Liver iron: 0 A copies'
   conclusion: >-
-    At this spot in the TMPRSS6 gene (V736A) you carry two copies of the G version. The liver stores the body's spare iron.
-    In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of the A version went with 0.11 standard
-    deviations less liver iron (P = 1.3e-11); a standard deviation is the usual spread between people. A separate group of
-    1,513 people showed the same. The A version is on about 44 % of chromosomes in that study. This is not a diagnosis: diet,
-    blood loss, alcohol and weight matter too.
+    At this spot in the TMPRSS6 gene (V736A) you carry two copies of the G version. The liver stores the
+    body's spare iron. In 8,289 people of European ancestry whose liver iron was measured by MRI, each copy of
+    the A version went with 0.11 standard deviations less liver iron; a standard deviation is the usual spread
+    between people. A separate group of 1,513 people showed the same. The A version is on about 44 % of
+    chromosomes in that study. This is not a diagnosis: diet, blood loss, alcohol and weight matter too.
 studies:
 - note: pmid-31226389
   quote: q10

@@ -3,6 +3,10 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- gut_liver_teeth: P values are out of every result text, 595 rows, and no headline shortens irritable bowel syndrome to IBS.
+- big_five_personality_snps, 2,447 headlines, and vo2max, 273: the direction and the copies only, with no figure in "score/copy" or
+  "ml/min/kg/copy". The figure stays in the study details. vo2max's texts carry no P value, and "the strict genome-wide bar" is "the
+  strict bar for a genetic finding".
 - The export no longer writes a P value into the text of a variant kept from the seed (`seed_values`): 298 spots of coronary
   printed one. The value stays in the study details.
 - coronary, the review of 2.4.6: headline, state and text count the same letter at rs964184, rs1746048, rs2943634 and rs599839 (production
@@ -39,6 +43,8 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- vo2max 3.0.5 on the polygon (digest 462deb4d8292): headlines give direction and copies without a raw figure, one mirror-letter spot cannot be matched, no P value in a text.
+- coronary 2.4.7 on the polygon (digest ca17c401b13e): at rs964184, rs1746048, rs2943634 and rs599839 the headline and the result agree, where production has contradicted itself since 2.4.2; rs1333049 cannot be matched for two of the same letter; no P value in a text.
 - sleep_rhythm_quirks 1.0.12 on the polygon (digest ff4f7526a869): at 21 spots whose two versions are mirror letters, two of the same letter read "cannot be matched" in the headline too, where production 1.0.11 still counts copies there. Nothing else changes.
 - heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.

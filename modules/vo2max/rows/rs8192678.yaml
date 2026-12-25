@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Endurance athletes: 2 C, 1.19× odds'
+  phenotype: 'Endurance athletes: 2 C copies'
   conclusion: 'At this spot near the PPARGC1A gene you carry two copies of the C version. This is PPARGC1A Gly482Ser; C gives
     Gly. In a meta-analysis of 21 studies (5,795 athletes and 9,048 other people), people with two C copies were somewhat
     commoner among White endurance athletes than among other people (1.19× the odds), and no different among Asian ones (0.92× the odds).

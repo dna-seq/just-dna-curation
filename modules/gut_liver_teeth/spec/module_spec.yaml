@@ -22,7 +22,7 @@ authorship:
   - agent
   at: '2026-12-18'
 weighting:
-  scale: 'none: no per-variant weights; every genotype''s weight is empty and every state neutral.'
+  scale: 'none: no per-variant weights; every genotype''s weight is empty. Only the gallstone spot rs11887534 is marked as raising the risk; every other state is neutral.'
   method: 'Every row is a genome-wide significant lead of its trait''s study. S: odds at least doubled and replicated (ABCG8
     for gallstones). A: replicated in an independent sample (same allele and direction, P < 0.05). B: no such replication.
     C: lower confidence (a case definition from blood tests or self-report), shown in its own section and counted in no total.'

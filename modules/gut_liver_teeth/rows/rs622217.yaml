@@ -32,40 +32,44 @@ genotypes:
   state: neutral
   phenotype: 'Lower Barrett''s odds: 2 C (×0.88/copy)'
   conclusion: >-
-    At this spot near the SLC22A3 gene you carry two copies of the C version. Barrett's oesophagus is a change in the lining
-    of the lower gullet, usually after years of acid reflux; a small share of people with it later develop a cancer of the
-    gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476 without, all of European
-    ancestry, each copy of the C version went with 0.88 times the odds of having one of them (P = 3.3e-18); above 1 means
-    higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less certain. Its effect
-    differed between the six groups, and under a stricter way of combining them it no longer reached the usual bar, so it
-    is less certain still. The C version is the less common one, on about 49 % of chromosomes in these groups. Reflux, smoking,
-    weight, age and being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble
+    At this spot near the SLC22A3 gene you carry two copies of the C version. Barrett's oesophagus is a change
+    in the lining of the lower gullet, usually after years of acid reflux; a small share of people with it
+    later develop a cancer of the gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either
+    condition and 32,476 without, all of European ancestry, each copy of the C version went with 0.88 times
+    the odds of having one of them; above 1 means higher odds, below 1 lower. It has not been confirmed in a
+    separate group of people, so it is less certain. Its effect differed between the six groups, and under a
+    stricter way of combining them it no longer reached the usual bar, so it is less certain still. The C
+    version is the less common one, on about 49 % of chromosomes in these groups. Reflux, smoking, weight, age
+    and being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble
     swallowing is a reason to see a doctor, who can check the gullet with a camera.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower Barrett''s odds: 1 C (×0.88/copy)'
   conclusion: >-
-    At this spot near the SLC22A3 gene you carry one copy of the C version and one of the T version. Barrett's oesophagus
-    is a change in the lining of the lower gullet, usually after years of acid reflux; a small share of people with it later
-    develop a cancer of the gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476
-    without, all of European ancestry, each copy of the C version went with 0.88 times the odds of having one of them (P =
-    3.3e-18); above 1 means higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is
-    less certain. Its effect differed between the six groups, and under a stricter way of combining them it no longer reached
-    the usual bar, so it is less certain still. The C version is the less common one, on about 49 % of chromosomes in these
-    groups. Reflux, smoking, weight, age and being male matter far more than one spot. This is not a diagnosis: long-standing
-    heartburn or trouble swallowing is a reason to see a doctor, who can check the gullet with a camera.
+    At this spot near the SLC22A3 gene you carry one copy of the C version and one of the T version. Barrett's
+    oesophagus is a change in the lining of the lower gullet, usually after years of acid reflux; a small
+    share of people with it later develop a cancer of the gullet (oesophageal adenocarcinoma). In a study of
+    16,790 people with either condition and 32,476 without, all of European ancestry, each copy of the C
+    version went with 0.88 times the odds of having one of them; above 1 means higher odds, below 1 lower. It
+    has not been confirmed in a separate group of people, so it is less certain. Its effect differed between
+    the six groups, and under a stricter way of combining them it no longer reached the usual bar, so it is
+    less certain still. The C version is the less common one, on about 49 % of chromosomes in these groups.
+    Reflux, smoking, weight, age and being male matter far more than one spot. This is not a diagnosis:
+    long-standing heartburn or trouble swallowing is a reason to see a doctor, who can check the gullet with a
+    camera.
 - genotype: T/T
   state: neutral
   phenotype: 'Barrett''s odds: 0 C copies'
   conclusion: >-
-    At this spot near the SLC22A3 gene you carry two copies of the T version. Barrett's oesophagus is a change in the lining
-    of the lower gullet, usually after years of acid reflux; a small share of people with it later develop a cancer of the
-    gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either condition and 32,476 without, all of European
-    ancestry, each copy of the C version went with 0.88 times the odds of having one of them (P = 3.3e-18); above 1 means
-    higher odds, below 1 lower. It has not been confirmed in a separate group of people, so it is less certain. Its effect
-    differed between the six groups, and under a stricter way of combining them it no longer reached the usual bar, so it
-    is less certain still. The C version is the less common one, on about 49 % of chromosomes in these groups. Reflux, smoking,
-    weight, age and being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble
+    At this spot near the SLC22A3 gene you carry two copies of the T version. Barrett's oesophagus is a change
+    in the lining of the lower gullet, usually after years of acid reflux; a small share of people with it
+    later develop a cancer of the gullet (oesophageal adenocarcinoma). In a study of 16,790 people with either
+    condition and 32,476 without, all of European ancestry, each copy of the C version went with 0.88 times
+    the odds of having one of them; above 1 means higher odds, below 1 lower. It has not been confirmed in a
+    separate group of people, so it is less certain. Its effect differed between the six groups, and under a
+    stricter way of combining them it no longer reached the usual bar, so it is less certain still. The C
+    version is the less common one, on about 49 % of chromosomes in these groups. Reflux, smoking, weight, age
+    and being male matter far more than one spot. This is not a diagnosis: long-standing heartburn or trouble
     swallowing is a reason to see a doctor, who can check the gullet with a camera.
 studies:
 - note: pmid-35882562

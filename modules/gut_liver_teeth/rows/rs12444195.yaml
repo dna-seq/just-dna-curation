@@ -32,35 +32,35 @@ genotypes:
   state: neutral
   phenotype: 'Earlier tooth development: 2 C'
   conclusion: >-
-    At this spot near the IRX5 gene you carry two copies of the C version. Dental development is how far a child's teeth have
-    formed for their age, scored on a dental X-ray. In 2,793 children aged about 10 in Rotterdam, the C version went with
-    teeth 0.16 standard deviations further along in their development (P = 3e-8); a standard deviation is the usual spread
-    between children. The study does not state how two copies compare with one. Counts of baby teeth at about one year in
-    12,012 other children pointed the same way (P = 2.7e-5). The C version is on about 43 % of chromosomes in that study.
-    This was measured in children; it says little about adult teeth, and the timing of tooth development varies widely and
-    normally.
+    At this spot near the IRX5 gene you carry two copies of the C version. Dental development is how far a
+    child's teeth have formed for their age, scored on a dental X-ray. In 2,793 children aged about 10 in
+    Rotterdam, the C version went with teeth 0.16 standard deviations further along in their development; a
+    standard deviation is the usual spread between children. The study does not state how two copies compare
+    with one. Counts of baby teeth at about one year in 12,012 other children pointed the same way. The C
+    version is on about 43 % of chromosomes in that study. This was measured in children; it says little about
+    adult teeth, and the timing of tooth development varies widely and normally.
 - genotype: A/C
   state: neutral
   phenotype: 'Earlier tooth development: 1 C'
   conclusion: >-
-    At this spot near the IRX5 gene you carry one copy of the C version and one of the A version. Dental development is how
-    far a child's teeth have formed for their age, scored on a dental X-ray. In 2,793 children aged about 10 in Rotterdam,
-    the C version went with teeth 0.16 standard deviations further along in their development (P = 3e-8); a standard deviation
-    is the usual spread between children. The study does not state how two copies compare with one. Counts of baby teeth at
-    about one year in 12,012 other children pointed the same way (P = 2.7e-5). The C version is on about 43 % of chromosomes
-    in that study. This was measured in children; it says little about adult teeth, and the timing of tooth development varies
-    widely and normally.
+    At this spot near the IRX5 gene you carry one copy of the C version and one of the A version. Dental
+    development is how far a child's teeth have formed for their age, scored on a dental X-ray. In 2,793
+    children aged about 10 in Rotterdam, the C version went with teeth 0.16 standard deviations further along
+    in their development; a standard deviation is the usual spread between children. The study does not state
+    how two copies compare with one. Counts of baby teeth at about one year in 12,012 other children pointed
+    the same way. The C version is on about 43 % of chromosomes in that study. This was measured in children;
+    it says little about adult teeth, and the timing of tooth development varies widely and normally.
 - genotype: A/A
   state: neutral
   phenotype: 'Tooth development: 0 C copies'
   conclusion: >-
-    At this spot near the IRX5 gene you carry two copies of the A version. Dental development is how far a child's teeth have
-    formed for their age, scored on a dental X-ray. In 2,793 children aged about 10 in Rotterdam, the C version went with
-    teeth 0.16 standard deviations further along in their development (P = 3e-8); a standard deviation is the usual spread
-    between children. The study does not state how two copies compare with one. Counts of baby teeth at about one year in
-    12,012 other children pointed the same way (P = 2.7e-5). The C version is on about 43 % of chromosomes in that study.
-    This was measured in children; it says little about adult teeth, and the timing of tooth development varies widely and
-    normally.
+    At this spot near the IRX5 gene you carry two copies of the A version. Dental development is how far a
+    child's teeth have formed for their age, scored on a dental X-ray. In 2,793 children aged about 10 in
+    Rotterdam, the C version went with teeth 0.16 standard deviations further along in their development; a
+    standard deviation is the usual spread between children. The study does not state how two copies compare
+    with one. Counts of baby teeth at about one year in 12,012 other children pointed the same way. The C
+    version is on about 43 % of chromosomes in that study. This was measured in children; it says little about
+    adult teeth, and the timing of tooth development varies widely and normally.
 studies:
 - note: pmid-36437532
   quote: q4

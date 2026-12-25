@@ -30,38 +30,39 @@ genotypes:
   state: neutral
   phenotype: 'Biliary cholangitis odds: 2 A (×0.80/copy)'
   conclusion: >-
-    At this spot near the SYNGR1 gene you carry two copies of the A version. Primary biliary cholangitis (PBC) is a rare,
-    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
-    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the A version went
-    with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been tested at this
-    variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The
-    A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most
-    carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find
-    it.
+    At this spot near the SYNGR1 gene you carry two copies of the A version. Primary biliary cholangitis (PBC)
+    is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most
+    people with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European
+    ancestry, each copy of the A version went with 0.80 times the odds of PBC; above 1 means higher odds,
+    below 1 lower. It has not been tested at this variant in a separate group of people, so it is less
+    certain. Earlier studies had already linked this spot to PBC. The A version is the less common one in
+    Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most carriers without it.
+    This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
 - genotype: A/G
   state: neutral
   phenotype: 'Biliary cholangitis odds: 1 A (×0.80/copy)'
   conclusion: >-
-    At this spot near the SYNGR1 gene you carry one copy of the A version and one of the G version. Primary biliary cholangitis
-    (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most people
-    with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the
-    A version went with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been
-    tested at this variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot
-    to PBC. The A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds
-    leave most carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody
+    At this spot near the SYNGR1 gene you carry one copy of the A version and one of the G version. Primary
+    biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the immune system damages
+    the small bile ducts; most people with it are women over 40. In a study of 8,021 people with it and 16,489
+    without, of European ancestry, each copy of the A version went with 0.80 times the odds of PBC; above 1
+    means higher odds, below 1 lower. It has not been tested at this variant in a separate group of people, so
+    it is less certain. Earlier studies had already linked this spot to PBC. The A version is the less common
+    one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most carriers
+    without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody
     test find it.
 - genotype: G/G
   state: neutral
   phenotype: 'Biliary cholangitis odds: 0 A copies'
   conclusion: >-
-    At this spot near the SYNGR1 gene you carry two copies of the G version. Primary biliary cholangitis (PBC) is a rare,
-    slowly progressing liver disease in which the immune system damages the small bile ducts; most people with it are women
-    over 40. In a study of 8,021 people with it and 16,489 without, of European ancestry, each copy of the A version went
-    with 0.80 times the odds of PBC (P = 2.4e-23); above 1 means higher odds, below 1 lower. It has not been tested at this
-    variant in a separate group of people, so it is less certain. Earlier studies had already linked this spot to PBC. The
-    A version is the less common one in Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most
-    carriers without it. This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find
-    it.
+    At this spot near the SYNGR1 gene you carry two copies of the G version. Primary biliary cholangitis (PBC)
+    is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most
+    people with it are women over 40. In a study of 8,021 people with it and 16,489 without, of European
+    ancestry, each copy of the A version went with 0.80 times the odds of PBC; above 1 means higher odds,
+    below 1 lower. It has not been tested at this variant in a separate group of people, so it is less
+    certain. Earlier studies had already linked this spot to PBC. The A version is the less common one in
+    Europeans, on about 44 % of chromosomes. PBC is rare, so even higher odds leave most carriers without it.
+    This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
 studies:
 - note: pmid-34033851
   quote: q42

@@ -28,40 +28,43 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'IBS: strand unresolved'
+  phenotype: 'Irritable bowel: strand unresolved'
   conclusion: >-
-    At this spot near the BAG6 gene you carry two copies of the C version. Irritable bowel syndrome (IBS) is a common long-lasting
-    bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European
-    ancestry, the C version went with 1.05 times the odds of IBS against the G version (P = 3.9e-10); above 1 means higher
-    odds, below 1 lower. The study does not state how two copies compare with one. A separate group of 205,252 people with
-    IBS (23andMe) showed the same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank. Caution:
-    C and G read the same on either DNA strand, so your file may name these two versions the other way round from the study,
-    and no direction is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not
-    a diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene you carry two copies of the C version. Irritable bowel syndrome (IBS) is a
+    common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people
+    with IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS
+    against the G version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same. The C version is
+    the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, and no direction
+    is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not a
+    diagnosis; a doctor diagnoses IBS after ruling out other causes.
 - genotype: C/G
   state: neutral
-  phenotype: 'IBS: strand unresolved'
+  phenotype: 'Irritable bowel: strand unresolved'
   conclusion: >-
-    At this spot near the BAG6 gene you carry one copy of the C version and one of the G version. Irritable bowel syndrome
-    (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with
-    IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS against the G version
-    (P = 3.9e-10); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. A separate
-    group of 205,252 people with IBS (23andMe) showed the same. The C version is the less common one, on about 48 % of chromosomes
-    in UK Biobank. Caution: C and G read the same on either DNA strand, so your file may name these two versions the other
-    way round from the study, and no direction is given for you. Stress, diet, infections and other factors matter far more
-    than one spot. This is not a diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene you carry one copy of the C version and one of the G version. Irritable
+    bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or
+    both. In 53,400 people with IBS and 433,201 without, of European ancestry, the C version went with 1.05
+    times the odds of IBS against the G version; above 1 means higher odds, below 1 lower. The study does not
+    state how two copies compare with one. A separate group of 205,252 people with IBS (23andMe) showed the
+    same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G
+    read the same on either DNA strand, so your file may name these two versions the other way round from the
+    study, and no direction is given for you. Stress, diet, infections and other factors matter far more than
+    one spot. This is not a diagnosis; a doctor diagnoses IBS after ruling out other causes.
 - genotype: G/G
   state: neutral
-  phenotype: 'IBS: strand unresolved'
+  phenotype: 'Irritable bowel: strand unresolved'
   conclusion: >-
-    At this spot near the BAG6 gene you carry two copies of the G version. Irritable bowel syndrome (IBS) is a common long-lasting
-    bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European
-    ancestry, the C version went with 1.05 times the odds of IBS against the G version (P = 3.9e-10); above 1 means higher
-    odds, below 1 lower. The study does not state how two copies compare with one. A separate group of 205,252 people with
-    IBS (23andMe) showed the same. The C version is the less common one, on about 48 % of chromosomes in UK Biobank. Caution:
-    C and G read the same on either DNA strand, so your file may name these two versions the other way round from the study,
-    and no direction is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not
-    a diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the BAG6 gene you carry two copies of the G version. Irritable bowel syndrome (IBS) is a
+    common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people
+    with IBS and 433,201 without, of European ancestry, the C version went with 1.05 times the odds of IBS
+    against the G version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same. The C version is
+    the less common one, on about 48 % of chromosomes in UK Biobank. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, and no direction
+    is given for you. Stress, diet, infections and other factors matter far more than one spot. This is not a
+    diagnosis; a doctor diagnoses IBS after ruling out other causes.
 flags:
 - token: strand_unconfirmed
 studies:

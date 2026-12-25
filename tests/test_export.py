@@ -165,13 +165,21 @@ def test_a_measure_the_compute_does_not_read_is_refused(tree: Path) -> None:
         export_module(tree, MODULE)
 
 
+def drop_effect(row: dict) -> None:
+    """The row without its effect, and without the figure its headlines printed from it: a headline may not print a
+    size the row does not hold."""
+    row.pop("effect")
+    for g in row["genotypes"]:
+        g["phenotype"] = "Coronary disease"
+
+
 def test_legacy_rows_keep_their_written_weights(tree: Path) -> None:
     weighted(tree)  # weight computation is tested on coronary as it weighed before desk #121
     weights = [-0.7, 0.0, 0.35]
 
     def to_legacy(d: dict) -> None:
         d["group"] = "legacy"
-        del d["effect"]
+        drop_effect(d)
         for g, w in zip(d["genotypes"], weights):
             g["weight"] = w
     mutate(tree, to_legacy)
@@ -330,7 +338,7 @@ def test_an_unweighted_scale_writes_no_weight_and_needs_no_effect(tree: Path) ->
     def unweighted(v: dict) -> None:
         v["weight_scales"]["log_odds_capped"] = {"compute": "none", "groups": v["weight_scales"]["log_odds_capped"]["groups"]}
     mutate_vocab(tree, unweighted)
-    mutate(tree, lambda d: (d.pop("effect"), [g.update(state="neutral") for g in d["genotypes"]]))
+    mutate(tree, lambda d: (drop_effect(d), [g.update(state="neutral") for g in d["genotypes"]]))
     result = export_module(tree, MODULE)
     lines = [r for r in table(result.variants) if r["rsid"] == FDB]
     assert lines and all(r["weight"] == "" for r in lines)

@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Lower extraversion: 2 C (-0.0141 score/copy)"
+  phenotype: "Lower extraversion: 2 C"
   conclusion: >-
     At this spot you carry two copies of the C version, the slightly more common one in people of European
     ancestry. Each copy of the more common C version went with an extraversion score -0.0141 per copy compared
@@ -41,7 +41,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: "Lower extraversion: 1 C (-0.0141 score/copy)"
+  phenotype: "Lower extraversion: 1 C"
   conclusion: >-
     At this spot you carry one copy of the slightly less common T version (on about 46 % of chromosomes in
     people of European ancestry) and one of the common C version. In a study of about 0.6 million people, each

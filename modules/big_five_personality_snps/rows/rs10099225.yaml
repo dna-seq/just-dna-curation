@@ -47,7 +47,7 @@ genotypes:
     assessment.
 - genotype: C/G
   state: neutral
-  phenotype: "Higher neuroticism: 1 G (+0.0133 score/copy)"
+  phenotype: "Higher neuroticism: 1 G"
   conclusion: >-
     At this spot your genome file shows C/G. The two versions here are mirror letters on the two strands of
     DNA, so files can show either letter for the same version. You have one of each, so you carry one copy of

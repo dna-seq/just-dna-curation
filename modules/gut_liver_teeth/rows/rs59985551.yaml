@@ -30,38 +30,41 @@ genotypes:
   state: neutral
   phenotype: 'Lower hernia odds: 2 T (×0.88)'
   conclusion: >-
-    At this spot in the EFEMP1 gene you carry two copies of the T version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the T version went with 0.88 times the odds of inguinal hernia against the
-    C version (P = 1.2e-39); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less common one,
-    on about 23 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
-    This is not a diagnosis.
+    At this spot in the EFEMP1 gene you carry two copies of the T version. An inguinal hernia is a bulge in
+    the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the T version went
+    with 0.88 times the odds of inguinal hernia against the C version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It was found in UK Biobank and confirmed
+    in the four other groups together. The T version is the less common one, on about 23 % of chromosomes in
+    these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower hernia odds: 1 T (×0.88)'
   conclusion: >-
-    At this spot in the EFEMP1 gene you carry one copy of the T version and one of the C version. An inguinal hernia is a
-    bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor
-    assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000
-    more people with inguinal hernia, all of European ancestry, the T version went with 0.88 times the odds of inguinal hernia
-    against the C version (P = 1.2e-39); above 1 means higher odds, below 1 lower. The study does not state how two copies
-    compare with one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less
-    common one, on about 23 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
+    At this spot in the EFEMP1 gene you carry one copy of the T version and one of the C version. An inguinal
+    hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more
+    common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four groups from
+    Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
+    ancestry, the T version went with 0.88 times the odds of inguinal hernia against the C version; above 1
+    means higher odds, below 1 lower. The study does not state how two copies compare with one. It was found
+    in UK Biobank and confirmed in the four other groups together. The T version is the less common one, on
+    about 23 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than
     one spot. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Hernia odds: 0 T copies'
   conclusion: >-
-    At this spot in the EFEMP1 gene you carry two copies of the C version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the T version went with 0.88 times the odds of inguinal hernia against the
-    C version (P = 1.2e-39); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It was found in UK Biobank and confirmed in the four other groups together. The T version is the less common one,
-    on about 23 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one spot.
-    This is not a diagnosis.
+    At this spot in the EFEMP1 gene you carry two copies of the C version. An inguinal hernia is a bulge in
+    the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the T version went
+    with 0.88 times the odds of inguinal hernia against the C version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It was found in UK Biobank and confirmed
+    in the four other groups together. The T version is the less common one, on about 23 % of chromosomes in
+    these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 studies:
 - note: pmid-35680855
   quote: q14

@@ -32,35 +32,38 @@ genotypes:
   state: neutral
   phenotype: 'Less decay/dentures: 2 T'
   conclusion: >-
-    At this spot near the SYT14 gene you carry two copies of the T version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the T version went
-    with 0.019 standard deviations less (P = 1.8e-8); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 0.11). It has not been confirmed in a separate group of people. The T version is the less common one, on about
-    19 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
-    spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the SYT14 gene you carry two copies of the T version. This finding is lower confidence:
+    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the T version went with 0.019 standard deviations less; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The T version is the less common one, on about 19 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 - genotype: C/T
   state: neutral
   phenotype: 'Less decay/dentures: 1 T'
   conclusion: >-
-    At this spot near the SYT14 gene you carry one copy of the T version and one of the C version. This finding is lower confidence:
-    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants
-    said they wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the T version
-    went with 0.019 standard deviations less (P = 1.8e-8); decay counted by dentists alone did not reach the usual bar for
-    this spot (P = 0.11). It has not been confirmed in a separate group of people. The T version is the less common one, on
-    about 19 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than
-    one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the SYT14 gene you carry one copy of the T version and one of the C version. This
+    finding is lower confidence: it comes from combining tooth decay counted by dentists in 26,792 people with
+    whether about 460,000 UK Biobank participants said they wear dentures, which also reflects gum disease and
+    tooth loss. On that combined score each copy of the T version went with 0.019 standard deviations less;
+    decay counted by dentists alone did not reach the usual bar for this spot. It has not been confirmed in a
+    separate group of people. The T version is the less common one, on about 19 % of chromosomes in these
+    groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one spot. This is not
+    a diagnosis: a dental check finds decay.
 - genotype: C/C
   state: neutral
   phenotype: 'Decay/dentures: 0 T copies'
   conclusion: >-
-    At this spot near the SYT14 gene you carry two copies of the C version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the T version went
-    with 0.019 standard deviations less (P = 1.8e-8); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 0.11). It has not been confirmed in a separate group of people. The T version is the less common one, on about
-    19 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
-    spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the SYT14 gene you carry two copies of the C version. This finding is lower confidence:
+    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the T version went with 0.019 standard deviations less; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The T version is the less common one, on about 19 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 studies:
 - note: pmid-31235808
   quote: q12

@@ -15,11 +15,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Done 2026-12-25, later that morning:** mirror-letter spots in seven modules (5686a279, be6609f2, d4bde50c, 4933ea80, 967967d9). Two of
   the same letter reads "cannot be matched" and is neutral; one of each is one copy and keeps its figure. The lead lands a check for it.
   P values are out of eyes_ears, thrombophilia, bodybuilding and Big Five too.
-- **P values still to take out, each just before its next build:** gut_liver_teeth (595 rows), vo2max (142, many saying "strict genome-wide
-  bar"), lactose_tolerance (4). `clean.py` in the account's curator-scripts folder, under `texts/`, does it: a dry run lists what it would
-  leave and any value no study line holds, `--write` writes. `checks.sh MODULE...` there runs every check and a trial export.
-- **Open with others:** thrombophilia's reverse line for rs1572088853 in `spec/resolution.csv` (module seat, changing it as this is
-  written); the REQUIREMENTS line of Big Five that keeps the strand flag on four-letter spots (lead, asked in 654887205).
+- **P values still to take out: lactose_tolerance alone** (4 texts), before its next build. `clean.py` in the account's curator-scripts
+  folder, under `texts/`, does it: a dry run lists what it would leave and any value no study line holds, `--write` writes.
+  `checks.sh MODULE...` there runs every check and a trial export.
+- **gut_liver_teeth waits for one pass with its review**: the module seat sends the 0.3.6 findings on the rows in one message (654892050).
+  Take its 27 "strand unresolved" spots in that pass: two of the same letter reads "cannot be matched", and one of each gets its count and
+  figure back, as in the seven modules done on 2026-12-25.
+- **A headline carries no per-copy figure in a unit nobody can picture** (the review of bodybuilding, applied to Big Five and vo2max):
+  `headfig.py MODULE UNIT` there strips it. Where a headline prints an odds ratio, the row's `effect` holds the same number and letter.
 - **In hand: brain_ageing's Parkinson's section**, 38 rows, then its brain-structure section. `modules/brain_ageing/PROGRESS.md`, "Next", has
   the findings; the lookups are in the account's curator-scripts folder, under `brain_parkinsons/`.
 - **FinnGen's `/api/variant` hides weak results.** Read the full summary file by position instead; `pdtbx.py` there does 38 places in

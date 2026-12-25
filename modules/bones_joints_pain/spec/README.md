@@ -49,7 +49,7 @@ section per entry.
   shoulder, the back, the stomach, the hip and the knee. The rows come from one study of 387,649 people in the
   UK Biobank, which had no second sample to test its signals in, so every row here says the evidence rests on
   that one cohort. The effect is counted in painful sites, and it is very small: a copy of one of these versions
-  goes with between 0.012 and 0.033 of a site, so a whole extra painful place would take dozens of copies.
+  goes with between 0.014 and 0.049 of a site, so a whole extra painful place would take at least twenty copies.
 - **Breaking a bone in the forearm:** This section is about a break of the radius, the ulna or the wrist, the commonest break of all
   and often the first one a person has. The rows come from a study of 50,471 people with such a break and 969,623
   without one, in five cohorts in Sweden, Norway, Estonia, Finland and the United Kingdom, which then
@@ -124,9 +124,11 @@ Thirty-two headlines now say that their odds are per copy, as the others already
 Each heritability figure now comes with a few words instead of its whole source, so the report can show it as a bar.
 The sourcing is kept in full in the section for anyone checking the module's work.
 Each section's description now opens with a full sentence saying what the condition is.
-The details of every study now say in plain words how it was done.
+Most study details now say in plain words how the study was done. In some of them, mostly for osteoarthritis and carpal tunnel
+syndrome, a word is cut short ("87ts" stands for "87 datasets"). No result is affected, and the next version corrects them.
+The descriptions of the back pain, forearm and hip sections now give the right numbers of people studied.
 The result for one hip fracture spot, rs4142680, now says that its figure is odds.
-Nothing else about the 765 spots or what they show has changed since 0.1.0.
+The other spots show the same results as in 0.1.0.
 
 ## What changed in 0.1.0
 
@@ -142,7 +144,7 @@ The first release: 765 spots in fourteen sections.
   Tier D is contradicted by a larger study of the same condition and ancestry. Tier S asks for an effect at
   least twice the baseline odds together with a replication, and one row reaches it: a Dupuytren's disease spot
   whose odds ratio is 2.04 per copy. A second Dupuytren's spot has the larger effect, 2.59, and stays at tier B
-  because it did not replicate. Outside that condition the largest effect is about 1.21.
+  because it did not replicate. Outside that condition the largest effect is 1.24.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
@@ -152,7 +154,7 @@ The first release: 765 spots in fourteen sections.
   sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
   later checks it.
-- **Insertions and deletions are keyed on their position, not an rs number.** Seventeen rows name the
+- **Insertions and deletions are keyed on their position, not an rs number.** Eighteen rows name the
   chromosome, the position and both spellings instead. At several of those places the public databases file one
   rs number under two or three different events, so the position is the only name that says which event the row
   is about.
