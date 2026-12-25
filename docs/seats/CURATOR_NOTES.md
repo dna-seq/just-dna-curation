@@ -4,6 +4,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
+- **Gut, liver and teeth, the review of 0.3.7, is done** (9ca3df60e, `gut_review/review_0_3_7.py`), answered in 655112221; the
+  module seat builds 0.3.8. Two things it taught. **A table's own sample-size column says which groups tested a spot**: 37
+  diverticular lines carried the whole study's counts where the table printed 651,548 people and two directions, the sum of
+  two of the three biobanks. Read that column per row before a text names the groups. **A second study line on a row of
+  another trait is found by the study's own fields, never by the row's trait** (rs4556017).
 - **Kidney stones holds 55 rows**: Hao 2023's 42 (0d044e169) and Cao 2025's 13 new regions, by `stones3/rows.py`. Eight of
   the 13 are tier A on the paper's own threshold for its Million Veteran Program lookup. Cao 2025's supplement came from Europe
   PMC's archive address by plain curl after `curate fetch --supplement` said Europe PMC would not serve it: try the address by
