@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- brain_ageing: the 13 tier A epilepsy rows say that the Finnish figure is for each copy (37 texts), now that the row check
+  accepts it where the tier cites the FinnGen record (def5f9467). This closes the first page review's points for the curator.
 - RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and
   `scripts/colour_model/evaluate.py` (the one read of the held-out people) are written and were tried on made-up
   tables only; the choices they met are fixed in `docs/COLOUR_VALIDATION.md`. The trial found two faults before any

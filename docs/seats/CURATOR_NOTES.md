@@ -34,8 +34,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   evening entry above, and sleep 1.0.12's two points by `sleep_review/review_1_0_12.py` (a text names the version its headline
   names; a beta's unit reads after a figure and keeps the shape "words, per copy of the effect allele", because the report
   prints the part before the first comma beside the figure). Optional: the multisite-pain rows of bones can give each effect
-  allele's frequency from `db-gla-researchdata-822`. brain_ageing 0.1.0's page review (655030707): three of four points done by `brain_review/review_0_1_0b.py` (f12c3e132); "per copy"
-  in the tier A epilepsy texts waits on the lead, because the row check refuses it on a row with no effect entry. After a
+  allele's frequency from `db-gla-researchdata-822`. brain_ageing 0.1.0's page review (655030707): all four points done (`brain_review/review_0_1_0b.py`, f12c3e132; "each copy" in the 13 tier A epilepsy rows after the
+  lead's check change def5f9467, which accepts it where the tier cites a database record giving a per-allele figure). After a
   rewrite, restore files whose parsed content equals HEAD, or a rewrap shows as a change. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
   PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
