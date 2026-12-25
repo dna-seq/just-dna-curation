@@ -83,3 +83,58 @@ Written down now so it cannot be argued around later:
 - any label found to have come from a genotype rather than from a person.
 
 In any of those cases the model is not shipped, and what we publish is the finding that it did not work.
+
+## The choices left open above, fixed 2026-12-25 before any genotype was read for this model
+
+The head counts of the classes were known (`docs/COLOUR_LABELS.md`), and so was the direction of eight single-variant
+comparisons on tanning, freckling and hair colour that the scout ran over everyone (D43). Nothing else was.
+
+**The people.** Everyone with an eye or a hair class and a genotype file that is not an exome file, which lists only the
+places where a person differs from the reference. One person's files are read together; a place two files disagree on is
+unread.
+
+**Same person, and relatives.** Kinship is measured with KING-robust over the places most files share. Above 0.354 two
+accounts are one person or identical twins: the one with more places read is kept, and where their classes disagree for a
+trait neither is used for it. Above 0.0884 (second degree) people are put in one family, and a family is never split.
+
+**The split.** One split serves both traits. Each family gets the SHA-256 of `rm38-2026-12-25:` followed by the lowest
+account number in it; families are sorted by that value and taken into the held-out third until it holds a third of the
+people. The list of held-out accounts is written once and stays outside git.
+
+**Places a file does not hold** are filled in with Beagle 5.5 against the 1000 Genomes phase 3 panel, without any class
+being shown to it. A place whose estimated accuracy (DR2) is under 0.3 in the training people is not offered to a model.
+
+**The candidates**, all fitted on the training people only, as multinomial regressions unless said:
+
+1. *Their places, refitted*: the published model's own variants (6 for eyes, 22 for hair), ridge.
+2. *Known places*: those, and every lead of the eye, hair and red hair sections of `skin_looks`, ridge.
+3. *Known places and published scores*: 2, and for each trait the scores others fitted in far larger studies: the UK
+   Biobank hair colour scores PGS001092 to PGS001096 and PGS001098, and the sum of the eye leads weighted by their
+   published effects (Simcoe 2021).
+4. *Whole neighbourhoods*: every place on at least 1 % of the training people's chromosomes within 250,000 letters of a known place, elastic net.
+5. *Trees*: gradient-boosted trees on the inputs of 3, which can hold one place masking another.
+
+Penalties are chosen inside each training fold. **The choice** is the lowest log loss over five repeats of five-fold
+cross-validation, families kept whole; the lowest-numbered candidate within one standard error of the best is taken. One model
+for eyes and one for hair are chosen so. The other candidates are never run on the held-out people.
+
+**The claim.** The figure is the mean over the classes of the one-against-the-rest AUC, ours minus the published model's, on
+the held-out people. We say ours is better only where the 95 % interval of that difference, from 10,000 resamplings of
+families, lies above zero; the opposite where it lies below; otherwise that we could not tell. The published model has no
+input for a place we could not fill, and gets the place's training mean there; so the same comparison is also given on the
+people whose own files hold all six eye places. Because its classes were drawn differently, its accuracy is
+given too but is not the claim.
+
+**The floor for making a call is 0.7**, theirs, for both models.
+
+**Throwing it away, in numbers.** Not better than the commonest class: the accuracy is not above the commonest class's
+share, or some class has an AUC whose 95 % interval reaches 0.5. Probabilities that carry nothing: the slope of outcomes
+on the stated log-odds has a 95 % interval that reaches zero, for any class. Leakage: the mean AUC, computed again with
+the people above 0.0442 kinship to anyone in the training set removed, falls by more than 0.02.
+
+**Ancestry** is each person's nearest 1000 Genomes group on principal components. A group gets figures of its own only with
+at least 20 held-out people in every class.
+
+**A possible overlap that cannot be checked.** The eye leads and a part of the hair leads were found in studies that
+included 23andMe customers, and most openSNP files are 23andMe's. A held-out person may have been one of hundreds of
+thousands in such a study. The effect on our figures would be small and in our favour, and it is said beside them.
