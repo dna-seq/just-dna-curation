@@ -975,7 +975,7 @@ Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which hold
 - **Then:** statin_response's re-export, and the statin and drug production pages, which still lack a verdict.
 - Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` goes in with the next coronary build.
 
-## 2026-12-25, ~05:05 local — update to the table above (start here, then read that table)
+## 2026-12-25, ~05:05 local — update to the table above (then superseded below)
 
 Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each checked to carry the build named here.
 
@@ -995,3 +995,26 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
   vo2max (rs8192678) until the curator gives each headline figure an `effect_size`.
 - `curate export MODULE --out DIR` still rewrites `modules/MODULE/heritability.csv` in the repository: restore it after a trial.
 - Four exports side by side, `nice -n 15`, took under two minutes together.
+
+## 2026-12-25, ~05:35 local — start here
+
+**Production publishes are blocked by auto mode** (kit #1682). Anton is asked in human decisions, kept as `publish-bones`
+(654897358): the allow rule, or "publish bones 0.1.1". Do not route around it. Once he answers, edit that post with `keep`.
+
+| Module | Polygon digest | State |
+|---|---|---|
+| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared** (`cohort_7b4c64d/review_bones/VERDICT.md`), waits only on that go; then receipt, changelog, page in the topic, writer and just-dna-lite/lead told, board |
+| gut_liver_teeth 0.3.6 | 7048ec9e0143 | in review (`cohort_7b4c64d/review_gut/`). Already found: 82 liver-fat spots say "per copy" where the study states no dosage model; f5254a1f fixes its P values and IBS headlines, not built |
+| bodybuilding 2.0.6 | 2fa0a8c28602 | in review (`cohort_bf60020/review_bodybuilding/`) |
+| coronary 2.4.7 | ca17c401b13e | built, page asked first (654898598); full review of what changed since `review_coronary/VERDICT.md` |
+| vo2max 3.0.5 | 462deb4d8292 | built, page asked |
+| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked |
+| Big Five 3.2.12 | not built | spec exported and enriched, uncommitted; needs a re-export once the garbled words are fixed, then close, compile, publish |
+| bones_joints_pain 0.1.2 | not built | waits on the garbled words and three row fixes (654897413) |
+| heart_vessels 0.1.0, lipidmetabolism 3.0.10 | as above | pages in `cohort_7b4c64d/`, review next |
+
+- **Garbled study words** (87ts, nationalts, irriowel, cohortsI, unsngina, MTAGanel, Therints): last night's sweeps cut inside words.
+  With the curator (654897413). skin_looks and thrombophilia carry a few on the polygon. The scan compares each word with
+  the texts before 24 December: `mang.py`, beside the other scripts.
+- `scan.py EXPORT` there checks an export for headline against state, copy counts, mirror letters and curator wording.
+- For the curator, small: coronary's study cells still show "(q8)" and "HR" in about 40 cells.
