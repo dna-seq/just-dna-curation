@@ -1340,8 +1340,8 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 
 | Order | Module | State | Next |
 |---|---|---|---|
-| 1 | vo2max 3.0.5 (be6f2b0f8032) | the publish rule is **installed** (22:45). Its second review held it for README notes, since fixed; I checked the fix myself | an independent check runs (`cohort_pages_2100/review_final2/`); publish to prod when its VERDICT says CLEARED; kept post `publish-vo2max` |
-| 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | cleared **only by my own check**, which the rule does not accept | the same independent check; publish from `cleared_specs/` when CLEARED; kept post `publish-cognitive` |
+| 1 | vo2max 3.0.5 (be6f2b0f8032) | **in production** 22:52 | 3.0.6: rows in; also 16 spots counting a version on 88 % or more of chromosomes (listed in `review_final2/VERDICT_vo2max.md`), asked of the curator |
+| 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | **in production** 22:52 | 3.0.3: rows in; rs8056683 asked of the curator |
 | 3 | coronary 2.4.10 (19b7bf4a8ef1) | **HELD by the independent review** (`cohort_pages_2100/review_final/VERDICT_coronary.md`): a false sentence at four spots, which my own check passed | curator asked (655111523); my README line is fixed on main; then 2.4.11 |
 | 4 | bones 0.1.4 (2e5292f52b53) | on the polygon; differs from the reviewed 0.1.3 in 14 study cells, README, description and icon | page asked; read those on it, then the production ask |
 | 5 | sleep 1.0.14 (f5affe66e98d) | on the polygon; differs from the reviewed 1.0.13 in 5 study units, one text and the README | page asked; read those on it, then the production ask |
@@ -1351,7 +1351,7 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 | 9 | metabolism_kidneys 0.1.1 (293ce938f5c3), heart_vessels 0.1.2 (3ccbb32a50b3), brain_ageing 0.1.1 (f9be791ac3b1) | on the polygon, pages asked | reviews. gut_liver_teeth 0.3.7 is **HELD** (`cohort_57eb744/review_gut/VERDICT.md`): my README and score note are fixed on main, the curator has the rows, then 0.3.8 |
 | 10 | lipid 3.0.12 (15e59038656d) | on the polygon, page asked | full review. **Coronary 2.4.10 and statins 0.3.4 had only my own check of the final build; the production rule asks for an independent one, started 22:30 by a substitute (`cohort_pages_2100/review_final/`): publish neither before it clears.** Anton was given the approve commands under 655107639 |
 | 10b | skin 0.4.9 (digest bfc1679fb854, the same as 0.4.8: tables unchanged) and eyes_ears 0.3.4 (e95f55039399) | on the polygon, pages asked | skin: the model-reviewer checks the new page. eyes_ears: re-review. gut 0.3.7: our substitute is on it. heart_vessels: vocabulary landed, README row to follow, build 0.1.2 |
-| 11 | Big Five 3.2.14 (8a874322e379) | on the polygon, page asked | re-review. gut 0.3.8 (940e4a82d8f5) is on the polygon, page asked; its review checks the four holds of 0.3.7. **Pages waiting for an independent review, all in `cohort_pages_2100/`: sleep-1.0.14, lipid-3.0.12, eyes_ears-0.3.4;** bones-0.1.4 and skin-0.4.9 are with the model-reviewer. Start a substitute when one of the two running (`review_final` statins, `review_final2`) ends |
+| 11 | Big Five 3.2.14 (8a874322e379) | on the polygon, page asked | re-review. gut 0.3.8 (940e4a82d8f5) is on the polygon, page asked; its review checks the four holds of 0.3.7. **Pages waiting for an independent review, all in `cohort_pages_2100/`: sleep-1.0.14, lipid-3.0.12, eyes_ears-0.3.4;** bones-0.1.4 and skin-0.4.9 are with the model-reviewer. A substitute reads sleep, then lipid (`review_three/`), from 22:55; eyes_ears is next |
 
 Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.
 - vo2max 3.0.6: the curator's three points are in the rows (af6367f16). Do not mix them into 3.0.5, which is reviewed and waits only for its redraw.

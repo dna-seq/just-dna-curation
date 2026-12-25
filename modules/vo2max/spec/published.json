@@ -99,5 +99,17 @@
     "content_signature": "sha256:a82d5317b82eafcbaf2021435d90fc81c44c9238dcdcf8ffb321a12c6f6bcf0b",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T19:39:26+00:00"
+  },
+  {
+    "target": "prod",
+    "canonical_id": "just-dna-seq/vo2max@3.0.5",
+    "namespace": "just-dna-seq",
+    "name": "vo2max",
+    "version": "3.0.5",
+    "owner": "just-dna-seq",
+    "artifact_digest": "sha256:be6f2b0f803228f72a50ea69da7084b1740e2371feee74c1400de1b52a5860d4",
+    "content_signature": "sha256:a82d5317b82eafcbaf2021435d90fc81c44c9238dcdcf8ffb321a12c6f6bcf0b",
+    "registry_url": "https://module-registry.just-dna.life",
+    "published_at": "2026-12-25T21:52:02+00:00"
   }
 ]

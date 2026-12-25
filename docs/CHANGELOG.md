@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- **vo2max 3.0.5 (be6f2b0f8032) and cognitive_intelligence 3.0.2 (d4b0efbc729c) are in production** (just-dna-seq), each cleared by
+  an independent substitute review of that build: three fitness places and one memory result (rs7594645) are the right way round.
 - gut_liver_teeth 0.3.8 on the polygon (digest 940e4a82d8f5): the four false study statements that held 0.3.7 are corrected, and
   gallstone headlines say "/copy". Not in production.
 - big_five_personality_snps 3.2.14 on the polygon (digest 8a874322e379): nine spots leave letter U for C with a direction, their
