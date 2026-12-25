@@ -58,7 +58,7 @@ No tier S: no common variant here has an effect that matters on its own.
   harmonisation placed it, which the anchor's Methods leave implicit). A legacy row whose seed genotypes were written on an allele pair the source table did not test takes the table's
   pair when the GRCh38 record holds it; where the record also holds that pair's other-strand reading, or the pair is
   A/T or C/G, nothing confirms which strand the table used, and the row carries `strand_unconfirmed` (2026-11-30,
-  second-model review); amended 2026-12-25: a pair that is not A/T or C/G carries no flag where Europeans, the people studied, carry only the
+  second-model review; amended 2026-12-25: a pair that is not A/T or C/G carries no flag where Europeans, the people studied, carry only the
   table's own two letters, since the table cannot then have meant the other strand. Eleven rows lost the flag so).
 - `trait`: one of the five, or one of the four affective traits on a legacy row. The one record that named no trait, rs2146180, named one after all: its study was reached on 2026-12-23 and reports it under openness, so `personality_unspecified` is gone from the vocabulary and the module reports no section for it;
 - `gene`: the 2.1.2 seed's gene where the seed holds the variant; otherwise the gene Ensembl VEP 116 names for it
