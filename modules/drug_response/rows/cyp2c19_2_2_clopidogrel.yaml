@@ -11,9 +11,9 @@ verdict_reason: >-
   (pmid-35034351#q12). This is the only result the guideline advises on in all three indications, strong for the
   first and moderate for the other two (pmid-35034351#q6, pmid-35034351#q13), so it is the row that most needs the
   dose warning: the guideline records that even doses several times the usual one fail to reach the usual effect
-  when both copies are affected (pmid-35034351#q9). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug,
-  clinical context and claim: no CYP2C19 row there, and its six clopidogrel rows are on CES1 rs71647871, a different
-  gene and a different claim (pmid-35034351#q2).
+  when both copies are affected (pmid-35034351#q9). Compared against production just-dna-seq/pharmgkb 1.0.3 on
+  drug, clinical context and claim: no CYP2C19 row there, and its six clopidogrel rows are on CES1 rs71647871, a
+  different gene and a different claim (pmid-35034351#q2).
 tier:
   value: S
   cites:
@@ -46,7 +46,7 @@ contexts:
     someone who has had a stroke or mini-stroke. It calls this advice strong. A larger dose does not make up for
     it: the guideline records that raising the dose is not likely to produce enough effect when both copies are
     affected. This is worth raising with whoever prescribes it, before a procedure rather than after. This test
-    reads five places and can tell apart five versions of CYP2C19; others exist that it cannot see. Any change to
+    reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to
     what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: other_cardiovascular
   recommendation_strength: moderate
@@ -66,7 +66,7 @@ contexts:
     someone who has had a stroke or mini-stroke. It calls this advice moderate rather than strong, because it
     rests on how the drug behaves rather than on outcome trials in this setting. A larger dose does not make up
     for it: the guideline records that raising the dose is not likely to produce enough effect when both copies
-    are affected. This test reads five places and can tell apart five versions of CYP2C19; others exist that it
+    are affected. This test reads five places and can tell apart six versions of CYP2C19; others exist that it
     cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
     stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
@@ -85,16 +85,16 @@ contexts:
     clinically suitable and nothing rules it out; it calls this advice moderate. It notes that prasugrel is not an
     option for someone who has had a stroke or mini-stroke. A larger dose does not make up for it: the guideline
     records that raising the dose is not likely to produce enough effect when both copies are affected. This test
-    reads five places and can tell apart five versions of CYP2C19; others exist that it cannot see. Any change to
+    reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any change to
     what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
 - note: pmid-35034351
   quote: q12
   role: anchor
   population: >-
-    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and implementation
-    cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention, stroke and
-    transient ischaemic attack
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
+    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
+    stroke and transient ischaemic attack
   ancestry:
   - AFR
   - AMR

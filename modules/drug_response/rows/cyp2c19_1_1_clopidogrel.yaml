@@ -7,13 +7,13 @@ drug: clopidogrel
 group: clopidogrel_cpic
 verdict: kept
 verdict_reason: >-
-  The pair CPIC calls a normal metabolizer, from Table 2 and Table 3 of the 2022 guideline (pmid-35034351#q10). The
-  panel this module reads calls five CYP2C19 versions over five sites, so this result means none of the four changes
-  it looks for was found and the fifth site shows the common form; it is not a reading of the whole gene, and the
-  row says so (flag limited_panel). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug, clinical
-  context and claim: that module carries no CYP2C19 row at all, and its only clopidogrel rows are six on CES1
-  rs71647871, the enzyme that disposes of the 85 % of the dose that never becomes active drug (pmid-35034351#q2) — a
-  different gene answering a different question, so this row repeats nothing there.
+  The pair CPIC calls a normal metabolizer, from Table 2 and Table 3 of the 2022 guideline (pmid-35034351#q10).
+  The panel this module reads calls five CYP2C19 versions over five sites, so this result means none of the four
+  changes it looks for was found and the fifth site shows the common form; it is not a reading of the whole gene,
+  and the row says so (flag limited_panel). Compared against production just-dna-seq/pharmgkb 1.0.3 on drug,
+  clinical context and claim: that module carries no CYP2C19 row at all, and its only clopidogrel rows are six on
+  CES1 rs71647871, the enzyme that disposes of the 85 % of the dose that never becomes active drug
+  (pmid-35034351#q2) — a different gene answering a different question, so this row repeats nothing there.
 tier:
   value: S
   cites:
@@ -39,7 +39,7 @@ contexts:
     form, so clopidogrel is expected to be switched on at the usual rate. For a heart attack or unstable chest
     pain, or a stent or balloon opening of a heart artery — either one on its own — the 2022 CPIC guideline's
     advice is the ordinary 75 mg a day, and it calls that advice strong. This does not mean the gene is normal:
-    this test reads five places and can tell apart five versions of CYP2C19, and the guideline names others it
+    this test reads five places and can tell apart six versions of CYP2C19, and the guideline names others it
     cannot see, including rare ones that switch the drug on poorly. A result of no tested change found is exactly
     that. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
     medicine on your own.
@@ -56,7 +56,7 @@ contexts:
     with neither a heart attack nor a procedure on a heart artery — narrowed leg arteries, say, or a past heart
     attack with no procedure now — the 2022 CPIC guideline's advice is the ordinary 75 mg a day, and this is the
     one result for which it calls that advice strong here as well. This does not mean the gene is normal: this
-    test reads five places and can tell apart five versions of CYP2C19, and the guideline names others it cannot
+    test reads five places and can tell apart six versions of CYP2C19, and the guideline names others it cannot
     see, including rare ones that switch the drug on poorly. A result of no tested change found is exactly that.
     Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a
     medicine on your own.
@@ -72,7 +72,7 @@ contexts:
     form, so clopidogrel is expected to be switched on at the usual rate. After a stroke or mini-stroke, or for a
     procedure on the arteries of the brain or neck, the 2022 CPIC guideline's advice is the ordinary 75 mg a day,
     and it calls that advice strong. This does not mean the gene is normal: this test reads five places and can
-    tell apart five versions of CYP2C19, and the guideline names others it cannot see, including rare ones that
+    tell apart six versions of CYP2C19, and the guideline names others it cannot see, including rare ones that
     switch the drug on poorly. A result of no tested change found is exactly that. Any change to what you take is
     your prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 studies:
@@ -80,9 +80,9 @@ studies:
   quote: q10
   role: anchor
   population: >-
-    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and implementation
-    cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention, stroke and
-    transient ischaemic attack
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
+    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
+    stroke and transient ischaemic attack
   ancestry:
   - AFR
   - AMR

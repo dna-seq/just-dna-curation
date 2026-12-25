@@ -15,6 +15,8 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- drug_response: CYP2C19 `*38` added from CPIC, with its six pairs for clopidogrel. A person with A at rs3758581 and no other change got no
+  result; they now read as CPIC has them (https://github.com/dna-seq/just-dna-lite/issues/52).
 - brain_ageing, before its first build: nine findings that did not hold up leave the report (tier C, now `dropped`). Headlines say higher or
   lower. Where the counted version is the one most people have, the text says what one copy or none means. Gene names lose the paper's
   footnote marks, "proxy cases" is said in words, and numbers lose empty decimals and gain separators.

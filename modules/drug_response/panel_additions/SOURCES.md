@@ -151,3 +151,14 @@ Neither gap is fillable from CPIC's own interface as it stands. NUDT15 `*2` exis
 table and carries no position rows at all, read 2026-12-24. UGT1A1 `*28` is the promoter repeat, which CPIC
 writes as `TA(8)` at rs3064744, and a repeat count is not a spelling this table's `allele` column takes
 without deciding how to write it. Both are reported to the lead rather than guessed at here.
+
+## CYP2C19 `*38`, 2026-12-25
+
+- **Why:** a person with A at rs3758581 and none of the other changes got no result, because no haplotype of the panel has A there except
+  `*2` (https://github.com/dna-seq/just-dna-lite/issues/52). A is on about 5 % of chromosomes.
+- **Written as:** one line, `*38` with A at rs3758581, and `normal_function` in `allele_function.csv`. The six pairs with `*1`, `*2`, `*3`,
+  `*4`, `*17` and itself are rows of this module.
+- **Source:** CPIC's allele definition version 190, read 2026-12-25 (`corpus/db-cpic-2026-12-25.md`). CPIC lists 43 sites for `*38`, all with the
+  reference letter; rs3758581 is the one among this panel's five sites that tells it from `*1`.
+- **`ref` is left empty**, as on the panel's own lines at that site, and `requires_callable` is True, so a file that did not read
+  rs3758581 proves nothing about `*38`.

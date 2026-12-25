@@ -47,7 +47,7 @@ contexts:
     an option for someone who has had a stroke or mini-stroke. It calls this advice strong, raised from moderate
     in this version on the weight of outcome evidence. This result alone does not justify a higher dose. Discuss
     any change with your prescriber. This is worth raising with whoever prescribes it, before a procedure rather
-    than after. This test reads five places and can tell apart five versions of CYP2C19; others exist that it
+    than after. This test reads five places and can tell apart six versions of CYP2C19; others exist that it
     cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason to change or
     stop a medicine on your own.
 - clinical_context: other_cardiovascular
@@ -67,7 +67,7 @@ contexts:
     body does with the drug is the same here as in any other setting; what the guideline is willing to recommend
     from it is not, so its advice for the heart-attack and stent setting is not carried across. This result alone
     does not justify a higher dose. Discuss any change with your prescriber. This test reads five places and can
-    tell apart five versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
+    tell apart six versions of CYP2C19; others exist that it cannot see. Any change to what you take is your
     prescriber's to make; nothing here is a reason to change or stop a medicine on your own.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: moderate
@@ -84,7 +84,7 @@ contexts:
     different platelet-blocking drug of the same class at its usual dose, where that is clinically suitable and
     nothing rules it out; it calls this advice moderate rather than strong. It notes that prasugrel is not an
     option for someone who has had a stroke or mini-stroke. This result alone does not justify a higher dose.
-    Discuss any change with your prescriber. This test reads five places and can tell apart five versions of
+    Discuss any change with your prescriber. This test reads five places and can tell apart six versions of
     CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to make; nothing
     here is a reason to change or stop a medicine on your own.
 studies:
@@ -92,9 +92,9 @@ studies:
   quote: q11
   role: anchor
   population: >-
-    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and implementation
-    cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention, stroke and
-    transient ischaemic attack
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
+    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
+    stroke and transient ischaemic attack
   ancestry:
   - AFR
   - AMR

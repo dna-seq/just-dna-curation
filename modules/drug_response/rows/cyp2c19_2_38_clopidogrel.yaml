@@ -1,0 +1,134 @@
+diplotype:
+  gene: CYP2C19
+  haplotype_a: '*2'
+  haplotype_b: '*38'
+gene: CYP2C19
+drug: clopidogrel
+group: clopidogrel_cpic
+verdict: added
+verdict_reason: >-
+  The pulled panel had no *38, so a person with A at rs3758581 and none of the other changes got no result at all
+  (https://github.com/dna-seq/just-dna-lite/issues/52). CPIC defines *38 as the version matching the reference
+  sequence (db-cpic-2026-12-25#q2), with A at rs3758581 (db-cpic-2026-12-25#q3), gives it normal function
+  (db-cpic-2026-12-25#q1) and calls this pair intermediate metabolizer (db-cpic-2026-12-25#q6), the same result as
+  *1/*2. The advice, its strength and the contexts are therefore those of the *1/*2 row, from the same quotes of
+  the 2022 guideline (pmid-35034351). The panel reads five sites, so this is not a reading of the whole gene (flag
+  limited_panel). Production just-dna-seq/pharmgkb 1.0.3 holds no CYP2C19 row.
+tier:
+  value: S
+  cites:
+  - db-cpic-2026-12-25#q6
+  - pmid-35034351#q11
+  - pmid-35034351#q3
+flags:
+- token: limited_panel
+  cites:
+  - pmid-35034351#q11
+phenotype_call:
+  phenotype: Intermediate Metabolizer
+  cites:
+  - db-cpic-2026-12-25#q6
+  - pmid-35034351#q11
+contexts:
+- clinical_context: acs_or_stent
+  recommendation_strength: strong
+  state: risk
+  phenotype: Clopidogrel switched on less than usual
+  response: >-
+    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
+    for adverse cardiac and cerebrovascular events
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
+    One of your two copies carries a version (*2) that does not do it; the other (*38) is a less common version
+    that works as usual. Less active drug is made and platelets stay more active while on it. The measured rate of
+    heart attacks and strokes on clopidogrel is higher than for people without such a copy. For a heart attack or
+    unstable chest pain, or a stent or balloon opening of a heart artery — either one on its own — the 2022 CPIC
+    guideline advises the prescriber against the ordinary 75 mg dose where that is possible, and names prasugrel
+    and ticagrelor at their usual doses as alternatives where they are clinically suitable and nothing rules them
+    out — prasugrel is not an option for someone who has had a stroke or mini-stroke. It calls this advice strong,
+    raised from moderate in this version on the weight of outcome evidence. This result alone does not justify a
+    higher dose. Discuss any change with your prescriber. This is worth raising with whoever prescribes it, before
+    a procedure rather than after. This test reads five places and can tell apart six versions of CYP2C19; others
+    exist that it cannot see. Any change to what you take is your prescriber's to make; nothing here is a reason
+    to change or stop a medicine on your own.
+- clinical_context: other_cardiovascular
+  recommendation_strength: none
+  state: risk
+  phenotype: Clopidogrel switched on less than usual
+  response: >-
+    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
+    for adverse cardiac and cerebrovascular events
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
+    One of your two copies carries a version (*2) that does not do it; the other (*38) is a less common version
+    that works as usual. Less active drug is made and platelets stay more active while on it. For another heart or
+    circulation reason, with neither a heart attack nor a procedure on a heart artery — narrowed leg arteries,
+    say, or a past heart attack with no procedure now — the 2022 CPIC guideline gives no advice at all for this
+    result, and says why in its own words: there are not enough data. That is the guideline declining, not a gap
+    in what we read. What your body does with the drug is the same here as in any other setting; what the
+    guideline is willing to recommend from it is not, so its advice for the heart-attack and stent setting is not
+    carried across. This result alone does not justify a higher dose. Discuss any change with your prescriber.
+    This test reads five places and can tell apart six versions of CYP2C19; others exist that it cannot see. Any
+    change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on
+    your own.
+- clinical_context: stroke_or_neurovascular
+  recommendation_strength: moderate
+  state: risk
+  phenotype: Clopidogrel switched on less than usual
+  response: >-
+    Reduced clopidogrel active metabolite formation; increased on-treatment platelet reactivity; increased risk
+    for adverse cardiac and cerebrovascular events
+  conclusion: >-
+    Clopidogrel arrives switched off and your body has to switch it on; the gene CYP2C19 does most of that work.
+    One of your two copies carries a version (*2) that does not do it; the other (*38) is a less common version
+    that works as usual. Less active drug is made and platelets stay more active while on it. After a stroke or
+    mini-stroke, or for a procedure on the arteries of the brain or neck, the 2022 CPIC guideline suggests the
+    prescriber consider a different platelet-blocking drug of the same class at its usual dose, where that is
+    clinically suitable and nothing rules it out; it calls this advice moderate rather than strong. It notes that
+    prasugrel is not an option for someone who has had a stroke or mini-stroke. This result alone does not justify
+    a higher dose. Discuss any change with your prescriber. This test reads five places and can tell apart six
+    versions of CYP2C19; others exist that it cannot see. Any change to what you take is your prescriber's to
+    make; nothing here is a reason to change or stop a medicine on your own.
+studies:
+- note: pmid-35034351
+  quote: q11
+  role: anchor
+  population: >-
+    The guideline's own evidence review for CYP2C19 and clopidogrel, drawn from randomised trials and
+    implementation cohorts in people treated after acute coronary syndromes, percutaneous coronary intervention,
+    stroke and transient ischaemic attack
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  - SAS
+  study_design: clinical_guideline
+  analysis_note: "CPIC's graded recommendation, Table 2 (cardiovascular) and Table 3 (neurovascular), 2022 update"
+  statistical_test: >-
+    The prescribing guideline's own graded advice on cardiovascular and neurovascular, as it stood in 2022
+  curator: claude-opus-5
+- note: pmid-35034351
+  quote: q5
+  role: other
+  population: >-
+    People given clopidogrel for a cardiovascular reason that is neither an acute coronary syndrome nor a
+    percutaneous coronary intervention
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the data are insufficient to recommend for this phenotype in this indication, 2022 update"
+  statistical_test: >-
+    The prescribing guideline's statement that there insufficient to recommend for this phenotype in this
+    indication, 2022 update
+  curator: claude-opus-5
+- note: pmid-35034351
+  quote: q9
+  role: other
+  population: >-
+    People carrying CYP2C19 no-function alleles given raised clopidogrel doses in dose-escalation studies the
+    guideline reviews
+  study_design: clinical_guideline
+  analysis_note: "CPIC's statement that the evidence does not support a dose-escalation strategy based on CYP2C19 genotype, 2022 update"
+  statistical_test: >-
+    The prescribing guideline's statement that the evidence does not support a dose-escalation strategy based on
+    CYP2C19 genotype, 2022 update
+  curator: claude-opus-5

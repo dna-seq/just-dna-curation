@@ -58,3 +58,4 @@ haplotype_name,rsid,chrom,start,ref,allele,gene,requires_callable
 *4,,22,42126625,,G,CYP2D6,
 *4,,22,42126627,,A,CYP2D6,
 *4,,22,42126627,,C,CYP2D6,
+*38,rs3758581,10,94842866,,A,CYP2C19,True

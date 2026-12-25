@@ -49,6 +49,8 @@ Two different things, never merged (model-reviewer 653037410):
   The alleles this panel can call are therefore **\*1, \*2, \*3, \*4 and \*17, and no others**; every other CYP2C19
   allele is invisible to it, including the rare no-function ones CPIC names (\*5 to \*8 among them), one of which,
   \*8, the guideline cites by name in its stroke evidence.
+  Since 2026-12-25 the panel can also call **\*38**, the version that matches the reference sequence (A at rs3758581), added from
+  CPIC (`panel_additions/SOURCES.md`): the same five sites, six alleles.
   A *1/*1 call from it means no tested change was found, not that the gene works normally. Every such result says so in
   those words. The same holds for every gene here (the rule `statin_response` already follows for SLCO1B1).
 - **A gene the file did not read is unknown**, never normal and never omitted silently.
