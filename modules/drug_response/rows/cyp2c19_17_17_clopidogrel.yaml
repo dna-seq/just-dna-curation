@@ -37,8 +37,7 @@ contexts:
     Both of your copies carry a version of CYP2C19 that works harder than the common one. Your body is expected to
     make more active clopidogrel than usual. For a heart attack or unstable chest pain, or a stent or balloon
     opening of a heart artery — either one on its own — the 2022 CPIC guideline's advice is the ordinary 75 mg a
-    day, called strong, and it records no association with a higher bleeding risk for this result. Any change to
-    what you take is your prescriber's to make. This test reads only a few places in the gene and can tell apart
+    day, called strong, and it records no association with a higher bleeding risk for this result. Any change to what you take is your prescriber's to make; nothing here is a reason to change or stop a medicine on your own. This test reads only a few places in the gene and can tell apart
     six versions of CYP2C19; others exist that it cannot see.
 - clinical_context: other_cardiovascular
   recommendation_strength: none
@@ -53,8 +52,7 @@ contexts:
     make more active clopidogrel than usual. For another heart or circulation reason, with neither a heart attack
     nor a procedure on a heart artery, the 2022 CPIC guideline gives no advice at all for this result, and says
     why in its own words: there are not enough data. That is the guideline declining, not a gap in what we read,
-    and nothing in it says any drug would be better or worse for you. What you take is between you and your
-    prescriber. This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others
+    and nothing in it says any drug would be better or worse for you. What you take is between you and your prescriber, and nothing here is a reason to change or stop a medicine on your own. This test reads only a few places in the gene and can tell apart six versions of CYP2C19; others
     exist that it cannot see.
 - clinical_context: stroke_or_neurovascular
   recommendation_strength: none
@@ -69,7 +67,7 @@ contexts:
     make more active clopidogrel than usual. After a stroke or mini-stroke, or for a procedure on the arteries of
     the brain or neck, the 2022 CPIC guideline gives no advice at all for this result, again for want of data on
     outcomes and bleeding in this setting. That is the guideline declining, not a gap in what we read, and nothing
-    in it says any drug would be better or worse for you. What you take is between you and your prescriber. This
+    in it says any drug would be better or worse for you. What you take is between you and your prescriber, and nothing here is a reason to change or stop a medicine on your own. This
     test reads only a few places in the gene and can tell apart six versions of CYP2C19; others exist that it
     cannot see.
 studies:
@@ -100,6 +98,6 @@ studies:
   study_design: clinical_guideline
   analysis_note: "CPIC's statement that the data are insufficient to recommend for this phenotype in this indication, 2022 update"
   statistical_test: >-
-    The prescribing guideline's statement that there insufficient to recommend for this phenotype in this
+    The prescribing guideline's statement that the data are insufficient to recommend for this phenotype in this
     indication, 2022 update
   curator: claude-opus-5

@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- drug_response: four wordings from the review of 0.1.3's page, for the next version. The rapid and ultrarapid texts say that the
+  result is no reason to change or stop a medicine on your own, as the others do; "raised from moderate" names the guideline's 2022
+  update, not "this version"; the headline reads "Clopidogrel switched on: usual or more"; and a study line that had lost two
+  words reads "the data are insufficient" again.
 - The three just-dna libraries move from 0.13.0 to 0.13.1, which both registries serve (read 2026-12-25). The whole suite passes
   on 0.13.1: 548 tests in 20 parts. 0.14.0 is on the package index since 10:14Z and is not taken: the registries refuse a client
   on another minor (D36), so that move waits for them.
