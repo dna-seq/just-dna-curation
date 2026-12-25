@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- big_five_personality_snps 3.2.14 on the polygon (digest 8a874322e379): nine spots leave letter U for C with a direction, their
+  study tables having been read. Not in production.
 - gut_liver_teeth, the curator's points of the review of 0.3.7: liver fat estimated from blood tests no longer says its test ran on
   a diagnosis (83 study lines); 37 diverticular spots name the two biobanks that tested them and count 70,712 people with the
   disease; rs2186797 drops a sentence its own table contradicts; 19 hernia rows say a follow-up group had no result; gallstone
