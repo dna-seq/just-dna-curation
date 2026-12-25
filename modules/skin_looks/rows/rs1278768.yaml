@@ -40,15 +40,14 @@ genotypes:
     changing mole to a doctor, whatever your result.
 - genotype: C/G
   state: neutral
-  phenotype: 'Fewer melanoma: 1 G (0.94× odds)'
+  phenotype: 'Lower melanoma odds: 1 G (×0.94)'
   conclusion: >-
     At this spot near the MCF2L gene you carry one copy of the G version and one of the C version. In a study of
     36,760 people with melanoma, a skin cancer, and 375,188 without, mostly of European ancestry, each copy of the G
     version went with 0.94 times the odds of melanoma; above 1 means higher odds, below 1 lower. The G version is
-    the less common one, on about 49 % of chromosomes. Caution: G and C read the same on either DNA strand, so your
-    file may name these two versions the other way round from the study, and no direction is given for you. This is
-    not a diagnosis: skin type, sunburns and many other spots count too. Protect your skin from the sun and show a
-    new or changing mole to a doctor, whatever your result.
+    the less common one, on about 49 % of chromosomes. This is not a diagnosis: skin type, sunburns and many other
+    spots count too. Protect your skin from the sun and show a new or changing mole to a doctor, whatever your
+    result.
 - genotype: C/C
   state: neutral
   phenotype: 'Melanoma: cannot be matched'

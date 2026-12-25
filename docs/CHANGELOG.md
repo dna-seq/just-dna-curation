@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- skin_looks, the three holds of the review of 0.4.9: 16 texts no longer contradict their headline; every sun-patch text says
+  whether its repeat test held, failed or could not be run; three spots count their less common version. Not built yet.
 - statin_response 0.3.5 on the polygon (digest bdaecae3ca0e): rs12975366 (LILRB5) tells both sides of its paper and leads with statin
   muscle damage confirmed by doctors, as Anton asked; the README opens with it. Not in production.
 - statin_response, rs12975366 (LILRB5): the two-copy result leads with statin muscle damage confirmed by doctors, 1.48 times

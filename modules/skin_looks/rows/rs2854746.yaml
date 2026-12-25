@@ -49,9 +49,8 @@ genotypes:
     means browner eyes and a minus bluer eyes. The G version is on about 59 % of chromosomes in that study. A
     replication in 35,501 other Europeans pointed the same way but did not reach the study's own bar for
     confirmation; inconclusive. Most of the difference between blue and brown eyes comes from one spot near the
-    HERC2 gene; this one moves the score by a fraction of that. Caution: G and C read the same on either DNA strand,
-    so your file may name these two versions the other way round from the study, and no direction is given for you.
-    Your eye colour itself is the best guide to your eye colour.
+    HERC2 gene; this one moves the score by a fraction of that. Your eye colour itself is the best guide to your eye
+    colour.
 - genotype: C/C
   state: neutral
   phenotype: 'Eye colour: cannot be matched'

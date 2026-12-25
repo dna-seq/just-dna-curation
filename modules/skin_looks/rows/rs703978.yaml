@@ -47,9 +47,7 @@ genotypes:
     from blond (lowest) to black (highest), the C version went with a score +0.034 standard deviations compared with
     the G version; a plus means darker hair, a minus lighter. The paper places red hair somewhere on that scale
     without saying where, so this result is not about red hair. A replication in 27,865 other Europeans found the
-    same direction. Caution: C and G read the same on either DNA strand, so your file may name these two versions
-    the other way round from the study, and no direction is given for you. Your own hair colour tells you more than
-    this spot does.
+    same direction. Your own hair colour tells you more than this spot does.
 - genotype: G/G
   state: neutral
   phenotype: 'Hair colour: cannot be matched'

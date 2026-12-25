@@ -56,12 +56,11 @@ genotypes:
     each copy of the T version went with a score +0.271 points compared with the A version; on that scale a plus
     means browner eyes and a minus bluer eyes. The T version is on about 57 % of chromosomes in that study. A
     replication in 35,501 other Europeans found the same direction. Most of the difference between blue and brown
-    eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Caution: T and A
-    read the same on either DNA strand, so your file may name these two versions the other way round from the study,
-    and no direction is given for you. Your eye colour itself is the best guide to your eye colour. The same spot is
-    also linked to hair colour. In a study of 281,197 people of European ancestry (23andMe and UK Biobank) who
-    reported their natural adult hair colour, coded from blond (lowest) to black (highest), the A version went with
-    a score -0.181 standard deviations compared with the T version; a plus means darker hair, a minus lighter.
+    eyes comes from one spot near the HERC2 gene; this one moves the score by a fraction of that. Your eye colour
+    itself is the best guide to your eye colour. The same spot is also linked to hair colour. In a study of 281,197
+    people of European ancestry (23andMe and UK Biobank) who reported their natural adult hair colour, coded from
+    blond (lowest) to black (highest), the A version went with a score -0.181 standard deviations compared with the
+    T version; a plus means darker hair, a minus lighter.
 - genotype: A/A
   state: neutral
   phenotype: 'Eye colour: cannot be matched'

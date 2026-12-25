@@ -130,3 +130,10 @@ The curator's order of work for this module, and why that order.
   under two names. That is written into the requirements and said in the corpus note.
 
   `check rows` passes on everything but the README line above, `check quotes` located 695, `check alleles` was run.
+- 2026-12-25, the review of 0.4.9 (the curator's skin_review/review_0_4_9.py): 16 one-of-each texts at mirror-letter spots no
+  longer say "no direction is given for you" under a headline that gives one. All 77 sun-patch rows say what the repeat test in
+  All of Us found: held at 35, did not show up at 31, pointed the other way at 1 (rs73133996), a neighbouring spot tested at 9,
+  not testable at 1 (rs17879961). rs17879961, rs117744081 and rs11571833 count their less common version (oriented_from).
+  Smaller: a garbled analysis cell at rs6011058, seven red-hair analysis cells in plain words, the tanning texts' clause about
+  a table not read, one headline. Not done: the quotes of rs11829 and rs3765755, melanoma figures at eight spots of other
+  traits, and "odds of what" in the tanning headlines, which six words do not hold.
