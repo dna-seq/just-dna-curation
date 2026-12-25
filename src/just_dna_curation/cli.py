@@ -419,7 +419,7 @@ def indels_cmd(
 ) -> None:
     """Each indel row against its own build's reference in canonical spelling: a row not written leftmost matches
     no file a variant caller ever produced, and fails by finding nothing. A human one is also held against how common
-    it and its reverse are in Europeans (Ensembl, kept under $CURATION_CACHE): a row naming the ordinary version as the
+    it and its reverse are in Europeans (Ensembl, then gnomAD, kept under $CURATION_CACHE): a row naming the ordinary version as the
     changed one fails. Without $CURATION_CACHE that half is unknown (exit 4)."""
     from just_dna_curation.alleles import indel_findings
     cache = Path(os.environ["CURATION_CACHE"]) if os.environ.get("CURATION_CACHE") else None

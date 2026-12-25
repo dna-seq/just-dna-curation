@@ -1,5 +1,10 @@
 ## 2026-12-25
 
+- **`curate check indels` asks gnomAD which way a change goes where the 1000 Genomes holds neither way.** Three insertions of
+  vo2max (rs770537744, rs765227758, rs769062995) are deletions written backwards, so the ordinary version was given the changed
+  one's result, in production too. The 1000 Genomes has none of the three, so the check ended "unknown" and exited 0. gnomAD
+  v4 holds only the deletions, at 12.2 %, 42.3 % and 78.7 % of non-Finnish European copies, which fit the paper's figures
+  once reversed. An answer is kept under `$CURATION_CACHE/gnomad-curate/`; gnomAD unread is unknown and is asked again.
 - bones_joints_pain: each of the 81 unflagged mirror-letter spots now says in its row what settles its strand (the study's frequency against two European reference sets). No flag and no reader's result changed. The multisite-pain study's deposited results are a note of their own, `corpus/db-gla-researchdata-822.md`: the paper's MAF column is not the effect allele's frequency, whatever its footnote says.
 - metabolism_kidneys: the kidney stones pilot, 23 rows from Hao 2023 (PMID 37980427), the new regions its Japanese lookup also supported. Two leads that held in the paper's Michigan lookup are tier A, the other 21 tier B; odds ratios are for the effect allele against the other, never per copy, because the paper states no dosage model. `suggestive` is now P < 0.05 in this module, for a lead's lookup in a separate group.
 - metabolism_kidneys 0.1.0 on the polygon (digest e0214ac2304e, content signature 10ace8dea4d9), the module's first build: 348

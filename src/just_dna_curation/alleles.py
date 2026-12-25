@@ -25,6 +25,7 @@ from .check import RSID, Finding, Kind, module_names
 
 ENSEMBL = "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json"
 ENSEMBL_BATCH = "https://rest.ensembl.org/variation/homo_sapiens?pops=1"  # POST {"ids": [...]}, at most 200
+GNOMAD = "https://gnomad.broadinstitute.org/api"  # POST a GraphQL query, one variant each
 EUR = "1000GENOMES:phase_3:EUR"
 COMPLEMENT = str.maketrans("ACGT", "TGCA")
 PALINDROMES = ({"A", "T"}, {"C", "G"})
@@ -568,6 +569,39 @@ def _carried(ref: str, alt: str, records: list[dict]) -> tuple[float, float]:
     return mine, reverse
 
 
+def _gnomad_share(chrom: str, pos: int, ref: str, alt: str, cache: Path,
+                  post: Callable[[str, bytes], bytes] | None) -> float | None:
+    """The share of non-Finnish European copies in gnomAD v4's genomes (its exomes where no genome was counted) that
+    carry this change; 0.0 when gnomAD does not hold it, None when gnomAD could not be read, which is not an absence.
+    An answer is kept at <cache>/gnomad-curate/."""
+    name = f"{chrom}-{pos}-{ref}-{alt}"
+    kept = cache / "gnomad-curate" / f"{name}.json"
+    if kept.is_file():
+        return json.loads(kept.read_text())["nfe"]
+    if post is None:
+        return None
+    counts = "{populations{id ac an}}"
+    query = f'{{variant(variantId:"{name}",dataset:gnomad_r4){{genome{counts} exome{counts}}}}}'
+    try:
+        raw = json.loads(post(GNOMAD, json.dumps({"query": query}).encode()))
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+        return None
+    held = (raw.get("data") or {}).get("variant")
+    if held is None:
+        if [e.get("message") for e in raw.get("errors") or []] != ["Variant not found"]:
+            return None
+        share = 0.0
+    else:
+        nfe = [p for part in ("genome", "exome") for p in (held.get(part) or {}).get("populations") or []
+               if p["id"] == "nfe" and p["an"]]
+        if not nfe:
+            return None
+        share = nfe[0]["ac"] / nfe[0]["an"]
+    kept.parent.mkdir(parents=True, exist_ok=True)
+    kept.write_text(json.dumps({"nfe": share}))
+    return share
+
+
 def _direction_findings(name: str, folder: Path, rows: list[tuple], cache: Path | None,
                         get: Callable[[str], bytes] | None,
                         post: Callable[[str, bytes], bytes] | None) -> list[Finding]:
@@ -576,7 +610,8 @@ def _direction_findings(name: str, folder: Path, rows: list[tuple], cache: Path 
     **The reference letters cannot tell the two apart.** `AT>A` and `A>AT` both read A at that place, and in a run of
     T both read AT, so four reversed rows passed every check and reached production, where the ordinary version was
     given the other version's result (the module seat, 2026-12-25). A frequency can: the version people carry is the
-    one the 1000 Genomes counts."""
+    one the 1000 Genomes counts. Where the 1000 Genomes holds neither, gnomAD is asked for both: three reversed
+    insertions of vo2max were in no 1000 Genomes record and reached production as "unknown" (2026-12-25)."""
     from .species import records_at
     if cache is None or get is None:
         return [Finding(Kind.NO_RECORD, name, folder, "rsid", f"without $CURATION_CACHE, {len(rows)} indel change(s) "
@@ -601,15 +636,22 @@ def _direction_findings(name: str, folder: Path, rows: list[tuple], cache: Path 
                                f"whether people carry {ref}>{alt} is unknown"))
             continue
         mine, reverse = _carried(ref, alt, [x for x in records if x])
+        source, unread = "the 1000 Genomes", False
+        if mine < SEEN and reverse < SEEN:
+            both = [_gnomad_share(chrom, pos, a, b, cache, post) for a, b in ((ref, alt), (alt, ref))]
+            unread = None in both
+            if not unread:
+                source, (mine, reverse) = "gnomAD", both
         if mine >= SEEN:
             continue
         if reverse >= SEEN:
             out.append(Finding(Kind.RULE, name, path, "rsid", f"reversed: {chrom}:{pos} {ref}>{alt} is seen in "
-                               f"{mine:.1%} of European copies and the opposite change in {reverse:.1%}, so the row "
-                               f"names the ordinary version as the changed one"))
+                               f"{mine:.1%} of European copies and the opposite change in {reverse:.1%} ({source}), so "
+                               f"the row names the ordinary version as the changed one"))
         else:
             out.append(Finding(Kind.UNVERIFIED, name, path, "rsid", f"{chrom}:{pos} {ref}>{alt} is not seen in 1 % of "
-                               f"European copies and neither is its reverse, so no frequency says which way it goes"))
+                               f"European copies and neither is its reverse, so no frequency says which way it goes"
+                               + (" (the 1000 Genomes alone: gnomAD could not be read)" if unread else "")))
     return out
 
 
