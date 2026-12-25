@@ -2,6 +2,14 @@
 
 The curator's order of work for this module, and why that order.
 
+## Next
+
+- **The ancestry sentence in six rows (RM35's last condition), found 2026-12-25.** rs17070145, rs2075650, rs28399637, rs429358,
+  rs4420638 and rs6857 do not say in the reader's text whom the studies were in. It cannot be added by rote: Archer 2024
+  (pmid-37985223) is a cross-ancestry scan and its lines are labelled EUR in these rows, and the note on the KIBRA pooling
+  (pmid-23065961) states no ancestry. Read each cited line's population first, correct the `ancestry` label where the
+  line is cross-ancestry, then write the sentence that is true for that row.
+
 ## Done
 
 - **The eight candidate-gene spots, decided 2026-12-23 (RM35).** Each carried one paper and no statistics at

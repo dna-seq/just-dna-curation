@@ -27,8 +27,8 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   headline reads "carries T (1.08× odds)", never "1 T" and "2 T" with one figure; a version under 1 % says "effect unknown"
   for two copies. `stones/rows.py` and `urate/rows.py` still write the old forms: change them before generating the next
   kidney stones rows; `stones2/rows.py` writes the new forms.
-- **Roadmap estimates given to the lead 2026-12-25 (655097651), estimates and no commitments:** RM35 reading its list against
-  the rows 26 Dec; RM41 27 Dec (RM53: my part is done, all 13 scores of the final list stand in a pgs.csv); RM45 28 Dec; RM12 29 Dec; RM36 30 Dec;
+- **Roadmap estimates given to the lead 2026-12-25 (655097651), estimates and no commitments:** RM35 26 Dec: its list is met but for the ancestry
+  sentence in six rows, which needs the cited lines read first (cognitive_intelligence PROGRESS, Next); RM41 27 Dec (RM53: my part is done, all 13 scores of the final list stand in a pgs.csv); RM45 28 Dec; RM12 29 Dec; RM36 30 Dec;
   RM46 31 Dec; RM32 2 Jan; RM44 5 Jan, waiting on the scout's figures; RM48 blocked on format 0.14 and a real dog's file.
   RM42 and RM43 are done.
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
