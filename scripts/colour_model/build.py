@@ -111,6 +111,8 @@ def main():
                 sys.exit(f"chromosome {c}: {len(lost)} people of step 2 are not among the filled-in people")
             order = np.array([where[u] for u in users])
             dose, dr2 = z["dose"][order], z["dr2"]
+            # each array read once: an .npz member is unpacked whole at every access
+            z = {name: z[name] for name in ("rs", "pos", "ref", "alt", "known")}
             big = [g for g in range(len(dr2)) if size[g] >= BIG]
             good = (dr2[big] >= DR2).all(0)
             for j in range(dose.shape[1]):
