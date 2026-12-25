@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- statin_response 0.3.5 on the polygon (digest bdaecae3ca0e): rs12975366 (LILRB5) tells both sides of its paper and leads with statin
+  muscle damage confirmed by doctors, as Anton asked; the README opens with it. Not in production.
 - statin_response, rs12975366 (LILRB5): the two-copy result leads with statin muscle damage confirmed by doctors, 1.48 times
   the odds, where it said "Muscle pain: no likelier on statin"; all three texts give both sides of the paper. Not built yet.
 - vo2max and cognitive_intelligence, the curator's points of the reviews of 3.0.5 and 3.0.2: 16 fitness rows count their less

@@ -193,5 +193,17 @@
     "content_signature": "sha256:730fb14b5a17e5b94f4390aee036469b4c8df9b3657c40fc9a65aa1d6c173a58",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T19:33:15+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/statin_response@0.3.5",
+    "namespace": "test-just-dna-curation",
+    "name": "statin_response",
+    "version": "0.3.5",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:bdaecae3ca0e6992016b428f0efcd584334c82a2b9f9a9f40b3e3066e8f55ba0",
+    "content_signature": "sha256:c9ccee06062abc5385ad46ab5117b9362edefff55a135b505bbd844682e695ed",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T22:42:32+00:00"
   }
 ]

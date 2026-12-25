@@ -10,7 +10,7 @@ module:
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.3.4
+  version: 0.3.5
 defaults:
   curator: just-dna-seq
   method: literature-review
