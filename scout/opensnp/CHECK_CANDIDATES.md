@@ -27,7 +27,7 @@ upload carries is not counted here: for lactose that coverage, not the call, was
 
 | openSNP question | Answers | Raw split, as printed | Module and trait | Variants | Read |
 |---|---|---|---|---|---|
-| Handedness | 1,618 | 1,105 right-handed, 137 left-handed, the rest mixed or ambidextrous | sleep_rhythm_quirks, handedness, left-handedness 36, both hands 4 | runnable: the most answers here; the expected effect per row is very small |
+| Handedness | 1,618 | 1,105 right-handed, 137 left-handed, the rest mixed or ambidextrous | sleep_rhythm_quirks, handedness | 36 left-handedness, 4 both hands | runnable: the most answers here; the expected effect per row is very small |
 | Migraine, and Migraine frequency | 276; 368 | 112 no, about 123 yes in three aura classes; 147 none | bones_joints_pain, migraine | 119 | runnable: two questions, so one class rule must say how they combine for a person |
 | Irritable Bowel Syndrome | 295 | 125 no, about 144 yes in four classes | gut_liver_teeth, ibs | 5 | runnable on answers; only five rows, so it can say little |
 | Academic degree, and Highest Education | 322; 162 | degrees written as free text | cognitive_intelligence, how long people stayed in education | 6 | runnable once degree text is put into years or levels; openSNP contributors are far above average in education, which shrinks the range |
