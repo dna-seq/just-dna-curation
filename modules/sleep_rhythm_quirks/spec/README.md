@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.12
+# Sleep, rhythm and quirks, version 1.0.13
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -22,9 +22,23 @@ study line carries its effect unit; same variants, values and tiers. 1.0.7 says 
 ambidexterity. Where the paper states no dosage model (insomnia, handedness, restless legs; 121 variants) the row says so
 and makes no per-copy claim; same variants and values.
 
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
+  **C**: reported, but weaker than the strict standard that large studies use, so it may be chance.
+
+## What changed in 1.0.13
+
+- **A text now speaks of the same version as its headline.** In 103 spots the headline counted one version and the
+  text described the other, so a reader had to turn one round. Both were true; now they agree.
+- The units of napping, walking pace and reaction time read as words after a figure, for example "steps on a
+  three-step scale of daytime napping (never or rarely to usually)".
+- No figure, direction or headline changed.
+
 ## What changed in 1.0.12
 
-**Twenty-one spots no longer give a result that your file cannot settle.** At these spots the two versions are letters that
+**Twenty-two spots no longer give a result that your file cannot settle.** At these spots the two versions are letters that
 mirror each other on the two strands of DNA (A and T, or C and G), and both versions are common. A file can name either one,
 so two copies of the same letter cannot be matched to the version the study counted. 1.0.11 still counted copies in the
 headline there, and mentioned the doubt only in the text. The headline now says "cannot be matched", and the text says that

@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks 1.0.13 on the polygon (digest 8b8952c395a3, content signature 61ded1951124): the curator's two points from the review of 1.0.12 (0c32580c7), a reader's key to the evidence letters in the README, and its count of mirror-letter spots corrected to 22. No figure, direction or headline changed. Production holds 1.0.11; the cleared 1.0.12 still waits on the publish step.
 - cognitive_intelligence 3.0.2 republished on the polygon under the name "Cognitive intelligence" (the person, 2026-12-25: short names, and no "research preview" in a module's name; the description still says it). The digest is the one it had, 1bfdc3a948d5: the name is outside the built content.
 - **brain_ageing: three of the curator's four points from the first page review.** Four mirror-letter spots without a flag now say
   in the row which frequencies settle the letter (rs4257937, rs415895, rs7973143, rs2251636). 51 texts lose a sentence about how
