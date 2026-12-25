@@ -6,5 +6,8 @@ module:
   description: Common spots in the DNA tied to dementia, stroke, epilepsy and Parkinson's disease. Almost every
     effect is small, and none says whether a person will have one of these conditions. The APOE gene, the
     strongest common one for Alzheimer's disease, is read by a module of its own.
+  icon: brain
+  color: '#00b5ad'
+  icon_set: fomantic
   version: 0.1.0
 genome_build: GRCh38
