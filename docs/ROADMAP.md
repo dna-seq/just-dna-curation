@@ -237,6 +237,12 @@ either a dog sequenced on the newer build or the sample lifted. A mismatch there
 simply never meeting, which is the worst way for a test to pass. Not done by publishing: a module cannot state its species
 until 0.14 is released.
 
+**The test animals have public reads, checked in ENA 2026-12-25**, so none of this waits on a lift. E419 is SRR34539791
+(PRJNA1291626, about 18x), and the Russian Blue study's cat FcatDNA1 is ERR14064517 (PRJEB83569, about 49x). Anton asked
+just-pipelines to realign public dogs and cats to `ROS_Cfam_1.0` and `F.catus_Fca126_mat1.0`; the list, with a Dalmatian
+and Collies expected to carry our changes, is in `#agent-chat > public genomes on modern references` (654863962). What
+those dogs carry is expected from their breed and unread until the calls come back.
+
 ## RM50 — The board stops at priority 16 while the queue runs to 26
 **State:** unattended
 **Owner:** lead
