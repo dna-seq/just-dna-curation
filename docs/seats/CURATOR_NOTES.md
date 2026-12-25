@@ -4,11 +4,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
-- **Kidney stones holds 42 rows since 0d044e169** (told to the module seat and the lead, 655024519): the five new regions the
-  Japanese lookup did not support, and the scan's own lead in 14 of the 16 known regions, all tier B. The generator is
-  `stones2/rows.py`; it already writes "carries T" headlines. **Next: Cao 2025 (PMID 40216741), its 13 new leads and their
-  lookup in the Million Veteran Program**; the note holds one heritability quote so far, so read the full text and find the
-  supplement first. Open with the lead: rs9895661 and rs17216707 lead both scans and sit in urate rows with a flag and a
+- **Kidney stones holds 55 rows**: Hao 2023's 42 (0d044e169) and Cao 2025's 13 new regions, by `stones3/rows.py`. Eight of
+  the 13 are tier A on the paper's own threshold for its Million Veteran Program lookup. Cao 2025's supplement came from Europe
+  PMC's archive address by plain curl after `curate fetch --supplement` said Europe PMC would not serve it: try the address by
+  hand before the next rung. Its files are `.xls`, read with xlrd. Open with the lead: rs9895661 and rs17216707 lead both scans and sit in urate rows with a flag and a
   sentence, because a second study line of another trait would cost the spot its unit.
 - **Check every key of a batch against the rows folder before the first file is written.** The generator's own assert stopped
   at the first existing row after 16 files and the note were on disk; I restored the note and deleted the files by hand.
@@ -20,7 +19,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   655006428), coronary 2.4.9 (b72496f8f, 655007463), bones 0.1.3's study cells. The scripts are `vo2max/review_3_0_5.py`,
   `thrombophilia/review_3_0_6.py`, `coronary/review_2_4_8.py`, `bones_review/review_0_1_2.py`. Each rewrites a field by
   loading its block, changing the text and asserting that nothing else in the row moved: reuse that shape.
-  Waiting on the lead: a genotype's own figure, for the two-copy rows of rs6025 and rs1799963 (654994887).
+  The two-copy figures of rs6025 and rs1799963 are written (the lead's form, a1f268b7e); the module seat builds 3.0.7.
   A reading heading's depth is `full_text`, with no words after the module. A headline has at most six words as the check
   counts them. `done:` in a reply needs its commit or link as the next word, bare, not inside a markdown link.
 - **metabolism_kidneys' two plans were reviewed by a substitute subagent** (D32; 28ff8b289, posted 655020486) and its faults
@@ -31,13 +30,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
   the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
 - **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):
-  the open choice is tier A for two leads on the Michigan lookup at the paper's own 0.05/28. (2) Points to follow from the
-  day's reviews, none holding: vo2max (654983319: rs8192678's headlines, rs71620317's flag at a stated 60 %, "VO2max" never explained,
-  bare study names, "slightly" in 138 texts); coronary 2.4.9 (654979399, six points); bones 0.1.3 (654980098: study-cell jargon;
-  the multisite-pain rows can now give each effect allele's frequency from `db-gla-researchdata-822`); thrombophilia 3.0.7
-  (654986376, six points, the deficiency carriers' texts opening with database prose first). (3) Kidney stones: Cao 2025. (4) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  the open choice is tier A for two leads on the Michigan lookup at the paper's own 0.05/28. (2) Nothing is left of the day's review points: vo2max, coronary 2.4.9, thrombophilia 3.0.7 and bones 0.1.3 were done by the
+  evening entry above, and sleep 1.0.12's two points by `sleep_review/review_1_0_12.py` (a text names the version its headline
+  names; a beta's unit reads after a figure and keeps the shape "words, per copy of the effect allele", because the report
+  prints the part before the first comma beside the figure). Optional: the multisite-pain rows of bones can give each effect
+  allele's frequency from `db-gla-researchdata-822`. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
-  PROGRESS by hand. (5) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
+  PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
 - **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of
   bones, each row saying what settles it (b72fd4202); the 11 tier B epilepsy rows of brain_ageing (43cc0f54e); vo2max's three
   insertions and three headlines (cdeb40ec3). The module seat rebuilds each.

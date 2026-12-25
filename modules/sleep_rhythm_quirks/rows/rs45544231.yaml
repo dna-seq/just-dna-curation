@@ -35,8 +35,8 @@ genotypes:
     At this spot, whose nearest gene is CASC16, your genome file shows C/C. The two versions here are mirror
     letters on the two strands of DNA and both are common, so which of them the study counted cannot be
     matched to your file with certainty. This result therefore says nothing about your own odds. For reference
-    only: in a study of about 481,000 people (10,257 with restless legs syndrome), the C version went with
-    higher odds of restless legs syndrome than the G version (1.22 times the odds; the paper does not say how
+    only: in a study of about 481,000 people (10,257 with restless legs syndrome), the G version went with
+    lower odds of restless legs syndrome than the C version (0.82 times the odds; the paper does not say how
     it depends on the number of copies, and we could not verify that). The G version is the less common one
     (on about 42 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
     low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says
@@ -48,8 +48,8 @@ genotypes:
     At this spot, whose nearest gene is CASC16, your genome file shows C/G. The two versions here are mirror
     letters on the two strands of DNA, so files can show either letter for the same version. You have one of
     each, so you carry one copy of the version the study counted, whichever way your file is written. In a
-    study of about 481,000 people (10,257 with restless legs syndrome), the C version went with higher odds of
-    restless legs syndrome than the G version (1.22 times the odds; the paper does not say how it depends on
+    study of about 481,000 people (10,257 with restless legs syndrome), the G version went with lower odds of
+    restless legs syndrome than the C version (0.82 times the odds; the paper does not say how it depends on
     the number of copies, and we could not verify that). The G version is the less common one (on about 42 %
     of chromosomes in the study's participants). Restless legs syndrome is a medical condition; low iron,
     pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says whether you
@@ -61,8 +61,8 @@ genotypes:
     At this spot, whose nearest gene is CASC16, your genome file shows G/G. The two versions here are mirror
     letters on the two strands of DNA and both are common, so which of them the study counted cannot be
     matched to your file with certainty. This result therefore says nothing about your own odds. For reference
-    only: in a study of about 481,000 people (10,257 with restless legs syndrome), the C version went with
-    higher odds of restless legs syndrome than the G version (1.22 times the odds; the paper does not say how
+    only: in a study of about 481,000 people (10,257 with restless legs syndrome), the G version went with
+    lower odds of restless legs syndrome than the C version (0.82 times the odds; the paper does not say how
     it depends on the number of copies, and we could not verify that). The G version is the less common one
     (on about 42 % of chromosomes in the study's participants). Restless legs syndrome is a medical condition;
     low iron, pregnancy and some medicines can bring it on or make it worse, and no single DNA spot says

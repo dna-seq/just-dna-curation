@@ -17,7 +17,7 @@ stay in `lipidmetabolism`. Sections:
 | sugar | type 2 diabetes | Vujkovic 2020; Walters 2023 |
 | sugar | youth-onset type 2 diabetes | Srinivasan 2021 |
 | body | waist-to-hip ratio | Lotta 2018 |
-| kidneys | kidney stones | Hao 2023 |
+| kidneys | kidney stones | Hao 2023; Cao 2025 (PMID 40216741), its 13 new regions (added 2026-12-25) |
 | urate | urate level in the blood | Cho 2024 (PMID 38658550), its 351 cross-ancestry leads (added 2026-12-25) |
 | thyroid | thyroid-stimulating hormone (TSH) level | Zhou 2020; Williams 2023 |
 | metabolites | eicosanoids | Rhee 2023 (Decision 3) |

@@ -30,6 +30,14 @@ The report lists one section per entry below. Every effect is tiny; none of thes
   of meaning in life, depending on the study.
 - **Loneliness:** how often people say they feel lonely, from earlier studies of self-reported loneliness.
 
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is.
+  **A**: found by the 2026 study of 600,000 to 1.1 million people, and reported before by an earlier study that
+  shared some of its participants. **B**: found for the first time by the 2026 study. **C**: found by an earlier,
+  smaller study of the trait or of a related mood trait, and not among the 2026 study's own leading spots.
+  **U**: listed in a public catalogue for a study whose own table could not be read, so no direction is given.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people

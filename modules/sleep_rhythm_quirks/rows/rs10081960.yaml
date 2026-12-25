@@ -33,8 +33,8 @@ genotypes:
     At this spot near the NME7 gene your genome file shows C/C. The two versions here are mirror letters on
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own odds. For reference only: in a
-    genetic study of handedness (its meta-analysis had an effective sample size of about 656,000), the G
-    version went with higher odds of being left-handed rather than right-handed than the C version (1.02 times
+    genetic study of handedness (its meta-analysis had an effective sample size of about 656,000), the C
+    version went with lower odds of being left-handed rather than right-handed than the G version (0.98 times
     the odds in 23andMe's participants; the paper does not say how it depends on the number of copies, and we
     could not verify that). The strength of the result was measured across the combined studies, and the
     multiple of the odds comes from 23andMe's participants alone. The G version is the less common one (on
@@ -47,8 +47,8 @@ genotypes:
     At this spot near the NME7 gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
     carry one copy of the version the study counted, whichever way your file is written. In a genetic study of
-    handedness (its meta-analysis had an effective sample size of about 656,000), the G version went with
-    higher odds of being left-handed rather than right-handed than the C version (1.02 times the odds in
+    handedness (its meta-analysis had an effective sample size of about 656,000), the C version went with
+    lower odds of being left-handed rather than right-handed than the G version (0.98 times the odds in
     23andMe's participants; the paper does not say how it depends on the number of copies, and we could not
     verify that). The strength of the result was measured across the combined studies, and the multiple of the
     odds comes from 23andMe's participants alone. The G version is the less common one (on about 40 % of
@@ -61,8 +61,8 @@ genotypes:
     At this spot near the NME7 gene your genome file shows G/G. The two versions here are mirror letters on
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own odds. For reference only: in a
-    genetic study of handedness (its meta-analysis had an effective sample size of about 656,000), the G
-    version went with higher odds of being left-handed rather than right-handed than the C version (1.02 times
+    genetic study of handedness (its meta-analysis had an effective sample size of about 656,000), the C
+    version went with lower odds of being left-handed rather than right-handed than the G version (0.98 times
     the odds in 23andMe's participants; the paper does not say how it depends on the number of copies, and we
     could not verify that). The strength of the result was measured across the combined studies, and the
     multiple of the odds comes from 23andMe's participants alone. The G version is the less common one (on

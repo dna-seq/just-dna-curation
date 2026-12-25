@@ -1,4 +1,4 @@
-# Thinking, memory and schooling, version 3.0.1
+# Thinking, memory and schooling, version 3.0.2
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -51,6 +51,23 @@ exact measure: it never means that no DNA spots were found.
 | Remembering events | not yet found | not yet found | Not yet found: no study behind this section publishes how much of memory is inherited |
 | How quickly people answer a simple test | not yet found | not yet found | Not yet found: this section has no rows in this version |
 | Memory: one more spot, which explains half a percent of the differences between people | not yet found | not yet found | Not yet found: nobody has published how much of memory is inherited, and one spot measured on its own answers a different question |
+
+## The two reasoning scores
+
+The report also shows two published scores that each add up thousands of spots into one number for the reasoning
+test that the UK Biobank gave its volunteers. Both are weak. Among people of European ancestry each accounts for
+about 3 to 5 of every 100 parts of the differences between people's results, and less in other ancestries. Our
+catalogue of scores grades both Low, its lowest grade. They are here because a score for this trait was asked for
+and every published one of a size we accept is graded Low. A score places a person within a reference group. It is
+not a measure of that person's intelligence, and the two can place the same person differently.
+
+## What changed in 3.0.2
+
+- Two published scores for a reasoning test are added, PGS001232 (Tanigawa 2022) and PGS001919 (Privé 2022), each
+  with a note saying how weak it is. Three larger scores for the same test are left out, because each adds up more
+  than 100,000 spots, which this repository does not accept.
+- The report's title no longer opens with "Your genes and".
+- No row changed, except that two spots are marked as also carried by the kidney module.
 
 ## What changed in 3.0.1
 

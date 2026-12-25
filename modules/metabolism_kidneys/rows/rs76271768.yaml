@@ -1,0 +1,157 @@
+rsid: rs76271768
+gene: CPNE8
+group: kidney_stone_lead
+trait: kidney_stones
+verdict: added
+verdict_reason: >-
+  The lead of a new region of Cao 2025, Table 1 (pmid-40216741#q24): the table prints A as the effect allele
+  against G (pmid-40216741#q16, pmid-40216741#q30), frequency 0.926, odds ratio 1.11 with an interval of
+  1.07–1.15, probability 1.15e-08, at 12:39306584 on GRCh37 (pmid-40216741#q8), which is where Ensembl's GRCh37
+  record puts this rs number. New means more than 1000 kb from every region reported before (pmid-40216741#q7),
+  and no row of this module sat at this spot. The pooled result joins UK Biobank and FinnGen, the same data as Hao
+  2023's rows here, with Biobank Japan and the China Kadoorie Biobank (pmid-40216741#q3, pmid-40216741#q4,
+  pmid-40216741#q5). Supplementary Data 2 gives each half (pmid-40216741#q44): odds ratio 1.09 at 7.85e-04 in the
+  European half, where A is at 0.9473, and 1.12 at 3.32e-06 in the East Asian half, where it is at 0.9092; neither
+  half is genome-wide significant alone. Three collections used a mixed model and UK Biobank a logistic regression
+  (pmid-40216741#q31, pmid-40216741#q32, pmid-40216741#q33, pmid-40216741#q34); the paper states no dosage model,
+  so the texts attach the figure to the version and never to a count of copies. A case is a stone of the kidney or
+  ureter by ICD-10 code in each collection; UK Biobank's field also takes the person's own report, which Hao 2023
+  says and this paper does not (pmid-37980427#q6), and the reader's text says it. The Million Veteran Program
+  lookup is of this lead itself, in the programme's meta-analysis across its ancestry groups, 42,198 cases and
+  618,588 controls (pmid-40216741#q11, pmid-40216741#q12, pmid-40216741#q13): odds ratio 1.04 (1.01–1.08),
+  probability 1.1e-02. The table does not print the allele the veterans' figure is for; the paper says all 13
+  share the sign (pmid-40216741#q9). Tier B: that does not pass 0.05/13 = 3.85e-3, the threshold the paper sets
+  for this lookup (pmid-40216741#q10), so the lead is genome-wide significant in the pooled scan only. No weight.
+  Gene: CPNE8, the nearest gene as the table names it, 7191 bases away, a label and never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-40216741#q24
+  - pmid-40216741#q10
+  - pmid-40216741#q12
+effect:
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against G, with a 95 per cent confidence interval of 1.07–1.15; the dosage model
+    is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-40216741#q24
+  - pmid-40216741#q16
+  - pmid-40216741#q44
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Kidney stones: carries A (1.11× odds)'
+  conclusion: >-
+    At this spot, near the gene CPNE8, you carry two copies of A. Kidney stones are hard lumps of crystals, mostly
+    calcium salts, that build up in the kidney. The study pooled four large collections of people, two European
+    (UK Biobank and Finland's FinnGen) and two East Asian (Biobank Japan and the China Kadoorie Biobank): 31,715
+    people with a kidney stone on record, set against about 940,000 people without one. In the British collection
+    a record could also be the person's own report. In the pooled result, the A version went with 1.11 times the
+    odds of a stone compared with the G version, about 11 % higher odds. The European and the East Asian
+    collections pointed the same way on their own (1.09 and 1.12 times the odds), and neither was strong enough
+    alone. The study does not state how two copies compare with one. A is on about 95 % of chromosomes in the
+    study's Europeans and about 91 % in its East Asians. Most people carry two copies of A, as you do. The same
+    spot was then looked up in a separate study of United States military veterans of several ancestries, 42,198
+    with a kidney stone and about 620,000 without. The result pointed the same way there (1.04 times the odds),
+    but not strongly enough to confirm it. This is an average difference between large groups: it does not say
+    whether you will get a stone. Things outside DNA matter too; the authors name environment, diet and hormones.
+    This is not a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Kidney stones: carries A (1.11× odds)'
+  conclusion: >-
+    At this spot, near the gene CPNE8, you carry one copy of A and one of G. Kidney stones are hard lumps of
+    crystals, mostly calcium salts, that build up in the kidney. The study pooled four large collections of
+    people, two European (UK Biobank and Finland's FinnGen) and two East Asian (Biobank Japan and the China
+    Kadoorie Biobank): 31,715 people with a kidney stone on record, set against about 940,000 people without one.
+    In the British collection a record could also be the person's own report. In the pooled result, the A version
+    went with 1.11 times the odds of a stone compared with the G version, about 11 % higher odds. The European and
+    the East Asian collections pointed the same way on their own (1.09 and 1.12 times the odds), and neither was
+    strong enough alone. The study does not state how two copies compare with one. A is on about 95 % of
+    chromosomes in the study's Europeans and about 91 % in its East Asians. Most people carry two copies of A, so
+    one copy is fewer than usual. The same spot was then looked up in a separate study of United States military
+    veterans of several ancestries, 42,198 with a kidney stone and about 620,000 without. The result pointed the
+    same way there (1.04 times the odds), but not strongly enough to confirm it. This is an average difference
+    between large groups: it does not say whether you will get a stone. Things outside DNA matter too; the authors
+    name environment, diet and hormones. This is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Kidney stones: 0 A copies'
+  conclusion: >-
+    At this spot, near the gene CPNE8, you carry two copies of G and none of the A version this study measured.
+    Kidney stones are hard lumps of crystals, mostly calcium salts, that build up in the kidney. The study pooled
+    four large collections of people, two European (UK Biobank and Finland's FinnGen) and two East Asian (Biobank
+    Japan and the China Kadoorie Biobank): 31,715 people with a kidney stone on record, set against about 940,000
+    people without one. In the British collection a record could also be the person's own report. In the pooled
+    result, the A version went with 1.11 times the odds of a stone compared with the G version, about 11 % higher
+    odds. The European and the East Asian collections pointed the same way on their own (1.09 and 1.12 times the
+    odds), and neither was strong enough alone. The study does not state how two copies compare with one. A is on
+    about 95 % of chromosomes in the study's Europeans and about 91 % in its East Asians, and you carry none of
+    it. Most people carry two copies of A, so having none is uncommon. The same spot was then looked up in a
+    separate study of United States military veterans of several ancestries, 42,198 with a kidney stone and about
+    620,000 without. The result pointed the same way there (1.04 times the odds), but not strongly enough to
+    confirm it. This is an average difference between large groups: it does not say whether you will get a stone.
+    Things outside DNA matter too; the authors name environment, diet and hormones. This is not a diagnosis.
+studies:
+- note: pmid-40216741
+  quote: q44
+  role: anchor
+  trait: kidney_stones
+  population: >-
+    31,715 people with a stone of the kidney or ureter on record and 943,655 people without one, from UK Biobank,
+    FinnGen, Biobank Japan and the China Kadoorie Biobank, of European and East Asian ancestry
+  ancestry:
+  - EAS
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '1.15e-08'
+  p_value_num: 1.15e-08
+  stat_significance: significant
+  sample_size: 975370
+  sample_unit: individuals
+  n_cases: 31715
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against G; the dosage model is not stated
+  ci: 1.07–1.15
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL, genomic control) of four collections; Supplementary Data 2 and Table 1; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from four large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2
+- note: pmid-40216741
+  quote: q24
+  role: other
+  trait: kidney_stones
+  population: >-
+    42,198 United States veterans with a kidney stone and 618,588 without, in the Million Veteran Program, its
+    ancestry groups analysed together
+  ancestry:
+  - AFR
+  - AMR
+  - EAS
+  - EUR
+  study_design: gwas_meta_analysis
+  p_value: '1.1e-02'
+  p_value_num: 1.1e-02
+  stat_significance: suggestive
+  sample_size: 660786
+  sample_unit: individuals
+  n_cases: 42198
+  effect_allele: A
+  effect_size: 1.04
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio for the A version against G; the dosage model is not stated
+  ci: 1.01–1.08
+  analysis_note: "a lookup of the lead in the Million Veteran Program's published results, as the paper's Table 1 prints it; the table does not print the allele the veterans' figure is for and the paper says the sign agrees; 0.05/13 = 3.85e-3 is the paper's threshold for this lookup"
+  statistical_test: >-
+    The same spot looked up in the published results of a separate study of veterans
+  curator: claude-fable-5-2
