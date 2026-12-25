@@ -25,31 +25,43 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Lean mass: 0 C copies'
-  conclusion: At this spot near the FAM120AOS gene you carry two copies of the G version. In a study of 450,243 UK Biobank
-    participants of White background, each copy of the C version went with slightly more lean mass in the arms and legs, for
-    the same fat mass (+0.0215 standard deviations per C copy, P = 7.548e-30), in men and in women alike. The C version is
-    on about 49 % of chromosomes in that study. The study did not take out body height, so part of this may be about being
-    taller. All 1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter
-    far more, and this result says nothing useful about you on its own.
+  phenotype: 'Lean mass: cannot be matched'
+  conclusion: >-
+    At this spot near the FAM120AOS gene your genome file shows G/G. The two versions here are mirror letters
+    on the two strands of DNA and are about equally common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own lean mass. For
+    reference only: in a study of 450,243 UK Biobank participants of White background, each copy of the C
+    version went with slightly more lean mass in the arms and legs, for the same fat mass (+0.0215 standard
+    deviations per C copy), in men and in women alike. The C version is on about 49 % of chromosomes in that
+    study. The study did not take out body height, so part of this may be about being taller. All 1,059 spots
+    it found explain about 15 % of the differences between people; training, food, age and sex matter far
+    more, and this result says nothing useful about you on its own.
 - genotype: C/G
   state: neutral
   phenotype: 'Higher lean mass: 1 C'
-  conclusion: At this spot near the FAM120AOS gene you carry one copy of the C version and one of the G version. In a study
-    of 450,243 UK Biobank participants of White background, each copy of the C version went with slightly more lean mass in
-    the arms and legs, for the same fat mass (+0.0215 standard deviations per C copy, P = 7.548e-30), in men and in women
-    alike. The C version is on about 49 % of chromosomes in that study. The study did not take out body height, so part of
-    this may be about being taller. All 1,059 spots it found explain about 15 % of the differences between people; training,
-    food, age and sex matter far more, and this result says nothing useful about you on its own.
+  conclusion: >-
+    At this spot near the FAM120AOS gene your genome file shows C/G. The two versions here are mirror letters
+    on the two strands of DNA, so files can show either letter for the same version. You have one of each, so
+    you carry one copy of the version the study counted, whichever way your file is written. In a study of
+    450,243 UK Biobank participants of White background, each copy of the C version went with slightly more
+    lean mass in the arms and legs, for the same fat mass (+0.0215 standard deviations per C copy), in men and
+    in women alike. The C version is on about 49 % of chromosomes in that study. The study did not take out
+    body height, so part of this may be about being taller. All 1,059 spots it found explain about 15 % of the
+    differences between people; training, food, age and sex matter far more, and this result says nothing
+    useful about you on its own.
 - genotype: C/C
   state: neutral
-  phenotype: 'Higher lean mass: 2 C'
-  conclusion: At this spot near the FAM120AOS gene you carry two copies of the C version. In a study of 450,243 UK Biobank
-    participants of White background, each copy of the C version went with slightly more lean mass in the arms and legs, for
-    the same fat mass (+0.0215 standard deviations per C copy, P = 7.548e-30), in men and in women alike. The C version is
-    on about 49 % of chromosomes in that study. The study did not take out body height, so part of this may be about being
-    taller. All 1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter
-    far more, and this result says nothing useful about you on its own.
+  phenotype: 'Lean mass: cannot be matched'
+  conclusion: >-
+    At this spot near the FAM120AOS gene your genome file shows C/C. The two versions here are mirror letters
+    on the two strands of DNA and are about equally common, so which of them the study counted cannot be
+    matched to your file with certainty. This result therefore says nothing about your own lean mass. For
+    reference only: in a study of 450,243 UK Biobank participants of White background, each copy of the C
+    version went with slightly more lean mass in the arms and legs, for the same fat mass (+0.0215 standard
+    deviations per C copy), in men and in women alike. The C version is on about 49 % of chromosomes in that
+    study. The study did not take out body height, so part of this may be about being taller. All 1,059 spots
+    it found explain about 15 % of the differences between people; training, food, age and sex matter far
+    more, and this result says nothing useful about you on its own.
 flags:
 - token: strand_unconfirmed
 studies:

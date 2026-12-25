@@ -29,7 +29,7 @@ weight_scales:
 headline:
   lean_mass: {name: "Lean mass", unit: "SD", higher: "Lean mass", lower: "Lean mass"}
   grip_strength: {name: "Grip strength", unit: "SD", higher: "Stronger grip", lower: "Weaker grip"}
-  relative_grip_strength: {name: "Grip strength", unit: "kg/kg", higher: "Stronger grip", lower: "Weaker grip"}
+  relative_grip_strength: {name: "Grip strength", higher: "Stronger grip", lower: "Weaker grip"}   # no unit: grip divided by body weight is a ratio no reader can picture, so the headline gives the direction
 
 significance:
   significant: 5.0e-8

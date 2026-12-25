@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- bodybuilding, after the review that held 2.0.5: P values are out of 726 result texts; 8 mirror-letter spots read "cannot be matched"
+  for two of the same letter; the grip headlines that printed "kg/kg/copy" give the direction, and the text says what it comes to for
+  someone of 80 kg; ACTN3 says its odds are per copy; six study cells are in plain words, their originals kept in the analysis notes.
 - The status board has a post for every module in the queue (RM50, done): longevity, muscle and strength, statin response, and
   genes and medicines were the last four. Their production versions were read from the catalog, where 2.0.2 and 2.0.3 of
   bodybuilding, 3.0.2 and 3.0.3 of longevitymap, and 0.1.1 and 0.1.2 of drug_response hold the same content as the version before.

@@ -26,30 +26,36 @@ genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Lean mass: 0 T copies'
-  conclusion: At this spot near the CYBRD1 gene you carry two copies of the C version. In a study of 450,243 UK Biobank participants
-    of White background, each copy of the T version went with slightly more lean mass in the arms and legs, for the same fat
-    mass (+0.0393 standard deviations per T copy, P = 3.287e-73), in men and in women alike. The T version is on about 75
-    % of chromosomes in that study. The study did not take out body height, so part of this may be about being taller. All
-    1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter far more,
-    and this result says nothing useful about you on its own.
+  conclusion: >-
+    At this spot near the CYBRD1 gene you carry two copies of the C version. In a study of 450,243 UK Biobank
+    participants of White background, each copy of the T version went with slightly more lean mass in the arms
+    and legs, for the same fat mass (+0.0393 standard deviations per T copy), in men and in women alike. The T
+    version is on about 75 % of chromosomes in that study. The study did not take out body height, so part of
+    this may be about being taller. All 1,059 spots it found explain about 15 % of the differences between
+    people; training, food, age and sex matter far more, and this result says nothing useful about you on its
+    own.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher lean mass: 1 T'
-  conclusion: At this spot near the CYBRD1 gene you carry one copy of the T version and one of the C version. In a study of
-    450,243 UK Biobank participants of White background, each copy of the T version went with slightly more lean mass in the
-    arms and legs, for the same fat mass (+0.0393 standard deviations per T copy, P = 3.287e-73), in men and in women alike.
-    The T version is on about 75 % of chromosomes in that study. The study did not take out body height, so part of this may
-    be about being taller. All 1,059 spots it found explain about 15 % of the differences between people; training, food,
-    age and sex matter far more, and this result says nothing useful about you on its own.
+  conclusion: >-
+    At this spot near the CYBRD1 gene you carry one copy of the T version and one of the C version. In a study
+    of 450,243 UK Biobank participants of White background, each copy of the T version went with slightly more
+    lean mass in the arms and legs, for the same fat mass (+0.0393 standard deviations per T copy), in men and
+    in women alike. The T version is on about 75 % of chromosomes in that study. The study did not take out
+    body height, so part of this may be about being taller. All 1,059 spots it found explain about 15 % of the
+    differences between people; training, food, age and sex matter far more, and this result says nothing
+    useful about you on its own.
 - genotype: T/T
   state: neutral
   phenotype: 'Higher lean mass: 2 T'
-  conclusion: At this spot near the CYBRD1 gene you carry two copies of the T version. In a study of 450,243 UK Biobank participants
-    of White background, each copy of the T version went with slightly more lean mass in the arms and legs, for the same fat
-    mass (+0.0393 standard deviations per T copy, P = 3.287e-73), in men and in women alike. The T version is on about 75
-    % of chromosomes in that study. The study did not take out body height, so part of this may be about being taller. All
-    1,059 spots it found explain about 15 % of the differences between people; training, food, age and sex matter far more,
-    and this result says nothing useful about you on its own.
+  conclusion: >-
+    At this spot near the CYBRD1 gene you carry two copies of the T version. In a study of 450,243 UK Biobank
+    participants of White background, each copy of the T version went with slightly more lean mass in the arms
+    and legs, for the same fat mass (+0.0393 standard deviations per T copy), in men and in women alike. The T
+    version is on about 75 % of chromosomes in that study. The study did not take out body height, so part of
+    this may be about being taller. All 1,059 spots it found explain about 15 % of the differences between
+    people; training, food, age and sex matter far more, and this result says nothing useful about you on its
+    own.
 studies:
 - note: pmid-33097823
   quote: q43

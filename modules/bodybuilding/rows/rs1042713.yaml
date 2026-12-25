@@ -43,5 +43,5 @@ studies:
   study_design: systematic_review
   analysis_note: "narrative review, no pooled estimate"
   statistical_test: >-
-    Narrative review, no pooled estimate
+    A review that describes the studies one by one and combines no figures
   curator: claude-opus-5-5
