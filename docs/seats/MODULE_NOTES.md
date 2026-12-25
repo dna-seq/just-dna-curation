@@ -1280,3 +1280,13 @@ the points of `review_sleep/`). A fault found goes out as the next patch version
 - **A lesson of today:** never start `enrich_module` in the same step as a shell command that removes the sidecars; the shell
   command ran slow on the loaded node and would have deleted the files under the enrichment. Remove, check the folder, then enrich.
 - A name change alone does not move a digest (the title is outside the built content), so a drawn page's results stay valid.
+
+## 2026-12-25, ~17:15 by the machine's clock — the six are in production (updates the 16:55 section)
+
+The lead published on Anton's word at 15:50 UTC (9486b70c9): bones_joints_pain 0.1.3, coronary 2.4.9, thrombophilia 3.0.7,
+bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. I compared the six production receipts with their polygon
+rehearsals: the content signatures are equal. The kept post `publish-bones` is closed (✅), the answer is on desk 251, the lead told
+just-dna-lite's lead and writer (655037786). The spec folders are mine again. Nothing waits for a production publish now.
+**Still owed: the page reviews of thrombophilia 3.0.7, coronary 2.4.9, bones 0.1.3 and sleep 1.0.13** (the 16:55 section says
+where the pages are), started as the two running reviews (vo2max, statin) free a slot. The lead's def5f9467 lets the 13 epilepsy
+texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator commits them.
