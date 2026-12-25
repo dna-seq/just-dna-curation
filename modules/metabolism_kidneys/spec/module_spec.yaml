@@ -4,7 +4,7 @@ module:
   title: Metabolism and kidneys
   report_title: Metabolism and kidneys
   description: Spots in the DNA tied to the level of urate in the blood, the waste product that causes gout
-    when it stays high for years, from a pooled study of about a million people. Most effects are tiny
-    against a usual level of about 5 mg/dl, and a blood test measures the level itself. Not a diagnosis.
+    when it stays high for years, and to kidney stones. Most effects are tiny, a blood test measures the
+    urate level itself, and no spot here says who will have gout or a stone. Not a diagnosis.
   version: 0.1.0
 genome_build: GRCh38

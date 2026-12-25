@@ -1,14 +1,18 @@
 # Metabolism and kidneys, version 0.1.0
 
-A module about urate in the blood. Urate is a waste product the body makes as it recycles old cells and digests some
+A module about two things: the level of urate in the blood, and kidney stones. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
 gout. Each row says which version of a DNA spot went, on average, with a slightly higher or lower urate level among the
-participants of one very large study. **Most effects here are tiny.** Half of the spots move the level by 0.02 mg/dl or
-less, where a usual level is about 5 mg/dl; twelve move it by 0.1 mg/dl or more, and the largest by about 0.4 mg/dl.
+participants of one very large study. **Most effects here are tiny.** About half of the spots move the level by roughly
+0.02 mg/dl or less, where a usual level is about 5 mg/dl; twelve move it by 0.1 mg/dl or more, and the largest by about 0.4 mg/dl.
 Nothing in this module tells a person what their urate level is, or whether they will have gout. Not a diagnosis. A
 blood test measures the level itself, and kidney function, body weight, alcohol and some medicines move it too.
 
-This module reports the urate level only for now. Its plan also covers gout as a diagnosis, kidney stones, kidney
+A kidney stone is a hard lump of minerals that forms in the kidney and hurts when it moves. The kidney stone rows say
+which version of a spot was more or less common among people who had a stone. Each moves the odds a little, and none
+says whether a person will have one. How much a person drinks, and their diet, matter too.
+
+This module reports the urate level and kidney stones for now. Its plan also covers gout as a diagnosis, kidney
 function, type 2 diabetes, weight and waist, and fatty liver; those sections wait for their studies to be read, and
 will arrive in later versions.
 
@@ -23,6 +27,12 @@ are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of wo
   gives each figure for one version of a spot against the other, and does not say how two copies compare with one, so
   no figure here is "per copy". The study did not check its findings again in a separate group of people, so every
   row rests on that one study.
+- **Kidney stones: hard mineral lumps that form in the kidney and hurt when they move:** a stone of the kidney or of the
+  tube that drains it, as recorded in health records; some of the British cases were reported by the person. The rows
+  come from a study of 17,969 people with a stone and 702,230 without, all of European ancestry, from the United
+  Kingdom and Finland. It found 28 regions of the DNA not reported before; the 23 that Japanese data also supported
+  are listed here. That support is for the region, never for the exact spot. Each figure compares one version of a
+  spot with the other, and the study does not say how two copies compare with one.
 
 ## How heritable is it
 
@@ -34,10 +44,12 @@ module, tells about one person.
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
 | Urate in the blood: the waste product that causes gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
+| Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 46 % in women and 57 % in men (a twin study, as a later paper of the same group cites it; this module has not read the twin study itself) | about 19 % (in the study these rows come from) | Moderate: about half of the differences between people in who gets a stone come from genes, and common spots explain under half of that |
 
 ## What changed in 0.1.0
 
-The first release: 348 places in the DNA, in one section, from one study. No polygenic score yet.
+The first release: 371 places in the DNA, in two sections, each from one study: 348 for the urate level and 23 for
+kidney stones. No polygenic score yet.
 
 ## How the rows were chosen, for anyone checking the module's work
 
@@ -45,9 +57,15 @@ The first release: 348 places in the DNA, in one section, from one study. No pol
   Biobank, the CKDGen consortium's earlier results and the Korean Genome and Epidemiology Study. Each effect allele's
   frequency comes from the summary statistics the authors deposited (GWAS Catalog GCST90319904), because the table
   prints none.
-- **Three leads are left out.** rs62257806, whose rs number and position disagree, and rs587601104 and rs10910845,
+- **Kidney stones.** Hao 2023 (PMID 37980427), Table 1 and Supplementary Data 5: the leads of the 23 new regions its
+  Japanese lookup also supported. The Japanese lookup confirms a region and never the lead itself, and its results were
+  derived from a meta-analysis that holds UK Biobank, so it raises no row to tier A. Two rows are tier A because the
+  lead itself held up in the Michigan Genomics Initiative, in people outside both pooled collections, at the threshold
+  the paper states for its Japanese lookup; applying that threshold to Michigan is the curator's reading. The other 21
+  are tier B.
+- **Three urate leads are left out.** rs62257806, whose rs number and position disagree, and rs587601104 and rs10910845,
   where the strand differs between GRCh37 and GRCh38.
-- **Tiers.** All 348 rows are tier B: a lead of the source study, genome-wide significant there only. The 22,607
+- **Tiers.** All 348 urate rows are tier B: a lead of the source study, genome-wide significant there only. The 22,607
   further Koreans in the paper served a score, not a replication. The study contains UK Biobank and CKDGen, so a later
   study that reuses either cannot confirm a lead.
 - **Units and model.** The paper states mg/dl for its own UK Biobank and Korean analyses and does not state the unit of
