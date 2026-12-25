@@ -122,6 +122,22 @@ under four conditions, all of which the epilepsy section meets.
 Tier A in such a section means the second source points the same way at a probability under 0.05: the place has
 been seen again outside the scan that found it. Tier B means the place rests on that scan alone.
 
+### The dementia section says what its rank includes and its rows do not (lead and curator, 2026-12-25)
+
+The section takes the polygenic score PGS004008. Every score of Alzheimer's disease includes APOE, that one too;
+no useful score of the disease leaves it out. This module's rows deliberately do not report APOE, because reading
+the type needs two spots rather than one and another module does it properly.
+
+So wherever that rank appears, this sentence appears with it, in the section's own introduction rather than in a
+note a reader can miss:
+
+> This rank includes APOE, the strongest known gene for Alzheimer's disease. The findings below leave APOE out;
+> it has a module of its own.
+
+Without it the page contradicts itself: the rows exclude the gene and the rank includes it, and a reader cannot
+see the difference. The vocabulary has no field for a section's introduction, so the sentence lives in the
+module's README, which is the module seat's file.
+
 ## What each row carries (for the row format)
 
 - `trait` (one of the section traits) and `tier` with its cites;
