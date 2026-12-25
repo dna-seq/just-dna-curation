@@ -996,7 +996,7 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
 - `curate export MODULE --out DIR` still rewrites `modules/MODULE/heritability.csv` in the repository: restore it after a trial.
 - Four exports side by side, `nice -n 15`, took under two minutes together.
 
-## 2026-12-25, ~06:20 local — start here
+## 2026-12-25, ~06:20 local — state then (updated in the next section)
 
 **Production publishes are blocked by auto mode** (kit #1682). Anton is asked in human decisions, kept as `publish-bones`
 (654897358), for bones_joints_pain 0.1.1 and bodybuilding 2.0.6 together. Do not route around it. The desk holds it too, with the step he takes:
@@ -1032,3 +1032,25 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
   starting them sooner (654912782); the jobs and the choice are theirs.
 - Pages rendered from just-dna-lite a553194 or later word the score ratings, the score direction and the "no copy" odds anew: check the
   two score sentences on the first such page, since their builder has not seen them rendered.
+
+## 2026-12-25, ~10:30 local — start here
+
+Production publishes are still blocked for this seat (kit #1682); the ask is https://github.com/longevity-genie/desk/issues/251,
+which now names three modules. The table of 06:20 above holds for every module not listed here.
+
+| Module | Polygon digest | State |
+|---|---|---|
+| **drug_response 0.1.3** | 0c69f7bbb1df | built and committed (b6e46b5b7): both letters for CYP2C19 `*2` and `*4`, and `*38` new; 21 pairs, 63 answers. Repairs https://github.com/dna-seq/just-dna-lite/issues/52. Page asked of just-dna-lite/lead (654958242); then a review; then production on Anton's step |
+| **bones_joints_pain 0.1.2** | 49045c52b27e | in review by a D32 substitute, scratch `cohort_57eb744/review_bones/`. If cleared it goes out in place of 0.1.1; tell the lead the verdict (it asked, 654928669) |
+| brain_ageing 0.1.0 | not published | exported (212 spots), enriched and compiled strict in the tree, uncommitted. **Held by rs35228710**: `curate check indels` fails it as reversed and listed both ways; with the curator (654956777), who also corrects "the 38" in vocab.yaml. After the commit: export, enrich afresh, compile, close, polygon, page |
+| coronary 2.4.8, thrombophilia 3.0.6, vo2max 3.0.5, Big Five 3.2.12, sleep 1.0.12 | as above | pages of just-dna-lite 57eb744 are in `cohort_57eb744/`, each checked to carry its build; review one at a time after bones, coronary first |
+| skin, gut, heart_vessels, lipid, statin | as above | pages still rendering (jobs 7027029 to 7027033) |
+
+- **Test a panel module on the caller before publishing.** `call_built.py` and `call_cyp2c19.py` (copied to `module_seat_scripts/`) run
+  just-dna-lite's star-allele caller on made-up genotypes against a compiled folder. Take the caller from their `origin/main`
+  with `git archive`: the checkout on this machine is hundreds of commits behind and has no either-letter reading.
+- **A second `enrich_module` over an existing resolution.csv compares nothing** and says so in a warning. For a clean record,
+  remove the generated `resolution.csv` and `verification.json` first, where the module has no hand-written resolution lines.
+- The export takes four to five minutes on the busy login node: run it in the background.
+- The four old desk answers (114, 120, 121, 205) are marked taken.
+- eyes_ears 0.3.4 still waits for the curator's five points (654909121).
