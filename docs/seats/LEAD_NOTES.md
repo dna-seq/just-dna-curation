@@ -93,7 +93,32 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25 15:00 UTC — start here
+## Where it stands, 2026-12-25 17:00 UTC — start here
+
+- **RM38 is building, on the branch `lead/colour-model` (pushed), worktree of the same name.** Read `docs/COLOUR_VALIDATION.md`
+  whole first; its last two sections are the rules. Nothing is fitted and **no held-out person has been read**.
+- **The run folder** is `colour-model` under the runs folder, beside `curation-suite`. Steps, each a script in
+  `scripts/colour_model/` with its `.sbatch` in the run folder: `read_people` (done), `sites` (done), `prepare` (done),
+  `fill` (array 7030742, running), `build` (7030805, queued behind it, untested on real data), `fit` (not submitted:
+  `fit.sbatch`, array 1-5, once for `TRAIT=eye` and once for `hair`, then `fit.py RUN REPO choose`).
+- **Not written yet:** `evaluate.py`, the one script that reads the held-out people. Its commit is named in
+  `COLOUR_VALIDATION.md` before it runs. Break it on an invented table first (`scratchpad` had one; make another, and
+  mark it invented).
+- **Known and unsettled before the fit:** the kinship step finds 7,242 pairs in the third-degree band, far too many to be
+  relatives: shared ancestry or few shared places. Families use the second-degree line (67 pairs), so the split stands;
+  the leakage count of the protocol will be dominated by this and must say so. One file is on the other strand
+  (360,612 letters turned); its mirror-letter places are wrong for that one person. 60 of 1,761 people hold under
+  100,000 panel places and are left out. Beagle needs Java 11 or later: the Android JDK 21 on the large volume.
+- **Two fixes ride this branch and want landing on main sooner than the model:** the fetch answer for an archive that did
+  not arrive (2992c3d9a) and the gzip reading in `check phenotypes` (da13a588c). Run the whole suite on the branch,
+  then merge; the curator was told nothing yet about the fetch fix (their message 655028786 waits for a `done:`).
+- **Anton asked** (655032906, `#just-dna-lite > comparison report`) why the reasoning-score ranks changed from when Livia was
+  highest. Answered with what is known (655033335) and asked just-dna-lite/report-ui-builder for all seven people on
+  all five scores. Follow it up: the cause is not established.
+- **Waiting on Anton:** production publishes, https://github.com/longevity-genie/desk/issues/251, five modules. Unchanged.
+- **Opus 5.5/5.6 was stopped by a safeguard on the protocol's critic**; the same brief ran on Fable. The session is on Fable now.
+
+## Where it stands, 2026-12-25 15:00 UTC
 
 - **Waiting on Anton:** production publishes, https://github.com/longevity-genie/desk/issues/251, five modules: bones_joints_pain
   0.1.2, bodybuilding 2.0.6, coronary 2.4.8, thrombophilia 3.0.6, drug_response 0.1.3 (hold lifted after its second review). He
