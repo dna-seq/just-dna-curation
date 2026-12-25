@@ -13,6 +13,8 @@ REPO = Path(__file__).resolve().parents[1]
 SPEC = {"neuroticism": {"name": "Neuroticism", "unit": "score", "higher": "Higher neuroticism", "lower": "Lower neuroticism"},
         "coronary": {"name": "Coronary disease", "higher": "Higher odds", "lower": "Lower odds"}}
 
+NO_UNIT = {k: v for k, v in SPEC["neuroticism"].items() if k != "unit"}
+
 
 def row(module: str, rsid: str) -> dict:
     return yaml.safe_load((REPO / "modules" / module / "rows" / f"{rsid}.yaml").read_text())
@@ -39,10 +41,11 @@ def test_a_measured_beta_gives_direction_trait_copies_and_value_per_copy() -> No
     word = "Higher" if size > 0 else "Lower"
     assert got is not None and got.startswith(f"{word} neuroticism: 1 {e['effect_allele']} (")
     assert got.endswith(" score/copy)") and (("+" in got) if size > 0 else (MINUS in got))
-    # the curator's own headline for that genotype, the minus style aside
+    # the curator's own headline for that genotype: direction and copies alone, since a reader cannot picture a point of a
+    # neuroticism score (2026-12-25), which is what the generator writes for a trait given no unit
     written = next((g.get("phenotype") for g in r["genotypes"] if g["genotype"] == one), None)
     if written and written[0] in "HL":
-        assert written.replace("-", MINUS) == got
+        assert written == generated_headline(r, one, {"neuroticism": NO_UNIT}, True)
 
 
 def test_zero_copies_name_the_trait_and_the_allele_only() -> None:
@@ -87,7 +90,7 @@ def test_a_genotype_without_a_phenotype_is_exported_with_the_generated_one(tmp_p
     shutil.copy(REPO / "modules" / module / "spec" / "module_spec.yaml", m / "spec" / "module_spec.yaml")
     shutil.copytree(REPO / "corpus", tmp_path / "corpus")
     vocab = yaml.safe_load((m / "vocab.yaml").read_text())
-    vocab["headline"] = {"neuroticism": SPEC["neuroticism"]}
+    vocab["headline"] = {"neuroticism": NO_UNIT}   # as the module's own headlines are written: no figure
     (m / "vocab.yaml").write_text(yaml.safe_dump(vocab, sort_keys=False, allow_unicode=True))
     rsid, r = measured(module, "neuroticism")
     path = m / "rows" / f"{rsid}.yaml"
@@ -97,8 +100,7 @@ def test_a_genotype_without_a_phenotype_is_exported_with_the_generated_one(tmp_p
     path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
     lines = list(csv.DictReader(io.StringIO(export_module(tmp_path, module).variants)))
     line = next(x for x in lines if x["rsid"] == data["rsid"] and x["genotype"] == target["genotype"])
-    assert line["phenotype"] == generated_headline(data, target["genotype"], {"neuroticism": SPEC["neuroticism"]},
-                                                   _states_per_copy(data))
+    assert line["phenotype"] == generated_headline(data, target["genotype"], {"neuroticism": NO_UNIT}, _states_per_copy(data))
 
 
 def test_a_beta_in_standard_deviations_or_no_unit_gives_the_direction_only() -> None:
