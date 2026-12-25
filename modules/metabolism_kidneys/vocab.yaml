@@ -52,7 +52,8 @@ groups:
       Hao 2023 (PMID 37980427). Table 1 and Supplementary Data 5: the leads of its 28 new regions, each with its
       lookup in the Michigan Genomics Initiative where that holds one. Supplementary Data 1, 2 and 3: its own lead
       in each of 14 regions known before it, the odds ratio worked out from the table's log-odds figure; two more
-      known regions' leads sit in urate rows of the same spot
+      known regions' leads sit in urate rows of the same spot. Cao 2025 (PMID 40216741), Table 1 and Supplementary
+      Data 2: the leads of its 13 new regions, each with its lookup in the Million Veteran Program
 
 directions: [higher, lower, unknown]
 

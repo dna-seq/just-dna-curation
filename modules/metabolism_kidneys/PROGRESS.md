@@ -14,8 +14,11 @@ The curator's order of work for this module, and why that order.
   letters on another build's strand.
 - The module seat adds the kidney stones line to the README's heritability table (`check rows` and the export refuse
   until it does), then builds the next version; the model-reviewer reads the pilot's plan.
-- Kidney stones, next: Cao 2025 (PMID 40216741), whose 13 new leads were checked in the Million Veteran Program. It
-  pools Hao 2023's own UK Biobank and FinnGen data, so it confirms none of the rows here.
+- Kidney stones, done 2026-12-25: Cao 2025 (PMID 40216741), the leads of its 13 new regions, by `stones3/rows.py`
+  (curator-scripts). Eight pass the paper's own 0.05/13 in its Million Veteran Program lookup and are tier A; five are
+  tier B. It pools Hao 2023's own UK Biobank and FinnGen data, so it confirms none of the earlier rows here.
+- Kidney stones, not written: the other 46 leads of Cao 2025's Supplementary Data 2, in regions known before it. Twenty
+  are spots this module holds; the rest are another lead of a region Hao 2023's rows cover, on data that includes Hao 2023's.
 - Kidney stones, held for the lead: one spot in two sections. rs9895661 and rs17216707 lead both scans; a spot has one
   row, so the kidney stones finding is a flag and a sentence in their urate rows and the kidney stones section shows no
   row for them, though rs17216707 (beside CYP24A1) is among that section's strongest. A second study line of another

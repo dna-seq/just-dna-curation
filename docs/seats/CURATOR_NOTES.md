@@ -4,11 +4,10 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
-- **Kidney stones holds 42 rows since 0d044e169** (told to the module seat and the lead, 655024519): the five new regions the
-  Japanese lookup did not support, and the scan's own lead in 14 of the 16 known regions, all tier B. The generator is
-  `stones2/rows.py`; it already writes "carries T" headlines. **Next: Cao 2025 (PMID 40216741), its 13 new leads and their
-  lookup in the Million Veteran Program**; the note holds one heritability quote so far, so read the full text and find the
-  supplement first. Open with the lead: rs9895661 and rs17216707 lead both scans and sit in urate rows with a flag and a
+- **Kidney stones holds 55 rows**: Hao 2023's 42 (0d044e169) and Cao 2025's 13 new regions, by `stones3/rows.py`. Eight of
+  the 13 are tier A on the paper's own threshold for its Million Veteran Program lookup. Cao 2025's supplement came from Europe
+  PMC's archive address by plain curl after `curate fetch --supplement` said Europe PMC would not serve it: try the address by
+  hand before the next rung. Its files are `.xls`, read with xlrd. Open with the lead: rs9895661 and rs17216707 lead both scans and sit in urate rows with a flag and a
   sentence, because a second study line of another trait would cost the spot its unit.
 - **Check every key of a batch against the rows folder before the first file is written.** The generator's own assert stopped
   at the first existing row after 16 files and the note were on disk; I restored the note and deleted the files by hand.
@@ -35,9 +34,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   day's reviews, none holding: vo2max (654983319: rs8192678's headlines, rs71620317's flag at a stated 60 %, "VO2max" never explained,
   bare study names, "slightly" in 138 texts); coronary 2.4.9 (654979399, six points); bones 0.1.3 (654980098: study-cell jargon;
   the multisite-pain rows can now give each effect allele's frequency from `db-gla-researchdata-822`); thrombophilia 3.0.7
-  (654986376, six points, the deficiency carriers' texts opening with database prose first). (3) Kidney stones: Cao 2025. (4) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  (654986376, six points, the deficiency carriers' texts opening with database prose first). (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
-  PROGRESS by hand. (5) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
+  PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
 - **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of
   bones, each row saying what settles it (b72fd4202); the 11 tier B epilepsy rows of brain_ageing (43cc0f54e); vo2max's three
   insertions and three headlines (cdeb40ec3). The module seat rebuilds each.
