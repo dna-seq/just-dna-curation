@@ -911,3 +911,18 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
 - **Reviewers write `VERDICT.md`** in their scratch folder beside the page, so a reset loses nothing.
 - **Next builds:** gut (PGS001174 gallstones), eyes (PGS001322 glaucoma), heart_vessels (PGS003075, PGS002895), brain_ageing
   (PGS004008; it counts APOE, which that module leaves out: say so). All are built in Europeans: `training_ancestry` EUR.
+
+## 2026-12-25, ~03:50 local — bones held: four reversed insertions/deletions, live in production
+
+- **The first thing to do:** rebuild bones_joints_pain 0.1.1 and gut_liver_teeth (check both registries for its next free
+  number; production 0.3.5) as soon as the curator corrects rs5800113, rs9340850, rs77651711 (bones) and rs5784791 (gut).
+  Each row names the reverse of the change people carry, so its results are swapped. Production bones 0.1.0 and gut
+  0.3.5 show them now. Asked in the bones topic, reply by ~04:20 local. If there is no answer, ask the lead.
+- **How it was found:** the D32 reviewer held bones 0.1.1 (its `VERDICT.md` is beside the page; everything else passed).
+  `indel_events.py` in the audits folder compares every module's insertions and deletions with Ensembl frequencies: 66
+  checked, 48 right, 4 reversed, 14 without a usable frequency. Run it before any publish of a module with such rows.
+- **After the rebuild:** a new page from just-dna-lite, a reviewer on the changed rows, then production.
+- **My own README items for bones:** say that a "How to read this section" note is for checkers or put it in plain words; say
+  why the hip introduction counts 11,516 people and rs4142680 counts 8,401 (two biobanks lacked that spot).
+- **Review running:** lipid 3.0.10, verdict to `cohort_33102af/review_lipid/VERDICT.md`. Then coronary 2.4.6, then
+  bodybuilding 2.0.5 (its page is in the same folder). Big Five and skin pages are rendering.
