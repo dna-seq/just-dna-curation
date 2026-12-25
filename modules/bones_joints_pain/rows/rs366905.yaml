@@ -46,7 +46,7 @@ genotypes:
     looking at and feeling the palm, which no DNA file can do.
 - genotype: A/T
   state: risk
-  phenotype: 'Dupuytren: 1 copy (1.17× odds)'
+  phenotype: 'Dupuytren: 1 copy (1.17× odds/copy)'
   conclusion: >-
     At this spot in or beside the TAB2 gene your file reads one copy of A and one of T. Dupuytren's disease thickens
     the tissue just under the skin of the palm, so that over years one or more fingers curl towards the palm and

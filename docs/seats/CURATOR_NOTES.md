@@ -546,3 +546,9 @@ separately, not by my own arithmetic agreeing with itself.
   second field for the curator's wording, never exported, which is what should have existed before the first
   sweep. Two faults of this shape in one evening, the per-copy phrase and this: both were me tidying text
   without asking what depended on it.
+
+- **An indel in a repeat is settled by frequency, never by the reference letter** (2026-12-25). At a run of T, both `A>AT` and
+  `AT>A` agree with the reference sequence, so a base check passes the wrong one. Four rows were live in production that way.
+  A table's `C:CA` is not "reference then change": it may be alphabetical. Before writing such a row, compare the paper's
+  frequency for each version with 1000 Genomes, and read which length the reference has. An rs number that covers both a
+  lost and a gained letter gets a row named on its position.

@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- Four rows named the wrong letter as the reference, so a person with the usual version was told the opposite result: rs5800113,
+  rs9340850 and rs77651711 in bones_joints_pain, rs5784791 in gut_liver_teeth. Each is renamed to the change people really
+  carry, settled by the paper's own frequency, the 1000 Genomes Europeans and the GRCh38 sequence. The effects and the
+  readers' sentences were right and are unchanged. The module seat found them. 32 bones headlines now say "odds/copy".
 - skin_looks 0.4.7 on the polygon (digest 5bf955c06b79): four small polygenic scores from RM53's list, PGS003382 (melanoma), PGS001098 (red hair), PGS001092 (black hair) and PGS001247 (skin that never tans). Its README says why European skin colour has no single heritability figure.
 - `curate check scores` also fails a score whose grade comes from a test on another trait. `index/prs_grades.csv` carries
   that trait as `tested_on`. The module seat found the first one by hand, PGS005315, and asked for the check.

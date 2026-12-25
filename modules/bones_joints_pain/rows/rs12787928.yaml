@@ -47,7 +47,7 @@ genotypes:
     hormones and many other spots like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Migraine: 1 copy (1.031× odds)'
+  phenotype: 'Migraine: 1 copy (1.031× odds/copy)'
   conclusion: >-
     At this spot in or beside the RAB3IL1 gene your file reads one copy of A and one of T. Migraine is a headache
     disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often with

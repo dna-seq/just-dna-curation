@@ -50,7 +50,7 @@ genotypes:
     spots like this one each add a little.
 - genotype: A/T
   state: protective
-  phenotype: 'Back pain: 1 copy (0.978× odds)'
+  phenotype: 'Back pain: 1 copy (0.978× odds/copy)'
   conclusion: >-
     At this spot in or beside the NPM1 gene your file reads one copy of A and one of T. Chronic back pain here means
     back pain written in a health record at least twice, with at least 90 days between the two entries, which is the

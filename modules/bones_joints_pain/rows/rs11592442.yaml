@@ -48,7 +48,7 @@ genotypes:
     like this one each add a little.
 - genotype: A/T
   state: risk
-  phenotype: 'Osteoarthritis: 1 copy (1.020× odds)'
+  phenotype: 'Osteoarthritis: 1 copy (1.020× odds/copy)'
   conclusion: >-
     At this spot near the ADO gene your file reads one copy of A and one of T. Osteoarthritis is joint disease: the
     smooth cartilage that cushions a joint wears away, and the joint becomes painful and stiff. The two versions at

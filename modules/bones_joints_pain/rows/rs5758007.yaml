@@ -44,7 +44,7 @@ genotypes:
     bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: A/T
   state: risk
-  phenotype: 'Carpal tunnel: 1 copy (1.049× odds)'
+  phenotype: 'Carpal tunnel: 1 copy (1.049× odds/copy)'
   conclusion: >-
     At this spot in or beside the MRTFA gene your file reads one copy of T and one of A. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain

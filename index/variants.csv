@@ -2518,7 +2518,6 @@ rs5760435,big_five_personality_snps,no,,yes,added,B
 rs5762532,sleep_rhythm_quirks,no,,yes,added,B
 rs5763821,bodybuilding,no,,yes,added,B
 rs5766565,skin_looks,no,,yes,added,B
-rs5784791,gut_liver_teeth,no,,yes,added,B
 rs5820757,coronary,yes,B,yes,kept,B
 rs5827412,brain_ageing,no,,yes,added,B
 rs5867305,coronary,yes,B,yes,kept,B
@@ -6717,9 +6716,10 @@ rs2526559702,thrombophilia,yes,S,yes,kept,S
 rs2526582621,thrombophilia,yes,S,yes,kept,S
 rs2526594866,thrombophilia,yes,S,yes,kept,S
 1-174551936-ATC-A,bones_joints_pain,no,,yes,added,B
-1-174573759-C-CA,bones_joints_pain,no,,yes,added,B
+1-174573759-CA-C,bones_joints_pain,no,,yes,added,B
 1-45853319-CAG-C,bones_joints_pain,no,,yes,added,B
 10-30775253-GCTTCTGGCTTAAGC-G,eyes_ears,no,,yes,added,B
+10-49109488-A-AT,gut_liver_teeth,no,,yes,added,B
 11-33317810-T-A,dog_traits,no,,yes,added,A
 11-33326685-C-T,dog_traits,no,,yes,added,A
 11-33326726-ACCT-A,dog_traits,no,,yes,added,A
@@ -6727,7 +6727,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 12-108758324-AT-A,bones_joints_pain,no,,yes,added,B
 12-123248222-ATACT-A,bones_joints_pain,no,,yes,added,B
 12-19228432-TTC-T,bones_joints_pain,no,,yes,added,B
-12-93748410-AT-A,bones_joints_pain,no,,yes,added,A
+12-93748410-A-AT,bones_joints_pain,no,,yes,added,A
 12-93802495-TGGGCCAG-T,bones_joints_pain,no,,yes,added,B
 13-50596657-ACTC-A,bones_joints_pain,no,,yes,added,B
 14-13726593-GCTAT-G,dog_traits,no,,yes,added,F
@@ -6743,7 +6743,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 3-91747714-C-T,dog_traits,no,,yes,added,F
 3-91747723-CTGT-C,dog_traits,no,,yes,added,B
 5-63694334-G-A,dog_traits,no,,yes,added,S
-6-151881486-G-GT,bones_joints_pain,no,,yes,added,B
+6-151881486-GT-G,bones_joints_pain,no,,yes,added,B
 6-152025055-TC-T,bones_joints_pain,no,,yes,added,B
 7-37932160-GT-G,bones_joints_pain,no,,yes,added,B
 8-30596692-CA-C,eyes_ears,no,,yes,added,A

@@ -50,7 +50,7 @@ genotypes:
     condition, and a doctor can see a catching finger directly, which no DNA file can do.
 - genotype: C/G
   state: protective
-  phenotype: 'Trigger finger: 1 copy (0.87× odds)'
+  phenotype: 'Trigger finger: 1 copy (0.87× odds/copy)'
   conclusion: >-
     At this spot in or beside the WWP2 gene your file reads one copy of C and one of G. Trigger finger is a finger
     or thumb that catches, clicks or locks as it bends, because the tendon that pulls it no longer slides freely

@@ -49,7 +49,7 @@ genotypes:
     sleep, stress, hormones and many other spots like this one each add a little.
 - genotype: C/G
   state: risk
-  phenotype: 'Migraine: 1 copy (1.037× odds)'
+  phenotype: 'Migraine: 1 copy (1.037× odds/copy)'
   conclusion: >-
     At this spot in or beside the RP11-373A6.1 gene your file reads one copy of C and one of G. Migraine is a
     headache disorder, not a single headache: attacks of moderate to severe, usually one-sided throbbing pain, often

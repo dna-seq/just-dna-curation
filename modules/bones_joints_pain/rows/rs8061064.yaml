@@ -50,7 +50,7 @@ genotypes:
     one spot, and a grip can be measured in a minute with a hand gauge, which no DNA file can do.
 - genotype: A/T
   state: risk
-  phenotype: 'Weak grip: 1 copy (1.042× odds)'
+  phenotype: 'Weak grip: 1 copy (1.042× odds/copy)'
   conclusion: >-
     At this spot in or beside the FTO gene your file reads one copy of A and one of T. A weak grip in later life
     means the hand squeezes with less force than a set mark, under 30 kilograms for a man and under 20 for a woman.

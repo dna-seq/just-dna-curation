@@ -1,0 +1,109 @@
+gene: ESR1
+group: back_pain_lead
+trait: chronic_back_pain
+verdict: added
+verdict_reason: >-
+  A locus lead of Stanaway 2025 for chronic back pain, Supplementary Data 13 (pmid-39934103#q64): the table prints
+  G as the effect allele at frequency 0.5732, coefficient -0.0248 with standard error 0.0041, P 1.625e-09, in
+  553,601 participants of the Million Veteran Program, 294,723 of them with chronic back pain (pmid-39934103#q3).
+  That coefficient is 0.976 times the odds per copy. The paper counts this locus as newly reported
+  (pmid-39934103#q64). Tier B: it is a lead of this study, significant by the study's own threshold, and it is not
+  among the variants that replicated in the paper's independent replication sample (pmid-39934103#q6). No weight.
+  Gene: ESR1, the gene the variant sits in or beside, as Ensembl names it, a label and not a claim about cause.
+  The row is named on its position, not on the rs number rs9340850: that number covers more than one event at this
+  place, an insertion and a deletion of the same spelling, so a row keyed on it cannot say which event it means,
+  and strict validation refuses it. The source is Stanaway 2025, whose Supplementary Data 13 prints both builds
+  and spells the event 6:152202621:G:GT. On build GRCh37 the reference at 6:152202621 reads G, and the same
+  flanking sequence sits on build GRCh38 at 6:151881486, where the reference reads G followed by two T. The change
+  people carry there is a lost T (Ensembl: one T on 68 % of European chromosomes in 1000 Genomes, two on 32 %),
+  and the table's frequency for G, 0.6445 in its European group, is that of the shorter version. So the row is
+  written as 6:151881486 GT to G. Corrected 2026-12-25: it was written G to GT, taking the table's G:GT for
+  reference and change, which it is not.
+tier:
+  value: B
+  cites:
+  - pmid-39934103#q64
+  - pmid-39934103#q6
+effect:
+  effect_allele: G
+  effect_size: 0.976
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: lower
+  weight_scale: none
+  cites:
+  - pmid-39934103#q64
+genotypes:
+- genotype: G/G
+  state: protective
+  phenotype: 'Back pain: 2 G (0.976× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ESR1 gene you carry two copies of G (the shorter of the two versions here).
+    Chronic back pain here means back pain written in a health record at least twice, with at least 90 days between
+    the two entries, which is the usual line between long-lasting and short-lived back pain. In a study of 553,601
+    United States military veterans, 294,723 of whom had it, each copy of G (the shorter of the two versions here)
+    went with 0.976 times the odds of chronic back pain — about 2.4 % lower odds per copy. That is a small
+    difference, and it is typical of this study: every one of its 87 findings is small. G is on about 57 % of
+    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
+    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
+    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
+    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
+- genotype: G/GT
+  state: protective
+  phenotype: 'Back pain: 1 G (0.976× odds/copy)'
+  conclusion: >-
+    At this spot in or beside the ESR1 gene you carry one copy of G (the shorter of the two versions here) and one
+    of GT. Chronic back pain here means back pain written in a health record at least twice, with at least 90 days
+    between the two entries, which is the usual line between long-lasting and short-lived back pain. In a study of
+    553,601 United States military veterans, 294,723 of whom had it, each copy of G (the shorter of the two versions
+    here) went with 0.976 times the odds of chronic back pain — about 2.4 % lower odds per copy. That is a small
+    difference, and it is typical of this study: every one of its 87 findings is small. G is on about 57 % of
+    chromosomes in the study. The people studied were almost all men — 504,527 of the 553,601 — and they were
+    veterans, about seven in ten of European ancestry, one in five of African ancestry and one in twelve Hispanic.
+    This is an average difference between large groups and cannot tell you whether your back will hurt: age, injury,
+    work, weight and mood all matter more than any one spot, and dozens of spots like this one each add a little.
+- genotype: GT/GT
+  state: neutral
+  phenotype: 'Back pain: 0 G copies'
+  conclusion: >-
+    At this spot in or beside the ESR1 gene you carry two copies of GT (the longer version), and none of the G
+    version this study measured. Chronic back pain here means back pain written in a health record at least twice,
+    with at least 90 days between the two entries, which is the usual line between long-lasting and short-lived back
+    pain. In a study of 553,601 United States military veterans, 294,723 of whom had it, each copy of G (the shorter
+    of the two versions here) went with 0.976 times the odds of chronic back pain — about 2.4 % lower odds per copy.
+    You carry none of that version, so nothing is added or taken away here. That is a small difference, and it is
+    typical of this study: every one of its 87 findings is small. G is on about 57 % of chromosomes in the study.
+    The people studied were almost all men — 504,527 of the 553,601 — and they were veterans, about seven in ten of
+    European ancestry, one in five of African ancestry and one in twelve Hispanic. This is an average difference
+    between large groups and cannot tell you whether your back will hurt: age, injury, work, weight and mood all
+    matter more than any one spot, and dozens of spots like this one each add a little.
+studies:
+- note: pmid-39934103
+  quote: q64
+  role: anchor
+  trait: chronic_back_pain
+  population: >-
+    553,601 participants of the United States Million Veteran Program, 72.6 % European, 19.2 % African and 8.2 %
+    Hispanic, almost all men
+  ancestry:
+  - EUR
+  - AFR
+  - AMR
+  p_value: '1.625e-09'
+  p_value_num: 1.625e-09
+  stat_significance: significant
+  effect_allele: G
+  effect_size: 0.976
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the effect allele
+  study_design: gwas
+  analysis_note: "inverse-variance meta-analysis of chronic back pain across three ancestry strata of the Million Veteran Program; Supplementary Data 13"
+  statistical_test: >-
+    Three groups of different ancestry pooled, each weighted by how precise its own estimate was
+  sample_size: 553601
+  sample_unit: individuals
+  n_cases: 294723
+  curator: claude-opus-5

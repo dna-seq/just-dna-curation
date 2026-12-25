@@ -45,7 +45,7 @@ genotypes:
     all bear on this condition, and a doctor can test the nerve directly, which no DNA file can do.
 - genotype: C/G
   state: protective
-  phenotype: 'Carpal tunnel: 1 copy (0.941× odds)'
+  phenotype: 'Carpal tunnel: 1 copy (0.941× odds/copy)'
   conclusion: >-
     At this spot in or beside the R3HCC1L gene your file reads one copy of G and one of C. Carpal tunnel syndrome is
     pressure on the nerve that passes through a narrow channel in the wrist. It causes numbness, tingling and pain
