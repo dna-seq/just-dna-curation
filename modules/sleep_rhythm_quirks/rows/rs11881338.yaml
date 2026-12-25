@@ -17,7 +17,7 @@ effect:
   effect_allele: T
   effect_size: -0.00739265
   effect_measure: beta
-  effect_unit: a step on the three answers slow steady or brisk, per copy of the effect allele
+  effect_unit: steps on a three-step scale of walking pace (slow to brisk), per copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -31,8 +31,8 @@ genotypes:
     At this spot near the CRTC1 gene your genome file shows A/A. The two versions here are mirror letters on
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own pace. For reference only: in a
-    study of about 451,000 people, each copy of the A version went with a brisker self-reported walking pace
-    than the T version: about 0.007 of a step between the answers slow, steady and brisk. The less common of
+    study of about 451,000 people, each copy of the T version went with a slower self-reported walking pace
+    than the A version: about 0.007 of a step between the answers slow, steady and brisk. The less common of
     the two is on about 49 % of chromosomes in the UK Biobank participants (the study does not say which).
     Walking pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this
     result says nothing useful about you on its own.
@@ -43,7 +43,7 @@ genotypes:
     At this spot near the CRTC1 gene your genome file shows A/T. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
     carry one copy of the version the study counted, whichever way your file is written. In a study of about
-    451,000 people, each copy of the A version went with a brisker self-reported walking pace than the T
+    451,000 people, each copy of the T version went with a slower self-reported walking pace than the A
     version: about 0.007 of a step between the answers slow, steady and brisk. The less common of the two is
     on about 49 % of chromosomes in the UK Biobank participants (the study does not say which). Walking pace
     is shaped far more by fitness, health, age and habit than by any single DNA spot, and this result says
@@ -55,8 +55,8 @@ genotypes:
     At this spot near the CRTC1 gene your genome file shows T/T. The two versions here are mirror letters on
     the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
     file with certainty. This result therefore says nothing about your own pace. For reference only: in a
-    study of about 451,000 people, each copy of the A version went with a brisker self-reported walking pace
-    than the T version: about 0.007 of a step between the answers slow, steady and brisk. The less common of
+    study of about 451,000 people, each copy of the T version went with a slower self-reported walking pace
+    than the A version: about 0.007 of a step between the answers slow, steady and brisk. The less common of
     the two is on about 49 % of chromosomes in the UK Biobank participants (the study does not say which).
     Walking pace is shaped far more by fitness, health, age and habit than by any single DNA spot, and this
     result says nothing useful about you on its own.
@@ -78,7 +78,7 @@ studies:
   effect_allele: T
   effect_size: -0.00739265
   effect_measure: beta
-  effect_unit: a step on the three answers slow steady or brisk, per copy of the effect allele
+  effect_unit: steps on a three-step scale of walking pace (slow to brisk), per copy of the effect allele
   study_design: gwas
   statistical_test: A mixed model that allows for people being related
   sample_size: 450967

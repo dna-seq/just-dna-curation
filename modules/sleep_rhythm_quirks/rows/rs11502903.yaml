@@ -16,7 +16,7 @@ effect:
   effect_allele: A
   effect_size: 0.00758301
   effect_measure: beta
-  effect_unit: a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
+  effect_unit: steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -65,7 +65,7 @@ studies:
   effect_allele: A
   effect_size: 0.00758301
   effect_measure: beta
-  effect_unit: a step on the three answers never or rarely sometimes or usually, per copy of the effect allele
+  effect_unit: steps on a three-step scale of daytime napping (never or rarely to usually), per copy of the effect allele
   study_design: gwas
   statistical_test: A mixed model that counts each copy of the letter alike and allows for people being related
   sample_size: 452633

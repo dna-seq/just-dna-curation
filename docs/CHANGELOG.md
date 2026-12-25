@@ -1,5 +1,10 @@
 ## 2026-12-25
 
+- **sleep_rhythm_quirks: a text now names the version its headline names**, the curator's two points from the review of
+  1.0.12. In 309 texts of 103 rows the headline counted one version ("1 G, 0.95× odds") while the text spoke of the other
+  ("each C copy went with higher odds"); the text now says the same thing about the headline's version. The units of napping,
+  walking pace and reaction time read as words after a figure ("steps on a three-step scale of daytime napping"). No figure,
+  tier, direction or headline changed.
 - thrombophilia 3.0.7 on the polygon (digest 8ebefaa024a6, content signature a2140dfec9d9): the curator's six points from the review of 3.0.6 (4169c6c94) and the two-copy figures of rs6025 and rs1799963 on their own lines (faf904b4e, 11.45 and 6.74). The README's section table counts rs4524 where it now stands, the introduction of "smaller or less certain effects" says why each of its two spots is less certain, and a reader's key explains the evidence letters. Enriched over the kept resolution table, whose hand-corrected line for rs1572088853 stays. Not in production; the cleared 3.0.6 still waits on the publish step.
 - Big Five: the README gains a reader's key to the evidence letters A, B, C and U, which the report prints under "How to read this section" in place of a curator's paragraph. It reaches a page with 3.2.13.
 - **metabolism_kidneys: 13 more kidney stone rows, from Cao 2025** (PMID 40216741), a scan pooling European and East Asian

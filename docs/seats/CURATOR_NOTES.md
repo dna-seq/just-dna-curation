@@ -30,11 +30,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
   the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
 - **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):
-  the open choice is tier A for two leads on the Michigan lookup at the paper's own 0.05/28. (2) Points to follow from the
-  day's reviews, none holding: vo2max (654983319: rs8192678's headlines, rs71620317's flag at a stated 60 %, "VO2max" never explained,
-  bare study names, "slightly" in 138 texts); coronary 2.4.9 (654979399, six points); bones 0.1.3 (654980098: study-cell jargon;
-  the multisite-pain rows can now give each effect allele's frequency from `db-gla-researchdata-822`); thrombophilia 3.0.7
-  (654986376, six points, the deficiency carriers' texts opening with database prose first). (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  the open choice is tier A for two leads on the Michigan lookup at the paper's own 0.05/28. (2) Nothing is left of the day's review points: vo2max, coronary 2.4.9, thrombophilia 3.0.7 and bones 0.1.3 were done by the
+  evening entry above, and sleep 1.0.12's two points by `sleep_review/review_1_0_12.py` (a text names the version its headline
+  names; a beta's unit reads after a figure and keeps the shape "words, per copy of the effect allele", because the report
+  prints the part before the first comma beside the figure). Optional: the multisite-pain rows of bones can give each effect
+  allele's frequency from `db-gla-researchdata-822`. (3) Brain structure for brain_ageing (PMID 39433889) when Springer's
   file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
   PROGRESS by hand. (4) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
 - **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of
