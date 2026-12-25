@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- gut_liver_teeth 0.3.6 on the polygon (digest 7048ec9e0143): 10:49109488 A>AT replaces rs5784791, which had listed both directions of the change (production 0.3.5 still does); one small score for gallstones, PGS001174.
 - bones_joints_pain 0.1.1 rebuilt on the polygon (digest 473da7ad7e6e, replacing 952667b380e9, which review held): rs5800113, rs9340850 and rs77651711 name the insertion or deletion people carry, where they had named its reverse, live in production 0.1.0. 32 headlines gain "per copy".
 - Four rows named the wrong letter as the reference, so a person with the usual version was told the opposite result: rs5800113,
   rs9340850 and rs77651711 in bones_joints_pain, rs5784791 in gut_liver_teeth. Each is renamed to the change people really

@@ -1,4 +1,5 @@
 variant_key,rsid,chrom,start,ref,alts,genome_build,locus_index,vrs_id,vrs_spec,caid,source,authority,status,rsid_alternates,rsid_current,rsid_status,placement_witness,placement_verdict,left_aligned,authored_event,judged_coordinate,fetched_at,source_release,source_loci
+10:49109488:A:AT,rs5784791,10,49109488,A,AT,GRCh38,0,ga4gh:VA.Qgi1SNNpAAYqUz_i_YarWQWlgkUK9Leg,2.0,,cache,ensembl,resolved,,,live,,,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs10038746,rs10038746,5,4971975,A,"G,T",GRCh38,0,"ga4gh:VA.Tn-6C97ggfjmlGXEhVPQrKS6y-AIb_h9,ga4gh:VA.qLt_PoB-TqnVhvBaf2sapLHodtojie-n",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs10048146,rs10048146,16,86677054,A,"G,T",GRCh38,0,"ga4gh:VA.t-B8zTbpayj7USAqIvsv3mPXlF07CpW8,ga4gh:VA.0wlgmK1JESoI4agIjH-Tl-C0GRstC1UN",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs10097111,rs10097111,8,73581316,G,A,GRCh38,0,ga4gh:VA.QY9YtMRKJSpkNfK5rVDhX2_E4cBlKbFX,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
@@ -385,8 +386,6 @@ rs573666,rs573666,13,50620269,C,"A,G,T",GRCh38,0,"ga4gh:VA.o7nkGjpG6PS3NKDm4u7XU
 rs5747734,rs5747734,22,24631316,G,T,GRCh38,0,ga4gh:VA.Xjr-UHFh10MRSDMkLprw6aMqhzH7Y5xr,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs5752775,rs5752775,22,28711207,G,"A,C,T",GRCh38,0,"ga4gh:VA.cl-bcSMLppO3SNqH3QR8ZiHzKFtT667s,ga4gh:VA._uTWX7YPsZd27Qoz4hzE_rvSPd0aV6-F,ga4gh:VA.9tF12abEXM2cMFWTdNHFpTadK2j1zh_4",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs5757162,rs5757162,22,38597365,C,T,GRCh38,0,ga4gh:VA.gvK9vS4ztjw-2jfXeM2CP15FFIGYVoyF,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
-rs5784791,rs5784791,10,49109488,A,AT,GRCh38,0,ga4gh:VA.Qgi1SNNpAAYqUz_i_YarWQWlgkUK9Leg,2.0,,cache,ensembl,resolved,,,live,clinvar+dbsnp,same_event,true,,,,ensembl-variation-2026_07_13-vep116.0,
-rs5784791,rs5784791,10,49109488,AT,A,GRCh38,1,ga4gh:VA.fRSHWFvQe6BJNLvAenvekJx6LINkaDgD,2.0,,cache,ensembl,resolved,,,live,clinvar+dbsnp,same_event,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs58489806,rs58489806,19,19346108,C,T,GRCh38,0,ga4gh:VA.JEyaPZJBS8ffdFtuAMd6_zRlzNIkAtZ4,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs58542926,rs58542926,19,19268740,C,"A,T",GRCh38,0,"ga4gh:VA.kXl1Jt0hBWhWVJqeEa1XlupiGKe0Ds6R,ga4gh:VA.eM8F5oCs8Hz0rLjo4GD5IFi8BD015qBq",2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
 rs58579887,rs58579887,8,143954419,T,C,GRCh38,0,ga4gh:VA.WN5HBKgCGt3qKrwwwg4ULIvgFa6PNxOT,2.0,,cache,ensembl,resolved,,,live,clinvar,unplaced,true,,,,ensembl-variation-2026_07_13-vep116.0,
