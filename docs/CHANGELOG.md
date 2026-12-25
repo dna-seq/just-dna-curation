@@ -1,5 +1,11 @@
 ## 2026-12-25
 
+- **`curate check indels` finds an insertion or deletion written the wrong way round, and reads the rows named by rsid**
+  (RM52, done). Run on the commit before the curator's fix it names all four rows that had reached production, and on the
+  corrected rows none. It holds each change and its reverse against 1000 Genomes European frequencies, from the module
+  seat's script. Open findings: thrombophilia's rs1572088853 is listed both ways in `spec/resolution.csv`; 19 changes are
+  too rare to tell; two brain_ageing rows have no place yet; two thrombophilia records could not be read. The genome is
+  read once for all modules instead of once per chromosome and module: about 100 seconds, where it passed four minutes.
 - Four rows named the wrong letter as the reference, so a person with the usual version was told the opposite result: rs5800113,
   rs9340850 and rs77651711 in bones_joints_pain, rs5784791 in gut_liver_teeth. Each is renamed to the change people really
   carry, settled by the paper's own frequency, the 1000 Genomes Europeans and the GRCh38 sequence. The effects and the

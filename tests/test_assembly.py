@@ -369,3 +369,12 @@ def test_a_contig_is_found_under_any_name_its_report_gives(assemblies: Path, tmp
     # the sequence calls it NC_006585.3; asking with every name it may go by still reads it, in one pass
     assert bases_at(build.sequence, names + ["chr3"], {10}) == {10: SEQ3[9]}
     assert bases_at(build.sequence, ["chr3", "3"], {10}) == {}          # none of these is in this file
+
+
+def test_one_pass_reads_what_one_pass_per_contig_reads(assemblies: Path) -> None:
+    from just_dna_curation.assembly import bases_at, bases_in_one_pass, builds
+    build = builds(assemblies)["FixtureAsm1.0"]
+    asks = {"3": (["chr3", "NC_006585.3"], {1, 10, 70, 137, len(SEQ3), len(SEQ3) + 1, 0}),
+            "1": (["NC_006583.3"], {5, 6}), "9": (["NC_000000.1"], {5})}
+    want = {(key, p): b for key, (names, places) in asks.items() for p, b in bases_at(build.sequence, names, places).items()}
+    assert bases_in_one_pass(build.sequence, asks) == want and len(want) == 7

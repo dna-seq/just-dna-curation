@@ -208,6 +208,42 @@ def bases_at(sequence: Path, accession: "str | list[str]", positions: set[int]) 
     return found
 
 
+def bases_in_one_pass(sequence: Path, asks: dict[str, tuple[list[str], set[int]]]) -> dict[tuple[str, int], str]:
+    """The bases of several contigs, the file read once: {our name for it: (its names in the file, positions)}.
+
+    `bases_at` opens the file for each contig and reads up to it, which for a human chromosome 20 is most of three
+    billion letters. Asked for sixteen chromosomes that took over four minutes; this reads them all in one pass."""
+    ours = {name: key for key, (names, _) in asks.items() for name in names}
+    left = {key: sorted(p for p in places if p >= 1) for key, (_, places) in asks.items()}
+    left = {key: places for key, places in left.items() if places}
+    found: dict[tuple[str, int], str] = {}
+    try:
+        with gzip.open(sequence, "rb") as fh:
+            key, wanted, at, seen = None, [], 0, 0
+            for line in fh:
+                if line[:1] == b">":
+                    left.pop(key, None)
+                    if not left:
+                        break
+                    key = ours.get(line[1:].split()[0].decode())
+                    wanted, at, seen = left.get(key, []), 0, 0
+                    continue
+                if at >= len(wanted):
+                    continue
+                text = line.strip()
+                start, seen = seen + 1, seen + len(text)
+                while at < len(wanted) and wanted[at] <= seen:
+                    found[(key, wanted[at])] = chr(text[wanted[at] - start]).upper()
+                    at += 1
+                if at == len(wanted):
+                    left.pop(key)
+                    if not left:
+                        break
+    except (OSError, EOFError):
+        return found
+    return found
+
+
 def left_aligned(bases: "Callable[[int, int], str]", position: int, ref: str, alt: str) -> tuple[int, str, str]:
     """One variant in its canonical spelling: trimmed of the letters both alleles share, then shifted as far left
     as the reference allows (RM51).

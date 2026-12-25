@@ -19,7 +19,7 @@ from typing import Callable
 
 import yaml
 
-from .assembly import (assemblies_root, bases_at, builds, chromosome_of, contig_names, held_as, left_aligned,
+from .assembly import (Build, assemblies_root, bases_in_one_pass, builds, chromosome_of, contig_names, held_as, left_aligned,
                        stretches)
 from .check import RSID, Finding, Kind, module_names
 
@@ -525,8 +525,109 @@ def module_taxon(module_dir: Path, build: str) -> int | None:
 SHIFT_WINDOW = 60   # how far left a row may be carried; a repeat longer than this is reported as unknown
 
 
-def indel_findings(root: Path, modules: list[str] | None) -> list[Finding]:
-    """Every indel row of the named modules, held against its own build's reference in canonical spelling.
+SEEN = 0.01        # a European frequency from which a version is one people carry
+
+
+def _row_alleles(path: Path) -> set[str]:
+    """Every allele the row's genotypes name, upper-cased."""
+    try:
+        row = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except (OSError, yaml.YAMLError):
+        return set()
+    cells = [str(g.get("genotype") or "") for g in (row or {}).get("genotypes") or [] if isinstance(g, dict)]
+    return {a.upper() for c in cells for a in re.split(r"[/|]", c) if re.fullmatch(r"[ACGTNacgtn]+", a)}
+
+
+def _named_places(folder: Path) -> dict[str, set[tuple[str, int, str, str]]]:
+    """Each rsid's places in the module's enriched `spec/resolution.csv`, one per alternative."""
+    path, out = folder / "spec" / "resolution.csv", {}
+    if path.is_file():
+        with path.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if (r.get("start") or "").isdigit() and r.get("ref"):
+                    for alt in filter(None, re.split(r"[,/|]", (r.get("alts") or "").upper())):
+                        out.setdefault(r["rsid"], set()).add((r["chrom"], int(r["start"]), r["ref"].upper(), alt))
+    return out
+
+
+def _carried(ref: str, alt: str, records: list[dict]) -> tuple[float, float]:
+    """How common this insertion or deletion is in Europeans, and how common its reverse is, over these records.
+
+    The same letters gained and lost are told apart by which of the two the record calls its reference."""
+    want, gains, mine, reverse = _trim_pair(ref, alt), len(alt) > len(ref), 0.0, 0.0
+    for rec in records:
+        base = rec["alleles"][0].replace("-", "")
+        for allele, share in rec["eur"].items():
+            other = allele.replace("-", "")
+            if len(other) == len(base) or not _same_indel(_trim_pair(base, other), want):
+                continue
+            if (len(other) > len(base)) == gains:
+                mine = max(mine, share)
+            else:
+                reverse = max(reverse, share)
+    return mine, reverse
+
+
+def _direction_findings(name: str, folder: Path, rows: list[tuple], cache: Path | None,
+                        get: Callable[[str], bytes] | None,
+                        post: Callable[[str, bytes], bytes] | None) -> list[Finding]:
+    """Whether people carry the change a row names, or its reverse.
+
+    **The reference letters cannot tell the two apart.** `AT>A` and `A>AT` both read A at that place, and in a run of
+    T both read AT, so four reversed rows passed every check and reached production, where the ordinary version was
+    given the other version's result (the module seat, 2026-12-25). A frequency can: the version people carry is the
+    one the 1000 Genomes counts."""
+    from .species import records_at
+    if cache is None or get is None:
+        return [Finding(Kind.NO_RECORD, name, folder, "rsid", f"without $CURATION_CACHE, {len(rows)} indel change(s) "
+                        "were not held against how common they are: unknown")]
+    out: list[Finding] = []
+    ids: dict[tuple, list[str] | None] = {}
+    for row in rows:
+        path, chrom, pos, ref, alt = row
+        if RSID.match(path.stem):
+            ids[row] = [path.stem]
+            continue
+        near = records_at("human", chrom, pos, cache, get, len(ref))
+        ids[row] = None if near is None else sorted({str(r["id"]) for r in near if RSID.match(str(r.get("id") or ""))
+                                                     and len({len(str(a).replace("-", "")) for a in r.get("alleles") or []}) > 1})
+    prefetch([i for found in ids.values() for i in found or []], cache, post)
+    for row in rows:
+        path, chrom, pos, ref, alt = row
+        found = ids[row]
+        records = [record(i, cache, get) for i in found or []]
+        if found is None or (records and all(x is None for x in records)):
+            out.append(Finding(Kind.NO_RECORD, name, path, "rsid", f"Ensembl's record at {chrom}:{pos} could not be read: "
+                               f"whether people carry {ref}>{alt} is unknown"))
+            continue
+        mine, reverse = _carried(ref, alt, [x for x in records if x])
+        if mine >= SEEN:
+            continue
+        if reverse >= SEEN:
+            out.append(Finding(Kind.RULE, name, path, "rsid", f"reversed: {chrom}:{pos} {ref}>{alt} is seen in "
+                               f"{mine:.1%} of European copies and the opposite change in {reverse:.1%}, so the row "
+                               f"names the ordinary version as the changed one"))
+        else:
+            out.append(Finding(Kind.UNVERIFIED, name, path, "rsid", f"{chrom}:{pos} {ref}>{alt} is not seen in 1 % of "
+                               f"European copies and neither is its reverse, so no frequency says which way it goes"))
+    return out
+
+
+def _around(where: Build, rows: list[tuple]) -> tuple[dict[tuple[str, int], str], set[str]]:
+    """The letters around every one of these rows, and the chromosomes this build does not place."""
+    by_contig: dict[str, set[int]] = {}
+    for _path, chrom, pos, ref, _alt in rows:
+        by_contig.setdefault(chrom, set()).update(range(max(1, pos - SHIFT_WINDOW), pos + len(ref) + 1))
+    names = {chrom: contig_names(where.report, chrom) for chrom in by_contig}
+    asks = {chrom: (names[chrom], places) for chrom, places in by_contig.items() if names[chrom]}
+    return bases_in_one_pass(where.sequence, asks), {chrom for chrom in by_contig if not names[chrom]}
+
+
+def indel_findings(root: Path, modules: list[str] | None, cache: Path | None = None,
+                   get: Callable[[str], bytes] | None = None,
+                   post: Callable[[str, bytes], bytes] | None = None) -> list[Finding]:
+    """Every indel row of the named modules, held against its own build's reference in canonical spelling, and a human
+    one against how common it and its reverse are. A row named by rsid is read at its place in `spec/resolution.csv`.
 
     A row that is already leftmost passes. One that is not is named with the key it should carry. A row whose
     assembly is not on this machine is unknown, never a pass: the question cannot be answered from the row."""
@@ -535,6 +636,7 @@ def indel_findings(root: Path, modules: list[str] | None) -> list[Finding]:
         raise FileNotFoundError(f"no modules directory: {modules_dir}")
     held = builds(assemblies_root()) if assemblies_root() is not None else {}
     out: list[Finding] = []
+    found: list[tuple[str, Path, str, list[tuple]]] = []
     for name in (sorted(set(modules)) if modules else module_names(root)):
         folder = modules_dir / name
         if not folder.is_dir():
@@ -546,28 +648,40 @@ def indel_findings(root: Path, modules: list[str] | None) -> list[Finding]:
             m = SITE.match(path.stem)
             if m and (len(m["ref"]) > 1 or len(m["alt"]) > 1):
                 rows.append((path, m["chrom"], int(m["pos"]), m["ref"], m["alt"]))
-        for path, *_ in rows:
+        places = _named_places(folder)
+        for path in sorted((folder / "rows").glob("*.yaml")):
+            named = _row_alleles(path) if RSID.match(path.stem) else set()
+            if len({len(a) for a in named}) < 2:
+                continue
+            held_here = {p for p in places.get(path.stem, ()) if len(p[2]) != len(p[3])}
+            its_own = {p for p in held_here if {p[2], p[3]} <= named}
+            if not its_own:
+                out.append(Finding(Kind.NO_REFERENCE, name, path, "rsid", "an insertion or deletion whose place with the "
+                                   "row's own letters is not in spec/resolution.csv: not checked"))
+                out.append(Finding(Kind.ROW, name, path))
+                continue
+            if any((c, p, a, r) in its_own for c, p, r, a in its_own):
+                said = ", ".join(sorted(f"{r}>{a}" for _, _, r, a in its_own))
+                out.append(Finding(Kind.RULE, name, path, "rsid", f"spec/resolution.csv lists the change both ways "
+                                   f"({said}), so the ordinary version can be read as two copies of it"))
+            rows += [(path, *p) for p in sorted(its_own)]
+        for path in sorted({r[0] for r in rows}):
             out.append(Finding(Kind.ROW, name, path))
-        if not rows:
-            continue
+        if rows and build.split(".p")[0] == "GRCh38":
+            out += _direction_findings(name, folder, rows, cache, get, post)
+        if rows:
+            found.append((name, folder, build, rows))
+    read = {build: _around(held_as(held, build), [r for _, _, b, rows in found if b == build for r in rows])
+            for build in sorted({b for _, _, b, _ in found}) if held_as(held, build) is not None}
+    for name, folder, build, rows in found:
         where = held_as(held, build)
         if where is None:
             out.append(Finding(Kind.NO_REFERENCE, name, folder, "genome_build",
                                f"{build} is not held on this machine, so {len(rows)} indel row(s) could not be "
                                f"held against it: unknown"))
             continue
-        by_contig: dict[str, set[int]] = {}
-        for _path, chrom, pos, ref, _alt in rows:
-            by_contig.setdefault(chrom, set()).update(range(max(1, pos - SHIFT_WINDOW), pos + len(ref) + 1))
-        reference: dict[tuple[str, int], str] = {}
-        unplaced: set[str] = set()
-        for chrom, places in sorted(by_contig.items()):
-            names = contig_names(where.report, chrom)
-            if not names:
-                unplaced.add(chrom)
-                continue
-            for pos, base in bases_at(where.sequence, names, places).items():
-                reference[(chrom, pos)] = base
+        reference, nowhere = read[build]
+        unplaced = nowhere & {r[1] for r in rows}
         for chrom in sorted(unplaced):
             out.append(Finding(Kind.NO_REFERENCE, name, folder, "genome_build",
                                f"{build} places no chromosome {chrom}: unknown"))

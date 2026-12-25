@@ -331,9 +331,10 @@ def _report(findings: list[Finding], verbose: bool, root: Path) -> None:
     """A line per failure and per input missing, in (module, file, kind) order; the unknowns by file with a count;
     warnings and computed values counted by kind, listed with -v; the passes only counted. Then the exit."""
     for f in findings:
-        if f.kind in FAILING or f.kind in INPUT_MISSING or (verbose and f.kind in WARNING | INFO):
+        if f.kind in FAILING or f.kind in INPUT_MISSING or f.kind is Kind.NO_REFERENCE or (verbose and f.kind in WARNING | INFO):
             typer.echo(_line(f, root))
-    unknown = Counter((f.module, _shown(f.path, root), f.kind.value) for f in findings if f.kind in UNKNOWN)
+    unknown = Counter((f.module, _shown(f.path, root), f.kind.value) for f in findings
+                      if f.kind in UNKNOWN and f.kind is not Kind.NO_REFERENCE)   # said above, each with its reason
     for (module, path, kind), n in sorted(unknown.items()):
         typer.echo(f"{kind:13} {module or '-':16} {path}  {n} " + ("record(s) not read" if kind == Kind.NO_RECORD.value else "quote(s) not checked"))
     if not verbose:
@@ -412,9 +413,14 @@ def indels_cmd(
     verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
 ) -> None:
     """Each indel row against its own build's reference in canonical spelling: a row not written leftmost matches
-    no file a variant caller ever produced, and fails by finding nothing."""
+    no file a variant caller ever produced, and fails by finding nothing. A human one is also held against how common
+    it and its reverse are in Europeans (Ensembl, kept under $CURATION_CACHE): a row naming the ordinary version as the
+    changed one fails. Without $CURATION_CACHE that half is unknown (exit 4)."""
     from just_dna_curation.alleles import indel_findings
-    _report(_run(indel_findings, root, modules or None), verbose, root)
+    cache = Path(os.environ["CURATION_CACHE"]) if os.environ.get("CURATION_CACHE") else None
+    if cache is not None and not cache.is_dir():
+        cache = None
+    _report(_run(indel_findings, root, modules or None, cache, _get, _post_json), verbose, root)
 
 
 @check_app.command("scores")

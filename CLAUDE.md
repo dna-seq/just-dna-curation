@@ -184,6 +184,11 @@ verdicts only.
   key a row should carry. A build not held on this machine is unknown, never a pass. It reads `$CURATION_ASSEMBLIES`
   as `check alleles` does, and a contig is looked for under every name its assembly report gives (`NC_000001.11`,
   `CM000663.2`, `chr1`), since one assembly ships under three naming conventions.
+  **It also asks which way the change goes** (RM52): `AT>A` and `A>AT` read the same reference letter, so four reversed
+  rows passed every check and reached production, giving the ordinary version the other one's result. A human row whose
+  change is seen in under 1 % of European copies while its reverse is seen in more fails; one with neither is a
+  warning. Rows named by rsid are read at their place in `spec/resolution.csv`, and a place listed both ways there
+  fails. It needs `$CURATION_CACHE`, without which that half is unknown.
 - `uv run curate check reader [MODULE ...]`: the fields just-dna-lite's report actually prints, read for a
   curator's words in a reader's place (RM49) — a citation phrase in a studies column, a method word in the words
   printed beside a figure, a unit saying "two copies" where the figure is per copy. **It reads the template's own
