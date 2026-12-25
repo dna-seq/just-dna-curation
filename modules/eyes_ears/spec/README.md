@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.0)
+# Eyes and ears (version 0.3.3)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -76,7 +76,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **TCF4 rs11659764, Fuchs dystrophy:** 7.15 times the odds with the less common version. This spot is a marker. It does not show the length of the
   DNA repeat thought to cause the disease.
 
-All other effects are small. Nothing is summed into a score.
+All other effects are small. The spots listed here are not added up. The glaucoma score is a separate, published one.
 
 ## How heritable is it
 
@@ -99,6 +99,18 @@ section holds rows of more than one trait, its row names each.
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
 | Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain, standard error 0.32; partly single-gene, TCF4) | Uncertain |
 | Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.3
+
+- **A small polygenic score for glaucoma,** PGS001322 (Tanigawa 2022). A polygenic score adds up many spots into one number
+  and places a person within a reference group. It reads 655 spots and was tested in 67,425 people of European ancestry. It
+  was built and tested in people of European ancestry only, so it says less about anyone else. It is shown only when at
+  least half of its spots can be read. It is for research only: an eye pressure and optic nerve check finds glaucoma.
+- **At 24 spots, some results changed.** The two letters at these spots mirror each other on the two strands of DNA. People
+  with two of the same letter now read "cannot be matched", because nobody can tell which version their file means; some
+  of them read a direction or a count before. People with one of each carry one copy either way.
+- **P values left the results' text.** They stay in the study details, which now describe each analysis in plainer words.
+- No spot was added or removed.
 
 ## What changed in 0.3.0
 

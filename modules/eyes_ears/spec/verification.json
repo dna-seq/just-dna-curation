@@ -1,41 +1,43 @@
 {
-  "module_hash": "sha256:d35d262259e8fff67c63060315d59563a429525f3cea355e4d5076c90d4519a0",
-  "signature": "sha256:6a12a1bb30b1ffe239f9293746a924a6de001949bfd94fd54acf15e1847334a3",
+  "module_hash": "sha256:2d40f20a80c8e49e9d60de673f31f3ac81c083458db14c97c4f49cfb20225608",
+  "signature": "sha256:bc4cbc782c118c714c2cc69418ff16dc0dfe10d03d79bf1aa83ffb8211db311b",
   "difficulty": 20,
-  "nonce": 2977,
-  "producer": "just-dna-enricher 0.11.0",
-  "produced_at": "2026-12-20T22:21:34Z",
+  "nonce": 15263,
+  "producer": "just-dna-enricher 0.13.0",
+  "produced_at": "2026-12-25T03:39:04Z",
   "closure": null,
   "records": [
     {
       "check": "clinical_significance",
       "subjects": 0,
       "findings": 0,
-      "skipped": null,
+      "skipped": "nothing_to_check",
       "detail": null,
       "source": "clinvar",
-      "release": "clinvar_2026-11-15",
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "release": null,
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "clinvar",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "dataset_currency",
       "subjects": 1,
       "findings": 1,
       "skipped": null,
-      "detail": "1 recorded release(s) have been superseded: clinvar clinvar_2026-11-15 → clinvar_2026-12-15; 1 recorded release(s) unchecked (unsupported): ensembl ensembl-variation-2026_07_13-vep116.0",
+      "detail": "1 recorded release(s) have been superseded: clinvar clinvar_2026-11-15 → clinvar_2026-12-21; 1 recorded release(s) unchecked (unsupported): ensembl ensembl-variation-2026_07_13-vep116.0",
       "source": null,
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "recorded_source",
       "witness_source": "recorded_source",
       "independence": "self_consistent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "evidence_status_currency",
@@ -45,12 +47,13 @@
       "detail": "this module records no citation drafted from CIViC's API, so there is no recorded curation status to re-ask about",
       "source": "civic",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "civic",
       "witness_source": "civic",
       "independence": "self_consistent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "genome_build_agreement",
@@ -60,12 +63,13 @@
       "detail": "no authored ref disagreed with the reference, so no row needed a build diagnosis",
       "source": "ensembl-grch37",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "ensembl-grch37",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "placement_agreement",
@@ -75,12 +79,13 @@
       "detail": "no placement this run made was also placed by a witness asked about it, so none was compared — recorded rows are compared only under --rederive",
       "source": null,
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "reporting_source",
       "witness_source": "clinvar+clinvar_gkm+dbsnp+ensembl",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "published_refutation",
@@ -90,12 +95,13 @@
       "detail": "no CIViC snapshot was provisioned this run, so no authored direction was compared against a published refutation. Build one with `civic build --release <date> --submitted`",
       "source": "civic",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "civic",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "reference_allele",
@@ -105,12 +111,13 @@
       "detail": null,
       "source": "seqrepo",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "seqrepo",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "rsid_coordinate_agreement",
@@ -120,12 +127,13 @@
       "detail": "no row authors both an rsID and a coordinate, so the module makes no pair claim to compare — this is not a comparison that found nothing",
       "source": "ensembl",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "ensembl",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     },
     {
       "check": "rsid_currency",
@@ -135,12 +143,13 @@
       "detail": null,
       "source": "dbsnp",
       "release": null,
-      "checked_at": "2026-12-20T22:21:34Z",
-      "producer": "just-dna-enricher 0.11.0",
+      "checked_at": "2026-12-25T03:39:04Z",
+      "producer": "just-dna-enricher 0.13.0",
       "checked_source": "authored",
       "witness_source": "dbsnp",
       "independence": "independent",
-      "undecided": null
+      "undecided": null,
+      "drafted_copies": null
     }
   ]
 }
