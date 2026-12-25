@@ -1349,7 +1349,8 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 | 7 | statin_response 0.3.4 (4828e842b64e) | **cleared by my own short check** (same file); spec in `cleared_specs/statin_response_0.3.4` | its production publish, same kept post. Its README still needs a `- **Tiers.**` item in list form |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
 | 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | page `cohort_pages_1820/metab-01523.html` | first full review |
-| 10 | lipid 3.0.11, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/lipid10.html`, `skin13.html`; `cohort_57eb744/` for the other two | full review each |
+| 10 | lipid 3.0.12 | 3.0.11 is **HELD** (`cohort_pages_1630/review_lipid/VERDICT.md`): rs328 and rs6756629 still count the common version. My README and score notes are fixed on main | build when the curator's rows land; add "What changed in 3.0.12" |
+| 10b | skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/skin13.html`; `cohort_57eb744/` for the other two | full review each; the model-reviewer is back since 21:59 and is asked for skin |
 | 11 | Big Five 3.2.13, eyes_ears 0.3.4 | wait for the curator | build |
 
 Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.

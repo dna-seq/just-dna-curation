@@ -159,19 +159,20 @@ genome-wide significant in one study. C: weaker evidence.
 The report lists one section per entry below.
 
 - **Bad cholesterol, the LDL on a blood test:** This section is about the cholesterol carried in LDL particles, often
-  called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. Graham 2021
-  measured it in up to 1.65 million people of five ancestry groups.
+  called "bad" cholesterol. A high level builds up in artery walls and raises the risk of heart disease. One large study
+  (Graham 2021) measured it at each spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Blood fats, the triglycerides on a blood test:** This section is about triglycerides, the main kind of fat carried
-  in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. The same
-  study measured it.
+  in the blood. A high level goes with heart disease, and a very high one with inflammation of the pancreas. One
+  large study (Graham 2021) measured it at each spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Good cholesterol, the HDL on a blood test:** This section is about the cholesterol carried in HDL particles, which
-  take it back to the liver. A low level goes with heart disease. The same study measured it.
+  take it back to the liver. A low level goes with heart disease. One large study (Graham 2021) measured it at each
+  spot, in up to about 1.5 million people of five ancestry groups.
   Sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
   standard deviation of the average. No result here carries a mark, because more of it is not clearly better.
 - **Lipoprotein(a), a fat particle you inherit:** This section is about lipoprotein(a), a particle like the one that
@@ -183,15 +184,19 @@ The report lists one section per entry below.
   people carry the raising version, a result marked as raising can still go with a level below the average.
 - **Rare strong changes to cholesterol and heart risk:** This section is about single DNA changes in the PCSK9, APOC3,
   LPA and CETP genes that have a large effect. Nine report the odds of heart disease and one reports bad cholesterol.
-  The PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for this one change
-  alone.
+  Most of the PCSK9, APOC3 and CETP figures are for carriers of any change of that kind in the gene, not for the one
+  change alone. The PCSK9 spot rs11591147 is an exception: its figure was measured for that very change.
 - **More spots for cholesterol and blood fats:** This section holds 15 further spots: 6 for bad cholesterol, 4 for good
   cholesterol and 5 for blood fats. Their evidence ranges from strong, for one APOE spot, to weak, and each row says
   how strong its own evidence is.
+  Most sizes are given in standard deviations, a measure of how much people differ: about two people in three are within one
+  standard deviation of the average. A mark says which way a version pushes the level, not whether your level is high. If most
+  people carry the raising version, a result marked as raising can still go with a level below the average.
 
 ## Limits
 
-- The PCSK9, APOC3 and CETP figures for heart disease are for carriers of any change of that kind, not for the single variant.
+- Most of the PCSK9, APOC3 and CETP figures for heart disease are for carriers of any change of that kind, not for the
+  single variant. That of rs11591147 is for the variant itself.
 - 17 blood-fat leads passed the study's ancestry-aware test but not its averaged one, and say so. Two more differ so much
   between ancestry groups that no single effect is shown.
 - One APOE spot alone does not show the APOE type; it takes two.
