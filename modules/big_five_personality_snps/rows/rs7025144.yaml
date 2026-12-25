@@ -39,24 +39,26 @@ genotypes:
   phenotype: "Neuroticism: 0 T copies"
   conclusion: >-
     At this spot near the TLR4 gene you carry two copies of the C version, the more common one in people of
-    European ancestry. The less common T version (on about 27 % of chromosomes in people of European ancestry)
-    went with a neuroticism score +0.014 per copy (on the study's score scale, whose unit the paper does not
-    state) in a study of about 1.1 million people; you have no T copy. The study counts this spot as reported
-    before by an earlier personality study; those studies shared participants with it, so this is not an
-    independent confirmation. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    European ancestry. In a study of about 1.1 million people, each copy of the less common T version (on
+    about 27 % of chromosomes in people of European ancestry) went with a higher neuroticism score than the C
+    version, on average; you have no T copy. The study gives the size of that difference on a score scale of
+    its own and does not say what one point of that scale means, so this text gives the direction only. The
+    study counts this spot as reported before by an earlier personality study; those studies shared
+    participants with it, so this is not an independent confirmation. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
   conclusion: >-
     At this spot near the TLR4 gene you carry one copy of the less common T version (on about 27 % of
     chromosomes in people of European ancestry) and one of the common C version. In a study of about 1.1
-    million people, each copy of the T version went with a neuroticism score +0.014 per copy compared with the
-    C version (on the study's score scale, whose unit the paper does not state). The study counts this spot as
-    reported before by an earlier personality study; those studies shared participants with it, so this is not
-    an independent confirmation. Personality is shaped far more by upbringing, life experience and chance than
-    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    million people, each copy of the T version went with a higher neuroticism score than the C version, on
+    average. The study gives the size of that difference on a score scale of its own and does not say what one
+    point of that scale means, so this text gives the direction only. The study counts this spot as reported
+    before by an earlier personality study; those studies shared participants with it, so this is not an
+    independent confirmation. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
     psychological assessment.
 - genotype: T/T
   state: neutral
@@ -64,11 +66,12 @@ genotypes:
   conclusion: >-
     At this spot near the TLR4 gene you carry two copies of the less common T version (on about 27 % of
     chromosomes in people of European ancestry). In a study of about 1.1 million people, each copy of the T
-    version went with a neuroticism score +0.014 per copy compared with the C version (on the study's score
-    scale, whose unit the paper does not state). The study counts this spot as reported before by an earlier
-    personality study; those studies shared participants with it, so this is not an independent confirmation.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    version went with a higher neuroticism score than the C version, on average. The study gives the size of
+    that difference on a score scale of its own and does not say what one point of that scale means, so this
+    text gives the direction only. The study counts this spot as reported before by an earlier personality
+    study; those studies shared participants with it, so this is not an independent confirmation. Personality
+    is shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:
@@ -83,7 +86,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    45 people of European-like ancestry, at most 1,098,209 participants (Revived Genomics of Personality Consortium)
+    people of European-like ancestry from 45 groups, at most 1,098,209 participants
   ancestry:
   - EUR
   p_value: '1.46085175699e-15'
@@ -107,7 +110,7 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   independent_of_anchor: false

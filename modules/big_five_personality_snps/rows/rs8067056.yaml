@@ -35,7 +35,7 @@ genotypes:
   phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot near the MAPT gene you carry one copy of the C version and one of the T version. In an
-    earlier study of about 447,000 people, each C copy went with a higher neuroticism score than a T copy, on
+    earlier study of about 447,000 people, each T copy went with a lower neuroticism score than a C copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) places this
     spot within a signal it links to personality, led by nearby variants (rs111273167, rs199457), whose own
@@ -67,7 +67,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.146e-20'
@@ -86,7 +86,8 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    270,059 British ancestry individuals (UK Biobank), as the seed records it
+    270,059 people of British ancestry (UK Biobank), as the GWAS Catalog, a public list of such studies,
+    records it
   ancestry:
   - EUR
   study_design: gwas
@@ -101,6 +102,5 @@ studies:
     odds ratio and holds a beta, which the GWAS Catalog read the same way
   analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C"
   statistical_test: >-
-    Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
-    being C
+    A scan of the whole genome in the UK Biobank; the other letter is C
   curator: claude-opus-5

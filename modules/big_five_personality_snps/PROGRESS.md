@@ -4,6 +4,21 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The page review of 3.2.12 (cohort page 57eb744), the curator's points, done 2026-12-25** by
+  `curator-scripts/big_five_review/review_3_2_12.py`. No result, tier, letter or figure changed; 1,566 rows changed in
+  their words. In 151 rows the one-copy text now counts the version its headline counts. The texts no longer print a
+  coefficient: they give the direction and say that the study's scale has no stated unit, and the figure stays in the
+  effect entry and the study line. "Slightly" is gone as a grade of an effect, and "lead variants" reads "main
+  findings". 793 population cells and 57 analysis cells are in a reader's words, with no P value, tool or cohort code.
+  Four heritability figures from common spots are in `vocab.yaml`, one per trait from the anchor's Table 1.
+  **Left as they are, with the reason:** rs2146180 stays tier C, because REQUIREMENTS defines C as significant in the
+  row's own earlier study, which it was, and the failed repeat is said in its headline and text; a lower tier would
+  need the tier's definition changed, which is the person's file. The section intros do not say how small the effects
+  are; they are the README's.
+  **Found on the way, not yet done:** rs4484649 still reads "source table unverified" at tier U, while its study line
+  was since read from Wendt 2023's own Table S1 (figure, letter, both sexes). It should be re-tiered as rs2146180 was.
+  Its study entry also writes `stat_significance` twice; the second, "significant", is the one read.
+
 - **The seed's unchecked catalogue records, 2026-12-23: 48 of 54 are now checked, 6 are left.** Each of these
   entries came from the 2.1.2 seed as a GWAS Catalog record and was marked `quote_absent: unchecked`, because the
   per-variant results sit in supplementary tables that no route served when the rows were written. Every one

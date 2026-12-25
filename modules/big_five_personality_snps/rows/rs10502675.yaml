@@ -65,7 +65,7 @@ studies:
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '1.846e-15'

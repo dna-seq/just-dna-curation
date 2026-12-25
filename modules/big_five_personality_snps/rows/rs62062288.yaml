@@ -28,10 +28,10 @@ genotypes:
     At this spot near the MAPT gene you carry two copies of the A version. In an earlier study of about
     423,000 people, the A version went with higher neuroticism scores than the G version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher neuroticism: 1 A"
@@ -40,9 +40,9 @@ genotypes:
     earlier study of about 423,000 people, each A copy went with higher neuroticism scores than a G copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Neuroticism: 0 A copies"
@@ -50,17 +50,17 @@ genotypes:
     At this spot near the MAPT gene you carry two copies of the G version. In an earlier study of about
     423,000 people, the G version went with lower neuroticism scores than the A version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q304
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '7.885e-31'
@@ -99,7 +99,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -119,7 +120,8 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '1.207e-09'
@@ -138,7 +140,7 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+    UK Biobank, people of European ancestry; a worry score built from four questions
   ancestry:
   - EUR
   p_value: '8.49e-15'
@@ -157,7 +159,8 @@ studies:
   role: other
   trait: mood_instability
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '1.062e-18'
@@ -176,7 +179,8 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '3.822e-08'
@@ -195,7 +199,7 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    129,229 European ancestry men, as the seed records it
+    129,229 men of European ancestry, as the GWAS Catalog, a public list of such studies, records it
   ancestry:
   - EUR
   study_design: gwas
@@ -209,7 +213,6 @@ studies:
     change in the study's neuroticism score per copy of the effect allele, in men
   analysis_note: "a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is where this spot reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of 1.4982e-10. The other letter is A"
   statistical_test: >-
-    A scan of men and women apart of the supplement. The figure here is the one in men, which is where this spot
-    reached genome-wide significance; in women the same letter gives -0.0935736 at a probability of 1.4982e-10. The
-    other letter is A
+    Men and women scanned apart. The figure here is the one in men; in women the same letter points the same
+    way and passed the usual threshold too. The other letter is A
   curator: claude-opus-5

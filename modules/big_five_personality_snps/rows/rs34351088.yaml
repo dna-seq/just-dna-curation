@@ -26,21 +26,21 @@ genotypes:
     At this spot near the GRM8 gene you carry two copies of the C version. In an earlier study of about
     432,000 people, the C version went with higher neuroticism scores than the T version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Lower neuroticism: 1 T"
   conclusion: >-
     At this spot near the GRM8 gene you carry one copy of the C version and one of the T version. In an
-    earlier study of about 432,000 people, each C copy went with higher neuroticism scores than a T copy, on
+    earlier study of about 432,000 people, each T copy went with lower neuroticism scores than a C copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Lower neuroticism: 2 T"
@@ -48,17 +48,17 @@ genotypes:
     At this spot near the GRM8 gene you carry two copies of the T version. In an earlier study of about
     432,000 people, the T version went with lower neuroticism scores than the C version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q294
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '2.28e-14'
@@ -97,7 +97,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -117,7 +118,8 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '2.382e-10'
@@ -136,12 +138,12 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    351,827 European ancestry individuals, as the seed records it
+    351,827 people of European ancestry, as the GWAS Catalog, a public list of such studies, records it
   ancestry:
   - EUR
   study_design: gwas
   analysis_note: "not read: the seed's GWAS Catalog record GCST010123 for 'Sensitivity to environmental stress and adversity', P 6e-17, effect 0.01946, allele C"
   statistical_test: >-
-    Paper not read: taken from its GWAS Catalog record, which names the trait as sensitivity to environmental stress
-    and adversity
+    We could not obtain this paper; the entry is taken from the GWAS Catalog, a public list of such studies,
+    which names the trait as sensitivity to environmental stress and adversity
   curator: claude-opus-5-5

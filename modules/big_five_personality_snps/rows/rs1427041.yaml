@@ -34,10 +34,10 @@ genotypes:
     At this spot near the CELF4 gene you carry two copies of the A version. In an earlier study of about
     448,000 people, the A version went with higher neuroticism scores than the G version, on average. The
     study reports the direction and how strong the statistical evidence is, not how large the difference is on
-    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
-    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
-    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    a personality scale. The newest and largest study (about 1.1 million people) does not count this spot
+    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: A/G
   state: neutral
   phenotype: "Higher neuroticism: 1 A"
@@ -46,9 +46,9 @@ genotypes:
     earlier study of about 448,000 people, each A copy went with higher neuroticism scores than a G copy, on
     average. The study reports the direction and how strong the statistical evidence is, not how large the
     difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
-    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    count this spot among its main findings. Personality is shaped far more by upbringing, life experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: G/G
   state: neutral
   phenotype: "Neuroticism: 0 A copies"
@@ -56,17 +56,17 @@ genotypes:
     At this spot near the CELF4 gene you carry two copies of the G version. In an earlier study of about
     448,000 people, the G version went with lower neuroticism scores than the A version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q253
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '5.91e-15'
@@ -105,7 +105,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -125,7 +126,7 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+    UK Biobank, people of European ancestry; a worry score built from four questions
   ancestry:
   - EUR
   p_value: '2.69e-10'

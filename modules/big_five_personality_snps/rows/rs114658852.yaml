@@ -18,32 +18,35 @@ genotypes:
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the CCDC68 gene you carry two copies of the C version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
-    and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the CCDC68 gene you carry two copies of the C version. Source table unverified: the GWAS
+    Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as
+    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
+    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
+    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the CCDC68 gene you carry one copy of the C version and one of the T version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European
-    ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no direction
-    is given here. The newest and largest personality study (about 1.1 million people) does not list it among its lead
-    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the CCDC68 gene you carry one copy of the C version and one of the T version. Source
+    table unverified: the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000
+    people of European ancestry) as reporting this spot, but we could not reach the study's own table to check
+    its result, so no direction is given here. The newest and largest personality study (about 1.1 million
+    people) does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Wellbeing: source table unverified"
   conclusion: >-
-    At this spot near the CCDC68 gene you carry two copies of the T version. Source table unverified: the GWAS Catalog
-    records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as reporting this
-    spot, but we could not reach the study's own table to check its result, so no direction is given here. The newest
-    and largest personality study (about 1.1 million people) does not list it among its lead variants. Mood and
-    wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA spot, and this
-    result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the CCDC68 gene you carry two copies of the T version. Source table unverified: the GWAS
+    Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as
+    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
+    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
+    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
+    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 - token: source_table_missing:turley2018_supplement
@@ -53,7 +56,8 @@ studies:
   role: other
   trait: wellbeing
   population: >-
-    Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog records it)
+    Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog, a public list of such
+    studies, records it)
   ancestry:
   - EUR
   stat_significance: unknown
@@ -68,5 +72,5 @@ studies:
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
   analysis_note: "the multi-trait analysis for subjective well-being; Supplementary Table 14, panel C, the other letter being T"
   statistical_test: >-
-    The multi-trait analysis for subjective well-being, panel C, the other letter being T
+    Subjective well-being analysed together with related traits; the other letter is T
   curator: claude-opus-5

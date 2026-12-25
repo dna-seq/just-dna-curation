@@ -24,9 +24,9 @@ genotypes:
     370,000 people, the A version went with a higher chance of answering yes to the questionnaire item on
     being a worrier than the C version, on average. The study reports the direction and how strong the
     statistical evidence is, not how large the difference is on a personality scale. The newest and largest
-    study (about 1.1 million people) does not list it among its lead variants. Personality is shaped far more
-    by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
-    about you on its own. Not a diagnosis or a psychological assessment.
+    study (about 1.1 million people) does not count this spot among its main findings. Personality is shaped
+    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
+    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/C
   state: neutral
   phenotype: "Higher worry: 1 A"
@@ -35,9 +35,9 @@ genotypes:
     earlier study of about 370,000 people, each A copy went with a higher chance of answering yes to the
     questionnaire item on being a worrier than a C copy, on average. The study reports the direction and how
     strong the statistical evidence is, not how large the difference is on a personality scale. The newest and
-    largest study (about 1.1 million people) does not list it among its lead variants. Personality is shaped
-    far more by upbringing, life experience and chance than by any single DNA spot, and this result says
-    nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    largest study (about 1.1 million people) does not count this spot among its main findings. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
   phenotype: "Worry: 0 A copies"
@@ -46,7 +46,7 @@ genotypes:
     370,000 people, the C version went with a lower chance of answering yes to the questionnaire item on being
     a worrier than the A version, on average. The study reports the direction and how strong the statistical
     evidence is, not how large the difference is on a personality scale. The newest and largest study (about
-    1.1 million people) does not list it among its lead variants. Personality is shaped far more by
+    1.1 million people) does not count this spot among its main findings. Personality is shaped far more by
     upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
 flags:
@@ -57,7 +57,8 @@ studies:
   role: anchor
   trait: worry
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '1.475e-08'

@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- big_five_personality_snps, the curator's points of the page review of 3.2.12: in 151 rows the one-copy text counts the
+  version its headline counts; no text prints a coefficient with no unit, each gives the direction and says the scale is
+  not explained; 793 population cells and 57 analysis cells are in a reader's words. No result, tier or figure changed.
 - sleep_rhythm_quirks 1.0.14 on the polygon (digest f5affe66e98d, content signature 0439e2ade4c4): the three wrong sentences
   about its studies that production 1.0.13 still has are corrected, the unit of five reaction-time spots is clearer, and the
   README's own counts are right (642 study rows, 617 distinct quotes). No result changed. Not in production.

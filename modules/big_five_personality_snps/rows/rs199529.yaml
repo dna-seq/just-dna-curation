@@ -27,20 +27,21 @@ genotypes:
     At this spot near the NSF gene you carry two copies of the A version. In an earlier study of about 449,000
     people, the A version went with lower neuroticism scores than the C version, on average. The study reports
     the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. The newest and largest study (about 1.1 million people) does not list it among its lead variants.
-    Personality is shaped far more by upbringing, life experience and chance than by any single DNA spot, and
-    this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    scale. The newest and largest study (about 1.1 million people) does not count this spot among its main
+    findings. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: A/C
   state: neutral
   phenotype: "Lower neuroticism: 1 A"
   conclusion: >-
     At this spot near the NSF gene you carry one copy of the C version and one of the A version. In an earlier
-    study of about 449,000 people, each C copy went with higher neuroticism scores than an A copy, on average.
+    study of about 449,000 people, each A copy went with lower neuroticism scores than a C copy, on average.
     The study reports the direction and how strong the statistical evidence is, not how large the difference
-    is on a personality scale. The newest and largest study (about 1.1 million people) does not list it among
-    its lead variants. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    is on a personality scale. The newest and largest study (about 1.1 million people) does not count this
+    spot among its main findings. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: C/C
   state: neutral
   phenotype: "Neuroticism: 0 A copies"
@@ -48,17 +49,17 @@ genotypes:
     At this spot near the NSF gene you carry two copies of the C version. In an earlier study of about 449,000
     people, the C version went with higher neuroticism scores than the A version, on average. The study
     reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
-    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    personality scale. The newest and largest study (about 1.1 million people) does not count this spot among
+    its main findings. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 studies:
 - note: pmid-29942085
   quote: q119
   role: anchor
   trait: neuroticism
   population: >-
-    Nagel 2018 meta-analysis of UK Biobank, 23andMe and GPC1, people of European ancestry
+    UK Biobank, 23andMe and an earlier personality consortium pooled, people of European ancestry
   ancestry:
   - EUR
   p_value: '4.001e-20'
@@ -97,7 +98,8 @@ studies:
   role: replication
   trait: neuroticism
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   independent_of_anchor: false
@@ -117,7 +119,7 @@ studies:
   role: other
   trait: worry
   population: >-
-    Nagel 2018 GWAS of the four-item worry cluster score in UK Biobank, people of European ancestry
+    UK Biobank, people of European ancestry; a worry score built from four questions
   ancestry:
   - EUR
   p_value: '2.997e-09'
@@ -136,7 +138,8 @@ studies:
   role: other
   trait: mood_instability
   population: >-
-    Nagel 2018 item-level GWAS, UK Biobank (two samples meta-analysed), people of European ancestry
+    UK Biobank, two samples pooled, people of European ancestry; a study of the single questions of a
+    neuroticism questionnaire
   ancestry:
   - EUR
   p_value: '4.99e-14'
@@ -155,7 +158,7 @@ studies:
   role: other
   trait: neuroticism
   population: >-
-    270,059 British ancestry individuals, as the seed records it
+    270,059 people of British ancestry, as the GWAS Catalog, a public list of such studies, records it
   ancestry:
   - EUR
   study_design: gwas
@@ -170,6 +173,5 @@ studies:
     odds ratio and holds a beta, which the GWAS Catalog read the same way
   analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being C"
   statistical_test: >-
-    Genome-wide association scan in the UK Biobank, the line where this variant is its own lead, the other letter
-    being C
+    A scan of the whole genome in the UK Biobank; the other letter is C
   curator: claude-opus-5
