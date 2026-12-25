@@ -314,7 +314,7 @@ mood_mind_habits:
   backwards). Horse ST14 is 7:39711541 G>T. Champagne is 14:26012449 G>C, but EquCab3.0 holds the stretch twice and callers skip
   it. New: HPS3 cocoa brown in French Bulldogs, with a two-copy dog in the NHGRI 722g set. **When a residue does not fit, place
   the paper's own GenBank sequence instead of counting codons on a newer gene model.**
-  Grey: 39209879 (full text held) has the copied piece's ends in its supplement; the publisher answered 503 on 2026-12-25.
+  Grey: 39209879 (full text held) has the copied piece's ends in its supplement, read 2026-12-25 (see the end of these notes).
 - 2026-12-25, sheep table `scout/leads/rm48-sheep-candidates.tsv` (37, ARS-UI_Ramb_v3.0). Seen in public sheep: BMPR1B FecB, TBXT,
   MC1R M73K and D121N, PRNP 154 and 171, HOXD1. Five BMP15 and GDF9 residues are from memory (FecXI, FecXH, FecXG, FecXB, FecGH):
   codon and base match, no held text prints them. Next: chicken, then pig.
@@ -340,5 +340,7 @@ mood_mind_habits:
   7027341 reads the other 17, after which the table's cohort column is rebuilt and committed. **EBI serves one download at a
   time**: a second stream gets a 199-byte error with curl exit 0, which once produced empty counts that looked like "no reads";
   the job now accepts a file only at its full size. FGF5: the Angora change is the codon's second base, not OMIA's carried-over place.
-- RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued); next from 2026-12-25. Grey horse supplement of 39209879:
-  Springer's static host answered 503 again on 2026-12-25, so the STX17 position stays derived.
+- RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued); next from 2026-12-25. Grey horse (39209879): its supplementary figure 6 confirms
+  the STX17 position the scout had derived. **A fourth rung for an open-access paper's supplement**: PMC's public store lists every
+  file of the article, `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>`, and served this one while all of
+  Springer Nature answered 503 and Europe PMC would not serve its archive.
