@@ -918,3 +918,39 @@ def test_a_row_whose_flag_says_the_value_cannot_be_split_per_genotype_is_asked_f
     mutate(tree, with_flag("weak_evidence"))
     assert flagged(), "weak evidence is still a measured effect, and the headline prints it"
     write(row_path(tree, ROW), row)
+
+
+def _mirror(a: str, b: str, same: tuple[str, str], one: tuple[str, str], flag: str = "strand_unconfirmed") -> list[tuple[str, str]]:
+    """(genotype, field) refused in a row of these two letters, `same` and `one` each (state, headline)."""
+    from just_dna_curation.check import mirror_letter_problems
+    pairs = [(f"{a}/{a}", *same), (f"{a}/{b}", *one), (f"{b}/{b}", *same)]
+    row = {"flags": [{"token": flag}], "genotypes": [{"genotype": g} for g, _, _ in pairs]}
+    return [(g, field) for g, state, head in pairs for field, _ in mirror_letter_problems(head, state, row, g)]
+
+
+UNKNOWN_VERSION, ONE_COPY = ("neutral", "Blood fat: cannot be matched"), ("risk", "More blood fat: 1 C")
+
+
+def test_two_of_the_same_letter_at_a_mirror_spot_name_no_version() -> None:
+    assert _mirror("C", "G", UNKNOWN_VERSION, ONE_COPY) == []
+    assert _mirror("A", "T", ("neutral", "Glaucoma: strand unresolved"), ONE_COPY) == []
+    # the shapes the review found: bodybuilding's count and direction, bones' state under "cannot be matched"
+    assert _mirror("C", "G", ("neutral", "Lean mass: 0 G copies"), ONE_COPY) == [("C/C", "phenotype"), ("G/G", "phenotype")]
+    assert _mirror("C", "G", ("neutral", "Higher lean mass: 2 G"), ONE_COPY) == [("C/C", "phenotype"), ("G/G", "phenotype")]
+    assert _mirror("A", "T", ("protective", "Migraine: cannot be matched"), ONE_COPY) == [("A/A", "state"), ("T/T", "state")]
+
+
+def test_a_pair_that_reads_differently_on_each_strand_or_has_no_flag_is_left_alone() -> None:
+    claims = ("risk", "Higher lean mass: 2 G")
+    assert _mirror("A", "G", claims, ONE_COPY) == []
+    assert _mirror("C", "G", claims, ONE_COPY, flag="weak_evidence") == []
+
+
+def test_check_rows_refuses_a_version_named_at_a_mirror_spot(tree: Path) -> None:
+    def change(d: dict) -> None:
+        d["flags"] = [{"token": "strand_unconfirmed"}]
+        for g, gt in zip(d["genotypes"], ("C/C", "C/G", "G/G")):
+            g.update(genotype=gt, state="risk", phenotype="Higher coronary risk: 2 G")
+    mutate(tree, change)
+    found = {(f.where, f.kind) for f in check_rows(tree, [MODULE]) if "mirror-letter" in f.detail}
+    assert found == {(f"genotypes[{i}].{field}", Kind.RULE) for i in (0, 2) for field in ("state", "phenotype")}

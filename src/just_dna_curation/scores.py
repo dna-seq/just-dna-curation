@@ -79,7 +79,15 @@ def score_findings(root: Path, modules: list[str] | None) -> list[Finding]:
         if not path.is_file():
             continue
         with path.open(encoding="utf-8", newline="") as fh:
-            ids = [str(r.get("pgs_id") or "") for r in csv.DictReader(fh)]
+            reader = csv.reader(fh)
+            header = next(reader, [])
+            lines = [(reader.line_num, r) for r in reader if r]
+        # An unquoted comma shifts every later cell of its line, and csv.DictReader hides it.
+        for number, cells in lines:
+            if len(cells) != len(header):
+                out.append(Finding(Kind.RULE, name, path, f"line {number}", f"{len(cells)} fields where the header has "
+                                   f"{len(header)}: a cell with a comma in it needs quotes"))
+        ids = [str(dict(zip(header, r)).get("pgs_id") or "") for _, r in lines]
         if not grades:
             out.append(Finding(Kind.NO_REFERENCE, name, path, "pgs_id",
                                f"{GRADES} is missing or empty, so {len(ids)} score(s) were not checked: unknown"))

@@ -168,6 +168,9 @@ verdicts only.
   table against `vocab.yaml` — every section a row, every figure the vocabulary's, a section with no figure saying
   so — and **reads rather than regenerates**: a generator deletes whatever it cannot reproduce, and one nearly
   dropped a limitation from a production README while leaving the table looking right.
+  **At a mirror-letter spot** (A/T or C/G, flagged `strand_unconfirmed`) two of the same letter may be two copies of the
+  studied version or none: such a genotype is neutral and its headline says "cannot be matched", or the row fails. One of
+  each is one copy on either strand and keeps its direction.
 - **A module of another species publishes on its species' newest assembly, with coordinates recomputed** (D44).
   Its `spec/module_spec.yaml` names the assembly it publishes on; its `vocab.yaml` names the one its rows are
   written on, as `rows_genome_build`, where the two differ. The export then carries every exported position

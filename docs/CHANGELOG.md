@@ -1,5 +1,10 @@
 ## 2026-12-25
 
+- **`curate check rows` refuses a result that names a person's version where the letters cannot say it.** At a spot flagged
+  `strand_unconfirmed` whose two letters are A and T, or C and G, two of the same letter must be neutral and say "cannot be
+  matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.
+  It reads the headline and the state, not the longer text. **`curate check scores` refuses a `pgs.csv` line with a field
+  too many or too few**, which only the enricher had caught.
 - heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
 - **`curate check indels` finds an insertion or deletion written the wrong way round, and reads the rows named by rsid**

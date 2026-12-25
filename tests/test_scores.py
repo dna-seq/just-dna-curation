@@ -66,3 +66,11 @@ def test_a_common_word_does_not_make_two_traits_one() -> None:
 def test_a_score_nobody_tested_fails() -> None:
     row = {"trait": "Height", "n_variants": "10", "grade": "High", "excluded": "no", "tested_on": ""}
     assert "no test" in (fault("PGS1", {"PGS1": row}) or "")
+
+
+def test_a_line_with_a_field_too_many_or_too_few_fails(tmp_path: Path) -> None:
+    _world(tmp_path, ["PGS1", "PGS5"])
+    path = tmp_path / "modules" / "m" / "spec" / "pgs.csv"
+    assert not [f for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.RULE]
+    path.write_text('pgs_id,note\nPGS1,"one, quoted"\nPGS5,one, unquoted\nPGS1\n')
+    assert [f.where for f in score_findings(tmp_path, ["m"]) if f.kind is Kind.RULE] == ["line 3", "line 4"]

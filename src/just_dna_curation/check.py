@@ -1096,6 +1096,33 @@ def headline_value_problems(headline: str, row: dict, genotype: object, vocab: V
             f"(Anton, 2026-12-13; settled on desk https://github.com/longevity-genie/desk/issues/227)"]
 
 
+# How a headline says that the person's version is not known: the words the modules' own rows use.
+NOT_MATCHED = re.compile(r"\b(cannot be matched|unresolved|unverified)\b", re.I)
+
+
+def mirror_letter_problems(headline: object, state: object, row: dict, genotype: object) -> list[tuple[str, str]]:
+    """(field, why) where a result tells a person which version they carry at a spot that cannot say.
+
+    A and T, and C and G, are each other's letter on the opposite strand. Where a row is flagged `strand_unconfirmed`,
+    two of the same letter may be two copies of the version the study counted or none, so the headline says that it
+    cannot be matched and the state is neutral. One of each is one copy on either strand and is not touched. The
+    review of bodybuilding 2.0.5 found results that told people anyway, in seven modules (2026-12-25)."""
+    if not isinstance(genotype, str) or not any(isinstance(f, dict) and f.get("token") == "strand_unconfirmed"
+                                                for f in row.get("flags") or []):
+        return []
+    letters = {a.upper() for g in row.get("genotypes") or [] if isinstance(g, dict)
+               for a in str(g.get("genotype") or "").split("/")}
+    if letters not in ({"A", "T"}, {"C", "G"}) or len(set(genotype.upper().split("/"))) != 1:
+        return []
+    out = []
+    if state in ("risk", "protective"):
+        out.append(("state", f"{genotype} at a mirror-letter spot cannot be told apart from its opposite: neutral, not {state}"))
+    if isinstance(headline, str) and not (NOT_MATCHED.search(headline) or NO_ESTIMATE.search(headline)):
+        out.append(("phenotype", f"{genotype} at a mirror-letter spot may be two copies of the studied version or none, and "
+                                 f"the headline {headline!r} says which: write \"<trait>: cannot be matched\""))
+    return out
+
+
 def genotype_headline(row: dict, g: dict, vocab: Vocab) -> str | None:
     """The headline the export writes for a genotype the row gives none (just_dna_curation.headline)."""
     from just_dna_curation.headline import generated_headline
@@ -1679,6 +1706,8 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                         c.add(Kind.RULE, f"{where}phenotype", detail)
                     for detail in headline_value_problems(phenotype, row, g.get("genotype"), vocab):
                         c.add(HEADLINE_VALUE_KIND, f"{where}phenotype", detail)
+                for field, detail in mirror_letter_problems(phenotype, state, row, gt):
+                    c.add(Kind.RULE, f"{where}{field}", detail)
                 conclusion = c.need(g, "conclusion", where)
                 for field, text in (("phenotype", phenotype), ("conclusion", conclusion)):
                     if isinstance(text, str):
