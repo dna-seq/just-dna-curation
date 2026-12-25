@@ -10,11 +10,13 @@ The curator's order of work for this module, and why that order.
   not this seat's work; the scout named them.
 - **Read the coat rows on a real dog.** The scout found carriers of all five changes in public genomes, so unlike the
   blindness rows these can be tested on dogs that truly carry them. That run is the module seat's and just-dna-lite's.
-- **The solid-black and red rows cannot be carried to ROS_Cfam_1.0 as they stand** (measured 2026-12-25). The dog that
-  assembly was made from carries both changes, so its reference letters are the changed ones. The export refuses both
-  rows, rightly. They need a way to swap reference and changed version on a named build, which is the lead's code.
-- **Two more brown changes in TYRP1**, Y185ter (pmid-30109695) and F342C (pmid-31468558), once their papers are read.
-  Only the titles have been seen. A third, in Siberian Huskies (pmid-33421162), has no position yet.
+- **Drop one sentence from the solid-black and red verdicts** once the lead's branch `lead/reversed-strand` is on main.
+  Both say that the row cannot be carried to ROS_Cfam_1.0. The lead ran the export on 2026-12-25: the red row was
+  already carried, and the branch carries the solid-black one.
+- **Two more brown changes in TYRP1 wait for their papers**, Y185ter (pmid-30109695) and F342C (pmid-31468558), and so
+  does a third in Siberian Huskies (pmid-33421162), which has no position yet. Only the titles have been seen. Tried
+  2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's
+  robot check, not passed). A person with library access is asked in the dog_traits topic.
 - **The three genes above the chromosome limit** (ASIP, MLPH, SOD1) are the first rows added when the wider
   contig set lands upstream. Nothing is drafted for them meanwhile: a row that cannot be checked is not a draft,
   it is a guess.
