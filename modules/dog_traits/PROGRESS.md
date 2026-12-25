@@ -10,9 +10,6 @@ The curator's order of work for this module, and why that order.
   not this seat's work; the scout named them.
 - **Read the coat rows on a real dog.** The scout found carriers of all five changes in public genomes, so unlike the
   blindness rows these can be tested on dogs that truly carry them. That run is the module seat's and just-dna-lite's.
-- **Drop one sentence from the solid-black and red verdicts** once the lead's branch `lead/reversed-strand` is on main.
-  Both say that the row cannot be carried to ROS_Cfam_1.0. The lead ran the export on 2026-12-25: the red row was
-  already carried, and the branch carries the solid-black one.
 - **Two more brown changes in TYRP1 wait for their papers**, Y185ter (pmid-30109695) and F342C (pmid-31468558), and so
   does a third in Siberian Huskies (pmid-33421162), which has no position yet. Only the titles have been seen. Tried
   2026-12-25: `curate fetch` (no text), the literature tools (no open copy), a headless browser (the publisher's

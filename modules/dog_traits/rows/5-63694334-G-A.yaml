@@ -4,17 +4,17 @@ trait: coat_colour
 verdict: added
 verdict_reason: >-
   The change that makes a coat red to yellow by stopping black pigment, found by Newton 2000 (pmid-10602988#q1).
-  Tier S: in 194 dogs of 19 breeds it agreed with a red or yellow coat in every breed but the red Chow, and it held
-  in a second set, 23 red to yellow dogs that all carried two copies (pmid-12140685#q5). The first paper gives no
-  count for each genotype. Not tier F: neither abstract reports a test of what the shortened protein does. It works
-  through two copies (pmid-31658272#q1). Two further changes in the same gene also give a pale coat
-  (pmid-29932470#q2, #q3), so no copies here does not rule a red or cream coat out. The papers print R306ter, and
-  c.916C>T in the gene's own numbering (pmid-29932470#q1). The gene lies on the reverse strand, so on CanFam3.1 the
-  change is chr5:63694334 G to A: codon 306 reads CGA and becomes TGA, a stop, at coding letter 916. That number
-  agrees with the one the paper prints. State is neutral, since a colour is neither good nor bad for the dog. On the
-  newest assembly, ROS_Cfam_1.0, the reference dog itself carries the red change: the matching place, 5:63922309,
-  reads A where this row reads G. So the reference and the changed version swap places there, and the row cannot be
-  carried over by position alone (measured 2026-12-25).
+  Tier S: in 194 dogs of 19 breeds it agreed with a red or yellow coat in every breed but the red Chow, and it
+  held in a second set, 23 red to yellow dogs that all carried two copies (pmid-12140685#q5). The first paper
+  gives no count for each genotype. Not tier F: neither abstract reports a test of what the shortened protein
+  does. It works through two copies (pmid-31658272#q1). Two further changes in the same gene also give a pale
+  coat (pmid-29932470#q2, #q3), so no copies here does not rule a red or cream coat out. The papers print
+  R306ter, and c.916C>T in the gene's own numbering (pmid-29932470#q1). The gene lies on the reverse strand, so
+  on CanFam3.1 the change is chr5:63694334 G to A: codon 306 reads CGA and becomes TGA, a stop, at coding letter
+  916. That number agrees with the one the paper prints. State is neutral, since a colour is neither good nor
+  bad for the dog. On the newest assembly, ROS_Cfam_1.0, the reference dog itself carries the red change: the
+  matching place, 5:63922309, reads A where this row reads G. So the reference and the changed version swap
+  places there, which the export handles (measured 2026-12-25).
 tier:
   value: S
   cites:

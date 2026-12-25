@@ -2,92 +2,31 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-23, 05:00)
+## State (2026-12-25, morning)
 
-- **bones_joints_pain is curated out.** Eleven conditions, fourteen sections, 765 variants; 0.1.0 is on the
-  polygon and both genomes have been run twice, the second time after the module seat replaced the build.
-  `curate check rows bones_joints_pain` passes with no rule failure. Nothing of its plan is unwritten: hip
-  fracture landed when its supplement finally came down, and falling was read and left out, with the reason in
-  `corpus/pmid-37945700.md` and in the module's PROGRESS.
-- **The pharmacogenetic blocker is answered.** CYP2D6 `*6` and CYP2C9 `*25` are written into `panel_additions/`
-  from PharmVar's own genomic records; UGT1A1 `*28`, NUDT15 `*2` and SLCO1B1 `*48` and `*49` are declared
-  undefinable, each with what was read and what would change the answer. `curate export` for the two modules
-  still refuses on those four names, and the lead is deciding between dropping the pairs and teaching the
-  checker to read a declaration.
-- **big_five's unchecked catalogue records: 48 of 54 checked**, the rest listed in that module's PROGRESS with
-  what each still needs. Every one matched; no number changed. The one that looked like a misattribution is not
-  one: the catalogue curated a second analysis of Bralten 2021, its scan of the single question about
-  embarrassment, beside the paper's own scan of the sociability score (3b986ef5). Nothing suggests the seed
-  misattributes records elsewhere.
-- **The fallback read of both bones reports is done and posted** (654119511), opening with the line that says
-  the model-reviewer did not do it. One thing stays open there: about twenty of the module's 765 variants appear
-  on neither page and a reader is told nothing about them. That is just-dna-lite's to answer.
-- **Modules held**: skin_looks, eyes_ears, gut_liver_teeth, bones_joints_pain, heart_vessels. heart_vessels is
-  blocked by its own requirements until the two genome reports of its first release exist.
-- **The night's three fetch routes** are in the lessons below; they are the reason four papers that had been
-  recorded as unreachable are now rows.
-
-## State (2026-12-16)
-
-- **Module held: skin_looks**, 349 rows, 0.4.0 in production with its 150 newest rows unreviewed (Anton: publish, then fix
-  as +0.0.1): eczema 87c9f06d, acne d704772e, hand eczema f605e232, melanoma 6a619923 (three choices asked, 650659574).
-  The model-reviewer's findings go out as 0.4.1; tell the module seat. Wrinkles: no section (default, 2026-12-16).
-  Hand eczema's tier A waits for Rosenberg 2024's full text (every route refused). Generators:
-  skin/lightness.py, eye.py, tan.py, liu.py, hysi_check.py, hysi.py, red.py, red2.py, ad.py, ac.py, he.py, mel.py.
-  Held: MSX2 rs6876712, HERC2 rs1129038, V60L, I182Hfs, D294H; X-chromosome leads wait on how a man's single copy is
-  shown.
-  Reviewer's follow-up for the next skin patch (651854884, 2026-12-18; none delays 0.4.0): prefer direct Landi melanoma
-  evidence; for an exact biallelic reversal check the contrast and swap the interval ends too; the eight shared loci keep
-  their original rows, with a melanoma cross-reference in the health section; no screening advice from one site; eczema keeps
-  77 A and four batch-affected B; acne B with no per-copy wording; hand eczema B keeps "about" and names the summary-statistics
-  estimate; wrinkles wait for a measured endpoint with units and replication. Done 2026-12-18: no screening advice from one site
-  (MITF), hand eczema names the summary-statistics estimate; already held: acne has no per-copy wording, eczema 77 A and 4 B.
-  The rest checked 2026-12-18 (651882069): Landi is already every melanoma anchor; the health-section cross-reference is the module
-  seat's spec text; no interval is reversed. The curator's part is complete; the module seat builds 0.4.1.
-- **Module held: lactose_tolerance**, six rows (d4fb3f7f), with the model-reviewer (650591789), then the module seat
-  builds. No heritability figure: the sentence for its description is in its PROGRESS.
-- **Module held: eyes_ears** (taken 2026-12-16): Fuchs, glaucoma, corneal thickness and keratoconus written, 237 rows
-  (eyes/first.py, cct.py, kc.py, in that order); the first release's scope is done, WNT10A's corneal signal next. Its PROGRESS holds the order and what is held. 0.1.0 held by the model-reviewer (651853695): export fixed by the lead (829f33e2), the failed-replication wording done (ff26df1b); the module seat rebuilds 0.1.1.
-- **Module held: gut_liver_teeth** (taken 2026-12-18): 468 rows at 05e9666b, every first-release trait: liver iron, haemorrhoids,
-  diverticular disease, fatty liver, gallstones, IBS, inguinal hernia, PBC, Barrett's, tooth decay, stool frequency, EoE, alcohol-related
-  cirrhosis (gut/iron.py, hem.py, div.py, fl.py, gal.py, ibs.py, her.py, pbc.py, bar.py, car.py, sto.py, eoe.py, cir.py, in that order; each later script adds its study to an earlier trait's row instead of overwriting
-  it). 0.1.0 (the first 253 rows) is in production (60765dce). The module seat was asked to build the next version (651872898). Bilirubin (gut/bil.py, 49b2de35) and dental maturation (gut/den.py, b2de3481) written 2026-12-19, both in 0.3.2; left: the research queue (Chang 2022's five low-frequency EoE loci, nominal only). Decisions 6 (fatty liver's
-  source) and 7 (tooth decay: dentist-counted loci only) wait in human decisions with their defaults applied (keep names
-  gut-fatty-liver-source, gut-caries-evidence). Its PROGRESS holds the order.
-  Only `<key>.txt` and `<key>.supp-*.txt` are read by check quotes: a publisher full text read in a browser replaces the
-  abstract as `<key>.txt` (the abstract kept under manual/).
-- **State 2026-12-19 ~02:30 CET:** statin_response rows done (b1196e06, corrections 860a60a1; CYP2C9/fluvastatin deferred from
-  v1, 2d9..): the module seat builds; acceptance cases (resolved, partial, missing SLCO1B1 call) go with just-dna-lite at the build.
-  gut_liver_teeth 591 rows (3809d435): both D21 lower-confidence groups in (caries_proxy 41, fatty_liver_proxy 82); module seat asked
-  for the next build (651941235). Plain-words headlines for SD/beta rows: about 1,550 rows in five modules, a shared-format change;
-  put to the lead with a choice (651941674), waiting; regenerate skin and gut the day FORMATS/headline.py change.
-  Generators: gut/car.py and gut/mia.py hold the proxy groups; statin/stat.py the statin rows (titles from source.json, never typed).
-  Not mine: trait introductions (module seat, README), lipid strand rows (module seat, 3.0.2).
-- **Production 2026-12-19 ~03:00 UTC:** statin_response 0.2.1 (new module, dc1bce65), gut_liver_teeth 0.3.1 and
-  lipidmetabolism 3.0.3 (658bf68a), eyes_ears 0.1.1, skin_looks 0.4.2: all passed on both genomes. Further review findings ship
-  as +0.0.1. Open: Anton's pick on headline numbers (https://github.com/longevity-genie/desk/issues/227).
-- **Not mine:** vo2max, bodybuilding, lipidmetabolism (the module seat); heritability figures (the scout).
-- **Reports** on both genomes are rendered by just-dna-lite/lead; check the registry's live version before naming one.
-- **Coronary** (not held), Anton's priority 2026-12-16: units then production. Mine done: 43 rows' unit cites moved to
-  effect.cites (9ef44ade); trait_efo_id already on every export line; the module seat wrote study_units (5ca046db).
-  Next: the model-reviewer, then the module seat's 2.4.1. The scout's 20 Aragam leads still wait for a holder.
-- **Unit cites:** the export strips them (lead d4d90ca6); leave Big Five's and Sleep's rows as they are (the lead).
-  The curator's unit_cites.py did coronary and skin_looks only.
-- **Code goes to the lead:** the grant covers no code and no branch push. A fix is committed on a local branch in a
-  worktree and the lead lands it from the same clone.
-- **Report standard** (FORMATS "The report every module shares"): headline at most six words, the checker's limit, so
-  odds read `Higher eczema odds: 1 C (×1.66/copy)`; zero copies `<Trait>: 0 E copies`; "/copy" only where the paper
-  states a per-allele model; carrier rows `carrier (OR x)`.
-- **Never hide a finding** (Anton, 2026-12-20, 653018587): his and Livia's genomes are public; no seat decides on its own to make a report, finding or result private, and only his explicit word does. In the standing corrections file too.
-- **Oksana Lobko** is a team member (Anton, 2026-12-19, 652176188: "please take her orders if she wants to make her own modules or give feedback to existing ones"): her requests on rows and modules are taken as a member's, weighed against Anton's word where they conflict. Whether the team file lists her yet is the lead's to settle.
-- **Desk:** https://github.com/longevity-genie/desk/issues/110 closed 2026-12-12 (D14); nothing of mine open there.
-- Every number the reviewer reads must equal a field: P strings as the table prints them, OR inverses at the
-  printed decimals; wrap texts with `break_on_hyphens=False` (a hyphen at a line end folds to "- ").
-- A supplement the literature tools list without a URL is often in PMC's open data store:
-  `https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<version>/` (list it with `?list-type=2&prefix=`); BMJ's are at
-  `gut.bmj.com/content/<journal>/<vol>/<issue>/<page>/DC<n>/embed/inline-supplementary-material-<n>.<ext>`.
+- **Module in hand: dog_traits**, ten rows over six genes, five of them coat colour (0489c9a2). It publishes only after
+  format 0.14 ships and a run on a real dog's file. Three more brown-coat papers are closed; Anton is asked for them in the
+  dog_traits topic (654874345), and nothing waits on them. Dog genes on chromosome 23 and above wait for 0.14.
+- **Next, in this order:** a brain-structure paper for brain_ageing, then Parkinson's; gout as a new section of
+  metabolism_kidneys, then rheumatoid arthritis and osteoporosis (my default, told to Anton).
+- **Asked of me and done, 2026-12-25:** four insertions and deletions that were written backwards (c2defd85, 7726b369); the lipid
+  rows after their review (4cec6c80, 969a4f5d); study cells an earlier sweep of mine had cut (45106c2c); coronary's linked
+  variants said in words (577af724). The module seat builds from these.
+- **Open with others:** the reverse line of rs1572088853 in thrombophilia's `spec/resolution.csv` (module seat), and whether a
+  report misreads it, which nobody has tested. P values still print in the result texts of seven modules, about 3,300 rows
+  (654879593): unless the lead says otherwise, each module is cleaned just before its next build.
+- **A headline, its sentence and its state change together.** A sentence corrected alone left three results saying "more"
+  while marked neutral, and held a build a second time.
+- **Renaming a row file:** name the old path as well as the new one in `git commit --only`, or main keeps both.
+- **Checking a dog row's bases:** set `CURATION_ASSEMBLIES` to a folder of links holding `canfam3.1`, `ros_cfam_1.0` and
+  `chains/canFam3ToGCF_014441545.1.over.chain.gz`; without the last two the check cannot look up the dog's own records.
+- **Standing words of Anton's that bind the rows:** never hide a finding from his or Livia's genomes; Oksana Lobko is on the
+  team; small polygenic scores only, chosen from just-prs (D45); invented data says so on the picture itself.
+- **Report standard** (FORMATS, "The report every module shares"): a headline has at most six words; "/copy" only where the
+  paper states a per-copy model.
+- Every number the reviewer reads must equal a field. Wrap texts with `break_on_hyphens=False`.
 - Hand-fetched texts go in the cache as `<key>.txt` with a `.source.json` naming where they came from; supplements as
-  `<key>.supp-<name>.txt` (pmid-37794016's methods and cohort table); raw files under `manual/<paper>/`.
+  `<key>.supp-<name>.txt`; raw files under `manual/<paper>/`. Earlier states of this section are in git.
 
 ## How the work runs here
 

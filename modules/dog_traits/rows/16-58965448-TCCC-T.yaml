@@ -4,17 +4,17 @@ trait: coat_colour
 verdict: added
 verdict_reason: >-
   The change that makes a coat solid black, at the place breeders call the K locus, found by Candille 2007
-  (pmid-17947548#q1). Tier F: the protein this gene makes was shown to bind the receptor that switches pigment, and
-  to change coat colour in dogs and in mice given the gene. The abstract states no number of dogs and no breeds, and
-  the reader is told so. One copy is enough, because the version is dominant (pmid-31658272#q2). Two things limit
-  what it says. The brindle version cannot be told from it at this position (pmid-31658272#q3), and two copies of
-  the red change in MC1R hide it. The position comes from the later paper, which prints g.58965449_58965451
-  (pmid-31658272#q4) and names no build on that line. On CanFam3.1 those three bases are the CCC of TCCCCC, and
-  deleting them removes one glycine, residue 23, from the protein. The row takes the leftmost spelling,
-  chr16:58965448 TCCC to T. State is neutral, since a colour is neither good nor bad for the dog. On the newest
-  assembly, ROS_Cfam_1.0, the reference dog itself carries the shortened version and the chromosome runs the other
-  way there, so the reference and the changed version swap places and the row cannot be carried over by position
-  alone (measured 2026-12-25).
+  (pmid-17947548#q1). Tier F: the protein this gene makes was shown to bind the receptor that switches pigment,
+  and to change coat colour in dogs and in mice given the gene. The abstract states no number of dogs and no
+  breeds, and the reader is told so. One copy is enough, because the version is dominant (pmid-31658272#q2). Two
+  things limit what it says. The brindle version cannot be told from it at this position (pmid-31658272#q3), and
+  two copies of the red change in MC1R hide it. The position comes from the later paper, which prints
+  g.58965449_58965451 (pmid-31658272#q4) and names no build on that line. On CanFam3.1 those three bases are the
+  CCC of TCCCCC, and deleting them removes one glycine, residue 23, from the protein. The row takes the leftmost
+  spelling, chr16:58965448 TCCC to T. State is neutral, since a colour is neither good nor bad for the dog. On
+  the newest assembly, ROS_Cfam_1.0, the reference dog itself carries the shortened version and the chromosome
+  runs the other way there, so the reference and the changed version swap places there, which the export handles
+  by writing the change as an insertion (measured 2026-12-25).
 tier:
   value: F
   cites:
