@@ -330,8 +330,15 @@ mood_mind_habits:
   RYR1 (malignant hyperthermia), IGF2, NR6A1, FUT1 and MC1R A243T: 225 of 234 pigs have two copies of the healthy RYR1 letter.
 - PRJEB83454 (2,764 pigs) lists common changes only, so its silence is unknown, never an absence. **Before reading an absence,
   look at the rarest change a file lists.** EBI answers 403 to seven connections at once and serves one: keep to one.
-- Sheep, chicken and pig are done as first rounds. Next: goat and rabbit, unless Anton chooses otherwise.
+- Sheep, chicken, pig, goat and rabbit are done as first rounds. Next species is Anton's to choose; no reply yet.
 - 2026-12-25, goat table `scout/leads/rm48-goat-candidates.tsv` (28, ARS1.2, 24 ready). **OMIA's variant pages**
   (`omia.org/results/?gb_species_id=TAXON&search_type=advanced&result_type=variant`) list place, gene change and PubMed id:
   read them first for a new species, then check every place on the gene. The 1,372-goat file leaves out changes seen once, so
   "not listed" there means one copy at most. The CSN2 promoter change is no stand-in for its stop: 15 goats have it, none the stop.
+- 2026-12-25, rabbit table `scout/leads/rm48-rabbit-candidates.tsv` (13, ASM5122573v1). No called rabbit genomes are public, so
+  versions are counted as exact 27-base strings in raw reads (PRJNA862254, 18 rabbits). **Half run:** one Angora is read; SLURM job
+  7027341 reads the other 17, after which the table's cohort column is rebuilt and committed. **EBI serves one download at a
+  time**: a second stream gets a 199-byte error with curl exit 0, which once produced empty counts that looked like "no reads";
+  the job now accepts a file only at its full size. FGF5: the Angora change is the codon's second base, not OMIA's carried-over place.
+- RM14 swept 2026-12-25 for entries 2026-12-20 to 2026-12-25 (two queued); next from 2026-12-25. Grey horse supplement of 39209879:
+  Springer's static host answered 503 again on 2026-12-25, so the STX17 position stays derived.
