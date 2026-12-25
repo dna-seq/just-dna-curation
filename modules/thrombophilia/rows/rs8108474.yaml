@@ -29,7 +29,7 @@ genotypes:
     result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Blood clots: 1 T, 1.039× odds'
+  phenotype: 'Blood clots: 1 T, 1.04× odds'
   conclusion: >-
     At this spot near the RSPH6A gene you carry one copy of the T version and one of the C version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
@@ -40,7 +40,7 @@ genotypes:
     far more, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'Blood clots: 2 T, 1.039× odds'
+  phenotype: 'Blood clots: 2 T, 1.04× odds'
   conclusion: >-
     At this spot near the RSPH6A gene you carry two copies of the T version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
@@ -54,12 +54,12 @@ studies:
   quote_absent: not_found
   role: anchor
   population: >-
-    81,669 VTE cases (71,771 European, 7,482 African, 1,720 Hispanic, 507 East Asian, 189 South Asian ancestry) and
-    1,426,717 controls; combined discovery+replication cross-ancestry meta-analysis
+    81,669 people with a blood clot in the veins (71,771 European, 7,482 African, 1,720 Hispanic, 507 East
+    Asian, 189 South Asian ancestry) and 1,426,717 controls; combined discovery+replication cross-ancestry
+    meta-analysis
   stat_significance: unknown
   study_design: gwas_meta_analysis
   analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305 (db-gwas-catalog-2026-12-08#q40); P 1e-11 in that record"
   statistical_test: >-
-    Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90797305
-    (db-gwas-catalog-2026-12-08#q40)
+    The figure is the GWAS Catalog's entry for this study; the paper's Tables 1 and 2 do not print this spot
   curator: claude-opus-5-5

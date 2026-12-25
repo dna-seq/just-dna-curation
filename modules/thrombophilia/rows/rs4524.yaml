@@ -1,6 +1,6 @@
 rsid: rs4524
 gene: F5
-group: functional
+group: smaller_effect
 verdict: re-tiered
 verdict_reason: 'Heit 2011 Table 3 (pmid-21463476#q5): OR 0.77 per copy of the minor allele, printed G on the gene''s strand,
   the forward strand''s C, P 2.51e-05 in 2,927 people: not genome-wide significant as read. Tier C, down from the seed''s
@@ -35,7 +35,7 @@ genotypes:
     and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Blood clots: 1 T, 1.299× odds/copy'
+  phenotype: 'Blood clots: 1 T, 1.3× odds/copy'
   conclusion: >-
     At this spot near the F5 gene you carry one copy of the T version and one of the C version. In a study of
     2,927 people of European ancestry (people who had had a clot in the veins and matched people who had not),
@@ -44,7 +44,7 @@ genotypes:
     cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: T/T
   state: neutral
-  phenotype: 'Blood clots: 2 T, 1.299× odds/copy'
+  phenotype: 'Blood clots: 2 T, 1.3× odds/copy'
   conclusion: >-
     At this spot near the F5 gene you carry two copies of the T version. In a study of 2,927 people of
     European ancestry (people who had had a clot in the veins and matched people who had not), each copy of
@@ -56,7 +56,8 @@ studies:
   quote: q5
   role: anchor
   population: >-
-    Heit 2011: 2,927 people of European ancestry (VTE cases and age- and sex-matched controls)
+    Heit 2011: 2,927 people of European ancestry (people with a blood clot in the veins and age- and
+    sex-matched controls)
   ancestry:
   - EUR
   p_value: '2.51E-05'
@@ -71,7 +72,8 @@ studies:
   study_design: case_control
   analysis_note: "PLINK, additive model (pmid-21463476#q1); Table 3, minor allele G on the gene strand"
   statistical_test: >-
-    PLINK, additive model, minor allele G on the gene strand
+    A model that counts each copy alike; the letter counted is the rarer one, G as read on the gene's own
+    strand
   sample_size: 2927
   sample_unit: individuals
   curator: claude-opus-5-5

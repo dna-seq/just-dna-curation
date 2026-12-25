@@ -202,4 +202,4 @@ study_ancestry:   # the seed study lines' ancestry codes, from the papers (model
 
 heritability:   # how heritable each reported trait is: twin/family = genetic at all, snp = common variants (scout, 2026-12-16, Anton: 'If it is low heritable the user must know')
   - {trait: "coronary artery disease", kind: "twin", value: "0.40–0.60", cites: ["pmid-35915156#q8"], short: "Heart disease, twin study", note: "fatal coronary disease", groups: [anchor_lead, merged_novel, rare_functional, legacy]}
-  - {trait: "coronary artery disease", kind: "snp", value: "0.30–0.363", cites: ["pmid-35915156#q9"], short: "Heart disease, from common spots", note: "liability scale, across four ancestry groups in the Million Veteran Program", groups: [anchor_lead, merged_novel, rare_functional, legacy]}
+  - {trait: "coronary artery disease", kind: "snp", value: "0.30–0.363", cites: ["pmid-35915156#q9"], short: "Heart disease, from common spots", note: "The share of the differences in who gets the disease that common DNA spots account for, across four ancestry groups in the Million Veteran Program", groups: [anchor_lead, merged_novel, rare_functional, legacy]}

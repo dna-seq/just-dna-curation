@@ -48,7 +48,7 @@ genotypes:
     diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 T, 1.08×/copy'
+  phenotype: 'Higher odds: 1 T (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common T version and one of the less common
     C version at this spot near the PCSK9 gene. An estimated 28 in 100 people of European ancestry carry this combination.
@@ -58,7 +58,7 @@ genotypes:
     for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
-  phenotype: 'Higher odds: 2 T, 1.08×/copy'
+  phenotype: 'Higher odds: 2 T (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common T version at this spot near the PCSK9
     gene. An estimated 69 in 100 people of European ancestry carry this combination. Each copy of T was linked to about 8
@@ -114,7 +114,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference study's OR 1.15 (1.10 to 1.21) in the last column"
   statistical_test: >-
-    Per risk allele; the reference study's OR 1.15 (1.10 to 1.21) in the last column
+    Per copy of the risk version; the table's last column gives the earlier study's odds ratio, 1.15 (range
+    1.10 to 1.21)
   sample_size: 102352
   sample_unit: individuals
   curator: claude-opus-5-5

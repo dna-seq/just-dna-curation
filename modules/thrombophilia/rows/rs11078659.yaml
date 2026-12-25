@@ -30,7 +30,7 @@ genotypes:
     result says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'Blood clots: 1 G, 1.036× odds'
+  phenotype: 'Blood clots: 1 G, 1.04× odds'
   conclusion: >-
     At this spot near the ALOX12 gene you carry one copy of the G version and one of the A version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
@@ -41,7 +41,7 @@ genotypes:
     far more, and this result says nothing useful about you on its own.
 - genotype: G/G
   state: neutral
-  phenotype: 'Blood clots: 2 G, 1.036× odds'
+  phenotype: 'Blood clots: 2 G, 1.04× odds'
   conclusion: >-
     At this spot near the ALOX12 gene you carry two copies of the G version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
@@ -55,12 +55,11 @@ studies:
   quote_absent: not_found
   role: anchor
   population: >-
-    71,771 European-ancestry VTE cases and 1,059,740 European-ancestry controls (European-ancestry combined
-    meta-analysis)
+    71,771 European-ancestry people with a blood clot in the veins and 1,059,740 European-ancestry controls
+    (European-ancestry combined meta-analysis)
   stat_significance: unknown
   study_design: gwas_meta_analysis
   analysis_note: "not in the paper's Tables 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158 (db-gwas-catalog-2026-12-08#q34); P 2e-9 in that record"
   statistical_test: >-
-    Not in the paper's 1 and 2 as read; the value is the GWAS Catalog's record GCST90244158
-    (db-gwas-catalog-2026-12-08#q34)
+    The figure is the GWAS Catalog's entry for this study; the paper's Tables 1 and 2 do not print this spot
   curator: claude-opus-5-5

@@ -37,7 +37,7 @@ genotypes:
     to have one is a decision for your doctor.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 C, 1.54×/copy'
+  phenotype: 'Higher odds: 1 C (1.54× odds/copy)'
   conclusion: >-
     Well established, larger effect (research grade): You carry one copy of the LPA I4399M version, carried by about 4
     in 100 people of European ancestry. Carriers have much higher lipoprotein(a), a blood fat linked to heart disease:
@@ -47,7 +47,7 @@ genotypes:
     what it means for you, is a decision for your doctor.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher odds: 2 C, 1.54×/copy'
+  phenotype: 'Higher odds: 2 C (1.54× odds/copy)'
   conclusion: >-
     Well established, larger effect (research grade): You carry two copies of the LPA I4399M version; fewer than 1 in
     1,000 people do. People with two copies had the highest lipoprotein(a) levels in a large study, about fifteen
@@ -109,7 +109,8 @@ studies:
   study_design: prospective_cohort_in_trial
   analysis_note: "age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years"
   statistical_test: >-
-    Age-adjusted Cox model, carriers against non-carriers, placebo arm, major cardiovascular events over 9.9 years
+    Carriers against non-carriers over 9.9 years of follow-up, adjusted for age, in the group given placebo;
+    the outcome was a major heart or vessel event
   sample_size: 25131
   sample_unit: individuals
   curator: claude-opus-5-5

@@ -92,8 +92,7 @@ studies:
   study_design: gwas
   analysis_note: "Table 4, two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's P; trend P 6.90e-6"
   statistical_test: >-
-    Two copies of risk allele T against none (genotype OR; one copy 1.11, 0.98 to 1.25), with the genotypic test's
-    P; trend P 6.90e-6
+    Two copies of the risk version T against none; for one copy the odds ratio is 1.11 (range 0.98 to 1.25)
   sample_size: 4864
   sample_unit: individuals
   n_cases: 1926
@@ -114,8 +113,9 @@ studies:
   study_design: prospective_cohort
   analysis_note: "unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
   statistical_test: >-
-    Unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; the table names C the risk
-    allele with MAF 0.33, an allele the row does not rely on
+    People followed over time, unadjusted; the hazard ratio is for people with one copy against the paper's
+    reference combination. The table names C the risk version, at a frequency of 0.33; this report does not
+    rely on that naming
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-19956433

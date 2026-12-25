@@ -36,7 +36,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Higher odds: 2 G, 1.12×/copy'
+  phenotype: 'Higher odds: 2 G (1.12× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common G version at this spot
     in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 83 in 100 people of European ancestry
@@ -47,7 +47,7 @@ genotypes:
     person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher odds: 1 G, 1.12×/copy'
+  phenotype: 'Higher odds: 1 G (1.12× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common G version and one of the
     less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in
@@ -93,7 +93,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 2, combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4"
   statistical_test: >-
-    Combined discovery and replication analysis, per risk allele; discovery P 1.47e-6, replication P 1.38e-4
+    Combined discovery and replication analysis, per copy of the risk-raising version
   sample_size: 129741
   sample_unit: individuals
   curator: claude-opus-5-5

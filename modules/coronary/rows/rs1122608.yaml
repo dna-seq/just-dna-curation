@@ -40,7 +40,7 @@ effect:
 genotypes:
 - genotype: G/G
   state: risk
-  phenotype: 'Higher odds: 2 G, 1.08×/copy'
+  phenotype: 'Higher odds: 2 G (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common G version at this spot
     near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this combination. Each copy
@@ -49,7 +49,7 @@ genotypes:
     diagnosis.
 - genotype: G/T
   state: risk
-  phenotype: 'Higher odds: 1 G, 1.08×/copy'
+  phenotype: 'Higher odds: 1 G (1.08× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common G version and one of the
     less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of European ancestry
@@ -85,7 +85,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column"
   statistical_test: >-
-    Per risk allele; the reference study's OR 1.14 (1.09 to 1.19) in the last column
+    Per copy of the risk version; the table's last column gives the earlier study's odds ratio, 1.14 (range
+    1.09 to 1.19)
   sample_size: 49693
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -111,7 +112,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 2, additive, per effect allele, for the published SNP"
   statistical_test: >-
-    Additive, per effect allele, for the published SNP
+    Each copy of the effect allele counted alike, at the spot as published
   curator: claude-opus-5-5
 - note: pmid-23202125
   quote: q11
@@ -129,8 +130,9 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6"
   statistical_test: >-
-    (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; printed
-    combined OR 1.10, stage 2 alone OR 1.06, P 3.72e-6
+    A spot known before this study; the two stages were combined on their strength of evidence, not their
+    sizes, so no combined odds ratio goes with the result. The paper prints a combined odds ratio of 1.10, and
+    1.06 for stage 2 alone
   curator: claude-opus-5-5
 - note: pmid-36474045
   quote: q40
@@ -166,7 +168,7 @@ studies:
   effect_allele: T
   study_design: case_control
   statistical_test: >-
-    T with decreased coronary prevalence; the abstract gives no OR or P for this variant
+    T went with less coronary disease; the paper's summary gives no figure for this spot
   sample_size: 983
   sample_unit: individuals
   n_cases: 692
@@ -187,7 +189,7 @@ studies:
   study_design: meta_analysis
   analysis_note: "pooled; the genetic model and P are not in the abstract"
   statistical_test: >-
-    Pooled; the genetic model and P are not in the abstract
+    Pooled; the paper's summary does not say how copies were counted
   curator: claude-opus-5-5
 - note: pmid-23380588
   quote: q1
@@ -202,5 +204,6 @@ studies:
   study_design: meta_analysis
   analysis_note: "associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract"
   statistical_test: >-
-    Associated in European-ancestry studies at P below 0.05, not in Asian ones; no allele in the abstract
+    A link in studies of European ancestry, short of the strict bar for a genetic finding, and none in Asian
+    ones; the paper's summary names no version
   curator: claude-opus-5-5

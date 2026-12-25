@@ -47,6 +47,6 @@ flags:
   - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
 
 heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
-  - {trait: "gain in VO2max from training", kind: "family", value: "0.47", cites: ["pmid-21183627#q1"], groups: [training_response], short: "Gain in fitness from training, families", note: "HERITAGE families, 20 weeks of standardized training"}
-  - {trait: "VO2max (fitness level)", kind: "family", value: "0.72", cites: ["pmid-26787216#q1"], groups: [fitness_lead, heart_rate_informed], short: "Fitness level, family study", note: "VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"}
+  - {trait: "gain in VO2max from training", kind: "family", value: "0.47", cites: ["pmid-21183627#q1"], groups: [training_response], short: "Gain in fitness from training, families", note: "From families in a training study called HERITAGE, who all followed the same 20-week programme"}
+  - {trait: "VO2max (fitness level)", kind: "family", value: "0.72", cites: ["pmid-26787216#q1"], groups: [fitness_lead, heart_rate_informed], short: "Fitness level, family study", note: "From twin and sibling studies of children and young adults, pooled. Fitness there is the most oxygen the body can use per minute at full effort (VO2max), per kg of body weight; the studies in this section count it per kg of body weight without its fat"}
   - {trait: "athlete status", kind: "twin", value: "0.66", cites: ["pmid-18179392#q1"], groups: [candidate_gene], short: "Being an athlete, twin study", note: "British women twins; competed at county or national level"}

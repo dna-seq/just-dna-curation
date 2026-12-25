@@ -49,7 +49,7 @@ genotypes:
     cholesterol, smoking, diabetes and family history. This is not a diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 T, 1.37×/copy'
+  phenotype: 'Higher odds: 1 T (1.37× odds/copy)'
   conclusion: >-
     Well established, moderate effect (research grade): You carry one copy of the less common T version at this spot
     in the LPA gene, which makes lipoprotein(a), a cholesterol-carrying particle in the blood. An estimated 14 in 100
@@ -62,7 +62,7 @@ genotypes:
     more overall. This is not a diagnosis.
 - genotype: T/T
   state: risk
-  phenotype: 'Higher odds: 2 T, 1.37×/copy'
+  phenotype: 'Higher odds: 2 T (1.37× odds/copy)'
   conclusion: >-
     Well established, moderate effect (research grade): You carry two copies of the less common T version at this spot
     in the LPA gene, which makes lipoprotein(a), a cholesterol-carrying particle in the blood. Fewer than 1 in 100

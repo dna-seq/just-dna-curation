@@ -103,7 +103,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.20 (0.83 to 1.73), homozygote 1.44 (0.69 to 2.99) for the table's risk allele C, whose labelling is unclear"
   statistical_test: >-
-    Heterozygote HR 1.20 (0.83 to 1.73), homozygote 1.44 (0.69 to 2.99) for the paper's risk allele C, whose labelling is
-    unclear
+    Hazard ratio 1.20 (range 0.83 to 1.73) for one copy and 1.44 (range 0.69 to 2.99) for two copies of the
+    paper's risk version C, whose labelling is unclear
   n_cases: 137
   curator: claude-opus-5-5
