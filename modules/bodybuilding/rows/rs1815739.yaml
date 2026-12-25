@@ -12,6 +12,17 @@ tier:
   - pmid-38609671#q3
   - pmid-40845214#q3
   previous_tier: none
+effect:
+  effect_allele: C
+  effect_size: 1.28
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of the C version, power athletes against other people
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38609671#q3
 genotypes:
 - genotype: T/T
   state: neutral

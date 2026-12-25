@@ -28,7 +28,7 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.014× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
     Not confirmed (research grade): You carry two copies of the C version at this spot near the SMAD3 gene. An estimated 8
     in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease in 2007,
@@ -37,7 +37,7 @@ genotypes:
     smoking, diabetes and family history are what matter. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.014× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
     Not confirmed (research grade): You carry one copy of the C version and one of the T version at this spot near the SMAD3
     gene. An estimated 41 in 100 people of European ancestry carry this combination. This spot was first linked to coronary
@@ -46,7 +46,7 @@ genotypes:
     pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
 - genotype: T/T
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.014× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
     Not confirmed (research grade): You carry two copies of the T version at this spot near the SMAD3 gene. An estimated 50
     in 100 people of European ancestry carry this combination. This spot was first linked to coronary artery disease in 2007,
@@ -127,7 +127,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the table's risk allele C"
   statistical_test: >-
-    Heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the's risk allele C
+    Heterozygote HR 1.04 (0.80 to 1.35), homozygote 1.08 (0.64 to 1.81) for the paper's risk allele C
   n_cases: 137
   curator: claude-opus-5-5
 - note: pmid-35768776

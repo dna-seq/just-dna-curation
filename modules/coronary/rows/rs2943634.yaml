@@ -3,24 +3,31 @@ gene: IRS1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier B kept, as seeded, and the direction stands: C is the higher-risk allele, A the lower-risk one. The anchor's significance
-  is for its lead at the locus, rs952227 (A lower-risk, OR 0.963, P 1.1e-12, pmid-36474045#q30, q31; IRS1 the nearest gene
-  there): r2 1.00 and D' 1.00 in 1000 Genomes Europeans (db-ensembl-116#q161). At r2 1 the alleles pair one to one, and the
-  frequencies say which pair: this row's A and the lead's A are both 0.341 in Europeans (db-ensembl-116#q252, q254), so this
-  row's A goes with the lead's lower-risk A. No further publication read is genome-wide significant for it, which tier A needs.
-  Klarin 2017's IRS1 lead rs2972146 (T risk, P 1.46e-9) is genome-wide only with UK Biobank, inside the anchor's sample; its
-  exome stage alone gives P 2.0e-7 (pmid-28714974#q3, read 2026-12-13), so it is no independent replication and the tier stays
-  B. The WTCCC scan found C the risk allele, OR 1.22 (1.11 to 1.33), P 1.2e-5, and the German MI Family Study replicated it,
-  OR 1.20, P 0.004 (pmid-17634449#q6, q7, header q5); a nine-study European replication found OR 1.05, P 0.032 (pmid-19164808#q7);
-  the US PAGE study's women gave C an HR of 1.07 (1.04 to 1.11), P 6.7e-6 (pmid-22042884#q5, header q3). The Cardiovascular
-  Biomarker Genetics Collaboration's OR 1.08 does not say which allele it counts (pmid-21804106#q5). Two small cohorts found
-  no association: EPIC-Potsdam with heart attack, A HR 1.02, P 0.83 in 211 cases (pmid-22207032#q1), and Framingham with coronary
-  heart disease, P 0.55 in 137 events (pmid-20017983#q4); both are far too small to count as a large null. Flagged `locus_overlap:rs952227`
-  and kept beside the lead (Decision 2). Borysova's hand-set weights (+0.2, 0, -0.8) are kept, as the requirements keep legacy
-  weights. The conclusions are rewritten. The seed's stroke sentences rest on the EPIC-Potsdam abstract, where A went with
-  lower ischemic stroke risk (HR 0.66), a different disease; they are dropped from the coronary texts. A Framingham study
-  found no link with artery-wall measures (pmid-23659870#q1). A review the seed cites has no abstract or cached text (pmid-19750184).
-  Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q252).
+  Tier B kept, as seeded, and the direction stands: C is the higher-risk allele, A the lower-risk one. The
+  anchor's significance is for its lead at the locus, rs952227 (A lower-risk, OR 0.963, P 1.1e-12,
+  pmid-36474045#q30, q31; IRS1 the nearest gene there): r2 1.00 and D' 1.00 in 1000 Genomes Europeans
+  (db-ensembl-116#q161). At r2 1 the alleles pair one to one, and the frequencies say which pair: this row's
+  A and the lead's A are both 0.341 in Europeans (db-ensembl-116#q252, q254), so this row's A goes with the
+  lead's lower-risk A. No further publication read is genome-wide significant for it, which tier A needs.
+  Klarin 2017's IRS1 lead rs2972146 (T risk, P 1.46e-9) is genome-wide only with UK Biobank, inside the
+  anchor's sample; its exome stage alone gives P 2.0e-7 (pmid-28714974#q3, read 2026-12-13), so it is no
+  independent replication and the tier stays B. The WTCCC scan found C the risk allele, OR 1.22 (1.11 to
+  1.33), P 1.2e-5, and the German MI Family Study replicated it, OR 1.20, P 0.004 (pmid-17634449#q6, q7,
+  header q5); a nine-study European replication found OR 1.05, P 0.032 (pmid-19164808#q7); the US PAGE
+  study's women gave C an HR of 1.07 (1.04 to 1.11), P 6.7e-6 (pmid-22042884#q5, header q3). The
+  Cardiovascular Biomarker Genetics Collaboration's OR 1.08 does not say which allele it counts
+  (pmid-21804106#q5). Two small cohorts found no association: EPIC-Potsdam with heart attack, A HR 1.02, P
+  0.83 in 211 cases (pmid-22207032#q1), and Framingham with coronary heart disease, P 0.55 in 137 events
+  (pmid-20017983#q4); both are far too small to count as a large null. Flagged `locus_overlap:rs952227` and
+  kept beside the lead (Decision 2). Borysova's hand-set weights (+0.2, 0, -0.8) are kept, as the
+  requirements keep legacy weights. The conclusions are rewritten. The seed's stroke sentences rest on the
+  EPIC-Potsdam abstract, where A went with lower ischemic stroke risk (HR 0.66), a different disease; they
+  are dropped from the coronary texts. A Framingham study found no link with artery-wall measures
+  (pmid-23659870#q1). A review the seed cites has no abstract or cached text (pmid-19750184). Genotype
+  shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q252). Since 2026-12-25 the
+  headline, state and text all count A, the letter the anchor's figure is for and the one rs952227, the same
+  signal, counts; the headline had counted C over a result marked neutral. No figure stands in the headline,
+  because it was measured at rs952227.
 tier:
   value: B
   cites:
@@ -29,36 +36,36 @@ tier:
 genotypes:
 - genotype: A/A
   state: protective
-  phenotype: 'Coronary disease: 0 C copies'
+  phenotype: 'Lower odds: 2 A'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A version at this
-    spot near the IRS1 gene. An estimated 12 in 100 people of European ancestry carry this combination. Each copy of A was
-    linked to slightly lower odds of coronary artery disease, about 4 % per copy, through a nearby variant studied in over
-    a million people of mostly European ancestry. This module also reports the same signal through rs952227, so the two are
-    one finding, not two. Here you are compared with people who carry A/C; that row is compared with its most common combination,
-    so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the less common A
+    version at this spot near the IRS1 gene. An estimated 12 in 100 people of European ancestry carry this
+    combination. The A version was linked to lower odds of coronary artery disease, about 4 % lower for one
+    copy. That figure was measured at rs952227, a spot nearby that is inherited together with this one, in
+    over a million people of mostly European ancestry. This module also reports the same signal through
+    rs952227, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter
     far more. This is not a diagnosis.
 - genotype: A/C
-  state: neutral
-  phenotype: 'Higher odds: 1 C (proxy rs952227)'
+  state: protective
+  phenotype: 'Lower odds: 1 A'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry one copy of the A version, linked to slightly
-    lower odds of coronary artery disease, and one of the C version, linked to slightly higher odds, at this spot near the
-    IRS1 gene. An estimated 44 in 100 people of European ancestry carry this combination. In 1,150,790 participants, the study
-    reported an odds ratio of 0.963 per A compared with G at nearby rs952227 (P = 1.1e-12). The two sites tracked together
-    in the European reference panel. They represent one finding. Blood pressure, cholesterol, smoking and diabetes matter
-    far more. This is not a diagnosis.
+    Genome-wide in one large study, small effect (research grade): You carry one copy of the less common A
+    version and one of the C version at this spot near the IRS1 gene. An estimated 44 in 100 people of
+    European ancestry carry this combination. The A version was linked to lower odds of coronary artery
+    disease, about 4 % lower for one copy. That figure was measured at rs952227, a spot nearby that is
+    inherited together with this one, in over a million people of mostly European ancestry. This module also
+    reports the same signal through rs952227, so the two are one finding, not two. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
-  state: risk
-  phenotype: 'Higher odds: 2 C (proxy rs952227)'
+  state: neutral
+  phenotype: 'Coronary disease: 0 A copies'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry two copies of the common C version at this spot
-    near the IRS1 gene. An estimated 43 in 100 people of European ancestry carry this combination. Each copy of C was linked
-    to slightly higher odds of coronary artery disease, about 4 % per copy, through a nearby variant studied in over a million
-    people of mostly European ancestry. This module also reports the same signal through rs952227, so the two are one finding,
-    not two. Here you are compared with people who carry A/C; that row is compared with its most common combination, so the
-    two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
-    This is not a diagnosis.
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the common C
+    version at this spot near the IRS1 gene. An estimated 43 in 100 people of European ancestry carry this
+    combination. You have no copy of the A version, which was linked to lower odds of coronary artery disease,
+    about 4 % lower for one copy. This module also reports the same signal through rs952227, so the two are
+    one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 flags:
 - token: locus_overlap:rs952227
   cites:
@@ -186,7 +193,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the table's risk allele C, whose labelling is unclear"
   statistical_test: >-
-    Heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the's risk allele C, whose labelling is
+    Heterozygote HR 1.08 (0.84 to 1.39), homozygote 1.16 (0.71 to 1.92) for the paper's risk allele C, whose labelling is
     unclear
   n_cases: 137
   curator: claude-opus-5-5

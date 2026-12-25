@@ -32,7 +32,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Coronary disease: non-carrier (comparator)'
+  phenotype: 'Coronary disease: 0 T copies'
   conclusion: >-
     Rare change, larger effect (research grade): You do not carry the APOB R3527Q change that causes familial defective apolipoprotein
     B-100. This is the result almost everyone has; it tells you nothing about your other inherited or lifestyle risks for

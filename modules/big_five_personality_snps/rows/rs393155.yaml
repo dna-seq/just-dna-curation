@@ -86,7 +86,7 @@ studies:
   effect_size: -0.01347
   effect_measure: beta
   effect_unit: >-
-    change in the score for the general factor of neuroticism per copy of the effect allele; the's column is headed
+    change in the score for the general factor of neuroticism per copy of the effect allele; the paper's column is headed
     odds ratio and holds a beta, which the GWAS Catalog read the same way
   analysis_note: "genome-wide association scan in the UK Biobank; Supplementary Table 3, the line where this variant is its own lead, the other letter being A"
   statistical_test: >-

@@ -25,35 +25,48 @@ tier:
   - pmid-21378990#q7
   - pmid-36474045#q21
   - db-ensembl-116#q171
+effect:
+  effect_allele: C
+  effect_size: 1.14
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-21378990#q7
 genotypes:
 - genotype: T/T
   state: neutral
   phenotype: 'Coronary disease: 0 C copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the common T version at this spot near the WDR12
-    and NBEAL1 genes. An estimated 76 in 100 people of European ancestry carry this combination. You have no copy of the C
-    version linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends far more on blood
-    pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the common T version at this spot
+    near the WDR12 and NBEAL1 genes. An estimated 76 in 100 people of European ancestry carry this
+    combination. You have no copy of the C version linked to higher odds of coronary artery disease here. Your
+    overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history.
+    This is not a diagnosis.
 - genotype: C/T
   state: risk
   phenotype: 'Higher odds: 1 C, 1.14×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the less common C version at this spot near the
-    WDR12 and NBEAL1 genes. An estimated 23 in 100 people of European ancestry carry this combination. Each copy of C was
-    linked to slightly higher odds of coronary artery disease, about 12 to 14 % per copy in large studies of mostly European
-    ancestry. This module also reports the same signal through rs148812085, so the two are one finding, not two. Here you
-    are compared with people who carry T/T; that row is compared with its most common combination, so the two lines can point
-    different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the less common C version at this
+    spot near the WDR12 and NBEAL1 genes. An estimated 23 in 100 people of European ancestry carry this
+    combination. Each copy of C was linked to higher odds of coronary artery disease, about 12 to 14 % per
+    copy in large studies of mostly European ancestry. This module also reports the same signal through
+    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T; that
+    row is compared with its most common combination, so the two lines can point different ways for the same
+    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
   state: risk
   phenotype: 'Higher odds: 2 C, 1.14×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the
-    WDR12 and NBEAL1 genes. An estimated 2 in 100 people of European ancestry carry this combination. Each copy of C was linked
-    to slightly higher odds of coronary artery disease, about 12 to 14 % per copy in large studies of mostly European ancestry.
-    This module also reports the same signal through rs148812085, so the two are one finding, not two. Here you are compared
-    with people who carry T/T; that row is compared with its most common combination, so the two lines can point different
-    ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the less common C version at this
+    spot near the WDR12 and NBEAL1 genes. An estimated 2 in 100 people of European ancestry carry this
+    combination. Each copy of C was linked to higher odds of coronary artery disease, about 12 to 14 % per
+    copy in large studies of mostly European ancestry. This module also reports the same signal through
+    rs148812085, so the two are one finding, not two. Here you are compared with people who carry T/T; that
+    row is compared with its most common combination, so the two lines can point different ways for the same
+    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs148812085
   cites:

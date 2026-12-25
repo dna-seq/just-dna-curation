@@ -1,5 +1,11 @@
 ## 2026-12-25
 
+- coronary, the review of 2.4.6: headline, state and text count the same letter at rs964184, rs1746048, rs2943634 and rs599839 (production
+  2.4.x shows "Lower odds" over a higher-risk result at the first). Seventeen spots carry the effect their headline prints as data;
+  five "not confirmed" spots and rs181100621 lose a figure nobody could place. rs1333049, C against G near one half, reads "cannot be
+  matched" for two of the same letter. "Slightly" and its kin are gone, and the study cells name no software.
+- bodybuilding: ACTN3's odds stand in the data as well as the headline. Big Five, bones_joints_pain and skin_looks: study cells that
+  read "the's" say "the paper's".
 - **`curate check rows` refuses a result that names a person's version where the letters cannot say it.** At a spot flagged
   `strand_unconfirmed` whose two letters are A and T, or C and G, two of the same letter must be neutral and say "cannot be
   matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.

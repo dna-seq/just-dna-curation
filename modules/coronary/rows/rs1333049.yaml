@@ -3,31 +3,48 @@ gene: CDKN2B-AS1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands. The 9p21.3 signal was genome-wide significant in WTCCC (P 1.8e-14, pmid-17634449#q1) and, as a further publication,
-  in Schunkert 2008's meta-analysis with earlier published samples (OR 1.24, P 6.0e-10, pmid-18362232#q3), where C is the
-  risk allele, OR 1.29 per copy over its own seven case-control studies (pmid-18362232#q1, q2); that meta-analysis's independence
-  of the anchor is unknown, which counts by the requirements' default. The anchor's genome-wide significance is for its 9p21
-  lead rs2891168 (G higher-risk, OR 0.840 for A, P 5.0e-278, pmid-36474045#q11, q12): r2 0.88 in 1000 Genomes Europeans and
-  0.86 in East Asians, D' 0.97 (db-ensembl-116#q155, q156). This row's C is taken to pair with the lead's G because both are
-  the risk allele of one signal; the LD records give no phase. Flagged `locus_overlap:rs2891168` and kept beside the lead
-  (Decision 2). Borysova's hand-set weights (-0.9 one copy, -1.6 two) are kept as the requirements keep legacy weights. The
-  conclusions are rewritten: the seed's "1.5x" and "1,9x" figures are not in the abstracts read. Genotype shares in the texts
-  are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q230).
+  Tier A stands. The 9p21.3 signal was genome-wide significant in WTCCC (P 1.8e-14, pmid-17634449#q1) and,
+  as a further publication, in Schunkert 2008's meta-analysis with earlier published samples (OR 1.24, P
+  6.0e-10, pmid-18362232#q3), where C is the risk allele, OR 1.29 per copy over its own seven case-control
+  studies (pmid-18362232#q1, q2); that meta-analysis's independence of the anchor is unknown, which counts
+  by the requirements' default. The anchor's genome-wide significance is for its 9p21 lead rs2891168 (G
+  higher-risk, OR 0.840 for A, P 5.0e-278, pmid-36474045#q11, q12): r2 0.88 in 1000 Genomes Europeans and
+  0.86 in East Asians, D' 0.97 (db-ensembl-116#q155, q156). This row's C is taken to pair with the lead's G
+  because both are the risk allele of one signal; the LD records give no phase. Flagged
+  `locus_overlap:rs2891168` and kept beside the lead (Decision 2). Borysova's hand-set weights (-0.9 one
+  copy, -1.6 two) are kept as the requirements keep legacy weights. The conclusions are rewritten: the
+  seed's "1.5x" and "1,9x" figures are not in the abstracts read. Genotype shares in the texts are estimated
+  from 1000 Genomes allele frequencies (db-ensembl-116#q230). C and G are mirror letters and C is 0.47 in
+  Europeans (db-ensembl-116#q230), so two of the same letter cannot be matched to the studies and carry no
+  direction since 2026-12-25; one of each is one copy whichever strand was read.
 tier:
   value: A
   cites:
   - pmid-17634449#q1
   - pmid-18362232#q3
   - pmid-36474045#q11
+effect:
+  effect_allele: C
+  effect_size: 1.24
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-18362232#q3
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Coronary disease: 0 C copies'
+  phenotype: 'Coronary disease: cannot be matched'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the G version at this 9p21 spot near the CDKN2B-AS1
-    gene, the region most studied for coronary artery disease; an estimated 28 in 100 people of European ancestry carry this
-    combination. It carries no raised risk here: the other combinations are compared with it. Your overall heart risk depends
-    far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    At this 9p21 spot near the CDKN2B-AS1 gene, the region most studied for coronary artery disease, your
+    genome file shows G/G. The two versions here are mirror letters on the two strands of DNA and are about
+    equally common, so which of them the studies counted cannot be matched to your file with certainty. This
+    result therefore says nothing about your own heart. For reference only: in seven case-control studies each
+    copy of the C version went with about 29 % higher odds of coronary artery disease. This module reports the
+    same signal through rs2891168 and rs4977574, whose letters can be matched, so read those instead. This is
+    not a diagnosis.
 - genotype: C/G
   state: risk
   phenotype: 'Higher odds: 1 C, 1.24×/copy'
@@ -39,16 +56,20 @@ genotypes:
     so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter
     far more. This is not a diagnosis.
 - genotype: C/C
-  state: risk
-  phenotype: 'Higher odds: 2 C, 1.24×/copy'
+  state: neutral
+  phenotype: 'Coronary disease: cannot be matched'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the C version at this 9p21 spot near the CDKN2B-AS1
-    gene, as an estimated 22 in 100 people of European ancestry do. In seven case-control studies each copy of C went with
-    about 29 % higher odds of coronary artery disease, roughly 1.7 times the odds for two copies if the copies add up. This
-    module also reports the same signal through rs2891168, so the two are one finding, not two. Here you are compared with
-    people who carry G/G; that row is compared with its most common combination, so the two lines can point different ways
-    for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    At this 9p21 spot near the CDKN2B-AS1 gene, the region most studied for coronary artery disease, your
+    genome file shows C/C. The two versions here are mirror letters on the two strands of DNA and are about
+    equally common, so which of them the studies counted cannot be matched to your file with certainty. This
+    result therefore says nothing about your own heart. For reference only: in seven case-control studies each
+    copy of the C version went with about 29 % higher odds of coronary artery disease. This module reports the
+    same signal through rs2891168 and rs4977574, whose letters can be matched, so read those instead. This is
+    not a diagnosis.
 flags:
+- token: strand_unconfirmed
+  cites:
+  - db-ensembl-116#q230
 - token: locus_overlap:rs2891168
   cites:
   - db-ensembl-116#q155

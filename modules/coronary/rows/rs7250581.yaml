@@ -22,28 +22,31 @@ tier:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.023× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
-    Not confirmed (research grade): You carry A/A at this spot near the VSTM2B gene. About 3 in 100 people of European ancestry
-    carry this combination, by an estimate. Although an early genome scan linked two copies of G to higher odds of coronary
-    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
-    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+    Not confirmed (research grade): You carry A/A at this spot near the VSTM2B gene. About 3 in 100 people of
+    European ancestry carry this combination, by an estimate. Although an early genome scan linked two copies
+    of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear link
+    when copies were added up, so no effect is confirmed for this spot. Blood pressure, cholesterol, smoking,
+    diabetes and family history are what matter. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.023× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
-    Not confirmed (research grade): You carry A/G at this spot near the VSTM2B gene. About 27 in 100 people of European ancestry
-    carry this combination, by an estimate. Although an early genome scan linked two copies of G to higher odds of coronary
-    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
-    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+    Not confirmed (research grade): You carry A/G at this spot near the VSTM2B gene. About 27 in 100 people of
+    European ancestry carry this combination, by an estimate. Although an early genome scan linked two copies
+    of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear link
+    when copies were added up, so no effect is confirmed for this spot. Blood pressure, cholesterol, smoking,
+    diabetes and family history are what matter. This is not a diagnosis.
 - genotype: G/G
   state: neutral
-  phenotype: 'Coronary disease: not confirmed, 1.023× odds'
+  phenotype: 'Coronary disease: not confirmed'
   conclusion: >-
-    Not confirmed (research grade): You carry G/G at this spot near the VSTM2B gene. About 70 in 100 people of European ancestry
-    carry this combination, by an estimate. Although an early genome scan linked two copies of G to higher odds of coronary
-    artery disease, a meta-analysis of over 80,000 people found no clear link for each copy, so no effect is confirmed for
-    this spot. Blood pressure, cholesterol, smoking, diabetes and family history are what matter. This is not a diagnosis.
+    Not confirmed (research grade): You carry G/G at this spot near the VSTM2B gene. About 70 in 100 people of
+    European ancestry carry this combination, by an estimate. Although an early genome scan linked two copies
+    of G to higher odds of coronary artery disease, a meta-analysis of over 80,000 people found no clear link
+    when copies were added up, so no effect is confirmed for this spot. Blood pressure, cholesterol, smoking,
+    diabetes and family history are what matter. This is not a diagnosis.
 flags: []
 studies:
 - note: pmid-21378990
