@@ -1,4 +1,4 @@
-# Heart and vessels, version 0.1.0
+# Heart and vessels, version 0.1.1
 
 A module about blood pressure: the upper number of a reading, the lower number, and the gap between them. Each row
 says which version of a DNA spot went, on average, with a slightly higher or lower reading among the participants of
@@ -8,7 +8,7 @@ module tells a person what their blood pressure is or will be. Not a diagnosis. 
 where they stand in a minute, and weight, salt, alcohol and exercise move blood pressure far more than any spot
 listed here.
 
-This is the module's first release, and it reports blood pressure only. Its plan also covers heart rhythm, the heart
+This module reports blood pressure only for now. Its plan also covers heart rhythm, the heart
 muscle and its valves, and the blood vessels; those sections wait for their studies to be read, and will arrive in
 later versions.
 
@@ -48,6 +48,15 @@ that exact measure: it never means that no DNA spots were found.
 
 The two figures are twin estimates of everything inherited, not the share these spots explain. The 113 spots of this module
 each move a reading by so little that together they still explain only a small part of it.
+
+## What changed in 0.1.1
+
+- **The rows on the gap between the two numbers now say that it is a gap.** Their headlines read "Pressure gap", and the texts
+  say "wider" or "narrower". Before, they said "pulse pressure" and "a reading higher", which could be taken for something else.
+- Nine spots that the study also links to a second number now name it in their text.
+- At two spots, rs12134085 and rs56312513, the groups in the study agreed on the direction and not on the size. The text says so.
+- The study details give the number of people read at each spot, not only the largest number in the study.
+- No spot was added or removed, and no study's figure changed.
 
 ## What changed in 0.1.0
 
