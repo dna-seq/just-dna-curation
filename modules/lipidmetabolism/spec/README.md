@@ -42,11 +42,12 @@ section holds rows of more than one trait, its row names each.
   | What it adds up | Score | Spots it reads | Tested in |
   |---|---|---:|---|
   | Good cholesterol | PGS002955 (Ma 2022) | 16,393 | 9,320 people of European ancestry |
-  | Bad cholesterol | PGS000115 (Trinder 2020) | 223 | 455,191 people of European ancestry, and smaller groups of African and East Asian ancestry |
+  | Bad cholesterol | PGS000115 (Trinder 2020) | 223 | 439,871 people of European, 10,640 of East Asian and 4,680 of African ancestry |
   | Blood fats | PGS003150 (Ma 2022) | 5,113 | 9,592 people of European ancestry |
 
   A score is shown only when at least half of its spots can be read. The scores for good cholesterol and blood fats were
-  built and tested in people of European ancestry only, so they say less about anyone else. No score was found that we
+  built and tested in people of European ancestry only, so they say less about anyone else. The score for bad
+  cholesterol was built in people of European, African American and Hispanic ancestry. No score was found that we
   trust enough for lipoprotein(a).
 - **Results that raise bad cholesterol, blood fats or lipoprotein(a) now say so.** 1,658 results that earlier versions
   marked as neutral are marked as raising the level. Good cholesterol results stay neutral, because more of it is not
@@ -55,7 +56,8 @@ section holds rows of more than one trait, its row names each.
   or two copies of T are marked as protected; before, the text spoke of the common version raising the level.
 - **Nine headlines no longer show a figure that belongs to other people.** Someone with no copy of a rare heart-disease
   version read the odds of those who carry it; now they read "no copies".
-- **P values left the sentences.** 3,057 results named one; it stays in the study details.
+- **Most P values left the sentences.** 3,057 results named one and no longer do; it stays in the study details. Another
+  108 results, for 36 spots, still name theirs.
 - No spot was added or removed. Versions 3.0.8 and 3.0.9 were the registry's own recompiles of 3.0.7 and carried no
   change of ours.
 

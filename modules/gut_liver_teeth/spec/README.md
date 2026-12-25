@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.3)
+# Gut, liver and teeth (version 0.3.6)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -110,7 +110,7 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
 - **The rest:** each spot changes the odds by less than about 1.6 times per copy, most by under 1.2 times.
 
-Nothing is summed into a score.
+No result here is added up with another. The one polygenic score, for gallstones, is a published one and stands apart.
 
 ## How heritable is it
 
@@ -146,6 +146,19 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.6
+
+- **One spot could give the wrong result, and is corrected.** It is on chromosome 10 near the VSTM4 gene, for
+  diverticular disease, and was listed as rs5784791. People there differ by one added letter. Earlier versions listed
+  that change and also its reverse, which nobody was found to carry, so a report could match a person to the wrong one.
+  The study's figure is unchanged. If you read an earlier report, look at this one again.
+- **One small polygenic score, for gallstones: PGS001174.** A polygenic score adds up many spots into one number and
+  ranks a person within a reference group. This one reads 970 spots. It was built in people of European ancestry and
+  tested in 67,425 of them, so it says less about anyone else. A higher score means gallstones are more common. It is for
+  research only, and it does not say that you have them or will get them.
+- **How each study was done is said in plainer words.** Every other spot, what it shows and how strong the evidence is are
+  as in 0.3.3. The versions between were the registry's own recompiles and carried no change of ours.
 
 ## What changed in 0.3.3
 

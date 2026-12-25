@@ -1,0 +1,2 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
+PGS001174,MONDO_0005346,Gallstones score (Tanigawa 2022): a higher score means gallstones are more common; tested in 67425 Europeans; 970 variants,gallstones,EUR,UK Biobank,0.5,research_only

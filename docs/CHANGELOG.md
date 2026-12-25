@@ -6,6 +6,8 @@
   seat's script. Open findings: thrombophilia's rs1572088853 is listed both ways in `spec/resolution.csv`; 19 changes are
   too rare to tell; two brain_ageing rows have no place yet; two thrombophilia records could not be read. The genome is
   read once for all modules instead of once per chromosome and module: about 100 seconds, where it passed four minutes.
+- gut_liver_teeth 0.3.6 on the polygon (digest 7048ec9e0143): 10:49109488 A>AT replaces rs5784791, which had listed both directions of the change (production 0.3.5 still does); one small score for gallstones, PGS001174.
+- bones_joints_pain 0.1.1 rebuilt on the polygon (digest 473da7ad7e6e, replacing 952667b380e9, which review held): rs5800113, rs9340850 and rs77651711 name the insertion or deletion people carry, where they had named its reverse, live in production 0.1.0. 32 headlines gain "per copy".
 - Four rows named the wrong letter as the reference, so a person with the usual version was told the opposite result: rs5800113,
   rs9340850 and rs77651711 in bones_joints_pain, rs5784791 in gut_liver_teeth. Each is renamed to the change people really
   carry, settled by the paper's own frequency, the 1000 Genomes Europeans and the GRCh38 sequence. The effects and the

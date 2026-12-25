@@ -912,17 +912,33 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
 - **Next builds:** gut (PGS001174 gallstones), eyes (PGS001322 glaucoma), heart_vessels (PGS003075, PGS002895), brain_ageing
   (PGS004008; it counts APOE, which that module leaves out: say so). All are built in Europeans: `training_ancestry` EUR.
 
-## 2026-12-25, ~03:50 local — bones held: four reversed insertions/deletions, live in production
+## 2026-12-25, ~04:05 local — state for the next holder (start here)
 
-- **The first thing to do:** rebuild bones_joints_pain 0.1.1 and gut_liver_teeth (check both registries for its next free
-  number; production 0.3.5) as soon as the curator corrects rs5800113, rs9340850, rs77651711 (bones) and rs5784791 (gut).
-  Each row names the reverse of the change people carry, so its results are swapped. Production bones 0.1.0 and gut
-  0.3.5 show them now. Asked in the bones topic, reply by ~04:20 local. If there is no answer, ask the lead.
-- **How it was found:** the D32 reviewer held bones 0.1.1 (its `VERDICT.md` is beside the page; everything else passed).
-  `indel_events.py` in the audits folder compares every module's insertions and deletions with Ensembl frequencies: 66
-  spots, 48 changes right, 4 reversed, 19 unsettled (mostly rare ones with no frequency). Run it before any publish of a module with such rows.
-- **After the rebuild:** a new page from just-dna-lite, a reviewer on the changed rows, then production.
-- **My own README items for bones:** say that a "How to read this section" note is for checkers or put it in plain words; say
-  why the hip introduction counts 11,516 people and rs4142680 counts 8,401 (two biobanks lacked that spot).
-- **Review running:** lipid 3.0.10, verdict to `cohort_33102af/review_lipid/VERDICT.md`. Then coronary 2.4.6, then
-  bodybuilding 2.0.5 (its page is in the same folder). Big Five and skin pages are rendering.
+Anton's standing word: review with a D32 substitute subagent, and publish what passes (D19). No production publish was made
+tonight.
+
+| Module | Polygon build | Next |
+|---|---|---|
+| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **first.** Production 0.1.0 shows three results the wrong way round (rs5800113, rs9340850, rs77651711). Page asked (654878854); review the three rows, the 32 "per copy" headlines and the hip text; everything else passed on 952667b380e9. Then production |
+| **gut_liver_teeth 0.3.6** | 7048ec9e0143 | **second.** Production 0.3.5 lists both directions at rs5784791. Page asked; full review (never reviewed as a cohort page), then production |
+| lipidmetabolism 3.0.10 | d8e4582c2a88, **held** | wait for the curator's strand rows and P values (654878519) and just-dna-lite's score titles (654878602); re-export, rebuild, new page. My own fixes to pgs.csv and README are committed, not built |
+| coronary 2.4.6 | 10804a95d62b | page in `cohort_33102af/`; review next, production is 2.4.4 |
+| bodybuilding 2.0.5 | 836b854c7b0a | page in `cohort_33102af/`; review; production still shows eight Low scores |
+| Big Five 3.2.11 | 1ea0f1671b1a | page in `cohort_d2fc420/`; review; production still shows eight Low scores |
+| skin_looks 0.4.7 | 5bf955c06b79 | page in `cohort_d2fc420/`; review |
+
+- **The score titles** (HDL, LDL, EUR, Z-Score) held lipid. Every page with a score has the same template fault, so ask
+  just-dna-lite where it stands before reviewing the scores of coronary, Big Five, skin and gut.
+- **Reviews:** one at a time; the brief is `brief_common.txt` in the audits folder; the last two prompts are in this
+  session's transcript, the scripts in `cohort_ec18312/review_bones/`. Each reviewer writes `VERDICT.md`. A clear kills a
+  running reviewer, so reset only between them.
+- **thrombophilia, before its next build:** delete the line of `spec/resolution.csv` that lists rs1572088853 as T>TC (line
+  70), and check that enrichment does not bring it back. Production 3.0.4 was read tonight and serves only the right change.
+- **`training_ancestry` prints as "trained in"**, so name a group only where the score was both built and shown to work.
+  Read "European 455,191" in the catalogue with care: for PGS000115 it was the total of three groups.
+- `indel_events.py` in the audits folder tests insertions and deletions against population frequencies; the lead has been
+  asked to take it into `curate check indels`. Exports take two to three minutes on a busy node: run them in the background.
+- **Then:** eyes_ears (PGS001322), heart_vessels (PGS003075, PGS002895), brain_ageing (PGS004008, which counts APOE), and the
+  re-exports the curator asked for (thrombophilia, coronary, statin_response). The three production pages (bodybuilding, statin,
+  drug) still lack a verdict; bodybuilding's is now superseded by 2.0.5.
+- Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` is the build trace of 2.4.6; commit it with coronary.
