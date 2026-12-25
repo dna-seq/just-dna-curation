@@ -342,6 +342,16 @@ def test_an_empty_answer_is_none_held_and_an_error_bean_is_held(service, tmp_pat
                  supplement=True).supplement is Supplement.NOT_IN_EUROPEPMC
 
 
+def test_an_archive_that_did_not_arrive_is_unreachable_and_never_would_not_serve(service, tmp_path: Path) -> None:
+    state, base = service
+    state.search, state.full = search([{**HIT, "hasSuppl": "Y"}]), (200, JATS.encode())
+    for answer in ((503, b""), (200, b"PK\x03\x04 cut short")):
+        state.supplementary = answer
+        got = fetch(PMID, tmp_path, base=base + "/rest", ncbi=base + "/efetch", supplement=True)
+        assert (got.supplement, got.supplement_files) == (Supplement.UNREACHABLE, ())
+        assert not list(tmp_path.glob("*.zip"))
+
+
 def test_an_answer_that_is_not_an_archive_leaves_nothing_behind(service, tmp_path: Path) -> None:
     # measured against the live service: an article it holds but does not call open access answers 200 with an
     # XML error bean in place of the archive

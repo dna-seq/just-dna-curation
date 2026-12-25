@@ -587,7 +587,9 @@ def fetch_cmd(
             typer.echo(f"             Europe PMC holds supplementary files for {r.key} and would not serve them"
                        if supplement else
                        f"             Europe PMC holds supplementary files for {r.key}: fetch --supplement brings them")
-    if any(r.outcome is Outcome.UNREACHABLE for r in results):
+        if r.supplement is Supplement.UNREACHABLE:
+            typer.echo(f"             Europe PMC's supplementary archive for {r.key} did not arrive whole: run it again")
+    if any(r.outcome is Outcome.UNREACHABLE or r.supplement is Supplement.UNREACHABLE for r in results):
         raise typer.Exit(3)
     if not all(results):
         raise typer.Exit(1)
