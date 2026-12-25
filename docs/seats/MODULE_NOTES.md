@@ -1300,3 +1300,15 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   `sleep1013.html`. Reviews of vo2max 3.0.5 and thrombophilia 3.0.7 still count as running; vo2max had written no file since 16:19
   and was sent a message to go on. Next slots: cognitive_intelligence, coronary 2.4.9, bones 0.1.3, sleep 1.0.13, brain_ageing,
   metabolism_kidneys, then lipid, skin, gut, heart_vessels.
+
+## 2026-12-25, ~20:25 by the machine's clock — icons done; two reviews resumed after the quota
+
+- **Icons:** the twelve missing `logo.png` files are drawn, committed (6a5edeea0) and set by `registry_amend_version`: eight on the
+  polygon, five in production (that call is accepted for production, unlike `registry_publish`). The script is kept in the audits
+  folder, `module_seat_scripts/logo/mk3.py` with `sheet.py`; the picture of all 22 was posted for Anton (655081499). A title or
+  logo is outside the digest. `icon`/`color` in module_spec.yaml is a separate thing (the web page's symbol) and is still missing in
+  bones_joints_pain, cancer_risk, dog_traits, heart_vessels, immune_inflammation, metabolism_kidneys, mood_mind_habits.
+- **Reviews:** vo2max 3.0.5 and thrombophilia 3.0.7 stood still while the 5-hour window was full; both were told at 20:20 to finish
+  from their logs. Next: cognitive_intelligence 3.0.2 (`cohort_pages_1820/cogscores2.html`), coronary 2.4.9, bones 0.1.3, sleep 1.0.13.
+- **brain_ageing:** exporting from the curator's 9b7616bd7 ("each copy" in 13 epilepsy texts); then enrich, close, replace on the
+  polygon with its logo, commit, ask for the page. The page `cohort_pages_1820/brain-05145.html` is of the build before.
