@@ -1290,3 +1290,8 @@ just-dna-lite's lead and writer (655037786). The spec folders are mine again. No
 **Still owed: the page reviews of thrombophilia 3.0.7, coronary 2.4.9, bones 0.1.3 and sleep 1.0.13** (the 16:55 section says
 where the pages are), started as the two running reviews (vo2max, statin) free a slot. The lead's def5f9467 lets the 13 epilepsy
 texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator commits them.
+- **17:40: statin_response 0.3.3's page is HELD** (`cohort_pages_1630/review_statin/VERDICT.md`): the template shows one of two fitting
+  pairs with no inferred mark (just-dna-lite told, 655046622); "LDL", "e4 type" and "e2 type" stand in headlines (curator told,
+  655046602). My part is in the tree, uncommitted: the description in `modules/statin_response/spec/module_spec.yaml` no longer says
+  LDL. Build 0.3.4 when the curator's rows land (a changed module_spec needs enrich, close, publish). The thrombophilia 3.0.7 page
+  review runs in `cohort_pages_1630/review_thromb/`; coronary 2.4.9 and bones 0.1.3 are next.
