@@ -1342,11 +1342,11 @@ the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepte
 |---|---|---|---|
 | 1 | vo2max 3.0.5 (be6f2b0f8032) | **cleared**: the redrawn page (`cohort_pages_2100/vo2max305.html`) shows every corrected text; spec kept in `cleared_specs/vo2max_3.0.5` | its production publish is asked in human decisions, kept post `publish-vo2max`; then receipt, changelog, just-dna-lite's lead and writer told |
 | 2 | cognitive_intelligence 3.0.2 (d4b0efbc729c) | **cleared by my own check of the two holds**: the score block says it is no ranking and both scores are weak (`cohort_pages_2100/cog-d4b0e.html`), rs7594645 says better in the table; spec kept in `cleared_specs/cognitive_intelligence_3.0.2` | production publish asked in human decisions, kept post `publish-cognitive` (655094942) |
-| 3 | coronary 2.4.10 (19b7bf4a8ef1) | on the polygon; 24 texts and 4 study cells differ from the reviewed 2.4.9, nothing else | page asked; read those texts on it, then the production ask |
+| 3 | coronary 2.4.10 (19b7bf4a8ef1) | **cleared by my own short check** (`cohort_pages_2100/short_check/VERDICT.md`); spec in `cleared_specs/coronary_2.4.10` | its production publish, asked in human decisions, kept post `publish-coronary-statin` |
 | 4 | bones 0.1.4 | 0.1.3 in production: results right, two false README sentences there still (corrected on main and the polygon). `registry_amend_readme` on production was refused twice by auto mode: do not repeat it | the curator's 14 cells are in (29c00a875): export, build 0.1.4, page, production ask. This also carries the README out |
 | 5 | sleep 1.0.14 | 1.0.13 reviewed: results right (`cohort_pages_1820/review_sleep/`). My three false sentences are corrected on main | build when the curator's reaction-time unit lands (asked 655097693): version, "What changed", and in the README "641 study rows" is 642 and "Version 1.0.12 was enriched" is stale |
-| 6 | thrombophilia 3.0.8 | the 72 rows read "not studied" and carry no figure (62003d9bd) | **build now**; keep its resolution.csv, remove only verification.json; page; production ask |
-| 7 | statin_response 0.3.4 (4828e842b64e) | page `cohort_pages_2100/statin-0.3.4.html`. The two-pair cell is fixed on it. The new headlines are right in the table; not yet seen rendered (the page loads its rows late, a plain text search finds none) | short review: open each table and read the headlines, then the production ask. Its README needs a `- **Tiers.**` item in list form |
+| 6 | thrombophilia 3.0.8 | rows ready (62003d9bd); export started 2026-12-25 ~22:10 from `.worktrees/mk-build` | enrich, close, polygon; keep its resolution.csv, remove only verification.json; page; production ask |
+| 7 | statin_response 0.3.4 (4828e842b64e) | **cleared by my own short check** (same file); spec in `cleared_specs/statin_response_0.3.4` | its production publish, same kept post. Its README still needs a `- **Tiers.**` item in list form |
 | 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
 | 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | page `cohort_pages_1820/metab-01523.html` | first full review |
 | 10 | lipid 3.0.11, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/lipid10.html`, `skin13.html`; `cohort_57eb744/` for the other two | full review each |
@@ -1362,3 +1362,8 @@ Ask every reviewer to compare each headline with its own text over the whole tab
   reviewer for that comparison; it has not been done for coronary, thrombophilia, vo2max, cognitive, drug_response.
 - vo2max 3.0.6: the curator's points are in (af6367f16); build after 3.0.5 is published.
 - The kit pin already moved to v0.8.6 (another seat did it); this session was never reloaded, a clear takes it.
+- **~22:20, after the clear.** Anton asked what blocks the releases (655098284): answered 655098867. For a cleared version it is only the missing
+  publish rule: D19 needs no go from Anton per version, so do not write "waits for Anton's go" for one. Reviews running: brain_ageing
+  (`cohort_pages_2100/review_brain/`) and lipid 3.0.11 (`cohort_pages_1630/review_lipid/`). Exports running: thrombophilia and bones. The
+  curator's reaction-time unit for sleep 1.0.14 and six text rows for cognitive_intelligence 3.0.3 have landed.
+- `cohort_pages_2100/short_check/dump.py PAGE OUT.json` writes every row, cell and opened detail of a page; `cmp.py` beside it compares them with a build.
