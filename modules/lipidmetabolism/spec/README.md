@@ -1,4 +1,4 @@
-# Cholesterol and blood fats (version 3.0.11)
+# Cholesterol and blood fats (version 3.0.12)
 
 **Read first: the 21 lipoprotein(a) spots lie close together in one gene and share one signal. Never add their effects up.**
 
@@ -24,6 +24,17 @@ section holds rows of more than one trait, its row names each.
 | Good cholesterol, the HDL on a blood test | about 27 % (Chinese adult twins) | not yet found | Low to moderate (genes overall; common spots not yet found) |
 | Lipoprotein(a), a fat particle you inherit | about 94 % (a study of women twins) | not yet found | High (genes overall; common spots not yet found) |
 | Rare strong changes to cholesterol and heart risk | bad cholesterol: about 66 % (Chinese adult twins); heart disease: 40 to 60 % (twins, deaths from heart disease) | heart disease: 30 to 36 % (a share of the underlying risk, in the Million Veteran Program) | Moderate |
+
+## What changed in 3.0.12
+
+- **At two more spots, people with the common version are no longer marked "Higher risk".** At rs328, near the LPL gene, and
+  at rs6756629, near ABCG5, about nine copies in ten are the version that raises the level. Both spots now count the rarer
+  version, which goes with a lower level. One or two copies of it are marked as helpful, and two common copies are neutral.
+- **The gene named at rs6756629 is ABCG5,** as in the table of its study.
+- **At rs11591147, near PCSK9, the text for two copies of T no longer calls that the usual result.** It is the uncommon one.
+- The texts say "a large study of blood fats" where they said "the largest". The section texts name that study and its size.
+- "More spots for cholesterol and blood fats" now explains its sizes and its marks.
+- No spot was added or removed.
 
 ## What changed in 3.0.11
 

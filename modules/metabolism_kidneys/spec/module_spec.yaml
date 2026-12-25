@@ -6,5 +6,5 @@ module:
   description: Spots in the DNA tied to the level of urate in the blood and to kidney stones. Urate is a waste
     product, and a level that stays high raises the chance of gout. Most effects are tiny, a blood test measures the
     urate level itself, and no spot here says who will have gout or a stone. Not a diagnosis.
-  version: 0.1.0
+  version: 0.1.1
 genome_build: GRCh38

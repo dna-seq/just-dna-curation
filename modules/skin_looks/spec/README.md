@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.8
+# Skin and looks, version 0.4.9
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
@@ -74,6 +74,14 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
+
+## What changed in 0.4.9
+
+- **The opening no longer says that every effect outside eye colour is small.** Six red hair spots have a stronger link,
+  from two to about eight times the odds. The results themselves always showed this.
+- The tanning table names the people the spots were found in and the people they were tested in again.
+- The module says that each trait comes from a large study, and no longer from the largest one.
+- No spot was added or removed, and no result changed.
 
 ## What changed in 0.4.8
 
@@ -257,4 +265,4 @@ terms apply to that text.
 | `studies.csv` | the study rows, each with its table, verbatim quote and ancestry |
 | `resolution.csv`, `literature.csv` | enricher-shaped and committed: coordinates and the citation checks travel with the module |
 
-Version 0.4.6 was enriched with just-dna-enricher 0.13.0, strict, as its own attestation records.
+`verification.json` names the enricher and its version, and what it checked for this version.

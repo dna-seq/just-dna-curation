@@ -1,4 +1,4 @@
-# Metabolism and kidneys, version 0.1.0
+# Metabolism and kidneys, version 0.1.1
 
 A module about two things: the level of urate in the blood, and kidney stones. Urate is a waste product the body makes as it recycles old cells and digests some
 foods, and the kidneys clear most of it. When the level stays high for years, crystals can form in a joint, which is
@@ -21,7 +21,7 @@ are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of wo
 
 ## What each trait is
 
-- **Urate in the blood: the waste product that causes gout when it stays high:** the amount of urate in a blood
+- **Urate in the blood: a waste product that raises the chance of gout when it stays high:** the amount of urate in a blood
   sample, in milligrams per decilitre (mg/dl). A level that stays high raises the chance of gout, and many people with a
   high level never get it. The rows come from a study that pooled 1,029,323 people of several
   ancestries, most of them European or East Asian, and found 351 places in the DNA; 348 are listed here. The study
@@ -48,8 +48,14 @@ module, tells about one person.
 
 | Report section | Genes overall (twin or family studies) | Share explained by common DNA spots | What it means |
 |---|---|---|---|
-| Urate in the blood: the waste product that causes gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
+| Urate in the blood: a waste product that raises the chance of gout when it stays high | 30 to 70 % (as the study's introduction gives it from an earlier source, which this module has not read itself) | about 9 % in Europeans and about 12 % in East Asians (8.74 % and 11.87 %, in the study these rows come from) | Moderate: genes matter for the level, and the common spots found so far explain a small part of that |
 | Kidney stones: hard mineral lumps that form in the kidney and hurt when they move | 46 % in women and 57 % in men (a twin study, as a later paper of the same group cites it; this module has not read the twin study itself) | about 19 % (in the study these rows come from) | Moderate: about half of the differences between people in who gets a stone come from genes, and common spots explain under half of that |
+
+## What changed in 0.1.1
+
+- **The urate section has a truer name.** It said that urate causes gout when it stays high. A level that stays high raises
+  the chance of gout, and many people with a high level never get it.
+- No spot was added or removed, and no result changed.
 
 ## What changed in 0.1.0
 

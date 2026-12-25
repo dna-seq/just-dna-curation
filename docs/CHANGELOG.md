@@ -1,5 +1,10 @@
 ## 2026-12-25
 
+- skin_looks 0.4.9 on the polygon (content signature 4331dd7884d9; its tables, and so its digest bfc1679fb854, are 0.4.8's): the
+  opening no longer calls every effect outside eye colour small, and the tanning table names both groups of people.
+- eyes_ears 0.3.4 on the polygon (digest e95f55039399, content signature 2c274aaca512): the curator's plainer texts, and the
+  evidence letters explained. No result changed. Neither is in production.
+- metabolism_kidneys 0.1.1 and lipidmetabolism 3.0.12: READMEs and versions written, tables not built yet.
 - big_five_personality_snps 3.2.13 on the polygon (digest 63aff84268c4, content signature a8868eb997b2): texts and headlines
   count the same version, the scores' notes say how weak they are, four traits have a common-spot heritability, and each section
   says that a spot makes only a tiny difference. No result changed. Not in production.

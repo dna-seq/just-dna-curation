@@ -1,2 +1,2 @@
 pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
-PGS001322,MONDO_0005041,Glaucoma score: a higher score means that glaucoma is more common. It is not an eye pressure reading. It reads 655 spots and was tested in 67425 people of European ancestry. On its own it does only a little better than chance,glaucoma,EUR,UK Biobank,0.5,research_only
+PGS001322,MONDO_0005041,"Glaucoma score: a higher score means that glaucoma is more common. It is not an eye pressure reading. It reads 655 spots and was tested in 67,425 people of European ancestry. On its own it does only a little better than chance",glaucoma,EUR,UK Biobank,0.5,research_only

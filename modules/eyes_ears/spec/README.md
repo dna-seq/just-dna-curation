@@ -1,4 +1,4 @@
-# Eyes and ears (version 0.3.3)
+# Eyes and ears (version 0.3.4)
 
 This module reads places in your DNA linked to three eye conditions, to the thickness of the cornea (the clear front of the
 eye) and how it springs back under a puff of air, and to two ear and balance conditions: otosclerosis and vertigo.
@@ -17,7 +17,7 @@ check finds glaucoma early whatever your DNA says.
 | Glaucoma, further loci from biobanks worldwide | 2 | B 2 | Lo Faro 2024 (PMID 38382466) |
 | Otosclerosis | 27 | B 27 | Ramo 2023 (PMID 36653343) |
 | Vertigo | 6 | B 6 | Skuladottir 2021 (PMID 34620984) |
-| How the cornea responds to an air puff | 355 | — | Simcoe 2020 (PMID 32716492) |
+| How the cornea responds to an air puff | 355 | A 135, B 220 | Simcoe 2020 (PMID 32716492) |
 
 Every variant is a genome-wide significant lead of its study, or, for 16 corneal thickness spots, a second signal its
 conditional analysis found near a lead. S: the odds at least double, and other samples confirm it. A:
@@ -86,6 +86,13 @@ Three more spots at least double the odds, and each rests on one study, so they 
 
 All other effects are small. The spots listed here are not added up. The glaucoma score is a separate, published one.
 
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the trait is supported, never how large its effect is. **S**: it
+  at least doubles the odds, and was found again in a separate group of people; two spots here have it. **A**: found in a
+  large study and found again in a separate group. **B**: found in one large study, and either not tested in a separate
+  group or not confirmed there; the row says which.
+
 ## How heritable is it
 
 One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
@@ -105,8 +112,15 @@ section holds rows of more than one trait, its row names each.
 | Corneal thickness, second signals near known spots | 68 to 95 % (twins, broad-sense) | about 43 % | Moderate |
 | Vertigo: the spinning feeling that comes from the balance organs | not yet found | 12 to 23 % (0.12 in Iceland and 0.23 in the UK, the two cohorts the study estimated it in) | Low to moderate |
 | Keratoconus | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for keratoconus |
-| Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain, standard error 0.32; partly single-gene, TCF4) | Uncertain |
+| Fuchs corneal dystrophy | not yet found | about 43 % (very uncertain: the true share could be far lower or higher; partly one gene, TCF4) | Uncertain |
 | Glaucoma (open-angle), further loci from biobanks worldwide | 17 to 81 % (family studies, range across the studies in a systematic review; no pooled figure in its abstract) | not yet found | Uncertain: studies disagree |
+
+## What changed in 0.3.4
+
+- **Texts and study details are in plainer words.** Each result on the cornea's response to an air puff now says what its
+  measure means, cushioning or stiffness, and spells out the unit.
+- The evidence letters are explained for a reader.
+- No spot was added or removed, and no result changed.
 
 ## What changed in 0.3.3
 
