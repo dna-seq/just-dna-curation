@@ -2,89 +2,9 @@ rsid: rs765227758
 gene: CLIC5
 group: heart_rate_informed
 trait: fitness
-verdict: kept
-verdict_reason: 'Cai 2023 Supplementary Data (pmid-37400433#q128): beta 0.074 per copy of ATCTC, P 0.028. A resting-heart-rate
-  variant kept for its fitness effect in the same sample (pmid-37400433#q5): C, flagged weak_evidence and selection_on_same_data.'
-tier:
-  value: C
-  cites:
-  - pmid-37400433#q128
-effect:
-  effect_allele: ATCTC
-  effect_size: 0.074
-  effect_measure: beta
-  effect_unit: >-
-    ml O2 per min per kg fat-free mass, per copy of the effect allele
-  effect_model: per_allele
-  direction: higher
-  weight_scale: none
-  cites:
-  - pmid-37400433#q128
-  - pmid-37400433#q1
-genotypes:
-- genotype: A/A
-  state: neutral
-  phenotype: 'Fitness: 0 ATCTC copies'
-  conclusion: >-
-    At this spot near the CLIC5 gene you carry two copies of the A version. In a study of 69,416 UK Biobank
-    participants of European ancestry who did a cycling test, each copy of the ATCTC version went with
-    slightly higher fitness (+0.074 per ATCTC copy, in ml of oxygen per minute per kg of fat-free mass); the
-    average was about 43 in men and 40 in women. The ATCTC version is on about 58 % of chromosomes in that
-    study. This is weak evidence: the spot was first found through resting heart rate, its link with fitness
-    did not pass the strict bar for a genetic finding, and it was picked in the same people who gave the
-    number, so the number is probably too high. All 160 spots together explained about 1 % of the differences
-    in fitness between people in a second study: training, age and body composition matter far more.
-- genotype: A/ATCTC
-  state: neutral
-  phenotype: 'Higher fitness: 1 ATCTC'
-  conclusion: >-
-    At this spot near the CLIC5 gene you carry one copy of the ATCTC version and one of the A version. In a
-    study of 69,416 UK Biobank participants of European ancestry who did a cycling test, each copy of the
-    ATCTC version went with slightly higher fitness (+0.074 per ATCTC copy, in ml of oxygen per minute per kg
-    of fat-free mass); the average was about 43 in men and 40 in women. The ATCTC version is on about 58 % of
-    chromosomes in that study. This is weak evidence: the spot was first found through resting heart rate, its
-    link with fitness did not pass the strict bar for a genetic finding, and it was picked in the same people
-    who gave the number, so the number is probably too high. All 160 spots together explained about 1 % of the
-    differences in fitness between people in a second study: training, age and body composition matter far
-    more.
-- genotype: ATCTC/ATCTC
-  state: neutral
-  phenotype: 'Higher fitness: 2 ATCTC'
-  conclusion: >-
-    At this spot near the CLIC5 gene you carry two copies of the ATCTC version. In a study of 69,416 UK
-    Biobank participants of European ancestry who did a cycling test, each copy of the ATCTC version went with
-    slightly higher fitness (+0.074 per ATCTC copy, in ml of oxygen per minute per kg of fat-free mass); the
-    average was about 43 in men and 40 in women. The ATCTC version is on about 58 % of chromosomes in that
-    study. This is weak evidence: the spot was first found through resting heart rate, its link with fitness
-    did not pass the strict bar for a genetic finding, and it was picked in the same people who gave the
-    number, so the number is probably too high. All 160 spots together explained about 1 % of the differences
-    in fitness between people in a second study: training, age and body composition matter far more.
-flags:
-- token: weak_evidence
-- token: selection_on_same_data
-  cites:
-  - pmid-37400433#q5
-studies:
-- note: pmid-37400433
-  quote: q128
-  role: anchor
-  trait: fitness
-  population: >-
-    Cai 2023, UK Biobank cycle test: 69,416 participants of European ancestry
-  ancestry:
-  - EUR
-  p_value: '0.028'
-  p_value_num: 0.028
-  stat_significance: suggestive
-  effect_allele: ATCTC
-  effect_size: 0.074
-  effect_measure: beta
-  effect_unit: >-
-    ml O2 per min per kg fat-free mass, per copy of the effect allele
-  study_design: gwas
-  analysis_note: "BOLT-LMM, additive model (pmid-37400433#q1); SE 0.035; Supplementary Data"
-  statistical_test: >-
-    A mixed model that counts each copy of the letter alike and allows for people being related
-  sample_size: 69416
-  sample_unit: individuals
-  curator: claude-opus-5-5
+verdict: dropped
+verdict_reason: >-
+  Dropped 2026-12-25 and replaced by the row 6-45986774-ATCTC-A. This rs number is recorded as a gain of repeated
+  letters, and the change people carry at this place on GRCh38 is the loss of the longer version the paper
+  measured, so a row keyed on the number matched no file correctly (review of 3.0.5, 654983319). The evidence is
+  unchanged and stands in the new row (pmid-37400433#modules/vo2max/rows/6-45986774-ATCTC-A.yaml).
