@@ -4,10 +4,12 @@ group: diverticular_lead
 trait: diverticular_disease
 verdict: added
 verdict_reason: >-
-  Lead 140 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q131): risk allele A against G, frequency 0.547, b
-  0.039 (se 0.0057), P 8.247e-12, 78,399 cases and 645,973 controls; OR exp(0.039) = 1.040, computed (the text gives these
-  leads ORs of 1.02 to 1.17, pmid-37492107#q4); written here for the less common G, 0.96. South Asian: P 0.208076 (pmid-37492107#q259);
-  African: P 0.945632 (pmid-37492107#q385): tier B. No weight. Gene: Table S19's nearest gene, a label.
+  Lead 140 of Wu 2023 for diverticular disease, Table S6 (pmid-37492107#q131): risk allele A against G, frequency
+  0.547, b 0.039 (se 0.0057), P 8.247e-12, 70,712 cases and 580,836 controls (UK Biobank and FinnGen: the table
+  gives 651,548 people and two directions here, so BioVU had no result; counts from pmid-37492107#q3); OR exp(0.039)
+  = 1.040, computed (the text gives these leads ORs of 1.02 to 1.17, pmid-37492107#q4); written here for the less
+  common G, 0.96. South Asian: P 0.208076 (pmid-37492107#q259); African: P 0.945632 (pmid-37492107#q385): tier B. No
+  weight. Gene: Table S19's nearest gene, a label.
 tier:
   value: B
   cites:
@@ -17,7 +19,8 @@ effect:
   effect_size: 0.96
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
+    odds ratio of diverticular disease for the version counted here; the study does not say whether this is
+    per copy
   effect_model: unknown
   oriented_from: A
   direction: lower
@@ -31,8 +34,8 @@ genotypes:
   phenotype: 'Lower diverticular odds: 2 G (×0.96)'
   conclusion: >-
     At this spot near the TFAP2C gene you carry two copies of the G version. In diverticular disease small
-    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
-    and 645,973 without, of European ancestry, the G version went with 0.96 times the odds of the disease
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 70,712 people with it
+    and 580,836 without, of European ancestry, the G version went with 0.96 times the odds of the disease
     against the A version; above 1 means higher odds, below 1 lower. The study does not state how two copies
     compare with one. It has not been confirmed in a separate group of people, so it is less certain. The G
     version is the less common one, on about 45 % of chromosomes in that study. Age, fibre, weight and smoking
@@ -43,7 +46,7 @@ genotypes:
   conclusion: >-
     At this spot near the TFAP2C gene you carry one copy of the G version and one of the A version. In
     diverticular disease small pouches form in the wall of the large bowel and can become inflamed. In a study
-    of 78,399 people with it and 645,973 without, of European ancestry, the G version went with 0.96 times the
+    of 70,712 people with it and 580,836 without, of European ancestry, the G version went with 0.96 times the
     odds of the disease against the A version; above 1 means higher odds, below 1 lower. The study does not
     state how two copies compare with one. It has not been confirmed in a separate group of people, so it is
     less certain. The G version is the less common one, on about 45 % of chromosomes in that study. Age,
@@ -53,8 +56,8 @@ genotypes:
   phenotype: 'Diverticular odds: 0 G copies'
   conclusion: >-
     At this spot near the TFAP2C gene you carry two copies of the A version. In diverticular disease small
-    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
-    and 645,973 without, of European ancestry, the G version went with 0.96 times the odds of the disease
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 70,712 people with it
+    and 580,836 without, of European ancestry, the G version went with 0.96 times the odds of the disease
     against the A version; above 1 means higher odds, below 1 lower. The study does not state how two copies
     compare with one. It has not been confirmed in a separate group of people, so it is less certain. The G
     version is the less common one, on about 45 % of chromosomes in that study. Age, fibre, weight and smoking
@@ -65,7 +68,7 @@ studies:
   role: anchor
   trait: diverticular_disease
   population: >-
-    UK Biobank, FinnGen and BioVU, European ancestry
+    UK Biobank and FinnGen, European ancestry
   ancestry:
   - EUR
   p_value: '8.247e-12'
@@ -75,12 +78,12 @@ studies:
   effect_size: 1.04
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele; the study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-
     Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 651548
   sample_unit: individuals
-  n_cases: 78399
+  n_cases: 70712
   curator: claude-opus-5-5

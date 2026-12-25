@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- gut_liver_teeth, the curator's points of the review of 0.3.7: liver fat estimated from blood tests no longer says its test ran on
+  a diagnosis (83 study lines); 37 diverticular spots name the two biobanks that tested them and count 70,712 people with the
+  disease; rs2186797 drops a sentence its own table contradicts; 19 hernia rows say a follow-up group had no result; gallstone
+  headlines say "/copy" in 111 cells; unit cells and heritability notes in plain words. No result changed. Not built yet.
 - **thrombophilia 3.0.8 is in production** (just-dna-seq, digest fdc1f0e4c4b9, the polygon's): 72 two-copy results that no study
   measured say "not studied" and carry no figure. The first publish under the installed production rule.
 - metabolism_kidneys 0.1.1 (293ce938f5c3), heart_vessels 0.1.2 (3ccbb32a50b3) and brain_ageing 0.1.1 (f9be791ac3b1) on the polygon: a

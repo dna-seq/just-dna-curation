@@ -17,8 +17,8 @@ effect:
   effect_size: -0.11
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
-    allele
+    steps in the usual spread between people, in how much iron a scan finds in the liver, per copy of the
+    effect allele
   effect_model: per_allele
   oriented_from: G
   direction: lower
@@ -72,8 +72,8 @@ studies:
   effect_size: 0.11
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
-    allele
+    steps in the usual spread between people, in how much iron a scan finds in the liver, per copy of the
+    effect allele
   study_design: gwas
   analysis_note: "linear mixed model (GEMMA) on inverse-normal log liver iron; Table 2"
   statistical_test: >-
@@ -97,8 +97,8 @@ studies:
   effect_size: 0.12
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how much iron a scan finds in the liver, per copy of the effect
-    allele
+    steps in the usual spread between people, in how much iron a scan finds in the liver, per copy of the
+    effect allele
   study_design: replication
   analysis_note: "linear regression on inverse-normal residuals; Table 2"
   statistical_test: >-

@@ -19,7 +19,7 @@ effect:
   effect_size: 0.92
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele; the study does not say whether this is per copy
   effect_model: unknown
   direction: lower
   weight_scale: none
@@ -81,7 +81,7 @@ studies:
   effect_size: 0.922
   effect_measure: OR
   effect_unit: >-
-    odds ratio of inguinal hernia for the effect allele; the dosage model is not stated
+    odds ratio of inguinal hernia for the effect allele; the study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "SAIGE in each group and a METAL meta-analysis across the five of them; Supplementary Data 3, sheet 'meta ING all', the meta-analysis columns, which are where this row's effect and p-value both come from"
   statistical_test: >-

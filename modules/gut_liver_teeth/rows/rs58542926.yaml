@@ -18,8 +18,8 @@ effect:
   effect_size: 0.28
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
-    allele
+    steps in the usual spread between people, in how much fat a scan finds in the liver, per copy of the
+    effect allele
   effect_model: per_allele
   direction: higher
   weight_scale: none
@@ -85,8 +85,8 @@ studies:
   effect_size: 0.275826576018625
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how much fat a scan finds in the liver, per copy of the effect
-    allele
+    steps in the usual spread between people, in how much fat a scan finds in the liver, per copy of the
+    effect allele
   study_design: gwas_meta_analysis
   analysis_note: "sample size and direction meta-analysis (METAL), Z and P, Table 1; beta from UK Biobank MRI liver fat, Supplementary Table 3"
   statistical_test: >-

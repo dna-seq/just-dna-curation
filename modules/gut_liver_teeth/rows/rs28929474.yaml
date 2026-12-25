@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Higher gallstone odds: 2 T (×1.36)'
+  phenotype: 'Higher gallstone odds: 2 T (×1.36/copy)'
   conclusion: >-
     At this spot near the SERPINA1 gene you carry two copies of the T version. Gallstones are hard lumps that
     form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373
@@ -41,7 +41,7 @@ genotypes:
     more than one spot. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Higher gallstone odds: 1 T (×1.36)'
+  phenotype: 'Higher gallstone odds: 1 T (×1.36/copy)'
   conclusion: >-
     At this spot near the SERPINA1 gene you carry one copy of the T version and one of the C version.
     Gallstones are hard lumps that form in the gallbladder from bile; many cause no symptoms. In 28,627 people

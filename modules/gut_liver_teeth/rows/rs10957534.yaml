@@ -17,8 +17,8 @@ effect:
   effect_size: -0.016
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
-    dosage model is not stated
+    steps in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    study does not say whether this is per copy
   effect_model: unknown
   direction: lower
   weight_scale: none
@@ -74,8 +74,8 @@ studies:
   effect_size: -0.016
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
-    dosage model is not stated
+    steps in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1"
   statistical_test: >-

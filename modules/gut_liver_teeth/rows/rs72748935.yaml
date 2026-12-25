@@ -18,8 +18,8 @@ effect:
   effect_size: -0.05
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per copy
-    of the effect allele
+    steps in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per
+    copy of the effect allele
   effect_model: per_allele
   direction: lower
   weight_scale: none
@@ -76,8 +76,8 @@ studies:
   effect_size: -0.052
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per copy
-    of the effect allele
+    steps in the usual spread between people, in how many tooth surfaces are decayed, missing or filled, per
+    copy of the effect allele
   study_design: gwas_meta_analysis
   analysis_note: "linear regression, additive model, meta-analysis of the GLIDE studies; Supplementary Data 3"
   statistical_test: >-

@@ -90,7 +90,7 @@ studies:
   role: other
   trait: diverticular_disease
   population: >-
-    UK Biobank, FinnGen and BioVU, European ancestry
+    UK Biobank and FinnGen, European ancestry
   ancestry:
   - EUR
   p_value: '5.261e-09'
@@ -100,14 +100,14 @@ studies:
   effect_size: 1.048
   effect_measure: OR
   effect_unit: >-
-    odds ratio of diverticular disease for the risk allele; the dosage model is not stated
+    odds ratio of diverticular disease for the risk allele; the study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "GWAS per biobank, inverse-variance meta-analysis (METAL); marginal b and P; Table S6"
   statistical_test: >-
     Each biobank scanned on its own and the results pooled, each weighted by how precise its estimate was
   sample_size: 651548
   sample_unit: individuals
-  n_cases: 78399
+  n_cases: 70712
   curator: claude-opus-5-5
 - note: pmid-34957435
   quote: q11
@@ -125,8 +125,8 @@ studies:
   effect_size: 0.024
   effect_measure: beta
   effect_unit: >-
-    A step in the usual spread between people, in how often they open their bowels, for the effect allele; the
-    dosage model is not stated
+    steps in the usual spread between people, in how often they open their bowels, for the effect allele; the
+    study does not say whether this is per copy
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM or SAIGE per cohort, inverse-variance fixed-effect meta-analysis (METAL); Table 1"
   statistical_test: >-
