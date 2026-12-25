@@ -853,8 +853,8 @@ the page posted in its module topic): cognitive_intelligence 3.0.0 then 3.0.1 (1
 
 | Module | Polygon build | Waiting on |
 |---|---|---|
-| coronary 2.4.6 | 642ff2ee0e7b, PGS005296 only (D45/RM53) | just-dna-lite's page (asked 654837421), review, prod |
-| lipidmetabolism 3.0.10 | 094a04c6595c, rows fixed (c3144e94) | page listing positions nobody covers; next version adds pgs.csv from the curator's list (82120e05) once the excluded six are swapped |
+| coronary 2.4.6 | 10804a95d62b, PGS004309 alone (3,000 variants; Anton: small scores only) | just-dna-lite's page (asked 654844252), review, prod |
+| lipidmetabolism 3.0.10 | 094a04c6595c, rows fixed (c3144e94) | next build adds pgs.csv from RM53's final table of 13 (good cholesterol PGS002955, bad PGS000115, blood fats PGS003150); then render, review, prod |
 | bones_joints_pain 0.1.1 | 952667b380e9 | same template fix (3 missing positions, misdirecting per-person links); then pgs.csv (bone density 1, gout 2) |
 | thinking 3.0.2, skin 0.4.7 | — | curator smalls (sent in the module topics) |
 | bodybuilding 2.0.1, statin 0.3.0, drug 0.1.0 | production | one reviewer over all three pages (scratch review_prod3/); then links to the lead for the board |
@@ -866,3 +866,13 @@ work" with no process alive is stuck: tell it to report from what it has. A READ
 against the row diff, not written from the curator's message (3.0.1 overclaimed two changes). The curator's
 sweeps (e82043b3, 41c38774) touched many modules' rows after their specs were exported: a spec that was not
 re-exported still holds the reviewed text, which is what lets a reviewed build go out unchanged.
+
+**PRS rule (2026-12-25, D45, RM53):** a module carries a polygenic score only from Anton's curated parquets
+(`$HOME/../.cache/just-prs/metadata`, i.e. the just-prs cache: scores.parquet, pgs_quality_scores.parquet,
+best_performance.parquet), graded High or Moderate, not excluded, and **under 100,000 variants** (Anton: "I actually
+trust PRS scores with hundred of thousands params little"). RM53's table of 13 is final. Each README prints how many
+variants its score reads. Next builds in order: lipid, skin (4 scores), gut (gallstones), eyes (glaucoma),
+heart_vessels (2), brain_ageing (Alzheimer's PGS004008), bodybuilding (PGS005315 alone), personality (keep
+PGS001091, PGS001021, PGS001022). pgs.csv columns: pgs_id, trait_efo_id, note, group, training_ancestry,
+training_cohort, match_rate_floor, research_tier; read each from scores.parquet / publications / best_performance,
+never guessed. enrich needs `use=unstated`.
