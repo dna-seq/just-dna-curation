@@ -109,7 +109,8 @@ section holds rows of more than one trait, its row names each.
 - **At 24 spots, some results changed.** The two letters at these spots mirror each other on the two strands of DNA. People
   with two of the same letter now read "cannot be matched", because nobody can tell which version their file means; some
   of them read a direction or a count before. People with one of each carry one copy either way.
-- **P values left the results' text.** They stay in the study details, which now describe each analysis in plainer words.
+- **P values left the results' text.** They stay in the module's study table, which the report does not print. The study details
+  now describe each analysis in plainer words.
 - No spot was added or removed.
 
 ## What changed in 0.3.0
