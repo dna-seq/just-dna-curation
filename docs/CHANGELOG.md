@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- metabolism_kidneys: the kidney stones pilot, 23 rows from Hao 2023 (PMID 37980427), the new regions its Japanese lookup also supported. Two leads that held in the paper's Michigan lookup are tier A, the other 21 tier B; odds ratios are for the effect allele against the other, never per copy, because the paper states no dosage model. `suggestive` is now P < 0.05 in this module, for a lead's lookup in a separate group.
 - metabolism_kidneys 0.1.0 on the polygon (digest e0214ac2304e, content signature 10ace8dea4d9), the module's first build: 348
   places tied to the urate level in the blood, one section, from Cho 2024. All 348 placed with no reference mismatch. The
   model-reviewer's reading of the section's plan is still out, so the wording may move. Not in production.

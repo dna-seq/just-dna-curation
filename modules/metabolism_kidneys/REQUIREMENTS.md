@@ -61,7 +61,8 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
   when its sample is not the source's, and an upgrade to A waits while independence is unknown.
 - **Effect numbers** come from the paper's own table, the table and row named, in the paper's unit (an odds ratio per
   allele for a condition, a beta on the paper's scale for a level), confirmed from its Methods.
-- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 1e-5, else `not_significant`. Metabolite
+- **Significance labels**: `significant` at P < 5e-8, `suggestive` at P < 0.05 (1e-5 until the kidney stones pilot,
+  2026-12-25, whose lookups of a lead in a separate group need a label for a nominal result), else `not_significant`. Metabolite
   studies that test many traits use the paper's own multiplicity-corrected threshold where it is stricter.
 - **Ancestry is said** on every row (Vujkovic 2020 and Srinivasan 2021 are multi-ancestry). Strand-ambiguous (A/T,
   C/G) pairs carry no directional claim until resolved.
@@ -97,6 +98,15 @@ cache, so the urate section was written before the kidney stones pilot, which st
 model-reviewer the same day (654972948). The urate rows give a figure in mg/dl for the effect allele against the other and
 never per copy, because the paper states no dosage model; they are tier B throughout, because the paper pools UK Biobank
 and the kidney consortium's earlier results and tests none of its leads in a separate group.
+
+**Amended 2026-12-25: what the kidney stones pilot found in the paper.** Hao 2023's Japanese replication validates a
+region and never a lead: in every line of its Table 1 the Japanese variant is another one, and those Japanese figures
+were derived from a meta-analysis that holds UK Biobank. By the rule above (the same variant, not a proxy) it gives no
+row tier A. The paper's second lookup, in the Michigan Genomics Initiative, is of each lead itself in people outside
+both pooled collections, and the paper sets no threshold for it. The pilot applies the paper's own 0.05/28 there: two
+leads pass and are tier A (rs729761, rs34819316), the other 21 are tier B. The rows give an odds ratio for the effect
+allele against the other and never per copy, because the paper states no dosage model. UK Biobank's cases include
+self-reported ones, which every row's text says. The plan went to the model-reviewer the same day.
 
 ## Decisions left to the module's author
 

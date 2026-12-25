@@ -2,11 +2,15 @@
 #
 # Started 2026-12-25 with the urate section. A level is not a diagnosis: the urate rows report a blood level and
 # never gout, which waits for a study of diagnosed people (REQUIREMENTS.md, "Diagnosed cases").
+# The kidney stones pilot followed the same day: 23 leads of Hao 2023.
 
 traits:
   # The level of urate in the blood. "urate measurement" is the term the study's own deposit in the GWAS Catalog
   # carries (GCST90319904); checked current on 2026-12-25.
   serum_urate: EFO_0004531
+  # A stone of the kidney or ureter. "nephrolithiasis" is the one current term the EFO search returns for the
+  # word; checked 2026-12-25.
+  kidney_stones: MONDO_0008171
 
 tiers:
   - name: A
@@ -40,6 +44,13 @@ groups:
       Cho 2024 (PMID 38658550), Supplementary Data 2, the 351 leads of its cross-ancestry meta-analysis; each
       effect allele's frequency from the summary statistics the authors deposited (GWAS Catalog GCST90319904)
 
+  kidney_stone_lead:
+    method: gwas-lead
+    category: "Kidney stones: hard mineral lumps that form in the kidney and hurt when they move"
+    source: >-
+      Hao 2023 (PMID 37980427), Table 1 and Supplementary Data 5: the leads of the 23 new regions its Japanese
+      lookup also supported, each with its lookup in the Michigan Genomics Initiative
+
 directions: [higher, lower, unknown]
 
 orientation: >-
@@ -47,15 +58,19 @@ orientation: >-
 
 headline:
   serum_urate: {name: "Urate", unit: "mg/dl", higher: "Higher urate", lower: "Lower urate"}
+  kidney_stones: {name: "Kidney stones", higher: "Kidney stones", lower: "Kidney stones"}
 
 weight_scales:
   none:
     compute: none
-    groups: [urate_lead]
+    groups: [urate_lead, kidney_stone_lead]
 
 significance:
   significant: 5.0e-8
-  suggestive: 1.0e-5
+  # 0.05 since the kidney stones pilot: a lead looked up in a separate group is labelled suggestive when it is
+  # nominal there (docs/FORMATS.md allows it where the requirements count such a lookup). Tier A asks more: the
+  # paper's own corrected threshold.
+  suggestive: 0.05
 
 flags:
   - "also_in:"
@@ -79,3 +94,17 @@ heritability:
     groups: [urate_lead]
     short: "Urate, everything inherited"
     note: "30 to 70 %, as the study's introduction gives it from an earlier source this module has not read itself"
+  - trait: "Kidney stones"
+    kind: snp
+    value: "0.193"
+    cites: ["pmid-37980427#q2"]
+    groups: [kidney_stone_lead]
+    short: "Kidney stones, from common spots"
+    note: "About 19 % of the differences between people in who gets a stone: what common spots across the genome explain together, in the study these rows come from"
+  - trait: "Kidney stones"
+    kind: twin
+    value: "0.46–0.57"
+    cites: ["pmid-40216741#q1"]
+    groups: [kidney_stone_lead]
+    short: "Kidney stones, everything inherited"
+    note: "46 % in women and 57 % in men, from a twin study that a later paper of the same group cites; this module has not read the twin study itself"
