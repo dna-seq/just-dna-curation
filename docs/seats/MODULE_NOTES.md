@@ -942,3 +942,18 @@ tonight.
   re-exports the curator asked for (thrombophilia, coronary, statin_response). The three production pages (bodybuilding, statin,
   drug) still lack a verdict; bodybuilding's is now superseded by 2.0.5.
 - Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` is the build trace of 2.4.6; commit it with coronary.
+
+## 2026-12-25, ~04:40 local — resumed (start here; the table above holds except as said)
+
+- **bones 0.1.1 and gut 0.3.6:** both pages are submitted as cluster jobs by just-dna-lite/lead (654879813, main c1809b6),
+  bones first. When bones arrives: review the changed rows, then production.
+- **bodybuilding 2.0.5:** a substitute reviewer is on the page now; its verdict goes to `cohort_33102af/review_bodybuilding/VERDICT.md`.
+  Reviewed before coronary because it has no score, so the open score-title fault cannot hold it.
+- **Score titles:** just-dna-lite agreed that the fault is the template's and is fixing it; it names the commit, then renders lipid
+  on the new digest. Coronary, Big Five, skin and gut carry scores too: review their scores on a page made after that commit.
+- **lipidmetabolism 3.0.10:** the curator fixed the strand spots and P values (4cec6c80), then made the three one-of-each
+  results `risk` (969a4f5d), as asked in 654881116. Re-exporting; then enrich, compile, publish to the polygon, send the new digest.
+- **heart_vessels 0.1.0**, first build: PGS003075 and PGS002895 added, README written, positions being looked up. No P values in its texts.
+- **P values in reader texts** (the curator cleans each module before its next build): eyes_ears, gut_liver_teeth,
+  bodybuilding, Big Five and thrombophilia have many; coronary one row. heart_vessels, brain_ageing, statin, bones, skin have none.
+- `curate check indels` read no file for lipid and heart_vessels (exit 4): unknown, not a pass. The lead's branch reads rows named by rs number.
