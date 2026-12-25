@@ -1318,3 +1318,8 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
 - **A subagent that hangs when a usage window fills does not come back by a message:** the message queues for a "next tool round" that
   never comes. Read the age of its transcript, stop it with TaskStop, then SendMessage resumes it with its context.
 - `call_statin36.py` in `module_seat_scripts/` runs CYP2C9 cases of statin_response through just-dna-lite's caller.
+- **20:42: vo2max 3.0.5** (be6f2b0f8032, digest unchanged by the README fix) was HELD by its second review for the README's heritability
+  notes only (`cohort_ced2e39/review_vo2max/VERDICT.md`); fixed and republished on the polygon, one redraw asked. When the page comes, read
+  the four heritability notes, the introductions and the tier key on it; all else is reviewed. **Then ask for its production publish
+  first of all:** 3.0.3 there tells most people they carry no copy of a version they carry twice. Reviews running: cognitive_intelligence
+  3.0.2 (`cohort_pages_1820/review_cog/`) and coronary 2.4.9 (`cohort_pages_1630/review_coronary/`).
