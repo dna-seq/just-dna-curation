@@ -43,9 +43,7 @@ genotypes:
     in large studies of mostly European ancestry (the nearby lead variant's odds ratio 1.062). In laboratory
     work it also went with more FURIN made by the cells lining blood vessels. This module also reports the
     same signal through rs7183988, so the two are one finding, not two. Here you are compared with people who
-    carry C/C, while the result for that other spot is compared with the most common combination there, so the
-    two results can point different ways for the same person. Blood pressure, cholesterol, smoking and
-    diabetes matter far more. This is not a diagnosis.
+    carry C/C. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/A
   state: risk
   phenotype: 'Higher odds: 2 A'
@@ -55,10 +53,8 @@ genotypes:
     linked to higher odds of coronary artery disease, about 5 to 7 % per copy in large studies of mostly
     European ancestry (the nearby lead variant's odds ratio 1.062). In laboratory work it also went with more
     FURIN made by the cells lining blood vessels. This module also reports the same signal through rs7183988,
-    so the two are one finding, not two. Here you are compared with people who carry C/C, while the result for
-    that other spot is compared with the most common combination there, so the two results can point different
-    ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
-    diagnosis.
+    so the two are one finding, not two. Here you are compared with people who carry C/C. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs7183988
   cites:

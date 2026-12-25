@@ -47,10 +47,8 @@ genotypes:
     the CDKN2B-AS1 (ANRIL) gene, as about half of people of European ancestry do. In a study of over 600,000
     people each copy of G went with about 19 % higher odds of coronary artery disease, and Asian studies found
     the same direction. This module also reports the same signal through rs2891168 and rs1333049, so they are
-    one finding, not three. Here you are compared with people who carry A/A, while the result for that other
-    spot is compared with the most common combination there, so the two results can point different ways for
-    the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
-    diagnosis.
+    one finding, not three. Here you are compared with people who carry A/A. Blood pressure, cholesterol,
+    smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: G/G
   state: risk
   phenotype: 'Higher odds: 2 G (1.192× odds/copy)'
@@ -60,9 +58,8 @@ genotypes:
     over 600,000 people each copy of G went with about 19 % higher odds of coronary artery disease, about 1.4
     times the odds for two copies if the copies add up, and Asian studies found the same direction. This
     module also reports the same signal through rs2891168 and rs1333049, so they are one finding, not three.
-    Here you are compared with people who carry A/A, while the result for that other spot is compared with the
-    most common combination there, so the two results can point different ways for the same person. Blood
-    pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Here you are compared with people who carry A/A. Blood pressure, cholesterol, smoking and diabetes matter
+    far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs2891168
   cites:

@@ -3,20 +3,24 @@ gene: CNNM2
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands, and G is the higher-risk allele. CARDIoGRAM 2011's Table 2 gives G (frequency 0.89) an OR of 1.12 (1.08 to
-  1.16) per copy, P 1.03e-9, in its combined discovery and replication analysis of 129,741 people (pmid-21378990#q14, header
-  q13): the further genome-wide significant publication. Its samples feed the later consortia, so its independence of the
-  anchor is unknown, which counts by the requirements' default (Decision 3). The anchor's significance is for its lead at
-  the locus, rs77787671 (T lower-risk, OR 0.934, P 2.8e-15, pmid-36474045#q22, q23): r2 1.00 and D' 1.00 in 1000 Genomes Europeans,
-  r2 0.98 in East Asians (db-ensembl-116#q153, q154). At r2 1 the alleles pair one to one, and the frequencies say which pair:
-  this row's A and the lead's T are both 0.0895 in Europeans (db-ensembl-116#q244, q246), so this row's G goes with the lead's
-  common, higher-risk C. Flagged `locus_overlap:rs77787671` and kept beside the lead (Decision 2). Borysova's hand-set weights
-  (0, -0.2, -0.8) are kept, as the requirements keep legacy weights. The conclusions are rewritten; the seed's "CNNM2 gene
-  affects the risk" is softened, since the region holds CYP17A1, CNNM2 and NT5C2 and which gene acts is not settled in what
-  was read. CARDIoGRAM also tied G's region to hypertension (pmid-21378990#q15). Two seed citations carry no weight: the C4D
-  abstract names no 10q24 result (pmid-21378988), and an aspirin trial cited for this row concerns GUCY1A3, not CNNM2 (pmid-31228190#q1).
-  A stroke and coronary overlap study found this region associated with large artery stroke (pmid-24262325#q1), not counted
-  for coronary disease. Genotype shares are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q244).
+  Tier A stands, and G is the higher-risk allele. CARDIoGRAM 2011's Table 2 gives G (frequency 0.89) an OR of 1.12
+  (1.08 to 1.16) per copy, P 1.03e-9, in its combined discovery and replication analysis of 129,741 people
+  (pmid-21378990#q14, header q13): the further genome-wide significant publication. Its samples feed the later
+  consortia, so its independence of the anchor is unknown, which counts by the requirements' default (Decision 3).
+  The anchor's significance is for its lead at the locus, rs77787671 (T lower-risk, OR 0.934, P 2.8e-15,
+  pmid-36474045#q22, q23): r2 1.00 and D' 1.00 in 1000 Genomes Europeans, r2 0.98 in East Asians
+  (db-ensembl-116#q153, q154). At r2 1 the alleles pair one to one, and the frequencies say which pair: this row's A
+  and the lead's T are both 0.0895 in Europeans (db-ensembl-116#q244, q246), so this row's G goes with the lead's
+  common, higher-risk C. Flagged `locus_overlap:rs77787671` and kept beside the lead (Decision 2). Borysova's
+  hand-set weights (0, -0.2, -0.8) are kept, as the requirements keep legacy weights. The conclusions are rewritten;
+  the seed's "CNNM2 gene affects the risk" is softened, since the region holds CYP17A1, CNNM2 and NT5C2 and which
+  gene acts is not settled in what was read. CARDIoGRAM also tied G's region to hypertension (pmid-21378990#q15).
+  Two seed citations carry no weight: the C4D abstract names no 10q24 result (pmid-21378988), and an aspirin trial
+  cited for this row concerns GUCY1A3, not CNNM2 (pmid-31228190#q1). A stroke and coronary overlap study found this
+  region associated with large artery stroke (pmid-24262325#q1), not counted for coronary disease. Genotype shares
+  are estimated from 1000 Genomes allele frequencies (db-ensembl-116#q244). Counted for the less common A since
+  2026-12-25: G is on about 91 % of chromosomes, so counting G marked nearly everyone at higher odds. 1/1.12 = 0.89;
+  the study line keeps G and its 1.12.
 tier:
   value: A
   cites:
@@ -24,49 +28,49 @@ tier:
   - pmid-36474045#q23
   - db-ensembl-116#q153
 effect:
-  effect_allele: G
-  effect_size: 1.12
+  effect_allele: A
+  effect_size: 0.89
   effect_measure: OR
   effect_unit: odds ratio per copy of the effect allele
   effect_model: per_allele
-  direction: risk
+  oriented_from: G
+  direction: protective
   weight_scale: legacy
   cites:
   - pmid-21378990#q14
 genotypes:
 - genotype: G/G
-  state: risk
-  phenotype: 'Higher odds: 2 G (1.12× odds/copy)'
+  state: neutral
+  phenotype: 'Coronary disease: 0 A copies'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common G version at this spot
-    in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 83 in 100 people of European ancestry
-    carry this combination. Each copy of G was linked to higher odds of coronary artery disease, about 7 to 12
-    % per copy in large studies of mostly European ancestry. This module also reports the same signal through
-    rs77787671, so the two are one finding, not two. Here you are compared with people who carry A/A, while
-    the result for that other spot is compared with the most common combination there, so the two results can
-    point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far
-    more. This is not a diagnosis.
+    in the region of the CYP17A1, CNNM2 and NT5C2 genes, as an estimated 83 in 100 people of European ancestry
+    do. You have no copy of the less common A version, which was linked to lower odds of coronary artery
+    disease. This module also reports the same signal through rs77787671, so the two are one finding, not two.
+    Your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family
+    history. This is not a diagnosis.
 - genotype: A/G
-  state: risk
-  phenotype: 'Higher odds: 1 G (1.12× odds/copy)'
+  state: protective
+  phenotype: 'Lower odds: 1 A (0.89× odds/copy)'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the common G version and one of the
-    less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in
-    100 people of European ancestry carry this combination. Each copy of G was linked to higher odds of
-    coronary artery disease, about 7 to 12 % per copy in large studies of mostly European ancestry. This
-    module also reports the same signal through rs77787671, so the two are one finding, not two. Here you are
-    compared with people who carry A/A, while the result for that other spot is compared with the most common
-    combination there, so the two results can point different ways for the same person. Blood pressure,
-    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the less common A version and one
+    of the common G version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16
+    in 100 people of European ancestry carry this combination. Each copy of A was linked to lower odds of
+    coronary artery disease, about 7 to 11 % lower per copy in large studies of mostly European ancestry. Here
+    you are compared with people who carry G/G, the most common combination. This module also reports the same
+    signal through rs77787671, so the two are one finding, not two. Blood pressure, cholesterol, smoking and
+    diabetes matter far more. This is not a diagnosis.
 - genotype: A/A
-  state: neutral
-  phenotype: 'Coronary disease: 0 G copies'
+  state: protective
+  phenotype: 'Lower odds: 2 A (0.89× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the less common A version at this
     spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. About 1 in 100 people of European ancestry carry
-    this combination, by an estimate. You have no copy of the G version linked to higher odds of coronary
-    artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
-    diabetes and family history. This is not a diagnosis.
+    this combination, by an estimate. Each copy of A was linked to lower odds of coronary artery disease,
+    about 7 to 11 % lower per copy in large studies of mostly European ancestry. Here you are compared with
+    people who carry G/G, the most common combination. This module also reports the same signal through
+    rs77787671, so the two are one finding, not two. Blood pressure, cholesterol, smoking and diabetes matter
+    far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs77787671
   cites:

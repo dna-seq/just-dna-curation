@@ -43,7 +43,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: risk
-  phenotype: 'Higher odds: 2 A (1.026× odds/copy)'
+  phenotype: 'Higher odds, weak: 2 A (1.026×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry two copies of the A version at this spot in the MTHFD1L gene. An estimated 7
     in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary artery disease in a
@@ -52,7 +52,7 @@ genotypes:
     smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/G
   state: risk
-  phenotype: 'Higher odds: 1 A (1.026× odds/copy)'
+  phenotype: 'Higher odds, weak: 1 A (1.026×/copy)'
   conclusion: >-
     Weak evidence (research grade): You carry one copy of the A version and one of the G version at this spot in the MTHFD1L
     gene. An estimated 39 in 100 people of European ancestry carry this combination. A was linked to higher odds of coronary

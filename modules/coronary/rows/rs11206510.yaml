@@ -65,10 +65,10 @@ genotypes:
     Well established, small effect (research grade): You carry two copies of the common T version at this spot
     near the PCSK9 gene. An estimated 69 in 100 people of European ancestry carry this combination. Each copy
     of T was linked to about 8 % higher odds of coronary artery disease in large studies, most of European
-    ancestry. This module also reports a partly overlapping signal, rs34232196, that may partly overlap with
-    this one. Here you are compared with people who carry C/C, while the result for that other spot is
-    compared with the most common combination there, so the two results can point different ways for the same
-    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    ancestry. This module also reports a neighbouring signal, rs34232196, that may partly overlap with this
+    one. Here you are compared with people who carry C/C, while the result for that other spot is compared
+    with the most common combination there, so the two results can point different ways for the same person.
+    Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs34232196
   cites:
