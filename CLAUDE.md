@@ -611,3 +611,12 @@ machine and this project that reading the code does not reveal.
   of individial anton and livia reports" (D37). A module version on the polygon is run as one cohort report over
   Anton, Livia and the O family, which replaces the two single-genome reports; that report is reviewed, attached in
   the module's topic and linked on the board.
+- 2026-12-25: **the headless-browser rung of the fetch ladder has a browser again, and the ladder was broken without
+  one.** Anton's order is `curate fetch`, then the literature tools, then a headless browser, then a person; on this
+  machine the browser cache held only the tombstones of a deleted build, so the third rung died with "playwright
+  install" and a seat stopping there would have asked a person one rung early. The browser now sits beside the other
+  caches on the large volume, named by `PLAYWRIGHT_BROWSERS_PATH`, which is set on the machine and never written here,
+  as `$CURATION_CACHE` is; run it with `uv run --no-project --with playwright python SCRIPT`, and pass the proxy to
+  `chromium.launch(proxy={"server": ...})` from `https_proxy`, because the browser ignores those variables itself.
+  The home quota is small and the browser is 130 MB, so it never goes there.
+
