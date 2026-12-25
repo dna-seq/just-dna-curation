@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- Twelve modules had no logo and have one now (the person, 2026-12-25: "I think some modules lack icons, work on it"): bones_joints_pain, brain_ageing, cancer_risk, cognitive_intelligence, dog_traits, drug_response, heart_vessels, immune_inflammation, lactose_tolerance, metabolism_kidneys, mood_mind_habits and statin_response, drawn in the style of the earlier ten. A logo moves no digest.
 - RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
   looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
   moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.
