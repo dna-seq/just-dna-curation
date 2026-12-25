@@ -2,8 +2,8 @@
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
-linked to a slightly higher, slightly lower or typical chance, compared with people who carry the most
-common version. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
+linked to a slightly higher, slightly lower or typical chance, compared with people who carry two copies of
+the other version. At many spots, but not all, that other version is the more common one. Almost every spot has a small effect on its own. Blood pressure, cholesterol, smoking,
 diabetes and family history matter far more than any single spot, and nothing here is a diagnosis.
 
 ## How to read the evidence letter
