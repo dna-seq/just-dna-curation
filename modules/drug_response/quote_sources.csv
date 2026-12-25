@@ -4,6 +4,8 @@ cyp2c19_17_17_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034
 cyp2c19_17_2_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
 cyp2c19_17_2_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
 cyp2c19_17_2_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
+cyp2c19_17_38_clopidogrel,35034351,pmid-35034351,q17,full_text,located,pmid-35034351.txt
+cyp2c19_17_38_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
 cyp2c19_17_3_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
 cyp2c19_17_3_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
 cyp2c19_17_3_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
@@ -16,6 +18,7 @@ cyp2c19_1_1_clopidogrel,35034351,pmid-35034351,q10,full_text,located,pmid-350343
 cyp2c19_1_2_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
 cyp2c19_1_2_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
 cyp2c19_1_2_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
+cyp2c19_1_38_clopidogrel,35034351,pmid-35034351,q10,full_text,located,pmid-35034351.txt
 cyp2c19_1_3_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
 cyp2c19_1_3_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
 cyp2c19_1_3_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
@@ -24,10 +27,20 @@ cyp2c19_1_4_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-3503435
 cyp2c19_1_4_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
 cyp2c19_2_2_clopidogrel,35034351,pmid-35034351,q12,full_text,located,pmid-35034351.txt
 cyp2c19_2_2_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
+cyp2c19_2_38_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
+cyp2c19_2_38_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
+cyp2c19_2_38_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
 cyp2c19_2_3_clopidogrel,35034351,pmid-35034351,q12,full_text,located,pmid-35034351.txt
 cyp2c19_2_3_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
 cyp2c19_2_4_clopidogrel,35034351,pmid-35034351,q12,full_text,located,pmid-35034351.txt
 cyp2c19_2_4_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
+cyp2c19_38_38_clopidogrel,35034351,pmid-35034351,q10,full_text,located,pmid-35034351.txt
+cyp2c19_38_4_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
+cyp2c19_38_4_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
+cyp2c19_38_4_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
+cyp2c19_3_38_clopidogrel,35034351,pmid-35034351,q11,full_text,located,pmid-35034351.txt
+cyp2c19_3_38_clopidogrel,35034351,pmid-35034351,q5,full_text,located,pmid-35034351.txt
+cyp2c19_3_38_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
 cyp2c19_3_3_clopidogrel,35034351,pmid-35034351,q12,full_text,located,pmid-35034351.txt
 cyp2c19_3_3_clopidogrel,35034351,pmid-35034351,q9,full_text,located,pmid-35034351.txt
 cyp2c19_3_4_clopidogrel,35034351,pmid-35034351,q12,full_text,located,pmid-35034351.txt

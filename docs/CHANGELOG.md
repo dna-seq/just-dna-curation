@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- drug_response 0.1.3 on the polygon (digest 0c69f7bbb1df, content signature 979503aaf828): CYP2C19 `*2` and `*4` carry both
+  letters at the places CPIC leaves open, and `*38` is new, so the module has 21 pairs and 63 clopidogrel answers. On the built
+  module, just-dna-lite's caller from its main (b35e985) gives CPIC's result in 18 made-up cases, among them `*1/*2` and `*2/*2`
+  in the usual spelling, which production 0.1.2 answers with "a combination this module does not list". Not in production.
 - statin_response: CYP2C9 `*36` takes either letter at rs28371686, as CPIC defines it. Two copies of G at rs114071557 with one G
   at rs28371686 gave no result with just-dna-lite's caller and now read as `*36/*36`.
 - drug_response: the clopidogrel texts no longer count the places the test reads, which are seven since the either-letter lines.
