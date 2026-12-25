@@ -307,3 +307,6 @@ mood_mind_habits:
   the paper's change. SOD1 and DNM1 count from a later start there (22 and 7 residues less), F7 G96E is codon 136.
 - `vcf_range.py` said "not in the file" even when its read had stopped short. Since 2026-12-25 it says so only when it
   read a record on both sides, else UNKNOWN. Every absence in the horse and cattle tables was read again and holds.
+- 2026-12-25, larger changes: `scout/leads/rm48-structural-candidates.tsv` (6). Only the Celtic polled change can be told
+  from a usual variant file, by a mark at ARS-UCD2.0 1:2429319; it does not tell one copy from two. Grey needs the ends of the
+  copied piece (18641652 full text or its supplement, not held). Still open after this: SLC36A1, ST14, dog TYRP1 S41C.
