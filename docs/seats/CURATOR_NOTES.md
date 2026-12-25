@@ -2,13 +2,41 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-25, afternoon)
+## State (2026-12-25, late afternoon)
 
-- **Module in hand: dog_traits**, ten rows over six genes, five of them coat colour (0489c9a2). It publishes only after
-  format 0.14 ships and a run on a real dog's file. Three more brown-coat papers are closed; Anton is asked for them in the
-  dog_traits topic (654874345), and nothing waits on them. Dog genes on chromosome 23 and above wait for 0.14.
-- **Next, in this order:** the reviewer's word on urate; brain structure for brain_ageing (PMID 39433889) when Springer's file
-  host answers; the kidney stones pilot (Hao 2023); gout as a diagnosis when Major 2024 opens; rheumatoid arthritis and osteoporosis.
+- **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
+  the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
+- **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):
+  the open choice is tier A for two leads on the Michigan lookup at the paper's own 0.05/28. (2) Points to follow from the
+  day's reviews, none holding: vo2max (654983319: rs8192678's headlines, rs71620317's flag at a stated 60 %, "VO2max" never explained,
+  bare study names, "slightly" in 138 texts); coronary 2.4.9 (654979399, six points); bones 0.1.3 (654980098: study-cell jargon;
+  the multisite-pain rows can now give each effect allele's frequency from `db-gla-researchdata-822`); thrombophilia 3.0.7
+  (654986376, six points, the deficiency carriers' texts opening with database prose first). (3) Kidney stones after the pilot: the
+  16 known regions, the five unsupported new ones, Cao 2025. (4) Brain structure for brain_ageing (PMID 39433889) when Springer's
+  file host answers; a background loop of this session asked every ten minutes and ends with the session, so test the address in
+  PROGRESS by hand. (5) Gout (Major 2024), rheumatoid arthritis, osteoporosis.
+- **Done 2026-12-25, afternoon:** the kidney stones pilot, 23 rows (f6ff95b72, e3a558d9c); the 81 unflagged mirror-letter spots of
+  bones, each row saying what settles it (b72fd4202); the 11 tier B epilepsy rows of brain_ageing (43cc0f54e); vo2max's three
+  insertions and three headlines (cdeb40ec3). The module seat rebuilds each.
+- **A "replication" column is read line by line before a tier rests on it.** Hao 2023's Japanese replication names a different
+  variant on all 28 lines and was derived from a meta-analysis that holds UK Biobank: it confirms a region, never a lead.
+- **A paper's footnote about its own frequency column can be wrong.** Johnston 2019 says its MAF column is the effect allele's
+  frequency; the authors' deposited file shows the effect allele is the common one on 27 of 38 lines. A MAF settles no strand.
+  Look for the deposit first (a university repository here, not the GWAS Catalog; the DOI in the paper needed its trailing
+  ".Data" cut off).
+- **A row may have no `effect` at all where the module's scale weighs nothing**, and that is the honest form when a study prints a
+  direction and no size: the anchor study line then carries `effect_allele`, and the headline prints no figure. A `db-` note
+  cannot be a study line, so a database's numbers stay in the verdict. An effect taken from a second source whose interval
+  crosses one must never set the row's direction (the two epilepsy rows told readers the opposite of the scan).
+- **Two study lines of one spot carry the same `effect_unit`, word for word**, or the compiler writes no unit for the spot: the
+  interval goes in `ci`.
+- **An rs number of an insertion can name a different event from the one a paper measured.** Where the paper's longer version is
+  common, read gnomAD at the place: if it knows only the loss of that version, the GRCh38 reference holds the longer one, and the
+  row is named `chrom-pos-LONG-SHORT`. In a seeded module the rs-keyed row is marked `dropped`, or the seed's lines come back.
+- **`check indels` and `check alleles` on other builds need `CURATION_ASSEMBLIES`**; the lead sent the folder by direct message
+  (654985029). It is the machine's and is not written here.
+- **A trial export while the module seat's README lacks a section's line**: copy the rows, vocabulary and notes into a throwaway
+  worktree (`.worktrees/`), add a stand-in line there, export with `--root`, remove the worktree.
 - **Asked of me and done, 2026-12-25:** four insertions and deletions that were written backwards (c2defd85, 7726b369); the lipid
   rows after their review (4cec6c80, 969a4f5d); study cells an earlier sweep of mine had cut (45106c2c); coronary's linked
   variants said in words (577af724). The module seat builds from these.
@@ -40,19 +68,16 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   list `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>` and fetch `PMC<id>.1/<file>` from the same host. Cho 2024's
   workbook came in under a second this way (2026-12-25) after three failed tries at Europe PMC. `curate fetch` does not know this route;
   told to the lead. Only papers PMC holds as open access are there, so it does not help with a paywalled one.
-- **metabolism_kidneys is in hand, its urate section written** (4d6c5fe53): 348 rows from Cho 2024's Supplementary Data 2, tier B, no
-  weight, figures in mg/dl for the effect allele and never per copy (the paper states no dosage model). The plan is with the
-  model-reviewer (654972948) and no answer had come when this was written; the module seat is told (654977103). Three leads are held,
-  named in its PROGRESS.md. The generator is `urate/rows.py` in the curator-scripts folder, with the Ensembl records beside it.
 - **A table with no frequency column: look for the paper's deposited summary statistics.** Cho 2024's are in the GWAS Catalog
   (`ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/<range>/<GCST id>/`), 160 MB, fetched in a minute, and all 351 leads agreed
   with the table. The lines used go in a `db-gwas-catalog-<gcst id>` note with a cached text of its own.
 - **Check every rs number against the table's own position on the table's build** (Ensembl's GRCh37 server, one POST per 50). One
   of 351 sat 8 kb from its number's place, and two sit where the strand differs between GRCh37 and GRCh38 (chromosome 1 near the
   centromere), so their GRCh38 letters are the table's complements.
+- **metabolism_kidneys' urate section** is 348 rows from Cho 2024 (4d6c5fe53), tier B, mg/dl for the effect allele and never per copy.
+  Three leads are held, named in its PROGRESS.md. The generators are `urate/rows.py` and `stones/rows.py` in the curator-scripts folder.
+- **drug_response's "Expected response" cell keeps the guideline's own words** (the lead, 654980156).
 - **Urate is one trait where diet does not "matter far more" than the DNA spots**: do not write that stock sentence there.
-- **drug_response: the wording points of the review of 0.1.3 are done** (978f77810). The lead is asked whether the "Expected response"
-  cell keeps the guideline's own sentence (654977847); the default is to keep it.
 - **On this machine `check rows`, `index` and `export` take two to four minutes** when it is busy: run them in the background with a
   timeout of 550 seconds, never 100.
 - **Before a genotype is marked `risk`, ask what most people carry** (fdc520d66). lipidmetabolism marked one copy of a raising version that
