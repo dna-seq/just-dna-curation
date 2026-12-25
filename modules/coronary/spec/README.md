@@ -1,4 +1,4 @@
-# Coronary Artery Disease (coronary) — version 2.4.6
+# Coronary Artery Disease (coronary) — version 2.4.7
 
 This module reports DNA spots linked to coronary artery disease (CAD): narrowing of the heart's own arteries,
 which can cause chest pain (angina) or a heart attack. Each result says whether your version of a spot is
@@ -19,6 +19,26 @@ section holds rows of more than one trait, its row names each.
 | Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
 |---|---|---|---|
 | Coronary artery disease | 40 to 60 % (twins, fatal coronary disease) | 30 to 36 % (liability scale, across four ancestry groups in the Million Veteran Program) | Moderate |
+
+## What changed in 2.4.7
+
+**At four spots a headline and its result disagreed, and they now agree.** If you read an earlier report, look at these again.
+
+| Spot | What was wrong | Now |
+|---|---|---|
+| rs964184 | one copy of G was marked as raising the odds under the headline "Lower odds" | "Higher odds: 1 G", and no copy of G is the ordinary result |
+| rs1746048 | one copy of C was marked as protective under the headline "Higher odds" | marked as raising the odds, and no copy of C is the ordinary result |
+| rs2943634 | two copies of C were marked as raising the odds, one copy as neither | A is the version counted: "Lower odds: 1 A", and no copy of A is the ordinary result |
+| rs599839 | two copies of G were marked as protective, although no copy of the version studied is there | the ordinary result |
+
+- **rs1333049 no longer gives a result for two of the same letter.** Its two versions are letters that mirror each other on the two
+  strands of DNA, and they are about equally common, so your file cannot settle which one the studies counted. The text names two
+  neighbouring spots that can be read instead.
+- Five spots that larger studies did not confirm no longer show a figure in the headline. Neither does rs181100621, which rests on
+  one small Korean study.
+- The texts no longer print P values, and the study details say in plain words how each study was done.
+- The polygenic score, PGS004309, was built in 269,710 White British people of UK Biobank, the same biobank it was tested in, so
+  it may do less well elsewhere.
 
 ## What changed in 2.4.6
 

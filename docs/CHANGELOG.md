@@ -40,6 +40,7 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- coronary 2.4.7 on the polygon (digest ca17c401b13e): at rs964184, rs1746048, rs2943634 and rs599839 the headline and the result agree, where production has contradicted itself since 2.4.2; rs1333049 cannot be matched for two of the same letter; no P value in a text.
 - sleep_rhythm_quirks 1.0.12 on the polygon (digest ff4f7526a869): at 21 spots whose two versions are mirror letters, two of the same letter read "cannot be matched" in the headline too, where production 1.0.11 still counts copies there. Nothing else changes.
 - heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
