@@ -1,5 +1,5 @@
-category,kind,low,high,status,short,groups,pmid,note
-Athlete status,twin_or_family,0.66,0.66,found,"Being an athlete, twin study",candidate_gene,18179392,British women twins; competed at county or national level
-Fitness level,twin_or_family,0.72,0.72,found,"Fitness level, family study",fitness_lead,26787216,"VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"
-Fitness level (weak evidence),twin_or_family,0.72,0.72,found,"Fitness level, family study",heart_rate_informed,26787216,"VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"
-Response to training (weak evidence),twin_or_family,0.47,0.47,found,"Gain in fitness from training, families",training_response,21183627,"HERITAGE families, 20 weeks of standardized training"
+category,kind,low,high,bound,status,short,groups,pmid,note
+Athlete status,twin_or_family,0.66,0.66,,found,"Being an athlete, twin study",candidate_gene,18179392,British women twins; competed at county or national level
+Fitness level,twin_or_family,0.72,0.72,,found,"Fitness level, family study",fitness_lead,26787216,"VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"
+Fitness level (weak evidence),twin_or_family,0.72,0.72,,found,"Fitness level, family study",heart_rate_informed,26787216,"VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults"
+Response to training (weak evidence),twin_or_family,0.47,0.47,,found,"Gain in fitness from training, families",training_response,21183627,"HERITAGE families, 20 weeks of standardized training"

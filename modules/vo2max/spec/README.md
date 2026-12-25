@@ -1,4 +1,4 @@
-# VO2max / athletic performance (version 3.0.2)
+# VO2max / athletic performance (version 3.0.5)
 
 This module reads places in your DNA linked to cardiorespiratory fitness (VO2max, how much oxygen your body can use in
 hard exercise), to how much fitness rises with training, and to being an endurance athlete.
@@ -36,6 +36,18 @@ section holds rows of more than one trait, its row names each.
 | Fitness level | about 72 % (family studies, VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
 | Fitness level (weak evidence) | about 72 % (family studies, VO2max per kg of body weight, the closest to this module's per kg of fat-free mass; 0.59 for VO2max in ml per minute; meta-analysis of twin and sibling studies, children to young adults) | not yet found | High (genes overall; common spots not yet found) |
 | Athlete status | about 66 % (British women twins; competed at county or national level) | not yet found | High (genes overall; common spots not yet found) |
+
+## What changed in 3.0.5
+
+Versions 3.0.3 and 3.0.4 are the registry's own recompiles of 3.0.2, with its content unchanged.
+
+- **Headlines give the direction and the number of copies.** They read "Higher fitness: 1 C" and no longer add a figure in ml of
+  oxygen per minute per kg, which said little to a reader. The figure stays in the study details.
+- **One spot no longer gives a result that your file cannot settle.** Its two versions are letters that mirror each other on the
+  two strands of DNA, so two of the same letter now read "cannot be matched".
+- The headline of rs8192678 no longer shows its figure, because the study compared people with two copies against everyone else.
+- The texts no longer print P values, and the study details say in plain words how each study was done.
+- No spot was added or removed, and no effect or direction changed.
 
 ## What changed in 3.0.2
 
