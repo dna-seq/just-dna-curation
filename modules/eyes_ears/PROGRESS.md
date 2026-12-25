@@ -4,6 +4,18 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
+- **The page review of 0.3.3 (cohort page bf60020), the curator's points, done 2026-12-25** by
+  `curator-scripts/eyes_review/review_0_3_3.py`. No result, tier, letter or figure changed; 470 rows changed in their
+  words. 113 analysis cells lost their method names (the joint analysis of 16 corneal thickness spots, the mixed model
+  of 27 otosclerosis spots, "fixed-effect meta-analysis" on the other 70 thickness spots). The air-puff re-test reads
+  "repeated in two other groups of people" in 415 cells, as the cell beside it always said. Each of the 1,065 air-puff
+  texts now ties its headline's word to the measure's name ("corneal hysteresis, called cushioning above") and spells
+  the unit once as "millimetres of mercury (mmHg)". The two glaucoma rows whose paper prints a figure on no stated
+  scale carry the unit "on a scale the paper does not explain, for the effect allele". The Fuchs heritability note says
+  "very uncertain" in words and no longer prints a standard error.
+  **Left as it is:** no air-puff text gives the study's number of participants, which the review noted without asking
+  for it; the rows hold no sample size for those two analyses, so it needs the paper read again.
+
 - **The mixed-unit hold on 0.3.0, and the rule if it has to be worked around** (2026-12-20). The compiler takes
   a site's weights unit from its studies and writes null when they disagree
   (https://github.com/dna-seq/just-dna-compiler/issues/58; 0.12.0 behaves the same, so upgrading does not fix it).

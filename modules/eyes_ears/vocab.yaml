@@ -50,7 +50,7 @@ flags:
   - strand_unconfirmed    # an A/T or C/G pair at frequency 0.4-0.6: the effect allele as the source prints it
 
 heritability:   # how heritable each reported trait is (the scout, 2026-12-16; Anton: 'If it is low heritable the user must know')
-  - {trait: "Fuchs corneal dystrophy", kind: "snp", value: "0.43", cites: ["pmid-38582945#q1"], groups: [fuchs_lead], short: "Fuchs corneal dystrophy, common spots", note: "very uncertain (standard error 0.32); partly single-gene (TCF4)"}
+  - {trait: "Fuchs corneal dystrophy", kind: "snp", value: "0.43", cites: ["pmid-38582945#q1"], groups: [fuchs_lead], short: "Fuchs corneal dystrophy, common spots", note: "very uncertain: the true share could be far lower or higher; partly one gene (TCF4)"}
   - {trait: "central corneal thickness", kind: "twin", value: "0.68–0.95", cites: ["pmid-32528159#q1"], groups: [corneal_thickness_lead, corneal_thickness_joint], short: "Corneal thickness, twin study", note: "broad-sense"}
   - {trait: "central corneal thickness", kind: "snp", value: "0.425", cites: ["pmid-32528159#q2"], groups: [corneal_thickness_lead, corneal_thickness_joint], short: "Corneal thickness, from common spots"}
   - {trait: "open-angle glaucoma", kind: "family", value: "0.17–0.81", cites: ["pmid-31229521#q1"], groups: [glaucoma_lead, glaucoma_gbmi], short: "Glaucoma, family studies", note: "range across the studies in a systematic review; no pooled figure in its abstract"}

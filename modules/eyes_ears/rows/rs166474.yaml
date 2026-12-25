@@ -99,7 +99,8 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis; Supplementary Data 5"
   statistical_test: >-
-    Conditional and joint analysis (GCTA-COJO) per ancestry group, fixed-effects meta-analysis
+    A test of each copy of the letter against the measurement in each ancestry group, with neighbouring spots
+    held fixed so this one stands on its own, and the groups pooled
   sample_size: 44039
   sample_unit: individuals
   curator: claude-opus-5-5

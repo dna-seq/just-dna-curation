@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- eyes_ears, the curator's points of the page review of 0.3.3: 113 analysis cells are in plain words, the air-puff re-test
+  reads as two other groups of people (415 cells), each of the 1,065 air-puff texts ties "cushioning" or "stiffness" to
+  the measure's name and spells mmHg, and the Fuchs heritability note prints no standard error. No result changed.
 - big_five_personality_snps, the curator's points of the page review of 3.2.12: in 151 rows the one-copy text counts the
   version its headline counts; no text prints a coefficient with no unit, each gives the direction and says the scale is
   not explained; 793 population cells and 57 analysis cells are in a reader's words. No result, tier or figure changed.

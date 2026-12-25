@@ -27,19 +27,14 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   headline reads "carries T (1.08× odds)", never "1 T" and "2 T" with one figure; a version under 1 % says "effect unknown"
   for two copies. `stones/rows.py` and `urate/rows.py` still write the old forms: change them before generating the next
   kidney stones rows; `stones2/rows.py` writes the new forms.
-- **Next, first: the text corrections two builds wait on** (the module seat to Anton, 655098867: "Big Five, eyes and ears: text
-  corrections, then a new build; curator, then me"). Counted in the rows 2026-12-25 evening, all still standing:
-  - **Big Five** (`curation-seed-audits/cohort_57eb744/review_bigfive/VERDICT.md`, points F3 to F6 and F8; 1,571 rows): a headline
-    counts the effect version while the text speaks of the other one (151 spots; do it as `sleep_review/review_1_0_12.py` did);
-    study cells with P values, "as the seed records it" (33 rows), "45 people of European-like ancestry, at most N participants"
-    (1,143 rows; 45 is a count of groups), "Paper not read" (5), cohort and tool names; texts with "does not list it among its
-    lead variants" (113 rows), a bare coefficient "whose unit the paper does not state" (1,248 rows), "slightly" (160 rows);
-    the common-spot heritability of four traits reads "no estimate" while vocab.yaml holds 4.8 to 9.3 % with no group set;
-    rs2146180 is tier C though its text says the same group did not find it again.
-  - **eyes_ears** (`cohort_bf60020/review_eyes/VERDICT.md`, points 6 to 9 and 11): study cells "Conditional and joint analysis
-    (GCTA-COJO)" (16 rows) and "saddlepoint approximation" (27); "kept back for a repeat" (185 rows; it was two separate
-    groups); air-puff headlines' "cushioning" and "stiffness" tied to no name; "standard error 0.32" in the Fuchs heritability
-    note of vocab.yaml; rs12476634's "scale not stated".
+- **Done 2026-12-25, late evening: the text corrections two builds waited on.** Big Five (34802dc1d rows, a61caf23b
+  vocabulary; `big_five_review/review_3_2_12.py`) and eyes_ears (`eyes_review/review_0_3_3.py`). Each module's PROGRESS says
+  what was left and why. Three things learned: (1) a heritability figure added to `vocab.yaml` makes `check rows` fail
+  until the README's table states it, and the README is the module seat's, so tell them in the same minute; (2) the README
+  prints a heritability entry's `note` after the kind ("twins, <note>"), so a note is written to read well there; (3)
+  `curate export --out DIR` still rewrites `modules/<m>/heritability.csv` in place: restore it after a scratch export.
+- **Open in Big Five:** rs4484649 reads "source table unverified" at tier U though its study line was since read from the
+  paper's own table; re-tier it as rs2146180 was, and remove its doubled `stat_significance` key.
 - **In any channel Anton reads, name an item in words, never by its roadmap code alone** (Anton, 2026-12-25, 655097616; written
   into the person's corrections file).
 - **Roadmap estimates given to the lead 2026-12-25 (655097651), estimates and no commitments:** RM35 done on my side (the ancestry sentence went into its last six rows); RM41 27 Dec (RM53: my part is done, all 13 scores of the final list stand in a pgs.csv); RM45 28 Dec; RM12 29 Dec; RM36 30 Dec;
