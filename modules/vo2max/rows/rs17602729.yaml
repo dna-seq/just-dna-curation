@@ -14,7 +14,7 @@ tier:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Training gain: 24.8% on average'
+  phenotype: 'Training gain: 0 A copies'
   conclusion: >-
     At this spot near the AMPD1 gene you carry two copies of the G version. In a study of 915 heart patients
     who trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on
@@ -24,7 +24,7 @@ genotypes:
     reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
-  phenotype: 'Training gain: 22.4% on average'
+  phenotype: 'Training gain: 1 A, weak evidence'
   conclusion: >-
     At this spot near the AMPD1 gene you carry one copy of the A version and one of the G version. In a study
     of 915 heart patients who trained for three months, people with at least one A copy raised their peak
@@ -34,7 +34,7 @@ genotypes:
     result is no reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
-  phenotype: 'Training gain: 22.4% on average'
+  phenotype: 'Training gain: 2 A, weak evidence'
   conclusion: >-
     At this spot near the AMPD1 gene you carry two copies of the A version. In a study of 915 heart patients
     who trained for three months, people with at least one A copy raised their peak oxygen uptake by 22.4 % on

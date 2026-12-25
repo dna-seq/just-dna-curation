@@ -7087,12 +7087,12 @@ rs759257847,lipidmetabolism,yes,B,yes,kept,B
 rs759677822,thrombophilia,yes,S,yes,kept,S
 rs764546127,thrombophilia,yes,S,yes,kept,S
 rs764935655,sleep_rhythm_quirks,no,,yes,added,B
-rs765227758,vo2max,yes,C,yes,kept,C
+rs765227758,vo2max,yes,C,yes,dropped,
 rs766423432,thrombophilia,yes,S,yes,kept,S
 rs767112991,thrombophilia,yes,S,yes,kept,S
 rs768704768,thrombophilia,yes,S,yes,kept,S
-rs769062995,vo2max,yes,C,yes,kept,C
-rs770537744,vo2max,yes,C,yes,kept,C
+rs769062995,vo2max,yes,C,yes,dropped,
+rs770537744,vo2max,yes,C,yes,dropped,
 rs772075075,lipidmetabolism,yes,A,yes,re-tiered,B
 rs772629538,thrombophilia,yes,S,yes,kept,S
 rs772703454,lipidmetabolism,yes,B,yes,kept,B
@@ -7135,6 +7135,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 1-174551936-ATC-A,bones_joints_pain,no,,yes,added,B
 1-174573759-CA-C,bones_joints_pain,no,,yes,added,B
 1-45853319-CAG-C,bones_joints_pain,no,,yes,added,B
+10-110813930-CAG-C,vo2max,no,,yes,added,C
 10-30775253-GCTTCTGGCTTAAGC-G,eyes_ears,no,,yes,added,B
 10-49109488-A-AT,gut_liver_teeth,no,,yes,added,B
 11-33317810-T-A,dog_traits,no,,yes,added,A
@@ -7148,6 +7149,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 12-93802495-TGGGCCAG-T,bones_joints_pain,no,,yes,added,B
 13-50596657-ACTC-A,bones_joints_pain,no,,yes,added,B
 14-13726593-GCTAT-G,dog_traits,no,,yes,added,F
+14-91118477-AC-A,vo2max,no,,yes,added,C
 15-62775234-CTG-C,bones_joints_pain,no,,yes,added,B
 16-23562384-CAG-C,brain_ageing,no,,yes,added,B
 16-58965448-TCCC-T,dog_traits,no,,yes,added,F
@@ -7163,6 +7165,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 5-63694334-G-A,dog_traits,no,,yes,added,S
 6-151881486-GT-G,bones_joints_pain,no,,yes,added,B
 6-152025055-TC-T,bones_joints_pain,no,,yes,added,B
+6-45986774-ATCTC-A,vo2max,no,,yes,added,C
 7-37932160-GT-G,bones_joints_pain,no,,yes,added,B
 8-30596692-CA-C,eyes_ears,no,,yes,added,A
 9-137357006-G-A,bones_joints_pain,no,,yes,added,B
