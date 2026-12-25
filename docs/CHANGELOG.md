@@ -17,6 +17,9 @@
   ends unknown, not passed: GRCh38 is not held on this machine for its two insertions or deletions. Not in production.
 - brain_ageing: the UBFD1 dementia row is named on its position, 16:23562384 CAG to C. Its rs number covers the loss of two letters
   and their gain alike, so the ordinary version could be read as two copies of the change.
+- drug_response 0.1.3 rebuilt on the polygon (digest 16b67d4cf12a, content signature 5786a734037a) after the review of its page:
+  the curator's four wordings (978f77810) are in, and the README says what the report does with a required place a file does not
+  list. The gene version tables are unchanged, and the 18 made-up cases come out as before. The first build, 0c69f7bbb1df, is gone.
 - drug_response 0.1.3 on the polygon (digest 0c69f7bbb1df, content signature 979503aaf828): CYP2C19 `*2` and `*4` carry both
   letters at the places CPIC leaves open, and `*38` is new, so the module has 21 pairs and 63 clopidogrel answers. On the built
   module, just-dna-lite's caller from its main (b35e985) gives CPIC's result in 18 made-up cases, among them `*1/*2` and `*2/*2`
