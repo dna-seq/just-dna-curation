@@ -62,7 +62,9 @@ section with none says whether no score exists or none is labelled yet.
 ## RM48 — The first module of another species: dog now, cat when its contigs land
 **State:** urgent
 **Owner:** curator (the rows), lead (the plan, the upstream watch), scout (the candidate evidence)
-**ETA:** blocked for the curator on the next format version (the species field) and on a run against a real dog's file; the scout's first rounds are done for nine species, and the next species waits on Anton's pick
+**ETA:** parked until both registries serve the format version that carries a species field; the lead reads their version
+endpoints at each start and moves the pin then. The dog module also needs a run on a real dog's file, the module seat's,
+after that move. The scout's first rounds are done for nine species.
 
 Anton, 2026-12-24, twice: "I think 0.14 is availible so you can start multispecies modules in parallel", then "go
 all inn to prepare modules for other speciesin parallel". just-dna-lite asked curation for the same thing in
