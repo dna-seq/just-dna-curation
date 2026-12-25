@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks 1.0.13: its page review, after the publish, found every result right and three untrue sentences of the module seat's, corrected here for 1.0.14: the letter C spots passed the strict standard in an earlier study, 129,270 people reported insomnia and not 238,000, and the studies are large ones and not the largest (larger ones exist for restless legs and insomnia). Production 1.0.13 still has them.
 - **thrombophilia: two copies of a rare antithrombin, protein C or protein S fault read "not studied"** in 72 rows, where the
   headline printed the one-copy figure that the row's own text disowns; the export writes no figure on those lines (the
   lead's 64f1da26a). For 3.0.8.

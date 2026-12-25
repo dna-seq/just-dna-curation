@@ -3,7 +3,7 @@ module:
   name: sleep_rhythm_quirks
   title: Sleep, rhythm and quirks
   description: How often you nap, how well you sleep, restless legs, how fast you walk, whether you can clap in
-    time, which hand you write with and how steady your reactions are, each read from the largest study of that
+    time, which hand you write with and how steady your reactions are, each read from a large study of that
     trait. Most of these traits are people describing themselves. Every effect is small, and none of them is a
     diagnosis.
   report_title: Sleep, rhythm and quirks
