@@ -1,4 +1,4 @@
-# Sleep, rhythm and quirks, version 1.0.14
+# Sleep, rhythm and quirks, version 1.0.15
 
 A curiosity module: common DNA variants associated with everyday traits of sleep, timing and small oddities. Each
 row says whether a person's version of a spot went, on average, with a little more or a little less of a trait in a
@@ -28,10 +28,16 @@ and makes no per-copy claim; same variants and values.
   **A**: found in a large study and found again in a separate group of people. **B**: found in one large study.
   **C**: weak in this module's main study, although an earlier study had found it clearly.
 
+## What changed in 1.0.15
+
+- **The number of people asked about insomnia is right now.** Version 1.0.14 said about 238,000 people. About 453,000 were asked, and the
+  238,000 are those who answered either "usually" or "never or rarely".
+- No spot was added or removed, and no result changed.
+
 ## What changed in 1.0.14
 
-- **Three sentences about the studies were wrong and are corrected.** About 238,000 people were asked about insomnia, and
-  129,270 of them reported it; the module gave the first number as people who have it. The evidence letter C no longer
+- **Three sentences about the studies were wrong and are corrected.** The insomnia comparison covers about 238,000 people,
+  129,270 of them with frequent insomnia; the module gave the first number as people who have it. The evidence letter C no longer
   says that such a spot may be chance, because an earlier study had found each of them clearly. The module no longer
   calls its sources the largest studies, because larger ones now exist for restless legs and for insomnia.
 - The unit of five reaction-time spots says "how much their reaction times vary", so that a plus does not read as steadier.
@@ -79,7 +85,7 @@ Versions 1.0.9 and 1.0.10 in production are the registry's own recompiles of 1.0
 ## What it holds
 
 Each trait's rows are the genome-wide significant independent lead variants (P < 5e-8) of one large study of that
-trait, read from the study's own tables:
+trait, read from the study's own tables. Some leads are left out; for napping, 9 of the 123:
 
 | Trait | Source study | Variants | A | B | C |
 |---|---|---:|---:|---:|---:|
@@ -109,8 +115,9 @@ The report lists one section per entry below. Every effect is small; none of the
   during the day, answered on a three-step scale (never or rarely, sometimes, usually) by about 453,000 participants of
   the UK Biobank study (Dashti 2021). A step on that scale is not a number of naps or days per week.
 - **Insomnia: trouble sleeping, as people described it themselves:** This section is about frequent trouble falling
-  asleep or waking in the night. About 238,000 UK Biobank participants were asked, and 129,270 of them reported it (Lane
-  2019). Twelve of the spots are for any trouble sleeping, frequent or not, in about 453,000 people; their texts say so.
+  asleep or waking in the night. About 453,000 UK Biobank participants were asked. The study compared the 129,270
+  who usually have it with the 108,357 who never or rarely do, and left out those who answered "sometimes" (Lane 2019).
+  Twelve of the spots are for any trouble sleeping, usual or only sometimes, in all 453,000 people; their texts say so.
   Insomnia itself is a health complaint that a doctor assesses.
 - **Restless legs: an urge to move the legs, from a diagnosis or a questionnaire:** This section is about an urge to
   move the legs, mostly in the evening or at night, studied in about 481,000 people, 10,257 of them with restless legs

@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- sleep_rhythm_quirks 1.0.15 on the polygon (content signature 0439e2ade4c4; tables and digest f5affe66e98d are 1.0.14's): about
+  453,000 people were asked about insomnia, not 238,000, which is what held 1.0.14. Not in production.
 - coronary, the curator's points of the review of 2.4.10: seven texts drop a false sentence about who a neighbouring spot is
   compared with; rs12413409 counts its less common, lowering version, so nearly everyone is no longer marked at higher odds;
   rs1333049's text and headline give one figure; two weak-evidence spots say so in the headline. Not built yet.
