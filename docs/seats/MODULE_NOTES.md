@@ -1054,3 +1054,15 @@ which now names three modules. The table of 06:20 above holds for every module n
 - The export takes four to five minutes on the busy login node: run it in the background.
 - The four old desk answers (114, 120, 121, 205) are marked taken.
 - eyes_ears 0.3.4 still waits for the curator's five points (654909121).
+
+### Update ~11:45
+
+- **drug_response 0.1.3 reviewed: HELD on two points, the repair right for all seven people** (`cohort_57eb744/review_drug/VERDICT.md`).
+  The README point is fixed (b11cb221c; the polygon's README replaced with `registry_amend_readme`, digest unchanged: the README
+  is outside the module's hash). The other is just-dna-lite's: the summary's key says assumed results are in the last row
+  marked "inferred" (654975082). Six wording points are with the curator for the next version (654975100). My reading, said to
+  the lead: publish 0.1.3 on Anton's step without waiting for the template point.
+- **brain_ageing 0.1.0 is on the polygon**, digest 331dcf4ee2d7 (52ad5f0b6); page job 7028248 at just-dna-lite; full review when it arrives.
+- **Reviews running:** bones 0.1.2 (rate-limited since 10:26, resumes by itself) and coronary 2.4.8 (`cohort_57eb744/review_coronary/`).
+  Next in order: thrombophilia, vo2max, Big Five, sleep, skin, gut, heart_vessels, lipid, statin. All twelve pages are in `cohort_57eb744/`.
+- The leak gate stops a licensing.csv line with NCBI's policy address: waive that one line with LEAK_ALLOW matching the URL.
