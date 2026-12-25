@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
+  looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
+  moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.
 - brain_ageing: the 13 tier A epilepsy rows say that the Finnish figure is for each copy (37 texts), now that the row check
   accepts it where the tier cites the FinnGen record (def5f9467). This closes the first page review's points for the curator.
 - RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and

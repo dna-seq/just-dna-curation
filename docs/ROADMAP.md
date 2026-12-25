@@ -357,7 +357,10 @@ untested elsewhere says exactly that.
 
 ## RM54 — Do the five intelligence scores point the right way in people who published their genome?
 
-**State:** after RM38's fits; unattended. Anton, 2026-12-25: "are there public genomes with IQ to actually validate some
+**State:** after RM38's fits; unattended
+**Owner:** lead
+
+Anton, 2026-12-25: "are there public genomes with IQ to actually validate some
 of the scores on real?"
 
 **What we hold.** openSNP's final dump: 106 people typed an IQ as a plain number (137 in any words), and 364 typed an

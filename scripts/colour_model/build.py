@@ -105,7 +105,11 @@ def main():
     at = {int(r): k for k, r in enumerate(prs.tolist())}
     for c in range(1, 23):
         with np.load(RUN / "filled" / f"chr{c}.npz") as z:
-            order = np.array([np.flatnonzero(z["users"] == f"u{u}")[0] for u in users])
+            where = {str(n).removeprefix("u"): k for k, n in enumerate(z["users"].tolist())}  # step 3 writes bare numbers
+            lost = [u for u in users if u not in where]
+            if lost:
+                sys.exit(f"chromosome {c}: {len(lost)} people of step 2 are not among the filled-in people")
+            order = np.array([where[u] for u in users])
             dose, dr2 = z["dose"][order], z["dr2"]
             big = [g for g in range(len(dr2)) if size[g] >= BIG]
             good = (dr2[big] >= DR2).all(0)
