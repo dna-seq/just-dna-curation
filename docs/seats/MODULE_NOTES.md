@@ -894,3 +894,10 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
 - PGS Catalog samples decide `training_ancestry`: PGS000115 was tested in Europeans, Africans and East Asians, the two
   ExPRSweb scores in Europeans only. just-dna-lite reads `match_rate_floor`, which format 1.0 removes.
 - The review of the three production pages (bodybuilding, statin, drug) left no verdict: run it again, one reviewer at a time.
+- **Low scores out (2026-12-25 ~03:10):** bodybuilding 2.0.5 (836b854c7b0a, no score) and Big Five 3.2.11 (364ca711820b, three
+  scores) on the polygon; pages asked of just-dna-lite/lead. Production still shows the old scores until both are
+  reviewed. PGS005315 was never tested on lean mass (its HR 1.06 is heart failure): told lead and curator (654864927);
+  put it back only on their word. The other 16 scores on RM53's list were each tested on their own trait.
+- A score's `training_ancestry` drops the report's caution for the groups it names: name a group only where the score was
+  shown to work there. An AUROC with age and sex in it does not show that.
+- Big Five's export takes over two minutes: run it in the background.
