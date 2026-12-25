@@ -105,3 +105,23 @@ planned. The other candidates in `scout/opensnp/CHECK_CANDIDATES.md` have fewer 
 
 **Lactose, run again by the command:** 352 people agree with the module, 69 do not and 64 say "partly", against 352,
 70 and 64 by the script of 24 December. The command leaves out a place that two files of one person give differently.
+
+---
+
+## Run again 2026-12-25 with files the reader had been skipping
+
+**The finding: migraine moves from "cannot tell" to "rows backwards for everybody are ruled out"; nothing else changes its
+answer.** About one upload in seventy is a gzip archive under a `.txt` name, and a few separate their columns with
+spaces. The reader took both for unreadable. It reads them now (`tests/test_phenotypes.py` holds a case of each), and
+only one file in the whole dump still cannot be opened.
+
+| section | report it | do not | rows together | 95 % range | answer |
+|---|---|---|---|---|---|
+| lactose_tolerance, milk | 365 agree | 75 disagree | | | nothing contradicts the module |
+| sleep_rhythm_quirks, left-handedness | 172 | 1,093 | +0.06 | -3.97 to +4.10 | cannot tell |
+| sleep_rhythm_quirks, both hands | 46 | 600 | -3.59 | -14.73 to +7.55 | cannot tell |
+| bones_joints_pain, migraine | 232 | 161 | +0.30 | -0.94 to +1.55 | not backwards; no clear lean |
+| gut_liver_teeth, irritable bowel | 120 | 96 | +2.83 | -4.79 to +10.45 | cannot tell |
+
+For migraine the range no longer reaches -1, by a small margin and with 17 more people than before. It still holds
+zero, so it does not say that the rows are right. Lactose has 67 people who say "partly".
