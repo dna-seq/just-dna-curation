@@ -2,13 +2,13 @@
 
 Working state of the curator seat. History lives in git and docs/CHANGELOG.md; this file says where things stand.
 
-## State (2026-12-25, morning)
+## State (2026-12-25, afternoon)
 
 - **Module in hand: dog_traits**, ten rows over six genes, five of them coat colour (0489c9a2). It publishes only after
   format 0.14 ships and a run on a real dog's file. Three more brown-coat papers are closed; Anton is asked for them in the
   dog_traits topic (654874345), and nothing waits on them. Dog genes on chromosome 23 and above wait for 0.14.
-- **Next, in this order:** a brain-structure paper for brain_ageing, then Parkinson's; gout as a new section of
-  metabolism_kidneys, then rheumatoid arthritis and osteoporosis (my default, told to Anton).
+- **Next, in this order:** the reviewer's word on urate; brain structure for brain_ageing (PMID 39433889) when Springer's file
+  host answers; the kidney stones pilot (Hao 2023); gout as a diagnosis when Major 2024 opens; rheumatoid arthritis and osteoporosis.
 - **Asked of me and done, 2026-12-25:** four insertions and deletions that were written backwards (c2defd85, 7726b369); the lipid
   rows after their review (4cec6c80, 969a4f5d); study cells an earlier sweep of mine had cut (45106c2c); coronary's linked
   variants said in words (577af724). The module seat builds from these.
@@ -40,8 +40,19 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   list `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>` and fetch `PMC<id>.1/<file>` from the same host. Cho 2024's
   workbook came in under a second this way (2026-12-25) after three failed tries at Europe PMC. `curate fetch` does not know this route;
   told to the lead. Only papers PMC holds as open access are there, so it does not help with a paywalled one.
-- **Serum urate (Cho 2024, PMID 38658550) is next for metabolism_kidneys**: the workbook is in the cache under `manual/pmid-38658550/`,
-  sheet ST2 holds the 351 cross-ancestry leads (positions on GRCh37, effect per copy). The module has no `vocab.yaml` and no row yet.
+- **metabolism_kidneys is in hand, its urate section written** (4d6c5fe53): 348 rows from Cho 2024's Supplementary Data 2, tier B, no
+  weight, figures in mg/dl for the effect allele and never per copy (the paper states no dosage model). The plan is with the
+  model-reviewer (654972948) and no answer had come when this was written; the module seat is told (654977103). Three leads are held,
+  named in its PROGRESS.md. The generator is `urate/rows.py` in the curator-scripts folder, with the Ensembl records beside it.
+- **A table with no frequency column: look for the paper's deposited summary statistics.** Cho 2024's are in the GWAS Catalog
+  (`ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/<range>/<GCST id>/`), 160 MB, fetched in a minute, and all 351 leads agreed
+  with the table. The lines used go in a `db-gwas-catalog-<gcst id>` note with a cached text of its own.
+- **Check every rs number against the table's own position on the table's build** (Ensembl's GRCh37 server, one POST per 50). One
+  of 351 sat 8 kb from its number's place, and two sit where the strand differs between GRCh37 and GRCh38 (chromosome 1 near the
+  centromere), so their GRCh38 letters are the table's complements.
+- **Urate is one trait where diet does not "matter far more" than the DNA spots**: do not write that stock sentence there.
+- **drug_response: the wording points of the review of 0.1.3 are done** (978f77810). The lead is asked whether the "Expected response"
+  cell keeps the guideline's own sentence (654977847); the default is to keep it.
 - **On this machine `check rows`, `index` and `export` take two to four minutes** when it is busy: run them in the background with a
   timeout of 550 seconds, never 100.
 - **Before a genotype is marked `risk`, ask what most people carry** (fdc520d66). lipidmetabolism marked one copy of a raising version that
