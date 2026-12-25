@@ -3,6 +3,8 @@ module:
   name: brain_ageing
   title: Brain ageing
   report_title: Brain ageing
-  description: 'Source studies: scout/MODULE_IDEAS.md v6 and scout/dna-complete/sources.csv'
+  description: Common spots in the DNA tied to dementia, stroke, epilepsy and Parkinson's disease. Almost every
+    effect is small, and none says whether a person will have one of these conditions. The APOE gene, the
+    strongest common one for Alzheimer's disease, is read by a module of its own.
   version: 0.1.0
 genome_build: GRCh38

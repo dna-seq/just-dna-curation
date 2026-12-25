@@ -1,0 +1,86 @@
+# Brain ageing, version 0.1.0
+
+A module about four conditions of the brain: dementia, stroke, epilepsy and Parkinson's disease. Each row says which
+version of a DNA spot was, on average, a little more or a little less common among people with the condition. **None of
+it says whether a person will have one of them.** Most of these spots move the odds by less than a tenth per copy, and
+most people carry some that raise the odds and some that lower them. Not a diagnosis.
+
+**The APOE gene is not in the findings here.** It is the strongest common inherited factor known for Alzheimer's disease,
+and reading it takes two spots together. A module of its own, `apoe_epsilon`, does that. So a dementia section with little
+in it says nothing about APOE.
+
+**What a person can do matters more than any spot listed here.** For stroke that is blood pressure, smoking, an irregular
+heartbeat, diabetes, weight and exercise. For dementia it is blood pressure, hearing, physical activity, smoking and
+education. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an ambulance.
+
+## What each section is
+
+- **Dementia: common spots, not counting the APOE gene.** Alzheimer's disease and the dementias related to it. 89 spots, from
+  a study of European ancestry with 128,681 cases. Many of those cases do not have dementia themselves: they told the study
+  that a parent had it. So the figures describe that mixed group.
+- **Stroke: a blood clot or a bleed that cuts the brain's blood supply.** 39 spots, from a study of five ancestry groups. Each
+  row says whether its figure is for any stroke or only for the kind caused by a clot.
+- **Stroke from a furred-up large artery**, 3 spots; **stroke from a clot that travelled from the heart**, 5 spots; and **stroke
+  in one of the brain's smallest vessels**, 5 spots. The same study looked at these three kinds of clot apart, because they
+  have different causes.
+- **Epilepsy of any kind**, 4 spots, and **generalised epilepsy**, 20 spots. In generalised epilepsy a seizure takes in the
+  whole brain from the start. One large study found the places and published no figure for the size of the effect. The
+  figures come from a second study, in Finland, and may differ elsewhere.
+- **Parkinson's disease: common spots.** A disease that slowly affects movement. 38 spots, from a study of European ancestry
+  with 37,688 people who have the disease and 18,618 who have a close relative with it. They are only the spots that were
+  new in that study; 52 others that it reports are not here yet. Rare changes in genes such as LRRK2 and GBA have larger
+  effects and are not in this module.
+
+## The score for Alzheimer's disease
+
+> This rank includes APOE, the strongest known gene for Alzheimer's disease. The findings below leave APOE out;
+> it has a module of its own.
+
+A polygenic score adds up many spots into one number and places a person within a reference group. It is for research only.
+
+| What it adds up | Score | Spots it reads | Tested in |
+|---|---|---:|---|
+| Alzheimer's disease | PGS004008 (Monti 2024) | 5,663 | three groups of European ancestry, 655,143 people |
+
+**The score is weak, even with APOE in it.** Pick one person with the disease and one without: the first has the higher score
+in 60 to 66 of 100 such pairs, where chance gives 50. The spots around APOE carry most of its weight. It was built and
+tested in people of European ancestry only, so it says less about anyone else. It is shown only when at least half of its
+spots can be read. The other sections have no score yet.
+
+## How heritable is it
+
+One row per report section. **Genes overall** (twin or family studies) says how much of the differences between people
+comes from genes at all. **Common DNA spots** says how much of it spots like the ones in this module can see. Both figures
+describe differences across a population: neither says how much one spot, or this module, tells about one person. "Not yet
+found" means that no published figure has been read yet: it never means that genes play no part.
+
+| Report section | Genes overall (twin or family studies) | Common DNA spots | What it means |
+|---|---|---|---|
+| Dementia: common spots, not counting the APOE gene | not yet found | not yet found | Unknown here |
+| Stroke: a blood clot or a bleed that cuts the brain's blood supply | not yet found | not yet found | Unknown here |
+| Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head | not yet found | not yet found | Unknown here |
+| Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw | not yet found | not yet found | Unknown here |
+| Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown here |
+| Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | not yet found | Unknown here |
+| Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown here |
+| Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 38 spots here explain only a part of it |
+
+## What changed in 0.1.0
+
+The first release: 203 places in the DNA, in eight sections, and one polygenic score.
+
+## How the rows were chosen, for anyone checking the module's work
+
+- **Dementia.** The European Alzheimer and Dementia Biobank consortium's 2026 meta-analysis (PMID 42237039), Supplementary
+  Table 2. All 89 rows are tier B: earlier studies that found these places share samples with it.
+- **Stroke.** The GIGASTROKE consortium's 2022 cross-ancestry meta-analysis (PMID 36180795), Supplementary Table 4. The tier is the
+  paper's own confidence class in Supplementary Table 14: high is A, intermediate is B. Low-confidence places did not repeat
+  and are not in the report.
+- **Epilepsy.** The International League Against Epilepsy's 2023 meta-analysis (PMID 37653029), Table 1, for the places; FinnGen
+  release 12 for the odds ratios. Tier A means that FinnGen points the same way at a P value under 0.05.
+- **Parkinson's disease.** Nalls 2019 (PMID 31701892), Table 1. All 38 rows are tier B: the paper kept no separate group to
+  confirm them.
+- **No weights.** Every result is marked neutral, whichever way it points, and nothing here is added up.
+- **Mirror letters.** Five spots have a letter pair that reads the same on both strands of DNA, at a frequency near one half,
+  and carry `strand_unconfirmed`. Someone with two of the same letter there gets no figure.
+- **Curation.** Made with AI help in just-dna-curation, `modules/brain_ageing/`. No human has reviewed the rows.
