@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 2 C (×1.34/copy)'
+  phenotype: 'Higher biliary-cholangitis odds: 2 C (×1.34/copy)'
   conclusion: >-
     At this spot near the STAT4 gene you carry two copies of the C version. Primary biliary cholangitis (PBC)
     is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts; most
@@ -40,7 +40,7 @@ genotypes:
     This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
 - genotype: C/T
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 1 C (×1.34/copy)'
+  phenotype: 'Higher biliary-cholangitis odds: 1 C (×1.34/copy)'
   conclusion: >-
     At this spot near the STAT4 gene you carry one copy of the C version and one of the T version. Primary
     biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the immune system damages

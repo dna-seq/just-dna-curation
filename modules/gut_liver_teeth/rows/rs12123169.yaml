@@ -28,7 +28,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 2 A (×1.24/copy)'
+  phenotype: 'Higher biliary-cholangitis odds: 2 A (×1.24/copy)'
   conclusion: >-
     At this spot near the DENND1B gene you carry two copies of the A version. Primary biliary cholangitis
     (PBC) is a rare, slowly progressing liver disease in which the immune system damages the small bile ducts;
@@ -40,7 +40,7 @@ genotypes:
     This is not a diagnosis: a routine liver blood test (alkaline phosphatase) and an antibody test find it.
 - genotype: A/T
   state: neutral
-  phenotype: 'Biliary cholangitis odds: 1 A (×1.24/copy)'
+  phenotype: 'Higher biliary-cholangitis odds: 1 A (×1.24/copy)'
   conclusion: >-
     At this spot near the DENND1B gene you carry one copy of the A version and one of the T version. Primary
     biliary cholangitis (PBC) is a rare, slowly progressing liver disease in which the immune system damages
