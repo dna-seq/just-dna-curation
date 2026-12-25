@@ -9,10 +9,10 @@ the exception: a few rare spots there more than double the odds per copy, which 
 person what will happen to them. Not a diagnosis. Weight, activity, injuries and age matter far more than any
 spot listed here.
 
-This is the module's first release. It reports eleven of the twelve conditions its plan covers, in fourteen sections,
+It reports eleven of the twelve conditions its plan covers, in fourteen sections,
 because osteoarthritis is reported at the hip, at the knee and across all joints, and a broken bone is reported
-at the forearm and at the hip as well as at any site. The last condition is being curated and will arrive in a
-later version.
+at the forearm and at the hip as well as at any site. The twelfth, how likely a person is
+to fall, is not in the module yet.
 
 Curated in just-dna-curation from `modules/bones_joints_pain/`: what the module reports and what counts as
 evidence are in its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`.
@@ -117,10 +117,13 @@ comparable with each other.
 Each heritability figure now comes with a few words instead of its whole source, so the report can show it as a bar.
 The sourcing is kept in full in the section for anyone checking the module's work.
 Each section's description now opens with a full sentence saying what the condition is.
+The details of every study now say in plain words how it was done.
+The result for one hip fracture spot, rs4142680, now says that its figure is odds.
+The 765 spots and what they show are otherwise the same as in 0.1.0.
 
 ## What changed in 0.1.0
 
-The first release: 731 variants in ten sections, from eight source studies.
+The first release: 765 spots in fourteen sections.
 
 ## How the rows were chosen, for anyone checking the module's work
 

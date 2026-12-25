@@ -881,3 +881,16 @@ never guessed. enrich needs `use=unstated`.
 which lists uncovered positions and fixes the per-person links (654844537). Saved in the curation audits folder
 `cohort_ec18312/`. Bones: review and, if clear, publish (prod has no bones yet; check both registries). Lipid: that
 page predates the RM53 scores, so review it for the rows, then build with pgs.csv and re-render.
+
+## 2026-12-25, ~03:00 local — resumed
+
+- **bones_joints_pain 0.1.1** (952667b380e9): the ec18312 page is with a D32 substitute reviewer; scratch in
+  `review_bones/` beside the page, the brief kept as `brief_common.txt` in the audits folder. **Production already has
+  0.1.0** (since 2026-12-24), so 0.1.1 is an update; the line above that says prod has none is wrong. Its README said
+  "first release" and gave 0.1.0 the wrong counts; corrected from the row diff. If cleared: publish to prod, receipt,
+  changelog, page in the topic, tell just-dna-lite/writer and lead. Scores (bone density, gout) come after.
+- **lipidmetabolism 3.0.10** rebuilt with three scores (d8e4582c2a88, fdce0780) and its README rewritten from the diff
+  against 3.0.7. Page asked of just-dna-lite/lead with coronary 2.4.6's (654862793, reply by ~03:25 local).
+- PGS Catalog samples decide `training_ancestry`: PGS000115 was tested in Europeans, Africans and East Asians, the two
+  ExPRSweb scores in Europeans only. just-dna-lite reads `match_rate_floor`, which format 1.0 removes.
+- The review of the three production pages (bodybuilding, statin, drug) left no verdict: run it again, one reviewer at a time.
