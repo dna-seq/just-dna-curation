@@ -957,3 +957,25 @@ tonight.
 - **P values in reader texts** (the curator cleans each module before its next build): eyes_ears, gut_liver_teeth,
   bodybuilding, Big Five and thrombophilia have many; coronary one row. heart_vessels, brain_ageing, statin, bones, skin have none.
 - `curate check indels` read no file for lipid and heart_vessels (exit 4): unknown, not a pass. The lead's branch reads rows named by rs number.
+
+**~05:00 local, 2026-12-25.**
+
+- **On the polygon:** lipidmetabolism 3.0.10 (bbaed0887ddc) and heart_vessels 0.1.0 (3c524bab9f1d, first build). Pages asked of just-dna-lite/lead.
+- **bodybuilding 2.0.5 is HELD** (`cohort_33102af/review_bodybuilding/VERDICT.md`): the strand fault below, and "kg/kg/copy" in four headlines.
+  Mine at the rebuild: the README's "a few hundredths of a standard deviation" (false for 6 of 237 spots), whole-sentence
+  introductions, "hand dynamometer", the licence line for the PGS Catalog. Production keeps its eight Low scores until then.
+- **The strand fault, all modules** (counted in `spec/variants.csv`, same-letter results of `strand_unconfirmed` spots):
+
+  | Module | Spots whose headline claims a direction or a count | Spots marked risk or protective under "cannot be matched" |
+  |---|---:|---:|
+  | Big Five | 79 | 0 |
+  | sleep_rhythm_quirks | 21 | 0 |
+  | eyes_ears | 10 | 0 |
+  | bodybuilding | 8 | 0 |
+  | thrombophilia | 2 | 0 |
+  | vo2max | 1 | 0 |
+  | bones_joints_pain | 0 | 31 |
+
+  heart_vessels and lipidmetabolism are right. Big Five 3.2.11 has it, so do not spend a review on that page: it needs a rebuild.
+  Bones 0.1.1 has it exactly as production 0.1.0 does, so it does not hold 0.1.1; it goes into 0.1.2.
+- An unquoted comma in lipid's `pgs.csv` passed `curate check scores`; the enricher refused it. Told the lead.

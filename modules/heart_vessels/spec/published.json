@@ -1,0 +1,14 @@
+[
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/heart_vessels@0.1.0",
+    "namespace": "test-just-dna-curation",
+    "name": "heart_vessels",
+    "version": "0.1.0",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:3c524bab9f1d415095577b25429a1dedac40b7e02e99e82e3c87ee0be7fa2cd0",
+    "content_signature": "sha256:10871f8d93650131ef4eb31f9cd9da375c58311e4bd2048f5934a9c27492a747",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T03:20:01+00:00"
+  }
+]

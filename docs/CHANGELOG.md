@@ -1,7 +1,7 @@
 ## 2026-12-25
 
-- heart_vessels 0.1.0, first build (compiled digest ad40f3ce4c01): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
-- lipidmetabolism 3.0.10 rebuilt (compiled digest 86beb6818966, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
+- heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
+- lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
 - **`curate check indels` finds an insertion or deletion written the wrong way round, and reads the rows named by rsid**
   (RM52, done). Run on the commit before the curator's fix it names all four rows that had reached production, and on the
   corrected rows none. It holds each change and its reverse against 1000 Genomes European frequencies, from the module
