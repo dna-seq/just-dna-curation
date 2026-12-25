@@ -23,12 +23,13 @@ Each entry says what the condition is, which study the rows come from, and the m
 section per entry.
 
 - **Osteoarthritis in any joint: joint wear that brings pain and stiffness:** This section is about the common form of joint disease, in which the smooth cartilage covering the
-  ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study of about a
-  million people across five ancestry groups, in which roughly 100,000 had osteoarthritis somewhere in the body.
+  ends of the bones wears away and the joint becomes stiff and painful. The rows come from a study that
+  pooled 87 datasets of several ancestry groups: up to 489,975 people with osteoarthritis at any joint and 1,472,094
+  without. Each result gives the count for its own spot.
   Because that count pools every joint, a spot here may act at one joint and not at another.
-- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the study of about a million people described under osteoarthritis in any joint. Hip osteoarthritis
+- **Osteoarthritis of the hip: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the hip, in the same pooled study that is described under osteoarthritis in any joint. Hip osteoarthritis
   is the kind most often ending in a joint replacement.
-- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the study of about a million people described under osteoarthritis in any joint. Carrying extra
+- **Osteoarthritis of the knee: joint wear that brings pain and stiffness:** This section is about osteoarthritis counted only at the knee, in the same pooled study that is described under osteoarthritis in any joint. Carrying extra
   weight raises the risk at the knee more than at any other joint, and far more than a spot in this section does.
 - **Long-lasting back pain:** This section is about back pain that has lasted three months or more. The rows come from a study of 553,601
   United States veterans, almost all of them men, of whom 294,723 had such pain. Back pain has many causes, most of them
@@ -39,8 +40,8 @@ section per entry.
   hand work, pregnancy, diabetes and thyroid disease all raise the risk, and a doctor assesses numbness that persists.
 - **Migraine headaches:** This section is about recurring headaches, often on one side and often with sickness or a dislike of light.
   Some people see flickering lights or blind spots first, which is called aura. The rows come from a study of
-  873,341 people of European ancestry, of whom 102,084 had migraine. Fourteen rows say that the spot acts in one
-  subtype rather than the other; the rest make no distinction.
+  873,341 people of European ancestry, of whom 102,084 had migraine. The results here are for migraine of
+  any kind and do not say whether a spot acts in the kind with aura or the kind without.
 - **Breaking a bone:** This section is about any bone broken at any site, as the records of a large volunteer study hold it. The rows
   come from a study of the UK Biobank in which 53,184 people had broken a bone and 373,661 had not, and each
   spot was then tested again in a separate cohort. The study also measured bone density, which this module does
@@ -83,6 +84,13 @@ section per entry.
   straighten. The rows come from six studies read together, with 11,320 people who had the condition and 47,023
   who did not, all of European ancestry. Age, being male, diabetes, smoking and heavy drinking all bear on it,
   and a hand surgeon assesses a finger that no longer straightens.
+
+## How to read the evidence letter
+
+- **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is. **S**: it
+  doubles the odds or more, and was found again in a separate group of people; one spot here has it.
+  **A**: found in a large study and found again in a separate group of people. **B**: found in one large study, with no
+  separate group to confirm it yet.
 
 ## How heritable is it
 
@@ -157,7 +165,7 @@ The first release: 765 spots in fourteen sections.
 
 - **One independent signal, one row.** Each lead variant the source paper calls independent is a row. A variant
   reported only as correlated with a lead is not a row.
-- **Tiers.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
+- **Which rows hold which letter.** Tier A is a lead that replicated: in the paper's own independent replication sample, or genome-wide
   significant in a later study of the same condition whose sample does not overlap the source's, with the same
   allele and the same direction. Tier B is a lead significant in the source study alone. Tier C is not released.
   Tier D is contradicted by a larger study of the same condition and ancestry. Tier S asks for an effect at
@@ -167,8 +175,8 @@ The first release: 765 spots in fourteen sections.
 - **Migraine replication.** The source study ran no replication of its own, so each of its 123 leads was looked
   up in a later study of more than 433,000 United States veterans whose participants did not contribute to the
   source. That study prints a p-value without an allele for most variants, so the direction could be confirmed
-  for three leads only, and those three are the module's only tier A migraine rows. The other 116 rows say what
-  the veterans study found and that the direction there could not be checked.
+  for three leads only, and those three are the module's only tier A migraine rows. The study lines of the other 116 rows say
+  what the veterans study found and that the direction there could not be checked.
 - **Effect alleles are not re-oriented.** The effect allele is exactly the one the source paper prints, which is
   sometimes the commoner version and sometimes the rarer one. The row says which, with the frequency the source
   itself reports. Re-orienting by a European frequency from Ensembl would fill a value from the same source that
