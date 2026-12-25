@@ -1,0 +1,46 @@
+# How openSNP contributors' answers are classed for `curate check phenotypes` (RM39). Written before any genotype was
+# read; a rule changed after a count is a new dated line in docs/SELF_REPORT_CHECKS.md, never a silent edit here.
+# Answers are lower case, hyphens and runs of spaces as one space (scout/opensnp/CLASS_RULES.md, rules 1 to 7).
+written: 2026-12-25
+traits:
+  migraine:
+    category: Migraine headaches
+    test: lean
+    has: migraine
+    lacks: none
+    questions:  # a person whose two answers disagree is left out and counted
+      - column: Migraine
+        classes:
+          migraine:
+            - yes, both with and without aura
+            - yes, without aura
+            - yes, always with aura
+            - occasional
+            - rarely
+            - vestibular migraine, with and without aura
+            - yes, hemiplegic with aura
+            - migraine with aura
+            - complex migraine
+            - diagnosed as teenager, migraine free as adult
+            - ordinary and hemiplegia migraines, both without aura
+            - yes, basilar
+            - acephalgic (with aura, but without pain)
+          none: ["no"]
+        dropped: [not sure it really is a migraine]
+      - column: Migraine frequency
+        classes:
+          migraine:
+            - 1 3 attacks a month on average
+            - rarely
+            - 6 11
+            - 1 2
+            - 3 5
+            - used to be very frequent, diminished as i got older
+            - 3 or more attacks per week
+            - daily without prophylactic medications, now 1 2 weekly
+            - migraines with visual disturbance/speech affected commenced at age 13 (onset puberty) since menopause have nearly disappeared. now very short, minimal visual disturbance, slight headache.
+            - visual migraines about 4 or so times a year
+            - daily
+            - 1 to 2 per year
+            - daily even with medication or nerve block since about the age of 8
+          none: [none]

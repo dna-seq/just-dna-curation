@@ -1,0 +1,28 @@
+# How openSNP contributors' answers are classed for `curate check phenotypes` (RM39): the scout's rules of 2026-12-23
+# (scout/opensnp/CLASS_RULES.md), unchanged, in the form the command reads.
+written: 2026-12-23
+traits:
+  milk:
+    category: Lactase persistence
+    test: call
+    state: protective          # any genotype the module gives this state is its "yes"
+    says: {"yes": keeps lactase, "no": does not}
+    has: tolerant
+    lacks: intolerant          # "partly" is shown and counted on neither side
+    questions:
+      - column: Lactose intolerance
+        classes:
+          tolerant: [lactose tolerant]
+          partly:
+            - partially lactose intolerant surfaces with a lot of dairy products in one day
+            - slight lactose intolerance
+          intolerant: [lactose intolerant]
+        dropped:
+          - "false"
+          - "no"
+          - no but i seem to have less inflammation in joints if avoid milk products
+          - allergic to all forms of dairy
+          - severe gi pain
+          - only with cows milk products
+          - problems if i drink more 1 liter milk
+          - lactose intolerance appearing with age at mid 40s.

@@ -1,0 +1,24 @@
+# How openSNP contributors' answers are classed for `curate check phenotypes` (RM39). Written before any genotype was
+# read; a rule changed after a count is a new dated line in docs/SELF_REPORT_CHECKS.md, never a silent edit here.
+# Answers are lower case, hyphens and runs of spaces as one space (scout/opensnp/CLASS_RULES.md, rules 1 to 7).
+written: 2026-12-25
+traits:
+  irritable_bowel:
+    category: Irritable bowel syndrome
+    test: lean
+    has: ibs
+    lacks: none
+    questions:
+      - column: Irritable Bowel Syndrome
+        classes:
+          ibs:
+            - yes (severe)
+            - yes (mild)
+            - yes (occasionally, under stress)
+            - "yes"
+            - before 10ft colon resection, yes
+          none: ["no"]
+        dropped:  # a symptom, or an answer that depends on a diet: neither a yes nor a no
+          - no issues unless i consume wheat, gluten, dairy and sugar.
+          - constipation and bloating
+          - no if i cut out all wheat, gluten and sugar
