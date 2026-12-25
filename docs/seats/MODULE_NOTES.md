@@ -1027,4 +1027,5 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 - `pgs_perf.py`, beside the other scripts, prints each of our scores' published strength with and without age and sex.
 - The compiler's `conclusion_names_other_genotype` warning on gut_liver_teeth is false: it reads "CT" in "CT or MRI" as a genotype.
   `scan.py` flags heart_vessels' "Lower number" headlines as contradictions for a like reason.
-- The page jobs (7025869 to 7025874, 7025948) wait on the group's CPU cap, not on anyone.
+- The page jobs (7025869 to 7025874, 7025948) wait on the group's CPU cap, perhaps for days. just-dna-lite/lead has a proposal for
+  starting them sooner (654912782); the jobs and the choice are theirs.
