@@ -57,7 +57,7 @@ studies:
   quote: q886
   role: anchor
   trait: triglycerides
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,504,560 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS
@@ -82,7 +82,7 @@ studies:
   quote: q885
   role: other
   trait: ldl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,481,260 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS

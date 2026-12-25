@@ -60,7 +60,7 @@ studies:
   ci: 1.49 to 1.95
   study_design: case_control
   statistical_test: >-
-    48,742 SNPs in 2,100 candidate genes (abstract)
+    A test of 48,742 spots in 2,100 genes chosen beforehand
   sample_size: 6497
   sample_unit: individuals
   n_cases: 3145

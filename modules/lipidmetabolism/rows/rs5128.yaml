@@ -47,5 +47,5 @@ studies:
   stat_significance: unknown
   study_design: gwas
   statistical_test: >-
-    the text read does not name this variant
+    No result for this spot in the part of the paper we could read
   curator: claude-opus-5-5

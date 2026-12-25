@@ -73,6 +73,11 @@ Added 2026-12-24 on Anton's reading of the cohort report: "for bad stuff we shou
   cholesterol, triglycerides or lipoprotein(a) is the unhelpful direction at any size, so a genotype carrying
   the raising version is `risk` and one carrying a lowering version is `protective`. The genotype with no copy
   of the effect allele stays neutral. 833 rows and 1,666 genotypes were marked this way.
+- **Where the raising version is the usual one, the row counts the rarer, lowering version instead** (2026-12-25, after
+  the review of 3.0.10). The cut is 88 % of chromosomes, where more than three people in four carry two copies of the raising
+  version. Marked the other way, one copy read as `risk` although it means a lower level than most people have. 133 rows;
+  two copies of the common version are neutral. rs7412 with two T is neutral as well, since that spot alone does not give
+  the APOE type.
 - **HDL rows stay neutral, and that is a judgment rather than an omission.** Raising HDL has repeatedly failed
   to show benefit when it has been tested, so neither end of that measurement is the bad one. Colouring it
   would tell a reader something nobody has shown. 216 rows.

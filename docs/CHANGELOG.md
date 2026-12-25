@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- lipidmetabolism, after the review of 3.0.10: where the raising version is the common one, a row now counts the rarer, lowering version.
+  One copy was marked as a risk although it means a lower level than most people have. 133 rows, 20 of them named by the review. Two
+  lipoprotein(a) texts named the common letter as the rare one. Study cells give each spot's own number of people.
 - brain_ageing: a section on Parkinson's disease, 38 rows, the new signals of Nalls 2019's Table 1. All are tier B: the paper confirms none
   in a separate group. Each reader's text says that the study counts people with a close relative who has the disease, and what
   FinnGen shows at the spot: 32 the same way, 11 of them clearly, 4 too weak to point either way, 2 without a record.

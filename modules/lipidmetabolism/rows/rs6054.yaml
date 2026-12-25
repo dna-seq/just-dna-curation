@@ -32,7 +32,7 @@ genotypes:
   conclusion: At this spot near the FGB gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1246 standard deviations per T copy). The same version went with higher triglycerides
-    (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    (+0.1160). The T version was on under 1 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
     number, not this result, is what a doctor acts on.
 - genotype: C/T
@@ -41,7 +41,7 @@ genotypes:
   conclusion: At this spot near the FGB gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.1246 standard deviations per T copy). The same version
-    went with higher triglycerides (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot
+    went with higher triglycerides (+0.1160). The T version was on under 1 % of chromosomes in that study. One spot
     moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood test shows
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: T/T
@@ -50,7 +50,7 @@ genotypes:
   conclusion: At this spot near the FGB gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1246 standard deviations per T copy). The same version went with higher triglycerides
-    (+0.1160). The T version was on about under 1 % of chromosomes in that study. One spot moves the level only a little;
+    (+0.1160). The T version was on under 1 % of chromosomes in that study. One spot moves the level only a little;
     food, weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that
     number, not this result, is what a doctor acts on.
 studies:
@@ -58,7 +58,7 @@ studies:
   quote: q326
   role: anchor
   trait: ldl
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,305,710 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS
@@ -83,7 +83,7 @@ studies:
   quote: q325
   role: other
   trait: triglycerides
-  population: Graham 2021 (GLGC), up to 1,654,960 people of European, East Asian, African, Hispanic and South Asian ancestry
+  population: 1,311,150 people of European, East Asian, African, Hispanic and South Asian ancestry
   ancestry:
   - EUR
   - EAS
