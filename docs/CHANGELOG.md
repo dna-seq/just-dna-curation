@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- The three just-dna libraries move from 0.13.0 to 0.13.1, which both registries serve (read 2026-12-25). The whole suite passes
+  on 0.13.1: 548 tests in 20 parts. 0.14.0 is on the package index since 10:14Z and is not taken: the registries refuse a client
+  on another minor (D36), so that move waits for them.
 - metabolism_kidneys: its vocabulary and its first section, urate in the blood. 348 rows from the 351 leads of Cho 2024 (PMID
   38658550, Supplementary Data 2), tier B, no weight, each figure in mg/dl for the effect allele against the other and never per
   copy, since the paper states no dosage model. Frequencies are read from the summary statistics the authors deposited
