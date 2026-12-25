@@ -4,6 +4,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
+- **Evening, where I stopped (usage limit):** vo2max's points to follow are done and pushed (cd6ee7cd8, answered in 654991157;
+  the script is `vo2max/review_3_0_5.py` in the curator-scripts folder). **thrombophilia 3.0.7 is next and nothing of it is
+  written yet** (654986376): the cut study cells ("1 and 2 as read" in 21 `statistical_test` cells, "as prints it" in 2), "VTE"
+  and method words in about 120 study cells, the 72 deficiency rows' texts opening with ClinVar's record line, headline figures
+  at three decimals in 282 headlines against one or two elsewhere, rs4524's section, and the tier S line of `vocab.yaml`.
+  The two-copy figures of rs6025 and rs1799963 wait on the lead: the published table takes a figure per genotype line, our
+  export writes one per row (asked in 654994887). A reading heading's depth is `full_text`, with no words after the module.
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
   the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
 - **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):
