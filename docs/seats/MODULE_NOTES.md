@@ -876,3 +876,8 @@ heart_vessels (2), brain_ageing (Alzheimer's PGS004008), bodybuilding (PGS005315
 PGS001091, PGS001021, PGS001022). pgs.csv columns: pgs_id, trait_efo_id, note, group, training_ancestry,
 training_cohort, match_rate_floor, research_tier; read each from scores.parquet / publications / best_performance,
 never guessed. enrich needs `use=unstated`.
+
+**01:55:** just-dna-lite sent bones 0.1.1 (952667b380e9) and lipid 3.0.10 (094a04c6595c) pages from its main ec18312,
+which lists uncovered positions and fixes the per-person links (654844537). Saved in the curation audits folder
+`cohort_ec18312/`. Bones: review and, if clear, publish (prod has no bones yet; check both registries). Lipid: that
+page predates the RM53 scores, so review it for the rows, then build with pgs.csv and re-render.
