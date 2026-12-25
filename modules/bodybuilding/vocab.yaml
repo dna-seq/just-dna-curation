@@ -42,7 +42,7 @@ flags:
   - strand_unconfirmed        # an A/T or C/G pair at frequency 0.4-0.6
 
 heritability:   # how heritable each reported trait is (Anton, 2026-12-16: "If it is low heritable the user must know")
-  - {trait: "lean mass of arms and legs", kind: "snp", value: "0.486", cites: ["pmid-33097823#q5"], groups: [lean_mass_lead], short: "Limb muscle, from common spots", note: "women; 0.476 in men"}
+  - {trait: "lean mass of arms and legs", kind: "snp", value: "0.486", cites: ["pmid-33097823#q5"], groups: [lean_mass_lead], short: "Limb muscle, from common spots", note: "women; about 48 % in men"}
   - {trait: "grip strength relative to body weight", kind: "snp", value: "0.13", cites: ["pmid-29691431#q4"], groups: [grip_lead], short: "Grip for body weight, common spots"}
-  - {trait: "grip strength", kind: "family", value: "0.56", cites: ["pmid-27882617#q2"], groups: [grip_lead], short: "Grip strength, studies of relatives", note: "meta-analysis of studies of relatives, isometric grip subgroup (95% CI 0.46-0.67); lower at older ages; the figure the grip GWAS cites"}
+  - {trait: "grip strength", kind: "family", value: "0.56", cites: ["pmid-27882617#q2"], groups: [grip_lead], short: "Grip strength, studies of relatives", note: "many studies of relatives taken together; the true figure is likely between 46 % and 67 %, and it is lower at older ages"}
   - {trait: "athlete status", kind: "twin", value: "0.66", cites: ["pmid-18179392#q1"], groups: [candidate_gene], short: "Being an athlete, twin study", note: "British women twins; competed at county or national level in any sport, not power sports alone"}

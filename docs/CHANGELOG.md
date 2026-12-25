@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- Study cells cut in mid-sentence are whole again: rs1801133 and rs1799963 (two cells) in thrombophilia, three tooth-number rows in
+  gut_liver_teeth, whose P values stay in the curator's note. bodybuilding's two heritability notes are in plain words.
 - eyes_ears 0.3.3 on the polygon (digest fcab2b0701c1): one small polygenic score for glaucoma, PGS001322; at 24 mirror-letter spots two of the same letter read "cannot be matched"; P values are out of the texts.
 - big_five_personality_snps: P values are out of every result text, 1,557 rows; 67 mirror-letter spots read "cannot be matched" for
   two of the same letter. Eleven spots with four recorded letters lose the `strand_unconfirmed` flag: 1000 Genomes Europeans carry

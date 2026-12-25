@@ -107,8 +107,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "published number-of-teeth meta-analysis (Fatemifar 2013) as read in the Table; joint Fisher test with Generation R, Z -5.6, P 1.9 × 10−8"
   statistical_test: >-
-    Published number-of-teeth meta-analysis (Fatemifar 2013) as read in the; joint Fisher test with Generation R, Z
-    -5.6, P 1.9 × 10−8
+    Two studies combined: an earlier pooled study of the number of teeth (Fatemifar 2013) and the Generation R study
   sample_size: 12012
   sample_unit: individuals
   curator: claude-opus-5-5
