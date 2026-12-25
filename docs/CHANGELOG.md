@@ -11,6 +11,7 @@
   **RM39 is done.** Lactose: nothing contradicts the module. Handedness, migraine and irritable bowel: too few people and too
   few places on their files to tell (`docs/SELF_REPORT_CHECKS.md`).
 - The index test no longer expects a tier on a dropped row; three such rows of vo2max had broken it on main since this morning.
+- statin_response 0.3.3, lipidmetabolism 3.0.11 and skin_looks 0.4.8 rebuilt on the polygon for their new report titles ("Statins", "Cholesterol and blood fats", "Skin, hair and eye colour"), each enriched afresh. The content signature of each is the one it had (5fac8824cc66, 2cb5aec47b4a, 4331dd7884d9): no row, value or score changed. The registry's digests are 0e3814ba5715, 7c8fab772c82 and bfc1679fb854. Not in production.
 - vo2max 3.0.5 rebuilt on the polygon (digest be6f2b0f8032, content signature a82d5317b82e) after the review that held it: the
   three insertions or deletions are named on the change people carry, `curate check indels` passes on all six such rows against
   GRCh38, three training-gain headlines no longer print a group's average, and the section introductions explain the measure.
