@@ -1,13 +1,17 @@
 category,kind,low,high,bound,status,short,groups,pmid,note
-Agreeableness,twin_or_family,0.41,0.41,,found,"Agreeableness, twin study",agreeableness_anchor_lead,8776880,NEO-PI-R twin study
-Conscientiousness,twin_or_family,0.44,0.44,,found,"Conscientiousness, twin study",conscientiousness_anchor_lead,8776880,NEO-PI-R twin study
-Extraversion,twin_or_family,0.53,0.53,,found,"Extraversion, twin study",extraversion_anchor_lead|extraversion_legacy,8776880,NEO-PI-R twin study
+Agreeableness,common_variants,0.048,0.048,,found,"Agreeableness, from common spots",agreeableness_anchor_lead,42686911,the lowest of the five traits in the largest study
+Agreeableness,twin_or_family,0.41,0.41,,found,"Agreeableness, twin study",agreeableness_anchor_lead,8776880,one study using a standard personality questionnaire
+Conscientiousness,common_variants,0.071,0.071,,found,"Conscientiousness, from common spots",conscientiousness_anchor_lead,42686911,in the largest study
+Conscientiousness,twin_or_family,0.44,0.44,,found,"Conscientiousness, twin study",conscientiousness_anchor_lead,8776880,one study using a standard personality questionnaire
+Extraversion,common_variants,0.093,0.093,,found,"Extraversion, from common spots",extraversion_anchor_lead|extraversion_legacy,42686911,the highest of the five traits in the largest study
+Extraversion,twin_or_family,0.53,0.53,,found,"Extraversion, twin study",extraversion_anchor_lead|extraversion_legacy,8776880,one study using a standard personality questionnaire
 Loneliness,common_variants,0.14,0.27,,found,"Loneliness, from common spots",loneliness_affective_legacy,27629369,adults aged 50 and over
 Loneliness,twin_or_family,0.37,0.55,,found,"Loneliness, twin and family studies",loneliness_affective_legacy,27629369,"twin and family studies, as cited by Gao 2017"
 Mood instability,common_variants,0.09,0.09,,found,"Mood instability, from common spots",mood_instability_affective_legacy,31168069,UK Biobank
 Neuroticism,common_variants,0.09,0.15,,found,"Neuroticism, from common spots",neuroticism_anchor_lead|neuroticism_legacy,29500382,as cited by Nagel 2018
-Neuroticism,twin_or_family,0.41,0.41,,found,"Neuroticism, twin study",neuroticism_anchor_lead|neuroticism_legacy,8776880,NEO-PI-R twin study
-Openness,twin_or_family,0.61,0.61,,found,"Openness, twin study",openness_anchor_lead|openness_legacy,8776880,NEO-PI-R twin study
+Neuroticism,twin_or_family,0.41,0.41,,found,"Neuroticism, twin study",neuroticism_anchor_lead|neuroticism_legacy,8776880,one study using a standard personality questionnaire
+Openness,common_variants,0.074,0.074,,found,"Openness, from common spots",openness_anchor_lead|openness_legacy,42686911,in the largest study
+Openness,twin_or_family,0.61,0.61,,found,"Openness, twin study",openness_anchor_lead|openness_legacy,8776880,one study using a standard personality questionnaire
 Wellbeing,common_variants,0.05,0.10,,found,"Wellbeing, from common spots",wellbeing_affective_legacy,25715755,"from genotyped unrelated people, as cited by Bartels 2015"
-Wellbeing,twin_or_family,0.36,0.36,,found,"Wellbeing, twin and family studies",wellbeing_affective_legacy,25715755,"meta-analysis of twin and family studies, 95% CI 0.34-0.38"
+Wellbeing,twin_or_family,0.36,0.36,,found,"Wellbeing, twin and family studies",wellbeing_affective_legacy,25715755,several studies pooled; most likely between 34 and 38 %
 Worry,,,,,unknown,,worry_affective_legacy,,"no figure for worry alone; common variants explain 8-12% across all neuroticism items, worry among them"
