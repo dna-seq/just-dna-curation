@@ -22,7 +22,7 @@ flags:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Thinking: 2 copies, -0.111 standard steps'
+  phenotype: 'Thinking: 2 T, -0.111 standard steps'
   conclusion: >-
     At this spot in the gene SLC39A8 you carry two copies of the T version. In 254,641 people, each copy of T went
     with a lower score on a short reasoning test, about 0.056 of one standard step, so two copies come to about
@@ -31,7 +31,7 @@ genotypes:
     groups, and schooling, health, age and hundreds of other spots matter more.
 - genotype: C/T
   state: neutral
-  phenotype: 'Thinking: 1 copy, -0.056 standard steps'
+  phenotype: 'Thinking: 1 T, -0.056 standard steps'
   conclusion: >-
     At this spot in the gene SLC39A8 you carry one copy of the T version and one of C. In 254,641 people, each copy
     of T went with a lower score on a short reasoning test, about 0.056 of one standard step. Everyone in these

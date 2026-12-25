@@ -34,8 +34,9 @@ genotypes:
   conclusion: >-
     At this spot in the gene BSN you carry one copy of the A version and one of C. In a meta-analysis of
     intelligence tests in 264,998 people, the A version went with a lower score. How much lower is not published:
-    the study reports only how certain the direction is, not the size of the step. Everyone in this study was of
-    European ancestry, so the finding may not hold for other ancestries.
+    the study reports only how certain the direction is, not the size of the step. A is much the commoner version,
+    on about 81 in 100 chromosomes, so most people carry two copies and you carry one fewer than most. Everyone in
+    this study was of European ancestry, so the finding may not hold for other ancestries.
 - genotype: C/C
   state: neutral
   phenotype: 'Thinking: no copies of A'

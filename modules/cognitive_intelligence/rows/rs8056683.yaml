@@ -21,7 +21,7 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Thinking: 2 copies, -0.032 standard steps'
+  phenotype: 'Thinking: 2 C, -0.032 standard steps'
   conclusion: >-
     At this spot in the gene GRIN2A you carry two copies of the C version. In 404,449 people, each copy of C went
     with a lower summary score across several thinking tests, about 0.016 of one standard step, so two copies come
@@ -30,14 +30,15 @@ genotypes:
     Everyone in this study was of European ancestry. The effect is far too small to say anything about one person.
 - genotype: C/T
   state: neutral
-  phenotype: 'Thinking: 1 copy, -0.016 standard steps'
+  phenotype: 'Thinking: 1 C, -0.016 standard steps'
   conclusion: >-
     At this spot in the gene GRIN2A you carry one copy of the C version and one of T. In 404,449 people, each copy
-    of C went with a lower summary score across several thinking tests, about 0.016 of one standard step. This is
-    the least certain of this module's genome-wide findings, and nobody has seen it again in another sample.
-    Everyone in this study was of European ancestry. The effect is far too small to say anything about one person:
-    it describes a tiny average difference between large groups, and schooling, health, age and hundreds of other
-    spots matter more.
+    of C went with a lower summary score across several thinking tests, about 0.016 of one standard step. C is much
+    the commoner version, on about 88 in 100 chromosomes, so most people carry two copies and you carry one fewer
+    than most. This is the least certain of this module's genome-wide findings, and nobody has seen it again in
+    another sample. Everyone in this study was of European ancestry. The effect is far too small to say anything
+    about one person: it describes a tiny average difference between large groups, and schooling, health, age and
+    hundreds of other spots matter more.
 - genotype: T/T
   state: neutral
   phenotype: 'Thinking: no copies of C'

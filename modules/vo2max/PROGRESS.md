@@ -16,3 +16,7 @@ The curator's order of work for this module, and why that order.
 - 2026-12-25, the points to follow from the review of 3.0.5 (654983319): reader's texts and study cells of 152 rows rewritten
   by `vo2max/review_3_0_5.py` (curator-scripts). Left to the module seat: the README's section introductions, the label
   "High" over a weak-evidence section, a line under "Athlete status" saying its evidence compares athletes with others.
+- 2026-12-25, the review of 3.0.5 (the curator's sleep_review/turn_vo2.py): 16 rows counted a version on 88 % or more of the
+  study's chromosomes, so a reader with one copy read "Higher fitness" while having less of it than most people. They count
+  the other version now ("Lower fitness: 1 G", oriented_from, sign changed), and each text says most people carry two copies
+  of the common one. These are the module's first "Lower fitness" headlines.

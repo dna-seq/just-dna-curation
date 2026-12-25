@@ -111,3 +111,6 @@ The curator's order of work for this module, and why that order.
   than it goes.
 - **No spot in the module is cited by more than one paper.** Nothing here carries independent replication, and
   the module's own text should say so rather than leave a reader to assume otherwise.
+- 2026-12-25, the review of 3.0.2 (the curator's sleep_review/cognitive.py): 42 headlines name the letter they count ("Thinking:
+  1 C, -0.016 standard steps"); the one-copy texts of rs8056683, rs12150530 and rs56116382 say that most people carry two
+  copies. rs8056683 is not turned: these rows carry no effect entry, and a headline may only count the study's own letter.

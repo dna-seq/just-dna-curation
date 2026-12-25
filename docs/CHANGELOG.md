@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- vo2max and cognitive_intelligence, the curator's points of the reviews of 3.0.5 and 3.0.2: 16 fitness rows count their less
+  common version; 42 cognitive headlines name their letter, and three one-copy texts say that most people carry two copies.
+  Not built yet.
 - **lipidmetabolism 3.0.12 (15e59038656d) is in production** (just-dna-seq), cleared by an independent substitute review of that
   build. Nine raising versions common in Europeans but not in the pooled study still carry a risk mark; asked for 3.0.13.
 - sleep_rhythm_quirks, the curator's points of the review of 1.0.14: 23 rows count their less common version, so "Slower walking:
