@@ -979,3 +979,15 @@ tonight.
   heart_vessels and lipidmetabolism are right. Big Five 3.2.11 has it, so do not spend a review on that page: it needs a rebuild.
   Bones 0.1.1 has it exactly as production 0.1.0 does, so it does not hold 0.1.1; it goes into 0.1.2.
 - An unquoted comma in lipid's `pgs.csv` passed `curate check scores`; the enricher refused it. Told the lead.
+
+**~05:15 local, 2026-12-25.**
+
+- **coronary 2.4.6 is HELD** (`cohort_33102af/review_coronary/VERDICT.md`): three headlines contradict their own direction (rs964184,
+  rs1746048, rs2943634), **in production since 2.4.2**; figures with an empty `effect_size` (23 spots). With the curator (topic
+  coronary). Build it next, as 2.4.7. Mine: the README should say that PGS004309 was built in 269,710 White British people
+  of UK Biobank, the same biobank as its test.
+- **eyes_ears 0.3.3** on the polygon (fcab2b0701c1), page asked.
+- **bodybuilding 2.0.6 and Big Five 3.2.12:** the curator's rows are on main; exporting. The bodybuilding README is ready, the Big Five one is not.
+- **thrombophilia 3.0.5:** the reversed line is out; it waits for one cut study cell, rs1801133 (654887240).
+- **bones 0.1.2** follows 0.1.1, with the curator's be6609f2 (31 spots). Leave `modules/bones_joints_pain/spec` alone until 0.1.1 is in production.
+- A reviewer that reads a whole page costs 200,000 to 330,000 tokens, so scan the tables for known faults before starting one.
