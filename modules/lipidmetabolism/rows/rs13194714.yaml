@@ -34,7 +34,7 @@ genotypes:
     in that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together.
     A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.'
 - genotype: A/T
-  state: neutral
+  state: risk
   phenotype: 'More bad cholesterol: 1 T'
   conclusion: 'At this spot near the FRK gene your genome file shows A/T. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry one T

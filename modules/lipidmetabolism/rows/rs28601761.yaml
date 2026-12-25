@@ -38,7 +38,7 @@ genotypes:
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.'
 - genotype: C/G
-  state: neutral
+  state: risk
   phenotype: 'More blood fat: 1 C'
   conclusion: 'At this spot near the TRIB1AL gene your genome file shows C/G. The two versions here are mirror letters on
     the two strands of DNA, so files can show either letter for the same version. You have one of each, so you carry one C
