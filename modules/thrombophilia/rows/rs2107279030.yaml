@@ -45,7 +45,7 @@ genotypes:
     to protein S deficiency, autosomal recessive).
 - genotype: T/T
   state: risk
-  phenotype: 'Blood clots: 2 copies, 14.01× odds'
+  phenotype: 'Blood clots: 2 copies, not studied'
   conclusion: >-
     At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
     carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA

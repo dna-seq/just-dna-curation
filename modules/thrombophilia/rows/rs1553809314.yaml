@@ -44,7 +44,7 @@ genotypes:
     (p.Glu402Ter) (ClinVar record VCV000523822; no condition is recorded).
 - genotype: A/A
   state: risk
-  phenotype: 'Blood clots: 2 A, 14.01× odds'
+  phenotype: 'Blood clots: 2 A, not studied'
   conclusion: >-
     At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
     carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA

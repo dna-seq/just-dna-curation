@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- **thrombophilia: two copies of a rare antithrombin, protein C or protein S fault read "not studied"** in 72 rows, where the
+  headline printed the one-copy figure that the row's own text disowns; the export writes no figure on those lines (the
+  lead's 64f1da26a). For 3.0.8.
 - bones_joints_pain: 14 frailty study cells no longer say "the paper's second figure" or "before the index was stretched into a
   normal distribution"; they say the same result counted in health problems out of 49. For 0.1.4.
 - **A genotype no study measured may say so, and its line then carries no figure.** A headline ending "not studied"

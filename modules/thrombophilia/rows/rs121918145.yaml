@@ -45,7 +45,7 @@ genotypes:
     as recorded: PROC-related disorder).
 - genotype: T/T
   state: risk
-  phenotype: 'Blood clots: 2 T, 6.5× odds'
+  phenotype: 'Blood clots: 2 T, not studied'
   conclusion: >-
     At this spot in the PROC gene, which makes protein C (one of the body's natural brakes on clotting), you
     carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA

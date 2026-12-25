@@ -45,7 +45,7 @@ genotypes:
     (p.Lys139_Phe140del) (ClinVar record VCV000661362; condition as recorded: Antithrombin III deficiency).
 - genotype: C/C
   state: risk
-  phenotype: 'Blood clots: 2 copies, 14× odds'
+  phenotype: 'Blood clots: 2 copies, not studied'
   conclusion: >-
     At this spot in the SERPINC1 gene, which makes antithrombin (one of the body's natural brakes on
     clotting), you carry two copies of a change. ClinVar, a public database where clinical laboratories record

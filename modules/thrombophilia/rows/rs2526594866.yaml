@@ -45,7 +45,7 @@ genotypes:
     NM_000488.4(SERPINC1):c.277del (p.Thr93fs) (ClinVar record VCV002633530; no condition is recorded).
 - genotype: G/G
   state: risk
-  phenotype: 'Blood clots: 2 copies, 14× odds'
+  phenotype: 'Blood clots: 2 copies, not studied'
   conclusion: >-
     At this spot in the SERPINC1 gene, which makes antithrombin (one of the body's natural brakes on
     clotting), you carry two copies of a change. ClinVar, a public database where clinical laboratories record

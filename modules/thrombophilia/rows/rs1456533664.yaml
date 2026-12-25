@@ -44,7 +44,7 @@ genotypes:
     NM_000312.4(PROC):c.595C>T (p.Arg199Ter) (ClinVar record VCV000839161; no condition is recorded).
 - genotype: T/T
   state: risk
-  phenotype: 'Blood clots: 2 T, 6.5× odds'
+  phenotype: 'Blood clots: 2 T, not studied'
   conclusion: >-
     At this spot in the PROC gene, which makes protein C (one of the body's natural brakes on clotting), you
     carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA

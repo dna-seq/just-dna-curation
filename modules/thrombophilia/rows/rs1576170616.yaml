@@ -44,7 +44,7 @@ genotypes:
     record VCV000627025; condition as recorded: Protein S deficiency disease).
 - genotype: T/T
   state: risk
-  phenotype: 'Blood clots: 2 T, 1.98× odds'
+  phenotype: 'Blood clots: 2 T, not studied'
   conclusion: >-
     At this spot in the PROS1 gene, which makes protein S (one of the body's natural brakes on clotting), you
     carry two copies of a change. ClinVar, a public database where clinical laboratories record what DNA
