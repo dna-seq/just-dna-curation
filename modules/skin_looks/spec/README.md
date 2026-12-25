@@ -2,7 +2,7 @@
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **Most
-associations are small. A few spots have stronger links to eye colour or red hair. No single result predicts your colouring.** Not a diagnosis.
+associations are small. A few spots have stronger links to eye colour, red hair or melanoma. No single result predicts your colouring.** Not a diagnosis.
 
 Curated in just-dna-curation from `modules/skin_looks/`: what the module reports and what counts as evidence are in
 its `REQUIREMENTS.md`, each variant's reading in `rows/`, the order of work in `PROGRESS.md`. Wrinkles come in a later version.
@@ -24,7 +24,8 @@ trait.
   Hair often darkens with age.
 - **Red hair:** This section is about red hair, as reported by about 300,000 UK Biobank participants of white British ancestry. Most red hair comes
   from versions of the MC1R gene; the results here say which versions you carry, not whether your hair is red. A few rare
-  versions have a strong link: the strongest goes with about 8 times the odds of red hair.
+  versions have a strong link: the strongest shown in this section goes with about 8 times the odds of red hair. The best known red hair
+  version, R151C (MC1R rs1805007), has a stronger link still, about 11 times the odds, and is shown under Hair colour.
 - **Melanoma:** This section is about melanoma, the most serious kind of skin cancer, which starts in the cells that make skin pigment. The rows come from a
   meta-analysis of about 412,000 people, 36,760 of them with melanoma, mostly of European ancestry. Sunburn, many moles and
   family history matter more than any spot; a doctor checks a changing mole.
@@ -35,7 +36,7 @@ trait.
   and goes. The rows come from about 865,000 people of European ancestry in 40 cohorts. It often runs with asthma and hay fever.
 - **Hand eczema:** This section is about red, itchy, cracked skin on the hands, often from water, soap or chemicals at
   work. The row comes from 19,128 Dutch Lifelines participants, 2,879 with it. The researchers report finding the link
-  again in a separate group, but the size of the effect there is not published, so this result counts as found in one
+  again in a separate group, but we could read only the summary of their paper, which does not give the size of the effect there, so this result counts as found in one
   study only.
 - **Acne:** This section is about spots on the face, chest or back from blocked and inflamed skin pores, common in the
   teens. The rows come from about 399,000
@@ -73,7 +74,7 @@ section holds rows of more than one trait, its row names each.
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
 | Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
-| Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
+| Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer. Of the skin cancers, this module reports only melanoma |
 
 ## What changed in 0.4.9
 
@@ -237,9 +238,9 @@ small effects into a number would read as a prediction it is not.
 
 ## Reading the rows
 
-- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record confirms carries `strand_unconfirmed` (8
-  variants): a genotype file may name the two versions the other way round, so their texts make no directional personal
-  claim.
+- A strand-ambiguous pair (A/T, C/G) whose orientation no reference record confirms carries `strand_unconfirmed` (23
+  variants): a genotype file may name the two versions the other way round, so two of the same letter get no direction. One of each is
+  one copy either way, and keeps its direction.
 - The gene named is the paper's label for the spot, never a causal claim.
 - Ancestry: eye colour and tanning come from European participants, skin lightness from East Asian ones; transfer to
   other populations is not established.
