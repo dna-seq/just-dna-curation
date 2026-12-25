@@ -901,3 +901,13 @@ page predates the RM53 scores, so review it for the rows, then build with pgs.cs
 - A score's `training_ancestry` drops the report's caution for the groups it names: name a group only where the score was
   shown to work there. An AUROC with age and sex in it does not show that.
 - Big Five's export takes over two minutes: run it in the background.
+- **Update ~03:30:** Big Five 3.2.11 rebuilt, digest **1ea0f1671b1a** (364ca711820b is gone). skin_looks 0.4.7 on the polygon
+  (5bf955c06b79, four scores). The lead agreed bodybuilding carries no score (654866738).
+- **Pages in hand:** lipid 3.0.10 and coronary 2.4.6 in the audits folder, `cohort_33102af/` (654871816). Neither is reviewed
+  yet: one reviewer at a time, after bones. Bodybuilding is rendering; Big Five and skin asked for.
+- **The curator's 45106c2c repaired study cells** that a sweep had cut mid-sentence. gut_liver_teeth, thrombophilia, coronary,
+  statin_response and bones_joints_pain re-export at their next build. The coronary, lipid and bones builds on the
+  polygon were exported before the sweep, so they are clean.
+- **Reviewers write `VERDICT.md`** in their scratch folder beside the page, so a reset loses nothing.
+- **Next builds:** gut (PGS001174 gallstones), eyes (PGS001322 glaucoma), heart_vessels (PGS003075, PGS002895), brain_ageing
+  (PGS004008; it counts APOE, which that module leaves out: say so). All are built in Europeans: `training_ancestry` EUR.
