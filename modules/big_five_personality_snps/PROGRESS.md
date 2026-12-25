@@ -15,9 +15,13 @@ The curator's order of work for this module, and why that order.
   row's own earlier study, which it was, and the failed repeat is said in its headline and text; a lower tier would
   need the tier's definition changed, which is the person's file. The section intros do not say how small the effects
   are; they are the README's.
-  **Found on the way, not yet done:** rs4484649 still reads "source table unverified" at tier U, while its study line
-  was since read from Wendt 2023's own Table S1 (figure, letter, both sexes). It should be re-tiered as rs2146180 was.
-  Its study entry also writes `stat_significance` twice; the second, "significant", is the one read.
+  **Found on the way and done the same evening** (`big_five_review/tieru_write.py`): nine rows still read "source table
+  unverified" at tier U though their tables were read on 2026-12-23. They are tier C now, each with a direction:
+  six on Turley 2018, two on Kim 2022, one on Wendt 2023 (men). **Four of the Turley rows had quoted the wrong panel**
+  of its Table 14, the neuroticism lines of rows that are about well-being; they quote the well-being lines now
+  (new quotes in the article's note). rs149866169's mirror-letter flag is lifted on frequency. Three rows gained the
+  anchor lead whose signal they sit in. Only rs7554469 (Okbay 2016, table never reached) stays tier U.
+  **Not in the changelog:** that file held another seat's uncommitted lines when this was committed.
 
 - **The seed's unchecked catalogue records, 2026-12-23: 48 of 54 are now checked, 6 are left.** Each of these
   entries came from the 2.1.2 seed as a GWAS Catalog record and was marked `quote_absent: unchecked`, because the

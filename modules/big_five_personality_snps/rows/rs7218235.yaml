@@ -4,73 +4,89 @@ group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005325, Turley 2018) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q2)
-  is cited for that provenance. The study's own table was reached on 2026-12-23 from the publisher's file host (pmid-29292387#q11), so its result, allele and direction are unverified:
-  tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair
-  A/G is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005325, Turley 2018) with no tier; the Catalog
+  record (db-gwas-catalog-2026-12-08#q2) is kept for that provenance. Turley 2018 Supplementary Table 14, reached from
+  the publisher's file host, prints the same in its subjective well-being panel (pmid-29292387#q22): effect allele A,
+  other G, frequency 0.2128, beta -0.0153957839945, P 3.94031474116e-11, N 361770. MTAG borrows strength from the
+  neuroticism and depressive symptoms GWAS, so the result is not well-being alone. Until 2026-12-25 the study line
+  quoted this variant's line in the same table's neuroticism panel, a different analysis from the one the catalogue
+  record and this row are about. Not a lead variant of Schwaba 2026, but listed among the independent significant SNPs
+  of its lead neuroticism/rs12938775 (pmid-42686911#q138), which carry the signal in their own rows. Tier C
+  (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related affective trait), no weight; it was
+  tier U while the table could not be reached, and stayed there by oversight after the table was read on 2026-12-23.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q2
+  - pmid-29292387#q22
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Lower wellbeing: 2 A"
   conclusion: >-
-    At this spot near the PAFAH1B1 gene you carry two copies of the A version. Source table unverified: the
-    GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European
-    ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
-    direction is given here. The newest and largest personality study (about 1.1 million people) does not
-    count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    At this spot near the PAFAH1B1 gene you carry two copies of the A version. In an earlier study of about
+    362,000 people of European ancestry (Turley 2018), the A version went with lower subjective wellbeing
+    scores than the G version, on average. That analysis also drew on studies of neuroticism and depressive
+    symptoms. In that study the A version made up about 21 % of the versions at this spot and the G version
+    the rest. The newest and largest study (about 1.1 million people) places this spot within a signal it
+    links to personality, led by a nearby variant (rs12938775 (neuroticism)), whose own result is reported
+    separately. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 - genotype: A/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Lower wellbeing: 1 A"
   conclusion: >-
-    At this spot near the PAFAH1B1 gene you carry one copy of the A version and one of the G version. Source
-    table unverified: the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000
-    people of European ancestry) as reporting this spot, but we could not reach the study's own table to check
-    its result, so no direction is given here. The newest and largest personality study (about 1.1 million
-    people) does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
-    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
-    about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the PAFAH1B1 gene you carry one copy of the A version and one of the G version. In an
+    earlier study of about 362,000 people of European ancestry (Turley 2018), each A copy went with lower
+    subjective wellbeing scores than a G copy, on average. That analysis also drew on studies of neuroticism
+    and depressive symptoms. In that study the A version made up about 21 % of the versions at this spot and
+    the G version the rest. The newest and largest study (about 1.1 million people) places this spot within a
+    signal it links to personality, led by a nearby variant (rs12938775 (neuroticism)), whose own result is
+    reported separately. Mood and wellbeing are shaped far more by life circumstances, experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Wellbeing: 0 A copies"
   conclusion: >-
-    At this spot near the PAFAH1B1 gene you carry two copies of the G version. Source table unverified: the
-    GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European
-    ancestry) as reporting this spot, but we could not reach the study's own table to check its result, so no
-    direction is given here. The newest and largest personality study (about 1.1 million people) does not
-    count this spot among its main findings. Mood and wellbeing are shaped far more by life circumstances,
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    At this spot near the PAFAH1B1 gene you carry two copies of the G version. In an earlier study of about
+    362,000 people of European ancestry (Turley 2018), the G version went with higher subjective wellbeing
+    scores than the A version, on average. That analysis also drew on studies of neuroticism and depressive
+    symptoms. In that study the A version made up about 21 % of the versions at this spot and the G version
+    the rest. The newest and largest study (about 1.1 million people) places this spot within a signal it
+    links to personality, led by a nearby variant (rs12938775 (neuroticism)), whose own result is reported
+    separately. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by
+    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    psychological assessment.
 flags:
 - token: legacy_affective
-- token: source_table_missing:turley2018_supplement
+- token: in_lead_set:neuroticism/rs12938775
+  cites:
+  - pmid-42686911#q138
 studies:
 - note: pmid-29292387
-  quote: q11
-  role: other
+  quote: q22
+  role: anchor
   trait: wellbeing
   population: >-
-    Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog, a public list of such
-    studies, records it)
+    Turley 2018 joint analysis of subjective well-being with neuroticism and depressive symptoms, people of
+    European ancestry
   ancestry:
   - EUR
-  stat_significance: unknown
-  study_design: gwas
-  p_value: '1.40707445695e-11'
-  p_value_num: 1.40707445695e-11
+  p_value: '3.94031474116e-11'
+  p_value_num: 3.94031474116e-11
   stat_significance: significant
   effect_allele: A
-  effect_size: 0.0240884823729
+  effect_size: -0.0153957839945
   effect_measure: beta
   effect_unit: >-
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
-  analysis_note: "the multi-trait analysis for neuroticism; Supplementary Table 14, panel B, the other letter being G"
+  study_design: gwas_meta_analysis
+  analysis_note: "MTAG, Supplementary Table 14 Panel C (subjective well-being): beta -0.0153957839945 for A (effect/other A/G), effect-allele frequency 0.2128"
   statistical_test: >-
-    Neuroticism analysed together with related traits; the other letter is G
+    Subjective well-being analysed together with related traits; the figure is for the A version (the other is
+    G), which is on about 21.3 % of chromosomes there
+  sample_size: 361770
+  sample_unit: individuals
   curator: claude-opus-5

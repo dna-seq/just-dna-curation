@@ -4,73 +4,77 @@ group: wellbeing_affective_legacy
 trait: wellbeing
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005328, Turley 2018) with no tier; the Catalog record (db-gwas-catalog-2026-12-08#q7)
-  is cited for that provenance. The study's own table was reached on 2026-12-23 from the publisher's file host (pmid-29292387#q18), so its result, allele and direction are unverified:
-  tier U (REQUIREMENTS; model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair
-  G/T is in the GRCh38 record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST005328, Turley 2018) with no tier; the Catalog
+  record (db-gwas-catalog-2026-12-08#q7) is kept for that provenance. Turley 2018 Supplementary Table 9, reached from
+  the publisher's file host, prints the same in its single-trait well-being meta-analysis (pmid-29292387#q18): effect
+  allele T, other G, frequency 0.5988, beta -0.0138997, P 2.8e-09 (3.7e-09 after the paper's own adjustment), N
+  380478. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs
+  (Supplementary Tables 6 to 10). Tier C (REQUIREMENTS: genome-wide significant in its own earlier GWAS for a related
+  affective trait), no weight; it was tier U while the table could not be reached, and stayed there by oversight after
+  the table was read on 2026-12-23.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q7
+  - pmid-29292387#q18
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Wellbeing: 0 T copies"
   conclusion: >-
-    At this spot near the EYA2 gene you carry two copies of the G version. Source table unverified: the GWAS
-    Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
-    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
-    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
-- genotype: G/T
-  state: neutral
-  phenotype: "Wellbeing: source table unverified"
-  conclusion: >-
-    At this spot near the EYA2 gene you carry one copy of the G version and one of the T version. Source table
-    unverified: the GWAS Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of
-    European ancestry) as reporting this spot, but we could not reach the study's own table to check its
-    result, so no direction is given here. The newest and largest personality study (about 1.1 million people)
+    At this spot near the EYA2 gene you carry two copies of the G version. In an earlier study of about
+    380,000 people of European ancestry (Turley 2018), the G version went with higher subjective wellbeing
+    scores than the T version, on average. In that study the T version made up about 60 % of the versions at
+    this spot and the G version the rest. The newest and largest personality study (about 1.1 million people)
     does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
     circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
     about you on its own. Not a diagnosis or a psychological assessment.
+- genotype: G/T
+  state: neutral
+  phenotype: "Lower wellbeing: 1 T"
+  conclusion: >-
+    At this spot near the EYA2 gene you carry one copy of the T version and one of the G version. In an
+    earlier study of about 380,000 people of European ancestry (Turley 2018), each T copy went with lower
+    subjective wellbeing scores than a G copy, on average. In that study the T version made up about 60 % of
+    the versions at this spot and the G version the rest. The newest and largest personality study (about 1.1
+    million people) does not count this spot among its main findings. Mood and wellbeing are shaped far more
+    by life circumstances, experience and chance than by any single DNA spot, and this result says nothing
+    useful about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Wellbeing: source table unverified"
+  phenotype: "Lower wellbeing: 2 T"
   conclusion: >-
-    At this spot near the EYA2 gene you carry two copies of the T version. Source table unverified: the GWAS
-    Catalog records an earlier study of wellbeing (Turley 2018, about 389,000 people of European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
-    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
-    among its main findings. Mood and wellbeing are shaped far more by life circumstances, experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    At this spot near the EYA2 gene you carry two copies of the T version. In an earlier study of about
+    380,000 people of European ancestry (Turley 2018), the T version went with lower subjective wellbeing
+    scores than the G version, on average. In that study the T version made up about 60 % of the versions at
+    this spot and the G version the rest. The newest and largest personality study (about 1.1 million people)
+    does not count this spot among its main findings. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
-- token: source_table_missing:turley2018_supplement
 studies:
 - note: pmid-29292387
   quote: q18
-  role: other
+  role: anchor
   trait: wellbeing
   population: >-
-    Turley 2018, about 389,000 people of European ancestry (as the GWAS Catalog, a public list of such
-    studies, records it)
+    Turley 2018, studies of subjective well-being pooled, people of European ancestry
   ancestry:
   - EUR
-  stat_significance: unknown
-  study_design: gwas
-  p_value: '3.7e-09'
-  p_value_num: 3.7e-09
+  p_value: '2.8e-09'
+  p_value_num: 2.8e-09
   stat_significance: significant
   effect_allele: T
   effect_size: -0.0138997
   effect_measure: beta
   effect_unit: >-
     A step in the study's own score per copy of the effect allele, on a scale the paper never puts in everyday terms
-  analysis_note: "the single-trait meta-analysis for subjective well-being; Supplementary Table 9, panel C, the other letter being G"
+  study_design: gwas_meta_analysis
+  analysis_note: "the single-trait meta-analysis for subjective well-being; Supplementary Table 9, panel C: beta -0.0138997 for T (other G), frequency 0.5988"
   statistical_test: >-
-    Studies of subjective well-being pooled, with no other trait added; the other letter is G
+    Studies of subjective well-being pooled, with no other trait added; the figure is for the T version (the
+    other is G), which is on about 59.9 % of chromosomes there
+  sample_size: 380478
+  sample_unit: individuals
   curator: claude-opus-5

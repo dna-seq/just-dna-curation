@@ -4,64 +4,73 @@ group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90258646, Wendt 2023) with no tier; the Catalog record
-  (db-gwas-catalog-2026-12-08#q15) is cited for that provenance. The study's own table could not be reached (Wendt 2023 supplement:
-  not reached; the full text does not name it), so its result, allele and direction are unverified: tier U (REQUIREMENTS;
-  model-reviewer 649641312), no effect, no direction, the same text for every genotype. The seed pair A/C is in the GRCh38
-  record (Ensembl 116). Not D: an unreachable table is unknown, not a lack of support.
-previous_tier: none
+  The seed (2.1.2) carried this variant from the GWAS Catalog (GCST90258646, Wendt 2023) with no tier; the Catalog
+  record (db-gwas-catalog-2026-12-08#q15) is kept for that provenance. Wendt 2023's Supplementary Table S1 prints it
+  (pmid-36244801#q4): effect allele C, other A; in men beta -0.0896464, P 2.69447e-12, genome-wide significant; in
+  women beta -0.0389795, P 0.00151671, the same direction and short of the line. The scan was run in men and women
+  apart, so the row's direction is the men's result. Not a lead variant of Schwaba 2026, but listed among the
+  independent significant SNPs of its lead neuroticism/rs6982308 (pmid-42686911#q8) and its lead
+  neuroticism/rs13270267 (pmid-42686911#q151), which carry the signal in their own rows. Tier C (REQUIREMENTS:
+  genome-wide significant in its own earlier GWAS for the row's trait), no weight; it was tier U while the table could
+  not be reached, and stayed there by oversight after the table was read on 2026-12-23.
+previous_tier: U
 tier:
-  value: U
+  value: C
   cites:
-  - db-gwas-catalog-2026-12-08#q15
+  - pmid-36244801#q4
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Neuroticism: source table unverified"
+  phenotype: "Neuroticism: 0 C copies"
   conclusion: >-
-    At this spot near the RP1L1 gene you carry two copies of the A version. Source table unverified: the GWAS
-    Catalog records an earlier study of neuroticism (Wendt 2023, about 129,000 men of European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
-    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
-    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    At this spot near the RP1L1 gene you carry two copies of the A version. In an earlier study of about
+    129,000 men of European ancestry, the A version went with higher neuroticism scores than the C version, on
+    average. In the women of the same study the difference pointed the same way, but it was weaker and did not
+    pass the usual threshold. The newest and largest study (about 1.1 million people) places this spot within
+    a signal it links to personality, led by nearby variants (rs6982308, rs13270267), whose own results are
+    reported separately. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
     psychological assessment.
 - genotype: A/C
   state: neutral
-  phenotype: "Neuroticism: source table unverified"
+  phenotype: "Lower neuroticism: 1 C"
   conclusion: >-
-    At this spot near the RP1L1 gene you carry one copy of the A version and one of the C version. Source
-    table unverified: the GWAS Catalog records an earlier study of neuroticism (Wendt 2023, about 129,000 men
-    of European ancestry) as reporting this spot, but we could not reach the study's own table to check its
-    result, so no direction is given here. The newest and largest personality study (about 1.1 million people)
-    does not count this spot among its main findings. Personality is shaped far more by upbringing, life
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
-    own. Not a diagnosis or a psychological assessment.
+    At this spot near the RP1L1 gene you carry one copy of the C version and one of the A version. In an
+    earlier study of about 129,000 men of European ancestry, each C copy went with lower neuroticism scores
+    than an A copy, on average. In the women of the same study the difference pointed the same way, but it was
+    weaker and did not pass the usual threshold. The newest and largest study (about 1.1 million people)
+    places this spot within a signal it links to personality, led by nearby variants (rs6982308, rs13270267),
+    whose own results are reported separately. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: C/C
   state: neutral
-  phenotype: "Neuroticism: source table unverified"
+  phenotype: "Lower neuroticism: 2 C"
   conclusion: >-
-    At this spot near the RP1L1 gene you carry two copies of the C version. Source table unverified: the GWAS
-    Catalog records an earlier study of neuroticism (Wendt 2023, about 129,000 men of European ancestry) as
-    reporting this spot, but we could not reach the study's own table to check its result, so no direction is
-    given here. The newest and largest personality study (about 1.1 million people) does not count this spot
-    among its main findings. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
+    At this spot near the RP1L1 gene you carry two copies of the C version. In an earlier study of about
+    129,000 men of European ancestry, the C version went with lower neuroticism scores than the A version, on
+    average. In the women of the same study the difference pointed the same way, but it was weaker and did not
+    pass the usual threshold. The newest and largest study (about 1.1 million people) places this spot within
+    a signal it links to personality, led by nearby variants (rs6982308, rs13270267), whose own results are
+    reported separately. Personality is shaped far more by upbringing, life experience and chance than by any
+    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
     psychological assessment.
 flags:
-- token: source_table_missing:wendt2023_supplement
+- token: in_lead_set:neuroticism/rs6982308
+  cites:
+  - pmid-42686911#q8
+- token: in_lead_set:neuroticism/rs13270267
+  cites:
+  - pmid-42686911#q151
 studies:
 - note: pmid-36244801
   quote: q4
-  role: other
+  role: anchor
   trait: neuroticism
   population: >-
-    Wendt 2023, about 129,000 men of European ancestry (as the GWAS Catalog, a public list of such studies,
-    records it)
+    Wendt 2023, men of European ancestry; about 129,000 by the GWAS Catalog, a public list of such studies
   ancestry:
   - EUR
-  stat_significance: unknown
-  study_design: gwas
   p_value: '2.69447e-12'
   p_value_num: 2.69447e-12
   stat_significance: significant
@@ -70,6 +79,7 @@ studies:
   effect_measure: beta
   effect_unit: >-
     change in the study's neuroticism score per copy of the effect allele, in men
+  study_design: gwas
   analysis_note: "a scan of men and women apart; Table S1 of the supplement. The figure here is the one in men, which is where this spot reached genome-wide significance; in women the same letter gives -0.0389795 at a probability of 0.00151671. The other letter is A"
   statistical_test: >-
     Men and women scanned apart. The figure here is the one in men; in women the same letter points the same
