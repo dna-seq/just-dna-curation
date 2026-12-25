@@ -256,6 +256,7 @@ those dogs carry is expected from their breed and unread until the calls come ba
 ## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
 **State:** building
 **Owner:** lead
+**ETA:** the fits and the choice 2026-12-25, the one read of the held-out people 2026-12-26
 
 Anton, 2026-12-23, answering the question of what to do about the colour model we cannot copy: "for eye and skin
 nothing blocks us for researching the patent , so please reproduce it, learn how they did it and the train a
@@ -359,6 +360,7 @@ untested elsewhere says exactly that.
 
 **State:** after RM38's fits; unattended
 **Owner:** lead
+**ETA:** 2026-12-28
 
 Anton, 2026-12-25: "are there public genomes with IQ to actually validate some
 of the scores on real?"
@@ -380,6 +382,7 @@ second read, not a pooled one.
 ## RM47 — The other publishers' supplement routes, measured rather than guessed
 **State:** unattended
 **Owner:** lead
+**ETA:** 2026-12-29
 
 RM40 landed the route for one publisher, Elsevier, because that is the one a lost day was measured on: Crossref's
 `alternative-id` is the article's own identifier there, and its supplementary files sit beside it, numbered, on a
@@ -426,6 +429,7 @@ host. It does not help with a paywalled paper.
 **State:** blocked: desk #244 for the licence (https://github.com/longevity-genie/desk/issues/244); the parts that
 do not need it are unattended
 **Owner:** lead
+**ETA:** parked until https://github.com/longevity-genie/desk/issues/244 is answered; the desk secretary's nightly sweep checks it, and the lead posts on it each day it stays open
 
 Anton, 2026-12-23: "I remember I had a plan to add other species: cow, mice, cat, dog, horse whenever we have
 enough annotations. The work must be done ... to prepare both UI, backend and curation for them. Also, the curator
@@ -558,6 +562,7 @@ methods appendix, because on this trait a reader will over-read a number more th
 **State:** after RM38 — the writer had no model waiting for it while colour looked unreachable; RM38 now produces
 one, and this item is its last step rather than a thing on its own.
 **Owner:** lead
+**ETA:** 2026-12-30, two days after RM38 names a model
 
 Anton, 2026-12-14, on the colour prediction models: "I think we have to have it integrated for skin/eye but we have
 to check if it is in line with our just-dna-lite format and if code of upstream libs/format needs changing". He asked
