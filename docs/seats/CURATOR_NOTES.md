@@ -36,6 +36,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **A panel change is tested with just-dna-lite's own caller before it is reported**: `common/panel_call.py` in the curator-scripts folder
   takes the caller file, a folder holding `haplotypes.csv` and `diplotypes.csv`, a gene and genotypes, and prints the call. Take the
   caller from their `origin/main` with `git archive` into the scratchpad and set `PYTHONPATH` to it; their checkout is often older.
+- **An open-access paper's supplementary files are in the PMC open-data store**, when Europe PMC's archive breaks off or answers 500:
+  list `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>` and fetch `PMC<id>.1/<file>` from the same host. Cho 2024's
+  workbook came in under a second this way (2026-12-25) after three failed tries at Europe PMC. `curate fetch` does not know this route;
+  told to the lead. Only papers PMC holds as open access are there, so it does not help with a paywalled one.
+- **Serum urate (Cho 2024, PMID 38658550) is next for metabolism_kidneys**: the workbook is in the cache under `manual/pmid-38658550/`,
+  sheet ST2 holds the 351 cross-ancestry leads (positions on GRCh37, effect per copy). The module has no `vocab.yaml` and no row yet.
 - **On this machine `check rows`, `index` and `export` take two to four minutes** when it is busy: run them in the background with a
   timeout of 550 seconds, never 100.
 - **Before a genotype is marked `risk`, ask what most people carry** (fdc520d66). lipidmetabolism marked one copy of a raising version that
