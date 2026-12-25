@@ -417,6 +417,18 @@ def indels_cmd(
     _report(_run(indel_findings, root, modules or None), verbose, root)
 
 
+@check_app.command("scores")
+def scores_cmd(
+    modules: list[str] = typer.Argument(None, help="Modules to check; every module with a pgs.csv when none."),
+    root: Path = typer.Option(Path("."), help="The repository root."),
+    verbose: bool = typer.Option(False, "--verbose", "-v", help="List warnings and computed values too."),
+) -> None:
+    """Each polygenic score a module carries against just-prs's filtered tables ($PRS_TABLES): one they exclude
+    fails, one they label Low or not at all is a warning."""
+    from just_dna_curation.scores import score_findings
+    _report(_run(score_findings, root, modules or None), verbose, root)
+
+
 @check_app.command("seed")
 def seed_cmd(
     modules: list[str] = typer.Argument(None, help="Modules to check; every module with a seed when none."),

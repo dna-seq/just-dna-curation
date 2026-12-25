@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- **`curate check scores` refuses a polygenic score just-prs excludes** (RM53). It compares every module's `pgs.csv`
+  with the team's own filtered tables. Two of coronary's three published scores fail it.
+- **`check alleles` and `check indels` exited 0 when they could check nothing.** The finding for a missing assembly was
+  in no class, so it changed no exit code and read as a pass. It exits 4 now, and a test holds every kind to a class.
 - **The D44 export was wrong when it landed, and nothing had been published through it.** Run on the real chain for
   the first time, it wrote the target's accession (`NC_051807.1`) into the chromosome cell, dropped the strand
   (8,615 of the chain file's 19,803 chains run the other way, where `G>T` is `C>A`), checked only the first letter of

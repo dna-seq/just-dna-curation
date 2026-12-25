@@ -62,7 +62,8 @@ class Kind(StrEnum):
 FAILING = frozenset({Kind.MALFORMED, Kind.MISNAMED, Kind.MISSING, Kind.RULE, Kind.VOCAB, Kind.NO_NOTE,
                      Kind.NO_QUOTE, Kind.NOT_FOUND})
 INPUT_MISSING = frozenset({Kind.NO_MODULE, Kind.NO_VOCAB})
-UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD, Kind.SEED_UNDECLARED, Kind.NO_PULL})
+UNKNOWN = frozenset({Kind.NO_TEXT, Kind.SHALLOW_TEXT, Kind.NO_RECORD, Kind.SEED_UNDECLARED, Kind.NO_PULL,
+                     Kind.NO_REFERENCE})
 WARNING = frozenset({Kind.UNKNOWN_FIELD, Kind.UNVERIFIED, Kind.STALE_DECLARATION})
 INFO = frozenset({Kind.COMPUTED, Kind.SEED_OURS})
 PASSING = frozenset({Kind.OK, Kind.ROW, Kind.LOCATED, Kind.SEED_TABLE})

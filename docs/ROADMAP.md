@@ -28,7 +28,7 @@ score is in scope in its trait file, labelled High or Moderate in `pgs_quality_s
 **Two of coronary's three published scores are on that excluded list**, PGS000018 and PGS003725: each put all seven
 test genomes at the 100th percentile. They come out in the next version. Six of the draft's anchors are on it too
 (PGS000018, PGS000657, PGS000810, PGS003859, PGS004602, PGS004621), so an anchor is not a safe pick by itself.
-`curate check` gets a rule that refuses an excluded score in any `pgs.csv`, so this is not found by hand again.
+`curate check scores` refuses an excluded score in any `pgs.csv`.
 
 **The pick list is `drafts/PRS_READY.csv`**, generated from those three tables, best first within a trait. First
 round, one score a trait: coronary PGS001780 (High) in place of the two excluded; lipids PGS004043 (HDL) and
