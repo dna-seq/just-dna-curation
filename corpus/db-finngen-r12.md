@@ -136,3 +136,81 @@ paper's allele is `scout/leads/pmid-37653029-finngen-r12.tsv`.
 > [q57] rs1046276 | finngen R12 G6_EPLEPSY (Epilepsy, 15645 cases, 374605 controls) | 16:30903305 ref T alt C | beta -0.0121982 per alt allele | sebeta 0.012234 | P 0.318731 | af_alt 0.659787 | af_alt_cases 0.65788 | af_alt_controls 0.659867
 
 > [q58] rs1046276 | finngen R12 GE (Generalized epilepsy, 1690 cases, 484697 controls) | 16:30903305 ref T alt C | beta -0.0972604 per alt allele | sebeta 0.0358353 | P 0.00664569 | af_alt 0.659165 | af_alt_cases 0.637153 | af_alt_controls 0.659241
+
+## Reading 2026-12-25, record, brain_ageing
+
+The full file of one more endpoint, `finngen_R12_G6_PARKINSON.gz` (Parkinson's disease, 5,861 cases, 494,487 controls), read at the
+38 new signals of Nalls 2019 (pmid-31701892). rs11578699 and rs3742785 have no record in it. FinnGen's web service leaves weak
+results out, so the full file is the source.
+
+> [q59] rs6658353 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 1:161499264 ref G alt C | beta 0.0347161 per alt allele | sebeta 0.0187871 | P 0.0646219 | af_alt 0.494396 | af_alt_cases 0.504531 | af_alt_controls 0.494275
+
+> [q60] rs76116224 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 2:17966582 ref A alt T | beta -0.0381109 per alt allele | sebeta 0.0325533 | P 0.24171 | af_alt 0.0954638 | af_alt_cases 0.0926791 | af_alt_controls 0.0954969
+
+> [q61] rs2042477 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 2:95335195 ref A alt T | beta -0.00205898 per alt allele | sebeta 0.0220716 | P 0.925676 | af_alt 0.762653 | af_alt_cases 0.761399 | af_alt_controls 0.762667
+
+> [q62] rs6808178 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 3:28664199 ref T alt C | beta -0.0170165 per alt allele | sebeta 0.019153 | P 0.374299 | af_alt 0.594732 | af_alt_cases 0.593143 | af_alt_controls 0.59475
+
+> [q63] rs55961674 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 3:122478045 ref C alt T | beta -0.0155037 per alt allele | sebeta 0.0314092 | P 0.621587 | af_alt 0.100172 | af_alt_cases 0.0988903 | af_alt_controls 0.100187
+
+> [q64] rs11707416 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 3:151391177 ref T alt A | beta -0.0608713 per alt allele | sebeta 0.0192229 | P 0.00154234 | af_alt 0.395783 | af_alt_cases 0.383381 | af_alt_controls 0.39593
+
+> [q65] rs1450522 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 3:161359842 ref A alt G | beta 0.0173396 per alt allele | sebeta 0.0201491 | P 0.389479 | af_alt 0.323086 | af_alt_cases 0.325777 | af_alt_controls 0.323054
+
+> [q66] rs34025766 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 4:17967188 ref T alt A | beta -0.0728876 per alt allele | sebeta 0.0324015 | P 0.0244799 | af_alt 0.0930439 | af_alt_cases 0.0865893 | af_alt_controls 0.0931204
+
+> [q67] rs62333164 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 4:169662006 ref G alt A | beta -0.0642312 per alt allele | sebeta 0.0212656 | P 0.00252412 | af_alt 0.273436 | af_alt_cases 0.263584 | af_alt_controls 0.273552
+
+> [q68] rs26431 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 5:103030090 ref G alt C | beta 0.00752561 per alt allele | sebeta 0.0201636 | P 0.70898 | af_alt 0.676405 | af_alt_cases 0.679233 | af_alt_controls 0.676371
+
+> [q69] rs11950533 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 5:134863415 ref C alt A | beta 0.00724112 per alt allele | sebeta 0.0237846 | P 0.760789 | af_alt 0.19499 | af_alt_cases 0.195662 | af_alt_controls 0.194982
+
+> [q70] rs9261484 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 6:30140906 ref C alt T | beta -0.0448636 per alt allele | sebeta 0.0201433 | P 0.0259322 | af_alt 0.317981 | af_alt_cases 0.310222 | af_alt_controls 0.318073
+
+> [q71] rs12528068 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 6:71778059 ref C alt T | beta 0.0269845 per alt allele | sebeta 0.0218406 | P 0.216638 | af_alt 0.246372 | af_alt_cases 0.250488 | af_alt_controls 0.246323
+
+> [q72] rs997368 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 6:111922088 ref A alt G | beta -0.0284706 per alt allele | sebeta 0.0273365 | P 0.297649 | af_alt 0.1378 | af_alt_cases 0.133895 | af_alt_controls 0.137846
+
+> [q73] rs75859381 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 6:132889222 ref T alt C | beta 0.120859 per alt allele | sebeta 0.0507918 | P 0.017336 | af_alt 0.0354439 | af_alt_cases 0.0398222 | af_alt_controls 0.035392
+
+> [q74] rs76949143 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 7:66544864 ref T alt A | beta -0.0255688 per alt allele | sebeta 0.0264761 | P 0.334178 | af_alt 0.148856 | af_alt_cases 0.145907 | af_alt_controls 0.148891
+
+> [q75] rs2086641 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 8:129889663 ref T alt C | beta 0.0128156 per alt allele | sebeta 0.0246715 | P 0.603447 | af_alt 0.181832 | af_alt_cases 0.181037 | af_alt_controls 0.181842
+
+> [q76] rs6476434 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 9:34046393 ref C alt T | beta -0.0149879 per alt allele | sebeta 0.0212958 | P 0.48156 | af_alt 0.735894 | af_alt_cases 0.733396 | af_alt_controls 0.735924
+
+> [q77] rs10748818 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 10:102255522 ref A alt G | beta 0.00139831 per alt allele | sebeta 0.0282342 | P 0.960501 | af_alt 0.127789 | af_alt_cases 0.127968 | af_alt_controls 0.127786
+
+> [q78] rs7938782 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 11:10537230 ref A alt G | beta -0.0965705 per alt allele | sebeta 0.0327825 | P 0.00322129 | af_alt 0.0959473 | af_alt_cases 0.087502 | af_alt_controls 0.0960474
+
+> [q79] rs7134559 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 12:46025303 ref C alt T | beta -0.0246652 per alt allele | sebeta 0.0190329 | P 0.195002 | af_alt 0.419362 | af_alt_cases 0.414943 | af_alt_controls 0.419414
+
+> [q80] rs11610045 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 12:132487182 ref G alt A | beta 0.0390539 per alt allele | sebeta 0.0188883 | P 0.0386759 | af_alt 0.491897 | af_alt_cases 0.502213 | af_alt_controls 0.491775
+
+> [q81] rs9568188 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 13:49353596 ref T alt C | beta -0.0323131 per alt allele | sebeta 0.0201174 | P 0.108224 | af_alt 0.324749 | af_alt_cases 0.316972 | af_alt_controls 0.324842
+
+> [q82] rs4771268 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 13:97212767 ref T alt C | beta -0.0189785 per alt allele | sebeta 0.023333 | P 0.416001 | af_alt 0.796966 | af_alt_cases 0.792512 | af_alt_controls 0.797019
+
+> [q83] rs12147950 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 14:37520065 ref T alt C | beta 0.0328 per alt allele | sebeta 0.0191829 | P 0.0872931 | af_alt 0.597605 | af_alt_cases 0.603867 | af_alt_controls 0.59753
+
+> [q84] rs2904880 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 16:28933075 ref C alt G | beta -0.0124214 per alt allele | sebeta 0.0202723 | P 0.540056 | af_alt 0.685167 | af_alt_cases 0.683072 | af_alt_controls 0.685192
+
+> [q85] rs6500328 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 16:50702745 ref A alt G | beta -0.0543767 per alt allele | sebeta 0.0190929 | P 0.00439947 | af_alt 0.417857 | af_alt_cases 0.403957 | af_alt_controls 0.418022
+
+> [q86] rs12600861 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 17:7452302 ref A alt C | beta 0.00224654 per alt allele | sebeta 0.0190483 | P 0.906116 | af_alt 0.419347 | af_alt_cases 0.417981 | af_alt_controls 0.419363
+
+> [q87] rs2269906 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 17:44216969 ref A alt C | beta -0.0425085 per alt allele | sebeta 0.0206159 | P 0.0392148 | af_alt 0.296705 | af_alt_cases 0.285895 | af_alt_controls 0.296833
+
+> [q88] rs850738 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 17:44357262 ref A alt G | beta 0.0523494 per alt allele | sebeta 0.0188656 | P 0.00552255 | af_alt 0.443501 | af_alt_cases 0.454229 | af_alt_controls 0.443374
+
+> [q89] rs61169879 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 17:61840005 ref C alt T | beta 0.031043 per alt allele | sebeta 0.0216218 | P 0.15108 | af_alt 0.253118 | af_alt_cases 0.261358 | af_alt_controls 0.25302
+
+> [q90] rs666463 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 17:78429399 ref A alt T | beta -0.0397131 per alt allele | sebeta 0.0295893 | P 0.179549 | af_alt 0.114183 | af_alt_cases 0.109545 | af_alt_controls 0.114237
+
+> [q91] rs1941685 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 18:33724354 ref G alt T | beta 0.0269868 per alt allele | sebeta 0.018939 | P 0.154177 | af_alt 0.557996 | af_alt_cases 0.562353 | af_alt_controls 0.557944
+
+> [q92] rs8087969 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 18:51157219 ref T alt G | beta 0.0287618 per alt allele | sebeta 0.0189715 | P 0.129505 | af_alt 0.446824 | af_alt_cases 0.452766 | af_alt_controls 0.446754
+
+> [q93] rs77351827 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 20:6025395 ref C alt T | beta 0.0366321 per alt allele | sebeta 0.0290249 | P 0.206916 | af_alt 0.118241 | af_alt_cases 0.123277 | af_alt_controls 0.118181
+
+> [q94] rs2248244 | finngen R12 G6_PARKINSON (Parkinson's disease, 5861 cases, 494487 controls) | 21:37480059 ref G alt A | beta 0.0421731 per alt allele | sebeta 0.0198031 | P 0.0332032 | af_alt 0.341887 | af_alt_cases 0.353132 | af_alt_controls 0.341753
