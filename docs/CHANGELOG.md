@@ -1,5 +1,10 @@
 ## 2026-12-25
 
+- metabolism_kidneys 0.1.0 on the polygon (digest e0214ac2304e, content signature 10ace8dea4d9), the module's first build: 348
+  places tied to the urate level in the blood, one section, from Cho 2024. All 348 placed with no reference mismatch. The
+  model-reviewer's reading of the section's plan is still out, so the wording may move. Not in production.
+- coronary 2.4.8 cleared for production by a substitute reviewer (D32): the three faults that held 2.4.6 are gone. Not yet
+  published: the publish step waits on the person.
 - drug_response: four wordings from the review of 0.1.3's page, for the next version. The rapid and ultrarapid texts say that the
   result is no reason to change or stop a medicine on your own, as the others do; "raised from moderate" names the guideline's 2022
   update, not "this version"; the headline reads "Clopidogrel switched on: usual or more"; and a study line that had lost two

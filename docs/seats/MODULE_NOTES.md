@@ -1066,3 +1066,16 @@ which now names three modules. The table of 06:20 above holds for every module n
 - **Reviews running:** bones 0.1.2 (rate-limited since 10:26, resumes by itself) and coronary 2.4.8 (`cohort_57eb744/review_coronary/`).
   Next in order: thrombophilia, vo2max, Big Five, sleep, skin, gut, heart_vessels, lipid, statin. All twelve pages are in `cohort_57eb744/`.
 - The leak gate stops a licensing.csv line with NCBI's policy address: waive that one line with LEAK_ALLOW matching the URL.
+
+### Update ~12:05
+
+- **coronary 2.4.8 CLEARED with fixes to follow** (`cohort_57eb744/review_coronary/VERDICT.md`); the cleared spec is kept in
+  `cleared_specs/coronary_2.4.8`. Waits only on the publish step; named in desk 251 with bones and bodybuilding. For 2.4.9, mine:
+  the score note (both trained and tested in White British people of UK Biobank), the "How to read" text that quotes tier flags
+  and "since 2.3.6" (find its source: module_spec weighting?), separators in 67428 and 3000. The curator has six points (654979399).
+- **drug_response 0.1.3 rebuilt on the polygon: 16b67d4cf12a** (bc81b700e), with the curator's wordings. Held by the lead until
+  just-dna-lite's summary fix is on their main; then a new page, and the reviewer reads the summary point, the README sentence
+  and the repaired texts only. If their fix is not in by the evening of 26 December, tell the lead.
+- **metabolism_kidneys 0.1.0 on the polygon: e0214ac2304e**, first build (urate, 348 spots). Page to ask; full review.
+- **Reviews running:** thrombophilia 3.0.6 (`review_thrombophilia/`), bones 0.1.2 (rate-limited). Next: vo2max, Big Five, sleep,
+  skin, gut, heart_vessels, lipid, statin.
