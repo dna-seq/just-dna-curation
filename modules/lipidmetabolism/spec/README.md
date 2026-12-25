@@ -166,7 +166,7 @@ The report lists one section per entry below.
 ## Limits
 
 - The PCSK9, APOC3 and CETP figures for heart disease are for carriers of any change of that kind, not for the single variant.
-- 19 blood-fat leads passed the study's ancestry-aware test but not its averaged one, and say so. Two more differ so much
+- 17 blood-fat leads passed the study's ancestry-aware test but not its averaged one, and say so. Two more differ so much
   between ancestry groups that no single effect is shown.
 - One APOE spot alone does not show the APOE type; it takes two.
 

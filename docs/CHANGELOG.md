@@ -52,6 +52,9 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- gut_liver_teeth 0.3.7 on the polygon (digest 82f364470eb8), with the review of 0.3.6 taken.
+- lipidmetabolism, the review of 3.0.10: the bad cholesterol score names its Hispanic training group, and the three score notes are in plain
+  words and say how much each score explains. The module stays held for its rows.
 - skin_looks 0.4.8 on the polygon (digest bfc1679fb854): seven study details that had a word missing are whole again.
 - Four versions on the polygon with the cut words repaired: coronary 2.4.8 (digest 10c74173ff1d), thrombophilia 3.0.6 (6367fef28d94),
   bones_joints_pain 0.1.2 (49045c52b27e), where 31 mirror-letter results also lose the direction they still carried, and

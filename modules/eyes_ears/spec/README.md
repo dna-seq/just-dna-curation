@@ -63,7 +63,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **Vertigo: the spinning feeling that comes from the balance organs:** the sense that you or the room is spinning,
   coming from the balance organs of the inner ear rather than from the eyes. The study pooled people from Iceland, the
   United Kingdom, the United States and Finland. At two of the six spots the four groups differ on how
-  large the effect is, and at a third the Finnish group alone went the other way; their rows say so. Two further spots that would pass a flat significance line are left out, because the study's own threshold
+  large the effect is, and at a third the Finnish group alone went the other way; their rows say so.
+  Two further spots that would pass a flat significance line are left out, because the study's own threshold
   weighs a spot by its predicted effect on a gene and does not count them: this module does not overrule a study with a
   number it deliberately did not use.
 - **Fuchs corneal dystrophy:** the inner cell layer of the cornea slowly fails, so the cornea swells and sight clouds, mostly
