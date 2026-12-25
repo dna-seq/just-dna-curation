@@ -264,7 +264,9 @@ started. A run that stops after that mark is not repeated without a dated line h
 had been seen. The commit named below is the last one that changed `scripts/colour_model` or the leads table of
 `skin_looks`; the fits record the table they were made on, and the read refuses another.
 
-**The commit of the one read** is `b12f74be7`, named 2026-12-25 before any model was fitted on real people. It replaces
+**The commit of the one read** is `10ba839b3`, which replaces `b12f74be7` the same day: the second run of the build was
+stopped after two hours with no table written, because it unpacked a whole array for every place; only its reading
+changed, and the split came out identical to the first run's. Before that it was `b12f74be7`, named 2026-12-25 before any model was fitted on real people. It replaces
 `9e36cb20f` the same day: the build stopped on its first real run, after writing the split and before any table, because
 it looked for the filled-in people under another spelling of their numbers. The split is a hash and comes out the same;
 the first list was moved aside and compared. A later change
