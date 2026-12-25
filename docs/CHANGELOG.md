@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- **`curate check rows` lets a reader's text say "each copy" where the figure is a database record's.** A row whose scan
+  prints no size keeps no effect entry, and its text gives the figure of the record its tier cites (brain_ageing's 13
+  epilepsy rows, FinnGen). The sentence now passes where that record's own line gives its figure per allele, and fails
+  where the row cites no such record or the record does not say so. A headline still needs an effect entry for a figure.
 - **`curate fetch --supplement` says "did not arrive, run it again" (exit 3) where Europe PMC's archive timed out or broke
   off.** It said "would not serve them", which is another answer; PMID 40216741's 19 files come down after the fix.
 - **`curate check phenotypes` reads a gzip upload under a `.txt` name and a space-separated one.** Run again: migraine moves

@@ -847,6 +847,9 @@ class _RowCheck:
         self.module, self.path, self.vocab = module, path, vocab
         self.findings: list[Finding] = []
         self.cites: list[tuple[str, str]] = []  # (where, cite)
+        # (where, the database records the tier cites): a text saying "each copy" on a row with no effect entry, which
+        # stands only where one of those records states a per-copy figure; settled once the corpus is read
+        self.per_copy_pending: list[tuple[str, list[str]]] = []
 
     def add(self, kind: Kind, where: str, detail: str) -> None:
         self.findings.append(Finding(kind, self.module, self.path, where, detail))
@@ -1001,6 +1004,29 @@ CONDITIONAL = re.compile(r"\bconditional|\bCOJO\b|\bconditioned on\b", re.I)
 # a unit that says the model is not known ("per copy not stated", "dosage model unknown") states none (model-reviewer 649825273)
 NO_MODEL = re.compile(r"\b(not stated|unknown|unclear|not given|not reported|assumed|unconfirmed)\b|\?", re.I)
 PER_COPY_CLAIM = re.compile(r"/copy\b|\beach copy\b|\bper copy\b|\b\d+(?:\.\d+)? each\)", re.I)
+
+
+PER_COPY_DETAIL = ("says per copy, but the row's effect states no per-copy model "
+                   "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
+PER_COPY_RECORD = re.compile(r"per (copy|allele|alt allele|additional)|per-allele|additive", re.I)
+
+
+def _database_cites(row: dict) -> list[str]:
+    """The database records a row's tier cites (`db-<name>#qN`). A row whose scan prints no size keeps no effect entry,
+    since a database record cannot be a study line; its reader's text may still give the record's figure."""
+    tier = row.get("tier") if isinstance(row.get("tier"), dict) else {}
+    return [c for c in tier.get("cites") or [] if isinstance(c, str) and c.startswith("db-")]
+
+
+def record_states_per_copy(notes: dict, cites: list[str]) -> bool:
+    """Whether a cited database record's own line gives its figure per copy ("beta 0.0978 per alt allele"), in a
+    part of the line that does not also say the model is unknown. A record the corpus does not hold states nothing."""
+    for cite in cites:
+        m = CITE.match(cite)
+        quote = notes[m["note"]].quotes.get(m["quote"]) if m and m["note"] in notes else None
+        if quote and any(PER_COPY_RECORD.search(part) and not NO_MODEL.search(part) for part in re.split(r"[;,|]", quote.text)):
+            return True
+    return False
 
 
 def _states_per_copy(row: dict, text: str = "") -> bool:
@@ -1792,8 +1818,11 @@ def check_row(path: Path, module: str, row: dict, vocab: Vocab, seed: dict[str, 
                         for detail in text_number_problems(text, row):
                             c.add(Kind.RULE, f"{where}{field}", detail)
                         if PER_COPY_CLAIM.search(text) and not _states_per_copy(row, text):
-                            c.add(PER_COPY_KIND, f"{where}{field}", "says per copy, but the row's effect states no per-copy model "
-                                  "(effect_unit naming per copy or per allele, or effect_model per_allele with a unit)")
+                            records = _database_cites(row) if field == "conclusion" and not row.get("effect") else []
+                            if records:
+                                c.per_copy_pending.append((f"{where}{field}", records))
+                            else:
+                                c.add(PER_COPY_KIND, f"{where}{field}", PER_COPY_DETAIL)
                 if "effect_size" in g:
                     for detail in own_figure_problems(g, row, unweighted):
                         c.add(Kind.RULE, f"{where}effect_size", detail)
@@ -2055,6 +2084,10 @@ def check_rows(root: Path, modules: list[str] | None = None) -> list[Finding]:
                     findings.append(Finding(Kind.NO_QUOTE, module, path, where, cite))
                 else:
                     findings.append(Finding(Kind.OK, module, path, where, cite))
+            for where, records in c.per_copy_pending:
+                if not record_states_per_copy(notes, records):
+                    findings.append(Finding(PER_COPY_KIND, module, path, where, PER_COPY_DETAIL + ", and no database record "
+                                            "its tier cites gives a per-copy figure"))
             findings.append(Finding(Kind.COMPUTED, module, path, "eur_only_evidence", eur_only_evidence(row)))
             others = sorted(holders[_row_id(path, row)] - {module})
             findings.append(Finding(Kind.COMPUTED, module, path, "also_in", ", ".join(others) or "none"))
