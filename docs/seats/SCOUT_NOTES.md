@@ -310,3 +310,8 @@ mood_mind_habits:
 - 2026-12-25, larger changes: `scout/leads/rm48-structural-candidates.tsv` (6). Only the Celtic polled change can be told
   from a usual variant file, by a mark at ARS-UCD2.0 1:2429319; it does not tell one copy from two. Grey needs the ends of the
   copied piece (18641652 full text or its supplement, not held). Still open after this: SLC36A1, ST14, dog TYRP1 S41C.
+- 2026-12-25, the not-ready rows are settled. Dog TYRP1 bc is chr11:33317810T>A (the normal letter is Cys, so the 2002 name reads
+  backwards). Horse ST14 is 7:39711541 G>T. Champagne is 14:26012449 G>C, but EquCab3.0 holds the stretch twice and callers skip
+  it. New: HPS3 cocoa brown in French Bulldogs, with a two-copy dog in the NHGRI 722g set. **When a residue does not fit, place
+  the paper's own GenBank sequence instead of counting codons on a newer gene model.**
+  Grey: 39209879 (full text held) has the copied piece's ends in its supplement; the publisher answered 503 on 2026-12-25.
