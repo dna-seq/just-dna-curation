@@ -444,6 +444,28 @@ the abstract. A busy or failing service does not, so a cached full text is never
 fetched; 1 one has no record (`not_found`), no text (`no_text`), was refused (`refused`, a 4xx) or answered
 something that is not Europe PMC's (`malformed`); 3 the service did not answer (`unreachable`): retry.
 
+## People's own answers: `modules/<name>/phenotypes.yaml`
+
+Read by `curate check phenotypes MODULE`, which holds the module's exported rows against openSNP's final dump. **It is
+written and committed before any genotype of those people is read**, so that no class can be chosen for the answer it
+gives; a change after a count is a dated line in `docs/SELF_REPORT_CHECKS.md` with its reason.
+
+- `written`: the date.
+- `traits.<name>`: one check. `category` is a report section of `spec/variants.csv`, exactly as written there.
+  - `test: call` where the module tells each person yes or no: any genotype given the `state` named is its yes, and
+    `says` holds the two words (`"yes"` and `"no"`, quoted). `test: lean` where many rows each move the odds a little.
+  - `has` and `lacks`: the class that reports the trait and the one that does not. Any other class is shown and counted
+    on neither side.
+  - `questions`: each a `column` of the dump, its `classes` (class to a list of answers) and `dropped` (answers that do
+    not answer the question). Answers are written in lower case, with hyphens as spaces. One listed twice is refused; one
+    listed nowhere is left out and printed; one that cites genetics is always dropped.
+
+What the command prints for `lean`: the rows together on a scale where +1 is what right rows give, 0 is rows that say
+nothing and -1 is rows that are all backwards, with the 95 % range. A range wholly below 0 contradicts the module (exit 1),
+as does a single row whose people go the other way beyond chance after counting how many rows were tried. A range that
+holds both 0 and -1 is "cannot tell" (exit 4). A/T and C/G variants are left out, because a file's strand cannot be read
+off them.
+
 ## The export: `curate export MODULE [--out DIR]`
 
 Writes the module's `variants.csv` and `studies.csv` (into its `spec/` unless `--out` names another directory)

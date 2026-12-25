@@ -107,6 +107,7 @@ modules/<name>/REQUIREMENTS.md   what the module reports and what counts as evid
 modules/<name>/rows/             a curated row per variant or locus, the curator's (format: docs/FORMATS.md)
 modules/<name>/panel_additions/  definitions a pulled star-allele panel never carried, appended by the export, with SOURCES.md
 modules/<name>/PROGRESS.md       the curator's order of work for that module
+modules/<name>/phenotypes.yaml    how people's own answers are classed for `curate check phenotypes`, where a module has it
 corpus/<key>.md                  one note per article (pmid-<PMID>, doi-<DOI>), shared by every module
 index/                           the joint index of every module's variants and cited articles, generated (`curate index`);
                                  prs_grades.csv, just-prs's grade of every polygenic score (`scripts/prs_index.py`)
@@ -229,6 +230,12 @@ verdicts only.
   and no haplotype line defines fails — **unless no drug of `vocab.yaml`'s `release_drugs` uses its gene**, when it is a
   warning: the export leaves that gene out, so the gap holds up nothing until a drug of it is released, and a module may
   carry a panel it has not published yet (drug_response's NUDT15 and UGT1A1 blocked every export for a day, 2026-12-25).
+- `uv run curate check phenotypes MODULE`: a module's rows against what people who published their genome say about
+  themselves (RM39), openSNP's final dump read from the folder `$CURATION_OPENSNP` names (set on the machine, never
+  written here). The module's `phenotypes.yaml` classes the answers, and is committed before any genotype is read
+  (`docs/FORMATS.md`). **A finding, never a score**: it asks whether these people contradict the rows, and "too few people
+  to tell" is one of its answers (exit 4), never a pass. No person and no figure of it reaches a module's text, and a
+  trait a model of ours trains on is not checked with it (D43). It reads thousands of files: run it as a batch job.
 - `uv run curate check seed [MODULE ...] [--csv FILE]`: each module's frozen `seed/` against the pull it came from,
   **naming every differing cell rather than counting them**, with what is known about each: declared as ours in
   `seed/DECLARED.csv` with its reason, or unknown. A module whose `seed/PULL.json` says nothing (one pulled before

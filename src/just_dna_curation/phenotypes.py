@@ -29,6 +29,7 @@ from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field
 from enum import StrEnum
 from functools import partial
+from multiprocessing import get_context
 from pathlib import Path
 from statistics import NormalDist, fmean, variance
 
@@ -425,7 +426,7 @@ def check_module(root: Path, module: str, folder: Path, jobs: int | None = None)
     answers = {name: read_answers(answers_csv, t["questions"]) for name, t in rules["traits"].items()}
     users = sorted({u for a in answers.values() for u in a.said if u in files})
     paths = [p for u in users for p in files[u]]
-    with ProcessPoolExecutor(jobs or len(os.sched_getaffinity(0))) as pool:
+    with ProcessPoolExecutor(jobs or len(os.sched_getaffinity(0)), mp_context=get_context("spawn")) as pool:
         read = dict(zip(paths, pool.map(partial(read_file, want=want), paths, chunksize=4), strict=True))
     people = {u: merged(c for p in files[u] if (c := read[p])) for u in users}
     unread_files = sum(c is None for c in read.values())
