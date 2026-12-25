@@ -5,10 +5,10 @@ trait: actinic_keratosis
 verdict: added
 verdict_reason: >-
   A lead of Eecen 2026's meta-analysis of actinic keratosis across five cohorts, Supplementary Data 2
-  (pmid-43218619#q7): the table prints C as the effect allele against G, frequency 0.3806, odds ratio 0.97 with an
+  (pmid-43218619#q9): the table prints C as the effect allele against G, frequency 0.3806, odds ratio 0.97 with an
   interval of 0.96 to 0.98, probability 5.376e-09, in 166,553 cases and 1,179,021 controls of European ancestry
   (pmid-43218619#q1). Tier A: the same spot was tested again in the All of Us cohort, which took no part in finding
-  it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q8; what the authors required of
+  it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q10; what the authors required of
   a replication is pmid-43218619#q3 and pmid-43218619#q4). No weight. Gene: TP73, the nearest label the paper gives,
   never a claim about cause. The two letters at this spot are the pair that reads the same on either strand, and
   neither is rare, so a file saying two copies of one of them cannot be lined up with what the study measured: those
@@ -16,8 +16,8 @@ verdict_reason: >-
 tier:
   value: A
   cites:
-  - pmid-43218619#q8
-  - pmid-43218619#q7
+  - pmid-43218619#q10
+  - pmid-43218619#q9
 effect:
   effect_allele: C
   effect_size: 0.97
@@ -28,11 +28,11 @@ effect:
   direction: lower
   weight_scale: none
   cites:
-  - pmid-43218619#q7
+  - pmid-43218619#q9
 flags:
 - token: 'strand_unconfirmed'
   cites:
-  - pmid-43218619#q7
+  - pmid-43218619#q9
 genotypes:
 - genotype: C/C
   state: neutral
@@ -74,7 +74,7 @@ genotypes:
     your DNA says.
 studies:
 - note: pmid-43218619
-  quote: q7
+  quote: q9
   role: anchor
   trait: actinic_keratosis
   population: >-

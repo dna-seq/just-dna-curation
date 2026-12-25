@@ -5,10 +5,10 @@ trait: actinic_keratosis
 verdict: added
 verdict_reason: >-
   A lead of Eecen 2026's meta-analysis of actinic keratosis across five cohorts, Supplementary Data 2
-  (pmid-43218619#q9): the table prints C as the effect allele against G, frequency 0.6143, odds ratio 1.05 with an
+  (pmid-43218619#q97): the table prints C as the effect allele against G, frequency 0.6143, odds ratio 1.05 with an
   interval of 1.04 to 1.06, probability 1.092e-18, in 166,553 cases and 1,179,021 controls of European ancestry
   (pmid-43218619#q1). Tier A: the same spot was tested again in the All of Us cohort, which took no part in finding
-  it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q10; what the authors required of
+  it, and it held there in the same direction (Supplementary Data 3, pmid-43218619#q98; what the authors required of
   a replication is pmid-43218619#q3 and pmid-43218619#q4). No weight. Gene: RP11-3L8.3, the nearest label the paper
   gives, never a claim about cause. The two letters at this spot are the pair that reads the same on either strand,
   and neither is rare, so a file saying two copies of one of them cannot be lined up with what the study measured:
@@ -16,8 +16,8 @@ verdict_reason: >-
 tier:
   value: A
   cites:
-  - pmid-43218619#q10
-  - pmid-43218619#q9
+  - pmid-43218619#q98
+  - pmid-43218619#q97
 effect:
   effect_allele: C
   effect_size: 1.05
@@ -28,11 +28,11 @@ effect:
   direction: higher
   weight_scale: none
   cites:
-  - pmid-43218619#q9
+  - pmid-43218619#q97
 flags:
 - token: 'strand_unconfirmed'
   cites:
-  - pmid-43218619#q9
+  - pmid-43218619#q97
 genotypes:
 - genotype: C/C
   state: neutral
@@ -78,7 +78,7 @@ genotypes:
     worth showing to a doctor. Covering up, shade and sunscreen are what change this risk, whatever your DNA says.
 studies:
 - note: pmid-43218619
-  quote: q9
+  quote: q97
   role: anchor
   trait: actinic_keratosis
   population: >-
