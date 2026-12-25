@@ -30,32 +30,35 @@ genotypes:
   state: neutral
   phenotype: 'Higher diverticular odds: 2 G (×1.04)'
   conclusion: >-
-    At this spot near the SH3PXD2A gene you carry two copies of the G version. In diverticular disease small pouches form
-    in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
-    ancestry, the G version went with 1.04 times the odds of the disease against the C version (P = 9.5e-13); above 1 means
-    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
-    group of people, so it is less certain. The G version is the less common one, on about 33 % of chromosomes in that study.
-    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the SH3PXD2A gene you carry two copies of the G version. In diverticular disease small
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
+    and 645,973 without, of European ancestry, the G version went with 1.04 times the odds of the disease
+    against the C version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. It has not been confirmed in a separate group of people, so it is less certain. The G
+    version is the less common one, on about 33 % of chromosomes in that study. Age, fibre, weight and smoking
+    matter far more than one spot. This is not a diagnosis.
 - genotype: C/G
   state: neutral
   phenotype: 'Higher diverticular odds: 1 G (×1.04)'
   conclusion: >-
-    At this spot near the SH3PXD2A gene you carry one copy of the G version and one of the C version. In diverticular disease
-    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
-    without, of European ancestry, the G version went with 1.04 times the odds of the disease against the C version (P = 9.5e-13);
-    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed
-    in a separate group of people, so it is less certain. The G version is the less common one, on about 33 % of chromosomes
-    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the SH3PXD2A gene you carry one copy of the G version and one of the C version. In
+    diverticular disease small pouches form in the wall of the large bowel and can become inflamed. In a study
+    of 78,399 people with it and 645,973 without, of European ancestry, the G version went with 1.04 times the
+    odds of the disease against the C version; above 1 means higher odds, below 1 lower. The study does not
+    state how two copies compare with one. It has not been confirmed in a separate group of people, so it is
+    less certain. The G version is the less common one, on about 33 % of chromosomes in that study. Age,
+    fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Diverticular odds: 0 G copies'
   conclusion: >-
-    At this spot near the SH3PXD2A gene you carry two copies of the C version. In diverticular disease small pouches form
-    in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
-    ancestry, the G version went with 1.04 times the odds of the disease against the C version (P = 9.5e-13); above 1 means
-    higher odds, below 1 lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
-    group of people, so it is less certain. The G version is the less common one, on about 33 % of chromosomes in that study.
-    Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the SH3PXD2A gene you carry two copies of the C version. In diverticular disease small
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
+    and 645,973 without, of European ancestry, the G version went with 1.04 times the odds of the disease
+    against the C version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. It has not been confirmed in a separate group of people, so it is less certain. The G
+    version is the less common one, on about 33 % of chromosomes in that study. Age, fibre, weight and smoking
+    matter far more than one spot. This is not a diagnosis.
 studies:
 - note: pmid-37492107
   quote: q87

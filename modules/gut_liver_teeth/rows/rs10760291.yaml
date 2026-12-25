@@ -30,38 +30,41 @@ genotypes:
   state: neutral
   phenotype: 'Lower hernia odds: 2 C (×0.95)'
   conclusion: >-
-    At this spot in the DENND1A gene you carry two copies of the C version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the C version went with 0.95 times the odds of inguinal hernia against the
-    T version (P = 3.2e-10); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It has not been confirmed in a separate group of people, so it is less certain. The C version is the less common
-    one, on about 31 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one
-    spot. This is not a diagnosis.
+    At this spot in the DENND1A gene you carry two copies of the C version. An inguinal hernia is a bulge in
+    the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the C version went
+    with 0.95 times the odds of inguinal hernia against the T version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The C version is the less common one, on about 31 % of chromosomes
+    in these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower hernia odds: 1 C (×0.95)'
   conclusion: >-
-    At this spot in the DENND1A gene you carry one copy of the C version and one of the T version. An inguinal hernia is a
-    bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor
-    assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000
-    more people with inguinal hernia, all of European ancestry, the C version went with 0.95 times the odds of inguinal hernia
-    against the T version (P = 3.2e-10); above 1 means higher odds, below 1 lower. The study does not state how two copies
-    compare with one. It has not been confirmed in a separate group of people, so it is less certain. The C version is the
-    less common one, on about 31 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more
+    At this spot in the DENND1A gene you carry one copy of the C version and one of the T version. An inguinal
+    hernia is a bulge in the groin where tissue pushes through a weak spot in the belly wall; it is far more
+    common in men, and a doctor assesses it. In about 370,000 UK Biobank participants and four groups from
+    Finland, Estonia and Denmark with almost 24,000 more people with inguinal hernia, all of European
+    ancestry, the C version went with 0.95 times the odds of inguinal hernia against the T version; above 1
+    means higher odds, below 1 lower. The study does not state how two copies compare with one. It has not
+    been confirmed in a separate group of people, so it is less certain. The C version is the less common one,
+    on about 31 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more
     than one spot. This is not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Hernia odds: 0 C copies'
   conclusion: >-
-    At this spot in the DENND1A gene you carry two copies of the T version. An inguinal hernia is a bulge in the groin where
-    tissue pushes through a weak spot in the belly wall; it is far more common in men, and a doctor assesses it. In about
-    370,000 UK Biobank participants and four groups from Finland, Estonia and Denmark with almost 24,000 more people with
-    inguinal hernia, all of European ancestry, the C version went with 0.95 times the odds of inguinal hernia against the
-    T version (P = 3.2e-10); above 1 means higher odds, below 1 lower. The study does not state how two copies compare with
-    one. It has not been confirmed in a separate group of people, so it is less certain. The C version is the less common
-    one, on about 31 % of chromosomes in these groups. Age, sex, heavy lifting and other factors matter far more than one
-    spot. This is not a diagnosis.
+    At this spot in the DENND1A gene you carry two copies of the T version. An inguinal hernia is a bulge in
+    the groin where tissue pushes through a weak spot in the belly wall; it is far more common in men, and a
+    doctor assesses it. In about 370,000 UK Biobank participants and four groups from Finland, Estonia and
+    Denmark with almost 24,000 more people with inguinal hernia, all of European ancestry, the C version went
+    with 0.95 times the odds of inguinal hernia against the T version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. It has not been confirmed in a separate
+    group of people, so it is less certain. The C version is the less common one, on about 31 % of chromosomes
+    in these groups. Age, sex, heavy lifting and other factors matter far more than one spot. This is not a
+    diagnosis.
 studies:
 - note: pmid-35680855
   quote: q52

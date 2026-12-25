@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- gut_liver_teeth: P values are out of every result text, 595 rows, and no headline shortens irritable bowel syndrome to IBS.
 - big_five_personality_snps, 2,447 headlines, and vo2max, 273: the direction and the copies only, with no figure in "score/copy" or
   "ml/min/kg/copy". The figure stays in the study details. vo2max's texts carry no P value, and "the strict genome-wide bar" is "the
   strict bar for a genetic finding".

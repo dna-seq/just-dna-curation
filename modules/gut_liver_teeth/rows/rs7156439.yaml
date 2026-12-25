@@ -33,35 +33,38 @@ genotypes:
   state: neutral
   phenotype: 'Earlier tooth development: 2 C'
   conclusion: >-
-    At this spot near the PAX9 gene you carry two copies of the C version. Dental development is how far a child's teeth have
-    formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached the usual bar only when the
-    X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children, a different measure.
-    In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations further along in
-    their development (P = 0.00023); a standard deviation is the usual spread between children. The study does not state how
-    two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was measured in children;
-    it says little about adult teeth, and the timing of tooth development varies widely and normally.
+    At this spot near the PAX9 gene you carry two copies of the C version. Dental development is how far a
+    child's teeth have formed for their age, scored on a dental X-ray. This finding is lower confidence: it
+    reached the usual bar only when the X-ray study was combined with counts of baby teeth at about one year
+    old in 12,012 other children, a different measure. In 2,793 children aged about 10 in Rotterdam, the C
+    version went with teeth 0.10 standard deviations further along in their development; a standard deviation
+    is the usual spread between children. The study does not state how two copies compare with one. The C
+    version is on about 38 % of chromosomes in that study. This was measured in children; it says little about
+    adult teeth, and the timing of tooth development varies widely and normally.
 - genotype: C/T
   state: neutral
   phenotype: 'Earlier tooth development: 1 C'
   conclusion: >-
-    At this spot near the PAX9 gene you carry one copy of the C version and one of the T version. Dental development is how
-    far a child's teeth have formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached
-    the usual bar only when the X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children,
-    a different measure. In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations
-    further along in their development (P = 0.00023); a standard deviation is the usual spread between children. The study
-    does not state how two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was
-    measured in children; it says little about adult teeth, and the timing of tooth development varies widely and normally.
+    At this spot near the PAX9 gene you carry one copy of the C version and one of the T version. Dental
+    development is how far a child's teeth have formed for their age, scored on a dental X-ray. This finding
+    is lower confidence: it reached the usual bar only when the X-ray study was combined with counts of baby
+    teeth at about one year old in 12,012 other children, a different measure. In 2,793 children aged about 10
+    in Rotterdam, the C version went with teeth 0.10 standard deviations further along in their development; a
+    standard deviation is the usual spread between children. The study does not state how two copies compare
+    with one. The C version is on about 38 % of chromosomes in that study. This was measured in children; it
+    says little about adult teeth, and the timing of tooth development varies widely and normally.
 - genotype: T/T
   state: neutral
   phenotype: 'Tooth development: 0 C copies'
   conclusion: >-
-    At this spot near the PAX9 gene you carry two copies of the T version. Dental development is how far a child's teeth have
-    formed for their age, scored on a dental X-ray. This finding is lower confidence: it reached the usual bar only when the
-    X-ray study was combined with counts of baby teeth at about one year old in 12,012 other children, a different measure.
-    In 2,793 children aged about 10 in Rotterdam, the C version went with teeth 0.10 standard deviations further along in
-    their development (P = 0.00023); a standard deviation is the usual spread between children. The study does not state how
-    two copies compare with one. The C version is on about 38 % of chromosomes in that study. This was measured in children;
-    it says little about adult teeth, and the timing of tooth development varies widely and normally.
+    At this spot near the PAX9 gene you carry two copies of the T version. Dental development is how far a
+    child's teeth have formed for their age, scored on a dental X-ray. This finding is lower confidence: it
+    reached the usual bar only when the X-ray study was combined with counts of baby teeth at about one year
+    old in 12,012 other children, a different measure. In 2,793 children aged about 10 in Rotterdam, the C
+    version went with teeth 0.10 standard deviations further along in their development; a standard deviation
+    is the usual spread between children. The study does not state how two copies compare with one. The C
+    version is on about 38 % of chromosomes in that study. This was measured in children; it says little about
+    adult teeth, and the timing of tooth development varies widely and normally.
 studies:
 - note: pmid-36437532
   quote: q3

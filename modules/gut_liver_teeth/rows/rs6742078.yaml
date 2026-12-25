@@ -35,35 +35,38 @@ genotypes:
   state: neutral
   phenotype: 'Higher bilirubin: 2 T (+0.148 mg/dL/copy)'
   conclusion: >-
-    At this spot in the UGT1A1 gene you carry two copies of the T version. Bilirubin is the yellow pigment left when old red
-    blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430 people in Spain, each T went
-    with 0.148 mg/dL more bilirubin in the blood (P = 1.3e-23). In 9,464 people in the USA, the Netherlands and Iceland, one
-    T went with about 27 % more bilirubin and two with about 61 % more, against none. The T version is on about 30 % of chromosomes
-    in Europeans. This marker often travels with UGT1A1*28, a change linked to Gilbert's syndrome, a common and harmless tendency
-    to higher bilirubin that can make the whites of the eyes look slightly yellow during fasting or illness. It cannot confirm
-    or rule out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting, illness, alcohol and some
-    medicines change bilirubin too; this is not a diagnosis.
+    At this spot in the UGT1A1 gene you carry two copies of the T version. Bilirubin is the yellow pigment
+    left when old red blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430
+    people in Spain, each T went with 0.148 mg/dL more bilirubin in the blood. In 9,464 people in the USA, the
+    Netherlands and Iceland, one T went with about 27 % more bilirubin and two with about 61 % more, against
+    none. The T version is on about 30 % of chromosomes in Europeans. This marker often travels with
+    UGT1A1*28, a change linked to Gilbert's syndrome, a common and harmless tendency to higher bilirubin that
+    can make the whites of the eyes look slightly yellow during fasting or illness. It cannot confirm or rule
+    out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting, illness, alcohol and
+    some medicines change bilirubin too; this is not a diagnosis.
 - genotype: G/T
   state: neutral
   phenotype: 'Higher bilirubin: 1 T (+0.148 mg/dL/copy)'
   conclusion: >-
-    At this spot in the UGT1A1 gene you carry one copy of the T version and one of the G version. Bilirubin is the yellow
-    pigment left when old red blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430 people
-    in Spain, each T went with 0.148 mg/dL more bilirubin in the blood (P = 1.3e-23). In 9,464 people in the USA, the Netherlands
-    and Iceland, one T went with about 27 % more bilirubin and two with about 61 % more, against none. The T version is on
-    about 30 % of chromosomes in Europeans. This marker often travels with UGT1A1*28, a change linked to Gilbert's syndrome,
-    a common and harmless tendency to higher bilirubin that can make the whites of the eyes look slightly yellow during fasting
-    or illness. It cannot confirm or rule out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting,
+    At this spot in the UGT1A1 gene you carry one copy of the T version and one of the G version. Bilirubin is
+    the yellow pigment left when old red blood cells are broken down; the liver clears it with the enzyme this
+    gene makes. In 430 people in Spain, each T went with 0.148 mg/dL more bilirubin in the blood. In 9,464
+    people in the USA, the Netherlands and Iceland, one T went with about 27 % more bilirubin and two with
+    about 61 % more, against none. The T version is on about 30 % of chromosomes in Europeans. This marker
+    often travels with UGT1A1*28, a change linked to Gilbert's syndrome, a common and harmless tendency to
+    higher bilirubin that can make the whites of the eyes look slightly yellow during fasting or illness. It
+    cannot confirm or rule out the condition; a doctor can, when a blood test shows raised bilirubin. Fasting,
     illness, alcohol and some medicines change bilirubin too; this is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Bilirubin: 0 T copies'
   conclusion: >-
-    At this spot in the UGT1A1 gene you carry two copies of the G version. Bilirubin is the yellow pigment left when old red
-    blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430 people in Spain, each T went
-    with 0.148 mg/dL more bilirubin in the blood (P = 1.3e-23). In 9,464 people in the USA, the Netherlands and Iceland, one
-    T went with about 27 % more bilirubin and two with about 61 % more, against none. The T version is on about 30 % of chromosomes
-    in Europeans. Fasting, illness, alcohol and some medicines change bilirubin too; this is not a diagnosis.
+    At this spot in the UGT1A1 gene you carry two copies of the G version. Bilirubin is the yellow pigment
+    left when old red blood cells are broken down; the liver clears it with the enzyme this gene makes. In 430
+    people in Spain, each T went with 0.148 mg/dL more bilirubin in the blood. In 9,464 people in the USA, the
+    Netherlands and Iceland, one T went with about 27 % more bilirubin and two with about 61 % more, against
+    none. The T version is on about 30 % of chromosomes in Europeans. Fasting, illness, alcohol and some
+    medicines change bilirubin too; this is not a diagnosis.
 studies:
 - note: pmid-30621171
   quote: q5

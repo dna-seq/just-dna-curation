@@ -32,32 +32,35 @@ genotypes:
   state: neutral
   phenotype: 'Liver-fat estimate: 2 C (+1.08 pts)'
   conclusion: >-
-    At this spot near the RSPO3 gene you carry two copies of the C version. This finding is lower confidence: in UK Biobank,
-    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
-    so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went with a 1.08 percentage point
-    higher chance of being classed that way (P = 2e-9); the study does not state how two copies compare with one. The C version
-    is the less common one in Europeans, on about 7 % of chromosomes. Weight, diet and alcohol matter far more than one spot.
-    A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the RSPO3 gene you carry two copies of the C version. This finding is lower confidence:
+    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
+    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
+    The C version went with a 1.08 percentage point higher chance of being classed that way; the study does
+    not state how two copies compare with one. The C version is the less common one in Europeans, on about 7 %
+    of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows
+    liver fat; this result does not.
 - genotype: C/G
   state: neutral
   phenotype: 'Liver-fat estimate: 1 C (+1.08 pts)'
   conclusion: >-
-    At this spot near the RSPO3 gene you carry one copy of the C version and one of the G version. This finding is lower confidence:
-    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and body measures,
-    not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went with a 1.08
-    percentage point higher chance of being classed that way (P = 2e-9); the study does not state how two copies compare with
-    one. The C version is the less common one in Europeans, on about 7 % of chromosomes. Weight, diet and alcohol matter far
-    more than one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the RSPO3 gene you carry one copy of the C version and one of the G version. This
+    finding is lower confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score
+    built from blood tests and body measures, not from scans, so the result mixes fatty liver with blood fats,
+    liver enzymes and weight. The C version went with a 1.08 percentage point higher chance of being classed
+    that way; the study does not state how two copies compare with one. The C version is the less common one
+    in Europeans, on about 7 % of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan
+    or a doctor's check shows liver fat; this result does not.
 - genotype: G/G
   state: neutral
   phenotype: 'Liver-fat estimate: 0 C copies'
   conclusion: >-
-    At this spot near the RSPO3 gene you carry two copies of the G version. This finding is lower confidence: in UK Biobank,
-    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
-    so the result mixes fatty liver with blood fats, liver enzymes and weight. The C version went with a 1.08 percentage point
-    higher chance of being classed that way (P = 2e-9); the study does not state how two copies compare with one. The C version
-    is the less common one in Europeans, on about 7 % of chromosomes. Weight, diet and alcohol matter far more than one spot.
-    A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the RSPO3 gene you carry two copies of the G version. This finding is lower confidence:
+    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
+    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
+    The C version went with a 1.08 percentage point higher chance of being classed that way; the study does
+    not state how two copies compare with one. The C version is the less common one in Europeans, on about 7 %
+    of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows
+    liver fat; this result does not.
 studies:
 - note: pmid-35047847
   quote: q38

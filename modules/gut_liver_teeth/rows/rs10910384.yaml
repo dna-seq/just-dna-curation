@@ -32,32 +32,35 @@ genotypes:
   state: neutral
   phenotype: 'Higher diverticular odds: 2 C (×1.11)'
   conclusion: >-
-    At this spot near the COA6 gene you carry two copies of the C version. In diverticular disease small pouches form in the
-    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
-    ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52); above 1 means
-    higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of people of South
-    Asian and of African ancestry both showed the same direction. The C version is the less common one, on about 18 % of chromosomes
-    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the COA6 gene you carry two copies of the C version. In diverticular disease small
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
+    and 645,973 without, of European ancestry, the C version went with 1.11 times the odds of the disease
+    against the A version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. Smaller groups of people of South Asian and of African ancestry both showed the same
+    direction. The C version is the less common one, on about 18 % of chromosomes in that study. Age, fibre,
+    weight and smoking matter far more than one spot. This is not a diagnosis.
 - genotype: A/C
   state: neutral
   phenotype: 'Higher diverticular odds: 1 C (×1.11)'
   conclusion: >-
-    At this spot near the COA6 gene you carry one copy of the C version and one of the A version. In diverticular disease
-    small pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973
-    without, of European ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52);
-    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of
-    people of South Asian and of African ancestry both showed the same direction. The C version is the less common one, on
-    about 18 % of chromosomes in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the COA6 gene you carry one copy of the C version and one of the A version. In
+    diverticular disease small pouches form in the wall of the large bowel and can become inflamed. In a study
+    of 78,399 people with it and 645,973 without, of European ancestry, the C version went with 1.11 times the
+    odds of the disease against the A version; above 1 means higher odds, below 1 lower. The study does not
+    state how two copies compare with one. Smaller groups of people of South Asian and of African ancestry
+    both showed the same direction. The C version is the less common one, on about 18 % of chromosomes in that
+    study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
 - genotype: A/A
   state: neutral
   phenotype: 'Diverticular odds: 0 C copies'
   conclusion: >-
-    At this spot near the COA6 gene you carry two copies of the A version. In diverticular disease small pouches form in the
-    wall of the large bowel and can become inflamed. In a study of 78,399 people with it and 645,973 without, of European
-    ancestry, the C version went with 1.11 times the odds of the disease against the A version (P = 2e-52); above 1 means
-    higher odds, below 1 lower. The study does not state how two copies compare with one. Smaller groups of people of South
-    Asian and of African ancestry both showed the same direction. The C version is the less common one, on about 18 % of chromosomes
-    in that study. Age, fibre, weight and smoking matter far more than one spot. This is not a diagnosis.
+    At this spot near the COA6 gene you carry two copies of the A version. In diverticular disease small
+    pouches form in the wall of the large bowel and can become inflamed. In a study of 78,399 people with it
+    and 645,973 without, of European ancestry, the C version went with 1.11 times the odds of the disease
+    against the A version; above 1 means higher odds, below 1 lower. The study does not state how two copies
+    compare with one. Smaller groups of people of South Asian and of African ancestry both showed the same
+    direction. The C version is the less common one, on about 18 % of chromosomes in that study. Age, fibre,
+    weight and smoking matter far more than one spot. This is not a diagnosis.
 studies:
 - note: pmid-37492107
   quote: q13

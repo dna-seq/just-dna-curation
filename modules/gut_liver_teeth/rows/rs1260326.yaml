@@ -31,37 +31,40 @@ genotypes:
   state: neutral
   phenotype: 'Higher liver fat: 2 T'
   conclusion: >-
-    At this spot near the GCKR gene you carry two copies of the T version. In fatty liver, fat builds up in the liver; it
-    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
-    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 3.1e-31).
-    In 43,293 UK Biobank participants with a liver MRI, each copy of the T version went with 0.06 standard deviations more
-    liver fat; a standard deviation is the usual spread between people. Earlier studies had already linked this spot with
-    fatty liver, but whether their participants overlap this study's is not checked here, so it is graded as less certain.
-    The T version is the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet and exercise matter
+    At this spot near the GCKR gene you carry two copies of the T version. In fatty liver, fat builds up in
+    the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000
+    people of several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver
+    diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver MRI, each copy
+    of the T version went with 0.06 standard deviations more liver fat; a standard deviation is the usual
+    spread between people. Earlier studies had already linked this spot with fatty liver, but whether their
+    participants overlap this study's is not checked here, so it is graded as less certain. The T version is
+    the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet and exercise matter
     far more than one spot. This is not a diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher liver fat: 1 T'
   conclusion: >-
-    At this spot near the GCKR gene you carry one copy of the T version and one of the C version. In fatty liver, fat builds
-    up in the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of
-    several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with
-    fatty liver (P = 3.1e-31). In 43,293 UK Biobank participants with a liver MRI, each copy of the T version went with 0.06
-    standard deviations more liver fat; a standard deviation is the usual spread between people. Earlier studies had already
-    linked this spot with fatty liver, but whether their participants overlap this study's is not checked here, so it is graded
-    as less certain. The T version is the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet
-    and exercise matter far more than one spot. This is not a diagnosis.
+    At this spot near the GCKR gene you carry one copy of the T version and one of the C version. In fatty
+    liver, fat builds up in the liver; it is common, often silent, and a doctor assesses it. In a combined
+    study of about 690,000 people of several ancestries, whose liver fat was measured by CT or MRI or who had
+    a fatty liver diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver
+    MRI, each copy of the T version went with 0.06 standard deviations more liver fat; a standard deviation is
+    the usual spread between people. Earlier studies had already linked this spot with fatty liver, but
+    whether their participants overlap this study's is not checked here, so it is graded as less certain. The
+    T version is the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet and
+    exercise matter far more than one spot. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Liver fat: 0 T copies'
   conclusion: >-
-    At this spot near the GCKR gene you carry two copies of the C version. In fatty liver, fat builds up in the liver; it
-    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
-    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 3.1e-31).
-    In 43,293 UK Biobank participants with a liver MRI, each copy of the T version went with 0.06 standard deviations more
-    liver fat; a standard deviation is the usual spread between people. Earlier studies had already linked this spot with
-    fatty liver, but whether their participants overlap this study's is not checked here, so it is graded as less certain.
-    The T version is the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet and exercise matter
+    At this spot near the GCKR gene you carry two copies of the C version. In fatty liver, fat builds up in
+    the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000
+    people of several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver
+    diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver MRI, each copy
+    of the T version went with 0.06 standard deviations more liver fat; a standard deviation is the usual
+    spread between people. Earlier studies had already linked this spot with fatty liver, but whether their
+    participants overlap this study's is not checked here, so it is graded as less certain. The T version is
+    the less common one, on about 39 % of chromosomes in UK Biobank. Weight, alcohol, diet and exercise matter
     far more than one spot. This is not a diagnosis.
 studies:
 - note: pmid-37709864

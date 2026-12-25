@@ -32,32 +32,35 @@ genotypes:
   state: neutral
   phenotype: 'Liver-fat estimate: 2 G (+0.60 pts)'
   conclusion: >-
-    At this spot near the EYA2 gene you carry two copies of the G version. This finding is lower confidence: in UK Biobank,
-    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
-    so the result mixes fatty liver with blood fats, liver enzymes and weight. The G version went with a 0.60 percentage point
-    higher chance of being classed that way (P = 1.3e-10); the study does not state how two copies compare with one. The G
-    version is the less common one in Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter far more than
-    one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the EYA2 gene you carry two copies of the G version. This finding is lower confidence:
+    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
+    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
+    The G version went with a 0.60 percentage point higher chance of being classed that way; the study does
+    not state how two copies compare with one. The G version is the less common one in Europeans, on about 44
+    % of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows
+    liver fat; this result does not.
 - genotype: G/T
   state: neutral
   phenotype: 'Liver-fat estimate: 1 G (+0.60 pts)'
   conclusion: >-
-    At this spot near the EYA2 gene you carry one copy of the G version and one of the T version. This finding is lower confidence:
-    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and body measures,
-    not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight. The G version went with a 0.60
-    percentage point higher chance of being classed that way (P = 1.3e-10); the study does not state how two copies compare
-    with one. The G version is the less common one in Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter
-    far more than one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the EYA2 gene you carry one copy of the G version and one of the T version. This finding
+    is lower confidence: in UK Biobank, 28,396 people were classed as having fatty liver from a score built
+    from blood tests and body measures, not from scans, so the result mixes fatty liver with blood fats, liver
+    enzymes and weight. The G version went with a 0.60 percentage point higher chance of being classed that
+    way; the study does not state how two copies compare with one. The G version is the less common one in
+    Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or
+    a doctor's check shows liver fat; this result does not.
 - genotype: T/T
   state: neutral
   phenotype: 'Liver-fat estimate: 0 G copies'
   conclusion: >-
-    At this spot near the EYA2 gene you carry two copies of the T version. This finding is lower confidence: in UK Biobank,
-    28,396 people were classed as having fatty liver from a score built from blood tests and body measures, not from scans,
-    so the result mixes fatty liver with blood fats, liver enzymes and weight. The G version went with a 0.60 percentage point
-    higher chance of being classed that way (P = 1.3e-10); the study does not state how two copies compare with one. The G
-    version is the less common one in Europeans, on about 44 % of chromosomes. Weight, diet and alcohol matter far more than
-    one spot. A scan or a doctor's check shows liver fat; this result does not.
+    At this spot near the EYA2 gene you carry two copies of the T version. This finding is lower confidence:
+    in UK Biobank, 28,396 people were classed as having fatty liver from a score built from blood tests and
+    body measures, not from scans, so the result mixes fatty liver with blood fats, liver enzymes and weight.
+    The G version went with a 0.60 percentage point higher chance of being classed that way; the study does
+    not state how two copies compare with one. The G version is the less common one in Europeans, on about 44
+    % of chromosomes. Weight, diet and alcohol matter far more than one spot. A scan or a doctor's check shows
+    liver fat; this result does not.
 studies:
 - note: pmid-35047847
   quote: q78

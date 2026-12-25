@@ -29,37 +29,40 @@ effect:
 genotypes:
 - genotype: G/G
   state: neutral
-  phenotype: 'Lower IBS odds: 2 G (×0.96)'
+  phenotype: 'Lower irritable-bowel odds: 2 G (×0.96)'
   conclusion: >-
-    At this spot near the PHF2 and FAM120AOS genes you carry two copies of the G version. Irritable bowel syndrome (IBS) is
-    a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and
-    433,201 without, of European ancestry, the G version went with 0.96 times the odds of IBS against the A version (P = 4.4e-9);
-    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. A separate group of
-    205,252 people with IBS (23andMe) showed the same. The G version is the less common one, on about 37 % of chromosomes
-    in UK Biobank. Stress, diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor
-    diagnoses IBS after ruling out other causes.
+    At this spot near the PHF2 and FAM120AOS genes you carry two copies of the G version. Irritable bowel
+    syndrome (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both.
+    In 53,400 people with IBS and 433,201 without, of European ancestry, the G version went with 0.96 times
+    the odds of IBS against the A version; above 1 means higher odds, below 1 lower. The study does not state
+    how two copies compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same.
+    The G version is the less common one, on about 37 % of chromosomes in UK Biobank. Stress, diet, infections
+    and other factors matter far more than one spot. This is not a diagnosis; a doctor diagnoses IBS after
+    ruling out other causes.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lower IBS odds: 1 G (×0.96)'
+  phenotype: 'Lower irritable-bowel odds: 1 G (×0.96)'
   conclusion: >-
-    At this spot near the PHF2 and FAM120AOS genes you carry one copy of the G version and one of the A version. Irritable
-    bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400
-    people with IBS and 433,201 without, of European ancestry, the G version went with 0.96 times the odds of IBS against
-    the A version (P = 4.4e-9); above 1 means higher odds, below 1 lower. The study does not state how two copies compare
-    with one. A separate group of 205,252 people with IBS (23andMe) showed the same. The G version is the less common one,
-    on about 37 % of chromosomes in UK Biobank. Stress, diet, infections and other factors matter far more than one spot.
-    This is not a diagnosis; a doctor diagnoses IBS after ruling out other causes.
+    At this spot near the PHF2 and FAM120AOS genes you carry one copy of the G version and one of the A
+    version. Irritable bowel syndrome (IBS) is a common long-lasting bowel complaint: belly pain with
+    diarrhoea, constipation or both. In 53,400 people with IBS and 433,201 without, of European ancestry, the
+    G version went with 0.96 times the odds of IBS against the A version; above 1 means higher odds, below 1
+    lower. The study does not state how two copies compare with one. A separate group of 205,252 people with
+    IBS (23andMe) showed the same. The G version is the less common one, on about 37 % of chromosomes in UK
+    Biobank. Stress, diet, infections and other factors matter far more than one spot. This is not a
+    diagnosis; a doctor diagnoses IBS after ruling out other causes.
 - genotype: A/A
   state: neutral
-  phenotype: 'IBS odds: 0 G copies'
+  phenotype: 'Irritable-bowel odds: 0 G copies'
   conclusion: >-
-    At this spot near the PHF2 and FAM120AOS genes you carry two copies of the A version. Irritable bowel syndrome (IBS) is
-    a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both. In 53,400 people with IBS and
-    433,201 without, of European ancestry, the G version went with 0.96 times the odds of IBS against the A version (P = 4.4e-9);
-    above 1 means higher odds, below 1 lower. The study does not state how two copies compare with one. A separate group of
-    205,252 people with IBS (23andMe) showed the same. The G version is the less common one, on about 37 % of chromosomes
-    in UK Biobank. Stress, diet, infections and other factors matter far more than one spot. This is not a diagnosis; a doctor
-    diagnoses IBS after ruling out other causes.
+    At this spot near the PHF2 and FAM120AOS genes you carry two copies of the A version. Irritable bowel
+    syndrome (IBS) is a common long-lasting bowel complaint: belly pain with diarrhoea, constipation or both.
+    In 53,400 people with IBS and 433,201 without, of European ancestry, the G version went with 0.96 times
+    the odds of IBS against the A version; above 1 means higher odds, below 1 lower. The study does not state
+    how two copies compare with one. A separate group of 205,252 people with IBS (23andMe) showed the same.
+    The G version is the less common one, on about 37 % of chromosomes in UK Biobank. Stress, diet, infections
+    and other factors matter far more than one spot. This is not a diagnosis; a doctor diagnoses IBS after
+    ruling out other causes.
 studies:
 - note: pmid-34741163
   quote: q9

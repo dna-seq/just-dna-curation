@@ -31,41 +31,47 @@ genotypes:
   state: neutral
   phenotype: 'Liver fat: strand unresolved'
   conclusion: >-
-    At this spot near the MBOAT7 gene you carry two copies of the C version. In fatty liver, fat builds up in the liver; it
-    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
-    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 9e-9).
-    In 43,293 UK Biobank participants with a liver MRI, each copy of the C version went with 0.03 standard deviations more
-    liver fat; a standard deviation is the usual spread between people. Earlier studies had already linked this spot with
-    fatty liver, but whether their participants overlap this study's is not checked here, so it is graded as less certain.
-    The C version is the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction is given for
-    you. Weight, alcohol, diet and exercise matter far more than one spot. This is not a diagnosis.
+    At this spot near the MBOAT7 gene you carry two copies of the C version. In fatty liver, fat builds up in
+    the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000
+    people of several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver
+    diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver MRI, each copy
+    of the C version went with 0.03 standard deviations more liver fat; a standard deviation is the usual
+    spread between people. Earlier studies had already linked this spot with fatty liver, but whether their
+    participants overlap this study's is not checked here, so it is graded as less certain. The C version is
+    the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, and no direction
+    is given for you. Weight, alcohol, diet and exercise matter far more than one spot. This is not a
+    diagnosis.
 - genotype: C/G
   state: neutral
   phenotype: 'Liver fat: strand unresolved'
   conclusion: >-
-    At this spot near the MBOAT7 gene you carry one copy of the C version and one of the G version. In fatty liver, fat builds
-    up in the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of
-    several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with
-    fatty liver (P = 9e-9). In 43,293 UK Biobank participants with a liver MRI, each copy of the C version went with 0.03
-    standard deviations more liver fat; a standard deviation is the usual spread between people. Earlier studies had already
-    linked this spot with fatty liver, but whether their participants overlap this study's is not checked here, so it is graded
-    as less certain. The C version is the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read
-    the same on either DNA strand, so your file may name these two versions the other way round from the study, and no direction
-    is given for you. Weight, alcohol, diet and exercise matter far more than one spot. This is not a diagnosis.
+    At this spot near the MBOAT7 gene you carry one copy of the C version and one of the G version. In fatty
+    liver, fat builds up in the liver; it is common, often silent, and a doctor assesses it. In a combined
+    study of about 690,000 people of several ancestries, whose liver fat was measured by CT or MRI or who had
+    a fatty liver diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver
+    MRI, each copy of the C version went with 0.03 standard deviations more liver fat; a standard deviation is
+    the usual spread between people. Earlier studies had already linked this spot with fatty liver, but
+    whether their participants overlap this study's is not checked here, so it is graded as less certain. The
+    C version is the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read the
+    same on either DNA strand, so your file may name these two versions the other way round from the study,
+    and no direction is given for you. Weight, alcohol, diet and exercise matter far more than one spot. This
+    is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Liver fat: strand unresolved'
   conclusion: >-
-    At this spot near the MBOAT7 gene you carry two copies of the G version. In fatty liver, fat builds up in the liver; it
-    is common, often silent, and a doctor assesses it. In a combined study of about 690,000 people of several ancestries,
-    whose liver fat was measured by CT or MRI or who had a fatty liver diagnosis, this spot went with fatty liver (P = 9e-9).
-    In 43,293 UK Biobank participants with a liver MRI, each copy of the C version went with 0.03 standard deviations more
-    liver fat; a standard deviation is the usual spread between people. Earlier studies had already linked this spot with
-    fatty liver, but whether their participants overlap this study's is not checked here, so it is graded as less certain.
-    The C version is the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read the same on either
-    DNA strand, so your file may name these two versions the other way round from the study, and no direction is given for
-    you. Weight, alcohol, diet and exercise matter far more than one spot. This is not a diagnosis.
+    At this spot near the MBOAT7 gene you carry two copies of the G version. In fatty liver, fat builds up in
+    the liver; it is common, often silent, and a doctor assesses it. In a combined study of about 690,000
+    people of several ancestries, whose liver fat was measured by CT or MRI or who had a fatty liver
+    diagnosis, this spot went with fatty liver. In 43,293 UK Biobank participants with a liver MRI, each copy
+    of the C version went with 0.03 standard deviations more liver fat; a standard deviation is the usual
+    spread between people. Earlier studies had already linked this spot with fatty liver, but whether their
+    participants overlap this study's is not checked here, so it is graded as less certain. The C version is
+    the less common one, on about 44 % of chromosomes in UK Biobank. Caution: C and G read the same on either
+    DNA strand, so your file may name these two versions the other way round from the study, and no direction
+    is given for you. Weight, alcohol, diet and exercise matter far more than one spot. This is not a
+    diagnosis.
 flags:
 - token: strand_unconfirmed
 studies:

@@ -33,35 +33,38 @@ genotypes:
   state: neutral
   phenotype: 'More decay/dentures: 2 G'
   conclusion: >-
-    At this spot near the HLA gene you carry two copies of the G version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the G version went
-    with 0.029 standard deviations more (P = 2.7e-28); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 0.0014). It has not been confirmed in a separate group of people. The G version is the less common one, on about
-    49 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
-    spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the HLA gene you carry two copies of the G version. This finding is lower confidence: it
+    comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the G version went with 0.029 standard deviations more; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The G version is the less common one, on about 49 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 - genotype: G/T
   state: neutral
   phenotype: 'More decay/dentures: 1 G'
   conclusion: >-
-    At this spot near the HLA gene you carry one copy of the G version and one of the T version. This finding is lower confidence:
-    it comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants
-    said they wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the G version
-    went with 0.029 standard deviations more (P = 2.7e-28); decay counted by dentists alone did not reach the usual bar for
-    this spot (P = 0.0014). It has not been confirmed in a separate group of people. The G version is the less common one,
-    on about 49 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more
-    than one spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the HLA gene you carry one copy of the G version and one of the T version. This finding
+    is lower confidence: it comes from combining tooth decay counted by dentists in 26,792 people with whether
+    about 460,000 UK Biobank participants said they wear dentures, which also reflects gum disease and tooth
+    loss. On that combined score each copy of the G version went with 0.029 standard deviations more; decay
+    counted by dentists alone did not reach the usual bar for this spot. It has not been confirmed in a
+    separate group of people. The G version is the less common one, on about 49 % of chromosomes in these
+    groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one spot. This is not
+    a diagnosis: a dental check finds decay.
 - genotype: T/T
   state: neutral
   phenotype: 'Decay/dentures: 0 G copies'
   conclusion: >-
-    At this spot near the HLA gene you carry two copies of the T version. This finding is lower confidence: it comes from
-    combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK Biobank participants said they
-    wear dentures, which also reflects gum disease and tooth loss. On that combined score each copy of the G version went
-    with 0.029 standard deviations more (P = 2.7e-28); decay counted by dentists alone did not reach the usual bar for this
-    spot (P = 0.0014). It has not been confirmed in a separate group of people. The G version is the less common one, on about
-    49 % of chromosomes in these groups. Sugar in the diet, fluoride, brushing and dental visits matter far more than one
-    spot. This is not a diagnosis: a dental check finds decay.
+    At this spot near the HLA gene you carry two copies of the T version. This finding is lower confidence: it
+    comes from combining tooth decay counted by dentists in 26,792 people with whether about 460,000 UK
+    Biobank participants said they wear dentures, which also reflects gum disease and tooth loss. On that
+    combined score each copy of the G version went with 0.029 standard deviations more; decay counted by
+    dentists alone did not reach the usual bar for this spot. It has not been confirmed in a separate group of
+    people. The G version is the less common one, on about 49 % of chromosomes in these groups. Sugar in the
+    diet, fluoride, brushing and dental visits matter far more than one spot. This is not a diagnosis: a
+    dental check finds decay.
 studies:
 - note: pmid-31235808
   quote: q29

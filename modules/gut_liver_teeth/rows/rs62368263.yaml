@@ -31,32 +31,33 @@ genotypes:
   state: neutral
   phenotype: 'Lower haemorrhoid odds: 2 C (×0.96/copy)'
   conclusion: >-
-    At this spot near the ISL1 gene you carry two copies of the C version. In a study of 218,920 people with haemorrhoids
-    and 725,213 without, of European ancestry, each copy of the C version went with 0.96 times the odds of haemorrhoids (P
-    = 5.9e-15); above 1 means higher odds, below 1 lower. The direction agreed in 5 of the 5 groups of people it was tested
-    in, but it has not been checked in a separate study, so it is less certain. The C version is the less common one, on about
-    14 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
-    far more. This is not a diagnosis.
+    At this spot near the ISL1 gene you carry two copies of the C version. In a study of 218,920 people with
+    haemorrhoids and 725,213 without, of European ancestry, each copy of the C version went with 0.96 times
+    the odds of haemorrhoids; above 1 means higher odds, below 1 lower. The direction agreed in 5 of the 5
+    groups of people it was tested in, but it has not been checked in a separate study, so it is less certain.
+    The C version is the less common one, on about 14 % of chromosomes in that study. One spot changes the
+    odds very little; fibre, constipation, pregnancy and weight matter far more. This is not a diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Lower haemorrhoid odds: 1 C (×0.96/copy)'
   conclusion: >-
-    At this spot near the ISL1 gene you carry one copy of the C version and one of the T version. In a study of 218,920 people
-    with haemorrhoids and 725,213 without, of European ancestry, each copy of the C version went with 0.96 times the odds
-    of haemorrhoids (P = 5.9e-15); above 1 means higher odds, below 1 lower. The direction agreed in 5 of the 5 groups of
-    people it was tested in, but it has not been checked in a separate study, so it is less certain. The C version is the
-    less common one, on about 14 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation,
-    pregnancy and weight matter far more. This is not a diagnosis.
+    At this spot near the ISL1 gene you carry one copy of the C version and one of the T version. In a study
+    of 218,920 people with haemorrhoids and 725,213 without, of European ancestry, each copy of the C version
+    went with 0.96 times the odds of haemorrhoids; above 1 means higher odds, below 1 lower. The direction
+    agreed in 5 of the 5 groups of people it was tested in, but it has not been checked in a separate study,
+    so it is less certain. The C version is the less common one, on about 14 % of chromosomes in that study.
+    One spot changes the odds very little; fibre, constipation, pregnancy and weight matter far more. This is
+    not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Haemorrhoid odds: 0 C copies'
   conclusion: >-
-    At this spot near the ISL1 gene you carry two copies of the T version. In a study of 218,920 people with haemorrhoids
-    and 725,213 without, of European ancestry, each copy of the C version went with 0.96 times the odds of haemorrhoids (P
-    = 5.9e-15); above 1 means higher odds, below 1 lower. The direction agreed in 5 of the 5 groups of people it was tested
-    in, but it has not been checked in a separate study, so it is less certain. The C version is the less common one, on about
-    14 % of chromosomes in that study. One spot changes the odds very little; fibre, constipation, pregnancy and weight matter
-    far more. This is not a diagnosis.
+    At this spot near the ISL1 gene you carry two copies of the T version. In a study of 218,920 people with
+    haemorrhoids and 725,213 without, of European ancestry, each copy of the C version went with 0.96 times
+    the odds of haemorrhoids; above 1 means higher odds, below 1 lower. The direction agreed in 5 of the 5
+    groups of people it was tested in, but it has not been checked in a separate study, so it is less certain.
+    The C version is the less common one, on about 14 % of chromosomes in that study. One spot changes the
+    odds very little; fibre, constipation, pregnancy and weight matter far more. This is not a diagnosis.
 studies:
 - note: pmid-33888516
   quote: q43

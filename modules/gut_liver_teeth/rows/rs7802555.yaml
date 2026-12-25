@@ -31,30 +31,32 @@ genotypes:
   state: neutral
   phenotype: 'Lower gallstone odds: 2 C (×0.85)'
   conclusion: >-
-    At this spot near the ABCB4 gene you carry two copies of the C version. Gallstones are hard lumps that form in the gallbladder
-    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
-    of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means higher odds, below 1 lower.
-    A separate Finnish group of 15,012 people with gallstones showed the same. The C version is the less common one, on about
-    14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+    At this spot near the ABCB4 gene you carry two copies of the C version. Gallstones are hard lumps that
+    form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373
+    without, of European ancestry, each copy of the C version went with 0.85 times the odds of gallstones;
+    above 1 means higher odds, below 1 lower. A separate Finnish group of 15,012 people with gallstones showed
+    the same. The C version is the less common one, on about 14 % of chromosomes in Europeans. Weight, diet,
+    age and sex matter far more than one spot. This is not a diagnosis.
 - genotype: A/C
   state: neutral
   phenotype: 'Lower gallstone odds: 1 C (×0.85)'
   conclusion: >-
-    At this spot near the ABCB4 gene you carry one copy of the C version and one of the A version. Gallstones are hard lumps
-    that form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without,
-    of European ancestry, each copy of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means
-    higher odds, below 1 lower. A separate Finnish group of 15,012 people with gallstones showed the same. The C version is
-    the less common one, on about 14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot.
-    This is not a diagnosis.
+    At this spot near the ABCB4 gene you carry one copy of the C version and one of the A version. Gallstones
+    are hard lumps that form in the gallbladder from bile; many cause no symptoms. In 28,627 people with
+    gallstones and 348,373 without, of European ancestry, each copy of the C version went with 0.85 times the
+    odds of gallstones; above 1 means higher odds, below 1 lower. A separate Finnish group of 15,012 people
+    with gallstones showed the same. The C version is the less common one, on about 14 % of chromosomes in
+    Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
 - genotype: A/A
   state: neutral
   phenotype: 'Gallstone odds: 0 C copies'
   conclusion: >-
-    At this spot near the ABCB4 gene you carry two copies of the A version. Gallstones are hard lumps that form in the gallbladder
-    from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373 without, of European ancestry, each copy
-    of the C version went with 0.85 times the odds of gallstones (P = 1.4e-34); above 1 means higher odds, below 1 lower.
-    A separate Finnish group of 15,012 people with gallstones showed the same. The C version is the less common one, on about
-    14 % of chromosomes in Europeans. Weight, diet, age and sex matter far more than one spot. This is not a diagnosis.
+    At this spot near the ABCB4 gene you carry two copies of the A version. Gallstones are hard lumps that
+    form in the gallbladder from bile; many cause no symptoms. In 28,627 people with gallstones and 348,373
+    without, of European ancestry, each copy of the C version went with 0.85 times the odds of gallstones;
+    above 1 means higher odds, below 1 lower. A separate Finnish group of 15,012 people with gallstones showed
+    the same. The C version is the less common one, on about 14 % of chromosomes in Europeans. Weight, diet,
+    age and sex matter far more than one spot. This is not a diagnosis.
 studies:
 - note: pmid-34651315
   quote: q44
