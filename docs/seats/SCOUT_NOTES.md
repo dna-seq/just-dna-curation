@@ -323,3 +323,6 @@ mood_mind_habits:
   answers slowly: fetch each block once, two connections.
 - 2026-12-25, grey horse: the copied piece is placed at 25:6625296-6629873 by the paper's own clue (TCTCAG at both ends); the
   supplement still answers 503, so it stays derived.
+- 2026-12-25, chicken table `scout/leads/rm48-chicken-candidates.tsv` (24, GRCg7b). **The assembly is a white broiler and carries
+  the changed version** of PMEL dominant white, MC1R E92K and M71T, SLC45A2 L347M, CDKN2A R10C and TSHR G558R: those rows are written
+  from it outward. Hens have one Z. The 96 Bangladeshi birds' file holds single-letter changes on ordinary chromosomes only.
