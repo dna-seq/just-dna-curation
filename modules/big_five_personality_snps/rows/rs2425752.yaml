@@ -46,7 +46,7 @@ genotypes:
     psychological assessment.
 - genotype: C/T
   state: neutral
-  phenotype: "Higher neuroticism: 1 T (+0.0118 score/copy)"
+  phenotype: "Higher neuroticism: 1 T"
   conclusion: >-
     At this spot near the NCOA5 gene you carry one copy of the less common T version (on about 26 % of
     chromosomes in people of European ancestry) and one of the common C version. In a study of about 1.1
@@ -58,7 +58,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
-  phenotype: "Higher neuroticism: 2 T (+0.0118 score/copy)"
+  phenotype: "Higher neuroticism: 2 T"
   conclusion: >-
     At this spot near the NCOA5 gene you carry two copies of the less common T version (on about 26 % of
     chromosomes in people of European ancestry). In a study of about 1.1 million people, each copy of the T

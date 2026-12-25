@@ -25,33 +25,39 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Fitness: 0 A copies'
-  conclusion: 'At this spot near the CACNB2 gene you carry two copies of the G version. In a study of 69,416 UK Biobank participants
-    of European ancestry who did a cycling test, each copy of the A version went with slightly higher fitness (+0.11 per A
-    copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.031); the average was about 43 in men and 40 in women.
-    The A version is on about 13 % of chromosomes in that study. This is weak evidence: the spot was first found through resting
-    heart rate, its link with fitness did not pass the strict genome-wide bar, and it was picked in the same people who gave
-    the number, so the number is probably too high. All 160 spots together explained about 1 % of the differences in fitness
-    between people in a second study: training, age and body composition matter far more.'
+  conclusion: >-
+    At this spot near the CACNB2 gene you carry two copies of the G version. In a study of 69,416 UK Biobank
+    participants of European ancestry who did a cycling test, each copy of the A version went with slightly
+    higher fitness (+0.11 per A copy, in ml of oxygen per minute per kg of fat-free mass); the average was
+    about 43 in men and 40 in women. The A version is on about 13 % of chromosomes in that study. This is weak
+    evidence: the spot was first found through resting heart rate, its link with fitness did not pass the
+    strict bar for a genetic finding, and it was picked in the same people who gave the number, so the number
+    is probably too high. All 160 spots together explained about 1 % of the differences in fitness between
+    people in a second study: training, age and body composition matter far more.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher fitness: 1 A (+0.11 ml/min/kg/copy)'
-  conclusion: 'At this spot near the CACNB2 gene you carry one copy of the A version and one of the G version. In a study
-    of 69,416 UK Biobank participants of European ancestry who did a cycling test, each copy of the A version went with slightly
-    higher fitness (+0.11 per A copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.031); the average was about
-    43 in men and 40 in women. The A version is on about 13 % of chromosomes in that study. This is weak evidence: the spot
-    was first found through resting heart rate, its link with fitness did not pass the strict genome-wide bar, and it was
-    picked in the same people who gave the number, so the number is probably too high. All 160 spots together explained about
-    1 % of the differences in fitness between people in a second study: training, age and body composition matter far more.'
+  phenotype: 'Higher fitness: 1 A'
+  conclusion: >-
+    At this spot near the CACNB2 gene you carry one copy of the A version and one of the G version. In a study
+    of 69,416 UK Biobank participants of European ancestry who did a cycling test, each copy of the A version
+    went with slightly higher fitness (+0.11 per A copy, in ml of oxygen per minute per kg of fat-free mass);
+    the average was about 43 in men and 40 in women. The A version is on about 13 % of chromosomes in that
+    study. This is weak evidence: the spot was first found through resting heart rate, its link with fitness
+    did not pass the strict bar for a genetic finding, and it was picked in the same people who gave the
+    number, so the number is probably too high. All 160 spots together explained about 1 % of the differences
+    in fitness between people in a second study: training, age and body composition matter far more.
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher fitness: 2 A (+0.11 ml/min/kg/copy)'
-  conclusion: 'At this spot near the CACNB2 gene you carry two copies of the A version. In a study of 69,416 UK Biobank participants
-    of European ancestry who did a cycling test, each copy of the A version went with slightly higher fitness (+0.11 per A
-    copy, in ml of oxygen per minute per kg of fat-free mass, P = 0.031); the average was about 43 in men and 40 in women.
-    The A version is on about 13 % of chromosomes in that study. This is weak evidence: the spot was first found through resting
-    heart rate, its link with fitness did not pass the strict genome-wide bar, and it was picked in the same people who gave
-    the number, so the number is probably too high. All 160 spots together explained about 1 % of the differences in fitness
-    between people in a second study: training, age and body composition matter far more.'
+  phenotype: 'Higher fitness: 2 A'
+  conclusion: >-
+    At this spot near the CACNB2 gene you carry two copies of the A version. In a study of 69,416 UK Biobank
+    participants of European ancestry who did a cycling test, each copy of the A version went with slightly
+    higher fitness (+0.11 per A copy, in ml of oxygen per minute per kg of fat-free mass); the average was
+    about 43 in men and 40 in women. The A version is on about 13 % of chromosomes in that study. This is weak
+    evidence: the spot was first found through resting heart rate, its link with fitness did not pass the
+    strict bar for a genetic finding, and it was picked in the same people who gave the number, so the number
+    is probably too high. All 160 spots together explained about 1 % of the differences in fitness between
+    people in a second study: training, age and body composition matter far more.
 flags:
 - token: weak_evidence
 - token: selection_on_same_data

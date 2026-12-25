@@ -14,30 +14,34 @@ genotypes:
 - genotype: G/G
   state: neutral
   phenotype: 'Training gain: weak link'
-  conclusion: 'At this spot near the BIRC7 gene you carry two copies of the G version. In the HERITAGE study, 473 previously
-    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
-    rose (P = 6.48 × 10−5, short of the strict genome-wide bar). This is weak evidence: one small group, no confirmation reported,
-    and the paper does not say which version goes with the larger gain. The authors themselves warn that some of these links
-    may be chance. Training works for almost everyone; this result is no reason to train more or less, and it says nothing
-    useful about you on its own.'
+  conclusion: >-
+    At this spot near the BIRC7 gene you carry two copies of the G version. In the HERITAGE study, 473
+    previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how
+    much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This is weak evidence:
+    one small group, no confirmation reported, and the paper does not say which version goes with the larger
+    gain. The authors themselves warn that some of these links may be chance. Training works for almost
+    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'Training gain: weak link'
-  conclusion: 'At this spot near the BIRC7 gene you carry one copy of the A version and one of the G version. In the HERITAGE
-    study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much
-    their fitness (VO2max) rose (P = 6.48 × 10−5, short of the strict genome-wide bar). This is weak evidence: one small group,
-    no confirmation reported, and the paper does not say which version goes with the larger gain. The authors themselves warn
-    that some of these links may be chance. Training works for almost everyone; this result is no reason to train more or
-    less, and it says nothing useful about you on its own.'
+  conclusion: >-
+    At this spot near the BIRC7 gene you carry one copy of the A version and one of the G version. In the
+    HERITAGE study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot
+    was linked with how much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This
+    is weak evidence: one small group, no confirmation reported, and the paper does not say which version goes
+    with the larger gain. The authors themselves warn that some of these links may be chance. Training works
+    for almost everyone; this result is no reason to train more or less, and it says nothing useful about you
+    on its own.
 - genotype: A/A
   state: neutral
   phenotype: 'Training gain: weak link'
-  conclusion: 'At this spot near the BIRC7 gene you carry two copies of the A version. In the HERITAGE study, 473 previously
-    inactive White adults trained for 20 weeks in the same way, and this spot was linked with how much their fitness (VO2max)
-    rose (P = 6.48 × 10−5, short of the strict genome-wide bar). This is weak evidence: one small group, no confirmation reported,
-    and the paper does not say which version goes with the larger gain. The authors themselves warn that some of these links
-    may be chance. Training works for almost everyone; this result is no reason to train more or less, and it says nothing
-    useful about you on its own.'
+  conclusion: >-
+    At this spot near the BIRC7 gene you carry two copies of the A version. In the HERITAGE study, 473
+    previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how
+    much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This is weak evidence:
+    one small group, no confirmation reported, and the paper does not say which version goes with the larger
+    gain. The authors themselves warn that some of these links may be chance. Training works for almost
+    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.
 flags:
 - token: weak_evidence
 studies:

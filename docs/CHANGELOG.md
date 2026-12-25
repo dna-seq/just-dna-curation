@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- big_five_personality_snps, 2,447 headlines, and vo2max, 273: the direction and the copies only, with no figure in "score/copy" or
+  "ml/min/kg/copy". The figure stays in the study details. vo2max's texts carry no P value, and "the strict genome-wide bar" is "the
+  strict bar for a genetic finding".
 - The export no longer writes a P value into the text of a variant kept from the seed (`seed_values`): 298 spots of coronary
   printed one. The value stays in the study details.
 - coronary, the review of 2.4.6: headline, state and text count the same letter at rs964184, rs1746048, rs2943634 and rs599839 (production

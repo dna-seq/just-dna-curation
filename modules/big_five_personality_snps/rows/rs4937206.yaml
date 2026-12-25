@@ -41,7 +41,7 @@ genotypes:
     diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
-  phenotype: "Higher extraversion: 1 G (+0.0178 score/copy)"
+  phenotype: "Higher extraversion: 1 G"
   conclusion: >-
     At this spot you carry one copy of the less common G version (on about 19 % of chromosomes in people of
     European ancestry) and one of the common C version. In a study of about 619,000 people, each copy of the G
@@ -52,7 +52,7 @@ genotypes:
     psychological assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Higher extraversion: 2 G (+0.0178 score/copy)"
+  phenotype: "Higher extraversion: 2 G"
   conclusion: >-
     At this spot you carry two copies of the less common G version (on about 19 % of chromosomes in people of
     European ancestry). In a study of about 619,000 people, each copy of the G version went with an

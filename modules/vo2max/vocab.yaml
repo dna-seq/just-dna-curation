@@ -33,7 +33,7 @@ weight_scales:
     groups: [fitness_lead, heart_rate_informed, candidate_gene, training_response]
 
 headline:
-  fitness: {name: "Fitness", unit: "ml/min/kg", higher: "Higher fitness", lower: "Lower fitness"}
+  fitness: {name: "Fitness", higher: "Higher fitness", lower: "Lower fitness"}
 
 significance:
   significant: 5.0e-8

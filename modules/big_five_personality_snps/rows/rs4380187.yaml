@@ -29,7 +29,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: "Higher neuroticism: 2 A (+0.00899 score/copy)"
+  phenotype: "Higher neuroticism: 2 A"
   conclusion: >-
     At this spot you carry two copies of the A version, the slightly more common one in people of European
     ancestry. Each copy of the more common A version went with a neuroticism score +0.00899 per copy compared
@@ -41,7 +41,7 @@ genotypes:
     about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: A/C
   state: neutral
-  phenotype: "Higher neuroticism: 1 A (+0.00899 score/copy)"
+  phenotype: "Higher neuroticism: 1 A"
   conclusion: >-
     At this spot you carry one copy of the slightly less common C version (on about 46 % of chromosomes in
     people of European ancestry) and one of the common A version. In a study of about 1.1 million people, each
