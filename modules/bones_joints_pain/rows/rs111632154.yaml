@@ -96,8 +96,8 @@ studies:
   study_design: gwas
   analysis_note: "approximate conditional and joint analysis with GCTA at the FGFRL1 locus, the joint columns of Supplementary Table 4; the odds ratio, its interval and the p-value here are that one set"
   statistical_test: >-
-    Several signals near the FGFRL1 gene tested together, so that each is counted apart from its neighbours (GCTA);
-    the odds ratio, its interval and the p-value here are that one set
+    Several signals near the FGFRL1 gene tested together, so that each is counted apart from its neighbours;
+    the odds ratio and its range here come from that joint test
   sample_size: 428752
   sample_unit: individuals
   n_cases: 53184

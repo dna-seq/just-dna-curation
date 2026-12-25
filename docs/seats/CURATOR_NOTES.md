@@ -4,11 +4,13 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
-- **Evening:** vo2max's points to follow (cd6ee7cd8, 654991157) and thrombophilia 3.0.7's six points (4169c6c94, 655006428) are
-  done and pushed; the scripts are `vo2max/review_3_0_5.py` and `thrombophilia/review_3_0_6.py`. The two-copy figures of rs6025
-  and rs1799963 wait on the lead: the published table takes a figure per genotype line, our export writes one per row
-  (654994887). Next: coronary 2.4.9 (654979399), then bones 0.1.3 (654980098). A reading heading's depth is `full_text`, with
-  no words after the module. A headline has at most six words, counted by the check: "2 changed copies, 14× odds" was seven.
+- **Evening, all four reviews' points are done and pushed:** vo2max (cd6ee7cd8, 654991157), thrombophilia 3.0.7 (4169c6c94,
+  655006428), coronary 2.4.9 (b72496f8f, 655007463), bones 0.1.3's study cells. The scripts are `vo2max/review_3_0_5.py`,
+  `thrombophilia/review_3_0_6.py`, `coronary/review_2_4_8.py`, `bones_review/review_0_1_2.py`. Each rewrites a field by
+  loading its block, changing the text and asserting that nothing else in the row moved: reuse that shape.
+  Waiting on the lead: a genotype's own figure, for the two-copy rows of rs6025 and rs1799963 (654994887).
+  A reading heading's depth is `full_text`, with no words after the module. A headline has at most six words as the check
+  counts them. `done:` in a reply needs its commit or link as the next word, bare, not inside a markdown link.
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
   the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
 - **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):

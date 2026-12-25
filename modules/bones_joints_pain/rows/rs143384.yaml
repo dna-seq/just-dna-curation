@@ -86,7 +86,8 @@ studies:
   study_design: gwas
   analysis_note: "fixed-effects meta-analysis of 22 cohorts; Table 1, the strongest spot in each place"
   statistical_test: >-
-    Fixed-effects meta-analysis of 22 cohorts, the strongest spot in each place
+    22 groups of people pooled, each weighted by how precise its own estimate was; the strongest spot in each
+    place
   sample_size: 256523
   sample_unit: individuals
   n_cases: 48596
