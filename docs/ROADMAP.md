@@ -42,11 +42,13 @@ best grade under that line:
 | eyes_ears | glaucoma | PGS001322 | 655 | AUROC 0.705 |
 | heart_vessels | systolic pressure | PGS003075 | 16,283 | beta 2.12 |
 | heart_vessels | diastolic pressure | PGS002895 | 15,687 | beta 1.14 |
+| brain_ageing | Alzheimer's disease | PGS004008 | 5,663 | AUROC 0.615 |
 | bodybuilding | lean mass | PGS005315 | 630 | HR 1.06 |
 
 None for stroke and insomnia (0.53 and 0.52, close to a coin toss), nor for the sections whose scores measure
 something else: fractures, eczema, fatty liver, alcohol cirrhosis. Bilirubin's is five variants of one reported gene.
-Alzheimer's waits for the curator: its small scores are mostly APOE.
+Every Alzheimer's
+score includes APOE, which that module's rows leave out on purpose, so its section says so in words beside the rank.
 
 **Published scores that grade Low come out:** eight of personality's eleven (PGS001091, PGS001021 and PGS001022 stay)
 and eight of bodybuilding's nine (PGS005315 stays). Coronary's two excluded ones are out in 2.4.6.
@@ -125,6 +127,11 @@ was repinned to that lane's head and the real `dog_traits` export put through it
 **valid**, and `compile` writes an artifact, three variant rows, fully resolved, digest `453459e0`, manifest
 carrying `genome_build: CanFam3.1`. The lane now names 15 assemblies over six species (human, dog three ways, cat
 two, cattle, horse, mouse), so the cat module's block is a release away rather than a design question.
+
+**The three blindness rows have no real carrier to test on** (the scout, ba045eaa, 2026-12-25: four public sets, the
+largest 1,987 dogs, none carries one). What is left is a test of the code: a copy of a real dog's file with the three
+changes written in, one at a time, its name and header saying "not real data: invented". The lead builds it. It
+proves the reading works, never that the rows are right.
 
 **Three things the run settled that reading could not.**
 
