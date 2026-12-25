@@ -1,4 +1,4 @@
-# Thinking, memory and schooling, version 3.0.2
+# Cognitive intelligence, version 3.0.2
 
 **A research preview.** This module reports spots in the DNA tied to scores on tests of thinking and reasoning, to
 remembering events, and to how long people stayed in education. Each row says which version of a spot went, on
@@ -66,7 +66,7 @@ not a measure of that person's intelligence, and the two can place the same pers
 - Two published scores for a reasoning test are added, PGS001232 (Tanigawa 2022) and PGS001919 (Privé 2022), each
   with a note saying how weak it is. Three larger scores for the same test are left out, because each adds up more
   than 100,000 spots, which this repository does not accept.
-- The report's title no longer opens with "Your genes and".
+- The module is named "Cognitive intelligence". That it is a research preview is said in its description, not in its name.
 - No row changed, except that two spots are marked as also carried by the kidney module.
 
 ## What changed in 3.0.1

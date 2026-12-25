@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- cognitive_intelligence 3.0.2 republished on the polygon under the name "Cognitive intelligence" (the person, 2026-12-25: short names, and no "research preview" in a module's name; the description still says it). The digest is the one it had, 1bfdc3a948d5: the name is outside the built content.
 - **brain_ageing: three of the curator's four points from the first page review.** Four mirror-letter spots without a flag now say
   in the row which frequencies settle the letter (rs4257937, rs415895, rs7973143, rs2251636). 51 texts lose a sentence about how
   the row was named, and 114 Parkinson's texts say what FinnGen is. Not done: "per copy" in the tier A epilepsy texts, which
