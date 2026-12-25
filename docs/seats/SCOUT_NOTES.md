@@ -290,3 +290,8 @@ mood_mind_habits:
   Wrong or doubtful in the survey's own list: TRPV4, FGF5 c.474delT, ALX1 length, T c.998delT. FelCat9's own cat carries
   the cinnamon and CEP290 letters, Fca126 the chocolate, blood type b1 and long-hair c.475 letters, so those five swap
   reference on the way across. Cat test files (PRJEB87525, Russian Blues) should read two copies for dilute and solid.
+- 2026-12-25, dog positions no paper prints: read the codon from the gene, then look the key up in the 219 public
+  CanFam3.1 genomes (PRJEB24066) with `tbi_range.py`. This found TYRP1 bs and bd and confirmed CBD103 KB, and breed
+  labels fit (Weimaraners brown and dilute, Curly Coated Retriever two KRT71 c2). 149 of the 219 have a label. Ask the
+  server for at most six ranges at once; more and it drops some, which prints nothing and looks like "no variant".
+- 2026-12-25, cattle (ARS-UCD2.0) and horse (EquCab3.0) genomes are in my tools folder outside git, checksums verified.
