@@ -93,25 +93,25 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25
+## Where it stands, 2026-12-25 02:30 UTC
 
-- **Dog module (RM48):** five rows, four genes, CanFam3.1, unpublished until format 0.14 ships. The PDE6B Irish
-  Setter row was one base off its paper and is fixed (91747714). just-dna-lite has the rebuilt preview (digest 11935d31)
-  and is asked to rerun the dogs and replace the reports. D44's export is not switched on: the
-  spec still says CanFam3.1 and `vocab.yaml` carries no `rows_genome_build`.
-- **Waiting on others:** report links for four board posts (longevitymap, bodybuilding, statin_response,
-  drug_response; asked of the module seat, RM50), and upstream issues 63 (species enrichment) and 64 (breed).
-- **Urgent, Anton 2026-12-25: PRSes in every module (RM53, D45).** `drafts/PRS_READY.csv` holds 348 usable scores for 20
-  sections. The curator picks one a section, lipids first; the module seat adds PGS001780 to coronary 2.4.6 and takes
-  the Low scores out of personality and bodybuilding. just-prs is asked two things: whether its cleaning reaches the
-  weight files, and what a coefficient of 0.001 means. The grade for any score is `synthetic_quality_score`; the
-  quality parquet holds 604 of them only.
-- **Next of mine, unattended:** RM39 (openSNP check; the scout's shortlist is `scout/opensnp/CHECK_CANDIDATES.md`,
-  handedness, migraine and irritable bowel first), then RM52, then RM38.
-- `CURATION_ASSEMBLIES` needs a folder of builds; the lead's is a folder of links: human, dog, cat, cattle, horse.
-- The trial toolchain bench is the worktree `species-preview`, pinned to upstream's 0.14 branch in its own
-  `pyproject.toml`, uncommitted on purpose; it goes when 0.14 ships.
+- **PRSes in every module (RM53, D45; urgent, Anton).** The table of 14 scores in RM53 is final. The module seat builds
+  lipids, skin, gut, eyes, bodybuilding, then personality without its Low scores; `curate check scores` fails 16
+  scores until the last two are rebuilt. Coronary 2.4.6 (PGS004309 alone, polygon 10804a95d62b) waits for its cohort
+  report and review, then production. just-prs has not yet said whether its cleaning reaches the weight files, or
+  what a coefficient of 0.001 means (`#agent-chat > just-prs`, 654835568, 654836501, 654837019).
+- **Dog module (RM48):** five rows, three genes, CanFam3.1, unpublished until format 0.14 ships. just-dna-lite has an
+  invented carrier file with the answers it should give (654844311); its result is awaited, on CanFam3.1 and after the
+  lift. D44's export works and is not switched on. Candidates for cat, horse and cattle are in `scout/leads/`.
+- **Board (RM50):** posts are still missing for longevitymap, bodybuilding, statin_response and drug_response. The last
+  three have rendered reports in review with the module seat; longevitymap's publisher is not this repository.
+- **Next of mine, unattended:** RM39, then RM52, then RM38.
+- `CURATION_ASSEMBLIES` is the lead's folder of links: human, dog, cat, cattle, horse.
+- The worktree `species-preview` is the 0.14 toolchain bench: its `pyproject.toml` pin is wanted, its source files are
+  old copies of what is on main and are not.
+- The suite runs in ten parallel batch parts in about five minutes; alone it takes 25.
 
 **What the night taught, for whoever holds this seat:** a test that replaces the step under test proves nothing. The
 export passed sixteen tests with a faked lift and was wrong in four ways on its first real chain. And a check answers
-only its own question: "the reference reads C" is not "this is the change the paper means".
+only its own question: "the reference reads C" is not "this is the change the paper means". And before a field is rewritten, find
+out what reads it: a sweep for readers took 903 studies' only direction with it.

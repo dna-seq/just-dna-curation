@@ -237,51 +237,6 @@ either a dog sequenced on the newer build or the sample lifted. A mismatch there
 simply never meeting, which is the worst way for a test to pass. Not done by publishing: a module cannot state its species
 until 0.14 is released.
 
-## RM49 — The reader's fields checked before a build, not after it
-**State:** unattended
-**Owner:** lead (the check), module (the fields a review finds), just-dna-lite's report-ui-builder (the template's own list)
-
-Skin 0.4.6 went through four hold-and-rebuild rounds on 2026-12-24, and the faults were one class: text a reader
-meets, carrying a curator's words. The module seat finds them by reading a rendered report, which is the only way
-anyone finds them today, and each round costs a build.
-
-**The naive check is worthless, and this was measured before the item was filed.** Scanning skin_looks for the
-obvious patterns answers 271 study lines with no unit where the review named 18, 347 numbers of four decimals or
-more, and a citation phrase somewhere in 398 of its 426 rows. Nearly all are legitimate — a p-value has four
-decimals, and a curator's note is meant to say "five-cohort meta-analysis". The patterns read whole rows; the
-faults are in the few fields a reader meets. **So the check is worth building only against a list of those
-fields**, and a version that scans rows would be worse than nothing: it would train everyone to skim its output.
-
-**The floor, given by the module seat (654773648) as the fields two reviews saw printed on a cohort page:** the
-row headline and conclusion; `effect_unit`, `statistical_test`, population and study notes from `studies.csv`;
-the vocabulary's section names and heritability short labels; the README's section intros and tier line. The full
-list belongs to just-dna-lite's report template, asked of its builder.
-
-**Two traps the same message names.** A p-value is only a reader's field while the page prints it, and skin
-printed it two renders ago, so the rule follows the template rather than a memory of it. And `effect_unit` must
-carry neither the words "two copies" nor a first comma, because the template parses the unit on both — which is
-what held skin 0.4.6 tonight.
-
-**The template's own answer, from just-dna-lite's report-ui-builder (654777503), at template `bdc8d81`**
-(`longevity_report.html.j2`, macros `variant_rows`, `compare_rows`, `studies_table`; single and cohort pages
-share it). This replaces the floor above as the list the rule is written against.
-
-| Where a reader is | What they are shown |
-|---|---|
-| The row closed | `phenotype` whole; `category`; the effect bar built from `effect_size`, `effect_measure`, `effect_allele`, `effect_unit`; `tier`; the Evidence cell from the studies' `ancestry`, else a shortened `population` |
-| Each table's head | `effect_unit` twice — short form up to its first comma or semicolon in the key, whole without its dose clause under *How it was measured*; the README's section intro; the heritability label, figure, `short` and `note` |
-| The row opened | `conclusion_lay`, else `conclusion`; then per study the PMID, `population`, `study_design`, `statistical_test` (headed *Analysis*), `confidence` with its unit, the study's `conclusion` |
-| Folded under *Technical details* | ref and alt, effect size, measure and unit, `stat_significance`, `p_value`, the row's `population`, `method`, `priority`, `phenotype_category`, `trait_efo_id`, `flags` |
-| Gene-pair and model modules | the pair row's `conclusion_lay`, `conclusion`, `conclusion_concise`, `notes`, and the README's *How this works* and *How accurate is it* |
-
-Two things that settle arguments rather than open them. **A p-value still prints, inside the closed fold**, so it
-is a reader's field with a weaker rule rather than none — which is a better answer than either guess. And
-**`provenance_quote` is printed nowhere**, so it is a curator's field and may keep a curator's words.
-
-**Done when** a run of `curate check rows` names, for a module built today, the faults that the last two reviews
-found by eye, with no finding in a field no reader meets; and when what it does not cover is written in its own
-output, since a check that implies more than it reads is the fault it is meant to prevent.
-
 ## RM50 — The board stops at priority 16 while the queue runs to 26
 **State:** unattended
 **Owner:** lead
