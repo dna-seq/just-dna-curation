@@ -18,9 +18,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **After any sweep over study cells, run `broken_words.py`** (the account's curator-scripts folder, `texts/`): it lists words found nowhere
   else and the shapes a cut leaves ("('s", "87ts"). The sweep of 2026-12-25 cut "table" and "data" out of other words, and `check rows`
   passed every one.
-- **P values still to take out: lactose_tolerance alone** (4 texts), before its next build. `clean.py` in the account's curator-scripts
-  folder, under `texts/`, does it: a dry run lists what it would leave and any value no study line holds, `--write` writes.
-  `checks.sh MODULE...` there runs every check and a trial export.
+- **P values are out of every reader's text**, lactose_tolerance last (2026-12-25). `clean.py` in the account's curator-scripts folder does it.
 - **gut_liver_teeth's review of 0.3.6 is done** (654900018), all three holding points and the rest. Its module seat rebuilds.
 - **A mirror-letter spot is judged on gnomAD's European frequency as well as 1000 Genomes'**: they part by up to 0.12, and three spots of
   gut_liver_teeth passed on 1000 Genomes alone. Every module was checked
@@ -29,8 +27,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   that settles the letter.
 - **A headline carries no per-copy figure in a unit nobody can picture** (the review of bodybuilding, applied to Big Five and vo2max):
   `headfig.py MODULE UNIT` there strips it. Where a headline prints an odds ratio, the row's `effect` holds the same number and letter.
-- **In hand: brain_ageing's Parkinson's section**, 38 rows, then its brain-structure section. `modules/brain_ageing/PROGRESS.md`, "Next", has
-  the findings; the lookups are in the account's curator-scripts folder, under `brain_parkinsons/`.
+- **Parkinson's is written** (6a6728970): 38 rows, tier B. In hand now: its brain-structure section (PMID 39433889, waiting on Springer's
+  file host) and Kim 2024 (PMID 38155330). `modules/brain_ageing/PROGRESS.md`, "Next", has the findings; the generator is `rows.py`
+  in the account's curator-scripts folder, under `brain_parkinsons/`.
+- **Before a genotype is marked `risk`, ask what most people carry** (fdc520d66). lipidmetabolism marked one copy of a raising version that
+  92 % of chromosomes carry, so a level lower than usual read as a risk. Where the raising version is on at least 88 %, count the rarer one.
+  The review named 20 spots by their wording; the rule found 133. A named list is a sample of the fault, never its extent.
 - **FinnGen's `/api/variant` hides weak results.** Read the full summary file by position instead; `pdtbx.py` there does 38 places in
   under a minute.
 - **The strand flag on a spot with four recorded letters is settled by frequency:** where 1000 Genomes Europeans carry only the study's own two
