@@ -1332,3 +1332,24 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
 - `module_seat_scripts/headline_vs_text.py` compares headline and text direction in every module. It compares nothing in bones, gut,
   heart_vessels, lactose, metabolism_kidneys, statin and thrombophilia, whose texts or headlines state no direction it can read: unknown there.
 - The bones 0.1.3 page review runs in `cohort_pages_1630/review_bones/`, coronary 2.4.9 in `review_coronary/`; sleep 1.0.13 is next.
+
+## 2026-12-25, ~21:00 by the machine's clock — START HERE (what is owed, in order)
+
+Nothing goes to production from this seat: `registry_publish` with target prod was refused by auto mode in the morning and not retried since;
+the lead publishes on Anton's word. `registry_amend_version` (a logo) is accepted there.
+
+| Order | Module | State | Next |
+|---|---|---|---|
+| 1 | vo2max 3.0.5 (be6f2b0f8032) | README fixed, on the polygon; one redraw asked, urgent (655085649) | read the four heritability notes, introductions and tier key on the new page, then ask the lead and Anton for the production publish: 3.0.3 reads three places the wrong way round |
+| 2 | cognitive_intelligence 3.0.2 | HELD. Production 3.0.1 has rs7594645's headline the wrong way round | when the curator turns it (asked 655087808): export, enrich `use=unstated`, close, replace on the polygon, commit, page, publish ask. My README and pgs.csv edits are in the tree, uncommitted |
+| 3 | coronary 2.4.10 | 2.4.9 in production has one false sentence (rs2943634), no wrong result (`cohort_pages_1630/review_coronary/`) | build when the curator's rows land (655089017); the README's letter A key is corrected already |
+| 4 | bones 0.1.3 | in production; its page review was running (`cohort_pages_1630/review_bones/`) | act on VERDICT.md; if there is none, start the review again |
+| 5 | sleep 1.0.13 | in production, page `cohort_pages_1820/sleep1013.html`, no review yet | review: the 309 turned texts, three units, the tier key |
+| 6 | thrombophilia 3.0.8 | 3.0.7 cleared | the curator owes 48 two-copy headlines (655084155) |
+| 7 | statin_response 0.3.4 (4828e842b64e) | on the polygon, page asked after just-dna-lite's two-pair fix | short review of the two holds of 0.3.3 |
+| 8 | brain_ageing 0.1.0 (5965c62156e0) | on the polygon, page asked | second review: introductions, heritability reasons, epilepsy texts |
+| 9 | metabolism_kidneys 0.1.0 (01523b1139dd) | page `cohort_pages_1820/metab-01523.html` | first full review |
+| 10 | lipid 3.0.11, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1 | pages `cohort_pages_1630/lipid10.html`, `skin13.html`; `cohort_57eb744/` for the other two | full review each |
+| 11 | Big Five 3.2.13, eyes_ears 0.3.4 | wait for the curator | build |
+
+Ask every reviewer to compare each headline with its own text over the whole table, by script: that found rs7594645.
