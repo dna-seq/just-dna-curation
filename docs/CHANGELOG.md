@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- dog_traits: five coat rows, which makes ten rows across six genes. Brown is three changes in TYRP1, solid black is CBD103 and
+  red to yellow is MC1R; each position was checked by translating the gene on CanFam3.1. The solid-black and red rows cannot
+  be carried to ROS_Cfam_1.0 yet: the dog that assembly was made from carries both changes. The joint index is regenerated;
+  it had lacked 251 rows of brain_ageing and skin_looks.
 - Big Five 3.2.11 on the polygon (digest 364ca711820b): eight polygenic scores graded Low by just-prs are out, three stay (PGS001091 loneliness, PGS001021 and PGS001022 worry). rs2146180 now sits under Openness, which 3.2.8 had claimed and not done.
 - RM53: PGS005315 leaves the score list. It is built for lean mass and was tested only on heart failure and on stopping a
   drug, so its Moderate grade says nothing about muscle; bodybuilding carries no score.

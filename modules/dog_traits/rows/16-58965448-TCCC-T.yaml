@@ -1,0 +1,68 @@
+gene: CBD103
+group: coat_colour_lead
+trait: coat_colour
+verdict: added
+verdict_reason: >-
+  The change that makes a coat solid black, at the place breeders call the K locus, found by Candille 2007
+  (pmid-17947548#q1). Tier F: the protein this gene makes was shown to bind the receptor that switches pigment, and
+  to change coat colour in dogs and in mice given the gene. The abstract states no number of dogs and no breeds, and
+  the reader is told so. One copy is enough, because the version is dominant (pmid-31658272#q2). Two things limit
+  what it says. The brindle version cannot be told from it at this position (pmid-31658272#q3), and two copies of
+  the red change in MC1R hide it. The position comes from the later paper, which prints g.58965449_58965451
+  (pmid-31658272#q4) and names no build on that line. On CanFam3.1 those three bases are the CCC of TCCCCC, and
+  deleting them removes one glycine, residue 23, from the protein. The row takes the leftmost spelling,
+  chr16:58965448 TCCC to T. State is neutral, since a colour is neither good nor bad for the dog. On the newest
+  assembly, ROS_Cfam_1.0, the reference dog itself carries the shortened version and the chromosome runs the other
+  way there, so the reference and the changed version swap places and the row cannot be carried over by position
+  alone (measured 2026-12-25).
+tier:
+  value: F
+  cites:
+  - pmid-17947548#q1
+flags:
+- token: 'position_from_elsewhere'
+  cites:
+  - pmid-31658272#q4
+genotypes:
+- genotype: T/T
+  state: neutral
+  phenotype: 'Solid black coat: two copies'
+  conclusion: >-
+    Your dog carries two copies of the shortened version in the gene CBD103, which makes a coat one solid colour
+    instead of patterned. That colour is black, or brown in a dog with two brown changes. Every puppy inherits
+    one copy, and one is enough. A dog that carries two copies of the red change is red or yellow instead.
+    Brindle, dark stripes on a lighter coat, cannot be told apart from solid black at this spot. The work that
+    found it showed the effect in dogs and in mice; the summary we could read does not say how many dogs or
+    which breeds.
+- genotype: T/TCCC
+  state: neutral
+  phenotype: 'Solid black coat: one copy'
+  conclusion: >-
+    Your dog carries one copy of the shortened version and one ordinary copy in the gene CBD103. One copy is
+    enough to make a coat one solid colour instead of patterned: black, or brown in a dog with two brown
+    changes. A dog that carries two copies of the red change is red or yellow instead. Brindle, dark stripes on
+    a lighter coat, cannot be told apart from solid black at this spot, so your dog may be brindle. The work
+    that found it showed the effect in dogs and in mice; the summary we could read does not say how many dogs or
+    which breeds.
+- genotype: TCCC/TCCC
+  state: neutral
+  phenotype: 'Solid black coat: no copies'
+  conclusion: >-
+    Your dog carries two ordinary copies in the gene CBD103, so this change is not making its coat solid black.
+    The pattern, such as fawn, sable or black with tan points, is then decided by another gene that this report
+    does not test. That gene can also give a black coat, so this result does not rule black out. The work that
+    found this change showed its effect in dogs and in mice; the summary we could read does not say how many
+    dogs or which breeds.
+studies:
+- note: pmid-17947548
+  quote: q1
+  role: anchor
+  trait: coat_colour
+  population: >-
+    domestic dogs, and mice given the gene, with the number of dogs and their breeds not stated in the
+    abstract this row rests on
+  study_design: segregation
+  statistical_test: >-
+    Tracing the black coat to one gene, then testing in the laboratory what its protein binds and what it does
+    to the coat of mice
+  curator: claude-opus-5-6

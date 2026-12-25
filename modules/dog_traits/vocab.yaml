@@ -9,7 +9,7 @@ traits:
   hyperuricosuria: null        # urate in the urine and the stones it forms; no term names the canine condition
   drug_sensitivity: null       # medicines crossing into the brain because the pump that keeps them out is broken
   early_blindness: null        # the retina's rods and cones failing in the first months of life
-  coat_colour: null            # brown rather than black, and solid black rather than patterned
+  coat_colour: null            # brown, solid black, or red to yellow
 
 tiers:
   - name: F
@@ -53,6 +53,12 @@ groups:
     category: "Medicines reaching the brain, because the pump that keeps them out is not built"
     source: >-
       Mealey 2001 (PMID 11692082), with the position and the counted dogs from Donner 2023 (PMID 36848397)
+  coat_colour_lead:
+    method: expert-curated
+    category: "Coat colour: brown, solid black, or red to yellow"
+    source: >-
+      the paper that found each change: Schmutz 2002 (PMID 12140685), Candille 2007 (PMID 17947548) and Newton 2000
+      (PMID 10602988)
 
 directions: [higher, lower, unknown]
 
@@ -63,7 +69,7 @@ orientation: >-
 weight_scales:
   none:
     compute: none
-    groups: [urate_stones, early_blindness_lead, drug_sensitivity_lead]
+    groups: [urate_stones, early_blindness_lead, drug_sensitivity_lead, coat_colour_lead]
 
 significance:
   # Not the human bars: 5e-8 belongs to a scan of a million tests, and these papers test one change in a few
@@ -77,6 +83,7 @@ flags:
   - breed_limited          # the evidence comes from one breed, which is a closed population
   - counted_elsewhere      # the genotype counts a reader meets come from a later screen, not the mapping study
   - position_from_elsewhere  # the position comes from a paper other than the one that did the work
+  - position_from_codon    # no paper prints the position; it was worked out from the codon the paper names, on the row's build
 
 heritability: []
 
@@ -90,3 +97,6 @@ heritability_unknown:
   drug_sensitivity_lead: >-
     Not applicable. This is a single change that a dog either carries twice or does not, so there is no share of
     the differences between dogs to divide up
+  coat_colour_lead: >-
+    Not applicable. Each of these is a single change that sets the colour by itself or together with one of the others,
+    so there is no share of the differences between dogs to divide up
