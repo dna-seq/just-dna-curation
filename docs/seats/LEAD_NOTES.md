@@ -93,25 +93,26 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25, afternoon — start here
+## Where it stands, 2026-12-25 15:00 UTC — start here
 
-- **Waiting on Anton:** production publishes, https://github.com/longevity-genie/desk/issues/251. Cleared: bones_joints_pain
-  0.1.2, bodybuilding 2.0.6, coronary 2.4.8, thrombophilia 3.0.6. The other way is "approve rule 1" on the tooling seat's
-  draft auto-mode rule (chat 654982551); its text covers D32's substitute reviewer and D37's cohort page. Do not publish for
-  the module seat.
-- **Held:** drug_response 0.1.3 until just-dna-lite marks assumed results on the summary, then its page is read again;
-  brain_ageing 0.1.0: eleven epilepsy rows are corrected (43cc0f54e), and the 13 tier A ones must lose their headline figure too,
-  since no study line can carry its unit (654987707); vo2max 3.0.5: rows corrected on main, a rebuild and review to come.
-- **Asked of the curator for bones 0.1.3:** the 81 unflagged mirror-letter spots first.
-- **`check indels` needs `CURATION_ASSEMBLIES`**; the curator and the module seat have the path by message. It asks gnomAD where the
-  1000 Genomes holds neither way. Still undecided: eleven rare thrombophilia rows and two unread records.
-- **Libraries:** main is on 0.13.1, as both registries are. 0.14.0 is released and our suite passes on it (worktree and branch
-  `format-014`, pins only). Move when `/api/v1/version` says 0.14 on both; then dog_traits can state its species (RM48).
-- **Board:** `keep` wants `module status` for `board-p17` to `board-p26`, and `module board` for the rest.
-- **Next of mine, unattended:** RM39 (handedness, migraine and IBS first, per `scout/opensnp/CHECK_CANDIDATES.md`), then RM38,
-  then RM47, with PMC's open-data store as its first route.
-- **What today taught:** a figure taken from a second study can point against the study that found the spot, and no check of ours
-  reads for it; a page's failed checks led to it. And "unknown" with exit 0 let a reversed row into production.
+- **Waiting on Anton:** production publishes, https://github.com/longevity-genie/desk/issues/251, five modules: bones_joints_pain
+  0.1.2, bodybuilding 2.0.6, coronary 2.4.8, thrombophilia 3.0.6, drug_response 0.1.3 (hold lifted after its second review). He
+  approved the rule in chat (654997955); recording it is three commands only he can run, posted by the tooling seat in
+  654998184. Do not publish for the module seat.
+- **Settled today:** "Your genes and" is in no title; the names are in `module_spec.yaml`. cognitive_intelligence carries PGS001232
+  and PGS001919, though graded Low (D46); the module seat writes its `pgs.csv` and builds.
+- **Landed (a1f268b7e):** a genotype's own `effect_size`, `low_scores.csv`, `curate check phenotypes`. RM39 is done. The whole suite ran
+  on b8a99c086: 586 of 587 passed, the one failure an index test that main had already broken, fixed and passed alone since.
+- **With the curator:** the two-copy figures of rs6025 and rs1799963, then Big Five 3.2.13's six points.
+- **With the module seat:** brain_ageing (6c083d63777b) and vo2max (be6f2b0f8032) are rebuilt and wait for their page reviews;
+  metabolism_kidneys to rebuild.
+- **Libraries:** 0.14.1 is on the package index; the polygon serves 0.13.1 (14:20 UTC) and production did not answer. Move when
+  both say 0.14 (worktree and branch `format-014`); then dog_traits can state its species (RM48).
+- **Next of mine, unattended:** RM38, then RM47 with PMC's open-data store as its first route.
+- **What today taught:** break a check on purpose with a case of each sign, since every made-up row raised the odds and a
+  dropped sign passed. Measure what the files hold before choosing a coverage rule. And the leak gate stops a merge on
+  `licensing.csv` because a public NCBI address there looks like a machine path: `LEAK_ALLOW` for that one line.
+- **The board:** `keep` wants `module status` for `board-p17` to `board-p26`, and `module board` for the rest.
 
 ## Where it stands, 2026-12-25 10:30 UTC
 
@@ -147,31 +148,6 @@ module seat; the ask is 654897358, the board post #7 says the two lines that fre
 
 **Open and not mine to do:** the scout delivered the openSNP intersection (`scout/opensnp/CHECK_CANDIDATES.md`,
 545c222b3), so RM39 can be built next by this seat. RM48 waits on format 0.14.
-
-## Where it stands, 2026-12-25 08:30 UTC
-
-**Landed on main in e25e05d63**, three checks and the fix that unblocked a published module:
-
-- **`check panel`**: an allele a pair names and no haplotype line defines is a warning, not a refusal, while no drug
-  of `release_drugs` uses its gene. NUDT15 `*2` and UGT1A1 `*28` had held drug_response's export shut since
-  24 December, and with it the either-letter lines CYP2C19 `*2` needs. Measured on just-dna-lite's own caller
-  (their main, 41688ae): with the published table a `*1/*2` and a `*2/*2` carrier in the usual spelling both come
-  back `no_match`; with our export both are named. https://github.com/dna-seq/just-dna-lite/issues/52
-- **`check rows`**: a headline that contradicts its own result, and a multiple in the headline of a row with no
-  effect size.
-- **`check reader`**: each word of a study cell that stands nowhere else in the repository, a warning. On the rows
-  before the repair it lists 33 words, and all eleven kinds of the sweep's damage are among them.
-
-**Tests.** The panel, reader, headline, diplotype-row, row and export files all pass locally (236 tests), and the
-row scan over 7,179 rows is clean. The whole suite is queued as array job 7026131, behind the account's core cap;
-the same code at an earlier main passed it whole (545). **If that job fails, fix forward: it ran after the landing.**
-
-**Waiting on Anton:** bones_joints_pain 0.1.1 to production. Auto mode stopped the module seat's publish; the ask is
-654897358 in human decisions. Production still shows three results the wrong way round.
-
-**Next for the seats:** the module seat builds drug_response 0.1.3 (the `*2` repair alone); the curator writes
-CYP2C19 `*38` and SLCO1B1 `*45` as its two forms for the version after, because statin_response can now state a more
-severe result than the file supports.
 
 ## Where it stands, 2026-12-25 05:40 UTC
 
