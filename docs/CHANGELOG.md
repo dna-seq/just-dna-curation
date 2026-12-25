@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- **`curate check reader` lists the words of a study cell that stand nowhere else in the repository.** A sweep had cut words
+  inside other words ("irriowel syndrome", "87ts" for "87 datasets") in the study cells of six modules, and no check read
+  for it. On the rows before the repair it lists 33 words and all eleven kinds of damage are among them. A warning, printed
+  without `-v`, since a real word can also be used only once. The module seat's scan was the start of it.
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.

@@ -204,7 +204,8 @@ verdicts only.
   "meta-analysis" in the Analysis column is the honest answer to what analysis was done, and a check whose output
   must be skimmed teaches everyone to skim it. It prints what it does not read, since a check that implies more
   coverage than it has is the fault it exists to prevent. A rule resting on an unanswered question about the
-  template is a warning rather than a failure.
+  template is a warning rather than a failure. It also lists each word of a study cell that stands nowhere else in the
+  repository, a warning a person reads: "irriowel syndrome" was a sweep's cut inside a word, in a well-formed cell.
 - `uv run curate check scores [MODULE ...]`: each polygenic score in a module's `spec/pgs.csv` against just-prs's own
   grades (RM53, D45). A score fails when just-prs excludes it, grades it Low or does not hold it, or when it reads
   100,000 variants or more, or when the test its grade comes from was of another trait (PGS005315, built for lean

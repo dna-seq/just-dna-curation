@@ -403,6 +403,11 @@ def reader_cmd(
     from just_dna_curation.reader import COVERAGE, reader_findings
     findings = _run(reader_findings, root, modules or None)
     typer.echo(COVERAGE)
+    odd = [f for f in findings if f.kind is Kind.UNVERIFIED]
+    if odd and not verbose:  # a warning is hidden without -v, and these are few and meant to be read
+        typer.echo("words that stand nowhere else in this repository, so read each: a real word, or one cut by a sweep?")
+        for f in odd:
+            typer.echo(f"  {f.module}  {f.path.stem}  {f.detail}")
     _report(findings, verbose, root)
 
 

@@ -78,7 +78,7 @@ def test_a_dose_after_the_units_comma_is_not_a_fault(tmp_path: Path) -> None:
     builder answered that the collapsed row also carries *How it was measured*, which reads the whole unit, and
     that the bar's own words count the copies. So the rule was deleted rather than promoted (654791838)."""
     _module(tmp_path, {"rs1": {"effect": {"effect_unit": "standard deviations of lean mass, per copy"}}})
-    assert [f.kind for f in reader_findings(tmp_path, ["m"]) if f.kind is not Kind.ROW] == []
+    assert [f.kind for f in reader_findings(tmp_path, ["m"]) if f.kind not in (Kind.ROW, Kind.UNVERIFIED)] == []
 
 
 def test_a_field_the_template_prints_nowhere_is_not_read(tmp_path: Path) -> None:
@@ -102,3 +102,30 @@ def test_the_studies_table_does_not_print_a_cite_to_a_reader() -> None:
     assert _reader_cell("meta-analysis; SE 0.0017 (pmid-1#q1)") == "meta-analysis; SE 0.0017"
     assert _reader_cell("adults, no cite here") == "adults, no cite here"   # untouched
     assert _reader_cell(None) is None                                      # an empty cell stays empty
+
+
+def _odd(root: Path) -> list[str]:
+    return [f.detail for f in reader_findings(root, ["m"]) if f.kind is Kind.UNVERIFIED]
+
+
+def test_a_word_cut_by_a_sweep_is_listed_once_however_many_rows_carry_it(tmp_path: Path) -> None:
+    """gut_liver_teeth's five rows: the same cut in every one, so the cells may not vouch for each other."""
+    cut = {"effect": {"effect_unit": "odds ratio of irriowel syndrome"}, "studies": [{"population": "87ts of adults"}]}
+    d = _module(tmp_path, {f"rs{i}": cut for i in range(5)})
+    (d / "vocab.yaml").write_text("x: odds ratio of a syndrome, adults\n")
+    found = _odd(tmp_path)
+    assert len(found) == 2 and any("irriowel" in x and "5 row(s)" in x for x in found) and any("'87ts'" in x for x in found)
+    assert _rules(tmp_path) == []          # a warning: a real word may be used only once
+
+
+def test_a_word_known_from_a_note_or_the_rows_own_text_is_not_odd(tmp_path: Path) -> None:
+    row = {"genotypes": [{"conclusion": "A photograph of the skin"}], "studies": [{"population": "Skin photograph, Icelanders"}]}
+    _module(tmp_path, {"rs1": row})
+    assert [x.split("'")[1] for x in _odd(tmp_path)] == ["icelanders"]
+    (tmp_path / "corpus").mkdir()
+    (tmp_path / "corpus" / "pmid-1.md").write_text("The cohort: ICELANDERS.\n")
+    assert _odd(tmp_path) == []
+    (tmp_path / "corpus" / "pmid-1.md").unlink()
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "NOTES.md").write_text('The cell reads "Icelanders", which is wrong.\n')
+    assert len(_odd(tmp_path)) == 1        # a document quoting a fault does not vouch for it

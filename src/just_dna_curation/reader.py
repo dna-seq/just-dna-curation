@@ -113,25 +113,89 @@ def _row_findings(row: dict, module: str, path: Path) -> list[Finding]:
     return out
 
 
+WORD = re.compile(r"[^\W_][^\W_'\u2019]*")   # digits stay on: "87ts" was "87 datasets"
+
+QUOTED = re.compile(r'"[^"\n]{1,40}"')
+
+
+def _words(text: str) -> set[str]:
+    found = {w.lower().replace("\u2019", "'").strip("'") for w in WORD.findall(text)}
+    return {w for w in found if sum(c.isalpha() for c in w) > 1}
+
+
+def _reader_cells(row: dict) -> list[tuple[str, str]]:
+    """(field, text) of the study cells and the unit the report prints, the text a sweep over many rows rewrites."""
+    cells = [("effect.effect_unit", unit_without_cites(_text((row.get("effect") or {}).get("effect_unit"))))]
+    for index, study in enumerate(row.get("studies") or []):
+        if isinstance(study, dict):
+            cells += [(f"studies[{index}].{f}", _text(study.get(f))) for f in (*STUDY_FIELDS, "effect_unit")]
+    return [(where, text) for where, text in cells if text]
+
+
+def _known_words(root: Path) -> set[str]:
+    """Every word of the article notes, the documents, and the modules' own READMEs and vocabularies. A short quotation
+    in a document is left out: a README that says a cell reads "87ts" would otherwise hide the very fault it reports."""
+    out: set[str] = set()
+    for pattern in ("corpus/*.md", "docs/*.md", "modules/*/REQUIREMENTS.md", "modules/*/vocab.yaml", "modules/*/spec/README.md"):
+        for path in sorted(root.glob(pattern)):
+            text = path.read_text(encoding="utf-8")
+            out |= _words(text if path.parent.name == "corpus" else QUOTED.sub(" ", text))
+    return out
+
+
+def odd_words(root: Path, module: str, rows: list[tuple[Path, dict]], known: set[str]) -> list[Finding]:
+    """The words of a module's study cells that stand nowhere else in this repository, each once, with its count.
+
+    A sweep that replaced "ME" inside other words left "irriowel syndrome" and "87ts" in five modules, and no check
+    read for it, because each is a well-formed cell (2026-12-25). A warning, since a real word can be used only once
+    too: a person reads the short list. The study cells are never their own evidence, or a word cut the same way in
+    fifty rows would vouch for itself."""
+    seen = set(known)
+    for _, row in rows:
+        rest = {k: v for k, v in row.items() if k not in ("studies", "effect")}
+        seen |= _words(yaml.dump(rest, Dumper=getattr(yaml, "CSafeDumper", yaml.SafeDumper), allow_unicode=True, width=10**6))
+        for study in row.get("studies") or []:
+            if isinstance(study, dict):
+                seen |= _words(" ".join(str(v) for k, v in study.items() if k not in (*STUDY_FIELDS, "effect_unit")))
+    at: dict[str, list[tuple[Path, str, str]]] = {}
+    for path, row in rows:
+        for where, text in _reader_cells(row):
+            for word in _words(text) - seen:
+                at.setdefault(word, []).append((path, where, text))
+    out = []
+    for word, places in sorted(at.items()):
+        path, where, text = places[0]
+        i = max(0, text.lower().replace("\u2019", "'").find(word))
+        spots = len({p for p, _, _ in places})
+        out.append(Finding(Kind.UNVERIFIED, module, path, where,
+                           f"{word!r} stands nowhere else in this repository, and in {spots} row(s) here: "
+                           f"\"...{text[max(0, i - 30):i + len(word) + 30]}...\""))
+    return out
+
+
 def reader_findings(root: Path, modules: list[str] | None) -> list[Finding]:
     """Every row of the named modules, read in the fields the report prints."""
     modules_dir = root / "modules"
     if not modules_dir.is_dir():
         raise FileNotFoundError(f"no modules directory: {modules_dir}")
     out: list[Finding] = []
+    known = _known_words(root)
     for name in (sorted(set(modules)) if modules else module_names(root)):
         folder = modules_dir / name
         if not folder.is_dir():
             out.append(Finding(Kind.NO_MODULE, name, folder, "", "no such module"))
             continue
+        read: list[tuple[Path, dict]] = []
         for path in sorted((folder / "rows").glob("*.yaml")):
             try:
-                row = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+                row = yaml.load(path.read_text(encoding="utf-8"), getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
             except yaml.YAMLError as e:
                 out.append(Finding(Kind.MALFORMED, name, path, "", str(e).splitlines()[0]))
                 continue
             out.append(Finding(Kind.ROW, name, path))
             out += _row_findings(row, name, path)
+            read.append((path, row))
+        out += odd_words(root, name, read, known)
     return out
 
 
