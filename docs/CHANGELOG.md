@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- RM38: the build stopped on its first real run after writing the list of held-out accounts and before any table: it
+  looked for the filled-in people as `u<number>` where the filling step writes the bare number. Fixed; the first list was
+  moved aside and the rerun's list is compared with it, since the split is a hash. No class beyond the counts was seen.
 - RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and
   `scripts/colour_model/evaluate.py` (the one read of the held-out people) are written and were tried on made-up
   tables only; the choices they met are fixed in `docs/COLOUR_VALIDATION.md`. The trial found two faults before any
