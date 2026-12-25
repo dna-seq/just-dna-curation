@@ -669,27 +669,23 @@ older modules. This is the opposite: a model published by its authors, carried w
 accuracy and its own reference distribution, and refused rather than approximated where a coefficient cannot be
 read. A coefficient nobody could obtain stays unknown and the model is not shipped half-filled.
 
-## RM29 — The statin panel's reference bases, so an ordinary genome stops reading as unknown
-**State:** urgent
+## RM29 — statin_response says what it assumes about a position missing from a file
+**State:** after RM45
 **Owner:** module
 
 Anton, 2026-12-22, reading Livia's report: "it is full-genome sequencing and the stuf fis known", of a line saying
 SLCO1B1's function is unknown because her file lists none of the 35 positions the result reads.
 
-It is not a sequencing fault. A plain VCF carries only the places a person differs from the reference, so someone
-ordinary at all 35 positions has none of them in the file. Our `modules/statin_response/spec/haplotypes.csv` has a
-`ref` column for the reference base at each position and it is **empty on all 302 rows**, CYP2C9 and SLCO1B1 alike.
-A caller with no reference base cannot tell "matches the reference" from "nothing is known", so it says unknown,
-and it will say so for most whole genomes.
+**The reference bases are in, read 2026-12-25:** 304 of the 308 lines of `modules/statin_response/spec/haplotypes.csv`
+carry one. The four without are SLCO1B1 `*45`'s, at rs2306283 and rs4149056, added under RM45; the panel's other lines
+at rs4149056 are the place to read theirs from, and they are filled in the same rebuild.
 
-Fill `ref` for all 302 rows from the GRCh38 record. `curate check alleles` already checks a filled reference base
-three ways, contradicted by the genome, confirmed by it, and no record at all, which stays unknown; the tests exist
-in `tests/test_check_alleles_panel.py`. Nothing new has to be built.
+**What is left is a sentence for the reader.** A plain VCF carries only the places a person differs from the reference,
+so a position absent from it is read as the ordinary letter. A stretch that was never callable looks the same, and only
+coverage tells the two apart. The README's "What this module cannot say" speaks of missing gene copies and says nothing
+of this. It must say, in the reader's own words, that such a result rests on that assumption.
 
-What this does not fix, and the module's text must say so rather than imply otherwise: absence from a VCF is also
-what a stretch that was never callable looks like. Coverage is the only thing that separates the two, and until a
-report reads a file carrying it, a result resting on absence is resting on an assumption. Say which assumption, in
-the reader's own words, beside the result.
+**Done when** the four bases are filled, that sentence is in the module, and both are in a published version.
 
 ## RM32 — The rows that hold a number but not the right to scale it
 **State:** unattended

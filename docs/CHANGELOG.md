@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- RM29 rewritten to what is open: the statin panel's reference bases are filled but for `*45`'s four lines, and the
+  README does not yet say that a position missing from a file is assumed to be the ordinary letter.
 - **RM49 is done and leaves the roadmap**: `curate check reader` reads the fields the report prints, the curator has
   swept every module with it, and a figure or a source now goes in `analysis_note` instead of a reader's cell.
 - coronary 2.4.6 built on the polygon (digest 10804a95d62b, after two earlier builds the same hour were replaced): it carries one small polygenic score, PGS004309 (GenoBoost, Ohta 2024, 3,000 spots), in place of three scores of about a million spots each, on Anton's word that he trusts very large scores little (654841878) and the lead's final list (ad637e5f, RM53). Rows as built for 2.4.3, whose lipoprotein(a) wording it carries.
