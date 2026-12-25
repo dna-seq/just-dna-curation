@@ -20,7 +20,7 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   655006428), coronary 2.4.9 (b72496f8f, 655007463), bones 0.1.3's study cells. The scripts are `vo2max/review_3_0_5.py`,
   `thrombophilia/review_3_0_6.py`, `coronary/review_2_4_8.py`, `bones_review/review_0_1_2.py`. Each rewrites a field by
   loading its block, changing the text and asserting that nothing else in the row moved: reuse that shape.
-  Waiting on the lead: a genotype's own figure, for the two-copy rows of rs6025 and rs1799963 (654994887).
+  The two-copy figures of rs6025 and rs1799963 are written (the lead's form, a1f268b7e); the module seat builds 3.0.7.
   A reading heading's depth is `full_text`, with no words after the module. A headline has at most six words as the check
   counts them. `done:` in a reply needs its commit or link as the next word, bare, not inside a markdown link.
 - **metabolism_kidneys' two plans were reviewed by a substitute subagent** (D32; 28ff8b289, posted 655020486) and its faults

@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- **thrombophilia: two copies of factor V Leiden and of prothrombin G20210A carry their own figure** (11.45 and 6.74 times the
+  odds, Simone 2013), so the export no longer gives those lines the one-copy figure. For thrombophilia 3.0.7.
 - **A genotype may carry its own `effect_size`**, written on its line in place of the row's: two copies of factor V Leiden are
   11.45 times the odds, and our export gave that line the 4.22 of one copy. A study of the row must state the figure. The
   published format already allowed it. The two thrombophilia rows that need it are the curator's to fill.
