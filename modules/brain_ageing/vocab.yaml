@@ -100,7 +100,8 @@ groups:
     method: gwas-lead
     category: "Parkinson's disease: common spots"
     source: >-
-      Nalls 2019 (PMID 31701892), Table 1, its 38 new signals; the other 52 wait for Supplementary Table S2
+      Nalls 2019 (PMID 31701892), Table 1, its 38 new signals; the other 52 wait for Supplementary Table S2;
+      Kim 2024 (PMID 38155330), Table 2, nine new loci
   # APOE is read by a separate module, antonkulaga/apoe_epsilon, because the type needs two spots rather than
   # one and a single-spot row would have to hedge both ways. The reader is told here that it exists, that it is
   # the strongest common inherited factor known for dementia, and where it is read, so that a section without it

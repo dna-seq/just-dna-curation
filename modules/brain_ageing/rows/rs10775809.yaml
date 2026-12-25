@@ -1,0 +1,113 @@
+rsid: rs10775809
+gene: PPP6R2
+group: parkinsons_lead
+trait: parkinsons_disease
+verdict: added
+verdict_reason: >-
+  A new locus of Kim 2024, Table 2 (pmid-38155330#q23): the table prints A as the effect allele against T, a
+  random-effects log odds ratio of 0.092 with a standard error of 0.015, probability 4.09e-10. The odds ratio is
+  exp(0.092) = 1.10, and its interval of 1.06-1.13 is worked out from that standard error. Tier B: it passes the
+  study's own bar of 5e-9 (pmid-38155330#q4), and no separate group confirms it. FinnGen is one of the seven sets
+  of data pooled, so it cannot serve as a check. The study counts first-degree relatives of people with the
+  disease as cases beside people who have it (pmid-38155330#q1), which the reader's text says. The table prints A
+  at 10.1 % in Europeans while gnomAD has it at 89.9 %, which is the other letter's share turned round; its
+  figures for the other three populations match gnomAD's for A, so that one cell is read as a misprint. No weight.
+  Gene: PPP6R2, the nearest coding gene as the paper names it, never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-38155330#q23
+  - pmid-38155330#q4
+effect:
+  effect_allele: A
+  effect_size: 1.10
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, with a 95 per cent confidence interval of 1.06-1.13
+  effect_model: per_allele
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38155330#q23
+  - pmid-38155330#q8
+flags:
+- token: 'proxy_cases'
+  cites:
+  - pmid-38155330#q1
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher Parkinson''s odds: 2 A (1.10×/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene PPP6R2, you carry two copies of A. Parkinson's disease slowly affects
+    movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data from
+    people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a case:
+    49,049 people with the disease and 18,618 people who do not have it but have a close relative who does. So a
+    figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5 million
+    other people, each copy of A went with 1.10 times the odds, about 10 % higher odds per copy. Among Europeans,
+    A is on about 90 % of chromosomes. Most people carry two copies of A, as you do. The authors found this place
+    for the first time, and no separate group has confirmed it yet. Most people with the disease in the study were
+    of European ancestry, so the figure is less sure for others. This is an average difference between large
+    groups and does not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have
+    larger effects, and they are not in this section. Shaking, stiffness or slowness that does not go away is for
+    a doctor to look at.
+- genotype: A/T
+  state: neutral
+  phenotype: 'Higher Parkinson''s odds: 1 A (1.10×/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene PPP6R2, you carry one copy of A and one of T. Parkinson's disease slowly
+    affects movement: shaking, stiffness and slowness are its best-known signs. A study pooled seven sets of data
+    from people of European, East Asian, Latin American and African ancestry. It counted two kinds of person as a
+    case: 49,049 people with the disease and 18,618 people who do not have it but have a close relative who does.
+    So a figure from it describes that mixed group rather than diagnosed people alone. Set against about 2.5
+    million other people, each copy of A went with 1.10 times the odds, about 10 % higher odds per copy. Among
+    Europeans, A is on about 90 % of chromosomes. Most people carry two copies of A, so one copy is fewer than
+    usual and goes with lower odds than most people have here. The authors found this place for the first time,
+    and no separate group has confirmed it yet. Most people with the disease in the study were of European
+    ancestry, so the figure is less sure for others. This is an average difference between large groups and does
+    not say whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects,
+    and they are not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look
+    at.
+- genotype: T/T
+  state: neutral
+  phenotype: 'Parkinson''s: 0 A copies'
+  conclusion: >-
+    At this spot, in or beside the gene PPP6R2, you carry two copies of T and none of the A version this study
+    measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
+    signs. A study pooled seven sets of data from people of European, East Asian, Latin American and African
+    ancestry. It counted two kinds of person as a case: 49,049 people with the disease and 18,618 people who do
+    not have it but have a close relative who does. So a figure from it describes that mixed group rather than
+    diagnosed people alone. Set against about 2.5 million other people, each copy of A went with 1.10 times the
+    odds, about 10 % higher odds per copy. Among Europeans, A is on about 90 % of chromosomes. Most people carry
+    two copies of A, so having none is uncommon and goes with lower odds than most people have here. The authors
+    found this place for the first time, and no separate group has confirmed it yet. Most people with the disease
+    in the study were of European ancestry, so the figure is less sure for others. This is an average difference
+    between large groups and does not say whether you will develop the disease. Rare changes in genes such as
+    LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or slowness that does
+    not go away is for a doctor to look at.
+studies:
+- note: pmid-38155330
+  quote: q23
+  role: anchor
+  trait: parkinsons_disease
+  population: >-
+    49,049 people with the disease and 18,618 people with a close relative who has it, against 2,458,063 other
+    people, of European, East Asian, Latin American and African ancestry
+  ancestry:
+  - EUR
+  - EAS
+  - AMR
+  - AFR
+  study_design: gwas_meta_analysis
+  p_value: '4.09e-10'
+  p_value_num: 4.09e-10
+  stat_significance: significant
+  effect_allele: A
+  effect_size: 1.10
+  effect_measure: OR
+  effect_unit: >-
+    odds ratio per copy of A, 95 per cent confidence interval 1.06-1.13
+  analysis_note: "random-effects meta-analysis of seven datasets, Table 2; printed as a log odds ratio of 0.092, standard error 0.015"
+  statistical_test: >-
+    Seven sets of results pooled in a way that lets the effect differ between them
+  curator: claude-opus-5-6

@@ -30,49 +30,49 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Ischaemic stroke: 2 A (1.05× odds/copy)'
+  phenotype: 'Higher clot-stroke odds: 2 A (1.05×/copy)'
   conclusion: >-
     At this spot, in or beside the gene PDE3A, you carry two copies of A. The study measured ischaemic stroke, the
-    kind caused by a clot rather than a bleed. It compared 85237 events against the rest of 1452640 people, in
-    people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each copy of A
-    went with 1.05 times the odds, about 5.0% higher odds per copy. A is carried on about 60.1% of chromosomes in
-    the study. This is an average difference between large groups and does not say whether you will have a stroke.
-    The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
-    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
-    will not come is an emergency: call an ambulance at once.
+    kind caused by a clot rather than a bleed. It compared 85,237 people who had it with the rest of 1,452,640
+    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
+    copy of A went with 1.05 times the odds, about 5% higher odds per copy. A is carried on about 60.1% of
+    chromosomes in the study. This is an average difference between large groups and does not say whether you will
+    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes,
+    weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping
+    face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: A/C
   state: neutral
-  phenotype: 'Ischaemic stroke: 1 A (1.05× odds/copy)'
+  phenotype: 'Higher clot-stroke odds: 1 A (1.05×/copy)'
   conclusion: >-
     At this spot, in or beside the gene PDE3A, you carry one copy of A and one of C. The study measured ischaemic
-    stroke, the kind caused by a clot rather than a bleed. It compared 85237 events against the rest of 1452640
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is carried on about 60.1% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
-    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
+    stroke, the kind caused by a clot rather than a bleed. It compared 85,237 people who had it with the rest of
+    1,452,640 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of A went with 1.05 times the odds, about 5% higher odds per copy. A is carried on about
+    60.1% of chromosomes in the study. This is an average difference between large groups and does not say whether
+    you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
+    diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
+    drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/C
   state: neutral
-  phenotype: 'Ischaemic stroke: no copies of A'
+  phenotype: 'Clot-caused stroke: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene PDE3A, you carry two copies of C and none of the A version this study
-    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared 85237
-    events against the rest of 1452640 people, in people of European, East Asian, African American, South Asian and
-    Hispanic ancestry together. Each copy of A went with 1.05 times the odds, about 5.0% higher odds per copy. A is
-    carried on about 60.1% of chromosomes in the study, and you carry none of it. This is an average difference
-    between large groups and does not say whether you will have a stroke. The things that matter most are blood
-    pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them can be changed
-    or treated. Sudden weakness on one side, a drooping face or speech that will not come is an emergency: call an
-    ambulance at once.
+    measured. The study measured ischaemic stroke, the kind caused by a clot rather than a bleed. It compared
+    85,237 people who had it with the rest of 1,452,640 people, in people of European, East Asian, African
+    American, South Asian and Hispanic ancestry together. Each copy of A went with 1.05 times the odds, about 5%
+    higher odds per copy. A is carried on about 60.1% of chromosomes in the study, and you carry none of it. This
+    is an average difference between large groups and does not say whether you will have a stroke. The things that
+    matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one
+    of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come
+    is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q48
   role: anchor
   trait: ischaemic_stroke
   population: >-
-    85237 people who had a stroke of the kind this row reports, against the rest of 1452640, in people of European,
-    East Asian, African American, South Asian and Hispanic ancestry together
+    85,237 people who had a stroke of the kind this row reports, against the rest of 1,452,640, in people of
+    European, East Asian, African American, South Asian and Hispanic ancestry together
   ancestry:
   - EUR
   - EAS

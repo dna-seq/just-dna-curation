@@ -331,3 +331,7 @@ mood_mind_habits:
 - PRJEB83454 (2,764 pigs) lists common changes only, so its silence is unknown, never an absence. **Before reading an absence,
   look at the rarest change a file lists.** EBI answers 403 to seven connections at once and serves one: keep to one.
 - Sheep, chicken and pig are done as first rounds. Next: goat and rabbit, unless Anton chooses otherwise.
+- 2026-12-25, goat table `scout/leads/rm48-goat-candidates.tsv` (28, ARS1.2, 24 ready). **OMIA's variant pages**
+  (`omia.org/results/?gb_species_id=TAXON&search_type=advanced&result_type=variant`) list place, gene change and PubMed id:
+  read them first for a new species, then check every place on the gene. The 1,372-goat file leaves out changes seen once, so
+  "not listed" there means one copy at most. The CSN2 promoter change is no stand-in for its stop: 15 goats have it, none the stop.

@@ -33,49 +33,50 @@ flags:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Dementia: 2 C (1.06× odds/copy)'
+  phenotype: 'Higher dementia odds: 2 C (1.06×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene CD2AP, you carry two copies of C. Dementia here is Alzheimer's disease or a
-    dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
+    At this spot, in or beside the gene CD2AP, you carry two copies of C. Dementia here is Alzheimer's disease or
+    a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis, and
     someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of C went with 1.06
-    times the odds, about 6.0% higher odds per copy. C is carried on about 35.2% of chromosomes in the study.
-    Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an average
-    difference between large groups and does not say whether you will develop dementia. Age is by far the largest
-    factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and education.
-    The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it needs two
-    spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can test things
-    a DNA file cannot.
+    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
+    other people, each copy of C went with 1.06 times the odds, about 6% higher odds per copy. C is carried on
+    about 35.2% of chromosomes in the study. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you will
+    develop dementia. Age is by far the largest factor, and the ones a person can move are blood pressure,
+    hearing, physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE
+    type, is not in this section: reading it needs two spots rather than one, and a separate module does that.
+    Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: C/T
   state: neutral
-  phenotype: 'Dementia: 1 C (1.06× odds/copy)'
+  phenotype: 'Higher dementia odds: 1 C (1.06×/copy)'
   conclusion: >-
     At this spot, in or beside the gene CD2AP, you carry one copy of C and one of T. Dementia here is Alzheimer's
     disease or a dementia related to it, and the study counted two kinds of person as a case: someone with the
     diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed group
-    rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833 controls, each copy of C went
-    with 1.06 times the odds, about 6.0% higher odds per copy. C is carried on about 35.2% of chromosomes in the
-    study. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
-    average difference between large groups and does not say whether you will develop dementia. Age is by far the
-    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
-    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading it
-    needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can
-    test things a DNA file cannot.
+    rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared
+    with 849,833 other people, each copy of C went with 1.06 times the odds, about 6% higher odds per copy. C is
+    carried on about 35.2% of chromosomes in the study. Everyone studied was of European ancestry, so the figure
+    may read differently elsewhere. This is an average difference between large groups and does not say whether
+    you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
+    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
+    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: T/T
   state: neutral
   phenotype: 'Dementia: 0 C copies'
   conclusion: >-
     At this spot, in or beside the gene CD2AP, you carry two copies of T and none of the C version this study
     measured. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
-    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure from
-    it describes that mixed group rather than diagnosed people alone. In 128,681 cases or proxy cases and 849,833
-    controls, each copy of C went with 1.06 times the odds, about 6.0% higher odds per copy. C is carried on about
-    35.2% of chromosomes in the study, and you carry none of it. Everyone studied was of European ancestry, so the
-    figure may read differently elsewhere. This is an average difference between large groups and does not say
-    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for dementia,
-    the APOE type, is not in this section: reading it needs two spots rather than one, and a separate module does
-    that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure
+    from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or
+    with a parent who had it, compared with 849,833 other people, each copy of C went with 1.06 times the odds,
+    about 6% higher odds per copy. C is carried on about 35.2% of chromosomes in the study, and you carry none of
+    it. Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far the
+    largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking and
+    education. The strongest inherited factor known for dementia, the APOE type, is not in this section: reading
+    it needs two spots rather than one, and a separate module does that. Worries about memory go to a doctor, who
+    can test things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q53

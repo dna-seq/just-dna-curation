@@ -15,6 +15,10 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- brain_ageing, before its first build: nine findings that did not hold up leave the report (tier C, now `dropped`). Headlines say higher or
+  lower. Where the counted version is the one most people have, the text says what one copy or none means. Gene names lose the paper's
+  footnote marks, "proxy cases" is said in words, and numbers lose empty decimals and gain separators.
+- brain_ageing: nine more spots for Parkinson's disease, the new loci of Kim 2024 that act alike in four ancestries, all tier B.
 - statin_response: the section "LDL lowering on a statin, research findings" is now "How far a statin lowers bad cholesterol: research
   results, not for choosing a dose".
 - lactose_tolerance: P values left the reader's text at four spots; they stay in the study lines.

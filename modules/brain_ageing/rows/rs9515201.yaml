@@ -30,49 +30,49 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Small-vessel stroke: 2 A (1.11× odds/copy)'
+  phenotype: 'Higher small-vessel-stroke odds: 2 A (1.11×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene COL4A2, you carry two copies of A. The study measured a stroke in one of the
-    brain's smallest vessels, which leaves a small deep scar. It compared 12248 events against the rest of 632950
-    people, in people of European, East Asian, African American, South Asian and Hispanic ancestry together. Each
-    copy of A went with 1.11 times the odds, about 11.0% higher odds per copy. A is carried on about 25.0% of
-    chromosomes in the study. This is an average difference between large groups and does not say whether you will
-    have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight
-    and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or
-    speech that will not come is an emergency: call an ambulance at once.
-- genotype: A/C
-  state: neutral
-  phenotype: 'Small-vessel stroke: 1 A (1.11× odds/copy)'
-  conclusion: >-
-    At this spot, in or beside the gene COL4A2, you carry one copy of A and one of C. The study measured a stroke in
-    one of the brain's smallest vessels, which leaves a small deep scar. It compared 12248 events against the rest
-    of 632950 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
-    together. Each copy of A went with 1.11 times the odds, about 11.0% higher odds per copy. A is carried on about
-    25.0% of chromosomes in the study. This is an average difference between large groups and does not say whether
+    At this spot, in or beside the gene COL4A2, you carry two copies of A. The study measured a stroke in one of
+    the brain's smallest vessels, which leaves a small deep scar. It compared 12,248 people who had it with the
+    rest of 632,950 people, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    together. Each copy of A went with 1.11 times the odds, about 11% higher odds per copy. A is carried on about
+    25% of chromosomes in the study. This is an average difference between large groups and does not say whether
     you will have a stroke. The things that matter most are blood pressure, smoking, an irregular heartbeat,
     diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on one side, a
     drooping face or speech that will not come is an emergency: call an ambulance at once.
+- genotype: A/C
+  state: neutral
+  phenotype: 'Higher small-vessel-stroke odds: 1 A (1.11×/copy)'
+  conclusion: >-
+    At this spot, in or beside the gene COL4A2, you carry one copy of A and one of C. The study measured a stroke
+    in one of the brain's smallest vessels, which leaves a small deep scar. It compared 12,248 people who had it
+    with the rest of 632,950 people, in people of European, East Asian, African American, South Asian and Hispanic
+    ancestry together. Each copy of A went with 1.11 times the odds, about 11% higher odds per copy. A is carried
+    on about 25% of chromosomes in the study. This is an average difference between large groups and does not say
+    whether you will have a stroke. The things that matter most are blood pressure, smoking, an irregular
+    heartbeat, diabetes, weight and exercise, and every one of them can be changed or treated. Sudden weakness on
+    one side, a drooping face or speech that will not come is an emergency: call an ambulance at once.
 - genotype: C/C
   state: neutral
-  phenotype: 'Small-vessel stroke: no copies of A'
+  phenotype: 'Small-vessel stroke: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene COL4A2, you carry two copies of C and none of the A version this study
-    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar. It
-    compared 12248 events against the rest of 632950 people, in people of European, East Asian, African American,
-    South Asian and Hispanic ancestry together. Each copy of A went with 1.11 times the odds, about 11.0% higher
-    odds per copy. A is carried on about 25.0% of chromosomes in the study, and you carry none of it. This is an
-    average difference between large groups and does not say whether you will have a stroke. The things that matter
-    most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise, and every one of them
-    can be changed or treated. Sudden weakness on one side, a drooping face or speech that will not come is an
-    emergency: call an ambulance at once.
+    measured. The study measured a stroke in one of the brain's smallest vessels, which leaves a small deep scar.
+    It compared 12,248 people who had it with the rest of 632,950 people, in people of European, East Asian,
+    African American, South Asian and Hispanic ancestry together. Each copy of A went with 1.11 times the odds,
+    about 11% higher odds per copy. A is carried on about 25% of chromosomes in the study, and you carry none of
+    it. This is an average difference between large groups and does not say whether you will have a stroke. The
+    things that matter most are blood pressure, smoking, an irregular heartbeat, diabetes, weight and exercise,
+    and every one of them can be changed or treated. Sudden weakness on one side, a drooping face or speech that
+    will not come is an emergency: call an ambulance at once.
 studies:
 - note: pmid-36180795
   quote: q114
   role: anchor
   trait: small_vessel_stroke
   population: >-
-    12248 people who had a stroke in one of the brain's smallest vessels, which leaves a small deep scar, against
-    the rest of 632950, in people of European, East Asian, African American, South Asian and Hispanic ancestry
+    12,248 people who had a stroke in one of the brain's smallest vessels, which leaves a small deep scar, against
+    the rest of 632,950, in people of European, East Asian, African American, South Asian and Hispanic ancestry
     together
   ancestry:
   - EUR
