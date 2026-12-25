@@ -1,56 +1,47 @@
-"""`curate check scores` (RM53), over real parquet tables written by the test."""
+"""`curate check scores` (RM53): a grades file written by the test, and the repository's own."""
 
+import csv
 from pathlib import Path
 
-import polars as pl
-import pytest
-
+from just_dna_curation import check as c
 from just_dna_curation.check import Kind
-from just_dna_curation.scores import FLAGS, QUALITY, score_findings
+from just_dna_curation.scores import GRADES, MOST_VARIANTS, fault, score_findings
+
+ROWS = {"PGS1": (3000, "High", "no"), "PGS2": (3000, "High", "yes"), "PGS3": (3000, "Low", "no"),
+        "PGS4": (MOST_VARIANTS, "High", "no"), "PGS5": (MOST_VARIANTS - 1, "Moderate", "no"), "PGS6": ("", "High", "no")}
 
 
-def _world(tmp_path: Path, ids: list[str]) -> Path:
+def _world(tmp_path: Path, ids: list[str], grades: bool = True) -> None:
     spec = tmp_path / "modules" / "m" / "spec"
     spec.mkdir(parents=True)
     (spec / "pgs.csv").write_text("pgs_id,note\n" + "".join(f"{i},x\n" for i in ids))
-    t = tmp_path / "tables"
-    t.mkdir()
-    pl.DataFrame({"pgs_id": ["PGS1", "PGS2"], "exclude_from_catalog": [True, False],
-                  "reason": ["all seven at the 100th percentile", "minor"]}).write_parquet(t / FLAGS)
-    pl.DataFrame({"pgs_id": ["PGS1", "PGS2", "PGS3"], "quality_label": ["High", "Moderate", "Low"]}).write_parquet(t / QUALITY)
-    return t
+    if grades:
+        (tmp_path / GRADES).parent.mkdir()
+        (tmp_path / GRADES).write_text("pgs_id,trait,n_variants,grade,synthetic_score,excluded\n" + "".join(
+            f"{k},t,{n},{g},50,{x}\n" for k, (n, g, x) in ROWS.items()))
 
 
-def _by_kind(root: Path) -> dict[str, list[str]]:
-    out: dict[str, list[str]] = {}
-    for f in score_findings(root, ["m"]):
-        out.setdefault(f.kind.value, []).append(f.where)
-    return out
+def test_only_a_small_well_graded_score_that_is_not_excluded_passes(tmp_path: Path) -> None:
+    _world(tmp_path, [*ROWS, "PGS9"])
+    found = score_findings(tmp_path, ["m"])
+    assert [f.where for f in found if f.kind is Kind.RULE] == ["PGS2", "PGS3", "PGS4", "PGS6", "PGS9"]
+    assert len([f for f in found if f.kind is Kind.ROW]) == len(ROWS) + 1
 
 
-def test_an_excluded_score_fails_whatever_its_label(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setenv("PRS_TABLES", str(_world(tmp_path, ["PGS1", "PGS2", "PGS3", "PGS4"])))
-    got = _by_kind(tmp_path)
-    assert got[Kind.RULE.value] == ["PGS1"]
-    assert got[Kind.UNVERIFIED.value] == ["PGS3", "PGS4"]      # low, and one the table does not hold
-    assert len(got[Kind.ROW.value]) == 4
+def test_without_the_grades_the_answer_is_unknown(tmp_path: Path) -> None:
+    _world(tmp_path, ["PGS1"], grades=False)
+    found = score_findings(tmp_path, ["m"])
+    assert [f.kind for f in found] == [Kind.NO_REFERENCE] and c.exit_code(found) == 4
 
 
-def test_without_the_tables_the_answer_is_unknown(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    t = _world(tmp_path, ["PGS1"])
-    monkeypatch.delenv("PRS_TABLES", raising=False)
-    assert list(_by_kind(tmp_path)) == [Kind.NO_REFERENCE.value]
-    (t / FLAGS).unlink()                                        # one table of the two is not enough
-    monkeypatch.setenv("PRS_TABLES", str(t))
-    assert list(_by_kind(tmp_path)) == [Kind.NO_REFERENCE.value]
-
-
-def test_every_kind_of_finding_has_a_class_and_an_unread_table_exits_4(tmp_path: Path,
-                                                                       monkeypatch: pytest.MonkeyPatch) -> None:
-    """`no_reference` was in no class, so an allele or indel check that could read nothing exited 0, a pass."""
-    from just_dna_curation import check as c
+def test_every_kind_of_finding_has_a_class() -> None:
+    """`no_reference` was in none, so an allele or indel check that could read nothing exited 0, a pass."""
     classed = c.FAILING | c.INPUT_MISSING | c.UNKNOWN | c.WARNING | c.INFO | c.PASSING
     assert set(Kind) - classed == set()
-    _world(tmp_path, ["PGS1"])
-    monkeypatch.delenv("PRS_TABLES", raising=False)
-    assert c.exit_code(score_findings(tmp_path, ["m"])) == 4
+
+
+def test_the_committed_grades_know_the_scores_coronary_had_to_drop() -> None:
+    with (Path(__file__).parents[1] / GRADES).open(encoding="utf-8", newline="") as fh:
+        grades = {r["pgs_id"]: r for r in csv.DictReader(fh)}
+    assert "excludes" in (fault("PGS000018", grades) or "") and "excludes" in (fault("PGS003725", grades) or "")
+    assert fault("PGS004309", grades) is None

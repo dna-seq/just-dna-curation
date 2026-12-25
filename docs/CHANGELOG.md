@@ -1,8 +1,10 @@
 ## 2026-12-25
 
 - coronary 2.4.6 built on the polygon (digest 10804a95d62b, after two earlier builds the same hour were replaced): it carries one small polygenic score, PGS004309 (GenoBoost, Ohta 2024, 3,000 spots), in place of three scores of about a million spots each, on Anton's word that he trusts very large scores little (654841878) and the lead's final list (ad637e5f, RM53). Rows as built for 2.4.3, whose lipoprotein(a) wording it carries.
-- **`curate check scores` refuses a polygenic score just-prs excludes** (RM53). It compares every module's `pgs.csv`
-  with the team's own filtered tables. Two of coronary's three published scores fail it.
+- **`curate check scores` holds every module's polygenic scores to D45** (RM53): not excluded by just-prs, graded
+  Moderate or better, and under 100,000 variants. It reads `index/prs_grades.csv`, all 5,337 scores with just-prs's own
+  grade; its first version read a table of 604 and warned on everything else. Sixteen scores fail it today, eight in
+  personality and eight in bodybuilding, all graded Low and leaving in their next builds.
 - **`check alleles` and `check indels` exited 0 when they could check nothing.** The finding for a missing assembly was
   in no class, so it changed no exit code and read as a pass. It exits 4 now, and a test holds every kind to a class.
 - **The D44 export was wrong when it landed, and nothing had been published through it.** Run on the real chain for
