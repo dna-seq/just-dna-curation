@@ -1,0 +1,5 @@
+pgs_id,trait_efo_id,note,group,training_ancestry,training_cohort,match_rate_floor,research_tier
+PGS003382,MONDO_0005012,Melanoma score (Namba 2022); tested in 273786 Europeans; 672 variants,melanoma,EUR,,0.5,research_only
+PGS001098,HP_0002297,Red hair score (Tanigawa 2022); tested in 67286 Europeans; 1621 variants,red_hair,EUR,UK Biobank,0.5,research_only
+PGS001092,EFO_0003924,Black hair score (Tanigawa 2022): a higher score means black hair is more likely; tested in 67286 Europeans; 1649 variants,hair_colour,EUR,UK Biobank,0.5,research_only
+PGS001247,EFO_0004279,Score for skin that never tans and only burns (Tanigawa 2022): a higher score means tanning is less likely; tested in 66187 Europeans; 3159 variants,tanning,EUR,UK Biobank,0.5,research_only

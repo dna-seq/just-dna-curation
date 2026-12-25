@@ -1,4 +1,4 @@
-# Skin and looks, version 0.4.6
+# Skin and looks, version 0.4.7
 
 A module about how skin, hair and eyes look, and about some common skin conditions. Each row says whether a person's version of a DNA spot went, on
 average, with a little more or less of a trait in a large study's participants, and how strong the evidence is. **A
@@ -42,7 +42,7 @@ trait.
   people in Estonia, Finland and the Netherlands, 34,422 with acne. Hormones, age and skin care matter far more.
 - **Rough scaly patches from years of sun, which can turn into a skin cancer:** This section is about actinic keratosis,
   the rough, scaly patches that years of sun leave on the face, scalp, ears and hands. A few of them turn into a skin
-  cancer. The rows come from Eecen 2026, 166,553 people with the diagnosis and 1,179,021 without it. Sun exposure and
+  cancer. The rows come from a 2026 study of 166,553 people with the diagnosis and 1,179,021 without it. Sun exposure and
   light skin matter far more than any spot here, and a doctor looks at a patch that bleeds, grows or will not heal.
   An evidence grade of A means the spot was tested again in people who took no part in finding it, and the link held;
   B means it could not be confirmed that way.
@@ -71,9 +71,29 @@ section holds rows of more than one trait, its row names each.
 | Eye colour | 74 % (502 twin families, from one stretch of chromosome 15 that holds the OCA2 gene, with a further 18 % from other spots, so almost all of it is inherited) | not yet found | High: 74 % from one stretch of chromosome 15 alone, and more with other spots; the often-quoted 53 % is what the lead spots explain, a different measure |
 | Red hair | about 73 % (twins, Dutch twin families, red versus non-red, narrow sense) | not yet found | High (genes overall; common spots not yet found) |
 | Skin colour (East Asian) | not yet found | 23 to 24 % (East Asian study) | Low to moderate |
-| Skin colour (European) | not yet found | not yet found | Unknown: no twin, family or common-variant estimate found for skin colour in Europeans |
+| Skin colour (European) | not yet found | not yet found | Unknown, because it depends on the patch of skin: in one study of 134 twin pairs, genes mattered most on the upper arm, less on the forearm and not at all on the forehead, where sun made the difference |
 | Hand eczema | about 41 % (Danish twins, after allowing for atopic dermatitis) | not yet found | Moderate (genes overall; common spots not yet found) |
 | Rough scaly patches from years of sun, which can turn into a skin cancer | not yet found | not yet found | Unknown: the study these rows come from measures no inherited share of its own, and its risk runs largely through skin colour and skin cancer, which this module reports beside it |
+
+## What changed in 0.4.7
+
+- **Four small polygenic scores: melanoma, red hair, black hair, and skin that never tans.** A polygenic score adds up
+  many spots into one number and ranks a person within a reference group. It is for research only. It does not say that
+  you have, or will get, the trait it is named for.
+
+  | What a higher score means | Score | Spots it reads | Tested in |
+  |---|---|---:|---|
+  | Melanoma is more common | PGS003382 | 672 | 273,786 people of European ancestry |
+  | Red hair is more common | PGS001098 | 1,621 | 67,286 people of European ancestry |
+  | Black hair is more common | PGS001092 | 1,649 | 67,286 people of European ancestry |
+  | Skin that burns and never tans is more common | PGS001247 | 3,159 | 66,187 people of European ancestry |
+
+  All four were built in people of European ancestry, and they say less about anyone else. Our score catalogue grades
+  each of them well enough to use.
+- **Why there is no figure for how heritable European skin colour is** is now said: it depends on which patch of skin is
+  measured.
+- **How 53 studies were done is said in plainer words.** The 426 spots, what they show and how strong the evidence is are
+  as in 0.4.6.
 
 ## What changed in 0.4.6
 
