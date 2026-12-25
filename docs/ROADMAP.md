@@ -8,40 +8,25 @@ Open work only, in order. Each item is a `## RM<n> — <title>` heading with a `
 **State:** urgent
 **Owner:** curator (which score belongs to which section), module (`pgs.csv` and the builds), lead (the plan)
 
-Anton, 2026-12-25 (D45). Three modules carry scores today: personality 11, bodybuilding 9, coronary 3. Counted the
-same day over just-prs's curated traits and its quality table, High and Moderate together:
+Anton, 2026-12-25 (D45): "we trust what we made in our parquets so if things are bad quality and excluded we do not
+use", and "we have quality scores for all PRSes and we computed percentiles where we could". So a score is used when:
 
-| Module | Scores ready to add |
-|---|---|
-| bones_joints_pain | gout 15, rheumatoid arthritis 15, bone density 2 |
-| lipidmetabolism | HDL 11, total cholesterol 3, LDL 1, triglycerides 1 |
-| gut_liver_teeth | liver 10 |
-| eyes_ears | eye 3 |
-| skin_looks | melanoma 2 |
-| sleep_rhythm_quirks | sleep duration 1 |
+1. just-prs's catalogue holds it and does not exclude it (`PRSCatalog.scores()`, 4,490 scores);
+2. its trait file has it in scope, and its phenotype is the section's own;
+3. just-prs's `synthetic_quality_score` grades it Moderate, Normal or High (30 and up);
+4. its percentile distribution exists and is not flagged for the reader's ancestry.
 
-**Scores are chosen from just-prs's filtered tables, never from the PGS Catalog directly** (Anton, 2026-12-25: "I hope
-that you use my parquets for PRSes and not native PGS Catalog that is not filtered and has many ... mistakes"). A
-score is in scope in its trait file, labelled High or Moderate in `pgs_quality_scores.parquet`, and not marked
-`exclude_from_catalog` in `catalog_scoring_flags.parquet`, which lists 847.
+`pgs_quality_scores.parquet` is not that grade for every score: it holds 604, those native to GRCh38. The lead read it
+as the whole catalogue at first and counted 64.
 
-**Two of coronary's three published scores are on that excluded list**, PGS000018 and PGS003725: each put all seven
-test genomes at the 100th percentile. They come out in the next version. Six of the draft's anchors are on it too
-(PGS000018, PGS000657, PGS000810, PGS003859, PGS004602, PGS004621), so an anchor is not a safe pick by itself.
-`curate check` gets a rule that refuses an excluded score in any `pgs.csv`, so this is not found by hand again.
+**The list is `drafts/PRS_READY.csv`: 348 scores over 20 sections of ten modules**, best first. One score a section goes
+in, chosen by the curator from the top of its list, since the grade does not know our section: the best "fracture" score
+is osteoporosis without fracture, and an AUROC may include age and sex. None usable: lipoprotein(a), corneal thickness,
+grip strength. A lone coefficient under 0.02 was left out (15 scores); what it means is asked of just-prs.
 
-**The pick list is `drafts/PRS_READY.csv`**, generated from those three tables, best first within a trait. First
-round, one score a trait: coronary PGS001780 (High) in place of the two excluded; lipids PGS004043 (HDL) and
-PGS002764 (high cholesterol); bones PGS004076 (gout), PGS004103 (rheumatoid arthritis), PGS002768 (osteoporosis);
-eyes PGS002761 (glaucoma). Fifteen gout scores are one trait measured fifteen times, not fifteen results.
-
-**Held although labelled Moderate:** LDL PGS003474, total cholesterol PGS003481, triglycerides PGS003482 and sleep
-duration PGS003480 publish an effect of 0.001 to 0.002, and the liver and melanoma scores publish none. Whether
-those figures are effects at all is asked of just-prs.
-
-**The limit is the labels.** The quality table covers 604 scores, and most in-scope scores have none, lipoprotein(a),
-insomnia, chronotype, hair colour and tanning among them. Labelling those is just-prs's work, asked of its lead.
-Several matching scores for one trait are not several findings: the catalogue's anchor goes first where it is labelled.
+**Published scores that grade Low come out:** eight of personality's eleven (PGS001091, PGS001021 and PGS001022 stay)
+and eight of bodybuilding's nine (PGS005315 stays). Coronary's two excluded ones are out in 2.4.6.
+`curate check scores` refuses an excluded score.
 
 **Done when** each built module's sections carry their High and Moderate scores, a cohort report shows them, and a
 section with none says whether no score exists or none is labelled yet.

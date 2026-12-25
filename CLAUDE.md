@@ -191,6 +191,9 @@ verdicts only.
   must be skimmed teaches everyone to skim it. It prints what it does not read, since a check that implies more
   coverage than it has is the fault it exists to prevent. A rule resting on an unanswered question about the
   template is a warning rather than a failure.
+- `uv run curate check scores [MODULE ...]`: each polygenic score in a module's `spec/pgs.csv` against just-prs's
+  filtered tables, in the folder `$PRS_TABLES` names (RM53, D45). A score they exclude fails, one labelled Low or not
+  at all is a warning, and without the tables the answer is unknown. Coronary had published two excluded scores.
 - `uv run curate check quotes [--module M]`: each note's quotes found verbatim in `$CURATION_CACHE` (no text is
   unknown, exit 4).
 - `uv run curate check alleles [MODULE ...] [--seed]`: each row's alleles (with `--seed`, each seed variant no row replaces too) against the variant's GRCh38 record and its 1000 Genomes

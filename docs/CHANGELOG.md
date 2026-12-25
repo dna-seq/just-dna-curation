@@ -1,6 +1,10 @@
 ## 2026-12-25
 
 - coronary 2.4.6 built on the polygon (digest 642ff2ee0e7b): the module keeps one whole-genome score, PGS005296, and drops GPS_Mult (PGS003725) and metaGRS_CAD (PGS000018), which the curated score catalogue excludes (D45, RM53, the lead's c0b0c12d). Rows as built for 2.4.3, whose lipoprotein(a) wording it carries; the curator's later study-cell rewrites wait for the next build.
+- **`curate check scores` refuses a polygenic score just-prs excludes** (RM53). It compares every module's `pgs.csv`
+  with the team's own filtered tables. Two of coronary's three published scores fail it.
+- **`check alleles` and `check indels` exited 0 when they could check nothing.** The finding for a missing assembly was
+  in no class, so it changed no exit code and read as a pass. It exits 4 now, and a test holds every kind to a class.
 - **The D44 export was wrong when it landed, and nothing had been published through it.** Run on the real chain for
   the first time, it wrote the target's accession (`NC_051807.1`) into the chromosome cell, dropped the strand
   (8,615 of the chain file's 19,803 chains run the other way, where `G>T` is `C>A`), checked only the first letter of

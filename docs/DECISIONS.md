@@ -647,7 +647,7 @@ from an arithmetic.
 Anton: "where are PRSes? Also, I noticed that many of our modules do not have PRSes despite having high and medium
 quality PRSes in our curated PRS catalog". D39 was the lead's rule, not his, and its last line kept `pgs.csv` out of
 every spec until a module asked for one. That default is reversed: each module section takes the scores that
-just-prs's curated catalogue holds in scope for its trait and labels High or Moderate.
+just-prs's curated catalogue holds in scope for its trait and grades Moderate or better, one score a section.
 
 **What replaces D39's first rule.** A score no longer waits for its source to state the variance it explains. Where a
 performance figure is stated it is printed beside the result; where none is, the report says none is stated.
@@ -656,4 +656,5 @@ performance figure is stated it is printed beside the result; where none is, the
 one person, as the two fluid-intelligence scores did, are not shown side by side as findings.
 
 **The alternative rejected:** keep D39 and add only scores that state their variance. It is what left most modules
-with none. A score with no quality label is unknown rather than low: it is listed for labelling and not shipped.
+with none. A score graded Low or excluded is not used, one already published included: "if things are bad quality and excluded we
+do not use" (Anton, the same day).
