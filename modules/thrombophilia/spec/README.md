@@ -1,14 +1,21 @@
-# Thrombophilia: inherited blood-clotting risk (version 3.0.7)
+# Thrombophilia: inherited blood-clotting risk (version 3.0.8)
 
 This module reads the places in your DNA that change the odds of a blood clot in a vein (venous
 thromboembolism: deep vein thrombosis or a clot in the lungs). It covers the classic inherited
 thrombophilias (factor V Leiden, prothrombin G20210A), rare disease-causing changes in the three natural
 brakes on clotting (antithrombin *SERPINC1*, protein C *PROC*, protein S *PROS1*), and the common risk
-spots of the largest genetic studies of these clots.
+spots of large genetic studies of these clots.
 
 Most common spots change the odds by a few percent each. A result here is not a diagnosis: age, body
 weight, surgery, long immobility, cancer, pregnancy and hormone medicines matter far more, and a clotting
 blood test, not a DNA file, confirms a deficiency.
+
+## What changed in 3.0.8
+
+- **Two copies of a rare fault in antithrombin, protein C or protein S now read "not studied"**, in 72 results. They used
+  to show the figure for one copy, which says nothing about two. A person with one copy sees the same result as before.
+- The module says that its common spots come from large studies, and no longer that these are the largest.
+- No spot was added or removed.
 
 ## What changed in 3.0.7
 
@@ -101,7 +108,7 @@ The report lists one section per entry below.
 - **Rare faults in the body's own clot brakes:** rare changes in the genes for antithrombin, protein C and protein S, the
   proteins that stop blood clotting too much. Each is listed in ClinVar as disease-causing. A blood test of these proteins
   confirms a deficiency.
-- **Blood clots in the veins (leg and lung clots):** common spots from the largest genetic study of clots in the leg veins
+- **Blood clots in the veins (leg and lung clots):** common spots from a large genetic study of clots in the leg veins
   and lungs (Ghouse 2023). Each changes the odds by a few percent.
 - **Blood clots in the veins, from a second large study:** common spots from a second large study (Thibord 2022), away from
   every spot in the section above.

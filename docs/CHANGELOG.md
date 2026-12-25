@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- thrombophilia 3.0.8 on the polygon (digest fdc1f0e4c4b9, content signature 462adcddbc11): two copies of a rare antithrombin,
+  protein C or protein S fault read "not studied" in 72 results and carry no figure; the description says "large" studies
+  where it claimed "the largest", which nobody had checked. Not in production, which holds 3.0.7.
 - Roadmap: every open item carries a landing estimate from its owner, or what blocks it. Two items left it as done on
   the curator's word: cognitive intelligence curated so the famous rows do not carry the module (RM35, 494c9e958), and the
   LDL heritability line in plain words (RM42).

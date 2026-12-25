@@ -124,5 +124,17 @@
     "content_signature": "sha256:a2140dfec9d9d4349e32eb2c0eea05dc44dcf0c3852891e7d51a0a2349fa1221",
     "registry_url": "https://module-registry.just-dna.life",
     "published_at": "2026-12-25T15:50:32+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/thrombophilia@3.0.8",
+    "namespace": "test-just-dna-curation",
+    "name": "thrombophilia",
+    "version": "3.0.8",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:fdc1f0e4c4b9369157308b464835c300db1ced073e20c5a4e07ed148ec59ae9c",
+    "content_signature": "sha256:462adcddbc11ad126299e3196730617c5f2b3117b383785c7a369ce201612f7a",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T20:52:39+00:00"
   }
 ]
