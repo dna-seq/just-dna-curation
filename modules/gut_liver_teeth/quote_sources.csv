@@ -1,4 +1,5 @@
 rsid,pmid,note,quote,depth,result,file
+10-49109488-A-AT,37492107,pmid-37492107,q82,supplement,located,pmid-37492107.supp-mmc7.txt
 rs326,35047847,pmid-35047847,q41,supplement,located,pmid-35047847.supp-table3.txt
 rs3253,33888516,pmid-33888516,q56,supplement,located,pmid-33888516.supp-table2.txt
 rs4225,35047847,pmid-35047847,q63,supplement,located,pmid-35047847.supp-table3.txt
@@ -255,7 +256,6 @@ rs5021727,35047847,pmid-35047847,q29,supplement,located,pmid-35047847.supp-table
 rs5747734,35047847,pmid-35047847,q83,supplement,located,pmid-35047847.supp-table3.txt
 rs5752775,35047847,pmid-35047847,q84,supplement,located,pmid-35047847.supp-table3.txt
 rs5757162,34957435,pmid-34957435,q19,full_text,located,pmid-34957435.txt
-rs5784791,37492107,pmid-37492107,q82,supplement,located,pmid-37492107.supp-mmc7.txt
 rs5905042,35680855,pmid-35680855,q76,supplement,located,pmid-35680855.supp-data3.txt
 rs5934505,35680855,pmid-35680855,q71,supplement,located,pmid-35680855.supp-data3.txt
 rs6006469,35047847,pmid-35047847,q85,supplement,located,pmid-35047847.supp-table3.txt

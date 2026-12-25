@@ -1,13 +1,13 @@
 rsid,pmid,note,quote,depth,result,file
 1-174551936-ATC-A,40205036,pmid-40205036,q40,supplement,located,pmid-40205036.supp-tables.txt
-1-174573759-C-CA,39934103,pmid-39934103,q34,supplement,located,pmid-39934103.supp-tables.txt
+1-174573759-CA-C,39934103,pmid-39934103,q34,supplement,located,pmid-39934103.supp-tables.txt
 1-45853319-CAG-C,40205036,pmid-40205036,q20,supplement,located,pmid-40205036.supp-tables.txt
 12-107723526-G-GA,40205036,pmid-40205036,q332,supplement,located,pmid-40205036.supp-tables.txt
 12-108758324-AT-A,40205036,pmid-40205036,q333,supplement,located,pmid-40205036.supp-tables.txt
 12-123248222-ATACT-A,40205036,pmid-40205036,q339,supplement,located,pmid-40205036.supp-tables.txt
 12-123248222-ATACT-A,40205036,pmid-40205036,q340,supplement,located,pmid-40205036.supp-tables.txt
 12-19228432-TTC-T,40205036,pmid-40205036,q314,supplement,located,pmid-40205036.supp-tables.txt
-12-93748410-AT-A,37919453,pmid-37919453,q41,full_text,located,pmid-37919453.txt
+12-93748410-A-AT,37919453,pmid-37919453,q41,full_text,located,pmid-37919453.txt
 12-93802495-TGGGCCAG-T,40205036,pmid-40205036,q331,supplement,located,pmid-40205036.supp-tables.txt
 13-50596657-ACTC-A,40205036,pmid-40205036,q348,supplement,located,pmid-40205036.supp-tables.txt
 15-62775234-CTG-C,40205036,pmid-40205036,q366,supplement,located,pmid-40205036.supp-tables.txt
@@ -15,7 +15,7 @@ rsid,pmid,note,quote,depth,result,file
 2-55815715-TTGAAA-T,40205036,pmid-40205036,q68,supplement,located,pmid-40205036.supp-tables.txt
 3-124763647-TTTGTTGAAC-T,35332129,pmid-35332129,q20,supplement,located,pmid-35332129.supp-tables.txt
 3-35603948-GA-G,40205036,pmid-40205036,q99,supplement,located,pmid-40205036.supp-tables.txt
-6-151881486-G-GT,39934103,pmid-39934103,q64,supplement,located,pmid-39934103.supp-tables.txt
+6-151881486-GT-G,39934103,pmid-39934103,q64,supplement,located,pmid-39934103.supp-tables.txt
 6-152025055-TC-T,40205036,pmid-40205036,q213,supplement,located,pmid-40205036.supp-tables.txt
 7-37932160-GT-G,40205036,pmid-40205036,q219,supplement,located,pmid-40205036.supp-tables.txt
 9-137357006-G-A,31194737,pmid-31194737,q33,full_text,located,pmid-31194737.txt
