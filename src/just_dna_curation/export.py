@@ -943,7 +943,6 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
     # a vocabulary whose every scale weighs nothing leaves a seed line no scale to keep its hand weight on
     wi = v_header.index("weight") if "weight" in v_header else None
     fixes = ctx.vocab.seed_text_fixes if ctx is not None else []
-    seed_p = _seed_p(s_header, s_seed)
     used: Counter[int] = Counter()
     hit: set[tuple[int, str]] = set()  # (fix, rsid) a scoped fix changed
     weightless = ctx is not None and bool(ctx.vocab.scales) and all(ctx.vocab.unweighted(n) for n in ctx.vocab.scales)
@@ -962,7 +961,7 @@ def export_module(root: Path, module: str, cache: Path | None = None) -> Export:
                     used[n] += 1
                     hit.add((n, r))
             if ctx is not None and ctx.vocab.seed_values:
-                line = _seed_values(line, v_header, ctx.vocab.seed_values, seed_p.get(r), out)
+                line = _seed_values(line, v_header, ctx.vocab.seed_values, out)
             v_lines.append(line)
             out.counts["seed lines kept"] += 1
         elif r not in placed:
@@ -1388,41 +1387,10 @@ def _fmt_or(x: float) -> str:
     return s if len(s.split(".")[1]) >= 2 else f"{x:.2f}"
 
 
-def _fmt_p(p: float) -> str:
-    return f"{p:.2g}".replace("e-0", "e-")
-
-
-def _seed_p(header: list[str], lines: list[list[str]]) -> dict[str, tuple[str, float, float]]:
-    """Per rsid, its first seed study with an odds ratio, allele and p-value: (allele, OR, p)."""
-    out: dict[str, tuple[str, float, float]] = {}
-    col = {k: header.index(k) for k in ("rsid", "effect_allele", "effect_size", "effect_measure", "p_value_num")
-           if k in header}
-    if len(col) < 5:
-        return out
-    for line in lines:
-        r = line[col["rsid"]]
-        if r in out or line[col["effect_measure"]] != "OR":
-            continue
-        try:
-            out[r] = (line[col["effect_allele"]], float(line[col["effect_size"]]), float(line[col["p_value_num"]]))
-        except ValueError:
-            continue
-    return out
-
-
-def _same_effect(study: tuple[str, float, float] | None, e: str, x: float) -> bool:
-    """The study gives this line's effect: the same allele and OR, or the other allele and its reciprocal (the seed
-    oriented some lines to the risk-raising allele, OR 1.0358 for G where its study gives 0.9655 for C)."""
-    if not study or study[1] <= 0:
-        return False
-    return math.isclose(study[1], x, rel_tol=1e-9) if study[0] == e else math.isclose(1 / study[1], x, rel_tol=2e-3)
-
-
-def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str, float, float] | None,
-                 out: Export) -> list[str]:
+def _seed_values(line: list[str], header: list[str], sv: dict, out: Export) -> list[str]:
     """A kept seed line's headline as `<prefix>: k E (x× odds/copy)` (`<prefix>: 0 E copies` with no copy) and, after its conclusion's first sentence, the
-    odds ratio per copy, and the p-value of its rsid's seed study where that study gives the same effect, from the line's own effect and its rsid's seed study (vocab.yaml
-    seed_values). A line without an odds ratio and its allele keeps its words and is counted."""
+    odds ratio per copy, from the line's own effect (vocab.yaml seed_values). No P value: that is in the study details, and
+    a reader's text carries none. A line without an odds ratio and its allele keeps its words and is counted."""
     get = {k: line[header.index(k)] for k in ("rsid", "genotype", "effect_allele", "effect_size", "effect_measure")}
     e, m = get["effect_allele"], get["effect_measure"]
     try:
@@ -1438,8 +1406,7 @@ def _seed_values(line: list[str], header: list[str], sv: dict, study: tuple[str,
                                        f"{sv.get('higher' if x > 1 else 'lower', sv['prefix'])}: {k} {e} ({_fmt_or(x)}× odds/copy)")
     ci = header.index("conclusion")
     text = line[ci]
-    p = f" (P = {_fmt_p(study[2])})" if _same_effect(study, e, x) else ""
-    sentence = f" In the study, each copy of {e} went with {_fmt_or(x)} times the odds of {sv['outcome']}{p}."
+    sentence = f" In the study, each copy of {e} went with {_fmt_or(x)} times the odds of {sv['outcome']}."
     cut = text.find(". ")
     line[ci] = text[:cut + 1] + sentence + text[cut + 1:] if cut >= 0 else text + sentence
     out.counts["seed values written"] += 1

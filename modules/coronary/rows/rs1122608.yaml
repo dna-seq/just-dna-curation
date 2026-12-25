@@ -27,31 +27,44 @@ tier:
   - pmid-21378990#q11
   - pmid-26343387#q11
   - pmid-23202125#q11
+effect:
+  effect_allele: G
+  effect_size: 1.08
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-26343387#q11
 genotypes:
 - genotype: G/G
   state: risk
   phenotype: 'Higher odds: 2 G, 1.08×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the common G version at this spot near the LDLR
-    gene. An estimated 56 in 100 people of European ancestry carry this combination. Each copy of G was linked to slightly
-    higher odds of coronary artery disease, about 8 to 14 % per copy in large studies, most of European ancestry. Blood pressure,
-    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the common G version at this spot
+    near the LDLR gene. An estimated 56 in 100 people of European ancestry carry this combination. Each copy
+    of G was linked to higher odds of coronary artery disease, about 8 to 14 % per copy in large studies, most
+    of European ancestry. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a
+    diagnosis.
 - genotype: G/T
   state: risk
   phenotype: 'Higher odds: 1 G, 1.08×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the common G version and one of the less common
-    T version at this spot near the LDLR gene. An estimated 37 in 100 people of European ancestry carry this combination.
-    Each copy of G was linked to slightly higher odds of coronary artery disease, about 8 to 14 % per copy in large studies,
-    most of European ancestry. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the common G version and one of the
+    less common T version at this spot near the LDLR gene. An estimated 37 in 100 people of European ancestry
+    carry this combination. Each copy of G was linked to higher odds of coronary artery disease, about 8 to 14
+    % per copy in large studies, most of European ancestry. Blood pressure, cholesterol, smoking and diabetes
+    matter far more. This is not a diagnosis.
 - genotype: T/T
   state: neutral
   phenotype: 'Coronary disease: 0 G copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the less common T version at this spot near the
-    LDLR gene. An estimated 6 in 100 people of European ancestry carry this combination. You have no copy of the G version
-    linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure,
-    cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the less common T version at this
+    spot near the LDLR gene. An estimated 6 in 100 people of European ancestry carry this combination. You
+    have no copy of the G version linked to higher odds of coronary artery disease here. Your overall heart
+    risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
+    diagnosis.
 flags: []
 studies:
 - note: pmid-21378990

@@ -3,6 +3,14 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- The export no longer writes a P value into the text of a variant kept from the seed (`seed_values`): 298 spots of coronary
+  printed one. The value stays in the study details.
+- coronary, the review of 2.4.6: headline, state and text count the same letter at rs964184, rs1746048, rs2943634 and rs599839 (production
+  2.4.x shows "Lower odds" over a higher-risk result at the first). Seventeen spots carry the effect their headline prints as data;
+  five "not confirmed" spots and rs181100621 lose a figure nobody could place. rs1333049, C against G near one half, reads "cannot be
+  matched" for two of the same letter. "Slightly" and its kin are gone, and the study cells name no software.
+- bodybuilding: ACTN3's odds stand in the data as well as the headline. Big Five, bones_joints_pain and skin_looks: study cells that
+  read "the's" say "the paper's".
 - **`curate check rows` refuses a result that names a person's version where the letters cannot say it.** At a spot flagged
   `strand_unconfirmed` whose two letters are A and T, or C and G, two of the same letter must be neutral and say "cannot be
   matched". The model-reviewer found the fault in bodybuilding 2.0.5, and the module seat found it in six more modules.
@@ -31,6 +39,7 @@
 - eyes_ears and thrombophilia: P values are out of every result text, 1,929 texts in 643 rows and 465 in 161, and stay in the
   study details. The 23 values that stood nowhere else, 21 read from the GWAS Catalog and two tests of whether a study's groups
   agree, moved into the curator's analysis notes, which no report prints.
+- sleep_rhythm_quirks 1.0.12 on the polygon (digest ff4f7526a869): at 21 spots whose two versions are mirror letters, two of the same letter read "cannot be matched" in the headline too, where production 1.0.11 still counts copies there. Nothing else changes.
 - heart_vessels 0.1.0, first build, on the polygon (digest 3c524bab9f1d): 113 blood pressure spots, and two small polygenic scores from RM53's list, PGS003075 (upper number) and PGS002895 (lower number).
 - lipidmetabolism 3.0.10 rebuilt on the polygon (digest bbaed0887ddc, replacing d8e4582c2a88, which review held): one of each letter at three mirror-letter spots is one copy and is marked as raising, P values are out of the texts, and an unquoted comma in `pgs.csv` that shifted the bad cholesterol score's last fields is fixed.
 - **`curate check indels` finds an insertion or deletion written the wrong way round, and reads the rows named by rsid**

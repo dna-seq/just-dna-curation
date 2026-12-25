@@ -23,37 +23,49 @@ tier:
   - pmid-21378990#q14
   - pmid-36474045#q23
   - db-ensembl-116#q153
+effect:
+  effect_allele: G
+  effect_size: 1.12
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-21378990#q14
 genotypes:
 - genotype: G/G
   state: risk
   phenotype: 'Higher odds: 2 G, 1.12×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the common G version at this spot in the region
-    of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 83 in 100 people of European ancestry carry this combination. Each
-    copy of G was linked to slightly higher odds of coronary artery disease, about 7 to 12 % per copy in large studies of
-    mostly European ancestry. This module also reports the same signal through rs77787671, so the two are one finding, not
-    two. Here you are compared with people who carry A/A; that row is compared with its most common combination, so the two
-    lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
-    This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the common G version at this spot
+    in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 83 in 100 people of European ancestry
+    carry this combination. Each copy of G was linked to higher odds of coronary artery disease, about 7 to 12
+    % per copy in large studies of mostly European ancestry. This module also reports the same signal through
+    rs77787671, so the two are one finding, not two. Here you are compared with people who carry A/A; that row
+    is compared with its most common combination, so the two lines can point different ways for the same
+    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: A/G
   state: risk
   phenotype: 'Higher odds: 1 G, 1.12×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the common G version and one of the less common
-    A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in 100 people of European
-    ancestry carry this combination. Each copy of G was linked to slightly higher odds of coronary artery disease, about 7
-    to 12 % per copy in large studies of mostly European ancestry. This module also reports the same signal through rs77787671,
-    so the two are one finding, not two. Here you are compared with people who carry A/A; that row is compared with its most
-    common combination, so the two lines can point different ways for the same person. Blood pressure, cholesterol, smoking
-    and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the common G version and one of the
+    less common A version at this spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. An estimated 16 in
+    100 people of European ancestry carry this combination. Each copy of G was linked to higher odds of
+    coronary artery disease, about 7 to 12 % per copy in large studies of mostly European ancestry. This
+    module also reports the same signal through rs77787671, so the two are one finding, not two. Here you are
+    compared with people who carry A/A; that row is compared with its most common combination, so the two
+    lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes
+    matter far more. This is not a diagnosis.
 - genotype: A/A
   state: neutral
   phenotype: 'Coronary disease: 0 G copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the less common A version at this spot in the
-    region of the CYP17A1, CNNM2 and NT5C2 genes. About 1 in 100 people of European ancestry carry this combination, by an
-    estimate. You have no copy of the G version linked to slightly higher odds of coronary artery disease here. Your overall
-    heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the less common A version at this
+    spot in the region of the CYP17A1, CNNM2 and NT5C2 genes. About 1 in 100 people of European ancestry carry
+    this combination, by an estimate. You have no copy of the G version linked to higher odds of coronary
+    artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol, smoking,
+    diabetes and family history. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs77787671
   cites:

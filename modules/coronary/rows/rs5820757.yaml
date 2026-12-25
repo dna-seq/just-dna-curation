@@ -33,36 +33,39 @@ genotypes:
   state: neutral
   phenotype: 'Coronary disease: 0 GA copies'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry two copies of the more common version at this
-    spot near the ZNF652 gene, which this module takes as the baseline chance of coronary artery disease (narrowing of the
-    heart's own arteries, which can cause chest pain or a heart attack). The other version, carried by about 70 in 100 people,
-    very slightly raises that chance. The link comes from a genome-wide study of over a million people (Aragam et al. 2022,
-    PMID 36474045). Each such spot has only a small effect, and your overall heart risk depends far more on blood pressure,
-    cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the more common
+    version at this spot near the ZNF652 gene, which this module takes as the baseline chance of coronary
+    artery disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). The
+    other version, carried by about 70 in 100 people, raises that chance. The link comes from a genome-wide
+    study of over a million people (Aragam et al. 2022, PMID 36474045). Each such spot has only a small
+    effect, and your overall heart risk depends far more on blood pressure, cholesterol, smoking, diabetes and
+    family history. This is not a diagnosis.
 - genotype: G/GA
   state: risk
   phenotype: 'Higher odds: 1 GA, 1.049×/copy'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version at a spot near
-    the ZNF652 gene that is linked to a very slightly higher chance of coronary artery disease (narrowing of the heart's own
-    arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more common
-    version. About 49 in 100 people in the study population are estimated to carry this combination, from its allele frequencies.
-    The link is well established statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045),
-    but which gene the spot acts through is not known for certain. This is one of several hundred spots, each with a small
-    effect; blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and
-    not destiny.
+    Genome-wide in one large study, small effect (research grade): You carry one copy of a less common version
+    at a spot near the ZNF652 gene that is linked to a higher chance of coronary artery disease (narrowing of
+    the heart's own arteries, which can cause chest pain or a heart attack), compared with people who carry
+    two copies of the more common version. About 49 in 100 people in the study population are estimated to
+    carry this combination, from its allele frequencies. The link is well established statistically in a
+    genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but which gene the spot
+    acts through is not known for certain. This is one of several hundred spots, each with a small effect;
+    blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a
+    diagnosis, and not destiny.
 - genotype: GA/GA
   state: risk
   phenotype: 'Higher odds: 2 GA, 1.049×/copy'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry two copies of a less common version at a spot
-    near the ZNF652 gene that is linked to a slightly higher chance of coronary artery disease (narrowing of the heart's own
-    arteries, which can cause chest pain or a heart attack), compared with people who carry two copies of the more common
-    version. About 20 in 100 people in the study population are estimated to carry this combination, from its allele frequencies.
-    The link is well established statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045),
-    but which gene the spot acts through is not known for certain. This is one of several hundred spots, each with a small
-    effect; blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is not a diagnosis, and
-    not destiny.
+    Genome-wide in one large study, small effect (research grade): You carry two copies of a less common
+    version at a spot near the ZNF652 gene that is linked to a higher chance of coronary artery disease
+    (narrowing of the heart's own arteries, which can cause chest pain or a heart attack), compared with
+    people who carry two copies of the more common version. About 20 in 100 people in the study population are
+    estimated to carry this combination, from its allele frequencies. The link is well established
+    statistically in a genome-wide study of over a million people (Aragam et al. 2022, PMID 36474045), but
+    which gene the spot acts through is not known for certain. This is one of several hundred spots, each with
+    a small effect; blood pressure, cholesterol, smoking, diabetes and family history matter far more. This is
+    not a diagnosis, and not destiny.
 flags: []
 studies:
 - note: pmid-36474045

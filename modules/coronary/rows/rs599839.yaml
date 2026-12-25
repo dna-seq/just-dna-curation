@@ -3,28 +3,42 @@ gene: SORT1
 group: legacy
 verdict: kept
 verdict_reason: >-
-  Tier A stands. The legacy row's direction is confirmed: A is the higher-risk allele and G the lower-risk one. CARDIoGRAM
-  2011 gives A an OR of 1.11 (1.08 to 1.15) per copy, P 2.89e-10, in 83,873 people (pmid-21378990#q5, header q4): the further
-  genome-wide significant publication. Its samples feed the later consortia, so its independence of the anchor is unknown,
-  which counts by the requirements' default (Decision 3). Linsel-Nitschke 2010 agrees: each copy of G went with a 13 % decrease
-  of CAD risk, P 2.2e-9, in a meta-analysis pooled with earlier genome-wide studies (pmid-19660754#q1); the abstract does
-  not say whether the 13 % is an odds ratio. The anchor's significance is for its SORT1/CELSR2 lead rs12740374 (T lower-risk,
-  OR 0.909, P 1.4e-57, pmid-36474045#q16, q17): r2 0.94 and D' 0.99 in 1000 Genomes Europeans (db-ensembl-116#q169). The pairing
-  of this row's G with the lead's T follows from those numbers. G is 0.22 and T 0.21 in Europeans (db-ensembl-116#q236, q238).
-  If G sat with the lead's common G instead, r2 could be at most about 0.08, not 0.94. Smaller independent samples agree in
-  direction. In a Mexican study G had OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography patients, carriers
-  of the rare allele had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the lead
-  (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep legacy weights. The conclusions
-  are rewritten. The seed's OR 1.29 (1.18 to 1.40) is the reference OR CARDIoGRAM's table gives for the locus's first report
-  (pmid-21378990#q5), Samani 2007's combined analysis by its PMID in the seed; the seed's "adjusted p=0.0006" beside it is
-  not in any text read here. The seed's "1.4x" and "1.3x" are dropped. Genotype shares are estimated from 1000 Genomes allele
-  frequencies (db-ensembl-116#q236).
+  Tier A stands. The legacy row's direction is confirmed: A is the higher-risk allele and G the lower-risk
+  one. CARDIoGRAM 2011 gives A an OR of 1.11 (1.08 to 1.15) per copy, P 2.89e-10, in 83,873 people
+  (pmid-21378990#q5, header q4): the further genome-wide significant publication. Its samples feed the later
+  consortia, so its independence of the anchor is unknown, which counts by the requirements' default
+  (Decision 3). Linsel-Nitschke 2010 agrees: each copy of G went with a 13 % decrease of CAD risk, P 2.2e-9,
+  in a meta-analysis pooled with earlier genome-wide studies (pmid-19660754#q1); the abstract does not say
+  whether the 13 % is an odds ratio. The anchor's significance is for its SORT1/CELSR2 lead rs12740374 (T
+  lower-risk, OR 0.909, P 1.4e-57, pmid-36474045#q16, q17): r2 0.94 and D' 0.99 in 1000 Genomes Europeans
+  (db-ensembl-116#q169). The pairing of this row's G with the lead's T follows from those numbers. G is 0.22
+  and T 0.21 in Europeans (db-ensembl-116#q236, q238). If G sat with the lead's common G instead, r2 could
+  be at most about 0.08, not 0.94. Smaller independent samples agree in direction. In a Mexican study G had
+  OR 0.72 per copy, P 0.009 (pmid-32858814#q2). In Austrian angiography patients, carriers of the rare
+  allele had OR 0.78, P 0.019 (pmid-19380133#q1). Flagged `locus_overlap:rs12740374` and kept beside the
+  lead (Decision 2). Borysova's hand-set weights (-1.2, -0.6, +0.5) are kept, as the requirements keep
+  legacy weights. The conclusions are rewritten. The seed's OR 1.29 (1.18 to 1.40) is the reference OR
+  CARDIoGRAM's table gives for the locus's first report (pmid-21378990#q5), Samani 2007's combined analysis
+  by its PMID in the seed; the seed's "adjusted p=0.0006" beside it is not in any text read here. The seed's
+  "1.4x" and "1.3x" are dropped. Genotype shares are estimated from 1000 Genomes allele frequencies
+  (db-ensembl-116#q236). Since 2026-12-25 two copies of G are the baseline, as the headline "0 A copies"
+  says; they had been marked protective.
 tier:
   value: A
   cites:
   - pmid-21378990#q5
   - pmid-36474045#q17
   - db-ensembl-116#q169
+effect:
+  effect_allele: A
+  effect_size: 1.11
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-21378990#q5
 genotypes:
 - genotype: A/A
   state: risk
@@ -49,16 +63,17 @@ genotypes:
     can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This
     is not a diagnosis.
 - genotype: G/G
-  state: protective
+  state: neutral
   phenotype: 'Coronary disease: 0 A copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the less common G version at this spot near the
-    PSRC1 and SORT1 genes. An estimated 5 in 100 people of European ancestry carry this combination. Each copy of G was linked
-    to lower LDL ("bad") cholesterol in the blood and about 10 % lower odds of coronary artery disease in large studies of
-    European ancestry, and a Mexican study found the same direction. This module also reports the same signal through rs12740374,
-    so the two are one finding, not two. This row compares you with a different genotype than the neighbouring rows do, so
-    the lines can point different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more.
-    This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the less common G version at this
+    spot near the PSRC1 and SORT1 genes. An estimated 5 in 100 people of European ancestry carry this
+    combination. You have no copy of the A version, which was linked to about 10 % higher odds of coronary
+    artery disease per copy in large studies of European ancestry, and a Mexican study found the same
+    direction. The G version went with lower LDL ("bad") cholesterol in the blood. This module also reports
+    the same signal through rs12740374, so the two are one finding, not two. This row compares you with a
+    different genotype than the neighbouring rows do, so the lines can point different ways for the same
+    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs12740374
   cites:

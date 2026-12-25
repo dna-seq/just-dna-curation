@@ -27,35 +27,47 @@ tier:
   - pmid-23202125#q6
   - pmid-36474045#q29
   - db-ensembl-116#q163
+effect:
+  effect_allele: T
+  effect_size: 1.07
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-26343387#q7
 genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Coronary disease: 0 T copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the C version at this spot in the SH2B3 gene.
-    An estimated 29 in 100 people of European ancestry carry this combination. You have no copy of the T version linked to
-    slightly higher odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol,
-    smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the C version at this spot in the
+    SH2B3 gene. An estimated 29 in 100 people of European ancestry carry this combination. You have no copy of
+    the T version linked to higher odds of coronary artery disease here. Your overall heart risk depends far
+    more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
 - genotype: C/T
   state: risk
   phenotype: 'Higher odds: 1 T, 1.07×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry one copy of the T version and one of the C version at this
-    spot in the SH2B3 gene. An estimated 50 in 100 people of European ancestry carry this combination. Each copy of T was
-    linked to slightly higher odds of coronary artery disease, about 6 to 7 % per copy in large studies of mostly European
-    ancestry. This module also reports the same signal through rs10774625, so the two are one finding, not two. Here you are
-    compared with people who carry C/C; that row is compared with its most common combination, so the two lines can point
-    different ways for the same person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry one copy of the T version and one of the C
+    version at this spot in the SH2B3 gene. An estimated 50 in 100 people of European ancestry carry this
+    combination. Each copy of T was linked to higher odds of coronary artery disease, about 6 to 7 % per copy
+    in large studies of mostly European ancestry. This module also reports the same signal through rs10774625,
+    so the two are one finding, not two. Here you are compared with people who carry C/C; that row is compared
+    with its most common combination, so the two lines can point different ways for the same person. Blood
+    pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
   phenotype: 'Higher odds: 2 T, 1.07×/copy'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the T version at this spot in the SH2B3 gene.
-    An estimated 22 in 100 people of European ancestry carry this combination. Each copy of T was linked to slightly higher
-    odds of coronary artery disease, about 6 to 7 % per copy in large studies of mostly European ancestry. This module also
-    reports the same signal through rs10774625, so the two are one finding, not two. Here you are compared with people who
-    carry C/C; that row is compared with its most common combination, so the two lines can point different ways for the same
-    person. Blood pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the T version at this spot in the
+    SH2B3 gene. An estimated 22 in 100 people of European ancestry carry this combination. Each copy of T was
+    linked to higher odds of coronary artery disease, about 6 to 7 % per copy in large studies of mostly
+    European ancestry. This module also reports the same signal through rs10774625, so the two are one
+    finding, not two. Here you are compared with people who carry C/C; that row is compared with its most
+    common combination, so the two lines can point different ways for the same person. Blood pressure,
+    cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 flags:
 - token: locus_overlap:rs10774625
   cites:

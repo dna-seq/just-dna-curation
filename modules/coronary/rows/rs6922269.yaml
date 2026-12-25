@@ -30,6 +30,16 @@ tier:
   - pmid-22042884#q4
   - pmid-17634449#q8
   - pmid-19164808#q8
+effect:
+  effect_allele: A
+  effect_size: 1.0255285108034984
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-36474045#q42
 genotypes:
 - genotype: A/A
   state: risk

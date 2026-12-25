@@ -26,6 +26,16 @@ tier:
   - pmid-26343387#q3
   - pmid-36474045#q32
   - db-ensembl-116#q167
+effect:
+  effect_allele: T
+  effect_size: 1.37
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-26343387#q3
 genotypes:
 - genotype: C/C
   state: neutral

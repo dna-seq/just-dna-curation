@@ -26,15 +26,26 @@ tier:
   - pmid-26343387#q12
   - pmid-36474045#q38
   - db-ensembl-116#q286
+effect:
+  effect_allele: T
+  effect_size: 1.08
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-26343387#q12
 genotypes:
 - genotype: C/C
   state: neutral
   phenotype: 'Coronary disease: 0 T copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the less common C version at this spot near the
-    PCSK9 gene. An estimated 3 in 100 people of European ancestry carry this combination. You have no copy of the T version
-    linked to slightly higher odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure,
-    cholesterol, smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the less common C version at this
+    spot near the PCSK9 gene. An estimated 3 in 100 people of European ancestry carry this combination. You
+    have no copy of the T version linked to higher odds of coronary artery disease here. Your overall heart
+    risk depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
+    diagnosis.
 - genotype: C/T
   state: risk
   phenotype: 'Higher odds: 1 T, 1.08×/copy'
