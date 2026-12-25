@@ -66,7 +66,8 @@ section per entry.
 - **Breaking a hip:** This section is about a broken hip, the break that most often ends an older person's independence. The rows
   come from a study of 11,516 people with a broken hip and 723,838 without one, in five biobanks in Norway,
   Sweden, the United Kingdom, Estonia and Finland. Three further spots from that study were already rows here under another condition, so the hip finding was added to those rows instead of repeating them and this section reports two
-  variants of its own. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
+  variants of its own. One of the two, rs4142680, could be read in only three of the five biobanks, so its own result counts
+  8,401 people with a broken hip. A broken hip follows a fall, and bone strength, balance and eyesight bear on it far more
   than any spot here.
 - **A weak grip in later life:** This section is about a hand grip weak enough to count as weakness at 60 and over, measured with a
   gauge that the person squeezes. It is read as a sign of how the muscles are faring with age rather than as a
@@ -114,12 +115,18 @@ comparable with each other.
 
 ## What changed in 0.1.1
 
+**Three spots gave some people the wrong result, and are corrected.** They are rs5800113 (forearm fracture), and rs9340850
+and rs77651711 (back pain). At each one, people differ by a single added or missing letter, and 0.1.0 named the change
+the wrong way round. Someone with the ordinary version could be shown the result that belongs to the other one. The
+studies' figures are unchanged. If you read a 0.1.0 report, look at these three again.
+
+Thirty-two headlines now say that their odds are per copy, as the others already did.
 Each heritability figure now comes with a few words instead of its whole source, so the report can show it as a bar.
 The sourcing is kept in full in the section for anyone checking the module's work.
 Each section's description now opens with a full sentence saying what the condition is.
 The details of every study now say in plain words how it was done.
 The result for one hip fracture spot, rs4142680, now says that its figure is odds.
-The 765 spots and what they show are otherwise the same as in 0.1.0.
+Nothing else about the 765 spots or what they show has changed since 0.1.0.
 
 ## What changed in 0.1.0
 
