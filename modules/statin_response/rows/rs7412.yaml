@@ -21,7 +21,7 @@ genotypes:
     as a C at the other APOE site, rs429358, which this report reads for you on its own row. In a
     meta-analysis of 52 studies, people of the e2 type had a somewhat larger fall in LDL cholesterol (the
     "bad" cholesterol that statins lower) on a statin than people of the common e3 type. This is a research
-    finding: no guideline uses it, and the difference is small next to the dose and the statin chosen.
+    finding: no guideline uses it.
 - genotype: C/T
   state: neutral
   phenotype: 'Larger cholesterol fall: carries T'
@@ -31,7 +31,7 @@ genotypes:
     other APOE site, rs429358, which this report reads for you on its own row. In a meta-analysis of 52
     studies, people of the e2 type had a somewhat larger fall in LDL cholesterol (the "bad" cholesterol that
     statins lower) on a statin than people of the common e3 type. This is a research finding: no guideline
-    uses it, and the difference is small next to the dose and the statin chosen.
+    uses it.
 - genotype: C/C
   state: neutral
   phenotype: 'Cholesterol fall: usual at this spot'

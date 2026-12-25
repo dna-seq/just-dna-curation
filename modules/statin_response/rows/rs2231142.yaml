@@ -23,7 +23,7 @@ tier:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Rosuvastatin in blood: much higher'
+  phenotype: 'Rosuvastatin in blood: 144 % higher'
   conclusion: >-
     You carry two copies of the T version at rs2231142. This change swaps one building block of the ABCG2 protein, which
     sits in the wall of the gut and the liver and pushes rosuvastatin back out of the body. The changed protein is made in

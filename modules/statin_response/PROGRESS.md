@@ -128,3 +128,9 @@ The curator's order of work for this module, and why that order.
   ("no clear difference in the trials", HPS and JUPITER). rs4149056 T/T and rs59502379 G/G speak only for their site and defer to the
   full SLCO1B1 result; ABCG2's dose comparison removed; no text tells anyone to change a statin. Still open: the CYP2C9/fluvastatin
   mapping, drug coverage, the acceptance cases.
+- 2026-12-25, the hold of 0.3.4 and the maintainer's word the same day (the curator's statin_review/lilrb5.py): rs12975366's
+  two-copy result leads with the expert-confirmed muscle damage (1.48, PREDICTION-ADR, 229 cases; pmid-29020356#q11, q10) and
+  the pooled 1.34 (q12), then gives the trial's comparison against placebo as the finding that pulls the other way. It stays
+  neutral: the vocabulary's neutral_tiers keeps every tier E result neutral, and `check rows` refuses a risk mark there. The
+  one-copy and no-copy texts give both sides too. "Two copies is the common result" was wrong for Europeans (T 0.566). The
+  two APOE rows drop an unsourced clause; rs2231142 T/T's headline gives the figure.
