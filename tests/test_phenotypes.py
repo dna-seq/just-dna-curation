@@ -2,6 +2,7 @@
 file, and rows that are right, backwards or too weak to tell. No contributor's genotype or answer is here."""
 
 import csv
+import gzip
 import math
 import random
 import zipfile
@@ -107,6 +108,14 @@ def test_a_call_that_is_not_two_letters_is_unread(tmp_path: Path) -> None:
         z.write(f, "f.txt")
     assert ph.read_file(tmp_path / "z.txt", want) == {"rs1": "AG"}
     assert ph.read_file(tmp_path / "none.txt", want) is None
+    packed = tmp_path / "g.txt"  # one upload in seventy is gzip under a .txt name
+    packed.write_bytes(gzip.compress(f.read_bytes()))
+    assert ph.read_file(packed, want) == {"rs1": "AG"}
+    packed.write_bytes(gzip.compress(f.read_bytes())[:-12])
+    assert ph.read_file(packed, want) is None  # cut short: unread, never half read
+    spaced = tmp_path / "s.txt"
+    spaced.write_text(f.read_text().replace("\t", " "))
+    assert ph.read_file(spaced, want) == {"rs1": "AG"}
     assert ph.merged([{"rs1": "AG", "rs2": "AA"}, {"rs1": "GG"}]) == {"rs2": "AA"}
 
 

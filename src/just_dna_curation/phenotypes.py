@@ -19,10 +19,12 @@ Nothing here prints a person, and nothing it prints belongs in a module's text (
 from __future__ import annotations
 
 import csv
+import gzip
 import math
 import os
 import re
 import zipfile
+import zlib
 from collections import Counter, defaultdict
 from collections.abc import Iterable, Iterator
 from concurrent.futures import ProcessPoolExecutor
@@ -171,7 +173,9 @@ def _lines(path: Path) -> Iterator[str]:
                     for raw in member:
                         yield raw.decode("utf-8", "replace")
         return
-    with path.open(encoding="utf-8", errors="replace") as fh:
+    with path.open("rb") as fh:
+        packed = fh.read(2) == b"\x1f\x8b"  # gzip, under a name that says .txt
+    with (gzip.open if packed else open)(path, "rt", encoding="utf-8", errors="replace") as fh:
         yield from fh
 
 
@@ -180,7 +184,7 @@ def parse(line: str, want: frozenset[str]) -> tuple[str, str] | None:
     if line.startswith("#") or not any(rs in want for rs in _RSID.findall(line)):
         return None
     body = line.rstrip("\r\n")
-    p = [x.strip().strip('"') for x in (body.split("\t") if "\t" in body else body.split(","))]
+    p = [x.strip().strip('"') for x in (body.split("\t") if "\t" in body else body.split(",") if "," in body else body.split())]
     vcf = len(p) >= 10
     rsid = next((i for i in re.split(r"[,;]", p[2] if vcf else p[0]) if i.strip() in want), None)
     if rsid is None:
@@ -204,7 +208,7 @@ def read_file(path: Path, want: frozenset[str]) -> dict[str, str] | None:
         for line in _lines(path):
             if (hit := parse(line, want)) and (letters := pair(hit[1])):
                 seen[hit[0]].add(letters)
-    except (OSError, zipfile.BadZipFile, RuntimeError):
+    except (OSError, EOFError, zlib.error, zipfile.BadZipFile, RuntimeError):
         return None
     return {rs: g.pop() for rs, g in seen.items() if len(g) == 1}
 

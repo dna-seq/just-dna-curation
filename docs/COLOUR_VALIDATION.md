@@ -138,3 +138,66 @@ at least 20 held-out people in every class.
 **A possible overlap that cannot be checked.** The eye leads and a part of the hair leads were found in studies that
 included 23andMe customers, and most openSNP files are 23andMe's. A held-out person may have been one of hundreds of
 thousands in such a study. The effect on our figures would be small and in our favour, and it is said beside them.
+
+## Amended 2026-12-25 after a critic's read, still before anything was fitted
+
+A fresh reader was given this file and asked to break it. It found ten faults, checked five of them by simulation on
+made-up numbers, and all ten are taken. What had been seen by then: how many places each person's files hold, and nothing
+else. Where this section and the one above disagree, this one holds.
+
+**Inputs.** Copies of the alternative version, 0 to 2, read or filled in. Nothing else: no sex, age, chip or ancestry.
+
+**Filled-in places.** Beagle's DR2 is per group of files that hold the same places, over everyone in the group; no class
+enters it. A place is offered to a model only where DR2 is 0.8 or more in every group of at least 50 people. For a person
+whose place is neither read nor so offered, both models get the training mean.
+
+**The split is stratified.** Families are sorted by the hash and taken in turn within strata of hair class (a family's
+rarest class; people with no hair class are a stratum), until each stratum holds a third of its people; the family that
+crosses the line goes in.
+
+**Grids, chosen inside each training fold by three-fold cross-validation on log loss.** Ridge and elastic net: the
+penalty's inverse over ten values from 0.001 to 10, evenly spaced on a log scale; the elastic net's mix is 0.5. Trees:
+depth 2 or 3, learning rate 0.05, and 50, 100, 200 or 400 rounds.
+
+**The choice.** For each candidate the difference in log loss from the best is taken fold by fold over the same 25
+folds. Its standard error is the standard deviation of those 25 differences times √(1/25 + 1/4), since folds overlap.
+The lowest-numbered candidate whose mean difference is within one such error of zero is taken.
+
+**One read.** One committed script, at a commit named in this file before it runs, reads the held-out people once for both
+traits and writes every figure named here. No model fitted later may quote a figure from these people as held out.
+Eyes and hair pass or fail separately; a failure on one class fails that trait's model.
+
+**A second comparator.** Candidate 1, their places refitted to our labels, is always run on the held-out people beside the
+chosen model and the published one. Two differences are given, each with its interval: chosen minus published, which is
+the claim, and chosen minus candidate 1, which is what the added places bought beyond refitting. Where only the first
+lies above zero, a reader is told "better on labels classed our way, by refitting; the added places were not shown to
+help". The classes' definitions move AUC too, less than they move accuracy.
+
+**Intervals.** All are percentile intervals from the same 10,000 resamplings of whole families, every model scored on each;
+a resample with under five people in any class is drawn again, and the number redrawn is given. Said now: at these sizes
+a true gain in mean AUC under about 0.03 for hair and 0.02 for eyes will most likely read "could not tell", which is a
+result and not a failure. The mean weighted by class size is given beside the plain mean and is not the claim.
+
+**Failing, replaced.**
+
+- *Commonest class.* Accuracy is over everyone, with no floor, calling the likeliest class. The model fails where it is
+  at or below the share, among the held-out people, of the training people's commonest class. The interval of the
+  difference is given; one that reaches zero is said as "not shown to beat calling everyone brown" and is no failure.
+- *A class nobody can tell.* A class's AUC interval has its lower end at or below 0.5.
+- *Probabilities that mislead.* Outcomes are regressed on the stated log-odds, class by class. The model fails where a
+  slope is estimated under 0.5 or over 2 and its interval leaves out 1. The slope, its interval, the intercept and a table
+  of stated against seen in five equal bins are given for every class and each model.
+- *Leakage* is checked, not thresholded: the number of held-out people above 0.0442 kinship to a training person is
+  given, with the claim computed again without them. The model fails only where that changes the verdict.
+
+**The floor.** Each model's called share and its accuracy among the called are given at 0.7. The comparison is made at
+equal coverage: our floor is moved to where we call the share the published model calls at 0.7, with the curve of accuracy
+against coverage drawn for both. The floor a report would use for ours is the lowest at which accuracy among the called
+is 0.8 in the training folds.
+
+**Missing published places, for hair too.** The hair comparison is also given on the people whose files hold rs1805007,
+rs1805008, rs12913832 and at least 18 of the 22 places. How many of each published place were read, filled in or given
+the mean is listed per trait.
+
+**Ancestry.** A group gets an accuracy and a called share where it has 30 held-out people; a class's AUC within a group
+needs 20 people in the class and 20 outside it. A group with no figure is said as "untested", with its count.
