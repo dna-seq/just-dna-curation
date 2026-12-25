@@ -20,6 +20,16 @@ tier:
   cites:
   - pmid-36474045#q15
   - pmid-21378990#q8
+effect:
+  effect_allele: G
+  effect_size: 1.191741878
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-36474045#q15
 genotypes:
 - genotype: A/A
   state: neutral
@@ -133,7 +143,7 @@ studies:
   study_design: gwas
   analysis_note: "the abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show"
   statistical_test: >-
-    The abstract names no SNP; cited by the seed for this row's genotype figures, which it does not show
+    The summary names no single spot, so no figure here comes from it
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q8

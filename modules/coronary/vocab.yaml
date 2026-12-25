@@ -48,6 +48,7 @@ flags:
   - "locus_overlap:"      # the Tier A lead (rsid) a legacy row shares a region with; cites the lead's anchor note
   - x_linked              # the Tcheandjieu X-chromosome leads, written as two-copy calls
   - "ancestry_specific:"  # AFR, AMR, EAS, SAS: a signal found only in that ancestry
+  - strand_unconfirmed    # a C/G or A/T pair near 0.5: two of the same letter cannot be matched to the study
   - legacy_corrected      # a legacy cell the 2026 audit corrected (README corrections table)
 seed_values:
   prefix: "Coronary disease"
@@ -128,6 +129,50 @@ seed_text_fixes:
     from: "people in the study population carry this combination."
     to: "people in the study population are estimated to carry this combination, from its allele frequencies."
     reason: "the share is a Hardy-Weinberg estimate from the anchor's reported allele frequency, not a count of genotypes (Codex review 15)"
+  - field: conclusion
+    from: "very slightly raises that chance"
+    to: "raises that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "very slightly lowers that chance"
+    to: "lowers that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "slightly raises that chance"
+    to: "raises that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "slightly lowers that chance"
+    to: "lowers that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "moderately raises that chance"
+    to: "raises that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "moderately lowers that chance"
+    to: "lowers that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: conclusion
+    from: "noticeably raises that chance"
+    to: "raises that chance"
+    reason: "a word grade with no value behind it (Anton 649789926; the review of 2.4.6): the odds ratio per copy is in the same text"
+  - field: statistical_test
+    from: "GCTA-COJO conditionally independent signal; single-variant (marginal, not the GCTA-COJO joint) inverse-variance fixed-effect meta-analysis estimate"
+    to: "all groups pooled, each weighted by how precise its own estimate was; the figure is for this spot alone, not adjusted for its neighbours"
+    reason: "method names a reader cannot use (the review of 2.4.6); the table named stays"
+  - field: statistical_test
+    from: "novel lead SNP, METAL fixed-effect multi-population meta-analysis (beta = log OR)"
+    to: "groups of several ancestries pooled, each weighted by how precise its own estimate was"
+    reason: "method names a reader cannot use (the review of 2.4.6); the table named stays"
+  - field: statistical_test
+    from: "fixed-effect meta-analysis of primary meta-analysis with Biobank Japan"
+    to: "the main result pooled with a Japanese sample, Biobank Japan, each weighted by how precise its estimate was"
+    reason: "method names a reader cannot use (the review of 2.4.6); the table named stays"
+  - field: statistical_test
+    from: "novel lead SNP, fixed-effect meta-analysis of Whites (beta = log OR)"
+    to: "groups of European ancestry pooled, each weighted by how precise its own estimate was"
+    reason: "method names a reader cannot use (the review of 2.4.6); the table named stays"
 
 study_units:   # a paper's stated model, written on its OR study lines without effect_unit (lead c921a25); papers not listed stay unknown
   - {pmid: "36474045", measure: OR, unit: "odds ratio per copy of the effect allele", cites: [pmid-36474045#q1]}   # Aragam 2022: "Beta estimates are per-allele estimates for the effect allele"

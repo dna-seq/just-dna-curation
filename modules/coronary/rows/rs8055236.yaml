@@ -18,6 +18,16 @@ tier:
   cites:
   - pmid-17554300#q6
   - pmid-20017983#q6
+effect:
+  effect_allele: G
+  effect_size: 1.039
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: risk
+  weight_scale: legacy
+  cites:
+  - pmid-21378990#q26
 genotypes:
 - genotype: G/G
   state: risk
@@ -80,7 +90,7 @@ studies:
   study_design: cohort
   analysis_note: "Table 1; heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the table's risk allele T, whose labelling is unclear"
   statistical_test: >-
-    Heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the's risk allele T, whose labelling is
+    Heterozygote HR 1.26 (0.95 to 1.67), homozygote 1.59 (0.91 to 2.78) for the paper's risk allele T, whose labelling is
     unclear
   n_cases: 137
   curator: claude-opus-5-5

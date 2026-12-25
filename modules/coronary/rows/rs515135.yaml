@@ -37,10 +37,11 @@ genotypes:
   state: neutral
   phenotype: 'Coronary disease: 0 T copies'
   conclusion: >-
-    Well established, small effect (research grade): You carry two copies of the common C version at this spot near the APOB
-    gene. An estimated 63 in 100 people of European ancestry carry this combination. You have no copy of the T version linked
-    to slightly lower odds of coronary artery disease here. Your overall heart risk depends far more on blood pressure, cholesterol,
-    smoking, diabetes and family history. This is not a diagnosis.
+    Well established, small effect (research grade): You carry two copies of the common C version at this spot
+    near the APOB gene. An estimated 63 in 100 people of European ancestry carry this combination. You have no
+    copy of the T version linked to lower odds of coronary artery disease here. Your overall heart risk
+    depends far more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a
+    diagnosis.
 - genotype: C/T
   state: protective
   phenotype: 'Lower odds: 1 T, 0.944×/copy'
@@ -84,7 +85,7 @@ studies:
   quote: q1
   role: replication
   population: >-
-    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by's header (q8), not counting the
+    CARDIoGRAMplusC4D 2013, stages 1 and 2: 58,379 cases and 104,639 controls by the table's header (q8), not counting the
     CHARGE cohorts (q9); European and South Asian ancestry
   ancestry:
   - EUR

@@ -17,6 +17,16 @@ tier:
   - pmid-36474045#q7
   - pmid-36474045#q8
 previous_tier: A
+effect:
+  effect_allele: T
+  effect_size: 0.7777594444345576
+  effect_measure: OR
+  effect_unit: odds ratio per copy of the effect allele
+  effect_model: per_allele
+  direction: protective
+  weight_scale: legacy
+  cites:
+  - pmid-36474045#q8
 genotypes:
 - genotype: G/G
   state: neutral

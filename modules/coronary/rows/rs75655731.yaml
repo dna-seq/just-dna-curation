@@ -35,13 +35,14 @@ genotypes:
   state: neutral
   phenotype: 'Coronary disease: 0 C copies'
   conclusion: >-
-    Genome-wide in one large study, small effect (research grade): You carry two copies of the common G version at this spot
-    near the LINC00599 gene, which this module takes as the baseline chance of coronary artery disease (narrowing of the heart's
-    own arteries, which can cause chest pain or a heart attack). An estimated 99 in 100 people of European ancestry and 84
-    in 100 East Asians carry this combination. The other version, C, was linked to a slightly lower chance in a study of over
-    a million people (Aragam et al. 2022, PMID 36474045); the link reached genome-wide significance only once a Japanese sample,
-    where C is more common, was added. Blood pressure, cholesterol, smoking, diabetes and family history matter far more.
-    This is not a diagnosis.
+    Genome-wide in one large study, small effect (research grade): You carry two copies of the common G
+    version at this spot near the LINC00599 gene, which this module takes as the baseline chance of coronary
+    artery disease (narrowing of the heart's own arteries, which can cause chest pain or a heart attack). An
+    estimated 99 in 100 people of European ancestry and 84 in 100 East Asians carry this combination. The
+    other version, C, was linked to a lower chance in a study of over a million people (Aragam et al. 2022,
+    PMID 36474045); the link reached genome-wide significance only once a Japanese sample, where C is more
+    common, was added. Blood pressure, cholesterol, smoking, diabetes and family history matter far more. This
+    is not a diagnosis.
 - genotype: C/G
   state: protective
   phenotype: 'Lower odds: 1 C, 0.918×/copy'
