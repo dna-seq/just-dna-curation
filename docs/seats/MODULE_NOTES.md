@@ -1091,3 +1091,20 @@ which now names three modules. The table of 06:20 above holds for every module n
   the board, and edit the kept post with `keep module publish-bones`.
 - **Reviews running:** thrombophilia 3.0.6 and vo2max 3.0.5. Next: Big Five, sleep, skin, gut, heart_vessels, lipid, statin; then
   brain_ageing and metabolism_kidneys when their pages arrive.
+
+### Update ~13:45
+
+- **Four modules wait only on the publish step:** bones 0.1.2, coronary 2.4.8, thrombophilia 3.0.6 (cleared with fixes to follow,
+  `cohort_57eb744/review_thrombophilia/VERDICT.md`, cleared spec kept), bodybuilding 2.0.6. Kept post `publish-bones` and desk 251 name all four.
+- **vo2max 3.0.5 HELD by me, the lead agrees** (`review_vo2max/VERDICT.md`): the insertion rs770537744 and two more, and three
+  training-gain headlines. With the curator (654983319); rebuild after their commit, new page, reviewer reads those points.
+- **drug_response 0.1.3** (16b67d4cf12a): just-dna-lite's fix is on their main (ba065ecc); new page asked (654987336). When it
+  arrives: the reviewer reads the summary's assumed mark, the README sentence and the three repaired texts; verdict to the lead.
+- **metabolism_kidneys 0.1.0** rebuilt with kidney stones: 58cf724254a9 (0e43aad01). Page asked. Full review. Its kidney stone
+  headlines carry no direction word.
+- **brain_ageing 0.1.0**: exported with the corrected tier B epilepsy rows, not built. The 13 tier A epilepsy spots have a per-copy
+  figure and no study line with a unit (the figure is FinnGen's); asked the curator for a FinnGen study line (654987500).
+  The tree holds the export uncommitted, resolution.csv and verification.json removed for a fresh enrichment.
+- **Review running:** Big Five 3.2.12 (`review_bigfive/`). Next: sleep, skin, gut, heart_vessels, lipid, statin.
+- `check indels` has its GRCh38 once `CURATION_ASSEMBLIES` is exported in the same command; the lead's message 654985029 gives the folder.
+- `git checkout -- PATH` to discard a build's tables is refused by auto mode: leave them; the next export overwrites them.
