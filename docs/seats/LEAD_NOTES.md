@@ -93,6 +93,31 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
+## Where it stands, 2026-12-25 08:30 UTC
+
+**Landed on main in e25e05d63**, three checks and the fix that unblocked a published module:
+
+- **`check panel`**: an allele a pair names and no haplotype line defines is a warning, not a refusal, while no drug
+  of `release_drugs` uses its gene. NUDT15 `*2` and UGT1A1 `*28` had held drug_response's export shut since
+  24 December, and with it the either-letter lines CYP2C19 `*2` needs. Measured on just-dna-lite's own caller
+  (their main, 41688ae): with the published table a `*1/*2` and a `*2/*2` carrier in the usual spelling both come
+  back `no_match`; with our export both are named. https://github.com/dna-seq/just-dna-lite/issues/52
+- **`check rows`**: a headline that contradicts its own result, and a multiple in the headline of a row with no
+  effect size.
+- **`check reader`**: each word of a study cell that stands nowhere else in the repository, a warning. On the rows
+  before the repair it lists 33 words, and all eleven kinds of the sweep's damage are among them.
+
+**Tests.** The panel, reader, headline, diplotype-row, row and export files all pass locally (236 tests), and the
+row scan over 7,179 rows is clean. The whole suite is queued as array job 7026131, behind the account's core cap;
+the same code at an earlier main passed it whole (545). **If that job fails, fix forward: it ran after the landing.**
+
+**Waiting on Anton:** bones_joints_pain 0.1.1 to production. Auto mode stopped the module seat's publish; the ask is
+654897358 in human decisions. Production still shows three results the wrong way round.
+
+**Next for the seats:** the module seat builds drug_response 0.1.3 (the `*2` repair alone); the curator writes
+CYP2C19 `*38` and SLCO1B1 `*45` as its two forms for the version after, because statin_response can now state a more
+severe result than the file supports.
+
 ## Where it stands, 2026-12-25 05:40 UTC
 
 - **On main today:** the dog export; `check scores` (own trait, and each line's field count); `check indels` (direction, and rows
