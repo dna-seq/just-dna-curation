@@ -93,6 +93,41 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
+## Where it stands, 2026-12-25 10:30 UTC
+
+**Landed and pushed today:** `e25e05d63` (three checks), `cecd377c3`, `bef20d8e8` (RM47), `415ed58f8`/`f79832362`
+(the browser rung), `41a145726` (board #7). The whole suite passes on main: **548 tests, all 20 parts** (array job
+7026450), after the three checks landed.
+
+**The three checks.** `check panel` turns an undefined allele into a warning while no released drug uses its gene;
+`check rows` refuses a headline that contradicts its result or prints a figure the row does not hold; `check reader`
+lists each word of a study cell that stands nowhere else in the repository.
+
+**Why the panel one mattered:** production drug_response withholds the clopidogrel result from most CYP2C19 `*2`
+carriers. Measured on just-dna-lite's own caller, their main: with the published table a `*1/*2` and a `*2/*2`
+carrier in the usual spelling (G/G at rs3758581) both come back `no_match`; with the table our export now writes,
+both are named. The curator's lines of 24 December had been shut out by our own check, over NUDT15 `*2` and
+UGT1A1 `*28`, two genes this release does not publish. The module seat builds 0.1.3; `*38` and SLCO1B1 `*45` as two
+forms follow (https://github.com/dna-seq/just-dna-lite/issues/52).
+
+**Waiting on Anton, and it is the only thing that is:** one publish. bones_joints_pain **0.1.2** once its page is
+reviewed (0.1.1 is the cleared one until then), with drug_response 0.1.3 joining the same ask. Auto mode stopped the
+module seat; the ask is 654897358, the board post #7 says the two lines that free it.
+
+**Measured today and worth not re-measuring.**
+
+- The dog row lifts cleanly: chromosome 3, 69,456,869 on CanFam3.1 carries to **70,212,531 on ROS_Cfam_1.0**, one
+  mapping, forward strand, G at both ends, which is the row's own reference letter. Four tools now agree.
+  `curate export dog_traits` does **not** lift today, because the module still publishes on CanFam3.1 until 0.14.
+- **RM47:** of the thirteen corpus notes whose supplements were never read, seven are Springer Nature, three
+  Elsevier (route exists), one the AMA, two have no DOI. Springer Nature answered 503 to every rung today, from
+  their whole estate, so nothing about their file pattern is known yet: **retry before concluding**.
+- The headless-browser rung had no browser on this machine. It does now, on the large volume; the line to run it is
+  in CLAUDE.md §8 and the path went to the seats by message, since the repository is public.
+
+**Open and not mine to do:** the scout delivered the openSNP intersection (`scout/opensnp/CHECK_CANDIDATES.md`,
+545c222b3), so RM39 can be built next by this seat. RM48 waits on format 0.14.
+
 ## Where it stands, 2026-12-25 08:30 UTC
 
 **Landed on main in e25e05d63**, three checks and the fix that unblocked a published module:
