@@ -1033,7 +1033,7 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 - Pages rendered from just-dna-lite a553194 or later word the score ratings, the score direction and the "no copy" odds anew: check the
   two score sentences on the first such page, since their builder has not seen them rendered.
 
-## 2026-12-25, ~10:30 local — start here
+## 2026-12-25, ~10:30 local — the morning (the updates under it are superseded by the 15:20 section at the end)
 
 Production publishes are still blocked for this seat (kit #1682); the ask is https://github.com/longevity-genie/desk/issues/251,
 which now names three modules. The table of 06:20 above holds for every module not listed here.
@@ -1108,3 +1108,51 @@ which now names three modules. The table of 06:20 above holds for every module n
 - **Review running:** Big Five 3.2.12 (`review_bigfive/`). Next: sleep, skin, gut, heart_vessels, lipid, statin.
 - `check indels` has its GRCh38 once `CURATION_ASSEMBLIES` is exported in the same command; the lead's message 654985029 gives the folder.
 - `git checkout -- PATH` to discard a build's tables is refused by auto mode: leave them; the next export overwrites them.
+
+## 2026-12-25, ~15:20 local — start here
+
+**Production publishes are still refused by auto mode for this seat.** Anton approved the rule in words ("Not destructive
+publish", 654997955), but it is not installed: the tooling seat's recording step was refused too, and Anton has three commands
+to run (654998184). Do not route around it. When a publish goes through, do these four from their kept specs in the audits
+folder's `cleared_specs/` (target prod, namespace just-dna-seq), then receipts into published.json, changelog, just-dna-lite/lead
+and writer told, the lead for the board, and the kept post edited with `keep module publish-bones`:
+
+| Module | Version | Polygon digest | Verdict |
+|---|---|---|---|
+| bones_joints_pain | 0.1.2 | 49045c52b27e | `cohort_57eb744/review_bones/VERDICT.md` |
+| coronary | 2.4.8 | 10c74173ff1d | `cohort_57eb744/review_coronary/VERDICT.md` |
+| thrombophilia | 3.0.6 | 6367fef28d94 | `cohort_57eb744/review_thrombophilia/VERDICT.md` |
+| bodybuilding | 2.0.6 | 2fa0a8c28602 | `cohort_bf60020/review_bodybuilding/VERDICT.md` |
+
+bodybuilding's spec was not copied to `cleared_specs/`: check that `modules/bodybuilding/spec` is still the build 2fa0a8c28602
+before publishing from it. The main clone's specs of bones, coronary and thrombophilia will move on with the next versions.
+
+**Anton, 2026-12-25 (655012708): no "Your genes and" in titles.** Done in the sources (cb7b3f8a2) for cognitive_intelligence,
+drug_response, statin_response, lipidmetabolism and skin_looks; each needs a rebuild on the polygon. A changed module_spec.yaml
+makes `close_module` drop every recorded check, so enrich again first (remove the generated resolution.csv and verification.json
+where the module has no hand-written resolution lines), then close, then publish.
+
+**Anton, 2026-12-25 (654998056, relayed by just-dna-lite's builder in 655001378 and 655007745): cognitive_intelligence must have
+polygenic scores on intelligence.** Five catalogue scores exist: PGS001232, PGS001919, PGS002135, PGS003510, PGS004427. The last
+three read over 100,000 variants, which `curate check scores` refuses (D45). Read just-prs's grade of the first two in
+`index/prs_grades.csv`, write `spec/pgs.csv` with a reader's note saying how weak each is (see Big Five below), rebuild.
+If neither passes D45, say so to Anton with the grades; that is a real answer, not a reason to add a failing score.
+
+| Module | State | Next |
+|---|---|---|
+| drug_response 0.1.3 | being rebuilt for the new title; enrichment was running at 15:20; the old polygon build 16b67d4cf12a is deleted | compile, run `call_built.py` on it, close (dropped_checks must be empty), publish to the polygon, commit, give just-dna-lite the digest; the page of 16b67d4cf12a with their summary fix is in `cohort_ba065ecc/`, unreviewed; the review reads the summary's assumed mark, the README sentence, the three repaired texts and the new title; verdict to the lead, who holds it |
+| Big Five 3.2.12 | **HELD** (`cohort_57eb744/review_bigfive/VERDICT.md`): the score blocks say "Moderate ... a rough guide" while the README says a little better than a coin toss | mine: get each score's published figure with and without age and sex (`pgs_perf.py`), write it into the three pgs.csv notes in plain words, fix the description (curator words) and the "How to read" tier text; the curator has F3 to F6 and F8; then rebuild, page, re-review of the score blocks |
+| vo2max 3.0.5 | held; the curator fixed both points (cdeb40ec3) and the follow-ups (cd6ee7cd8); my export and enrichment predate cd6ee7cd8 and sit uncommitted in the tree with my README and description edits | export again, enrich afresh, compile, replace polygon 3.0.5, commit; mine also: the section introductions that name VO2max, "High" over a weak section, a line under "Athlete status" (654991157); page, then the reviewer reads the three insertions and the headlines |
+| brain_ageing 0.1.0 | rebuilt: 6c083d63777b (a4ab8c792); page job 7029167 at just-dna-lite | full review when the page arrives |
+| metabolism_kidneys 0.1.0 | rebuilt with kidney stones: 58cf724254a9; its page is in `cohort_ba065ecc/` | full review; the kidney stone headlines carry no direction word |
+| bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7 | the curator's points are on main (79bea16fe, b72496f8f, 4169c6c94) | rebuild each as the next version after the cleared one is published or at once on the polygon; mine in coronary: the score note (trained and tested in White British people of one biobank), the "How to read" text, separators; mine in bones: README count of position-keyed rows; read 655007463, 655007997, 655006428 first |
+| sleep 1.0.12, skin 0.4.8, gut 0.3.7, heart_vessels 0.1.1, lipid 3.0.11, statin 0.3.3 | pages in `cohort_57eb744/`, not reviewed | skin, lipid and statin are rebuilt for their titles first, so their pages will be stale; review sleep, gut and heart_vessels now |
+| eyes_ears 0.3.4 | waits for the curator's five points (654909121) | |
+
+- **Reviews** cost 160,000 to 270,000 tokens each and take 10 to 30 minutes; two can run side by side. The briefs are in this
+  session's transcript; each names `brief_common.txt`, the page, a scratch folder beside it and the points to check.
+- **Caller test for panel modules:** `call_built.py COMPILED_DIR` in `module_seat_scripts/`, with just-dna-lite's caller taken from
+  their origin/main by `git archive`.
+- The curator once stashed this clone's uncommitted build tables; a stash of theirs is still listed. Never drop it.
+- Unanswered at 15:20: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655001378 and 655007745
+  (intelligence scores, just-dna-lite's builder).
