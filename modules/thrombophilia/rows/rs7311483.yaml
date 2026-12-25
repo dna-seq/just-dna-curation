@@ -30,7 +30,7 @@ genotypes:
     result says nothing useful about you on its own.
 - genotype: C/T
   state: neutral
-  phenotype: 'Blood clots: 1 C, 1.042× odds'
+  phenotype: 'Blood clots: 1 C, 1.04× odds'
   conclusion: >-
     At this spot near the A2ML1 gene you carry one copy of the C version and one of the T version. In a large
     genetic study of blood clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several
@@ -41,7 +41,7 @@ genotypes:
     far more, and this result says nothing useful about you on its own.
 - genotype: C/C
   state: neutral
-  phenotype: 'Blood clots: 2 C, 1.042× odds'
+  phenotype: 'Blood clots: 2 C, 1.04× odds'
   conclusion: >-
     At this spot near the A2ML1 gene you carry two copies of the C version. In a large genetic study of blood
     clots in the veins (Thibord 2022: up to 81,669 people who had a clot, of several ancestries, from 30
@@ -55,7 +55,8 @@ studies:
   quote: q9
   role: anchor
   population: >-
-    Thibord 2022, VTE discovery meta-analysis: up to 81,669 cases from 30 studies, several ancestries
+    Thibord 2022, discovery meta-analysis of blood clots in the veins: up to 81,669 cases from 30 studies,
+    several ancestries
   p_value: '2.74E-09'
   p_value_num: 2.74e-09
   stat_significance: significant
@@ -65,7 +66,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "cross-ancestry GWAS meta-analysis, Table 1 (pmid-36154123#q2)"
   statistical_test: >-
-    Cross-ancestry GWAS meta-analysis
+    Genome-wide studies of several ancestries pooled
   n_cases: 81669
   curator: claude-opus-5-5
 - note: pmid-36154123

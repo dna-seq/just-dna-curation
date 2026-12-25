@@ -31,7 +31,7 @@ genotypes:
     matter far more, and this result says nothing useful about you on its own.
 - genotype: A/AT
   state: neutral
-  phenotype: 'Blood clots: 1 AT, 1.045× odds'
+  phenotype: 'Blood clots: 1 AT, 1.04× odds'
   conclusion: >-
     At this spot near the LIN54 gene you carry one copy of the AT version and one of the A version. In the
     largest genetic study of blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671
@@ -42,7 +42,7 @@ genotypes:
     cancer, pregnancy and hormones matter far more, and this result says nothing useful about you on its own.
 - genotype: AT/AT
   state: neutral
-  phenotype: 'Blood clots: 2 AT, 1.045× odds'
+  phenotype: 'Blood clots: 2 AT, 1.04× odds'
   conclusion: >-
     At this spot near the LIN54 gene you carry two copies of the AT version. In the largest genetic study of
     blood clots in the veins (Ghouse 2023: 81,190 people who had a clot and 1,419,671 who had not, from six

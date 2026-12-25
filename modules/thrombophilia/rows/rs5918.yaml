@@ -48,7 +48,7 @@ studies:
   study_design: case_control
   analysis_note: "case-control comparison (abstract)"
   statistical_test: >-
-    Case-control comparison (abstract)
+    Case-control comparison (read from the paper's summary)
   sample_size: 139
   sample_unit: individuals
   n_cases: 71
