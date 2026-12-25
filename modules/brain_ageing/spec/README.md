@@ -19,29 +19,32 @@ The report lists one section per entry below.
 
 - **Dementia: common spots, not counting the APOE gene:** Alzheimer's disease and the dementias related to it, in which
   memory and thinking slowly fail. 89 spots, from a study of European ancestry with 128,681 cases. Many of those cases do
-  not have dementia themselves: they told the study that a parent had it. So the figures describe that mixed group.
+  not have dementia themselves: they told the study that a parent, a brother or a
+  sister had it. So the figures describe that mixed group.
 - **Stroke: a blood clot or a bleed that cuts the brain's blood supply:** a stroke happens when part of the brain loses
-  its blood supply, most often because a clot blocks a vessel. 39 spots, from a study of five ancestry groups. Each row
+  its blood supply, most often because a clot blocks a vessel. 39 spots, from the large 2022 stroke study (GIGASTROKE) of
+  five ancestry groups. Each row
   says whether its figure is for any stroke or only for the kind caused by a clot.
 - **Stroke from a furred-up large artery: a clot on a narrowed vessel in the neck or head:** the kind of stroke in which
-  a clot forms where fatty deposits have narrowed a large artery. 3 spots. The stroke study looked at three kinds of
+  a clot forms where fatty deposits have narrowed a large artery. 3 spots. The large 2022 stroke study (GIGASTROKE) looked at three kinds of
   clot apart, because they have different causes, and this is one of them.
 - **Stroke from a clot that travelled from the heart, which an irregular heartbeat can throw:** the kind of stroke in
-  which a clot forms in the heart and is carried up to the brain. 5 spots, from the same study.
+  which a clot forms in the heart and is carried up to the brain. 5 spots, from the large 2022 stroke study (GIGASTROKE) that
+  all the stroke sections use.
 - **Stroke in one of the brain's smallest vessels, which leaves a small deep scar:** the kind of stroke in which one of
-  the fine vessels deep in the brain is blocked. 5 spots, from the same study.
+  the fine vessels deep in the brain is blocked. 5 spots, from the large 2022 stroke study (GIGASTROKE).
 - **Epilepsy of any kind: repeated seizures a doctor diagnoses:** epilepsy is a tendency to have seizures, which are
   bursts of abnormal electrical activity in the brain. 4 spots. One large study found the places and published no
   figure for the size of the effect, so a headline here gives a direction and no size. Where a text quotes a
   figure, it comes from a second study, in Finland, and may differ elsewhere.
 - **Generalised epilepsy: seizures that take in the whole brain from the start:** the form of epilepsy in which a seizure
-  begins on both sides of the brain at once. 20 spots, from the same study as the section on epilepsy of any kind, and
-  likewise with a direction and no size in the headline.
+  begins on both sides of the brain at once. 20 spots, from the same large study as the section on epilepsy of any
+  kind. It published no figure for the size of the effect, so a headline here gives a direction and no size.
 - **Parkinson's disease: common spots:** a disease that slowly affects movement, with shaking, stiffness and slowness.
   47 spots. 38 come from a study of European ancestry with 37,688 people who have the disease and 18,618 who have a
   close relative with it. They are only the spots that were new in that study; 52 others that it reports are not here
   yet. Nine come from a later study of four ancestry groups (European, East Asian, Latin American and African), with
-  49,049 people who have the disease. That study includes the first one, so its people are not extra to the first
+  49,049 people who have the disease and 18,618 who have a close relative with it. That study includes the first one, so its people are not extra to the first
   study's, and it cannot confirm the first 38. Rare changes in genes such as LRRK2 and GBA have larger effects and are
   not in this module.
 
@@ -49,7 +52,7 @@ The report lists one section per entry below.
 
 - **Tiers.** The letter says how well a spot's link to the condition is supported, never how large its effect is.
   **A**: found in a large study and seen again, pointing the same way, in a separate group of people. **B**: found in
-  one large study, with no separate group to confirm it yet.
+  one large study, and not firmly seen again. For some stroke spots a follow-up group pointed the same way, but weakly.
 
 ## The score for Alzheimer's disease
 
