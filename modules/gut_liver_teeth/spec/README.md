@@ -1,4 +1,4 @@
-# Gut, liver and teeth (version 0.3.7)
+# Gut, liver and teeth (version 0.3.8)
 
 This module reads places in your DNA linked to fifteen traits of the gut, the gullet, the liver and the teeth: common
 complaints such as haemorrhoids and gallstones, measures such as liver fat, and a few conditions a doctor treats.
@@ -149,6 +149,18 @@ section holds rows of more than one trait, its row names each.
 Where a share from common DNA spots is known, it is low: most of the differences between people come from something
 other than these spots. The family and twin figures are higher because they count all inherited influences. Bilirubin is
 the exception: much of its inherited part sits at the one gene this module reads.
+
+## What changed in 0.3.8
+
+- **Several statements about the studies were false and are corrected.** No result changed its direction.
+  - Barrett's oesophagus: the study's 16,790 people were 11,208 with the condition and 5,582 with gullet cancer.
+  - Liver fat estimated from blood tests: people were classed by a score from blood tests and body measures, and not by a diagnosis.
+  - Diverticular disease: 37 study lines rest on two biobanks and not three, so they count fewer people with the disease.
+  - Groin hernia: 19 spots now say where one of the follow-up groups had no result.
+  - rs2186797, haemorrhoids: a sentence on how many groups agreed is gone, because the study's own table contradicts itself there.
+- **Every gallstone headline with a figure says "/copy".**
+- The gallstone score's note says that it was built and tested in the same biobank.
+- No spot was added or removed.
 
 ## What changed in 0.3.7
 

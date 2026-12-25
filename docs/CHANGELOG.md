@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- gut_liver_teeth 0.3.8 on the polygon (digest 940e4a82d8f5): the four false study statements that held 0.3.7 are corrected, and
+  gallstone headlines say "/copy". Not in production.
 - big_five_personality_snps 3.2.14 on the polygon (digest 8a874322e379): nine spots leave letter U for C with a direction, their
   study tables having been read. Not in production.
 - gut_liver_teeth, the curator's points of the review of 0.3.7: liver fat estimated from blood tests no longer says its test ran on
