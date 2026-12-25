@@ -8,6 +8,7 @@ import shutil
 from pathlib import Path
 
 import pytest
+import yaml
 
 from just_dna_curation.check import Kind, check_panel
 
@@ -285,3 +286,38 @@ def test_an_identity_model_needs_no_intercept(folder: Path) -> None:
 
 def test_a_module_with_no_model_tables_is_not_checked(folder: Path) -> None:
     assert found(folder, Kind.MISSING) == {} and found(folder, Kind.RULE) == {}
+
+
+# ---- release_drugs: a gene no released drug uses holds up nothing
+
+def _second_gene_undefined(folder: Path, release: list[str] | None) -> str:
+    """The panel with a pair of a second gene that no haplotype line defines, and the module's release list."""
+    dip = folder / "seed" / "diplotypes.csv"
+    lines = rows(dip)
+    gene = "NUDT15"
+    write(dip, list(lines[0]), [*lines, {**lines[0], "gene": gene, "haplotype_a": "*1", "haplotype_b": "*2", "drug": ""}])
+    if release is not None:
+        (folder / "vocab.yaml").write_text(yaml.safe_dump({"release_drugs": release}))
+    return f"{gene} *2"
+
+
+def test_an_undefined_allele_of_a_gene_the_release_leaves_out_is_a_warning(folder: Path) -> None:
+    """drug_response, 2026-12-25: NUDT15 *2 stopped the export that would have given CYP2C19 *2 its missing lines."""
+    where = _second_gene_undefined(folder, ["clopidogrel"])
+    (folder / "rows").mkdir()
+    (folder / "rows" / "r.yaml").write_text(yaml.safe_dump(
+        {"verdict": "kept", "drug": "clopidogrel", "diplotype": {"gene": "CYP2C19", "haplotype_a": "*1", "haplotype_b": "*2"}}))
+    assert where not in found(folder, Kind.RULE)
+    assert "release leaves it out" in found(folder, Kind.UNVERIFIED)[where]
+
+
+def test_an_undefined_allele_of_a_released_gene_still_fails(folder: Path) -> None:
+    where = _second_gene_undefined(folder, ["clopidogrel", "azathioprine"])
+    (folder / "rows").mkdir()
+    (folder / "rows" / "r.yaml").write_text(yaml.safe_dump(
+        {"verdict": "kept", "drug": "azathioprine", "diplotype": {"gene": "NUDT15", "haplotype_a": "*1", "haplotype_b": "*2"}}))
+    assert where in found(folder, Kind.RULE)
+
+
+def test_without_a_release_list_every_gene_is_released(folder: Path) -> None:
+    assert _second_gene_undefined(folder, None) in found(folder, Kind.RULE)

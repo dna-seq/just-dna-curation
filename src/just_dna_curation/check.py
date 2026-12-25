@@ -1445,6 +1445,26 @@ def _declared_gaps(additions: Path, module: str) -> tuple[dict[tuple[str, str], 
     return out, findings
 
 
+def released_genes(folder: Path, dip: list[dict[str, str]]) -> set[str] | None:
+    """The genes a release writes, as the export picks them: those of a seed line or a curated row for a drug of
+    vocab.yaml's release_drugs. None when the module names no such list, so every gene is released."""
+    vocab = folder / "vocab.yaml"
+    raw = (yaml.safe_load(vocab.read_text(encoding="utf-8")) or {}).get("release_drugs") if vocab.is_file() else None
+    if raw is None:
+        return None
+    drugs = {str(x).strip().lower() for x in raw}
+    genes = {(r.get("gene") or "").strip() for r in dip if (r.get("drug") or "").strip().lower() in drugs}
+    for path in sorted((folder / "rows").glob("*.yaml")):
+        try:
+            row = yaml.safe_load(path.read_text(encoding="utf-8"))
+        except yaml.YAMLError:
+            continue  # check_rows says so of the row itself
+        if isinstance(row, dict) and isinstance(row.get("diplotype"), dict) and row.get("verdict") != "dropped" \
+                and str(row.get("drug") or "").strip().lower() in drugs:
+            genes.add(str(row["diplotype"].get("gene") or "").strip())
+    return genes
+
+
 def check_panel(folder: Path, module: str) -> list[Finding]:
     """A star-allele panel against itself, from the module's own files and no build (RM29).
 
@@ -1509,9 +1529,18 @@ def check_panel(folder: Path, module: str) -> list[Finding]:
             name = (r.get(col) or "").strip()
             if gene and name:
                 used[(gene, name)] += 1
+    released = released_genes(folder, rows(dip))
     for gene, name in sorted(used):
         if name not in defined.get(gene, {}):
             reason = undefinable.get((gene, name))
+            if released is not None and gene not in released:
+                # the export leaves this gene out, so the gap holds up nothing now: it kept CYP2C19's missing lines
+                # out of drug_response while NUDT15 and UGT1A1, never published, lacked a definition (2026-12-25)
+                findings.append(Finding(Kind.UNVERIFIED, module, dip, f"{gene} {name}",
+                                        f"named by {used[(gene, name)]} line(s) of {dip.name} and defined by no line of "
+                                        f"{hap.name}; no drug of release_drugs uses {gene}, so this release leaves it "
+                                        "out, and the definition is owed before one does"))
+                continue
             if reason in UNDEFINABLE_PERMANENT:
                 findings.append(Finding(Kind.COMPUTED, module, dip, f"{gene} {name} undefinable",
                                         f"named by {used[(gene, name)]} line(s) of {dip.name} and declared "

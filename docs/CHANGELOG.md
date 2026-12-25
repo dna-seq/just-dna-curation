@@ -1,5 +1,13 @@
 ## 2026-12-25
 
+- **`curate check panel` no longer refuses a module over a gene its release leaves out.** An allele a pair names and no
+  haplotype line defines fails the check, which is right where the export writes that gene, and wrong where
+  `release_drugs` leaves it out: NUDT15 `*2` and UGT1A1 `*28`, neither published, held drug_response's export shut since
+  24 December, and with it the either-letter lines CYP2C19 `*2` needs. Such a gap is now a warning naming the release that
+  leaves the gene out, and it still fails once a drug of that gene is released. Measured with just-dna-lite's own caller
+  on the published table and on ours: of the three genotypes in
+  https://github.com/dna-seq/just-dna-lite/issues/52, the published table names none of the two commonest `*2` carriers
+  and ours names all three.
 - **`curate check reader` lists the words of a study cell that stand nowhere else in the repository.** A sweep had cut words
   inside other words ("irriowel syndrome", "87ts" for "87 datasets") in the study cells of six modules, and no check read
   for it. On the rows before the repair it lists 33 words and all eleven kinds of damage are among them. A warning, printed

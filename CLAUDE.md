@@ -225,6 +225,10 @@ verdicts only.
   name, and a chromosome is read under the accession that report gives it (`3` is `NC_006585.3`), since a position
   read under the wrong name lands on another chromosome without looking like an error. No folder configured, no
   such build, no such contig: unknown, said once per reason rather than per row, and never a pass.
+- `uv run curate check panel` (part of `check rows`): a star-allele panel against its own files. An allele a pair names
+  and no haplotype line defines fails — **unless no drug of `vocab.yaml`'s `release_drugs` uses its gene**, when it is a
+  warning: the export leaves that gene out, so the gap holds up nothing until a drug of it is released, and a module may
+  carry a panel it has not published yet (drug_response's NUDT15 and UGT1A1 blocked every export for a day, 2026-12-25).
 - `uv run curate check seed [MODULE ...] [--csv FILE]`: each module's frozen `seed/` against the pull it came from,
   **naming every differing cell rather than counting them**, with what is known about each: declared as ours in
   `seed/DECLARED.csv` with its reason, or unknown. A module whose `seed/PULL.json` says nothing (one pulled before
