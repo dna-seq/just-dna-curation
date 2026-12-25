@@ -38,60 +38,59 @@ genotypes:
   state: neutral
   phenotype: 'Dementia: cannot be matched'
   conclusion: >-
-    At this spot, in or beside the gene LILRB1, you carry the same letter on both copies. The paper calls this
-    locus LILRB1/LILRB4, two genes close together; the row names the first. This spot has a C on one strand of the
-    DNA and a G on the other, so the two letters read the same whichever strand a file reports. The study does not
-    say which strand it read, and C is carried on about 59 per cent of European chromosomes, close enough to half
-    that frequency cannot tell the two apart either. For two copies of one letter the study's result therefore
-    cannot be lined up with what your file says, and no figure is given here. Dementia here is Alzheimer's disease
-    or a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis,
-    and someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
-    other people, the version the study measured went with 0.96 times the odds per copy, and whether you carry two
-    of that version or none of it cannot be told here. Everyone studied was of European ancestry, so the figure
-    may read differently elsewhere. This is an average difference between large groups and does not say whether
-    you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
-    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
-    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene LILRB1, you carry the same letter on both copies. This spot has a C on
+    one strand of the DNA and a G on the other, so the two letters read the same whichever strand a file
+    reports. The study does not say which strand it read, and C is carried on about 59 per cent of European
+    chromosomes, close enough to half that frequency cannot tell the two apart either. For two copies of one
+    letter the study's result therefore cannot be lined up with what your file says, and no figure is given
+    here. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure
+    from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia
+    or with a parent who had it, compared with 849,833 other people, the version the study measured went with
+    0.96 times the odds per copy, and whether you carry two of that version or none of it cannot be told here.
+    Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far
+    the largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking
+    and education. The strongest inherited factor known for dementia, the APOE type, is not in this section:
+    reading it needs two spots rather than one, and a separate module does that. Worries about memory go to a
+    doctor, who can test things a DNA file cannot.
 - genotype: C/G
   state: neutral
   phenotype: 'Lower dementia odds: 1 copy (0.96×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene LILRB1, you carry one C and one G. The paper calls this locus
-    LILRB1/LILRB4, two genes close together; the row names the first. This spot has a C on one strand of the DNA
-    and a G on the other, so the two letters read the same whichever strand a file reports; with one of each, that
-    makes no difference, because one copy of the version the study measured is what you carry either way. Dementia
-    here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case:
-    someone with the diagnosis, and someone who reported a parent with dementia. So a figure from it describes
-    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who
-    had it, compared with 849,833 other people, each copy of that version went with 0.96 times the odds, about 4
-    per cent lower odds per copy. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere. This is an average difference between large groups and does not say whether you will develop
-    dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing,
-    physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is
-    not in this section: reading it needs two spots rather than one, and a separate module does that. Worries
-    about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene LILRB1, you carry one C and one G. This spot has a C on one strand of
+    the DNA and a G on the other, so the two letters read the same whichever strand a file reports; with one
+    of each, that makes no difference, because one copy of the version the study measured is what you carry
+    either way. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two
+    kinds of person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So
+    a figure from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with
+    dementia or with a parent who had it, compared with 849,833 other people, each copy of that version went
+    with 0.96 times the odds, about 4 per cent lower odds per copy. Everyone studied was of European ancestry,
+    so the figure may read differently elsewhere. This is an average difference between large groups and does
+    not say whether you will develop dementia. Age is by far the largest factor, and the ones a person can
+    move are blood pressure, hearing, physical activity, smoking and education. The strongest inherited factor
+    known for dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and
+    a separate module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 - genotype: G/G
   state: neutral
   phenotype: 'Dementia: cannot be matched'
   conclusion: >-
-    At this spot, in or beside the gene LILRB1, you carry the same letter on both copies. The paper calls this
-    locus LILRB1/LILRB4, two genes close together; the row names the first. This spot has a C on one strand of the
-    DNA and a G on the other, so the two letters read the same whichever strand a file reports. The study does not
-    say which strand it read, and C is carried on about 59 per cent of European chromosomes, close enough to half
-    that frequency cannot tell the two apart either. For two copies of one letter the study's result therefore
-    cannot be lined up with what your file says, and no figure is given here. Dementia here is Alzheimer's disease
-    or a dementia related to it, and the study counted two kinds of person as a case: someone with the diagnosis,
-    and someone who reported a parent with dementia. So a figure from it describes that mixed group rather than
-    diagnosed people alone. Among 128,681 people with dementia or with a parent who had it, compared with 849,833
-    other people, the version the study measured went with 0.96 times the odds per copy, and whether you carry two
-    of that version or none of it cannot be told here. Everyone studied was of European ancestry, so the figure
-    may read differently elsewhere. This is an average difference between large groups and does not say whether
-    you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
-    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
-    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene LILRB1, you carry the same letter on both copies. This spot has a C on
+    one strand of the DNA and a G on the other, so the two letters read the same whichever strand a file
+    reports. The study does not say which strand it read, and C is carried on about 59 per cent of European
+    chromosomes, close enough to half that frequency cannot tell the two apart either. For two copies of one
+    letter the study's result therefore cannot be lined up with what your file says, and no figure is given
+    here. Dementia here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of
+    person as a case: someone with the diagnosis, and someone who reported a parent with dementia. So a figure
+    from it describes that mixed group rather than diagnosed people alone. Among 128,681 people with dementia
+    or with a parent who had it, compared with 849,833 other people, the version the study measured went with
+    0.96 times the odds per copy, and whether you carry two of that version or none of it cannot be told here.
+    Everyone studied was of European ancestry, so the figure may read differently elsewhere. This is an
+    average difference between large groups and does not say whether you will develop dementia. Age is by far
+    the largest factor, and the ones a person can move are blood pressure, hearing, physical activity, smoking
+    and education. The strongest inherited factor known for dementia, the APOE type, is not in this section:
+    reading it needs two spots rather than one, and a separate module does that. Worries about memory go to a
+    doctor, who can test things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q89

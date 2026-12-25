@@ -38,47 +38,51 @@ genotypes:
   phenotype: 'Lower Parkinson''s odds: 2 C (0.94×/copy)'
   conclusion: >-
     At this spot, in or beside the gene CD19, you carry two copies of C. Parkinson's disease slowly affects
-    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person as a
-    case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do not have
-    it but have a parent, brother, sister or child who does. So a figure from it describes that mixed group rather
-    than diagnosed people alone. Set against about 1.4 million other people, each copy of C went with 0.94 times
-    the odds, about 6 % lower odds per copy. C is on about 31 % of chromosomes in the study. Finland's FinnGen
-    study, which has 5,861 people with a Parkinson's diagnosis on record, did not show this: its result there was
-    too weak to point either way. Everyone in the study was of European ancestry, so the figure may read
-    differently elsewhere. This is an average difference between large groups and does not say whether you will
-    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
-    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of person
+    as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who do
+    not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed
+    group rather than diagnosed people alone. Set against about 1.4 million other people, each copy of C went
+    with 0.94 times the odds, about 6 % lower odds per copy. C is on about 31 % of chromosomes in the study.
+    FinnGen, a Finnish research project that links the DNA of about half a million volunteers to their health
+    records and has 5,861 people with a Parkinson's diagnosis on record, did not show this: its result there
+    was too weak to point either way. Everyone in the study was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you
+    will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are
+    not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 - genotype: C/G
   state: neutral
   phenotype: 'Lower Parkinson''s odds: 1 C (0.94×/copy)'
   conclusion: >-
     At this spot, in or beside the gene CD19, you carry one copy of C and one of G. Parkinson's disease slowly
     affects movement: shaking, stiffness and slowness are its best-known signs. The study counted two kinds of
-    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people who
-    do not have it but have a parent, brother, sister or child who does. So a figure from it describes that mixed
-    group rather than diagnosed people alone. Set against about 1.4 million other people, each copy of C went with
-    0.94 times the odds, about 6 % lower odds per copy. C is on about 31 % of chromosomes in the study. Finland's
-    FinnGen study, which has 5,861 people with a Parkinson's diagnosis on record, did not show this: its result
-    there was too weak to point either way. Everyone in the study was of European ancestry, so the figure may read
-    differently elsewhere. This is an average difference between large groups and does not say whether you will
-    develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
-    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
+    person as a case: 37,688 people with the disease, some of whom reported it themselves, and 18,618 people
+    who do not have it but have a parent, brother, sister or child who does. So a figure from it describes
+    that mixed group rather than diagnosed people alone. Set against about 1.4 million other people, each copy
+    of C went with 0.94 times the odds, about 6 % lower odds per copy. C is on about 31 % of chromosomes in
+    the study. FinnGen, a Finnish research project that links the DNA of about half a million volunteers to
+    their health records and has 5,861 people with a Parkinson's diagnosis on record, did not show this: its
+    result there was too weak to point either way. Everyone in the study was of European ancestry, so the
+    figure may read differently elsewhere. This is an average difference between large groups and does not say
+    whether you will develop the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and
+    they are not in this section. Shaking, stiffness or slowness that does not go away is for a doctor to look
+    at.
 - genotype: G/G
   state: neutral
   phenotype: 'Parkinson''s: 0 C copies'
   conclusion: >-
     At this spot, in or beside the gene CD19, you carry two copies of G and none of the C version this study
     measured. Parkinson's disease slowly affects movement: shaking, stiffness and slowness are its best-known
-    signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of whom reported
-    it themselves, and 18,618 people who do not have it but have a parent, brother, sister or child who does. So a
-    figure from it describes that mixed group rather than diagnosed people alone. Set against about 1.4 million
-    other people, each copy of C went with 0.94 times the odds, about 6 % lower odds per copy. C is on about 31 %
-    of chromosomes in the study, and you carry none of it. Finland's FinnGen study, which has 5,861 people with a
-    Parkinson's diagnosis on record, did not show this: its result there was too weak to point either way.
-    Everyone in the study was of European ancestry, so the figure may read differently elsewhere. This is an
-    average difference between large groups and does not say whether you will develop the disease. Rare changes in
-    genes such as LRRK2 and GBA have larger effects, and they are not in this section. Shaking, stiffness or
-    slowness that does not go away is for a doctor to look at.
+    signs. The study counted two kinds of person as a case: 37,688 people with the disease, some of whom
+    reported it themselves, and 18,618 people who do not have it but have a parent, brother, sister or child
+    who does. So a figure from it describes that mixed group rather than diagnosed people alone. Set against
+    about 1.4 million other people, each copy of C went with 0.94 times the odds, about 6 % lower odds per
+    copy. C is on about 31 % of chromosomes in the study, and you carry none of it. FinnGen, a Finnish
+    research project that links the DNA of about half a million volunteers to their health records and has
+    5,861 people with a Parkinson's diagnosis on record, did not show this: its result there was too weak to
+    point either way. Everyone in the study was of European ancestry, so the figure may read differently
+    elsewhere. This is an average difference between large groups and does not say whether you will develop
+    the disease. Rare changes in genes such as LRRK2 and GBA have larger effects, and they are not in this
+    section. Shaking, stiffness or slowness that does not go away is for a doctor to look at.
 studies:
 - note: pmid-31701892
   quote: q36

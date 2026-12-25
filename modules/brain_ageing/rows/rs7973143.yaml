@@ -6,11 +6,13 @@ verdict: added
 verdict_reason: >-
   A lead of the GIGASTROKE consortium's 2022 cross-ancestry meta-analysis, Supplementary Table 4A
   (pmid-36180795#q70): the table prints T as the effect allele against A, frequency 0.5994999999999999, odds ratio
-  1.03 with an interval of 1.02-1.05, probability 5.833e-09, in 99044 events out of 1529760. The measured outcome is
-  any stroke, which here means a clot or a bleed. Tier B: Supplementary Table 14 gives this place a confidence of
-  intermediate (pmid-36180795#q71), which means the repeat held in one of the two follow-ups and not in both. The
-  paper marks the locus as new. No weight. Gene: ANKRD33, the nearest label the paper gives, never a claim about
-  cause.
+  1.03 with an interval of 1.02-1.05, probability 5.833e-09, in 99044 events out of 1529760. The measured outcome
+  is any stroke, which here means a clot or a bleed. Tier B: Supplementary Table 14 gives this place a confidence
+  of intermediate (pmid-36180795#q71), which means the repeat held in one of the two follow-ups and not in both.
+  The paper marks the locus as new. No weight. Gene: ANKRD33, the nearest label the paper gives, never a claim
+  about cause. The two letters are mirror letters, and the row carries no strand_unconfirmed because the frequency
+  settles which is meant: the study prints T at 0.60, and T is the commoner letter in every 1000 Genomes group
+  (0.52 to 0.67), so swapped letters would read under one half in any mix of ancestries.
 tier:
   value: B
   cites:

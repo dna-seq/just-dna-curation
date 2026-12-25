@@ -10,7 +10,10 @@ verdict_reason: >-
   one of the brain's smallest vessels, which leaves a small deep scar. Tier A: Supplementary Table 14 gives this
   place a confidence of high (pmid-36180795#q117), which means it was seen again in the separate set of 89,084
   people the authors gathered, in the same direction. The paper marks the locus as already known. No weight. Gene:
-  PMF1, the nearest label the paper gives, never a claim about cause.
+  PMF1, the nearest label the paper gives, never a claim about cause. The two letters are mirror letters, and the
+  row carries no strand_unconfirmed because the frequency settles which is meant: the study prints G at 0.62, the
+  1000 Genomes carry G on 0.64 to 0.67 of chromosomes in every group but the African one (0.50), and swapped
+  letters would read about 0.36.
 tier:
   value: A
   cites:

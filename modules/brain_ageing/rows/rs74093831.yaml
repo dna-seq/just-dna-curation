@@ -35,51 +35,53 @@ genotypes:
   state: neutral
   phenotype: 'Higher dementia odds: 2 A (1.06×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene IGH, you carry two copies of A. The paper calls this locus the IGH gene
-    cluster, a dense region of antibody genes; the row names the region rather than one gene. Dementia here is
-    Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case: someone
-    with the diagnosis, and someone who reported a parent with dementia. So a figure from it describes that mixed
-    group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who had it,
-    compared with 849,833 other people, each copy of A went with 1.06 times the odds, about 6% higher odds per
-    copy. A is carried on about 27.4% of chromosomes in the study. Everyone studied was of European ancestry, so
-    the figure may read differently elsewhere. This is an average difference between large groups and does not say
-    whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
-    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
-    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
-    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    At this spot, in or beside the gene IGH, you carry two copies of A. This spot lies in the IGH gene
+    cluster, a dense region of antibody genes, and no single gene there is singled out. Dementia here is
+    Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case:
+    someone with the diagnosis, and someone who reported a parent with dementia. So a figure from it describes
+    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent
+    who had it, compared with 849,833 other people, each copy of A went with 1.06 times the odds, about 6%
+    higher odds per copy. A is carried on about 27.4% of chromosomes in the study. Everyone studied was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between
+    large groups and does not say whether you will develop dementia. Age is by far the largest factor, and the
+    ones a person can move are blood pressure, hearing, physical activity, smoking and education. The
+    strongest inherited factor known for dementia, the APOE type, is not in this section: reading it needs two
+    spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can test
+    things a DNA file cannot.
 - genotype: A/C
   state: neutral
   phenotype: 'Higher dementia odds: 1 A (1.06×/copy)'
   conclusion: >-
-    At this spot, in or beside the gene IGH, you carry one copy of A and one of C. The paper calls this locus the
-    IGH gene cluster, a dense region of antibody genes; the row names the region rather than one gene. Dementia
-    here is Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case:
+    At this spot, in or beside the gene IGH, you carry one copy of A and one of C. This spot lies in the IGH
+    gene cluster, a dense region of antibody genes, and no single gene there is singled out. Dementia here is
+    Alzheimer's disease or a dementia related to it, and the study counted two kinds of person as a case:
     someone with the diagnosis, and someone who reported a parent with dementia. So a figure from it describes
-    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent who
-    had it, compared with 849,833 other people, each copy of A went with 1.06 times the odds, about 6% higher odds
-    per copy. A is carried on about 27.4% of chromosomes in the study. Everyone studied was of European ancestry,
-    so the figure may read differently elsewhere. This is an average difference between large groups and does not
-    say whether you will develop dementia. Age is by far the largest factor, and the ones a person can move are
-    blood pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
-    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a separate
-    module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
+    that mixed group rather than diagnosed people alone. Among 128,681 people with dementia or with a parent
+    who had it, compared with 849,833 other people, each copy of A went with 1.06 times the odds, about 6%
+    higher odds per copy. A is carried on about 27.4% of chromosomes in the study. Everyone studied was of
+    European ancestry, so the figure may read differently elsewhere. This is an average difference between
+    large groups and does not say whether you will develop dementia. Age is by far the largest factor, and the
+    ones a person can move are blood pressure, hearing, physical activity, smoking and education. The
+    strongest inherited factor known for dementia, the APOE type, is not in this section: reading it needs two
+    spots rather than one, and a separate module does that. Worries about memory go to a doctor, who can test
+    things a DNA file cannot.
 - genotype: C/C
   state: neutral
   phenotype: 'Dementia: 0 A copies'
   conclusion: >-
     At this spot, in or beside the gene IGH, you carry two copies of C and none of the A version this study
-    measured. The paper calls this locus the IGH gene cluster, a dense region of antibody genes; the row names the
-    region rather than one gene. Dementia here is Alzheimer's disease or a dementia related to it, and the study
+    measured. This spot lies in the IGH gene cluster, a dense region of antibody genes, and no single gene
+    there is singled out. Dementia here is Alzheimer's disease or a dementia related to it, and the study
     counted two kinds of person as a case: someone with the diagnosis, and someone who reported a parent with
     dementia. So a figure from it describes that mixed group rather than diagnosed people alone. Among 128,681
-    people with dementia or with a parent who had it, compared with 849,833 other people, each copy of A went with
-    1.06 times the odds, about 6% higher odds per copy. A is carried on about 27.4% of chromosomes in the study,
-    and you carry none of it. Everyone studied was of European ancestry, so the figure may read differently
-    elsewhere. This is an average difference between large groups and does not say whether you will develop
-    dementia. Age is by far the largest factor, and the ones a person can move are blood pressure, hearing,
-    physical activity, smoking and education. The strongest inherited factor known for dementia, the APOE type, is
-    not in this section: reading it needs two spots rather than one, and a separate module does that. Worries
-    about memory go to a doctor, who can test things a DNA file cannot.
+    people with dementia or with a parent who had it, compared with 849,833 other people, each copy of A went
+    with 1.06 times the odds, about 6% higher odds per copy. A is carried on about 27.4% of chromosomes in the
+    study, and you carry none of it. Everyone studied was of European ancestry, so the figure may read
+    differently elsewhere. This is an average difference between large groups and does not say whether you
+    will develop dementia. Age is by far the largest factor, and the ones a person can move are blood
+    pressure, hearing, physical activity, smoking and education. The strongest inherited factor known for
+    dementia, the APOE type, is not in this section: reading it needs two spots rather than one, and a
+    separate module does that. Worries about memory go to a doctor, who can test things a DNA file cannot.
 studies:
 - note: pmid-42237039
   quote: q54
