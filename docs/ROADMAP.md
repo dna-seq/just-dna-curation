@@ -43,7 +43,6 @@ best grade under that line:
 | heart_vessels | systolic pressure | PGS003075 | 16,283 | beta 2.12 |
 | heart_vessels | diastolic pressure | PGS002895 | 15,687 | beta 1.14 |
 | brain_ageing | Alzheimer's disease | PGS004008 | 5,663 | AUROC 0.615 |
-| bodybuilding | lean mass | PGS005315 | 630 | HR 1.06 |
 
 None for stroke and insomnia (0.53 and 0.52, close to a coin toss), nor for the sections whose scores measure
 something else: fractures, eczema, fatty liver, alcohol cirrhosis. Bilirubin's is five variants of one reported gene.
@@ -51,7 +50,9 @@ Every Alzheimer's
 score includes APOE, which that module's rows leave out on purpose, so its section says so in words beside the rank.
 
 **Published scores that grade Low come out:** eight of personality's eleven (PGS001091, PGS001021 and PGS001022 stay)
-and eight of bodybuilding's nine (PGS005315 stays). Coronary's two excluded ones are out in 2.4.6.
+and all nine of bodybuilding's. Its ninth, PGS005315, is graded Moderate, but the PGS Catalog
+holds no test of it on muscle: its figures are for new heart failure and for stopping a blood pressure drug (the module
+seat, 654864927). So bodybuilding carries no score, and its README says why. Coronary's two excluded ones are out in 2.4.6.
 `curate check scores` refuses an excluded score.
 
 **Done when** each built module's sections carry their High and Moderate scores, a cohort report shows them, and a
