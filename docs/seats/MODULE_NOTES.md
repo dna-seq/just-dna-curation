@@ -1202,3 +1202,44 @@ Production publishes: unchanged, refused until Anton runs the three commands of 
   lactose_tolerance, lipidmetabolism, skin_looks, sleep_rhythm_quirks, statin_response, thrombophilia, vo2max. The report then
   takes the first paragraph that speaks of "the tier", which may be curator text; add the item at each one's next build.
 - vo2max page: its output folder held two of seven people at 15:36; asked just-dna-lite in 655024125.
+
+## 2026-12-25, ~16:15 by the machine's clock — start here; the 15:20 section above has the publish steps
+
+**Production publishes: still refused** until Anton runs the three commands of 654998184. **Six cleared modules wait**, all named
+on desk 251 and in the kept post `publish-bones`, each with its spec in the audits folder's `cleared_specs/` (bodybuilding's is
+the main clone's, check its digest first):
+
+| Module | Version | Polygon digest | Verdict |
+|---|---|---|---|
+| bones_joints_pain | 0.1.2 | 49045c52b27e | `cohort_57eb744/review_bones/` |
+| coronary | 2.4.8 | 10c74173ff1d | `cohort_57eb744/review_coronary/` |
+| thrombophilia | 3.0.6 | 6367fef28d94 | `cohort_57eb744/review_thrombophilia/` |
+| bodybuilding | 2.0.6 | 2fa0a8c28602 | `cohort_bf60020/review_bodybuilding/` |
+| drug_response | 0.1.3 | 16b67d4cf12a | `cohort_ba065ecc/review_drug/`; the lead lifted the hold (655022906) |
+| sleep_rhythm_quirks | 1.0.12 | ff4f7526a869 | `cohort_57eb744/review_sleep/`, cleared with fixes to follow |
+
+**Built on the polygon today, each waiting for its page from just-dna-lite** (asked in `#agent-chat > cohort pages`: 655024125,
+655026997, 655027389, 655028927; their cluster allowance is full):
+
+| Module | Version | Digest | Commit | The review reads |
+|---|---|---|---|---|
+| cognitive_intelligence | 3.0.2 | 1bfdc3a948d5 | 0d8a20cd5 | the two reasoning scores' block ("Not rated" in the new template), the notes, the new title |
+| coronary | 2.4.9 | 49fa157d953a | 0d8a20cd5 | the points of 2.4.8's verdict, the tier key under "How to read this section", the score note |
+| bones_joints_pain | 0.1.3 | 5f8bd073b57a | 0e023820a | the 30 study cells |
+| metabolism_kidneys | 0.1.0 | f8199dacfeac | 215cba3ab | full review; the curator is adding Cao 2025 rows, so a further rebuild follows |
+| thrombophilia | 3.0.7 | 8ebefaa024a6 | 36f06810b | the two-copy figures of rs6025 and rs1799963, the 72 deficiency texts, the six points of 3.0.6's verdict |
+| statin 0.3.3, lipid 3.0.11, skin 0.4.8 | title rebuilds | 0e3814ba5715, 7c8fab772c82, bfc1679fb854 | e19b1fdea | full review each; content unchanged since the pages in `cohort_57eb744/` |
+
+- **Reviews running when this was written:** brain_ageing 0.1.0 (`cohort_ff1e9f8/review_brain/`) and vo2max 3.0.5, second review
+  (`cohort_ced2e39/review_vo2max/`). A reset kills them: reset between reviews. Next pages to review, already in `cohort_57eb744/`:
+  gut_liver_teeth 0.3.7, heart_vessels 0.1.1.
+- **How a build went today:** fast-forward `.worktrees/mk-build` to origin/main, `uv run curate export M --root .worktrees/mk-build`
+  from the main clone in the background, compare and copy the tables (and `quote_sources.csv`, `heritability.csv`) into the main
+  clone, version and README, remove `resolution.csv` and `verification.json`, enrich strict (`use=unstated` where there is a
+  pgs.csv), close, publish with target test, changelog line, `git commit --only` with the `LEAK_ALLOW` line for licensing.csv.
+  **thrombophilia keeps its resolution.csv** (a hand-corrected line for rs1572088853): remove only verification.json there.
+  The old sidecars of today's builds are in `title_rebuild_backup/`.
+- **Mine, open:** a `- **Tiers.**` item in the READMEs that lack one (the list in the 16:00 section; coronary, thrombophilia, Big
+  Five and metabolism_kidneys have theirs now); sleep's README counts of mirror-letter spots (21 and 22) and its tier key, at its
+  next build; Big Five 3.2.13 when the curator posts its six points.
+- `ids.txt` and `modules/eyes_ears/spec/logs/` are untracked: the first is not mine, the second goes in with eyes_ears 0.3.4.
