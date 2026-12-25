@@ -35,6 +35,12 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   row is named `chrom-pos-LONG-SHORT`. In a seeded module the rs-keyed row is marked `dropped`, or the seed's lines come back.
 - **`check indels` and `check alleles` on other builds need `CURATION_ASSEMBLIES`**; the lead sent the folder by direct message
   (654985029). It is the machine's and is not written here.
+- **Never `git stash` in this shared clone to get a pull through** (2026-12-25): the stash took the module seat's uncommitted
+  `spec/` files in the middle of its build, and the pop then conflicted on a log it had gone on writing. I put the files back by
+  hand from the stash, which is still listed (stash@{0}, never dropped). When a push is refused, rebase in a worktree under
+  `.worktrees/` and push from there.
+- **brain_ageing's 24 epilepsy rows carry no effect entry and no figure in a headline** (43cc0f54e, 593d3ba17, the lead's call
+  654987707): the scan prints no size, and the Finnish number lives in the reader's text.
 - **A trial export while the module seat's README lacks a section's line**: copy the rows, vocabulary and notes into a throwaway
   worktree (`.worktrees/`), add a stand-in line there, export with `--root`, remove the worktree.
 - **Asked of me and done, 2026-12-25:** four insertions and deletions that were written backwards (c2defd85, 7726b369); the lipid
