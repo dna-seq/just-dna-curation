@@ -4,6 +4,21 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- Plan review done (649709884, 2026-12-13): the pilot's checks and wording folded into REQUIREMENTS.md. Waits for its turn in the queue.
+- The model-reviewer's answer to the urate plan (654972948): change the rows on its word.
+- The module seat builds 0.1.0 from the urate section; fix what the build or the page review reports.
+- Three urate leads held, each with its reason in `corpus/pmid-38658550.md`: rs62257806 (its rs number and its position
+  disagree), rs587601104 and rs10910845 (the strand differs between GRCh37 and GRCh38, in the rearranged part of
+  chromosome 1). The last two can be written with their GRCh38 letters once the lead says how a row records a study's
+  letters on another build's strand.
+- Kidney stones pilot (Hao 2023), as REQUIREMENTS.md describes it.
+- Gout as a diagnosis (Major 2024, PMID 39406924) when its paper can be read; kept apart from the urate level.
+- Deferred: a second study per urate lead for tier A. Cho 2024 contains UK Biobank and CKDGen, so only a study with
+  neither can confirm a lead.
 
 ## Done
+
+- 2026-12-25: the vocabulary and the urate section, 348 rows from Cho 2024's Supplementary Data 2, tier B, no weight.
+  The frequencies come from the deposited summary statistics (`corpus/db-gwas-catalog-gcst90319904.md`). Twelve
+  mirror-letter spots carry `strand_unconfirmed`. Three probabilities are too small for a number and are left unverified.
+  The generator is `urate/rows.py` in the account's curator-scripts folder.
+- 2026-12-13: plan review of the first draft (649709884), folded into REQUIREMENTS.md.

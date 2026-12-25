@@ -18,6 +18,7 @@ stay in `lipidmetabolism`. Sections:
 | sugar | youth-onset type 2 diabetes | Srinivasan 2021 |
 | body | waist-to-hip ratio | Lotta 2018 |
 | kidneys | kidney stones | Hao 2023 |
+| urate | urate level in the blood | Cho 2024 (PMID 38658550), its 351 cross-ancestry leads (added 2026-12-25) |
 | thyroid | thyroid-stimulating hormone (TSH) level | Zhou 2020; Williams 2023 |
 | metabolites | eicosanoids | Rhee 2023 (Decision 3) |
 | metabolites | blood metabolome | Feofanova 2020 (Decision 3) |
@@ -43,8 +44,9 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 - **A variant in two traits** is one row per release question: the displayed trait is the one its section asks about,
   never chosen by the smaller P across traits; no tier passes between traits; the other trait is a `locus_overlap:`
   flag; a variant in another just-dna module (a diabetes or lipid module) is flagged `also_in:<module>`.
-- **Not here:** fatty liver and urate or gout, named in the overlap note without a source in the plan, wait for the
-  scout.
+- **Not here:** fatty liver, named in the overlap note without a source in the plan, waits for the scout. Gout as a
+  diagnosis waits for Major 2024 (PMID 39406924), whose paper is closed: the urate section reports a level and never
+  gout (amended 2026-12-25, when the scout's urate source was read).
 
 ## What counts as evidence
 
@@ -89,6 +91,12 @@ its tables or supplement, never from memory or the GWAS Catalog alone. Every row
 3. Later increments: type 2 diabetes (its diagnosed-case leads; youth-onset and adult kept apart; the existing
    diabetes module's coverage checked before expanding), waist-to-hip ratio, TSH level, then
    the metabolites and mitochondrial traits; replication (A against B) trait by trait.
+
+**Amended 2026-12-25: urate went first.** The scout queued Cho 2024 on 13 December and its text and tables were in the
+cache, so the urate section was written before the kidney stones pilot, which stays next. The plan went to the
+model-reviewer the same day (654972948). The urate rows give a figure in mg/dl for the effect allele against the other and
+never per copy, because the paper states no dosage model; they are tier B throughout, because the paper pools UK Biobank
+and the kidney consortium's earlier results and tests none of its leads in a separate group.
 
 ## Decisions left to the module's author
 

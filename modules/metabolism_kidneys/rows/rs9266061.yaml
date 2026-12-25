@@ -1,0 +1,108 @@
+rsid: rs9266061
+gene: LINC02571
+group: urate_lead
+trait: serum_urate
+verdict: added
+verdict_reason: >-
+  A lead of the cross-ancestry analysis of Cho 2024, Supplementary Data 2 (pmid-38658550#q173): the table prints A
+  as the effect allele against G, effect 0.0223 with a standard error of 0.0025, probability 1.328e-18, at
+  6:31319288 on GRCh37 (pmid-38658550#q7), which is where Ensembl's GRCh37 record puts this rs number. The table
+  prints no frequency. The summary statistics the authors deposited (pmid-38658550#q13) give A a frequency of
+  0.716 (db-gwas-catalog-gcst90319904#q151), on a line whose alleles, effect, standard error and probability equal
+  the table's. Unit: mg/dl, which the paper states for its own UK Biobank and Korean analyses (pmid-38658550#q5,
+  pmid-38658550#q6); it does not state the unit of the consortium results it pools with them. It states no dosage
+  model, so the texts attach the figure to the version and never to a count of copies. Tier B: genome-wide
+  significant in a pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the 22,607 further
+  Koreans served a score only (pmid-38658550#q8). The study contains UK Biobank and the kidney consortium's
+  earlier results, so a later study reusing either cannot confirm it. No weight. Gene: LINC02571, from the table's
+  Associated Gene column (LINC02571;HLA-B, intergenic), a label and never a claim about cause.
+tier:
+  value: B
+  cites:
+  - pmid-38658550#q173
+  - pmid-38658550#q2
+  - pmid-38658550#q8
+effect:
+  effect_allele: A
+  effect_size: 0.0223
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the A version against G; the dosage model is not stated
+  effect_model: unknown
+  direction: higher
+  weight_scale: none
+  cites:
+  - pmid-38658550#q173
+  - pmid-38658550#q5
+genotypes:
+- genotype: A/A
+  state: neutral
+  phenotype: 'Higher urate: 2 A (+0.0223 mg/dl)'
+  conclusion: >-
+    At this spot, between the genes LINC02571 and HLA-B, you carry two copies of A. Urate is a waste product the
+    body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level
+    in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
+    million people of several ancestries, the A version went with a urate level 0.0223 mg/dl higher than the G
+    version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a usual
+    level. The study does not state how two copies compare with one. A is on about 72 % of chromosomes in the
+    study. The study did not check its findings again in a separate group of people, which would have made them
+    more certain. This is an average difference between large groups: it does not tell you your own level, which a
+    blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is not
+    a diagnosis.
+- genotype: A/G
+  state: neutral
+  phenotype: 'Higher urate: 1 A (+0.0223 mg/dl)'
+  conclusion: >-
+    At this spot, between the genes LINC02571 and HLA-B, you carry one copy of A and one of G. Urate is a waste
+    product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When
+    the level in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of
+    about one million people of several ancestries, the A version went with a urate level 0.0223 mg/dl higher than
+    the G version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a
+    usual level. The study does not state how two copies compare with one. A is on about 72 % of chromosomes in
+    the study. The study did not check its findings again in a separate group of people, which would have made
+    them more certain. This is an average difference between large groups: it does not tell you your own level,
+    which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This
+    is not a diagnosis.
+- genotype: G/G
+  state: neutral
+  phenotype: 'Urate: 0 A copies'
+  conclusion: >-
+    At this spot, between the genes LINC02571 and HLA-B, you carry two copies of G and none of the A version this
+    study measured. Urate is a waste product the body makes as it recycles old cells and digests some foods, and
+    the kidneys clear most of it. When the level in the blood stays high for years, crystals can form in a joint,
+    which is gout. In a pooled study of about one million people of several ancestries, the A version went with a
+    urate level 0.0223 mg/dl higher than the G version. People in the study's groups averaged between 4.7 and 5.4
+    mg/dl, so this is roughly 0.4 % of a usual level. The study does not state how two copies compare with one. A
+    is on about 72 % of chromosomes in the study, and you carry none of it. The study did not check its findings
+    again in a separate group of people, which would have made them more certain. This is an average difference
+    between large groups: it does not tell you your own level, which a blood test measures. Kidney function, body
+    weight, alcohol and some medicines move the level too. This is not a diagnosis.
+studies:
+- note: pmid-38658550
+  quote: q173
+  role: anchor
+  trait: serum_urate
+  population: >-
+    1,029,323 people pooled from UK Biobank, the CKDGen consortium and the Korean Genome and Epidemiology Study:
+    mostly of European and East Asian ancestry, with African American, South Asian and Hispanic participants
+  ancestry:
+  - EUR
+  - EAS
+  - AFR
+  - SAS
+  - AMR
+  study_design: gwas_meta_analysis
+  p_value: '1.328e-18'
+  p_value_num: 1.328e-18
+  stat_significance: significant
+  sample_size: 1029323
+  sample_unit: individuals
+  effect_allele: A
+  effect_size: 0.0223
+  effect_measure: beta
+  effect_unit: >-
+    mg/dl of urate in the blood for the A version against G; the dosage model is not stated
+  analysis_note: "fixed-effect inverse-variance-weighted meta-analysis (METAL) of UK Biobank European and non-European, CKDGen cross-ancestry and KoGES; Supplementary Data 2; standard error 0.0025; the sample size is the analysis's whole, not this variant's own"
+  statistical_test: >-
+    Results from several large collections of people pooled, each weighted by how precise its own estimate was
+  curator: claude-fable-5-2

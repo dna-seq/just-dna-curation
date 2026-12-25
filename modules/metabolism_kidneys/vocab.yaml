@@ -1,0 +1,81 @@
+# Metabolism and kidneys: the module's own vocabulary.
+#
+# Started 2026-12-25 with the urate section. A level is not a diagnosis: the urate rows report a blood level and
+# never gout, which waits for a study of diagnosed people (REQUIREMENTS.md, "Diagnosed cases").
+
+traits:
+  # The level of urate in the blood. "urate measurement" is the term the study's own deposit in the GWAS Catalog
+  # carries (GCST90319904); checked current on 2026-12-25.
+  serum_urate: EFO_0004531
+
+tiers:
+  - name: A
+    priority: high
+    holds: >-
+      a lead of the source scan that replicated: in the paper's own independent replication sample, or genome-wide
+      significant in a later scan of the same trait whose sample is independent of the source's, same allele and
+      direction
+  - name: B
+    priority: medium
+    holds: >-
+      a lead of the source scan, genome-wide significant there only
+  - name: C
+    priority: low
+    holds: >-
+      not genome-wide significant for the trait: a suggestive lead, a multi-trait or proxy signal, a small study's
+      finding. Kept in a research queue, not in a release
+  - name: D
+    priority: low
+    holds: >-
+      contradicted convincingly: the opposite direction, or a well-powered study that found nothing, in a larger
+      look at the same trait, after alleles, endpoint, ancestry and shared participants are aligned
+
+neutral_tiers: [C, D]
+
+groups:
+  urate_lead:
+    method: gwas-lead
+    category: "Urate in the blood: the waste product that causes gout when it stays high"
+    source: >-
+      Cho 2024 (PMID 38658550), Supplementary Data 2, the 351 leads of its cross-ancestry meta-analysis; each
+      effect allele's frequency from the summary statistics the authors deposited (GWAS Catalog GCST90319904)
+
+directions: [higher, lower, unknown]
+
+orientation: >-
+  the effect allele exactly as the source table prints it
+
+headline:
+  serum_urate: {name: "Urate", unit: "mg/dl", higher: "Higher urate", lower: "Lower urate"}
+
+weight_scales:
+  none:
+    compute: none
+    groups: [urate_lead]
+
+significance:
+  significant: 5.0e-8
+  suggestive: 1.0e-5
+
+flags:
+  - "also_in:"
+  - "locus_overlap:"
+  - eur_only_evidence
+  - single_study
+  - strand_unconfirmed
+
+heritability:
+  - trait: "Urate in the blood"
+    kind: snp
+    value: "0.0874–0.1187"
+    cites: ["pmid-38658550#q10"]
+    groups: [urate_lead]
+    short: "Urate, from common spots"
+    note: "8.74 % of the differences between people in Europeans and 11.87 % in East Asians: what common spots across the genome explain together, in the study these rows come from"
+  - trait: "Urate in the blood"
+    kind: family
+    value: "0.30–0.70"
+    cites: ["pmid-38658550#q12"]
+    groups: [urate_lead]
+    short: "Urate, everything inherited"
+    note: "30 to 70 %, as the study's introduction gives it from an earlier source this module has not read itself"
