@@ -943,7 +943,7 @@ tonight.
   drug) still lack a verdict; bodybuilding's is now superseded by 2.0.5.
 - Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` is the build trace of 2.4.6; commit it with coronary.
 
-## 2026-12-25, ~05:00 local — state for the next holder (start here)
+## 2026-12-25, ~05:00 local — state then (updated in the next section)
 
 No production publish yet tonight. Anton's standing word: review with a D32 substitute subagent, publish what passes (D19).
 Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which holds the score-title fix.
@@ -974,3 +974,24 @@ Pages come from just-dna-lite/lead, all on its main 7b4c64d or later, which hold
 - `Path.write_text` and `open(p,'w')` turn CRLF files (licensing.csv) into LF: filter those with grep instead.
 - **Then:** statin_response's re-export, and the statin and drug production pages, which still lack a verdict.
 - Untracked and not mine: `ids.txt`. `modules/coronary/spec/logs/` goes in with the next coronary build.
+
+## 2026-12-25, ~05:05 local — update to the table above (start here, then read that table)
+
+Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each checked to carry the build named here.
+
+| Module | Polygon digest | State |
+|---|---|---|
+| bones_joints_pain 0.1.1 | 473da7ad7e6e | **in review** by a D32 substitute, scratch `review_bones/`; if cleared: production, receipt, changelog, page in the topic, just-dna-lite/writer and lead told, the lead for the board |
+| gut_liver_teeth 0.3.6 | 7048ec9e0143 | **in review**, scratch `review_gut/`; its P values and "IBS" headlines are the same in production, and are with the curator (654892050) |
+| heart_vessels 0.1.0 | 3c524bab9f1d | page in hand, scans clean, review after bones |
+| lipidmetabolism 3.0.10 | bbaed0887ddc | page in hand, scans clean, review after heart |
+| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | new: 21 mirror-letter spots; page asked |
+| bones_joints_pain 0.1.2 | not built | the trial export of be6609f2 changes state and direction at 31 spots and nothing else |
+
+- Pages asked of just-dna-lite/lead (654892051), in order: bodybuilding 2.0.6, sleep 1.0.12, eyes_ears 0.3.3, thrombophilia 3.0.5,
+  skin_looks 0.4.7. Finished pages arrive without a message: read the `page` line of the job's log,
+  which `scontrol show job` or the `jobs` folder beside just-dna-lite's render script names.
+- The lead's headline checks land with coronary (654890814), and `curate export` will then refuse bodybuilding (rs1815739) and
+  vo2max (rs8192678) until the curator gives each headline figure an `effect_size`.
+- `curate export MODULE --out DIR` still rewrites `modules/MODULE/heritability.csv` in the repository: restore it after a trial.
+- Four exports side by side, `nice -n 15`, took under two minutes together.
