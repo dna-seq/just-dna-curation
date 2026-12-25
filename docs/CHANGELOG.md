@@ -1,5 +1,13 @@
 ## 2026-12-25
 
+- **`curate fetch --supplement` says "did not arrive, run it again" (exit 3) where Europe PMC's archive timed out or broke
+  off.** It said "would not serve them", which is another answer; PMID 40216741's 19 files come down after the fix.
+- **`curate check phenotypes` reads a gzip upload under a `.txt` name and a space-separated one.** Run again: migraine moves
+  from "cannot tell" to "not backwards", the others keep their answers (`docs/SELF_REPORT_CHECKS.md`).
+- RM38: the colour model's judging rules are complete and were read by a critic before any fit
+  (`docs/COLOUR_VALIDATION.md`); the scripts that read, join, fill in, split and fit are in `scripts/colour_model/`.
+  No model is fitted yet and no held-out person has been read.
+
 - **A genotype may carry its own `effect_size`**, written on its line in place of the row's: two copies of factor V Leiden are
   11.45 times the odds, and our export gave that line the 4.22 of one copy. A study of the row must state the figure. The
   published format already allowed it. The two thrombophilia rows that need it are the curator's to fill.

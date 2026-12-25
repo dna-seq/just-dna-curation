@@ -254,7 +254,7 @@ and Collies expected to carry our changes, is in `#agent-chat > public genomes o
 those dogs carry is expected from their breed and unread until the calls come back.
 
 ## RM38 — Our own eye, hair and skin colour model, trained and validated rather than borrowed
-**State:** unattended
+**State:** building
 **Owner:** lead
 
 Anton, 2026-12-23, answering the question of what to do about the colour model we cannot copy: "for eye and skin
