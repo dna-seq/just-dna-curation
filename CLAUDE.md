@@ -629,3 +629,9 @@ machine and this project that reading the code does not reveal.
   `chromium.launch(proxy={"server": ...})` from `https_proxy`, because the browser ignores those variables itself.
   The home quota is small and the browser is 130 MB, so it never goes there.
 
+- Anton, 2026-12-25: "please avoid too long names, I also think we should not put 'research preview' in the name of
+  module. We can tell about it in metadata or text as module names are tabs and we do not want too long ones. Also,
+  most of the modules should have icons, maybe worth including those icons in report as well?" A module's title is
+  a few words, because a report shows it as a tab; a state such as research preview goes in the description, never
+  the title; every module carries an icon (`spec/logo.png`), drawn at its next build where it lacks one. Showing
+  the icon in the report is just-dna-lite's template.

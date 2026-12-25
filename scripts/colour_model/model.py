@@ -118,12 +118,17 @@ def scores(d, repo, trait, means):
                     s += beta * c
                     used += 1
         return [f"eye leads weighted ({used} places)"], s[:, None]
-    for path in sorted((d.run / "scores").glob("PGS*.txt.gz")):
+    paths = sorted((d.run / "scores").glob("PGS*.txt.gz"))
+    if len(paths) != 6:
+        raise SystemExit(f"{d.run / 'scores'} holds {len(paths)} of the six hair colour scores the protocol names")
+    for path in paths:
         s, used, total = np.zeros(len(X)), 0, 0
         with gzip.open(path, "rt") as fh:
             for r in csv.DictReader((x for x in fh if not x.startswith("#")), delimiter="\t"):
                 total += 1
-                j = d.at.get((int(r["chr_name"]), int(r["chr_position"]))) if r["chr_name"].isdigit() else None
+                # a line with no chromosome number or no position (the catalogue leaves some empty) is counted and unused
+                placed = r["chr_name"].isdigit() and r["chr_position"].isdigit()
+                j = d.at.get((int(r["chr_name"]), int(r["chr_position"]))) if placed else None
                 if j is None or not d.good[j]:
                     continue
                 c = copies_of(r["effect_allele"], d.ref[j], d.alt[j], X[:, j])
@@ -171,15 +176,16 @@ class MeanFill:
 
 
 def make(candidate, setting):
+    """`setting` is the penalty's inverse, as the protocol gives it; scikit-learn 1.10 takes the penalty itself, `alpha`."""
     if candidate == 5:
         depth, rounds = setting
         return make_pipeline(MeanFill(), HistGradientBoostingClassifier(max_depth=depth, max_iter=rounds,
                                                                         learning_rate=0.05, random_state=38))
     if candidate == 4:
-        clf = LogisticRegression(C=setting, l1_ratio=0.5, solver="saga", max_iter=300, tol=1e-3,
+        clf = LogisticRegression(alpha=1 / setting, l1_ratio=0.5, solver="saga", max_iter=300, tol=1e-3,
                                  random_state=38)
     else:
-        clf = LogisticRegression(C=setting, max_iter=2000)
+        clf = LogisticRegression(alpha=1 / setting, max_iter=2000)
     return make_pipeline(MeanFill(), StandardScaler(), clf)
 
 

@@ -1,5 +1,11 @@
 ## 2026-12-25
 
+- RM38: `scripts/colour_model/ancestry.py` (each person's nearest reference group, no class read) and
+  `scripts/colour_model/evaluate.py` (the one read of the held-out people) are written and were tried on made-up
+  tables only; the choices they met are fixed in `docs/COLOUR_VALIDATION.md`. The trial found two faults before any
+  real fit: a published score's line with no position stopped the hair candidates, and scikit-learn 1.10 has
+  renamed the penalty's parameter. The fits now also record the floor a report would use. Still nothing fitted on
+  real people, and no held-out person read.
 - **`curate check rows` lets a reader's text say "each copy" where the figure is a database record's.** A row whose scan
   prints no size keeps no effect entry, and its text gives the figure of the record its tier cites (brain_ageing's 13
   epilepsy rows, FinnGen). The sentence now passes where that record's own line gives its figure per allele, and fails

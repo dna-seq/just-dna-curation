@@ -201,3 +201,33 @@ the mean is listed per trait.
 
 **Ancestry.** A group gets an accuracy and a called share where it has 30 held-out people; a class's AUC within a group
 needs 20 people in the class and 20 outside it. A group with no figure is said as "untested", with its count.
+
+## Settled 2026-12-25 while the evaluation script was written, still before anything was fitted
+
+Writing `scripts/colour_model/evaluate.py` met choices the sections above leave open. Each is fixed here. What had been
+seen by then: the counts of places per person, the kinship counts, and two made-up tables. No model had been fitted on
+real people and no held-out person had been read.
+
+**Ancestry groups** are the panel's five continental groups. Principal components are computed on the panel's own 2,504
+people, at places most of our files hold, one per 50,000 letters. A person is placed on the first ten components by least
+squares over the places their own files hold, with nothing filled in, and takes the group whose centre is nearest.
+Someone with under 5,000 of the places is unplaced. No class enters this step (`scripts/colour_model/ancestry.py`).
+
+**Draws for a part of the people.** The comparison on the people whose files hold the published places, and the one
+without related people, each draw their own 10,000 sets of whole families among those people, with the same rule for a
+class of under five. A part in which a class has under five people gets no figure and says so.
+
+**Calibration** is a logistic regression of each class's outcome on the stated log-odds, probabilities held between
+0.000001 and 0.999999. A draw whose fit does not settle is left out of the interval and counted.
+
+**The floor a report would use** is read from the chosen candidate's predictions for people outside each of the 25
+training folds, pooled: the lowest floor, in steps of 0.01 from 0.34, at which 0.8 of the calls are right.
+
+**Equal coverage** takes as many of our most confident calls as the published model makes at 0.7.
+
+**Related people** for the leakage check are held-out people above 0.0442 kinship to any training person of either trait.
+Said now: the kinship step found thousands of pairs in that band, far more than can be relatives, so this count will be
+large and mostly shared ancestry; the claim computed without them is what the check reads.
+
+**A published score's line with no position** is counted and unused. **The software** is fixed for the fits and the
+read: NumPy 2.5.5, scikit-learn 1.10.0, SciPy 1.18.1.

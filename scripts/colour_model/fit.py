@@ -24,7 +24,10 @@ RUN, REPO = Path(sys.argv[1]), Path(sys.argv[2])
 def one_fold(candidate, X, y, groups, tr, te, n):
     setting, fitted = M.tuned(candidate, X[tr], y[tr], groups[tr], n)
     p = M.proba(fitted, X[te], n)
-    return float(-np.mean(np.log(p[np.arange(len(te)), y[te]]))), str(setting)
+    # beside the loss, how sure the model was of its call for each person outside the fold, and whether it was right:
+    # the floor a report would use is read from these, and from nobody held out
+    return (float(-np.mean(np.log(p[np.arange(len(te)), y[te]]))), str(setting), p.max(1).round(4).tolist(),
+            (p.argmax(1) == y[te]).astype(int).tolist())
 
 
 def folds(y, groups):
@@ -43,7 +46,8 @@ def run_candidate(trait, candidate):
         jobs.append(delayed(one_fold)(candidate, X[rows], y, groups, tr, te, n))
     got = Parallel(n_jobs=len(os.sched_getaffinity(0)))(jobs)
     out = {"trait": trait, "candidate": candidate, "people": len(rows), "inputs": len(names),
-           "loss": [g[0] for g in got], "settings": [g[1] for g in got]}
+           "loss": [g[0] for g in got], "settings": [g[1] for g in got],
+           "sure": [x for g in got for x in g[2]], "right": [x for g in got for x in g[3]]}
     (RUN / "fits").mkdir(exist_ok=True)
     (RUN / "fits" / f"{trait}-{candidate}.json").write_text(json.dumps(out))
     print(f"{trait} candidate {candidate}: {len(rows)} people, {len(names)} inputs, mean log loss {np.mean(out['loss']):.4f}")
@@ -52,7 +56,8 @@ def run_candidate(trait, candidate):
 def choose():
     d = M.Design(RUN)
     for trait in ("eye", "hair"):
-        loss = {c: np.array(json.loads((RUN / "fits" / f"{trait}-{c}.json").read_text())["loss"]) for c in range(1, 6)}
+        fits = {c: json.loads((RUN / "fits" / f"{trait}-{c}.json").read_text()) for c in range(1, 6)}
+        loss = {c: np.array(fits[c]["loss"]) for c in fits}
         best = min(loss, key=lambda c: loss[c].mean())
         print(f"{trait}: the lowest log loss is candidate {best}'s")
         chosen = None
@@ -71,8 +76,12 @@ def choose():
             names, X = M.inputs(d, REPO, trait, c, rows)
             setting, fitted = M.tuned(c, X[rows], y, groups, n)
             kept[c] = {"names": names, "setting": str(setting), "model": fitted}
+        sure, right = np.array(fits[chosen]["sure"]), np.array(fits[chosen]["right"])
+        floor = next((float(t) for t in np.arange(0.34, 0.995, 0.01) if right[sure >= t].size and right[sure >= t].mean() >= 0.8), None)
+        print(f"  the lowest floor at which 0.8 of the calls are right outside the folds: {floor if floor is None else round(floor, 2)}"
+              + ("" if floor is None else f", calling {np.mean(sure >= floor):.3f} of the people"))
         with (RUN / "fits" / f"{trait}-chosen.pkl").open("wb") as fh:
-            pickle.dump({"chosen": chosen, "models": kept}, fh)
+            pickle.dump({"chosen": chosen, "models": kept, "report_floor": floor}, fh)
         print(f"  chosen: candidate {chosen}, setting {kept[chosen]['setting']}, {len(kept[chosen]['names'])} inputs")
 
 
