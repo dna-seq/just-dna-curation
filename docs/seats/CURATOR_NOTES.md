@@ -4,6 +4,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 
 ## State (2026-12-25, late afternoon)
 
+- **Rows that count a version on 88 % or more are turned, in neutral modules too** (the module seat's default, taken from Brain
+  ageing): sleep 23 rows (61578c122, `sleep_review/turn.py`), VO2max 16 (6bacfba56, `turn_vo2.py`), answered in 655118504 and
+  under 655114083. Cognitive's rows have no effect entry, so they cannot be turned; their one-copy text says most people carry
+  two (`cognitive.py`). Left: sleep's walking-pace rows that were not turned still say "the study does not say which" version is
+  the less common one; the 1000 Genomes record under `ensembl-curate/` in the cache settles it per row.
 - **Coronary, the review of 2.4.10, is done** (b788440ca, `coronary_review/review_2_4_10.py`), answered in 655114306. **Two
   headline rules meet at a weak-evidence row**: a row with an effect must print its figure, and a headline holds six words, so
   "weak evidence" with a figure does not fit; "Higher odds, weak: 2 A (1.026×/copy)" does. Open with the lead: older spots whose
