@@ -658,3 +658,8 @@ one person, as the two fluid-intelligence scores did, are not shown side by side
 **The alternative rejected:** keep D39 and add only scores that state their variance. It is what left most modules
 with none. A score graded Low or excluded is not used, one already published included: "if things are bad quality and excluded we
 do not use" (Anton, the same day).
+
+**Amended the same day: small scores.** Anton: "I actually trust PRS scores with hundreds of thousands params little as they
+are likely just overfitting". A module takes the best-graded score under 100,000 variants, and none where only larger
+ones exist. The number is the lead's reading. The cost is small where both exist: for heart disease 3,000 variants
+reach an AUROC of 0.757 and 1.1 million reach 0.792.

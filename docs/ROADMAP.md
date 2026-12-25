@@ -24,6 +24,30 @@ in, chosen by the curator from the top of its list, since the grade does not kno
 is osteoporosis without fracture, and an AUROC may include age and sex. None usable: lipoprotein(a), corneal thickness,
 grip strength. A lone coefficient under 0.02 was left out (15 scores); what it means is asked of just-prs.
 
+**Small scores only** (Anton, the same day: "I actually trust PRS scores with hundreds of thousands params little as they
+are likely just overfitting"). The line is drawn at 100,000 variants, the lead's reading of his words. The final list,
+best grade under that line:
+
+| Module | Section | Score | Variants | Published figure |
+|---|---|---|---|---|
+| coronary | heart disease | PGS004309 | 3,000 | AUROC 0.757 |
+| lipidmetabolism | good cholesterol | PGS002955 | 16,393 | beta 4.39 |
+| lipidmetabolism | bad cholesterol | PGS000115 | 223 | beta 27.8 |
+| lipidmetabolism | blood fats | PGS003150 | 5,113 | beta 19.6 |
+| skin_looks | melanoma | PGS003382 | 672 | AUROC 0.682 |
+| skin_looks | red hair | PGS001098 | 1,621 | AUROC 0.961 |
+| skin_looks | hair colour (black) | PGS001092 | 1,649 | AUROC 0.884 |
+| skin_looks | tanning (never tans) | PGS001247 | 3,159 | AUROC 0.743 |
+| gut_liver_teeth | gallstones | PGS001174 | 970 | AUROC 0.674 |
+| eyes_ears | glaucoma | PGS001322 | 655 | AUROC 0.705 |
+| heart_vessels | systolic pressure | PGS003075 | 16,283 | beta 2.12 |
+| heart_vessels | diastolic pressure | PGS002895 | 15,687 | beta 1.14 |
+| bodybuilding | lean mass | PGS005315 | 630 | HR 1.06 |
+
+None for stroke and insomnia (0.53 and 0.52, close to a coin toss), nor for the sections whose scores measure
+something else: fractures, eczema, fatty liver, alcohol cirrhosis. Bilirubin's is five variants of one reported gene.
+Alzheimer's waits for the curator: its small scores are mostly APOE.
+
 **Published scores that grade Low come out:** eight of personality's eleven (PGS001091, PGS001021 and PGS001022 stay)
 and eight of bodybuilding's nine (PGS005315 stays). Coronary's two excluded ones are out in 2.4.6.
 `curate check scores` refuses an excluded score.
