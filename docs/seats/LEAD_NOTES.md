@@ -93,7 +93,28 @@ Three things for whoever builds the next rung (RM47):
 - **The ladder's rungs are now: Europe PMC's archive, the publisher's own host, the browser, a person.** The
   browser rung is still there and still needed for a publisher whose files are not numbered on a static host.
 
-## Where it stands, 2026-12-25 17:00 UTC — start here
+## Where it stands, 2026-12-25 16:40 UTC by the machine's clock — start here (the section below is older)
+
+- **Six modules went to production on Anton's word at this terminal** (15:50 UTC): bones_joints_pain 0.1.3, coronary 2.4.9,
+  thrombophilia 3.0.7, bodybuilding 2.0.6, drug_response 0.1.3, sleep_rhythm_quirks 1.0.13. Receipts 9486b70c9 on main, board
+  posts edited, desk https://github.com/longevity-genie/desk/issues/251 answered, the module seat and just-dna-lite's lead and
+  writer told. Four are one patch past their reviewed version; the module seat reviews their pages, fixes as a patch. The kept
+  post `publish-bones` in human decisions is the module seat's to close: check that it did.
+- **RM38, branch `lead/colour-model`.** New since the section below: `ancestry.py` (job 7030839 reads the panel; then run
+  `ancestry.py RUN assign` on the login node, 4 cores) and `evaluate.py`, both tried on made-up tables in the scratchpad (a
+  planted signal passes, shuffled labels fail). A critic subagent was reading `evaluate.py` when this was written: take its
+  faults, commit, write that commit into `docs/COLOUR_VALIDATION.md` as `` `<hash>` `` (the script refuses otherwise), and
+  only then run it. Order from here: fill (7030742) and build (7030805) finish → read `build-7030805.out` → `fit.sbatch`
+  for eye and hair (versions pinned in it; 16 cores for candidate 4) → `fit.py choose` → ancestry assign → evaluate.
+- **The suite on this branch is job 7030832**, 20 parts in the suite's run folder, queued behind my own fill job. When it
+  passes, merge the branch into main (fast-forward after merging main in), push, and tell the curator under 655034641 that
+  the per-copy check (def5f9467) is on main. The fetch fix rides the same merge.
+- **RM54 is planned** (the intelligence scores against openSNP's self-typed IQ and schooling), after RM38's fits. Promised to
+  Anton in 655036516.
+- **Anton's question on the reasoning-score ranks** was answered by just-dna-lite's lead: five scores disagree, nothing moved.
+- No retro was run: ask `retro-due` at the next reset.
+
+## Where it stands, 2026-12-25 17:00 UTC
 
 - **RM38 is building, on the branch `lead/colour-model` (pushed), worktree of the same name.** Read `docs/COLOUR_VALIDATION.md`
   whole first; its last two sections are the rules. Nothing is fitted and **no held-out person has been read**.
