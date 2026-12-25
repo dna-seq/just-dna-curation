@@ -295,3 +295,10 @@ mood_mind_habits:
   labels fit (Weimaraners brown and dilute, Curly Coated Retriever two KRT71 c2). 149 of the 219 have a label. Ask the
   server for at most six ranges at once; more and it drops some, which prints nothing and looks like "no variant".
 - 2026-12-25, cattle (ARS-UCD2.0) and horse (EquCab3.0) genomes are in my tools folder outside git, checksums verified.
+- 2026-12-25, horse and cattle tables `scout/leads/rm48-horse-candidates.tsv` (16) and `rm48-cattle-candidates.tsv` (15).
+  Rows marked NOT READY: SLC36A1 (gene on an unplaced scaffold) and ST14 (residue does not match). Residues taken from
+  memory are marked so in the row (SCN4A, cattle ED, Piedmontese MSTN). PLOD1 still needs its discovery paper.
+  Public genomes with one column per animal, usable as test files: horses PRJEB47918 (504, EquCab3.0), cattle
+  PRJEB102975 (636, single changes only) and PRJEB98152 (289, small deletions too). `vcf_range.py` in my tools folder
+  reads any of them by position (.tbi or .csi) and says FAILED when the server drops a read.
+- Next for species: structural changes, the three NOT READY rows with dog TYRP1 S41C, a second set where the table has none.
