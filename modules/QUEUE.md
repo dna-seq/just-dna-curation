@@ -14,7 +14,7 @@ one curator at a time: two sessions writing one module's rows would overwrite ea
 | 6 | gut_liver_teeth | curator | 0.3.3 in production (just-dna-seq, 19 Dec: bilirubin, tooth decay, liver iron); every first-release trait and both deferred ones written (liver iron 18 Dec, 3 rows, Wilman 2019); the research queue remains, recorded and not released |
 | 7 | bones_joints_pain | curator | 0.1.0 in production (24 Dec) with three results reversed; 0.1.2 cleared (25 Dec); the production publish waits on Anton, https://github.com/longevity-genie/desk/issues/251 |
 | 8 | heart_vessels | curator | 0.1.1 on the polygon (25 Dec), blood pressure only, 113 variants, its page being rendered; never in production; the other traits follow |
-| 9 | brain_ageing | curator | written, 212 variants; 0.1.0 on the polygon (25 Dec, 52ad5f0b6), its page asked |
+| 9 | brain_ageing | curator | written, 212 variants; 0.1.0 on the polygon (25 Dec, 52ad5f0b6), held: 11 epilepsy rows to correct, two of them reversed |
 | 10 | mood_mind_habits | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 11 | immune_inflammation | | ready (requirements drafted 2026-12-13, Anton reads after, defaults in force); new, no published version; spec: no table yet |
 | 12 | metabolism_kidneys | curator | 0.1.0 on the polygon (25 Dec), urate only, 348 variants, its page asked; never in production; the other traits follow |
