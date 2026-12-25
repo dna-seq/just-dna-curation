@@ -12,12 +12,16 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Asked of me and done, 2026-12-25:** four insertions and deletions that were written backwards (c2defd85, 7726b369); the lipid
   rows after their review (4cec6c80, 969a4f5d); study cells an earlier sweep of mine had cut (45106c2c); coronary's linked
   variants said in words (577af724). The module seat builds from these.
-- **Open with others:** the reverse line of rs1572088853 in thrombophilia's `spec/resolution.csv` (module seat), and whether a
-  report misreads it, which nobody has tested. P values still print in the result texts of seven modules, about 3,300 rows
-  (654879593). The lead agreed (654881633): each is cleaned just before its next build, none is rebuilt for this alone, and
-  personality waits for another reason. Left: thrombophilia, eyes_ears, gut_liver_teeth, bodybuilding, vo2max,
-  lactose_tolerance, big_five_personality_snps. The module seat is asked to say which is next. `lip.py` in the account's
-  curator-scripts folder, under `dog/`, counts them.
+- **Done 2026-12-25, later that morning:** mirror-letter spots in seven modules (5686a279, be6609f2, d4bde50c, 4933ea80, 967967d9). Two of
+  the same letter reads "cannot be matched" and is neutral; one of each is one copy and keeps its figure. The lead lands a check for it.
+  P values are out of eyes_ears, thrombophilia, bodybuilding and Big Five too.
+- **P values still to take out, each just before its next build:** gut_liver_teeth (595 rows), vo2max (142, many saying "strict genome-wide
+  bar"), lactose_tolerance (4). `clean.py` in the account's curator-scripts folder, under `texts/`, does it: a dry run lists what it would
+  leave and any value no study line holds, `--write` writes. `checks.sh MODULE...` there runs every check and a trial export.
+- **Open with others:** thrombophilia's reverse line for rs1572088853 in `spec/resolution.csv` (module seat, changing it as this is
+  written); the REQUIREMENTS line of Big Five that keeps the strand flag on four-letter spots (lead, asked in 654887205).
+- **The strand flag on a spot with four recorded letters is settled by frequency:** where 1000 Genomes Europeans carry only the study's own two
+  letters, the study cannot have meant the other strand, and the flag goes. A/T and C/G pairs stay unsettled.
 - **A headline, its sentence and its state change together.** A sentence corrected alone left three results saying "more"
   while marked neutral, and held a build a second time.
 - **Renaming a row file:** name the old path as well as the new one in `git commit --only`, or main keeps both.
