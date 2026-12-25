@@ -31,7 +31,7 @@ more than any spot here. A doctor or a dentist finds these conditions by examina
 
 Every variant is a genome-wide significant lead of its study. S: the odds at least double, and another group confirms it.
 A: confirmed in an independent sample, same version and direction. B: not confirmed that way, and the text says so.
-C: lower confidence, shown in a section of its own whose title says so, and never counted in any total.
+C: lower confidence, shown in a section of its own whose title says so, and never counted in any total of raised or lowered risk.
 
 ## What each trait is
 
@@ -108,7 +108,8 @@ Each entry says what the trait is, what the study measured, and the main limit. 
 - **UGT1A1 rs6742078, blood bilirubin:** one copy of T goes with about 27 % more bilirubin, two copies with about 61 % more,
   in 9,464 people. The marker often travels with a change linked to Gilbert's syndrome, but cannot confirm or rule it out.
 - **TM6SF2 and PNPLA3, fatty liver:** 0.28 and 0.20 standard deviations more liver fat per copy.
-- **The rest:** each spot changes the odds by less than about 1.6 times per copy, most by under 1.2 times.
+- **The rest:** two more spots for eosinophilic oesophagitis, rs61894547 and rs143457388, change the odds by about 1.8 times.
+  Every other spot changes them by at most 1.6 times per copy, most by under 1.2 times.
 
 No result here is added up with another. The one polygenic score, for gallstones, is a published one and stands apart.
 
@@ -154,8 +155,9 @@ the exception: much of its inherited part sits at the one gene this module reads
   that change and also its reverse, which nobody was found to carry, so a report could match a person to the wrong one.
   The study's figure is unchanged. If you read an earlier report, look at this one again.
 - **One small polygenic score, for gallstones: PGS001174.** A polygenic score adds up many spots into one number and
-  ranks a person within a reference group. This one reads 970 spots. It was built in people of European ancestry and
-  tested in 67,425 of them, so it says less about anyone else. A higher score means gallstones are more common. It is for
+  ranks a person within a reference group. This one reads 970 spots. It was built in
+  269,704 people of European ancestry in UK Biobank and tested in 67,425 others from the same biobank, so it may do less well
+  elsewhere and says less about anyone else. A higher score means gallstones are more common. It is for
   research only, and it does not say that you have them or will get them.
 - **How each study was done is said in plainer words.** Every other spot, what it shows and how strong the evidence is are
   as in 0.3.3. The versions between were the registry's own recompiles and carried no change of ours.
@@ -192,7 +194,7 @@ the exception: much of its inherited part sits at the one gene this module reads
 
 - The studies were done almost entirely in people of European ancestry.
 - For fatty liver, the size of each effect is the MRI liver fat in UK Biobank, not a diagnosis of fatty liver disease.
-- Fifteen spots have a letter pair that reads the same on both DNA strands, and are marked so.
+- Twenty-seven spots have a letter pair that reads the same on both DNA strands, and are marked so.
 - Tooth development was measured in children only, on dental X-rays; it says nothing about adult teeth.
 
 Made with AI help; no human has reviewed the rows.

@@ -1004,14 +1004,15 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
 | Module | Polygon digest | State |
 |---|---|---|
 | **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared** (`cohort_7b4c64d/review_bones/VERDICT.md`), waits only on that go; then receipt, changelog, page in the topic, writer and just-dna-lite/lead told, board |
-| gut_liver_teeth 0.3.6 | 7048ec9e0143 | in review (`cohort_7b4c64d/review_gut/`). Already found: 82 liver-fat spots say "per copy" where the study states no dosage model; f5254a1f fixes its P values and IBS headlines, not built |
+| gut_liver_teeth 0.3.6 | 7048ec9e0143 | **held** on wording (`cohort_7b4c64d/review_gut/VERDICT.md`), rows with the curator (654900018); my README and spec fixes are in; then re-export, delete the rehearsal, publish 0.3.6 again, new page, review of the changed texts |
 | bodybuilding 2.0.6 | 2fa0a8c28602 | in review (`cohort_bf60020/review_bodybuilding/`) |
 | coronary 2.4.7 | ca17c401b13e | built, page asked first (654898598); full review of what changed since `review_coronary/VERDICT.md` |
 | vo2max 3.0.5 | 462deb4d8292 | built, page asked |
 | sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked |
 | Big Five 3.2.12 | not built | spec exported and enriched, uncommitted; needs a re-export once the garbled words are fixed, then close, compile, publish |
 | bones_joints_pain 0.1.2 | not built | waits on the garbled words and three row fixes (654897413) |
-| heart_vessels 0.1.0, lipidmetabolism 3.0.10 | as above | pages in `cohort_7b4c64d/`, review next |
+| heart_vessels 0.1.0 | 3c524bab9f1d | in review (`cohort_7b4c64d/review_heart/`) |
+| lipidmetabolism 3.0.10 | bbaed0887ddc | page in `cohort_7b4c64d/`, review next |
 
 - **Garbled study words** (87ts, nationalts, irriowel, cohortsI, unsngina, MTAGanel, Therints): last night's sweeps cut inside words.
   With the curator (654897413). skin_looks and thrombophilia carry a few on the polygon. The scan compares each word with
