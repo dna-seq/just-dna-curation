@@ -15,33 +15,35 @@ genotypes:
   state: neutral
   phenotype: 'Training gain: weak link'
   conclusion: >-
-    At this spot near the FLJ44450 gene you carry two copies of the G version. In the HERITAGE study, 473
-    previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how
-    much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This is weak evidence:
-    one small group, no confirmation reported, and the paper does not say which version goes with the larger
-    gain. The authors themselves warn that some of these links may be chance. Training works for almost
-    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.
+    At this spot near the FLJ44450 gene you carry two copies of the G version. In a training study called
+    HERITAGE, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was
+    linked with how much their fitness rose (short of the strict bar for a genetic finding). Fitness here is
+    VO2max, the most oxygen the body can use per minute at full effort. This is weak evidence: one small
+    group, no confirmation reported, and the paper does not say which version goes with the larger gain. The
+    authors themselves warn that some of these links may be chance. Training works for almost everyone; this
+    result is no reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/G
   state: neutral
   phenotype: 'Training gain: weak link'
   conclusion: >-
-    At this spot near the FLJ44450 gene you carry one copy of the A version and one of the G version. In the
-    HERITAGE study, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot
-    was linked with how much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This
-    is weak evidence: one small group, no confirmation reported, and the paper does not say which version goes
-    with the larger gain. The authors themselves warn that some of these links may be chance. Training works
-    for almost everyone; this result is no reason to train more or less, and it says nothing useful about you
-    on its own.
+    At this spot near the FLJ44450 gene you carry one copy of the A version and one of the G version. In a
+    training study called HERITAGE, 473 previously inactive White adults trained for 20 weeks in the same way,
+    and this spot was linked with how much their fitness rose (short of the strict bar for a genetic finding).
+    Fitness here is VO2max, the most oxygen the body can use per minute at full effort. This is weak evidence:
+    one small group, no confirmation reported, and the paper does not say which version goes with the larger
+    gain. The authors themselves warn that some of these links may be chance. Training works for almost
+    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.
 - genotype: A/A
   state: neutral
   phenotype: 'Training gain: weak link'
   conclusion: >-
-    At this spot near the FLJ44450 gene you carry two copies of the A version. In the HERITAGE study, 473
-    previously inactive White adults trained for 20 weeks in the same way, and this spot was linked with how
-    much their fitness (VO2max) rose (short of the strict bar for a genetic finding). This is weak evidence:
-    one small group, no confirmation reported, and the paper does not say which version goes with the larger
-    gain. The authors themselves warn that some of these links may be chance. Training works for almost
-    everyone; this result is no reason to train more or less, and it says nothing useful about you on its own.
+    At this spot near the FLJ44450 gene you carry two copies of the A version. In a training study called
+    HERITAGE, 473 previously inactive White adults trained for 20 weeks in the same way, and this spot was
+    linked with how much their fitness rose (short of the strict bar for a genetic finding). Fitness here is
+    VO2max, the most oxygen the body can use per minute at full effort. This is weak evidence: one small
+    group, no confirmation reported, and the paper does not say which version goes with the larger gain. The
+    authors themselves warn that some of these links may be chance. Training works for almost everyone; this
+    result is no reason to train more or less, and it says nothing useful about you on its own.
 flags:
 - token: weak_evidence
 studies:
@@ -50,7 +52,8 @@ studies:
   role: anchor
   trait: training_response
   population: >-
-    HERITAGE: 473 sedentary White adults of 99 families, 20 weeks of standardized training
+    HERITAGE, a family training study: 473 previously inactive White adults of 99 families, 20 weeks of the
+    same training
   ancestry:
   - EUR
   p_value: 1.01 × 10−4

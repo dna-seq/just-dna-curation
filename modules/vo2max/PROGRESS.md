@@ -12,3 +12,7 @@ The curator's order of work for this module, and why that order.
   replicates in a meta-analysis; the scout queues papers. After coronary's large-effect rows.
 
 ## Done
+
+- 2026-12-25, the points to follow from the review of 3.0.5 (654983319): reader's texts and study cells of 152 rows rewritten
+  by `vo2max/review_3_0_5.py` (curator-scripts). Left to the module seat: the README's section introductions, the label
+  "High" over a weak-evidence section, a line under "Athlete status" saying its evidence compares athletes with others.

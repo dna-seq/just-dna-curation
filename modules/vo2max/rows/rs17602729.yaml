@@ -50,7 +50,8 @@ studies:
   role: anchor
   trait: training_response
   population: >-
-    CAREGENE: 915 patients with coronary artery disease, three months of training
+    CAREGENE, a training study of heart patients: 915 patients with coronary artery disease, three months of
+    training
   p_value: '0.04'
   p_value_num: 0.04
   stat_significance: suggestive
@@ -67,7 +68,7 @@ studies:
   independent_of_anchor: true
   trait: training_response
   population: >-
-    HERITAGE Whites: 400 CC, 97 CT, 6 TT; 20 weeks of training
+    HERITAGE, a family training study: White adults, 400 CC, 97 CT, 6 TT; 20 weeks of training
   ancestry:
   - EUR
   p_value: < 0.01
