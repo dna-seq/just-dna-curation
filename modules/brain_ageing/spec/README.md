@@ -26,9 +26,11 @@ education. Sudden weakness on one side, a drooping face or speech that will not 
 - **Epilepsy of any kind**, 4 spots, and **generalised epilepsy**, 20 spots. In generalised epilepsy a seizure takes in the
   whole brain from the start. One large study found the places and published no figure for the size of the effect. The
   figures come from a second study, in Finland, and may differ elsewhere.
-- **Parkinson's disease: common spots.** A disease that slowly affects movement. 38 spots, from a study of European ancestry
+- **Parkinson's disease: common spots.** A disease that slowly affects movement. 47 spots. 38 come from a study of European ancestry
   with 37,688 people who have the disease and 18,618 who have a close relative with it. They are only the spots that were
-  new in that study; 52 others that it reports are not here yet. Rare changes in genes such as LRRK2 and GBA have larger
+  new in that study; 52 others that it reports are not here yet. Nine come from a later study of four ancestry groups
+  (European, East Asian, Latin American and African), with 49,049 people who have the disease. That study includes the
+  first one, so its people are not extra to the first study's, and it cannot confirm the first 38. Rare changes in genes such as LRRK2 and GBA have larger
   effects and are not in this module.
 
 ## The score for Alzheimer's disease
@@ -63,11 +65,11 @@ found" means that no published figure has been read yet: it never means that gen
 | Stroke in one of the brain's smallest vessels, which leaves a small deep scar | not yet found | not yet found | Unknown here |
 | Epilepsy of any kind: repeated seizures a doctor diagnoses | not yet found | not yet found | Unknown here |
 | Generalised epilepsy: seizures that take in the whole brain from the start | not yet found | not yet found | Unknown here |
-| Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 38 spots here explain only a part of it |
+| Parkinson's disease: common spots | not yet found | about 22 % (18 to 26 %, in patients examined by a clinician) | Low to moderate; the 47 spots here explain only a part of it |
 
 ## What changed in 0.1.0
 
-The first release: 203 places in the DNA, in eight sections, and one polygenic score.
+The first release: 212 places in the DNA, in eight sections, and one polygenic score.
 
 ## How the rows were chosen, for anyone checking the module's work
 
@@ -78,8 +80,9 @@ The first release: 203 places in the DNA, in eight sections, and one polygenic s
   and are not in the report.
 - **Epilepsy.** The International League Against Epilepsy's 2023 meta-analysis (PMID 37653029), Table 1, for the places; FinnGen
   release 12 for the odds ratios. Tier A means that FinnGen points the same way at a P value under 0.05.
-- **Parkinson's disease.** Nalls 2019 (PMID 31701892), Table 1. All 38 rows are tier B: the paper kept no separate group to
-  confirm them.
+- **Parkinson's disease.** Nalls 2019 (PMID 31701892), Table 1, 38 rows; and Kim 2024 (PMID 38155330), Table 2, nine of its
+  twelve new loci, the ones that passed in the analysis giving one effect size for all four ancestries. All 47 rows are tier B:
+  no separate group of people confirms them, and Kim 2024 contains Nalls 2019.
 - **No weights.** Every result is marked neutral, whichever way it points, and nothing here is added up.
 - **Mirror letters.** Five spots have a letter pair that reads the same on both strands of DNA, at a frequency near one half,
   and carry `strand_unconfirmed`. Someone with two of the same letter there gets no figure.

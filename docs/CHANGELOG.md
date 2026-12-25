@@ -1,5 +1,9 @@
 ## 2026-12-25
 
+- brain_ageing 0.1.0 on the polygon (digest 331dcf4ee2d7, content signature 30f42f186922), the module's first build: 212 places
+  in eight sections (dementia other than APOE, stroke and three kinds of clot-caused stroke, two kinds of epilepsy, Parkinson's
+  disease) and one research-only score for Alzheimer's disease. All 212 placed with no reference mismatch. `curate check indels`
+  ends unknown, not passed: GRCh38 is not held on this machine for its two insertions or deletions. Not in production.
 - brain_ageing: the UBFD1 dementia row is named on its position, 16:23562384 CAG to C. Its rs number covers the loss of two letters
   and their gain alike, so the ordinary version could be read as two copies of the change.
 - drug_response 0.1.3 on the polygon (digest 0c69f7bbb1df, content signature 979503aaf828): CYP2C19 `*2` and `*4` carry both
