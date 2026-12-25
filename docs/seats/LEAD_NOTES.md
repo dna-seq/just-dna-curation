@@ -101,11 +101,14 @@ Three things for whoever builds the next rung (RM47):
   spec still says CanFam3.1 and `vocab.yaml` carries no `rows_genome_build`.
 - **Waiting on others:** report links for four board posts (longevitymap, bodybuilding, statin_response,
   drug_response; asked of the module seat, RM50), and upstream issues 63 (species enrichment) and 64 (breed).
-- **Urgent, Anton 2026-12-25: PRSes in every module (RM53, D45).** The curator matches scores to sections
-  (`drafts/PRS_CANDIDATES.md`), the module seat builds lipids then bones, just-prs is asked for missing labels.
+- **Urgent, Anton 2026-12-25: PRSes in every module (RM53, D45).** `drafts/PRS_READY.csv` holds 348 usable scores for 20
+  sections. The curator picks one a section, lipids first; the module seat adds PGS001780 to coronary 2.4.6 and takes
+  the Low scores out of personality and bodybuilding. just-prs is asked two things: whether its cleaning reaches the
+  weight files, and what a coefficient of 0.001 means. The grade for any score is `synthetic_quality_score`; the
+  quality parquet holds 604 of them only.
 - **Next of mine, unattended:** RM39 (openSNP check; the scout's shortlist is `scout/opensnp/CHECK_CANDIDATES.md`,
   handedness, migraine and irritable bowel first), then RM52, then RM38.
-- `CURATION_ASSEMBLIES` needs a folder of builds; the lead's is a folder of links that adds the human sequence.
+- `CURATION_ASSEMBLIES` needs a folder of builds; the lead's is a folder of links: human, dog, cat, cattle, horse.
 - The trial toolchain bench is the worktree `species-preview`, pinned to upstream's 0.14 branch in its own
   `pyproject.toml`, uncommitted on purpose; it goes when 0.14 ships.
 
