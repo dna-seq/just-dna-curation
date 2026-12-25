@@ -31,7 +31,7 @@ genotypes:
   phenotype: 'Blood fat: 0 T copies'
   conclusion: At this spot near the CD300LG gene you carry two copies of the C version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
-    a blood fat (+0.1491 standard deviations per T copy, P below 1e-300). The same version went with lower LDL cholesterol
+    a blood fat (+0.1491 standard deviations per T copy). The same version went with lower LDL cholesterol
     (-0.0324). The same version went with lower HDL cholesterol (-0.1874). The T version was on about 3 % of chromosomes in
     that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A
     routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
@@ -40,7 +40,7 @@ genotypes:
   phenotype: 'More blood fat: 1 T'
   conclusion: At this spot near the CD300LG gene you carry one copy of the T version and one of the C version. In the largest
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
-    with higher triglycerides, a blood fat (+0.1491 standard deviations per T copy, P below 1e-300). The same version went
+    with higher triglycerides, a blood fat (+0.1491 standard deviations per T copy). The same version went
     with lower LDL cholesterol (-0.0324). The same version went with lower HDL cholesterol (-0.1874). The T version was on
     about 3 % of chromosomes in that study. One spot moves the level only a little; food, weight, medicines and the many other
     spots count together. A routine blood test shows your actual level, and that number, not this result, is what a doctor
@@ -50,7 +50,7 @@ genotypes:
   phenotype: 'More blood fat: 2 T'
   conclusion: At this spot near the CD300LG gene you carry two copies of the T version. In the largest study of blood fats
     (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher triglycerides,
-    a blood fat (+0.1491 standard deviations per T copy, P below 1e-300). The same version went with lower LDL cholesterol
+    a blood fat (+0.1491 standard deviations per T copy). The same version went with lower LDL cholesterol
     (-0.0324). The same version went with lower HDL cholesterol (-0.1874). The T version was on about 3 % of chromosomes in
     that study. One spot moves the level only a little; food, weight, medicines and the many other spots count together. A
     routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.

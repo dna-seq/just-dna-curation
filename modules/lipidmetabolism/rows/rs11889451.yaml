@@ -30,7 +30,7 @@ genotypes:
     In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
     C version went with higher LDL cholesterol, the "bad" cholesterol (+0.0058 standard deviations per C copy).
     The C version was on about 76 % of chromosomes in that study. The study's main test, which lets the effect differ between
-    ancestry groups, passed the strict genome-wide bar; averaged over all groups, as shown here, the link is less certain.
+    ancestry groups, found a clear link; averaged over all groups, as shown here, the link is less certain.
     One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/T
@@ -40,7 +40,7 @@ genotypes:
     and one of the T version. In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry
     groups), each copy of the C version went with higher LDL cholesterol, the "bad" cholesterol (+0.0058 standard deviations
     per C copy). The C version was on about 76 % of chromosomes in that study. The study's main test, which lets
-    the effect differ between ancestry groups, passed the strict genome-wide bar; averaged over all groups, as shown here,
+    the effect differ between ancestry groups, found a clear link; averaged over all groups, as shown here,
     the link is less certain. One spot moves the level only a little; food, weight, medicines and the many other spots count
     together. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/C
@@ -50,7 +50,7 @@ genotypes:
     In the largest study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the
     C version went with higher LDL cholesterol, the "bad" cholesterol (+0.0058 standard deviations per C copy).
     The C version was on about 76 % of chromosomes in that study. The study's main test, which lets the effect differ between
-    ancestry groups, passed the strict genome-wide bar; averaged over all groups, as shown here, the link is less certain.
+    ancestry groups, found a clear link; averaged over all groups, as shown here, the link is less certain.
     One spot moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood
     test shows your actual level, and that number, not this result, is what a doctor acts on.
 studies:

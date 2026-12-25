@@ -30,8 +30,7 @@ genotypes:
   conclusion: At this spot near the NXPH1 gene you carry two copies of the C version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1261 standard deviations per T copy). The T version was on about under 1 % of chromosomes
-    in that study. The study's main test, which lets the effect differ between ancestry groups, passed the strict genome-wide
-    bar; averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food,
+    in that study. The study's main test, which lets the effect differ between ancestry groups, found a clear link; averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food,
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 - genotype: C/T
@@ -41,7 +40,7 @@ genotypes:
     study of blood fats (Graham 2021, up to 1.65 million people of five ancestry groups), each copy of the T version went
     with higher LDL cholesterol, the "bad" cholesterol (+0.1261 standard deviations per T copy). The T version
     was on about under 1 % of chromosomes in that study. The study's main test, which lets the effect differ between ancestry
-    groups, passed the strict genome-wide bar; averaged over all groups, as shown here, the link is less certain. One spot
+    groups, found a clear link; averaged over all groups, as shown here, the link is less certain. One spot
     moves the level only a little; food, weight, medicines and the many other spots count together. A routine blood test shows
     your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: T/T
@@ -50,8 +49,7 @@ genotypes:
   conclusion: At this spot near the NXPH1 gene you carry two copies of the T version. In the largest study of blood fats (Graham
     2021, up to 1.65 million people of five ancestry groups), each copy of the T version went with higher LDL cholesterol,
     the "bad" cholesterol (+0.1261 standard deviations per T copy). The T version was on about under 1 % of chromosomes
-    in that study. The study's main test, which lets the effect differ between ancestry groups, passed the strict genome-wide
-    bar; averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food,
+    in that study. The study's main test, which lets the effect differ between ancestry groups, found a clear link; averaged over all groups, as shown here, the link is less certain. One spot moves the level only a little; food,
     weight, medicines and the many other spots count together. A routine blood test shows your actual level, and that number,
     not this result, is what a doctor acts on.
 studies:

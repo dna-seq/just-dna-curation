@@ -14,14 +14,14 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: 'Blood fat: no figure traced'
+  phenotype: 'Blood fat: size of effect unknown'
   conclusion: At this spot near the APOC3 gene you carry two copies of the C version. This is APOC3 3238C>G, a spot studied
     since the 1990s in small groups. The source given for it earlier does not print it, and the largest study of blood fats
     does not list it among its separate signals, so we show no effect. Stronger spots near the same gene are in this report
     on their own. A routine blood test shows your actual level, and that number, not this result, is what a doctor acts on.
 - genotype: C/G
   state: neutral
-  phenotype: 'Blood fat: no figure traced'
+  phenotype: 'Blood fat: size of effect unknown'
   conclusion: At this spot near the APOC3 gene you carry one copy of the G version and one of the C version. This is APOC3
     3238C>G, a spot studied since the 1990s in small groups. The source given for it earlier does not print it, and the largest
     study of blood fats does not list it among its separate signals, so we show no effect. Stronger spots near the same gene
@@ -29,7 +29,7 @@ genotypes:
     a doctor acts on.
 - genotype: G/G
   state: neutral
-  phenotype: 'Blood fat: no figure traced'
+  phenotype: 'Blood fat: size of effect unknown'
   conclusion: At this spot near the APOC3 gene you carry two copies of the G version. This is APOC3 3238C>G, a spot studied
     since the 1990s in small groups. The source given for it earlier does not print it, and the largest study of blood fats
     does not list it among its separate signals, so we show no effect. Stronger spots near the same gene are in this report
