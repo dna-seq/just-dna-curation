@@ -137,7 +137,7 @@ heritability:
     cites: ["pmid-31701892#q6"]
     groups: [parkinsons_lead]
     short: "Parkinson's, from common spots"
-    note: "between 18 % and 26 % of what makes people differ in their tendency to the disease, in patients examined by a clinician; what common spots explain together, not the 38 in this section"
+    note: "between 18 % and 26 % of what makes people differ in their tendency to the disease, in patients examined by a clinician; what common spots explain together, not the 47 in this section"
 
 heritability_unknown:
   dementia_lead: >-

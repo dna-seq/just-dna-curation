@@ -5377,7 +5377,6 @@ rs35203651,lipidmetabolism,yes,A,yes,re-tiered,B
 rs35207506,big_five_personality_snps,no,,yes,added,B
 rs35217539,big_five_personality_snps,no,,yes,added,B
 rs35225200,thrombophilia,yes,B,yes,kept,B
-rs35228710,brain_ageing,no,,yes,added,B
 rs35230793,big_five_personality_snps,no,,yes,added,B
 rs35246381,lipidmetabolism,yes,A,yes,re-tiered,B
 rs35257264,thrombophilia,yes,A,yes,re-tiered,B
@@ -6779,6 +6778,7 @@ rs2526594866,thrombophilia,yes,S,yes,kept,S
 13-50596657-ACTC-A,bones_joints_pain,no,,yes,added,B
 14-13726593-GCTAT-G,dog_traits,no,,yes,added,F
 15-62775234-CTG-C,bones_joints_pain,no,,yes,added,B
+16-23562384-CAG-C,brain_ageing,no,,yes,added,B
 16-58965448-TCCC-T,dog_traits,no,,yes,added,F
 17-47617876-AT-A,eyes_ears,no,,yes,added,A
 17-71191075-AT-A,bones_joints_pain,no,,yes,added,B

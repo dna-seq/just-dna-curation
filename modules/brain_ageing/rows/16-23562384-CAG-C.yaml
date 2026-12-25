@@ -1,18 +1,20 @@
-rsid: rs35228710
 gene: UBFD1
 group: dementia_lead
 trait: alzheimers_disease
 verdict: added
 verdict_reason: >-
   An index variant of the European Alzheimer and Dementia Biobank's 2026 meta-analysis, Supplementary Table 2
-  (pmid-42237039#q94), and one of the sixteen the paper marks as new in European samples. This spot is not a letter
-  swap: some people's DNA is missing two letters here, AG, and the table measures that shortened version. It prints
-  the shortened version as the effect allele against the full one, frequency 0.1548, odds ratio 0.95 with an
-  interval of 0.93-0.97, probability 7.072e-09. Tier B: it is genome-wide significant in that scan and nothing
-  independent has repeated it. The study pools people with a diagnosis and people reporting a parent with dementia
-  (pmid-42237039#q1), which the reader's text says. No weight. Gene: UBFD1, the nearest label the paper gives, never
-  a claim about cause. The row spells the two versions as the table does, C and CAG, so that a file reporting the
-  position can be matched against it.
+  (pmid-42237039#q94), and one of the sixteen the paper marks as new in European samples. This spot is not a
+  letter swap: some people's DNA is missing two letters here, AG, and the table measures that shortened version.
+  It prints the shortened version as the effect allele against the full one, frequency 0.1548, odds ratio 0.95
+  with an interval of 0.93-0.97, probability 7.072e-09. Tier B: it is genome-wide significant in that scan and
+  nothing independent has repeated it. The study pools people with a diagnosis and people reporting a parent with
+  dementia (pmid-42237039#q1), which the reader's text says. No weight. Gene: UBFD1, the nearest label the paper
+  gives, never a claim about cause. The row spells the two versions as the table does, C and CAG, so that a file
+  reporting the position can be matched against it. The row is named on its position, 16:23562384 on GRCh38, and
+  not on the number rs35228710: that number covers two opposite events at this place, the loss of AG and its gain,
+  so a row keyed on it cannot say which one it means. The event people carry is the loss, CAG to C: the shortened
+  version is on about 15 % of European chromosomes, in the paper and in 1000 Genomes alike. Corrected 2026-12-25.
 tier:
   value: B
   cites:
