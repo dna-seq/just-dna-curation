@@ -999,7 +999,8 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
 ## 2026-12-25, ~06:20 local — start here
 
 **Production publishes are blocked by auto mode** (kit #1682). Anton is asked in human decisions, kept as `publish-bones`
-(654897358), for bones_joints_pain 0.1.1 and bodybuilding 2.0.6 together. Do not route around it. Once he answers, edit that
+(654897358), for bones_joints_pain 0.1.1 and bodybuilding 2.0.6 together. Do not route around it. The desk holds it too, with the step he takes:
+https://github.com/longevity-genie/desk/issues/251. Once he answers, edit that
 post with `keep`. The cleared bones 0.1.1 spec is kept whole in the audits folder, `cleared_specs/bones_joints_pain_0.1.1`,
 because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 from there, or 0.1.2 once it is reviewed.
 
@@ -1019,7 +1020,7 @@ because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 fr
 | heart_vessels 0.1.1 | 3ccbb32a50b3 | built, page asked; review what changed since 0.1.0 |
 | skin_looks 0.4.8 | bfc1679fb854 | built, page asked |
 | statin_response 0.3.3 | 5cf86eb0091c | built, page asked; 0.3.2 was cleared, so review the new section name and the study wording |
-| brain_ageing 0.1.0 | | first build. Description, README and score are in (963393616), written for 203 spots. Waits for the curator: nine tier C rows would be shown, and wording (654911839). Its exported tables in the tree still hold those nine: export again before building |
+| brain_ageing 0.1.0 | | first build. Description, README and score are in (963393616). Waits for the curator, who puts on main: nine tier C rows out and wording (654911839), and nine new Parkinson's rows from Kim 2024 (asked for in 654915397). Then the README: Parkinson's 38 spots become 47, the total 203 becomes 212, Kim 2024 (PMID 38155330: 49,049 people with the disease, 18,618 relatives, four ancestries; it contains Nalls 2019, so it confirms none of the 38). Then export again: the tables in the tree are old |
 
 - **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
   (`dropped_checks` in its answer must be empty).
