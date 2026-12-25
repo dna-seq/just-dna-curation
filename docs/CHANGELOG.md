@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- statin_response: CYP2C9 `*36` takes either letter at rs28371686, as CPIC defines it. Two copies of G at rs114071557 with one G
+  at rs28371686 gave no result with just-dna-lite's caller and now read as `*36/*36`.
+- drug_response: the clopidogrel texts no longer count the places the test reads, which are seven since the either-letter lines.
 - **`curate check panel` no longer refuses a module over a gene its release leaves out.** An allele a pair names and no
   haplotype line defines fails the check, which is right where the export writes that gene, and wrong where
   `release_drugs` leaves it out: NUDT15 `*2` and UGT1A1 `*28`, neither published, held drug_response's export shut since

@@ -359,3 +359,13 @@ rs4149056 is the variant this module reports in production and the one the guide
 `check rows` exits 0, and each line is parsed by just-dna-format 0.13.0. The two rule failures `check alleles`
 still reports are the frozen seed's own reverse-strand spellings for CYP2C9 `*23` and `*38`, which predate this
 and are not touched by it.
+
+## CYP2C9 `*36`: either letter at rs28371686, 2026-12-25
+
+- **Why:** CPIC's definition of `*36` leaves rs28371686 open (C or G), and our copy carried no line for it, so the
+  site was read as C. Measured with just-dna-lite's caller on this module's tables: two copies of G at rs114071557
+  with one G at rs28371686 gave no result at all.
+- **Written as:** two lines for `*36` at rs28371686, one with C and one with G, as drug_response's additions
+  already have them and as SLCO1B1 `*45` is written above.
+- **Source:** CPIC's allele definition table for CYP2C9, read 2026-12-24 (the sweep recorded in drug_response's
+  `panel_additions/SOURCES.md`).
