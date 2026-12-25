@@ -83,7 +83,7 @@ studies:
   effect_size: 1.05
   effect_measure: OR
   effect_unit: >-
-    odds ratio of irriowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
+    odds ratio of irritable bowel syndrome for the effect allele; discovery meta-analysis of linear mixed models; the
     dosage model is not stated
   study_design: gwas_meta_analysis
   analysis_note: "BOLT-LMM per cohort, inverse-variance meta-analysis (METAL); Table 2"

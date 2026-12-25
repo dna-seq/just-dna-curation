@@ -84,7 +84,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "logistic regression, additive model on dosage, meta-analysis of four cohorts; Table II"
   statistical_test: >-
-    Logistic regression, additive model on dosage, meta-analysis of four cohortsI
+    Logistic regression, additive model on dosage, meta-analysis of four cohorts
   sample_size: 15564
   n_cases: 1930
   sample_unit: individuals

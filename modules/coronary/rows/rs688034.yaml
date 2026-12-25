@@ -71,7 +71,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Supplementary Table 5, fixed effects, per risk allele as the table names it"
   statistical_test: >-
-    Fixed effects, per risk allele as theames it
+    Fixed effects, per risk allele as the table names it
   sample_size: 84005
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -114,7 +114,7 @@ studies:
   study_design: prospective_cohort
   analysis_note: "unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; Table 1 names C the risk allele with MAF 0.33, an allele the row does not rely on"
   statistical_test: >-
-    Unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test names C the risk
+    Unadjusted Cox model; HR for heterozygotes against the reference genotype, P for the SNP test; the table names C the risk
     allele with MAF 0.33, an allele the row does not rely on
   n_cases: 137
   curator: claude-opus-5-5

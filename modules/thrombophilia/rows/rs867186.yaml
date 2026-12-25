@@ -82,7 +82,7 @@ studies:
   role: replication
   independent_of_anchor: true
   population: >-
-    FinnGen, VTE ('s FinnGen columns)
+    FinnGen, VTE (the paper's FinnGen columns)
   ancestry:
   - EUR
   p_value: 1.08 × 10−13

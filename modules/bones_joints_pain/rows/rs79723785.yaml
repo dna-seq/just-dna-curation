@@ -93,7 +93,7 @@ studies:
   role: anchor
   trait: hip_osteoarthritis
   population: >-
-    the Hatzikotoulas 2025 meta-analysis of 87ts, multi-ancestry and 87.31 % European
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
   ancestry:
   - EUR
   - EAS
@@ -123,7 +123,7 @@ studies:
   role: other
   trait: osteoarthritis
   population: >-
-    the Hatzikotoulas 2025 meta-analysis of 87ts, multi-ancestry and 87.31 % European
+    the Hatzikotoulas 2025 meta-analysis of 87 datasets, multi-ancestry and 87.31 % European
   ancestry:
   - EUR
   - EAS
@@ -165,9 +165,9 @@ studies:
   effect_unit: >-
     odds ratio per copy of the effect allele
   study_design: gwas
-  analysis_note: "fixed-effects meta-analysis of 22 cohorts; Table 1, the lead variant of each place"
+  analysis_note: "fixed-effects meta-analysis of 22 cohorts; Table 1, the strongest spot in each place"
   statistical_test: >-
-    Fixed-effects meta-analysis of 22 cohorts, the lead variant of each place
+    Fixed-effects meta-analysis of 22 cohorts, the strongest spot in each place
   sample_size: 256523
   sample_unit: individuals
   n_cases: 48596

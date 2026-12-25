@@ -247,6 +247,6 @@ studies:
   analysis_note: "a joint analysis of neuroticism with decaffeinated coffee drinking; Table 2 of the paper. On its own, neuroticism gives 4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. The table prints the two letters, C and T, and no effect size, so this entry carries a probability alone"
   statistical_test: >-
     A joint analysis of neuroticism with decaffeinated coffee drinking of the paper. On its own, neuroticism gives
-    4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. Therints the two letters, C
+    4.44e-21 at this spot and coffee drinking 4.66e-03, so the signal is neuroticism's. The table prints the two letters, C
     and T, and no effect size, so this entry carries a probability alone
   curator: claude-opus-5

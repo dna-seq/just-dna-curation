@@ -7,6 +7,11 @@
 - **`curate check rows` refuses a headline that contradicts its own result**: "Lower odds" on a result marked risk, or
   "Higher odds" on one marked protective. It also refuses a multiple in the headline of a row whose `effect_size` is empty.
   The review of coronary 2.4.6 found both; production had shown the first at rs964184 and rs1746048 since 2.4.2.
+- **Words cut in half by the sweep of 2026-12-25 are whole again** in the study cells of bones_joints_pain (382 cells), gut_liver_teeth (15),
+  big_five_personality_snps, coronary and thrombophilia: "87ts" is "87 datasets" once more. The sweep (e82043b3, d96a235e, 25de70a8) took
+  "table" and "data" out of the middle of other words. Every cell it touched was compared with its earlier text.
+- bones_joints_pain: the pain rows give the study's largest effect as it is, a twentieth of a site and not a fortieth; rs4142680 says
+  three biobanks, since two of the five had no result there; rs10888692's headline says its figure is per copy.
 - gut_liver_teeth: P values are out of every result text, 595 rows, and no headline shortens irritable bowel syndrome to IBS.
 - big_five_personality_snps, 2,447 headlines, and vo2max, 273: the direction and the copies only, with no figure in "score/copy" or
   "ml/min/kg/copy". The figure stays in the study details. vo2max's texts carry no P value, and "the strict genome-wide bar" is "the

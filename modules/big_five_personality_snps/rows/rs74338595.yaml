@@ -115,7 +115,7 @@ studies:
   effect_size: 0.02
   effect_measure: beta
   effect_unit: >-
-    change in the studys loneliness measure, standardised per copy of the effect allele
+    change in the study's loneliness measure, standardised per copy of the effect allele
   analysis_note: "Table 1 of the paper, read from the cached full text; the other letter is T"
   statistical_test: >-
     Of the paper, read from the cached full text; the other letter is T

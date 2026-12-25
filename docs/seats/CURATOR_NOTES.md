@@ -15,6 +15,9 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
 - **Done 2026-12-25, later that morning:** mirror-letter spots in seven modules (5686a279, be6609f2, d4bde50c, 4933ea80, 967967d9). Two of
   the same letter reads "cannot be matched" and is neutral; one of each is one copy and keeps its figure. The lead lands a check for it.
   P values are out of eyes_ears, thrombophilia, bodybuilding and Big Five too.
+- **After any sweep over study cells, run `broken_words.py`** (the account's curator-scripts folder, `texts/`): it lists words found nowhere
+  else and the shapes a cut leaves ("('s", "87ts"). The sweep of 2026-12-25 cut "table" and "data" out of other words, and `check rows`
+  passed every one.
 - **P values still to take out: lactose_tolerance alone** (4 texts), before its next build. `clean.py` in the account's curator-scripts
   folder, under `texts/`, does it: a dry run lists what it would leave and any value no study line holds, `--write` writes.
   `checks.sh MODULE...` there runs every check and a trial export.
