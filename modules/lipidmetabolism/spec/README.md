@@ -35,8 +35,29 @@ section holds rows of more than one trait, its row names each.
 - **Each section's introduction is a whole sentence**, opening with what the section is about.
 - **Each heritability bar names its trait and the kind of study**, such as "Good cholesterol, twin study", so two bars in
   one section can be told apart.
-- No row was added, removed or changed in what it concludes. Versions 3.0.8 and 3.0.9 were the registry's own
-  recompiles of 3.0.7 and carried no change of ours.
+- **Three small polygenic scores, one each for good cholesterol, bad cholesterol and blood fats.** A polygenic score
+  adds up many spots into one number and places a person within a reference group. It is for research only: a blood test
+  measures the level itself.
+
+  | What it adds up | Score | Spots it reads | Tested in |
+  |---|---|---:|---|
+  | Good cholesterol | PGS002955 (Ma 2022) | 16,393 | 9,320 people of European ancestry |
+  | Bad cholesterol | PGS000115 (Trinder 2020) | 223 | 455,191 people of European ancestry, and smaller groups of African and East Asian ancestry |
+  | Blood fats | PGS003150 (Ma 2022) | 5,113 | 9,592 people of European ancestry |
+
+  A score is shown only when at least half of its spots can be read. The scores for good cholesterol and blood fats were
+  built and tested in people of European ancestry only, so they say less about anyone else. No score was found that we
+  trust enough for lipoprotein(a).
+- **Results that raise bad cholesterol, blood fats or lipoprotein(a) now say so.** 1,658 results that earlier versions
+  marked as neutral are marked as raising the level. Good cholesterol results stay neutral, because more of it is not
+  clearly better.
+- **The PCSK9 spot rs11591147 is told from its rare version, T,** which goes with less bad cholesterol. People with one
+  or two copies of T are marked as protected; before, the text spoke of the common version raising the level.
+- **Nine headlines no longer show a figure that belongs to other people.** Someone with no copy of a rare heart-disease
+  version read the odds of those who carry it; now they read "no copies".
+- **P values left the sentences.** 3,057 results named one; it stays in the study details.
+- No spot was added or removed. Versions 3.0.8 and 3.0.9 were the registry's own recompiles of 3.0.7 and carried no
+  change of ours.
 
 ## What changed in 3.0.7
 

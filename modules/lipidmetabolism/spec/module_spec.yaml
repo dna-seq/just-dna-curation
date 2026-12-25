@@ -38,5 +38,5 @@ weighting:
   method: 'Tier S: moves a lipid by at least 0.5 SD, or changes coronary risk at least 1.5-fold. B: genome-wide
     significant in one study. C: not genome-wide significant, or no traceable figure. No row is A: no replication
     independent of Graham 2021 was read, since that study holds the Million Veteran Program, deCODE and UK Biobank.'
-  note: 'Do not sum anything here into a score. The LPA rows are one-variant effects that overlap. For a cholesterol
-    score use a published one, such as the GLGC LDL-C scores of the PGS Catalog.'
+  note: 'Do not sum anything here into a score. The LPA rows are one-variant effects that overlap. For a combined
+    figure see the three published scores the module names in pgs.csv.'

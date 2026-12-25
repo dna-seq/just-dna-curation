@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- lipidmetabolism 3.0.10 rebuilt on the polygon (digest d8e4582c2a88): three small polygenic scores from RM53's list, PGS002955 (good cholesterol), PGS000115 (bad cholesterol) and PGS003150 (blood fats). Its README entry is rewritten from a row-by-row diff against 3.0.7: it had said no result changed, where 1,658 results now say they raise a level and PCSK9 rs11591147 is told from its protective version.
 - RM29 rewritten to what is open: the statin panel's reference bases are filled but for `*45`'s four lines, and the
   README does not yet say that a position missing from a file is assumed to be the ordinary letter.
 - **RM49 is done and leaves the roadmap**: `curate check reader` reads the fields the report prints, the curator has
