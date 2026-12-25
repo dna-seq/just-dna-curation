@@ -22,7 +22,7 @@ per entry.
 
 - **Blood pressure: the upper number:** the higher of the two numbers in a reading, the pressure in the arteries
   while the heart squeezes. The rows come from a study of up to 1,028,980 people of European ancestry, which found
-  113 places in the DNA not reported before; 40 of them are listed here, where this number is the one they move most.
+  113 places in the DNA not reported before; 40 of them are listed here, where this number is the one they are most clearly linked to.
 - **Blood pressure: the lower number:** the lower of the two numbers, the pressure between beats while the heart
   rests. From the same study; 42 of its new places are listed here.
 - **Blood pressure: the gap between the two numbers:** the upper number minus the lower one. A wider gap usually
@@ -30,7 +30,7 @@ per entry.
 
 The study ran no separate replication of its own, so every row rests on that one study, and the module grades all
 of them as single-study findings. A spot that also moves one of the other two numbers is listed once, under the number
-it moves most, and its row says which other number it touches.
+it is most clearly linked to, and its row says which other number it touches.
 
 ## How heritable is it
 
@@ -59,6 +59,10 @@ It is for research only: a cuff measures the pressure itself.
 |---|---|---:|---|
 | The upper number | PGS003075 (Ma 2022) | 16,283 | 23,072 people of European ancestry |
 | The lower number | PGS002895 (Ma 2022) | 15,687 | 23,074 people of European ancestry |
+
+**Both scores are weak.** Each explains about 2 % of the differences between people in its number (PGS Catalog), so most of
+what moves a reading lies outside it. Both were built in UK Biobank, then adjusted in a hospital group in Michigan and tested in
+the same number of people there. If those were the same people, the scores may do less well elsewhere.
 
 A score is shown only when at least half of its spots can be read. Both were built and tested in people of European
 ancestry only, so they say less about anyone else. The gap between the two numbers has no score here.

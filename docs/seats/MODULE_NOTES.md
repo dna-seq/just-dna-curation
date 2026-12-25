@@ -996,26 +996,30 @@ Pages of builder main 7b4c64d are in the audits folder, `cohort_7b4c64d/`, each 
 - `curate export MODULE --out DIR` still rewrites `modules/MODULE/heritability.csv` in the repository: restore it after a trial.
 - Four exports side by side, `nice -n 15`, took under two minutes together.
 
-## 2026-12-25, ~05:35 local — start here
+## 2026-12-25, ~06:20 local — start here
 
 **Production publishes are blocked by auto mode** (kit #1682). Anton is asked in human decisions, kept as `publish-bones`
-(654897358): the allow rule, or "publish bones 0.1.1". Do not route around it. Once he answers, edit that post with `keep`.
+(654897358), for bones_joints_pain 0.1.1 and bodybuilding 2.0.6 together. Do not route around it. Once he answers, edit that
+post with `keep`. The cleared bones 0.1.1 spec is kept whole in the audits folder, `cleared_specs/bones_joints_pain_0.1.1`,
+because `modules/bones_joints_pain/spec` has moved on to 0.1.2: publish 0.1.1 from there, or 0.1.2 once it is reviewed.
 
 | Module | Polygon digest | State |
 |---|---|---|
-| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared** (`cohort_7b4c64d/review_bones/VERDICT.md`), waits only on that go; then receipt, changelog, page in the topic, writer and just-dna-lite/lead told, board |
-| gut_liver_teeth 0.3.6 | 7048ec9e0143 | **held** on wording (`cohort_7b4c64d/review_gut/VERDICT.md`), rows with the curator (654900018); my README and spec fixes are in; then re-export, delete the rehearsal, publish 0.3.6 again, new page, review of the changed texts |
-| bodybuilding 2.0.6 | 2fa0a8c28602 | in review (`cohort_bf60020/review_bodybuilding/`) |
-| coronary 2.4.7 | ca17c401b13e | built, page asked first (654898598); full review of what changed since `review_coronary/VERDICT.md` |
+| **bones_joints_pain 0.1.1** | 473da7ad7e6e | **cleared**, waits only on that go |
+| **bodybuilding 2.0.6** | 2fa0a8c28602 | **cleared** (`cohort_bf60020/review_bodybuilding/VERDICT.md`), waits only on that go; README corrected since |
+| bones_joints_pain 0.1.2 | 49045c52b27e | built; page asked; review what changed since 0.1.1 |
+| coronary 2.4.8 | 10c74173ff1d | built; page asked first; full review of what changed since `review_coronary/VERDICT.md` |
+| thrombophilia 3.0.6 | 6367fef28d94 | built; page asked; the page of 3.0.5 in `cohort_bf60020/` differs in five study cells only |
 | vo2max 3.0.5 | 462deb4d8292 | built, page asked |
-| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked |
-| Big Five 3.2.12 | not built | spec exported and enriched, uncommitted; needs a re-export once the garbled words are fixed, then close, compile, publish |
-| bones_joints_pain 0.1.2 | not built | waits on the garbled words and three row fixes (654897413) |
-| heart_vessels 0.1.0 | 3c524bab9f1d | in review (`cohort_7b4c64d/review_heart/`) |
-| lipidmetabolism 3.0.10 | bbaed0887ddc | page in `cohort_7b4c64d/`, review next |
+| Big Five 3.2.12 | 3b2462490299 | built, page asked |
+| sleep_rhythm_quirks 1.0.12 | ff4f7526a869 | built, page asked last |
+| lipidmetabolism 3.0.10 | bbaed0887ddc | in review (`cohort_7b4c64d/review_lipid/`) |
+| eyes_ears 0.3.3 | fcab2b0701c1 | in review (`cohort_bf60020/review_eyes/`) |
+| gut_liver_teeth | 0.3.6 held | exported anew, uncommitted; waits on "Higher"/"Lower" in two sections (654905985); then version, README (30 mirror-letter spots, not 27), enrich, close, compile, publish |
+| heart_vessels 0.1.0 | 3c524bab9f1d held | wording of the gap section, with the curator (654905246); my README and score notes are in; then rebuild |
+| skin_looks 0.4.7 | 5bf955c06b79 | page in `cohort_bf60020/`; seven study cells may read "the's": check, rebuild if so, then review |
+| statin_response | | re-export pending (study wording only) |
 
-- **Garbled study words** (87ts, nationalts, irriowel, cohortsI, unsngina, MTAGanel, Therints): last night's sweeps cut inside words.
-  With the curator (654897413). skin_looks and thrombophilia carry a few on the polygon. The scan compares each word with
-  the texts before 24 December: `mang.py`, beside the other scripts.
-- `scan.py EXPORT` there checks an export for headline against state, copy counts, mirror letters and curator wording.
-- For the curator, small: coronary's study cells still show "(q8)" and "HR" in about 40 cells.
+- **Enrich after the last export, then close.** Closing drops every recorded check when a table changed after enrichment
+  (`dropped_checks` in its answer must be empty).
+- The report's own faults from four reviews are with just-dna-lite (654905300): among them, Livia has no lower blood pressure score.
