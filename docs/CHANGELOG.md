@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- brain_ageing: the 13 tier A epilepsy rows are treated like the 11 tier B ones, on the lead's call: no effect entry and no figure in the headline, because the scan prints no size and a database record cannot be a study line. The Finnish figure stays in the reader's text, which names Finland as its source and no longer says per copy.
 - **`curate check indels` asks gnomAD which way a change goes where the 1000 Genomes holds neither way.** Three insertions of
   vo2max (rs770537744, rs765227758, rs769062995) are deletions written backwards, so the ordinary version was given the changed
   one's result, in production too. The 1000 Genomes has none of the three, so the check ended "unknown" and exited 0. gnomAD

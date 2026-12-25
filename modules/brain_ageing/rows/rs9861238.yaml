@@ -16,22 +16,14 @@ verdict_reason: >-
   The figure was measured in Finland alone and the diagnosis comes from national health registers rather than from a
   specialist's classification, which is why the row carries `single_study` and says both in the reader's own words.
   No weight. Gene: STAC, the nearest label the paper gives, never a claim about cause.
+  Changed 2026-12-25 on the lead's call (654987707): the row has no effect entry and its headline prints no figure,
+  because the scan prints no size and a database record cannot be a study line; the Finnish figure stays in the
+  reader's text, which names Finland as its source.
 tier:
   value: A
   cites:
   - db-finngen-r12#q20
   - pmid-37653029#q10
-effect:
-  effect_allele: A
-  effect_size: 0.894
-  effect_measure: OR
-  effect_unit: >-
-    odds ratio per copy of A, with a 95 per cent confidence interval of 0.835-0.956
-  effect_model: per_allele
-  direction: lower
-  weight_scale: none
-  cites:
-  - db-finngen-r12#q20
 flags:
 - token: 'single_study'
   cites:
@@ -39,26 +31,26 @@ flags:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lower generalised-seizure odds: 2 A (0.89×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 2 A'
   conclusion: >-
     At this spot, in or beside the gene STAC, you carry two copies of A. A scan of nearly thirty thousand people
     with epilepsy found this place, and it published no figure for how much the spot moves the odds, so the figure
     here was measured separately in Finland. There, 1,690 people with generalised epilepsy, where a seizure takes
-    in the whole brain from the start, were compared with 484,697 people without it. Each copy of A went with
-    0.894 times the odds, about 10.6% lower odds per copy. Finnish families are more closely related to one
-    another than most European populations are, and the diagnosis was read from health registers, so the figure
-    may be larger or smaller elsewhere. This is an average difference between large groups and says nothing about
-    whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is
-    a reason to start, stop or change any treatment.
+    in the whole brain from the start, were compared with 484,697 people without it. There, the A version went
+    with 0.894 times the odds, about 10.6% lower odds. Finnish families are more closely related to one another
+    than most European populations are, and the diagnosis was read from health registers, so the figure may be
+    larger or smaller elsewhere. This is an average difference between large groups and says nothing about whether
+    you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures. Nothing here is a reason
+    to start, stop or change any treatment.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lower generalised-seizure odds: 1 A (0.89×/copy)'
+  phenotype: 'Lower generalised-seizure odds: 1 A'
   conclusion: >-
     At this spot, in or beside the gene STAC, you carry one copy of A and one of G. A scan of nearly thirty
     thousand people with epilepsy found this place, and it published no figure for how much the spot moves the
     odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised epilepsy,
-    where a seizure takes in the whole brain from the start, were compared with 484,697 people without it. Each
-    copy of A went with 0.894 times the odds, about 10.6% lower odds per copy. Finnish families are more closely
+    where a seizure takes in the whole brain from the start, were compared with 484,697 people without it. There,
+    the A version went with 0.894 times the odds, about 10.6% lower odds. Finnish families are more closely
     related to one another than most European populations are, and the diagnosis was read from health registers,
     so the figure may be larger or smaller elsewhere. This is an average difference between large groups and says
     nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes after seizures.
@@ -71,7 +63,7 @@ genotypes:
     nearly thirty thousand people with epilepsy found this place, and it published no figure for how much the spot
     moves the odds, so the figure here was measured separately in Finland. There, 1,690 people with generalised
     epilepsy, where a seizure takes in the whole brain from the start, were compared with 484,697 people without
-    it. Each copy of A went with 0.894 times the odds, about 10.6% lower odds per copy. Finnish families are more
+    it. There, the A version went with 0.894 times the odds, about 10.6% lower odds. Finnish families are more
     closely related to one another than most European populations are, and the diagnosis was read from health
     registers, so the figure may be larger or smaller elsewhere. This is an average difference between large
     groups and says nothing about whether you have epilepsy or will get it, which is a diagnosis a doctor makes
@@ -92,6 +84,7 @@ studies:
   p_value: '1.33x10−10'
   p_value_num: 1.33e-10
   stat_significance: significant
+  effect_allele: A
   statistical_test: >-
     A scan of the whole genome that weighted each contributing study by how many people it had, which gives the
     strength of the result and no size
