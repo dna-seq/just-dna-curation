@@ -1,4 +1,6 @@
 rsid,pmid,note,quote,depth,result,file
+3-122223866-G-GA,37980427,pmid-37980427,q89,supplement,located,pmid-37980427.supp-MOESM4.txt
+3-48823625-A-AT,37980427,pmid-37980427,q27,supplement,located,pmid-37980427.txt
 rs7039,38658550,pmid-38658550,q110,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs32108,38658550,pmid-38658550,q154,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs39999,38658550,pmid-38658550,q325,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -6,11 +8,14 @@ rs40270,38658550,pmid-38658550,q149,supplement,located,pmid-38658550.supp-MOESM4
 rs102275,38658550,pmid-38658550,q248,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs125124,38658550,pmid-38658550,q203,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs193220,38658550,pmid-38658550,q342,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs219772,37980427,pmid-37980427,q101,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs219787,38658550,pmid-38658550,q371,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs242559,37980427,pmid-37980427,q47,supplement,located,pmid-37980427.txt
 rs242559,37980427,pmid-37980427,q78,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs255749,38658550,pmid-38658550,q148,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs263530,38658550,pmid-38658550,q25,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs267733,37980427,pmid-37980427,q23,supplement,located,pmid-37980427.txt
+rs267733,37980427,pmid-37980427,q54,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs288762,38658550,pmid-38658550,q206,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs345745,38658550,pmid-38658550,q300,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs354532,38658550,pmid-38658550,q184,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -40,6 +45,7 @@ rs806057,38658550,pmid-38658550,q218,supplement,located,pmid-38658550.supp-MOESM
 rs823121,37980427,pmid-37980427,q25,supplement,located,pmid-37980427.txt
 rs823121,37980427,pmid-37980427,q56,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs836968,38658550,pmid-38658550,q270,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs838717,37980427,pmid-37980427,q88,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs850763,38658550,pmid-38658550,q31,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs861539,38658550,pmid-38658550,q299,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs879620,38658550,pmid-38658550,q315,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -47,6 +53,7 @@ rs884127,37980427,pmid-37980427,q26,supplement,located,pmid-37980427.txt
 rs884127,37980427,pmid-37980427,q57,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs937498,38658550,pmid-38658550,q117,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs963837,38658550,pmid-38658550,q247,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs1004317,37980427,pmid-37980427,q94,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs1011848,38658550,pmid-38658550,q45,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1039031,37980427,pmid-37980427,q37,supplement,located,pmid-37980427.txt
 rs1039031,37980427,pmid-37980427,q68,supplement,located,pmid-37980427.supp-MOESM4.txt
@@ -54,15 +61,18 @@ rs1043542,38658550,pmid-38658550,q296,supplement,located,pmid-38658550.supp-MOES
 rs1047891,38658550,pmid-38658550,q87,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1128249,38658550,pmid-38658550,q82,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1133400,38658550,pmid-38658550,q240,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs1155347,37980427,pmid-37980427,q92,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs1165199,38658550,pmid-38658550,q164,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1171617,38658550,pmid-38658550,q231,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1260326,38658550,pmid-38658550,q61,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1264377,38658550,pmid-38658550,q172,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1289000,38658550,pmid-38658550,q46,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1292067,38658550,pmid-38658550,q339,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs1404278,37980427,pmid-37980427,q95,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs1407040,38658550,pmid-38658550,q366,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1420112,38658550,pmid-38658550,q192,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1450807,38658550,pmid-38658550,q348,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs1481012,37980427,pmid-37980427,q90,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs1484873,38658550,pmid-38658550,q349,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1497406,38658550,pmid-38658550,q27,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs1500004,38658550,pmid-38658550,q97,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -122,10 +132,13 @@ rs3134962,37980427,pmid-37980427,q34,supplement,located,pmid-37980427.txt
 rs3134962,37980427,pmid-37980427,q65,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs3733588,38658550,pmid-38658550,q128,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs3765154,38658550,pmid-38658550,q67,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs3788338,37980427,pmid-37980427,q102,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs3842763,38658550,pmid-38658550,q241,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs3850986,38658550,pmid-38658550,q305,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4129858,38658550,pmid-38658550,q48,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4149056,38658550,pmid-38658550,q267,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs4252512,37980427,pmid-37980427,q38,supplement,located,pmid-37980427.txt
+rs4252512,37980427,pmid-37980427,q69,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs4468717,38658550,pmid-38658550,q344,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4505901,38658550,pmid-38658550,q126,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4575545,38658550,pmid-38658550,q329,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -136,6 +149,7 @@ rs4735337,38658550,pmid-38658550,q216,supplement,located,pmid-38658550.supp-MOES
 rs4744712,38658550,pmid-38658550,q221,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4788815,38658550,pmid-38658550,q327,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs4790814,38658550,pmid-38658550,q331,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs4793435,37980427,pmid-37980427,q99,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs4843059,38658550,pmid-38658550,q312,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs6059579,38658550,pmid-38658550,q361,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs6115241,38658550,pmid-38658550,q360,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -193,6 +207,7 @@ rs9395816,38658550,pmid-38658550,q181,supplement,located,pmid-38658550.supp-MOES
 rs9420446,38658550,pmid-38658550,q236,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs9488822,38658550,pmid-38658550,q185,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs9529913,38658550,pmid-38658550,q289,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs9533022,37980427,pmid-37980427,q96,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs9843304,38658550,pmid-38658550,q118,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs9859616,38658550,pmid-38658550,q113,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs9870245,38658550,pmid-38658550,q112,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -201,6 +216,7 @@ rs9894179,38658550,pmid-38658550,q336,supplement,located,pmid-38658550.supp-MOES
 rs9895661,38658550,pmid-38658550,q340,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10038770,38658550,pmid-38658550,q150,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10047112,38658550,pmid-38658550,q44,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs10051765,37980427,pmid-37980427,q91,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs10177191,38658550,pmid-38658550,q56,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10223666,38658550,pmid-38658550,q180,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10265221,38658550,pmid-38658550,q205,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -210,6 +226,8 @@ rs10771025,38658550,pmid-38658550,q268,supplement,located,pmid-38658550.supp-MOE
 rs10782230,38658550,pmid-38658550,q186,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10813954,38658550,pmid-38658550,q220,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10821944,38658550,pmid-38658550,q232,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs10852147,37980427,pmid-37980427,q45,supplement,located,pmid-37980427.txt
+rs10852147,37980427,pmid-37980427,q76,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs10856953,38658550,pmid-38658550,q141,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10857147,38658550,pmid-38658550,q135,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs10886117,38658550,pmid-38658550,q238,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -245,6 +263,8 @@ rs11943957,38658550,pmid-38658550,q145,supplement,located,pmid-38658550.supp-MOE
 rs12316443,38658550,pmid-38658550,q276,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs12364994,38658550,pmid-38658550,q258,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs12368865,38658550,pmid-38658550,q274,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs12376362,37980427,pmid-37980427,q39,supplement,located,pmid-37980427.txt
+rs12376362,37980427,pmid-37980427,q70,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs12380852,38658550,pmid-38658550,q227,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs12386951,38658550,pmid-38658550,q211,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs12422756,38658550,pmid-38658550,q277,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -357,6 +377,8 @@ rs75815271,38658550,pmid-38658550,q100,supplement,located,pmid-38658550.supp-MOE
 rs77006546,38658550,pmid-38658550,q163,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs77193346,38658550,pmid-38658550,q332,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs77542162,38658550,pmid-38658550,q341,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs77924615,37980427,pmid-37980427,q97,supplement,located,pmid-37980427.supp-MOESM4.txt
+rs78693187,37980427,pmid-37980427,q93,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs79598313,38658550,pmid-38658550,q30,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs80120242,38658550,pmid-38658550,q115,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs111609078,38658550,pmid-38658550,q42,supplement,located,pmid-38658550.supp-MOESM4.txt
@@ -382,6 +404,7 @@ rs117864137,38658550,pmid-38658550,q353,supplement,located,pmid-38658550.supp-MO
 rs138789058,37980427,pmid-37980427,q29,supplement,located,pmid-37980427.txt
 rs138789058,37980427,pmid-37980427,q60,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs139993640,38658550,pmid-38658550,q63,supplement,located,pmid-38658550.supp-MOESM4.txt
+rs140605346,37980427,pmid-37980427,q87,supplement,located,pmid-37980427.supp-MOESM4.txt
 rs141990161,38658550,pmid-38658550,q37,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs143158059,38658550,pmid-38658550,q64,supplement,located,pmid-38658550.supp-MOESM4.txt
 rs148190310,38658550,pmid-38658550,q204,supplement,located,pmid-38658550.supp-MOESM4.txt
