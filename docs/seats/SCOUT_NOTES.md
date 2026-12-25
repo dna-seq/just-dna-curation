@@ -345,3 +345,5 @@ mood_mind_habits:
   the STX17 position the scout had derived. **A fourth rung for an open-access paper's supplement**: PMC's public store lists every
   file of the article, `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC<id>`, and served this one while all of
   Springer Nature answered 503 and Europe PMC would not serve its archive.
+- 2026-12-25, Husky brown (33421162): closed on every route and no abstract. OMIA's record gives chr11:33317814G>A, Cys42Tyr, which reads
+  right on the gene; absent from the 219 public dogs. The row waits for a reading of the paper; the table says so.
