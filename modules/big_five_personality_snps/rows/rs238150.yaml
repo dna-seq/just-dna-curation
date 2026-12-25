@@ -20,33 +20,35 @@ genotypes:
   state: neutral
   phenotype: "Wellbeing: 0 T copies"
   conclusion: >-
-    At this spot near the DDX27 gene you carry two copies of the C version. In an earlier study of about 553,000 people
-    of European ancestry, the C version went with slightly lower subjective wellbeing scores than the T version, on
-    average. P = 4.9e-12. In that study the C version made up about 22 % of the versions at this spot and the T version
-    the rest. The newest and largest personality study (about 1.1 million people) does not list it among its lead
-    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the DDX27 gene you carry two copies of the C version. In an earlier study of about
+    553,000 people of European ancestry, the C version went with slightly lower subjective wellbeing scores
+    than the T version, on average. In that study the C version made up about 22 % of the versions at this
+    spot and the T version the rest. The newest and largest personality study (about 1.1 million people) does
+    not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher wellbeing: 1 T"
   conclusion: >-
-    At this spot near the DDX27 gene you carry one copy of the T version and one of the C version. In an earlier study
-    of about 553,000 people of European ancestry, each T copy went with slightly higher subjective wellbeing scores than
-    a C copy, on average. P = 4.9e-12. In that study the C version made up about 22 % of the versions at this spot and
-    the T version the rest. The newest and largest personality study (about 1.1 million people) does not list it among
-    its lead variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the DDX27 gene you carry one copy of the T version and one of the C version. In an
+    earlier study of about 553,000 people of European ancestry, each T copy went with slightly higher
+    subjective wellbeing scores than a C copy, on average. In that study the C version made up about 22 % of
+    the versions at this spot and the T version the rest. The newest and largest personality study (about 1.1
+    million people) does not list it among its lead variants. Mood and wellbeing are shaped far more by life
+    circumstances, experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher wellbeing: 2 T"
   conclusion: >-
-    At this spot near the DDX27 gene you carry two copies of the T version. In an earlier study of about 553,000 people
-    of European ancestry, the T version went with slightly higher subjective wellbeing scores than the C version, on
-    average. P = 4.9e-12. In that study the C version made up about 22 % of the versions at this spot and the T version
-    the rest. The newest and largest personality study (about 1.1 million people) does not list it among its lead
-    variants. Mood and wellbeing are shaped far more by life circumstances, experience and chance than by any single DNA
-    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot near the DDX27 gene you carry two copies of the T version. In an earlier study of about
+    553,000 people of European ancestry, the T version went with slightly higher subjective wellbeing scores
+    than the C version, on average. In that study the C version made up about 22 % of the versions at this
+    spot and the T version the rest. The newest and largest personality study (about 1.1 million people) does
+    not list it among its lead variants. Mood and wellbeing are shaped far more by life circumstances,
+    experience and chance than by any single DNA spot, and this result says nothing useful about you on its
+    own. Not a diagnosis or a psychological assessment.
 flags:
 - token: legacy_affective
 studies:

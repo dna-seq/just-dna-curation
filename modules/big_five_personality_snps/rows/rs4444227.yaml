@@ -31,36 +31,37 @@ genotypes:
   state: neutral
   phenotype: "Higher neuroticism: 2 C (+0.0123 score/copy)"
   conclusion: >-
-    At this spot you carry two copies of the C version, the more common one in people of European ancestry. Each copy of
-    the more common C version went with a neuroticism score +0.0123 per copy compared with the less common T version (on
-    about 22 % of chromosomes in people of European ancestry) (on the study's score scale, whose unit the paper does not
-    state; P = 7.4e-14) in a study of about 1.1 million people; you have no T copy. The study counts this spot as
-    reported before by an earlier personality study; those studies shared participants with it, so this is not an
-    independent confirmation. Personality is shaped far more by upbringing, life experience and chance than by any
-    single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot you carry two copies of the C version, the more common one in people of European ancestry.
+    Each copy of the more common C version went with a neuroticism score +0.0123 per copy compared with the
+    less common T version (on about 22 % of chromosomes in people of European ancestry) (on the study's score
+    scale, whose unit the paper does not state) in a study of about 1.1 million people; you have no T copy.
+    The study counts this spot as reported before by an earlier personality study; those studies shared
+    participants with it, so this is not an independent confirmation. Personality is shaped far more by
+    upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
+    about you on its own. Not a diagnosis or a psychological assessment.
 - genotype: C/T
   state: neutral
   phenotype: "Higher neuroticism: 1 C (+0.0123 score/copy)"
   conclusion: >-
-    At this spot you carry one copy of the less common T version (on about 22 % of chromosomes in people of European
-    ancestry) and one of the common C version. In a study of about 1.1 million people, each copy of the C version went
-    with a neuroticism score +0.0123 per copy compared with the T version (on the study's score scale, whose unit the
-    paper does not state; P = 7.4e-14). The study counts this spot as reported before by an earlier personality study;
-    those studies shared participants with it, so this is not an independent confirmation. Personality is shaped far
-    more by upbringing, life experience and chance than by any single DNA spot, and this result says nothing useful
-    about you on its own. Not a diagnosis or a psychological assessment.
+    At this spot you carry one copy of the less common T version (on about 22 % of chromosomes in people of
+    European ancestry) and one of the common C version. In a study of about 1.1 million people, each copy of
+    the C version went with a neuroticism score +0.0123 per copy compared with the T version (on the study's
+    score scale, whose unit the paper does not state). The study counts this spot as reported before by an
+    earlier personality study; those studies shared participants with it, so this is not an independent
+    confirmation. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Neuroticism: 0 C copies"
   conclusion: >-
-    At this spot you carry two copies of the less common T version (on about 22 % of chromosomes in people of European
-    ancestry). In a study of about 1.1 million people, each copy of the C version went with a neuroticism score +0.0123
-    per copy compared with the T version (on the study's score scale, whose unit the paper does not state; P = 7.4e-14).
-    The study counts this spot as reported before by an earlier personality study; those studies shared participants
-    with it, so this is not an independent confirmation. Personality is shaped far more by upbringing, life experience
-    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
-    a psychological assessment.
+    At this spot you carry two copies of the less common T version (on about 22 % of chromosomes in people of
+    European ancestry). In a study of about 1.1 million people, each copy of the C version went with a
+    neuroticism score +0.0123 per copy compared with the T version (on the study's score scale, whose unit the
+    paper does not state). The study counts this spot as reported before by an earlier personality study;
+    those studies shared participants with it, so this is not an independent confirmation. Personality is
+    shaped far more by upbringing, life experience and chance than by any single DNA spot, and this result
+    says nothing useful about you on its own. Not a diagnosis or a psychological assessment.
 flags:
 - token: analysis:EUR-like
   cites:

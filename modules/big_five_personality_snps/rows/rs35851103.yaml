@@ -4,16 +4,19 @@ group: neuroticism_legacy
 trait: neuroticism
 verdict: re-tiered
 verdict_reason: >-
-  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 8.742 for T written as a beta;
-  it is Luciano 2018's Z for neuroticism (pmid-29255261#q149, Z 8.742 for T), a z-score, not a beta. The seed allele and
-  sign match it. The row rests on Luciano 2018 (pmid-29255261#q149): genome-wide significant for neuroticism there, Z 8.742
-  for T, P 2.284e-18. It is not a lead variant of Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary
-  Tables 6 to 10): tier C (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with the anchor,
-  so the two are not independent. The seed's genotypes were written on A/T, a pair Luciano 2018 did not test; Ensembl 116
-  lists the site as multi-allelic (A/C/G/T, db-ensembl-116#q86) with T and G among its alleles, so the genotypes are now
-  the table's. The record also holds the pair's other-strand reading, and the seed's labels already disagreed with the table,
-  so nothing confirms which strand the table used: the effect allele is taken as the table prints it (flag strand_unconfirmed;
-  REQUIREMENTS' drop rule).
+  The seed (2.1.2) carried this variant from the GWAS Catalog with no tier and an effect of 8.742 for T
+  written as a beta; it is Luciano 2018's Z for neuroticism (pmid-29255261#q149, Z 8.742 for T), a z-score,
+  not a beta. The seed allele and sign match it. The row rests on Luciano 2018 (pmid-29255261#q149):
+  genome-wide significant for neuroticism there, Z 8.742 for T, P 2.284e-18. It is not a lead variant of
+  Schwaba 2026 nor listed among a lead's independent significant SNPs (Supplementary Tables 6 to 10): tier C
+  (REQUIREMENTS), no weight. For Luciano 2018, it shares UK Biobank and 23andMe with the anchor, so the two
+  are not independent. The seed's genotypes were written on A/T, a pair Luciano 2018 did not test; Ensembl 116
+  lists the site as multi-allelic (A/C/G/T, db-ensembl-116#q86) with T and G among its alleles, so the
+  genotypes are now the table's. The record also holds the pair's other-strand reading, and the seed's labels
+  already disagreed with the table, so nothing confirms which strand the table used: the effect allele is
+  taken as the table prints it (flag strand_unconfirmed; REQUIREMENTS' drop rule). Settled 2026-12-25: 1000
+  Genomes Europeans carry only these two letters here (G 0.48, T 0.52, Ensembl's record), so the table's pair
+  can only be the reference strand's own, and the strand_unconfirmed flag is gone.
 previous_tier: none
 tier:
   value: C
@@ -25,39 +28,35 @@ genotypes:
   state: neutral
   phenotype: "Neuroticism: 0 T copies"
   conclusion: >-
-    At this spot near the DEFB131E gene you carry two copies of the G version. In an earlier study of about 453,000
-    people, the G version went with lower neuroticism scores than the T version, on average. P = 2.3e-18. The study
-    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. Caution: this spot also carries A and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does
-    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than
-    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    At this spot near the DEFB131E gene you carry two copies of the G version. In an earlier study of about
+    453,000 people, the G version went with lower neuroticism scores than the T version, on average. The study
+    reports the direction and how strong the statistical evidence is, not how large the difference is on a
+    personality scale. The newest and largest study (about 1.1 million people) does not list it among its lead
+    variants. Personality is shaped far more by upbringing, life experience and chance than by any single DNA
+    spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
 - genotype: G/T
   state: neutral
   phenotype: "Higher neuroticism: 1 T"
   conclusion: >-
-    At this spot near the DEFB131E gene you carry one copy of the T version and one of the G version. In an earlier
-    study of about 453,000 people, each T copy went with higher neuroticism scores than a G copy, on average. P =
-    2.3e-18. The study reports the direction and how strong the statistical evidence is, not how large the difference is
-    on a personality scale. Caution: this spot also carries A and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about
-    1.1 million people) does not list it among its lead variants. Personality is shaped far more by upbringing, life
-    experience and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
-    diagnosis or a psychological assessment.
+    At this spot near the DEFB131E gene you carry one copy of the T version and one of the G version. In an
+    earlier study of about 453,000 people, each T copy went with higher neuroticism scores than a G copy, on
+    average. The study reports the direction and how strong the statistical evidence is, not how large the
+    difference is on a personality scale. The newest and largest study (about 1.1 million people) does not
+    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance
+    than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or
+    a psychological assessment.
 - genotype: T/T
   state: neutral
   phenotype: "Higher neuroticism: 2 T"
   conclusion: >-
-    At this spot near the DEFB131E gene you carry two copies of the T version. In an earlier study of about 453,000
-    people, the T version went with higher neuroticism scores than the G version, on average. P = 2.3e-18. The study
-    reports the direction and how strong the statistical evidence is, not how large the difference is on a personality
-    scale. Caution: this spot also carries A and C, the same two versions read on the other DNA strand, and nothing confirms which strand the study used, so your file may name them differently from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does
-    not list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than
-    by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    At this spot near the DEFB131E gene you carry two copies of the T version. In an earlier study of about
+    453,000 people, the T version went with higher neuroticism scores than the G version, on average. The
+    study reports the direction and how strong the statistical evidence is, not how large the difference is on
+    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
     assessment.
-flags:
-- token: strand_unconfirmed
-  cites:
-  - db-ensembl-116#q86
 studies:
 - note: pmid-29255261
   quote: q149

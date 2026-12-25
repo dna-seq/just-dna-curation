@@ -1,5 +1,8 @@
 ## 2026-12-25
 
+- big_five_personality_snps: P values are out of every result text, 1,557 rows; 67 mirror-letter spots read "cannot be matched" for
+  two of the same letter. Eleven spots with four recorded letters lose the `strand_unconfirmed` flag: 1000 Genomes Europeans carry
+  only the study's own two there, so the strand is settled, and each row's verdict gives the frequencies.
 - sleep_rhythm_quirks (22 spots) and vo2max (1): two of the same mirror letter reads "cannot be matched", one of each is one copy.
 - bodybuilding, after the review that held 2.0.5: P values are out of 726 result texts; 8 mirror-letter spots read "cannot be matched"
   for two of the same letter; the grip headlines that printed "kg/kg/copy" give the direction, and the text says what it comes to for

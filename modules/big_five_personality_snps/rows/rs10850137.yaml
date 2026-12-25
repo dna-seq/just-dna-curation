@@ -25,40 +25,43 @@ tier:
 genotypes:
 - genotype: C/C
   state: neutral
-  phenotype: "Lower neuroticism: 2 C"
+  phenotype: 'Neuroticism: cannot be matched'
   conclusion: >-
-    At this spot near the MYO1H gene you carry two copies of the C version. In an earlier study of about 429,000 people,
-    the C version went with lower neuroticism scores than the G version, on average. P = 1.5e-12. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality scale.
-    Caution: C and G read the same on either DNA strand, so your file may name these two versions the other way round
-    from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the MYO1H gene your genome file shows C/C. The two versions here are mirror letters on
+    the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
+    file with certainty. This result therefore says nothing about your own personality. For reference only: in
+    an earlier study of about 429,000 people, the C version went with lower neuroticism scores than the G
+    version, on average. The study reports the direction and how strong the statistical evidence is, not how
+    large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
+    does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 - genotype: C/G
   state: neutral
   phenotype: "Lower neuroticism: 1 C"
   conclusion: >-
-    At this spot near the MYO1H gene you carry one copy of the G version and one of the C version. In an earlier study
-    of about 429,000 people, each G copy went with higher neuroticism scores than a C copy, on average. P = 1.5e-12. The
-    study reports the direction and how strong the statistical evidence is, not how large the difference is on a
-    personality scale. Caution: C and G read the same on either DNA strand, so your file may name these two versions the
-    other way round from the study; this result is uncertain for you. The newest and largest study (about 1.1 million
-    people) does not list it among its lead variants. Personality is shaped far more by upbringing, life experience and
-    chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a
-    psychological assessment.
+    At this spot near the MYO1H gene your genome file shows C/G. The two versions here are mirror letters on
+    the two strands of DNA, so files can show either letter for the same version. You have one of each, so you
+    carry one copy of the version the study counted, whichever way your file is written. In an earlier study
+    of about 429,000 people, each G copy went with higher neuroticism scores than a C copy, on average. The
+    study reports the direction and how strong the statistical evidence is, not how large the difference is on
+    a personality scale. The newest and largest study (about 1.1 million people) does not list it among its
+    lead variants. Personality is shaped far more by upbringing, life experience and chance than by any single
+    DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
+    assessment.
 - genotype: G/G
   state: neutral
-  phenotype: "Neuroticism: 0 C copies"
+  phenotype: 'Neuroticism: cannot be matched'
   conclusion: >-
-    At this spot near the MYO1H gene you carry two copies of the G version. In an earlier study of about 429,000 people,
-    the G version went with higher neuroticism scores than the C version, on average. P = 1.5e-12. The study reports the
-    direction and how strong the statistical evidence is, not how large the difference is on a personality scale.
-    Caution: C and G read the same on either DNA strand, so your file may name these two versions the other way round
-    from the study; this result is uncertain for you. The newest and largest study (about 1.1 million people) does not
-    list it among its lead variants. Personality is shaped far more by upbringing, life experience and chance than by
-    any single DNA spot, and this result says nothing useful about you on its own. Not a diagnosis or a psychological
-    assessment.
+    At this spot near the MYO1H gene your genome file shows G/G. The two versions here are mirror letters on
+    the two strands of DNA and both are common, so which of them the study counted cannot be matched to your
+    file with certainty. This result therefore says nothing about your own personality. For reference only: in
+    an earlier study of about 429,000 people, the G version went with higher neuroticism scores than the C
+    version, on average. The study reports the direction and how strong the statistical evidence is, not how
+    large the difference is on a personality scale. The newest and largest study (about 1.1 million people)
+    does not list it among its lead variants. Personality is shaped far more by upbringing, life experience
+    and chance than by any single DNA spot, and this result says nothing useful about you on its own. Not a
+    diagnosis or a psychological assessment.
 flags:
 - token: strand_unconfirmed
   cites:
