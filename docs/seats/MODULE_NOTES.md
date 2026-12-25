@@ -1312,3 +1312,9 @@ texts of brain_ageing say "each copy"; rebuild brain_ageing when the curator com
   from their logs. Next: cognitive_intelligence 3.0.2 (`cohort_pages_1820/cogscores2.html`), coronary 2.4.9, bones 0.1.3, sleep 1.0.13.
 - **brain_ageing:** exporting from the curator's 9b7616bd7 ("each copy" in 13 epilepsy texts); then enrich, close, replace on the
   polygon with its logo, commit, ask for the page. The page `cohort_pages_1820/brain-05145.html` is of the build before.
+- **20:40: thrombophilia 3.0.7 is reviewed and cleared** (`cohort_pages_1630/review_thromb/VERDICT.md`), so production stands; the curator
+  owes 48 two-copy headlines for 3.0.8. **statin_response 0.3.4** (4828e842b64e) and **brain_ageing 0.1.0** (5965c62156e0) are on the
+  polygon; pages asked. Reviews running: vo2max 3.0.5 and cognitive_intelligence 3.0.2 (`cohort_pages_1820/review_cog/`).
+- **A subagent that hangs when a usage window fills does not come back by a message:** the message queues for a "next tool round" that
+  never comes. Read the age of its transcript, stop it with TaskStop, then SendMessage resumes it with its context.
+- `call_statin36.py` in `module_seat_scripts/` runs CYP2C9 cases of statin_response through just-dna-lite's caller.

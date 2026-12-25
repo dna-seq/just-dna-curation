@@ -3,14 +3,14 @@ module:
   name: statin_response
   title: Statins
   description: 'Inherited variants that change how much statin reaches the blood, how likely muscle symptoms are, how
-    quickly the body clears fluvastatin, and how far LDL cholesterol falls. The SLCO1B1, ABCG2
+    quickly the body clears fluvastatin, and how far the "bad" cholesterol in the blood falls. The SLCO1B1, ABCG2
     and CYP2C9 results follow the prescribing guideline of the international group that writes them (CPIC);
-    the LDL-lowering findings are research only. Nothing here decides whether to take or change a statin.'
+    the findings on how far cholesterol falls are research only. Nothing here decides whether to take or change a statin.'
   report_title: Statins
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
-  version: 0.3.3
+  version: 0.3.4
 defaults:
   curator: just-dna-seq
   method: literature-review

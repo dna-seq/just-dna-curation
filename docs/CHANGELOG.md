@@ -1,5 +1,7 @@
 ## 2026-12-25
 
+- statin_response 0.3.4 on the polygon (digest 4828e842b64e, content signature 730fb14b5a17): the curator's points from the review of 0.3.3 (47d7ac942), CYP2C9 *36 taking either letter at rs28371686 (adc134130), a description and README without "LDL" for a reader, and a logo. just-dna-lite's caller on made-up genotypes gives the same pairs as 0.3.3 for the usual, *5 and *36 cases, and a result where *36 twice with the open letter once had none. Not in production.
+- thrombophilia 3.0.7: its page review, after the publish, cleared it with fixes to follow; 48 headlines for two copies of a rare fault still print the one-copy figure (the curator's, for 3.0.8).
 - brain_ageing 0.1.0 rebuilt on the polygon (digest 5965c62156e0, content signature 442203cb4645) from the curator's 9b7616bd7: the tier A epilepsy texts say the Finnish figure is for each copy. It carries its logo. No figure, direction or headline changed. Not in production.
 - statin_response: the curator's points from the page review of 0.3.3. No headline says "LDL", "e2 type" or "e4 type"; the two
   hard headlines read "Muscle pain: likelier on a statin" and "Statin heart protection: no difference found"; each text that
