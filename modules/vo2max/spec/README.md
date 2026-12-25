@@ -11,14 +11,15 @@ studies found this kind of evidence insufficient for spotting talent or planning
 
 The report lists one section per entry below.
 
-- **Fitness level:** VO2max, how much oxygen the body can use in hard exercise, estimated from a cycle test in 69,416 UK
-  Biobank participants (Cai 2023), per kg of fat-free mass. The 14 spots here passed the genome-wide bar.
-- **Fitness level (weak evidence):** 123 further spots from the same study, chosen because they affect resting heart rate,
+- **Fitness level:** how much oxygen the body can use in hard exercise (its name in sport science is VO2max), estimated
+  from a cycle test in 69,416 ordinary adults of the UK Biobank (Cai 2023), per kg of body weight without its fat. The 14 spots here passed the genome-wide bar.
+- **Fitness level (weak evidence):** the same measure of oxygen use in hard exercise. 123 further spots from the same
+  study of UK Biobank adults, chosen because they affect resting heart rate,
   not because they passed the bar for fitness itself. Each says so.
-- **Response to training (weak evidence):** how much VO2max rose after a training programme, in HERITAGE (about 470
-  people) and smaller training studies. None is confirmed in a large independent group.
-- **Athlete status:** ACTN3 and PPARGC1A, from meta-analyses comparing athletes with other people. They measured no
-  VO2max, and ACTN3 shows no link with endurance.
+- **Response to training (weak evidence):** how much a person's oxygen use in hard exercise rose after a training
+  programme, in HERITAGE, a family training study of about 470 people, and in smaller training studies. None is confirmed in a large independent group.
+- **Athlete status:** ACTN3 and PPARGC1A, from pooled studies that compare athletes with other people. This is weak
+  evidence about any one person: the studies measured no oxygen use, and ACTN3 shows no link with endurance.
 
 ## How heritable is it
 
@@ -41,13 +42,22 @@ section holds rows of more than one trait, its row names each.
 
 Versions 3.0.3 and 3.0.4 are the registry's own recompiles of 3.0.2, with its content unchanged.
 
-- **Headlines give the direction and the number of copies.** They read "Higher fitness: 1 C" and no longer add a figure in ml of
-  oxygen per minute per kg, which said little to a reader. The figure stays in the study details.
+- **At three spots the result was read the wrong way round, and it is now right.** If you read an earlier report, look at
+  these again. Each is a place where some people's DNA lacks a few letters. The earlier versions took the shorter form for
+  the ordinary one, so a person's file was matched to the wrong line or to none. At the first place, most people were told they carry no copy
+  of a version that they in fact carry twice. The places are
+  on chromosome 10 at 110,813,930 (before: rs770537744), chromosome 6 at 45,986,774 (rs765227758) and chromosome 14 at
+  91,118,477 (rs769062995). The size of each effect and the studies behind it are unchanged.
+- **Three headlines on training gain no longer print a group's average.** "Training gain: 22.4% on average" read as a
+  person's own gain. They now read "Training gain: 1 A, weak evidence", and the average stays in the text.
+- **Headlines give the direction and the number of copies.** They read "Higher fitness: 1 C" and no longer add a unit in ml of
+  oxygen per minute per kg, which said little to a reader. The size is still shown under the headline, and its unit is in
+  the study details.
 - **One spot no longer gives a result that your file cannot settle.** Its two versions are letters that mirror each other on the
   two strands of DNA, so two of the same letter now read "cannot be matched".
 - The headline of rs8192678 no longer shows its figure, because the study compared people with two copies against everyone else.
 - The texts no longer print P values, and the study details say in plain words how each study was done.
-- No spot was added or removed, and no effect or direction changed.
+- No spot was added or removed, and no effect changed.
 
 ## What changed in 3.0.2
 

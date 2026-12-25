@@ -70,3 +70,38 @@ the module seat and of just-dna-lite, 2026-12-24.
 
 **Not done here, and deliberately:** no module was changed, no row was re-weighted, and no figure from this
 tally appears in any module's text.
+
+---
+
+## Handedness, migraine and irritable bowel, 2026-12-25: these people cannot tell
+
+**The finding: nothing is learned about the rows of these three sections, for or against.** That is not a pass. Run
+with `curate check phenotypes`, whose answer classes were committed before any genotype was read (77af2d464).
+
+These sections hold many rows that each move the odds by a few per cent, so no row says yes or no about a person. The
+command sums each person's rows and compares those who report the trait with those who do not, on a scale where +1 is
+what right rows give and -1 is what rows that are all backwards give (`docs/FORMATS.md`).
+
+| section | report it | do not | rows together | 95 % range | places a typical file holds |
+|---|---|---|---|---|---|
+| sleep_rhythm_quirks, left-handedness | 168 | 1,043 | +0.25 | -3.87 to +4.38 | 4 of 28 |
+| sleep_rhythm_quirks, both hands | 46 | 594 | -3.92 | -15.13 to +7.30 | 1 of 3 |
+| bones_joints_pain, migraine | 224 | 152 | +0.25 | -1.03 to +1.52 | 19 of 95 |
+| gut_liver_teeth, irritable bowel | 113 | 92 | +3.25 | -4.60 to +11.09 | 1 of 4 |
+
+Every range holds both +1 and -1. Migraine is the nearest to an answer: its range only just reaches -1.
+
+**Why: the files do not hold the rows.** A consumer file reports the places its chip measures, and a scan's strongest
+places are mostly ones that the study filled in by calculation. So a person who brings such a file sees about one in six
+of these results, whatever we curate. What a report says about the other five is a question for just-dna-lite.
+
+**A rule changed after the first run, and why it could.** The first run left out anyone whose file held under half of a
+section's places. That left 6 people for handedness and 4 for migraine, and no figure was computed for either. For
+irritable bowel one was, +5.60 with a range from -5.78 to +16.98, and it told nothing. The rule was replaced because of
+the coverage alone: a place not read now adds nothing to a person's sum.
+
+**What would settle it:** more people, or the missing places filled in by calculation from their neighbours. Neither is
+planned. The other candidates in `scout/opensnp/CHECK_CANDIDATES.md` have fewer answers than these and the same files.
+
+**Lactose, run again by the command:** 352 people agree with the module, 69 do not and 64 say "partly", against 352,
+70 and 64 by the script of 24 December. The command leaves out a place that two files of one person give differently.

@@ -4,7 +4,9 @@ The curator's order of work for this module, and why that order.
 
 ## Next
 
-- The model-reviewer's answer to the urate plan (654972948): change the rows on its word.
+- The model-reviewer never answered the urate plan or the pilot's; a substitute reviewer (a subagent, D32) read both on
+  2026-12-25 and its seven faults are applied or answered (`kidney_review/plan_review.py`). Its unknowns stand: the allele
+  behind Michigan's figure is not printed, and the supplementary note PDFs of both papers were not read.
 - The module seat builds 0.1.0 from the urate section; fix what the build or the page review reports.
 - Three urate leads held, each with its reason in `corpus/pmid-38658550.md`: rs62257806 (its rs number and its position
   disagree), rs587601104 and rs10910845 (the strand differs between GRCh37 and GRCh38, in the rearranged part of

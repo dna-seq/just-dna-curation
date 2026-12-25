@@ -37,46 +37,46 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Higher urate: 2 A (+0.0174 mg/dl)'
+  phenotype: 'Higher urate: carries A (+0.017 mg/dl)'
   conclusion: >-
-    At this spot, in or beside the gene LINC01122, you carry two copies of A. Urate is a waste product the body
-    makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
-    blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
-    million people of several ancestries, the A version went with a urate level 0.0174 mg/dl higher than the G
-    version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a usual
-    level. The study does not state how two copies compare with one. A is on about 27 % of chromosomes in the
-    study. The study did not check its findings again in a separate group of people, which would have made them
-    more certain. This is an average difference between large groups: it does not tell you your own level, which a
-    blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is not
-    a diagnosis.
+    At this spot, in or beside LINC01122, a gene that makes no protein, you carry two copies of A. Urate is a
+    waste product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of
+    it. When the level in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled
+    study of about one million people of several ancestries, the A version went with a urate level 0.0174 mg/dl
+    higher than the G version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly
+    0.3 % of a usual level. The study does not state how two copies compare with one. A is on about 27 % of
+    chromosomes in the study. The study did not check its findings again in a separate group of people, which
+    would have made them more certain. This is an average difference between large groups: it does not tell you
+    your own level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move the
+    level too. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Higher urate: 1 A (+0.0174 mg/dl)'
+  phenotype: 'Higher urate: carries A (+0.017 mg/dl)'
   conclusion: >-
-    At this spot, in or beside the gene LINC01122, you carry one copy of A and one of G. Urate is a waste product
-    the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the
-    level in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of
-    about one million people of several ancestries, the A version went with a urate level 0.0174 mg/dl higher than
-    the G version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a
-    usual level. The study does not state how two copies compare with one. A is on about 27 % of chromosomes in
-    the study. The study did not check its findings again in a separate group of people, which would have made
-    them more certain. This is an average difference between large groups: it does not tell you your own level,
-    which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This
-    is not a diagnosis.
+    At this spot, in or beside LINC01122, a gene that makes no protein, you carry one copy of A and one of G.
+    Urate is a waste product the body makes as it recycles old cells and digests some foods, and the kidneys clear
+    most of it. When the level in the blood stays high for years, crystals can form in a joint, which is gout. In
+    a pooled study of about one million people of several ancestries, the A version went with a urate level 0.0174
+    mg/dl higher than the G version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is
+    roughly 0.3 % of a usual level. The study does not state how two copies compare with one. A is on about 27 %
+    of chromosomes in the study. The study did not check its findings again in a separate group of people, which
+    would have made them more certain. This is an average difference between large groups: it does not tell you
+    your own level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move the
+    level too. This is not a diagnosis.
 - genotype: G/G
   state: neutral
   phenotype: 'Urate: 0 A copies'
   conclusion: >-
-    At this spot, in or beside the gene LINC01122, you carry two copies of G and none of the A version this study
-    measured. Urate is a waste product the body makes as it recycles old cells and digests some foods, and the
-    kidneys clear most of it. When the level in the blood stays high for years, crystals can form in a joint,
-    which is gout. In a pooled study of about one million people of several ancestries, the A version went with a
-    urate level 0.0174 mg/dl higher than the G version. People in the study's groups averaged between 4.7 and 5.4
-    mg/dl, so this is roughly 0.3 % of a usual level. The study does not state how two copies compare with one. A
-    is on about 27 % of chromosomes in the study, and you carry none of it. The study did not check its findings
-    again in a separate group of people, which would have made them more certain. This is an average difference
-    between large groups: it does not tell you your own level, which a blood test measures. Kidney function, body
-    weight, alcohol and some medicines move the level too. This is not a diagnosis.
+    At this spot, in or beside LINC01122, a gene that makes no protein, you carry two copies of G and none of the
+    A version this study measured. Urate is a waste product the body makes as it recycles old cells and digests
+    some foods, and the kidneys clear most of it. When the level in the blood stays high for years, crystals can
+    form in a joint, which is gout. In a pooled study of about one million people of several ancestries, the A
+    version went with a urate level 0.0174 mg/dl higher than the G version. People in the study's groups averaged
+    between 4.7 and 5.4 mg/dl, so this is roughly 0.3 % of a usual level. The study does not state how two copies
+    compare with one. A is on about 27 % of chromosomes in the study, and you carry none of it. The study did not
+    check its findings again in a separate group of people, which would have made them more certain. This is an
+    average difference between large groups: it does not tell you your own level, which a blood test measures.
+    Kidney function, body weight, alcohol and some medicines move the level too. This is not a diagnosis.
 studies:
 - note: pmid-38658550
   quote: q66

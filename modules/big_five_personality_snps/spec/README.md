@@ -75,8 +75,10 @@ section holds rows of more than one trait, its row names each.
   | Feelings of worry or anxiety | PGS001021 | 9,747 | 65,798 people of European ancestry |
   | Worrying too long after an embarrassment | PGS001022 | 7,714 | 64,908 people of European ancestry |
 
-  All three come from one study (Tanigawa 2022) and were built in people of European ancestry. Even with age and sex
-  added, they tell people who say yes to these questions from people who say no only a little better than a coin toss.
+  All three come from one study (Tanigawa 2022) and were built in people of European ancestry. On its own, each tells
+  people who say yes to these questions from people who say no barely better than a coin toss: of 100 pairs of one who says
+  yes and one who says no, the loneliness score ranks about 52 the right way and the two worry scores about 56 and 55, where
+  chance gives 50 (PGS Catalog, Europeans). With age and sex added the figures are 58, 62 and 60.
 - **The spot rs2146180 is now under Openness.** The entry for 3.2.8 said it had moved, but the results still showed it
   without a trait. It rests on one study of 1,089 women, and the same group did not find it again in 2,090 others.
 - Five spots that another of our modules also reports now name it. The other 1,567 spots, what they show and how strong

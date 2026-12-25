@@ -75,5 +75,17 @@
     "content_signature": "sha256:19a5d8d44ae23a13f196c2bfb8628e454abf8960d59312d5d97918a07f3f0b57",
     "registry_url": "https://module-polygon.just-dna.life",
     "published_at": "2026-12-25T04:32:05+00:00"
+  },
+  {
+    "target": "test",
+    "canonical_id": "test-just-dna-curation/vo2max@3.0.5",
+    "namespace": "test-just-dna-curation",
+    "name": "vo2max",
+    "version": "3.0.5",
+    "owner": "just-dna-curation",
+    "artifact_digest": "sha256:be6f2b0f803228f72a50ea69da7084b1740e2371feee74c1400de1b52a5860d4",
+    "content_signature": "sha256:a82d5317b82eafcbaf2021435d90fc81c44c9238dcdcf8ffb321a12c6f6bcf0b",
+    "registry_url": "https://module-polygon.just-dna.life",
+    "published_at": "2026-12-25T14:27:45+00:00"
   }
 ]

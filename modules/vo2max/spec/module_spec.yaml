@@ -2,7 +2,7 @@ schema_version: '1.0'
 module:
   name: vo2max
   title: VO2 Max
-  description: DNA spots linked to fitness (VO2max), to gains from training and to being an endurance athlete. Effects
+  description: DNA spots linked to fitness (how much oxygen the body can use in hard exercise), to gains from training and to being an endurance athlete. Effects
     are tiny and most evidence is weak, and flagged so. Training matters far more. Not a diagnosis.
   report_title: "Fitness: oxygen use and training gains"
   icon: activity

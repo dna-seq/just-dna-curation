@@ -11,6 +11,11 @@ Working state of the curator seat. History lives in git and docs/CHANGELOG.md; t
   Waiting on the lead: a genotype's own figure, for the two-copy rows of rs6025 and rs1799963 (654994887).
   A reading heading's depth is `full_text`, with no words after the module. A headline has at most six words as the check
   counts them. `done:` in a reply needs its commit or link as the next word, bare, not inside a markdown link.
+- **metabolism_kidneys' two plans were reviewed by a substitute subagent** (D32; 28ff8b289, posted 655020486) and its faults
+  applied by `kidney_review/plan_review.py`. Where a paper gives a figure for the version and no dosage model, a carrier's
+  headline reads "carries T (1.08× odds)", never "1 T" and "2 T" with one figure; a version under 1 % says "effect unknown"
+  for two copies. `stones/rows.py` and `urate/rows.py` still write the old forms: change them before generating the next
+  kidney stones rows. **Next: the 16 regions known before Hao 2023, the five unsupported new ones, Cao 2025.**
 - **Modules in hand: metabolism_kidneys** (urate and the kidney stones pilot, both on the polygon in 0.1.0's rebuild, 0e43aad01 by
   the module seat) and **dog_traits** (ten rows, publishes only after format 0.14 and a run on a real dog's file).
 - **Next, in this order.** (1) The model-reviewer's word on the urate plan (654972948) and on the kidney stones pilot (654981919):

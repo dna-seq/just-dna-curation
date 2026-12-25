@@ -61,7 +61,7 @@ genotypes:
     the level too. This is not a diagnosis.
 - genotype: A/T
   state: neutral
-  phenotype: 'Lower urate: 1 A (−0.0177 mg/dl)'
+  phenotype: 'Lower urate: carries A (−0.018 mg/dl)'
   conclusion: >-
     At this spot, between the genes LOC107984399 and OAF, your genome file shows A/T. The two versions here are
     mirror letters on the two strands of DNA, so files can show either letter for the same version. You have one

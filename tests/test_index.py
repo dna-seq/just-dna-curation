@@ -46,7 +46,8 @@ def test_every_seed_variant_and_every_row_is_listed_once_per_module(tree: Path) 
         assert (v["curated"] == "yes") == ((v["module"], v["rsid"]) in rows)
         if v["curated"] == "yes":
             row = rows[(v["module"], v["rsid"])]
-            assert (v["verdict"], v["tier"]) == (row["verdict"], row["tier"]["value"])
+            assert "tier" in row or row["verdict"] == "dropped"  # a dropped row may have none (docs/FORMATS.md)
+            assert (v["verdict"], v["tier"]) == (row["verdict"], row["tier"]["value"] if "tier" in row else "")
 
 
 def test_every_cited_note_names_the_modules_that_curated_it(tree: Path) -> None:

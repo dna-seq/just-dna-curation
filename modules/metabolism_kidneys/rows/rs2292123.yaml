@@ -37,21 +37,22 @@ effect:
 genotypes:
 - genotype: T/T
   state: neutral
-  phenotype: 'Lower urate: 2 T (−0.4279 mg/dl)'
+  phenotype: 'Urate: 2 T, effect unknown'
   conclusion: >-
     At this spot, in or beside the gene SLC29A2, you carry two copies of T. Urate is a waste product the body
     makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
     blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
     million people of several ancestries, the T version went with a urate level 0.4279 mg/dl lower than the C
     version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 8.2 % of a usual
-    level. The study does not state how two copies compare with one. T is on under 1 % of chromosomes in the
-    study. Most people carry no copy of T, so two copies are uncommon. The study did not check its findings again
-    in a separate group of people, which would have made them more certain. This is an average difference between
-    large groups: it does not tell you your own level, which a blood test measures. Kidney function, body weight,
-    alcohol and some medicines move the level too. This is not a diagnosis.
+    level. The study does not state how two copies compare with one, and two copies are so rare that it can say
+    nothing about them. T is on under 1 % of chromosomes in the study. Most people carry no copy of T, so two
+    copies are uncommon. The study did not check its findings again in a separate group of people, which would
+    have made them more certain. This is an average difference between large groups: it does not tell you your own
+    level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level
+    too. This is not a diagnosis.
 - genotype: C/T
   state: neutral
-  phenotype: 'Lower urate: 1 T (−0.4279 mg/dl)'
+  phenotype: 'Lower urate: carries T (−0.43 mg/dl)'
   conclusion: >-
     At this spot, in or beside the gene SLC29A2, you carry one copy of T and one of C. Urate is a waste product
     the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the

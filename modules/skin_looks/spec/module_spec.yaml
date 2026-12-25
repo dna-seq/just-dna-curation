@@ -1,12 +1,12 @@
 schema_version: '1.0'
 module:
   name: skin_looks
-  title: Skin and looks
+  title: 'Skin, hair and eye colour'
   description: 'Common DNA variants linked to how skin, hair and eyes look and to some skin conditions: eye colour,
     hair colour, red hair, tanning, skin colour, eczema, acne, hand eczema, melanoma and the rough, scaly patches years of sun leave on the skin, each from the largest genome-wide
     study found. Most effects are small. Melanoma and eczema results say whether odds are higher or lower, never
     that you have or will get the condition. Not a diagnosis.'
-  report_title: 'Skin, hair and eye colour, and some skin conditions'
+  report_title: 'Skin, hair and eye colour'
   icon: sun
   color: '#f2711c'
   icon_set: fomantic

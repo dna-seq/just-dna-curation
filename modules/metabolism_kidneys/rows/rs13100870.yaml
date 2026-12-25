@@ -37,7 +37,7 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lower urate: 2 A (−0.0196 mg/dl)'
+  phenotype: 'Lower urate: carries A (−0.02 mg/dl)'
   conclusion: >-
     At this spot, between the genes HTR1F and CGGBP1, you carry two copies of A. Urate is a waste product the body
     makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level in the
@@ -51,7 +51,7 @@ genotypes:
     a diagnosis.
 - genotype: A/C
   state: neutral
-  phenotype: 'Lower urate: 1 A (−0.0196 mg/dl)'
+  phenotype: 'Lower urate: carries A (−0.02 mg/dl)'
   conclusion: >-
     At this spot, between the genes HTR1F and CGGBP1, you carry one copy of A and one of C. Urate is a waste
     product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When

@@ -1109,7 +1109,7 @@ which now names three modules. The table of 06:20 above holds for every module n
 - `check indels` has its GRCh38 once `CURATION_ASSEMBLIES` is exported in the same command; the lead's message 654985029 gives the folder.
 - `git checkout -- PATH` to discard a build's tables is refused by auto mode: leave them; the next export overwrites them.
 
-## 2026-12-25, ~15:20 local — start here
+## 2026-12-25, ~15:20 local — state then (read it for the publish steps and the rules; the 16:45 section at the end updates its table)
 
 **Production publishes are still refused by auto mode for this seat.** Anton approved the rule in words ("Not destructive
 publish", 654997955), but it is not installed: the tooling seat's recording step was refused too, and Anton has three commands
@@ -1156,3 +1156,23 @@ If neither passes D45, say so to Anton with the grades; that is a real answer, n
 - The curator once stashed this clone's uncommitted build tables; a stash of theirs is still listed. Never drop it.
 - Unanswered at 15:20: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655001378 and 655007745
   (intelligence scores, just-dna-lite's builder).
+
+## 2026-12-25, ~16:45 local — start here, then the 15:20 section above for the publish steps
+
+Production publishes: unchanged, refused until Anton runs the three commands of 654998184. Four cleared modules wait (the 15:20 table).
+
+| Module | Polygon digest | State | Next |
+|---|---|---|---|
+| **drug_response 0.1.3** ("Medicines") | 16b67d4cf12a | **cleared with fixes to follow** on its second review (`cohort_ba065ecc/review_drug/VERDICT.md`); cleared spec kept in `cleared_specs/drug_response_0.1.3`. The lead holds it and was asked to lift the hold (655022051) | on the lead's word: add it to the kept post `publish-bones` and to desk 251 as the fifth |
+| brain_ageing 0.1.0 | 6c083d63777b | page in `cohort_ff1e9f8/`, 0 failed checks, not reviewed | **start a full review** (first page of a new module) |
+| vo2max 3.0.5 | be6f2b0f8032 (c74eb831a) | page job 7030306 at just-dna-lite, output user `module-review-vo2d` | copy the page; the reviewer reads the three insertions (who shows what), the training-gain headlines, the new introductions; rest passed in `cohort_57eb744/review_vo2max/VERDICT.md` |
+| metabolism_kidneys 0.1.0 | 58cf724254a9 | **stale:** the curator changed the rows after a plan review (28ff8b289: headlines no longer count copies; read 655020486) | export, enrich afresh, compile, replace the polygon version, new page, full review; the page in `cohort_ba065ecc/` is of the old rows |
+| Big Five | 3.2.12 held | my part is on main (0a7e9a2a6: score notes with real strength, README, description); the curator does six points (655020745), about two hours | build 3.2.13 when the curator posts the commit; page; the reviewer reads the score blocks and those six points. Still mine: the "How to read" tier paragraph in the README that explains nothing to a reader |
+| cognitive_intelligence | 3.0.1 in production | new title on main; Anton wants intelligence scores; the lead settled PGS001232 and PGS001919, research only, and writes the exception into `curate check scores` (655018718) | wait for the lead's commit; write `spec/pgs.csv` (columns as Big Five's), each note saying it is graded Low, how weak it is (run `pgs_perf.py` for the figures), and that the two often place one person differently; bump the version; build; page; review |
+| statin_response 0.3.3, lipidmetabolism 3.0.11, skin_looks 0.4.8 | as in the morning | new titles on main, not built | for each: enrich afresh, close, replace the polygon version; the digest may not change (drug_response's did not: the title is outside the built content), and then the pages in `cohort_57eb744/` stay valid for review |
+| sleep 1.0.12, gut 0.3.7, heart_vessels 0.1.1 | as in the morning | pages in `cohort_57eb744/`, not reviewed | review, one or two at a time |
+| bones 0.1.3, coronary 2.4.9, thrombophilia 3.0.7 | not built | curator's rows on main; my README and score-note points are listed in the 15:20 table | build after the cleared versions are published, or now on the polygon as the next version |
+
+- Unread in full at 16:45: 655007463 (coronary), 655007997 (bones), 655006428 and 654994887 (thrombophilia), 655020486
+  (metabolism), 655019392 (just-dna-lite's builder on just-prs's two grades of the intelligence scores).
+- `modules/coronary/heritability.csv` is modified in the tree by someone's export; it is not mine to commit alone.

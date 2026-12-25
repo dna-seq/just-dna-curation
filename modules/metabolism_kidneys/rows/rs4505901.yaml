@@ -37,21 +37,22 @@ effect:
 genotypes:
 - genotype: A/A
   state: neutral
-  phenotype: 'Lower urate: 2 A (−0.1969 mg/dl)'
+  phenotype: 'Urate: 2 A, effect unknown'
   conclusion: >-
     At this spot, between the genes HMX1 and FAM90A26, you carry two copies of A. Urate is a waste product the
     body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When the level
     in the blood stays high for years, crystals can form in a joint, which is gout. In a pooled study of about one
     million people of several ancestries, the A version went with a urate level 0.1969 mg/dl lower than the G
     version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 3.8 % of a usual
-    level. The study does not state how two copies compare with one. A is on under 1 % of chromosomes in the
-    study. Most people carry no copy of A, so two copies are uncommon. The study did not check its findings again
-    in a separate group of people, which would have made them more certain. This is an average difference between
-    large groups: it does not tell you your own level, which a blood test measures. Kidney function, body weight,
-    alcohol and some medicines move the level too. This is not a diagnosis.
+    level. The study does not state how two copies compare with one, and two copies are so rare that it can say
+    nothing about them. A is on under 1 % of chromosomes in the study. Most people carry no copy of A, so two
+    copies are uncommon. The study did not check its findings again in a separate group of people, which would
+    have made them more certain. This is an average difference between large groups: it does not tell you your own
+    level, which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level
+    too. This is not a diagnosis.
 - genotype: A/G
   state: neutral
-  phenotype: 'Lower urate: 1 A (−0.1969 mg/dl)'
+  phenotype: 'Lower urate: carries A (−0.2 mg/dl)'
   conclusion: >-
     At this spot, between the genes HMX1 and FAM90A26, you carry one copy of A and one of G. Urate is a waste
     product the body makes as it recycles old cells and digests some foods, and the kidneys clear most of it. When

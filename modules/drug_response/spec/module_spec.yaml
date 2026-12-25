@@ -6,7 +6,7 @@ module:
     does, read as pairs of gene versions and the guideline of the international group that writes prescribing
     guidelines (CPIC). First release: clopidogrel and CYP2C19. Each
     medicine is its own answer; nothing here tells anyone to start, stop or change a medicine.'
-  report_title: 'Medicines: how your body handles them'
+  report_title: Medicines
   icon: pills
   color: '#6435c9'
   icon_set: fomantic
