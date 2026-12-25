@@ -844,3 +844,25 @@ Anton, 2026-12-24 (654798085): "when you will be making species-specific modules
 files with them and attach html of the report". So a dog or cat module is not done at a compile: before any publish
 it is run on a real genome file of that species (the dog file staged on this machine, sample E419, per the curator's
 654797921) and the HTML report is attached in the module's topic, as D37 does for human modules.
+
+## 2026-12-25, ~01:10 local — state for the next holder
+
+**In production tonight** (just-dna-seq, each cleared by a D32 substitute reviewer on a seven-person cohort page,
+the page posted in its module topic): cognitive_intelligence 3.0.0 then 3.0.1 (1d709a9cb138), sleep_rhythm_quirks
+1.0.11 (a23978920ebe; 1.0.9 and 1.0.10 were taken by registry recompiles), skin_looks 0.4.6 (b6be1e391587).
+
+| Module | Polygon build | Waiting on |
+|---|---|---|
+| coronary 2.4.6 | 642ff2ee0e7b, PGS005296 only (D45/RM53) | just-dna-lite's page (asked 654837421), review, prod |
+| lipidmetabolism 3.0.10 | 094a04c6595c, rows fixed (c3144e94) | page listing positions nobody covers; next version adds pgs.csv from the curator's list (82120e05) once the excluded six are swapped |
+| bones_joints_pain 0.1.1 | 952667b380e9 | same template fix (3 missing positions, misdirecting per-person links); then pgs.csv (bone density 1, gout 2) |
+| thinking 3.0.2, skin 0.4.7 | — | curator smalls (sent in the module topics) |
+| bodybuilding 2.0.1, statin 0.3.0, drug 0.1.0 | production | one reviewer over all three pages (scratch review_prod3/); then links to the lead for the board |
+| dog_traits | lead's 0.14 bench artifact | format 0.14; Anton: run on a real animal, report attached, before any publish |
+
+**Lessons.** A spec version already taken by a registry recompile must be checked on BOTH instances before
+choosing a number (coronary: prod 2.4.4, polygon 2.4.5, so 2.4.6). A reviewer subagent that "waits on background
+work" with no process alive is stuck: tell it to report from what it has. A README "What changed" is checked
+against the row diff, not written from the curator's message (3.0.1 overclaimed two changes). The curator's
+sweeps (e82043b3, 41c38774) touched many modules' rows after their specs were exported: a spec that was not
+re-exported still holds the reviewed text, which is what lets a reviewed build go out unchanged.
