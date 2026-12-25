@@ -1079,3 +1079,15 @@ which now names three modules. The table of 06:20 above holds for every module n
 - **metabolism_kidneys 0.1.0 on the polygon: e0214ac2304e**, first build (urate, 348 spots). Page to ask; full review.
 - **Reviews running:** thrombophilia 3.0.6 (`review_thrombophilia/`), bones 0.1.2 (rate-limited). Next: vo2max, Big Five, sleep,
   skin, gut, heart_vessels, lipid, statin.
+
+### Update ~12:25
+
+- **bones_joints_pain 0.1.2 CLEARED with fixes to follow** (`cohort_57eb744/review_bones/VERDICT.md`); cleared spec in
+  `cleared_specs/bones_joints_pain_0.1.2`. It replaces 0.1.1 in the ask. For 0.1.3, mine: the README's count of position-keyed
+  rows (says eighteen, the reviewer counts 19) and the "/copy" added at rs10888692. Curator's two points: 654980098.
+- **Three modules wait only on the publish step:** bones 0.1.2 (49045c52b27e), coronary 2.4.8 (10c74173ff1d), bodybuilding 2.0.6
+  (2fa0a8c28602). The kept question `publish-bones` (654897358) and desk 251 name all three. On Anton's word: publish each from
+  its cleared spec with target prod, receipt into published.json, changelog, tell just-dna-lite/lead and writer, the lead for
+  the board, and edit the kept post with `keep module publish-bones`.
+- **Reviews running:** thrombophilia 3.0.6 and vo2max 3.0.5. Next: Big Five, sleep, skin, gut, heart_vessels, lipid, statin; then
+  brain_ageing and metabolism_kidneys when their pages arrive.
