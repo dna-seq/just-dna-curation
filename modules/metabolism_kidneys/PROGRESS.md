@@ -14,15 +14,29 @@ The curator's order of work for this module, and why that order.
   letters on another build's strand.
 - The module seat adds the kidney stones line to the README's heritability table (`check rows` and the export refuse
   until it does), then builds the next version; the model-reviewer reads the pilot's plan.
-- Kidney stones, after the pilot: the 16 regions known before Hao 2023 (its Supplementary Data 1 and 2), the five new
-  regions the Japanese lookup did not support, and Cao 2025 (PMID 40216741), whose 13 new leads were checked in the
-  Million Veteran Program.
+- Kidney stones, next: Cao 2025 (PMID 40216741), whose 13 new leads were checked in the Million Veteran Program. It
+  pools Hao 2023's own UK Biobank and FinnGen data, so it confirms none of the rows here.
+- Kidney stones, held for the lead: one spot in two sections. rs9895661 and rs17216707 lead both scans; a spot has one
+  row, so the kidney stones finding is a flag and a sentence in their urate rows and the kidney stones section shows no
+  row for them, though rs17216707 (beside CYP24A1) is among that section's strongest. A second study line of another
+  trait would carry another unit, and the compiler then writes no unit for the spot.
+- Kidney stones, not written: the twelve signals of Hao 2023's conditional analysis that are not a region's lead
+  (Supplementary Data 1). Their single-variant figure is partly the lead's, and their joint figure rests on 1,000
+  people's linkage; two of them are not genome-wide significant on their own.
 - Gout as a diagnosis (Major 2024, PMID 39406924) when its paper can be read; kept apart from the urate level.
 - Deferred: a second study per urate lead for tier A. Cho 2024 contains UK Biobank and CKDGen, so only a study with
   neither can confirm a lead.
 
 ## Done
 
+- 2026-12-25: the rest of Hao 2023's leads, 19 new rows and two urate rows extended; the section now holds 42 rows.
+  The five new regions the Japanese lookup did not support are tier B (one, at 3-48823625-A-AT, is missing from the
+  Michigan results). Each of the 16 known regions is read for the scan's own lead: 14 rows, tier B, since the earlier
+  reports share UK Biobank or measured another variant; their odds ratio is exp of the log-odds figure Supplementary
+  Data 1 prints, which returns Table 1's odds ratio for all 28 new leads. Two leads are an extra letter and are named
+  on their position; `check indels` passes on both, and `check alleles` reads no record for a row named by position,
+  so those two were held by hand against Ensembl's GRCh38 sequence and frequencies. The generator is `stones2/rows.py`
+  in the account's curator-scripts folder.
 - 2026-12-25: the kidney stones pilot, 23 rows from Hao 2023's Table 1 and Supplementary Data 5. The Japanese
   replication validates a region and never the lead, so it gives no tier A; the Michigan lookup of each lead does for
   two (rs729761, rs34819316), at the paper's own 0.05/28, and the other 21 are tier B. Odds ratios are for the effect

@@ -49,8 +49,10 @@ groups:
     method: gwas-lead
     category: "Kidney stones: hard mineral lumps that form in the kidney and hurt when they move"
     source: >-
-      Hao 2023 (PMID 37980427), Table 1 and Supplementary Data 5: the leads of the 23 new regions its Japanese
-      lookup also supported, each with its lookup in the Michigan Genomics Initiative
+      Hao 2023 (PMID 37980427). Table 1 and Supplementary Data 5: the leads of its 28 new regions, each with its
+      lookup in the Michigan Genomics Initiative where that holds one. Supplementary Data 1, 2 and 3: its own lead
+      in each of 14 regions known before it, the odds ratio worked out from the table's log-odds figure; two more
+      known regions' leads sit in urate rows of the same spot
 
 directions: [higher, lower, unknown]
 

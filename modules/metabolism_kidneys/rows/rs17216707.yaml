@@ -15,7 +15,15 @@ verdict_reason: >-
   genome-wide significant in a pooled analysis (pmid-38658550#q2) that tested no lead in a separate group; the
   22,607 further Koreans served a score only (pmid-38658550#q8). The study contains UK Biobank and the kidney
   consortium's earlier results, so a later study reusing either cannot confirm it. No weight. Gene: BCAS1, from
-  the table's Associated Gene column (BCAS1;CYP24A1, intergenic), a label and never a claim about cause.
+  the table's Associated Gene column (BCAS1;CYP24A1, intergenic), a label and never a claim about cause. The same
+  variant is the pooled kidney stones scan's lead in a region known before Hao 2023: Supplementary Data 1
+  (pmid-37980427#q100) prints the effect allele T, b 0.1525 with a standard error of 0.0146 and probability
+  1.54e-25, and Supplementary Data 2 (pmid-37980427#q117) the earlier report, of this same variant; 1.16 is
+  exp(b), the curator's arithmetic, which returns Table 1's odds ratio for each of that paper's 28 new leads. One
+  spot has one row and this one was written under urate first, so the kidney stones finding is a flag and a
+  sentence in the reader's text, and the kidney stones section holds no row for it; no tier passes between the two
+  traits, and the kidney stones figure is tier B on its own ground, the earlier report sharing UK Biobank with the
+  scan.
 tier:
   value: B
   cites:
@@ -46,9 +54,11 @@ genotypes:
     version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a usual
     level. The study does not state how two copies compare with one. T is on about 83 % of chromosomes in the
     study. The study did not check its findings again in a separate group of people, which would have made them
-    more certain. This is an average difference between large groups: it does not tell you your own level, which a
-    blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is not
-    a diagnosis.
+    more certain. This spot is also linked to kidney stones: in a pooled study of about 720,000 British and
+    Finnish people, the T version went with 1.16 times the odds of a stone compared with the C version. No
+    separate group of people has confirmed that figure for this spot. This is an average difference between large
+    groups: it does not tell you your own level, which a blood test measures. Kidney function, body weight,
+    alcohol and some medicines move the level too. This is not a diagnosis.
 - genotype: C/T
   state: neutral
   phenotype: 'Higher urate: carries T (+0.021 mg/dl)'
@@ -60,9 +70,11 @@ genotypes:
     the C version. People in the study's groups averaged between 4.7 and 5.4 mg/dl, so this is roughly 0.4 % of a
     usual level. The study does not state how two copies compare with one. T is on about 83 % of chromosomes in
     the study. The study did not check its findings again in a separate group of people, which would have made
-    them more certain. This is an average difference between large groups: it does not tell you your own level,
-    which a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This
-    is not a diagnosis.
+    them more certain. This spot is also linked to kidney stones: in a pooled study of about 720,000 British and
+    Finnish people, the T version went with 1.16 times the odds of a stone compared with the C version. No
+    separate group of people has confirmed that figure for this spot. This is an average difference between large
+    groups: it does not tell you your own level, which a blood test measures. Kidney function, body weight,
+    alcohol and some medicines move the level too. This is not a diagnosis.
 - genotype: C/C
   state: neutral
   phenotype: 'Urate: 0 T copies'
@@ -74,9 +86,17 @@ genotypes:
     urate level 0.0209 mg/dl higher than the C version. People in the study's groups averaged between 4.7 and 5.4
     mg/dl, so this is roughly 0.4 % of a usual level. The study does not state how two copies compare with one. T
     is on about 83 % of chromosomes in the study, and you carry none of it. The study did not check its findings
-    again in a separate group of people, which would have made them more certain. This is an average difference
-    between large groups: it does not tell you your own level, which a blood test measures. Kidney function, body
-    weight, alcohol and some medicines move the level too. This is not a diagnosis.
+    again in a separate group of people, which would have made them more certain. This spot is also linked to
+    kidney stones: in a pooled study of about 720,000 British and Finnish people, the T version went with 1.16
+    times the odds of a stone compared with the C version. No separate group of people has confirmed that figure
+    for this spot. This is an average difference between large groups: it does not tell you your own level, which
+    a blood test measures. Kidney function, body weight, alcohol and some medicines move the level too. This is
+    not a diagnosis.
+flags:
+- token: 'locus_overlap: kidney_stones'
+  cites:
+  - pmid-37980427#q100
+  - pmid-37980427#q117
 studies:
 - note: pmid-38658550
   quote: q365
