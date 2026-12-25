@@ -48,7 +48,7 @@ genotypes:
     more on blood pressure, cholesterol, smoking, diabetes and family history. This is not a diagnosis.
 - genotype: C/T
   state: risk
-  phenotype: 'Higher odds: 1 T, 1.07×/copy'
+  phenotype: 'Higher odds: 1 T (1.07× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the T version and one of the C
     version at this spot in the SH2B3 gene. An estimated 50 in 100 people of European ancestry carry this
@@ -59,7 +59,7 @@ genotypes:
     pressure, cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: T/T
   state: risk
-  phenotype: 'Higher odds: 2 T, 1.07×/copy'
+  phenotype: 'Higher odds: 2 T (1.07× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the T version at this spot in the
     SH2B3 gene. An estimated 22 in 100 people of European ancestry carry this combination. Each copy of T was
@@ -90,8 +90,9 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1 (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7"
   statistical_test: >-
-    (known loci), combined P by Fisher's method on the two stages (q10), so no OR is paired with it; the printed
-    combined OR is 1.07, stage 2 alone OR 1.07, P 6.13e-7
+    A spot known before this study; the two stages were combined on their strength of evidence, not their
+    sizes, so no combined odds ratio goes with the result. The paper prints a combined odds ratio of 1.07, and
+    1.07 for stage 2 alone
   curator: claude-opus-5-5
 - note: pmid-21378990
   quote: q9

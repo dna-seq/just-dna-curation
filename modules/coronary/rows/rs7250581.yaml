@@ -89,8 +89,7 @@ studies:
   study_design: gwas
   analysis_note: "Table 4, two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's P; trend P 9.12e-6"
   statistical_test: >-
-    Two copies of risk allele G against none (genotype OR; one copy 1.06, 0.79 to 1.43), with the genotypic test's
-    P; trend P 9.12e-6
+    Two copies of the risk version G against none; for one copy the odds ratio is 1.06 (range 0.79 to 1.43)
   curator: claude-opus-5-5
 - note: pmid-19955471
   quote: q1
@@ -106,6 +105,7 @@ studies:
   effect_measure: HR
   study_design: cohort
   statistical_test: >-
-    Cox, additive, adjusted for age and sex; the abstract names no allele
+    People followed over time, each copy counted alike, adjusted for age and sex; the paper's summary names no
+    version
   n_cases: 397
   curator: claude-opus-5-5

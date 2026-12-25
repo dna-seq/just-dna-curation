@@ -94,8 +94,8 @@ studies:
   study_design: family_based_cohort
   analysis_note: "carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own (the variant's association with calcium: P < 10^-6 in each sample)"
   statistical_test: >-
-    Carriers against non-carriers, odds of detectable coronary artery calcium; the abstract gives this OR no P of its own
-    (the variant's association with calcium: P < 10^-6 in each sample)
+    Carriers against non-carriers, odds of detectable calcium in the heart's arteries; the paper's summary
+    reports a strong link with calcium in each sample
   sample_size: 1018
   sample_unit: individuals
   curator: claude-opus-5-5

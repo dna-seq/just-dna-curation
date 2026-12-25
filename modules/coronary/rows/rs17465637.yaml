@@ -46,7 +46,7 @@ genotypes:
     diagnosis.
 - genotype: A/C
   state: risk
-  phenotype: 'Higher odds: 1 C, 1.14×/copy'
+  phenotype: 'Higher odds: 1 C (1.14× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry one copy of the common C version at this spot
     in the MIA3 gene. An estimated 39 in 100 people of European ancestry carry this combination. Each copy of
@@ -57,7 +57,7 @@ genotypes:
     cholesterol, smoking and diabetes matter far more. This is not a diagnosis.
 - genotype: C/C
   state: risk
-  phenotype: 'Higher odds: 2 C, 1.14×/copy'
+  phenotype: 'Higher odds: 2 C (1.14× odds/copy)'
   conclusion: >-
     Well established, small effect (research grade): You carry two copies of the common C version at this spot
     in the MIA3 gene. An estimated 54 in 100 people of European ancestry carry this combination. Each copy of
@@ -116,7 +116,7 @@ studies:
   study_design: gwas_meta_analysis
   analysis_note: "Table 1, per risk allele; the reference study's OR 1.20 in the last column"
   statistical_test: >-
-    Per risk allele; the reference study's OR 1.20 in the last column
+    Per copy of the risk version; the table's last column gives the earlier study's odds ratio, 1.20
   sample_size: 25197
   sample_unit: individuals
   curator: claude-opus-5-5
@@ -124,7 +124,7 @@ studies:
   quote: q1
   role: replication
   population: >-
-    German case-control study of myocardial infarction; sample size not in the abstract
+    German case-control study of heart attack; the paper's summary gives no sample size
   ancestry:
   - EUR
   independent_of_anchor: unknown
@@ -136,7 +136,7 @@ studies:
   study_design: case_control
   analysis_note: "carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract"
   statistical_test: >-
-    Carriers of one C against A/A, adjusted; carriers of two OR 1.37 (1.08 to 1.74); no P in the abstract
+    Carriers of one C against A/A, adjusted; for carriers of two the odds ratio is 1.37 (range 1.08 to 1.74)
   curator: claude-opus-5-5
 - note: pmid-17634449
   quote: q3
@@ -150,7 +150,8 @@ studies:
   study_design: gwas
   analysis_note: "combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele"
   statistical_test: >-
-    Combined analysis of the two studies; the abstract gives a threshold, not the locus's own P, and names no allele
+    Combined analysis of the two studies; the paper's summary gives a threshold it passed, not this spot's own
+    result, and names no version
   sample_size: 7383
   sample_unit: individuals
   n_cases: 2801
